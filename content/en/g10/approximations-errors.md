@@ -17,13 +17,13 @@ Two ways to approximate $\pi$: $3.14$ and $\dfrac{22}{7}$. Which is closer?
 $\dfrac{22}{7}\approx 3.142857$ is closer. With $\pi\approx 3.141593$, the error of $\dfrac{22}{7}$ is about $0.0013$ and that of $3.14$ about $0.0016$. The two are very close, and this lesson teaches you to measure how close with the error.
 :::
 
-A bicycle wheel has a diameter of $60$ cm. Its true circumference is $60\pi$ cm, but $\pi$ has infinitely many decimal places, so nobody can compute it "all the way". An uses $\pi\approx3.14$ and gets a circumference of $188.4$ cm. Binh uses $\pi\approx\dfrac{22}{7}$ and gets about $188.57$ cm. Whose result is closer to the true circumference, and by how much can it be off?
+A bicycle wheel has a diameter of $60$ cm, so its exact circumference is $60\pi$ cm. An and Binh choose different approximations for $\pi$. An uses $\pi\approx3.14$ and gets $188.4$ cm. Binh uses $\pi\approx\dfrac{22}{7}$ and gets about $188.57$ cm. Whose result is closer to the true circumference, and by how much can it be off?
 
-Look around: the height on a health record, the weight printed on a bag of rice, the distance on a map. Almost every one of them is an **approximate value**. Nobody can measure anything perfectly, so asking "is this number exact?" nearly always gets the answer "no". The more useful question is: "how far off can this number be?". Once you can answer that, you know how much to trust a number.
+The height on a health record, the mass printed on a bag of rice and a distance measured on a map are usually estimates. When you read an **approximate value**, ask yourself how far off it could be.
 
 ## Approximate values and absolute error
 
-Using a calculator with many digits, $60\pi=188.4955\ldots$ cm. Compare the two results with this number:
+A calculator gives us more digits, $60\pi=188.4955\ldots$ cm. How far is each estimate from this value?
 
 | Student | Result | Difference from $60\pi$ |
 |---|---|---|
@@ -190,11 +190,11 @@ So the rounded forms are $3\,527\,000$ mm and $12.5$ kg.
 - Approximation of a number with error bound $d$: round to the place of the first non-zero digit of $d$.
 - Rounded form of $\bar a\pm d$: round to the lowest place whose unit is greater than $d$.
 
-Back to the bicycle wheel: neither An nor Binh has the "true" number, and neither needs it. What makes an approximation worth something is that we can say how far off it can be. Get into the habit of giving every number its error bound, and you will read data with a much clearer head.
+To compare the two estimates, we looked at how far each was from the exact circumference. When you report an approximation, include a bound on its error if you know one.
 
 ## Practice
 
-**A question to start with.** Which neighbouring digit decides rounding to tens?
+**A question to start with.** Which digit sits immediately to the right of the tens digit? Use it to decide whether to round up.
 
 :::exercise
 Round $4\,863$ to the nearest ten and the nearest hundred; round $2.71828$ to two and to three decimal places.

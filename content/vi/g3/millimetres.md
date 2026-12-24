@@ -13,13 +13,13 @@ minutes: 25
 
 Một chiếc bút chì dài $120$ mm, còn một cái tẩy dài $35$ mm. Bút chì dài hơn cái tẩy bao nhiêu mi-li-mét? Mẹ mua $1$ kg gạo nếp và nấu xôi hết $650$ g nếp. Còn lại bao nhiêu gam nếp?
 
-Để trả lời, em cần hai đơn vị mới: mi-li-mét để đo những thứ rất ngắn, và gam để cân những thứ rất nhẹ.
+Em hãy nhìn các đơn vị ghi sau mỗi số. Mi-li-mét cho biết bút chì và tẩy dài bao nhiêu, còn gam cho biết lượng gạo nếp nặng bao nhiêu.
 
 ## Mi-li-mét
 
 ### Cùng khám phá
 
-Em nhìn vào chiếc thước kẻ. Giữa hai vạch số liền nhau có $1$ xăng-ti-mét (cm). Mỗi xăng-ti-mét lại được chia thành $10$ khoảng nhỏ bằng nhau, và mỗi khoảng nhỏ đó dài $1$ **mi-li-mét**, viết tắt là mm.
+Em nhìn trên thước kẻ nhé. Trong đoạn dài $1$ xăng-ti-mét (cm) giữa hai vạch số liền nhau, em đếm được mấy khoảng nhỏ bằng nhau? Có $10$ khoảng như thế. Mỗi khoảng dài $1$ **mi-li-mét**, viết tắt là mm.
 
 ![Thước từ 0 đến 2 cm, mỗi xăng-ti-mét chia thành 10 phần bằng nhau. Hai ngoặc chỉ độ dài 1 mm và 1 cm.](/assets/img/lesson-figures/millimetre-ruler.svg)
 
@@ -149,11 +149,11 @@ $$1000-650=350\ \text{(g)}.$$
 - Muốn cộng, trừ các số đo, em đổi về cùng một đơn vị.
 - Luôn viết đơn vị trong đáp số.
 
-Mi-li-mét rất nhỏ, chỉ bằng một vạch nhỏ trên thước của em. Gam cũng vậy, nó dùng để cân những vật nhẹ.
+Trên thước, khoảng cách giữa hai vạch nhỏ liền nhau là một mi-li-mét. Khi cân một vật nhẹ như cái tẩy, em có thể đọc số gam trên cân.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trên thước, mỗi xăng-ti-mét có mấy khoảng một mi-li-mét?
+**Gợi ý cho bài đầu.** Mỗi xăng-ti-mét có bao nhiêu mi-li-mét? Em đổi phần xăng-ti-mét trước rồi cộng thêm số mi-li-mét ở câu b nhé.
 
 :::exercise
 Đổi ra mi-li-mét: a) $6\ \text{cm}$; b) $7\ \text{cm}\ 3\ \text{mm}$.

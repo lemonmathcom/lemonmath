@@ -17,13 +17,13 @@ Hai cách lấy gần đúng số $\pi$: $3{,}14$ và $\dfrac{22}{7}$. Cách nà
 $\dfrac{22}{7}\approx 3{,}142857$ gần hơn. Với $\pi\approx 3{,}141593$, sai số của $\dfrac{22}{7}$ khoảng $0{,}0013$, còn của $3{,}14$ khoảng $0{,}0016$. Hai cách chênh nhau rất ít, và bài này dạy bạn đo "gần" đến mức nào bằng sai số.
 :::
 
-Một bánh xe đạp có đường kính $60$ cm. Chu vi đúng của nó là $60\pi$ cm, nhưng $\pi$ có vô số chữ số thập phân nên không ai tính "hết" được. Bạn An dùng $\pi\approx3{,}14$ và được chu vi $188{,}4$ cm. Bạn Bình dùng $\pi\approx\dfrac{22}{7}$ và được khoảng $188{,}57$ cm. Kết quả của ai gần với chu vi đúng hơn, và lệch nhiều nhất bao nhiêu?
+Một bánh xe đạp có đường kính $60$ cm nên chu vi đúng là $60\pi$ cm. Khi tính chu vi, An và Bình chọn hai số khác nhau để thay cho $\pi$. An dùng $\pi\approx3{,}14$ và được $188{,}4$ cm. Bình dùng $\pi\approx\dfrac{22}{7}$ và được khoảng $188{,}57$ cm. Kết quả của ai gần với chu vi đúng hơn, và lệch nhiều nhất bao nhiêu?
 
-Bạn để ý mà xem: chiều cao ghi trong sổ khám sức khoẻ, cân nặng trên bao gạo, quãng đường trên bản đồ, gần như số nào cũng là **số gần đúng**. Không ai đo được tuyệt đối đúng, nên hỏi "số này có chính xác không?" thì câu trả lời gần như luôn là "không". Câu hỏi đáng hỏi hơn là: "số này có thể lệch nhiều nhất bao nhiêu?". Biết được điều đó, bạn sẽ biết nên tin một con số đến đâu.
+Chiều cao trong sổ khám sức khoẻ, khối lượng ghi trên bao gạo hay quãng đường đo trên bản đồ thường là **số gần đúng**. Khi đọc một số đo, bạn hãy tự hỏi “Số này có thể lệch nhiều nhất bao nhiêu?”
 
 ## Số gần đúng và sai số tuyệt đối
 
-Dùng máy tính với nhiều chữ số, ta có $60\pi=188{,}4955\ldots$ cm. So sánh hai kết quả với số này:
+Máy tính cho ta nhiều chữ số hơn, $60\pi=188{,}4955\ldots$ cm. Hãy xem mỗi kết quả cách giá trị này bao xa.
 
 | Bạn | Kết quả | Chênh lệch so với $60\pi$ |
 |---|---|---|
@@ -190,11 +190,11 @@ Vậy số quy tròn là $3\,527\,000$ mm và $12{,}5$ kg.
 - Số gần đúng của một số với độ chính xác $d$: quy tròn đến hàng của chữ số khác $0$ đầu tiên của $d$.
 - Số quy tròn của $\bar a\pm d$: quy tròn đến hàng thấp nhất mà $d$ nhỏ hơn một đơn vị của hàng đó.
 
-Quay lại chiếc bánh xe đạp ở đầu bài: cả An và Bình đều không có con số "đúng", và cũng chẳng cần. Điều làm nên giá trị của một số gần đúng là ta nói được nó lệch nhiều nhất bao nhiêu. Có thói quen đi kèm mỗi con số một độ chính xác, bạn sẽ đọc số liệu tỉnh táo hơn hẳn.
+Để so sánh kết quả của An và Bình, ta đã xét xem mỗi số cách chu vi đúng bao xa. Khi ghi một số gần đúng, hãy cho biết cả giới hạn của sai số nếu bạn biết giới hạn ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi làm tròn đến hàng chục, bạn nhìn chữ số nào kế bên?
+**Gợi ý cho bài đầu.** Chữ số nào nằm ngay bên phải hàng chục? Nó cho bạn biết nên giữ nguyên hay tăng chữ số hàng chục.
 
 :::exercise
 Quy tròn $4\,863$ đến hàng chục và hàng trăm; quy tròn $2{,}71828$ đến hàng phần trăm và hàng phần nghìn.

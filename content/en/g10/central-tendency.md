@@ -19,7 +19,7 @@ The mean is $\dfrac{110}{6}\approx 18.3$ million đồng, about twice what the o
 
 A group of $10$ students has just taken a test, with these marks: $3, 5, 6, 6, 7, 8, 8, 8, 9, 10$. The group leader says: "Our average mark is $7$." Another student says: "Half of the group got $7.5$ or more." A third says: "The most common mark is $8$." Who is right?
 
-It sounds as if someone must be wrong, but in fact all three are right. Each student is looking for one number that stands for the whole group; they just look at the "middle" of the marks in different ways. Whenever we face a long list of data, we want a number like that, to say briefly "on the whole, it looks like this". The hard part is choosing the right one, because each kind suits some situations and can mislead in others.
+Add up the marks, find the middle pair and look for the mark that occurs most often. All three students are right. Each has chosen a different way to describe the same set of marks.
 
 ## The mean
 
@@ -185,11 +185,11 @@ The three slips below are very common, even among students who understand the le
 - The mode is the value with the largest frequency.
 - An outlier pulls $\bar{x}$ a long way, while $M$ hardly changes.
 
-Think back to the three students at the start: none of them was wrong, because each measure answers its own question. Next time you see an "average" in the news or in class, ask one more thing: is it the mean, the median or the mode, and could one unusual value be pulling it off course?
+The students used the mean, median and mode to describe their marks. If one mark fell far below the others, which measure would be most likely to fall with it?
 
 ## Practice
 
-**A question to start with.** Which number divides the total when you find the mean?
+**A question to start with.** Once you have added the values, how many numbers did you add? Count each repeated value every time it appears.
 
 :::exercise
 a) Find the mean of $6, 8, 9, 10, 12$.

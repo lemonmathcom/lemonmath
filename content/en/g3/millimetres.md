@@ -13,13 +13,13 @@ minutes: 25
 
 A pencil is $120$ mm long and a rubber is $35$ mm long. How many millimetres longer is the pencil than the rubber? Mum buys $1$ kg of sticky rice and uses $650$ g of it to cook rice for a meal. How many grams of sticky rice are left?
 
-To answer, you need two new units: the millimetre to measure very short things, and the gram to weigh very light things.
+Look at the units after each number. Millimetres tell you how long the pencil and rubber are. Grams tell you how much the rice weighs.
 
 ## Millimetres
 
 ### Let's explore
 
-Look at a ruler. Between two neighbouring numbers there is $1$ centimetre (cm). Each centimetre is divided into $10$ equal small spaces, and each small space is $1$ **millimetre** long, written mm.
+Look at the $1$ centimetre (cm) between two neighbouring numbers on your ruler. How many equal spaces can you count? There are $10$ spaces. Each one is $1$ **millimetre** long, written mm.
 
 ![A ruler from 0 to 2 cm has 10 equal spaces per centimetre. Brackets mark lengths of 1 mm and 1 cm.](/assets/img/lesson-figures/millimetre-ruler.svg)
 
@@ -149,11 +149,11 @@ $$1000-650=350\ \text{(g)}.$$
 - To add or subtract measurements, convert them to the same unit.
 - Always write the unit in the answer.
 
-A millimetre is tiny, just one small mark on your ruler. Grams are small too, used for weighing light things.
+A millimetre is the distance between two neighbouring small marks on your ruler. When you weigh something light like a rubber, you can read its mass in grams on the scales.
 
 ## Practice
 
-**A question to start with.** How many millimetre intervals make a centimetre?
+**A question to start with.** How many millimetres are in a centimetre? Convert the centimetres first, then add the extra millimetres in part b.
 
 :::exercise
 Convert to millimetres: a) $6\ \text{cm}$; b) $7\ \text{cm}\ 3\ \text{mm}$.

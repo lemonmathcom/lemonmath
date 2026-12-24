@@ -17,9 +17,9 @@ Two shooters fire $4$ shots each. A scores $9, 9, 9, 9$; B scores $10, 8, 10, 8$
 Most people choose A, who is steadier. A's shots never move away from $9$, while each of B's is $1$ point away: A's variance is $0$ and B's is $1$. The mean cannot show that difference; the measures of spread in this lesson can.
 :::
 
-Two basketball players both score $8$ points per game on average. In the last three games, An scored $7, 8, 9$ points and Bao scored $0, 8, 16$ points. The coach needs a player who scores steadily. The means are equal, so what should the choice be based on?
+A basketball coach needs a consistent scorer. An and Bao both average $8$ points per game. In the last three games, An scored $7, 8, 9$ points and Bao scored $0, 8, 16$ points. The means are equal, so how can the coach choose?
 
-At a glance An looks steadier: always somewhere around $8$ points. Bao, on the other hand, scored nothing in one game and twice as much in another. The mean only tells us the "centre" of the data; it says nothing about how widely the values **spread** around that centre. To compare the players properly, we need numbers that measure that spread.
+Compare each score with the mean of $8$ points. An stays close to that mark, while Bao scores well below it in one game and well above it in another. How can we measure the **spread** of the scores around the mean?
 
 ## Range and interquartile range
 
@@ -201,11 +201,11 @@ Only $45>21.75$. So $45$ is the only outlier (perhaps that student lives very fa
 - The smaller $s$ (or $\Delta_Q$), the more even the data.
 - Outlier: $x<Q_1-1.5\Delta_Q$ or $x>Q_3+1.5\Delta_Q$.
 
-Back to the two players from the start: the means are equal, but the standard deviation shows that An scores far more steadily than Bao. When you compare two data sets, get into the habit of looking at both the "centre" and the "spread", not just the mean.
+An’s scores have a smaller standard deviation than Bao’s, so An was more consistent over these three games. When comparing two data sets, look at both the mean and the spread around it.
 
 ## Practice
 
-**A question to start with.** Which two values determine the range?
+**A question to start with.** If you put the values in order from smallest to largest, where will you find the two values you need for the range?
 
 :::exercise
 Find $R$ and $\Delta_Q$ for the data set $3, 5, 7, 9, 11$.

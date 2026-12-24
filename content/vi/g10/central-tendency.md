@@ -19,7 +19,7 @@ Trung bình là $\dfrac{110}{6}\approx 18{,}3$ triệu đồng, cao gấp đôi 
 
 Một tổ có $10$ bạn vừa làm bài kiểm tra, điểm như sau: $3, 5, 6, 6, 7, 8, 8, 8, 9, 10$. Tổ trưởng nói: "Điểm trung bình của tổ là $7$." Một bạn nói: "Một nửa tổ được từ $7{,}5$ trở lên." Bạn khác nói: "Điểm hay gặp nhất là $8$." Ai nói đúng?
 
-Nghe thì tưởng phải có người sai, nhưng thật ra cả ba đều đúng. Mỗi bạn đang tìm một con số đại diện cho cả tổ, chỉ là mỗi người nhìn "chỗ giữa" của dãy điểm theo một kiểu. Khi gặp một bảng số liệu dài, ta cũng cần một con số như thế để nói gọn "nhìn chung thì thế này". Cái khó là chọn cho đúng con số, vì mỗi cách có lúc hợp, có lúc lại dễ đánh lừa người đọc.
+Bạn thử cộng các điểm, tìm hai điểm đứng giữa rồi xem điểm nào xuất hiện nhiều nhất. Cả ba bạn đều nói đúng. Mỗi bạn chọn một cách khác nhau để mô tả cùng một dãy điểm.
 
 ## Số trung bình cộng
 
@@ -185,11 +185,11 @@ Ba lỗi dưới đây gặp rất thường xuyên, kể cả ở bạn đã hi
 - Mốt là giá trị có tần số lớn nhất.
 - Giá trị bất thường kéo $\bar{x}$ đi xa, còn $M_e$ gần như không đổi.
 
-Nhớ lại ba bạn trong tổ ở đầu bài: không ai sai cả, vì mỗi số đặc trưng trả lời một câu hỏi riêng. Lần sau gặp một con số "trung bình" trên báo hay trong lớp, bạn thử hỏi thêm: đây là trung bình, trung vị hay mốt, và nó có bị một giá trị bất thường kéo lệch không?
+Ba bạn đã dùng số trung bình, trung vị và mốt để mô tả điểm của tổ. Nếu một điểm thấp hơn hẳn các điểm còn lại, số nào trong ba số ấy dễ bị kéo xuống nhất?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Để tính trung bình, bạn chia tổng cho số nào?
+**Gợi ý cho bài đầu.** Cộng các giá trị rồi đếm xem bạn vừa cộng bao nhiêu số. Nhớ đếm cả những số lặp lại nhé.
 
 :::exercise
 a) Tìm số trung bình cộng của $6, 8, 9, 10, 12$.

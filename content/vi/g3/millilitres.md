@@ -13,7 +13,7 @@ minutes: 25
 
 Một chai nước chứa $1$ l. Em rót nước vào các chiếc cốc, mỗi cốc $200$ ml. Hỏi rót được mấy cốc đầy? Ngoài sân nhiệt kế chỉ $30\ ^\circ\text{C}$, còn trong tủ lạnh nhiệt kế chỉ $5\ ^\circ\text{C}$. Nơi nào lạnh hơn?
 
-Để trả lời, em cần học thêm hai điều: đơn vị mi-li-lít để đo lượng nước, và độ C để đo nóng, lạnh.
+Em dùng mi-li-lít để đo lượng nước trong cốc. Để biết nơi nào lạnh hơn, em so sánh số độ C trên hai nhiệt kế.
 
 ## Mi-li-lít
 
@@ -21,7 +21,7 @@ Một chai nước chứa $1$ l. Em rót nước vào các chiếc cốc, mỗi 
 
 Em đã biết lít (l) dùng để đo dung tích, ví dụ chai nước chứa $1$ l. Với lượng nước nhỏ hơn, như một chiếc cốc, em dùng **mi-li-lít**, viết tắt là ml.
 
-Cũng như $1\ \text{m}=1000\ \text{mm}$ và $1\ \text{kg}=1000\ \text{g}$, em có
+Em đã biết $1\ \text{m}=1000\ \text{mm}$ và $1\ \text{kg}=1000\ \text{g}$. Em thử đoán xem một lít bằng bao nhiêu mi-li-lít nhé!
 $$1\ \text{l}=1000\ \text{ml}.$$
 Chai $1$ l chia thành các cốc $200$ ml thì được $1000:200=5$ cốc, vì $5\times 200=1000$. Em đã trả lời được câu hỏi đầu bài.
 
@@ -160,11 +160,11 @@ $$33-6=27\ (^\circ\text{C}).$$
 - Nhiệt độ càng cao thì càng nóng; nước đóng băng ở $0\ ^\circ\text{C}$ và sôi ở $100\ ^\circ\text{C}$.
 - Luôn viết đơn vị trong đáp số.
 
-Mi-li-lít giúp đo những lượng nước nhỏ như một thìa thuốc. Em thử xem trên hộp sữa hay chai nước ghi bao nhiêu mi-li-lít nhé.
+Trên hộp sữa, số mi-li-lít cho em biết hộp chứa bao nhiêu sữa. Trên nhiệt kế, số độ C cho em biết sữa nóng hay lạnh.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một lít bằng bao nhiêu mi-li-lít?
+**Gợi ý cho bài đầu.** Một lít bằng bao nhiêu mi-li-lít? Em đổi phần lít trước rồi cộng thêm số mi-li-lít ở câu b nhé.
 
 :::exercise
 Đổi ra mi-li-lít: a) $5\ \text{l}$; b) $3\ \text{l}\ 200\ \text{ml}$.

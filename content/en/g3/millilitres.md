@@ -13,7 +13,7 @@ minutes: 25
 
 A bottle holds $1$ l of water. You pour water into cups, $200$ ml in each cup. How many full cups can you fill? Outside in the yard a thermometer shows $30\ ^\circ\text{C}$, and inside the fridge a thermometer shows $5\ ^\circ\text{C}$. Which place is colder?
 
-To answer, you need to learn two things: the millilitre for measuring amounts of water, and the degree Celsius for measuring how warm or cold something is.
+Use millilitres to measure the water in each cup. To find the colder place, compare the readings in degrees Celsius on the two thermometers.
 
 ## Millilitres
 
@@ -21,7 +21,7 @@ To answer, you need to learn two things: the millilitre for measuring amounts of
 
 You already know that the litre (l) measures capacity, for example a bottle holds $1$ l. For smaller amounts of water, such as a cup, you use the **millilitre**, written ml.
 
-Just as $1\ \text{m}=1000\ \text{mm}$ and $1\ \text{kg}=1000\ \text{g}$, you have
+You already know that $1\ \text{m}=1000\ \text{mm}$ and $1\ \text{kg}=1000\ \text{g}$. Can you guess how many millilitres make a litre?
 $$1\ \text{l}=1000\ \text{ml}.$$
 Sharing a $1$ l bottle into cups of $200$ ml gives $1000\div200=5$ cups, because $5\times 200=1000$. You have answered the first question.
 
@@ -160,11 +160,11 @@ $$33-6=27\ (^\circ\text{C}).$$
 - The higher the temperature, the warmer it is; water freezes at $0\ ^\circ\text{C}$ and boils at $100\ ^\circ\text{C}$.
 - Always write the unit in the answer.
 
-Millilitres measure small amounts of liquid, like a spoonful of medicine. Look at a milk carton or water bottle to see how many millilitres it holds.
+The number of millilitres on a carton tells you how much milk it holds. A thermometer reading in degrees Celsius tells you how warm or cold the milk is.
 
 ## Practice
 
-**A question to start with.** How many millilitres make a litre?
+**A question to start with.** How many millilitres make a litre? Convert the litres first, then add the extra millilitres in part b.
 
 :::exercise
 Convert to millilitres: a) $5\ \text{l}$; b) $3\ \text{l}\ 200\ \text{ml}$.

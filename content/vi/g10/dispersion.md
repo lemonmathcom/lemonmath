@@ -17,9 +17,9 @@ Hai xạ thủ cùng bắn $4$ phát. A được $9, 9, 9, 9$; B được $10, 8
 Phần lớn sẽ chọn A, vì A ổn định hơn. Điểm của A không lệch khỏi $9$ chút nào, còn mỗi phát của B lệch $1$ điểm: phương sai của A là $0$, của B là $1$. Số trung bình không cho thấy sự khác nhau đó; các số đo độ phân tán trong bài này thì có.
 :::
 
-Hai cầu thủ bóng rổ cùng ghi trung bình $8$ điểm mỗi trận. Trong ba trận gần nhất, cầu thủ An ghi $7, 8, 9$ điểm, còn cầu thủ Bảo ghi $0, 8, 16$ điểm. Huấn luyện viên cần một người ghi điểm đều đặn. Số trung bình như nhau, vậy dựa vào đâu để chọn?
+Huấn luyện viên cần chọn một cầu thủ ghi điểm đều đặn. An và Bảo cùng ghi trung bình $8$ điểm mỗi trận. Trong ba trận gần nhất, An ghi $7, 8, 9$ điểm, còn Bảo ghi $0, 8, 16$ điểm. Số trung bình như nhau, vậy dựa vào đâu để chọn?
 
-Nhìn qua cũng thấy An đều tay hơn: lúc nào cũng quanh quanh $8$ điểm. Còn Bảo thì có trận không ghi được điểm nào, có trận lại ghi gấp đôi. Số trung bình chỉ cho biết "trung tâm" của số liệu, chứ không nói gì về chuyện các giá trị **trải rộng** quanh trung tâm ấy ra sao. Muốn so sánh cho rõ, ta cần những con số đo được độ trải rộng đó.
+Bạn thử so từng kết quả với mức trung bình $8$ điểm. Điểm của An luôn sát mức ấy, còn điểm của Bảo có trận thấp hơn nhiều, có trận cao hơn nhiều. Ta đo độ phân tán để biết các giá trị **trải rộng** đến đâu quanh mức trung bình.
 
 ## Khoảng biến thiên và khoảng tứ phân vị
 
@@ -201,11 +201,11 @@ Chỉ có $45>21{,}75$. Vậy $45$ là giá trị ngoại lệ duy nhất (có t
 - $s$ (hoặc $\Delta_Q$) càng nhỏ thì số liệu càng đồng đều.
 - Ngoại lệ: $x<Q_1-1{,}5\Delta_Q$ hoặc $x>Q_3+1{,}5\Delta_Q$.
 
-Quay lại hai cầu thủ ở đầu bài: số trung bình như nhau, nhưng độ lệch chuẩn cho thấy An ghi điểm đều đặn hơn Bảo rất nhiều. Khi so sánh hai mẫu số liệu, bạn hãy tập thói quen nhìn cả "trung tâm" lẫn "độ trải rộng", đừng chỉ dừng ở số trung bình.
+An có độ lệch chuẩn nhỏ hơn Bảo. Trong ba trận vừa xét, An ghi điểm đều hơn. Khi so sánh hai dãy số liệu, hãy xem cả mức trung bình và mức độ phân tán quanh đó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai giá trị nào quyết định khoảng biến thiên?
+**Gợi ý cho bài đầu.** Nếu xếp các số từ bé đến lớn, bạn cần dùng hai số ở đâu để tính khoảng biến thiên?
 
 :::exercise
 Tìm $R$ và $\Delta_Q$ của mẫu số liệu $3, 5, 7, 9, 11$.
