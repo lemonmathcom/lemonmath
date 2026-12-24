@@ -11,7 +11,7 @@ minutes: 25
 - Giải các bài toán thực tế về chu vi và diện tích hình chữ nhật bằng phương trình bậc hai.
 :::
 
-Giả sử một mảnh vườn hình chữ nhật có chu vi $28$ m và diện tích $48$ m². Nửa chu vi là $14$ m, nên tổng hai kích thước là $14$ và tích hai kích thước là $48$. Thử từng cặp số thì mất công, còn nếu gọi một kích thước là $x$ thì ta có $x(14-x)=48$, tức là $x^2-14x+48=0$. Hai kích thước hình chữ nhật là gì? Và có cách nào nhận ra ngay hai số khi biết tổng và tích của chúng?
+Một mảnh vườn hình chữ nhật có chu vi $28$ m và diện tích $48$ m². Nửa chu vi là $14$ m, nên chiều dài và chiều rộng tính bằng mét có tổng bằng $14$ và tích bằng $48$. Gọi một trong hai kích thước là $x$, ta có $x(14-x)=48$, hay $x^2-14x+48=0$. Hai kích thước ấy là bao nhiêu? Liệu ta có thể tìm chúng ngay từ tổng và tích đã biết không?
 
 Trong đề thi vào lớp 10, phương trình bậc hai và hệ thức Viète xuất hiện rất thường xuyên: giải phương trình, rồi tính giá trị một biểu thức của hai nghiệm mà không giải. Bài này ôn lại các công cụ đó.
 
@@ -19,7 +19,7 @@ Trong đề thi vào lớp 10, phương trình bậc hai và hệ thức Viète 
 
 ### Khám phá: tổng và tích hai nghiệm
 
-Phương trình $x^2-5x+6=0$ có hai nghiệm $2$ và $3$. Tổng hai nghiệm là $2+3=5$ và tích là $2\cdot3=6$. Hệ số của phương trình là $a=1$, $b=-5$, $c=6$. Ta thấy
+Phương trình $x^2-5x+6=0$ có hai nghiệm $2$ và $3$. Tổng hai nghiệm là $2+3=5$, tích là $2\cdot3=6$. Hãy so sánh hai kết quả này với các hệ số $a=1$, $b=-5$, $c=6$. Bạn nhận ra mối liên hệ nào? Ta có
 $$x_1+x_2=5=-\frac ba,\qquad x_1x_2=6=\frac ca.$$
 Điều này có đúng cho mọi phương trình bậc hai không? Ta nhắc lại công thức nghiệm rồi trả lời.
 
@@ -175,11 +175,11 @@ Giả sử một mảnh đất hình chữ nhật có chiều dài hơn chiều 
 - Biết tổng $S$ và tích $P$ của hai số thì hai số là nghiệm của $X^2-SX+P=0$ (khi $S^2-4P\geq0$).
 - Trong bài toán thực tế, loại các nghiệm không phù hợp với điều kiện của đề.
 
-Định lí Viète cho phép tính tổng và tích các nghiệm mà không cần giải phương trình. Trước khi dùng, bạn nhớ kiểm tra phương trình có nghiệm, đó là bước nhiều bạn hay bỏ qua.
+Trước khi dùng định lí Viète, hãy kiểm tra xem phương trình bậc hai có nghiệm thực hay không. Khi đã biết phương trình có nghiệm thực, bạn có thể tìm tổng và tích hai nghiệm mà không cần tính riêng từng nghiệm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có hai số nguyên nào có tích bằng số hạng tự do và tổng bằng hệ số bậc nhất không?
+**Gợi ý cho bài đầu.** Ở câu a), để phân tích vế trái thành nhân tử, bạn cần tìm hai số nguyên nào có tích bằng số hạng tự do và tổng bằng hệ số bậc nhất?
 
 :::exercise
 Giải các phương trình:

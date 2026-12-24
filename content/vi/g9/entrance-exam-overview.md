@@ -11,7 +11,7 @@ minutes: 25
 - Biết lập kế hoạch ôn tập bằng cách chia giờ học theo tỉ lệ và theo dõi tiến bộ qua các đề thi thử.
 :::
 
-Giả sử bạn Minh còn $10$ tuần nữa là thi vào lớp 10. Đề Toán của tỉnh bạn ấy làm trong $120$ phút và có thang điểm $10$. Mỗi tuần Minh dành được $6$ giờ để ôn Toán, và bạn ấy không biết nên bắt đầu từ đâu. Chia đều cho mọi nội dung đã học từ lớp 6 đến lớp 9 thì không kịp, còn chỉ ôn mấy bài khó thì dễ mất điểm ở những câu cơ bản.
+Minh còn $10$ tuần để ôn thi vào lớp 10. Ở tỉnh Minh, bài thi Toán kéo dài $120$ phút và được chấm theo thang điểm $10$. Mỗi tuần, Minh có $6$ giờ để ôn Toán. Nếu dành thời gian như nhau cho tất cả các chủ đề từ lớp 6 đến lớp 9, Minh sợ ôn không kịp. Nếu chỉ luyện câu khó, bạn ấy lại lo mất điểm ở những câu cơ bản. Theo bạn, Minh nên bắt đầu từ đâu?
 
 Đề thi của mỗi tỉnh, thành phố có thể khác nhau (số bài, số điểm, thời gian), nên bạn hãy xem **đề minh hoạ** và thông báo của Sở Giáo dục và Đào tạo nơi mình dự thi. Bài này không nói về một đề cụ thể mà dạy cách nhìn một đề thi bằng con số: đề gồm những nhóm nào, điểm và thời gian chia ra sao, và nên ôn thế nào cho hợp lí. Minh nên chia $120$ phút và $60$ giờ ôn tập như thế nào?
 
@@ -19,7 +19,7 @@ Giả sử bạn Minh còn $10$ tuần nữa là thi vào lớp 10. Đề Toán 
 
 ### Khám phá: đọc một đề như đọc bản đồ
 
-Đề Toán vào lớp 10 thường là đề tự luận gồm khoảng $4$ đến $6$ bài, mỗi bài chia thành các ý a), b), c). Các ý trong một bài thường **liên quan với nhau** và đi từ dễ đến khó: ý đầu là tính toán cơ bản, các ý sau cần suy luận nhiều hơn. Vì vậy, làm chắc các ý đầu đã lấy được phần lớn điểm của bài.
+Khi xem một đề Toán vào lớp 10 gồm khoảng $4$ đến $6$ bài tự luận, bạn có để ý cách sắp xếp các ý a), b), c) trong mỗi bài không? Các ý thường **liên quan với nhau** và khó dần. Ý đầu thường yêu cầu tính toán cơ bản. Khi làm các ý sau, hãy thử xem bạn có thể dùng kết quả vừa tìm được ở ý đầu không.
 
 Các nhóm chuyên đề thường gặp (và là nội dung các bài ôn ngay sau bài này) là:
 
@@ -180,11 +180,11 @@ Vậy a) phương trình có nghiệm $x=2$ và $x=\dfrac12$; b) hệ phương t
 - Kế hoạch ôn: chia quỹ giờ cho đề thi thử, rồi chia giờ ôn chuyên đề theo tỉ lệ điểm. Sau mỗi đề thi thử, ghi lại và sửa từng loại lỗi.
 - Trình bày đủ bước, ghi điều kiện, đối chiếu nghiệm và kết luận.
 
-Hiểu cấu trúc đề và biết mình đang ở đâu giúp bạn ôn tập có định hướng, thay vì làm đề tràn lan. Mỗi tuần đều đặn một chút, cộng với sổ ghi lỗi, sẽ đưa bạn đi xa hơn những đêm thức khuya.
+Sau mỗi lần làm đề, hãy ghi vào sổ những lỗi bạn mắc và cách sửa. Đến đầu tuần sau, mở sổ ra xem lỗi nào lặp lại nhiều nhất. Đó là chỗ bạn nên dành thêm thời gian ôn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Từ nào trong yêu cầu cho biết dạng toán cần giải?
+**Gợi ý cho bài đầu.** Hãy gạch dưới những từ cho biết đề yêu cầu bạn làm gì. Những từ ấy gợi cho bạn dạng toán nào?
 
 :::exercise
 Mỗi đề bài sau thuộc nhóm chuyên đề nào (biểu thức chứa căn; phương trình bậc hai, Viète; bài toán thực tế; hàm số và đồ thị; hình học; thống kê và xác suất)?

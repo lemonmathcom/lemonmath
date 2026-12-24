@@ -11,7 +11,7 @@ minutes: 25
 - Vận dụng căn bậc hai vào các bài toán về hình vuông, đường chéo, diện tích.
 :::
 
-Giả sử một mảnh vườn hình vuông có diện tích $50$ m². Cạnh của nó là $\sqrt{50}$ m và chu vi là $4\sqrt{50}$ m. Máy tính cho $\sqrt{50}\approx7{,}07$, nhưng để chia sẻ với thợ làm hàng rào, ta muốn viết gọn: $\sqrt{50}=5\sqrt2$ nên chu vi là $20\sqrt2\approx28{,}3$ m. Còn nếu có thêm một mảnh vườn khác với cạnh $\sqrt{18}$ m thì tổng hai cạnh là $\sqrt{50}+\sqrt{18}$, và ta không thể cộng hai căn khác nhau như hai số thường. Làm thế nào để cộng, rút gọn được các biểu thức như vậy?
+Một mảnh vườn hình vuông có diện tích $50$ m², cạnh dài $\sqrt{50}$ m và chu vi $4\sqrt{50}$ m. Máy tính cho $\sqrt{50}\approx7{,}07$. Nếu muốn giữ giá trị chính xác đến bước cuối, ta viết $\sqrt{50}=5\sqrt2$ rồi tính chu vi được $20\sqrt2\approx28{,}3$ m. Bây giờ hãy xét thêm một mảnh vườn có cạnh dài $\sqrt{18}$ m. Làm thế nào để viết gọn tổng độ dài hai cạnh $\sqrt{50}+\sqrt{18}$?
 
 Trong đề thi vào lớp 10, bài đầu tiên thường là một biểu thức chứa căn: rút gọn, rồi tính giá trị hoặc tìm $x$. Đây là câu rất nên lấy trọn điểm, và bài này ôn lại các công cụ cần dùng.
 
@@ -19,7 +19,7 @@ Trong đề thi vào lớp 10, bài đầu tiên thường là một biểu th�
 
 ### Khám phá: vì sao $\sqrt{50}+\sqrt{18}$ cộng được?
 
-Ta có $\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2$ và $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$. Hai căn đã **cùng dạng** $\sqrt2$, nên
+Bạn có nhận ra thừa số chung nào còn lại dưới dấu căn sau khi tách các thừa số chính phương không? Ta có $\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2$ và $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$. Hai căn đã **cùng dạng** $\sqrt2$, nên
 $$\sqrt{50}+\sqrt{18}=5\sqrt2+3\sqrt2=8\sqrt2.$$
 Ý tưởng là đưa các căn về cùng dạng rồi cộng như các số hạng đồng dạng. Công cụ để làm việc đó là các quy tắc dưới đây.
 
@@ -205,11 +205,11 @@ Vậy mỗi kích thước phải thu nhỏ còn khoảng $71\%$. Đó là lí d
 - Trong đề thi: rút gọn trước, rồi thay giá trị hoặc giải phương trình, và nhớ đối chiếu điều kiện.
 - Đường chéo của hình vuông cạnh $a$ là $a\sqrt2$.
 
-Rút gọn biểu thức chứa căn thường bắt đầu bằng việc đưa thừa số ra ngoài dấu căn để các căn trở nên đồng dạng. Với biểu thức có chứa biến, bạn nhớ nêu điều kiện xác định trước khi biến đổi.
+Khi rút gọn, hãy tìm các thừa số chính phương để đưa ra ngoài dấu căn, rồi nhóm các căn đồng dạng. Nếu biểu thức có biến, hãy viết điều kiện xác định trước khi biến đổi.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi số dưới căn có thừa số chính phương nào lớn nhất?
+**Gợi ý cho bài đầu.** Hãy xét từng số dưới dấu căn. Trong các ước của số đó, số chính phương lớn nhất là bao nhiêu?
 
 :::exercise
 Rút gọn $A=\sqrt{48}-3\sqrt{12}+\sqrt{75}$.

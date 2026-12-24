@@ -11,7 +11,7 @@ minutes: 25
 - Solve real-life problems about the perimeter and area of a rectangle with quadratic equations.
 :::
 
-Suppose a rectangular garden has perimeter $28$ m and area $48$ m². Half the perimeter is $14$ m, so the sum of the two dimensions is $14$ and their product is $48$. Trying pairs of numbers one by one takes time, but if we call one dimension $x$ we get $x(14-x)=48$, that is $x^2-14x+48=0$. What are the two dimensions of the rectangle? And is there a way to spot two numbers at once when we know their sum and product?
+A rectangular garden has a perimeter of $28$ m and an area of $48$ m². Half the perimeter is $14$ m, so the length and width in metres add up to $14$ and multiply to $48$. Calling one dimension $x$ gives $x(14-x)=48$, or $x^2-14x+48=0$. What are the dimensions? Can you spot them from their sum and product alone?
 
 In the grade 10 entrance paper, quadratic equations and Viète's formulas appear very often: solve an equation, then find the value of an expression of the roots without solving. This lesson revises those tools.
 
@@ -19,7 +19,7 @@ In the grade 10 entrance paper, quadratic equations and Viète's formulas appear
 
 ### Explore: the sum and the product of the roots
 
-The equation $x^2-5x+6=0$ has roots $2$ and $3$. Their sum is $2+3=5$ and their product is $2\cdot3=6$. The coefficients are $a=1$, $b=-5$, $c=6$. We notice that
+The roots of $x^2-5x+6=0$ are $2$ and $3$. Their sum is $2+3=5$ and their product is $2\cdot3=6$. Compare these results with the coefficients $a=1$, $b=-5$ and $c=6$. What pattern do you see? We have
 $$x_1+x_2=5=-\frac ba,\qquad x_1x_2=6=\frac ca.$$
 Is this true for every quadratic equation? We recall the quadratic formula and then answer.
 
@@ -175,11 +175,11 @@ Suppose a rectangular plot is $5$ m longer than it is wide and has area $84$ m²
 - If two numbers have sum $S$ and product $P$, they are the roots of $X^2-SX+P=0$ (when $S^2-4P\geq0$).
 - In real-life problems, reject roots that do not fit the conditions of the question.
 
-Viète's theorem gives the sum and product of the roots without solving the equation. Before using it, check that the equation actually has roots, a step many people skip.
+First check whether the quadratic equation has real roots. If it does, Viète's theorem gives you their sum and product without having to find each root separately.
 
 ## Practice
 
-**A question to start with.** Which integers multiply to the constant and add to the linear coefficient?
+**A question to start with.** To factor the left-hand side in part a), which two integers multiply to the constant term and add up to the coefficient of the linear term?
 
 :::exercise
 Solve the equations:

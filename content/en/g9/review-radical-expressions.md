@@ -11,7 +11,7 @@ minutes: 25
 - Use square roots in problems about squares, diagonals and areas.
 :::
 
-Suppose a square garden has area $50$ m². Its side is $\sqrt{50}$ m and its perimeter is $4\sqrt{50}$ m. A calculator gives $\sqrt{50}\approx7.07$, but to tell the person building the fence we would like a tidier form: $\sqrt{50}=5\sqrt2$, so the perimeter is $20\sqrt2\approx28.3$ m. If there is also a second garden with side $\sqrt{18}$ m, the sum of the two sides is $\sqrt{50}+\sqrt{18}$, and we cannot add two different roots like ordinary numbers. How can we add and simplify expressions like this?
+A square garden has an area of $50$ m², a side length of $\sqrt{50}$ m and a perimeter of $4\sqrt{50}$ m. A calculator gives $\sqrt{50}\approx7.07$. To avoid rounding too early, write $\sqrt{50}=5\sqrt2$ and then find the perimeter, $20\sqrt2\approx28.3$ m. Now consider a second garden with a side length of $\sqrt{18}$ m. How could you simplify the sum of the two side lengths, $\sqrt{50}+\sqrt{18}$?
 
 In the grade 10 entrance paper, the first question is often an expression with roots: simplify it, then find a value or find $x$. This is a question where you should aim for full marks, and this lesson revises the tools you need.
 
@@ -19,7 +19,7 @@ In the grade 10 entrance paper, the first question is often an expression with r
 
 ### Explore: why can $\sqrt{50}+\sqrt{18}$ be added?
 
-We have $\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2$ and $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$. The two roots now have the **same form** $\sqrt2$, so
+What stays under each square root when you take out the square factors? We get $\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2$ and $\sqrt{18}=\sqrt{9\cdot2}=3\sqrt2$. Both roots now have the **same form** $\sqrt2$, so
 $$\sqrt{50}+\sqrt{18}=5\sqrt2+3\sqrt2=8\sqrt2.$$
 The idea is to bring the roots to the same form and then add them like terms. The tools for this are the rules below.
 
@@ -205,11 +205,11 @@ So each dimension shrinks to about $71\%$. That is why many photocopiers have a 
 - In exams: simplify first, then substitute a value or solve an equation, and remember to compare the answer with the condition.
 - The diagonal of a square of side $a$ is $a\sqrt2$.
 
-Simplifying radical expressions usually starts by taking factors outside the root so the radicals match. With variables involved, state the conditions before you begin.
+Look for square factors you can take out of each root, then group like terms. If the expression contains variables, state the restrictions on their values before you start.
 
 ## Practice
 
-**A question to start with.** What is the largest square factor of each radicand?
+**A question to start with.** Look at each number under a square root. What is the largest perfect square that divides it?
 
 :::exercise
 Simplify $A=\sqrt{48}-3\sqrt{12}+\sqrt{75}$.

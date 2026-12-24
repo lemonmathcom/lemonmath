@@ -11,7 +11,7 @@ minutes: 25
 - Build a revision plan by sharing out hours in a ratio and track progress with mock papers.
 :::
 
-Suppose Minh has $10$ weeks left before the entrance exam for grade 10. The maths paper in Minh's province lasts $120$ minutes and is marked out of $10$. Minh can spend $6$ hours a week on maths and does not know where to start. Revising everything from grade 6 to grade 9 equally will not fit in the time, while practising only the hardest questions risks losing marks on the basic ones.
+Minh has $10$ weeks to prepare for the grade 10 entrance exam. The maths paper in Minh's province lasts $120$ minutes and is marked out of $10$. Minh has $6$ hours a week for maths. Is there time to cover every topic from grade 6 to grade 9 in equal depth? Focusing only on hard problems could cost marks on the basics. Where would you start?
 
 The exam differs from province to province (the number of questions, the marks, the time), so look at the **sample paper** and the notice from the Department of Education and Training where you will sit the exam. This lesson is not about one particular paper. It shows how to look at an exam through numbers: which groups of questions it has, how marks and time are shared out, and how to revise sensibly. How should Minh split the $120$ minutes and the $60$ hours of revision?
 
@@ -19,7 +19,7 @@ The exam differs from province to province (the number of questions, the marks, 
 
 ### Explore: reading a paper like a map
 
-The entrance maths paper is usually a written paper of about $4$ to $6$ questions, each split into parts a), b), c). The parts of one question are usually **linked** and go from easy to hard: the first part is basic calculation, and later parts need more reasoning. So getting the first parts right already earns most of the marks of a question.
+Look at a written grade ten entrance maths paper with about $4$ to $6$ questions. What do you notice about the order of parts a), b) and c) within a question? The parts are often **linked** and get harder as you go. The first part may ask for a simple calculation. Could you use that result in a later part?
 
 The topics that appear most often (and the revision lessons that follow this one) are:
 
@@ -180,11 +180,11 @@ So a) the equation has the roots $x=2$ and $x=\dfrac12$; b) the system has the s
 - Revision plan: set aside hours for mock papers, then share the topic hours in proportion to the marks. After each mock paper, record and fix each type of mistake.
 - Present all the steps, state the conditions, compare the roots with them and write a conclusion.
 
-Knowing the structure of the exam and where you stand helps you revise with direction rather than at random. A little steady work each week, plus a mistakes notebook, will take you further than late nights.
+After each practice paper, note your mistakes and how to correct them. At the start of the next week, look for mistakes you keep making. Which topic could use more of your revision time?
 
 ## Practice
 
-**A question to start with.** Which words in the question identify the type of problem?
+**A question to start with.** Underline the words that tell you what to do. What type of problem do they suggest?
 
 :::exercise
 Which topic (expressions with roots; quadratic equations, Viète; word problems; functions and graphs; geometry; statistics and probability) does each question belong to?
