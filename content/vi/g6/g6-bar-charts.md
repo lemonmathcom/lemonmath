@@ -386,6 +386,8 @@ a) Câu lạc bộ Tiếng Anh có bao nhiêu học sinh?
 
 b) Những câu lạc bộ nào có nhiều hơn $12$ học sinh?
 
+![Số học sinh theo câu lạc bộ: Toán 12, Tiếng Anh 18, Bóng đá 24, Mĩ thuật 9, Âm nhạc 15.](/assets/question-bank-figures/bank-clubs.svg)
+
 ::hint
 **Kiến thức:** đọc số liệu trên đầu mỗi cột.
 
@@ -405,6 +407,8 @@ Vậy a) $18$ học sinh; b) Tiếng Anh, Bóng đá, Âm nhạc.
 
 :::exercise
 Theo biểu đồ "Số học sinh tham gia các câu lạc bộ của trường", số lượt học sinh của câu lạc bộ Bóng đá chiếm bao nhiêu phần trăm tổng số lượt học sinh tham gia năm câu lạc bộ? (Làm tròn đến hàng đơn vị.)
+
+![Số học sinh theo câu lạc bộ: Toán 12, Tiếng Anh 18, Bóng đá 24, Mĩ thuật 9, Âm nhạc 15.](/assets/question-bank-figures/bank-clubs.svg)
 
 ::hint
 **Kiến thức:** tổng số lượt là $78$; tỉ số phần trăm của $a$ và $b$ là $\dfrac{a}{b}\cdot100\%$.
@@ -426,6 +430,8 @@ Vậy câu lạc bộ Bóng đá chiếm khoảng $31\%$ tổng số lượt h�
 
 :::exercise
 Theo biểu đồ "Môn thể thao yêu thích của học sinh hai lớp 6A và 6B", tính tổng số bạn của cả hai lớp yêu thích mỗi môn. Môn nào được yêu thích nhất khi tính chung hai lớp?
+
+![Số bạn lớp 6A và 6B theo môn: bóng đá 15 và 12, cầu lông 10 và 14, bơi 5 và 8, bóng rổ 10 và 6.](/assets/question-bank-figures/bank-sports.svg)
 
 ::hint
 **Kiến thức:** cộng hai số liệu trong mỗi cặp cột.
@@ -454,6 +460,8 @@ Vậy bóng đá $27$, cầu lông $24$, bơi $13$, bóng rổ $16$; bóng đá 
 
 :::exercise
 Theo biểu đồ "Môn thể thao yêu thích của học sinh hai lớp 6A và 6B", ở môn nào số bạn yêu thích của hai lớp chênh lệch nhau nhiều nhất?
+
+![Số bạn lớp 6A và 6B theo môn: bóng đá 15 và 12, cầu lông 10 và 14, bơi 5 và 8, bóng rổ 10 và 6.](/assets/question-bank-figures/bank-sports.svg)
 
 ::hint
 **Kiến thức:** chênh lệch bằng số lớn trừ số nhỏ.
@@ -594,6 +602,8 @@ Vậy trên biểu đồ, doanh thu như tăng gấp đôi, nhưng thực tế c
 
 :::exercise Thử thách
 Theo biểu đồ "Số học sinh tham gia các câu lạc bộ của trường", trung bình mỗi câu lạc bộ có bao nhiêu học sinh? (Làm tròn đến hàng đơn vị.) Câu lạc bộ nào có số học sinh gần với số trung bình đó nhất?
+
+![Số học sinh theo câu lạc bộ: Toán 12, Tiếng Anh 18, Bóng đá 24, Mĩ thuật 9, Âm nhạc 15.](/assets/question-bank-figures/bank-clubs.svg)
 
 ::hint
 **Kiến thức:** số trung bình bằng tổng chia cho số câu lạc bộ.

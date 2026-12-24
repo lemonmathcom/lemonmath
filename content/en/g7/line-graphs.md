@@ -276,6 +276,8 @@ b) At which times was the temperature above $30$ °C?
 
 c) By how many degrees was the temperature at 18 o'clock lower than at 12 o'clock?
 
+![At 6, 8, 10, 12, 14, 16 and 18 hours, temperatures are 24, 26, 29, 33, 34, 31 and 28 °C.](/assets/img/illustrations/g7-yard-temperature-en.svg)
+
 ::hint
 **What you need:** read the vertical coordinate of the point for each time on the horizontal axis.
 

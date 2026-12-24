@@ -387,6 +387,8 @@ a) How many students are in the English club?
 
 b) Which clubs have more than $12$ students?
 
+![Students by club: Maths 12, English 18, Football 24, Art 9, Music 15.](/assets/question-bank-figures/en/bank-clubs.svg)
+
 ::hint
 **What you need:** read the value on top of each bar.
 
@@ -406,6 +408,8 @@ So a) $18$ students; b) English, Football, Music.
 
 :::exercise
 Using the chart "Number of students in the school clubs", what percentage of all the club places does the Football club have? (Round to the nearest whole number.)
+
+![Students by club: Maths 12, English 18, Football 24, Art 9, Music 15.](/assets/question-bank-figures/en/bank-clubs.svg)
 
 ::hint
 **What you need:** the total number of places is $78$; $a$ as a percentage of $b$ is $\dfrac{a}{b}\cdot100\%$.
@@ -428,6 +432,8 @@ So the Football club has about $31\%$ of all the places.
 
 :::exercise
 Using the chart "Favourite sports of the students in classes 6A and 6B", work out the total number of students in both classes who like each sport. Which sport is the most popular across both classes?
+
+![For classes 6A and 6B: football 15 and 12, badminton 10 and 14, swimming 5 and 8, basketball 10 and 6.](/assets/question-bank-figures/en/bank-sports.svg)
 
 ::hint
 **What you need:** add the two values in each pair of bars.
@@ -456,6 +462,8 @@ So football $27$, badminton $24$, swimming $13$, basketball $16$; football is th
 
 :::exercise
 Using the chart "Favourite sports of the students in classes 6A and 6B", in which sport is the difference between the two classes largest?
+
+![For classes 6A and 6B: football 15 and 12, badminton 10 and 14, swimming 5 and 8, basketball 10 and 6.](/assets/question-bank-figures/en/bank-sports.svg)
 
 ::hint
 **What you need:** the difference is the larger number minus the smaller.
@@ -596,6 +604,8 @@ So on the chart the takings seem to have doubled, but in reality they rose by on
 
 :::exercise Challenge
 Using the chart "Number of students in the school clubs", what is the mean number of students per club? (Round to the nearest whole number.) Which club's size is closest to that mean?
+
+![Students by club: Maths 12, English 18, Football 24, Art 9, Music 15.](/assets/question-bank-figures/en/bank-clubs.svg)
 
 ::hint
 **What you need:** the mean is the total divided by the number of clubs.

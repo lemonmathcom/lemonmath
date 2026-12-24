@@ -420,6 +420,8 @@ a) What percentage do the bicycle and bus groups make up together?
 
 b) How many pupils are in those two groups altogether?
 
+![Travel to school: walking 10%, bicycle 30%, bus 20%, motorbike 40%.](/assets/question-bank-figures/en/bank-commute.svg)
+
 ::hint
 **What you need:** add the percentages; number of pupils $=$ percentage $\cdot$ class size.
 

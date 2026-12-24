@@ -420,6 +420,8 @@ a) Hai nhóm đi xe đạp và đi xe buýt chiếm tất cả bao nhiêu phần
 
 b) Hai nhóm đó có tất cả bao nhiêu bạn?
 
+![Cách đến trường: đi bộ 10%, xe đạp 30%, xe buýt 20%, xe máy 40%.](/assets/question-bank-figures/bank-commute.svg)
+
 ::hint
 **Kiến thức:** cộng các tỉ lệ phần trăm; số bạn $=$ tỉ lệ $\cdot$ sĩ số.
 

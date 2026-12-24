@@ -396,6 +396,8 @@ a) "Face $1$ comes up".
 
 b) "A face with an odd number of dots comes up".
 
+![Frequencies for faces 1 to 6: 7, 9, 8, 10, 6, 10.](/assets/question-bank-figures/bank-dice.svg)
+
 ::hint
 **What you need:** read the number on top of each bar; add the favourable faces.
 

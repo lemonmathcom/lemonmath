@@ -276,6 +276,8 @@ b) Nhiệt độ trên $30$ °C vào những thời điểm nào?
 
 c) Nhiệt độ lúc 18 giờ thấp hơn lúc 12 giờ bao nhiêu độ?
 
+![Nhiệt độ lúc 6, 8, 10, 12, 14, 16 và 18 giờ lần lượt 24, 26, 29, 33, 34, 31 và 28 °C.](/assets/img/illustrations/g7-yard-temperature-vi.svg)
+
 ::hint
 **Kiến thức:** đọc tung độ của điểm ứng với mỗi thời điểm trên trục ngang.
 

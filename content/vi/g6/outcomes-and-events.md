@@ -396,6 +396,8 @@ a) "Xuất hiện mặt $1$".
 
 b) "Xuất hiện mặt có số chấm lẻ".
 
+![Số lần xuất hiện mặt 1 đến 6 lần lượt: 7, 9, 8, 10, 6, 10.](/assets/question-bank-figures/bank-dice.svg)
+
 ::hint
 **Kiến thức:** đọc số lần trên đầu mỗi cột; cộng các mặt thuận lợi.
 
