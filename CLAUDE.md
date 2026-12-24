@@ -279,6 +279,7 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 ## Đề thi thử tốt nghiệp THPT của Lemonmath (23/12/2026, chủ dự án: "chép 41 tệp Word … vào dự án để làm đề thi thử", duyệt đăng đề số 1)
 - Đề số 1: mục `rhfugs` trong data/library-online.json (`loai: "de-luyen"`, `nguon_chan_trang: "Lemonmath"`), 12 câu nhiều lựa chọn, 4 đúng sai, 6 trả lời ngắn, 90 phút, hình ở assets/img/de-thi-thu/. Câu soạn mới, không chép đề của trường hay giáo viên khác.
 - Tệp dựng ở tools/de-thi-thu/: so-1/soan.py (đề, lời giải), so-1/ve_hinh.py (hình SVG), so-1/kiem.py (tính lại đáp án bằng sympy), chen.py (chèn vào dữ liệu). Bản tiếng Anh dịch theo câu bằng tools/de-on-tap/dich.py. Đề lớp 12 chỉ gắn bài lớp 12: kiến thức lớp 11 gắn vào các bài review-*.
+- Đề số 2 đến số 21 (24/12/2026, chủ dự án: "tạo ra 20 bộ đề thi thử tốt nghiệp THPT"): sinh từ khuôn ở tools/de-thi-thu/bo-20/ (README.md cùng thư mục), đáp án tính lại độc lập bằng kiem.py. Sửa câu thì sửa ở khuôn rồi chạy lại, không sửa tay trong library-online.json. Đề sau tránh các tình huống trong những khuôn này.
 - Tình huống đã dùng, đề sau nên tránh: điện mặt trời, mái hiên, rút thẻ trúng thưởng, góc nhìn màn hình, khối thạch cao có mặt cắt nửa hình tròn, bóng tấm biển, thắng trước 3 ván, vay trả góp. Đề luyện 1–4 của lớp 12 đã dùng zipline, hai drone, đoàn tàu, lọc thư rác, hai dây chuyền.
 - Nguồn đề của trường, Sở nằm ở C:\TaiLieuToan\_lemonmath\nguon-de-thi-thu trên máy chủ dự án (có CLAUDE.md riêng), KHÔNG đưa tệp gốc lên kho công khai.
 
