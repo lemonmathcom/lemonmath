@@ -1,0 +1,24 @@
+name: Tải hình lên kho R2 (chạy một lần)
+on:
+  push:
+    branches: ['hinh-r2-tai-len']
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Upload
+        env:
+          CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          T=$(printf %s "$CF_TOKEN_RAW" | tr -d "[:space:]\"'")
+          A=$(printf %s "$CF_ACCOUNT_RAW" | tr -d "[:space:]\"'")
+          echo "::add-mask::$T"
+          CLOUDFLARE_API_TOKEN="$T" CLOUDFLARE_ACCOUNT_ID="$A" node tools/r2-images.js upload .
