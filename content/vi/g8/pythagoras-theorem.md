@@ -58,6 +58,8 @@ a) Tam giác $ABC$ vuông tại $A$ có $AB=6$, $AC=8$. Tính $BC$.
 
 b) Tam giác $DEF$ vuông tại $D$ có cạnh huyền $EF=13$ và $DE=5$. Tính $DF$.
 
+![Hai tam giác vuông ABC và DEF; AB ghi 6, AC ghi 8; DE ghi 5, EF ghi 13.](/assets/img/illustrations/g8-right-triangles.svg)
+
 **Lời giải.** a) Theo định lí Pythagore, $BC^2=6^2+8^2=36+64=100$, nên $BC=10$.
 
 b) Theo định lí Pythagore, $EF^2=DE^2+DF^2$, suy ra $DF^2=13^2-5^2=169-25=144$, nên $DF=12$.
@@ -69,6 +71,8 @@ Không phải lúc nào kết quả cũng là số nguyên; khi đó ta dùng c�
 
 :::example Kết quả không nguyên
 Tam giác $ABC$ vuông tại $A$ có $AB=2$, $AC=3$. Tính $BC$ (làm tròn đến hai chữ số thập phân).
+
+![Tam giác ABC vuông tại A, AB ghi 2, AC ghi 3, cạnh huyền chưa biết.](/assets/img/illustrations/g8-right-triangle-2-3.svg)
 
 **Lời giải.** Theo định lí Pythagore, $BC^2=2^2+3^2=4+9=13$. Do đó $BC=\sqrt{13}\approx3{,}61$.
 
@@ -110,6 +114,8 @@ Các bộ ba số nguyên dương thoả $a^2+b^2=c^2$ gọi là **bộ ba Pytha
 :::example Đường chéo
 Tính đường chéo của hình chữ nhật có hai cạnh $12$ và $5$, và của hình vuông cạnh $4$ (làm tròn đến hai chữ số thập phân).
 
+![Hình chữ nhật cạnh 12 và 5, hình vuông cạnh 4; mỗi hình có một đường chéo chưa biết độ dài.](/assets/img/illustrations/g8-rectangle-square-diagonals.svg)
+
 **Lời giải.** Đường chéo chia hình chữ nhật thành hai tam giác vuông có hai cạnh góc vuông là hai cạnh của hình chữ nhật. Đường chéo hình chữ nhật là $\sqrt{12^2+5^2}=\sqrt{169}=13$. Đường chéo hình vuông cạnh $4$ là $\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2\approx5{,}66$.
 
 Vậy đường chéo hình chữ nhật là $13$ và đường chéo hình vuông là $4\sqrt2\approx5{,}66$.
@@ -117,6 +123,8 @@ Vậy đường chéo hình chữ nhật là $13$ và đường chéo hình vuô
 
 :::example Đường cao tam giác đều
 Tính đường cao của tam giác đều cạnh $6$ (làm tròn đến hai chữ số thập phân).
+
+![Tam giác đều cạnh 6, đường cao nét đứt vuông góc với đáy.](/assets/img/illustrations/g8-equilateral-altitude.svg)
 
 **Lời giải.** Đường cao $AH$ của tam giác đều $ABC$ cũng là đường trung tuyến nên $BH=3$. Trong tam giác $ABH$ vuông tại $H$: $AH^2=AB^2-BH^2=36-9=27$, suy ra $AH=\sqrt{27}=3\sqrt3\approx5{,}20$.
 
@@ -127,6 +135,8 @@ Ta quay lại chiếc thang ở đầu bài, đi đủ bốn bước của việ
 
 :::example Chiếc thang dựa tường
 Thang dài $5$ m dựa vào tường thẳng đứng, chân thang cách tường $3$ m (giả sử). Tính độ cao của đầu thang. Nếu kéo chân thang ra xa tường thêm $1$ m (thang không đổi chiều dài) thì đầu thang hạ xuống bao nhiêu?
+
+![Hai vị trí của chiếc thang dài 5 m; chân ban đầu cách tường 3 m, sau đó dịch xa thêm 1 m.](/assets/img/illustrations/g8-ladder-two-positions.svg)
 
 **Lời giải.**
 

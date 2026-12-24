@@ -87,6 +87,8 @@ We start with the parallelogram.
 :::example Perimeter of a parallelogram
 In the parallelogram $ABCD$, $AB=6$ cm and $AD=5$ cm. Find $DC$, $BC$ and the perimeter of $ABCD$.
 
+![Parallelogram ABCD with AB labelled 6 cm and AD labelled 5 cm.](/assets/img/illustrations/g4-parallelogram-6-5.svg)
+
 **Solution.** In a parallelogram, opposite sides are equal.
 
 Hence $DC=AB=6$ cm and $BC=AD=5$ cm.
@@ -100,6 +102,8 @@ Next, the rhombus.
 
 :::example Perimeter of a rhombus
 The rhombus $MNPQ$ has side $7$ cm. Find the perimeter of the rhombus $MNPQ$.
+
+![Rhombus MNPQ with side MN labelled 7 cm.](/assets/img/illustrations/g4-rhombus-7.svg)
 
 **Solution.** A rhombus has four equal sides, each $7$ cm long.
 
@@ -138,6 +142,8 @@ Finally, the gate from the start.
 
 :::example A folding gate
 Each cell of a folding gate is a rhombus with four iron bars, each $25$ cm long. Find the total length of the four bars of one cell. Does the total change when the gate is pulled open?
+
+![Two rhombus gate cells at different slants, each with a side labelled 25 cm.](/assets/img/illustrations/g4-folding-gate.svg)
 
 **Understand.** One cell is a rhombus with side $25$ cm. We need its perimeter, and then whether the perimeter changes when the cell leans over.
 

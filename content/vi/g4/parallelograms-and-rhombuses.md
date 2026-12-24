@@ -87,6 +87,8 @@ Bắt đầu với hình bình hành.
 :::example Chu vi hình bình hành
 Hình bình hành $ABCD$ có $AB=6$ cm, $AD=5$ cm. Tính $DC$, $BC$ và chu vi hình bình hành $ABCD$.
 
+![Hình bình hành ABCD có cạnh AB ghi 6 cm và cạnh AD ghi 5 cm.](/assets/img/illustrations/g4-parallelogram-6-5.svg)
+
 **Lời giải.** Trong hình bình hành, hai cạnh đối diện bằng nhau.
 
 Do đó $DC=AB=6$ cm và $BC=AD=5$ cm.
@@ -100,6 +102,8 @@ Tiếp theo là hình thoi.
 
 :::example Chu vi hình thoi
 Hình thoi $MNPQ$ có cạnh $7$ cm. Tính chu vi hình thoi $MNPQ$.
+
+![Hình thoi MNPQ, cạnh MN ghi 7 cm.](/assets/img/illustrations/g4-rhombus-7.svg)
 
 **Lời giải.** Hình thoi có bốn cạnh bằng nhau, mỗi cạnh dài $7$ cm.
 
@@ -138,6 +142,8 @@ Cuối cùng là chiếc cổng xếp ở đầu bài.
 
 :::example Cổng xếp
 Mỗi ô của một cổng xếp là hình thoi có bốn thanh sắt, mỗi thanh dài $25$ cm. Tính tổng độ dài bốn thanh sắt của một ô. Khi kéo cổng ra, tổng đó có thay đổi không?
+
+![Hai ô hình thoi của cổng ở hai độ nghiêng khác nhau, mỗi ô có cạnh ghi 25 cm.](/assets/img/illustrations/g4-folding-gate.svg)
 
 **Hiểu đề.** Một ô là hình thoi có cạnh $25$ cm. Cần tính chu vi ô, rồi xem khi ô nghiêng thì chu vi có đổi không.
 

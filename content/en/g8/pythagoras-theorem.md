@@ -58,6 +58,8 @@ a) Triangle $ABC$ is right-angled at $A$ with $AB=6$, $AC=8$. Find $BC$.
 
 b) Triangle $DEF$ is right-angled at $D$ with hypotenuse $EF=13$ and $DE=5$. Find $DF$.
 
+![Right-angled triangles ABC and DEF: AB labelled 6, AC 8; DE 5, EF 13.](/assets/img/illustrations/g8-right-triangles.svg)
+
 **Solution.** a) By Pythagoras' theorem, $BC^2=6^2+8^2=36+64=100$, so $BC=10$.
 
 b) By Pythagoras' theorem, $EF^2=DE^2+DF^2$, so $DF^2=13^2-5^2=169-25=144$, and $DF=12$.
@@ -69,6 +71,8 @@ The result is not always a whole number; then we use a square root.
 
 :::example A result that is not a whole number
 Triangle $ABC$ is right-angled at $A$ with $AB=2$, $AC=3$. Find $BC$ (to 2 decimal places).
+
+![Triangle ABC right-angled at A, AB labelled 2, AC 3, unknown hypotenuse.](/assets/img/illustrations/g8-right-triangle-2-3.svg)
 
 **Solution.** By Pythagoras' theorem, $BC^2=2^2+3^2=4+9=13$. Hence $BC=\sqrt{13}\approx3.61$.
 
@@ -110,6 +114,8 @@ Pythagoras' theorem lets us find many lengths in geometry and in real life.
 :::example Diagonals
 Find the diagonal of a rectangle with sides $12$ and $5$, and of a square with side $4$ (to 2 decimal places).
 
+![A rectangle with sides 12 and 5 and a square of side 4, each with an unknown diagonal.](/assets/img/illustrations/g8-rectangle-square-diagonals.svg)
+
 **Solution.** A diagonal splits a rectangle into two right-angled triangles whose legs are the sides of the rectangle. The diagonal of the rectangle is $\sqrt{12^2+5^2}=\sqrt{169}=13$. The diagonal of the square of side $4$ is $\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2\approx5.66$.
 
 So the diagonal of the rectangle is $13$ and the diagonal of the square is $4\sqrt2\approx5.66$.
@@ -117,6 +123,8 @@ So the diagonal of the rectangle is $13$ and the diagonal of the square is $4\sq
 
 :::example The height of an equilateral triangle
 Find the height of an equilateral triangle with side $6$ (to 2 decimal places).
+
+![An equilateral triangle of side 6, with a dashed altitude perpendicular to the base.](/assets/img/illustrations/g8-equilateral-altitude.svg)
 
 **Solution.** The altitude $AH$ of the equilateral triangle $ABC$ is also a median, so $BH=3$. In triangle $ABH$, right-angled at $H$: $AH^2=AB^2-BH^2=36-9=27$, so $AH=\sqrt{27}=3\sqrt3\approx5.20$.
 
@@ -127,6 +135,8 @@ We return to the ladder at the start, using the four steps of solving a problem.
 
 :::example A ladder against a wall
 A ladder $5$ m long leans against a vertical wall, with its foot $3$ m from the wall (an imagined case). Find the height reached by the top of the ladder. If the foot is pulled $1$ m further from the wall (the ladder's length unchanged), how far does the top slide down?
+
+![Two positions of a 5 m ladder; its foot is initially 3 m from the wall, then moves 1 m further away.](/assets/img/illustrations/g8-ladder-two-positions.svg)
 
 **Solution.**
 
