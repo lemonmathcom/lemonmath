@@ -11,10 +11,9 @@ Trang này viết theo Luật Bảo vệ dữ liệu cá nhân năm 2025 và Ngh
 
 ## Ai chịu trách nhiệm về dữ liệu của bạn?
 
-Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và quản lý. Người này chịu trách nhiệm về việc xử lý dữ liệu cá nhân trên website.
+Lemonmath (lemonmath.com) là bên kiểm soát và xử lý dữ liệu cá nhân trên website này, và chịu trách nhiệm về mọi việc xử lý dữ liệu được nêu trong trang. Mọi câu hỏi và yêu cầu về dữ liệu, bạn gửi về địa chỉ dưới đây.
 
 - Email: **[support@lemonmath.com](mailto:support@lemonmath.com)**
-- Điện thoại: [+84 396 281 258](tel:+84396281258)
 - Các cách liên hệ khác: xem [trang Liên hệ](../lien-he/).
 
 ## Lemonmath lưu gì, ở đâu, để làm gì?

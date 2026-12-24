@@ -151,4 +151,4 @@ For My classes (homework with a time window), the class list, each student’s p
 
 ## Feedback
 
-Thank you for bringing Lemonmath into your lessons. Need another tool, or spotted a question in the bank that is not right? [Tell us here](https://github.com/lemonmathcom/lemonmath/issues).
+Thank you for bringing Lemonmath into your lessons. Need another tool, or spotted a question in the bank that is not right? Write to us at [support@lemonmath.com](mailto:support@lemonmath.com) or through the [contact page](../contact/).

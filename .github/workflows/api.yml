@@ -150,16 +150,40 @@ jobs:
           done
           echo "::error::Máy chủ chưa trả lời sau 3 phút."; exit 1
 
+      # The workers.dev address carries the Cloudflare account's own name, and every page shows the API address,
+      # so the site uses api.lemonmath.com instead (24/12/2026). If the domain cannot be attached or does not answer,
+      # the site keeps the workers.dev address and the run only warns.
+      - name: Own address api.lemonmath.com
+        if: steps.ready.outputs.ok == 'true'
+        id: public
+        run: |
+          H=api.lemonmath.com
+          cf() { curl -sS -X "$1" "https://api.cloudflare.com/client/v4$2" -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' ${3:+--data "$3"}; }
+          URL='${{ steps.deploy.outputs.url }}'
+          ZONE=$(cf GET "/zones?name=lemonmath.com" | jq -r '.result[0].id // empty') || ZONE=""
+          if [ -n "$ZONE" ]; then
+            R=$(cf PUT "/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains" "{\"environment\":\"production\",\"hostname\":\"$H\",\"service\":\"lemonmath-api\",\"zone_id\":\"$ZONE\"}") || R=""
+            echo "$R" | jq -c '{success, errors}' 2>/dev/null || true
+          else
+            echo "::warning::Không đọc được vùng lemonmath.com (token cần quyền Zone Read và Workers Routes Edit): trang vẫn dùng địa chỉ workers.dev."
+          fi
+          for i in $(seq 1 18); do
+            if curl -fsS "https://$H/" 2>/dev/null | grep -q lemonmath-api; then URL="https://$H"; break; fi
+            sleep 10
+          done
+          [ "$URL" = "https://$H" ] && echo "API answers at https://$H." || echo "::warning::https://$H chưa trả lời: trang vẫn dùng địa chỉ workers.dev."
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+
       - name: Tell the website where the API is
         if: steps.ready.outputs.ok == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "$(node api/scripts/set-site-api.mjs '${{ steps.deploy.outputs.url }}')" = "changed" ]; then
+          if [ "$(node api/scripts/set-site-api.mjs '${{ steps.public.outputs.url }}')" = "changed" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
             git add data/curriculum.json
-            git commit -m "Lớp học: ghi địa chỉ máy chủ ${{ steps.deploy.outputs.url }}"
+            git commit -m "Lớp học: ghi địa chỉ máy chủ ${{ steps.public.outputs.url }}"
             git push
             gh workflow run deploy.yml --ref main
           fi

@@ -27,8 +27,8 @@ Every lesson follows the same writing standard, with step-by-step examples and e
 
 Even with that care, a mistake can still slip through. If you spot one, press **Report a mistake** at the foot of the page. We will fix it, and the corrected lesson will show its new date under the title.
 
-## Who runs Lemonmath
+## Contact
 
-Lemonmath is built by a maths teacher. Lemonmath writes its own materials and operates independently of Vietnam’s Ministry of Education and Training and the textbook publisher.
+Lemonmath writes its own materials and operates independently of Vietnam’s Ministry of Education and Training and the textbook publisher.
 
-Thank you to every student, teacher and parent who has chosen to learn with Lemonmath. Send feedback or report an error to [support@lemonmath.com](mailto:support@lemonmath.com) or via [GitHub](https://github.com/lemonmathcom/lemonmath/issues). See the [contact page](/contact/) for more ways to get in touch.
+Thank you to every student, teacher and parent who has chosen to learn with Lemonmath. Send feedback or report an error to [support@lemonmath.com](mailto:support@lemonmath.com). See the [contact page](/contact/) for more ways to get in touch.

@@ -38,7 +38,11 @@ const archiveFiles = files.map(([path, bytes]) => {
       parts.some((part) => !part || part === '.' || part === '..' || part.includes('\\')) ||
       !/\.(docx?|pdf|pptx?)$/i.test(name)) throw new Error('Tệp không hợp lệ trong kho Dropbox');
   paths.add(path);
-  return { path, name, bytes, reviewed: reviewedTitles[path] };
+  // Dropbox names a clashing copy "<file> (<computer name>'s conflicted copy <date>)": the shown name drops that part,
+  // shown as "<file> (bản 2)", so no computer or person's name reaches the page (24/12/2026); the path and download
+  // address stay as they are.
+  const shown = name.replace(/\s*\([^()]*conflicted copy[^()]*\)(?=\.[^.]+$)/i, ' (bản 2)');
+  return { path, name: shown, bytes, reviewed: reviewedTitles[path] };
 });
 
 // a cleaned .doc is saved as .docx (LibreOffice), every other file keeps its format

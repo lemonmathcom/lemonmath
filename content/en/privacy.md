@@ -11,10 +11,9 @@ This page follows Vietnam's Personal Data Protection Law 2025 and Decree 356/202
 
 ## Who is responsible for your data?
 
-Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private individual, who is responsible for how personal data is handled on the site.
+Lemonmath (lemonmath.com) is the controller and processor of personal data on this site and is responsible for all the processing described on this page. Send any question or request about your data to the address below.
 
 - Email: **[support@lemonmath.com](mailto:support@lemonmath.com)**
-- Phone: [+84 396 281 258](tel:+84396281258)
 - Other ways to reach us: see the [Contact page](../contact/).
 
 ## What does Lemonmath keep, where, and why?

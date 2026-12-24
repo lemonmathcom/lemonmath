@@ -1,6 +1,6 @@
 ---
 title: Contact
-description: Lemonmath's email, phone, WhatsApp, Telegram and Zalo, for reporting a mistake in a lesson, asking about My classes, sharing an idea, working together, or asking to see or delete your data.
+description: Lemonmath's email, Facebook, Messenger and X, for reporting a mistake in a lesson, asking about My classes, sharing an idea, working together, or asking to see or delete your data.
 ---
 
 Spotted a questionable answer or a step that needs explaining? Send us the lesson link, question number and the line you want us to look at. For a display problem, tell us whether you used a phone or a computer.
@@ -13,7 +13,7 @@ We usually reply within a few days. Requests about personal data are answered wi
 
 ## What do you need?
 
-- **Report a mistake in a lesson.** Tell us the lesson, the grade and what looks wrong (for example "Example 2" or "Exercise 5"). If you use GitHub, you can also [report it here](https://github.com/lemonmathcom/lemonmath/issues).
+- **Report a mistake in a lesson.** Tell us the lesson, the grade and what looks wrong (for example "Example 2" or "Exercise 5"). You can also press **Report a mistake** at the foot of that lesson.
 - **Help with My classes.** Include your account email and the assignment code (6 characters) if you have one. Never send your password or recovery code.
 - **See, correct or delete your data.** You can do most of it yourself straight away; the [privacy policy](../privacy/) shows how. For anything else, email or message us as above.
 - **Ideas and lesson requests.** Tell us which grade or lesson you would like to see first.

@@ -1,6 +1,6 @@
 ---
 title: Liên hệ
-description: Email, số điện thoại, WhatsApp, Telegram, Zalo của Lemonmath, để báo lỗi bài học, hỏi về Lớp học của tôi, góp ý, hợp tác hoặc yêu cầu xem, xoá dữ liệu.
+description: Email, Facebook, Messenger và X của Lemonmath, để báo lỗi bài học, hỏi về Lớp học của tôi, góp ý, hợp tác hoặc yêu cầu xem, xoá dữ liệu.
 ---
 
 Bạn thấy một đáp án đáng ngờ hay một bước giải khó hiểu? Gửi cho Lemonmath đường dẫn đến bài, số câu và dòng bạn muốn hỏi. Nếu đang báo lỗi hiển thị, cho biết bạn dùng điện thoại hay máy tính.
@@ -13,7 +13,7 @@ Lemonmath thường trả lời trong vài ngày và phản hồi yêu cầu d�
 
 ## Bạn cần gì?
 
-- **Báo lỗi trong bài học.** Ghi tên bài, lớp, và chỗ bạn thấy chưa đúng (ví dụ "Ví dụ 2", "Bài tập 5"). Nếu quen dùng GitHub, bạn cũng có thể [báo lỗi tại đây](https://github.com/lemonmathcom/lemonmath/issues).
+- **Báo lỗi trong bài học.** Ghi tên bài, lớp, và chỗ bạn thấy chưa đúng (ví dụ "Ví dụ 2", "Bài tập 5"). Bạn cũng có thể bấm **Báo lỗi nội dung** ở chân trang của chính bài đó.
 - **Thầy cô cần giúp với Lớp học của tôi.** Ghi email tài khoản và mã bài (6 kí tự) nếu có. Đừng gửi mật khẩu hay mã khôi phục.
 - **Xem, sửa hoặc xoá dữ liệu.** Phần lớn bạn tự làm được ngay, xem cách làm trong [Chính sách bảo mật](../bao-mat/). Việc gì không tự làm được thì gửi email hoặc nhắn tin như trên.
 - **Góp ý, đề xuất bài mới.** Lớp nào, bài nào bạn mong có trước, cứ nói với chúng tôi.

@@ -151,4 +151,4 @@ Với Lớp học của tôi (giao bài về nhà có hẹn giờ), danh sách l
 
 ## Góp ý
 
-Cảm ơn thầy cô đã đưa Lemonmath vào những giờ dạy của mình. Thầy cô cần thêm công cụ nào, hoặc thấy một câu hỏi trong ngân hàng chưa ổn? Hãy [nhắn cho chúng tôi tại đây](https://github.com/lemonmathcom/lemonmath/issues).
+Cảm ơn thầy cô đã đưa Lemonmath vào những giờ dạy của mình. Thầy cô cần thêm công cụ nào, hoặc thấy một câu hỏi trong ngân hàng chưa ổn? Hãy viết cho chúng tôi qua [support@lemonmath.com](mailto:support@lemonmath.com) hoặc [trang Liên hệ](../lien-he/).

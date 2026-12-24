@@ -10,7 +10,7 @@ Lớp học của tôi giúp thầy cô giao bài, chấm bài và theo dõi l�
 ## 1. Ai làm gì với dữ liệu lớp học
 
 - **Thầy cô** (hoặc nhà trường của thầy cô) quyết định đưa học sinh nào vào lớp, giao bài gì và dùng kết quả để làm gì.
-- **Lemonmath** (do cá nhân Nguyễn Văn Chanh quản lý) lưu, chấm và báo kết quả theo yêu cầu của thầy cô, chỉ để cung cấp tính năng Lớp học. Lemonmath chịu trách nhiệm về cách hệ thống lưu giữ, bảo vệ và tự xoá dữ liệu như ghi trong Chính sách bảo mật.
+- **Lemonmath** lưu, chấm và báo kết quả theo yêu cầu của thầy cô, chỉ để cung cấp tính năng Lớp học. Lemonmath chịu trách nhiệm về cách hệ thống lưu giữ, bảo vệ và tự xoá dữ liệu như ghi trong Chính sách bảo mật.
 
 ## 2. Thầy cô cam kết
 
