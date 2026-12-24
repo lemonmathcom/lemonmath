@@ -12,6 +12,9 @@ const path = require('path');
 const katex = require('../assets/tex-style.js').patch(require('katex')); // SGK style: a/b -> stacked fraction, range under max/min/lim
 const { marked } = require('marked');
 const { render, SA_KEY } = require('./render.js');
+const { shortAnswerProblem } = require('./short-answer.js');   // 4 cells and an exact rounding place (24/12/2026)
+const grade6 = (file) => !/[\\/]g[1-5][\\/]/.test(file);   // the answer sheet is for grades 6–12
+const sheetProblem = (i) => shortAnswerProblem({ answer: i.key, prompt: i.q, explanation: i.expl });
 const ROOT = path.resolve(__dirname, '..');
 
 let args = process.argv.slice(2);
@@ -112,6 +115,7 @@ function stats(file) {
       if (i.type === 'mc' && (i.opts.length !== 4 || !/^[A-D]$/.test(i.key))) problem(file + ': câu thứ ' + (k + 1) + ' (nhiều lựa chọn) cần 4 phương án và ::key A–D');
       if (i.type === 'tf' && (i.opts.length !== 4 || !/^[TF]{4}$/.test(i.key))) problem(file + ': câu thứ ' + (k + 1) + ' (đúng/sai) cần 4 ý và ::key dạng Đ S Đ S');
       if (i.type === 'sa' && (!/^-?\d+([.,]\d+)?$/.test(i.key) || i.key.length > 4)) problem(file + ': câu thứ ' + (k + 1) + ' (trả lời ngắn) có ::key "' + i.key + '" không viết được trong 4 ô');
+      else if (i.type === 'sa' && sheetProblem(i)) problem(file + ': câu thứ ' + (k + 1) + ' (trả lời ngắn): ' + sheetProblem(i));
       if (!i.expl) problem(file + ': câu thứ ' + (k + 1) + ' thiếu lời giải sau ::key');
     });
     if (!it.length && !nEx) problem(file + ': đề thật cần hộp :::quiz exam và/hoặc các hộp :::exercise');
@@ -132,6 +136,7 @@ function stats(file) {
         if (i.type === 'mc' && (i.opts.length !== 4 || !/^[A-D]$/.test(i.key))) problem(file + ': câu thứ ' + (k + 1) + ' (nhiều lựa chọn) cần 4 phương án và ::key A–D');
         if (i.type === 'tf' && (i.opts.length !== 4 || !/^[TF]{4}$/.test(i.key))) problem(file + ': câu thứ ' + (k + 1) + ' (đúng/sai) cần 4 ý và ::key dạng Đ S Đ S');
         if (i.type === 'sa' && (!/^-?\d+([.,]\d+)?$/.test(i.key) || i.key.length > 4)) problem(file + ': câu thứ ' + (k + 1) + ' (trả lời ngắn) có ::key "' + i.key + '" không viết được trong 4 ô');
+        else if (i.type === 'sa' && sheetProblem(i)) problem(file + ': câu thứ ' + (k + 1) + ' (trả lời ngắn): ' + sheetProblem(i));
         if (!i.expl) problem(file + ': câu thứ ' + (k + 1) + ' thiếu lời giải sau ::key');
       });
       return s;
@@ -191,7 +196,7 @@ function stats(file) {
     if (mc.length < 4 || tf.length < 1 || sa.length < 2) problem(file + ': kiểm tra mini cần ≥ 4 câu ::mc, ≥ 1 câu ::tf, ≥ 2 câu ::sa (đang có ' + s.quiz + ')');
     mc.forEach((i, k) => { if (i.opts.length !== 4 || !/^[A-D]$/.test(i.key)) problem(file + ': kiểm tra mini, Phần I câu ' + (k + 1) + ' cần đúng 4 phương án A.–D. và ::key là một chữ A–D'); });
     tf.forEach((i, k) => { if (i.opts.length !== 4 || !/^[TF]{4}$/.test(i.key)) problem(file + ': kiểm tra mini, Phần II câu ' + (k + 1) + ' cần 4 ý a)–d) và ::key dạng "Đ S Đ S" (hoặc "T F T F")'); });
-    sa.forEach((i, k) => { if (!/^-?\d+([.,]\d+)?$/.test(i.key) || i.key.length > 4) problem(file + ': kiểm tra mini, Phần III câu ' + (k + 1) + ': ::key phải là một số viết được trong 4 ô (ví dụ 12, -3, 0,25, 2,5), đang là "' + i.key + '"'); });
+    sa.forEach((i, k) => { if (!/^-?\d+([.,]\d+)?$/.test(i.key) || i.key.length > 4) problem(file + ': kiểm tra mini, Phần III câu ' + (k + 1) + ': ::key phải là một số viết được trong 4 ô (ví dụ 12, -3, 0,25, 2,5), đang là "' + i.key + '"'); else if (grade6(file) && sheetProblem(i)) problem(file + ': kiểm tra mini, Phần III câu ' + (k + 1) + ': ' + sheetProblem(i)); });
     items.forEach((i, k) => { if (!i.expl) problem(file + ': kiểm tra mini, câu thứ ' + (k + 1) + ' thiếu lời giải thích sau ::key'); });
   }
   if (!s.goals) problem(file + ': thiếu hộp :::goals');

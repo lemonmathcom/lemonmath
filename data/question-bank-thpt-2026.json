@@ -2405,7 +2405,7 @@
    "levels": [
     "VDC"
    ],
-   "prompt": "Để chặn đường hành lang hình chữ $L$, người ta dùng một que sào thẳng dài đặt kín những điểm chạn với hành lang (như hình vẽ). Biết $a=24,\\,b=3.$ Hỏi cái sào thoả mãn điều kiện trên có chiều dài tối thiểu là bao nhiêu? ( kết quả làm tròn đến hàng phần chục).\n\n<img src=\"/assets/img/ngan-hang/tn26ag-h15.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"334\">",
+   "prompt": "Để chặn đường hành lang hình chữ $L$, người ta dùng một que sào thẳng dài đặt kín những điểm chạn với hành lang (như hình vẽ). Biết $a=24,\\,b=3.$ Hỏi cái sào thoả mãn điều kiện trên có chiều dài tối thiểu là bao nhiêu? ( kết quả làm tròn đến hàng phần mười).\n\n<img src=\"/assets/img/ngan-hang/tn26ag-h15.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"334\">",
    "options": [],
    "answer": "33,5",
    "solution": "Đặt các điểm như hình vẽ.\n\nĐặt $DF=x,\\,x>0.$\n\nTa có $\\Delta ADF$ đồng dạng với $\\Delta BED$ nên $\\dfrac{EB}{ED}=\\dfrac{AF}{DF}\\Rightarrow EB=\\dfrac{ab}{x}.$\n\nGọi $l$ là chiều dài của que sào, ta có $l^{2}=AB^{2}=(x+b)^{2}+\\left(a+\\dfrac{ab}{x}\\right)^{2}$.\n\nXét hàm số:\n\n$\\begin{aligned}&f(x)=(x+b)^{2}+\\left(a+\\dfrac{ab}{x}\\right)^{2}\\\\ &\\Rightarrow f'(x)=2(x+b)+2\\left(a+\\dfrac{ab}{x}\\right).-\\dfrac{ab}{x^{2}}=2(x+b)\\left(1-\\dfrac{a^{2}b}{x^{3}}\\right)=0\\\\ &\\Leftrightarrow x=\\sqrt[3]{a^{2}b}=12.\\end{aligned}$\n\n<img src=\"/assets/img/ngan-hang/tn26ag-h16.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"422\">\n\nVậy chiều dài nhỏ nhất của que sào là: $l=\\sqrt{1125}\\approx33{,}5.$",
@@ -3051,7 +3051,7 @@
    "levels": [
     "VD"
    ],
-   "prompt": "Người ta xây dựng một chân tháp bằng bê tông có dạng khối chóp cụt tứ giác đều, cạnh đáy dưới dài $5\\text{m}$, cạnh đáy trên dài $2\\text{m}$, cạnh bên dài $3\\text{m}$. Biết rằng chân tháp được làm bằng bê tông tươi với giá tiền là $1\\,470\\,000$ đồng/$\\text{m}^{3}$. Tính số tiền để mua bê tông tươi làm chân tháp theo đơn vị triệu đồng( làm tròn đến hàng phần chục)",
+   "prompt": "Người ta xây dựng một chân tháp bằng bê tông có dạng khối chóp cụt tứ giác đều, cạnh đáy dưới dài $5\\text{m}$, cạnh đáy trên dài $2\\text{m}$, cạnh bên dài $3\\text{m}$. Biết rằng chân tháp được làm bằng bê tông tươi với giá tiền là $1\\,470\\,000$ đồng/$\\text{m}^{3}$. Tính số tiền để mua bê tông tươi làm chân tháp theo đơn vị triệu đồng( làm tròn đến hàng phần mười)",
    "options": [],
    "answer": "40,5",
    "solution": "<img src=\"/assets/img/ngan-hang/tn26bb-h16.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"312\">\n\nGọi $I,J$ lần lượt là hình chiếu vuông góc của $H,F$ lên mặt phẳng $(ABCD)$.\n\n$\\Rightarrow BJ=DI=\\dfrac{1}{2}(BD-I\\,J)=\\dfrac{1}{2}\\left(5\\sqrt{2}-2\\sqrt{2}\\right)=\\dfrac{3\\sqrt{2}}{2}$.\n\n$\\Rightarrow HI=\\sqrt{DH^{2}-ID^{2}}=\\dfrac{3\\sqrt{2}}{2}$.\n\nThể tích khối bê tông $V=\\dfrac{h}{3}\\left(S+S'+\\sqrt{S.S'}\\right)=\\dfrac{117\\sqrt{2}}{6}$.\n\nSố tiền $T=\\dfrac{117\\sqrt{2}}{6}\\cdot1\\,470\\,000\\approx40\\,538\\,432$ đồng $\\approx40{,}5$ triệu đồng",
@@ -3067,7 +3067,7 @@
    "levels": [
     "VDC"
    ],
-   "prompt": "Chú kiến bị lạc tổ, chú đang loay hoay để tìm tổ. Chú đi theo suy đoán và đặt hệ trục tọa độ $Oxy$ thì đường đi của chú có quỹ đạo là một phần đường cong đồ thị hàm số có công thức $y=f(x)=a(x-b)^{2}$ (Với $a,b$ là các số thực dương). Hàm số $y=f(x)$ có tính chất:\n\nVới số thực $k$ gọi hàm số $g(k)=\\max_{[k;k+2]}f(x)-\\min_{[k;k+2]}f(x)$. Hàm số $g(k)$ thỏa mãn $\\begin{cases}g(3)=a\\\\ g(2)+g(6)=32\\end{cases}$. Biết tổ của chú nằm ngay tại gốc tọa độ $O$. Thời điểm 9h sáng chú đang ở vị trí $A$ (hình vẽ).\n\n<img src=\"/assets/img/ngan-hang/tn26bb-h14.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"231\">\n\nKhoảng cách giữa chú kiến và tổ của mình là bao nhiêu đơn vị độ dài (kết quả làm tròn đến hàng phần chục)?",
+   "prompt": "Chú kiến bị lạc tổ, chú đang loay hoay để tìm tổ. Chú đi theo suy đoán và đặt hệ trục tọa độ $Oxy$ thì đường đi của chú có quỹ đạo là một phần đường cong đồ thị hàm số có công thức $y=f(x)=a(x-b)^{2}$ (Với $a,b$ là các số thực dương). Hàm số $y=f(x)$ có tính chất:\n\nVới số thực $k$ gọi hàm số $g(k)=\\max_{[k;k+2]}f(x)-\\min_{[k;k+2]}f(x)$. Hàm số $g(k)$ thỏa mãn $\\begin{cases}g(3)=a\\\\ g(2)+g(6)=32\\end{cases}$. Biết tổ của chú nằm ngay tại gốc tọa độ $O$. Thời điểm 9h sáng chú đang ở vị trí $A$ (hình vẽ).\n\n<img src=\"/assets/img/ngan-hang/tn26bb-h14.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"231\">\n\nKhoảng cách giữa chú kiến và tổ của mình là bao nhiêu đơn vị độ dài (kết quả làm tròn đến hàng phần mười)?",
    "options": [],
    "answer": "19,3",
    "solution": "Ta có:\n\n$\\begin{aligned}&g(3)=\\max_{[3;5]}f(x)-\\min_{[3;5]}f(x)=a\\left[\\max_{[3;5]}(x-b)^{2}-\\min_{[3;5]}(x-b)^{2}\\right]=a\\\\ &\\Leftrightarrow\\max_{[3;5]}(x-b)^{2}-\\min_{[3;5]}(x-b)^{2}=1\\end{aligned}$\n\n+) Nếu $b\\le3$ thì\n\n$\\max_{[3;5]}(x-b)^{2}-\\min_{[3;5]}(x-b)^{2}=1\\Leftrightarrow(5-b)^{2}-(3-b)^{2}=1\\Leftrightarrow-4b+16=1\\Leftrightarrow b=\\dfrac{15}{4}$ (loại)\n\n+) Nếu $b\\ge5$ thì\n\n$\\max_{[3;5]}(x-b)^{2}-\\min_{[3;5]}(x-b)^{2}=1\\Leftrightarrow(3-b)^{2}-(5-b)^{2}=1\\Leftrightarrow4b-16=1\\Leftrightarrow b=\\dfrac{17}{4}$ (loại)\n\n+) Nếu $3<b<5$ thì\n\n$\\max_{[3;5]}(x-b)^{2}-\\min_{[3;5]}(x-b)^{2}=1\\Leftrightarrow \\max\\left\\{(3-b)^{2};(5-b)^{2}\\right\\}=1\\Leftrightarrow\\left[\\begin{aligned}&(3-b)^{2}=1\\\\ &(5-b)^{2}=1\\end{aligned}\\right.\\Leftrightarrow\\left[\\begin{aligned}&b=2(l)\\\\ &b=4(tm)\\\\ &b=6(l)\\end{aligned}\\right.$\n\nVậy $b=4$.\n\nLại có:\n\n$g(2)=\\max_{[2;4]}f(x)-\\min_{[2;4]}f(x)=a\\left[\\max_{[2;4]}(x-4)^{2}-\\min_{[2;4]}(x-4)^{2}\\right]=a(2-4)^{2}=4a$\n\n$g(6)=\\max_{[6;8]}f(x)-\\min_{[6;8]}f(x)=a\\left[\\max_{[6;8]}(x-4)^{2}-\\min_{[6;8]}(x-4)^{2}\\right]=a\\left[(8-4)^{2}-(6-4)^{2}\\right]=12a$\n\n$g(2)+g(6)=32\\Leftrightarrow4a+12a=32\\Leftrightarrow a=2$\n\nDo đó $f(x)=2(x-4)^{2}$ suy ra $A(7;18)$. Vậy khoảng cách giữa chú kiến và tổ của mình là:\n\n$OA=\\sqrt{7^{2}+18^{2}}\\approx19{,}3$",
@@ -4861,7 +4861,7 @@
    "levels": [
     "TH"
    ],
-   "prompt": "Gọi $(H)$ là hình phẳng giới hạn bởi đồ thị hàm số $y=\\sqrt{\\ln x}$, trục hoành và đường thẳng $x=4$. Tính thể tích khối tròn xoay sinh ra khi quay $(H)$ quanh trục hoành (làm tròn kết quả đến hàng phần chục).",
+   "prompt": "Gọi $(H)$ là hình phẳng giới hạn bởi đồ thị hàm số $y=\\sqrt{\\ln x}$, trục hoành và đường thẳng $x=4$. Tính thể tích khối tròn xoay sinh ra khi quay $(H)$ quanh trục hoành (làm tròn kết quả đến hàng phần mười).",
    "options": [],
    "answer": "8",
    "solution": "Đồ thị hàm số $y=\\sqrt{\\ln x}$ cắt trục hoành tại $x=1$.\n\nThể tích cần tìm là $V=\\pi\\int\\limits_{1}^{4}\\left(\\sqrt{\\ln x}\\right)^{2}dx=\\pi\\int\\limits_{1}^{4}\\ln x\\,dx$.\n\nTa có $(x\\ln x-x)'=\\ln x$ nên $V=\\pi(x\\ln x-x)\\Big|_{1}^{4}=\\pi(4\\ln4-3)\\approx8{,}0$.",
@@ -4877,7 +4877,7 @@
    "levels": [
     "VDC"
    ],
-   "prompt": "Một mái nhà tranh được đặt vào hệ trục toạ độ $Oxyz$ (đơn vị trên mỗi trục là mét), trong đó mặt đất là mặt phẳng $(R):z+1=0$, một bức tường là mặt phẳng $(P):x+y-2\\sqrt{2}=0$ và mái nhà là mặt phẳng $(Q):x-z+\\sqrt{2}=0$. Người ta đặt một bóng đèn tại $A(1;-1;1)$, nối dây điện thẳng từ bóng đèn đến một khoen móc $C$ trên mái nhà $(Q)$, rồi nối thẳng đến ổ cắm $B$ trên bức tường $(P)$. Biết tam giác $ABC$ là tam giác đều và nằm trong mặt phẳng vuông góc với giao tuyến của $(P)$ và $(Q)$. Tính chiều cao (đơn vị: mét) của khoen móc $C$ so với mặt đất (làm tròn kết quả đến hàng phần chục).\n\n<img src=\"/assets/img/ngan-hang/tn26bg-h08.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"459\">",
+   "prompt": "Một mái nhà tranh được đặt vào hệ trục toạ độ $Oxyz$ (đơn vị trên mỗi trục là mét), trong đó mặt đất là mặt phẳng $(R):z+1=0$, một bức tường là mặt phẳng $(P):x+y-2\\sqrt{2}=0$ và mái nhà là mặt phẳng $(Q):x-z+\\sqrt{2}=0$. Người ta đặt một bóng đèn tại $A(1;-1;1)$, nối dây điện thẳng từ bóng đèn đến một khoen móc $C$ trên mái nhà $(Q)$, rồi nối thẳng đến ổ cắm $B$ trên bức tường $(P)$. Biết tam giác $ABC$ là tam giác đều và nằm trong mặt phẳng vuông góc với giao tuyến của $(P)$ và $(Q)$. Tính chiều cao (đơn vị: mét) của khoen móc $C$ so với mặt đất (làm tròn kết quả đến hàng phần mười).\n\n<img src=\"/assets/img/ngan-hang/tn26bg-h08.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"459\">",
    "options": [],
    "answer": "3,4",
    "solution": "Gọi $(\\alpha)$ là mặt phẳng qua $A$ và vuông góc với giao tuyến của $(P)$ và $(Q)$; $H$, $K$ lần lượt là hình chiếu vuông góc của $A$ trên $(P)$, $(Q)$. Khi đó $H$, $K$ thuộc $(\\alpha)$ và $AH=2$, $AK=1$.\n\n<img src=\"/assets/img/ngan-hang/tn26bg-h15.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"262\">\n\nHai mặt phẳng $(P)$ và $(Q)$ tạo với nhau góc $60^\\circ$ nên $\\widehat{HAK}=120^\\circ$. Đặt $\\widehat{BAH}=\\beta$, với $B$ thuộc giao tuyến của $(\\alpha)$ và $(P)$. Vì $\\widehat{BAC}=60^\\circ$ nên $\\widehat{CAK}=60^\\circ-\\beta$.\n\nTa có $AB=\\dfrac{2}{\\cos\\beta}$, $AC=\\dfrac{1}{\\cos(60^\\circ-\\beta)}$. Từ $AB=AC$ suy ra $\\cos\\beta=2\\cos(60^\\circ-\\beta)=\\cos\\beta+\\sqrt{3}\\sin\\beta$, do đó $\\sin\\beta=0$ và $B$ trùng với $H$.\n\nĐường thẳng qua $A$ vuông góc với $(P)$ cắt $(P)$ tại $B\\left(1+\\sqrt{2};\\sqrt{2}-1;1\\right)$. Điểm $C$ thuộc mặt phẳng trung trực của $AB$: $x+y-\\sqrt{2}=0$.\n\nMặt phẳng $(\\alpha)$ có vectơ pháp tuyến $(1;-1;1)$ nên có phương trình $x-y+z-3=0$. Toạ độ $C$ thoả mãn hệ $\\begin{cases}x-z+\\sqrt{2}=0\\\\ x-y+z-3=0\\\\ x+y-\\sqrt{2}=0\\end{cases}$, suy ra $C\\left(1;\\sqrt{2}-1;\\sqrt{2}+1\\right)$.\n\nChiều cao của $C$ so với mặt đất là $\\left|\\sqrt{2}+1+1\\right|=2+\\sqrt{2}\\approx3{,}4$ (m).",
@@ -6317,7 +6317,7 @@
    ],
    "prompt": "Ông Minh vay ngân hàng $100$ triệu đồng với lãi suất không đổi trong suốt quá trình vay là $1\\%$/tháng. Ông Minh hoàn nợ cho ngân hàng theo cách:\n\n- Sau đúng một tháng kể từ ngày vay, ông bắt đầu hoàn nợ.\n\n- Hai lần hoàn nợ liên tiếp cách nhau đúng một tháng, số tiền hoàn nợ mỗi tháng là như nhau. Biết rằng mỗi tháng ngân hàng chỉ tính lãi trên số dư nợ thực tế của tháng đó.",
    "options": [
-    "Nếu ông Minh trả hết nợ sau đúng 5 năm kể từ ngày vay thì số tiền mỗi tháng ông Minh cần trả cho ngân hàng khoảng $2{,}5$ triệu đồng. (Kết quả làm tròn đến hàng phần chục theo đơn vị triệu đồng).",
+    "Nếu ông Minh trả hết nợ sau đúng 5 năm kể từ ngày vay thì số tiền mỗi tháng ông Minh cần trả cho ngân hàng khoảng $2{,}5$ triệu đồng. (Kết quả làm tròn đến hàng phần mười theo đơn vị triệu đồng).",
     "Nếu ông Minh mỗi tháng đến ngân hàng hoàn nợ $3$ triệu đồng thì ngay sau khi hoàn nợ lần thứ 2, số tiền còn nợ ngân hàng của ông Minh là $97{,}2$ triệu đồng.",
     "Nếu hết tháng thứ nhất ông Minh đến ngân hàng hoàn nợ $2$ triệu đồng thì số tiền nợ ngân hàng của ông ngay trước ngày hoàn nợ lần hai là $99{,}99$ triệu đồng.",
     "Sau tháng thứ nhất kể từ ngày vay, ông Minh chuẩn bị đến ngân hàng trả tiền tháng đầu, khi đó số nợ của ông là $101$ triệu đồng."
@@ -6610,8 +6610,8 @@
    "prompt": "Một chậu nước có dạng một khối tròn xoay với thiết diện qua trục của chậu (mặt cắt đi qua hai tâm của hai đường tròn đáy) là hai đường parabol đối xứng nhau qua trục đó.\n\n<img src=\"/assets/img/ngan-hang/tn26ce-h07.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"213\">\n\n<img src=\"/assets/img/ngan-hang/tn26ce-h06.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"242\">\n\nBiết hai đường tròn đáy chậu cùng có bán kính bằng $0{,}5\\,m$; thiết diện nhỏ nhất vuông góc với trục của chậu có bán kính $0{,}2\\,m$; chiều cao của chậu nước bằng $1{,}5\\,m$. Người ta bơm nước vào chậu với tốc độ $5$ lít/phút. Xét hệ trục tọa độ $Oxy$ với gốc $O$ trùng với tâm đường tròn đáy của chậu nước, tia $Ox$ chứa trục của chậu nước (đơn vị trên mỗi trục là mét). Mặt cắt qua trục của chậu nước cho ta hai nhánh parabol như hình vẽ. Gọi $y=f(x)$ là parabol nằm phía trên trục hoành.",
    "options": [
     "$f(x)=\\dfrac{8}{15}x^{2}-\\dfrac{4}{5}x+\\dfrac{1}{2}$.",
-    "Sức chứa tối đa của chậu nước bằng $0{,}5\\,m^{3}$ (làm tròn đến hàng phần chục của mét khối).",
-    "Sau $1{,}5$ giờ bơm nước (làm tròn đến hàng phần chục của giờ) thì chậu đầy nước.",
+    "Sức chứa tối đa của chậu nước bằng $0{,}5\\,m^{3}$ (làm tròn đến hàng phần mười của mét khối).",
+    "Sau $1{,}5$ giờ bơm nước (làm tròn đến hàng phần mười của giờ) thì chậu đầy nước.",
     "Nếu bơm từ đầu như thế thì đến phút thứ $20$, tốc độ dâng lên của mực nước bằng $0{,}01$ m/phút (làm tròn kết quả đến hàng phần trăm)."
    ],
    "answer": "TTTT",

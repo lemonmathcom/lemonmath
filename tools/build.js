@@ -3205,6 +3205,11 @@ function figureReport(bank) {
     list.slice(0, 60).forEach((x) => console.log('  - ' + x.code + '#' + x.anchor + ': ' + x.why));
     if (list.length > 60) console.log('  … và ' + (list.length - 60) + ' câu nữa.');
   }
+  const loose = bank.selfChecked || [];
+  if (loose.length) {
+    warn('Ngân hàng câu hỏi: ' + loose.length + ' câu trả lời ngắn lớp 6–12 chưa tô vừa 4 ô hoặc chưa ghi hàng làm tròn, tạm đăng dạng tự luận (tools/short-answer.js):');
+    loose.slice(0, 40).forEach((x) => console.log('  - ' + x.code + '#' + x.anchor + ': ' + x.why));
+  }
   if (bank.unchecked) warn('Ngân hàng câu hỏi: chưa kiểm được ' + bank.unchecked + ' hình qua mạng (mất mạng hoặc LM_FIGURE_CHECK=0); các câu đó vẫn được giữ.');
 }
 

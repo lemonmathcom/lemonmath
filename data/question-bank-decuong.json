@@ -36406,7 +36406,7 @@
   },
   {
    "code": "bb75zd",
-   "type": "sa",
+   "type": "tl",
    "anchor": "cau-6",
    "title": "Câu 6",
    "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
@@ -36639,8 +36639,8 @@
    "variant": false,
    "prompt": "Rút ra một lá bài từ bộ bài tây 52 lá. Xác suất để được lá cơ là:",
    "options": [],
-   "answer": "$1/4$",
-   "solution": "Bộ bài tây có 52 lá, trong đó có 13 lá cơ.\nXác suất để rút được lá cơ là: $P = \\frac{13}{52} = \\frac{1}{4}$.",
+   "answer": "0,25",
+   "solution": "Bộ bài tây có 52 lá, trong đó có 13 lá cơ.\nXác suất để rút được lá cơ là: $P = \\frac{13}{52} = \\frac{1}{4}$.\nĐáp số: $0{,}25$.",
    "lesson": "g9/event-probability-experiments",
    "levels": [
     "TH"
@@ -37878,10 +37878,10 @@
    "title": "Câu 11",
    "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
    "variant": false,
-   "prompt": "Giá trị của biểu thức $x^3 + 3x^2 + 3x + 1$ tại $x = -101$ bằng …",
+   "prompt": "Giá trị của biểu thức $x^3 + 3x^2 + 3x + 1$ tại $x = 9$ bằng …",
    "options": [],
-   "answer": "-1000000",
-   "solution": "Thu gọn biểu thức: $x^3 + 3x^2 + 3x + 1 = (x + 1)^3$. Thay $x = -101$ vào, ta được: $(-101 + 1)^3 = (-100)^3 = -1000000$.",
+   "answer": "1000",
+   "solution": "Thu gọn biểu thức: $x^3 + 3x^2 + 3x + 1 = (x + 1)^3$. Thay $x = 9$ vào, ta được: $(9 + 1)^3 = 10^3 = 1000$.",
    "lesson": "g8/cubes-of-sums-differences",
    "levels": [
     "TH"
@@ -38869,7 +38869,7 @@
   },
   {
    "code": "m5xp4y",
-   "type": "sa",
+   "type": "tl",
    "anchor": "cau-17",
    "title": "Câu 17",
    "skill": "Phương trình bậc nhất một ẩn",
@@ -38892,7 +38892,7 @@
    "variant": false,
    "prompt": "Tam giác $DEF$ vuông tại $D$, có $DE = 12\\text{ cm}$, $DF = 16\\text{ cm}$. Độ dài cạnh $EF$ là:",
    "options": [],
-   "answer": "20 cm",
+   "answer": "20",
    "solution": "Áp dụng định lí Pythagore vào tam giác $DEF$ vuông tại $D$:\n$EF^2 = DE^2 + DF^2 = 12^2 + 16^2 = 144 + 256 = 400$\n$\\implies EF = \\sqrt{400} = 20\\text{ cm}$.",
    "lesson": "g8/pythagoras-theorem",
    "levels": [

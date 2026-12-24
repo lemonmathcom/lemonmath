@@ -2573,7 +2573,7 @@
         "sourceNumber": "III.1",
         "prompt": "Cho hình hộp chữ nhật $ABCD.A^{\\prime}B^{\\prime}C^{\\prime}D^{\\prime}$ có $AB=2$, $BC=3$, $CC^{\\prime}=6$. Gọi $I$ là trung điểm $AA^{\\prime}$ và $G$ là trọng tâm tam giác $BCD$. Tính khoảng cách giữa $B^{\\prime}D^{\\prime}$ và $IG$, làm tròn kết quả cuối cùng đến hàng phần trăm.",
         "options": [],
-        "answer": "3.12",
+        "answer": "3,12",
         "solution": "Chọn $A=(0;0;0)$, $B=(2;0;0)$, $D=(0;3;0)$, $A^{\\prime}=(0;0;6)$. Khi đó $I=(0;0;3)$, $G=(4/3;2;0)$ và $B^{\\prime}=(2;0;6)$. Tích có hướng của $(-2;3;0)$ và $(4/3;2;-3)$ là $(-9;-6;-8)$. Chiếu $\\overrightarrow{B^{\\prime}I}=(-2;0;-3)$ lên pháp tuyến chung được khoảng cách $42/\\sqrt{181}\\approx3{,}12$."
       },
       {
@@ -2637,7 +2637,7 @@
         ],
         "sourceNumber": "III.5",
         "options": [],
-        "answer": "3.23",
+        "answer": "3,23",
         "prompt": "Trong hệ trục $Oxy$, cho ngũ giác đều $ABCDE$ có tâm $I$, $A(-2;-4)$, $B(2;-4)$. Năm parabol bằng nhau như hình. Parabol $(P_1)$ có đỉnh $O$ và đi qua $A,B$. Tính diện tích miền ở giữa do năm cung parabol bao kín, làm tròn kết quả cuối cùng đến hàng phần trăm.\n\n![Ngũ giác đều và năm cung parabol bao quanh tâm I](/assets/img/dropbox/gl0101-nam-parabol.png)",
         "solution": "Theo hình, trục đối xứng của $(P_1)$ là đường trung trực của $AB$. Từ đỉnh $O$ và hai điểm $A,B$ suy ra $(P_1)$ có phương trình $y=-x^2$. Đường trung trực của $AB$ là trục tung. Khoảng cách từ tâm $I$ đến cạnh $AB$ bằng $2/\\tan36^\\circ$, nên $I=(0;-r)$ với $r=4-2/\\tan36^\\circ$. Trong hệ tọa độ tịnh tiến về $I$, miền phía chứa tâm của parabol có bất đẳng thức $v+u^2\\le r$.\n\nBốn parabol kia là ảnh qua các phép quay quanh $I$ với góc $2k\\pi/5$, $k=1,2,3,4$. Với tia hợp phương thẳng đứng góc $\\theta$, đặt $\\delta_k=\\theta-2k\\pi/5$. Điều kiện để một điểm trên tia cách $I$ một đoạn $t$ nằm trong phần chứa tâm của parabol thứ $k$ là $t^2\\sin^2\\delta_k+t\\cos\\delta_k\\le r$. Bán kính tới biên chung $R(\\theta)$ là điểm chạm biên đầu tiên, tức giá trị nhỏ nhất trong các nghiệm dương $t$ của phương trình tương ứng. Nếu phương trình không có nghiệm dương thì parabol đó không chặn tia.\n\nDiện tích miền giữa là $\\frac12\\int_0^{2\\pi}R(\\theta)^2\\,d\\theta$. Tính tích phân số bằng cách lấy giá trị tại trung điểm của $100000$ góc cách đều cho $3{,}234332\\ldots$. Làm tròn đến hàng phần trăm được $3{,}23$."
       }
@@ -2947,8 +2947,8 @@
         "sourceNumber": "III.1",
         "prompt": "An bốc ngẫu nhiên một số $a$ từ $1$ đến $6$ và Bình bốc độc lập một số $b$ từ $1$ đến $4$, mỗi số trong một hộp có cùng xác suất. An thắng nếu $\\int_0^a x^b\\,dx$ là số nguyên. Tính xác suất An thắng, làm tròn đến hàng phần trăm.",
         "options": [],
-        "answer": "0.38",
-        "solution": "Tích phân bằng $a^{b+1}/(b+1)$. Khi $b=1,2,3,4$, điều kiện lần lượt là $a$ chia hết cho $2,3,2,5$, cho $3,2,3,1$ cách. Trong $24$ cặp có $9$ cặp thuận lợi, xác suất $9/24=0{,}375$."
+        "answer": "0,38",
+        "solution": "Tích phân bằng $a^{b+1}/(b+1)$. Khi $b=1,2,3,4$, điều kiện lần lượt là $a$ chia hết cho $2,3,2,5$, cho $3,2,3,1$ cách. Trong $24$ cặp có $9$ cặp thuận lợi, xác suất $9/24=0{,}375$.\nĐáp số: $0{,}38$."
       },
       {
         "type": "sa",
@@ -2999,7 +2999,7 @@
         "sourceNumber": "III.5",
         "prompt": "Sản xuất $x>0$ kg hàng tốn $\\frac{2x^2+x}{x+1}$ triệu đồng. Bán hết với giá 3 triệu đồng/kg. Cần sản xuất bao nhiêu kg để lợi nhuận đạt 15 triệu đồng? Làm tròn đến hàng phần mười.",
         "options": [],
-        "answer": "14.1",
+        "answer": "14,1",
         "solution": "Lợi nhuận là $(x^2+2x)/(x+1)$. Cho bằng $15$ được $x^2-13x-15=0$. Nghiệm dương là $(13+\\sqrt{229})/2\\approx14{,}1$ kg."
       },
       {
@@ -3012,7 +3012,7 @@
         "sourceNumber": "III.6",
         "prompt": "Cho hình chóp cụt tam giác đều $ABC.MNP$ có đáy lớn $ABC$ cạnh $6$ và chiều cao $8$. Gọi $G$ là trọng tâm tam giác $MNP$. Tính khoảng cách giữa $AG$ và $BC$, làm tròn đến hàng phần trăm.",
         "options": [],
-        "answer": "4.77",
+        "answer": "4,77",
         "solution": "Chọn trung điểm $BC$ làm gốc và $BC$ làm trục hoành. Khi đó $A=(0;3\\sqrt3;0)$ và $G=(0;\\sqrt3;8)$. Đường $AG$ nằm trong mặt phẳng vuông góc với $BC$ tại gốc. Trong mặt phẳng đó, khoảng cách từ gốc đến $AG$ là $24\\sqrt3/\\sqrt{(2\\sqrt3)^2+8^2}\\approx4{,}77$."
       }
     ]
@@ -3352,7 +3352,7 @@
         "sourceNumber": "III.2",
         "prompt": "Quỹ đạo khinh khí cầu có dạng $f(x)=\\frac{ax^2+bx+c}{x+d}$, trong đó trục $Ox$ nằm ngang, trục $Oy$ thẳng đứng và mỗi đơn vị là 1 km. Khinh khí cầu xuất phát ở $O$, gặp lại trục hoành tại $(8;0)$ và đạt cực đại tại $(6;4)$. Sau điểm cực đại, khi độ cao bằng 2500 m, hình chiếu lên $Ox$ cách $O$ bao nhiêu kilômét?\n\n![Minh họa quỹ đạo khinh khí cầu trong hệ trục](/assets/img/dropbox/bn0102-khinh-khi-cau.png)",
         "options": [],
-        "answer": "7.5",
+        "answer": "7,5",
         "solution": "Tử số là $ax(x-8)$. Từ $f^{\\prime}(6)=0$ được $4(6+d)+12=0$, nên $d=-9$. Điều kiện $f(6)=4$ cho $a=1$. Giải $x(x-8)/(x-9)=2{,}5$ được $x=3$ hoặc $x=7{,}5$. Chọn $x=7{,}5$ vì đang hạ cánh sau điểm cực đại."
       },
       {
@@ -3365,7 +3365,7 @@
         "sourceNumber": "III.3",
         "prompt": "Trong hình vuông $ABCD$, gọi $M,N,P,Q$ lần lượt là trung điểm của $AB,BC,CD,DA$. Các cung $QM,MN,NP,PQ$ có tâm lần lượt là $A,B,C,D$. Miền tô gạch chéo $MNPQ$ có diện tích $25(4-\\pi)\\,\\mathrm{dm}^2$. Quay miền đó quanh $NQ$, tính thể tích theo $\\mathrm{dm}^3$, làm tròn đến hàng phần mười.\n\n![Tứ giác cong tô gạch chéo, có NQ làm trục quay](/assets/img/dropbox/bn0102-tu-giac-cong.png)",
         "options": [],
-        "answer": "75.3",
+        "answer": "75,3",
         "solution": "Gọi bán kính cung là $r$. Diện tích còn lại từ hình vuông cạnh $2r$ sau khi trừ bốn phần tư hình tròn là $(4-\\pi)r^2$, nên $r=5$. Lấy tâm hình vuông làm gốc và $NQ$ làm trục hoành. Với $0\\le x\\le5$, bán kính tiết diện là $5-\\sqrt{25-(5-x)^2}$. Do đối xứng, thể tích bằng $2\\pi\\int_0^5 [5-\\sqrt{25-(5-x)^2}]^2\\,dx=2\\pi(625/3-125\\pi/2)\\approx75{,}3$."
       },
       {
@@ -3378,8 +3378,8 @@
         "sourceNumber": "III.4",
         "prompt": "Hai cột điện thẳng đứng cách nhau 100 m và cao bằng nhau. Dây treo giữa hai đỉnh có phương trình $y=202(e^{x/404}+e^{-x/404})-386$ với $-50\\le x\\le50$, đơn vị mét. Tính chênh lệch độ cao giữa hai đầu dây và điểm thấp nhất, làm tròn đến hàng phần mười.\n\n![Hai cột điện bằng nhau và đường dây võng xuống](/assets/img/dropbox/bn0102-day-dien.png)",
         "options": [],
-        "answer": "3.1",
-        "solution": "$e^{x/404}+e^{-x/404}\\ge2$, dấu bằng tại $x=0$. Độ võng bằng $y(50)-y(0)=202(e^{50/404}+e^{-50/404}-2)\\approx3{,}098$ m."
+        "answer": "3,1",
+        "solution": "$e^{x/404}+e^{-x/404}\\ge2$, dấu bằng tại $x=0$. Độ võng bằng $y(50)-y(0)=202(e^{50/404}+e^{-50/404}-2)\\approx3{,}098$ m.\nĐáp số: $3{,}1$."
       },
       {
         "type": "sa",
@@ -3744,8 +3744,8 @@
         "sourceNumber": "III.2",
         "prompt": "Mỗi áo khoác cần 2 giờ cắt và 1 giờ may, lãi 500 nghìn đồng. Mỗi quần bò cần 1 giờ cắt và 2 giờ may, lãi 400 nghìn đồng. Bộ phận cắt có 5 người, bộ phận may có 4 người, mỗi người làm tối đa 8 giờ/ngày. Xưởng bán hết sản phẩm và số quần bò bán ra không vượt quá 1,5 lần số áo khoác. Hỏi lợi nhuận tối đa một ngày là bao nhiêu triệu đồng?",
         "options": [],
-        "answer": "11.2",
-        "solution": "Gọi $x,y$ là số áo khoác và quần bò. Ta có $2x+y\\le40$, $x+2y\\le32$, $y\\le1{,}5x$. Lợi nhuận tính bằng nghìn đồng là $500x+400y=200(2x+y)+100(x+2y)\\le11200$. Chọn $(x;y)=(16;8)$ đạt cận và thỏa cả ba điều kiện."
+        "answer": "11,2",
+        "solution": "Gọi $x,y$ là số áo khoác và quần bò. Ta có $2x+y\\le40$, $x+2y\\le32$, $y\\le1{,}5x$. Lợi nhuận tính bằng nghìn đồng là $500x+400y=200(2x+y)+100(x+2y)\\le11200$. Chọn $(x;y)=(16;8)$ đạt cận và thỏa cả ba điều kiện.\nĐáp số: $11{,}2$."
       },
       {
         "type": "sa",
@@ -3783,7 +3783,7 @@
         "sourceNumber": "III.5",
         "prompt": "Trang và Ly chọn ngẫu nhiên, độc lập, mỗi bạn ba chữ số khác nhau. Trang chọn từ $\\{1,\\ldots,9\\}$, Ly từ $\\{1,\\ldots,8\\}$. Mỗi bạn ghép ba chữ số thành một số có ba chữ số giảm dần từ trái sang phải. Tính xác suất số của Trang lớn hơn, làm tròn đến hàng phần trăm.",
         "options": [],
-        "answer": "0.66",
+        "answer": "0,66",
         "solution": "Trang có $\\binom93=84$ cách chọn, trong đó $\\binom82=28$ cách chứa $9$ và thắng chắc. Nếu Trang không có $9$, hai bạn cùng có $56$ khả năng. Trong $56^2$ cặp, có $56$ cặp bằng nhau và một nửa số cặp còn lại cho Trang thắng. Tổng xác suất là $(28\\cdot56+56\\cdot55/2)/(84\\cdot56)=37/56\\approx0{,}66$."
       },
       {
@@ -3796,7 +3796,7 @@
         "sourceNumber": "III.6",
         "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thoi cạnh $2$, $\\angle BAD=60^\\circ$. Gọi $O=AC\\cap BD$. Hình chiếu vuông góc của $S$ xuống đáy là trung điểm $H$ của $OB$, với $SH=\\sqrt3$. Tính khoảng cách giữa $SA$ và $BD$, làm tròn đến hàng phần trăm.",
         "options": [],
-        "answer": "1.22",
+        "answer": "1,22",
         "solution": "Đặt $O$ ở gốc, $BD$ là trục hoành và $AC$ là trục tung trong mặt phẳng đáy. Hai nửa đường chéo là $OB=1$, $OA=\\sqrt3$. Khi đó $S=(1/2;0;\\sqrt3)$, $A=(0;\\sqrt3;0)$. Chiếu song song $BD$ lên mặt phẳng $x=0$. Hình chiếu của $BD$ là $O$, hình chiếu của $SA$ là đường $y+z=\\sqrt3$. Vì có thể chọn điểm trên $BD$ cùng hoành độ với điểm gần nhất trên $SA$, khoảng cách là $\\sqrt3/\\sqrt2\\approx1{,}22$."
       }
     ]
@@ -4167,7 +4167,7 @@
         "sourceNumber": "III.1",
         "prompt": "Một bài có 20 câu trắc nghiệm, mỗi câu đúng được $0{,}5$ điểm. Tiến đã chắc chắn trả lời đúng 15 câu. Trong 5 câu còn lại, ở 2 câu Tiến loại được đúng một phương án sai và chọn đều trong 3 phương án còn lại. Ở 3 câu kia Tiến chọn đều trong 4 phương án. Coi các lượt chọn độc lập. Tính xác suất đạt đúng 9 điểm, làm tròn đến hàng phần trăm.",
         "options": [],
-        "answer": "0.12",
+        "answer": "0,12",
         "solution": "Cần đúng thêm 3 câu. Gọi $X$ là số câu đúng trong 2 câu đoán với xác suất $1/3$, $Y$ là số câu đúng trong 3 câu đoán với xác suất $1/4$. Tính $P(X+Y=3)=\\sum_{k=0}^2 P(X=k)P(Y=3-k)=67/576\\approx0{,}12$."
       },
       {
@@ -4180,7 +4180,7 @@
         "sourceNumber": "III.2",
         "prompt": "Mắt người quan sát ở $M(1;2;3)$, vật ở $N(3;6;-12)$, đơn vị cm. Một tấm bìa tròn bán kính $2$ nằm trong $(Oxy)$, tâm ban đầu ở $O$, chuyển động theo chiều dương trục $Oy$ với tốc độ $5$ cm/s. Tính khoảng thời gian tấm bìa che đoạn nhìn $MN$, làm tròn đến hàng phần trăm giây.\n\n![Đường ngắm từ M đến N qua mặt phẳng tấm bìa](/assets/img/dropbox/na0121-tam-nhin.png)",
         "options": [],
-        "answer": "0.57",
+        "answer": "0,57",
         "solution": "Đoạn $MN$ cắt $z=0$ tại $Q(1{,}4;2{,}8;0)$. Tại thời điểm $t$, tâm tấm bìa là $(0;5t;0)$. Điều kiện che khuất là $(5t-2{,}8)^2\\le4-1{,}4^2=2{,}04$. Hai mốc thời gian dương, độ dài khoảng là $2\\sqrt{2{,}04}/5\\approx0{,}57$ giây."
       },
       {
@@ -4206,7 +4206,7 @@
         "sourceNumber": "III.4",
         "prompt": "Tính tổng giá trị lớn nhất và nhỏ nhất của $f(x)=(x^2+x+1)e^{-x}$ trên $[-1;0]$, làm tròn đến hàng phần mười.",
         "options": [],
-        "answer": "3.7",
+        "answer": "3,7",
         "solution": "$f^{\\prime}(x)=x(1-x)e^{-x}<0$ trên $(-1;0)$. Hai giá trị biên là $f(-1)=e$ và $f(0)=1$. Tổng $e+1\\approx3{,}7$."
       },
       {
@@ -4219,7 +4219,7 @@
         "sourceNumber": "III.5",
         "prompt": "Thể tích xăng trong bình theo thời gian $0\\le t\\le1$ phút là $V(t)=\\frac{35}{4}(3t-t^2+t^3)+4$ lít. Tại thời điểm tốc độ bơm $V^{\\prime}(t)$ nhỏ nhất, bình có bao nhiêu lít xăng? Làm tròn đến hàng phần mười.",
         "options": [],
-        "answer": "12.1",
+        "answer": "12,1",
         "solution": "$V^{\\prime}(t)=(35/4)(3-2t+3t^2)$ là tam thức bậc hai có hệ số đầu dương. Đỉnh ở $t=1/3$ thuộc đoạn xét. Khi đó $V(1/3)=1307/108\\approx12{,}1$ lít."
       },
       {
@@ -4232,7 +4232,7 @@
         "sourceNumber": "III.6",
         "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $4$. Tam giác $SAB$ đều, tam giác $SCD$ vuông cân tại $S$. Tính thể tích khối chóp, làm tròn đến hàng phần trăm.",
         "options": [],
-        "answer": "9.24",
+        "answer": "9,24",
         "solution": "Lấy $A=(0;0;0), B=(4;0;0), C=(4;4;0), D=(0;4;0)$. Từ $SA=SB$ suy ra $S=(2;y;z)$. Do $SA=4$ và $SC=4/\\sqrt2$, có $y^2+z^2=12$ và $(y-4)^2+z^2=4$. Trừ hai phương trình cho $y=3$, nên chiều cao $|z|=\\sqrt3$. Thể tích là $16\\sqrt3/3\\approx9{,}24$."
       }
     ]
@@ -9139,8 +9139,8 @@
         "sourceNumber": "9.6a",
         "prompt": "Cho hai tia chéo nhau $Ax,By$ có đoạn vuông góc chung $AB=3a$. Lấy $M\\in Ax\\setminus\\{A\\}$ và $N\\in By\\setminus\\{B\\}$ sao cho $AM+BN=MN$. Tia $Az$ song song và cùng chiều với $By$. Gọi $P$ là hình chiếu của $N$ trên $Az$, $O$ là trung điểm $AB$ và $H$ là hình chiếu của $O$ trên $MN$. Tính $V_{ABMP}$ khi $AM=a$ và $MN=5a$. Để hệ số dưới dạng $c\\sqrt7$, tức $V_{ABMP}=c\\sqrt7a^3$. Nhập $c$.\n\n![Hai tia chéo nhau, đoạn vuông góc chung AB và các điểm trên hình gốc](/assets/img/dropbox/qb-2014-2015-hai-tia-cheo-nhau.png)",
         "options": [],
-        "answer": "0.75",
-        "solution": "Ta có $BN=4a$ và $ABNP$ là hình chữ nhật. Vì $NP\\perp(AMP)$, tam giác $MPN$ vuông tại $P$, nên $MP=4a=AP$. Đường cao từ $P$ xuống $AM$ bằng $\\sqrt{(4a)^2-(a/2)^2}=3a\\sqrt7/2$. Vì $AB\\perp(AMP)$, thể tích bằng $\\frac13(3a)\\cdot\\frac12a\\cdot\\frac{3a\\sqrt7}{2}=\\frac34a^3\\sqrt7$."
+        "answer": "0,75",
+        "solution": "Ta có $BN=4a$ và $ABNP$ là hình chữ nhật. Vì $NP\\perp(AMP)$, tam giác $MPN$ vuông tại $P$, nên $MP=4a=AP$. Đường cao từ $P$ xuống $AM$ bằng $\\sqrt{(4a)^2-(a/2)^2}=3a\\sqrt7/2$. Vì $AB\\perp(AMP)$, thể tích bằng $\\frac13(3a)\\cdot\\frac12a\\cdot\\frac{3a\\sqrt7}{2}=\\frac34a^3\\sqrt7$.\nĐáp số: $0{,}75$."
       },
       {
         "type": "tl",
@@ -10076,7 +10076,7 @@
         "sourceNumber": "1.42",
         "prompt": "Cho $y=x^3-3(m+1)x^2+12mx-3m+4$. Tìm $m$ để hai điểm cực trị $A,B$ và $C=(-1;-9/2)$ tạo thành tam giác có trọng tâm là gốc tọa độ. Nhập giá trị $m$.",
         "options": [],
-        "answer": "-0.5",
+        "answer": "-0,5",
         "solution": "Đạo hàm bằng $3(x-2)(x-2m)$. Muốn có hai cực trị cần $m\\ne1$. Tổng ba hoành độ là $2+2m-1$, nên $m=-1/2$. Khi đó hai điểm cực trị là $(2;-9/2)$ và $(-1;9)$. Tổng tung độ với $C$ bằng $0$. Hai điểm có hoành độ $-1$ khác tung độ, còn điểm thứ ba có hoành độ $2$, nên tam giác không suy biến."
       },
       {
@@ -10886,10 +10886,10 @@
           "VD"
         ],
         "sourceNumber": "2b",
-        "prompt": "Đầu mỗi tháng, anh Giàu gửi $5$ triệu đồng, lãi kép $0{,}65\\%$ mỗi tháng. Hỏi cuối tháng thứ $20$ có bao nhiêu triệu đồng, làm tròn đến hàng phần trăm?",
+        "prompt": "Đầu mỗi tháng, anh Giàu gửi $5$ triệu đồng, lãi kép $0{,}65\\%$ mỗi tháng. Hỏi cuối tháng thứ $20$ có bao nhiêu triệu đồng, làm tròn đến hàng đơn vị?",
         "options": [],
-        "answer": "107.11",
-        "solution": "Khoản đầu tiên hưởng lãi $20$ tháng, khoản cuối hưởng lãi $1$ tháng. Đặt $r=0{,}0065$. Tổng cuối tháng thứ $20$ là $5\\sum_{k=1}^{20}(1+r)^k=5(1+r)((1+r)^{20}-1)/r\\approx107{,}114365$ triệu đồng, nên nhập $107{,}11$."
+        "answer": "107",
+        "solution": "Khoản đầu tiên hưởng lãi $20$ tháng, khoản cuối hưởng lãi $1$ tháng. Đặt $r=0{,}0065$. Tổng cuối tháng thứ $20$ là $5\\sum_{k=1}^{20}(1+r)^k=5(1+r)((1+r)^{20}-1)/r\\approx107{,}114365$ triệu đồng, nên nhập $107$."
       },
       {
         "type": "tl",
@@ -11050,7 +11050,7 @@
         "sourceNumber": "4b",
         "prompt": "Hình chóp $S.ABCD$ có đáy là hình thang vuông tại $A,B$, với $AD\\parallel BC$, $AB=SD=3a$, $AD=SB=4a$, $a>0$, và $AC\\perp(SBD)$. Gọi $H$ là hình chiếu của $S$ lên đáy và $K=AC\\cap BD$. Viết khoảng cách giữa $BD$ và $SA$ dưới dạng $ka\\sqrt2$. Nhập $k$.",
         "options": [],
-        "answer": "1.2",
+        "answer": "1,2",
         "solution": "Chọn hệ tọa độ với đơn vị độ dài $a$, đặt $A=(0;0;0)$, $B=(0;3;0)$, $D=(4;0;0)$, $C=(c;3;0)$. Từ $AC\\perp BD$ suy ra $4c-9=0$. Mặt phẳng $(SBD)$ vuông góc với đáy, do có pháp tuyến song song $AC$, nên $H\\in BD$. Ta có $BD=5$ và tam giác $SBD$ vuông tại $S$, do đó $BH=16/5$ và $SH=12/5$. Chọn chiều trục đứng về phía $S$ thì $S=(64/25;27/25;12/5)$. Các vectơ chỉ phương của $BD,AS$ có thể chọn là $(4;-3;0)$ và $(64;27;60)$. Tích có hướng của chúng cùng phương với $\\mathbf n=(-3;-4;5)$. Vậy khoảng cách bằng $a|\\overrightarrow{AB}\\cdot\\mathbf n|/\\|\\mathbf n\\|=12a/(5\\sqrt2)=(6/5)a\\sqrt2$. Do đó $k=6/5=1{,}2$."
       },
       {
@@ -11867,8 +11867,8 @@
         ],
         "sourceNumber": "5a",
         "prompt": "Cho $u_1=12$ và $\\frac{2u_{n+1}}{n^2+5n+6}=\\frac{u_n+n^2-n-2}{n^2+n}$ với $n\\ge1$. Tính $\\lim_{n\\to\\infty}\\frac{u_n}{2n^2+1}$.",
-        "answer": "1/2",
-        "solution": "Kiểm tra trực tiếp $p_n=(n+1)(n+2)$ là một nghiệm riêng của truy hồi. Đặt $w_n=u_n-p_n$. Khi đó $w_1=6$ và $\\frac{2w_{n+1}}{(n+2)(n+3)}=\\frac{w_n}{n(n+1)}$, suy ra $\\frac{w_n}{n(n+1)^2(n+2)}=2^{-n}$. Vì $n^2/2^n\\to0$, chỉ còn giới hạn của $p_n/(2n^2+1)$, bằng $\\frac12$.",
+        "answer": "0,5",
+        "solution": "Kiểm tra trực tiếp $p_n=(n+1)(n+2)$ là một nghiệm riêng của truy hồi. Đặt $w_n=u_n-p_n$. Khi đó $w_1=6$ và $\\frac{2w_{n+1}}{(n+2)(n+3)}=\\frac{w_n}{n(n+1)}$, suy ra $\\frac{w_n}{n(n+1)^2(n+2)}=2^{-n}$. Vì $n^2/2^n\\to0$, chỉ còn giới hạn của $p_n/(2n^2+1)$, bằng $\\frac12$.\nĐáp số: $0{,}5$.",
         "options": []
       },
       {
@@ -12143,8 +12143,8 @@
         ],
         "prompt": "Tính $\\lim_{x\\to0}\\frac{\\sqrt{2x+1}-\\sqrt[3]{3x+1}}{x^2}$.",
         "options": [],
-        "answer": "1/2",
-        "solution": "Đặt $U=\\sqrt{1+2x}$, $V=\\sqrt[3]{1+3x}$. Viết $U-V=(U-1-x)-(V-1-x)$. Chia cho $x^2$ rồi khử căn, hai thương lần lượt là $-1/(U+1+x)$ và $-(3+x)/(V^2+V(1+x)+(1+x)^2)$. Hiệu của chúng tiến đến $-1/2-(-1)=1/2$."
+        "answer": "0,5",
+        "solution": "Đặt $U=\\sqrt{1+2x}$, $V=\\sqrt[3]{1+3x}$. Viết $U-V=(U-1-x)-(V-1-x)$. Chia cho $x^2$ rồi khử căn, hai thương lần lượt là $-1/(U+1+x)$ và $-(3+x)/(V^2+V(1+x)+(1+x)^2)$. Hiệu của chúng tiến đến $-1/2-(-1)=1/2$.\nĐáp số: $0{,}5$."
       },
       {
         "sourceNumber": "5.1",
@@ -12227,7 +12227,7 @@
       },
       {
         "sourceNumber": "2a",
-        "type": "sa",
+        "type": "tl",
         "lesson": "g11/multiplication-rule",
         "skill": "Xác định số hạng trong khai triển Newton",
         "levels": [
@@ -12583,9 +12583,9 @@
         "type": "sa",
         "lesson": "g12/max-min-values",
         "skill": "Chặn mẫu số bằng tổng hai biến",
-        "prompt": "Với $1\\le a,b,c\\le4$, tìm giá trị nhỏ nhất của $\\dfrac{(a+b)^2}{c^2+4(ab+bc+ca)}$.",
-        "answer": "1/13",
-        "solution": "Đặt $s=a+b\\ge2$. Ta có $4ab\\le s^2$ và $c^2+4cs\\le16+16s$. Phân thức ít nhất bằng $1/(1+16/s+16/s^2)$, hàm này tăng với $s>0$. Thay $s=2$ cho $1/13$. Bộ $a=b=1,c=4$ đạt dấu bằng.",
+        "prompt": "Với $1\\le a,b,c\\le4$, tìm giá trị nhỏ nhất của $\\dfrac{(a+b)^2}{c^2+4(ab+bc+ca)}$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,08",
+        "solution": "Đặt $s=a+b\\ge2$. Ta có $4ab\\le s^2$ và $c^2+4cs\\le16+16s$. Phân thức ít nhất bằng $1/(1+16/s+16/s^2)$, hàm này tăng với $s>0$. Thay $s=2$ cho $1/13$. Bộ $a=b=1,c=4$ đạt dấu bằng.\nĐáp số: $0{,}08$.",
         "options": [],
         "levels": [
           "VD"
@@ -14195,7 +14195,7 @@
       },
       {
         "sourceNumber": "I.3",
-        "type": "sa",
+        "type": "tl",
         "lesson": "g12/review-trig-exp-log-sequences",
         "skill": "Giải bài toán mũ, logarit và dãy số",
         "levels": [
@@ -14263,9 +14263,9 @@
         "levels": [
           "VD"
         ],
-        "prompt": "Tính diện tích hình phẳng giới hạn bởi $y=x^2+x-1$ và $y=x^4+x-1$.",
-        "answer": "4/15",
-        "solution": "Hai đồ thị gặp nhau tại $x=-1,0,1$. Trên $[-1;1]$ hiệu $x^2-x^4$ không âm. Diện tích là $2\\int_0^1(x^2-x^4)\\,dx=4/15$.",
+        "prompt": "Tính diện tích hình phẳng giới hạn bởi $y=x^2+x-1$ và $y=x^4+x-1$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,27",
+        "solution": "Hai đồ thị gặp nhau tại $x=-1,0,1$. Trên $[-1;1]$ hiệu $x^2-x^4$ không âm. Diện tích là $2\\int_0^1(x^2-x^4)\\,dx=4/15$.\nĐáp số: $0{,}27$.",
         "options": []
       },
       {
@@ -15209,8 +15209,8 @@
           "VD"
         ],
         "prompt": "Biết $\\int_1^2\\frac{x^3\\,dx}{\\sqrt{x^2+1}-1}=a\\sqrt5+b\\sqrt2+c$, với $a,b,c$ hữu tỉ. Tính $a+b+c$.",
-        "answer": "5/2",
-        "solution": "Nhân liên hợp, hàm dưới dấu tích phân thành $x(\\sqrt{x^2+1}+1)$. Nguyên hàm là $(x^2+1)^{3/2}/3+x^2/2$. Thay cận cho $a=5/3,b=-2/3,c=3/2$, có tổng $5/2$.",
+        "answer": "2,5",
+        "solution": "Nhân liên hợp, hàm dưới dấu tích phân thành $x(\\sqrt{x^2+1}+1)$. Nguyên hàm là $(x^2+1)^{3/2}/3+x^2/2$. Thay cận cho $a=5/3,b=-2/3,c=3/2$, có tổng $5/2$.\nĐáp số: $2{,}5$.",
         "options": []
       },
       {
@@ -15531,9 +15531,9 @@
         "type": "sa",
         "lesson": "g12/definite-integrals",
         "skill": "Dùng định lý cơ bản của giải tích với cận biến",
-        "prompt": "Cho $f$ khả vi trên một khoảng chứa $9$ và trên khoảng đó có $\\int_0^{f(x)}t^2\\,dt=x\\cos(\\pi x)$. Tính $f^{\\prime}(9)$.",
-        "answer": "-1/9",
-        "solution": "$f(x)^3/3=x\\cos(\\pi x)$ cho $f(9)^3=-27$, tức $f(9)=-3$. Lấy đạo hàm hai vế tại $9$ được $9f^{\\prime}(9)=-1$.",
+        "prompt": "Cho $f$ khả vi trên một khoảng chứa $9$ và trên khoảng đó có $\\int_0^{f(x)}t^2\\,dt=x\\cos(\\pi x)$. Tính $f^{\\prime}(9)$. (Làm tròn kết quả đến hàng phần mười.)",
+        "answer": "-0,1",
+        "solution": "$f(x)^3/3=x\\cos(\\pi x)$ cho $f(9)^3=-27$, tức $f(9)=-3$. Lấy đạo hàm hai vế tại $9$ được $9f^{\\prime}(9)=-1$.\nĐáp số: $-0{,}1$.",
         "options": [],
         "levels": [
           "VD"
@@ -15643,9 +15643,9 @@
         "levels": [
           "VD"
         ],
-        "prompt": "Chín đội bóng gồm ba đội của mỗi khối 10, 11, 12 được bốc thăm chia vào ba bảng, mỗi bảng ba đội. Tính xác suất ba đội khối 12 nằm ở ba bảng khác nhau.",
-        "answer": "9/28",
-        "solution": "Ba vị trí của khối 12 là một tập ngẫu nhiên trong $\\binom93$ tập. Có $3^3$ cách chọn một vị trí từ mỗi bảng, nên xác suất $27/84=9/28$.",
+        "prompt": "Chín đội bóng gồm ba đội của mỗi khối 10, 11, 12 được bốc thăm chia vào ba bảng, mỗi bảng ba đội. Tính xác suất ba đội khối 12 nằm ở ba bảng khác nhau. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,32",
+        "solution": "Ba vị trí của khối 12 là một tập ngẫu nhiên trong $\\binom93$ tập. Có $3^3$ cách chọn một vị trí từ mỗi bảng, nên xác suất $27/84=9/28$.\nĐáp số: $0{,}32$.",
         "options": []
       },
       {
@@ -16385,9 +16385,9 @@
         "levels": [
           "VD"
         ],
-        "prompt": "Cho $(C):y=(x^2-1)^2$. Tiếp tuyến tại điểm $M$ có hoành độ $m\\in(-1;1)$ cắt lại $(C)$ tại hai điểm phân biệt $A,B$ khác $M$. Tính giá trị lớn nhất của tung độ trung điểm $AB$.",
-        "answer": "16/7",
-        "solution": "Lấy đa thức của đồ thị trừ biểu thức tiếp tuyến, được $(x-m)^2(x^2+2mx+3m^2-2)$. Hai hoành độ còn lại có tổng $-2m$. Trên tiếp tuyến, điểm trung bình có hoành độ $-m$, nên tung độ bằng $1+6m^2-7m^4$. Với $t=m^2$ giá trị lớn nhất là $16/7$ tại $t=3/7$. Khi đó hai hoành độ còn lại phân biệt và khác $m$ vì biệt thức dương và $6m^2-2\\ne0$.",
+        "prompt": "Cho $(C):y=(x^2-1)^2$. Tiếp tuyến tại điểm $M$ có hoành độ $m\\in(-1;1)$ cắt lại $(C)$ tại hai điểm phân biệt $A,B$ khác $M$. Tính giá trị lớn nhất của tung độ trung điểm $AB$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "2,29",
+        "solution": "Lấy đa thức của đồ thị trừ biểu thức tiếp tuyến, được $(x-m)^2(x^2+2mx+3m^2-2)$. Hai hoành độ còn lại có tổng $-2m$. Trên tiếp tuyến, điểm trung bình có hoành độ $-m$, nên tung độ bằng $1+6m^2-7m^4$. Với $t=m^2$ giá trị lớn nhất là $16/7$ tại $t=3/7$. Khi đó hai hoành độ còn lại phân biệt và khác $m$ vì biệt thức dương và $6m^2-2\\ne0$.\nĐáp số: $2{,}29$.",
         "options": []
       },
       {
@@ -16498,9 +16498,9 @@
         "levels": [
           "VD"
         ],
-        "prompt": "Chọn ngẫu nhiên ba đỉnh của một đa giác lồi $10$ đỉnh. Tính xác suất tam giác nhận được không có cạnh nào là cạnh đa giác.",
-        "answer": "5/12",
-        "solution": "Đánh dấu một đỉnh được chọn để đếm theo chiều kim đồng hồ. Ba khoảng cách liên tiếp tính theo số cạnh đa giác đều ít nhất $2$ và có tổng $10$. Trừ $2$ mỗi khoảng, có $\\binom62=15$ bộ, mỗi bộ có $10$ điểm bắt đầu. Mỗi tam giác được đếm $3$ lần, nên xác suất là $(10\\cdot15/3)/\\binom{10}{3}=5/12$.",
+        "prompt": "Chọn ngẫu nhiên ba đỉnh của một đa giác lồi $10$ đỉnh. Tính xác suất tam giác nhận được không có cạnh nào là cạnh đa giác. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,42",
+        "solution": "Đánh dấu một đỉnh được chọn để đếm theo chiều kim đồng hồ. Ba khoảng cách liên tiếp tính theo số cạnh đa giác đều ít nhất $2$ và có tổng $10$. Trừ $2$ mỗi khoảng, có $\\binom62=15$ bộ, mỗi bộ có $10$ điểm bắt đầu. Mỗi tam giác được đếm $3$ lần, nên xác suất là $(10\\cdot15/3)/\\binom{10}{3}=5/12$.\nĐáp số: $0{,}42$.",
         "options": []
       },
       {
@@ -17186,8 +17186,8 @@
           "TH"
         ],
         "prompt": "Rút gọn $\\frac{\\sqrt{4-\\sqrt7}(4+\\sqrt7)}{\\sqrt2(1+\\sqrt7)}$.",
-        "answer": "3/2",
-        "solution": "Vì $(4-\\sqrt7)(4+\\sqrt7)=9$, tử số bằng $3\\sqrt{4+\\sqrt7}$. Do $(1+\\sqrt7)^2=2(4+\\sqrt7)$, mẫu số bằng $2\\sqrt{4+\\sqrt7}$. Thương bằng $3/2$.",
+        "answer": "1,5",
+        "solution": "Vì $(4-\\sqrt7)(4+\\sqrt7)=9$, tử số bằng $3\\sqrt{4+\\sqrt7}$. Do $(1+\\sqrt7)^2=2(4+\\sqrt7)$, mẫu số bằng $2\\sqrt{4+\\sqrt7}$. Thương bằng $3/2$.\nĐáp số: $1{,}5$.",
         "options": []
       },
       {
@@ -17545,9 +17545,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm $m$ để đồ thị $y=(3-2m/3)x+1/3$ cắt trục hoành tại điểm có hoành độ $-3$.",
-        "answer": "13/3",
-        "solution": "Thế $x=-3,y=0$ được $-9+2m+1/3=0$, nên $m=13/3$.",
+        "prompt": "Tìm $m$ để đồ thị $y=(3-2m/3)x+1/3$ cắt trục hoành tại điểm có hoành độ $-3$, rồi tính $3m$.",
+        "answer": "13",
+        "solution": "Thế $x=-3,y=0$ được $-9+2m+1/3=0$, nên $m=13/3$. Vậy $3m=13$.",
         "options": []
       },
       {
@@ -17806,9 +17806,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Quay tam giác vuông $ABC$ quanh cạnh $AC$, với $A$ là đỉnh vuông, $AB=6$ cm và $AC=15$ cm. Tính thể tích khối nón theo $\\text{cm}^3$, dùng $\\pi\\approx3{,}14$.",
-        "answer": "565.2",
-        "solution": "Khối nón có bán kính đáy $6$ cm và chiều cao $15$ cm. Thể tích bằng $\\frac13\\pi\\cdot6^2\\cdot15=180\\pi\\,\\mathrm{cm}^3\\approx565{,}2\\,\\mathrm{cm}^3$.",
+        "prompt": "Quay tam giác vuông $ABC$ quanh cạnh $AC$, với $A$ là đỉnh vuông, $AB=6$ cm và $AC=15$ cm. Tính thể tích khối nón theo $\\text{cm}^3$, dùng $\\pi\\approx3{,}14$. (Làm tròn kết quả đến hàng đơn vị.)",
+        "answer": "565",
+        "solution": "Khối nón có bán kính đáy $6$ cm và chiều cao $15$ cm. Thể tích bằng $\\frac13\\pi\\cdot6^2\\cdot15=180\\pi\\,\\mathrm{cm}^3\\approx565{,}2\\,\\mathrm{cm}^3$.\nĐáp số: $565$.",
         "options": []
       },
       {
@@ -18033,9 +18033,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Quay tứ giác ở ý B.3a quanh $CD$. Tính hệ số $k$ trong công thức thể tích $V=k\\pi\\,\\mathrm{cm}^3$.",
-        "answer": "132.096",
-        "solution": "Trong hệ có $D=(0,0)$ và $C=(10,0)$, ta có $A=(0,4{,}8),B=(3{,}6,4{,}8)$. Khối quay gồm một trụ bán kính $4{,}8$ cm, cao $3{,}6$ cm và một nón cùng bán kính, cao $10-3{,}6=6{,}4$ cm. Cộng thể tích được $k=4{,}8^2(3{,}6+6{,}4/3)=132{,}096$.",
+        "prompt": "Quay tứ giác ở ý B.3a quanh $CD$. Tính hệ số $k$ trong công thức thể tích $V=k\\pi\\,\\mathrm{cm}^3$. (Làm tròn kết quả đến hàng đơn vị.)",
+        "answer": "132",
+        "solution": "Trong hệ có $D=(0,0)$ và $C=(10,0)$, ta có $A=(0,4{,}8),B=(3{,}6,4{,}8)$. Khối quay gồm một trụ bán kính $4{,}8$ cm, cao $3{,}6$ cm và một nón cùng bán kính, cao $10-3{,}6=6{,}4$ cm. Cộng thể tích được $k=4{,}8^2(3{,}6+6{,}4/3)=132{,}096$.\nĐáp số: $132$.",
         "options": []
       }
     ]
@@ -18318,7 +18318,7 @@
           "TH"
         ],
         "prompt": "Làm tròn nghiệm dương của $x^2=7$ đến hàng phần trăm.",
-        "answer": "2.65",
+        "answer": "2,65",
         "solution": "Nghiệm dương bằng $\\sqrt7\\approx2{,}64575$. Làm tròn đến hai chữ số thập phân được $2{,}65$.",
         "options": []
       },
@@ -18330,9 +18330,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Làm tròn nghiệm dương của $x^2=\\sqrt7$ đến hàng phần nghìn.",
-        "answer": "1.627",
-        "solution": "Nghiệm dương bằng $\\sqrt{\\sqrt7}\\approx1{,}62658$. Làm tròn được $1{,}627$.",
+        "prompt": "Làm tròn nghiệm dương của $x^2=\\sqrt7$ đến hàng phần trăm.",
+        "answer": "1,63",
+        "solution": "Nghiệm dương bằng $\\sqrt{\\sqrt7}\\approx1{,}62658$. Làm tròn được $1{,}63$.",
         "options": []
       },
       {
@@ -18813,9 +18813,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm $m$ để đường thẳng $x/3+2y=m/2$ cắt trục hoành tại điểm có hoành độ $-1$.",
-        "answer": "-2/3",
-        "solution": "Thế $x=-1,y=0$ vào phương trình, được $-1/3=m/2$.",
+        "prompt": "Tìm $m$ để đường thẳng $x/3+2y=m/2$ cắt trục hoành tại điểm có hoành độ $-1$, rồi tính $3m$.",
+        "answer": "-2",
+        "solution": "Thế $x=-1,y=0$ vào phương trình, được $-1/3=m/2$, nên $m=-2/3$. Vậy $3m=-2$.",
         "options": []
       },
       {
@@ -18887,7 +18887,7 @@
           "TH"
         ],
         "prompt": "Tính $\\sqrt{1{,}69\\cdot1{,}38-1{,}69\\cdot0{,}74}$.",
-        "answer": "1.04",
+        "answer": "1,04",
         "solution": "Đặt $1{,}69$ làm thừa số chung. Căn thức bằng $\\sqrt{1{,}69\\cdot0{,}64}=1{,}3\\cdot0{,}8=1{,}04$.",
         "options": []
       },
@@ -18900,8 +18900,8 @@
           "TH"
         ],
         "prompt": "Tính $\\sqrt{(125^2-100^2)/400}$.",
-        "answer": "15/4",
-        "solution": "Hiệu bình phương là $25\\cdot225=75^2$, còn $400=20^2$. Thương hai căn là $75/20=15/4$.",
+        "answer": "3,75",
+        "solution": "Hiệu bình phương là $25\\cdot225=75^2$, còn $400=20^2$. Thương hai căn là $75/20=15/4$.\nĐáp số: $3{,}75$.",
         "options": []
       },
       {
@@ -18974,9 +18974,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Cho $T=\\sqrt{\\frac{(x-1)^4}{(2-x)^2}}+\\frac{x^2-2}{x-2}$ với $x<2$. Tính $T$ tại $x=-1$.",
-        "answer": "5/3",
-        "solution": "Căn thứ nhất bằng $(x-1)^2/(2-x)$. Quy mẫu $2-x$ rồi rút gọn cho $T=(3-2x)/(2-x)$. Thế $x=-1$ được $5/3$.",
+        "prompt": "Cho $T=\\sqrt{\\frac{(x-1)^4}{(2-x)^2}}+\\frac{x^2-2}{x-2}$ với $x<2$. Tính $T$ tại $x=-1$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "1,67",
+        "solution": "Căn thứ nhất bằng $(x-1)^2/(2-x)$. Quy mẫu $2-x$ rồi rút gọn cho $T=(3-2x)/(2-x)$. Thế $x=-1$ được $5/3$.\nĐáp số: $1{,}67$.",
         "options": []
       },
       {
@@ -19061,8 +19061,8 @@
           "TH"
         ],
         "prompt": "Tìm hệ số của $\\sqrt5$ sau khi rút gọn $\\frac12\\sqrt5-3\\sqrt{20}+\\frac13\\sqrt{45}$.",
-        "answer": "-9/2",
-        "solution": "Thay $\\sqrt{20}=2\\sqrt5$ và $\\sqrt{45}=3\\sqrt5$. Hệ số là $1/2-6+1=-9/2$.",
+        "answer": "-4,5",
+        "solution": "Thay $\\sqrt{20}=2\\sqrt5$ và $\\sqrt{45}=3\\sqrt5$. Hệ số là $1/2-6+1=-9/2$.\nĐáp số: $-4{,}5$.",
         "options": []
       },
       {
@@ -20198,9 +20198,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm nghiệm của $\\sqrt[3]{-3x}=-1$.",
-        "answer": "1/3",
-        "solution": "Lập phương hai vế được $-3x=-1$. Phép lập phương là một-một trên tập số thực.",
+        "prompt": "Tìm nghiệm của $\\sqrt[3]{-3x}=-1$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,33",
+        "solution": "Lập phương hai vế được $-3x=-1$. Phép lập phương là một-một trên tập số thực.\nĐáp số: $0{,}33$.",
         "options": []
       },
       {
@@ -20765,8 +20765,8 @@
           "TH"
         ],
         "prompt": "Cho $f(x)=3x/4$. Tính $f(-2)+f(0)+f(4)$.",
-        "answer": "3/2",
-        "solution": "Thay lần lượt ba hoành độ, được $-3/2,0,3$. Tổng bằng $3/2$.",
+        "answer": "1,5",
+        "solution": "Thay lần lượt ba hoành độ, được $-3/2,0,3$. Tổng bằng $3/2$.\nĐáp số: $1{,}5$.",
         "options": []
       },
       {
@@ -20870,9 +20870,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Cho $y=ax$. Biết $y=-1/6$ khi $x=1/4$. Tìm $a$.",
-        "answer": "-2/3",
-        "solution": "Chia $-1/6$ cho $1/4$, được $a=-2/3$.",
+        "prompt": "Cho $y=ax$. Biết $y=-1/6$ khi $x=1/4$. Tìm $a$. (Làm tròn kết quả đến hàng phần mười.)",
+        "answer": "-0,7",
+        "solution": "Chia $-1/6$ cho $1/4$, được $a=-2/3$.\nĐáp số: $-0{,}7$.",
         "options": []
       },
       {
@@ -21327,9 +21327,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Đồ thị $y=ax+1/3$ đi qua $(1;3/4)$. Tìm $a$.",
-        "answer": "5/12",
-        "solution": "Thế tọa độ điểm cho $a=3/4-1/3=5/12$.",
+        "prompt": "Đồ thị $y=ax+1/3$ đi qua $(1;3/4)$. Tìm $a$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,42",
+        "solution": "Thế tọa độ điểm cho $a=3/4-1/3=5/12$.\nĐáp số: $0{,}42$.",
         "options": []
       },
       {
@@ -21759,9 +21759,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm $b$ để đường thẳng $y=-2x+b$ đi qua $P(1/3,-1)$.",
-        "answer": "-1/3",
-        "solution": "Thay $P$ vào phương trình đường thẳng được $-1=-2/3+b$, nên $b=-1/3$.",
+        "prompt": "Tìm $b$ để đường thẳng $y=-2x+b$ đi qua $P(1/3,-1)$. (Làm tròn kết quả đến hàng phần mười.)",
+        "answer": "-0,3",
+        "solution": "Thay $P$ vào phương trình đường thẳng được $-1=-2/3+b$, nên $b=-1/3$.\nĐáp số: $-0{,}3$.",
         "options": []
       },
       {
@@ -22127,8 +22127,8 @@
           "TH"
         ],
         "prompt": "Tìm $k$ để phương trình $2x^2+(k+3)x-4k+2=0$ có một nghiệm bằng $-1$.",
-        "answer": "1/5",
-        "solution": "Thay $x=-1$, vế trái bằng $2-(k+3)-4k+2=1-5k$. Vậy $k=1/5$.",
+        "answer": "0,2",
+        "solution": "Thay $x=-1$, vế trái bằng $2-(k+3)-4k+2=1-5k$. Vậy $k=1/5$.\nĐáp số: $0{,}2$.",
         "options": []
       },
       {
@@ -22201,9 +22201,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Phương trình $-38x^2+41x-3=0$ có một nghiệm bằng $1$. Tìm nghiệm còn lại.",
-        "answer": "3/38",
-        "solution": "Theo Vi-ét, tích hai nghiệm là $(-3)/(-38)=3/38$. Vì một nghiệm bằng $1$, nghiệm kia bằng $3/38$. Hệ số $41$ được xác nhận từ phần hướng dẫn giải của bản in, trang PDF 62.",
+        "prompt": "Phương trình $-38x^2+41x-3=0$ có một nghiệm bằng $1$. Tìm nghiệm còn lại. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,08",
+        "solution": "Theo Vi-ét, tích hai nghiệm là $(-3)/(-38)=3/38$. Vì một nghiệm bằng $1$, nghiệm kia bằng $3/38$. Hệ số $41$ được xác nhận từ phần hướng dẫn giải của bản in, trang PDF 62.\nĐáp số: $0{,}08$.",
         "options": []
       }
     ]
@@ -22266,9 +22266,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm $m$ để $y=(m/3+1)x$ song song với $y=-x/4+3$.",
-        "answer": "-15/4",
-        "solution": "Hai tung độ gốc đã khác nhau. Cho hai hệ số góc bằng nhau được $m/3=-5/4$, nên $m=-15/4$.",
+        "prompt": "Tìm $m$ để $y=(m/3+1)x$ song song với $y=-x/4+3$, rồi tính $4m$.",
+        "answer": "-15",
+        "solution": "Hai tung độ gốc đã khác nhau. Cho hai hệ số góc bằng nhau được $m/3=-5/4$, nên $m=-15/4$. Vậy $4m=-15$.",
         "options": []
       },
       {
@@ -22688,8 +22688,8 @@
           "TH"
         ],
         "prompt": "Đồ thị của $y=ax^2$ và $y=-3x+1$ cắt nhau tại điểm có hoành độ $-2$. Tìm $a$.",
-        "answer": "7/4",
-        "solution": "Thế $x=-2$ vào cả hai biểu thức của $y$ được $4a=7$.",
+        "answer": "1,75",
+        "solution": "Thế $x=-2$ vào cả hai biểu thức của $y$ được $4a=7$.\nĐáp số: $1{,}75$.",
         "options": []
       },
       {
@@ -22988,9 +22988,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm $m$ để ba đường $y=-mx+4$, $y=2x-3$ và $y=x+1$ đồng quy.",
-        "answer": "-1/4",
-        "solution": "Hai đường cuối cắt nhau tại $(4,5)$. Đường đầu qua điểm này khi $-4m+4=5$, nên $m=-1/4$.",
+        "prompt": "Tìm $m$ để ba đường $y=-mx+4$, $y=2x-3$ và $y=x+1$ đồng quy, rồi tính $4m$.",
+        "answer": "-1",
+        "solution": "Hai đường cuối cắt nhau tại $(4,5)$. Đường đầu qua điểm này khi $-4m+4=5$, nên $m=-1/4$. Vậy $4m=-1$.",
         "options": []
       },
       {
@@ -23252,7 +23252,7 @@
           "TH"
         ],
         "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB=9$ cm và $AC=12$ cm. Đường cao $AH$ dài bao nhiêu xentimét?\n\n![Tam giác ABC có AB bằng 9 cm và AC bằng 12 cm](/assets/img/dropbox/tn9-hg-1-q3.svg)",
-        "answer": "7.2",
+        "answer": "7,2",
         "solution": "Theo Pythagore, $BC=15$ cm. Tính diện tích theo hai cách cho $AH=AB\\cdot AC/BC=7{,}2$ cm.",
         "options": []
       },
@@ -23282,9 +23282,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AI=12$ cm và cạnh $AB=13$ cm. Tính diện tích tam giác $ABC$ theo cm².\n\n![Tam giác ABC vuông tại A, AB bằng 13 cm và AI bằng 12 cm](/assets/img/dropbox/tn9-hg-1-q5.svg)",
-        "answer": "202.8",
-        "solution": "Trong tam giác vuông $ABI$, ta có $BI=\\sqrt{13^2-12^2}=5$ cm. Từ $AB^2=BC\\cdot BI$, suy ra $BC=169/5$ cm. Diện tích bằng $12\\cdot169/(2\\cdot5)=202{,}8$ cm².",
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AI=12$ cm và cạnh $AB=13$ cm. Tính diện tích tam giác $ABC$ theo cm². (Làm tròn kết quả đến hàng đơn vị.)\n\n![Tam giác ABC vuông tại A, AB bằng 13 cm và AI bằng 12 cm](/assets/img/dropbox/tn9-hg-1-q5.svg)",
+        "answer": "203",
+        "solution": "Trong tam giác vuông $ABI$, ta có $BI=\\sqrt{13^2-12^2}=5$ cm. Từ $AB^2=BC\\cdot BI$, suy ra $BC=169/5$ cm. Diện tích bằng $12\\cdot169/(2\\cdot5)=202{,}8$ cm².\nĐáp số: $203$.",
         "options": []
       },
       {
@@ -23597,7 +23597,7 @@
           "TH"
         ],
         "prompt": "Tam giác $ABC$ có $\\angle B=60^\\circ$, $\\angle C=45^\\circ$ và $AB=10$ cm. Tính chu vi theo xentimét, làm tròn đến một chữ số thập phân.\n\n![Tam giác ABC có đường cao AH, góc B bằng 60 độ và góc C bằng 45 độ](/assets/img/dropbox/tn9-hgx-1-q3.svg)",
-        "answer": "35.9",
+        "answer": "35,9",
         "solution": "Hạ đường cao $AH$. Ta có $BH=10\\cos60^\\circ=5$ và $AH=10\\sin60^\\circ=5\\sqrt3$. Tam giác $AHC$ vuông cân nên $HC=5\\sqrt3$ và $AC=5\\sqrt6$. Chu vi bằng $15+5\\sqrt3+5\\sqrt6\\approx35{,}9$ cm.",
         "options": []
       },
@@ -23970,9 +23970,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tam giác $MNP$ có $\\angle N=70^\\circ$, $\\angle P=38^\\circ$ và đường cao $MI=8$ cm. Tính diện tích theo cm², làm tròn đến hai chữ số thập phân ở bước cuối.\n\n![Tam giác MNP với chân đường cao I nằm giữa N và P](/assets/img/dropbox/tn9-canhgoc-4.png)",
-        "answer": "52.61",
-        "solution": "Hai hình chiếu cho $NI=8\\cot70^\\circ$ và $IP=8\\cot38^\\circ$. Vì $I$ nằm giữa $N$ và $P$, diện tích bằng $32(\\cot70^\\circ+\\cot38^\\circ)\\approx52{,}60518$ cm². Bản in dùng giá trị tang đã làm tròn ở bước trung gian nên ra $52{,}68$ cm².",
+        "prompt": "Tam giác $MNP$ có $\\angle N=70^\\circ$, $\\angle P=38^\\circ$ và đường cao $MI=8$ cm. Tính diện tích theo cm², làm tròn đến hàng phần mười ở bước cuối.\n\n![Tam giác MNP với chân đường cao I nằm giữa N và P](/assets/img/dropbox/tn9-canhgoc-4.png)",
+        "answer": "52,6",
+        "solution": "Hai hình chiếu cho $NI=8\\cot70^\\circ$ và $IP=8\\cot38^\\circ$. Vì $I$ nằm giữa $N$ và $P$, diện tích bằng $32(\\cot70^\\circ+\\cot38^\\circ)\\approx52{,}60518$ cm². Bản in dùng giá trị tang đã làm tròn ở bước trung gian nên ra $52{,}68$ cm².\nĐáp số: $52{,}6$.",
         "options": []
       },
       {
@@ -24014,9 +24014,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Trong hình, $ABC$ là tam giác đều cạnh $8$ cm, $M$ nằm trên tia đối của tia $BC$ và $\\angle AMB=42^\\circ$. Tính $AM$ theo xentimét, làm tròn đến hai chữ số thập phân.\n\n![Tam giác đều ABC có điểm M trên phần kéo dài của BC về phía B](/assets/img/dropbox/tn9-canhgoc-7.png)",
-        "answer": "10.35",
-        "solution": "Đường cao từ $A$ xuống $BC$ dài $4\\sqrt3$ cm. Trong tam giác vuông tạo bởi $A,M$ và chân đường cao, $\\sin42^\\circ=4\\sqrt3/AM$. Do đó $AM\\approx10{,}35404$ cm, làm tròn thành $10{,}35$ cm. Bản in ghi $10{,}34$ cm.",
+        "prompt": "Trong hình, $ABC$ là tam giác đều cạnh $8$ cm, $M$ nằm trên tia đối của tia $BC$ và $\\angle AMB=42^\\circ$. Tính $AM$ theo xentimét, làm tròn đến hàng phần mười.\n\n![Tam giác đều ABC có điểm M trên phần kéo dài của BC về phía B](/assets/img/dropbox/tn9-canhgoc-7.png)",
+        "answer": "10,4",
+        "solution": "Đường cao từ $A$ xuống $BC$ dài $4\\sqrt3$ cm. Trong tam giác vuông tạo bởi $A,M$ và chân đường cao, $\\sin42^\\circ=4\\sqrt3/AM$. Do đó $AM\\approx10{,}35404$ cm, làm tròn thành $10{,}4$ cm. Bản in ghi $10{,}34$ cm.",
         "options": []
       },
       {
@@ -24136,9 +24136,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Đường tròn bán kính $10$ cm có đường kính $AB$. Dây $AM$ căng cung nhỏ $80^\\circ$. Tiếp tuyến tại $A$ cắt tia $BM$ ở $C$. Tính chu vi tam giác $ABC$ theo xentimét, làm tròn đến hai chữ số thập phân.",
-        "answer": "62.89",
-        "solution": "Tam giác $ABC$ vuông tại $A$ và $\\angle ABC=40^\\circ$. Với $AB=20$ cm, ta có $AC=20\\tan40^\\circ$ và $BC=20/\\cos40^\\circ$. Tổng ba cạnh xấp xỉ $62{,}89$ cm.",
+        "prompt": "Đường tròn bán kính $10$ cm có đường kính $AB$. Dây $AM$ căng cung nhỏ $80^\\circ$. Tiếp tuyến tại $A$ cắt tia $BM$ ở $C$. Tính chu vi tam giác $ABC$ theo xentimét, làm tròn đến hàng phần mười.",
+        "answer": "62,9",
+        "solution": "Tam giác $ABC$ vuông tại $A$ và $\\angle ABC=40^\\circ$. Với $AB=20$ cm, ta có $AC=20\\tan40^\\circ$ và $BC=20/\\cos40^\\circ$. Tổng ba cạnh xấp xỉ $62{,}89$ cm.\nĐáp số: $62{,}9$.",
         "options": []
       },
       {
@@ -24394,8 +24394,8 @@
           "TH"
         ],
         "prompt": "Trong Hình 8, $AB\\parallel CD$, $AB=AD=6$ cm. Hạ $AH,BK$ vuông góc với đáy $CD$ theo thứ tự $D,H,K,C$. Biết $\\angle ADH=70^\\circ$ và $\\angle CBK=45^\\circ$. Tính $CD$ theo xentimét, làm tròn đến một chữ số thập phân.\n\n![Hình thang ABCD với các đường cao AH và BK](/assets/img/dropbox/tn9-onhinh-9.png)",
-        "answer": "13.7",
-        "solution": "Ta có $DH=6\\cos70^\\circ$, $HK=AB=6$ và $KC=BK=AH=6\\sin70^\\circ$. Tổng ba đoạn là khoảng $13{,}69$ cm.",
+        "answer": "13,7",
+        "solution": "Ta có $DH=6\\cos70^\\circ$, $HK=AB=6$ và $KC=BK=AH=6\\sin70^\\circ$. Tổng ba đoạn là khoảng $13{,}69$ cm.\nĐáp số: $13{,}7$.",
         "options": []
       },
       {
@@ -25200,7 +25200,7 @@
           "TH"
         ],
         "prompt": "Đường tròn bán kính $6{,}5$ cm có đường kính $MN$ và dây $MP=12$ cm. Dây $PQ$ vuông góc với $MN$ tại $H$. Tính $PQ$ theo xentimét và làm tròn đến một chữ số thập phân.\n\n![Dây PQ vuông góc với đường kính MN tại H](/assets/img/dropbox/tn9-daytam-7.svg)",
-        "answer": "9.2",
+        "answer": "9,2",
         "solution": "Tam giác $MNP$ vuông tại $P$, nên $NP=\\sqrt{13^2-12^2}=5$ cm. Đường cao $PH=12\\cdot5/13$ cm. Đường kính $MN$ chia đôi $PQ$, nên $PQ=120/13\\approx9{,}2$ cm.",
         "options": []
       },
@@ -25352,9 +25352,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Một hình quạt vành khăn có hai bán kính $8$ cm, $5$ cm và góc ở tâm $100^\\circ$. Tính diện tích theo cm², lấy $\\pi\\approx3{,}14$ và chỉ làm tròn đến hai chữ số thập phân ở bước cuối.\n\n![Miền quạt vành khăn nằm giữa hai cung đồng tâm](/assets/img/dropbox/tn9-quat-6.png)",
-        "answer": "34.02",
-        "solution": "Diện tích bằng $(100/360)\\pi(8^2-5^2)\\approx34{,}01667$ cm². Bản in trừ hai diện tích đã làm tròn riêng nên ghi $34{,}01$ cm².",
+        "prompt": "Một hình quạt vành khăn có hai bán kính $8$ cm, $5$ cm và góc ở tâm $100^\\circ$. Tính diện tích theo cm², lấy $\\pi\\approx3{,}14$ và chỉ làm tròn đến hàng đơn vị ở bước cuối.\n\n![Miền quạt vành khăn nằm giữa hai cung đồng tâm](/assets/img/dropbox/tn9-quat-6.png)",
+        "answer": "34",
+        "solution": "Diện tích bằng $(100/360)\\pi(8^2-5^2)\\approx34{,}01667$ cm². Bản in trừ hai diện tích đã làm tròn riêng nên ghi $34{,}01$ cm².\nĐáp số: $34$.",
         "options": []
       },
       {
@@ -25396,9 +25396,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Hai đường tròn tâm $O,O'$ có bán kính lần lượt $6$ cm và $2$ cm. Tính tỉ số diện tích hình quạt tâm $O'$ có góc $120^\\circ$ so với hình quạt tâm $O$ có góc $60^\\circ$.",
-        "answer": "2/9",
-        "solution": "Dùng công thức diện tích quạt. Tỉ số là $(2^2\\cdot120)/(6^2\\cdot60)=2/9$.",
+        "prompt": "Hai đường tròn tâm $O,O'$ có bán kính lần lượt $6$ cm và $2$ cm. Tính tỉ số diện tích hình quạt tâm $O'$ có góc $120^\\circ$ so với hình quạt tâm $O$ có góc $60^\\circ$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "0,22",
+        "solution": "Dùng công thức diện tích quạt. Tỉ số là $(2^2\\cdot120)/(6^2\\cdot60)=2/9$.\nĐáp số: $0{,}22$.",
         "options": []
       },
       {
@@ -25812,9 +25812,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Hai đường tròn bán kính $8$ cm và $5$ cm tiếp xúc ngoài. Một tiếp tuyến chung ngoài tiếp xúc hai đường tròn tại $A,B$. Tính $AB$ theo xentimét, làm tròn đến hàng phần trăm.\n\n![Tiếp tuyến chung ngoài của hai đường tròn bán kính 8 cm và 5 cm](/assets/img/dropbox/tn9-haidtr-5.png)",
-        "answer": "12,65",
-        "solution": "Hai tâm cách nhau $8+5=13$ cm. Trong tam giác vuông có cạnh huyền là đoạn nối tâm, một cạnh góc vuông bằng hiệu hai bán kính là $3$ cm và cạnh kia bằng $AB$. Vậy $AB=\\sqrt{13^2-3^2}=4\\sqrt{10}$ cm.",
+        "prompt": "Hai đường tròn bán kính $8$ cm và $5$ cm tiếp xúc ngoài. Một tiếp tuyến chung ngoài tiếp xúc hai đường tròn tại $A,B$. Tính $AB$ theo xentimét, làm tròn đến hàng phần mười.\n\n![Tiếp tuyến chung ngoài của hai đường tròn bán kính 8 cm và 5 cm](/assets/img/dropbox/tn9-haidtr-5.png)",
+        "answer": "12,6",
+        "solution": "Hai tâm cách nhau $8+5=13$ cm. Trong tam giác vuông có cạnh huyền là đoạn nối tâm, một cạnh góc vuông bằng hiệu hai bán kính là $3$ cm và cạnh kia bằng $AB$. Vậy $AB=\\sqrt{13^2-3^2}=4\\sqrt{10}$ cm.\nĐáp số: $12{,}6$.",
         "options": []
       },
       {
@@ -26023,9 +26023,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Một bể thành đứng, có diện tích thiết diện ngang không đổi, cao $1{,}5$ m và ban đầu rỗng. Vòi cấp $5880$ lít mỗi giờ. Sau $10$ phút mực nước cao $1{,}2$ m. Tính dung tích bể theo mét khối.",
-        "answer": "1,225",
-        "solution": "Sau $10$ phút có $980$ lít, tức $0{,}98$ m³ nước. Thể tích tỉ lệ với chiều cao, nên dung tích là $0{,}98\\cdot1{,}5/1{,}2=1{,}225$ m³.",
+        "prompt": "Một bể thành đứng, có diện tích thiết diện ngang không đổi, cao $1{,}5$ m và ban đầu rỗng. Vòi cấp $5880$ lít mỗi giờ. Sau $10$ phút mực nước cao $1{,}2$ m. Tính dung tích bể theo mét khối. (Làm tròn kết quả đến hàng phần trăm.)",
+        "answer": "1,23",
+        "solution": "Sau $10$ phút có $980$ lít, tức $0{,}98$ m³ nước. Thể tích tỉ lệ với chiều cao, nên dung tích là $0{,}98\\cdot1{,}5/1{,}2=1{,}225$ m³.\nĐáp số: $1{,}23$.",
         "options": []
       },
       {
@@ -26057,9 +26057,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Đường sinh của một hình nón dài $12$ cm và tạo với đường kính qua đầu mút của nó ở đáy một góc $60^\\circ$. Tính thể tích theo xentimét khối, dùng $\\pi=3{,}14$ và làm tròn đến hàng phần trăm.\n\n![Thiết diện qua trục của hình nón có đường sinh 12 cm](/assets/img/dropbox/tn9-trunoncau-8.svg)",
-        "answer": "391,58",
-        "solution": "Trong thiết diện qua trục, bán kính là $12\\cos60^\\circ=6$ cm và chiều cao là $12\\sin60^\\circ=6\\sqrt3$ cm. Thể tích bằng $72\\sqrt3\\cdot3{,}14$ cm³. Giữ nguyên căn đến bước làm tròn cuối cùng.",
+        "prompt": "Đường sinh của một hình nón dài $12$ cm và tạo với đường kính qua đầu mút của nó ở đáy một góc $60^\\circ$. Tính thể tích theo xentimét khối, dùng $\\pi=3{,}14$ và làm tròn đến hàng đơn vị.\n\n![Thiết diện qua trục của hình nón có đường sinh 12 cm](/assets/img/dropbox/tn9-trunoncau-8.svg)",
+        "answer": "392",
+        "solution": "Trong thiết diện qua trục, bán kính là $12\\cos60^\\circ=6$ cm và chiều cao là $12\\sin60^\\circ=6\\sqrt3$ cm. Thể tích bằng $72\\sqrt3\\cdot3{,}14$ cm³. Giữ nguyên căn đến bước làm tròn cuối cùng.\nĐáp số: $392$.",
         "options": []
       },
       {
@@ -26396,9 +26396,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tìm nghiệm của $2x^2/(4x+3)-(4x-3)/8=1$. Ghi đáp án dưới dạng phân số tối giản.",
-        "answer": "-15/32",
-        "solution": "Điều kiện là $x\\ne-3/4$. Chuyển vế rồi nhân hai vế với $8(4x+3)$ cho $16x^2=(4x+3)(4x+5)$. Thu gọn được $32x=-15$. Nghiệm tìm được thỏa điều kiện.",
+        "prompt": "Tìm nghiệm của $2x^2/(4x+3)-(4x-3)/8=1$. (Làm tròn kết quả đến hàng phần mười.)",
+        "answer": "-0,5",
+        "solution": "Điều kiện là $x\\ne-3/4$. Chuyển vế rồi nhân hai vế với $8(4x+3)$ cho $16x^2=(4x+3)(4x+5)$. Thu gọn được $32x=-15$. Nghiệm tìm được thỏa điều kiện.\nĐáp số: $-0{,}5$.",
         "options": []
       },
       {
@@ -26466,9 +26466,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Một người dành $480\\,000$ đồng mua gạo. Giá bán tăng thêm $2\\,000$ đồng/kg so với dự định. Với số tiền đó, lượng gạo mua được còn $15/16$ lượng dự tính. Tính đơn giá thực tế theo đồng/kg.",
-        "answer": "32000",
-        "solution": "Gọi giá thực tế là $x>2000$. Tỉ số lượng gạo thực mua so với dự kiến là $(x-2000)/x=15/16$. Suy ra $x=32000$.",
+        "prompt": "Một người dành $480\\,000$ đồng mua gạo. Giá bán tăng thêm $2\\,000$ đồng/kg so với dự định. Với số tiền đó, lượng gạo mua được còn $15/16$ lượng dự tính. Tính đơn giá thực tế theo nghìn đồng/kg.",
+        "answer": "32",
+        "solution": "Gọi giá thực tế là $x>2000$. Tỉ số lượng gạo thực mua so với dự kiến là $(x-2000)/x=15/16$. Suy ra $x=32000$.\nĐáp số: $32$.",
         "options": []
       },
       {
@@ -29427,9 +29427,9 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính giá trị của biểu thức $x^2+4x+4$ tại $x=98$.",
-        "answer": "10000",
-        "solution": "Nhận ra hằng đẳng thức: $x^2+4x+4=(x+2)^2$. Tại $x=98$, biểu thức bằng $(98+2)^2=100^2=10000$. Tính nhanh hơn nhiều so với thay số trực tiếp!",
+        "prompt": "Tính giá trị của biểu thức $x^2+4x+4$ tại $x=88$.",
+        "answer": "8100",
+        "solution": "Nhận ra hằng đẳng thức: $x^2+4x+4=(x+2)^2$. Tại $x=88$, biểu thức bằng $(88+2)^2=90^2=8100$. Tính nhanh hơn nhiều so với thay số trực tiếp!",
         "options": []
       },
       {
@@ -31361,10 +31361,10 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính $(-10)\\cdot23+(-10)\\cdot77$.",
+        "prompt": "Tính $(-10)\\cdot13+(-10)\\cdot77$.",
         "options": [],
-        "answer": "-1000",
-        "solution": "Đặt $-10$ làm thừa số chung: $(-10)\\cdot23+(-10)\\cdot77=(-10)\\cdot(23+77)=(-10)\\cdot100=-1\\,000$."
+        "answer": "-900",
+        "solution": "Đặt $-10$ làm thừa số chung: $(-10)\\cdot13+(-10)\\cdot77=(-10)\\cdot(13+77)=(-10)\\cdot90=-900$."
       },
       {
         "sourceNumber": "IV.1",
@@ -35465,10 +35465,10 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính giá trị của biểu thức $x^2+8x+16$ tại $x=96$.",
+        "prompt": "Tính giá trị của biểu thức $x^2+8x+16$ tại $x=86$.",
         "options": [],
-        "answer": "10000",
-        "solution": "Ta có $x^2+8x+16=(x+4)^2$. Tại $x=96$, biểu thức bằng $(96+4)^2=100^2=10\\,000$."
+        "answer": "8100",
+        "solution": "Ta có $x^2+8x+16=(x+4)^2$. Tại $x=86$, biểu thức bằng $(86+4)^2=90^2=8100$."
       },
       {
         "sourceNumber": "III.2",
@@ -36077,10 +36077,10 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính giá trị của biểu thức $x^2+4x+4$ tại $x=98$.",
+        "prompt": "Tính giá trị của biểu thức $x^2+4x+4$ tại $x=88$.",
         "options": [],
-        "answer": "10000",
-        "solution": "Ta có $x^2+4x+4=(x+2)^2$. Tại $x=98$, biểu thức bằng $(98+2)^2=100^2=10\\,000$."
+        "answer": "8100",
+        "solution": "Ta có $x^2+4x+4=(x+2)^2$. Tại $x=88$, biểu thức bằng $(88+2)^2=90^2=8100$."
       },
       {
         "sourceNumber": "III.2",
@@ -36689,10 +36689,10 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính giá trị của biểu thức $x^2+10x+25$ tại $x=95$.",
+        "prompt": "Tính giá trị của biểu thức $x^2+10x+25$ tại $x=85$.",
         "options": [],
-        "answer": "10000",
-        "solution": "Ta có $x^2+10x+25=(x+5)^2$. Tại $x=95$, biểu thức bằng $(95+5)^2=100^2=10\\,000$."
+        "answer": "8100",
+        "solution": "Ta có $x^2+10x+25=(x+5)^2$. Tại $x=85$, biểu thức bằng $(85+5)^2=90^2=8100$."
       },
       {
         "sourceNumber": "III.2",
@@ -37301,10 +37301,10 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính giá trị của biểu thức $x^2+16x+64$ tại $x=92$.",
+        "prompt": "Tính giá trị của biểu thức $x^2+16x+64$ tại $x=82$.",
         "options": [],
-        "answer": "10000",
-        "solution": "Ta có $x^2+16x+64=(x+8)^2$. Tại $x=92$, biểu thức bằng $(92+8)^2=100^2=10\\,000$."
+        "answer": "8100",
+        "solution": "Ta có $x^2+16x+64=(x+8)^2$. Tại $x=82$, biểu thức bằng $(82+8)^2=90^2=8100$."
       },
       {
         "sourceNumber": "III.2",
@@ -37913,10 +37913,10 @@
         "levels": [
           "TH"
         ],
-        "prompt": "Tính giá trị của biểu thức $x^2+14x+49$ tại $x=93$.",
+        "prompt": "Tính giá trị của biểu thức $x^2+14x+49$ tại $x=83$.",
         "options": [],
-        "answer": "10000",
-        "solution": "Ta có $x^2+14x+49=(x+7)^2$. Tại $x=93$, biểu thức bằng $(93+7)^2=100^2=10\\,000$."
+        "answer": "8100",
+        "solution": "Ta có $x^2+14x+49=(x+7)^2$. Tại $x=83$, biểu thức bằng $(83+7)^2=90^2=8100$."
       },
       {
         "sourceNumber": "III.2",

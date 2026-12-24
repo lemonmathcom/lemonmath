@@ -335,3 +335,9 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Lượt gọi Worker miễn phí là 100.000 mỗi ngày, dùng chung với máy chủ Lớp học. Vì vậy hình trong bài học (g1–g5, lemonmath80, lesson-figures, formulas, toan-tu-duy, hinh-hoc-hsg…) để lại làm tệp tĩnh, không tính lượt. Muốn chuyển thêm thư mục: thêm vào site/r2-images.json VÀ run_worker_first (có phép thử so hai danh sách).
 - Hình bị xoá khỏi repo thì bản trên kho vẫn còn ở địa chỉ cũ (không trang nào trỏ tới); cần gỡ hẳn thì xoá khoá `hinh-web/…` trên R2.
 - Cầu chì số tệp trong build.js không tính các thư mục này. Thử: `node --test tools/test/r2-images.test.js`.
+
+## Câu trả lời ngắn tô vừa 4 ô, có hàng làm tròn (24/12/2026, chủ dự án: "đảm bảo các kết quả trả lời ngắn luôn tô đủ trong 4 ô trắc nghiệm phiếu của đề thi THPTQG 2026, hãy đưa ra yêu cầu làm tròn cụ thể với mọi câu trả lời ngắn đưa lên trang web")
+- Áp dụng lớp 6–12 (ngân hàng câu hỏi, đề, phiếu, bài kiểm tra mini). Đáp số chỉ gồm chữ số, một dấu phẩy, dấu trừ đứng đầu, tối đa 4 kí tự ("-2,5", "0,83", "2026"). Kết quả không đúng tròn thì đề ghi rõ "(Làm tròn kết quả đến hàng phần trăm.)"; kết quả đúng thì không cần câu này. Số quá dài: đổi đơn vị (triệu đồng, km) hoặc hỏi hệ số ("có dạng $k\sqrt3$, tìm $k$"); đáp số là biểu thức thì để dạng tự luận.
+- tools/short-answer.js kiểm khi dựng web: câu chưa đạt tạm đăng dạng tự luận và có tên trong nhật kí build; `node --test tools/test/short-answers.test.js` thì báo lỗi. tools/check.js kiểm cùng quy tắc cho bài học và đề. Bộ sinh câu tự động (question-gen.js) đổi câu lớp 6–12 có đáp số dài thành trắc nghiệm.
+- Không áp dụng cho lớp 1–5 và các kì thi quốc tế (SAT, AP, IGCSE…): không dùng phiếu này.
+- Phần III của trang đề lớp 6–12 có dòng dặn về 4 ô và hàng làm tròn (`cellNote` trong assets/document-parts.js).
