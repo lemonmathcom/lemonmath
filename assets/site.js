@@ -57,45 +57,120 @@
   /* ---------- formulas: never cut in two, never wider than their box ----------
      A formula does not wrap (style.css: .katex nowrap): it moves to the next line whole. One that is wider than its
      whole box (a narrow phone, a long equation):
-       1. a chain like  A = B = C  that would need to shrink below 85 % is set again as aligned steps, one "=" per
-          line, the way a textbook writes it (only when the page has KaTeX in the browser; undone when the box grows);
+       1. one that would need to shrink below 85 % is set again on several lines, the way a textbook writes it (only
+          when the page has KaTeX in the browser; undone when the box grows). It is cut at the most natural place that
+          is enough: between separate statements ("x = 0, y = 3"), then before each ⇒ or ⇔, and only then one "=" per
+          line, lined up under each other;
        2. what is still too wide is drawn smaller, down to 72 % of its size;
        3. only past that does it scroll sideways on its own (.katex-wide). The page itself never scrolls sideways. */
   var MATH_MIN = 0.72, MATH_REFLOW = 0.85, reflowed = [];
-  var REL = /^(?:=|<|>|\\(?:approx|leq?|geq?|neq?|to|Rightarrow|Leftrightarrow|equiv|simeq|sim)(?![a-zA-Z]))/;
-  // "A = B = C" -> the positions of its top-level relations, or null (environments, unbalanced brackets, fewer than 2)
-  var relCuts = function (tex) {
+  /* math rows: start (pure text work, tested by tools/test/math-rows.test.js) */
+  var REL = /^(?:=|<|>|\\(?:approx|leq?|geq?|leqslant|geqslant|lt|gt|neq?|to|equiv|simeq|sim)(?![a-zA-Z]))/;
+  var INEQ = /^(?:<|>|\\(?:leq?|geq?|leqslant|geqslant|lt|gt)(?![a-zA-Z]))/;
+  var ARROW = /^\\(?:Rightarrow|Leftrightarrow|Longrightarrow|Longleftrightarrow|implies|iff)(?![a-zA-Z])/;
+  var GAP = /^[,;.]?(?:\s|~|\\[ ,:;!]|\\q?quad(?![a-zA-Z]))*/;
+  var WORD = /^\\text\s*\{\s*(?:và|hoặc|hay|nên|suy ra|do đó|tức là|với|khi|nếu|vì|and|or|so|hence|that is|for|if|when|where|with)(?=[\s}])[^{}]*\}(?:\s|~|\\[ ,:;!]|\\q?quad(?![a-zA-Z]))*/;
+  // the places at the top level of a formula where a line may end: { at: next line starts here, end: this line ends here,
+  // kind: 0 between two statements, 1 before ⇒ ⇔, 2 before = < >, }; null when the formula must stay in one piece
+  var mathCuts = function (tex) {
     if (/\\begin|\\\\|&/.test(tex)) return null;
-    var cuts = [], brace = 0, lr = 0, par = 0, i = 0, m;
+    var cuts = [], depth = 0, i = 0, m, c, rest;
     while (i < tex.length) {
-      var c = tex.charAt(i);
-      if (c === '\\') {
-        m = /^\\(?:[a-zA-Z]+|.)/.exec(tex.slice(i));
-        if (m[0] === '\\left') lr++;
-        else if (m[0] === '\\right') lr--;
-        else if (i > 0 && !brace && !lr && !par && REL.test(tex.slice(i))) cuts.push(i);
-        i += m[0].length;
-        continue;
+      c = tex.charAt(i); rest = tex.slice(i);
+      if ((m = /^\\(left|right)(?![a-zA-Z])\s*(?:\\[a-zA-Z]+|\\.|.)/.exec(rest))) { depth += m[1] === 'left' ? 1 : -1; i += m[0].length; if (depth < 0) return null; continue; }
+      if (i > 0 && !depth) {
+        if ((m = WORD.exec(rest))) {
+          if (!cuts.length || cuts[cuts.length - 1].at !== i) cuts.push({ at: i, end: i, kind: 0 });
+          i += m[0].length; continue;
+        }
+        m = GAP.exec(rest)[0];
+        if (/quad/.test(m) || (/^[,;]/.test(m) && !(m.length === 1 && /\d$/.test(tex.slice(0, i)) && /^\d/.test(tex.slice(i + 1))))) {
+          cuts.push({ at: i + m.length, end: i + (/^[,;.]/.test(m) ? 1 : 0), kind: 0 });
+          i += m.length; continue;
+        }
+        if (ARROW.test(rest)) cuts.push({ at: i, end: i, kind: 1 });
+        else if (REL.test(rest)) cuts.push({ at: i, end: i, kind: 2, ineq: INEQ.test(rest) });
       }
-      if (c === '{') brace++;
-      else if (c === '}') brace--;
-      else if (c === '(') par++;
-      else if (c === ')') par--;
-      else if (i > 0 && !brace && !lr && !par && (c === '=' || c === '<' || c === '>')) cuts.push(i);
-      if (brace < 0 || par < 0 || lr < 0) return null;
-      i++;
+      if (c === '\\') {
+        m = (/^\\(?:[a-zA-Z]+|[^])/.exec(rest) || [c])[0];
+        if (m === '\\{') depth++; else if (m === '\\}') depth--;
+        i += m.length;
+      } else {
+        if (c === '{' || c === '(' || c === '[') depth++;
+        else if (c === '}' || c === ')' || c === ']') depth--;
+        i++;
+      }
+      if (depth < 0) return null;
     }
-    return brace || par || lr || cuts.length < 2 ? null : cuts;
+    if (depth) return null;
+    // a comma or a space parts two statements only when each side says something ("x = 1, 2, 3" is one statement)
+    var says = function (from, to) { return cuts.some(function (x) { return x.kind && x.at >= from && x.at < to; }); }, last = 0;
+    cuts = cuts.filter(function (x, j) {
+      if (x.kind) return true;
+      var next = tex.length;
+      for (var n = j + 1; n < cuts.length; n++) if (!cuts[n].kind) { next = cuts[n].at; break; }
+      if (!says(last, x.at) || !says(x.at, next)) return false;
+      last = x.at;
+      return true;
+    });
+    return cuts.length < 2 ? null : cuts;
   };
+  // steps the writer already lined up, an "aligned" of two columns, A & = B, & = C -> [[A, = B], [, = C]]; null for anything else
+  var writtenSteps = function (tex) {
+    var m = /^\\begin\{aligned\}([^]*)\\end\{aligned\}$/.exec(tex);
+    if (!m || /\\begin|\\&|\\\\\s*\[/.test(m[1])) return null;
+    var rows = m[1].replace(/\\\\\s*$/, '').split('\\\\').map(function (r) { return r.split('&').map(function (x) { return x.trim(); }); });
+    return rows.every(function (r) { return r.length === 2; }) ? rows : null;
+  };
+  // a long left side takes the room of every step: give it a line of its own, the steps go under it, a little to the right
+  var hang = function (rows) {
+    var out = [];
+    rows.forEach(function (r) {
+      if (r.length === 1) { out.push(r); return; }
+      if (r[0]) out.push([r[0]]);
+      out.push(['\\quad ' + r[1].replace(/^(?:\\q?quad(?![a-zA-Z])\s*)+/, '')]);
+    });
+    return out;
+  };
+  // the ways to write the formula on several lines, fewest lines first. A line is a list of cells: one cell stands at
+  // the left edge; two cells are lined up at their "="
+  var mathRows = function (tex) {
+    var steps = writtenSteps(tex);
+    if (steps) return steps[0][0] ? [steps, hang(steps)] : [];
+    var cuts = mathCuts(tex), ways = [];
+    if (!cuts) return ways;
+    var cell = function (from, to) { return tex.slice(from, to).replace(/(?:\\q?quad(?![a-zA-Z])|\\[ ,:;!]|~|\s)+$/, '').replace(/^\s+/, ''); };
+    var parts = function (kind) { // the formula cut at every place of this kind or a better one
+      var from = 0, out = [];
+      cuts.forEach(function (x) { if (x.kind <= kind) { out.push([from, x.end]); from = x.at; } });
+      return out.concat([[from, tex.length]]);
+    };
+    var has = function (kind) { return cuts.some(function (x) { return x.kind === kind; }); };
+    if (has(0)) ways.push(parts(0).map(function (p) { return [cell(p[0], p[1])]; }));
+    if (has(1)) ways.push(parts(1).map(function (p) { return [cell(p[0], p[1])]; }));
+    if (has(2)) {
+      var rows = [], clauses = parts(1);
+      clauses.forEach(function (p) {
+        var rel = cuts.filter(function (x) { return x.kind === 2 && x.at > p[0] && x.at < p[1]; });
+        if (!rel.length) { rows.push([cell(p[0], p[1])]); return; }
+        if (clauses.length > 1 && rel.length === 2 && rel[0].ineq && rel[1].ineq) rel.pop(); // 0 < x < 15 stays whole
+        rel.forEach(function (x, j) { rows.push([j ? '' : cell(p[0], x.at), cell(x.at, j + 1 < rel.length ? rel[j + 1].at : p[1])]); });
+      });
+      if (!ways.length || rows.length > ways[ways.length - 1].length) ways.push(rows);
+      ways.push(hang(rows));
+    }
+    return ways;
+  };
+  /* math rows: end */
+  // formula k -> { old: what it replaces, els: the ways to write it on several lines }, or null
   var reflow = function (k, display) {
     if (!window.katex) return null;
     var ann = k.querySelector('annotation[encoding="application/x-tex"]');
-    var tex = ann && ann.textContent.trim(), cuts = tex && relCuts(tex);
-    if (!cuts) return null;
-    var st = display ? '' : '\\textstyle ', rows = [], from = 0;
-    if (/^\\displaystyle(?![a-zA-Z])/.test(tex)) { // keep the size the writer asked for, on every line
-      st = '\\displaystyle '; cuts = cuts.map(function (c) { return c - 13; }); tex = tex.slice(13);
-    }
+    var tex = ann && ann.textContent.trim(), st = display ? '' : '\\textstyle ';
+    if (!tex) return null;
+    if (/^\\displaystyle(?![a-zA-Z])/.test(tex)) { st = '\\displaystyle '; tex = tex.slice(13).trim(); } // keep the size the writer asked for, on every line
+    var ways = mathRows(tex);
+    if (!ways.length) return null;
     // a formula from inside a sentence becomes a block of its own; the bracket and punctuation glued to it
     // (render.js .mnb) move into the formula, so no line starts with "." or ","
     var old = display ? k.parentNode : k, pre = '', post = '';
@@ -106,20 +181,26 @@
       post = b && b.nodeType === 3 ? b.textContent : '';
     }
     var txt = function (x) { return x ? '\\text{' + x.replace(/[\\{}]/g, '') + '}' : ''; };
-    cuts.concat(tex.length).forEach(function (at, j) { rows.push((j ? '&' : txt(pre)) + st + tex.slice(from, at).trim()); from = at; });
-    rows[rows.length - 1] += txt(post);
-    var html;
-    try {
-      html = window.katex.renderToString('\\begin{aligned}' + rows[0] + ' ' + rows.slice(1).join(' \\\\ ') + '\\end{aligned}',
-        { displayMode: true, throwOnError: true, strict: 'ignore', trust: false, output: 'htmlAndMathml' });
-    } catch (e) { return null; }
-    var t = d.createElement('template');
-    t.innerHTML = html;
-    var el = t.content.firstChild;
-    el.classList.add('katex-reflow');
-    reflowed.push([el, old]);
-    old.parentNode.replaceChild(el, old);
-    return el.querySelector('.katex');
+    var els = [];
+    ways.forEach(function (rows) {
+      var body = rows.map(function (r, j) {
+        var one = r.length === 1, head = j ? '' : txt(pre), tail = j === rows.length - 1 ? txt(post) : '';
+        return one ? '&' + head + st + r[0] + tail : head + st + r[0] + '&' + st + r[1] + tail;
+      }).join(' \\\\ ');
+      try {
+        var t = d.createElement('template');
+        t.innerHTML = window.katex.renderToString('\\begin{aligned}' + body + '\\end{aligned}',
+          { displayMode: true, throwOnError: true, strict: 'ignore', trust: false, output: 'htmlAndMathml' });
+        t.content.firstChild.classList.add('katex-reflow');
+        els.push(t.content.firstChild);
+      } catch (e) { /* this way cannot be drawn: the next one may */ }
+    });
+    return els.length ? { old: old, els: els, at: -1, fit: [] } : null;
+  };
+  var showWay = function (r, i) { // put way i on the page
+    var now = r.at < 0 ? r.old : r.els[r.at];
+    now.parentNode.replaceChild(r.els[i], now);
+    r.at = i;
   };
   var mathNeed = function (k) { // [k, available / needed, font size in px, display?] when k is wider than its box
     if (k.closest('.lp-page')) return null; // A4 paper pages are laid out by assets/paper.js
@@ -148,12 +229,28 @@
     $$('.main .katex').forEach(function (k) { var t = mathNeed(k); if (t) todo.push(t); }); // read all, then change
     todo = todo.filter(function (t) {
       if (t[1] * 0.985 >= MATH_REFLOW) return true;
-      var k2 = reflow(t[0], t[3]);
-      if (!k2) return true;
-      again.push(k2);
+      var r = reflow(t[0], t[3]);
+      if (!r) return true;
+      again.push(r);
       return false;
     });
-    again.forEach(function (k) { var t = mathNeed(k); if (t) todo.push(t); });
+    // the fewest lines that fit; when none does, the way that needs the least shrinking
+    var need = function (r) { return mathNeed(r.els[r.at].querySelector('.katex')); };
+    for (var open = again; open.length;) {
+      open.forEach(function (r) { showWay(r, r.at + 1); });
+      open.forEach(function (r) { var t = need(r); r.fit.push(t ? t[1] * 0.985 : 1); });
+      open = open.filter(function (r) { return r.fit[r.at] < MATH_REFLOW && r.at + 1 < r.els.length; });
+    }
+    again.forEach(function (r) {
+      var best = r.at;
+      if (r.fit[best] < MATH_REFLOW) { // a way with more lines must earn them
+        best = 0;
+        r.fit.forEach(function (x, i) { if (x > r.fit[best] + 0.03) best = i; });
+      }
+      if (best !== r.at) showWay(r, best);
+      reflowed.push([r.els[best], r.old]);
+    });
+    again.forEach(function (r) { var t = need(r); if (t) todo.push(t); });
     todo.forEach(function (t) {
       var k = t[0], r = t[1] * 0.985;
       k.style.fontSize = (t[2] * Math.max(r, MATH_MIN)).toFixed(2) + 'px';

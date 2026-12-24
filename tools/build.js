@@ -1098,7 +1098,7 @@ function newBox(lang, d) {
   if (vi && hn.available) add('2026-12-18', 'Đề và lời giải Toán Hà Nội 18/12/2026 · Lớp 5, 9, 12', '/vi/on-hk1/ha-noi-2026/');
   add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
   if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12', '/' + require('./hcm22/page').ROOT + '/');
-  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra 29/12 · Lớp 5, 9, 12', '/' + require('./hp29/page').ROOT + '/');
+  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12', '/' + require('./hp29/page').ROOT + '/');
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
   latestDocuments(lang, 40).forEach((x) => add(x.date, x.title, x.href, lang === x.titleLang ? '' : x.titleLang));
