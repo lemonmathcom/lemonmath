@@ -78,6 +78,8 @@ Trước hết, ta dùng tính chất của các cạnh đối diện để tìm
 :::example Cạnh của hình chữ nhật
 Hình chữ nhật $ABCD$ có $AB=4$ cm, $BC=3$ cm. Tìm độ dài $CD$ và $AD$.
 
+![Hình chữ nhật ABCD, cạnh AB dài 4 cm, cạnh BC dài 3 cm.](/assets/img/illustrations/g3-rectangle-4-3.svg)
+
 **Lời giải.** Hai cạnh đối diện của hình chữ nhật bằng nhau. $CD$ đối diện $AB$, còn $AD$ đối diện $BC$:
 
 $$CD=AB=4\ \text{cm},\qquad AD=BC=3\ \text{cm}.$$

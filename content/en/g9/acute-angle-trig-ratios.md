@@ -62,6 +62,8 @@ The hypotenuse is the longest side, so the top of each fraction is smaller than 
 :::example Finding the four ratios
 Triangle $ABC$ has a right angle at $A$, $AB=8$ cm and $AC=6$ cm. Find the trigonometric ratios of angle $B$.
 
+![Right triangle ABC with right angle at A, AB = 8 cm, AC = 6 cm; angle B is marked.](/assets/img/illustrations/g9-trig-8-6.svg)
+
 **Solution.** In the right-angled triangle $ABC$, $BC^2=AB^2+AC^2$ (Pythagoras' theorem). For angle $B$, the opposite side is $AC$ and the adjacent side is $AB$. Hence
 
 $$BC=\sqrt{8^2+6^2}=\sqrt{100}=10;\qquad \sin B=\frac{6}{10}=\frac35,\quad \cos B=\frac{8}{10}=\frac45,\quad \tan B=\frac68=\frac34,\quad \cot B=\frac86=\frac43.$$
@@ -73,6 +75,8 @@ The opposite and adjacent sides swap roles when we look at the other acute angle
 
 :::example The ratios of the other angle
 Triangle $ABC$ has a right angle at $A$, $AB=5$ and $AC=12$. Find the trigonometric ratios of angle $C$.
+
+![Right triangle ABC with right angle at A, AB = 5, AC = 12; angle C is marked.](/assets/img/illustrations/g9-trig-5-12.svg)
 
 **Solution.** In the right-angled triangle $ABC$, $BC^2=AB^2+AC^2$ (Pythagoras' theorem). For angle $C$, the opposite side is $AB$ and the adjacent side is $AC$. Hence
 

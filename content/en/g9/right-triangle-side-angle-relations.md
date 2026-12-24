@@ -125,6 +125,8 @@ Nobody climbs into the sky to measure the height of a kite. The string and one a
 :::example How high is the kite?
 On a summer afternoon Bình flies a kite from the top of a dyke. The string is pulled straight, is $50$ m long and makes an angle of $60^\circ$ with the horizontal. Bình's hand holds the string $1.5$ m above the dyke. How high is the kite above the dyke, in metres (to 1 decimal place)?
 
+![A is the hand, B the kite, and C is the perpendicular projection onto the horizontal through A; the string is 50 m long, elevation angle 60 degrees, and the hand is 1.5 m above the dyke.](/assets/img/illustrations/g9-kite-height.svg)
+
 **Solution.** Let $A$ be the hand, $B$ the kite and $C$ the foot of the perpendicular from $B$ to the horizontal line through $A$.
 
 In triangle $ABC$, right-angled at $C$, with $AB=50$ m and $\angle A=60^\circ$, we have

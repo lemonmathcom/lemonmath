@@ -62,6 +62,8 @@ Cạnh huyền là cạnh dài nhất, nên tử số luôn nhỏ hơn mẫu s�
 :::example Tính bốn tỉ số
 Cho tam giác $ABC$ vuông tại $A$ có $AB=8$ cm, $AC=6$ cm. Tính các tỉ số lượng giác của góc $B$.
 
+![Tam giác ABC vuông tại A, AB dài 8 cm, AC dài 6 cm; góc B được đánh dấu.](/assets/img/illustrations/g9-trig-8-6.svg)
+
 **Lời giải.** Xét tam giác $ABC$ vuông tại $A$, ta có $BC^2=AB^2+AC^2$ (định lí Pythagore). Với góc $B$, cạnh đối là $AC$, cạnh kề là $AB$. Do đó
 
 $$BC=\sqrt{8^2+6^2}=\sqrt{100}=10;\qquad \sin B=\frac{6}{10}=\frac35,\quad \cos B=\frac{8}{10}=\frac45,\quad \tan B=\frac68=\frac34,\quad \cot B=\frac86=\frac43.$$
@@ -73,6 +75,8 @@ Cạnh đối và cạnh kề đổi vai khi ta chuyển sang góc nhọn còn l
 
 :::example Tỉ số của góc còn lại
 Cho tam giác $ABC$ vuông tại $A$ có $AB=5$, $AC=12$. Tính các tỉ số lượng giác của góc $C$.
+
+![Tam giác ABC vuông tại A, AB bằng 5, AC bằng 12; góc C được đánh dấu.](/assets/img/illustrations/g9-trig-5-12.svg)
 
 **Lời giải.** Xét tam giác $ABC$ vuông tại $A$, ta có $BC^2=AB^2+AC^2$ (định lí Pythagore). Với góc $C$, cạnh đối là $AB$, cạnh kề là $AC$. Do đó
 

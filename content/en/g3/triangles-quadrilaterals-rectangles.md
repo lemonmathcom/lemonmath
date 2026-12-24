@@ -78,6 +78,8 @@ First, we use opposite sides to find the lengths of the sides of a rectangle.
 :::example Sides of a rectangle
 Rectangle $ABCD$ has $AB=4$ cm and $BC=3$ cm. Find $CD$ and $AD$.
 
+![Rectangle ABCD, with AB = 4 cm and BC = 3 cm.](/assets/img/illustrations/g3-rectangle-4-3.svg)
+
 **Solution.** Opposite sides of a rectangle are equal. $CD$ is opposite $AB$, and $AD$ is opposite $BC$:
 
 $$CD=AB=4\ \text{cm},\qquad AD=BC=3\ \text{cm}.$$

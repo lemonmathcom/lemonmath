@@ -300,6 +300,8 @@ Vậy các tam giác ở câu a) và c) là tam giác vuông.
 :::exercise
 Tính đường chéo của hình chữ nhật có hai cạnh $15$ và $8$, và của hình vuông cạnh $5$ (làm tròn đến hai chữ số thập phân).
 
+![Hình chữ nhật có hai cạnh 15 và 8; hình vuông cạnh 5; mỗi hình có một đường chéo.](/assets/img/illustrations/g8-practice-rectangle-square.svg)
+
 ::hint
 **Kiến thức:** đường chéo chia hình thành hai tam giác vuông.
 
@@ -325,6 +327,8 @@ Vậy đường chéo của hình chữ nhật là $17$ và đường chéo củ
 
 :::exercise
 Giả sử một chiếc thang dài $6{,}5$ m dựa vào tường thẳng đứng, chân thang cách tường $2{,}5$ m. Đầu thang chạm tường ở độ cao bao nhiêu?
+
+![Chiếc thang dài 6,5 m, chân cách tường 2,5 m; tường vuông góc mặt đất.](/assets/img/illustrations/g8-practice-ladder.svg)
 
 ::hint
 **Kiến thức:** thang là cạnh huyền.
@@ -352,6 +356,8 @@ Vậy đầu thang chạm tường ở độ cao $6$ m.
 :::exercise
 Giả sử một chiếc tivi có chiều rộng $96$ cm và chiều cao $54$ cm. Tính đường chéo màn hình theo cm (làm tròn đến hàng đơn vị) và theo inch (biết $1$ inch $=2{,}54$ cm, làm tròn đến hàng đơn vị).
 
+![Màn hình hình chữ nhật rộng 96 cm, cao 54 cm, có đường chéo chưa biết.](/assets/img/illustrations/g8-practice-tv-diagonal.svg)
+
 ::hint
 **Kiến thức:** đường chéo là cạnh huyền.
 
@@ -377,6 +383,8 @@ Vậy đường chéo màn hình dài khoảng $110$ cm, tức khoảng $43$ inc
 :::exercise
 Giả sử hai tàu cùng rời cảng một lúc, một tàu đi về hướng bắc, tàu kia đi về hướng đông. Sau một thời gian, tàu thứ nhất cách cảng $12$ km, tàu thứ hai cách cảng $16$ km. Hai tàu cách nhau bao xa?
 
+![Tàu 1 ở phía bắc cảng, cách cảng 12 km; tàu 2 ở phía đông, cách cảng 16 km; đoạn nét đứt nối hai tàu.](/assets/img/illustrations/g8-practice-two-ships.svg)
+
 ::hint
 **Kiến thức:** hướng bắc và hướng đông vuông góc với nhau.
 
@@ -397,6 +405,8 @@ Vậy hai tàu cách nhau $20$ km.
 
 :::exercise
 Hình thoi $ABCD$ có hai đường chéo $AC=16$ và $BD=12$ cắt nhau tại $O$. Tính cạnh của hình thoi. (Ôn lại: hai đường chéo của hình thoi vuông góc và cắt nhau tại trung điểm của mỗi đường.)
+
+![Hình thoi ABCD có hai đường chéo AC = 16 và BD = 12 cắt nhau tại O.](/assets/img/illustrations/g8-practice-rhombus.svg)
 
 ::hint
 **Kiến thức:** tam giác $AOB$ vuông tại $O$.

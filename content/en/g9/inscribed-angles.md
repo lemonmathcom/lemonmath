@@ -114,6 +114,8 @@ The converse is also true: a right inscribed angle subtends an arc of $180^\circ
 :::example Application: finding the centre of a round table
 To find the centre of a round tabletop, a carpenter puts the right-angle corner of a set square at a point $C$ on the edge; its edges cross the edge of the table at $A$ and $B$, and he draws $AB$. He does the same at another point and gets $A'B'$. Explain why the point where $AB$ and $A'B'$ meet is the centre of the table.
 
+![Two placements of a set square, at C and C′ on the tabletop edge, give the intersecting segments AB and A′B′.](/assets/img/illustrations/g9-round-table.svg)
+
 **Solution.** We have $\angle ACB=90^\circ$, an inscribed angle, so it subtends an arc of $2\cdot90^\circ=180^\circ$ (inscribed angle theorem). Hence $AB$ is a diameter, so $AB$ passes through the centre.
 
 In the same way, $A'B'$ is also a diameter and passes through the centre.
@@ -125,6 +127,8 @@ Inscribed angles on the same arc give pairs of equal angles. Two pairs of equal 
 
 :::example Two intersecting chords
 The chords $AB$ and $CD$ of the circle $(O)$ meet at a point $I$ inside the circle. Prove that $IA\cdot IB=IC\cdot ID$.
+
+![Chords AB and CD of the circle with centre O intersect at I inside the circle.](/assets/img/illustrations/g9-intersecting-chords.svg)
 
 **Solution.** Consider the triangles $IAC$ and $IDB$. We have:
 
