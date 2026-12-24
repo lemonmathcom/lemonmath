@@ -24,6 +24,7 @@
     tqH: 'Tạo đề kiểm tra linh hoạt',
     grade: 'Lớp hoặc kì thi', pick: 'Chọn…', lessons: 'Chọn bài học', all: 'Chọn tất cả', none: 'Bỏ chọn', count: 'Số câu hỏi', mc: 'Phần I. Nhiều lựa chọn', tf: 'Phần II. Đúng sai', sa: 'Phần III. Trả lời ngắn',
     have: 'có', codes: 'Số mã đề', shufQ: 'Đảo thứ tự câu hỏi trong từng phần', shuf: 'Đảo thứ tự các phương án A, B, C, D', expl: 'In kèm lời giải và giữ nguyên thứ tự phương án trên bản in',
+    sameOrder: function (n, c) { return 'Với số câu và các ô đảo đang chọn, ' + c + ' mã đề ' + (n === 1 ? 'có thứ tự giống hệt nhau.' : 'chỉ có ' + n + ' thứ tự khác nhau.'); },
     title: 'Tên bài kiểm tra', titleV: 'BÀI KIỂM TRA', sub: 'Dòng phụ (môn, lớp, thời gian)', subV: function (g) { return g + ' · Thời gian làm bài: 45 phút'; },
     make: 'Tạo đề', again: 'Đổi câu khác', needLesson: 'Thầy cô hãy chọn ít nhất một bài học.', needCount: 'Hãy nhập số câu cho ít nhất một phần.', loading: 'Đang tải câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Thầy cô kiểm tra mạng rồi thử lại.',
     short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + '), đề sẽ dùng cả ' + h + ' câu.'; },
@@ -40,6 +41,7 @@
     tqH: 'Build a test your way',
     grade: 'Grade or exam', pick: 'Choose…', lessons: 'Choose lessons', all: 'Select all', none: 'Clear', count: 'Number of questions', mc: 'Part I. Multiple choice', tf: 'Part II. True or false', sa: 'Part III. Short answer',
     have: 'available', codes: 'Versions', shufQ: 'Shuffle questions within each section', shuf: 'Shuffle options A, B, C, D', expl: 'Print explanations and keep the original option order in print',
+    sameOrder: function (n, c) { return 'With these questions and shuffle settings, the ' + c + ' versions ' + (n === 1 ? 'are all in the same order.' : 'have only ' + n + ' different orders.'); },
     title: 'Test title', titleV: 'MATHS TEST', sub: 'Subtitle (subject, class, time)', subV: function (g) { return g + ' · Time allowed: 45 minutes'; },
     make: 'Build the test', again: 'Pick different questions', needLesson: 'Please choose at least one lesson.', needCount: 'Enter a number of questions for at least one part.', loading: 'Loading questions…', loadErr: 'The question bank could not be loaded. Check your connection and try again.',
     short: function (k, w, h) { return k + ': only ' + h + ' questions in the chosen lessons (you asked for ' + w + '), so all ' + h + ' are used.'; },
@@ -140,7 +142,7 @@
       '<p class="tool-mini tq-pinfo" id="tq-pinfo" role="status"></p>' +
       '<div class="tq-plist" id="tq-plist"></div><p class="tq-morep"><button type="button" class="btn btn-ghost" id="tq-more" hidden>' + T.more + '</button></p></div></section>' +
       '<fieldset id="tq-ver" class="tool-set" hidden><legend>' + T.verH + '</legend>' +
-      '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>' +
+      '<div class="tool-row"><label>' + T.codes + ' <select id="tq-codes">' + Array.from({ length: 24 }, function (_, i) { return '<option>' + (i + 1) + '</option>'; }).join('') + '</select></label></div>' +
       '<p><label class="tool-check"><input type="checkbox" id="tq-shuf-q" checked> ' + T.shufQ + '</label><br><label class="tool-check"><input type="checkbox" id="tq-shuf" checked> ' + T.shuf + '</label><br><label class="tool-check"><input type="checkbox" id="tq-expl"> ' + T.expl + '</label></p>' +
       '<div class="tool-row"><label class="grow">' + T.title + ' <input type="text" id="tq-title" maxlength="80" value="' + T.titleV + '"></label><label class="grow">' + T.sub + ' <input type="text" id="tq-sub" maxlength="120"></label></div>' +
       '<p id="tq-summary" class="tool-mini" role="status"></p>' +
@@ -422,12 +424,11 @@
       list.appendChild(frag);
       add.forEach(function (r) { drawMath(r, true); });
       drawn = end; moreBtn.hidden = drawn >= shown.length;
-      if (near()) setTimeout(function () { if (near()) more(); }, 30);   // still near the screen (short rows): keep going
+      if (!moreBtn.hidden) moreBtn.textContent = T.more + ' (' + (vi ? 'còn ' + fmtN(shown.length - drawn) : fmtN(shown.length - drawn) + ' left') + ')';
     }
+    // Only on a click: rows that came by themselves while scrolling kept pushing the test settings below out of reach
+    // (a chapter can hold 900 questions; the step link "4 · Tạo đề" stopped 4,000 px short of them, 24/12/2026).
     moreBtn.addEventListener('click', more);
-    // more rows as the list nears the bottom of the screen (also after a jump past it: End key, dragging the scroll bar)
-    var near = function () { return !moreBtn.hidden && moreBtn.offsetParent && moreBtn.getBoundingClientRect().top < innerHeight + 700; }, ticking = false;
-    window.addEventListener('scroll', function () { if (ticking) return; ticking = true; requestAnimationFrame(function () { ticking = false; if (near()) more(); }); }, { passive: true });
     function keyHtml(it) {
       if (it.y === 'mc') return it.k;
       if (it.y === 'tf') return it.k.split('').map(function (x, n) { return 'abcd'[n] + ') ' + (x === 'T' ? T.T : T.F); }).join('; ');
@@ -542,15 +543,16 @@
       return Array.from(codes, function (code) {
         var ord, perm, signature;
         // Short sections may have fewer distinct arrangements than the number of requested codes.
-        for (var tries = 0; tries < 24; tries++) {
+        for (var tries = 0; tries < 200; tries++) {
           ord = [].concat.apply([], mixQuestions ? groups.map(shuffle) : groups);
           perm = {};
           eligible.forEach(function (i) { perm[i] = shuffle(OPTION_ORDER); });
           signature = JSON.stringify([ord, perm]);
           if (!seen.has(signature)) break;
         }
+        var again = seen.has(signature);
         seen.add(signature);
-        return { code: code, ord: ord, perm: perm };
+        return { code: code, ord: ord, perm: perm, again: again };
       });
     }
 
@@ -568,6 +570,8 @@
       var withExpl = $('#tq-expl').checked;
       var items = [].concat.apply([], kinds().map(function (k) { return picked[k]; }));
       var versions = makeVersions(items, $('#tq-shuf').checked && !withExpl), codes = versions.length;
+      var same = versions.filter(function (v) { return v.again; }).length;
+      if (same) notes.push(T.sameOrder(codes - same, codes));
       var title = $('#tq-title').value.trim() || T.titleV, sub = $('#tq-sub').value.trim();
       var duration = '', durationLabel = vi ? /^Thời gian làm bài:\s*(.+)$/i : /^Time allowed:\s*(.+)$/i;
       var subtitle = sub.split('·').map(function (part) { return part.trim(); }).filter(function (part) {
@@ -639,27 +643,30 @@
 
     /* ---------- live class test: the whole class answers on their phones, this screen (on the projector) fills in as they go ----------
      * Data lives for the length of the lesson in a small realtime database (Firebase REST API):
-     *   live/<pin>/meta holds the question refs, version layouts and the assigned layout index per student.
+     *   live/<pin>/meta holds the question refs and mix = { q, o }: whether each phone shuffles the questions and the options.
      *   live/<pin>/p/<student id> = { n: name, a: { <original question index>: answer in original order }, d, t }
-     * The test version codes stay in the teacher's session storage.
+     * Every phone works out its own order (ownOrder in assets/live.js); "Versions" is for the printed test only.
+     * Rooms opened before 24/12/2026 hold versions and assignments instead; they are still read here and in live.js.
      * Closing the class deletes it. */
     var DB = app.getAttribute('data-live');
     if (DB) (function () {
       var L = vi ? {
         go: '📺 Cho cả lớp làm trực tiếp', back: '📺 Mở lại màn hình lớp', noMc: 'Thầy cô nhập số câu cho ít nhất một phần, và chọn bài có câu hỏi của phần đó nhé.', err: 'Chưa kết nối được máy chủ lớp học. Thầy cô kiểm tra mạng rồi thử lại.',
-        hint: 'Làm trực tiếp dùng các câu thầy cô đã chọn (hoặc số câu ở trên nếu để máy chọn ngẫu nhiên), tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn; câu tự luận không dùng được. Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
+        hint: 'Làm trực tiếp dùng các câu thầy cô đã chọn (hoặc số câu ở trên nếu để máy chọn ngẫu nhiên), tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn; câu tự luận không dùng được. Khi tích hai ô đảo ở trên, mỗi học sinh nhận một thứ tự riêng trên máy của mình; số mã đề chỉ dùng cho bản in. Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
         at: 'Vào bài', pin: 'Mã lớp', scan: 'Quét QR và nhập mã lớp, hoặc mở link để vào bài.', rejoin: 'Học sinh có thể dùng QR hoặc link để vào lại.', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
         show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
         sureEnd: 'Kết thúc bài làm của cả lớp ngay bây giờ?', sureClose: 'Đóng lớp sẽ xoá toàn bộ bài làm của lớp này. Thầy cô đã chép điểm chưa?', leave: 'Lớp đang mở.',
-        ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.', order: 'Bảng dùng thứ tự câu và phương án gốc để đối chiếu các mã đề.',
+        ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.', order: 'Bảng dùng thứ tự câu và phương án gốc, nên số câu trên máy học sinh có thể khác.',
+        mix: { qo: 'Mỗi học sinh nhận thứ tự câu hỏi và phương án riêng.', q: 'Mỗi học sinh nhận thứ tự câu hỏi riêng.', o: 'Mỗi học sinh nhận thứ tự phương án riêng.', '': 'Cả lớp làm cùng một thứ tự câu hỏi và phương án.' },
         copy: 'Chép bảng điểm', copied: 'Đã chép', toSc: 'Viết nhận xét gửi phụ huynh', toScDone: 'Đã đưa điểm xuống mục Phân tích điểm ở dưới.', chose: 'lượt chọn', blank: 'Chưa trả lời', x: 'Đóng', expl: 'Giải thích'
       } : {
         go: '📺 Run it live for the class', back: '📺 Back to the class screen', noMc: 'Enter a number of questions for at least one part, and choose lessons that have questions of that kind.', err: 'Could not reach the class server. Check your connection and try again.',
-        hint: 'The live test uses the questions you picked (or the numbers above when the computer picks at random), up to 30 multiple choice, 10 true/false and 12 short answer; written questions cannot be used. Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
+        hint: 'The live test uses the questions you picked (or the numbers above when the computer picks at random), up to 30 multiple choice, 10 true/false and 12 short answer; written questions cannot be used. With the two shuffle boxes ticked, every student gets their own order on their device; the number of versions is for the printed test only. Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
         at: 'Join the test', pin: 'Class code', scan: 'Scan the QR code and enter the class code, or open the link to join.', rejoin: 'Students can use the QR code or link to rejoin.', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
         show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
         sureEnd: 'End the test for the whole class now?', sureClose: 'Closing the class deletes all of its answers. Have you copied the scores?', leave: 'The class is still open.',
-        ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.', order: 'The board uses the original question and option order to compare versions.',
+        ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.', order: 'The board uses the original question and option order, so question numbers on students’ devices can differ.',
+        mix: { qo: 'Every student gets their own order of questions and options.', q: 'Every student gets their own order of questions.', o: 'Every student gets their own order of options.', '': 'The whole class gets the same order of questions and options.' },
         copy: 'Copy the scores', copied: 'Copied', toSc: 'Write notes to parents', toScDone: 'The scores are now in “Analyse class scores” below.', chose: 'chose', blank: 'No answer', x: 'Close', expl: 'Explanation'
       };
       var room = null, ov = null, es = null, pollT = 0, tickT = 0, lastSync = 0, queued = false, KEY = 'lm-live-host';
@@ -687,12 +694,11 @@
         } else ['mc', 'tf', 'sa'].forEach(function (k) { list = list.concat(pick(k, ids, caps[k], null, null, live)); });
         if (!list.length) { msg.textContent = L.noMc; return; }
         var bankId = gradeSel.value, title = ($('#tq-title').value || '').trim().slice(0, 80);
-        var versions = makeVersions(list, $('#tq-shuf').checked);
+        var mix = { q: $('#tq-shuf-q').checked, o: $('#tq-shuf').checked };
         btn.disabled = true;
         newPin(0).then(function (pin) {
-          var layouts = versions.map(function (v) { return { ord: v.ord, perm: v.perm }; });
-          return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), versions: layouts, assigned: true, min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
-            .then(function () { registerRoom((app.getAttribute('data-api') || '').replace(/\/+$/, ''), pin); open({ pin: pin, bankId: bankId, items: list, codes: versions.map(function (v) { return v.code; }), assignments: {}, assigned: true, min: 15, state: 'lobby', left: 0 }); if (skip) msg.textContent = T.liveSkip(skip); });
+          return fb('PUT', pin + '/meta', { state: 'lobby', bank: bankId, lang: vi ? 'vi' : 'en', ids: list.map(function (it) { return it.ref; }), mix: mix, min: 15, left: 0, title: title, t: { '.sv': 'timestamp' } })
+            .then(function () { registerRoom((app.getAttribute('data-api') || '').replace(/\/+$/, ''), pin); open({ pin: pin, bankId: bankId, items: list, codes: [], mix: mix, assignments: {}, min: 15, state: 'lobby', left: 0 }); if (skip) msg.textContent = T.liveSkip(skip); });
         }).catch(fail).then(function () { btn.disabled = false; });
       }
       btn.addEventListener('click', function () { if (room) { ov.hidden = false; d.documentElement.classList.add('lv-open'); } else create(); });
@@ -780,6 +786,7 @@
         ['mc', 'tf', 'sa'].forEach(function (k, j) { var c = room.items.filter(function (it) { return it.y === k; }).length; if (c) { out.push(L.q + ' ' + (from + 1) + (c > 1 ? '–' + (from + c) : '') + ': ' + L.parts[j]); from += c; } });
         return out.length > 1 ? out.join(' · ') + '. ' : '';
       }
+      function mixText() { return L.mix[(room.mix.q ? 'q' : '') + (room.mix.o ? 'o' : '')]; }
       function pinText() { return room.pin.slice(0, 3) + ' ' + room.pin.slice(3); }
       function clock() { var s = Math.max(0, room.left | 0), m = Math.floor(s / 60); return (m < 10 ? '0' : '') + m + ':' + (s % 60 < 10 ? '0' : '') + (s % 60); }
 
@@ -796,8 +803,8 @@
           (st === 'run' ? b('lv-end', L.end, ' ') : '') + (st === 'end' ? b('lv-copy', L.copy) + b('lv-tosc', L.toSc, ' ') : '') + (d.documentElement.requestFullscreen ? b('lv-full', L.full) : '') + (st !== 'run' ? b('lv-close', L.close) : '') +
           '</div></header><main class="lv-main">' +
           (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + link + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
-            '<p><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p></div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
-            : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + (room.codes.length ? ' ' + L.order : '') + '</p>') +
+            '<p><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p>' + (room.mix ? '<p id="lv-mix">' + mixText() + '</p>' : '') + '</div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
+            : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + (room.codes.length || (room.mix && (room.mix.q || room.mix.o)) ? ' ' + L.order : '') + '</p>') +
           '</main>';
         var on = function (id, fn) { var x = $('#' + id, ov); if (x) x.addEventListener('click', fn); };
         on('lv-start', begin); on('lv-end', function () { if (window.confirm(L.sureEnd)) finish(); });
@@ -936,7 +943,7 @@
           if (!m || !m.ids) { sessionStorage.removeItem(KEY); return; }
           return loadRefs(saved.bankId, [].concat(m.ids)).then(function (items) {
             var codes = saved.codes || (m.versions || []).map(function (v) { return v.code; }).filter(Boolean);
-            open({ pin: saved.pin, bankId: saved.bankId, items: items, codes: codes, assigned: !!m.assigned, assignments: m.assignments || {}, min: m.min || 15, state: m.state, left: m.left || 0 });
+            open({ pin: saved.pin, bankId: saved.bankId, items: items, codes: codes, mix: m.mix, assigned: !!m.assigned, assignments: m.assignments || {}, min: m.min || 15, state: m.state, left: m.left || 0 });
           });
         }).catch(function () {});
       } catch (e) {}

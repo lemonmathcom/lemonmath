@@ -108,6 +108,27 @@
     });
   }
 
+  /* This student's own order of questions and options (meta.mix: q = questions, o = options A to D). It is worked out
+     from the student id, so the same phone gets the same order after a reload and nothing more has to be sent. */
+  function ownOrder(mix) {
+    var h = 2166136261, perm = {};
+    for (var c = 0; c < me.id.length; c++) h = Math.imul(h ^ me.id.charCodeAt(c), 16777619);
+    function random() {   // mulberry32
+      h = (h + 0x6D2B79F5) | 0;
+      var t = Math.imul(h ^ (h >>> 15), 1 | h);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    }
+    function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    var ord = [].concat.apply([], ['mc', 'tf', 'sa'].map(function (kind) {   // the three parts stay in their places
+      var part = original.map(function (_, i) { return i; }).filter(function (i) { return original[i].y === kind; });
+      return mix.q ? shuffle(part) : part;
+    }));
+    // x marks options that name each other ("both A and B"): those keep their order
+    if (mix.o) original.forEach(function (it, i) { if (it.y === 'mc' && !it.x) perm[i] = shuffle([0, 1, 2, 3]); });
+    return { ord: ord, perm: perm };
+  }
+
   function poll() {
     clearTimeout(pollT);
     fb('GET', pin + '/meta').then(function (m) { conn(true); onMeta(m); if (m) flush(); }, function () { conn(false); })
@@ -135,7 +156,7 @@
         var index = m.assignments && m.assignments[me.id];
         version = Number.isInteger(index) && m.versions[index];
         if (!version && next === 'run') next = 'lobby';
-      }
+      } else if (m.mix) version = ownOrder(m.mix);
       if (next !== 'lobby' && (!m.assigned || version)) {
         items = (version ? version.ord : original.map(function (_, i) { return i; })).map(function (i) {
           var it = original[i], order = version && version.perm && version.perm[i];
