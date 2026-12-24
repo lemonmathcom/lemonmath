@@ -1,0 +1,36 @@
+name: Đưa tệp mới lên kho
+
+# 24/12/2026: papers the project owner sends (PDF, Word) go from tools/kho/dua-len/ to the document store on R2
+# (lemonmath-tailieu, tai-lieu/kho-dropbox-sach/), at the path that data/library-dropbox-clean.json lists. Never replaces
+# a file that is already there with different content. Script and steps: tools/kho/dua_len.py.
+# Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same secrets as lam-sach-kho.yml).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/kho/dua-len/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dua-len-kho
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: npm ci --prefix api --no-audit --no-fund
+      - name: Upload and check
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 -u tools/kho/dua_len.py
