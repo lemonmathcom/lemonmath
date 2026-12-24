@@ -128,6 +128,6 @@ test('imported questions retain signs, data rows and adjacent formulas', () => {
   assert.equal(values.reduce((a, b) => a + b, 0) / values.length, +orders.answer);
   const cables = Array.from({ length: 21 }, (_, i) => 0.8 + (5 - 0.8) * ((i - 10) / 10) ** 2);
   const total = 2 * 1.05 * cables.reduce((a, b) => a + b, 0);
-  assert.equal(total.toFixed(1).replace('.', ','), item(archive, 'x4gwri#cau-sa-842-2').answer);
+  assert.equal(total.toFixed(0), item(archive, 'x4gwri#cau-sa-842-2').answer);
   assert.equal(item(archive, '6il34c#cau-tf-73-5').answer, 'TFFF');
 });

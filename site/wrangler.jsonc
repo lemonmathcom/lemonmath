@@ -19,7 +19,12 @@
     "directory": "../dist",
     "binding": "ASSETS",
     // /mo/*: short links printed on sheets, answered from dist/mo/links.json (site/document-links.mjs)
-    "run_worker_first": ["/api/dropbox-preview/*", "/assets/skill-video/*", "/mo/*"],
+    // the picture folders: kept in R2, not in dist (site/image-store.mjs; same list as "folders" in site/r2-images.json)
+    "run_worker_first": [
+      "/api/dropbox-preview/*", "/assets/skill-video/*", "/mo/*",
+      "/assets/img/library/*", "/assets/img/dropbox-toan/*", "/assets/img/dropbox/*", "/assets/img/ngan-hang/*",
+      "/assets/question-bank-figures/*"
+    ],
     // /vi/lop-10 -> /vi/lop-10/ and /vi/lop-10/index.html served for /vi/lop-10/, as on GitHub Pages
     "html_handling": "auto-trailing-slash",
     // a missing page gets 404.html with status 404, as on GitHub Pages

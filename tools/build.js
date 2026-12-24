@@ -382,6 +382,7 @@ const SIZE_WARN_MB = 800, SIZE_STOP_MB = 950;
  * request instead of as files.
  */
 const HOST = Object.assign({ pages: true, maxFiles: 20000 }, cfg.site.hosting || {});
+const R2_FOLDERS = require('../site/r2-images.json').folders;
 const FILE_MAX_BYTES = 25 * 1048576;
 
 const missing = [];
@@ -3071,7 +3072,7 @@ async function fullTextSearch() {
 
 /* Size fuse: returns the size of the built site in MB. */
 function sizeFuse() {
-  let bytes = 0, files = 0;
+  let bytes = 0, files = 0, stored = 0;
   const big = [];
   (function walk(d) {
     fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
@@ -3079,6 +3080,7 @@ function sizeFuse() {
       if (e.isDirectory()) return walk(p);
       const n = fs.statSync(p).size;
       bytes += n; files++;
+      if (R2_FOLDERS.some((folder) => path.relative(OUT, p).split(path.sep).join('/').startsWith(folder))) stored++;
       if (n > FILE_MAX_BYTES) big.push(path.relative(OUT, p) + ' (' + (n / 1048576).toFixed(1) + ' MB)');
     });
   })(OUT);
@@ -3091,12 +3093,14 @@ function sizeFuse() {
   }
   // Cloudflare Workers: number of files per version, size of one file
   if (big.length) fail('file quá 25 MB (Cloudflare Workers không nhận): ' + big.join(', ') + '. Đưa file lớn lên R2 (tai-lieu.lemonmath.com).');
-  if (files > HOST.maxFiles * 0.975) {
-    fail('website có ' + files + ' file, sát giới hạn ' + HOST.maxFiles + ' file mỗi phiên bản của Cloudflare Workers. Bản đang chạy được giữ nguyên. Giai đoạn 3: nâng Workers Paid rồi đặt "hosting": { "maxFiles": 100000 }, hoặc sinh trang đề từ dữ liệu.');
-  } else if (files > HOST.maxFiles * 0.75) {
-    note('website có ' + files + ' file (giới hạn ' + HOST.maxFiles + ' file của Cloudflare Workers): đã đến lúc chuẩn bị giai đoạn 3.');
+  // (the picture folders of site/r2-images.json go to R2 when the site is published, so they do not count)
+  const kept = files - stored;
+  if (kept > HOST.maxFiles * 0.975) {
+    fail('website có ' + kept + ' file, sát giới hạn ' + HOST.maxFiles + ' file mỗi phiên bản của Cloudflare Workers. Bản đang chạy được giữ nguyên. Giai đoạn 3: nâng Workers Paid rồi đặt "hosting": { "maxFiles": 100000 }, hoặc sinh trang đề từ dữ liệu.');
+  } else if (kept > HOST.maxFiles * 0.75) {
+    note('website có ' + kept + ' file (giới hạn ' + HOST.maxFiles + ' file của Cloudflare Workers): đã đến lúc chuẩn bị giai đoạn 3.');
   }
-  return { mb, files };
+  return { mb, files, stored };
 }
 
 function writeSitemap() {
@@ -3200,6 +3204,11 @@ function figureReport(bank) {
     console.log('Ngân hàng câu hỏi: bỏ ' + list.length + ' câu thiếu hình (' + Object.entries(byKind).map(([k, n]) => k + ' ' + n).join(', ') + '):');
     list.slice(0, 60).forEach((x) => console.log('  - ' + x.code + '#' + x.anchor + ': ' + x.why));
     if (list.length > 60) console.log('  … và ' + (list.length - 60) + ' câu nữa.');
+  }
+  const loose = bank.selfChecked || [];
+  if (loose.length) {
+    warn('Ngân hàng câu hỏi: ' + loose.length + ' câu trả lời ngắn lớp 6–12 chưa tô vừa 4 ô hoặc chưa ghi hàng làm tròn, tạm đăng dạng tự luận (tools/short-answer.js):');
+    loose.slice(0, 40).forEach((x) => console.log('  - ' + x.code + '#' + x.anchor + ': ' + x.why));
   }
   if (bank.unchecked) warn('Ngân hàng câu hỏi: chưa kiểm được ' + bank.unchecked + ' hình qua mạng (mất mạng hoặc LM_FIGURE_CHECK=0); các câu đó vẫn được giữ.');
 }
@@ -3326,7 +3335,7 @@ async function main() {
   writeLlms();
   const size = sizeFuse();
   report();
-  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file)');
+  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + size.stored + ' hình nằm ở kho R2 khi đăng)');
 }
 
 main().catch((e) => { console.error('LỖI: ' + (e && e.stack || e)); process.exit(1); });

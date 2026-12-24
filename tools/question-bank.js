@@ -8,6 +8,7 @@ const { esc, LEVELS, parseQuiz, render, optCols } = require('./render.js');
 const documentParts = require('../assets/document-parts.js');
 const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
+const { sheetNumber, shortAnswerProblem } = require('./short-answer.js');
 const { figureProblem, imageSources, checkImages, uncheckedImages } = require('./figure-rules.js');
 const { asksForParameterM } = require('./parameter-m-filter.js');
 // Individually checked bilingual questions from the imported bank.
@@ -433,9 +434,10 @@ function paperQuestions(source, paper) {
     if (!tags.length || !answers.length || !pieces[0].trim() || solution < 0 || !pieces[solution + 1]?.trim()) {
       throw new Error(`Thiếu đề bài, đáp số hoặc lời giải ${code}/${title}`);
     }
-    // Some printed short answers require a symbolic expression and are self-checked in the source.
+    // Some printed short answers require a symbolic expression: they keep their place in Part III but are
+    // self-checked, not filled into the 4 cells of the answer sheet.
     const shortNumber = /^Câu III\.(\d+)\b/.exec(title)?.[1];
-    questions.push({ code, grade: paper.lop, type: shortNumber ? 'sa' : 'tl',
+    questions.push({ code, grade: paper.lop, type: 'tl',
       title: shortNumber ? `Câu ${shortNumber} · Phần III` : title, anchor: `tu-luan-${index + 1}`,
       tags: shortNumber ? tags.map((tag) => ({ ...tag, marker: `III.${shortNumber}` })) : tags,
       prompt: markup(pieces[0], code), options: [], answers, explanation: markup(pieces[solution + 1], code) });
@@ -622,7 +624,7 @@ function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
   if (en && bank?.language !== 'en') throw new Error('English worksheet needs the English question bank');
   // a question whose figure is missing is left out of the page too (numbers close up: Câu 1, 2, … by position)
   const questions = en ? bank.questions.filter((q) => q.code === sheet.ma).sort((a, b) => a.anchor.localeCompare(b.anchor, 'en', { numeric: true }))
-    : sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
+    : sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q)).map((q) => sheetReady(q, []));
   const optionColumns = new Map(sheet.questions.map((question, index) => ['cau-' + (index + 1), optCols(question.options)]));
   const credit = sheet.nguon_chan_trang === 'Lemonmath' ? '' : en ? questions[0]?.originalSource || '' : onlineWorksheetCredit(sheet);
   const sourceUrl = sheet.sourcePath ? dropboxDownloadUrl(sheet.sourcePath) : undefined;
@@ -636,7 +638,7 @@ function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
     ${credit ? `<p class="library-source-print">${en ? 'Source' : 'Nguồn'}: ${esc(credit)}</p>` : ''}
     ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">${en ? 'Download the original document (Vietnamese)' : 'Tải tài liệu gốc'}</a></p>` : ''}
     <h2>${en ? 'Questions' : 'Đề bài'}</h2>
-    ${groups.map(({ type, items }, at) => `<div class="library-paper-part">${documentParts.heading(lang, type, items.length, undefined, at)}
+    ${groups.map(({ type, items }, at) => `<div class="library-paper-part">${documentParts.heading(lang, type, items.length, type === 'sa' && sheet.lop >= 6 ? documentParts.cellNote(lang) : undefined, at)}
       ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">${questionLabel} ${i + 1}.</h4>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}" class="worksheet-choice-list${q.type === 'mc' ? ' columns-' + optionColumns.get(q.anchor) : ''}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
     ${sheet.loai === 'phieu-on-tap' ? `<details class="box box-solution worksheet-answers">
@@ -897,17 +899,30 @@ function gatherQuestionBank(grades) {
 const questionImages = (questions) => questions.flatMap((q) =>
   [q.prompt, ...q.options, q.explanation, q.answerHtml].flatMap(imageSources));
 
+/* Grades 6–12: a short answer that does not fit the 4 cells of the answer sheet, or is rounded without saying to which
+   place, becomes a self-checked question (tools/short-answer.js); the build log names it so that it can be rewritten. */
+function sheetReady(question, selfChecked) {
+  if (question.type !== 'sa' || question.grade < 6) return question;
+  const why = shortAnswerProblem({ answer: question.answers[0], prompt: question.prompt, explanation: question.explanation });
+  if (why) {
+    selfChecked.push({ code: question.code, anchor: question.anchor, why });
+    return { ...question, type: 'tl' };
+  }
+  const value = sheetNumber(question.answers[0]);
+  return value === question.answers[0] ? question : { ...question, answers: [value, ...question.answers.slice(1)], answerHtml: esc(value) };
+}
+
 // A question whose figure is missing (named in the text but absent, or a picture that no longer exists) is taken
 // out of the bank, and so out of the teacher tools built from it (09/12/2026, chủ dự án yêu cầu).
 function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLessons, fromLemonmath, fromOutlines }) {
-  const questions = [], missingFigures = [];
+  const questions = [], missingFigures = [], selfChecked = [];
   for (const question of gathered) {
     if (excludedQuestions.has(question.code + '#' + question.anchor) ||
         (!reviewedParameterM.has(question.code + '#' + question.anchor) &&
          asksForParameterM(question.prompt + ' ' + question.options.join(' ')))) continue;
     const why = figureProblem(question);
     if (why) missingFigures.push({ code: question.code, anchor: question.anchor, sourceKind: question.sourceKind || '', why });
-    else questions.push(question);
+    else questions.push(sheetReady(question, selfChecked));
   }
   const lessons = {};
   for (const question of questions) {
@@ -932,7 +947,7 @@ function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLes
     outlines: fromOutlines.questions.length, generated: questions.filter((row) => row.sourceKind === 'generated').length, skippedLessonQuestions: fromLessons.skipped,
     missingFigures: missingFigures.length
   };
-  return { papers: titles, questions, lessons, counts, missingFigures, unchecked: uncheckedImages(questions).size };
+  return { papers: titles, questions, lessons, counts, missingFigures, selfChecked, unchecked: uncheckedImages(questions).size };
 }
 
 /* Synchronous: pictures elsewhere count as found unless an earlier network check of this build said otherwise. */
@@ -943,7 +958,8 @@ const buildQuestionBank = (grades) => finishQuestionBank(gatherQuestionBank(grad
 function translationSource(bank) {
   const seen = new Set(bank.questions.map(q => q.code + '#' + q.anchor));
   const extra = onlineWorksheets.flatMap(sheet => sourceQuestions(onlineWorksheetBank(sheet), 'worksheet'))
-    .filter(q => !figureProblem(q) && !seen.has(q.code + '#' + q.anchor));
+    .filter(q => !figureProblem(q) && !seen.has(q.code + '#' + q.anchor))
+    .map(q => sheetReady(q, bank.selfChecked || []));
   return { ...bank, papers: { ...bank.papers, ...Object.fromEntries(onlineWorksheets.map(s => [s.ma, s.tieu_de])) },
     questions: [...bank.questions, ...extra] };
 }
@@ -961,7 +977,7 @@ async function writeQuestionBank(out, grades, lang = 'vi', original) {
   const source = original || await prepareQuestionBank(grades);
   const bank = lang === 'en' && source.language !== 'en' ? require('./question-bank-english').localize(source) : source;
   const dataName = lang === 'en' ? 'question-bank-data-en' : 'question-bank-data';
-  const { missingFigures, unchecked, ...shown } = bank;   // the list of dropped questions is for the build log only
+  const { missingFigures, selfChecked, unchecked, ...shown } = bank;   // these lists are for the build log only
   const assets = path.join(out, 'assets');
   const data = JSON.stringify(shown);
   if (Buffer.byteLength(data) <= 8 * 1024 * 1024) {

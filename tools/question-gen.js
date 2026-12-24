@@ -667,10 +667,12 @@ const primaryCoverage = require('./question-gen-primary-coverage.js')({ G, ri, p
 
 // ---------------------------------------------------------------- tạo câu
 const LETTERS = 'ABCD';
-function finish(raw, r, wantSa) {
+// Cells of a short answer: the 2026 exam sheet has 4 (grades 6–12); primary papers may use longer numbers.
+const saCells = (seed) => (/^g[1-5]\//.test(seed) ? 7 : 4);
+function finish(raw, r, wantSa, cells = 7) {
   const numeric = typeof raw.ans === 'number';
   const fmt = (x) => (typeof x === 'number' ? M(x) : '$' + x + '$');
-  const sa = wantSa && numeric && raw.sa !== false && String(plain(raw.ans)).length <= 7;
+  const sa = wantSa && numeric && raw.sa !== false && String(plain(raw.ans)).length <= cells;
   if (sa) return { type: 'sa', key: plain(raw.ans), opts: [] };
   const seen = new Set([fmt(raw.ans)]), wrong = [];
   const ds = (raw.ds || []).slice(0, 1).concat((raw.ds || []).slice(1).sort(() => r() - 0.5));
@@ -719,7 +721,7 @@ function generateQuestions(seed, count, specs, create, seen = new Set()) {
     if (!raw || seen.has(raw.q)) continue;
     // khoảng một phần ba là câu trả lời ngắn (không dùng cho mức NB)
     const lv = raw.level || level || 'TH';
-    const item = finish(raw, r, lv !== 'NB' && out.length % 3 === 2);
+    const item = finish(raw, r, lv !== 'NB' && out.length % 3 === 2, saCells(seed));
     if (!item) continue;
     seen.add(raw.q);
     let expl = raw.expl;

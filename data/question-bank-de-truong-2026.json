@@ -833,7 +833,7 @@
    "levels": [
     "VDC"
    ],
-   "prompt": "Một thợ xây cần xây một bể nước hình lăng trụ đứng có đáy là tam giác đều, chứa được $1$ m³ nước. Biết rằng chi phí để làm nắp đậy, tường xung quanh và đáy dưới đều là $1$ triệu đồng trên $1$ m². Hỏi người thợ xây cần ít nhất bao nhiêu triệu đồng để hoàn thành công việc (kết quả làm tròn đến hàng phần chục)?",
+   "prompt": "Một thợ xây cần xây một bể nước hình lăng trụ đứng có đáy là tam giác đều, chứa được $1$ m³ nước. Biết rằng chi phí để làm nắp đậy, tường xung quanh và đáy dưới đều là $1$ triệu đồng trên $1$ m². Hỏi người thợ xây cần ít nhất bao nhiêu triệu đồng để hoàn thành công việc (kết quả làm tròn đến hàng phần mười)?",
    "options": [],
    "answer": "6,5",
    "solution": "Gọi $x$ (m) là độ dài cạnh đáy, $h$ (m) là chiều cao của bể, với $x>0$, $h>0$.\n\nThể tích bể là $\\dfrac{x^2\\sqrt{3}}{4}\\cdot h=1$ nên $h=\\dfrac{4}{x^2\\sqrt{3}}$.\n\nTổng diện tích nắp, đáy và tường xung quanh là $S(x)=2\\cdot\\dfrac{x^2\\sqrt{3}}{4}+3xh=\\dfrac{\\sqrt{3}}{2}x^2+\\dfrac{4\\sqrt{3}}{x}$.\n\nTa có $S'(x)=\\sqrt{3}x-\\dfrac{4\\sqrt{3}}{x^2}$; $S'(x)=0\\Leftrightarrow x^3=4\\Leftrightarrow x=\\sqrt[3]{4}$.\n\n$S'(x)<0$ khi $0<x<\\sqrt[3]{4}$ và $S'(x)>0$ khi $x>\\sqrt[3]{4}$ nên $S(x)$ nhỏ nhất tại $x=\\sqrt[3]{4}$, giá trị nhỏ nhất là $S(\\sqrt[3]{4})\\approx 6{,}5$ (m²).\n\nVậy người thợ cần ít nhất khoảng $6{,}5$ triệu đồng.",
@@ -1272,7 +1272,7 @@
    "levels": [
     "VDC"
    ],
-   "prompt": "Nhân dịp Nô-en, gia đình bạn An cùng nhau trang trí nhà cửa. Tại góc phòng khách, bạn An dự kiến để một cây thông ở vị trí $M$ cách hai bức tường vuông góc với nhau lần lượt là $1$ m và $2$ m. Để căn phòng sáng hơn, bạn An lắp thêm dây đèn led $AB$ thẳng dưới sàn nhà, đi qua vị trí đặt cây thông, hai đầu dây chạm vào hai bức tường. Hỏi độ dài dây đèn ngắn nhất bạn An cần dùng là bao nhiêu mét (kết quả làm tròn đến hàng phần chục)?\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h04.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">",
+   "prompt": "Nhân dịp Nô-en, gia đình bạn An cùng nhau trang trí nhà cửa. Tại góc phòng khách, bạn An dự kiến để một cây thông ở vị trí $M$ cách hai bức tường vuông góc với nhau lần lượt là $1$ m và $2$ m. Để căn phòng sáng hơn, bạn An lắp thêm dây đèn led $AB$ thẳng dưới sàn nhà, đi qua vị trí đặt cây thông, hai đầu dây chạm vào hai bức tường. Hỏi độ dài dây đèn ngắn nhất bạn An cần dùng là bao nhiêu mét (kết quả làm tròn đến hàng phần mười)?\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h04.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">",
    "options": [],
    "answer": "4,2",
    "solution": "Gọi $\\alpha$ $(0^\\circ<\\alpha<90^\\circ)$ là góc giữa $AB$ và bức tường chứa $A$. Khoảng cách từ $M$ đến bức tường chứa $A$ bằng $1$ m nên $MA=\\dfrac{1}{\\sin\\alpha}$. Khoảng cách từ $M$ đến bức tường chứa $B$ bằng $2$ m nên $MB=\\dfrac{2}{\\cos\\alpha}$.\n\nĐộ dài dây đèn là $L(\\alpha)=\\dfrac{1}{\\sin\\alpha}+\\dfrac{2}{\\cos\\alpha}$.\n\nTa có $L'(\\alpha)=-\\dfrac{\\cos\\alpha}{\\sin^2\\alpha}+\\dfrac{2\\sin\\alpha}{\\cos^2\\alpha}=0\\Leftrightarrow\\tan^3\\alpha=\\dfrac{1}{2}\\Leftrightarrow\\tan\\alpha=\\dfrac{1}{\\sqrt[3]{2}}$.\n\n$L'(\\alpha)$ đổi dấu từ âm sang dương khi $\\alpha$ đi qua giá trị này nên $L$ đạt giá trị nhỏ nhất tại đó.\n\nVới $\\tan\\alpha=\\dfrac{1}{\\sqrt[3]{2}}$, ta tính được $L=\\sqrt{(1+\\sqrt[3]{4})^3}\\approx 4{,}2$ (m).",

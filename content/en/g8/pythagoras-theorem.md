@@ -300,6 +300,8 @@ So the triangles in parts a) and c) are right-angled.
 :::exercise
 Find the diagonal of a rectangle with sides $15$ and $8$, and of a square with side $5$ (to 2 decimal places).
 
+![Rectangle with sides 15 and 8, and square with side 5; each has a diagonal.](/assets/img/illustrations/g8-practice-rectangle-square.svg)
+
 ::hint
 **What you need:** a diagonal splits the figure into two right-angled triangles.
 
@@ -325,6 +327,8 @@ So the diagonal of the rectangle is $17$ and the diagonal of the square is $5\sq
 
 :::exercise
 Suppose a ladder $6.5$ m long leans against a vertical wall, with its foot $2.5$ m from the wall. How high up the wall does the top of the ladder reach?
+
+![A 6.5 m ladder with its foot 2.5 m from the wall; the wall is perpendicular to the ground.](/assets/img/illustrations/g8-practice-ladder.svg)
 
 ::hint
 **What you need:** the ladder is the hypotenuse.
@@ -352,6 +356,8 @@ So the top of the ladder is $6$ m high.
 :::exercise
 Suppose a television screen is $96$ cm wide and $54$ cm high. Find the diagonal of the screen in cm (to the nearest whole number) and in inches (given $1$ inch $=2.54$ cm, to the nearest whole number).
 
+![A rectangular screen 96 cm wide and 54 cm high with an unknown diagonal.](/assets/img/illustrations/g8-practice-tv-diagonal.svg)
+
 ::hint
 **What you need:** the diagonal is the hypotenuse.
 
@@ -377,6 +383,8 @@ So the diagonal of the screen is about $110$ cm, that is about $43$ inches.
 :::exercise
 Suppose two ships leave a port at the same time, one sailing north and the other east. After a while the first ship is $12$ km from the port and the second is $16$ km from the port. How far apart are the ships?
 
+![Ship 1 is 12 km north of the port; ship 2 is 16 km east; a dashed line joins the ships.](/assets/img/illustrations/g8-practice-two-ships.svg)
+
 ::hint
 **What you need:** north and east are perpendicular directions.
 
@@ -397,6 +405,8 @@ So the ships are $20$ km apart.
 
 :::exercise
 A rhombus $ABCD$ has diagonals $AC=16$ and $BD=12$ meeting at $O$. Find the side of the rhombus. (Recall: the diagonals of a rhombus are perpendicular and bisect each other.)
+
+![Rhombus ABCD with diagonals AC = 16 and BD = 12 intersecting at O.](/assets/img/illustrations/g8-practice-rhombus.svg)
 
 ::hint
 **What you need:** triangle $AOB$ is right-angled at $O$.
