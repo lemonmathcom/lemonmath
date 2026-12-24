@@ -548,7 +548,9 @@ In a pictogram, each ● stands for $4$ students. A row has $6$ symbols ●. How
 $6\cdot4=24$ (students).
 
 ::sa VD
-Using the shoe-size table in the question above, how many students wear size $36$ or larger?
+Using the shoe-size table below, how many students wear size $36$ or larger?
+
+<img src="/assets/img/illustrations/g6-shoe-size-table-en.svg" alt="Shoe size 35: 4 students; 36: 7; 37: 3; 38: 1." width="360">
 ::key 11
 $7+3+1=11$ (students).
 :::

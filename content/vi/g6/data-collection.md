@@ -548,7 +548,9 @@ Trong một biểu đồ tranh, mỗi ● ứng với $4$ bạn. Một hàng có
 $6\cdot4=24$ (bạn).
 
 ::sa VD
-Với bảng thống kê cỡ giày ở câu trên, có bao nhiêu bạn đi giày cỡ từ $36$ trở lên?
+Với bảng thống kê cỡ giày dưới đây, có bao nhiêu bạn đi giày cỡ từ $36$ trở lên?
+
+<img src="/assets/img/illustrations/g6-shoe-size-table-vi.svg" alt="Cỡ giày 35: 4 bạn; 36: 7 bạn; 37: 3 bạn; 38: 1 bạn." width="360">
 ::key 11
 $7+3+1=11$ (bạn).
 :::
