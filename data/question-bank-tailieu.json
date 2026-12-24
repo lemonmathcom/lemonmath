@@ -90080,6 +90080,783 @@
    "answer": "B",
    "solution": "Ta có $\\cot x = -\\sqrt{3} \\Leftrightarrow \\cot x = \\cot \\left( -\\dfrac{\\pi}{6} \\right) \\Leftrightarrow x = -\\dfrac{\\pi}{6} + k\\pi, k \\in \\mathbb{Z}$.",
    "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Tính đối xứng của đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là không đúng khi nói về tính đối xứng của đường tròn?",
+   "options": [
+    "Đường tròn là hình có tâm đối xứng.",
+    "Bất kỳ điểm nào thuộc đường tròn cũng là tâm đối xứng của đường tròn đó.",
+    "Trục đối xứng của đường tròn là đường thẳng đi qua tâm của đường tròn đó.",
+    "Tâm của đường tròn cũng là tâm đối xứng của đường tròn đó."
+   ],
+   "answer": "B",
+   "solution": "Đường tròn chỉ có duy nhất một tâm đối xứng là tâm của đường tròn đó. Do đó khẳng định B là không đúng.",
+   "variant": false
+  },
+  {
+   "code": "3d4qiv",
+   "anchor": "3d4qiv-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Diện tích xung quanh hình chóp đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hình chóp tam giác đều có chiều cao $h$, trung đoạn $d$, diện tích đáy là $S$, chu vi đáy là $C$. Diện tích xung quanh hình chóp tam giác đều là:",
+   "options": [
+    "$\\dfrac{1}{2} \\cdot S \\cdot d$",
+    "$\\dfrac{1}{3} \\cdot S \\cdot h$",
+    "$\\dfrac{1}{3} \\cdot C \\cdot h$",
+    "$\\dfrac{1}{2} \\cdot C \\cdot d$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích xung quanh của hình chóp tam giác đều bằng tích của nửa chu vi đáy với trung đoạn: $S_{xq} = \\dfrac{1}{2} \\cdot C \\cdot d$.\nVậy chọn D.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Thu thập dữ liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để thu thập dữ liệu về xếp hạng FIFA của bóng đá nữ Việt Nam trong thời gian gần đây, người ta thu thập thông tin bằng cách nào là hiệu quả nhất:",
+   "options": [
+    "Quan sát",
+    "Làm thí nghiệm",
+    "Sử dụng Internet",
+    "Lập phiếu hỏi"
+   ],
+   "answer": "C",
+   "solution": "Để thu thập dữ liệu về xếp hạng FIFA, sử dụng Internet là phương pháp nhanh chóng và hiệu quả nhất.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/triangle-midline",
+   "skill": "Đường trung bình của tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn câu đúng",
+   "options": [
+    "Đường trung bình của tam giác là đường nối trung điểm ba cạnh của tam giác",
+    "Đường trung bình của tam giác là đoạn nối trung điểm hai cạnh của tam giác.",
+    "Trong một tam giác chỉ có một đường trung bình.",
+    "Đường trung bình của tam giác là đường nối từ một đỉnh đến trung điểm cạnh đối diện."
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, đường trung bình của tam giác là đoạn thẳng nối trung điểm hai cạnh của tam giác đó.",
+   "variant": false
+  },
+  {
+   "code": "3x3f5f",
+   "anchor": "3x3f5f-001-r09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Chọn biểu đồ phù hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khi biểu diễn sự thay đổi của một đại lượng theo thời gian, ta thường dùng dạng biểu đồ nào?",
+   "options": [
+    "Biểu đồ tranh",
+    "Biểu đồ đoạn thẳng",
+    "Biểu đồ cột kép",
+    "Biểu đồ hình quạt tròn"
+   ],
+   "answer": "B",
+   "solution": "Biểu đồ đoạn thẳng thường được dùng để biểu diễn sự thay đổi của một đại lượng theo thời gian.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/inscribed-angles",
+   "skill": "Góc nội tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đường tròn $(O)$, biết $\\widehat{AOB} = 110^\\circ$. Điểm $C$ nằm trên đường tròn sao cho $\\widehat{ACB}$ chắn cung nhỏ $AB$. Số đo $\\widehat{ACB}$ bằng bao nhiêu?",
+   "options": [
+    "$45^\\circ$",
+    "$220^\\circ$",
+    "$110^\\circ$",
+    "$55^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Góc nội tiếp $\\widehat{ACB}$ và góc ở tâm $\\widehat{AOB}$ cùng chắn cung $AB$. Do đó số đo góc nội tiếp bằng nửa số đo góc ở tâm. Vậy $\\widehat{ACB} = \\dfrac{1}{2} \\widehat{AOB} = \\dfrac{1}{2} \\cdot 110^\\circ = 55^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tứ giác nội tiếp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào sau đây đúng?",
+   "options": [
+    "Mọi tứ giác đều nội tiếp được đường tròn.",
+    "Tứ giác nội tiếp có hai đường chéo bằng nhau.",
+    "Tứ giác nội tiếp có bốn đỉnh nằm trên cùng một đường tròn.",
+    "Tứ giác nội tiếp có bốn cạnh bằng nhau."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa, tứ giác có bốn đỉnh nằm trên cùng một đường tròn được gọi là tứ giác nội tiếp đường tròn.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g9/regular-polygons",
+   "skill": "Tính chất ngũ giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một ngũ giác đều có",
+   "options": [
+    "năm cạnh bằng nhau nhưng năm góc không bằng nhau.",
+    "năm góc bằng nhau nhưng năm cạnh không bằng nhau.",
+    "năm cạnh và năm góc đều bằng nhau.",
+    "tám cạnh và tám góc đều bằng nhau."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa, ngũ giác đều là đa giác có năm cạnh bằng nhau và năm góc bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "55hzif",
+   "anchor": "55hzif-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên trong thực tiễn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng bán quần áo tháng thứ nhất lợi nhuận là $-18$ triệu đồng, tháng thứ hai lợi nhuận là $28$ triệu đồng. Cả hai tháng cửa hàng lợi nhuận là",
+   "options": [
+    "46 triệu đồng",
+    "10 triệu đồng",
+    "-10 triệu đồng",
+    "34 triệu đồng"
+   ],
+   "answer": "B",
+   "solution": "Cả hai tháng cửa hàng lợi nhuận số tiền là:\n$(-18) + 28 = 10$ (triệu đồng).",
+   "variant": false
+  },
+  {
+   "code": "5zjcmy",
+   "anchor": "5zjcmy-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Ý nghĩa số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một thang máy đang ở tầng $-3$. Điều này cho biết thang máy đang",
+   "options": [
+    "ở tầng 3",
+    "ở dưới mặt đất 3 tầng",
+    "ở trên mặt đất",
+    "ở tầng cao nhất"
+   ],
+   "answer": "B",
+   "solution": "Trong thực tế, các tầng dưới mặt đất thường được biểu diễn bằng số nguyên âm. Do đó, tầng $-3$ có nghĩa là ở dưới mặt đất 3 tầng.",
+   "variant": false
+  },
+  {
+   "code": "64gvzc",
+   "anchor": "64gvzc-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/similar-shapes",
+   "skill": "Khái niệm đồng dạng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào đúng?",
+   "options": [
+    "Hai tam giác đồng dạng thì bằng nhau.",
+    "Hai tam giác bằng nhau thì đồng dạng.",
+    "Hai tam giác đồng dạng thì không bằng nhau.",
+    "Hai tam giác bằng nhau thì không đồng dạng."
+   ],
+   "answer": "B",
+   "solution": "Hai tam giác bằng nhau là trường hợp đặc biệt của hai tam giác đồng dạng (với tỉ số đồng dạng bằng 1).",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/arcs-and-chords",
+   "skill": "Liên hệ giữa đường kính và dây",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phát biểu nào sau đây là đúng khi nói về đường kính và dây trong một đường tròn?",
+   "options": [
+    "Mọi dây đều vuông góc với đường kính.",
+    "Đường kính luôn bằng mọi dây còn lại.",
+    "Đường kính là dây ngắn nhất.",
+    "Đường kính là dây dài nhất."
+   ],
+   "answer": "D",
+   "solution": "Trong một đường tròn, đường kính là dây lớn nhất (dây dài nhất).",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Vị trí của điểm và đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đường tròn $(O; 2\\text{cm})$ và một điểm $A$ bất kì. Biết rằng $OA = 2\\text{cm}$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "Điểm $A$ nằm trong đường tròn $(O; 2\\text{cm})$.",
+    "Điểm $A$ nằm ngoài đường tròn $(O; 2\\text{cm})$.",
+    "Điểm $A$ nằm trên đường tròn $(O; 2\\text{cm})$.",
+    "Điểm $A$ không thuộc đường tròn $(O; 2\\text{cm})$."
+   ],
+   "answer": "C",
+   "solution": "Vì khoảng cách $OA = 2\\text{cm}$ bằng bán kính của đường tròn nên điểm $A$ nằm trên đường tròn $(O; 2\\text{cm})$.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Tính đối xứng của đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là đúng khi nói về tính đối xứng của đường tròn?",
+   "options": [
+    "Đường tròn là hình không có tâm đối xứng.",
+    "Bất kỳ điểm nào thuộc đường tròn cũng là tâm đối xứng của đường tròn đó.",
+    "Trục đối xứng của đường tròn là đường thẳng đi qua tâm của đường tròn đó.",
+    "Bất kì đường thẳng nào cũng là trục đối xứng của một đường tròn."
+   ],
+   "answer": "C",
+   "solution": "Đường tròn là hình có tâm đối xứng là tâm của đường tròn và có vô số trục đối xứng là các đường thẳng đi qua tâm.",
+   "variant": false
+  },
+  {
+   "code": "7jmnk6",
+   "anchor": "7jmnk6-010-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố và khả năng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một thùng kín đựng 7 quả bóng đỏ, 12 quả bóng màu xanh, 18 quả bóng màu vàng, 15 quả bóng màu trắng có cùng kích thước. Nam lấy ngẫu nhiên một quả bóng trong thùng. Hỏi khả năng Nam lấy được quả bóng màu nào lớn nhất?",
+   "options": [
+    "Đỏ",
+    "Xanh",
+    "Vàng",
+    "Trắng"
+   ],
+   "answer": "C",
+   "solution": "Số lượng quả bóng màu vàng là nhiều nhất ($18$ quả) nên khả năng Nam lấy được quả bóng màu vàng là lớn nhất.",
+   "variant": false
+  },
+  {
+   "code": "a2pdzg",
+   "anchor": "a2pdzg-009-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Tập hợp các số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào trong các khẳng định sau là đúng?",
+   "options": [
+    "Số 0 không phải là số hữu tỉ.",
+    "Số 0 là số hữu tỉ nhưng không phải là số hữu tỉ dương cũng không phải là số hữu tỉ âm.",
+    "Số 0 là số hữu tỉ âm.",
+    "Số 0 là số hữu tỉ dương."
+   ],
+   "answer": "B",
+   "solution": "Số 0 là số hữu tỉ nhưng không phải là số hữu tỉ dương cũng không phải là số hữu tỉ âm.",
+   "variant": false
+  },
+  {
+   "code": "a2pdzg",
+   "anchor": "a2pdzg-009-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Thu thập và phân loại dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dãy dữ liệu sau, dãy dữ liệu nào dựa trên tiêu chí định lượng?",
+   "options": [
+    "Các dụng cụ học tập: bút, thước, cục tẩy, ...",
+    "Các loại sách yêu thích: khoa học, lịch sử, thiên nhiên, ...",
+    "Các nước tham gia dự thi đấu WorldCup.",
+    "Chiều cao (tính theo cm) của các bạn học sinh lớp 7A: 154, 165, 160, 152, ..."
+   ],
+   "answer": "D",
+   "solution": "Dữ liệu dựa trên tiêu chí định lượng là dãy số liệu biểu diễn chiều cao: 154, 165, 160, 152, ...",
+   "variant": false
+  },
+  {
+   "code": "aaqkje",
+   "anchor": "aaqkje-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/monomials",
+   "skill": "Đơn thức đồng dạng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm cặp đơn thức đồng dạng trong các cặp đơn thức sau?",
+   "options": [
+    "$6x^3y^2$ và $6y^3x^2$",
+    "$x^3y$ và $3xy^3$",
+    "$-5x^2yz$ và $-5xy^2z$",
+    "$2x^2y$ và $-yx^2$"
+   ],
+   "answer": "D",
+   "solution": "Hai đơn thức đồng dạng là hai đơn thức có hệ số khác 0 và có cùng phần biến. Ở phương án D, $2x^2y$ và $-yx^2 = -x^2y$ có cùng phần biến là $x^2y$.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/points-and-lines",
+   "skill": "Ba điểm thẳng hàng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn khẳng định đúng trong các khẳng định sau:",
+   "options": [
+    "Nếu ba điểm cùng thuộc một đường thẳng thì ba điểm đó không thẳng hàng.",
+    "Nếu ba điểm không cùng thuộc một đường thẳng thì ba điểm đó thẳng hàng.",
+    "Nếu ba điểm cùng thuộc một đường thẳng thì ba điểm đó thẳng hàng.",
+    "Cả ba đáp án trên đều sai."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa, nếu ba điểm cùng thuộc một đường thẳng thì ba điểm đó thẳng hàng.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/line-segments",
+   "skill": "Đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phát biểu sau, phát biểu nào đúng nhất về đoạn thẳng $AB$?",
+   "options": [
+    "Đoạn thẳng $AB$ là đường thẳng đi qua hai điểm $A$ và $B$.",
+    "Đoạn thẳng $AB$ gồm tất cả các điểm nằm giữa hai điểm $A$ và $B$.",
+    "Đoạn thẳng $AB$ gồm hai điểm $A, B$ và tất cả các điểm nằm giữa $A$ và $B$.",
+    "Đoạn thẳng $AB$ chỉ có hai điểm $A$ và $B$."
+   ],
+   "answer": "C",
+   "solution": "Đoạn thẳng $AB$ là hình gồm điểm $A$, điểm $B$ và tất cả các điểm nằm giữa hai điểm $A$ và $B$.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/points-and-lines",
+   "skill": "Điểm nằm giữa hai điểm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $G$ là một điểm thuộc đoạn thẳng $HK$ ($G$ không trùng với $H$ và $K$). Hỏi trong ba điểm $G, H, K$, điểm nào nằm giữa hai điểm còn lại?",
+   "options": [
+    "Điểm $G$",
+    "Điểm $H$",
+    "Điểm $K$",
+    "Không có điểm nào nằm giữa hai điểm còn lại."
+   ],
+   "answer": "A",
+   "solution": "Vì điểm $G$ thuộc đoạn thẳng $HK$ và $G$ không trùng với $H, K$ nên điểm $G$ nằm giữa hai điểm $H$ và $K$.",
+   "variant": false
+  },
+  {
+   "code": "bfjzwp",
+   "anchor": "bfjzwp-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào dưới đây không phải là phân số có tử và mẫu là số nguyên?",
+   "options": [
+    "$\\dfrac{8}{15}$",
+    "$\\dfrac{18}{-105}$",
+    "$\\dfrac{0,8}{25}$",
+    "$\\dfrac{0}{25}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Số $\\dfrac{0,8}{25}$ có tử số là $0,8$ không phải là số nguyên nên không là phân số.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/vector-basics",
+   "skill": "Các khái niệm mở đầu về vectơ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mệnh đề nào dưới đây đúng?",
+   "options": [
+    "Vectơ là một đoạn thẳng có hướng.",
+    "Vectơ là một đường thẳng có hướng.",
+    "Vectơ là một đoạn thẳng.",
+    "Vectơ là một đường thẳng."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa SGK, vectơ là một đoạn thẳng có hướng.",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Trắc nghiệm lí thuyết số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây là đúng?",
+   "options": [
+    "Tập hợp các số hữu tỉ không có số 0",
+    "Tập hợp các số hữu tỉ là tập hợp gồm các số hữu tỉ âm và các số hữu tỉ dương.",
+    "Tập hợp các số hữu tỉ là tập hợp gồm các số hữu tỉ âm, số 0 và số hữu tỉ dương",
+    "Tập hợp các số hữu tỉ kí hiệu là $\\mathbb{Q}$ trong đó $\\mathbb{Q} = \\left\\{ -\\dfrac{1}{2}; 0; \\dfrac{1}{2}; \\dfrac{1}{3}; \\dfrac{1}{4}; \\dfrac{1}{5}; \\dfrac{1}{6} \\right\\}$."
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số hữu tỉ bao gồm các số hữu tỉ âm, số 0 và số hữu tỉ dương. Do đó khẳng định C là đúng.",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân vô hạn tuần hoàn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu diễn thập phân của số $\\dfrac{5}{111}$ ta được kết quả",
+   "options": [
+    "Một số thập phân hữu hạn",
+    "Không biểu diễn được thành số thập phân",
+    "Một số thập phân vô hạn tuần hoàn",
+    "Số thập phân lớn hơn 1"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{5}{111} = 0{,}045045... = 0{,}(045)$ là một số thập phân vô hạn tuần hoàn.",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Tính chất hình lăng trụ đứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phát biểu nào sau đây là đúng?",
+   "options": [
+    "Các mặt đáy của hình lăng trụ đứng là các hình tam giác.",
+    "Các mặt đáy của hình lăng trụ đứng là các hình chữ nhật.",
+    "Các mặt bên của hình lăng trụ đứng là các hình chữ nhật.",
+    "Các mặt bên của hình lăng trụ đứng là các hình thang cân."
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất của hình lăng trụ đứng, các mặt bên của lăng trụ đứng luôn là các hình chữ nhật.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/frequency-tables-charts",
+   "skill": "Chọn biểu đồ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Để thấy rõ tần số về số học sinh yêu thích mỗi loại nhạc, lựa chọn loại biểu đồ nào dưới đây để biểu diễn số liệu là phù hợp nhất?",
+   "options": [
+    "Biểu đồ cột.",
+    "Biểu đồ đoạn thẳng.",
+    "Biểu đồ cột kép.",
+    "Biểu đồ tranh."
+   ],
+   "answer": "A",
+   "solution": "Biểu đồ cột là loại biểu đồ phù hợp nhất để so sánh tần số của các nhóm dữ liệu định tính.",
+   "variant": false
+  },
+  {
+   "code": "dvqva7",
+   "anchor": "dvqva7-011-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/rectangles",
+   "skill": "Dấu hiệu nhận biết hình chữ nhật",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình bình hành là hình chữ nhật khi",
+   "options": [
+    "có hai đường chéo bằng nhau.",
+    "có hai cạnh kề bằng nhau.",
+    "có hai đường chéo cắt nhau tại trung điểm mỗi đường.",
+    "có hai cạnh đối bằng nhau."
+   ],
+   "answer": "A",
+   "solution": "Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật.",
+   "variant": false
+  },
+  {
+   "code": "dzetc3",
+   "anchor": "dzetc3-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Phép nhân đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép nhân $2x^3 \\cdot 3x^2y^2z$ là:",
+   "options": [
+    "$5x^3y^4z$",
+    "$6x^3y^2z$",
+    "$5x^3y^2z$",
+    "$6x^5y^2z$"
+   ],
+   "answer": "D",
+   "solution": "Nhân các hệ số và cộng số mũ của $x$, ta được $2x^3\\cdot 3x^2y^2z=6x^{3+2}y^2z=6x^5y^2z$.",
+   "variant": false
+  },
+  {
+   "code": "e2op2f",
+   "anchor": "e2op2f-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Trắc nghiệm thống kê",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một số con vật sống trên cạn: gà, cá, lợn, thỏ. Trong các dữ liệu trên, dữ liệu chưa hợp lí là",
+   "options": [
+    "Gà",
+    "Cá",
+    "Lợn",
+    "Thỏ"
+   ],
+   "answer": "B",
+   "solution": "Ta có gà, lợn, thỏ là các con vật sống trên cạn, còn cá là con vật sống dưới nước. Do đó dữ liệu \"Cá\" chưa hợp lí trong tập hợp các con vật sống trên cạn.",
+   "variant": false
+  },
+  {
+   "code": "e2op2f",
+   "anchor": "e2op2f-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Trắc nghiệm thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các dữ liệu sau dữ liệu nào là dữ liệu định lượng?",
+   "options": [
+    "Chiều cao của các bạn học sinh lớp 8A",
+    "Môn thể thao yêu thích của một số bạn học sinh lớp 8A",
+    "Các loại cây ăn quả thường trồng vào mùa xuân",
+    "Xếp loại rèn luyện của các bạn học sinh lớp 8A"
+   ],
+   "answer": "A",
+   "solution": "Dữ liệu định lượng là dữ liệu biểu thị bằng số thực. Do đó chiều cao của các bạn học sinh lớp 8A là dữ liệu định lượng.",
+   "variant": false
+  },
+  {
+   "code": "e2op2f",
+   "anchor": "e2op2f-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Trắc nghiệm thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giáo viên yêu cầu học sinh lớp 8A thu thập sản lượng lúa gạo xuất khẩu của Việt Nam từ năm 2020 đến năm 2023. Hãy chọn phương pháp thu thập dữ liệu hợp lí nhất.",
+   "options": [
+    "Lập phiếu khảo sát",
+    "Quan sát",
+    "Phỏng vấn",
+    "Thu thập từ nguồn có sẵn trên mạng"
+   ],
+   "answer": "D",
+   "solution": "Để thu thập sản lượng lúa gạo xuất khẩu của Việt Nam trong nhiều năm qua, phương pháp thu thập từ nguồn có sẵn trên mạng (các trang thông tin chính thống) là hợp lí và nhanh chóng nhất.",
+   "variant": false
+  },
+  {
+   "code": "e3uyaz",
+   "anchor": "e3uyaz-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm từ thích hợp điền vào chỗ trống trong phát biểu sau: Trong biểu thức đại số, những chữ đại diện cho một số tùy ý được gọi là: ...",
+   "options": [
+    "biến số",
+    "hằng số",
+    "số đã cho",
+    "biểu thức số"
+   ],
+   "answer": "A",
+   "solution": "Theo SGK, những chữ đại diện cho một số tùy ý được gọi là biến số.\nVậy chọn A.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/real-exponents",
+   "skill": "Rút gọn biểu thức luỹ thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a$ là số thực dương khác 1. Khi đó $\\sqrt[5]{a^{\\frac{1}{3}}}$ bằng",
+   "options": [
+    "$a^{15}$",
+    "$\\sqrt[3]{a^5}$",
+    "$a^{\\frac{1}{15}}$",
+    "$a^{\\frac{8}{3}}$"
+   ],
+   "answer": "C",
+   "solution": "Theo quy tắc lũy thừa, $\\sqrt[5]{a^{\\frac{1}{3}}}=(a^{\\frac{1}{3}})^{\\frac{1}{5}}=a^{\\frac{1}{15}}$.",
+   "variant": false
+  },
+  {
+   "code": "etwb4l",
+   "anchor": "etwb4l-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g12/grouped-variance-sd",
+   "skill": "Phương sai, độ lệch chuẩn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào sai?",
+   "options": [
+    "Phương sai luôn luôn là số không âm.",
+    "Phương sai là bình phương của độ lệch chuẩn.",
+    "Phương sai càng lớn thì độ phân tán của các giá trị quanh số trung bình càng lớn.",
+    "Phương sai luôn luôn lớn hơn độ lệch chuẩn."
+   ],
+   "answer": "D",
+   "solution": "Phương sai $s^2$ và độ lệch chuẩn $s$. Không phải lúc nào $s^2 > s$ (ví dụ nếu $0<s<1$ thì $s^2 < s$).",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/vector-basics",
+   "skill": "Khái niệm vectơ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Theo định nghĩa, hai vectơ có cùng độ dài và ngược hướng được gọi là gì?",
+   "options": [
+    "Hai vectơ bằng nhau.",
+    "Hai vectơ cùng hướng.",
+    "Hai vectơ vuông góc.",
+    "Hai vectơ đối nhau."
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa, hai vectơ đối nhau là hai vectơ có cùng độ dài và ngược hướng.",
+   "variant": false
+  },
+  {
+   "code": "fiau4r",
+   "anchor": "fiau4r-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Biến cố giao",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai biến cố $A$ và $B$. Biến cố “Cả $A$ và $B$ cùng xảy ra” được gọi là",
+   "options": [
+    "Biến cố giao của A và B",
+    "Biến cố đối của A",
+    "Biến cố đối của B",
+    "Biến cố xung khắc của A và B"
+   ],
+   "answer": "A",
+   "solution": "Biến cố \"Cả A và B cùng xảy ra\" là biến cố giao của A và B, kí hiệu là $A \\cap B$.",
+   "variant": false
   }
  ]
 }
