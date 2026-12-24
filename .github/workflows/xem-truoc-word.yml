@@ -79,7 +79,7 @@ jobs:
         run: |
           npm ci --prefix api --no-audit --no-fund
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer python3-uno python3-fonttools \
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer libreoffice-math python3-uno python3-fonttools \
             poppler-utils fonts-liberation fonts-dejavu-core fonts-dejavu-extra fonts-crosextra-carlito \
             fonts-crosextra-caladea fonts-texgyre >/dev/null
           /usr/bin/python3 tools/xem-truoc/fonts.py ~/.fonts/lm-xem-truoc
