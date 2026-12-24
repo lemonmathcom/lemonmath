@@ -13,7 +13,7 @@ minutes: 25
 
 Giả sử hai bạn muốn biết chiều rộng $AB$ của một cái ao mà không thể bơi hay đi qua. Họ chọn một điểm $O$ trên bờ, đo được $OA=60$ m và $OB=80$ m. Trên $OA$ họ lấy điểm $A'$ với $OA'=15$ m, trên $OB$ lấy điểm $B'$ với $OB'=20$ m rồi đo được $A'B'=12$ m (đoạn này không bị ao chắn).
 
-Từ ba số đo trên, họ có tính được $AB$ không? Hai tam giác $OA'B'$ và $OAB$ có chung góc $O$ và hai cặp cạnh có vẻ tỉ lệ. Liệu như thế đã đủ để kết luận chúng đồng dạng mà không cần đo cả sáu yếu tố? Bài này cho bạn ba "đường tắt" như vậy.
+Muốn tìm $AB$, bạn thử so sánh hai tam giác $OA'B'$ và $OAB$. Chúng có chung góc $O$. Bạn thử lấy độ dài mỗi cạnh kề góc ấy của tam giác nhỏ chia cho độ dài cạnh tương ứng của tam giác lớn. Hai thương có bằng nhau không?
 
 ## Cùng khám phá
 
@@ -58,7 +58,7 @@ $$\frac{A'B'}{AB}=\frac{A'C'}{AC}\ \text{và}\ \widehat{A'}=\widehat A\ \Rightar
 **Vì sao?** Giả sử $k=\dfrac{A'B'}{AB}<1$. Trên $AB$ lấy $M$ với $AM=A'B'$, kẻ $MN\parallel BC$ ($N\in AC$). Khi đó $\triangle AMN\sim\triangle ABC$ với tỉ số $k$ nên $AN=k\cdot AC=A'C'$. Hai tam giác $AMN$ và $A'B'C'$ có $AM=A'B'$, $\widehat A=\widehat{A'}$, $AN=A'C'$ nên bằng nhau (c.g.c). Do đó $\triangle A'B'C'\sim\triangle ABC$.
 
 :::example Dùng trường hợp c.g.c
-Cho $\triangle ABC$ có $AB=6$, $AC=9$, $\widehat A=50^\circ$ và $\triangle MNP$ có $MN=4$, $MP=6$, $\widehat M=50^\circ$. Chứng minh hai tam giác đồng dạng. Nếu $BC=12$, tính $NP$.
+Cho $\triangle ABC$ có $AB=6$, $AC=9$ và $\triangle MNP$ có $MN=4$, $MP=6$, $\widehat M=\widehat A$. Chứng minh hai tam giác đồng dạng. Nếu $BC=12$, tính $NP$.
 
 **Lời giải.** Ta có $\dfrac{MN}{AB}=\dfrac46=\dfrac23$ và $\dfrac{MP}{AC}=\dfrac69=\dfrac23$. Hai tỉ số bằng nhau, và $\widehat M=\widehat A$ là góc xen giữa hai cặp cạnh đó. Theo trường hợp c.g.c, $\triangle MNP\sim\triangle ABC$ với tỉ số $\dfrac23$.
 
@@ -159,11 +159,11 @@ Vậy ao rộng $48$ m.
 - Tam giác vuông: một cặp góc nhọn bằng nhau, hoặc hai cặp cạnh góc vuông tỉ lệ $\Rightarrow$ đồng dạng.
 - Luôn viết đúng thứ tự đỉnh tương ứng; từ đồng dạng suy ra các cặp góc bằng nhau và các tỉ số cạnh.
 
-Ba trường hợp đồng dạng cạnh – cạnh – cạnh, cạnh – góc – cạnh và góc – góc giúp bạn khẳng định hai tam giác đồng dạng mà không cần kiểm tra hết mọi yếu tố. Với trường hợp cạnh – góc – cạnh, góc phải nằm xen giữa hai cặp cạnh tỉ lệ.
+Khi so sánh hai tam giác, bạn hãy đánh dấu các cạnh và góc tương ứng. Nếu biết ba cặp cạnh tỉ lệ, bạn dùng c.c.c. Nếu biết hai cặp góc bằng nhau, bạn dùng g.g. Với c.g.c, hãy kiểm tra xem hai góc bằng nhau có nằm giữa hai cặp cạnh tỉ lệ không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cạnh dài nhất của tam giác có độ dài bao nhiêu?
+**Gợi ý cho bài đầu.** Bạn thử xếp các cạnh của mỗi tam giác từ ngắn đến dài rồi ghép từng cặp theo thứ tự ấy. Ba tỉ số có bằng nhau không?
 
 :::exercise
 Cho $\triangle ABC$ có các cạnh $5$, $12$, $13$ và $\triangle DEF$ có các cạnh $10$, $24$, $26$. Hai tam giác có đồng dạng không? Nêu tỉ số.
@@ -212,7 +212,7 @@ Vậy hai tam giác đó không đồng dạng.
 :::
 
 :::exercise
-Cho $\triangle ABC$ có $AB=4$, $AC=6$, $\widehat A=60^\circ$ và $\triangle A'B'C'$ có $A'B'=6$, $A'C'=9$, $\widehat{A'}=60^\circ$. Chứng minh hai tam giác đồng dạng. Nếu $BC=5$, tính $B'C'$.
+Cho $\triangle ABC$ có $AB=4$, $AC=6$ và $\triangle A'B'C'$ có $A'B'=6$, $A'C'=9$, $\widehat{A'}=\widehat A$. Chứng minh hai tam giác đồng dạng. Nếu $BC=5$, tính $B'C'$.
 
 ::hint
 **Kiến thức:** trường hợp c.g.c.
@@ -225,7 +225,7 @@ Cho $\triangle ABC$ có $AB=4$, $AC=6$, $\widehat A=60^\circ$ và $\triangle A'B
 Chứng minh hai tam giác đồng dạng. Xét $\triangle A'B'C'$ và $\triangle ABC$, ta có
 $$\frac{A'B'}{AB}=\frac64=\frac32,\qquad\frac{A'C'}{AC}=\frac96=\frac32.$$
 
-Suy ra $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac32$. Hơn nữa, góc xen giữa hai cặp cạnh này bằng nhau: $\widehat{A'}=\widehat A=60^\circ$.
+Suy ra $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac32$. Hơn nữa, góc xen giữa hai cặp cạnh này bằng nhau: $\widehat{A'}=\widehat A$.
 
 Theo trường hợp đồng dạng cạnh - góc - cạnh (c.g.c), $\triangle A'B'C'\sim\triangle ABC$ với tỉ số đồng dạng $\dfrac32$.
 
@@ -463,13 +463,13 @@ D. $5$.
 $AB^2=AD\cdot AC$ nên $AC=\dfrac{100}{5}=20$. C là $DC$, B và D không thoả hệ thức.
 
 ::tf TH TH TH VD
-Cho $\triangle ABC$ có $AB=6$, $AC=9$, $\widehat A=50^\circ$ và $\triangle MNP$ có $MN=4$, $MP=6$, $\widehat M=50^\circ$. Xét tính đúng sai của các mệnh đề sau:
+Cho $\triangle ABC$ có $AB=6$, $AC=9$ và $\triangle MNP$ có $MN=4$, $MP=6$, $\widehat M=\widehat A$. Xét tính đúng sai của các mệnh đề sau:
 a) $\triangle MNP\sim\triangle ABC$ theo trường hợp c.g.c.
 b) Tỉ số đồng dạng của $\triangle MNP$ so với $\triangle ABC$ bằng $\dfrac32$.
 c) $\widehat N=\widehat C$.
 d) Nếu $BC=12$ thì $NP=8$.
 ::key Đ S S Đ
-a) Đúng: $\dfrac46=\dfrac69=\dfrac23$ và góc xen giữa bằng nhau. b) Sai: tỉ số là $\dfrac23$. c) Sai: $\widehat N=\widehat B$. d) Đúng: $NP=\dfrac23\cdot12=8$.
+a) Đúng: $\dfrac46=\dfrac69=\dfrac23$ và góc xen giữa bằng nhau. b) Sai: tỉ số là $\dfrac23$. c) Sai: $\widehat N=\widehat B$ và $\widehat B\ne\widehat C$ vì $AC\ne AB$. d) Đúng: $NP=\dfrac23\cdot12=8$.
 
 ::sa VD
 Cho $\triangle ABC$ có $AB=6$, $AC=9$, $BC=12$ và $\triangle MNP$ có $MN=4$, $MP=6$, $\widehat M=\widehat A$. Tính $NP$.

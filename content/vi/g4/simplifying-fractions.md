@@ -5,7 +5,7 @@ minutes: 25
 ---
 
 :::goals
-- Biết tính chất cơ bản của phân số: nhân hoặc chia cả tử số và mẫu số với cùng một số thì được phân số bằng phân số đã cho.
+- Biết tính chất cơ bản của phân số: nhân cả tử số và mẫu số với cùng một số tự nhiên khác không hoặc chia cả hai cho cùng một số tự nhiên khác không (nếu cả hai đều chia hết cho số đó) thì được phân số bằng phân số đã cho.
 - Rút gọn phân số đến phân số tối giản và nhận biết phân số tối giản.
 - Quy đồng mẫu số hai phân số, kể cả khi mẫu số này chia hết cho mẫu số kia.
 - Giải bài toán có lời văn bằng cách rút gọn hoặc quy đồng mẫu số.
@@ -13,7 +13,7 @@ minutes: 25
 
 Mẹ cắt một chiếc bánh thành $12$ phần bằng nhau. An ăn $3$ phần, tức là $\dfrac{3}{12}$ chiếc bánh. Bình ăn $\dfrac{1}{4}$ chiếc bánh.
 
-Hai bạn ăn bằng nhau hay bạn nào ăn nhiều hơn? Hai phân số có tử số và mẫu số khác nhau nên khó nhìn ra ngay. Bài này dạy em hai kĩ thuật để so sánh và làm việc với các phân số như vậy: **rút gọn** và **quy đồng mẫu số**.
+An và Bình có ăn nhiều bánh như nhau không? Em thử gộp từng nhóm ba miếng nhỏ lại xem. Đó là cách ta hình dung việc **rút gọn** phân số. Nếu muốn chia phần bánh của hai bạn thành những miếng nhỏ bằng nhau để so sánh, em có thể **quy đồng mẫu số**.
 
 ## Rút gọn phân số
 
@@ -124,7 +124,7 @@ Quy đồng mẫu số hai phân số $\dfrac{3}{4}$ và $\dfrac{5}{6}$.
 
 **Lời giải.** Theo cách ở trên, mẫu số chung là $4\times6=24$:
 $$\dfrac{3}{4}=\dfrac{3\times6}{4\times6}=\dfrac{18}{24},\qquad \dfrac{5}{6}=\dfrac{5\times4}{6\times4}=\dfrac{20}{24}.$$
-Nhưng cả $4$ và $6$ đều chia hết cho $12$, nên ta cũng lấy được mẫu số chung nhỏ hơn là $12$:
+Số $12$ chia hết cho cả $4$ và $6$. Vì thế, ta có thể chọn $12$ làm mẫu số chung nhỏ hơn.
 $$\dfrac{3}{4}=\dfrac{3\times3}{4\times3}=\dfrac{9}{12},\qquad \dfrac{5}{6}=\dfrac{5\times2}{6\times2}=\dfrac{10}{12}.$$
 Vậy ta có thể quy đồng thành $\dfrac{9}{12}$ và $\dfrac{10}{12}$; các số nhỏ hơn thì tính dễ hơn.
 :::
@@ -189,11 +189,11 @@ Vậy lúc đầu Minh đã ghép $\dfrac{3}{4}$ bức tranh, sau đó là $\dfr
 - Nếu mẫu số này chia hết cho mẫu số kia, chỉ cần đổi một phân số.
 - Hai phân số bằng nhau khi rút gọn hoặc quy đồng chúng cho kết quả giống nhau.
 
-Rút gọn làm phân số gọn hơn, còn quy đồng giúp các phân số có chung mẫu. Hai kĩ năng này em sẽ dùng mãi về sau.
+Khi rút gọn, em gộp các miếng nhỏ thành những phần lớn hơn. Khi quy đồng, em chia các phần bánh theo cùng một cách. Dù viết phân số thế nào, lượng bánh của mỗi bạn vẫn thế.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tử và mẫu cùng chia hết cho số nào lớn hơn một?
+**Gợi ý cho bài đầu.** Em nhìn chữ số tận cùng của tử số và mẫu số nhé. Cả hai số cùng chia hết cho số nào lớn hơn một?
 
 :::exercise
 Rút gọn phân số $\dfrac{10}{25}$.

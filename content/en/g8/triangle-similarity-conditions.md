@@ -13,7 +13,7 @@ minutes: 25
 
 Suppose two friends want to find the width $AB$ of a pond that they cannot swim across or walk through. They choose a point $O$ on the shore and measure $OA=60$ m and $OB=80$ m. On $OA$ they mark a point $A'$ with $OA'=15$ m, on $OB$ a point $B'$ with $OB'=20$ m, and measure $A'B'=12$ m (this segment is not blocked by the pond).
 
-From these measurements, can they find $AB$? The triangles $OA'B'$ and $OAB$ share the angle $O$ and two pairs of sides seem to be proportional. Is that already enough to conclude that they are similar, without measuring all six elements? This lesson gives you three such "shortcuts".
+To find $AB$, compare triangles $OA'B'$ and $OAB$. They share angle $O$. For each side meeting at that angle in the smaller triangle, divide its length by the length of the matching side in the larger triangle. Do you get the same ratio both times?
 
 ## Let's explore
 
@@ -58,7 +58,7 @@ $$\frac{A'B'}{AB}=\frac{A'C'}{AC}\ \text{and}\ \angle A'=\angle A\ \Rightarrow\ 
 **Why?** Suppose $k=\dfrac{A'B'}{AB}<1$. On $AB$ mark $M$ with $AM=A'B'$ and draw $MN\parallel BC$ ($N\in AC$). Then $\triangle AMN\sim\triangle ABC$ with ratio $k$, so $AN=k\cdot AC=A'C'$. Triangles $AMN$ and $A'B'C'$ have $AM=A'B'$, $\angle A=\angle A'$, $AN=A'C'$, so they are congruent (SAS). Hence $\triangle A'B'C'\sim\triangle ABC$.
 
 :::example Using SAS
-In $\triangle ABC$, $AB=6$, $AC=9$, $\angle A=50^\circ$; in $\triangle MNP$, $MN=4$, $MP=6$, $\angle M=50^\circ$. Prove that the triangles are similar. If $BC=12$, find $NP$.
+In $\triangle ABC$, $AB=6$, $AC=9$; in $\triangle MNP$, $MN=4$, $MP=6$, $\angle M=\angle A$. Prove that the triangles are similar. If $BC=12$, find $NP$.
 
 **Solution.** We have $\dfrac{MN}{AB}=\dfrac46=\dfrac23$ and $\dfrac{MP}{AC}=\dfrac69=\dfrac23$. The two ratios are equal, and $\angle M=\angle A$ is the angle included between these pairs of sides. By SAS, $\triangle MNP\sim\triangle ABC$ with scale factor $\dfrac23$.
 
@@ -159,11 +159,11 @@ So the pond is $48$ m wide.
 - Right-angled triangles: one pair of equal acute angles, or two pairs of proportional legs $\Rightarrow$ similar.
 - Always write the corresponding vertices in the right order; from similarity we get equal angles and ratios of sides.
 
-The three similarity conditions let you show two triangles are similar without checking every part. In the side-angle-side case, the angle must lie between the two pairs of proportional sides.
+Mark the matching sides and angles first. Three pairs of proportional sides give you SSS, and two pairs of equal angles give you AA. For SAS, check that each equal angle lies between the two sides you used in the ratios.
 
 ## Practice
 
-**A question to start with.** How long is the longest side of the triangle?
+**A question to start with.** List the sides of each triangle from shortest to longest. Pair them in that order. Are all three ratios equal?
 
 :::exercise
 Triangle $ABC$ has sides $5$, $12$, $13$ and triangle $DEF$ has sides $10$, $24$, $26$. Are the triangles similar? State the scale factor.
@@ -212,7 +212,7 @@ So the two triangles are not similar.
 :::
 
 :::exercise
-Triangle $ABC$ has $AB=4$, $AC=6$, $\angle A=60^\circ$ and triangle $A'B'C'$ has $A'B'=6$, $A'C'=9$, $\angle A'=60^\circ$. Prove that the triangles are similar. If $BC=5$, find $B'C'$.
+Triangle $ABC$ has $AB=4$, $AC=6$ and triangle $A'B'C'$ has $A'B'=6$, $A'C'=9$, $\angle A'=\angle A$. Prove that the triangles are similar. If $BC=5$, find $B'C'$.
 
 ::hint
 **What you need:** the SAS condition.
@@ -225,7 +225,7 @@ Triangle $ABC$ has $AB=4$, $AC=6$, $\angle A=60^\circ$ and triangle $A'B'C'$ has
 First we prove that the triangles are similar. In $\triangle A'B'C'$ and $\triangle ABC$, we have
 $$\frac{A'B'}{AB}=\frac64=\frac32,\qquad\frac{A'C'}{AC}=\frac96=\frac32.$$
 
-Hence $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac32$. Moreover, the angles included between these pairs of sides are equal: $\angle A'=\angle A=60^\circ$.
+Hence $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac32$. Moreover, the angles included between these pairs of sides are equal: $\angle A'=\angle A$.
 
 By the side - angle - side condition (SAS), $\triangle A'B'C'\sim\triangle ABC$ with scale factor $\dfrac32$.
 
@@ -463,13 +463,13 @@ D. $5$.
 $AB^2=AD\cdot AC$, so $AC=\dfrac{100}{5}=20$. C is $DC$; B and D do not satisfy the relation.
 
 ::tf TH TH TH VD
-In $\triangle ABC$, $AB=6$, $AC=9$, $\angle A=50^\circ$; in $\triangle MNP$, $MN=4$, $MP=6$, $\angle M=50^\circ$. Decide whether each statement is true or false.
+In $\triangle ABC$, $AB=6$, $AC=9$; in $\triangle MNP$, $MN=4$, $MP=6$, $\angle M=\angle A$. Decide whether each statement is true or false.
 a) $\triangle MNP\sim\triangle ABC$ by the SAS condition.
 b) The scale factor of $\triangle MNP$ to $\triangle ABC$ is $\dfrac32$.
 c) $\angle N=\angle C$.
 d) If $BC=12$ then $NP=8$.
 ::key T F F T
-a) True: $\dfrac46=\dfrac69=\dfrac23$ and the included angles are equal. b) False: the scale factor is $\dfrac23$. c) False: $\angle N=\angle B$. d) True: $NP=\dfrac23\cdot12=8$.
+a) True: $\dfrac46=\dfrac69=\dfrac23$ and the included angles are equal. b) False: the scale factor is $\dfrac23$. c) False: $\angle N=\angle B$ and $\angle B\ne\angle C$ because $AC\ne AB$. d) True: $NP=\dfrac23\cdot12=8$.
 
 ::sa VD
 In $\triangle ABC$, $AB=6$, $AC=9$, $BC=12$; in $\triangle MNP$, $MN=4$, $MP=6$, $\angle M=\angle A$. Find $NP$.

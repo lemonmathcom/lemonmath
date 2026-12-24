@@ -5,7 +5,7 @@ minutes: 25
 ---
 
 :::goals
-- Know the basic property of fractions: multiplying or dividing the numerator and denominator by the same number gives an equivalent fraction.
+- Know the basic property of fractions: multiplying or dividing the numerator and denominator by the same positive whole number gives an equivalent fraction.
 - Simplify a fraction to its simplest form and recognise a fraction in its simplest form.
 - Write two fractions over a common denominator, including when one denominator divides by the other.
 - Solve word problems by simplifying or by using a common denominator.
@@ -13,7 +13,7 @@ minutes: 25
 
 Mum cuts a cake into $12$ equal pieces. An eats $3$ pieces, which is $\dfrac{3}{12}$ of the cake. Binh eats $\dfrac{1}{4}$ of the cake.
 
-Did they eat the same amount, or did one of them eat more? The two fractions have different numerators and denominators, so it is hard to see at once. This lesson teaches two techniques for comparing and working with fractions like these: **simplifying** and **writing over a common denominator**.
+Did An and Binh eat the same amount? Try grouping the small pieces in threes. That gives you a picture of **simplifying** a fraction. To compare the shares in pieces of the same size, try **writing both fractions over a common denominator**.
 
 ## Simplifying fractions
 
@@ -124,7 +124,7 @@ Write the fractions $\dfrac{3}{4}$ and $\dfrac{5}{6}$ over a common denominator.
 
 **Solution.** By the method above, the common denominator is $4\times6=24$:
 $$\dfrac{3}{4}=\dfrac{3\times6}{4\times6}=\dfrac{18}{24},\qquad \dfrac{5}{6}=\dfrac{5\times4}{6\times4}=\dfrac{20}{24}.$$
-But $12$ is divisible by both $4$ and $6$, so we can also use the smaller common denominator $12$:
+Try dividing $12$ by $4$ and then by $6$. Both divisions leave no remainder, so we can use $12$ as a smaller common denominator.
 $$\dfrac{3}{4}=\dfrac{3\times3}{4\times3}=\dfrac{9}{12},\qquad \dfrac{5}{6}=\dfrac{5\times2}{6\times2}=\dfrac{10}{12}.$$
 So we can write them as $\dfrac{9}{12}$ and $\dfrac{10}{12}$; smaller numbers are easier to work with.
 :::
@@ -189,11 +189,11 @@ So Minh has done $\dfrac{3}{4}$ of the picture at first, and then $\dfrac{5}{6}$
 - If one denominator is divisible by the other, only one fraction needs changing.
 - Two fractions are equal when simplifying or using a common denominator gives the same result.
 
-Simplifying makes a fraction neater, and finding a common denominator lets fractions share the same bottom. You will use both skills for years to come.
+When you simplify, you group smaller pieces into larger ones. When you find a common denominator, you measure both shares in pieces of the same size. Either way, the amount of cake stays the same.
 
 ## Practice
 
-**A question to start with.** Which number greater than one divides both numerator and denominator?
+**A question to start with.** Look at the last digit of the numerator and the last digit of the denominator. What number greater than one divides both?
 
 :::exercise
 Simplify the fraction $\dfrac{10}{25}$.
