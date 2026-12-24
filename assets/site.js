@@ -1039,7 +1039,20 @@
     }
     submit.hidden = false;
     if (keys) keys.hidden = true;
-    var num = function (s) { s = String(s).replace(/\s/g, '').replace(',', '.'); return s === '' ? NaN : Number(s); };
+    var num = function (s) {
+      s = String(s).replace(/\s/g, '').replace(/[−–]/g, '-').replace(',', '.');
+      var f = /^(-?\d*\.?\d+)\/(\d*\.?\d+)$/.exec(s);
+      return s === '' ? NaN : f ? Number(f[1]) / Number(f[2]) : Number(s);
+    };
+    // A key may list several spellings, "5/3 | 1.667" (tools/render.js SA_KEY). A decimal typed for a fraction that never
+    // ends counts when it is cut off or rounded after at least three places, as in the real tests.
+    var same = function (typed, key) {
+      var v = num(typed), d = (/[.,](\d+)$/.exec(String(typed).trim()) || ['', ''])[1].length;
+      return !isNaN(v) && String(key).split('|').some(function (k) {
+        var w = num(k);
+        return Math.abs(v - w) < 1e-9 || (k.indexOf('/') > 0 && d >= 3 && Math.abs(v - w) < Math.pow(10, -d));
+      });
+    };
     var fmt = function (x) { var t = (Math.round(x * 100) / 100).toString(); return isVi ? t.replace('.', ',') : t; };
     submit.addEventListener('click', function () {
       var got = 0, max = 0, plain = qz.hasAttribute('data-count');
@@ -1067,8 +1080,7 @@
           st.tf.max += 1; st.tf.pts += pts;
         } else {
           max += 0.5;
-          var v = num($('input', it).value), w = num(key);
-          ok = !isNaN(v) && Math.abs(v - w) < 1e-9; pts = ok ? 0.5 : 0; empty = $('input', it).value.trim() === '';
+          ok = same($('input', it).value, key); pts = ok ? 0.5 : 0; empty = $('input', it).value.trim() === '';
           st.sa.n++; if (ok) st.sa.ok++;
         }
         if (t !== 'tf') tally(lvs[0], ok);

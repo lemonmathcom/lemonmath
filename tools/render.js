@@ -170,6 +170,15 @@ function optCols(opts) {
   return w <= 15 ? 4 : w <= 34 ? 2 : 1;
 }
 
+/*
+ * Short answers of the English-language packs (24/12/2026): '::key 17/2 | 8.5' lists every accepted way to write the
+ * number; a fraction is allowed (shown stacked, like every other fraction). SA_KEY: what one spelling may look like.
+ */
+const SA_KEY = /^-?\d+(?:[.,]\d+)?(?:\/\d+)?$/;
+function saText(key, lang) {
+  return key.split(/\s*\|\s*/).join(lang === 'vi' ? ' hoặc ' : ' or ');
+}
+
 const TERMS_HEAD = { en: ['English', 'Tiếng Việt'], vi: ['Tiếng Việt', 'English'] };
 
 const CODE_RE = /(```[\s\S]*?```|~~~[\s\S]*?~~~|`[^`\n]+`)/g;
@@ -293,6 +302,9 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         noteTest: lang === 'vi' ? 'Làm cả hai câu rồi xem lời giải. Mỗi câu đúng được một điểm.' : 'Try both questions before checking the solutions. One point per correct answer.'
       } : QZ[lang];
       const items = parseQuiz(body);
+      // '::from 30' before the first question: Part B of a practice paper goes on counting from Part A (24/12/2026)
+      const first = Number((/^::from[ \t]+(\d+)[ \t]*$/m.exec(body.split(/^::(?:mc|tf|sa)\b/m)[0]) || [])[1] || 1);
+      const saShown = (key) => (/[|/]/.test(key) ? words(saText(key, lang)) : esc(key));
       const inl = (md) => { const h = parse(md).trim(); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 1) === -1 ? h.slice(3, -4) : h; };
       let n = 0, html = '', keys = '';
       // international practice tests (":::quiz test") keep the questions in the order written, numbered 1, 2, 3 …
@@ -308,7 +320,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
           const t = it.type;
           n++;
           const name = (opts.quizPrefix || '') + 'qz' + qzNo + '-' + n;
-          html += '<div class="qz-item" data-type="' + t + '" data-key="' + esc(t === 'sa' ? it.key.replace(',', '.') : it.key) + '"' + (it.lv && it.lv.length ? ' data-lv="' + esc(it.lv.join(' ')) + '"' : '') + '><div class="qz-q"><b>' + L.q + ' ' + (j + 1) + '.</b> ' + inl(it.q) + '</div>';
+          html += '<div class="qz-item" data-type="' + t + '" data-key="' + esc(t === 'sa' ? it.key.replace(',', '.') : it.key) + '"' + (it.lv && it.lv.length ? ' data-lv="' + esc(it.lv.join(' ')) + '"' : '') + '><div class="qz-q"><b>' + L.q + ' ' + (j + first) + '.</b> ' + inl(it.q) + '</div>';
           if (t === 'mc') html += '<ul class="qz-opts cols-' + optCols(it.opts) + '">' + it.opts.map((o, i) => {
             const c = 'ABCD'[i];
             // Each space in a picture answer separates two boxes, trays, etc.
@@ -319,9 +331,9 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
               '<span class="qz-option">' + answer + '</span></label></li>';
           }).join('') + '</ul>';
           if (t === 'tf') html += '<table class="qz-tf"><tbody>' + it.opts.map((o, i) => { const c = 'abcd'[i]; return '<tr><td><b>' + c + ')</b> ' + inl(o) + '</td><td><label><input type="radio" name="' + name + c + '" value="T"> ' + L.T + '</label></td><td><label><input type="radio" name="' + name + c + '" value="F"> ' + L.F + '</label></td></tr>'; }).join('') + '</tbody></table>';
-          if (t === 'sa') html += '<p class="qz-sa"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="' + L.saPh + '" aria-label="' + L.answer + '"><span class="qz-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></p>';
-          html += '<div class="qz-expl" hidden><b>' + L.answer + ': ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '.</b> ' + parse(t === 'tf' ? splitTfParts(it.expl) : it.expl) + '</div></div>';
-          keys += '<li><b>' + (pi >= 0 ? L.parts[partIndex].split('.')[0] + ', ' + L.q.toLowerCase() : L.q) + ' ' + (j + 1) + ':</b> ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key) + '. ' + inl(it.expl) + '</li>';
+          if (t === 'sa') html += '<p class="qz-sa"><input type="text" inputmode="' + (opts.pack ? 'text' : 'decimal') + '" autocomplete="off" maxlength="8" placeholder="' + L.saPh + '" aria-label="' + L.answer + '"><span class="qz-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></p>';
+          html += '<div class="qz-expl" hidden><b>' + L.answer + ': ' + esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : '').concat(t === 'tf' ? '' : t === 'sa' ? saShown(it.key) : esc(it.key)) + '.</b> ' + parse(t === 'tf' ? splitTfParts(it.expl) : it.expl) + '</div></div>';
+          keys += '<li><b>' + (pi >= 0 ? L.parts[partIndex].split('.')[0] + ', ' + L.q.toLowerCase() : L.q) + ' ' + (j + first) + ':</b> ' + (t === 'sa' ? saShown(it.key) : esc(t === 'tf' ? it.key.split('').map((x, i) => 'abcd'[i] + ') ' + (x === 'T' ? L.T : L.F)).join('; ') : it.key)) + '. ' + inl(it.expl) + '</li>';
         });
         html += '</div>';
       });
@@ -339,7 +351,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       let q = parts[0], hint = '', sol = '';
       for (let k = 1; k < parts.length; k += 2) { if (parts[k] === 'hint') hint = parts[k + 1]; else sol = parts[k + 1]; }
       if (!sol.trim()) warn('bài tập số ' + exNo + ' (:::exercise) thiếu phần ::solution');
-      if (!hint.trim() && !PAPER) warn('bài tập số ' + exNo + ' (:::exercise) thiếu phần ::hint (kiến thức và gợi ý các bước)');
+      if (!hint.trim() && !PAPER && !opts.pack) warn('bài tập số ' + exNo + ' (:::exercise) thiếu phần ::hint (kiến thức và gợi ý các bước)');
       const pm = /\(\s*(\d+(?:[.,]\d+)?)\s*(?:điểm|points?|marks?)\s*\)/i.exec(title);
       const pts = pm ? pm[1].replace(',', '.') : '';
       out += '<section class="box box-exercise' + (PAPER ? ' paper-q' : '') + '" id="ex-' + exNo + '"' + (pts ? ' data-pts="' + pts + '"' : '') + '><div class="box-title">' + (PAPER && title ? '<span class="box-kind">' + esc(title) + '</span>' : '<span class="box-kind">' + EXERCISE[lang] + ' ' + exNo + '</span>' + (title ? ' ' + words(title) : '')) +
@@ -583,4 +595,4 @@ function markPictureParagraphs(html) {
   return html;
 }
 
-module.exports = { parseQuiz, render, esc, slugify, optCols, LEVELS };
+module.exports = { parseQuiz, render, esc, slugify, optCols, LEVELS, SA_KEY };

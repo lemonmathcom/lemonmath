@@ -352,9 +352,9 @@ From $25-2P=13$ we get $P=6$. The two numbers are the roots of $X^2-5X+6=0$, wit
 ## Mini test
 
 :::warmup
-? For the roots of $x^2-4x+3=0$, $ x_1+x_2=?$
+? For the roots of $x^2-4x+3=0$, $x_1+x_2=?$
 = $4$
-? For the roots of $x^2-4x+3=0$, $ x_1x_2=?$
+? For the roots of $x^2-4x+3=0$, $x_1x_2=?$
 = $3$
 ? Fill the gap. $(-4)^2-4\cdot3=?$
 = $4$

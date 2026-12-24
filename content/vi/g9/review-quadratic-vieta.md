@@ -352,9 +352,9 @@ Từ $25-2P=13$ ta có $P=6$. Hai số là nghiệm của $X^2-5X+6=0$, có $\De
 ## Kiểm tra mini
 
 :::warmup
-? Với hai nghiệm của $x^2-4x+3=0$, $ x_1+x_2=?$
+? Với hai nghiệm của $x^2-4x+3=0$, $x_1+x_2=?$
 = $4$
-? Với hai nghiệm của $x^2-4x+3=0$, $ x_1x_2=?$
+? Với hai nghiệm của $x^2-4x+3=0$, $x_1x_2=?$
 = $3$
 ? Điền dấu hoặc số thích hợp. $(-4)^2-4\cdot3=?$
 = $4$

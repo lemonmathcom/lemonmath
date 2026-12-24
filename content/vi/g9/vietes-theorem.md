@@ -480,9 +480,9 @@ Vậy $\sqrt{x_1}+\sqrt{x_2}=\sqrt{10}$.
 ## Kiểm tra mini
 
 :::warmup
-? Với hai nghiệm của $x^2-7x+10=0$, $ x_1+x_2=?$
+? Với hai nghiệm của $x^2-7x+10=0$, $x_1+x_2=?$
 = $7$
-? Với hai nghiệm của $x^2-7x+10=0$, $ x_1x_2=?$
+? Với hai nghiệm của $x^2-7x+10=0$, $x_1x_2=?$
 = $10$
 ? Điền dấu hoặc số thích hợp. $2^2-7\cdot2+10=?$
 = $0$

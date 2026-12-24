@@ -21,7 +21,7 @@ Hãy đọc bài [Ôn thi theo khoa học](lesson:evidence-based-revision) trư�
 
 ## Học song ngữ, một lợi thế khi thi quốc tế
 
-Mọi bài đều có bản tiếng Việt và bản tiếng Anh với cùng số liệu. Nếu bạn học chương trình Việt Nam và chuẩn bị thi SAT, AP hay IB, hãy đọc bản tiếng Việt để hiểu ý tưởng, rồi chuyển sang bản tiếng Anh để quen thuật ngữ và cách hỏi của đề thật.
+Các bài học đều có bản tiếng Việt và bản tiếng Anh với cùng số liệu. Riêng những bộ luyện thêm cho SAT, AP, A-level và Algebra 1 giữ đề bằng tiếng Anh, và trang có ghi rõ điều đó. Nếu bạn học chương trình Việt Nam và chuẩn bị thi SAT, AP hay IB, hãy đọc bản tiếng Việt để hiểu ý tưởng, rồi chuyển sang bản tiếng Anh để quen thuật ngữ và cách hỏi của đề thật.
 
 ## Thông tin về kì thi lấy từ đâu?
 
