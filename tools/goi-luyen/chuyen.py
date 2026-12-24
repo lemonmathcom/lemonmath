@@ -9,7 +9,7 @@ Hình và bảng của bộ Toán tư duy: hinh.py. Không đổi đề, đáp �
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import muc_luc as M, hinh
+import muc_luc as M, hinh, hinh_hoc
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 SRC = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else '.'
@@ -471,6 +471,7 @@ def hsg():
         intro = s[:s.index('## ')].strip().split('\n\n')[-1].strip()
         body = '\n\n'.join(['## Kiến thức cần nhớ', section(s, 'Kiến thức cần nhớ'), '## Các dạng toán và ví dụ', types.strip(), '## Sai lầm thường gặp', ':::warning\n' + section(s, 'Sai lầm thường gặp') + '\n:::', '## Bài tập tự luyện', prac.strip()])
         M.ALL[lid]['vi'][2] = M.ALL[lid]['vi'][2] or intro
+        if lid == 'hsg-geometry': body = hinh_hoc.insert(body, 'vi')
         # the English pages are written by hand (24/12/2026): content/en/exams/hoc-sinh-gioi-thcs/, compared by so_hai_ban.py
         write('hoc-sinh-gioi-thcs', lid, body, text='vi', langs=('vi',), loose=lid == 'hsg-combinatorics')
 

@@ -51,3 +51,16 @@ test('every pack is in the contents, exists in both languages and names the lang
   }
   assert.ok(packs >= 80, 'only ' + packs + ' packs found');
 });
+
+test('every example and exercise of the gifted geometry set has its figure in both languages', () => {
+  const list = ['vi', 'en'].map((lang) => {
+    const md = fs.readFileSync(path.join(ROOT, 'content', lang, 'exams/hoc-sinh-gioi-thcs/hsg-geometry.md'), 'utf8');
+    const boxes = md.match(/^:::(?:example|exercise)\n[\s\S]*?^:::$/gm);
+    assert.equal(boxes.length, 23);
+    boxes.forEach((b) => assert.match(b.split(/^(?:\*\*(?:Lời giải|Solution)\.|::solution)/m)[0], /^!\[[^\]]{40,}\]\(\/assets\/img\/hinh-hoc-hsg\//m));
+    return [...md.matchAll(/\]\((\/assets\/img\/hinh-hoc-hsg\/[^)]+)\)/g)].map((m) => m[1]);
+  });
+  assert.equal(list[0].length, 29);
+  assert.deepEqual(list[0], list[1]);
+  list[0].forEach((src) => assert.ok(fs.existsSync(path.join(ROOT, src)), src));
+});

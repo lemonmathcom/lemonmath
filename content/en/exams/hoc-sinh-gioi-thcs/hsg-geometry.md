@@ -51,6 +51,8 @@ Method: to prove $AB\cdot CD = EF\cdot GH$, rewrite it as $\dfrac{AB}{EF} = \dfr
 :::example
 Triangle $ABC$ has $AB = 6$, $AC = 9$, $BC = 10$. The point $D$ is on the side $AC$ with $\angle ABD = \angle ACB$. Find $AD$, $BD$ and the ratio of the areas of triangles $ABD$ and $BDC$.
 
+![Triangle ABC with AB equal to 6, AC equal to 9 and BC equal to 10. D is on the side AC, and angle ABD equals angle ACB.](/assets/img/hinh-hoc-hsg/vd-1.svg)
+
 **Solution.** In $\triangle ABD$ and $\triangle ACB$, the angle $A$ is common ($D$ is on the side $AC$, so $\angle BAD = \angle BAC$), and $\angle ABD = \angle ACB$ (given). So $\triangle ABD \sim \triangle ACB$ (AA) with ratio $k = \dfrac{AB}{AC} = \dfrac{6}{9} = \dfrac{2}{3}$.
 
 From $\dfrac{AD}{AB} = \dfrac{AB}{AC}$ we get $AD = \dfrac{AB^2}{AC} = \dfrac{36}{9} = 4$. From $\dfrac{BD}{CB} = \dfrac{AB}{AC}$ we get $BD = \dfrac{10\cdot 6}{9} = \dfrac{20}{3}$.
@@ -68,6 +70,8 @@ The acute triangle $ABC$ has altitudes $AD, BE, CF$ ($D \in BC$, $E \in CA$, $F 
 a) $BH\cdot BE + CH\cdot CF = BC^2$;
 
 b) $AH\cdot AD + BH\cdot BE + CH\cdot CF = \dfrac{AB^2 + BC^2 + CA^2}{2}$.
+
+![Acute triangle ABC with altitudes AD, BE and CF meeting at H.](/assets/img/hinh-hoc-hsg/vd-2.svg)
 
 **Solution.** As the triangle is acute, the feet of the altitudes are on the sides and $H$ is inside the triangle. So $H$ is between $B$ and $E$, between $C$ and $F$, and between $A$ and $D$.
 
@@ -92,9 +96,13 @@ Method: look for two vertices that see a side under a right angle (or under equa
 :::example
 The acute triangle $ABC$ ($AB < AC$) is inscribed in the circle $(O)$. The altitudes $BE$ ($E \in AC$) and $CF$ ($F \in AB$) meet at $H$. Prove that the quadrilateral $BCEF$ is cyclic and that $OA \perp EF$.
 
+![Acute triangle ABC inscribed in the circle (O), with altitudes BE and CF meeting at H, the segment EF and the radius OA.](/assets/img/hinh-hoc-hsg/vd-3.svg)
+
 **Solution.** Since $\angle BEC = \angle BFC = 90^\circ$, $E$ and $F$ are on the circle with diameter $BC$. So $BCEF$ is cyclic (the vertices are in the order $B, C, E, F$ on the circle because $E, F$ are on the same side of $BC$).
 
 As $BCEF$ is cyclic, the exterior angle at $F$ equals the interior angle at the opposite vertex $C$: $\angle AFE = \angle ECB = \angle ACB$ ($F$ is between $A$ and $B$).
+
+![The tangent xy to the circle (O) at A. Angles xAB, ACB and AFE are marked equal, so xy is parallel to EF.](/assets/img/hinh-hoc-hsg/vd-3-giai.svg)
 
 Draw the tangent $xy$ to $(O)$ at $A$, with the ray $Ax$ and the point $C$ on opposite sides of the line $AB$. The angle between the tangent ray $Ax$ and the chord $AB$ stands on the arc $AB$ that does not contain $C$, so $\angle xAB = \angle ACB$ (the inscribed angle on that arc).
 
@@ -107,6 +115,8 @@ Let $(O)$ be a circle with diameter $AB$. Let $H$ be a point between $O$ and $B$
 a) the quadrilateral $MEHB$ is cyclic;
 
 b) $AE\cdot AM = AH\cdot AB = AC^2$.
+
+![Circle (O) with diameter AB and chord CD perpendicular to AB at H, between O and B. M is on the minor arc BC, and AM meets CD at E.](/assets/img/hinh-hoc-hsg/vd-4.svg)
 
 **Solution.** Since $H$ is between $O$ and $B$, the arc $CBD$ is the minor arc and lies on the same side of $CD$ as $B$. As $M$ is on the minor arc $BC$, $A$ and $M$ are on opposite sides of the line $CD$, so the segment $AM$ meets the chord $CD$ at a point $E$ between $A$ and $M$.
 
@@ -132,6 +142,8 @@ b) the quadrilateral $DHOE$ is cyclic;
 
 c) $HB$ bisects the angle $DHE$.
 
+![Tangents AB and AC and the secant ADE drawn from A to the circle (O). AO meets BC at H. The quadrilateral DHOE is shaded.](/assets/img/hinh-hoc-hsg/vd-5.svg)
+
 **Solution.**
 
 a) Since $AB = AC$ and $OB = OC$, $AO$ is the perpendicular bisector of $BC$, so $AO \perp BC$ at $H$. Triangle $ABO$ has a right angle at $B$ and height $BH$, so $AB^2 = AH\cdot AO$.
@@ -154,6 +166,8 @@ So $HB$ bisects $\angle DHE$.
 :::example
 The acute triangle $ABC$ is inscribed in the circle $(O)$ and has orthocentre $H$. Let $M$ be the midpoint of $BC$ and let $AA'$ be a diameter of $(O)$. Prove that $H, M, A'$ are collinear and that $AH = 2\,OM$.
 
+![Acute triangle ABC inscribed in the circle (O), with orthocentre H and diameter AA'. M is the midpoint of BC.](/assets/img/hinh-hoc-hsg/vd-6.svg)
+
 **Solution.** $\angle ACA' = 90^\circ$ (angle in a semicircle), so $A'C \perp AC$. Also $BH \perp AC$ ($BH$ is part of the altitude from $B$), so $BH \parallel A'C$.
 
 In the same way, $\angle ABA' = 90^\circ$, so $A'B \perp AB$. As $CH \perp AB$, we get $CH \parallel A'B$.
@@ -170,7 +184,11 @@ Method: move the variable point to a few special positions to guess the fixed po
 :::example
 Let $(O)$ be a circle with radius $3\text{ cm}$ and let $d$ be a line at a distance of $5$ cm from $O$. Let $H$ be the foot of the perpendicular from $O$ to $d$. A point $M$ moves on $d$, and $MA$, $MB$ are the tangents from $M$ to $(O)$ ($A$, $B$ are the points of contact). Prove that the line $AB$ always passes through a fixed point $K$, and find $OK$.
 
+![Circle (O) with radius 3 cm and a line d at a distance of 5 cm from O, with H the foot of the perpendicular. Tangents MA and MB are drawn from M on d, and A and B are joined.](/assets/img/hinh-hoc-hsg/vd-7.svg)
+
 **Solution.** *Guess.* When $M$ is at $H$, the figure is symmetric about $OH$, so $AB \perp OH$. So the fixed point (if there is one) must be on $OH$.
+
+![K is on the segment OH, and I is the intersection of OM and AB. Triangles OKI and OMH share the angle O and have right angles at I and H.](/assets/img/hinh-hoc-hsg/vd-7-giai.svg)
 
 Let $K$ be the point on the segment $OH$ with $OK = \dfrac{R^2}{OH} = \dfrac{9}{5}$ cm ($K$ is fixed and does not depend on $M$). We prove that $K$ is on $AB$ for every $M$ on $d$.
 
@@ -192,6 +210,8 @@ Triangle $ABC$ has a right angle at $A$, $AB = 6$, $AC = 8$. A point $M$ moves o
 a) Find the position of $M$ for which $PQ$ is shortest.
 
 b) Find the position of $M$ for which the area of the quadrilateral $APMQ$ is largest.
+
+![Triangle ABC with a right angle at A, AB equal to 6 and AC equal to 8. MP is perpendicular to AB and MQ is perpendicular to AC. APMQ is shaded.](/assets/img/hinh-hoc-hsg/vd-8.svg)
 
 **Solution.** We have $BC = \sqrt{6^2+8^2} = 10$. The quadrilateral $APMQ$ has $\angle A = \angle P = \angle Q = 90^\circ$, so it is a rectangle (when $M$ is at $B$ or at $C$ it shrinks to a segment, and the conclusions below still hold).
 
@@ -224,6 +244,8 @@ So the largest area of $APMQ$ is $12$, when $M$ is the midpoint of $BC$.
 :::exercise
 Triangle $ABC$ has $AB = 4$, $AC = 6$, $BC = 8$. Take $D$ on the side $AB$ with $AD = 3$ and $E$ on the side $AC$ with $AE = 2$. Prove that $\triangle ADE \sim \triangle ACB$, find $DE$ and prove that the quadrilateral $BDEC$ is cyclic.
 
+![Triangle ABC with AB equal to 4, AC equal to 6 and BC equal to 8. D is on AB with AD equal to 3, and E is on AC with AE equal to 2.](/assets/img/hinh-hoc-hsg/bai-1.svg)
+
 ::solution
 We have $\dfrac{AD}{AC} = \dfrac36 = \dfrac12$ and $\dfrac{AE}{AB} = \dfrac24 = \dfrac12$, and triangles $ADE$, $ACB$ share the angle $A$. So $\triangle ADE \sim \triangle ACB$ (SAS) with ratio $\dfrac12$, and $DE = \dfrac{CB}{2} = 4$.
 
@@ -234,6 +256,8 @@ Answer: $DE = 4$.
 
 :::exercise
 Triangle $ABC$ has a right angle at $A$ and height $AH$ with $BH = 4$, $CH = 9$. Find $AH$, $AB$, $AC$. Let $D$, $E$ be the feet of the perpendiculars from $H$ to $AB$, $AC$. Prove that $AD\cdot AB = AE\cdot AC$ and find $DE$.
+
+![Triangle ABC with a right angle at A and height AH, BH equal to 4 and CH equal to 9. D and E are the feet of the perpendiculars from H to AB and AC.](/assets/img/hinh-hoc-hsg/bai-2.svg)
 
 ::solution
 $BC = 13$. $AH^2 = BH\cdot CH = 36 \Rightarrow AH = 6$; $AB^2 = BH\cdot BC = 52 \Rightarrow AB = 2\sqrt{13}$; $AC^2 = CH\cdot BC = 117 \Rightarrow AC = 3\sqrt{13}$.
@@ -248,6 +272,8 @@ Answer: $AH = 6$, $AB = 2\sqrt{13}$, $AC = 3\sqrt{13}$, $DE = 6$.
 :::exercise
 The acute triangle $ABC$ has altitudes $AD$ ($D \in BC$) and $BE$ ($E \in AC$). Prove that the quadrilateral $ABDE$ is cyclic, that $CE\cdot CA = CD\cdot CB$ and that $\angle CDE = \angle CAB$.
 
+![Acute triangle ABC with altitudes AD and BE and the segment DE. The quadrilateral ABDE is shaded.](/assets/img/hinh-hoc-hsg/bai-3.svg)
+
 ::solution
 Since $\angle ADB = \angle AEB = 90^\circ$, $D$ and $E$ are on the circle with diameter $AB$. So $ABDE$ is cyclic.
 
@@ -259,6 +285,8 @@ So $\dfrac{CD}{CA} = \dfrac{CE}{CB}$. Triangles $CDE$ and $CAB$ share the angle 
 :::exercise
 Let $(O, 5)$ be a circle and $A$ a point with $OA = 13$. Draw the tangents $AB$, $AC$ to the circle ($B$, $C$ are the points of contact). Prove that $AO \perp BC$, and find $AB$ and $BC$.
 
+![Circle (O) with radius 5, a point A at a distance of 13 from O, the tangents AB and AC and the chord BC.](/assets/img/hinh-hoc-hsg/bai-4.svg)
+
 ::solution
 $AB = AC$ (tangents from the same point) and $OB = OC$, so $AO$ is the perpendicular bisector of $BC$, and $AO \perp BC$ at the midpoint $H$ of $BC$.
 
@@ -269,6 +297,8 @@ Answer: $AB = 12$, $BC = \dfrac{120}{13}$.
 
 :::exercise
 Let $(O)$ be a circle with diameter $AB = 10$ and $C$ a point on the circle with $AC = 6$. The tangent to $(O)$ at $B$ meets the ray $AC$ at $D$. Find $BC$, $AD$, $CD$, $BD$.
+
+![Circle (O) with diameter AB equal to 10 and a point C on the circle with AC equal to 6. The tangent at B meets the ray AC at D.](/assets/img/hinh-hoc-hsg/bai-5.svg)
 
 ::solution
 $\angle ACB = 90^\circ$ (angle in a semicircle), so $BC = \sqrt{AB^2 - AC^2} = \sqrt{100 - 36} = 8$.
@@ -285,6 +315,8 @@ Answer: $BC = 8$, $AD = \dfrac{50}{3}$, $CD = \dfrac{32}{3}$, $BD = \dfrac{40}{3
 :::exercise
 The acute triangle $ABC$ is inscribed in $(O)$, and its altitudes $AD$, $BE$ meet at $H$. The ray $AD$ meets $(O)$ again at $K$. Prove that $D$ is the midpoint of $HK$.
 
+![Acute triangle ABC inscribed in the circle (O), with altitudes AD and BE meeting at H. The ray AD meets the circle again at K.](/assets/img/hinh-hoc-hsg/bai-6.svg)
+
 ::solution
 As the triangle is acute, $H$ is inside it, $D$ is between $B$ and $C$, and $K$ is on the arc $BC$ that does not contain $A$. So $H$ and $K$ are on opposite sides of $BC$, and $D$ is between $H$ and $K$.
 
@@ -298,6 +330,8 @@ In triangle $BHK$, $BD$ is both an altitude ($BD \perp HK$) and an angle bisecto
 :::exercise
 Two circles $(O)$ and $(O')$ meet at $A$ and $B$. A line through $A$ meets $(O)$ again at $C$ and $(O')$ again at $D$ so that $A$ is between $C$ and $D$. The tangent to $(O)$ at $C$ and the tangent to $(O')$ at $D$ meet at $M$. Prove that $M, C, B, D$ lie on one circle.
 
+![Circles (O) and (O') meet at A and B. A line through A meets (O) at C and (O') at D. The tangents at C and D meet at M.](/assets/img/hinh-hoc-hsg/bai-7.svg)
+
 ::solution
 The angle between the tangent ray $CM$ and the chord $CA$ of $(O)$ equals the inscribed angle on the arc $CA$: $\angle MCA = \angle CBA$. In the same way, for $(O')$: $\angle MDA = \angle DBA$. (Here $M$ and $B$ are on opposite sides of the line $CD$, so the arcs $CA$, $DA$ inside the angles $\angle MCA$, $\angle MDA$ are the ones that do not contain $B$. Indeed, if $M$ and $B$ were on the same side of $CD$, those arcs would contain $B$, so $\angle MCA = 180^\circ - \angle CBA$ and $\angle MDA = 180^\circ - \angle DBA$. Then the two angles $\angle MCD + \angle MDC$ of triangle $MCD$ would add up to $360^\circ - \angle CBD > 180^\circ$, which is impossible.)
 
@@ -309,6 +343,8 @@ In the quadrilateral $MCBD$ (with $M$, $B$ on opposite sides of $CD$), $\angle C
 :::exercise
 Triangle $ABC$ has $\angle A = 60^\circ$. The angle bisectors $BD$ ($D \in AC$) and $CE$ ($E \in AB$) meet at $I$. Prove that $ID = IE$.
 
+![Triangle ABC with angle A equal to 60 degrees. The angle bisectors BD and CE meet at I.](/assets/img/hinh-hoc-hsg/bai-8.svg)
+
 ::solution
 $I$ is the intersection of two angle bisectors, so it is the incentre and $AI$ bisects the angle $A$. We have
 $$\angle IBC + \angle ICB = \frac{\angle B + \angle C}{2} = \frac{180^\circ - 60^\circ}{2} = 60^\circ \;\Rightarrow\; \angle BIC = 120^\circ.$$
@@ -318,7 +354,11 @@ $\angle EID = \angle BIC = 120^\circ$ (vertically opposite angles). In the quadr
 :::exercise
 Let $xOy$ be a right angle. A point $A$ moves on the ray $Ox$ and a point $B$ moves on the ray $Oy$ ($A, B$ are different from $O$) so that $OA + OB = 8$ cm. Prove that the perpendicular bisector of $AB$ always passes through a fixed point.
 
+![Right angle xOy with A on the ray Ox, B on the ray Oy and the perpendicular bisector of AB.](/assets/img/hinh-hoc-hsg/bai-9.svg)
+
 ::solution
+![The square OEKF with side 4 cm. The right triangles KEA and KFB are congruent, so KA equals KB.](/assets/img/hinh-hoc-hsg/bai-9-giai.svg)
+
 *Guess:* when $OA = OB = 4$, the perpendicular bisector of $AB$ is the bisector of the angle $xOy$. So we look for the fixed point on this bisector.
 
 Let $K$ be the point such that $OEKF$ is a square of side $4$ cm with $E \in Ox$, $F \in Oy$ ($K$ is fixed). We have $EA = |OA - 4|$ and $FB = |OB - 4| = |4 - OA| = EA$ (because $OB = 8 - OA$). The right triangles $KEA$ and $KFB$ (with right angles at $E$, $F$) have $KE = KF = 4$ and $EA = FB$, so $KA = KB$ (if $EA = FB = 0$, then $KA = KB = 4$). So $K$ is always on the perpendicular bisector of $AB$.
@@ -333,7 +373,11 @@ a) the area of triangle $MAB$ is largest;
 
 b) the sum $MA + MB$ is largest.
 
+![Circle (O) with radius R, a chord AB equal to R times the square root of 3 and a point M on the major arc AB.](/assets/img/hinh-hoc-hsg/bai-10.svg)
+
 ::solution
+![H is the midpoint of AB, and MK is the height of triangle MAB. The path M to O to H is longer than MH, and MH is longer than MK.](/assets/img/hinh-hoc-hsg/bai-10-giai.svg)
+
 Let $H$ be the midpoint of $AB$. Then $OH \perp AB$ and $OH = \sqrt{R^2 - \dfrac{3R^2}{4}} = \dfrac R2$.
 
 a) Let $MK$ be the height of triangle $MAB$. We have $MK \le MH \le MO + OH = \dfrac{3R}{2}$ (a perpendicular is shorter than an oblique segment; the triangle inequality). So $S_{MAB} = \dfrac12 AB\cdot MK \le \dfrac12\cdot R\sqrt3\cdot\dfrac{3R}{2} = \dfrac{3\sqrt3 R^2}{4}$. Equality holds when $K$ is at $H$ and $O$ is between $M$ and $H$, that is, $M$ is the midpoint of the major arc $AB$.
@@ -350,6 +394,8 @@ Answer: in both parts, $M$ is the midpoint of the major arc $AB$; $\max S_{MAB} 
 :::exercise
 The acute triangle $ABC$ has altitudes $AD$, $BE$, $CF$ that meet at $H$. Let $M$ be the midpoint of $BC$ and $N$ the midpoint of $AH$. Prove that $ME$ and $MF$ are tangents to the circle with diameter $AH$.
 
+![Acute triangle ABC with altitudes meeting at H, the circle with diameter AH and centre N, the midpoint M of BC and the segments ME and MF.](/assets/img/hinh-hoc-hsg/bai-11.svg)
+
 ::solution
 Since $\angle AEH = \angle AFH = 90^\circ$, $E$ and $F$ are on the circle with centre $N$ and diameter $AH$. We have to prove that $NE \perp ME$ (and in the same way $NF \perp MF$).
 
@@ -363,7 +409,11 @@ So $ME \perp NE$ at the point $E$ of the circle, and $ME$ is a tangent. In exact
 :::exercise
 Let $(O, 4)$ be a circle and $A$ a fixed point with $OA = 8$. A variable line through $A$ that does not pass through $O$ cuts the circle at $M$, $N$. The tangents to the circle at $M$ and $N$ meet at $P$. Prove that $P$ always lies on a fixed line, and describe that line.
 
+![Circle (O) with radius 4 and a point A with OA equal to 8. A line through A meets the circle at M and N. The tangents at M and N meet at P.](/assets/img/hinh-hoc-hsg/bai-12.svg)
+
 ::solution
+![I is the intersection of OP and MN, and K is on the segment OA with OK equal to 2. P lies on the line Δ perpendicular to OA at K.](/assets/img/hinh-hoc-hsg/bai-12-giai.svg)
+
 Since $PM = PN$ and $OM = ON$, $OP$ is the perpendicular bisector of $MN$. Let $I$ be the intersection of $OP$ and $MN$; then $OP \perp MN$ at $I$ ($I \ne O$ because $MN$ does not pass through $O$; $I \ne A$ because $I$ is inside the circle and $A$ is outside). Triangle $OMP$ has a right angle at $M$ and height $MI$, so $OI\cdot OP = OM^2 = 16$. Also $\angle OIA = 90^\circ$.
 
 Let $K$ be the point on the segment $OA$ with $OK = \dfrac{16}{OA} = 2$, and let $\Delta$ be the line perpendicular to $OA$ at $K$ ($K$ and $\Delta$ are fixed). We have $OK\cdot OA = 16 = OI\cdot OP$, so $\dfrac{OK}{OP} = \dfrac{OI}{OA}$. Triangles $OKP$ and $OIA$ share the angle $\angle KOP = \angle AOI$ ($K$ is on the ray $OA$ and $I$ is on the ray $OP$), so $\triangle OKP \sim \triangle OIA$ (SAS). Hence $\angle OKP = \angle OIA = 90^\circ$, that is, $PK \perp OA$, and $P \in \Delta$.
@@ -380,7 +430,11 @@ b) Prove that the perimeter of triangle $CMN$ is constant.
 
 c) Find the minimum area of triangle $AMN$.
 
+![Square ABCD with side 6, M on BC, N on CD and angle MAN equal to 45 degrees.](/assets/img/hinh-hoc-hsg/bai-13.svg)
+
 ::solution
+![N' is on the ray opposite to BC with BN' equal to DN. Triangles AMN and AMN' are congruent.](/assets/img/hinh-hoc-hsg/bai-13-giai.svg)
+
 Put $BM = x$, $DN = y$ with $0 \le x, y \le 6$.
 
 a) On the ray opposite to $BC$ take $N'$ with $BN' = DN = y$. The right triangles $ABN'$ and $ADN$ have $AB = AD$ and $BN' = DN$, so they are congruent. So $AN' = AN$ and $\angle BAN' = \angle DAN$. Then
@@ -400,6 +454,8 @@ Answer: $\min S_{AMN} = 36(\sqrt2 - 1)$, attained when $BM = DN = 6(\sqrt2 - 1)$
 
 :::exercise
 The trapezium $ABCD$ ($AB \parallel CD$) has $AB = 4$, $CD = 10$. The diagonals $AC$ and $BD$ meet at $O$, and the lines $AD$ and $BC$ meet at $K$. Let $M$, $N$ be the midpoints of $AB$, $CD$. Prove that $K, M, O, N$ are collinear, and find the ratios $\dfrac{OM}{ON}$ and $\dfrac{KM}{KN}$.
+
+![Trapezium ABCD with bases AB equal to 4 and CD equal to 10. The diagonals meet at O, and the sides AD and BC extended meet at K. M and N are the midpoints of AB and CD.](/assets/img/hinh-hoc-hsg/bai-14.svg)
 
 ::solution
 Since $AB < CD$, $K$ is on the same side of $CD$ as $AB$, $A$ is between $K$ and $D$, and $B$ is between $K$ and $C$.
@@ -426,6 +482,8 @@ a) Prove that triangle $ABC$ is equilateral and that $D$ is the incentre of tria
 b) Prove that the perimeter of triangle $APQ$ is constant and that $\angle POQ = 60^\circ$.
 
 c) Find the minimum length of $PQ$ in terms of $R$.
+
+![Circle (O) with radius R, a point A with OA equal to 2R and the tangents AB and AC. OA meets the circle at D. The tangent at M on the minor arc BC meets AB at P and AC at Q.](/assets/img/hinh-hoc-hsg/bai-15.svg)
 
 ::solution
 a) Triangle $OBA$ has a right angle at $B$ and $OB = R = \dfrac{OA}{2}$, so $\angle OAB = 30^\circ$. In the same way $\angle OAC = 30^\circ$, so $\angle BAC = 60^\circ$. Triangle $ABC$ is isosceles at $A$ ($AB = AC$) with apex angle $60^\circ$, so it is equilateral, with side $AB = \sqrt{4R^2 - R^2} = R\sqrt3$.

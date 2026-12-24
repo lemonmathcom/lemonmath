@@ -49,6 +49,8 @@ Phương pháp: để chứng minh $AB\cdot CD = EF\cdot GH$, viết lại thàn
 :::example
 Cho tam giác $ABC$ có $AB = 6$, $AC = 9$, $BC = 10$. Trên cạnh $AC$ lấy điểm $D$ sao cho $\widehat{ABD} = \widehat{ACB}$. Tính độ dài $AD$, $BD$ và tỉ số diện tích của tam giác $ABD$ và tam giác $BDC$.
 
+![Tam giác ABC có AB bằng 6, AC bằng 9, BC bằng 10. Điểm D trên cạnh AC sao cho góc ABD bằng góc ACB.](/assets/img/hinh-hoc-hsg/vd-1.svg)
+
 **Lời giải.** Xét $\triangle ABD$ và $\triangle ACB$: chung góc $A$ (vì $D$ thuộc cạnh $AC$ nên $\widehat{BAD} = \widehat{BAC}$), và $\widehat{ABD} = \widehat{ACB}$ (giả thiết). Do đó $\triangle ABD \backsim \triangle ACB$ (g.g) với tỉ số $k = \dfrac{AB}{AC} = \dfrac{6}{9} = \dfrac{2}{3}$.
 
 Từ $\dfrac{AD}{AB} = \dfrac{AB}{AC}$ suy ra $AD = \dfrac{AB^2}{AC} = \dfrac{36}{9} = 4$. Từ $\dfrac{BD}{CB} = \dfrac{AB}{AC}$ suy ra $BD = \dfrac{10\cdot 6}{9} = \dfrac{20}{3}$.
@@ -66,6 +68,8 @@ Cho tam giác nhọn $ABC$ có ba đường cao $AD, BE, CF$ ($D \in BC$, $E \in
 a) $BH\cdot BE + CH\cdot CF = BC^2$;
 
 b) $AH\cdot AD + BH\cdot BE + CH\cdot CF = \dfrac{AB^2 + BC^2 + CA^2}{2}$.
+
+![Tam giác nhọn ABC với ba đường cao AD, BE, CF cắt nhau tại H.](/assets/img/hinh-hoc-hsg/vd-2.svg)
 
 **Lời giải.** Vì tam giác nhọn nên các chân đường cao nằm trên các cạnh và $H$ nằm trong tam giác; $H$ nằm giữa $B$ và $E$, giữa $C$ và $F$, giữa $A$ và $D$.
 
@@ -90,9 +94,13 @@ Phương pháp: tìm hai đỉnh cùng nhìn một cạnh dưới góc vuông (h
 :::example
 Cho tam giác nhọn $ABC$ ($AB < AC$) nội tiếp đường tròn $(O)$. Hai đường cao $BE$ ($E \in AC$) và $CF$ ($F \in AB$) cắt nhau tại $H$. Chứng minh tứ giác $BCEF$ nội tiếp và $OA \perp EF$.
 
+![Tam giác nhọn ABC nội tiếp đường tròn (O), hai đường cao BE và CF cắt nhau tại H, đoạn EF và bán kính OA.](/assets/img/hinh-hoc-hsg/vd-3.svg)
+
 **Lời giải.** Vì $\widehat{BEC} = \widehat{BFC} = 90^\circ$ nên $E, F$ cùng nằm trên đường tròn đường kính $BC$; vậy $BCEF$ nội tiếp (thứ tự các đỉnh $B, C, E, F$ trên đường tròn vì $E, F$ nằm cùng phía đối với $BC$).
 
 Do $BCEF$ nội tiếp nên góc ngoài tại đỉnh $F$ bằng góc trong ở đỉnh đối diện $C$: $\widehat{AFE} = \widehat{ECB} = \widehat{ACB}$ (vì $F$ nằm giữa $A$ và $B$).
+
+![Tiếp tuyến xy của đường tròn (O) tại A. Góc xAB, góc ACB và góc AFE được đánh dấu bằng nhau, nên xy song song với EF.](/assets/img/hinh-hoc-hsg/vd-3-giai.svg)
 
 Kẻ tiếp tuyến $xy$ của $(O)$ tại $A$, trong đó tia $Ax$ và điểm $C$ nằm khác phía đối với đường thẳng $AB$. Góc tạo bởi tia tiếp tuyến $Ax$ và dây $AB$ chắn cung $AB$ không chứa $C$, nên $\widehat{xAB} = \widehat{ACB}$ (góc nội tiếp chắn cung đó).
 
@@ -105,6 +113,8 @@ Cho đường tròn $(O)$ đường kính $AB$. Gọi $H$ là một điểm nằ
 a) tứ giác $MEHB$ nội tiếp;
 
 b) $AE\cdot AM = AH\cdot AB = AC^2$.
+
+![Đường tròn (O) đường kính AB, dây CD vuông góc với AB tại H nằm giữa O và B. Điểm M trên cung nhỏ BC, đoạn AM cắt CD tại E.](/assets/img/hinh-hoc-hsg/vd-4.svg)
 
 **Lời giải.** Vì $H$ nằm giữa $O$ và $B$ nên cung $CBD$ là cung nhỏ, nằm cùng phía với $B$ đối với $CD$; $M$ thuộc cung nhỏ $BC$ nên $A$ và $M$ nằm khác phía đối với đường thẳng $CD$, do đó đoạn $AM$ cắt dây $CD$ tại $E$ nằm giữa $A$ và $M$.
 
@@ -130,6 +140,8 @@ b) tứ giác $DHOE$ nội tiếp;
 
 c) $HB$ là tia phân giác của góc $DHE$.
 
+![Từ A kẻ hai tiếp tuyến AB, AC và cát tuyến ADE tới đường tròn (O). AO cắt BC tại H. Tứ giác DHOE được tô màu.](/assets/img/hinh-hoc-hsg/vd-5.svg)
+
 **Lời giải.**
 
 a) Vì $AB = AC$ và $OB = OC$ nên $AO$ là đường trung trực của $BC$; do đó $AO \perp BC$ tại $H$. Tam giác $ABO$ vuông tại $B$, đường cao $BH$, nên $AB^2 = AH\cdot AO$.
@@ -152,6 +164,8 @@ Vậy $HB$ là tia phân giác của $\widehat{DHE}$.
 :::example
 Cho tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$, trực tâm $H$. Gọi $M$ là trung điểm của $BC$ và $AA'$ là đường kính của $(O)$. Chứng minh ba điểm $H, M, A'$ thẳng hàng và $AH = 2\,OM$.
 
+![Tam giác nhọn ABC nội tiếp đường tròn (O), trực tâm H, đường kính AA'. M là trung điểm của BC.](/assets/img/hinh-hoc-hsg/vd-6.svg)
+
 **Lời giải.** $\widehat{ACA'} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $A'C \perp AC$. Mà $BH \perp AC$ ($BH$ nằm trên đường cao từ $B$), nên $BH \parallel A'C$.
 
 Tương tự $\widehat{ABA'} = 90^\circ$ nên $A'B \perp AB$, mà $CH \perp AB$, nên $CH \parallel A'B$.
@@ -168,7 +182,11 @@ Phương pháp: cho điểm di động chạy đến vài vị trí đặc biệ
 :::example
 Cho đường tròn $(O;\,3\text{ cm})$ và đường thẳng $d$ cách $O$ một khoảng $5$ cm; gọi $H$ là chân đường vuông góc hạ từ $O$ xuống $d$. Điểm $M$ di động trên $d$; từ $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới $(O)$ ($A$, $B$ là tiếp điểm). Chứng minh đường thẳng $AB$ luôn đi qua một điểm cố định $K$ và tính $OK$.
 
+![Đường tròn (O) bán kính 3 cm, đường thẳng d cách O 5 cm, H là chân đường vuông góc từ O. Từ điểm M trên d kẻ hai tiếp tuyến MA, MB và nối AB.](/assets/img/hinh-hoc-hsg/vd-7.svg)
+
 **Lời giải.** *Dự đoán.* Khi $M \equiv H$, hình đối xứng qua $OH$ nên $AB \perp OH$; điểm cố định (nếu có) phải nằm trên $OH$.
+
+![Điểm K trên đoạn OH và điểm I là giao điểm của OM với AB. Hai tam giác OKI và OMH có chung góc O, góc I và góc H vuông.](/assets/img/hinh-hoc-hsg/vd-7-giai.svg)
 
 Gọi $K$ là điểm trên đoạn $OH$ sao cho $OK = \dfrac{R^2}{OH} = \dfrac{9}{5}$ cm ($K$ xác định, không phụ thuộc $M$). Ta chứng minh $K \in AB$ với mọi $M \in d$.
 
@@ -190,6 +208,8 @@ Cho tam giác $ABC$ vuông tại $A$ có $AB = 6$, $AC = 8$. Điểm $M$ di đ�
 a) Tìm vị trí của $M$ để $PQ$ nhỏ nhất.
 
 b) Tìm vị trí của $M$ để diện tích tứ giác $APMQ$ lớn nhất.
+
+![Tam giác ABC vuông tại A, AB bằng 6, AC bằng 8. Từ điểm M trên BC kẻ MP vuông góc với AB và MQ vuông góc với AC. Tứ giác APMQ được tô màu.](/assets/img/hinh-hoc-hsg/vd-8.svg)
 
 **Lời giải.** Ta có $BC = \sqrt{6^2+8^2} = 10$. Tứ giác $APMQ$ có $\widehat{A} = \widehat{P} = \widehat{Q} = 90^\circ$ nên là hình chữ nhật (khi $M \equiv B$ hoặc $M \equiv C$ thì suy biến thành đoạn thẳng, các kết luận dưới đây vẫn đúng).
 
@@ -222,6 +242,8 @@ Vậy diện tích $APMQ$ lớn nhất bằng $12$ khi $M$ là trung điểm c�
 :::exercise
 Cho tam giác $ABC$ có $AB = 4$, $AC = 6$, $BC = 8$. Trên cạnh $AB$ lấy $D$ với $AD = 3$, trên cạnh $AC$ lấy $E$ với $AE = 2$. Chứng minh $\triangle ADE \backsim \triangle ACB$, tính $DE$ và chứng minh tứ giác $BDEC$ nội tiếp.
 
+![Tam giác ABC có AB bằng 4, AC bằng 6, BC bằng 8. D trên AB với AD bằng 3, E trên AC với AE bằng 2.](/assets/img/hinh-hoc-hsg/bai-1.svg)
+
 ::solution
 Ta có $\dfrac{AD}{AC} = \dfrac36 = \dfrac12$, $\dfrac{AE}{AB} = \dfrac24 = \dfrac12$, và hai tam giác $ADE$, $ACB$ có chung góc $A$. Vậy $\triangle ADE \backsim \triangle ACB$ (c.g.c) theo tỉ số $\dfrac12$, suy ra $DE = \dfrac{CB}{2} = 4$.
 
@@ -232,6 +254,8 @@ Từ đồng dạng, $\widehat{ADE} = \widehat{ACB}$. Vì $D$ nằm giữa $A$ v
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$ với $BH = 4$, $CH = 9$. Tính $AH$, $AB$, $AC$. Gọi $D$, $E$ lần lượt là hình chiếu của $H$ trên $AB$, $AC$. Chứng minh $AD\cdot AB = AE\cdot AC$ và tính $DE$.
+
+![Tam giác ABC vuông tại A, đường cao AH, BH bằng 4, CH bằng 9. D và E là hình chiếu của H trên AB và AC.](/assets/img/hinh-hoc-hsg/bai-2.svg)
 
 ::solution
 $BC = 13$. $AH^2 = BH\cdot CH = 36 \Rightarrow AH = 6$; $AB^2 = BH\cdot BC = 52 \Rightarrow AB = 2\sqrt{13}$; $AC^2 = CH\cdot BC = 117 \Rightarrow AC = 3\sqrt{13}$.
@@ -246,6 +270,8 @@ Tứ giác $ADHE$ có $\widehat{A} = \widehat{D} = \widehat{E} = 90^\circ$ nên 
 :::exercise
 Cho tam giác nhọn $ABC$, hai đường cao $AD$ ($D \in BC$) và $BE$ ($E \in AC$). Chứng minh tứ giác $ABDE$ nội tiếp, $CE\cdot CA = CD\cdot CB$ và $\widehat{CDE} = \widehat{CAB}$.
 
+![Tam giác nhọn ABC với hai đường cao AD, BE và đoạn DE. Tứ giác ABDE được tô màu.](/assets/img/hinh-hoc-hsg/bai-3.svg)
+
 ::solution
 Vì $\widehat{ADB} = \widehat{AEB} = 90^\circ$ nên $D$, $E$ thuộc đường tròn đường kính $AB$; vậy $ABDE$ nội tiếp.
 
@@ -257,6 +283,8 @@ Từ đó $\dfrac{CD}{CA} = \dfrac{CE}{CB}$; hai tam giác $CDE$ và $CAB$ có c
 :::exercise
 Cho đường tròn $(O;\,5)$ và điểm $A$ với $OA = 13$. Kẻ các tiếp tuyến $AB$, $AC$ tới đường tròn ($B$, $C$ là tiếp điểm). Chứng minh $AO \perp BC$, tính $AB$ và $BC$.
 
+![Đường tròn (O) bán kính 5, điểm A cách O một khoảng 13, hai tiếp tuyến AB, AC và dây BC.](/assets/img/hinh-hoc-hsg/bai-4.svg)
+
 ::solution
 $AB = AC$ (hai tiếp tuyến cắt nhau), $OB = OC$, nên $AO$ là trung trực của $BC$, $AO \perp BC$ tại trung điểm $H$ của $BC$.
 
@@ -267,6 +295,8 @@ Tam giác $OBA$ vuông tại $B$: $AB = \sqrt{OA^2 - OB^2} = \sqrt{169 - 25} = 1
 
 :::exercise
 Cho đường tròn $(O)$ đường kính $AB = 10$ và điểm $C$ trên đường tròn với $AC = 6$. Tiếp tuyến của $(O)$ tại $B$ cắt tia $AC$ tại $D$. Tính $BC$, $AD$, $CD$, $BD$.
+
+![Đường tròn (O) đường kính AB bằng 10, điểm C trên đường tròn với AC bằng 6. Tiếp tuyến tại B cắt tia AC tại D.](/assets/img/hinh-hoc-hsg/bai-5.svg)
 
 ::solution
 $\widehat{ACB} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $BC = \sqrt{AB^2 - AC^2} = \sqrt{100 - 36} = 8$.
@@ -283,6 +313,8 @@ Thử lại: $BC^2 = AC\cdot CD = 6\cdot\dfrac{32}{3} = 64$, đúng.
 :::exercise
 Cho tam giác nhọn $ABC$ nội tiếp $(O)$, các đường cao $AD$, $BE$ cắt nhau tại $H$. Tia $AD$ cắt $(O)$ tại điểm thứ hai $K$. Chứng minh $D$ là trung điểm của $HK$.
 
+![Tam giác nhọn ABC nội tiếp đường tròn (O), hai đường cao AD, BE cắt nhau tại H. Tia AD cắt đường tròn tại K.](/assets/img/hinh-hoc-hsg/bai-6.svg)
+
 ::solution
 Vì tam giác nhọn, $H$ nằm trong tam giác, $D$ nằm giữa $B$, $C$, và $K$ nằm trên cung $BC$ không chứa $A$; do đó $H$ và $K$ nằm khác phía đối với $BC$, $D$ nằm giữa $H$ và $K$.
 
@@ -296,6 +328,8 @@ Tam giác $BHK$ có $BD$ vừa là đường cao ($BD \perp HK$) vừa là đư�
 :::exercise
 Hai đường tròn $(O)$ và $(O')$ cắt nhau tại $A$ và $B$. Một đường thẳng qua $A$ cắt $(O)$ tại $C$ và cắt $(O')$ tại $D$ sao cho $A$ nằm giữa $C$ và $D$. Tiếp tuyến của $(O)$ tại $C$ và tiếp tuyến của $(O')$ tại $D$ cắt nhau tại $M$. Chứng minh bốn điểm $M, C, B, D$ cùng nằm trên một đường tròn.
 
+![Hai đường tròn (O) và (O') cắt nhau tại A, B. Đường thẳng qua A cắt (O) tại C và (O') tại D. Hai tiếp tuyến tại C và D cắt nhau tại M.](/assets/img/hinh-hoc-hsg/bai-7.svg)
+
 ::solution
 Góc tạo bởi tia tiếp tuyến $CM$ và dây $CA$ của $(O)$ bằng góc nội tiếp chắn cung $CA$: $\widehat{MCA} = \widehat{CBA}$. Tương tự với $(O')$: $\widehat{MDA} = \widehat{DBA}$. (Ở đây $M$ và $B$ nằm khác phía đối với đường thẳng $CD$, nên các cung $CA$, $DA$ nằm trong các góc $\widehat{MCA}$, $\widehat{MDA}$ là các cung không chứa $B$. Thật vậy, nếu $M$ và $B$ cùng phía đối với $CD$ thì các cung đó chứa $B$, nên $\widehat{MCA} = 180^\circ - \widehat{CBA}$ và $\widehat{MDA} = 180^\circ - \widehat{DBA}$; khi đó tổng hai góc $\widehat{MCD} + \widehat{MDC}$ của tam giác $MCD$ bằng $360^\circ - \widehat{CBD} > 180^\circ$, vô lí.)
 
@@ -307,6 +341,8 @@ Tứ giác $MCBD$ (các đỉnh $M$, $B$ khác phía đối với $CD$) có $\wi
 :::exercise
 Cho tam giác $ABC$ có $\widehat{A} = 60^\circ$. Các tia phân giác $BD$ ($D \in AC$) và $CE$ ($E \in AB$) cắt nhau tại $I$. Chứng minh $ID = IE$.
 
+![Tam giác ABC có góc A bằng 60 độ, hai tia phân giác BD và CE cắt nhau tại I.](/assets/img/hinh-hoc-hsg/bai-8.svg)
+
 ::solution
 $I$ là giao điểm hai đường phân giác nên $I$ là tâm đường tròn nội tiếp, $AI$ là phân giác của góc $A$. Ta có
 $$\widehat{IBC} + \widehat{ICB} = \frac{\widehat{B} + \widehat{C}}{2} = \frac{180^\circ - 60^\circ}{2} = 60^\circ \;\Rightarrow\; \widehat{BIC} = 120^\circ.$$
@@ -316,7 +352,11 @@ $\widehat{EID} = \widehat{BIC} = 120^\circ$ (đối đỉnh). Tứ giác $AEID$ 
 :::exercise
 Cho góc vuông $xOy$. Điểm $A$ di động trên tia $Ox$, điểm $B$ di động trên tia $Oy$ ($A, B$ khác $O$) sao cho $OA + OB = 8$ cm. Chứng minh đường trung trực của đoạn $AB$ luôn đi qua một điểm cố định.
 
+![Góc vuông xOy, điểm A trên tia Ox, điểm B trên tia Oy và đường trung trực của đoạn AB.](/assets/img/hinh-hoc-hsg/bai-9.svg)
+
 ::solution
+![Hình vuông OEKF cạnh 4 cm. Hai tam giác vuông KEA và KFB bằng nhau nên KA bằng KB.](/assets/img/hinh-hoc-hsg/bai-9-giai.svg)
+
 *Dự đoán:* khi $OA = OB = 4$, trung trực của $AB$ là đường phân giác của góc $xOy$; điểm cố định nằm trên đường phân giác này.
 
 Gọi $K$ là điểm sao cho $OEKF$ là hình vuông cạnh $4$ cm với $E \in Ox$, $F \in Oy$ ($K$ cố định). Ta có $EA = |OA - 4|$ và $FB = |OB - 4| = |4 - OA| = EA$ (vì $OB = 8 - OA$). Hai tam giác vuông $KEA$ và $KFB$ (vuông tại $E$, $F$) có $KE = KF = 4$, $EA = FB$, nên $KA = KB$ (trường hợp $EA = FB = 0$ thì $KA = KB = 4$). Vậy $K$ luôn thuộc trung trực của $AB$.
@@ -331,7 +371,11 @@ a) diện tích tam giác $MAB$ lớn nhất;
 
 b) tổng $MA + MB$ lớn nhất.
 
+![Đường tròn (O) bán kính R, dây AB bằng R căn 3 và điểm M trên cung lớn AB.](/assets/img/hinh-hoc-hsg/bai-10.svg)
+
 ::solution
+![H là trung điểm của AB, MK là đường cao của tam giác MAB. Đường gấp khúc MOH dài hơn MH, và MH dài hơn MK.](/assets/img/hinh-hoc-hsg/bai-10-giai.svg)
+
 Gọi $H$ là trung điểm của $AB$, thì $OH \perp AB$ và $OH = \sqrt{R^2 - \dfrac{3R^2}{4}} = \dfrac R2$.
 
 a) Gọi $MK$ là đường cao của tam giác $MAB$. Ta có $MK \le MH \le MO + OH = \dfrac{3R}{2}$ (đường vuông góc ngắn hơn đường xiên; bất đẳng thức tam giác). Vậy $S_{MAB} = \dfrac12 AB\cdot MK \le \dfrac12\cdot R\sqrt3\cdot\dfrac{3R}{2} = \dfrac{3\sqrt3 R^2}{4}$. Dấu bằng khi $K \equiv H$ và $O$ nằm giữa $M$, $H$, tức $M$ là điểm chính giữa cung lớn $AB$.
@@ -348,6 +392,8 @@ Vì $MA\cdot MB \le \dfrac{(MA+MB)^2}{4}$ nên $AB^2 \ge \dfrac{(MA+MB)^2}{4}$, 
 :::exercise
 Cho tam giác nhọn $ABC$ có các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Gọi $M$ là trung điểm của $BC$, $N$ là trung điểm của $AH$. Chứng minh $ME$ và $MF$ là tiếp tuyến của đường tròn đường kính $AH$.
 
+![Tam giác nhọn ABC với ba đường cao cắt nhau tại H, đường tròn đường kính AH có tâm N, M là trung điểm của BC và hai đoạn ME, MF.](/assets/img/hinh-hoc-hsg/bai-11.svg)
+
 ::solution
 Vì $\widehat{AEH} = \widehat{AFH} = 90^\circ$ nên $E$, $F$ thuộc đường tròn tâm $N$ đường kính $AH$. Cần chứng minh $NE \perp ME$ (tương tự $NF \perp MF$).
 
@@ -361,7 +407,11 @@ Vậy $ME \perp NE$ tại điểm $E$ của đường tròn, nên $ME$ là tiế
 :::exercise
 Cho đường tròn $(O;\,4)$ và điểm $A$ cố định với $OA = 8$. Một đường thẳng thay đổi đi qua $A$, không đi qua $O$, cắt đường tròn tại hai điểm $M$, $N$. Các tiếp tuyến của đường tròn tại $M$ và $N$ cắt nhau tại $P$. Chứng minh $P$ luôn nằm trên một đường thẳng cố định; xác định đường thẳng đó.
 
+![Đường tròn (O) bán kính 4, điểm A với OA bằng 8. Đường thẳng qua A cắt đường tròn tại M, N. Hai tiếp tuyến tại M và N cắt nhau tại P.](/assets/img/hinh-hoc-hsg/bai-12.svg)
+
 ::solution
+![Điểm I là giao điểm của OP và MN, điểm K trên đoạn OA với OK bằng 2. P nằm trên đường thẳng Δ vuông góc với OA tại K.](/assets/img/hinh-hoc-hsg/bai-12-giai.svg)
+
 Vì $PM = PN$ và $OM = ON$ nên $OP$ là trung trực của $MN$; gọi $I$ là giao điểm của $OP$ và $MN$, thì $OP \perp MN$ tại $I$ ($I \ne O$ vì $MN$ không qua $O$; $I \ne A$ vì $I$ nằm trong đường tròn còn $A$ nằm ngoài). Tam giác $OMP$ vuông tại $M$, đường cao $MI$, nên $OI\cdot OP = OM^2 = 16$; đồng thời $\widehat{OIA} = 90^\circ$.
 
 Gọi $K$ là điểm trên đoạn $OA$ với $OK = \dfrac{16}{OA} = 2$, và $\Delta$ là đường thẳng vuông góc với $OA$ tại $K$ ($K$, $\Delta$ cố định). Ta có $OK\cdot OA = 16 = OI\cdot OP$ nên $\dfrac{OK}{OP} = \dfrac{OI}{OA}$; hai tam giác $OKP$ và $OIA$ có chung góc $\widehat{KOP} = \widehat{AOI}$ ($K$ thuộc tia $OA$, $I$ thuộc tia $OP$), nên $\triangle OKP \backsim \triangle OIA$ (c.g.c). Suy ra $\widehat{OKP} = \widehat{OIA} = 90^\circ$, tức $PK \perp OA$, hay $P \in \Delta$.
@@ -378,7 +428,11 @@ b) Chứng minh chu vi tam giác $CMN$ không đổi.
 
 c) Tìm giá trị nhỏ nhất của diện tích tam giác $AMN$.
 
+![Hình vuông ABCD cạnh 6, M trên BC, N trên CD và góc MAN bằng 45 độ.](/assets/img/hinh-hoc-hsg/bai-13.svg)
+
 ::solution
+![Điểm N' trên tia đối của tia BC với BN' bằng DN. Hai tam giác AMN và AMN' bằng nhau.](/assets/img/hinh-hoc-hsg/bai-13-giai.svg)
+
 Đặt $BM = x$, $DN = y$ với $0 \le x, y \le 6$.
 
 a) Trên tia đối của tia $BC$ lấy $N'$ với $BN' = DN = y$. Hai tam giác vuông $ABN'$ và $ADN$ có $AB = AD$, $BN' = DN$ nên bằng nhau; suy ra $AN' = AN$, $\widehat{BAN'} = \widehat{DAN}$. Khi đó
@@ -398,6 +452,8 @@ Dấu bằng cần $x = y = 6(\sqrt2 - 1) \approx 2{,}49$ (thuộc $[0;6]$). *Th
 
 :::exercise
 Cho hình thang $ABCD$ ($AB \parallel CD$) có $AB = 4$, $CD = 10$. Hai đường chéo $AC$ và $BD$ cắt nhau tại $O$; hai đường thẳng $AD$ và $BC$ cắt nhau tại $K$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $CD$. Chứng minh bốn điểm $K, M, O, N$ thẳng hàng và tính các tỉ số $\dfrac{OM}{ON}$, $\dfrac{KM}{KN}$.
+
+![Hình thang ABCD có đáy AB bằng 4 và CD bằng 10. Hai đường chéo cắt nhau tại O, hai cạnh bên kéo dài cắt nhau tại K. M, N là trung điểm của AB, CD.](/assets/img/hinh-hoc-hsg/bai-14.svg)
 
 ::solution
 Vì $AB < CD$ nên $K$ nằm cùng phía với $AB$ đối với $CD$, $A$ nằm giữa $K$ và $D$, $B$ nằm giữa $K$ và $C$.
@@ -424,6 +480,8 @@ a) Chứng minh tam giác $ABC$ đều và $D$ là tâm đường tròn nội ti
 b) Chứng minh chu vi tam giác $APQ$ không đổi và $\widehat{POQ} = 60^\circ$.
 
 c) Tìm giá trị nhỏ nhất của độ dài $PQ$ theo $R$.
+
+![Đường tròn (O) bán kính R, điểm A với OA bằng 2R, hai tiếp tuyến AB, AC. OA cắt đường tròn tại D. Tiếp tuyến tại M trên cung nhỏ BC cắt AB tại P và AC tại Q.](/assets/img/hinh-hoc-hsg/bai-15.svg)
 
 ::solution
 a) Tam giác $OBA$ vuông tại $B$ có $OB = R = \dfrac{OA}{2}$ nên $\widehat{OAB} = 30^\circ$; tương tự $\widehat{OAC} = 30^\circ$, do đó $\widehat{BAC} = 60^\circ$. Tam giác $ABC$ cân tại $A$ ($AB = AC$) có góc ở đỉnh $60^\circ$ nên là tam giác đều, cạnh $AB = \sqrt{4R^2 - R^2} = R\sqrt3$.
