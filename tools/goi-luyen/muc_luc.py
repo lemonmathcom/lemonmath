@@ -206,7 +206,7 @@ HSG_ID = {}
 for k, lid, v, e, g, d in HSG:
     HSG_ID[k] = lid
     add(lid, 120, ('Chuyên đề HSG: ' + v, 'Chuyên đề học sinh giỏi lớp %s, thi vào 10 chuyên: %s. Có ví dụ và bài tập ba mức kèm lời giải.' % (g, d), ''),
-        ('Gifted maths (in Vietnamese): ' + e[0].lower() + e[1:] if not e.startswith('Vieta') else 'Gifted maths (in Vietnamese): ' + e, 'A Vietnamese-language topic set for gifted students in grades %s, with worked examples and three levels of exercises.' % g,
+        ('Gifted maths: ' + (e if e.startswith('Vieta') else e[0].lower() + e[1:]), 'A topic set for gifted students in grades %s, with worked examples and three levels of exercises.' % g,
          'This topic set is for students in grades %s who are preparing for competitions. It has a summary of the theory, problem types with worked examples, and exercises at three levels with solutions.' % g))
 
 # ---------------------------------------------------------------- Toán tư duy tiểu học

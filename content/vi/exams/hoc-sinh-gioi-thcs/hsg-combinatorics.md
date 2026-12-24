@@ -3,6 +3,7 @@ title: Chuyên đề HSG: Tổ hợp, Dirichlet, bất biến và trò chơi
 description: "Chuyên đề học sinh giỏi lớp 6–9, thi vào 10 chuyên: nguyên lí Dirichlet, bất biến, tô màu, trò chơi. Có ví dụ và bài tập ba mức kèm lời giải."
 minutes: 120
 type: pack
+numbers: loose
 ---
 
 Bài toán tổ hợp thường là câu "lạ" trong đề HSG và đề vào 10 chuyên: một bài đếm, một bài dùng nguyên lí Dirichlet, một bài về phép biến đổi lặp lại (bất biến), một bài tô màu bảng ô vuông hoặc một trò chơi hai người. Chuyên đề này không đòi hỏi nhiều kiến thức nền (chỉ cần chia hết, số dư, diện tích), nhưng đòi hỏi lập luận chặt chẽ và trình bày rõ ràng từng bước.
@@ -17,7 +18,8 @@ Bài toán tổ hợp thường là câu "lạ" trong đề HSG và đề vào 1
 $$C_n^k = \frac{n(n-1)\cdots(n-k+1)}{k!}.$$
 (Chọn có thứ tự có $n(n-1)\cdots(n-k+1)$ cách; mỗi nhóm $k$ đối tượng được đếm lặp $k!$ lần.) Đặc biệt $C_n^2 = \dfrac{n(n-1)}{2}$ là số đoạn thẳng nối $n$ điểm, số trận đấu vòng tròn một lượt của $n$ đội.
 - *Đếm phần bù:* nhiều khi đếm các trường hợp "không thỏa mãn" rồi lấy tổng trừ đi sẽ dễ hơn.
-- *Nguyên lí bao hàm – loại trừ:* $|A\cup B\cup C| = |A| + |B| + |C| - |A\cap B| - |B\cap C| - |C\cap A| + |A\cap B\cap C|$.
+- *Nguyên lí bao hàm – loại trừ:*
+$$\begin{aligned}|A\cup B\cup C| &= |A| + |B| + |C|\\&\quad - |A\cap B| - |B\cap C| - |C\cap A|\\&\quad + |A\cap B\cap C|.\end{aligned}$$
 
 **2. Nguyên lí Dirichlet.** Nếu xếp $n + 1$ vật vào $n$ cái hộp thì có ít nhất một hộp chứa từ $2$ vật trở lên. Tổng quát: xếp $kn + 1$ vật vào $n$ hộp thì có hộp chứa ít nhất $k + 1$ vật. (Chứng minh bằng phản chứng: nếu mọi hộp chứa không quá $k$ vật thì tổng số vật không quá $kn$.)
 

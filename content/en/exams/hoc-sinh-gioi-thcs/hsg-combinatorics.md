@@ -1,351 +1,344 @@
 ---
-title: Gifted maths (in Vietnamese): combinatorics, pigeonhole, invariants and games
-description: "A Vietnamese-language topic set for gifted students in grades 6–9, with worked examples and three levels of exercises."
+title: "Gifted maths: counting, pigeonhole, invariants and games"
+description: "Counting, the pigeonhole principle, invariants, colouring and two-player games for grades 6–9 competitions, with worked examples and full solutions."
 minutes: 120
 type: pack
-textlang: vi
+numbers: loose
 ---
 
-This topic set is for students in grades 6–9 who are preparing for competitions. It has a summary of the theory, problem types with worked examples, and exercises at three levels with solutions.
+Combinatorics is usually the unfamiliar question of a competition paper. It may be a counting problem, a pigeonhole problem, a process that repeats the same step (invariants), a colouring of a square board or a game for two players. You do not need much background here: divisibility, remainders and area are enough. What you do need is careful reasoning, written out clearly step by step.
 
-:::note Written in Vietnamese
-This topic set prepares students for provincial competitions and specialised-school entrance exams in Vietnam, so the questions and solutions are in Vietnamese. For similar topics in English, see [Maths Olympiad prep](exam:olympiad).
-:::
+## Key ideas
 
-<div lang="vi">
+**1. Counting rules.**
+- *Sum rule:* if a task can be done in one of two ways that do not overlap, the first in $m$ ways and the second in $n$ ways, then there are $m + n$ ways.
+- *Product rule:* if a task has two stages, the first can be done in $m$ ways, and for each of these the second can be done in $n$ ways, then there are $m\cdot n$ ways.
+- The number of ways to arrange $n$ different objects in a row is $n! = 1\cdot 2\cdots n$.
+- The number of ways to choose $k$ objects (the order does not matter) from $n$ different objects is
+$$\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{k!}.$$
+(Choosing in order gives $n(n-1)\cdots(n-k+1)$ ways, and each group of $k$ objects is counted $k!$ times.) In particular, $\binom{n}{2} = \dfrac{n(n-1)}{2}$ is the number of segments joining $n$ points, and the number of matches when $n$ teams each play every other team once.
+- *Counting the complement:* it is often easier to count the cases that do not satisfy the condition and subtract from the total.
+- *Inclusion–exclusion:*
+$$\begin{aligned}|A\cup B\cup C| &= |A| + |B| + |C|\\&\quad - |A\cap B| - |B\cap C| - |C\cap A|\\&\quad + |A\cap B\cap C|.\end{aligned}$$
 
-## Kiến thức cần nhớ
+**2. The pigeonhole principle.** If $n + 1$ objects are placed in $n$ boxes, then some box contains at least $2$ objects. In general, if $kn + 1$ objects are placed in $n$ boxes, then some box contains at least $k + 1$ objects. (Proof by contradiction: if every box had at most $k$ objects, there would be at most $kn$ objects.)
 
-**1. Quy tắc đếm.**
-- *Quy tắc cộng:* nếu một việc được thực hiện theo một trong hai phương án không trùng nhau, phương án I có $m$ cách, phương án II có $n$ cách, thì có $m + n$ cách.
-- *Quy tắc nhân:* nếu một việc gồm hai công đoạn liên tiếp, công đoạn I có $m$ cách, ứng với mỗi cách đó công đoạn II có $n$ cách, thì có $m\cdot n$ cách.
-- Số cách xếp $n$ đối tượng khác nhau thành một hàng: $n! = 1\cdot 2\cdots n$.
-- Số cách chọn ra $k$ đối tượng (không kể thứ tự) từ $n$ đối tượng khác nhau:
-$$C_n^k = \frac{n(n-1)\cdots(n-k+1)}{k!}.$$
-(Chọn có thứ tự có $n(n-1)\cdots(n-k+1)$ cách; mỗi nhóm $k$ đối tượng được đếm lặp $k!$ lần.) Đặc biệt $C_n^2 = \dfrac{n(n-1)}{2}$ là số đoạn thẳng nối $n$ điểm, số trận đấu vòng tròn một lượt của $n$ đội.
-- *Đếm phần bù:* nhiều khi đếm các trường hợp "không thỏa mãn" rồi lấy tổng trừ đi sẽ dễ hơn.
-- *Nguyên lí bao hàm – loại trừ:* $|A\cup B\cup C| = |A| + |B| + |C| - |A\cap B| - |B\cap C| - |C\cap A| + |A\cap B\cap C|$.
+Common "boxes" are the remainders modulo $m$, the pairs of remainders $\{r,\, m - r\}$, and the small cells of a figure that has been divided up. *Geometric form:* if several figures lie inside a figure $F$ and their total area is greater than the area of $F$, then two of them have a common point.
 
-**2. Nguyên lí Dirichlet.** Nếu xếp $n + 1$ vật vào $n$ cái hộp thì có ít nhất một hộp chứa từ $2$ vật trở lên. Tổng quát: xếp $kn + 1$ vật vào $n$ hộp thì có hộp chứa ít nhất $k + 1$ vật. (Chứng minh bằng phản chứng: nếu mọi hộp chứa không quá $k$ vật thì tổng số vật không quá $kn$.)
+**3. Invariants and monovariants.** When a state is changed many times by the same rule, look for a quantity that *does not change* at any step (an invariant): the parity of a sum, the remainder of a sum, a product, an alternating sum... If the target state has a different value of the invariant from the starting state, the target cannot be reached. A *monovariant* is a quantity that always increases (or always decreases) at each step. If it can take only finitely many values (or if it is a decreasing non-negative integer), the process must stop.
 
-Các "hộp" thường gặp: các số dư khi chia cho $m$; các cặp số dư $\{r;\, m - r\}$; các ô nhỏ của một hình được chia ra. *Dạng hình học:* nếu các hình có tổng diện tích lớn hơn diện tích một hình $F$ chứa chúng thì có hai hình có điểm chung.
+**4. Colouring.** To prove that a board cannot be tiled with given pieces, colour the cells so that every piece always covers a fixed number of cells of each colour (for example, each $1\times 2$ domino covers one black and one white cell of a chessboard). Then count the cells of each colour on the board to reach a contradiction.
 
-**3. Bất biến và đơn biến.** Khi một trạng thái được biến đổi nhiều lần theo một quy tắc, ta tìm một đại lượng *không đổi* sau mỗi bước (bất biến): tính chẵn lẻ của tổng, số dư của tổng, một tích, một tổng đan dấu... Nếu trạng thái đích có giá trị bất biến khác trạng thái ban đầu thì không thể đạt được đích. *Đơn biến* là đại lượng luôn tăng (hoặc luôn giảm) sau mỗi bước; nếu nó chỉ nhận hữu hạn giá trị (hoặc là số tự nhiên luôn giảm) thì quá trình phải dừng.
+**5. Two-player games.** Consider a finite game for two players who take turns, with no draws, where both players know the whole state. A state is a *losing position* if the player about to move loses when the opponent plays correctly; otherwise it is a *winning position*. To prove that a set $L$ of states is exactly the set of losing positions, it is enough to check that:
+- the final state (the player about to move cannot move and loses) belongs to $L$;
+- from every state in $L$, every move leads to a state outside $L$;
+- from every state outside $L$, there is at least one move to a state in $L$.
 
-**4. Tô màu.** Để chứng minh một bảng không lát được bởi các mảnh cho trước, tô màu các ô sao cho mỗi mảnh luôn phủ một số ô mỗi màu cố định (ví dụ mỗi domino $1\times 2$ phủ một ô đen, một ô trắng trên bàn cờ), rồi đếm số ô mỗi màu của bảng để chỉ ra mâu thuẫn.
+Then the first player wins if and only if the starting state is not in $L$, and the winning strategy is always to move to a state in $L$. Another common strategy is *symmetry*: after each move of the opponent, make the "mirror" move to restore a balanced position.
 
-**5. Trò chơi hai người.** Xét trò chơi hai người luân phiên, hữu hạn, không có hòa, cả hai đều biết hết trạng thái. Gọi một trạng thái là *vị trí thua* nếu người sắp đi (từ trạng thái đó) thua khi đối phương chơi đúng, ngược lại là *vị trí thắng*. Để chứng minh một tập $L$ các trạng thái là đúng tập vị trí thua, chỉ cần kiểm tra:
-- trạng thái kết thúc (người sắp đi không đi được và bị xử thua) thuộc $L$;
-- từ mỗi trạng thái thuộc $L$, mọi nước đi đều dẫn tới trạng thái không thuộc $L$;
-- từ mỗi trạng thái không thuộc $L$, có ít nhất một nước đi tới trạng thái thuộc $L$.
+## Problem types and worked examples
 
-Khi đó người đi đầu thắng khi và chỉ khi trạng thái ban đầu không thuộc $L$; chiến thuật thắng là luôn đưa trạng thái về $L$. Một chiến thuật hay dùng khác là *chiến thuật đối xứng*: sau mỗi nước của đối phương, ta đi nước "đối xứng" để khôi phục một tình huống cân bằng.
+### Type 1: Counting
 
-## Các dạng toán và ví dụ
-
-### Dạng 1: Bài toán đếm
-
-Phương pháp: chia trường hợp rõ ràng (không trùng, không sót), trong mỗi trường hợp dùng quy tắc nhân; ưu tiên xếp vị trí có nhiều ràng buộc nhất trước. Với bài đếm hình (đoạn thẳng, tam giác), đếm tất cả bộ điểm rồi trừ đi các bộ không tạo thành hình.
+Method: split into clear cases (no overlap, nothing missing) and use the product rule in each case. Fill the most restricted position first. To count figures (segments, triangles), count all the sets of points and subtract those that do not form the figure.
 
 :::example
-Có bao nhiêu số tự nhiên có bốn chữ số đôi một khác nhau, chia hết cho $5$ và có chữ số hàng nghìn là số lẻ?
+How many four-digit numbers have four different digits, are divisible by $5$ and have an odd thousands digit?
 
-**Lời giải.** Gọi số cần tìm là $\overline{abcd}$, với $a, b, c, d$ đôi một khác nhau, $a$ lẻ (nên $a \ne 0$), và $d \in \{0; 5\}$ vì số chia hết cho $5$.
+**Solution.** Let the number be $\overline{abcd}$, where $a, b, c, d$ are all different, $a$ is odd (so $a \ne 0$), and $d \in \{0, 5\}$ because the number is divisible by $5$.
 
-*Trường hợp $d = 0$.* $a$ chọn trong $\{1;3;5;7;9\}$: $5$ cách. $b$ chọn trong $8$ chữ số còn lại (khác $a$ và $0$): $8$ cách; $c$: $7$ cách. Có $5\cdot 8\cdot 7 = 280$ số.
+*Case $d = 0$.* $a$ is chosen from $\{1, 3, 5, 7, 9\}$: $5$ ways. $b$ is chosen from the $8$ remaining digits (different from $a$ and $0$): $8$ ways; $c$: $7$ ways. This gives $5\cdot 8\cdot 7 = 280$ numbers.
 
-*Trường hợp $d = 5$.* $a$ lẻ và khác $5$: $a \in \{1;3;7;9\}$, $4$ cách. $b$ chọn trong $8$ chữ số còn lại (khác $a$ và $5$, có thể bằng $0$): $8$ cách; $c$: $7$ cách. Có $4\cdot 8\cdot 7 = 224$ số.
+*Case $d = 5$.* $a$ is odd and different from $5$: $a \in \{1, 3, 7, 9\}$, $4$ ways. $b$ is chosen from the $8$ remaining digits (different from $a$ and $5$; it may be $0$): $8$ ways; $c$: $7$ ways. This gives $4\cdot 8\cdot 7 = 224$ numbers.
 
-Hai trường hợp không trùng nhau nên có $280 + 224 = 504$ số.
+The two cases do not overlap, so there are $280 + 224 = 504$ numbers.
 :::
 
 :::example
-Trên mặt phẳng cho $12$ điểm, trong đó có đúng $5$ điểm cùng nằm trên một đường thẳng $d$; ba điểm bất kì không cùng thuộc nhóm $5$ điểm đó thì không thẳng hàng. Hỏi:
+There are $12$ points in the plane. Exactly $5$ of them lie on a line $d$, and any three points that do not all belong to this group of $5$ are not collinear.
 
-a) có bao nhiêu đường thẳng đi qua ít nhất hai trong $12$ điểm đã cho?
+a) How many lines pass through at least two of the $12$ points?
 
-b) có bao nhiêu tam giác có ba đỉnh thuộc $12$ điểm đã cho?
+b) How many triangles have their three vertices among the $12$ points?
 
-**Lời giải.**
+**Solution.**
 
-a) Số cặp điểm là $C_{12}^2 = \dfrac{12\cdot 11}{2} = 66$. Một cặp điểm xác định một đường thẳng. Một cặp có ít nhất một điểm ngoài $d$ xác định một đường thẳng chỉ chứa đúng hai điểm đã cho (nếu đường đó chứa thêm điểm thứ ba thì có ba điểm thẳng hàng không cùng thuộc nhóm $5$ điểm, trái giả thiết), nên các cặp như vậy cho các đường thẳng khác nhau. $C_5^2 = 10$ cặp nằm trên $d$ đều cho cùng một đường thẳng $d$. Vậy số đường thẳng là $66 - 10 + 1 = 57$.
+a) The number of pairs of points is $\binom{12}{2} = \dfrac{12\cdot 11}{2} = 66$. Each pair determines a line. A pair with at least one point outside $d$ determines a line that contains exactly two of the given points (a third point would give three collinear points that do not all belong to the group of $5$, which is not allowed). So these pairs give different lines. The $\binom{5}{2} = 10$ pairs on $d$ all give the same line $d$. So the number of lines is $66 - 10 + 1 = 57$.
 
-b) Số bộ ba điểm là $C_{12}^3 = \dfrac{12\cdot 11\cdot 10}{6} = 220$. Bộ ba không tạo thành tam giác khi và chỉ khi ba điểm thẳng hàng, tức là ba điểm cùng thuộc nhóm $5$ điểm trên $d$: có $C_5^3 = 10$ bộ. Vậy có $220 - 10 = 210$ tam giác.
+b) The number of sets of three points is $\binom{12}{3} = \dfrac{12\cdot 11\cdot 10}{6} = 220$. Three points do not form a triangle if and only if they are collinear, that is, all three belong to the group of $5$ on $d$: there are $\binom{5}{3} = 10$ such sets. So there are $220 - 10 = 210$ triangles.
 :::
 
-### Dạng 2: Nguyên lí Dirichlet
+### Type 2: The pigeonhole principle
 
-Phương pháp: xác định "vật" và "hộp" sao cho số vật nhiều hơn số hộp; hai vật cùng hộp phải dẫn tới điều cần chứng minh. Với bài số học, hộp thường là số dư; với bài hình học, hộp là các hình nhỏ chia ra từ hình đã cho.
+Method: decide what the "objects" and the "boxes" are, so that there are more objects than boxes and two objects in the same box give what you want to prove. In number theory the boxes are usually remainders; in geometry they are the small pieces of the given figure.
 
 :::example
-Chứng minh rằng có một số tự nhiên chỉ gồm các chữ số $7$ chia hết cho $2027$.
+Prove that some positive integer written only with the digit $7$ is divisible by $2027$.
 
-**Lời giải.** Xét $2027$ số $a_k = \underbrace{77\ldots7}_{k \text{ chữ số}}$, $k = 1, 2, \ldots, 2027$.
+**Solution.** Consider the $2027$ numbers $a_k = \underbrace{77\ldots7}_{k \text{ digits}}$, $k = 1, 2, \ldots, 2027$.
 
-Nếu có một số $a_k$ chia hết cho $2027$ thì bài toán được chứng minh. Nếu không, các số dư của $a_k$ khi chia cho $2027$ chỉ nhận $2026$ giá trị $1, 2, \ldots, 2026$. Có $2027$ số mà chỉ có $2026$ số dư, nên theo nguyên lí Dirichlet tồn tại $i < j$ với $a_j \equiv a_i \pmod{2027}$. Khi đó
+If some $a_k$ is divisible by $2027$, we are done. If not, the remainders of the $a_k$ modulo $2027$ take only the $2026$ values $1, 2, \ldots, 2026$. There are $2027$ numbers but only $2026$ remainders, so by the pigeonhole principle there are $i < j$ with $a_j \equiv a_i \pmod{2027}$. Then
 $$a_j - a_i = \underbrace{77\ldots7}_{j-i}\underbrace{00\ldots0}_{i} = a_{j-i}\cdot 10^{i}$$
-chia hết cho $2027$. Vì $2027$ lẻ và không chia hết cho $5$ nên $\gcd(10^i, 2027) = 1$; do đó $2027 \mid a_{j-i}$. Vậy $a_{j-i}$ là số cần tìm.
+is divisible by $2027$. Since $2027$ is odd and not divisible by $5$, $\gcd(10^i, 2027) = 1$, so $2027 \mid a_{j-i}$. So $a_{j-i}$ is a number of the required kind.
 :::
 
 :::example
-Trong một hình chữ nhật kích thước $3\times 4$ cho $25$ điểm. Chứng minh rằng có ba điểm trong số đó nằm trong một hình tròn bán kính $0{,}75$.
+There are $25$ points inside a $3\times 4$ rectangle. Prove that three of them lie in a circle of radius $0.75$.
 
-**Lời giải.** Chia hình chữ nhật thành $3\cdot 4 = 12$ hình vuông cạnh $1$ bằng các đường thẳng song song với các cạnh (điểm nằm trên đường chia thì xếp vào một trong các hình vuông chứa nó). Vì $25 = 2\cdot 12 + 1$, theo nguyên lí Dirichlet có một hình vuông nhỏ chứa ít nhất $3$ điểm.
+**Solution.** Divide the rectangle into $3\cdot 4 = 12$ squares of side $1$ with lines parallel to its sides (a point on a dividing line is assigned to one of the squares that contain it). Since $25 = 2\cdot 12 + 1$, by the pigeonhole principle some small square contains at least $3$ points.
 
-Hình vuông cạnh $1$ nằm trong hình tròn ngoại tiếp nó, có tâm là tâm hình vuông và bán kính bằng nửa đường chéo, $\dfrac{\sqrt2}{2} \approx 0{,}707 < 0{,}75$. Do đó hình tròn cùng tâm, bán kính $0{,}75$ chứa hình vuông ấy, và chứa ba điểm đã nói.
+A square of side $1$ lies inside its circumscribed circle. The centre of this circle is the centre of the square, and its radius is half the diagonal, $\dfrac{\sqrt2}{2} \approx 0.707 < 0.75$. So the circle with the same centre and radius $0.75$ contains the square, and therefore the three points.
 :::
 
-### Dạng 3: Bất biến và đơn biến
+### Type 3: Invariants and monovariants
 
-Phương pháp: thử vài bước để đoán đại lượng không đổi; chứng minh nó không đổi sau *mọi* bước (xét một bước tổng quát với các số $a$, $b$ bất kì); so sánh giá trị ban đầu và giá trị cuối.
+Method: try a few steps to guess a quantity that does not change. Prove that it does not change at *any* step (take a general step with any numbers $a$, $b$), then compare the starting and the final values.
 
 :::example
-Trên bảng viết mười số $1, 2, 3, \ldots, 10$. Mỗi lần, ta xóa hai số $a$, $b$ bất kì và viết thêm số $ab + a + b$. Sau $9$ lần, trên bảng còn lại một số. Số đó là bao nhiêu?
+The ten numbers $1, 2, 3, \ldots, 10$ are written on a board. At each step we erase any two numbers $a$, $b$ and write the number $ab + a + b$. After $9$ steps one number is left. Which number is it?
 
-**Lời giải.** Với bộ số trên bảng, xét tích $P = \prod (x + 1)$ (lấy tích của các số $x + 1$ với $x$ chạy qua các số trên bảng). Khi thay $a$, $b$ bởi $c = ab + a + b$, hai thừa số $(a+1)(b+1)$ được thay bởi
+**Solution.** For the numbers on the board, consider the product $P = \prod (x + 1)$, where $x$ runs over all the numbers on the board. When $a$, $b$ are replaced by $c = ab + a + b$, the two factors $(a+1)(b+1)$ are replaced by
 $$c + 1 = ab + a + b + 1 = (a + 1)(b + 1),$$
-các thừa số khác giữ nguyên. Vậy $P$ không đổi sau mỗi lần.
+and the other factors stay the same. So $P$ does not change at any step.
 
-Ban đầu $P = 2\cdot 3\cdots 11 = 11! = 39\,916\,800$. Khi còn một số $x$ thì $P = x + 1$. Do đó $x = 11! - 1 = 39\,916\,799$, không phụ thuộc thứ tự thực hiện.
+At the start $P = 2\cdot 3\cdots 11 = 11! = 39\,916\,800$. When one number $x$ is left, $P = x + 1$. Therefore $x = 11! - 1 = 39\,916\,799$, whatever the order of the steps.
 :::
 
-### Dạng 4: Tô màu
+### Type 4: Colouring
 
-Phương pháp: chọn cách tô sao cho mỗi mảnh ghép (hoặc mỗi bước di chuyển) có tác động cố định lên số ô mỗi màu; đếm số ô mỗi màu của toàn bảng để chỉ ra mâu thuẫn.
+Method: choose a colouring for which each piece (or each move) has a fixed effect on the number of cells of each colour. Count the cells of each colour on the whole board to find a contradiction.
 
 :::example
-Có thể phủ kín bảng ô vuông $6\times 6$ bằng $9$ tấm hình chữ nhật $1\times 4$ (mỗi tấm phủ đúng $4$ ô, các tấm không chồng lên nhau, không thò ra ngoài) hay không?
+Can a $6\times 6$ board be covered by $9$ rectangular tiles of size $1\times 4$ (each tile covers exactly $4$ cells, with no overlaps and nothing sticking out)?
 
-**Lời giải.** Đánh số hàng $1, \ldots, 6$ từ trên xuống, cột $1, \ldots, 6$ từ trái sang; ô ở hàng $i$, cột $j$ được tô màu số $r$, trong đó $r \in \{0;1;2;3\}$ là số dư của $i + j$ khi chia cho $4$.
+**Solution.** Number the rows $1, \ldots, 6$ from top to bottom and the columns $1, \ldots, 6$ from left to right. Give the cell in row $i$, column $j$ the colour $r$, where $r \in \{0, 1, 2, 3\}$ is the remainder of $i + j$ modulo $4$.
 
-Một tấm $1\times 4$ nằm ngang phủ bốn ô $(i, j), (i, j+1), (i, j+2), (i, j+3)$, có $i + j$ là bốn số tự nhiên liên tiếp, nên có đủ bốn số dư khi chia cho $4$: tấm đó phủ đúng một ô mỗi màu. Tấm nằm dọc cũng vậy. Nếu phủ được bằng $9$ tấm thì mỗi màu có đúng $9$ ô.
+A horizontal $1\times 4$ tile covers four cells $(i, j), (i, j+1), (i, j+2), (i, j+3)$. Their values of row plus column are four consecutive integers, so they give all four remainders modulo $4$: the tile covers exactly one cell of each colour. The same is true for a vertical tile. If $9$ tiles covered the board, there would be exactly $9$ cells of each colour.
 
-Đếm số ô màu $3$: $i + j$ (với $2 \le i + j \le 12$) chia $4$ dư $3$ khi $i + j \in \{3;7;11\}$. Số ô có $i + j = 3$ là $2$, có $i + j = 7$ là $6$, có $i + j = 11$ là $2$; tổng cộng $10 \ne 9$. Mâu thuẫn.
+Count the cells of colour $3$: $i + j$ (with $2 \le i + j \le 12$) leaves remainder $3$ modulo $4$ when $i + j \in \{3, 7, 11\}$. There are $2$ cells with $i + j = 3$, $6$ with $i + j = 7$ and $2$ with $i + j = 11$, a total of $10 \ne 9$. This is a contradiction.
 
-Vậy không thể phủ bảng $6\times 6$ bằng các tấm $1\times 4$.
+So the $6\times 6$ board cannot be covered by $1\times 4$ tiles.
 :::
 
-### Dạng 5: Trò chơi hai người
+### Type 5: Two-player games
 
-Phương pháp: tính vài trạng thái nhỏ để tìm quy luật các vị trí thua, chứng minh quy luật bằng ba điều kiện ở mục 5 phần Kiến thức; hoặc tìm chiến thuật đối xứng.
+Method: work out a few small states to find the pattern of the losing positions, then prove the pattern with the three conditions in Key idea 5; or look for a symmetry strategy.
 
 :::example
-Trên bàn có $2026$ viên sỏi. Hai bạn An và Bình lần lượt bốc sỏi, An bốc trước; mỗi lượt được bốc $1$, $3$ hoặc $4$ viên. Ai bốc được viên sỏi cuối cùng là người thắng. Hỏi ai có chiến thuật thắng?
+There are $2026$ pebbles on a table. An and Bình take turns to remove pebbles, and An goes first. Each turn a player removes $1$, $3$ or $4$ pebbles. The player who takes the last pebble wins. Who has a winning strategy?
 
-**Lời giải.** Gọi trạng thái là số sỏi $n$ còn lại khi đến lượt một người. Ta chứng minh tập vị trí thua là
-$$L = \{\, n : n \text{ chia } 7 \text{ dư } 0 \text{ hoặc } 2 \,\}.$$
+**Solution.** Let the state be the number $n$ of pebbles left when a player is about to move. We prove that the set of losing positions is
+$$L = \{\, n : n \text{ leaves remainder } 0 \text{ or } 2 \text{ modulo } 7 \,\}.$$
 
-- $n = 0$: người sắp đi không còn sỏi để bốc, tức đối phương vừa bốc viên cuối, nên người này thua; $0 \in L$.
-- Từ $n \in L$: bốc $1$, $3$, $4$ viên đưa số dư của $n$ khi chia cho $7$ từ $0$ thành $6, 4, 3$, từ $2$ thành $1, 6, 5$; không lần nào được $0$ hay $2$. Vậy mọi nước đi từ $L$ đều ra ngoài $L$.
-- Từ $n \notin L$ (số dư là $1, 3, 4, 5, 6$): số dư $1$: bốc $1$ (về dư $0$); dư $3$: bốc $3$ (về dư $0$); dư $4$: bốc $4$ (về dư $0$); dư $5$: bốc $3$ (về dư $2$); dư $6$: bốc $4$ (về dư $2$). Các nước này hợp lệ vì $n$ không nhỏ hơn số sỏi cần bốc (chẳng hạn $n$ dư $5$ thì $n \ge 5 > 3$). Vậy luôn có nước đi vào $L$.
+- $n = 0$: the player about to move has no pebbles to take, which means that the opponent has just taken the last one. So this player loses, and $0 \in L$.
+- From $n \in L$: removing $1$, $3$, $4$ pebbles changes the remainder modulo $7$ from $0$ to $6, 4, 3$, and from $2$ to $1, 6, 5$. None of these is $0$ or $2$. So every move from $L$ leaves $L$.
+- From $n \notin L$ (remainder $1, 3, 4, 5, 6$): remainder $1$: remove $1$ (remainder $0$); $3$: remove $3$ (remainder $0$); $4$: remove $4$ (remainder $0$); $5$: remove $3$ (remainder $2$); $6$: remove $4$ (remainder $2$). These moves are possible because $n$ is not less than the number of pebbles to remove (for example, if the remainder is $5$, then $n \ge 5 > 3$). So there is always a move into $L$.
 
-Ta có $2026 = 7\cdot 289 + 3$, nên $2026 \notin L$: An thắng. Chiến thuật: lượt đầu An bốc $3$ viên (còn $2023$, chia hết cho $7$); sau mỗi lượt của Bình, An bốc theo bảng trên để số sỏi còn lại luôn chia $7$ dư $0$ hoặc $2$. Bình luôn phải đi từ một vị trí thua, và vì số sỏi giảm dần nên cuối cùng Bình gặp trạng thái $0$, tức An bốc viên cuối.
+We have $2026 = 7\cdot 289 + 3$, so $2026 \notin L$ and An wins. The strategy: on the first turn An removes $3$ pebbles (leaving $2023$, a multiple of $7$). After each turn of Bình, An removes pebbles as in the list above, so that the number left always has remainder $0$ or $2$ modulo $7$. Bình always has to move from a losing position. The number of pebbles keeps decreasing, so in the end Bình faces the state $0$, which means that An has taken the last pebble.
 :::
 
 :::example
-Có hai đống kẹo, một đống $25$ viên và một đống $31$ viên. Hai người lần lượt chơi, mỗi lượt chọn một đống và lấy ra một số viên tùy ý (ít nhất $1$ viên, có thể lấy hết đống). Ai lấy được viên kẹo cuối cùng thì thắng. Người đi trước hay người đi sau có chiến thuật thắng?
+There are two piles of sweets, one with $25$ and one with $31$. Two players take turns. On each turn a player chooses one pile and takes any number of sweets from it (at least $1$, possibly the whole pile). The player who takes the last sweet wins. Who has a winning strategy, the first or the second player?
 
-**Lời giải.** Người đi trước thắng với chiến thuật đối xứng sau.
+**Solution.** The first player wins with this symmetry strategy.
 
-Lượt đầu, người đi trước lấy $6$ viên từ đống $31$ viên, hai đống còn $25$ và $25$ viên. Từ đó, mỗi khi người đi sau lấy $k$ viên từ một đống, người đi trước lấy đúng $k$ viên từ đống kia.
+On the first turn, the first player takes $6$ sweets from the pile of $31$, leaving $25$ and $25$. From then on, whenever the second player takes $k$ sweets from one pile, the first player takes exactly $k$ from the other.
 
-Kiểm tra chiến thuật hợp lệ: sau mỗi lượt của người đi trước, hai đống bằng nhau. Người đi sau lấy $k \ge 1$ viên từ một đống thì đống kia còn ít nhất $k$ viên (vì trước đó hai đống bằng nhau), nên người đi trước luôn lấy được $k$ viên và khôi phục hai đống bằng nhau. Đặc biệt, sau lượt của người đi sau luôn còn kẹo (đống kia không rỗng), nên người đi sau không bao giờ lấy được viên cuối. Tổng số kẹo giảm sau mỗi lượt nên trò chơi kết thúc; người lấy viên cuối là người đi trước.
+We check that this is always possible. After each turn of the first player the two piles are equal. When the second player takes $k \ge 1$ sweets from one pile, the other pile still has at least $k$ (the piles were equal before), so the first player can always take $k$ sweets and make the piles equal again. In particular, there are always sweets left after a turn of the second player (the other pile is not empty), so the second player never takes the last sweet. The total number of sweets decreases on every turn, so the game ends, and the first player takes the last sweet.
 :::
 
-## Sai lầm thường gặp
+## Common mistakes
 
 :::warning
-- Đếm trùng hoặc bỏ sót khi chia trường hợp: ví dụ ở Ví dụ 1, quên rằng khi $d = 5$ thì $a$ không được bằng $5$, hoặc khi $d = 0$ lại cho $b$ được chọn chữ số $0$.
-- Dùng nguyên lí Dirichlet nhưng không nói rõ "vật" và "hộp", hoặc số vật không lớn hơn số hộp; trong bài hình học, quên giải thích vì sao hai điểm trong một ô nhỏ thỏa mãn yêu cầu (khoảng cách, hình tròn chứa ô).
-- Bài bất biến: chỉ kiểm tra đại lượng không đổi qua vài bước cụ thể thay vì chứng minh cho một bước tổng quát; hoặc tìm được bất biến nhưng không so sánh với trạng thái đích.
-- Bài trò chơi: chỉ mô tả chiến thuật mà không chứng minh nó luôn thực hiện được (nước đi hợp lệ) và luôn dẫn tới thắng; hoặc kết luận ai thắng mà không xét vị trí kết thúc.
+- Counting something twice or missing something when splitting into cases: in Example 1, forgetting that $a$ cannot be $5$ when $d = 5$, or allowing $b$ to be $0$ when $d = 0$.
+- Using the pigeonhole principle without saying what the "objects" and the "boxes" are, or when there are not more objects than boxes. In a geometry problem, forgetting to explain why points in the same small cell satisfy the requirement (the distance, or a circle that contains the cell).
+- With invariants: checking only a few particular steps instead of proving the claim for a general step; or finding an invariant but not comparing it with the target state.
+- With games: describing a strategy without proving that it can always be carried out (every move is legal) and always leads to a win; or announcing the winner without looking at the final position.
 :::
 
-## Bài tập tự luyện
+## Practice
 
-### Mức 1: Cơ bản (Bài 1–5)
-
-:::exercise
-Có bao nhiêu số tự nhiên có ba chữ số mà tổng các chữ số bằng $5$?
-
-::solution
-Số $\overline{abc}$ có $a \ge 1$ và $a + b + c = 5$. Với mỗi giá trị của $a$, số cặp $(b; c)$ với $b + c = 5 - a$ là $6 - a$ (vì $b$ nhận các giá trị $0, 1, \ldots, 5 - a$ và $c$ được xác định duy nhất). Với $a = 1, 2, 3, 4, 5$ có lần lượt $5, 4, 3, 2, 1$ số. Tổng cộng $15$ số.
-
-Đáp số: $15$.
-:::
+### Level 1: Core (Exercises 1–5)
 
 :::exercise
-Một lớp có $40$ học sinh. Chứng minh rằng có ít nhất $4$ học sinh trong lớp có sinh nhật trong cùng một tháng.
+How many three-digit numbers have digits that add up to $5$?
 
 ::solution
-Coi $12$ tháng là $12$ hộp, $40$ học sinh là $40$ vật. Giả sử mỗi tháng có không quá $3$ học sinh sinh nhật thì lớp có không quá $12\cdot 3 = 36 < 40$ học sinh, vô lí. Vậy có tháng có ít nhất $4$ học sinh sinh nhật.
+For $\overline{abc}$ we need $a \ge 1$ and $a + b + c = 5$. For each value of $a$, the number of pairs $(b, c)$ with $b + c = 5 - a$ is $6 - a$ (because $b$ takes the values $0, 1, \ldots, 5 - a$ and then $c$ is determined). For $a = 1, 2, 3, 4, 5$ there are $5, 4, 3, 2, 1$ numbers. The total is $15$ numbers.
+
+Answer: $15$.
 :::
 
 :::exercise
-a) Một giải cờ vua có $9$ kì thủ thi đấu vòng tròn một lượt (hai kì thủ bất kì đấu với nhau đúng một ván). Có bao nhiêu ván đấu?
-
-b) Một đa giác lồi có $12$ cạnh có bao nhiêu đường chéo? Có bao nhiêu tam giác có ba đỉnh là đỉnh của đa giác?
+A class has $40$ students. Prove that at least $4$ students in the class have their birthday in the same month.
 
 ::solution
-a) Mỗi ván ứng với một cặp kì thủ: $C_9^2 = \dfrac{9\cdot 8}{2} = 36$ ván.
-
-b) Số đoạn thẳng nối hai đỉnh là $C_{12}^2 = 66$, trong đó có $12$ cạnh, nên có $66 - 12 = 54$ đường chéo. Đa giác lồi nên không có ba đỉnh thẳng hàng; số tam giác là $C_{12}^3 = \dfrac{12\cdot 11\cdot 10}{6} = 220$.
-
-Đáp số: $36$ ván; $54$ đường chéo; $220$ tam giác.
+Take the $12$ months as $12$ boxes and the $40$ students as $40$ objects. If every month had at most $3$ birthdays, the class would have at most $12\cdot 3 = 36 < 40$ students, which is impossible. So some month has at least $4$ birthdays.
 :::
 
 :::exercise
-Trên bàn có $50$ que diêm. Hai người lần lượt lấy, mỗi lượt lấy $1$, $2$, $3$ hoặc $4$ que. Người phải lấy que diêm cuối cùng là người thua. Người đi trước hay người đi sau có chiến thuật thắng? Nêu chiến thuật đó.
+a) In a chess tournament with $9$ players, every two players play each other exactly once. How many games are there?
+
+b) How many diagonals does a convex polygon with $12$ sides have? How many triangles have three vertices that are vertices of the polygon?
 
 ::solution
-Gọi $n$ là số que còn lại khi đến lượt một người. Tập vị trí thua là $L = \{ n \ge 1 : n \text{ chia } 5 \text{ dư } 1 \}$.
+a) Each game corresponds to a pair of players: $\binom{9}{2} = \dfrac{9\cdot 8}{2} = 36$ games.
 
-- $n = 1$: người sắp đi buộc lấy que cuối và thua; $1 \in L$.
-- Từ $n \in L$, $n \ge 6$: lấy $k \in \{1;2;3;4\}$ que thì $n - k$ chia $5$ dư $1 - k$, tức dư $0, 4, 3, 2$, không thuộc $L$.
-- Từ $n \notin L$ (và $n \ge 2$): lấy $k$ que với $k$ là số dư của $n - 1$ khi chia cho $5$ ($k \in \{1;2;3;4\}$, $k \le n - 1$) thì còn $n - k \ge 1$ que và $n - k$ chia $5$ dư $1$.
+b) The number of segments joining two vertices is $\binom{12}{2} = 66$. Of these, $12$ are sides, so there are $66 - 12 = 54$ diagonals. In a convex polygon no three vertices are collinear, so the number of triangles is $\binom{12}{3} = \dfrac{12\cdot 11\cdot 10}{6} = 220$.
 
-$50$ chia $5$ dư $0$ nên $50 \notin L$: người đi trước thắng. Chiến thuật: lượt đầu lấy $4$ que (còn $46$); sau đó mỗi khi đối phương lấy $k$ que thì lấy $5 - k$ que. Số que còn lại sau lượt của người đi trước lần lượt là $46, 41, \ldots, 6, 1$, và đối phương phải lấy que cuối.
-
-Đáp số: người đi trước thắng.
+Answer: $36$ games; $54$ diagonals; $220$ triangles.
 :::
 
 :::exercise
-Trên bảng viết các số $1, 2, \ldots, 15$. Mỗi lần, xóa hai số bất kì và viết thêm hoặc tổng của chúng, hoặc hiệu của số lớn trừ số nhỏ. Sau $14$ lần, trên bảng còn một số. Số đó có thể bằng $7$ không?
+There are $50$ matches on a table. Two players take turns, and each turn a player takes $1$, $2$, $3$ or $4$ matches. The player who has to take the last match loses. Who has a winning strategy, the first or the second player? Describe the strategy.
 
 ::solution
-Xét tính chẵn lẻ của tổng các số trên bảng. Khi thay $a$, $b$ bởi $a + b$, tổng không đổi. Khi thay bởi $|a - b|$, tổng giảm $a + b - |a - b| = 2\min(a, b)$, là số chẵn. Vậy tính chẵn lẻ của tổng không đổi. Ban đầu tổng là $1 + 2 + \cdots + 15 = 120$, số chẵn; do đó số cuối cùng là số chẵn, không thể bằng $7$.
+Let $n$ be the number of matches left when a player is about to move. The set of losing positions is $L = \{ n \ge 1 : n \text{ leaves remainder } 1 \text{ modulo } 5 \}$.
 
-Đáp số: không.
+- $n = 1$: the player about to move has to take the last match and loses, so $1 \in L$.
+- From $n \in L$, $n \ge 6$: after taking $k \in \{1, 2, 3, 4\}$ matches, $n - k$ leaves the remainder of $1 - k$ modulo $5$, that is, $0, 4, 3, 2$, which is not in $L$.
+- From $n \notin L$ (and $n \ge 2$): take $k$ matches, where $k$ is the remainder of $n - 1$ modulo $5$ ($k \in \{1, 2, 3, 4\}$, $k \le n - 1$). Then $n - k \ge 1$ matches are left and $n - k$ leaves remainder $1$ modulo $5$.
+
+$50$ leaves remainder $0$ modulo $5$, so $50 \notin L$: the first player wins. The strategy: take $4$ matches on the first turn (leaving $46$); after that, whenever the opponent takes $k$ matches, take $5 - k$. The numbers left after the first player's turns are $46, 41, \ldots, 6, 1$, and the opponent has to take the last match.
+
+Answer: the first player wins.
 :::
 
-### Mức 2: Nâng cao (Bài 6–10)
-
 :::exercise
-Có bao nhiêu số tự nhiên từ $1$ đến $1000$ không chia hết cho số nào trong các số $2$, $3$, $5$?
+The numbers $1, 2, \ldots, 15$ are written on a board. At each step we erase any two numbers and write either their sum or the difference of the larger and the smaller. After $14$ steps one number is left. Can this number be $7$?
 
 ::solution
-Gọi $A_k$ là tập các số từ $1$ đến $1000$ chia hết cho $k$; $|A_k| = \left\lfloor \dfrac{1000}{k} \right\rfloor$. Ta có $|A_2| = 500$, $|A_3| = 333$, $|A_5| = 200$; $|A_2\cap A_3| = |A_6| = 166$, $|A_3\cap A_5| = |A_{15}| = 66$, $|A_2\cap A_5| = |A_{10}| = 100$; $|A_2\cap A_3\cap A_5| = |A_{30}| = 33$. Theo nguyên lí bao hàm – loại trừ:
+Look at the parity of the sum of the numbers on the board. When $a$, $b$ are replaced by $a + b$, the sum does not change. When they are replaced by $|a - b|$, the sum decreases by $a + b - |a - b| = 2\min(a, b)$, which is even. So the parity of the sum never changes. At the start the sum is $1 + 2 + \cdots + 15 = 120$, which is even. So the last number is even and cannot be $7$.
+
+Answer: no.
+:::
+
+### Level 2: Challenging (Exercises 6–10)
+
+:::exercise
+How many integers from $1$ to $1000$ are not divisible by any of the numbers $2$, $3$, $5$?
+
+::solution
+Let $A_k$ be the set of integers from $1$ to $1000$ divisible by $k$; $|A_k| = \left\lfloor \dfrac{1000}{k} \right\rfloor$. We have $|A_2| = 500$, $|A_3| = 333$, $|A_5| = 200$; $|A_2\cap A_3| = |A_6| = 166$, $|A_3\cap A_5| = |A_{15}| = 66$, $|A_2\cap A_5| = |A_{10}| = 100$; $|A_2\cap A_3\cap A_5| = |A_{30}| = 33$. By inclusion–exclusion,
 $$|A_2\cup A_3\cup A_5| = 500 + 333 + 200 - 166 - 66 - 100 + 33 = 734.$$
-Số các số không chia hết cho số nào trong $2, 3, 5$ là $1000 - 734 = 266$.
+The number of integers not divisible by any of $2, 3, 5$ is $1000 - 734 = 266$.
 
-Đáp số: $266$.
+Answer: $266$.
 :::
 
 :::exercise
-Cho $8$ số nguyên bất kì. Chứng minh rằng có thể chọn ra hai số mà tổng hoặc hiệu của chúng chia hết cho $12$.
+Prove that among any $8$ integers we can choose two whose sum or difference is divisible by $12$.
 
 ::solution
-Chia các số dư khi chia cho $12$ thành $7$ nhóm: $\{0\}$, $\{6\}$, $\{1;11\}$, $\{2;10\}$, $\{3;9\}$, $\{4;8\}$, $\{5;7\}$. Có $8$ số mà chỉ có $7$ nhóm, nên theo nguyên lí Dirichlet có hai số $x$, $y$ có số dư thuộc cùng một nhóm.
+Split the remainders modulo $12$ into $7$ groups: $\{0\}$, $\{6\}$, $\{1, 11\}$, $\{2, 10\}$, $\{3, 9\}$, $\{4, 8\}$, $\{5, 7\}$. There are $8$ numbers but only $7$ groups, so by the pigeonhole principle there are two numbers $x$, $y$ whose remainders are in the same group.
 
-- Nếu $x$, $y$ có cùng số dư thì $12 \mid x - y$.
-- Nếu không, số dư của chúng là $r$ và $12 - r$ (với $1 \le r \le 5$), khi đó $x + y$ chia $12$ dư $r + 12 - r = 12$, tức $12 \mid x + y$.
+- If $x$, $y$ have the same remainder, then $12 \mid x - y$.
+- If not, their remainders are $r$ and $12 - r$ (with $1 \le r \le 5$), and $x + y$ is congruent to $r + 12 - r = 12$ modulo $12$, that is, $12 \mid x + y$.
 :::
 
 :::exercise
-Cho $10$ số nguyên dương $a_1, a_2, \ldots, a_{10}$ viết theo thứ tự đó. Chứng minh rằng có thể chọn ra một hoặc một số số đứng liên tiếp nhau trong dãy có tổng chia hết cho $10$.
+Let $a_1, a_2, \ldots, a_{10}$ be $10$ positive integers written in this order. Prove that we can choose one or more consecutive numbers in the row whose sum is divisible by $10$.
 
 ::solution
-Đặt $S_k = a_1 + a_2 + \cdots + a_k$ với $k = 1, 2, \ldots, 10$. Nếu có $S_k$ chia hết cho $10$ thì chọn các số $a_1, \ldots, a_k$. Nếu không, $10$ số $S_1, \ldots, S_{10}$ có số dư khi chia cho $10$ thuộc $\{1; 2; \ldots; 9\}$ ($9$ giá trị), nên có $i < j$ với $S_i$, $S_j$ cùng số dư. Khi đó $S_j - S_i = a_{i+1} + a_{i+2} + \cdots + a_j$ chia hết cho $10$, và đây là tổng của các số đứng liên tiếp.
+Put $S_k = a_1 + a_2 + \cdots + a_k$ for $k = 1, 2, \ldots, 10$. If some $S_k$ is divisible by $10$, choose the numbers $a_1, \ldots, a_k$. If not, the $10$ numbers $S_1, \ldots, S_{10}$ have remainders modulo $10$ in $\{1, 2, \ldots, 9\}$ ($9$ values), so there are $i < j$ such that $S_i$, $S_j$ have the same remainder. Then $S_j - S_i = a_{i+1} + a_{i+2} + \cdots + a_j$ is divisible by $10$, and this is a sum of consecutive numbers in the row.
 :::
 
 :::exercise
-Một thanh sô-cô-la hình chữ nhật gồm $6\times 8$ ô vuông. Hai người lần lượt chơi: mỗi lượt chọn một mảnh có ít nhất hai ô và bẻ nó thành hai mảnh theo một đường kẻ thẳng giữa các ô. Ai đến lượt mà không bẻ được nữa thì thua. Ai thắng, bất kể hai người chơi thế nào?
+A rectangular chocolate bar has $6\times 8$ squares. Two players take turns. On each turn a player chooses a piece with at least two squares and breaks it into two pieces along a straight grid line. The player who cannot break any piece loses. Who wins, however the two players play?
 
 ::solution
-Ban đầu có $1$ mảnh. Mỗi lần bẻ, một mảnh được thay bởi hai mảnh, nên số mảnh tăng đúng $1$. Chừng nào còn một mảnh có ít nhất hai ô thì vẫn bẻ được; trò chơi kết thúc khi và chỉ khi mọi mảnh đều là một ô, tức có $48$ mảnh. Vậy trò chơi luôn kéo dài đúng $48 - 1 = 47$ lần bẻ, bất kể cách chơi. Người đi trước thực hiện các lần bẻ thứ $1, 3, 5, \ldots, 47$; sau lần thứ $47$, đến lượt người đi sau và người này không bẻ được.
+At the start there is $1$ piece. Each break replaces one piece by two, so the number of pieces goes up by exactly $1$. As long as some piece has at least two squares, a break is possible. The game ends if and only if every piece is a single square, that is, when there are $48$ pieces. So the game always lasts exactly $48 - 1 = 47$ breaks, however it is played. The first player makes breaks number $1, 3, 5, \ldots, 47$. After break $47$ it is the second player's turn, and this player cannot move.
 
-Đáp số: người đi trước luôn thắng.
+Answer: the first player always wins.
 :::
 
 :::exercise
-Một bảng $7\times 7$ ô vuông, mỗi ô có một con bọ. Cùng một lúc, mỗi con bọ bò sang một ô có chung cạnh với ô nó đang đứng. Chứng minh rằng sau đó có ít nhất một ô không có con bọ nào.
+There is one beetle on each cell of a $7\times 7$ board. At the same moment, every beetle crawls to a cell that shares a side with its own cell. Prove that afterwards at least one cell is empty.
 
 ::solution
-Tô bảng như bàn cờ, ô góc màu đen. Ô ở hàng $i$, cột $j$ màu đen khi $i + j$ chẵn; đếm được $25$ ô đen và $24$ ô trắng. Hai ô chung cạnh luôn khác màu, nên sau khi bò, $25$ con bọ ban đầu ở ô đen đều sang ô trắng. Có $25$ con bọ trên $24$ ô trắng nên theo nguyên lí Dirichlet có một ô trắng chứa ít nhất $2$ con bọ. Khi đó $49$ con bọ chiếm không quá $48$ ô, nên có ít nhất một ô trống.
+Colour the board like a chessboard with black corners. The cell in row $i$, column $j$ is black when $i + j$ is even, and counting gives $25$ black and $24$ white cells. Two cells that share a side always have different colours, so the $25$ beetles that start on black cells all move to white cells. There are $25$ beetles on $24$ white cells, so by the pigeonhole principle some white cell holds at least $2$ beetles. Then the $49$ beetles occupy at most $48$ cells, so at least one cell is empty.
 :::
 
-### Mức 3: Thi HSG, vào 10 chuyên (Bài 11–15)
+### Level 3: Competition (Exercises 11–15)
 
 :::exercise
-Trên lưới ô vuông, xét các điểm có tọa độ nguyên. Một con kiến đi từ điểm $A(0;0)$ đến điểm $B(6;4)$, mỗi bước đi sang phải $1$ đơn vị hoặc lên trên $1$ đơn vị. Có bao nhiêu đường đi không đi qua điểm $C(3;2)$?
+Consider the points with integer coordinates on a square grid. An ant walks from $A(0, 0)$ to $B(6, 4)$, and each step goes $1$ unit to the right or $1$ unit up. How many paths do not pass through the point $C(3, 2)$?
 
 ::solution
-Một đường đi từ $(0;0)$ đến $(a;b)$ gồm $a + b$ bước, trong đó có $b$ bước "lên"; đường đi được xác định hoàn toàn bởi vị trí của $b$ bước "lên" trong dãy $a + b$ bước, nên có $C_{a+b}^b$ đường đi.
+A path from $(0, 0)$ to $(a, b)$ has $a + b$ steps, $b$ of which go up. The path is completely determined by the positions of the $b$ upward steps among the $a + b$ steps, so there are $\binom{a+b}{b}$ paths.
 
-Số đường từ $A$ đến $B$: $C_{10}^4 = \dfrac{10\cdot 9\cdot 8\cdot 7}{24} = 210$. Số đường đi qua $C$: từ $A$ đến $C$ có $C_5^2 = 10$ đường, từ $C$ đến $B$ (sang phải $3$, lên $2$) có $C_5^2 = 10$ đường; theo quy tắc nhân có $100$ đường. Số đường không qua $C$: $210 - 100 = 110$.
+From $A$ to $B$: $\binom{10}{4} = \dfrac{10\cdot 9\cdot 8\cdot 7}{24} = 210$. Through $C$: there are $\binom{5}{2} = 10$ paths from $A$ to $C$ and $\binom{5}{2} = 10$ paths from $C$ to $B$ (right $3$, up $2$), so the product rule gives $100$ paths. Not through $C$: $210 - 100 = 110$.
 
-(Có thể kiểm tra bằng bảng cộng dồn: số đường tới mỗi điểm bằng tổng số đường tới điểm bên trái và điểm bên dưới nó, với số đường tới $C$ ghi là $0$; ô $B$ nhận được $110$.)
+(You can check this with a table of running totals: the number of paths to each point is the sum of the numbers for the point to its left and the point below it, with $0$ written at $C$. The cell for $B$ then shows $110$.)
 
-Đáp số: $110$.
-:::
-
-:::exercise
-Trong một tam giác đều cạnh $4$ cho trước một số điểm.
-
-a) Chứng minh rằng nếu có $17$ điểm thì có hai điểm cách nhau không quá $1$.
-
-b) Chứng minh rằng nếu có $33$ điểm thì có ba điểm nằm trong một hình tròn bán kính $0{,}6$.
-
-::solution
-Kẻ các đường thẳng song song với các cạnh, chia mỗi cạnh thành $4$ đoạn bằng nhau; tam giác đều cạnh $4$ được chia thành $16$ tam giác đều cạnh $1$ (hàng thứ $k$ từ đỉnh xuống có $2k - 1$ tam giác, $1 + 3 + 5 + 7 = 16$). Điểm nằm trên đường chia thì xếp vào một trong các tam giác chứa nó.
-
-*Bổ đề.* Hai điểm bất kì $X$, $Y$ thuộc một tam giác (kể cả biên) có $XY$ không lớn hơn cạnh lớn nhất của tam giác. *Chứng minh:* kéo dài đoạn $XY$ về hai phía đến khi gặp biên tại $X'$, $Y'$; thì $XY \le X'Y'$. Giả sử $X'$ thuộc cạnh $UV$. Trong tam giác $UVY'$, một trong hai góc $\widehat{Y'X'U}$, $\widehat{Y'X'V}$ không nhỏ hơn $90^\circ$ (vì chúng bù nhau), nên cạnh đối diện góc đó lớn hơn $Y'X'$: $X'Y' \le \max(Y'U, Y'V)$. Lặp lại lập luận cho điểm $Y'$ trên một cạnh và đỉnh $U$ (hoặc $V$), ta được $Y'U$, $Y'V$ không vượt quá cạnh lớn nhất. (Nếu $X'$ trùng một đỉnh thì bước đầu là hiển nhiên.)
-
-a) $17 > 16$ nên có hai điểm cùng thuộc một tam giác nhỏ cạnh $1$; theo bổ đề, khoảng cách giữa chúng không quá $1$.
-
-b) $33 = 2\cdot 16 + 1$ nên có một tam giác nhỏ chứa ít nhất $3$ điểm. Tam giác đều cạnh $1$ nằm trong đường tròn ngoại tiếp, bán kính $\dfrac{1}{\sqrt3}$ (bằng $\dfrac23$ đường cao $\dfrac{\sqrt3}{2}$). Vì $\left(\dfrac{1}{\sqrt3}\right)^2 = \dfrac13 < 0{,}36 = 0{,}6^2$ nên hình tròn cùng tâm, bán kính $0{,}6$ chứa tam giác nhỏ đó và chứa ba điểm.
+Answer: $110$.
 :::
 
 :::exercise
-Sáu ô được xếp thành một vòng tròn, ghi các số $a_1, a_2, \ldots, a_6$ theo chiều kim đồng hồ ($a_6$ kề $a_1$). Mỗi lần, ta chọn hai ô kề nhau và cộng thêm $1$ vào số ở cả hai ô đó.
+Some points are given inside an equilateral triangle of side $4$.
 
-a) Ban đầu các số là $2, 0, 1, 0, 0, 0$. Có thể sau một số lần, sáu số bằng nhau không?
+a) Prove that if there are $17$ points, then two of them are at most $1$ apart.
 
-b) Cùng câu hỏi khi ban đầu các số là $1, 0, 0, 1, 0, 0$.
+b) Prove that if there are $33$ points, then three of them lie in a circle of radius $0.6$.
 
 ::solution
-Xét $T = (a_1 + a_3 + a_5) - (a_2 + a_4 + a_6)$. Hai ô kề nhau trên vòng tròn (kể cả cặp $a_6$, $a_1$) luôn gồm một ô chỉ số lẻ và một ô chỉ số chẵn, nên mỗi lần thực hiện, $a_1 + a_3 + a_5$ tăng $1$ và $a_2 + a_4 + a_6$ tăng $1$; $T$ không đổi. Nếu sáu số bằng nhau thì $T = 0$.
+Draw lines parallel to the sides that divide each side into $4$ equal parts. The equilateral triangle of side $4$ is divided into $16$ equilateral triangles of side $1$ (row $k$ from the top has $2k - 1$ triangles, and $1 + 3 + 5 + 7 = 16$). A point on a dividing line is assigned to one of the triangles that contain it.
 
-a) Ban đầu $T = (2 + 1 + 0) - (0 + 0 + 0) = 3 \ne 0$, nên không thể làm sáu số bằng nhau.
+*Lemma.* For any two points $X$, $Y$ of a triangle (including its boundary), $XY$ is not greater than the longest side of the triangle. *Proof:* extend the segment $XY$ in both directions until it meets the boundary at $X'$, $Y'$; then $XY \le X'Y'$. Suppose $X'$ is on the side $UV$. In triangle $UVY'$, one of the angles $\angle Y'X'U$, $\angle Y'X'V$ is at least $90^\circ$ (they add up to $180^\circ$), so the side opposite that angle is greater than $Y'X'$. Hence $X'Y' \le \max(Y'U, Y'V)$. Repeat the argument for the point $Y'$ on a side and the vertex $U$ (or $V$): $Y'U$ and $Y'V$ are not greater than the longest side. (If $X'$ is a vertex, the first step is obvious.)
 
-b) Ban đầu $T = (1 + 0 + 0) - (0 + 1 + 0) = 0$; điều kiện cần thỏa mãn, và thực tế làm được: cộng $1$ vào cặp ô $(a_2, a_3)$ và cặp ô $(a_5, a_6)$, được $1, 1, 1, 1, 1, 1$.
+a) $17 > 16$, so two points lie in the same small triangle of side $1$. By the lemma, the distance between them is at most $1$.
 
-Đáp số: a) không; b) có.
+b) $33 = 2\cdot 16 + 1$, so some small triangle contains at least $3$ points. An equilateral triangle of side $1$ lies inside its circumscribed circle, whose radius is $\dfrac{1}{\sqrt3}$ (this is $\dfrac23$ of the height $\dfrac{\sqrt3}{2}$). Since $\left(\dfrac{1}{\sqrt3}\right)^2 = \dfrac13 < 0.36 = 0.6^2$, the circle with the same centre and radius $0.6$ contains the small triangle and the three points.
 :::
 
 :::exercise
-Trên bảng viết số $2026$. Hai người lần lượt chơi: đến lượt mình, người chơi thay số $n$ trên bảng bởi số $n - d$, trong đó $d$ là một ước dương của $n$ và $d < n$. Ai đến lượt mà không đi được thì thua. Người đi trước hay người đi sau có chiến thuật thắng?
+Six cells are arranged in a circle and contain the numbers $a_1, a_2, \ldots, a_6$ in clockwise order ($a_6$ is next to $a_1$). At each step we choose two neighbouring cells and add $1$ to both numbers.
+
+a) At the start the numbers are $2, 0, 1, 0, 0, 0$. Can all six numbers become equal after some steps?
+
+b) Answer the same question when the starting numbers are $1, 0, 0, 1, 0, 0$.
 
 ::solution
-Người đi trước thắng với chiến thuật: luôn trừ $d = 1$ (mọi số $n \ge 2$ đều có ước $1 < n$).
+Consider $T = (a_1 + a_3 + a_5) - (a_2 + a_4 + a_6)$. Two neighbouring cells in the circle (including the pair $a_6$, $a_1$) always have one odd and one even index. So each step increases $a_1 + a_3 + a_5$ by $1$ and $a_2 + a_4 + a_6$ by $1$, and $T$ does not change. If the six numbers are equal, then $T = 0$.
 
-- Số $1$ không có ước dương nào nhỏ hơn $1$, nên ai gặp số $1$ thì không đi được và thua. Mọi số $n \ge 2$ đều đi được.
-- Nếu đến lượt người đi trước, số trên bảng là số chẵn $n \ge 2$, người đi trước trừ $1$, được số lẻ $n - 1 \ge 1$.
-- Nếu đến lượt người đi sau, số trên bảng là số lẻ $m$. Nếu $m = 1$, người đi sau thua. Nếu $m \ge 3$, mọi ước $d$ của $m$ đều lẻ, nên $m - d$ là số chẵn, và $m - d > 0$ vì $d < m$; tức người đi sau luôn trả lại cho người đi trước một số chẵn $\ge 2$.
+a) At the start $T = (2 + 1 + 0) - (0 + 0 + 0) = 3 \ne 0$, so the six numbers can never become equal.
 
-Ban đầu số $2026$ chẵn và đến lượt người đi trước, nên theo trên người đi trước luôn đi được, còn người đi sau luôn nhận số lẻ. Số trên bảng giảm sau mỗi lượt nên trò chơi kết thúc, và người không đi được chỉ có thể là người đi sau (nhận số $1$).
+b) At the start $T = (1 + 0 + 0) - (0 + 1 + 0) = 0$, so the necessary condition holds, and in fact it can be done: add $1$ to the cells $(a_2, a_3)$ and to the cells $(a_5, a_6)$, which gives $1, 1, 1, 1, 1, 1$.
 
-Đáp số: người đi trước thắng.
+Answer: a) no; b) yes.
 :::
 
 :::exercise
-Từ bảng ô vuông $7\times 7$ bỏ đi một ô. Hỏi bỏ ô nào thì phần còn lại phủ kín được bằng $16$ tấm hình chữ nhật $1\times 3$ (không chồng nhau, không thò ra ngoài)?
+The number $2026$ is written on a board. Two players take turns. On each turn a player replaces the number $n$ on the board by $n - d$, where $d$ is a positive divisor of $n$ and $d < n$. The player who cannot move loses. Who has a winning strategy, the first or the second player?
 
 ::solution
-Đánh số hàng $i$ và cột $j$ từ $1$ đến $7$; gọi ô $(i, j)$.
+The first player wins with this strategy: always subtract $d = 1$ (every number $n \ge 2$ has the divisor $1 < n$).
 
-*Điều kiện cần.* Tô ô $(i, j)$ theo số dư của $i + j$ khi chia cho $3$. Mỗi tấm $1\times 3$ (ngang hay dọc) phủ ba ô có $i + j$ là ba số liên tiếp, nên phủ đúng một ô mỗi màu; $16$ tấm phủ đúng $16$ ô mỗi màu. Trong các số $1, \ldots, 7$, có $3$ số chia $3$ dư $1$ ($1, 4, 7$), $2$ số dư $2$ ($2, 5$), $2$ số dư $0$ ($3, 6$). Số ô có $i + j$ chia $3$ dư $2$ là $3\cdot 3 + 2\cdot 2 + 2\cdot 2 = 17$ (các cặp số dư $(1,1)$, $(0,2)$, $(2,0)$), mỗi màu còn lại có $16$ ô. Vậy ô bị bỏ phải có $i + j$ chia $3$ dư $2$.
+- The number $1$ has no positive divisor less than $1$, so a player who faces $1$ cannot move and loses. From every $n \ge 2$ a move is possible.
+- If it is the first player's turn and the number on the board is an even number $n \ge 2$, the first player subtracts $1$ and leaves the odd number $n - 1 \ge 1$.
+- If it is the second player's turn, the number on the board is an odd number $m$. If $m = 1$, the second player loses. If $m \ge 3$, every divisor $d$ of $m$ is odd, so $m - d$ is even, and $m - d > 0$ because $d < m$. So the second player always gives back an even number $\ge 2$.
 
-Tương tự, tô theo số dư của $i - j$ khi chia cho $3$ (mỗi tấm cũng phủ một ô mỗi màu, vì $i - j$ của ba ô là ba số liên tiếp): màu ứng với $i - j$ chia hết cho $3$ có $3\cdot 3 + 2\cdot 2 + 2\cdot 2 = 17$ ô, hai màu kia $16$ ô. Vậy ô bị bỏ có $i \equiv j \pmod 3$.
+At the start $2026$ is even and it is the first player's turn. So the first player can always move, and the second player always receives an odd number. The number on the board decreases on every turn, so the game ends, and the player who cannot move can only be the second player (facing the number $1$).
 
-Kết hợp: $i \equiv j$ và $i + j \equiv 2 \pmod 3$ cho $2i \equiv 2$, tức $i \equiv 1 \pmod 3$, và $j \equiv 1 \pmod 3$. Vậy $i, j \in \{1; 4; 7\}$: có $9$ ô có thể bỏ.
-
-*Điều kiện đủ.* Do tính đối xứng của bảng, chỉ cần xét ba trường hợp.
-- Bỏ ô $(1, 1)$: hàng $1$ còn các ô cột $2$–$7$, phủ bằng $2$ tấm ngang (cột $2$–$4$, $5$–$7$); hàng $2$–$7$ là bảng $6\times 7$, mỗi cột phủ bằng $2$ tấm dọc (hàng $2$–$4$, $5$–$7$): $14$ tấm. Tổng $16$ tấm. Các ô $(1,7)$, $(7,1)$, $(7,7)$ làm tương tự (đối xứng).
-- Bỏ ô $(1, 4)$: hàng $1$ phủ bằng $2$ tấm ngang (cột $1$–$3$, $5$–$7$); hàng $2$–$7$ phủ bằng $14$ tấm dọc như trên. Các ô $(4,1)$, $(4,7)$, $(7,4)$ làm tương tự.
-- Bỏ ô $(4, 4)$: hàng $1$–$3$ phủ bằng $7$ tấm dọc, hàng $5$–$7$ phủ bằng $7$ tấm dọc, hàng $4$ còn cột $1$–$3$ và $5$–$7$, phủ bằng $2$ tấm ngang. Tổng $16$ tấm.
-
-Đáp số: bỏ một trong $9$ ô $(i, j)$ với $i, j \in \{1; 4; 7\}$ (bốn ô góc, bốn ô chính giữa các cạnh của bảng và ô trung tâm).
+Answer: the first player wins.
 :::
 
-</div>
+:::exercise
+One cell is removed from a $7\times 7$ board. For which cells can the rest be covered by $16$ rectangular tiles of size $1\times 3$ (no overlaps, nothing sticking out)?
+
+::solution
+Number the rows $i$ and the columns $j$ from $1$ to $7$, and call the cell $(i, j)$.
+
+*Necessary condition.* Colour the cell $(i, j)$ by the remainder of $i + j$ modulo $3$. Each $1\times 3$ tile (horizontal or vertical) covers three cells whose values $i + j$ are three consecutive integers, so it covers exactly one cell of each colour, and $16$ tiles cover exactly $16$ cells of each colour. Among the numbers $1, \ldots, 7$, there are $3$ with remainder $1$ ($1, 4, 7$), $2$ with remainder $2$ ($2, 5$) and $2$ with remainder $0$ ($3, 6$). The number of cells for which $i + j$ leaves remainder $2$ is $3\cdot 3 + 2\cdot 2 + 2\cdot 2 = 17$ (from the pairs of remainders $(1, 1)$, $(0, 2)$, $(2, 0)$), and each of the other colours has $16$ cells. So the removed cell must have $i + j$ with remainder $2$ modulo $3$.
+
+In the same way, colour the cells by the remainder of $i - j$ modulo $3$ (each tile again covers one cell of each colour, because the values $i - j$ of its cells are three consecutive integers). The colour with $i - j$ divisible by $3$ has $3\cdot 3 + 2\cdot 2 + 2\cdot 2 = 17$ cells, and the other two colours have $16$. So the removed cell has $i \equiv j \pmod 3$.
+
+Together, $i \equiv j$ and $i + j \equiv 2 \pmod 3$ give $2i \equiv 2$, that is, $i \equiv 1 \pmod 3$ and $j \equiv 1 \pmod 3$. So $i, j \in \{1, 4, 7\}$: there are $9$ possible cells.
+
+*Sufficient condition.* By the symmetry of the board it is enough to look at three cases.
+- Remove $(1, 1)$: in row $1$ the cells in columns $2$–$7$ are left, covered by $2$ horizontal tiles (columns $2$–$4$ and $5$–$7$). Rows $2$–$7$ form a $6\times 7$ board, where each column is covered by $2$ vertical tiles (rows $2$–$4$ and $5$–$7$): $14$ tiles. In total $16$ tiles. The cells $(1, 7)$, $(7, 1)$, $(7, 7)$ are similar by symmetry.
+- Remove $(1, 4)$: row $1$ is covered by $2$ horizontal tiles (columns $1$–$3$ and $5$–$7$), and rows $2$–$7$ by $14$ vertical tiles as above. The cells $(4, 1)$, $(4, 7)$, $(7, 4)$ are similar.
+- Remove $(4, 4)$: rows $1$–$3$ are covered by $7$ vertical tiles and rows $5$–$7$ by $7$ vertical tiles. In row $4$ the columns $1$–$3$ and $5$–$7$ are left, covered by $2$ horizontal tiles. In total $16$ tiles.
+
+Answer: any one of the $9$ cells $(i, j)$ with $i, j \in \{1, 4, 7\}$ (the four corners, the middle cells of the four sides and the centre).
+:::

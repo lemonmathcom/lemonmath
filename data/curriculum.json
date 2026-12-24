@@ -6556,7 +6556,6 @@
     {
       "id": "hoc-sinh-gioi-thcs",
       "group": "sets",
-      "only": "vi",
       "forGrades": [
         6,
         7,
@@ -6565,14 +6564,14 @@
       ],
       "icon": "sigma",
       "vi": "Học sinh giỏi THCS, thi vào 10 chuyên",
-      "en": "Gifted maths, grades 6–9 (in Vietnamese)",
+      "en": "Gifted maths, grades 6–9",
       "facts": {
         "vi": "10 chuyên đề số học, đại số, hình học và tổ hợp, theo mức đề học sinh giỏi cấp huyện, cấp tỉnh.",
-        "en": "10 topic sets in number theory, algebra, geometry and combinatorics, written in Vietnamese."
+        "en": "10 topic sets in number theory, algebra, geometry and combinatorics, at the level of district and provincial competitions in Vietnam."
       },
       "summary": {
         "vi": "Mỗi chuyên đề có lí thuyết, dạng toán kèm ví dụ và bài tập ba mức có lời giải chi tiết.",
-        "en": "Each set has theory, problem types with examples and exercises at three levels with solutions."
+        "en": "Each set has theory, problem types with worked examples and exercises at three levels with full solutions."
       },
       "chapters": [
         {
@@ -6588,25 +6587,25 @@
             {
               "id": "hsg-divisibility",
               "vi": "Chuyên đề HSG: Chia hết và đồng dư",
-              "en": "Gifted maths (in Vietnamese): divisibility and congruences",
+              "en": "Gifted maths: divisibility and congruences",
               "minutes": 120
             },
             {
               "id": "hsg-primes-gcd-lcm",
               "vi": "Chuyên đề HSG: Số nguyên tố, ƯCLN và BCNN",
-              "en": "Gifted maths (in Vietnamese): primes, GCD and LCM",
+              "en": "Gifted maths: primes, GCD and LCM",
               "minutes": 120
             },
             {
               "id": "hsg-perfect-squares",
               "vi": "Chuyên đề HSG: Số chính phương",
-              "en": "Gifted maths (in Vietnamese): perfect squares",
+              "en": "Gifted maths: perfect squares",
               "minutes": 120
             },
             {
               "id": "hsg-integer-equations",
               "vi": "Chuyên đề HSG: Phương trình nghiệm nguyên",
-              "en": "Gifted maths (in Vietnamese): integer equations",
+              "en": "Gifted maths: integer equations",
               "minutes": 120
             }
           ]
@@ -6624,25 +6623,25 @@
             {
               "id": "hsg-algebraic-identities",
               "vi": "Chuyên đề HSG: Biến đổi đại số",
-              "en": "Gifted maths (in Vietnamese): algebraic identities",
+              "en": "Gifted maths: algebraic identities and radicals",
               "minutes": 120
             },
             {
               "id": "hsg-inequalities",
               "vi": "Chuyên đề HSG: Bất đẳng thức và cực trị",
-              "en": "Gifted maths (in Vietnamese): inequalities and extrema",
+              "en": "Gifted maths: inequalities, maximum and minimum",
               "minutes": 120
             },
             {
               "id": "hsg-equations-systems",
               "vi": "Chuyên đề HSG: Phương trình và hệ phương trình",
-              "en": "Gifted maths (in Vietnamese): equations and systems",
+              "en": "Gifted maths: radical equations and systems",
               "minutes": 120
             },
             {
               "id": "hsg-vieta",
               "vi": "Chuyên đề HSG: Định lí Vi-ét và ứng dụng",
-              "en": "Gifted maths (in Vietnamese): Vieta's formulas",
+              "en": "Gifted maths: Vieta's formulas and quadratics",
               "minutes": 120
             }
           ]
@@ -6660,13 +6659,13 @@
             {
               "id": "hsg-geometry",
               "vi": "Chuyên đề HSG: Hình học",
-              "en": "Gifted maths (in Vietnamese): geometry",
+              "en": "Gifted maths: competition geometry",
               "minutes": 120
             },
             {
               "id": "hsg-combinatorics",
               "vi": "Chuyên đề HSG: Tổ hợp, Dirichlet, bất biến và trò chơi",
-              "en": "Gifted maths (in Vietnamese): combinatorics, pigeonhole, invariants and games",
+              "en": "Gifted maths: counting, pigeonhole, invariants and games",
               "minutes": 120
             }
           ]

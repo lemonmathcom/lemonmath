@@ -1,400 +1,391 @@
 ---
-title: Gifted maths (in Vietnamese): equations and systems
-description: "A Vietnamese-language topic set for gifted students in grades 9, with worked examples and three levels of exercises."
+title: "Gifted maths: radical equations and systems"
+description: "Radical equations, equations of higher degree, symmetric and homogeneous systems for grade 9 competitions, with worked examples and full solutions."
 minutes: 120
 type: pack
-textlang: vi
 ---
 
-This topic set is for students in grades 9 who are preparing for competitions. It has a summary of the theory, problem types with worked examples, and exercises at three levels with solutions.
+Radical equations, equations of higher degree and systems of equations are almost certain to appear in a grade 9 competition. Before you start, you should be fluent with identities, factorising, quadratic equations and Vieta's formulas. Three habits matter all the way through: state the domain, use equivalent steps (or check your answers when a step is not an equivalence), and list all the solutions at the end.
 
-:::note Written in Vietnamese
-This topic set prepares students for provincial competitions and specialised-school entrance exams in Vietnam, so the questions and solutions are in Vietnamese. For similar topics in English, see [Maths Olympiad prep](exam:olympiad).
-:::
+## Key ideas
 
-<div lang="vi">
+**1. Radical equations**
 
-## Kiến thức cần nhớ
-
-**1. Phương trình vô tỉ**
-
-- Luôn đặt điều kiện xác định (ĐKXĐ): biểu thức dưới căn bậc hai không âm, mẫu khác $0$. Căn bậc ba xác định với mọi số thực.
-- Các phép biến đổi tương đương cơ bản:
+- Always state the domain: the expression under a square root is non-negative and every denominator is not $0$. A cube root is defined for every real number.
+- The basic equivalences are:
 $$\sqrt{A}=B \iff \begin{cases} B\ge 0\\ A=B^2\end{cases};\qquad \sqrt{A}=\sqrt{B}\iff \begin{cases} B\ge 0\\ A=B\end{cases};\qquad \sqrt[3]{A}=B\iff A=B^3.$$
-- Bình phương hai vế chỉ là phép biến đổi tương đương khi **hai vế cùng không âm**. Vì thế trước khi bình phương, hãy chuyển vế sao cho mỗi vế là tổng các căn (hoặc biểu thức đã biết không âm). Nếu bình phương khi chưa chắc về dấu thì đó là phép biến đổi hệ quả, bắt buộc phải thử lại.
-- **Nhân liên hợp:** với $A\ge 0$, $c>0$ thì $\sqrt{A}-c=\dfrac{A-c^2}{\sqrt{A}+c}$; với $A,B\ge0$ không đồng thời bằng $0$ thì $\sqrt{A}-\sqrt{B}=\dfrac{A-B}{\sqrt{A}+\sqrt{B}}$. Kĩ thuật: nhẩm một nghiệm $x_0$, tách mỗi căn thành $\sqrt{A}-\sqrt{A(x_0)}$ để xuất hiện nhân tử chung $x-x_0$, sau đó **chứng minh biểu thức còn lại vô nghiệm** (thường bằng đánh giá).
-- **Đặt ẩn phụ:** một ẩn phụ ($t=\sqrt{f(x)}$, nhớ điều kiện $t\ge 0$); hai ẩn phụ (đưa về phương trình đẳng cấp $\alpha a^2+\beta ab+\gamma b^2=0$ hoặc về hệ phương trình); ẩn phụ không hoàn toàn (coi phương trình là phương trình bậc hai theo ẩn phụ $t$, còn $x$ là tham số, rồi dùng $\Delta$).
-- **Đánh giá:** nếu $f(x)\le M$ và $g(x)\ge M$ trên tập xác định thì $f(x)=g(x)\iff f(x)=g(x)=M$.
+- Squaring both sides is an equivalence only when **both sides are non-negative**. So before squaring, move terms so that each side is a sum of roots (or an expression known to be non-negative). If you square without knowing the signs, you may gain false solutions, and you must check every answer.
+- **Using the conjugate:** for $A\ge 0$, $c>0$, $\sqrt{A}-c=\dfrac{A-c^2}{\sqrt{A}+c}$; for $A,B\ge0$, not both $0$, $\sqrt{A}-\sqrt{B}=\dfrac{A-B}{\sqrt{A}+\sqrt{B}}$. The technique: guess a solution $x_0$, write each root as $\sqrt{A}-\sqrt{A(x_0)}$ so that the common factor $x-x_0$ appears, then **prove that the remaining factor has no zero** (usually by estimating it).
+- **Substitution:** one new variable ($t=\sqrt{f(x)}$, with $t\ge 0$); two new variables (leading to a homogeneous equation $\alpha a^2+\beta ab+\gamma b^2=0$ or to a system); or a partial substitution (treat the equation as a quadratic in the new variable $t$ with $x$ as a parameter, then use $\Delta$).
+- **Estimating:** if $f(x)\le M$ and $g(x)\ge M$ on the domain, then $f(x)=g(x)\iff f(x)=g(x)=M$.
 
-**2. Phương trình bậc cao**
+**2. Equations of higher degree**
 
-- Phương trình trùng phương $ax^4+bx^2+c=0$: đặt $t=x^2\ge 0$.
-- Phương trình đối xứng (hồi quy) bậc bốn $ax^4+bx^3+cx^2+bx+a=0$ ($a\ne0$): $x=0$ không là nghiệm; chia hai vế cho $x^2$ rồi đặt $t=x+\dfrac1x$, khi đó $x^2+\dfrac1{x^2}=t^2-2$. **Điều kiện của ẩn phụ:** $|t|\ge 2$, vì $t^2-4=\left(x-\dfrac1x\right)^2\ge0$.
-- $(x+a)(x+b)(x+c)(x+d)=e$ với $a+b=c+d$: nhóm $(x+a)(x+b)$ và $(x+c)(x+d)$, đặt $y=x^2+(a+b)x$.
-- $(x+a)(x+b)(x+c)(x+d)=ex^2$ với $ab=cd$: xét $x=0$ riêng, sau đó chia hai vế cho $x^2$, đặt $t=x+\dfrac{ab}{x}$.
-- $(x+a)^4+(x+b)^4=c$: đặt $y=x+\dfrac{a+b}{2}$ để triệt tiêu các số hạng bậc lẻ.
+- Biquadratic equations $ax^4+bx^2+c=0$: put $t=x^2\ge 0$.
+- Palindromic quartics $ax^4+bx^3+cx^2+bx+a=0$ ($a\ne0$): $x=0$ is not a solution. Divide both sides by $x^2$ and put $t=x+\dfrac1x$; then $x^2+\dfrac1{x^2}=t^2-2$. **Condition on the new variable:** $|t|\ge 2$, because $t^2-4=\left(x-\dfrac1x\right)^2\ge0$.
+- $(x+a)(x+b)(x+c)(x+d)=e$ with $a+b=c+d$: group $(x+a)(x+b)$ and $(x+c)(x+d)$, and put $y=x^2+(a+b)x$.
+- $(x+a)(x+b)(x+c)(x+d)=ex^2$ with $ab=cd$: treat $x=0$ separately, then divide both sides by $x^2$ and put $t=x+\dfrac{ab}{x}$.
+- $(x+a)^4+(x+b)^4=c$: put $y=x+\dfrac{a+b}{2}$ so that the terms of odd degree cancel.
 
-**3. Hệ phương trình**
+**3. Systems of equations**
 
-- **Hệ đối xứng loại 1** (đổi vai trò $x$ và $y$ thì mỗi phương trình không đổi): đặt $S=x+y$, $P=xy$. Khi tìm được $S,P$ thì $x,y$ là hai nghiệm của $t^2-St+P=0$; hệ có nghiệm khi và chỉ khi $S^2\ge 4P$ (vì $S^2-4P=(x-y)^2$).
-- **Hệ đối xứng loại 2** (đổi vai trò $x,y$ thì phương trình này biến thành phương trình kia): trừ vế theo vế được $(x-y)\cdot g(x,y)=0$; xét hai trường hợp $x=y$ và $g(x,y)=0$ (khi đó thường cộng vế theo vế để có thêm một phương trình).
-- **Hệ đẳng cấp** $\begin{cases} f(x,y)=a\\ g(x,y)=b\end{cases}$ với $f,g$ là các đa thức đẳng cấp cùng bậc, $a,b$ là hằng số khác $0$: hệ tương đương với $\begin{cases} b f(x,y)-a g(x,y)=0\\ g(x,y)=b\end{cases}$. Phương trình thứ nhất là phương trình đẳng cấp: phân tích thành nhân tử, hoặc xét $y=0$ rồi đặt $x=ty$.
+- **Symmetric systems, first kind** (each equation stays the same when $x$ and $y$ are swapped): put $S=x+y$, $P=xy$. Once $S,P$ are known, $x,y$ are the two roots of $t^2-St+P=0$. Real solutions exist if and only if $S^2\ge 4P$ (because $S^2-4P=(x-y)^2$).
+- **Symmetric systems, second kind** (swapping $x,y$ turns one equation into the other): subtract the equations to get $(x-y)\cdot g(x,y)=0$, then treat the two cases $x=y$ and $g(x,y)=0$ (in the second case it often helps to add the equations as well).
+- **Homogeneous systems** $\begin{cases} f(x,y)=a\\ g(x,y)=b\end{cases}$, where $f,g$ are homogeneous polynomials of the same degree and $a,b$ are non-zero constants: the system is equivalent to $\begin{cases} b f(x,y)-a g(x,y)=0\\ g(x,y)=b\end{cases}$. The first equation is homogeneous: factorise it, or treat $y=0$ and then put $x=ty$.
 
-**4. Kết luận nghiệm.** Mọi nghiệm tìm được phải đối chiếu điều kiện và thử lại (đặc biệt sau các phép biến đổi hệ quả). Lời giải chỉ đạt điểm tối đa khi kết luận đúng và đủ tập nghiệm.
+**4. The conclusion.** Compare every solution with the conditions and check it, especially after steps that are not equivalences. A solution gets full marks only when the solution set is correct and complete.
 
-## Các dạng toán và ví dụ
+## Problem types and worked examples
 
-### Dạng 1: Phương trình vô tỉ — nâng lũy thừa và nhân liên hợp
+### Type 1: Radical equations — squaring and conjugates
 
-Phương pháp: đặt ĐKXĐ; chuyển vế để hai vế không âm rồi bình phương; nếu sau khi bình phương phương trình trở nên phức tạp (bậc cao) mà nhẩm được nghiệm đẹp thì dùng nhân liên hợp, sau đó chứng minh thừa số còn lại vô nghiệm.
+Method: state the domain, and move terms so that both sides are non-negative before you square. If squaring leads to an equation of high degree but you can guess a simple solution, use conjugates, then prove that the remaining factor has no zero.
 
 :::example
-Giải phương trình $\sqrt{5x-1}-\sqrt{x+2}=\sqrt{2x-3}$.
+Solve the equation $\sqrt{5x-1}-\sqrt{x+2}=\sqrt{2x-3}$.
 
-**Lời giải.** ĐKXĐ: $5x-1\ge0,\ x+2\ge0,\ 2x-3\ge0$, tức là $x\ge \dfrac32$.
+**Solution.** Domain: $5x-1\ge0,\ x+2\ge0,\ 2x-3\ge0$, that is, $x\ge \dfrac32$.
 
-Ta không bình phương ngay vì vế trái có thể âm. Chuyển vế:
+We do not square at once, because the left side might be negative. Move a term:
 $$\sqrt{5x-1}=\sqrt{x+2}+\sqrt{2x-3}.$$
-Hai vế đều không âm nên bình phương hai vế ta được phương trình tương đương
+Both sides are non-negative, so squaring gives an equivalent equation:
 $$5x-1=x+2+2x-3+2\sqrt{(x+2)(2x-3)}\iff 2x=2\sqrt{(x+2)(2x-3)}\iff x=\sqrt{2x^2+x-6}.$$
-Với $x\ge\dfrac32$ thì $x>0$, hai vế không âm, bình phương tiếp:
-$$x^2=2x^2+x-6\iff x^2+x-6=0\iff (x-2)(x+3)=0\iff x=2 \text{ hoặc } x=-3.$$
-Đối chiếu điều kiện $x\ge \dfrac32$, loại $x=-3$, nhận $x=2$.
+For $x\ge\dfrac32$ we have $x>0$, so both sides are non-negative and we can square again:
+$$x^2=2x^2+x-6\iff x^2+x-6=0\iff (x-2)(x+3)=0\iff x=2 \text{ or } x=-3.$$
+By the condition $x\ge \dfrac32$, reject $x=-3$ and keep $x=2$.
 
-Thử lại: $\sqrt{9}-\sqrt{4}=3-2=1=\sqrt{1}$. Đúng.
+Check: $\sqrt{9}-\sqrt{4}=3-2=1=\sqrt{1}$. Correct.
 
-Vậy phương trình có nghiệm duy nhất $x=2$.
+So the equation has exactly one solution, $x=2$.
 :::
 
 :::example
-Giải phương trình $\sqrt{x+2}+\sqrt{3x-2}=x^2$.
+Solve the equation $\sqrt{x+2}+\sqrt{3x-2}=x^2$.
 
-**Lời giải.** ĐKXĐ: $x\ge\dfrac23$.
+**Solution.** Domain: $x\ge\dfrac23$.
 
-Nhẩm thấy $x=2$ thỏa mãn ($2+2=4$). Ta biến đổi phương trình thành
+We see that $x=2$ works ($2+2=4$). Rewrite the equation as
 $$\left(\sqrt{x+2}-2\right)+\left(\sqrt{3x-2}-2\right)=x^2-4.$$
-Vì $\sqrt{x+2}+2>0$ và $\sqrt{3x-2}+2>0$ nên nhân liên hợp được
+Since $\sqrt{x+2}+2>0$ and $\sqrt{3x-2}+2>0$, using the conjugates gives
 $$\frac{x-2}{\sqrt{x+2}+2}+\frac{3(x-2)}{\sqrt{3x-2}+2}=(x-2)(x+2)$$
 $$\iff (x-2)\left[\frac{1}{\sqrt{x+2}+2}+\frac{3}{\sqrt{3x-2}+2}-(x+2)\right]=0.$$
-Ta chứng minh biểu thức trong ngoặc vuông luôn âm khi $x\ge\dfrac23$. Thật vậy, $\sqrt{x+2}+2>2$ nên $\dfrac{1}{\sqrt{x+2}+2}<\dfrac12$; $\sqrt{3x-2}+2\ge 2$ nên $\dfrac{3}{\sqrt{3x-2}+2}\le\dfrac32$. Do đó tổng hai phân thức nhỏ hơn $2$, trong khi $x+2\ge \dfrac83>2$. Vậy biểu thức trong ngoặc vuông âm, khác $0$.
+We prove that the bracket is negative for every $x\ge\dfrac23$. Indeed, $\sqrt{x+2}+2>2$, so $\dfrac{1}{\sqrt{x+2}+2}<\dfrac12$; and $\sqrt{3x-2}+2\ge 2$, so $\dfrac{3}{\sqrt{3x-2}+2}\le\dfrac32$. So the sum of the two fractions is less than $2$, while $x+2\ge \dfrac83>2$. Hence the bracket is negative and not $0$.
 
-Suy ra $x-2=0\iff x=2$ (thỏa mãn ĐKXĐ). Thử lại: $\sqrt4+\sqrt4=4=2^2$. Đúng.
+So $x-2=0\iff x=2$ (which is in the domain). Check: $\sqrt4+\sqrt4=4=2^2$. Correct.
 
-Vậy phương trình có nghiệm duy nhất $x=2$.
+So the equation has exactly one solution, $x=2$.
 :::
 
-### Dạng 2: Phương trình vô tỉ — đặt ẩn phụ
+### Type 2: Radical equations — substitution
 
-Phương pháp: tìm mối liên hệ giữa các biểu thức trong phương trình. Với dạng $\alpha A+\beta B=\gamma\sqrt{AB}$ (trong đó $A,B$ là các nhân tử của biểu thức dưới căn) ta đặt $a=\sqrt{A},\ b=\sqrt{B}$ để được phương trình đẳng cấp bậc hai theo $a,b$.
+Method: look for a relation between the expressions in the equation. For the form $\alpha A+\beta B=\gamma\sqrt{AB}$ (where $A,B$ are the factors of the expression under the root), put $a=\sqrt{A},\ b=\sqrt{B}$ to get a homogeneous quadratic equation in $a,b$.
 
 :::example
-Giải phương trình $x^2+8=3\sqrt{x^3+8}$.
+Solve the equation $x^2+8=3\sqrt{x^3+8}$.
 
-**Lời giải.** Ta có $x^3+8=(x+2)(x^2-2x+4)$ và $x^2-2x+4=(x-1)^2+3>0$, nên ĐKXĐ là $x+2\ge0\iff x\ge -2$.
+**Solution.** We have $x^3+8=(x+2)(x^2-2x+4)$ and $x^2-2x+4=(x-1)^2+3>0$, so the domain is $x+2\ge0\iff x\ge -2$.
 
-Đặt $a=\sqrt{x+2}\ge0$, $b=\sqrt{x^2-2x+4}>0$. Khi đó $\sqrt{x^3+8}=ab$ và
+Put $a=\sqrt{x+2}\ge0$, $b=\sqrt{x^2-2x+4}>0$. Then $\sqrt{x^3+8}=ab$ and
 $$b^2+2a^2=x^2-2x+4+2x+4=x^2+8.$$
-Phương trình trở thành
+The equation becomes
 $$b^2+2a^2=3ab\iff b^2-3ab+2a^2=0\iff (b-a)(b-2a)=0.$$
 
-- Nếu $b=a$: vì $a,b\ge0$ nên $b=a\iff b^2=a^2\iff x^2-2x+4=x+2\iff x^2-3x+2=0\iff x=1$ hoặc $x=2$.
-- Nếu $b=2a$: tương tự $\iff x^2-2x+4=4(x+2)\iff x^2-6x-4=0\iff x=3\pm\sqrt{13}$.
+- If $b=a$: since $a,b\ge0$, $b=a\iff b^2=a^2\iff x^2-2x+4=x+2\iff x^2-3x+2=0\iff x=1$ or $x=2$.
+- If $b=2a$: in the same way, $\iff x^2-2x+4=4(x+2)\iff x^2-6x-4=0\iff x=3\pm\sqrt{13}$.
 
-Các giá trị trên đều thỏa mãn $x\ge-2$ (vì $3-\sqrt{13}>3-4=-1$). Mọi phép biến đổi đều tương đương, ta vẫn thử lại: với $x=1$: $9=3\cdot3$; với $x=2$: $12=3\cdot4$; với $x=3\pm\sqrt{13}$ thì $x^2=6x+4$, vế trái bằng $6x+12=6(x+2)$, vế phải bằng $3ab=3a\cdot2a=6a^2=6(x+2)$. Đúng.
+All these values satisfy $x\ge-2$ (because $3-\sqrt{13}>3-4=-1$). Every step was an equivalence, but we check anyway: for $x=1$, $9=3\cdot3$; for $x=2$, $12=3\cdot4$; for $x=3\pm\sqrt{13}$ we have $x^2=6x+4$, so the left side is $6x+12=6(x+2)$ and the right side is $3ab=3a\cdot2a=6a^2=6(x+2)$. Correct.
 
-Vậy tập nghiệm là $\left\{1;\ 2;\ 3-\sqrt{13};\ 3+\sqrt{13}\right\}$.
+So the solution set is $\left\{1,\ 2,\ 3-\sqrt{13},\ 3+\sqrt{13}\right\}$.
 :::
 
-### Dạng 3: Phương trình bậc cao
+### Type 3: Equations of higher degree
 
-Phương pháp: nhận dạng cấu trúc (đối xứng, tích bốn thừa số ghép cặp, tổng lũy thừa bậc bốn) để đặt ẩn phụ hạ bậc. Ghi rõ điều kiện của ẩn phụ.
+Method: recognise the structure (palindromic, a product of four factors that can be paired, a sum of fourth powers) and substitute to lower the degree. Write down the condition on the new variable.
 
 :::example
-Giải phương trình $2x^4-7x^3+9x^2-7x+2=0$.
+Solve the equation $2x^4-7x^3+9x^2-7x+2=0$.
 
-**Lời giải.** Đây là phương trình đối xứng bậc bốn. Vì $x=0$ không là nghiệm (vế trái bằng $2$), chia hai vế cho $x^2$:
+**Solution.** This is a palindromic quartic. As $x=0$ is not a solution (the left side is $2$), divide both sides by $x^2$:
 $$2\left(x^2+\frac1{x^2}\right)-7\left(x+\frac1x\right)+9=0.$$
-Đặt $t=x+\dfrac1x$, điều kiện $|t|\ge2$ (vì $t^2-4=\left(x-\dfrac1x\right)^2\ge0$). Khi đó $x^2+\dfrac1{x^2}=t^2-2$ và phương trình trở thành
-$$2(t^2-2)-7t+9=0\iff 2t^2-7t+5=0\iff (t-1)(2t-5)=0\iff t=1 \text{ hoặc } t=\frac52.$$
-Giá trị $t=1$ không thỏa mãn $|t|\ge2$, loại. Với $t=\dfrac52$: $x+\dfrac1x=\dfrac52\iff 2x^2-5x+2=0\iff x=2$ hoặc $x=\dfrac12$.
+Put $t=x+\dfrac1x$ with $|t|\ge2$ (because $t^2-4=\left(x-\dfrac1x\right)^2\ge0$). Then $x^2+\dfrac1{x^2}=t^2-2$ and the equation becomes
+$$2(t^2-2)-7t+9=0\iff 2t^2-7t+5=0\iff (t-1)(2t-5)=0\iff t=1 \text{ or } t=\frac52.$$
+The value $t=1$ does not satisfy $|t|\ge2$: rejected. For $t=\dfrac52$: $x+\dfrac1x=\dfrac52\iff 2x^2-5x+2=0\iff x=2$ or $x=\dfrac12$.
 
-Thử lại: $x=2$: $32-56+36-14+2=0$; $x=\dfrac12$: $\dfrac18-\dfrac78+\dfrac94-\dfrac72+2=0$. Đúng.
+Check: $x=2$: $32-56+36-14+2=0$; $x=\dfrac12$: $\dfrac18-\dfrac78+\dfrac94-\dfrac72+2=0$. Correct.
 
-Vậy tập nghiệm là $\left\{\dfrac12;\ 2\right\}$.
+So the solution set is $\left\{\dfrac12,\ 2\right\}$.
 :::
 
 :::example
-Giải phương trình $(x+1)(x+2)(x+3)(x+6)=3x^2$.
+Solve the equation $(x+1)(x+2)(x+3)(x+6)=3x^2$.
 
-**Lời giải.** Nhóm thừa số sao cho tích các hằng số bằng nhau: $1\cdot6=2\cdot3=6$.
+**Solution.** Group the factors so that the products of the constants are equal: $1\cdot6=2\cdot3=6$.
 $$(x+1)(x+6)=x^2+7x+6,\qquad (x+2)(x+3)=x^2+5x+6.$$
-Với $x=0$: vế trái bằng $36\ne0$, nên $x=0$ không là nghiệm. Chia hai vế cho $x^2$:
+For $x=0$ the left side is $36\ne0$, so $x=0$ is not a solution. Divide both sides by $x^2$:
 $$\left(x+\frac6x+7\right)\left(x+\frac6x+5\right)=3.$$
-Đặt $t=x+\dfrac6x$, ta được $(t+7)(t+5)=3\iff t^2+12t+32=0\iff (t+4)(t+8)=0$.
+Put $t=x+\dfrac6x$. Then $(t+7)(t+5)=3\iff t^2+12t+32=0\iff (t+4)(t+8)=0$.
 
-- $t=-4$: $x^2+4x+6=0$ có $\Delta'=4-6<0$, vô nghiệm.
+- $t=-4$: $x^2+4x+6=0$, where a quarter of the discriminant is $\Delta'=4-6<0$, so there is no real solution.
 - $t=-8$: $x^2+8x+6=0\iff x=-4\pm\sqrt{10}$.
 
-Thử lại: với $x^2+8x+6=0$ thì $x^2+7x+6=-x$ và $x^2+5x+6=-3x$, nên vế trái bằng $(-x)(-3x)=3x^2$. Đúng.
+Check: when $x^2+8x+6=0$, $x^2+7x+6=-x$ and $x^2+5x+6=-3x$, so the left side is $(-x)(-3x)=3x^2$. Correct.
 
-Vậy tập nghiệm là $\left\{-4-\sqrt{10};\ -4+\sqrt{10}\right\}$.
+So the solution set is $\left\{-4-\sqrt{10},\ -4+\sqrt{10}\right\}$.
 :::
 
-### Dạng 4: Hệ đối xứng loại 1 và loại 2
+### Type 4: Symmetric systems of the first and second kind
 
-Phương pháp: loại 1 — đặt $S=x+y$, $P=xy$, giải hệ theo $S,P$, kiểm tra $S^2\ge4P$. Loại 2 — trừ vế theo vế để có nhân tử $x-y$, xét từng trường hợp; khi cần, cộng vế theo vế để có thêm phương trình.
+Method: first kind — put $S=x+y$, $P=xy$, solve for $S,P$ and check $S^2\ge4P$. Second kind — subtract the equations to get the factor $x-y$ and treat each case; when needed, add the equations to get one more.
 
 :::example
-Giải hệ phương trình $\begin{cases} x^2+xy+y^2=13\\ x+y+xy=7.\end{cases}$
+Solve the system $\begin{cases} x^2+xy+y^2=13\\ x+y+xy=7.\end{cases}$
 
-**Lời giải.** Đặt $S=x+y$, $P=xy$. Vì $x^2+xy+y^2=S^2-P$, hệ trở thành
+**Solution.** Put $S=x+y$, $P=xy$. Since $x^2+xy+y^2=S^2-P$, the system becomes
 $$\begin{cases} S^2-P=13\\ S+P=7\end{cases}\Rightarrow S^2+S-20=0\iff (S-4)(S+5)=0.$$
 
-- $S=4$, $P=3$: $S^2-4P=4\ge0$, nên $x,y$ là hai nghiệm của $t^2-4t+3=0$, tức là $t=1$ hoặc $t=3$. Ta được $(x;y)=(1;3)$ hoặc $(3;1)$.
-- $S=-5$, $P=12$: $S^2-4P=25-48<0$, không tồn tại $x,y$ thực.
+- $S=4$, $P=3$: $S^2-4P=4\ge0$, so $x,y$ are the two roots of $t^2-4t+3=0$, that is, $t=1$ or $t=3$. This gives $(x, y)=(1, 3)$ or $(3, 1)$.
+- $S=-5$, $P=12$: $S^2-4P=25-48<0$, so there are no real $x,y$.
 
-Thử lại $(1;3)$: $1+3+9=13$, $1+3+3=7$. Đúng (tương tự cho $(3;1)$).
+Check $(1, 3)$: $1+3+9=13$ and $1+3+3=7$. Correct (and the same for $(3, 1)$).
 
-Vậy hệ có hai nghiệm $(x;y)\in\{(1;3),\ (3;1)\}$.
+So the system has two solutions, $(x, y)\in\{(1, 3),\ (3, 1)\}$.
 :::
 
 :::example
-Giải hệ phương trình $\begin{cases} x^3=2x+y\\ y^3=2y+x.\end{cases}$
+Solve the system $\begin{cases} x^3=2x+y\\ y^3=2y+x.\end{cases}$
 
-**Lời giải.** Hệ đã cho tương đương với hệ gồm hiệu và tổng của hai phương trình (vì từ tổng và hiệu ta khôi phục lại được từng phương trình):
+**Solution.** The system is equivalent to the one formed by the difference and the sum of the two equations (each equation can be recovered from the sum and the difference):
 $$\begin{cases} x^3-y^3=x-y\\ x^3+y^3=3(x+y)\end{cases}\iff\begin{cases} (x-y)(x^2+xy+y^2-1)=0\\ (x+y)(x^2-xy+y^2-3)=0.\end{cases}$$
 
-*Trường hợp 1:* $x=y$. Phương trình thứ nhất của hệ ban đầu thành $x^3=3x\iff x(x^2-3)=0\iff x\in\{0;\sqrt3;-\sqrt3\}$. Ta được ba nghiệm $(0;0)$, $(\sqrt3;\sqrt3)$, $(-\sqrt3;-\sqrt3)$.
+*Case 1:* $x=y$. The first equation of the original system becomes $x^3=3x\iff x(x^2-3)=0\iff x\in\{0, \sqrt3, -\sqrt3\}$. This gives three solutions, $(0, 0)$, $(\sqrt3, \sqrt3)$, $(-\sqrt3, -\sqrt3)$.
 
-*Trường hợp 2:* $x\ne y$, khi đó $x^2+xy+y^2=1$.
+*Case 2:* $x\ne y$, so $x^2+xy+y^2=1$.
 
-- Nếu $x+y=0$ thì $y=-x$, thay vào: $x^2-x^2+x^2=1\iff x=\pm1$. Ta được $(1;-1)$ và $(-1;1)$ (thỏa mãn $x\ne y$).
-- Nếu $x+y\ne0$ thì $x^2-xy+y^2=3$. Kết hợp với $x^2+xy+y^2=1$ suy ra $xy=-1$ và $x^2+y^2=2$, do đó $(x+y)^2=x^2+y^2+2xy=0$, tức $x+y=0$, mâu thuẫn.
+- If $x+y=0$, then $y=-x$, and substituting gives $x^2-x^2+x^2=1\iff x=\pm1$. This gives $(1, -1)$ and $(-1, 1)$ (with $x\ne y$).
+- If $x+y\ne0$, then $x^2-xy+y^2=3$. Together with $x^2+xy+y^2=1$ this gives $xy=-1$ and $x^2+y^2=2$, so $(x+y)^2=x^2+y^2+2xy=0$, that is, $x+y=0$, a contradiction.
 
-Thử lại $(1;-1)$: $1=2-1$ và $-1=-2+1$. Đúng. Thử lại $(\sqrt3;\sqrt3)$: $3\sqrt3=2\sqrt3+\sqrt3$. Đúng. Các nghiệm còn lại kiểm tra tương tự.
+Check $(1, -1)$: $1=2-1$ and $-1=-2+1$. Correct. Check $(\sqrt3, \sqrt3)$: $3\sqrt3=2\sqrt3+\sqrt3$. Correct. The others are checked in the same way.
 
-Vậy hệ có năm nghiệm: $(0;0)$, $(\sqrt3;\sqrt3)$, $(-\sqrt3;-\sqrt3)$, $(1;-1)$, $(-1;1)$.
+So the system has five solutions: $(0, 0)$, $(\sqrt3, \sqrt3)$, $(-\sqrt3, -\sqrt3)$, $(1, -1)$, $(-1, 1)$.
 :::
 
-### Dạng 5: Hệ đẳng cấp
+### Type 5: Homogeneous systems
 
-Phương pháp: khử hằng số để được một phương trình đẳng cấp, phân tích thành nhân tử (hoặc đặt $x=ty$ sau khi xét $y=0$), rút $x$ theo $y$ thay vào phương trình còn lại.
+Method: eliminate the constants to get one homogeneous equation, factorise it (or put $x=ty$ after treating $y=0$), express $x$ in terms of $y$ and substitute into the other equation.
 
 :::example
-Giải hệ phương trình $\begin{cases} x^2+2xy-y^2=7\\ x^2-xy+2y^2=4.\end{cases}$
+Solve the system $\begin{cases} x^2+2xy-y^2=7\\ x^2-xy+2y^2=4.\end{cases}$
 
-**Lời giải.** Nhân phương trình thứ nhất với $4$, phương trình thứ hai với $7$ rồi trừ vế theo vế. Hệ đã cho tương đương với
+**Solution.** Multiply the first equation by $4$ and the second by $7$, then subtract. The system is equivalent to
 $$\begin{cases} 4(x^2+2xy-y^2)-7(x^2-xy+2y^2)=0\\ x^2-xy+2y^2=4\end{cases}$$
-(từ hệ mới suy ra $x^2+2xy-y^2=\frac74\cdot4=7$, nên hai hệ tương đương). Phương trình thứ nhất:
+(from the new system we get back $x^2+2xy-y^2=\frac74\cdot4=7$, so the two systems are equivalent). The first equation is
 $$-3x^2+15xy-18y^2=0\iff x^2-5xy+6y^2=0\iff (x-2y)(x-3y)=0.$$
 
-- $x=2y$: $4y^2-2y^2+2y^2=4\iff y^2=1\iff y=\pm1$. Ta được $(2;1)$, $(-2;-1)$.
-- $x=3y$: $9y^2-3y^2+2y^2=4\iff y^2=\dfrac12\iff y=\pm\dfrac{\sqrt2}{2}$. Ta được $\left(\dfrac{3\sqrt2}{2};\dfrac{\sqrt2}{2}\right)$, $\left(-\dfrac{3\sqrt2}{2};-\dfrac{\sqrt2}{2}\right)$.
+- $x=2y$: $4y^2-2y^2+2y^2=4\iff y^2=1\iff y=\pm1$. This gives $(2, 1)$, $(-2, -1)$.
+- $x=3y$: $9y^2-3y^2+2y^2=4\iff y^2=\dfrac12\iff y=\pm\dfrac{\sqrt2}{2}$. This gives $\left(\dfrac{3\sqrt2}{2}, \dfrac{\sqrt2}{2}\right)$, $\left(-\dfrac{3\sqrt2}{2}, -\dfrac{\sqrt2}{2}\right)$.
 
-Thử lại phương trình thứ nhất: với $x=2y$ thì $4y^2+4y^2-y^2=7y^2=7$; với $x=3y$ thì $9y^2+6y^2-y^2=14y^2=7$. Đúng.
+Check the first equation: when $x=2y$, $4y^2+4y^2-y^2=7y^2=7$; when $x=3y$, $9y^2+6y^2-y^2=14y^2=7$. Correct.
 
-Vậy hệ có bốn nghiệm: $(2;1)$, $(-2;-1)$, $\left(\dfrac{3\sqrt2}{2};\dfrac{\sqrt2}{2}\right)$, $\left(-\dfrac{3\sqrt2}{2};-\dfrac{\sqrt2}{2}\right)$.
+So the system has four solutions: $(2, 1)$, $(-2, -1)$, $\left(\dfrac{3\sqrt2}{2}, \dfrac{\sqrt2}{2}\right)$, $\left(-\dfrac{3\sqrt2}{2}, -\dfrac{\sqrt2}{2}\right)$.
 :::
 
-## Sai lầm thường gặp
+## Common mistakes
 
 :::warning
-- Bình phương hai vế khi một vế có thể âm (ví dụ bình phương ngay $\sqrt{5x-1}-\sqrt{x+2}=\sqrt{2x-3}$), rồi không thử lại nên nhận cả nghiệm ngoại lai. Quy tắc: hoặc chỉ bình phương khi hai vế không âm, hoặc thử lại mọi nghiệm.
-- Quên điều kiện của ẩn phụ: $t=\sqrt{f(x)}$ thì $t\ge0$; $t=x+\frac1x$ thì $|t|\ge2$; hệ đối xứng loại 1 thì $S^2\ge4P$. Thiếu điều kiện dẫn đến kết luận sai số nghiệm hoặc viết ra những "nghiệm" không tồn tại.
-- Chia hai vế cho $x$, $x^2$ hoặc $y$ mà không xét trường hợp biểu thức đó bằng $0$, có thể làm mất nghiệm.
-- Khi nhân liên hợp, chỉ viết "biểu thức trong ngoặc vô nghiệm" mà không chứng minh; hoặc nhân liên hợp với một mẫu có thể bằng $0$.
+- Squaring both sides when one side may be negative (for example, squaring $\sqrt{5x-1}-\sqrt{x+2}=\sqrt{2x-3}$ at once) and then not checking, so that false solutions are kept. The rule: either square only when both sides are non-negative, or check every answer.
+- Forgetting the condition on the new variable: $t=\sqrt{f(x)}$ needs $t\ge0$; $t=x+\frac1x$ needs $|t|\ge2$; a symmetric system of the first kind needs $S^2\ge4P$. Without these conditions you may count solutions wrongly or write down "solutions" that do not exist.
+- Dividing both sides by $x$, $x^2$ or $y$ without treating the case where that expression is $0$, which can lose solutions.
+- After using conjugates, writing only "the bracket has no zero" without a proof; or multiplying by a conjugate that may be $0$.
 :::
 
-## Bài tập tự luyện
+## Practice
 
-### Mức 1: Cơ bản (Bài 1–5)
+### Level 1: Core (Exercises 1–5)
 
 :::exercise
-Giải phương trình $\sqrt{3x+7}-\sqrt{x+1}=2$.
+Solve the equation $\sqrt{3x+7}-\sqrt{x+1}=2$.
 
 ::solution
-ĐKXĐ: $x\ge-1$. Phương trình tương đương $\sqrt{3x+7}=2+\sqrt{x+1}$, hai vế không âm, bình phương:
+Domain: $x\ge-1$. The equation is equivalent to $\sqrt{3x+7}=2+\sqrt{x+1}$. Both sides are non-negative, so square:
 $$3x+7=4+x+1+4\sqrt{x+1}\iff 2(x+1)=4\sqrt{x+1}\iff x+1=2\sqrt{x+1}.$$
-Đặt $u=\sqrt{x+1}\ge0$: $u^2=2u\iff u=0$ hoặc $u=2$, tức $x=-1$ hoặc $x=3$.
-Thử lại: $x=-1$: $\sqrt4-0=2$; $x=3$: $\sqrt{16}-\sqrt4=2$. Đúng.
-Tập nghiệm: $\{-1;\ 3\}$.
+Put $u=\sqrt{x+1}\ge0$: $u^2=2u\iff u=0$ or $u=2$, that is, $x=-1$ or $x=3$.
+Check: $x=-1$: $\sqrt4-0=2$; $x=3$: $\sqrt{16}-\sqrt4=2$. Correct.
+Solution set: $\{-1,\ 3\}$.
 :::
 
 :::exercise
-Giải phương trình $4x^4-37x^2+9=0$.
+Solve the equation $4x^4-37x^2+9=0$.
 
 ::solution
-Đặt $t=x^2\ge0$: $4t^2-37t+9=0$ có $\Delta=37^2-4\cdot4\cdot9=1225=35^2$, nên $t=\dfrac{37+35}{8}=9$ hoặc $t=\dfrac{37-35}{8}=\dfrac14$, cả hai đều không âm.
+Put $t=x^2\ge0$: $4t^2-37t+9=0$ has $\Delta=37^2-4\cdot4\cdot9=1225=35^2$, so $t=\dfrac{37+35}{8}=9$ or $t=\dfrac{37-35}{8}=\dfrac14$. Both are non-negative.
 $x^2=9\iff x=\pm3$; $x^2=\dfrac14\iff x=\pm\dfrac12$.
-Tập nghiệm: $\left\{-3;\ -\dfrac12;\ \dfrac12;\ 3\right\}$.
+Solution set: $\left\{-3,\ -\dfrac12,\ \dfrac12,\ 3\right\}$.
 :::
 
 :::exercise
-Giải phương trình $(x^2-3x)^2-2(x^2-3x)-8=0$.
+Solve the equation $(x^2-3x)^2-2(x^2-3x)-8=0$.
 
 ::solution
-Đặt $t=x^2-3x$: $t^2-2t-8=0\iff (t-4)(t+2)=0$.
-- $t=4$: $x^2-3x-4=0\iff x=-1$ hoặc $x=4$.
-- $t=-2$: $x^2-3x+2=0\iff x=1$ hoặc $x=2$.
+Put $t=x^2-3x$: $t^2-2t-8=0\iff (t-4)(t+2)=0$.
+- $t=4$: $x^2-3x-4=0\iff x=-1$ or $x=4$.
+- $t=-2$: $x^2-3x+2=0\iff x=1$ or $x=2$.
 
-Tập nghiệm: $\{-1;\ 1;\ 2;\ 4\}$.
+Solution set: $\{-1,\ 1,\ 2,\ 4\}$.
 :::
 
 :::exercise
-Giải hệ phương trình $\begin{cases} x+y=7\\ x^3+y^3=133.\end{cases}$
+Solve the system $\begin{cases} x+y=7\\ x^3+y^3=133.\end{cases}$
 
 ::solution
-Đặt $S=x+y=7$, $P=xy$. Ta có $x^3+y^3=S^3-3SP=343-21P=133\iff P=10$. Khi đó $S^2-4P=9\ge0$, $x,y$ là nghiệm của $t^2-7t+10=0\iff t\in\{2;5\}$.
-Thử lại: $2+5=7$, $8+125=133$.
-Hệ có nghiệm $(2;5)$ và $(5;2)$.
+Put $S=x+y=7$, $P=xy$. We have $x^3+y^3=S^3-3SP=343-21P=133\iff P=10$. Then $S^2-4P=9\ge0$, and $x,y$ are the roots of $t^2-7t+10=0\iff t\in\{2, 5\}$.
+Check: $2+5=7$, $8+125=133$.
+The solutions are $(2, 5)$ and $(5, 2)$.
 :::
 
 :::exercise
-Giải hệ phương trình $\begin{cases} x^2+2=3y\\ y^2+2=3x.\end{cases}$
+Solve the system $\begin{cases} x^2+2=3y\\ y^2+2=3x.\end{cases}$
 
 ::solution
-Từ $3y=x^2+2>0$ suy ra $y>0$; tương tự $x>0$. Trừ vế theo vế:
+From $3y=x^2+2>0$ we get $y>0$; in the same way $x>0$. Subtract the equations:
 $$x^2-y^2=3y-3x\iff (x-y)(x+y+3)=0.$$
-Vì $x,y>0$ nên $x+y+3>0$, do đó $x=y$. Thay vào: $x^2-3x+2=0\iff x=1$ hoặc $x=2$.
-Thử lại: $(1;1)$: $3=3$; $(2;2)$: $6=6$.
-Hệ có nghiệm $(1;1)$ và $(2;2)$.
+As $x,y>0$, $x+y+3>0$, so $x=y$. Substitute: $x^2-3x+2=0\iff x=1$ or $x=2$.
+Check: $(1, 1)$: $3=3$; $(2, 2)$: $6=6$.
+The solutions are $(1, 1)$ and $(2, 2)$.
 :::
 
-### Mức 2: Nâng cao (Bài 6–10)
+### Level 2: Challenging (Exercises 6–10)
 
 :::exercise
-Giải phương trình $\sqrt{x+1}+\sqrt{2x+3}=x^2-4$.
+Solve the equation $\sqrt{x+1}+\sqrt{2x+3}=x^2-4$.
 
 ::solution
-ĐKXĐ: $x\ge-1$. Khi đó $\sqrt{2x+3}\ge1$ nên vế trái dương, suy ra $x^2-4>0$; kết hợp $x\ge-1$ được $x>2$.
-Nhẩm nghiệm $x=3$. Viết lại:
+Domain: $x\ge-1$. Then $\sqrt{2x+3}\ge1$, so the left side is positive and $x^2-4>0$; together with $x\ge-1$ this gives $x>2$.
+We guess the solution $x=3$. Rewrite the equation:
 $$\left(\sqrt{x+1}-2\right)+\left(\sqrt{2x+3}-3\right)=x^2-9$$
 $$\iff (x-3)\left[\frac{1}{\sqrt{x+1}+2}+\frac{2}{\sqrt{2x+3}+3}-(x+3)\right]=0.$$
-Với $x>2$: $\dfrac{1}{\sqrt{x+1}+2}<\dfrac12$, $\dfrac{2}{\sqrt{2x+3}+3}<\dfrac23$, còn $x+3>5$, nên biểu thức trong ngoặc vuông âm. Do đó $x=3$.
-Thử lại: $\sqrt4+\sqrt9=5=9-4$. Đúng.
-Phương trình có nghiệm duy nhất $x=3$.
+For $x>2$: $\dfrac{1}{\sqrt{x+1}+2}<\dfrac12$, $\dfrac{2}{\sqrt{2x+3}+3}<\dfrac23$, while $x+3>5$, so the bracket is negative. Therefore $x=3$.
+Check: $\sqrt4+\sqrt9=5=9-4$. Correct.
+The equation has exactly one solution, $x=3$.
 :::
 
 :::exercise
-Giải phương trình $\sqrt[3]{x+6}+\sqrt{3-x}=3$.
+Solve the equation $\sqrt[3]{x+6}+\sqrt{3-x}=3$.
 
 ::solution
-ĐKXĐ: $x\le3$. Đặt $a=\sqrt[3]{x+6}$, $b=\sqrt{3-x}\ge0$. Ta có hệ
+Domain: $x\le3$. Put $a=\sqrt[3]{x+6}$, $b=\sqrt{3-x}\ge0$. We get the system
 $$\begin{cases} a+b=3\\ a^3+b^2=9.\end{cases}$$
-Thay $a=3-b$: $(3-b)^3+b^2=9\iff b^3-10b^2+27b-18=0\iff (b-1)(b-3)(b-6)=0$.
+Substitute $a=3-b$: $(3-b)^3+b^2=9\iff b^3-10b^2+27b-18=0\iff (b-1)(b-3)(b-6)=0$.
 - $b=1$: $3-x=1\iff x=2$.
 - $b=3$: $3-x=9\iff x=-6$.
 - $b=6$: $3-x=36\iff x=-33$.
 
-Thử lại: $x=2$: $\sqrt[3]8+\sqrt1=3$; $x=-6$: $0+\sqrt9=3$; $x=-33$: $\sqrt[3]{-27}+\sqrt{36}=-3+6=3$. Đúng.
-Tập nghiệm: $\{-33;\ -6;\ 2\}$.
+Check: $x=2$: $\sqrt[3]8+\sqrt1=3$; $x=-6$: $0+\sqrt9=3$; $x=-33$: $\sqrt[3]{-27}+\sqrt{36}=-3+6=3$. Correct.
+Solution set: $\{-33,\ -6,\ 2\}$.
 :::
 
 :::exercise
-Giải phương trình $(x+3)^4+(x+5)^4=82$.
+Solve the equation $(x+3)^4+(x+5)^4=82$.
 
 ::solution
-Đặt $y=x+4$, phương trình thành $(y-1)^4+(y+1)^4=82$. Khai triển: $(y-1)^4+(y+1)^4=2y^4+12y^2+2$. Do đó
+Put $y=x+4$. The equation becomes $(y-1)^4+(y+1)^4=82$. Expanding, $(y-1)^4+(y+1)^4=2y^4+12y^2+2$. Therefore
 $$2y^4+12y^2+2=82\iff y^4+6y^2-40=0\iff (y^2-4)(y^2+10)=0\iff y=\pm2.$$
-Suy ra $x=-2$ hoặc $x=-6$. Thử lại: $x=-2$: $1^4+3^4=82$; $x=-6$: $(-3)^4+(-1)^4=82$. Đúng.
-Tập nghiệm: $\{-6;\ -2\}$.
+So $x=-2$ or $x=-6$. Check: $x=-2$: $1^4+3^4=82$; $x=-6$: $(-3)^4+(-1)^4=82$. Correct.
+Solution set: $\{-6,\ -2\}$.
 :::
 
 :::exercise
-Giải hệ phương trình $\begin{cases} x^2+3xy=10\\ xy+y^2=3.\end{cases}$
+Solve the system $\begin{cases} x^2+3xy=10\\ xy+y^2=3.\end{cases}$
 
 ::solution
-Lấy $3$ lần phương trình thứ nhất trừ $10$ lần phương trình thứ hai, hệ tương đương với
+Take $3$ times the first equation minus $10$ times the second. The system is equivalent to
 $$\begin{cases} 3x^2-xy-10y^2=0\\ xy+y^2=3\end{cases}\iff\begin{cases} (x-2y)(3x+5y)=0\\ xy+y^2=3.\end{cases}$$
-- $x=2y$: $3y^2=3\iff y=\pm1$, được $(2;1)$, $(-2;-1)$.
-- $x=-\dfrac{5y}{3}$: $-\dfrac{5y^2}{3}+y^2=-\dfrac{2y^2}{3}=3$, vô nghiệm.
+- $x=2y$: $3y^2=3\iff y=\pm1$, which gives $(2, 1)$, $(-2, -1)$.
+- $x=-\dfrac{5y}{3}$: $-\dfrac{5y^2}{3}+y^2=-\dfrac{2y^2}{3}=3$, which has no solution.
 
-Thử lại $(2;1)$: $4+6=10$, $2+1=3$. Đúng; $(-2;-1)$ tương tự.
-Hệ có nghiệm $(2;1)$ và $(-2;-1)$.
+Check $(2, 1)$: $4+6=10$, $2+1=3$. Correct; $(-2, -1)$ is similar.
+The solutions are $(2, 1)$ and $(-2, -1)$.
 :::
 
 :::exercise
-Giải hệ phương trình $\begin{cases} x+y+\dfrac1x+\dfrac1y=1\\[2mm] x^2+y^2+\dfrac1{x^2}+\dfrac1{y^2}=9.\end{cases}$
+Solve the system $\begin{cases} x+y+\dfrac1x+\dfrac1y=1\\[2mm] x^2+y^2+\dfrac1{x^2}+\dfrac1{y^2}=9.\end{cases}$
 
 ::solution
-ĐKXĐ: $x\ne0$, $y\ne0$. Đặt $u=x+\dfrac1x$, $v=y+\dfrac1y$ với $|u|\ge2$, $|v|\ge2$. Vì $x^2+\dfrac1{x^2}=u^2-2$, hệ trở thành
+Domain: $x\ne0$, $y\ne0$. Put $u=x+\dfrac1x$, $v=y+\dfrac1y$ with $|u|\ge2$, $|v|\ge2$. Since $x^2+\dfrac1{x^2}=u^2-2$, the system becomes
 $$\begin{cases} u+v=1\\ u^2+v^2=13\end{cases}\Rightarrow uv=\frac{(u+v)^2-(u^2+v^2)}{2}=-6.$$
-Vậy $u,v$ là nghiệm của $t^2-t-6=0$, tức $\{u;v\}=\{3;-2\}$; cả hai giá trị đều thỏa $|t|\ge2$.
+So $u,v$ are the roots of $t^2-t-6=0$, that is, $\{u, v\}=\{3, -2\}$. Both values satisfy $|t|\ge2$.
 - $u=3,\ v=-2$: $x^2-3x+1=0\iff x=\dfrac{3\pm\sqrt5}{2}$; $y^2+2y+1=0\iff y=-1$.
-- $u=-2,\ v=3$: đổi vai trò, $x=-1$, $y=\dfrac{3\pm\sqrt5}{2}$.
+- $u=-2,\ v=3$: swapping the roles, $x=-1$, $y=\dfrac{3\pm\sqrt5}{2}$.
 
-Thử lại: khi $x+\frac1x=3$, $y+\frac1y=-2$ thì tổng bằng $1$; $x^2+\frac1{x^2}=7$, $y^2+\frac1{y^2}=2$, tổng bằng $9$. Đúng.
-Hệ có bốn nghiệm: $\left(\dfrac{3+\sqrt5}{2};-1\right)$, $\left(\dfrac{3-\sqrt5}{2};-1\right)$, $\left(-1;\dfrac{3+\sqrt5}{2}\right)$, $\left(-1;\dfrac{3-\sqrt5}{2}\right)$.
+Check: when $x+\frac1x=3$ and $y+\frac1y=-2$, the sum is $1$; $x^2+\frac1{x^2}=7$, $y^2+\frac1{y^2}=2$, and the sum is $9$. Correct.
+The system has four solutions: $\left(\dfrac{3+\sqrt5}{2}, -1\right)$, $\left(\dfrac{3-\sqrt5}{2}, -1\right)$, $\left(-1, \dfrac{3+\sqrt5}{2}\right)$, $\left(-1, \dfrac{3-\sqrt5}{2}\right)$.
 :::
 
-### Mức 3: Thi HSG, vào 10 chuyên (Bài 11–15)
+### Level 3: Competition (Exercises 11–15)
 
 :::exercise
-Giải phương trình $x^2+2x+4=(x+3)\sqrt{x^2+2}$.
+Solve the equation $x^2+2x+4=(x+3)\sqrt{x^2+2}$.
 
 ::solution
-Phương trình xác định với mọi $x$. Đặt $t=\sqrt{x^2+2}>0$, thì $x^2=t^2-2$ và phương trình thành
+The equation is defined for every $x$. Put $t=\sqrt{x^2+2}>0$. Then $x^2=t^2-2$ and the equation becomes
 $$t^2+2x+2=(x+3)t\iff t^2-(x+3)t+2x+2=0.$$
-Coi đây là phương trình bậc hai ẩn $t$: $\Delta=(x+3)^2-4(2x+2)=(x-1)^2$, nên $t=\dfrac{(x+3)\pm(x-1)}{2}$, tức $t=2$ hoặc $t=x+1$. (Có thể kiểm tra trực tiếp: $(t-2)(t-x-1)=t^2-(x+3)t+2x+2$.)
+Treat this as a quadratic equation in $t$: $\Delta=(x+3)^2-4(2x+2)=(x-1)^2$, so $t=\dfrac{(x+3)\pm(x-1)}{2}$, that is, $t=2$ or $t=x+1$. (You can check directly that $(t-2)(t-x-1)=t^2-(x+3)t+2x+2$.)
 - $t=2$: $x^2+2=4\iff x=\pm\sqrt2$.
-- $t=x+1$: cần $x+1\ge0$ và $x^2+2=x^2+2x+1\iff x=\dfrac12$ (thỏa $x\ge-1$).
+- $t=x+1$: we need $x+1\ge0$ and $x^2+2=x^2+2x+1\iff x=\dfrac12$ (which satisfies $x\ge-1$).
 
-Thử lại: $x=\frac12$: vế trái $\frac14+1+4=\frac{21}{4}$, vế phải $\frac72\cdot\frac32=\frac{21}{4}$. $x=\pm\sqrt2$: vế trái $6\pm2\sqrt2$, vế phải $(3\pm\sqrt2)\cdot2=6\pm2\sqrt2$. Đúng.
-Tập nghiệm: $\left\{-\sqrt2;\ \dfrac12;\ \sqrt2\right\}$.
+Check: $x=\frac12$: the left side is $\frac14+1+4=\frac{21}{4}$ and the right side is $\frac72\cdot\frac32=\frac{21}{4}$. $x=\pm\sqrt2$: the left side is $6\pm2\sqrt2$ and the right side is $(3\pm\sqrt2)\cdot2=6\pm2\sqrt2$. Correct.
+Solution set: $\left\{-\sqrt2,\ \dfrac12,\ \sqrt2\right\}$.
 :::
 
 :::exercise
-Giải phương trình $\sqrt{2x-1}+\sqrt{9-2x}=4x^2-20x+29$.
+Solve the equation $\sqrt{2x-1}+\sqrt{9-2x}=4x^2-20x+29$.
 
 ::solution
-ĐKXĐ: $\dfrac12\le x\le\dfrac92$. Theo bất đẳng thức Bu-nhi-a-cốp-xki:
+Domain: $\dfrac12\le x\le\dfrac92$. By the Cauchy–Schwarz inequality,
 $$\left(\sqrt{2x-1}+\sqrt{9-2x}\right)^2\le(1^2+1^2)\big[(2x-1)+(9-2x)\big]=16,$$
-nên vế trái $\le4$, dấu bằng khi $2x-1=9-2x\iff x=\dfrac52$. Mặt khác vế phải $=(2x-5)^2+4\ge4$, dấu bằng khi $x=\dfrac52$.
-Do đó phương trình tương đương với việc hai vế cùng bằng $4$, tức $x=\dfrac52$ (thỏa ĐKXĐ). Thử lại: $\sqrt4+\sqrt4=4$ và $25-50+29=4$.
-Phương trình có nghiệm duy nhất $x=\dfrac52$.
+so the left side is at most $4$, with equality when $2x-1=9-2x\iff x=\dfrac52$. On the other hand, the right side is $(2x-5)^2+4\ge4$, with equality when $x=\dfrac52$.
+So the equation holds only when both sides equal $4$, that is, $x=\dfrac52$ (which is in the domain). Check: $\sqrt4+\sqrt4=4$ and $25-50+29=4$.
+The equation has exactly one solution, $x=\dfrac52$.
 :::
 
 :::exercise
-Giải hệ phương trình $\begin{cases} x^3-y^3=7(x-y)\\ x^2+y^2=x+y+2.\end{cases}$
+Solve the system $\begin{cases} x^3-y^3=7(x-y)\\ x^2+y^2=x+y+2.\end{cases}$
 
 ::solution
-Phương trình thứ nhất $\iff (x-y)(x^2+xy+y^2-7)=0$.
-*Trường hợp $x=y$:* phương trình thứ hai thành $2x^2=2x+2\iff x^2-x-1=0\iff x=\dfrac{1\pm\sqrt5}{2}$. Được hai nghiệm $\left(\dfrac{1+\sqrt5}{2};\dfrac{1+\sqrt5}{2}\right)$, $\left(\dfrac{1-\sqrt5}{2};\dfrac{1-\sqrt5}{2}\right)$.
-*Trường hợp $x^2+xy+y^2=7$:* đặt $S=x+y$, $P=xy$, ta có hệ
+The first equation $\iff (x-y)(x^2+xy+y^2-7)=0$.
+*Case $x=y$:* the second equation becomes $2x^2=2x+2\iff x^2-x-1=0\iff x=\dfrac{1\pm\sqrt5}{2}$. This gives two solutions, $\left(\dfrac{1+\sqrt5}{2}, \dfrac{1+\sqrt5}{2}\right)$ and $\left(\dfrac{1-\sqrt5}{2}, \dfrac{1-\sqrt5}{2}\right)$.
+*Case $x^2+xy+y^2=7$:* put $S=x+y$, $P=xy$. We get the system
 $$\begin{cases} S^2-P=7\\ S^2-2P=S+2\end{cases}\Rightarrow P=S^2-7,\ \ S^2-2(S^2-7)=S+2\iff S^2+S-12=0.$$
-Suy ra $S=3,\ P=2$ (thỏa $S^2\ge4P$), cho $\{x;y\}=\{1;2\}$; hoặc $S=-4,\ P=9$ (loại vì $S^2-4P=-20<0$).
-Thử lại $(1;2)$: $1-8=-7=7\cdot(1-2)$, $1+4=5=1+2+2$. Đúng; $(2;1)$ tương tự. Với $x=y$ phương trình thứ nhất luôn đúng, phương trình thứ hai đúng theo cách tìm.
-Hệ có bốn nghiệm: $\left(\dfrac{1+\sqrt5}{2};\dfrac{1+\sqrt5}{2}\right)$, $\left(\dfrac{1-\sqrt5}{2};\dfrac{1-\sqrt5}{2}\right)$, $(1;2)$, $(2;1)$.
+So $S=3,\ P=2$ (which satisfies $S^2\ge4P$), giving $\{x, y\}=\{1, 2\}$; or $S=-4,\ P=9$ (rejected because $S^2-4P=-20<0$).
+Check $(1, 2)$: $1-8=-7=7\cdot(1-2)$, $1+4=5=1+2+2$. Correct; $(2, 1)$ is similar. When $x=y$ the first equation always holds, and the second holds by the way $x$ was found.
+The system has four solutions: $\left(\dfrac{1+\sqrt5}{2}, \dfrac{1+\sqrt5}{2}\right)$, $\left(\dfrac{1-\sqrt5}{2}, \dfrac{1-\sqrt5}{2}\right)$, $(1, 2)$, $(2, 1)$.
 :::
 
 :::exercise
-Giải hệ phương trình $\begin{cases} x^3+2y^3=x+2y\\ x^2+2y^2=3.\end{cases}$
+Solve the system $\begin{cases} x^3+2y^3=x+2y\\ x^2+2y^2=3.\end{cases}$
 
 ::solution
-Từ phương trình thứ hai, $x^2+2y^2=3$. Thay số $3$ bởi $x^2+2y^2$ để "đồng bậc" phương trình thứ nhất: hệ tương đương với
+By the second equation, $x^2+2y^2=3$. Replace the number $3$ by $x^2+2y^2$ to make the first equation homogeneous. The system is equivalent to
 $$\begin{cases} 3(x^3+2y^3)=(x+2y)(x^2+2y^2)\\ x^2+2y^2=3.\end{cases}$$
-Khai triển phương trình thứ nhất: $3x^3+6y^3=x^3+2x^2y+2xy^2+4y^3\iff 2(x^3-x^2y-xy^2+y^3)=0$. Mà
+Expand the first equation: $3x^3+6y^3=x^3+2x^2y+2xy^2+4y^3\iff 2(x^3-x^2y-xy^2+y^3)=0$. And
 $$x^3-x^2y-xy^2+y^3=x^2(x-y)-y^2(x-y)=(x-y)^2(x+y).$$
-- $x=y$: $3x^2=3\iff x=\pm1$, được $(1;1)$, $(-1;-1)$.
-- $x=-y$: $3x^2=3\iff x=\pm1$, được $(1;-1)$, $(-1;1)$.
+- $x=y$: $3x^2=3\iff x=\pm1$, which gives $(1, 1)$, $(-1, -1)$.
+- $x=-y$: $3x^2=3\iff x=\pm1$, which gives $(1, -1)$, $(-1, 1)$.
 
-Thử lại $(1;-1)$: $1-2=-1=1-2$ và $1+2=3$. Đúng; các nghiệm khác tương tự.
-Hệ có bốn nghiệm: $(1;1)$, $(-1;-1)$, $(1;-1)$, $(-1;1)$.
+Check $(1, -1)$: $1-2=-1=1-2$ and $1+2=3$. Correct; the others are similar.
+The system has four solutions: $(1, 1)$, $(-1, -1)$, $(1, -1)$, $(-1, 1)$.
 :::
 
 :::exercise
-Giải phương trình $x^2+2x-3=\sqrt{x+5}$.
+Solve the equation $x^2+2x-3=\sqrt{x+5}$.
 
 ::solution
-ĐKXĐ: $x\ge-5$. Đặt $u=x+1$, phương trình thành $u^2-4=\sqrt{u+4}$. Đặt tiếp $v=\sqrt{u+4}\ge0$, ta được hệ đối xứng loại 2:
+Domain: $x\ge-5$. Put $u=x+1$. The equation becomes $u^2-4=\sqrt{u+4}$. Put also $v=\sqrt{u+4}\ge0$. We get a symmetric system of the second kind:
 $$\begin{cases} u^2=v+4\\ v^2=u+4\\ v\ge0.\end{cases}$$
-(Ngược lại, mỗi nghiệm của hệ này cho $v=\sqrt{u+4}$ và $u^2-4=v$, tức là một nghiệm của phương trình.) Trừ vế theo vế: $u^2-v^2=v-u\iff (u-v)(u+v+1)=0$.
-- $v=u$ (cần $u\ge0$): $u^2-u-4=0\iff u=\dfrac{1\pm\sqrt{17}}{2}$; chọn $u=\dfrac{1+\sqrt{17}}{2}\ge0$, suy ra $x=u-1=\dfrac{\sqrt{17}-1}{2}$.
-- $v=-u-1$ (cần $-u-1\ge0\iff u\le-1$): $u^2=-u-1+4\iff u^2+u-3=0\iff u=\dfrac{-1\pm\sqrt{13}}{2}$; chỉ $u=\dfrac{-1-\sqrt{13}}{2}\le-1$ thỏa mãn, suy ra $x=\dfrac{-3-\sqrt{13}}{2}$. Khi đó $v=-u-1=\dfrac{\sqrt{13}-1}{2}\ge0$ và $v^2=u^2+2u+1=(3-u)+2u+1=u+4$, đúng.
+(Conversely, each solution of this system gives $v=\sqrt{u+4}$ and $u^2-4=v$, that is, a solution of the equation.) Subtract the equations: $u^2-v^2=v-u\iff (u-v)(u+v+1)=0$.
+- $v=u$ (we need $u\ge0$): $u^2-u-4=0\iff u=\dfrac{1\pm\sqrt{17}}{2}$; take $u=\dfrac{1+\sqrt{17}}{2}\ge0$, so $x=u-1=\dfrac{\sqrt{17}-1}{2}$.
+- $v=-u-1$ (we need $-u-1\ge0\iff u\le-1$): $u^2=-u-1+4\iff u^2+u-3=0\iff u=\dfrac{-1\pm\sqrt{13}}{2}$; only $u=\dfrac{-1-\sqrt{13}}{2}\le-1$ works, so $x=\dfrac{-3-\sqrt{13}}{2}$. Then $v=-u-1=\dfrac{\sqrt{13}-1}{2}\ge0$ and $v^2=u^2+2u+1=(3-u)+2u+1=u+4$, as needed.
 
-Cả hai giá trị đều thỏa $x\ge-5$ (vì $\frac{-3-\sqrt{13}}{2}>\frac{-3-4}{2}>-5$).
-Kiểm tra cách khác: bình phương phương trình $u^2-4=\sqrt{u+4}$ (với $u^2\ge4$) được $u^4-8u^2-u+12=0\iff (u^2-u-4)(u^2+u-3)=0$, bốn nghiệm của nó chỉ có hai nghiệm trên thỏa $u^2-4\ge0$ và đúng vào phương trình.
-Tập nghiệm: $\left\{\dfrac{-3-\sqrt{13}}{2};\ \dfrac{\sqrt{17}-1}{2}\right\}$.
+Both values satisfy $x\ge-5$ (because $\frac{-3-\sqrt{13}}{2}>\frac{-3-4}{2}>-5$).
+Another check: squaring $u^2-4=\sqrt{u+4}$ (with $u^2\ge4$) gives $u^4-8u^2-u+12=0\iff (u^2-u-4)(u^2+u-3)=0$. Among its four roots, only the two found above satisfy $u^2-4\ge0$ and the original equation.
+Solution set: $\left\{\dfrac{-3-\sqrt{13}}{2},\ \dfrac{\sqrt{17}-1}{2}\right\}$.
 :::
-
-</div>

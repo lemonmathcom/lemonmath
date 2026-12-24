@@ -5,7 +5,7 @@ minutes: 120
 type: pack
 ---
 
-Số chính phương xuất hiện thường xuyên trong câu số học của đề học sinh giỏi lớp 7–9 và đề thi vào 10 chuyên, dưới ba hình thức chính: chứng minh một số là (hoặc không là) số chính phương, tìm $n$ để một biểu thức là số chính phương, và các bài về chữ số. Học sinh cần nắm chắc đồng dư thức, phân tích ra thừa số nguyên tố ([Chuyên đề 1](lesson:hsg-divisibility), 02) và các hằng đẳng thức đáng nhớ.
+Số chính phương xuất hiện thường xuyên trong câu số học của đề học sinh giỏi lớp 7–9 và đề thi vào 10 chuyên, dưới ba hình thức chính: chứng minh một số là (hoặc không là) số chính phương, tìm $n$ để một biểu thức là số chính phương, và các bài về chữ số. Học sinh cần nắm chắc đồng dư thức, phân tích ra thừa số nguyên tố ([Chuyên đề 1](lesson:hsg-divisibility), [Chuyên đề 2](lesson:hsg-primes-gcd-lcm)) và các hằng đẳng thức đáng nhớ.
 
 ## Kiến thức cần nhớ
 

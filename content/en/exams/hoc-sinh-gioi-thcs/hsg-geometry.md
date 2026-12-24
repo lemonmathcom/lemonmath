@@ -1,454 +1,447 @@
 ---
-title: Gifted maths (in Vietnamese): geometry
-description: "A Vietnamese-language topic set for gifted students in grades 8–9, with worked examples and three levels of exercises."
+title: "Gifted maths: competition geometry"
+description: "Similar triangles, cyclic quadrilaterals, tangents, fixed points and geometric extrema for grade 9 competitions, with worked examples and solutions."
 minutes: 120
 type: pack
-textlang: vi
 ---
 
-This topic set is for students in grades 8–9 who are preparing for competitions. It has a summary of the theory, problem types with worked examples, and exercises at three levels with solutions.
+Plane geometry appears in almost every grade 9 competition, usually as one problem with several parts. The first part asks for a cyclic quadrilateral or a pair of similar triangles, the middle part for a product of lengths, collinear points or a tangent, and the last part for a fixed point or an extreme value. Before you start, you should know the similarity tests, the relations in a right triangle, angles in a circle and the properties of tangents. Draw a large, clear figure for every problem.
 
-:::note Written in Vietnamese
-This topic set prepares students for provincial competitions and specialised-school entrance exams in Vietnam, so the questions and solutions are in Vietnamese. For similar topics in English, see [Maths Olympiad prep](exam:olympiad).
-:::
+In this topic $(O)$ is a circle with centre $O$, $(O, R)$ is the circle with centre $O$ and radius $R$, and $S_{ABC}$ is the area of triangle $ABC$.
 
-<div lang="vi">
+## Key ideas
 
-## Kiến thức cần nhớ
+**1. Similar triangles.** Two triangles are similar if one of these holds: the three pairs of corresponding sides are proportional (SSS); two pairs of sides are proportional and the angles between them are equal (SAS); two pairs of angles are equal (AA). Two right triangles are similar if they have one pair of equal acute angles. If $\triangle ABC \sim \triangle A'B'C'$ with ratio $k$, then the ratio of corresponding heights is $k$ and the ratio of the areas is $k^2$.
 
-**1. Tam giác đồng dạng.** Hai tam giác đồng dạng nếu có một trong ba điều kiện: ba cặp cạnh tương ứng tỉ lệ (c.c.c); hai cặp cạnh tỉ lệ và góc xen giữa bằng nhau (c.g.c); hai cặp góc bằng nhau (g.g). Hai tam giác vuông đồng dạng nếu có một cặp góc nhọn bằng nhau. Nếu $\triangle ABC \backsim \triangle A'B'C'$ theo tỉ số $k$ thì tỉ số hai đường cao tương ứng bằng $k$, tỉ số diện tích bằng $k^2$.
+**2. Relations in a right triangle.** If triangle $ABC$ has a right angle at $A$ and height $AH$, then $AB^2 = BH\cdot BC$, $AC^2 = CH\cdot BC$, $AH^2 = BH\cdot CH$, $AH\cdot BC = AB\cdot AC$. The median to the hypotenuse is half the hypotenuse. In a right triangle, a leg is half the hypotenuse if and only if the angle opposite that leg is $30^\circ$.
 
-**2. Hệ thức lượng trong tam giác vuông.** Tam giác $ABC$ vuông tại $A$, đường cao $AH$: $AB^2 = BH\cdot BC$, $AC^2 = CH\cdot BC$, $AH^2 = BH\cdot CH$, $AH\cdot BC = AB\cdot AC$. Trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền. Trong tam giác vuông, cạnh góc vuông bằng nửa cạnh huyền khi và chỉ khi góc đối diện cạnh đó bằng $30^\circ$.
+**3. Angles in a circle.** An inscribed angle is half of the arc it stands on. Inscribed angles on the same arc (or on equal arcs) are equal, and an angle in a semicircle is a right angle. The angle between a tangent and a chord equals the inscribed angle on the arc inside that angle. Conversely, if $A, B$ are on the circle and the angle $\angle xAB$ equals the inscribed angle on the arc $AB$ that lies inside $\angle xAB$, then $Ax$ is a tangent.
 
-**3. Góc với đường tròn.** Góc nội tiếp bằng nửa số đo cung bị chắn; các góc nội tiếp cùng chắn một cung (hoặc chắn các cung bằng nhau) thì bằng nhau; góc nội tiếp chắn nửa đường tròn là góc vuông. Góc tạo bởi tia tiếp tuyến và dây cung bằng góc nội tiếp cùng chắn cung nằm trong góc đó. Định lí đảo: nếu góc $\widehat{xAB}$ (với $A, B$ thuộc đường tròn) bằng góc nội tiếp chắn cung $AB$ nằm trong góc $\widehat{xAB}$ thì $Ax$ là tiếp tuyến.
+**4. Tests for a cyclic quadrilateral.** The quadrilateral $ABCD$ is cyclic if one of these holds:
+- two opposite angles add up to $180^\circ$;
+- the exterior angle at one vertex equals the interior angle at the opposite vertex;
+- two neighbouring vertices $A, B$ see the side $CD$ under equal angles, that is, $\angle CAD = \angle CBD$ (here $A, B$ are on the same side of $CD$). In particular, if two vertices see a side under a right angle, the four vertices lie on the circle with that side as diameter;
+- some point is at the same distance from all four vertices.
 
-**4. Dấu hiệu tứ giác nội tiếp.** Tứ giác $ABCD$ nội tiếp khi có một trong các điều kiện:
-- tổng hai góc đối bằng $180^\circ$;
-- góc ngoài tại một đỉnh bằng góc trong ở đỉnh đối diện;
-- hai đỉnh kề nhau $A, B$ cùng nhìn cạnh $CD$ dưới hai góc bằng nhau (khi đó $A, B$ nằm cùng phía đối với $CD$); đặc biệt, hai đỉnh cùng nhìn một cạnh dưới góc vuông thì bốn đỉnh nằm trên đường tròn đường kính là cạnh đó;
-- có một điểm cách đều bốn đỉnh.
+**5. Tangents.** A tangent is perpendicular to the radius at the point of contact. If $MA, MB$ are the two tangents from a point $M$ outside $(O)$, then $MA = MB$, $MO$ bisects both $\angle AMB$ and $\angle AOB$, and $MO$ is the perpendicular bisector of $AB$.
 
-**5. Tiếp tuyến.** Tiếp tuyến vuông góc với bán kính tại tiếp điểm. Hai tiếp tuyến $MA, MB$ kẻ từ điểm $M$ nằm ngoài $(O)$ thì $MA = MB$, $MO$ là phân giác của $\widehat{AMB}$ và $\widehat{AOB}$, $MO$ là đường trung trực của $AB$.
+**6. Secants and tangents (power of a point).** Let $M$ be a point and $(O)$ a circle. If two lines through $M$ meet $(O)$ at $A, B$ and at $C, D$, then $MA\cdot MB = MC\cdot MD$. If $M$ is outside the circle and $MT$ is a tangent ($T$ is the point of contact), then $MT^2 = MA\cdot MB = MO^2 - R^2$.
 
-**6. Hệ thức về cát tuyến và tiếp tuyến (phương tích).** Cho điểm $M$ và đường tròn $(O)$. Hai đường thẳng qua $M$ cắt $(O)$ lần lượt tại $A, B$ và $C, D$ thì $MA\cdot MB = MC\cdot MD$. Nếu $M$ nằm ngoài đường tròn và $MT$ là tiếp tuyến ($T$ là tiếp điểm) thì $MT^2 = MA\cdot MB = MO^2 - R^2$.
+*Proof (when $M$ is outside, $MT$ is a tangent and $A$ is between $M$ and $B$).* Triangles $MTA$ and $MBT$ share the angle $M$, and $\angle MTA = \angle MBT$ (the angle between the tangent $TM$ and the chord $TA$ equals the inscribed angle on the arc $TA$). So $\triangle MTA \sim \triangle MBT$ (AA), which gives $\dfrac{MT}{MB} = \dfrac{MA}{MT}$, that is, $MT^2 = MA\cdot MB$. Triangle $MTO$ has a right angle at $T$, so $MT^2 = MO^2 - R^2$.
 
-*Chứng minh (khi $M$ nằm ngoài, $MT$ là tiếp tuyến, $A$ nằm giữa $M$ và $B$).* Hai tam giác $MTA$ và $MBT$ có chung góc $M$, và $\widehat{MTA} = \widehat{MBT}$ (góc tạo bởi tia tiếp tuyến $TM$ và dây $TA$ bằng góc nội tiếp chắn cung $TA$). Vậy $\triangle MTA \backsim \triangle MBT$ (g.g), suy ra $\dfrac{MT}{MB} = \dfrac{MA}{MT}$, tức $MT^2 = MA\cdot MB$. Tam giác $MTO$ vuông tại $T$ nên $MT^2 = MO^2 - R^2$.
+Conversely, if $A, B$ are on a ray $Mx$, $C, D$ are on a different ray $My$, and $MA\cdot MB = MC\cdot MD$, then $A, B, C, D$ lie on one circle (because $\triangle MAC \sim \triangle MDB$ by SAS).
 
-Ngược lại, nếu $A, B$ thuộc tia $Mx$, $C, D$ thuộc tia $My$ (không trùng nhau) và $MA\cdot MB = MC\cdot MD$ thì $A, B, C, D$ cùng thuộc một đường tròn (vì $\triangle MAC \backsim \triangle MDB$ theo c.g.c).
+**7. The $60^\circ$ lemma.** If triangle $XYZ$ has $\angle X = 60^\circ$, then $YZ^2 = XY^2 + XZ^2 - XY\cdot XZ$.
 
-**7. Bổ đề góc $60^\circ$.** Nếu tam giác $XYZ$ có $\widehat{X} = 60^\circ$ thì $YZ^2 = XY^2 + XZ^2 - XY\cdot XZ$.
-
-*Chứng minh.* Gọi $K$ là chân đường vuông góc hạ từ $Z$ xuống đường thẳng $XY$. Vì $\widehat{X} = 60^\circ$ là góc nhọn nên $K$ thuộc tia $XY$; tam giác $XKZ$ vuông tại $K$ có $\widehat{XZK} = 30^\circ$ nên $XK = \dfrac{XZ}{2}$, $ZK^2 = XZ^2 - XK^2 = \dfrac{3XZ^2}{4}$. Ta có $KY = |XY - XK|$ nên
+*Proof.* Let $K$ be the foot of the perpendicular from $Z$ to the line $XY$. Since $\angle X = 60^\circ$ is acute, $K$ is on the ray $XY$. Triangle $XKZ$ has a right angle at $K$ and $\angle XZK = 30^\circ$, so $XK = \dfrac{XZ}{2}$ and $ZK^2 = XZ^2 - XK^2 = \dfrac{3XZ^2}{4}$. We have $KY = |XY - XK|$, so
 $$YZ^2 = ZK^2 + KY^2 = \frac{3XZ^2}{4} + \left(XY - \frac{XZ}{2}\right)^2 = XY^2 + XZ^2 - XY\cdot XZ.$$
 
-**8. Kĩ thuật then chốt.**
-- *Chứng minh thẳng hàng:* chứng minh góc bẹt ($\widehat{AMB} + \widehat{BMC} = 180^\circ$); chứng minh hai đường thẳng qua một điểm cùng song song (hoặc cùng vuông góc) với một đường thẳng; chỉ ra điểm là trung điểm đường chéo của một hình bình hành; dùng định lí Ta-lét để chứng minh một đường thẳng đi qua trung điểm.
-- *Điểm cố định:* xét vị trí đặc biệt của điểm di động để dự đoán điểm cố định, sau đó chứng minh điểm đó luôn thuộc đường thẳng (thường bằng một tích không đổi như $OI\cdot OM = R^2$).
-- *Cực trị hình học:* đường vuông góc ngắn hơn đường xiên; bất đẳng thức tam giác; dây cung không lớn hơn đường kính; bất đẳng thức Cô-si cho hai số không âm.
-- Khi vẽ hình, luôn chỉ rõ vị trí các điểm (nằm giữa, cùng phía, khác phía) vì nhiều đẳng thức góc chỉ đúng với một cách sắp xếp.
+**8. Key techniques.**
+- *Collinear points:* prove that an angle is straight ($\angle AMB + \angle BMC = 180^\circ$); prove that two lines through one point are both parallel (or both perpendicular) to the same line; show that a point is the midpoint of a diagonal of a parallelogram; or use the intercept theorem (Thales' theorem) to prove that a line passes through a midpoint.
+- *Fixed points:* look at special positions of the moving point to guess the fixed point, then prove that it is always on the line (usually with a constant product such as $OI\cdot OM = R^2$).
+- *Geometric extrema:* a perpendicular is shorter than an oblique segment; the triangle inequality; a chord is not longer than a diameter; the AM–GM inequality for two non-negative numbers.
+- Always say where the points are in your figure (between, on the same side, on opposite sides), because many angle equalities hold for one arrangement only.
 
-## Các dạng toán và ví dụ
+## Problem types and worked examples
 
-### Dạng 1: Tam giác đồng dạng và hệ thức
+### Type 1: Similar triangles and products of lengths
 
-Phương pháp: để chứng minh $AB\cdot CD = EF\cdot GH$, viết lại thành tỉ lệ thức $\dfrac{AB}{EF} = \dfrac{GH}{CD}$ rồi tìm hai tam giác chứa các đoạn đó; dùng góc chung, góc vuông, góc nội tiếp để chỉ ra cặp góc bằng nhau. Với bài tính độ dài, đặt tỉ số đồng dạng rồi suy ra cạnh và diện tích.
+Method: to prove $AB\cdot CD = EF\cdot GH$, rewrite it as $\dfrac{AB}{EF} = \dfrac{GH}{CD}$ and look for two triangles that contain these segments. Use a common angle, right angles or inscribed angles to find equal angles. To compute lengths, write down the ratio of similarity, then find the sides and the areas.
 
 :::example
-Cho tam giác $ABC$ có $AB = 6$, $AC = 9$, $BC = 10$. Trên cạnh $AC$ lấy điểm $D$ sao cho $\widehat{ABD} = \widehat{ACB}$. Tính độ dài $AD$, $BD$ và tỉ số diện tích của tam giác $ABD$ và tam giác $BDC$.
+Triangle $ABC$ has $AB = 6$, $AC = 9$, $BC = 10$. The point $D$ is on the side $AC$ with $\angle ABD = \angle ACB$. Find $AD$, $BD$ and the ratio of the areas of triangles $ABD$ and $BDC$.
 
-**Lời giải.** Xét $\triangle ABD$ và $\triangle ACB$: chung góc $A$ (vì $D$ thuộc cạnh $AC$ nên $\widehat{BAD} = \widehat{BAC}$), và $\widehat{ABD} = \widehat{ACB}$ (giả thiết). Do đó $\triangle ABD \backsim \triangle ACB$ (g.g) với tỉ số $k = \dfrac{AB}{AC} = \dfrac{6}{9} = \dfrac{2}{3}$.
+**Solution.** In $\triangle ABD$ and $\triangle ACB$, the angle $A$ is common ($D$ is on the side $AC$, so $\angle BAD = \angle BAC$), and $\angle ABD = \angle ACB$ (given). So $\triangle ABD \sim \triangle ACB$ (AA) with ratio $k = \dfrac{AB}{AC} = \dfrac{6}{9} = \dfrac{2}{3}$.
 
-Từ $\dfrac{AD}{AB} = \dfrac{AB}{AC}$ suy ra $AD = \dfrac{AB^2}{AC} = \dfrac{36}{9} = 4$. Từ $\dfrac{BD}{CB} = \dfrac{AB}{AC}$ suy ra $BD = \dfrac{10\cdot 6}{9} = \dfrac{20}{3}$.
+From $\dfrac{AD}{AB} = \dfrac{AB}{AC}$ we get $AD = \dfrac{AB^2}{AC} = \dfrac{36}{9} = 4$. From $\dfrac{BD}{CB} = \dfrac{AB}{AC}$ we get $BD = \dfrac{10\cdot 6}{9} = \dfrac{20}{3}$.
 
-Vì $AD = 4 < 9 = AC$ nên $D$ nằm giữa $A$ và $C$, $DC = 9 - 4 = 5$. Hai tam giác $ABD$ và $BDC$ có chung đường cao hạ từ $B$ xuống đường thẳng $AC$, nên
+Since $AD = 4 < 9 = AC$, $D$ is between $A$ and $C$, and $DC = 9 - 4 = 5$. Triangles $ABD$ and $BDC$ have the same height from $B$ to the line $AC$, so
 $$\frac{S_{ABD}}{S_{BDC}} = \frac{AD}{DC} = \frac{4}{5}.$$
-(Kiểm tra lại: $\dfrac{S_{ABD}}{S_{ACB}} = k^2 = \dfrac{4}{9}$, nên $S_{BDC} = \dfrac{5}{9}S_{ABC}$, tỉ số đúng bằng $\dfrac45$.)
+(Check: $\dfrac{S_{ABD}}{S_{ACB}} = k^2 = \dfrac{4}{9}$, so $S_{BDC} = \dfrac{5}{9}S_{ABC}$, and the ratio is indeed $\dfrac45$.)
 
-Đáp số: $AD = 4$, $BD = \dfrac{20}{3}$, $\dfrac{S_{ABD}}{S_{BDC}} = \dfrac{4}{5}$.
+Answer: $AD = 4$, $BD = \dfrac{20}{3}$, $\dfrac{S_{ABD}}{S_{BDC}} = \dfrac{4}{5}$.
 :::
 
 :::example
-Cho tam giác nhọn $ABC$ có ba đường cao $AD, BE, CF$ ($D \in BC$, $E \in CA$, $F \in AB$) cắt nhau tại $H$. Chứng minh:
+The acute triangle $ABC$ has altitudes $AD, BE, CF$ ($D \in BC$, $E \in CA$, $F \in AB$) that meet at $H$. Prove that:
 
 a) $BH\cdot BE + CH\cdot CF = BC^2$;
 
 b) $AH\cdot AD + BH\cdot BE + CH\cdot CF = \dfrac{AB^2 + BC^2 + CA^2}{2}$.
 
-**Lời giải.** Vì tam giác nhọn nên các chân đường cao nằm trên các cạnh và $H$ nằm trong tam giác; $H$ nằm giữa $B$ và $E$, giữa $C$ và $F$, giữa $A$ và $D$.
+**Solution.** As the triangle is acute, the feet of the altitudes are on the sides and $H$ is inside the triangle. So $H$ is between $B$ and $E$, between $C$ and $F$, and between $A$ and $D$.
 
-a) Xét $\triangle BDH$ và $\triangle BEC$: $\widehat{BDH} = \widehat{BEC} = 90^\circ$, chung góc $\widehat{DBH} = \widehat{EBC}$ (vì $H$ thuộc đoạn $BE$ và $D$ thuộc đoạn $BC$). Vậy $\triangle BDH \backsim \triangle BEC$ (g.g), suy ra $\dfrac{BD}{BE} = \dfrac{BH}{BC}$, tức $BH\cdot BE = BD\cdot BC$.
+a) In $\triangle BDH$ and $\triangle BEC$: $\angle BDH = \angle BEC = 90^\circ$, and the angle $\angle DBH = \angle EBC$ is common ($H$ is on the segment $BE$ and $D$ is on the segment $BC$). So $\triangle BDH \sim \triangle BEC$ (AA), which gives $\dfrac{BD}{BE} = \dfrac{BH}{BC}$, that is, $BH\cdot BE = BD\cdot BC$.
 
-Tương tự, $\triangle CDH \backsim \triangle CFB$ (vuông tại $D$, $F$, chung góc $C$) cho $CH\cdot CF = CD\cdot CB$.
+In the same way, $\triangle CDH \sim \triangle CFB$ (right angles at $D$ and $F$, common angle $C$) gives $CH\cdot CF = CD\cdot CB$.
 
-Cộng lại, do $D$ nằm giữa $B$ và $C$:
+Add these; as $D$ is between $B$ and $C$,
 $$BH\cdot BE + CH\cdot CF = BC\,(BD + DC) = BC^2.$$
 
-b) Lập luận như câu a cho từng cạnh. Với cạnh $AB$: $\triangle AFH \backsim \triangle ADB$ (vuông tại $F$, $D$, chung góc $A$) cho $AH\cdot AD = AF\cdot AB$; $\triangle BFH \backsim \triangle BEA$ (vuông tại $F$, $E$, chung góc $B$) cho $BH\cdot BE = BF\cdot BA$. Do $F$ nằm giữa $A$ và $B$:
+b) Use the argument of part a) for each side. For the side $AB$: $\triangle AFH \sim \triangle ADB$ (right angles at $F$ and $D$, common angle $A$) gives $AH\cdot AD = AF\cdot AB$; $\triangle BFH \sim \triangle BEA$ (right angles at $F$ and $E$, common angle $B$) gives $BH\cdot BE = BF\cdot BA$. As $F$ is between $A$ and $B$,
 $$AH\cdot AD + BH\cdot BE = AB\,(AF + FB) = AB^2.$$
-Tương tự $CH\cdot CF + AH\cdot AD = CA^2$, và theo câu a, $BH\cdot BE + CH\cdot CF = BC^2$. Cộng ba đẳng thức:
+In the same way, $CH\cdot CF + AH\cdot AD = CA^2$, and by part a), $BH\cdot BE + CH\cdot CF = BC^2$. Adding the three equalities gives
 $$2\,(AH\cdot AD + BH\cdot BE + CH\cdot CF) = AB^2 + BC^2 + CA^2,$$
-ta được điều phải chứng minh.
+which is what we had to prove.
 :::
 
-### Dạng 2: Tứ giác nội tiếp và chứng minh góc bằng nhau
+### Type 2: Cyclic quadrilaterals and equal angles
 
-Phương pháp: tìm hai đỉnh cùng nhìn một cạnh dưới góc vuông (hoặc hai góc bằng nhau), hoặc tổng hai góc đối bằng $180^\circ$. Khi đã có tứ giác nội tiếp, "chuyển góc" qua các góc nội tiếp cùng chắn một cung; kết hợp với góc tạo bởi tia tiếp tuyến và dây cung.
+Method: look for two vertices that see a side under a right angle (or under equal angles), or for two opposite angles that add up to $180^\circ$. Once you have a cyclic quadrilateral, move angles around with inscribed angles on the same arc, and combine this with the angle between a tangent and a chord.
 
 :::example
-Cho tam giác nhọn $ABC$ ($AB < AC$) nội tiếp đường tròn $(O)$. Hai đường cao $BE$ ($E \in AC$) và $CF$ ($F \in AB$) cắt nhau tại $H$. Chứng minh tứ giác $BCEF$ nội tiếp và $OA \perp EF$.
+The acute triangle $ABC$ ($AB < AC$) is inscribed in the circle $(O)$. The altitudes $BE$ ($E \in AC$) and $CF$ ($F \in AB$) meet at $H$. Prove that the quadrilateral $BCEF$ is cyclic and that $OA \perp EF$.
 
-**Lời giải.** Vì $\widehat{BEC} = \widehat{BFC} = 90^\circ$ nên $E, F$ cùng nằm trên đường tròn đường kính $BC$; vậy $BCEF$ nội tiếp (thứ tự các đỉnh $B, C, E, F$ trên đường tròn vì $E, F$ nằm cùng phía đối với $BC$).
+**Solution.** Since $\angle BEC = \angle BFC = 90^\circ$, $E$ and $F$ are on the circle with diameter $BC$. So $BCEF$ is cyclic (the vertices are in the order $B, C, E, F$ on the circle because $E, F$ are on the same side of $BC$).
 
-Do $BCEF$ nội tiếp nên góc ngoài tại đỉnh $F$ bằng góc trong ở đỉnh đối diện $C$: $\widehat{AFE} = \widehat{ECB} = \widehat{ACB}$ (vì $F$ nằm giữa $A$ và $B$).
+As $BCEF$ is cyclic, the exterior angle at $F$ equals the interior angle at the opposite vertex $C$: $\angle AFE = \angle ECB = \angle ACB$ ($F$ is between $A$ and $B$).
 
-Kẻ tiếp tuyến $xy$ của $(O)$ tại $A$, trong đó tia $Ax$ và điểm $C$ nằm khác phía đối với đường thẳng $AB$. Góc tạo bởi tia tiếp tuyến $Ax$ và dây $AB$ chắn cung $AB$ không chứa $C$, nên $\widehat{xAB} = \widehat{ACB}$ (góc nội tiếp chắn cung đó).
+Draw the tangent $xy$ to $(O)$ at $A$, with the ray $Ax$ and the point $C$ on opposite sides of the line $AB$. The angle between the tangent ray $Ax$ and the chord $AB$ stands on the arc $AB$ that does not contain $C$, so $\angle xAB = \angle ACB$ (the inscribed angle on that arc).
 
-Suy ra $\widehat{xAB} = \widehat{AFE}$. Hai góc này ở vị trí so le trong đối với hai đường thẳng $xy$, $EF$ và cát tuyến $AB$ (vì $x$ và $E$ nằm khác phía đối với $AB$, do $E$ thuộc cạnh $AC$ nên $E$ cùng phía với $C$). Vậy $xy \parallel EF$. Mà $OA \perp xy$ (tiếp tuyến vuông góc với bán kính), nên $OA \perp EF$.
+So $\angle xAB = \angle AFE$. These are alternate angles for the lines $xy$, $EF$ and the transversal $AB$ ($x$ and $E$ are on opposite sides of $AB$, because $E$ is on the side $AC$ and so on the same side as $C$). Hence $xy \parallel EF$. But $OA \perp xy$ (a tangent is perpendicular to the radius), so $OA \perp EF$.
 :::
 
 :::example
-Cho đường tròn $(O)$ đường kính $AB$. Gọi $H$ là một điểm nằm giữa $O$ và $B$; dây $CD$ vuông góc với $AB$ tại $H$. Lấy điểm $M$ trên cung nhỏ $BC$ ($M$ khác $B$ và $C$); đoạn $AM$ cắt $CD$ tại $E$. Chứng minh:
+Let $(O)$ be a circle with diameter $AB$. Let $H$ be a point between $O$ and $B$, and let the chord $CD$ be perpendicular to $AB$ at $H$. The point $M$ is on the minor arc $BC$ ($M$ is different from $B$ and $C$), and the segment $AM$ meets $CD$ at $E$. Prove that:
 
-a) tứ giác $MEHB$ nội tiếp;
+a) the quadrilateral $MEHB$ is cyclic;
 
 b) $AE\cdot AM = AH\cdot AB = AC^2$.
 
-**Lời giải.** Vì $H$ nằm giữa $O$ và $B$ nên cung $CBD$ là cung nhỏ, nằm cùng phía với $B$ đối với $CD$; $M$ thuộc cung nhỏ $BC$ nên $A$ và $M$ nằm khác phía đối với đường thẳng $CD$, do đó đoạn $AM$ cắt dây $CD$ tại $E$ nằm giữa $A$ và $M$.
+**Solution.** Since $H$ is between $O$ and $B$, the arc $CBD$ is the minor arc and lies on the same side of $CD$ as $B$. As $M$ is on the minor arc $BC$, $A$ and $M$ are on opposite sides of the line $CD$, so the segment $AM$ meets the chord $CD$ at a point $E$ between $A$ and $M$.
 
-a) $\widehat{AMB} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn), mà $E$ thuộc đoạn $AM$ nên $\widehat{EMB} = 90^\circ$. Lại có $\widehat{EHB} = 90^\circ$ (vì $CD \perp AB$ tại $H$). Hai đỉnh $M, H$ cùng nhìn đoạn $EB$ dưới góc vuông nên $M, H$ thuộc đường tròn đường kính $EB$. Vậy $MEHB$ nội tiếp.
+a) $\angle AMB = 90^\circ$ (angle in a semicircle), and $E$ is on the segment $AM$, so $\angle EMB = 90^\circ$. Also $\angle EHB = 90^\circ$ (because $CD \perp AB$ at $H$). The points $M, H$ see the segment $EB$ under right angles, so they are on the circle with diameter $EB$. Hence $MEHB$ is cyclic.
 
-b) Xét $\triangle AHE$ và $\triangle AMB$: $\widehat{AHE} = \widehat{AMB} = 90^\circ$, chung góc $\widehat{HAE} = \widehat{BAM}$ (vì $H$ thuộc tia $AB$ và $E$ thuộc tia $AM$). Vậy $\triangle AHE \backsim \triangle AMB$ (g.g), nên $\dfrac{AH}{AM} = \dfrac{AE}{AB}$, tức $AE\cdot AM = AH\cdot AB$.
+b) In $\triangle AHE$ and $\triangle AMB$: $\angle AHE = \angle AMB = 90^\circ$, and the angle $\angle HAE = \angle BAM$ is common ($H$ is on the ray $AB$ and $E$ is on the ray $AM$). So $\triangle AHE \sim \triangle AMB$ (AA), which gives $\dfrac{AH}{AM} = \dfrac{AE}{AB}$, that is, $AE\cdot AM = AH\cdot AB$.
 
-Tam giác $ACB$ vuông tại $C$ (góc nội tiếp chắn nửa đường tròn), có đường cao $CH$, nên $AC^2 = AH\cdot AB$. Vậy $AE\cdot AM = AH\cdot AB = AC^2$.
+Triangle $ACB$ has a right angle at $C$ (angle in a semicircle) and height $CH$, so $AC^2 = AH\cdot AB$. Hence $AE\cdot AM = AH\cdot AB = AC^2$.
 
-*Nhận xét.* Tích $AE\cdot AM$ không phụ thuộc vị trí của $M$ trên cung nhỏ $BC$.
+*Remark.* The product $AE\cdot AM$ does not depend on the position of $M$ on the minor arc $BC$.
 :::
 
-### Dạng 3: Tiếp tuyến, cát tuyến và chứng minh thẳng hàng
+### Type 3: Tangents, secants and collinear points
 
-Phương pháp: dùng tính chất hai tiếp tuyến cắt nhau, hệ thức $MT^2 = MA\cdot MB$, hệ thức lượng trong tam giác vuông $OTM$. Để chứng minh thẳng hàng, thường chỉ ra một hình bình hành hoặc hai đường thẳng cùng song song (vuông góc) với một đường.
+Method: use the properties of two tangents from a point, the relation $MT^2 = MA\cdot MB$ and the relations in the right triangle $OTM$. To prove that points are collinear, look for a parallelogram, or for two lines that are both parallel (or perpendicular) to a third.
 
 :::example
-Từ điểm $A$ nằm ngoài đường tròn $(O)$, kẻ hai tiếp tuyến $AB$, $AC$ ($B$, $C$ là các tiếp điểm) và một cát tuyến $ADE$ không đi qua $O$ ($D$ nằm giữa $A$ và $E$), sao cho tia $AD$ nằm giữa hai tia $AB$ và $AO$. Gọi $H$ là giao điểm của $AO$ và $BC$. Chứng minh:
+From a point $A$ outside the circle $(O)$, draw the two tangents $AB$, $AC$ ($B$, $C$ are the points of contact) and a secant $ADE$ that does not pass through $O$ ($D$ is between $A$ and $E$), such that the ray $AD$ lies between the rays $AB$ and $AO$. Let $H$ be the intersection of $AO$ and $BC$. Prove that:
 
 a) $AD\cdot AE = AH\cdot AO$;
 
-b) tứ giác $DHOE$ nội tiếp;
+b) the quadrilateral $DHOE$ is cyclic;
 
-c) $HB$ là tia phân giác của góc $DHE$.
+c) $HB$ bisects the angle $DHE$.
 
-**Lời giải.**
+**Solution.**
 
-a) Vì $AB = AC$ và $OB = OC$ nên $AO$ là đường trung trực của $BC$; do đó $AO \perp BC$ tại $H$. Tam giác $ABO$ vuông tại $B$, đường cao $BH$, nên $AB^2 = AH\cdot AO$.
+a) Since $AB = AC$ and $OB = OC$, $AO$ is the perpendicular bisector of $BC$, so $AO \perp BC$ at $H$. Triangle $ABO$ has a right angle at $B$ and height $BH$, so $AB^2 = AH\cdot AO$.
 
-Xét $\triangle ABD$ và $\triangle AEB$: chung góc $A$; $\widehat{ABD} = \widehat{AEB}$ (góc tạo bởi tia tiếp tuyến $BA$ và dây $BD$ bằng góc nội tiếp $\widehat{BED}$ cùng chắn cung $BD$). Vậy $\triangle ABD \backsim \triangle AEB$ (g.g), suy ra $AB^2 = AD\cdot AE$. Do đó $AD\cdot AE = AH\cdot AO$.
+In $\triangle ABD$ and $\triangle AEB$: the angle $A$ is common, and $\angle ABD = \angle AEB$ (the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle $\angle BED$ on the same arc $BD$). So $\triangle ABD \sim \triangle AEB$ (AA), which gives $AB^2 = AD\cdot AE$. Hence $AD\cdot AE = AH\cdot AO$.
 
-b) Từ $AD\cdot AE = AH\cdot AO$ có $\dfrac{AD}{AO} = \dfrac{AH}{AE}$; hai tam giác $ADH$ và $AOE$ có chung góc $A$, nên $\triangle ADH \backsim \triangle AOE$ (c.g.c). Suy ra $\widehat{AHD} = \widehat{AEO}$.
+b) From $AD\cdot AE = AH\cdot AO$ we get $\dfrac{AD}{AO} = \dfrac{AH}{AE}$. Triangles $ADH$ and $AOE$ share the angle $A$, so $\triangle ADH \sim \triangle AOE$ (SAS). So $\angle AHD = \angle AEO$.
 
-Vì $H$ nằm giữa $A$ và $O$ ($AH = \dfrac{AB^2}{AO} < AO$) nên $\widehat{DHO} = 180^\circ - \widehat{AHD}$; vì $D$ thuộc đoạn $AE$ nên $\widehat{AEO} = \widehat{DEO}$. Do đó $\widehat{DHO} + \widehat{DEO} = 180^\circ$, tứ giác $DHOE$ nội tiếp.
+As $H$ is between $A$ and $O$ ($AH = \dfrac{AB^2}{AO} < AO$), $\angle DHO = 180^\circ - \angle AHD$; as $D$ is on the segment $AE$, $\angle AEO = \angle DEO$. Therefore $\angle DHO + \angle DEO = 180^\circ$, and $DHOE$ is cyclic.
 
-c) Tương tự câu b, $\dfrac{AH}{AD} = \dfrac{AE}{AO}$ cho $\triangle AHE \backsim \triangle ADO$ (c.g.c), suy ra $\widehat{AHE} = \widehat{ADO}$. Khi đó
-$$\widehat{OHE} = 180^\circ - \widehat{AHE} = 180^\circ - \widehat{ADO} = \widehat{ODE}$$
-(vì $A, D, E$ thẳng hàng với $D$ nằm giữa). Tam giác $ODE$ cân tại $O$ nên $\widehat{ODE} = \widehat{OED} = \widehat{AEO} = \widehat{AHD}$ (theo câu b). Vậy $\widehat{AHD} = \widehat{OHE}$.
+c) As in part b), $\dfrac{AH}{AD} = \dfrac{AE}{AO}$ gives $\triangle AHE \sim \triangle ADO$ (SAS), so $\angle AHE = \angle ADO$. Then
+$$\angle OHE = 180^\circ - \angle AHE = 180^\circ - \angle ADO = \angle ODE$$
+(because $A, D, E$ are collinear with $D$ in the middle). Triangle $ODE$ is isosceles at $O$, so $\angle ODE = \angle OED = \angle AEO = \angle AHD$ (by part b). Hence $\angle AHD = \angle OHE$.
 
-Tia $AE$ có gốc $A$ thuộc đường thẳng $AO$ nhưng bản thân tia không nằm trên đường thẳng $AO$ (cát tuyến không đi qua $O$), nên mọi điểm khác $A$ của tia $AE$ (trong đó có $D$ và $E$) nằm về cùng một phía của $AO$; theo giả thiết (tia $AD$ nằm giữa hai tia $AB$, $AO$) đó là phía chứa $B$. Mặt khác $\widehat{AHD} = \widehat{OHE} = \widehat{ODE}$ là góc ở đáy của tam giác cân $ODE$ nên nhỏ hơn $90^\circ$. Vì $\widehat{AHB} = \widehat{OHB} = 90^\circ$ và $D$, $E$, $B$ cùng phía đối với $AO$, tia $HD$ nằm trong góc $AHB$ và tia $HE$ nằm trong góc $OHB$. Do đó
-$$\widehat{DHB} = 90^\circ - \widehat{AHD} = 90^\circ - \widehat{OHE} = \widehat{EHB}.$$
-Vậy $HB$ là tia phân giác của $\widehat{DHE}$.
+The ray $AE$ starts at the point $A$ of the line $AO$ but does not lie on that line (the secant does not pass through $O$). So all its points other than $A$, including $D$ and $E$, are on the same side of $AO$. By assumption (the ray $AD$ lies between the rays $AB$, $AO$), this is the side that contains $B$. Moreover, $\angle AHD = \angle OHE = \angle ODE$ is a base angle of the isosceles triangle $ODE$, so it is less than $90^\circ$. Since $\angle AHB = \angle OHB = 90^\circ$ and $D$, $E$, $B$ are on the same side of $AO$, the ray $HD$ is inside the angle $AHB$ and the ray $HE$ is inside the angle $OHB$. Therefore
+$$\angle DHB = 90^\circ - \angle AHD = 90^\circ - \angle OHE = \angle EHB.$$
+So $HB$ bisects $\angle DHE$.
 :::
 
 :::example
-Cho tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$, trực tâm $H$. Gọi $M$ là trung điểm của $BC$ và $AA'$ là đường kính của $(O)$. Chứng minh ba điểm $H, M, A'$ thẳng hàng và $AH = 2\,OM$.
+The acute triangle $ABC$ is inscribed in the circle $(O)$ and has orthocentre $H$. Let $M$ be the midpoint of $BC$ and let $AA'$ be a diameter of $(O)$. Prove that $H, M, A'$ are collinear and that $AH = 2\,OM$.
 
-**Lời giải.** $\widehat{ACA'} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $A'C \perp AC$. Mà $BH \perp AC$ ($BH$ nằm trên đường cao từ $B$), nên $BH \parallel A'C$.
+**Solution.** $\angle ACA' = 90^\circ$ (angle in a semicircle), so $A'C \perp AC$. Also $BH \perp AC$ ($BH$ is part of the altitude from $B$), so $BH \parallel A'C$.
 
-Tương tự $\widehat{ABA'} = 90^\circ$ nên $A'B \perp AB$, mà $CH \perp AB$, nên $CH \parallel A'B$.
+In the same way, $\angle ABA' = 90^\circ$, so $A'B \perp AB$. As $CH \perp AB$, we get $CH \parallel A'B$.
 
-Tứ giác $BHCA'$ có hai cặp cạnh đối song song nên là hình bình hành. Hai đường chéo $BC$ và $HA'$ cắt nhau tại trung điểm mỗi đường; trung điểm của $BC$ là $M$, vậy $M$ cũng là trung điểm của $HA'$. Do đó $H, M, A'$ thẳng hàng.
+The quadrilateral $BHCA'$ has two pairs of parallel sides, so it is a parallelogram. Its diagonals $BC$ and $HA'$ bisect each other. The midpoint of $BC$ is $M$, so $M$ is also the midpoint of $HA'$. Hence $H, M, A'$ are collinear.
 
-Trong tam giác $AHA'$: $O$ là trung điểm của $AA'$, $M$ là trung điểm của $A'H$, nên $OM$ là đường trung bình, $OM = \dfrac{AH}{2}$, tức $AH = 2\,OM$.
+In triangle $AHA'$, $O$ is the midpoint of $AA'$ and $M$ is the midpoint of $A'H$. So $OM$ is a midline, $OM = \dfrac{AH}{2}$, that is, $AH = 2\,OM$.
 :::
 
-### Dạng 4: Điểm cố định
+### Type 4: Fixed points
 
-Phương pháp: cho điểm di động chạy đến vài vị trí đặc biệt để đoán điểm cố định (thường nằm trên một trục đối xứng của hình). Sau đó gọi $K$ là điểm đã đoán (xác định độc lập với điểm di động) và chứng minh $K$ luôn thuộc đường cần xét, thường bằng một tích độ dài không đổi.
+Method: move the variable point to a few special positions to guess the fixed point (it is often on an axis of symmetry of the figure). Then let $K$ be the point you guessed, defined independently of the moving point, and prove that $K$ is always on the line in question, usually with a constant product of lengths.
 
 :::example
-Cho đường tròn $(O;\,3\text{ cm})$ và đường thẳng $d$ cách $O$ một khoảng $5$ cm; gọi $H$ là chân đường vuông góc hạ từ $O$ xuống $d$. Điểm $M$ di động trên $d$; từ $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới $(O)$ ($A$, $B$ là tiếp điểm). Chứng minh đường thẳng $AB$ luôn đi qua một điểm cố định $K$ và tính $OK$.
+Let $(O)$ be a circle with radius $3\text{ cm}$ and let $d$ be a line at a distance of $5$ cm from $O$. Let $H$ be the foot of the perpendicular from $O$ to $d$. A point $M$ moves on $d$, and $MA$, $MB$ are the tangents from $M$ to $(O)$ ($A$, $B$ are the points of contact). Prove that the line $AB$ always passes through a fixed point $K$, and find $OK$.
 
-**Lời giải.** *Dự đoán.* Khi $M \equiv H$, hình đối xứng qua $OH$ nên $AB \perp OH$; điểm cố định (nếu có) phải nằm trên $OH$.
+**Solution.** *Guess.* When $M$ is at $H$, the figure is symmetric about $OH$, so $AB \perp OH$. So the fixed point (if there is one) must be on $OH$.
 
-Gọi $K$ là điểm trên đoạn $OH$ sao cho $OK = \dfrac{R^2}{OH} = \dfrac{9}{5}$ cm ($K$ xác định, không phụ thuộc $M$). Ta chứng minh $K \in AB$ với mọi $M \in d$.
+Let $K$ be the point on the segment $OH$ with $OK = \dfrac{R^2}{OH} = \dfrac{9}{5}$ cm ($K$ is fixed and does not depend on $M$). We prove that $K$ is on $AB$ for every $M$ on $d$.
 
-Vì $MA = MB$, $OA = OB$ nên $OM$ là trung trực của $AB$; gọi $I$ là giao điểm của $OM$ và $AB$, thì $AB \perp OM$ tại $I$. Tam giác $OAM$ vuông tại $A$, đường cao $AI$, nên $OI\cdot OM = OA^2 = 9$. Suy ra $I$ nằm trên đoạn $OM$.
+Since $MA = MB$ and $OA = OB$, $OM$ is the perpendicular bisector of $AB$. Let $I$ be the intersection of $OM$ and $AB$; then $AB \perp OM$ at $I$. Triangle $OAM$ has a right angle at $A$ and height $AI$, so $OI\cdot OM = OA^2 = 9$. Also, $I$ is on the segment $OM$.
 
-- Nếu $M \equiv H$: $OI = \dfrac{9}{OH} = OK$, $I$ và $K$ cùng thuộc tia $OH$ nên $I \equiv K$, tức $K \in AB$.
-- Nếu $M \ne H$: ta có $OK\cdot OH = 9 = OI\cdot OM$ nên $\dfrac{OK}{OM} = \dfrac{OI}{OH}$. Hai tam giác $OKI$ và $OMH$ có chung góc $\widehat{KOI} = \widehat{HOM}$ (vì $K$ thuộc tia $OH$, $I$ thuộc tia $OM$), nên $\triangle OKI \backsim \triangle OMH$ (c.g.c). Suy ra $\widehat{OIK} = \widehat{OHM} = 90^\circ$, tức $KI \perp OM$ tại $I$. Qua $I$ chỉ có một đường thẳng vuông góc với $OM$, đó là $AB$; vậy $K \in AB$.
+- If $M$ is at $H$: $OI = \dfrac{9}{OH} = OK$, and $I$ and $K$ are both on the ray $OH$, so $I$ and $K$ are the same point and $K$ is on $AB$.
+- If $M \ne H$: $OK\cdot OH = 9 = OI\cdot OM$, so $\dfrac{OK}{OM} = \dfrac{OI}{OH}$. Triangles $OKI$ and $OMH$ share the angle $\angle KOI = \angle HOM$ ($K$ is on the ray $OH$ and $I$ is on the ray $OM$), so $\triangle OKI \sim \triangle OMH$ (SAS). Hence $\angle OIK = \angle OHM = 90^\circ$, that is, $KI \perp OM$ at $I$. There is only one line through $I$ perpendicular to $OM$, and it is $AB$. So $K$ is on $AB$.
 
-Kết luận: $AB$ luôn đi qua điểm cố định $K$ trên đoạn $OH$ với $OK = \dfrac{9}{5}$ cm $= 1{,}8$ cm.
+Conclusion: $AB$ always passes through the fixed point $K$ on the segment $OH$ with $OK = \dfrac{9}{5}$ cm $= 1.8$ cm.
 :::
 
-### Dạng 5: Cực trị hình học
+### Type 5: Geometric extrema
 
-Phương pháp: biểu diễn đại lượng cần tìm qua một đoạn thẳng hoặc một biến, rồi dùng "đường vuông góc ngắn hơn đường xiên", bất đẳng thức tam giác hoặc bất đẳng thức Cô-si. Luôn chỉ ra vị trí điểm để dấu bằng xảy ra.
+Method: express the quantity in terms of one segment or one variable, then use "a perpendicular is shorter than an oblique segment", the triangle inequality or the AM–GM inequality. Always give the position for which equality holds.
 
 :::example
-Cho tam giác $ABC$ vuông tại $A$ có $AB = 6$, $AC = 8$. Điểm $M$ di động trên cạnh $BC$; gọi $P$, $Q$ lần lượt là hình chiếu của $M$ trên $AB$, $AC$.
+Triangle $ABC$ has a right angle at $A$, $AB = 6$, $AC = 8$. A point $M$ moves on the side $BC$. Let $P$, $Q$ be the feet of the perpendiculars from $M$ to $AB$, $AC$.
 
-a) Tìm vị trí của $M$ để $PQ$ nhỏ nhất.
+a) Find the position of $M$ for which $PQ$ is shortest.
 
-b) Tìm vị trí của $M$ để diện tích tứ giác $APMQ$ lớn nhất.
+b) Find the position of $M$ for which the area of the quadrilateral $APMQ$ is largest.
 
-**Lời giải.** Ta có $BC = \sqrt{6^2+8^2} = 10$. Tứ giác $APMQ$ có $\widehat{A} = \widehat{P} = \widehat{Q} = 90^\circ$ nên là hình chữ nhật (khi $M \equiv B$ hoặc $M \equiv C$ thì suy biến thành đoạn thẳng, các kết luận dưới đây vẫn đúng).
+**Solution.** We have $BC = \sqrt{6^2+8^2} = 10$. The quadrilateral $APMQ$ has $\angle A = \angle P = \angle Q = 90^\circ$, so it is a rectangle (when $M$ is at $B$ or at $C$ it shrinks to a segment, and the conclusions below still hold).
 
-a) Hai đường chéo của hình chữ nhật bằng nhau: $PQ = AM$. Gọi $H$ là chân đường cao kẻ từ $A$ của tam giác $ABC$. Vì đường vuông góc ngắn hơn đường xiên, $AM \ge AH = \dfrac{AB\cdot AC}{BC} = \dfrac{48}{10} = 4{,}8$. Dấu bằng xảy ra khi $M \equiv H$, tức $BM = \dfrac{AB^2}{BC} = 3{,}6$.
+a) The diagonals of a rectangle are equal: $PQ = AM$. Let $H$ be the foot of the altitude from $A$ in triangle $ABC$. As a perpendicular is shorter than an oblique segment, $AM \ge AH = \dfrac{AB\cdot AC}{BC} = \dfrac{48}{10} = 4.8$. Equality holds when $M$ is at $H$, that is, $BM = \dfrac{AB^2}{BC} = 3.6$.
 
-Vậy $PQ$ nhỏ nhất bằng $4{,}8$ khi $M$ là chân đường cao kẻ từ $A$ ($BM = 3{,}6$).
+So the smallest value of $PQ$ is $4.8$, when $M$ is the foot of the altitude from $A$ ($BM = 3.6$).
 
-b) Đặt $u = AP = QM$, $v = AQ = PM$. Vì $MP \parallel AC$ (cùng vuông góc với $AB$), theo hệ quả định lí Ta-lét trong tam giác $BAC$: $\dfrac{PM}{AC} = \dfrac{BM}{BC}$. Tương tự $MQ \parallel AB$ cho $\dfrac{QM}{AB} = \dfrac{CM}{BC}$. Cộng lại:
+b) Put $u = AP = QM$, $v = AQ = PM$. As $MP \parallel AC$ (both are perpendicular to $AB$), the intercept theorem in triangle $BAC$ gives $\dfrac{PM}{AC} = \dfrac{BM}{BC}$. In the same way, $MQ \parallel AB$ gives $\dfrac{QM}{AB} = \dfrac{CM}{BC}$. Adding,
 $$\frac{v}{8} + \frac{u}{6} = \frac{BM + CM}{BC} = 1.$$
-Theo bất đẳng thức Cô-si,
+By the AM–GM inequality,
 $$S_{APMQ} = uv = 48\cdot\frac{u}{6}\cdot\frac{v}{8} \le 48\cdot\left(\frac{\frac u6 + \frac v8}{2}\right)^2 = 12.$$
-Dấu bằng xảy ra khi $\dfrac u6 = \dfrac v8 = \dfrac12$, tức $\dfrac{BM}{BC} = \dfrac{v}{8} = \dfrac12$: $M$ là trung điểm của $BC$ (khi đó $u = 3$, $v = 4$).
+Equality holds when $\dfrac u6 = \dfrac v8 = \dfrac12$, that is, $\dfrac{BM}{BC} = \dfrac{v}{8} = \dfrac12$: $M$ is the midpoint of $BC$ (then $u = 3$, $v = 4$).
 
-Vậy diện tích $APMQ$ lớn nhất bằng $12$ khi $M$ là trung điểm của $BC$.
+So the largest area of $APMQ$ is $12$, when $M$ is the midpoint of $BC$.
 :::
 
-## Sai lầm thường gặp
+## Common mistakes
 
 :::warning
-- Dùng tính chất "hai góc nội tiếp cùng chắn một cung thì bằng nhau" khi hai đỉnh nằm khác phía đối với dây (thực ra chúng bù nhau). Luôn kiểm tra hai đỉnh nằm trên cùng một cung.
-- Viết sai thứ tự đỉnh khi kết luận đồng dạng (ví dụ viết $\triangle ABD \backsim \triangle ABC$ thay vì $\triangle ABD \backsim \triangle ACB$), dẫn đến lập tỉ số sai.
-- Chứng minh điểm cố định nhưng chỉ kiểm tra ở vài vị trí đặc biệt; vị trí đặc biệt chỉ dùng để dự đoán, phải chứng minh cho vị trí tổng quát (và xét riêng trường hợp suy biến, như $M \equiv H$ ở Ví dụ 7).
-- Bài cực trị chỉ chứng minh bất đẳng thức mà quên chỉ ra vị trí để dấu bằng xảy ra, hoặc vị trí đó không thuộc miền cho phép (điểm phải nằm trên cạnh, trên cung đã cho).
+- Using "inscribed angles on the same arc are equal" when the two vertices are on opposite sides of the chord (in fact, the angles then add up to $180^\circ$). Always check that the two vertices are on the same arc.
+- Writing the vertices of similar triangles in the wrong order (for example, $\triangle ABD \sim \triangle ABC$ instead of $\triangle ABD \sim \triangle ACB$), which leads to wrong ratios.
+- For a fixed point, checking only a few special positions. These are only for guessing. You must prove the claim for a general position (and treat degenerate cases separately, such as $M$ at $H$ in Example 7).
+- For an extreme value, proving the inequality but forgetting the position where equality holds, or giving a position that is not allowed (the point must be on the given side or arc).
 :::
 
-## Bài tập tự luyện
+## Practice
 
-### Mức 1: Cơ bản (Bài 1–5)
+### Level 1: Core (Exercises 1–5)
 
 :::exercise
-Cho tam giác $ABC$ có $AB = 4$, $AC = 6$, $BC = 8$. Trên cạnh $AB$ lấy $D$ với $AD = 3$, trên cạnh $AC$ lấy $E$ với $AE = 2$. Chứng minh $\triangle ADE \backsim \triangle ACB$, tính $DE$ và chứng minh tứ giác $BDEC$ nội tiếp.
+Triangle $ABC$ has $AB = 4$, $AC = 6$, $BC = 8$. Take $D$ on the side $AB$ with $AD = 3$ and $E$ on the side $AC$ with $AE = 2$. Prove that $\triangle ADE \sim \triangle ACB$, find $DE$ and prove that the quadrilateral $BDEC$ is cyclic.
 
 ::solution
-Ta có $\dfrac{AD}{AC} = \dfrac36 = \dfrac12$, $\dfrac{AE}{AB} = \dfrac24 = \dfrac12$, và hai tam giác $ADE$, $ACB$ có chung góc $A$. Vậy $\triangle ADE \backsim \triangle ACB$ (c.g.c) theo tỉ số $\dfrac12$, suy ra $DE = \dfrac{CB}{2} = 4$.
+We have $\dfrac{AD}{AC} = \dfrac36 = \dfrac12$ and $\dfrac{AE}{AB} = \dfrac24 = \dfrac12$, and triangles $ADE$, $ACB$ share the angle $A$. So $\triangle ADE \sim \triangle ACB$ (SAS) with ratio $\dfrac12$, and $DE = \dfrac{CB}{2} = 4$.
 
-Từ đồng dạng, $\widehat{ADE} = \widehat{ACB}$. Vì $D$ nằm giữa $A$ và $B$ nên $\widehat{BDE} = 180^\circ - \widehat{ADE} = 180^\circ - \widehat{BCE}$ (do $E$ thuộc cạnh $AC$ nên $\widehat{BCE} = \widehat{ACB}$). Tứ giác $BDEC$ có $\widehat{BDE} + \widehat{BCE} = 180^\circ$ (hai góc đối) nên nội tiếp.
+By similarity, $\angle ADE = \angle ACB$. As $D$ is between $A$ and $B$, $\angle BDE = 180^\circ - \angle ADE = 180^\circ - \angle BCE$ ($E$ is on the side $AC$, so $\angle BCE = \angle ACB$). In the quadrilateral $BDEC$, the opposite angles satisfy $\angle BDE + \angle BCE = 180^\circ$, so it is cyclic.
 
-Đáp số: $DE = 4$.
+Answer: $DE = 4$.
 :::
 
 :::exercise
-Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$ với $BH = 4$, $CH = 9$. Tính $AH$, $AB$, $AC$. Gọi $D$, $E$ lần lượt là hình chiếu của $H$ trên $AB$, $AC$. Chứng minh $AD\cdot AB = AE\cdot AC$ và tính $DE$.
+Triangle $ABC$ has a right angle at $A$ and height $AH$ with $BH = 4$, $CH = 9$. Find $AH$, $AB$, $AC$. Let $D$, $E$ be the feet of the perpendiculars from $H$ to $AB$, $AC$. Prove that $AD\cdot AB = AE\cdot AC$ and find $DE$.
 
 ::solution
 $BC = 13$. $AH^2 = BH\cdot CH = 36 \Rightarrow AH = 6$; $AB^2 = BH\cdot BC = 52 \Rightarrow AB = 2\sqrt{13}$; $AC^2 = CH\cdot BC = 117 \Rightarrow AC = 3\sqrt{13}$.
 
-Tam giác $AHB$ vuông tại $H$, đường cao $HD$ nên $AD\cdot AB = AH^2$; tam giác $AHC$ vuông tại $H$, đường cao $HE$ nên $AE\cdot AC = AH^2$. Vậy $AD\cdot AB = AE\cdot AC$.
+Triangle $AHB$ has a right angle at $H$ and height $HD$, so $AD\cdot AB = AH^2$. Triangle $AHC$ has a right angle at $H$ and height $HE$, so $AE\cdot AC = AH^2$. Hence $AD\cdot AB = AE\cdot AC$.
 
-Tứ giác $ADHE$ có $\widehat{A} = \widehat{D} = \widehat{E} = 90^\circ$ nên là hình chữ nhật, do đó $DE = AH = 6$.
+The quadrilateral $ADHE$ has $\angle A = \angle D = \angle E = 90^\circ$, so it is a rectangle and $DE = AH = 6$.
 
-Đáp số: $AH = 6$, $AB = 2\sqrt{13}$, $AC = 3\sqrt{13}$, $DE = 6$.
+Answer: $AH = 6$, $AB = 2\sqrt{13}$, $AC = 3\sqrt{13}$, $DE = 6$.
 :::
 
 :::exercise
-Cho tam giác nhọn $ABC$, hai đường cao $AD$ ($D \in BC$) và $BE$ ($E \in AC$). Chứng minh tứ giác $ABDE$ nội tiếp, $CE\cdot CA = CD\cdot CB$ và $\widehat{CDE} = \widehat{CAB}$.
+The acute triangle $ABC$ has altitudes $AD$ ($D \in BC$) and $BE$ ($E \in AC$). Prove that the quadrilateral $ABDE$ is cyclic, that $CE\cdot CA = CD\cdot CB$ and that $\angle CDE = \angle CAB$.
 
 ::solution
-Vì $\widehat{ADB} = \widehat{AEB} = 90^\circ$ nên $D$, $E$ thuộc đường tròn đường kính $AB$; vậy $ABDE$ nội tiếp.
+Since $\angle ADB = \angle AEB = 90^\circ$, $D$ and $E$ are on the circle with diameter $AB$. So $ABDE$ is cyclic.
 
-Xét $\triangle CDA$ và $\triangle CEB$: $\widehat{CDA} = \widehat{CEB} = 90^\circ$, chung góc $C$. Vậy $\triangle CDA \backsim \triangle CEB$ (g.g), suy ra $\dfrac{CD}{CE} = \dfrac{CA}{CB}$, tức $CE\cdot CA = CD\cdot CB$.
+In $\triangle CDA$ and $\triangle CEB$: $\angle CDA = \angle CEB = 90^\circ$ and the angle $C$ is common. So $\triangle CDA \sim \triangle CEB$ (AA), which gives $\dfrac{CD}{CE} = \dfrac{CA}{CB}$, that is, $CE\cdot CA = CD\cdot CB$.
 
-Từ đó $\dfrac{CD}{CA} = \dfrac{CE}{CB}$; hai tam giác $CDE$ và $CAB$ có chung góc $C$ nên $\triangle CDE \backsim \triangle CAB$ (c.g.c), suy ra $\widehat{CDE} = \widehat{CAB}$.
+So $\dfrac{CD}{CA} = \dfrac{CE}{CB}$. Triangles $CDE$ and $CAB$ share the angle $C$, so $\triangle CDE \sim \triangle CAB$ (SAS), and $\angle CDE = \angle CAB$.
 :::
 
 :::exercise
-Cho đường tròn $(O;\,5)$ và điểm $A$ với $OA = 13$. Kẻ các tiếp tuyến $AB$, $AC$ tới đường tròn ($B$, $C$ là tiếp điểm). Chứng minh $AO \perp BC$, tính $AB$ và $BC$.
+Let $(O, 5)$ be a circle and $A$ a point with $OA = 13$. Draw the tangents $AB$, $AC$ to the circle ($B$, $C$ are the points of contact). Prove that $AO \perp BC$, and find $AB$ and $BC$.
 
 ::solution
-$AB = AC$ (hai tiếp tuyến cắt nhau), $OB = OC$, nên $AO$ là trung trực của $BC$, $AO \perp BC$ tại trung điểm $H$ của $BC$.
+$AB = AC$ (tangents from the same point) and $OB = OC$, so $AO$ is the perpendicular bisector of $BC$, and $AO \perp BC$ at the midpoint $H$ of $BC$.
 
-Tam giác $OBA$ vuông tại $B$: $AB = \sqrt{OA^2 - OB^2} = \sqrt{169 - 25} = 12$. Đường cao $BH$: $BH\cdot OA = OB\cdot AB \Rightarrow BH = \dfrac{5\cdot 12}{13} = \dfrac{60}{13}$. Vậy $BC = 2BH = \dfrac{120}{13}$.
+Triangle $OBA$ has a right angle at $B$: $AB = \sqrt{OA^2 - OB^2} = \sqrt{169 - 25} = 12$. For the height $BH$: $BH\cdot OA = OB\cdot AB \Rightarrow BH = \dfrac{5\cdot 12}{13} = \dfrac{60}{13}$. So $BC = 2BH = \dfrac{120}{13}$.
 
-Đáp số: $AB = 12$, $BC = \dfrac{120}{13}$.
+Answer: $AB = 12$, $BC = \dfrac{120}{13}$.
 :::
 
 :::exercise
-Cho đường tròn $(O)$ đường kính $AB = 10$ và điểm $C$ trên đường tròn với $AC = 6$. Tiếp tuyến của $(O)$ tại $B$ cắt tia $AC$ tại $D$. Tính $BC$, $AD$, $CD$, $BD$.
+Let $(O)$ be a circle with diameter $AB = 10$ and $C$ a point on the circle with $AC = 6$. The tangent to $(O)$ at $B$ meets the ray $AC$ at $D$. Find $BC$, $AD$, $CD$, $BD$.
 
 ::solution
-$\widehat{ACB} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) nên $BC = \sqrt{AB^2 - AC^2} = \sqrt{100 - 36} = 8$.
+$\angle ACB = 90^\circ$ (angle in a semicircle), so $BC = \sqrt{AB^2 - AC^2} = \sqrt{100 - 36} = 8$.
 
-Tiếp tuyến tại $B$ vuông góc với $AB$ nên tam giác $ABD$ vuông tại $B$; $BC \perp AD$ nên $BC$ là đường cao. Do đó $AB^2 = AC\cdot AD$, suy ra $AD = \dfrac{100}{6} = \dfrac{50}{3}$. Vì $AD > AC$ nên $C$ nằm giữa $A$ và $D$, $CD = \dfrac{50}{3} - 6 = \dfrac{32}{3}$. Cuối cùng $BD = \sqrt{AD^2 - AB^2} = \sqrt{\dfrac{2500 - 900}{9}} = \dfrac{40}{3}$.
+The tangent at $B$ is perpendicular to $AB$, so triangle $ABD$ has a right angle at $B$. As $BC \perp AD$, $BC$ is its height. So $AB^2 = AC\cdot AD$, which gives $AD = \dfrac{100}{6} = \dfrac{50}{3}$. As $AD > AC$, $C$ is between $A$ and $D$, and $CD = \dfrac{50}{3} - 6 = \dfrac{32}{3}$. Finally, $BD = \sqrt{AD^2 - AB^2} = \sqrt{\dfrac{2500 - 900}{9}} = \dfrac{40}{3}$.
 
-Thử lại: $BC^2 = AC\cdot CD = 6\cdot\dfrac{32}{3} = 64$, đúng.
+Check: $BC^2 = AC\cdot CD = 6\cdot\dfrac{32}{3} = 64$, correct.
 
-Đáp số: $BC = 8$, $AD = \dfrac{50}{3}$, $CD = \dfrac{32}{3}$, $BD = \dfrac{40}{3}$.
+Answer: $BC = 8$, $AD = \dfrac{50}{3}$, $CD = \dfrac{32}{3}$, $BD = \dfrac{40}{3}$.
 :::
 
-### Mức 2: Nâng cao (Bài 6–10)
+### Level 2: Challenging (Exercises 6–10)
 
 :::exercise
-Cho tam giác nhọn $ABC$ nội tiếp $(O)$, các đường cao $AD$, $BE$ cắt nhau tại $H$. Tia $AD$ cắt $(O)$ tại điểm thứ hai $K$. Chứng minh $D$ là trung điểm của $HK$.
+The acute triangle $ABC$ is inscribed in $(O)$, and its altitudes $AD$, $BE$ meet at $H$. The ray $AD$ meets $(O)$ again at $K$. Prove that $D$ is the midpoint of $HK$.
 
 ::solution
-Vì tam giác nhọn, $H$ nằm trong tam giác, $D$ nằm giữa $B$, $C$, và $K$ nằm trên cung $BC$ không chứa $A$; do đó $H$ và $K$ nằm khác phía đối với $BC$, $D$ nằm giữa $H$ và $K$.
+As the triangle is acute, $H$ is inside it, $D$ is between $B$ and $C$, and $K$ is on the arc $BC$ that does not contain $A$. So $H$ and $K$ are on opposite sides of $BC$, and $D$ is between $H$ and $K$.
 
-Cung $KC$ không chứa $A$ là một phần của cung $BC$ không chứa $A$, nên cũng không chứa $B$. Hai góc nội tiếp $\widehat{KBC}$ và $\widehat{KAC}$ cùng chắn cung $KC$ đó nên $\widehat{KBC} = \widehat{KAC}$.
+The arc $KC$ that does not contain $A$ is part of the arc $BC$ that does not contain $A$, so it does not contain $B$ either. The inscribed angles $\angle KBC$ and $\angle KAC$ stand on this arc $KC$, so $\angle KBC = \angle KAC$.
 
-Trong tam giác $ADC$ vuông tại $D$: $\widehat{KAC} = \widehat{DAC} = 90^\circ - \widehat{ACB}$. Trong tam giác $BEC$ vuông tại $E$: $\widehat{HBC} = \widehat{EBC} = 90^\circ - \widehat{ACB}$. Vậy $\widehat{HBD} = \widehat{KBD}$.
+In triangle $ADC$ (right angle at $D$): $\angle KAC = \angle DAC = 90^\circ - \angle ACB$. In triangle $BEC$ (right angle at $E$): $\angle HBC = \angle EBC = 90^\circ - \angle ACB$. So $\angle HBD = \angle KBD$.
 
-Tam giác $BHK$ có $BD$ vừa là đường cao ($BD \perp HK$) vừa là đường phân giác nên cân tại $B$, và $BD$ cũng là trung tuyến. Vậy $D$ là trung điểm của $HK$.
-:::
-
-:::exercise
-Hai đường tròn $(O)$ và $(O')$ cắt nhau tại $A$ và $B$. Một đường thẳng qua $A$ cắt $(O)$ tại $C$ và cắt $(O')$ tại $D$ sao cho $A$ nằm giữa $C$ và $D$. Tiếp tuyến của $(O)$ tại $C$ và tiếp tuyến của $(O')$ tại $D$ cắt nhau tại $M$. Chứng minh bốn điểm $M, C, B, D$ cùng nằm trên một đường tròn.
-
-::solution
-Góc tạo bởi tia tiếp tuyến $CM$ và dây $CA$ của $(O)$ bằng góc nội tiếp chắn cung $CA$: $\widehat{MCA} = \widehat{CBA}$. Tương tự với $(O')$: $\widehat{MDA} = \widehat{DBA}$. (Ở đây $M$ và $B$ nằm khác phía đối với đường thẳng $CD$, nên các cung $CA$, $DA$ nằm trong các góc $\widehat{MCA}$, $\widehat{MDA}$ là các cung không chứa $B$. Thật vậy, nếu $M$ và $B$ cùng phía đối với $CD$ thì các cung đó chứa $B$, nên $\widehat{MCA} = 180^\circ - \widehat{CBA}$ và $\widehat{MDA} = 180^\circ - \widehat{DBA}$; khi đó tổng hai góc $\widehat{MCD} + \widehat{MDC}$ của tam giác $MCD$ bằng $360^\circ - \widehat{CBD} > 180^\circ$, vô lí.)
-
-Vì $A$ nằm giữa $C$ và $D$ nên tia $BA$ nằm giữa hai tia $BC$, $BD$, do đó $\widehat{CBD} = \widehat{CBA} + \widehat{ABD}$. Trong tam giác $MCD$:
-$$\widehat{CMD} = 180^\circ - \widehat{MCD} - \widehat{MDC} = 180^\circ - \widehat{CBA} - \widehat{DBA} = 180^\circ - \widehat{CBD}.$$
-Tứ giác $MCBD$ (các đỉnh $M$, $B$ khác phía đối với $CD$) có $\widehat{CMD} + \widehat{CBD} = 180^\circ$ nên nội tiếp. Vậy $M, C, B, D$ cùng thuộc một đường tròn.
+In triangle $BHK$, $BD$ is both an altitude ($BD \perp HK$) and an angle bisector. So the triangle is isosceles at $B$, and $BD$ is also a median. Hence $D$ is the midpoint of $HK$.
 :::
 
 :::exercise
-Cho tam giác $ABC$ có $\widehat{A} = 60^\circ$. Các tia phân giác $BD$ ($D \in AC$) và $CE$ ($E \in AB$) cắt nhau tại $I$. Chứng minh $ID = IE$.
+Two circles $(O)$ and $(O')$ meet at $A$ and $B$. A line through $A$ meets $(O)$ again at $C$ and $(O')$ again at $D$ so that $A$ is between $C$ and $D$. The tangent to $(O)$ at $C$ and the tangent to $(O')$ at $D$ meet at $M$. Prove that $M, C, B, D$ lie on one circle.
 
 ::solution
-$I$ là giao điểm hai đường phân giác nên $I$ là tâm đường tròn nội tiếp, $AI$ là phân giác của góc $A$. Ta có
-$$\widehat{IBC} + \widehat{ICB} = \frac{\widehat{B} + \widehat{C}}{2} = \frac{180^\circ - 60^\circ}{2} = 60^\circ \;\Rightarrow\; \widehat{BIC} = 120^\circ.$$
-$\widehat{EID} = \widehat{BIC} = 120^\circ$ (đối đỉnh). Tứ giác $AEID$ có $\widehat{EAD} + \widehat{EID} = 60^\circ + 120^\circ = 180^\circ$ nên nội tiếp. Trong đường tròn này, hai góc nội tiếp $\widehat{EAI} = \widehat{IAD}$ ($AI$ là phân giác) chắn hai dây $EI$ và $ID$, nên $IE = ID$.
+The angle between the tangent ray $CM$ and the chord $CA$ of $(O)$ equals the inscribed angle on the arc $CA$: $\angle MCA = \angle CBA$. In the same way, for $(O')$: $\angle MDA = \angle DBA$. (Here $M$ and $B$ are on opposite sides of the line $CD$, so the arcs $CA$, $DA$ inside the angles $\angle MCA$, $\angle MDA$ are the ones that do not contain $B$. Indeed, if $M$ and $B$ were on the same side of $CD$, those arcs would contain $B$, so $\angle MCA = 180^\circ - \angle CBA$ and $\angle MDA = 180^\circ - \angle DBA$. Then the two angles $\angle MCD + \angle MDC$ of triangle $MCD$ would add up to $360^\circ - \angle CBD > 180^\circ$, which is impossible.)
+
+As $A$ is between $C$ and $D$, the ray $BA$ is between the rays $BC$, $BD$, so $\angle CBD = \angle CBA + \angle ABD$. In triangle $MCD$:
+$$\angle CMD = 180^\circ - \angle MCD - \angle MDC = 180^\circ - \angle CBA - \angle DBA = 180^\circ - \angle CBD.$$
+In the quadrilateral $MCBD$ (with $M$, $B$ on opposite sides of $CD$), $\angle CMD + \angle CBD = 180^\circ$, so it is cyclic. Hence $M, C, B, D$ lie on one circle.
 :::
 
 :::exercise
-Cho góc vuông $xOy$. Điểm $A$ di động trên tia $Ox$, điểm $B$ di động trên tia $Oy$ ($A, B$ khác $O$) sao cho $OA + OB = 8$ cm. Chứng minh đường trung trực của đoạn $AB$ luôn đi qua một điểm cố định.
+Triangle $ABC$ has $\angle A = 60^\circ$. The angle bisectors $BD$ ($D \in AC$) and $CE$ ($E \in AB$) meet at $I$. Prove that $ID = IE$.
 
 ::solution
-*Dự đoán:* khi $OA = OB = 4$, trung trực của $AB$ là đường phân giác của góc $xOy$; điểm cố định nằm trên đường phân giác này.
-
-Gọi $K$ là điểm sao cho $OEKF$ là hình vuông cạnh $4$ cm với $E \in Ox$, $F \in Oy$ ($K$ cố định). Ta có $EA = |OA - 4|$ và $FB = |OB - 4| = |4 - OA| = EA$ (vì $OB = 8 - OA$). Hai tam giác vuông $KEA$ và $KFB$ (vuông tại $E$, $F$) có $KE = KF = 4$, $EA = FB$, nên $KA = KB$ (trường hợp $EA = FB = 0$ thì $KA = KB = 4$). Vậy $K$ luôn thuộc trung trực của $AB$.
-
-Đáp số: trung trực của $AB$ luôn đi qua điểm $K$ cách mỗi tia $Ox$, $Oy$ một khoảng $4$ cm (đỉnh thứ tư của hình vuông $OEKF$).
+$I$ is the intersection of two angle bisectors, so it is the incentre and $AI$ bisects the angle $A$. We have
+$$\angle IBC + \angle ICB = \frac{\angle B + \angle C}{2} = \frac{180^\circ - 60^\circ}{2} = 60^\circ \;\Rightarrow\; \angle BIC = 120^\circ.$$
+$\angle EID = \angle BIC = 120^\circ$ (vertically opposite angles). In the quadrilateral $AEID$, $\angle EAD + \angle EID = 60^\circ + 120^\circ = 180^\circ$, so it is cyclic. In this circle, the equal inscribed angles $\angle EAI = \angle IAD$ ($AI$ is a bisector) stand on the chords $EI$ and $ID$, so $IE = ID$.
 :::
 
 :::exercise
-Cho đường tròn $(O;\,R)$ và dây $AB = R\sqrt3$. Điểm $M$ di động trên cung lớn $AB$. Tìm vị trí của $M$ để:
-
-a) diện tích tam giác $MAB$ lớn nhất;
-
-b) tổng $MA + MB$ lớn nhất.
+Let $xOy$ be a right angle. A point $A$ moves on the ray $Ox$ and a point $B$ moves on the ray $Oy$ ($A, B$ are different from $O$) so that $OA + OB = 8$ cm. Prove that the perpendicular bisector of $AB$ always passes through a fixed point.
 
 ::solution
-Gọi $H$ là trung điểm của $AB$, thì $OH \perp AB$ và $OH = \sqrt{R^2 - \dfrac{3R^2}{4}} = \dfrac R2$.
+*Guess:* when $OA = OB = 4$, the perpendicular bisector of $AB$ is the bisector of the angle $xOy$. So we look for the fixed point on this bisector.
 
-a) Gọi $MK$ là đường cao của tam giác $MAB$. Ta có $MK \le MH \le MO + OH = \dfrac{3R}{2}$ (đường vuông góc ngắn hơn đường xiên; bất đẳng thức tam giác). Vậy $S_{MAB} = \dfrac12 AB\cdot MK \le \dfrac12\cdot R\sqrt3\cdot\dfrac{3R}{2} = \dfrac{3\sqrt3 R^2}{4}$. Dấu bằng khi $K \equiv H$ và $O$ nằm giữa $M$, $H$, tức $M$ là điểm chính giữa cung lớn $AB$.
+Let $K$ be the point such that $OEKF$ is a square of side $4$ cm with $E \in Ox$, $F \in Oy$ ($K$ is fixed). We have $EA = |OA - 4|$ and $FB = |OB - 4| = |4 - OA| = EA$ (because $OB = 8 - OA$). The right triangles $KEA$ and $KFB$ (with right angles at $E$, $F$) have $KE = KF = 4$ and $EA = FB$, so $KA = KB$ (if $EA = FB = 0$, then $KA = KB = 4$). So $K$ is always on the perpendicular bisector of $AB$.
 
-b) Trong tam giác $AOH$ vuông tại $H$, $OH = \dfrac{OA}{2}$ nên $\widehat{OAH} = 30^\circ$, $\widehat{AOH} = 60^\circ$, do đó $\widehat{AOB} = 120^\circ$ và cung nhỏ $AB$ bằng $120^\circ$. $M$ thuộc cung lớn nên $\widehat{AMB} = 60^\circ$. Theo bổ đề góc $60^\circ$ (mục 7):
+Answer: the perpendicular bisector of $AB$ always passes through the point $K$ that is $4$ cm from each of the rays $Ox$, $Oy$ (the fourth vertex of the square $OEKF$).
+:::
+
+:::exercise
+Let $(O, R)$ be a circle and $AB = R\sqrt3$ a chord. A point $M$ moves on the major arc $AB$. Find the position of $M$ for which:
+
+a) the area of triangle $MAB$ is largest;
+
+b) the sum $MA + MB$ is largest.
+
+::solution
+Let $H$ be the midpoint of $AB$. Then $OH \perp AB$ and $OH = \sqrt{R^2 - \dfrac{3R^2}{4}} = \dfrac R2$.
+
+a) Let $MK$ be the height of triangle $MAB$. We have $MK \le MH \le MO + OH = \dfrac{3R}{2}$ (a perpendicular is shorter than an oblique segment; the triangle inequality). So $S_{MAB} = \dfrac12 AB\cdot MK \le \dfrac12\cdot R\sqrt3\cdot\dfrac{3R}{2} = \dfrac{3\sqrt3 R^2}{4}$. Equality holds when $K$ is at $H$ and $O$ is between $M$ and $H$, that is, $M$ is the midpoint of the major arc $AB$.
+
+b) In triangle $AOH$ (right angle at $H$), $OH = \dfrac{OA}{2}$, so $\angle OAH = 30^\circ$ and $\angle AOH = 60^\circ$. So $\angle AOB = 120^\circ$ and the minor arc $AB$ is $120^\circ$. As $M$ is on the major arc, $\angle AMB = 60^\circ$. By the $60^\circ$ lemma (Key idea 7),
 $$AB^2 = MA^2 + MB^2 - MA\cdot MB = (MA + MB)^2 - 3\,MA\cdot MB.$$
-Vì $MA\cdot MB \le \dfrac{(MA+MB)^2}{4}$ nên $AB^2 \ge \dfrac{(MA+MB)^2}{4}$, tức $MA + MB \le 2AB = 2R\sqrt3$. Dấu bằng khi $MA = MB$, tức $M$ là điểm chính giữa cung lớn $AB$ (khi đó tam giác $MAB$ đều).
+Since $MA\cdot MB \le \dfrac{(MA+MB)^2}{4}$, we get $AB^2 \ge \dfrac{(MA+MB)^2}{4}$, that is, $MA + MB \le 2AB = 2R\sqrt3$. Equality holds when $MA = MB$, that is, $M$ is the midpoint of the major arc $AB$ (then triangle $MAB$ is equilateral).
 
-Đáp số: cả hai câu, $M$ là điểm chính giữa cung lớn $AB$; $\max S_{MAB} = \dfrac{3\sqrt3R^2}{4}$, $\max(MA + MB) = 2R\sqrt3$.
+Answer: in both parts, $M$ is the midpoint of the major arc $AB$; $\max S_{MAB} = \dfrac{3\sqrt3R^2}{4}$, $\max(MA + MB) = 2R\sqrt3$.
 :::
 
-### Mức 3: Thi HSG, vào 10 chuyên (Bài 11–15)
+### Level 3: Competition (Exercises 11–15)
 
 :::exercise
-Cho tam giác nhọn $ABC$ có các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Gọi $M$ là trung điểm của $BC$, $N$ là trung điểm của $AH$. Chứng minh $ME$ và $MF$ là tiếp tuyến của đường tròn đường kính $AH$.
+The acute triangle $ABC$ has altitudes $AD$, $BE$, $CF$ that meet at $H$. Let $M$ be the midpoint of $BC$ and $N$ the midpoint of $AH$. Prove that $ME$ and $MF$ are tangents to the circle with diameter $AH$.
 
 ::solution
-Vì $\widehat{AEH} = \widehat{AFH} = 90^\circ$ nên $E$, $F$ thuộc đường tròn tâm $N$ đường kính $AH$. Cần chứng minh $NE \perp ME$ (tương tự $NF \perp MF$).
+Since $\angle AEH = \angle AFH = 90^\circ$, $E$ and $F$ are on the circle with centre $N$ and diameter $AH$. We have to prove that $NE \perp ME$ (and in the same way $NF \perp MF$).
 
-$NA = NE$ nên $\widehat{NEA} = \widehat{NAE} = \widehat{DAC}$ (vì $N$, $H$ thuộc đoạn $AD$, $E$ thuộc đoạn $AC$). Tam giác $BEC$ vuông tại $E$ có trung tuyến $EM = \dfrac{BC}{2} = MC$, nên $\widehat{MEC} = \widehat{MCE} = \widehat{ACB}$. Do tam giác $ADC$ vuông tại $D$:
-$$\widehat{NEA} + \widehat{MEC} = \widehat{DAC} + \widehat{ACB} = 90^\circ.$$
-$N$ và $M$ cùng nằm về phía của $B$ đối với $AC$ ($N$ nằm trong tam giác, $M$ thuộc cạnh $BC$). Trong nửa mặt phẳng đó, tia $EN$ tạo với $EA$ góc $\widehat{NEA}$, tia $EM$ tạo với $EA$ góc $180^\circ - \widehat{MEC}$; vì $\widehat{NEA} < 180^\circ - \widehat{MEC}$ nên tia $EN$ nằm giữa $EA$ và $EM$, và
-$$\widehat{NEM} = 180^\circ - \widehat{NEA} - \widehat{MEC} = 90^\circ.$$
-Vậy $ME \perp NE$ tại điểm $E$ của đường tròn, nên $ME$ là tiếp tuyến. Hoàn toàn tương tự (thay $E$, $C$ bởi $F$, $B$) $MF$ là tiếp tuyến.
-:::
-
-:::exercise
-Cho đường tròn $(O;\,4)$ và điểm $A$ cố định với $OA = 8$. Một đường thẳng thay đổi đi qua $A$, không đi qua $O$, cắt đường tròn tại hai điểm $M$, $N$. Các tiếp tuyến của đường tròn tại $M$ và $N$ cắt nhau tại $P$. Chứng minh $P$ luôn nằm trên một đường thẳng cố định; xác định đường thẳng đó.
-
-::solution
-Vì $PM = PN$ và $OM = ON$ nên $OP$ là trung trực của $MN$; gọi $I$ là giao điểm của $OP$ và $MN$, thì $OP \perp MN$ tại $I$ ($I \ne O$ vì $MN$ không qua $O$; $I \ne A$ vì $I$ nằm trong đường tròn còn $A$ nằm ngoài). Tam giác $OMP$ vuông tại $M$, đường cao $MI$, nên $OI\cdot OP = OM^2 = 16$; đồng thời $\widehat{OIA} = 90^\circ$.
-
-Gọi $K$ là điểm trên đoạn $OA$ với $OK = \dfrac{16}{OA} = 2$, và $\Delta$ là đường thẳng vuông góc với $OA$ tại $K$ ($K$, $\Delta$ cố định). Ta có $OK\cdot OA = 16 = OI\cdot OP$ nên $\dfrac{OK}{OP} = \dfrac{OI}{OA}$; hai tam giác $OKP$ và $OIA$ có chung góc $\widehat{KOP} = \widehat{AOI}$ ($K$ thuộc tia $OA$, $I$ thuộc tia $OP$), nên $\triangle OKP \backsim \triangle OIA$ (c.g.c). Suy ra $\widehat{OKP} = \widehat{OIA} = 90^\circ$, tức $PK \perp OA$, hay $P \in \Delta$.
-
-Đáp số: $P$ luôn nằm trên đường thẳng vuông góc với $OA$ tại điểm $K$ thuộc đoạn $OA$, $OK = 2$ (tức $K$ là trung điểm của bán kính nằm trên $OA$).
+$NA = NE$, so $\angle NEA = \angle NAE = \angle DAC$ ($N$, $H$ are on the segment $AD$ and $E$ is on the segment $AC$). Triangle $BEC$ has a right angle at $E$ and median $EM = \dfrac{BC}{2} = MC$, so $\angle MEC = \angle MCE = \angle ACB$. As triangle $ADC$ has a right angle at $D$,
+$$\angle NEA + \angle MEC = \angle DAC + \angle ACB = 90^\circ.$$
+$N$ and $M$ are both on the same side of $AC$ as $B$ ($N$ is inside the triangle and $M$ is on the side $BC$). In this half-plane, the ray $EN$ makes the angle $\angle NEA$ with $EA$, and the ray $EM$ makes the angle $180^\circ - \angle MEC$ with $EA$. Since $\angle NEA < 180^\circ - \angle MEC$, the ray $EN$ is between $EA$ and $EM$, and
+$$\angle NEM = 180^\circ - \angle NEA - \angle MEC = 90^\circ.$$
+So $ME \perp NE$ at the point $E$ of the circle, and $ME$ is a tangent. In exactly the same way (with $E$, $C$ replaced by $F$, $B$), $MF$ is a tangent.
 :::
 
 :::exercise
-Cho hình vuông $ABCD$ cạnh $6$. Các điểm $M$, $N$ lần lượt di động trên các cạnh $BC$, $CD$ sao cho $\widehat{MAN} = 45^\circ$.
-
-a) Chứng minh $MN = BM + DN$ và khoảng cách từ $A$ đến $MN$ bằng $6$.
-
-b) Chứng minh chu vi tam giác $CMN$ không đổi.
-
-c) Tìm giá trị nhỏ nhất của diện tích tam giác $AMN$.
+Let $(O, 4)$ be a circle and $A$ a fixed point with $OA = 8$. A variable line through $A$ that does not pass through $O$ cuts the circle at $M$, $N$. The tangents to the circle at $M$ and $N$ meet at $P$. Prove that $P$ always lies on a fixed line, and describe that line.
 
 ::solution
-Đặt $BM = x$, $DN = y$ với $0 \le x, y \le 6$.
+Since $PM = PN$ and $OM = ON$, $OP$ is the perpendicular bisector of $MN$. Let $I$ be the intersection of $OP$ and $MN$; then $OP \perp MN$ at $I$ ($I \ne O$ because $MN$ does not pass through $O$; $I \ne A$ because $I$ is inside the circle and $A$ is outside). Triangle $OMP$ has a right angle at $M$ and height $MI$, so $OI\cdot OP = OM^2 = 16$. Also $\angle OIA = 90^\circ$.
 
-a) Trên tia đối của tia $BC$ lấy $N'$ với $BN' = DN = y$. Hai tam giác vuông $ABN'$ và $ADN$ có $AB = AD$, $BN' = DN$ nên bằng nhau; suy ra $AN' = AN$, $\widehat{BAN'} = \widehat{DAN}$. Khi đó
-$$\widehat{MAN'} = \widehat{MAB} + \widehat{BAN'} = \widehat{MAB} + \widehat{DAN} = 90^\circ - \widehat{MAN} = 45^\circ = \widehat{MAN}.$$
-Hai tam giác $AMN$ và $AMN'$ có $AM$ chung, $AN = AN'$, $\widehat{MAN} = \widehat{MAN'}$ nên bằng nhau (c.g.c). Do đó $MN = MN' = MB + BN' = x + y$. Hai tam giác bằng nhau có các đường cao tương ứng bằng nhau; đường cao từ $A$ của tam giác $AMN'$ là $AB = 6$ (vì $AB \perp BC$), nên khoảng cách từ $A$ đến $MN$ bằng $6$.
+Let $K$ be the point on the segment $OA$ with $OK = \dfrac{16}{OA} = 2$, and let $\Delta$ be the line perpendicular to $OA$ at $K$ ($K$ and $\Delta$ are fixed). We have $OK\cdot OA = 16 = OI\cdot OP$, so $\dfrac{OK}{OP} = \dfrac{OI}{OA}$. Triangles $OKP$ and $OIA$ share the angle $\angle KOP = \angle AOI$ ($K$ is on the ray $OA$ and $I$ is on the ray $OP$), so $\triangle OKP \sim \triangle OIA$ (SAS). Hence $\angle OKP = \angle OIA = 90^\circ$, that is, $PK \perp OA$, and $P \in \Delta$.
 
-b) Chu vi tam giác $CMN$: $CM + CN + MN = (6 - x) + (6 - y) + (x + y) = 12$, không đổi.
+Answer: $P$ always lies on the line perpendicular to $OA$ at the point $K$ of the segment $OA$ with $OK = 2$ (that is, $K$ is the midpoint of the radius that lies on $OA$).
+:::
 
-c) Theo a, $S_{AMN} = \dfrac12\cdot 6\cdot MN = 3(x + y)$. Đặt $s = x + y$. Định lí Py-ta-go trong tam giác $CMN$ vuông tại $C$:
+:::exercise
+Let $ABCD$ be a square of side $6$. The points $M$, $N$ move on the sides $BC$, $CD$ so that $\angle MAN = 45^\circ$.
+
+a) Prove that $MN = BM + DN$ and that the distance from $A$ to $MN$ is $6$.
+
+b) Prove that the perimeter of triangle $CMN$ is constant.
+
+c) Find the minimum area of triangle $AMN$.
+
+::solution
+Put $BM = x$, $DN = y$ with $0 \le x, y \le 6$.
+
+a) On the ray opposite to $BC$ take $N'$ with $BN' = DN = y$. The right triangles $ABN'$ and $ADN$ have $AB = AD$ and $BN' = DN$, so they are congruent. So $AN' = AN$ and $\angle BAN' = \angle DAN$. Then
+$$\angle MAN' = \angle MAB + \angle BAN' = \angle MAB + \angle DAN = 90^\circ - \angle MAN = 45^\circ = \angle MAN.$$
+Triangles $AMN$ and $AMN'$ share $AM$, and $AN = AN'$, $\angle MAN = \angle MAN'$, so they are congruent (SAS). Therefore $MN = MN' = MB + BN' = x + y$. Congruent triangles have equal corresponding heights. The height from $A$ in triangle $AMN'$ is $AB = 6$ (because $AB \perp BC$), so the distance from $A$ to $MN$ is $6$.
+
+b) The perimeter of triangle $CMN$ is $CM + CN + MN = (6 - x) + (6 - y) + (x + y) = 12$, which is constant.
+
+c) By part a), $S_{AMN} = \dfrac12\cdot 6\cdot MN = 3(x + y)$. Put $s = x + y$. By Pythagoras' theorem in triangle $CMN$ (right angle at $C$),
 $$(6 - x)^2 + (6 - y)^2 = (x + y)^2 \;\Leftrightarrow\; 72 - 12s = 2xy \;\Leftrightarrow\; xy = 36 - 6s.$$
-Vì $xy \le \dfrac{s^2}{4}$ nên $36 - 6s \le \dfrac{s^2}{4}$, tức $s^2 + 24s - 144 \ge 0$, hay $(s + 12)^2 \ge 288$. Do $s \ge 0$ nên $s + 12 \ge 12\sqrt2$, $s \ge 12(\sqrt2 - 1)$. Suy ra $S_{AMN} \ge 36(\sqrt2 - 1)$.
+Since $xy \le \dfrac{s^2}{4}$, $36 - 6s \le \dfrac{s^2}{4}$, that is, $s^2 + 24s - 144 \ge 0$, or $(s + 12)^2 \ge 288$. As $s \ge 0$, $s + 12 \ge 12\sqrt2$, so $s \ge 12(\sqrt2 - 1)$. Hence $S_{AMN} \ge 36(\sqrt2 - 1)$.
 
-Dấu bằng cần $x = y = 6(\sqrt2 - 1) \approx 2{,}49$ (thuộc $[0;6]$). *Thử lại* vị trí này thỏa mãn $\widehat{MAN} = 45^\circ$: lấy $M$, $N$ với $BM = DN = x = 6(\sqrt2-1)$ và dựng $N'$ như câu a. Tam giác $CMN$ vuông cân tại $C$ nên $MN = (6 - x)\sqrt2 = (12 - 6\sqrt2)\sqrt2 = 12\sqrt2 - 12 = 2x = MN'$. Hai tam giác $AMN$ và $AMN'$ có ba cặp cạnh bằng nhau ($AM$ chung, $AN = AN'$, $MN = MN'$) nên bằng nhau (c.c.c), do đó $\widehat{MAN} = \widehat{MAN'} = \widehat{MAB} + \widehat{DAN} = 90^\circ - \widehat{MAN}$, tức $\widehat{MAN} = 45^\circ$. Khi đó $S_{AMN} = 3\cdot 2x = 36(\sqrt2 - 1)$.
+Equality needs $x = y = 6(\sqrt2 - 1) \approx 2.49$ (which lies in $[0, 6]$). *Check* that this position satisfies $\angle MAN = 45^\circ$: take $M$, $N$ with $BM = DN = x = 6(\sqrt2-1)$ and construct $N'$ as in part a). Triangle $CMN$ is a right isosceles triangle at $C$, so $MN = (6 - x)\sqrt2 = (12 - 6\sqrt2)\sqrt2 = 12\sqrt2 - 12 = 2x = MN'$. Triangles $AMN$ and $AMN'$ have three pairs of equal sides ($AM$ is common, $AN = AN'$, $MN = MN'$), so they are congruent (SSS). Therefore $\angle MAN = \angle MAN' = \angle MAB + \angle DAN = 90^\circ - \angle MAN$, that is, $\angle MAN = 45^\circ$. Then $S_{AMN} = 3\cdot 2x = 36(\sqrt2 - 1)$.
 
-Đáp số: $\min S_{AMN} = 36(\sqrt2 - 1)$, đạt khi $BM = DN = 6(\sqrt2 - 1)$.
+Answer: $\min S_{AMN} = 36(\sqrt2 - 1)$, attained when $BM = DN = 6(\sqrt2 - 1)$.
 :::
 
 :::exercise
-Cho hình thang $ABCD$ ($AB \parallel CD$) có $AB = 4$, $CD = 10$. Hai đường chéo $AC$ và $BD$ cắt nhau tại $O$; hai đường thẳng $AD$ và $BC$ cắt nhau tại $K$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $CD$. Chứng minh bốn điểm $K, M, O, N$ thẳng hàng và tính các tỉ số $\dfrac{OM}{ON}$, $\dfrac{KM}{KN}$.
+The trapezium $ABCD$ ($AB \parallel CD$) has $AB = 4$, $CD = 10$. The diagonals $AC$ and $BD$ meet at $O$, and the lines $AD$ and $BC$ meet at $K$. Let $M$, $N$ be the midpoints of $AB$, $CD$. Prove that $K, M, O, N$ are collinear, and find the ratios $\dfrac{OM}{ON}$ and $\dfrac{KM}{KN}$.
 
 ::solution
-Vì $AB < CD$ nên $K$ nằm cùng phía với $AB$ đối với $CD$, $A$ nằm giữa $K$ và $D$, $B$ nằm giữa $K$ và $C$.
+Since $AB < CD$, $K$ is on the same side of $CD$ as $AB$, $A$ is between $K$ and $D$, and $B$ is between $K$ and $C$.
 
-*$K, M, N$ thẳng hàng.* Tia $KM$ nằm trong góc $DKC$ nên cắt đoạn $DC$ tại $N_1$. Vì $AM \parallel DN_1$ và $MB \parallel N_1C$, theo hệ quả định lí Ta-lét trong các tam giác $KDN_1$, $KN_1C$:
+*$K, M, N$ are collinear.* The ray $KM$ is inside the angle $DKC$, so it meets the segment $DC$ at a point $N_1$. As $AM \parallel DN_1$ and $MB \parallel N_1C$, the intercept theorem in triangles $KDN_1$, $KN_1C$ gives
 $$\frac{AM}{DN_1} = \frac{KM}{KN_1} = \frac{MB}{N_1C}.$$
-Mà $AM = MB$ nên $DN_1 = N_1C$, tức $N_1 \equiv N$.
+But $AM = MB$, so $DN_1 = N_1C$, that is, $N_1$ is the point $N$.
 
-*$O, M, N$ thẳng hàng.* Đường thẳng $MO$ cắt đường thẳng $CD$ tại $N_2$ ($O$ nằm giữa $M$ và $N_2$). Vì $AM \parallel CN_2$ và $MB \parallel N_2D$:
+*$O, M, N$ are collinear.* The line $MO$ meets the line $CD$ at a point $N_2$ ($O$ is between $M$ and $N_2$). As $AM \parallel CN_2$ and $MB \parallel N_2D$,
 $$\frac{AM}{CN_2} = \frac{OM}{ON_2} = \frac{MB}{DN_2}.$$
-Suy ra $CN_2 = DN_2$, nên $N_2 \equiv N$.
+So $CN_2 = DN_2$, and $N_2$ is the point $N$.
 
-Hai đường thẳng $KN$ và $ON$ đều trùng với đường thẳng $MN$, vậy $K, M, O, N$ thẳng hàng. Từ các tỉ lệ trên:
+The lines $KN$ and $ON$ are both the line $MN$, so $K, M, O, N$ are collinear. From the ratios above,
 $$\frac{OM}{ON} = \frac{AM}{CN} = \frac{2}{5}, \qquad \frac{KM}{KN} = \frac{AM}{DN} = \frac{2}{5}.$$
 
-Đáp số: $\dfrac{OM}{ON} = \dfrac{KM}{KN} = \dfrac{2}{5}$.
+Answer: $\dfrac{OM}{ON} = \dfrac{KM}{KN} = \dfrac{2}{5}$.
 :::
 
 :::exercise
-Cho đường tròn $(O;\,R)$ và điểm $A$ với $OA = 2R$. Kẻ các tiếp tuyến $AB$, $AC$ ($B$, $C$ là tiếp điểm); đoạn $OA$ cắt đường tròn tại $D$. Điểm $M$ di động trên cung nhỏ $BC$ ($M$ khác $B$, $C$); tiếp tuyến tại $M$ cắt các đoạn $AB$, $AC$ lần lượt tại $P$, $Q$.
+Let $(O, R)$ be a circle and $A$ a point with $OA = 2R$. Draw the tangents $AB$, $AC$ ($B$, $C$ are the points of contact); the segment $OA$ meets the circle at $D$. A point $M$ moves on the minor arc $BC$ ($M$ is different from $B$, $C$), and the tangent at $M$ meets the segments $AB$, $AC$ at $P$, $Q$.
 
-a) Chứng minh tam giác $ABC$ đều và $D$ là tâm đường tròn nội tiếp tam giác $ABC$.
+a) Prove that triangle $ABC$ is equilateral and that $D$ is the incentre of triangle $ABC$.
 
-b) Chứng minh chu vi tam giác $APQ$ không đổi và $\widehat{POQ} = 60^\circ$.
+b) Prove that the perimeter of triangle $APQ$ is constant and that $\angle POQ = 60^\circ$.
 
-c) Tìm giá trị nhỏ nhất của độ dài $PQ$ theo $R$.
+c) Find the minimum length of $PQ$ in terms of $R$.
 
 ::solution
-a) Tam giác $OBA$ vuông tại $B$ có $OB = R = \dfrac{OA}{2}$ nên $\widehat{OAB} = 30^\circ$; tương tự $\widehat{OAC} = 30^\circ$, do đó $\widehat{BAC} = 60^\circ$. Tam giác $ABC$ cân tại $A$ ($AB = AC$) có góc ở đỉnh $60^\circ$ nên là tam giác đều, cạnh $AB = \sqrt{4R^2 - R^2} = R\sqrt3$.
+a) Triangle $OBA$ has a right angle at $B$ and $OB = R = \dfrac{OA}{2}$, so $\angle OAB = 30^\circ$. In the same way $\angle OAC = 30^\circ$, so $\angle BAC = 60^\circ$. Triangle $ABC$ is isosceles at $A$ ($AB = AC$) with apex angle $60^\circ$, so it is equilateral, with side $AB = \sqrt{4R^2 - R^2} = R\sqrt3$.
 
-$OD = R = \dfrac{OA}{2}$ nên $D$ là trung điểm cạnh huyền $OA$ của tam giác vuông $OBA$, do đó $DB = DA$, $\widehat{DBA} = \widehat{DAB} = 30^\circ = \dfrac12\widehat{ABC}$. Vậy $BD$ là phân giác góc $B$; mặt khác $AD$ (nằm trên $AO$) là phân giác góc $A$. Do đó $D$ là tâm đường tròn nội tiếp tam giác $ABC$.
+$OD = R = \dfrac{OA}{2}$, so $D$ is the midpoint of the hypotenuse $OA$ of the right triangle $OBA$. Therefore $DB = DA$ and $\angle DBA = \angle DAB = 30^\circ = \dfrac12\angle ABC$. So $BD$ bisects the angle $B$; and $AD$ (which lies on $AO$) bisects the angle $A$. Hence $D$ is the incentre of triangle $ABC$.
 
-b) Theo tính chất hai tiếp tuyến cắt nhau: $PM = PB$, $QM = QC$. Vì $M$ nằm giữa $P$ và $Q$:
+b) By the property of tangents from a point, $PM = PB$ and $QM = QC$. As $M$ is between $P$ and $Q$,
 $$AP + PQ + QA = AP + PB + QC + QA = AB + AC = 2R\sqrt3,$$
-không đổi. Cũng theo tính chất đó, $OP$ là phân giác của $\widehat{BOM}$, $OQ$ là phân giác của $\widehat{MOC}$, và tia $OM$ nằm trong góc $BOC$ (vì $M$ thuộc cung nhỏ $BC$). Tứ giác $ABOC$ có $\widehat{BOC} = 360^\circ - 90^\circ - 90^\circ - 60^\circ = 120^\circ$, nên
-$$\widehat{POQ} = \frac{\widehat{BOM} + \widehat{MOC}}{2} = \frac{\widehat{BOC}}{2} = 60^\circ.$$
+which is constant. By the same property, $OP$ bisects $\angle BOM$ and $OQ$ bisects $\angle MOC$, and the ray $OM$ is inside the angle $BOC$ (because $M$ is on the minor arc $BC$). In the quadrilateral $ABOC$, $\angle BOC = 360^\circ - 90^\circ - 90^\circ - 60^\circ = 120^\circ$, so
+$$\angle POQ = \frac{\angle BOM + \angle MOC}{2} = \frac{\angle BOC}{2} = 60^\circ.$$
 
-c) Đặt $t = R\sqrt3$, $p = AP$, $q = AQ$, $s = p + q$; theo b, $PQ = 2t - s > 0$, nên $s < 2t$. Theo bổ đề góc $60^\circ$ áp dụng cho tam giác $APQ$ ($\widehat{A} = 60^\circ$):
+c) Put $t = R\sqrt3$, $p = AP$, $q = AQ$, $s = p + q$. By part b), $PQ = 2t - s > 0$, so $s < 2t$. By the $60^\circ$ lemma for triangle $APQ$ ($\angle A = 60^\circ$),
 $$(2t - s)^2 = p^2 + q^2 - pq = s^2 - 3pq \;\Rightarrow\; pq = \frac{4t(s - t)}{3}.$$
-Vì $pq \le \dfrac{s^2}{4}$ nên $16t(s - t) \le 3s^2$, tức $3s^2 - 16ts + 16t^2 \ge 0$, hay $(3s - 4t)(s - 4t) \ge 0$. Do $s < 2t < 4t$ nên $s - 4t < 0$, suy ra $3s - 4t \le 0$, $s \le \dfrac{4t}{3}$. Vậy
+Since $pq \le \dfrac{s^2}{4}$, $16t(s - t) \le 3s^2$, that is, $3s^2 - 16ts + 16t^2 \ge 0$, or $(3s - 4t)(s - 4t) \ge 0$. As $s < 2t < 4t$, $s - 4t < 0$, so $3s - 4t \le 0$ and $s \le \dfrac{4t}{3}$. Hence
 $$PQ = 2t - s \ge \frac{2t}{3} = \frac{2R\sqrt3}{3}.$$
-Dấu bằng khi $p = q = \dfrac{2t}{3}$. Khi $M \equiv D$, tiếp tuyến tại $D$ vuông góc với $OA$, nên $AP = AQ$ (tam giác $APQ$ cân có $AD$ là đường cao, phân giác); thay $p = q$ vào $pq = \dfrac{4t(s-t)}{3}$ với $s = 2p$ được $3p^2 - 8tp + 4t^2 = 0$, $(3p - 2t)(p - 2t) = 0$, và vì $p < t$ nên $p = \dfrac{2t}{3}$: dấu bằng đạt được.
+Equality holds when $p = q = \dfrac{2t}{3}$. When $M$ is at $D$, the tangent at $D$ is perpendicular to $OA$, so $AP = AQ$ (triangle $APQ$ is isosceles, with $AD$ as height and bisector). Put $p = q$ in $pq = \dfrac{4t(s-t)}{3}$ with $s = 2p$: $3p^2 - 8tp + 4t^2 = 0$, $(3p - 2t)(p - 2t) = 0$, and since $p < t$, $p = \dfrac{2t}{3}$. So equality is attained.
 
-Đáp số: $\min PQ = \dfrac{2R\sqrt3}{3}$, đạt khi $M \equiv D$ (điểm chính giữa cung nhỏ $BC$).
+Answer: $\min PQ = \dfrac{2R\sqrt3}{3}$, attained when $M$ is at $D$ (the midpoint of the minor arc $BC$).
 :::
-
-</div>

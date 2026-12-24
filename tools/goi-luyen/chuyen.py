@@ -93,7 +93,6 @@ def levels(s, n, name):
 
 EN_NOTE = ':::note Tài liệu bằng tiếng Anh\n%s%s\n:::'
 EN_DICT = ' Gặp thuật ngữ lạ, bạn tra [Từ điển Toán Việt – Anh](https://lemonmath.com/vi/tu-dien-toan/) nhé.'
-VI_NOTE = ':::note Written in Vietnamese\nThis topic set prepares students for provincial competitions and specialised-school entrance exams in Vietnam, so the questions and solutions are in Vietnamese. For similar topics in English, see [Maths Olympiad prep](exam:olympiad).\n:::'
 written = []
 INLINE = re.compile(r'\\\$|\$\$.*?\$\$|\$((?:\\.|[^$\\\n])*)\$', re.S)
 def tight(t):
@@ -106,18 +105,18 @@ def tight(t):
         return m.group(0) if not k else ' \\boldsymbol{%s}%s$' % (k.group(1).strip(), '\\ \\textbf{%s}' % k.group(2) if k.group(2) else '')
     return re.sub(r'(?<==)\$ \*\*([^*\n]+)\*\*(?! \*\*\[)', bold, t)
 
-def write(track, lid, body, kind='pack', text='en', bodies=None, extra=''):
+def write(track, lid, body, kind='pack', text='en', bodies=None, langs=('vi', 'en'), loose=False):
     """one page per language: front matter, a short opening in the page's language, then the body"""
     m = M.ALL[lid]
-    for lang in ('vi', 'en'):
+    for lang in langs:
         title, desc, intro = m[lang]
         if len(desc) > 160: raise SystemExit('%s/%s: mô tả dài %d' % (lang, lid, len(desc)))
         b = bodies[lang] if bodies else body(lang) if callable(body) else body
         foreign = text and text != lang
         fm = ['title: ' + title, 'description: "%s"' % desc, 'minutes: %d' % m['min'], 'type: ' + kind]
         if foreign: fm.append('textlang: ' + text)
-        if text is None: fm.append('numbers: loose')
-        note = '' if not foreign else (EN_NOTE % (m.get('note', 'Đề bài và lời giải giữ nguyên tiếng Anh, đúng ngôn ngữ bạn sẽ gặp khi đi thi.'), '' if lid.startswith('sat-rw') else EN_DICT) if lang == 'vi' else VI_NOTE)
+        if text is None or loose: fm.append('numbers: loose')
+        note = '' if not foreign else (EN_NOTE % (m.get('note', 'Đề bài và lời giải giữ nguyên tiếng Anh, đúng ngôn ngữ bạn sẽ gặp khi đi thi.'), '' if lid.startswith('sat-rw') else EN_DICT))
         parts = [intro, note]
         parts.append('<div lang="%s">\n\n%s\n\n</div>' % (text, b.strip()) if foreign else b.strip())
         p = os.path.join(ROOT, 'content', lang, 'exams', track, lid + '.md')
@@ -446,13 +445,17 @@ def alevel():
         write('a-level', lid, body)
 
 # ---------------------------------------------------------------- Chuyên đề học sinh giỏi THCS (tiếng Việt)
+LONG_UNION = (r'$|A\cup B\cup C| = |A| + |B| + |C| - |A\cap B| - |B\cap C| - |C\cap A| + |A\cap B\cap C|$.', '\n' + r'$$\begin{aligned}|A\cup B\cup C| &= |A| + |B| + |C|\\&\quad - |A\cap B| - |B\cap C| - |C\cap A|\\&\quad + |A\cap B\cap C|.\end{aligned}$$')
+
 def hsg():
     for f in sorted(os.listdir(os.path.join(SRC, 'goi', 'chuyen-de-hsg-thcs'))):
         if not f.endswith('.md') or 'tat-ca' in f: continue
         lid, s = M.HSG_ID[f[:6]], no_rule(read('goi/chuyen-de-hsg-thcs', f))
         self_no = int(f[4:6])
+        s = re.sub(r'\bChuyên đề (\d\d), (\d\d)\b', r'Chuyên đề \1, Chuyên đề \2', s)
         s = re.sub(r'\b([Cc])huyên đề 0?(\d{1,2})\b(?!:)', lambda m: link(M.HSG_ID['hsg-%02d' % int(m.group(2))], 'vi', '%shuyên đề %d' % (m.group(1), int(m.group(2)))) if int(m.group(2)) != self_no else m.group(0), s)
         s = re.sub(r'\b([Cc])ác em\b', lambda m: 'Bạn' if m.group(1) == 'C' else 'bạn', s)      # từ lớp 6 gọi là "bạn"
+        s = s.replace(' '+LONG_UNION[0], LONG_UNION[1])      # quá rộng trên điện thoại
         types = section(s, 'Các dạng toán')
         n = [0]
         def ex(m):
@@ -468,7 +471,8 @@ def hsg():
         intro = s[:s.index('## ')].strip().split('\n\n')[-1].strip()
         body = '\n\n'.join(['## Kiến thức cần nhớ', section(s, 'Kiến thức cần nhớ'), '## Các dạng toán và ví dụ', types.strip(), '## Sai lầm thường gặp', ':::warning\n' + section(s, 'Sai lầm thường gặp') + '\n:::', '## Bài tập tự luyện', prac.strip()])
         M.ALL[lid]['vi'][2] = M.ALL[lid]['vi'][2] or intro
-        write('hoc-sinh-gioi-thcs', lid, body, text='vi')
+        # the English pages are written by hand (24/12/2026): content/en/exams/hoc-sinh-gioi-thcs/, compared by so_hai_ban.py
+        write('hoc-sinh-gioi-thcs', lid, body, text='vi', langs=('vi',), loose=lid == 'hsg-combinatorics')
 
 # ---------------------------------------------------------------- Toán tư duy tiểu học (song ngữ trong một tệp)
 def two(t):

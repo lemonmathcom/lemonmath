@@ -5,7 +5,7 @@ minutes: 120
 type: pack
 ---
 
-Phương trình nghiệm nguyên (còn gọi là phương trình Đi-ô-phăng) gần như năm nào cũng có mặt trong đề HSG lớp 9 và trong câu số học của đề vào 10 chuyên, thường ở vị trí câu 4 hoặc câu 5. Trước khi học chuyên đề này, bạn cần nắm chắc tính chia hết, đồng dư, số chính phương ([Chuyên đề 1](lesson:hsg-divisibility), 03) và biệt thức $\Delta$ của phương trình bậc hai.
+Phương trình nghiệm nguyên (còn gọi là phương trình Đi-ô-phăng) gần như năm nào cũng có mặt trong đề HSG lớp 9 và trong câu số học của đề vào 10 chuyên, thường ở vị trí câu 4 hoặc câu 5. Trước khi học chuyên đề này, bạn cần nắm chắc tính chia hết, đồng dư, số chính phương ([Chuyên đề 1](lesson:hsg-divisibility), [Chuyên đề 3](lesson:hsg-perfect-squares)) và biệt thức $\Delta$ của phương trình bậc hai.
 
 ## Kiến thức cần nhớ
 

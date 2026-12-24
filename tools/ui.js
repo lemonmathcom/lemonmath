@@ -153,7 +153,7 @@ const UI = {
     examsNav: 'Exam prep', examsHome: 'Maths exam prep', examsHomeLead: 'Revise by topic or try a practice paper.', examsAll: 'See all exams',
     examsEyebrow: 'Exam prep', examRoadmap: 'Roadmap ready · lessons coming', examSoonNote: 'This is the roadmap. Lessons appear here as soon as they are written and checked.',
     examTitle: (t) => t + ': revision lessons and practice papers',
-    examGroups: { bank: ['Past papers bank', 'Real papers · timed · marked instantly · printable'], vn: ['Vietnam', 'Grade 10 entrance · THPT graduation'], intl: ['International', 'SAT · ACT · AP · IB · IGCSE · A-level · Olympiad'], sets: ['Topic sets', 'Thinking maths for grades 2–5 · Algebra 1 in the US style'], skills: ['Study skills', 'For every exam'] },
+    examGroups: { bank: ['Past papers bank', 'Real papers · timed · marked instantly · printable'], vn: ['Vietnam', 'Grade 10 entrance · THPT graduation'], intl: ['International', 'SAT · ACT · AP · IB · IGCSE · A-level · Olympiad'], sets: ['Topic sets', 'Thinking maths for grades 2–5 · Gifted maths for grades 6–9 · Algebra 1 in the US style'], skills: ['Study skills', 'For every exam'] },
     levels: {
       exam: ['Exam prep', 'SAT · AP · IB'],
       primary: ['Primary school', 'Grades 1–5 · Tiểu học'],
