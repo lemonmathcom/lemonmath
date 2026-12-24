@@ -47,6 +47,8 @@ Trace the segment with your finger from one end to the other. Which points do yo
 :::example Points in between
 On a straight line there are four points $D$, $E$, $G$, $H$ in this order from left to right. Which points are between $D$ and $H$? Which point is between $E$ and $H$?
 
+![Four points D, E, G and H on a straight line from left to right.](/assets/img/illustrations/g3-between-points.svg)
+
 **Solution.** Going from $D$ to $H$ we pass $E$ and then $G$, so $E$ and $G$ are between $D$ and $H$. Going from $E$ to $H$ we pass only $G$, so only $G$ is between $E$ and $H$.
 
 So $E$ and $G$ are between $D$ and $H$; $G$ is between $E$ and $H$.
@@ -60,6 +62,8 @@ $M$ is between $A$ and $B$.
 a) $AM=5$ cm and $MB=5$ cm. Is $M$ the midpoint of $AB$?
 
 b) $AM=4$ cm and $MB=6$ cm. Is $M$ the midpoint of $AB$?
+
+![Diagram a: A, M and B lie on a line, AM = 5 cm and MB = 5 cm. Diagram b: AM = 4 cm and MB = 6 cm.](/assets/img/illustrations/g3-midpoint-comparison.svg)
 
 **Solution.** $M$ is already between $A$ and $B$, so we only compare $AM$ and $MB$.
 

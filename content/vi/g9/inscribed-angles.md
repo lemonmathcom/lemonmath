@@ -114,6 +114,8 @@ Trong một đường tròn:
 :::example Vận dụng: tìm tâm mặt bàn tròn
 Để tìm tâm một mặt bàn tròn, bác thợ mộc đặt đỉnh góc vuông của ê ke tại điểm $C$ trên mép bàn, hai cạnh ê ke cắt mép tại $A$, $B$, rồi kẻ $AB$. Làm lại tại một điểm khác, được $A'B'$. Giải thích vì sao giao điểm của $AB$ và $A'B'$ là tâm mặt bàn.
 
+![Hai lần đặt ê ke tại C và C′ trên mép bàn tạo các đoạn AB và A′B′. Hai đoạn này cắt nhau.](/assets/img/illustrations/g9-round-table.svg)
+
 **Lời giải.** Ta có $\widehat{ACB}=90^\circ$ là góc nội tiếp, nên nó chắn cung có số đo $2\cdot90^\circ=180^\circ$ (định lí góc nội tiếp). Do đó $AB$ là một đường kính, tức là $AB$ đi qua tâm.
 
 Tương tự, $A'B'$ cũng là một đường kính và đi qua tâm.
@@ -125,6 +127,8 @@ Các góc nội tiếp cùng chắn một cung cho ta những cặp góc bằng 
 
 :::example Hai dây cắt nhau
 Hai dây $AB$ và $CD$ của đường tròn $(O)$ cắt nhau tại $I$ nằm bên trong đường tròn. Chứng minh rằng $IA\cdot IB=IC\cdot ID$.
+
+![Hai dây AB và CD của đường tròn tâm O cắt nhau tại điểm I bên trong đường tròn.](/assets/img/illustrations/g9-intersecting-chords.svg)
 
 **Lời giải.** Xét tam giác $IAC$ và tam giác $IDB$, ta có:
 

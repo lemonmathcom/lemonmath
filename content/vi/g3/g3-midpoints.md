@@ -47,6 +47,8 @@ Em thử dùng ngón tay đi dọc theo đoạn thẳng từ đầu này đến 
 :::example Điểm ở giữa
 Trên một đường thẳng có bốn điểm $D$, $E$, $G$, $H$ theo thứ tự từ trái sang phải. Điểm nào nằm giữa $D$ và $H$? Điểm nào nằm giữa $E$ và $H$?
 
+![Bốn điểm D, E, G, H trên đường thẳng từ trái sang phải.](/assets/img/illustrations/g3-between-points.svg)
+
 **Lời giải.** Đi từ $D$ đến $H$ ta lần lượt qua $E$ rồi $G$, nên $E$ và $G$ nằm giữa $D$ và $H$. Đi từ $E$ đến $H$ ta chỉ qua $G$, nên chỉ có $G$ nằm giữa $E$ và $H$.
 
 Vậy $E$, $G$ nằm giữa $D$ và $H$; $G$ nằm giữa $E$ và $H$.
@@ -60,6 +62,8 @@ Cho $M$ nằm giữa $A$ và $B$.
 a) $AM=5$ cm, $MB=5$ cm. $M$ có là trung điểm của $AB$ không?
 
 b) $AM=4$ cm, $MB=6$ cm. $M$ có là trung điểm của $AB$ không?
+
+![Hình a: A, M, B thẳng hàng; AM 5 cm, MB 5 cm. Hình b: A, M, B thẳng hàng; AM 4 cm, MB 6 cm.](/assets/img/illustrations/g3-midpoint-comparison.svg)
 
 **Lời giải.** $M$ nằm giữa rồi, ta chỉ cần so sánh $AM$ và $MB$.
 

@@ -125,6 +125,8 @@ Không ai trèo lên trời để đo độ cao của cánh diều. Chỉ cần 
 :::example Cánh diều đang ở độ cao nào?
 Chiều hè, Bình thả diều trên đê. Dây diều căng thẳng dài $50$ m và tạo với phương ngang một góc $60^\circ$. Tay Bình cầm dây cách mặt đê $1{,}5$ m. Diều cách mặt đê bao nhiêu mét (làm tròn đến hàng phần mười)?
 
+![A là tay cầm dây, B là diều, C là chân đường vuông góc xuống phương ngang qua A; dây dài 50 m, góc nâng 60 độ, tay cách mặt đê 1,5 m.](/assets/img/illustrations/g9-kite-height.svg)
+
 **Lời giải.** Gọi $A$ là vị trí tay cầm dây, $B$ là vị trí của diều, $C$ là chân đường vuông góc kẻ từ $B$ đến đường nằm ngang qua $A$.
 
 Xét tam giác $ABC$ vuông tại $C$ có $AB=50$ m và $\widehat{A}=60^\circ$, ta có
