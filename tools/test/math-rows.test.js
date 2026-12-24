@@ -45,4 +45,7 @@ test('last resort: a long left side stands on a line of its own, also in steps t
     ['(x+4)(x-3)', '\\quad =x^2-3x+4x-12', '\\quad =x^2+x-12.']);
   assert.deepEqual(all('\\begin{aligned}&(1; 2): 4\\le5\\\\ &(3; 1): 7\\le5\\end{aligned}'), []);
   assert.deepEqual(all('\\begin{aligned}a&=b&c&=d\\end{aligned}'), []);
+  // a list the writer lined up stays as written: each left side belongs with its own right side
+  assert.deepEqual(all('\\begin{aligned}(1; 2)&:\\ 2\\cdot 1+2=4\\le 5\\\\ (3; 1)&:\\ 2\\cdot 3+1=7\\le 5\\end{aligned}'), []);
+  assert.deepEqual(all('\\begin{aligned}x_1&=a+b\\\\ x_2&=a-b\\end{aligned}'), []);
 });

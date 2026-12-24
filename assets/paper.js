@@ -80,6 +80,26 @@
     if (pending.length) groups.push(pending);
     return groups;
   }
+  /* Where the pages of one test break. Every block is measured once, in the staging column (as wide as a page), and the
+     groups are shared out by those sizes; the caller then looks at the real pages. Appending block by block and asking for
+     the height each time made the browser work out the whole site page again for every question: 24 versions took minutes
+     (24/12/2026). */
+  function measure(groups) {
+    return groups.map(function (blocks) {
+      var first = blocks[0], last = blocks[blocks.length - 1];
+      return {
+        top: first.getBoundingClientRect().top - (parseFloat(getComputedStyle(first).marginTop) || 0),
+        bottom: last.getBoundingClientRect().bottom + (parseFloat(getComputedStyle(last).marginBottom) || 0)
+      };
+    });
+  }
+  // from: the first group to share out; returns the index of the group that opens each page
+  function breaks(sizes, room, from) {
+    var starts = [from];
+    for (var i = from + 1; i < sizes.length; i++) if (sizes[i].bottom - sizes[starts[starts.length - 1]].top > room + 1) starts.push(i);
+    return starts;
+  }
+
   // A question that exceeds an empty page needs a smaller scale, including any heading it carries.
   function fitGroup(group, body) {
     var low = 0, high = 1;
@@ -243,28 +263,60 @@
       });
       fitOptions(stage);
       fitWideMath(stage);
+      var papers = nodes.map(function (blocks) {
+        var groups = pageBlocks(blocks);
+        return { groups: groups, sizes: measure(groups), starts: [0], pages: [] };
+      });
+      var probe = newPage(host, kind).firstChild, inside = getComputedStyle(probe);
+      var room = probe.clientHeight - parseFloat(inside.paddingTop) - parseFloat(inside.paddingBottom);
+      probe.parentNode.remove();
       col.remove();
-      var all = [];
-      docs.forEach(function (doc, di) {
-        var mine = [], page = newPage(host, kind), body = page.firstChild;
-        pageBlocks(nodes[di]).forEach(function (blocks) {
-          var first = !body.firstElementChild;
-          body.append.apply(body, blocks);
-          if (!first && overHeight(body)) {
-            blocks.forEach(function (block) { block.remove(); });
-            mine.push(page); page = newPage(host, kind); body = page.firstChild;
+      // fill the pages of a test from page k on
+      var fill = function (paper, k) {
+        paper.starts = paper.starts.slice(0, k).concat(breaks(paper.sizes, room, paper.starts[k]));
+        paper.pages.splice(k).forEach(function (page) { page.remove(); });
+        for (var i = k; i < paper.starts.length; i++) {
+          var page = newPage(paper.box, kind);
+          page.firstChild.append.apply(page.firstChild, [].concat.apply([], paper.groups.slice(paper.starts[i], paper.starts[i + 1])));
+          paper.pages.push(page);
+        }
+      };
+      papers.forEach(function (paper) { paper.box = el('div'); fill(paper, 0); host.appendChild(paper.box); });
+      // look at the real pages: margins can make one a little taller than the sum, then its last group moves on
+      for (var again = true; again;) {
+        var full = papers.map(function (paper) {
+          return paper.pages.findIndex(function (page, i) { return overHeight(page.firstChild) && (paper.starts[i + 1] || paper.groups.length) - paper.starts[i] > 1; });
+        });
+        again = false;
+        papers.forEach(function (paper, i) {
+          var k = full[i];
+          if (k < 0) return;
+          paper.starts = paper.starts.slice(0, k + 1).concat((paper.starts[k + 1] || paper.groups.length) - 1);
+          fill(paper, k + 1);
+          again = true;
+        });
+      }
+      // a group that is too wide, or taller than a whole page, is drawn smaller (its page is filled again to find it)
+      papers.forEach(function (paper) {
+        var tight = paper.pages.map(function (page) { return overHeight(page.firstChild) || overWidth(page.firstChild); });
+        tight.forEach(function (over, i) {
+          if (!over) return;
+          var body = paper.pages[i].firstChild;
+          body.replaceChildren();
+          paper.groups.slice(paper.starts[i], paper.starts[i + 1]).forEach(function (blocks) {
             body.append.apply(body, blocks);
-          }
-          if (overHeight(body) || overWidth(body)) {
+            if (!overHeight(body) && !overWidth(body)) return;
             var group = el('div', 'lp-fit');
             body.appendChild(group);
             group.append.apply(group, blocks);
             fitGroup(group, body);
-          }
+          });
         });
-        mine.push(page);
-        window.lmDocument.pageCount(nodes[di][0], mine.length, language);
-        mine.forEach(function (p, i) { all.push({ p: p, key: !!doc.key, code: doc.code, i: i, n: mine.length }); });
+      });
+      var all = [];
+      papers.forEach(function (paper, di) {
+        window.lmDocument.pageCount(nodes[di][0], paper.pages.length, language);
+        paper.pages.forEach(function (p, i) { all.push({ p: p, key: !!docs[di].key, code: docs[di].code, i: i, n: paper.pages.length }); });
       });
       var assets = all.map(function (x) {
         if (x.key) x.p.setAttribute('data-key', '1');

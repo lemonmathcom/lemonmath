@@ -28,6 +28,20 @@
     btn.type = 'button'; btn.className = 'lmc-fab'; btn.title = vi ? 'Mở máy tính' : 'Open the calculator'; btn.setAttribute('aria-label', btn.title); btn.innerHTML = ICON;
     btn.addEventListener('click', open);
     d.body.appendChild(btn);
+    // away while the page is scrolled down, back with the first scroll up, at the top and at the end of the page (style.css
+    // .lmc-away: only where the button floats over the text, not on wide screens and not inside the bar at the bottom)
+    var last = window.pageYOffset, tick = false;
+    window.addEventListener('scroll', function () {
+      if (tick) return;
+      tick = true;
+      requestAnimationFrame(function () {
+        tick = false;
+        var y = window.pageYOffset, end = d.documentElement.scrollHeight - window.innerHeight;
+        if (Math.abs(y - last) < 6) return;
+        btn.classList.toggle('lmc-away', !btn.hidden && y > last && y > 80 && y < end - 40);
+        last = y;
+      });
+    }, { passive: true });
     var again = false; try { again = sessionStorage.getItem('lm-calc-open') === '1'; } catch (e) { /* */ }
     if (again) open();
   }

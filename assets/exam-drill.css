@@ -11,20 +11,6 @@
 #practice-ab .drill-review a { display: inline-block; padding: .4rem 0; }
 #practice-ab .drill-mark button { max-width: 100%; white-space: normal; }
 #practice-ab :is(summary,input):focus-visible { outline: 3px solid var(--lvl-ink); outline-offset: 3px; }
-/* Leave the question and answer choices clear of the floating calculator. */
-@media (max-width: 720px) {
-  body.has-tabbar:not(.lm-focus):has(.lmc-fab) .tabbar { padding-right: 58px; }
-  body.has-tabbar:not(.lm-focus):has(.tabbar) .lmc-fab {
-    z-index: 29;
-    width: 44px;
-    height: 44px;
-    right: 7px;
-    bottom: calc(9px + env(safe-area-inset-bottom, 0px)) !important;
-  }
-}
-@media (max-width: 360px) {
-  body.has-tabbar .tabbar a { font-size: .7rem; }
-}
 @media (max-width: 480px) {
   #practice-ab .drill-b { padding-inline: .6rem; }
   #practice-ab .drill-mark ol { padding-inline-start: 1.35rem; }

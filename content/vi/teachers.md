@@ -12,9 +12,9 @@ Chọn bài trong công cụ tạo đề ở trên. Thầy cô có thể tích t
 
 Bấm **Cho cả lớp làm trực tiếp**. Màn hình trình chiếu sẽ hiện địa chỉ, mã QR và mã lớp gồm 6 chữ số. Điểm được tính theo cách chấm của đề thi tốt nghiệp rồi quy về thang 10.
 
-1. Trước khi mở lớp, thầy cô chọn số mã đề và bật hoặc tắt riêng việc đảo câu trong từng phần và đảo các phương án A, B, C, D. Hệ thống tự gán mã đề cho từng em.
+1. Trước khi mở lớp, thầy cô bật hoặc tắt riêng việc đảo câu trong từng phần và đảo các phương án A, B, C, D. Khi bật, mỗi học sinh nhận một thứ tự riêng trên máy của mình.
 2. Học sinh mở link hoặc quét QR rồi nhập mã lớp và tên. Tên từng em hiện lên màn chiếu ngay khi vào.
-3. Thầy cô đặt thời gian rồi bấm **Bắt đầu**. Bảng theo dõi giữ QR và link vào bài. Nếu lỡ thoát, học sinh dùng lại cùng trình duyệt để tiếp tục với mã đề và câu trả lời đã lưu.
+3. Thầy cô đặt thời gian rồi bấm **Bắt đầu**. Bảng theo dõi giữ QR và link vào bài. Nếu lỡ thoát, học sinh dùng lại cùng trình duyệt để tiếp tục với đúng thứ tự câu và câu trả lời đã lưu.
 4. Hết giờ hoặc khi thầy cô bấm **Kết thúc**, màn chiếu hiện điểm từng em, điểm trung bình của lớp và những câu sai nhiều nhất. Bấm vào số câu để chiếu câu hỏi và xem lớp đã chọn những phương án nào.
 5. Trên điện thoại, mỗi em nhận điểm, lời nhận xét của Lemon và lời giải thích từng câu.
 

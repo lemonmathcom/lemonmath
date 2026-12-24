@@ -136,7 +136,8 @@
   // the left edge; two cells are lined up at their "="
   var mathRows = function (tex) {
     var steps = writtenSteps(tex);
-    if (steps) return steps[0][0] ? [steps, hang(steps)] : [];
+    // only one chain, A = B = C: in a list such as "(1; 2) : 4 ≤ 5" every line has a left side that belongs with its right one
+    if (steps) return steps.length > 1 && steps[0][0] && steps.every(function (r, i) { return (!i || !r[0]) && (REL.test(r[1]) || ARROW.test(r[1])); }) ? [steps, hang(steps)] : [];
     var cuts = mathCuts(tex), ways = [];
     if (!cuts) return ways;
     var cell = function (from, to) { return tex.slice(from, to).replace(/(?:\\q?quad(?![a-zA-Z])|\\[ ,:;!]|~|\s)+$/, '').replace(/^\s+/, ''); };

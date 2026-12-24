@@ -2303,10 +2303,27 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
   body.has-tabbar .to-top { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
   body.has-tabbar .install-bar, body.has-tabbar .off-chip { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
   body.has-tabbar .lmc-fab { bottom: calc(134px + env(safe-area-inset-bottom, 0px)) !important; }
+  /* the calculator button (assets/calc-btn.js) never covers the text (24/12/2026): it sits at the end of the bar below; in
+     Focus mode, where that bar is gone, it is a small button in the corner that leaves while the page is scrolled down */
+  body .lmc-fab { width: 44px; height: 44px; right: 10px; }
+  body .lmc-fab svg { width: 24px; height: 24px; }
+  body.has-tabbar.lm-focus .lmc-fab { bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important; }
+  body.has-tabbar.lm-focus .to-top { bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+  body.has-tabbar:not(.lm-focus):has(.lmc-fab) .tabbar { padding-right: 58px; }
+  body.has-tabbar:not(.lm-focus):has(.tabbar) .lmc-fab { z-index: 29; right: 7px; bottom: calc(9px + env(safe-area-inset-bottom, 0px)) !important; }
   .lesson > .lp-bar { margin-left: -6px; margin-right: -6px; padding: 6px; }
   .lp-parts a { padding: 6px 4px; font-size: .84rem; }
   .lp-toc ol { left: 0; margin-inline: auto; }
 }
+@media (max-width: 360px) { body.has-tabbar:has(.lmc-fab) .tabbar a { font-size: .7rem; } }
+@media (max-width: 960px) {
+  .lmc-fab { transition: opacity .2s, transform .2s; }
+  .lmc-fab.lmc-away:not(:focus-visible) { opacity: 0; pointer-events: none; transform: translateY(8px); }
+}
+@media (max-width: 720px) {
+  body.has-tabbar:not(.lm-focus):has(.tabbar) .lmc-fab.lmc-away { opacity: 1; pointer-events: auto; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .lmc-fab { transition: none; } }
 
 @media print {
   .tabbar, .lesson > .lp-bar, .ly-nav, .ly-all, .lm-say, .lm-try, .lm-try-note, .lm-show, .lm-more, .aha, .pz-sol[hidden] { display: none !important; }
