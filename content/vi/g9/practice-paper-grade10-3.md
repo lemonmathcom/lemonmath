@@ -11,9 +11,9 @@ minutes: 30
 - Ôn lại các chuyên đề: căn bậc hai, bất phương trình, xác suất và thống kê, bài toán chuyển động, parabol và đường thẳng, tứ giác nội tiếp, bất đẳng thức.
 :::
 
-Đây là đề thử thứ ba. Sau hai đề, bạn đã có sổ lỗi và biết nhóm lỗi nào hay lặp lại. Việc cần làm bây giờ không chỉ là làm thêm đề, mà là **kiểm tra xem điểm có đang tiến bộ không** và cách làm bài đã chắc tay hơn chưa.
+Trước khi làm đề thử thứ ba, hãy mở sổ lỗi của hai đề trước. Có lỗi nào bạn mắc cả hai lần không? Sau khi làm đề này, bạn sẽ **kiểm tra xem điểm số có cải thiện không** và xem mình đã tránh được những lỗi nào.
 
-Đề do mình tự biên soạn theo cấu trúc phổ biến của đề thi vào lớp 10, không phải đề của một tỉnh cụ thể. Hãy đặt đồng hồ $120$ phút, làm hết đề rồi mới mở lời giải để chấm.
+LemonMath biên soạn đề luyện tập này theo cấu trúc thường gặp của đề thi vào lớp 10 ở nhiều địa phương. Hãy đặt đồng hồ $120$ phút, làm trọn đề rồi mới mở lời giải để tự chấm.
 
 ## Làm đề lần thứ ba: ưu tiên và theo dõi tiến bộ
 
@@ -95,13 +95,13 @@ Vậy điểm trung bình là khoảng $7{,}33$, điểm tăng khoảng $23{,}1\
 - Theo dõi điểm qua các đề bằng một bảng, so với mục tiêu để biết còn thiếu bao nhiêu.
 - So sánh sổ lỗi giữa các đề để biết lỗi nào đã hết và lỗi nào còn lặp lại.
 
-Đến đề thứ ba, việc sắp xếp thời gian và thứ tự làm bài đã dần thành thói quen. Bạn cứ giữ nhịp ôn đều đặn ấy, cùng với giấc ngủ đủ, sẽ là hành trang tốt nhất cho ngày thi.
+Sau ba đề, hãy so sánh điểm số và xem bạn đã dành bao nhiêu thời gian cho từng dạng bài. Thứ tự làm bài nào giúp bạn còn đủ giờ soát lại? Hãy giữ nhịp ôn đều đặn và ngủ đủ giấc trước ngày thi.
 
 ## Luyện tập
 
 Dưới đây là **đề số 3**. Đặt đồng hồ $120$ phút, làm đề rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi; các bài còn lại nói về chấm điểm và theo dõi tiến bộ.
 
-**Gợi ý cho bài đầu.** Biểu thức dưới dấu căn đầu tiên có thể viết thành bình phương của một hiệu nào?
+**Gợi ý cho bài đầu.** Hãy nhìn biểu thức dưới dấu căn đầu tiên. Bạn nhận ra những số hạng nào trong khai triển bình phương của một hiệu? Đó là hiệu nào?
 
 :::exercise
 **Bài 1.** ($2{,}0$ điểm) a) Rút gọn $A=\sqrt{7-4\sqrt3}+\sqrt{12}$. b) Giải bất phương trình $\dfrac{x-1}2\geq\dfrac{2x+1}3-1$. c) Một hộp có $12$ viên bi cùng kích thước gồm $5$ viên xanh, $4$ viên đỏ và $3$ viên vàng. Lấy ngẫu nhiên $1$ viên bi. Tính xác suất để viên bi lấy ra không phải màu đỏ.

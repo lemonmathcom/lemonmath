@@ -11,9 +11,9 @@ minutes: 30
 - Revise the topics: expressions with roots, word problems with equations, systems of equations, Vieta's formulas, tangents to a circle and simple inequalities.
 :::
 
-In paper 1 we met the routine: plan the time, show every step, mark with the marking guide and keep an error log. Paper 2 keeps the same routine but changes the types of question: a word problem about a rectangle, Vieta's formulas, and geometry about two tangents from an external point. If a particular group of mistakes cost you marks in paper 1, watch for that group especially in this paper.
+In paper 1, you planned your time, showed each step, used the marking guide and logged your mistakes. Follow the same routine for paper 2 as you tackle a word problem about a rectangle, Vieta's formulas and two tangents from an external point. Look back at your error log for paper 1. Which mistake do you most want to avoid this time?
 
-I wrote this paper myself following the common structure of grade 10 entrance papers; it is not the paper of any particular province. Set a $120$-minute timer, do the whole paper and only then open the solutions to mark it.
+LemonMath based this practice paper on common grade 10 entrance exam formats across several provinces. Set a timer for $120$ minutes and finish the whole paper before opening the solutions to mark your work.
 
 ## Sitting the paper a second time: what should be different?
 
@@ -94,13 +94,13 @@ So the student scores $6.0$ marks and should give priority to revising geometry 
 - One arithmetic slip in the middle of a question can lose the marks of all later steps; marking against the guide makes this clear.
 - Keep an error log by question and by cause, and revise first the group of mistakes that loses the most marks.
 
-After the second paper, you start to see which mistakes keep coming back. Spending time on exactly those mistakes usually helps more than doing another new paper.
+Put your two marked papers side by side. Did you lose marks at the same step twice? If so, redo that step and note how you can check it next time.
 
 ## Practice
 
 Below is **paper 2**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and planning after the paper.
 
-**A question to start with.** Which restrictions on the variable belong on your first line?
+**A question to start with.** Before finding a common denominator, look at the expressions under the square roots and in the denominators. Which restrictions on the variable should you write on the first line?
 
 :::exercise
 **Question 1.** ($2.0$ marks) Given the expression

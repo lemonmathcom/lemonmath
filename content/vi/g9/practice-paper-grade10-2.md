@@ -11,9 +11,9 @@ minutes: 30
 - Ôn lại các chuyên đề: biểu thức chứa căn, bài toán lập phương trình, hệ phương trình, hệ thức Viète, tiếp tuyến của đường tròn và bất đẳng thức đơn giản.
 :::
 
-Ở đề số 1, ta đã làm quen với quy trình: chia thời gian, làm đủ bước, chấm theo barem và ghi sổ lỗi. Đề số 2 giữ nguyên quy trình đó nhưng đổi các dạng bài: bài toán lập phương trình về hình chữ nhật, hệ thức Viète và hình học về hai tiếp tuyến cắt nhau. Nếu đề số 1 bạn mất điểm ở nhóm lỗi nào, hãy để ý riêng nhóm lỗi đó khi làm đề này.
+Ở đề số 1, bạn đã tập chia thời gian, trình bày đủ các bước, chấm bài theo thang điểm và ghi lại lỗi. Sang đề số 2, hãy làm theo trình tự ấy với những dạng bài khác, từ lập phương trình cho bài toán hình chữ nhật đến vận dụng hệ thức Viète và tính chất hai tiếp tuyến cắt nhau. Mở lại sổ lỗi của đề số 1. Lần này, bạn cần chú ý nhất đến lỗi nào?
 
-Đề do mình tự biên soạn theo cấu trúc phổ biến của đề thi vào lớp 10, không phải đề của một tỉnh cụ thể. Hãy đặt đồng hồ $120$ phút, làm hết đề rồi mới mở lời giải để chấm.
+LemonMath biên soạn đề luyện tập này theo cấu trúc thường gặp của đề thi vào lớp 10 ở nhiều địa phương. Hãy đặt đồng hồ $120$ phút, làm trọn đề rồi mới mở lời giải để tự chấm.
 
 ## Làm đề lần thứ hai: điều gì nên khác?
 
@@ -94,13 +94,13 @@ Vậy bạn đó được $6{,}0$ điểm và nên ưu tiên ôn hình học (b�
 - Một lỗi tính nhầm ở giữa bài có thể làm mất cả các điểm của các bước sau; chấm theo barem sẽ thấy rõ điều này.
 - Ghi sổ lỗi theo bài và theo nguyên nhân, ôn trước nhóm lỗi mất nhiều điểm nhất.
 
-Sau đề thứ hai, bạn đã bắt đầu thấy những lỗi nào hay lặp lại. Dành thời gian sửa đúng những lỗi ấy thường giúp ích nhiều hơn làm thêm một đề mới.
+Đặt hai bài đã chấm cạnh nhau. Bạn có mất điểm ở cùng một bước trong cả hai đề không? Nếu có, hãy làm lại bước đó và ghi vào sổ cách kiểm tra trước khi chuyển sang đề tiếp theo.
 
 ## Luyện tập
 
 Dưới đây là **đề số 2**. Đặt đồng hồ $120$ phút, làm đề rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi; các bài còn lại nói về chấm điểm và lập kế hoạch sau khi làm đề.
 
-**Gợi ý cho bài đầu.** Dòng đầu của bài làm cần ghi những điều kiện nào của biến?
+**Gợi ý cho bài đầu.** Trước khi quy đồng, hãy xem các biểu thức dưới dấu căn và các mẫu số. Bạn cần ghi những điều kiện nào của biến ngay ở dòng đầu tiên?
 
 :::exercise
 **Bài 1.** ($2{,}0$ điểm) Cho biểu thức

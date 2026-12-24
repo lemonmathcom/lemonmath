@@ -11,9 +11,9 @@ minutes: 30
 - Revise the topics: square roots, inequalities, probability and statistics, motion problems, parabolas and lines, cyclic quadrilaterals and inequalities.
 :::
 
-This is the third mock paper. After two papers you have an error log and you know which groups of mistakes keep coming back. What matters now is not just doing more papers but **checking that your marks are improving** and that your way of working has become steadier.
+Before starting the third practice paper, open your error log from the first two papers. Did you make any mistakes twice? After this paper, **check whether your marks have improved** and see which mistakes you managed to avoid.
 
-I wrote this paper myself following the common structure of grade 10 entrance papers; it is not the paper of any particular province. Set a $120$-minute timer, do the whole paper and only then open the solutions to mark it.
+LemonMath based this practice paper on common grade 10 entrance exam formats across several provinces. Set a timer for $120$ minutes and finish the whole paper before opening the solutions to mark your work.
 
 ## Sitting the paper a third time: priorities and progress
 
@@ -95,13 +95,13 @@ So the mean is about $7.33$, the increase is about $23.1\%$ and $0.5$ marks are 
 - Track your scores over the papers in a table and compare them with the target to see how many marks are still missing.
 - Compare error logs between papers to see which mistakes have gone and which keep coming back.
 
-By the third paper, planning your time and order of work is becoming a habit. Keep that steady rhythm, along with enough sleep, and you will be well prepared for exam day.
+Compare your marks across the three papers and look at the time you spent on each type of question. Which order left you enough time to check your work? Keep up a steady revision routine and get enough sleep before the exam.
 
 ## Practice
 
 Below is **paper 3**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and tracking progress.
 
-**A question to start with.** Can you write the first radicand as the square of a difference?
+**A question to start with.** Look under the first square root. Which terms do you recognise from the expansion of the square of a difference? What is that difference?
 
 :::exercise
 **Question 1.** ($2.0$ marks) a) Simplify $A=\sqrt{7-4\sqrt3}+\sqrt{12}$. b) Solve the inequality $\dfrac{x-1}2\geq\dfrac{2x+1}3-1$. c) A box contains $12$ balls of the same size: $5$ green, $4$ red and $3$ yellow. One ball is chosen at random. Find the probability that the ball is not red.
