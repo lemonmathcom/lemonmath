@@ -1420,6 +1420,66 @@
    "grade": 0,
    "href": "",
    "title": "KIỂM TRA GIỮA HỌC KÌ I MÔN TOÁN 7 NĂM HỌC 2025 - 2026 TRƯỜNG TH&THCS QUANG HANH – UBND PHƯỜNG QUANG HANH - TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "5qjxva": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2025-2026 - Trường TH&THCS Quang Hanh"
+  },
+  "gpvguj": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra học kì II năm học 2025-2026 môn Toán lớp 7 – Trường THCS Quang Trung"
+  },
+  "hokb4s": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối học kì II năm học 2025-2026 môn Toán 6 – Trường TH&THCS Quang Hanh"
+  },
+  "li2dwd": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KHẢO SÁT CHẤT LƯỢNG HỌC KỲ I NĂM HỌC 2025 - 2026 Môn: Toán lớp 8 – TRƯỜNG THCS ẢI TRUNG, UBND XÃ HẢI HẬU"
+  },
+  "nprgx5": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HKI NĂM HỌC 2025 - 2026 MÔN TOÁN – Khối 12 – TRƯỜNG THPT NGUYỄN HUỆ BR-VT"
+  },
+  "tx3ump": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2025 – 2026 MÔN TOÁN HỌC 8 – TRƯỜNG TH&THCS SUỐI TIÊN"
+  },
+  "ubinia": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA KỲ II MÔN TOÁN 7 - Sách KNTT với CS – TRƯỜNG THCS"
+  },
+  "wexvkc": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KHẢO SÁT CHẤT LƯỢNG HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN – Lớp 8 – THCS HÒA HẬU"
+  },
+  "x7w3nm": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KÌ II MÔN TOÁN 7"
+  },
+  "yrqgmv": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI KỲ II – NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 11 – TRƯỜNG TRUNG HỌC PHỔ THÔNG NGUYỄN HIỀN – DUY XUYÊN"
+  },
+  "zxbv4i": {
+   "grade": 0,
+   "href": "",
+   "title": "UBND PHƯỜNG QUANG HANH TRƯỜNG TH&THCS QUANG HANH (Đề thi có 02 trang) ĐỀ KIỂM TRA GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 Thời gian làm bài: 90 phút (không kể thời gian phát đề)"
+  },
+  "32dbpx": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ 2 – BỘ SÁCH: KẾT NỐI TRI THỨC VỚI CUỘC SỐNG MÔN: TOÁN – LỚP 6"
   }
  },
  "questions": [
@@ -87233,6 +87293,590 @@
    "options": [],
    "answer": "$20^{99} < 10^{9999}$",
    "solution": "$20^{99}<100^{99}=10^{198}<10^{9999}$.",
+   "variant": false
+  },
+  {
+   "code": "5ok2qo",
+   "anchor": "5ok2qo-007-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Phương pháp thu thập dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bạn Lan đứng từ xa và ghi lại xem bạn nào đi sang đường sử dụng cầu vượt khi tan trường. Phương pháp Lan thu thập dữ liệu là:",
+   "options": [
+    "Quan sát",
+    "Phỏng vấn",
+    "Lập phiếu hỏi",
+    "Từ nguồn có sẵn"
+   ],
+   "answer": "A",
+   "solution": "Việc đứng từ xa và ghi lại hành động của các bạn mà không trực tiếp hỏi hay dùng phiếu là phương pháp quan sát.",
+   "variant": false
+  },
+  {
+   "code": "5qjxva",
+   "anchor": "5qjxva-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Nhận biết phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây không phải là phân thức đại số?",
+   "options": [
+    "$x^2+y^5$",
+    "$\\dfrac{5xy}{3z}$",
+    "$\\dfrac{\\sqrt{x}-2}{x+2}$",
+    "$\\dfrac{3x+2}{x-1}$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức đại số là biểu thức có dạng $\\dfrac{A}{B}$ với $A, B$ là các đa thức và $B \\neq 0$. Biểu thức $\\dfrac{\\sqrt{x}-2}{x+2}$ chứa căn thức nên không phải là phân thức đại số.",
+   "variant": false
+  },
+  {
+   "code": "5qjxva",
+   "anchor": "5qjxva-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Nhận biết hàm số bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hàm số sau, hàm số nào là hàm số bậc nhất?",
+   "options": [
+    "$y=3$",
+    "$y=2x^2+x-5$",
+    "$y=\\dfrac{1}{x}+2$",
+    "$y=\\dfrac{x}{3}+2$"
+   ],
+   "answer": "D",
+   "solution": "Hàm số bậc nhất có dạng $y=ax+b$ với $a \\neq 0$. Hàm số $y=\\dfrac{x}{3}+2$ có $a=\\dfrac{1}{3} \\neq 0$ nên là hàm số bậc nhất.",
+   "variant": false
+  },
+  {
+   "code": "5qjxva",
+   "anchor": "5qjxva-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tổng các góc tứ giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ giác ABCD có $\\hat{A}=45^\\circ; \\hat{B}=48^\\circ; \\hat{C}=93^\\circ$. Số đo góc $\\hat{D}=?$",
+   "options": [
+    "$170^\\circ$",
+    "$178^\\circ$",
+    "$174^\\circ$",
+    "$176^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Tổng các góc trong một tứ giác bằng $360^\\circ$. Ta có $\\hat{D} = 360^\\circ - (45^\\circ + 48^\\circ + 93^\\circ) = 360^\\circ - 186^\\circ = 174^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "72n7jv",
+   "anchor": "72n7jv-007-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $y = 2x + 1$. Khi $x = 4$, giá trị của y là bao nhiêu?",
+   "options": [],
+   "answer": "9",
+   "solution": "Thay $x = 4$ vào biểu thức $y = 2x + 1$, ta được $y = 2(4) + 1 = 8 + 1 = 9$.",
+   "variant": false
+  },
+  {
+   "code": "72n7jv",
+   "anchor": "72n7jv-007-19",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Thu gọn đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thu gọn đa thức: $2x(x + 3) + (x + 1)(x + 2)$",
+   "options": [],
+   "answer": "$3x^2 + 9x + 2$",
+   "solution": "$2x(x + 3) + (x + 1)(x + 2) = 2x^2 + 6x + x^2 + 2x + x + 2 = 3x^2 + 9x + 2$.",
+   "variant": false
+  },
+  {
+   "code": "gpvguj",
+   "anchor": "gpvguj-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đa thức $P(x) = -3x^7 + x^4 + 3x^5 - 2x^2 + 1$ là:",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "7"
+   ],
+   "answer": "D",
+   "solution": "Các số mũ của biến trong đa thức là $7, 4, 5, 2, 0$. Số mũ lớn nhất là $7$. Do đó bậc của đa thức là $7$.",
+   "variant": false
+  },
+  {
+   "code": "gpvguj",
+   "anchor": "gpvguj-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập nghiệm của phương trình $x^2-9=0$ là tập nào?",
+   "options": [
+    "$\\{-3;3\\}$",
+    "$\\{3\\}$",
+    "$\\{-3\\}$",
+    "$\\{-9;9\\}$"
+   ],
+   "answer": "A",
+   "solution": "$x^2-9=0\\Leftrightarrow (x-3)(x+3)=0\\Leftrightarrow x\\in\\{-3;3\\}$.",
+   "variant": false
+  },
+  {
+   "code": "hokb4s",
+   "anchor": "hokb4s-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Nhận biết phân số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nào sau đây là phân số thập phân?",
+   "options": [
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{7}{20}$",
+    "$\\dfrac{9}{100}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số thập phân là phân số có mẫu là lũy thừa của 10. Trong các đáp án, $\\dfrac{9}{100}$ có mẫu là $10^2 = 100$ nên là phân số thập phân.",
+   "variant": false
+  },
+  {
+   "code": "li2dwd",
+   "anchor": "li2dwd-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép chia $(5x^3y^2 - 10x^2y^3 + 25x^2y^2)$ cho $-5x^2y^2$ là",
+   "options": [
+    "$-x + 2y - 5$",
+    "$-x + 2y - 25$",
+    "$-x + 2y - 5xy$",
+    "$-x + 2xy - 5$"
+   ],
+   "answer": "A",
+   "solution": "$(5x^3y^2-10x^2y^3+25x^2y^2)=(-5x^2y^2)(-x+2y-5)$.",
+   "variant": false
+  },
+  {
+   "code": "nprgx5",
+   "anchor": "nprgx5-004-03",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g12/vector-coordinate-operations",
+   "skill": "Tích vô hướng vectơ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng $26$. Giá trị của $\\vec{BA} \\cdot \\vec{DB}$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "-676",
+   "solution": "$\\vec{BA}\\cdot\\vec{DB}=\\vec{BA}\\cdot(\\vec{AB}-\\vec{AD})=-26^2-0=-676$.",
+   "variant": false
+  },
+  {
+   "code": "tx3ump",
+   "anchor": "tx3ump-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Nhận biết đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây không là đơn thức?",
+   "options": [
+    "$2x$",
+    "$xy + y^3$",
+    "$-15$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc có dạng tích giữa các số và các biến.\nBiểu thức $xy + y^3$ là tổng của hai đơn thức nên không phải là đơn thức.\nVậy chọn B.",
+   "variant": false
+  },
+  {
+   "code": "ubinia",
+   "anchor": "ubinia-006-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Từ tỉ lệ thức $\\dfrac{x}{4} = \\dfrac{-12}{16}$. Hãy tính giá trị của x?",
+   "options": [
+    "3",
+    "-3",
+    "4",
+    "-4"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x = \\dfrac{-12 \\cdot 4}{16} = \\dfrac{-48}{16} = -3$.",
+   "variant": false
+  },
+  {
+   "code": "ubinia",
+   "anchor": "ubinia-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai đại lượng x và y liên hệ với nhau bởi công thức $y = 60x$. Khi x bằng 1,5 thì giá trị của y là",
+   "options": [
+    "90",
+    "40",
+    "$\\dfrac{1}{40}$",
+    "$\\dfrac{1}{60}$"
+   ],
+   "answer": "A",
+   "solution": "Thay $x = 1,5$ vào công thức $y = 60x$, ta được $y = 60 \\cdot 1,5 = 90$.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-002-02",
+   "type": "sa",
+   "title": "Bài 2.1",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải phương trình: $5x + 7 = 25 - 4x$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Ta có: $5x + 4x = 25 - 7 \\Leftrightarrow 9x = 18 \\Leftrightarrow x = 2$. Vậy phương trình có nghiệm $x = 2$.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn phương trình bậc nhất một ẩn trong các phương trình dưới đây.",
+   "options": [
+    "$x^2 - 2 = 0$",
+    "$\\dfrac{1}{2}x - 3 = 0$",
+    "$\\dfrac{5}{x} + 1 = 0$",
+    "$0x + 3 = 0$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \\neq 0$. Phương trình $\\dfrac{1}{2}x - 3 = 0$ thỏa mãn điều kiện này.",
+   "variant": false
+  },
+  {
+   "code": "x7w3nm",
+   "anchor": "x7w3nm-004-04",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tính giá trị đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đa thức $A(x) = x^4 + 7x^2 - 3x - 4$. Tính $A(2)$.",
+   "options": [],
+   "answer": "34",
+   "solution": "Thay $x = 2$ vào đa thức $A(x)$, ta có:\n$A(2) = 2^4 + 7 \\cdot 2^2 - 3 \\cdot 2 - 4$\n$A(2) = 16 + 7 \\cdot 4 - 6 - 4$\n$A(2) = 16 + 28 - 6 - 4 = 34$.\nVậy $A(2) = 34$.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-02",
+   "type": "mc",
+   "title": "Đề 1 - Câu 2",
+   "lesson": "g6/line-segments",
+   "skill": "Độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho điểm B nằm giữa hai điểm A và C biết AB = 5 cm; BC = 3 cm. Khi đó, độ dài đoạn thẳng AC bằng:",
+   "options": [
+    "2 cm",
+    "8 cm",
+    "4 cm",
+    "15 cm"
+   ],
+   "answer": "B",
+   "solution": "Vì điểm B nằm giữa hai điểm A và C nên ta có: $AC = AB + BC = 5 + 3 = 8$ (cm). Vậy độ dài đoạn thẳng AC bằng 8 cm.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-03",
+   "type": "mc",
+   "title": "Đề 1 - Câu 3",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Phân loại góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc có số đo $105^\\circ$ là:",
+   "options": [
+    "Góc vuông",
+    "Góc nhọn",
+    "Góc tù",
+    "Góc bẹt"
+   ],
+   "answer": "C",
+   "solution": "Góc có số đo lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$ là góc tù. Vì $90^\\circ < 105^\\circ < 180^\\circ$ nên góc có số đo $105^\\circ$ là góc tù.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-09",
+   "type": "mc",
+   "title": "Đề 1 - Câu 9",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu tung một đồng xu 24 lần liên tiếp, có 9 lần xuất hiện mặt S thì xác suất thực nghiệm xuất hiện mặt N bằng:",
+   "options": [
+    "5/8",
+    "5/3",
+    "3/8",
+    "3/5"
+   ],
+   "answer": "A",
+   "solution": "Số lần xuất hiện mặt N là: $24 - 9 = 15$ (lần). Xác suất thực nghiệm xuất hiện mặt N là: $\\dfrac{15}{24} = \\dfrac{5}{8}$.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-14",
+   "type": "mc",
+   "title": "Đề 2 - Câu 2",
+   "lesson": "g6/line-segments",
+   "skill": "Độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho điểm B nằm giữa hai điểm A và C biết AC = 11 cm; BC = 3 cm. Khi đó, độ dài đoạn thẳng AB bằng:",
+   "options": [
+    "2 cm",
+    "8 cm",
+    "4 cm",
+    "15 cm"
+   ],
+   "answer": "B",
+   "solution": "Vì B nằm giữa A và C nên $AB + BC = AC$. Suy ra $AB = AC - BC = 11 - 3 = 8$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "yrqgmv",
+   "anchor": "yrqgmv-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g11/logarithms",
+   "skill": "Tính chất lôgarit",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $a$ là số thực dương tùy ý, $\\log_3 (3a)$ bằng",
+   "options": [
+    "$a$",
+    "$1+a$",
+    "$1+\\log_3 a$",
+    "$1-\\log_3 a$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\log_3 (3a) = \\log_3 3 + \\log_3 a = 1 + \\log_3 a$.",
+   "variant": false
+  },
+  {
+   "code": "yrqgmv",
+   "anchor": "yrqgmv-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Phương trình lôgarit",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình $\\log_3 x = 2$ là",
+   "options": [
+    "$x=8$",
+    "$x=\\dfrac{3}{2}$",
+    "$x=6$",
+    "$x=9$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $\\log_3 x = 2 \\Leftrightarrow x = 3^2 = 9$.",
+   "variant": false
+  },
+  {
+   "code": "z2ofju",
+   "anchor": "z2ofju-004-03",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Nhận biết đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào không phải là đơn thức trong các biểu thức sau?",
+   "options": [
+    "$4x-2y$",
+    "$3x^2y$",
+    "$6$",
+    "$\\dfrac{1}{2}xyz$"
+   ],
+   "answer": "A",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Biểu thức $4x-2y$ là tổng của hai đơn thức nên không phải là đơn thức.",
+   "variant": false
+  },
+  {
+   "code": "z2ofju",
+   "anchor": "z2ofju-004-07",
+   "type": "mc",
+   "title": "Câu 24",
+   "lesson": "g8/rhombuses-and-squares",
+   "skill": "Hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình vuông $ABCD$ có $O$ là giao điểm của hai đường chéo. Biết $AC=30\\text{cm}$, khi đó độ dài $OB$ là",
+   "options": [
+    "$OB=30\\text{cm}$",
+    "$OB=10\\text{cm}$",
+    "$OB=20\\text{cm}$",
+    "$OB=15\\text{cm}$"
+   ],
+   "answer": "D",
+   "solution": "Trong hình vuông, hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường. Do đó $OB = \\dfrac{1}{2}BD = \\dfrac{1}{2}AC = \\dfrac{1}{2} \\cdot 30 = 15\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "zxbv4i",
+   "anchor": "zxbv4i-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Thu thập dữ liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một số con vật sống trên cạn: cá voi, chó, mèo, ngựa. Trong các dữ liệu trên, dữ liệu chưa hợp lí là:",
+   "options": [
+    "Mèo",
+    "Cá voi",
+    "Ngựa",
+    "Chó"
+   ],
+   "answer": "B",
+   "solution": "Cá voi là động vật sống dưới nước, không phải sống trên cạn nên dữ liệu này chưa hợp lí.",
+   "variant": false
+  },
+  {
+   "code": "zxbv4i",
+   "anchor": "zxbv4i-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/experimental-theoretical-probability",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu tung một đồng xu 13 lần liên tiếp; có 9 lần xuất hiện mặt N thì xác suất thực nghiệm xuất hiện mặt S bằng bao nhiêu?",
+   "options": [
+    "4/13",
+    "13/9",
+    "9/13",
+    "13/4"
+   ],
+   "answer": "A",
+   "solution": "Số lần xuất hiện mặt S là: $13 - 9 = 4$ (lần). Xác suất thực nghiệm xuất hiện mặt S là: $\\dfrac{4}{13}$.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào sau đây cho ta phân số?",
+   "options": [
+    "$\\dfrac{-12}{17}$",
+    "$\\dfrac{5}{0}$",
+    "$\\dfrac{11{,}2}{1{,}7}$",
+    "$\\dfrac{2{,}5}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}$ và $b \\neq 0$. Do đó cách viết $\\dfrac{-12}{17}$ cho ta phân số.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Phân thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cách viết nào sau đây không cho một phân thức đại số?",
+   "options": [
+    "$2$",
+    "$\\dfrac{3x+y}{x}$",
+    "$\\dfrac{3}{x-3}$",
+    "$\\dfrac{x+y}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số là biểu thức có dạng $\\dfrac{A}{B}$ với $A, B$ là các đa thức và $B \\neq 0$. Biểu thức $\\dfrac{x+y}{0}$ có mẫu bằng 0 nên không phải là phân thức đại số.",
    "variant": false
   }
  ]
