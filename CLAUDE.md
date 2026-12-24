@@ -295,6 +295,10 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - data/question-bank-de-truong-2026.json: 98 câu từ 6 đề (mã dt26aa … dt26af: Thuận Thành số 2, Nguyễn Thiện Thuật, chuyên KHTN, Tân Bình, Thọ Lộc, Gang Thép), đọc bằng `outlineQuestions`; hình ở assets/img/ngan-hang/dt26*. Mỗi câu đã giải lại, đối chiếu đáp án của trường.
 - Soạn 109 câu, bỏ 11 câu trùng với câu đang đăng. Vài câu chỉnh lời đề cho chặt (thêm đơn vị, giả thiết), hai biểu đồ đổi thành bảng hoặc lời. Cách dịch như mục trên.
 
+## Câu tách từ đề tuyển sinh vào lớp 10 năm học 2026-2027 (24/12/2026)
+- data/question-bank-tuyen-sinh-2026.json: 73 câu từ 5 đề của các Sở GD&ĐT (ts26aa Ninh Bình, ts26ab Cần Thơ, ts26ac Đà Nẵng, ts26ad Gia Lai, ts26ae Hà Tĩnh), đọc bằng `outlineQuestions`; hình ở assets/img/ngan-hang/ts26a*. Mỗi câu đã giải lại, tính lại bằng máy và đối chiếu lời giải tham khảo.
+- Không lấy: câu vẽ đồ thị hoặc chọn đồ thị, câu lớp 8 (Ninh Bình câu 2, Hà Tĩnh câu 3, Gia Lai bài 1.2), câu trùng dạng (Ninh Bình câu 5, Hà Tĩnh câu 4), biểu đồ 12 địa phương của Đà Nẵng, câu đúng sai 1 của Cần Thơ (đáp án tham khảo không khớp số liệu biểu đồ).
+
 ## Ảnh xem trước khi gửi link trang đề (23/12/2026, chủ dự án: "mình muốn trang được biết đến và sử dụng nhiều hơn")
 - Các trang đề dựng riêng ở /vi/on-hk1/ (Hà Nội, TP.HCM, đề luyện) không qua `shell()` nên trước đây không có og:image: link gửi vào nhóm Zalo, Facebook không hiện ảnh. Nay `shareTagsForLatePages` trong tools/build.js thêm ảnh và thẻ còn thiếu (tools/share/cards.js); mỗi trang một ảnh riêng ở assets/share/.
 - Thêm trang đề mới (tỉnh khác, học kì 2): thêm một dòng trong CARDS, chạy `python3 tools/share/make_cards.py`, rồi `node --test tools/test/share-cards.test.js`. Nhớ thêm trang vào sitemap (urls.push trong main() của build.js): 30 đề luyện mẫu Hà Nội từng bị sót.

@@ -1,0 +1,1368 @@
+{
+ "about": "Câu tách từ đề tuyển sinh vào lớp 10 năm học 2026-2027 của các Sở GD&ĐT; đã giải lại từng câu.",
+ "documents": {
+  "ts26aa": {
+   "grade": 0,
+   "title": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Ninh Bình",
+   "source": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Ninh Bình",
+   "href": ""
+  },
+  "ts26ab": {
+   "grade": 0,
+   "title": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Cần Thơ",
+   "source": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Cần Thơ",
+   "href": ""
+  },
+  "ts26ac": {
+   "grade": 0,
+   "title": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Đà Nẵng",
+   "source": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Đà Nẵng",
+   "href": ""
+  },
+  "ts26ad": {
+   "grade": 0,
+   "title": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Gia Lai",
+   "source": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Gia Lai",
+   "href": ""
+  },
+  "ts26ae": {
+   "grade": 0,
+   "title": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Hà Tĩnh",
+   "source": "Đề tuyển sinh vào lớp 10 môn Toán năm học 2026-2027, Sở GD&ĐT Hà Tĩnh",
+   "href": ""
+  }
+ },
+ "questions": [
+  {
+   "code": "ts26aa",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Giải phương trình bậc hai",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Các nghiệm của phương trình $x^2-5x+6=0$ là",
+   "options": [
+    "$x=2$ và $x=3$",
+    "$x=2$ và $x=-3$",
+    "$x=-1$ và $x=6$",
+    "$x=1$ và $x=-6$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x^2-5x+6=(x-2)(x-3)$.\n\nPhương trình trở thành $(x-2)(x-3)=0$, suy ra $x=2$ hoặc $x=3$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Đọc bảng tần số ghép nhóm",
+   "lesson": "g9/grouped-frequency-tables",
+   "skill": "Đọc bảng tần số ghép nhóm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bảng tần số ghép nhóm sau cho biết thời lượng sử dụng điện thoại trong một ngày của một nhóm người.\n\n<table><tr><th>Thời lượng (giờ)</th><td>$[0;1)$</td><td>$[1;2)$</td><td>$[2;3)$</td><td>$[3;4)$</td></tr><tr><th>Tần số</th><td>$25$</td><td>$30$</td><td>$29$</td><td>$16$</td></tr></table>\n\nSố người sử dụng điện thoại trong một ngày có thời lượng từ $2$ giờ đến dưới $3$ giờ là",
+   "options": [
+    "$16$",
+    "$30$",
+    "$25$",
+    "$29$"
+   ],
+   "answer": "D",
+   "solution": "Thời lượng từ $2$ giờ đến dưới $3$ giờ ứng với nhóm $[2;3)$. Tần số của nhóm này là $29$.\n\nVậy có $29$ người.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Tìm số phần tử của không gian mẫu",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Tìm số phần tử của không gian mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xét phép thử \"Gieo một xúc xắc cân đối, đồng chất một lần\". Không gian mẫu của phép thử đó có số phần tử là",
+   "options": [
+    "$3$",
+    "$2$",
+    "$6$",
+    "$1$"
+   ],
+   "answer": "C",
+   "solution": "Không gian mẫu của phép thử là $\\Omega=\\{1;2;3;4;5;6\\}$.\n\nVậy không gian mẫu có $6$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm của bất phương trình bậc nhất một ẩn",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Kiểm tra nghiệm của bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào dưới đây là một nghiệm của bất phương trình $2x-3\\ge 0$?",
+   "options": [
+    "$-2$",
+    "$0$",
+    "$1$",
+    "$2$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $2x-3\\ge 0$, suy ra $x\\ge\\dfrac{3}{2}$.\n\nTrong các số đã cho, chỉ có số $2$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Nhận biết tỉ số lượng giác của góc nhọn",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Nhận biết tỉ số lượng giác của góc nhọn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$. Tỉ số lượng giác $\\tan C$ bằng",
+   "options": [
+    "$\\dfrac{AC}{BC}$",
+    "$\\dfrac{AB}{AC}$",
+    "$\\dfrac{AB}{BC}$",
+    "$\\dfrac{AC}{AB}$"
+   ],
+   "answer": "B",
+   "solution": "Trong tam giác $ABC$ vuông tại $A$, góc $C$ có cạnh đối là $AB$ và cạnh kề là $AC$.\n\nVậy $\\tan C=\\dfrac{AB}{AC}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Nhận biết đa giác đều",
+   "lesson": "g9/regular-polygons",
+   "skill": "Nhận biết đa giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hình đa giác đều dưới đây, hình nào là ngũ giác đều?\n\n<img src=\"/assets/img/ngan-hang/ts26aa-h01.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"412\">",
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "answer": "C",
+   "solution": "Ngũ giác đều là đa giác đều có $5$ cạnh.\n\nHình 3 có $5$ cạnh nên Hình 3 là ngũ giác đều.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai1a",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức chứa căn bậc hai",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Tính giá trị biểu thức chứa căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính giá trị của biểu thức $A=\\sqrt{(\\sqrt{5}+1)^2}-\\sqrt{5}(\\sqrt{5}+1)$.",
+   "options": [],
+   "answer": "$A=-4$",
+   "solution": "Vì $\\sqrt{5}+1>0$ nên $\\sqrt{(\\sqrt{5}+1)^2}=\\sqrt{5}+1$.\n\nDo đó $A=\\sqrt{5}+1-(5+\\sqrt{5})=-4$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai1b",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn",
+   "lesson": "g9/review-radical-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức $B=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}+\\dfrac{2\\sqrt{x}}{\\sqrt{x}+2}-\\dfrac{3x}{x-4}$ với $x\\ge 0$, $x\\ne 4$.",
+   "options": [],
+   "answer": "$B=-\\dfrac{1}{\\sqrt{x}+2}$",
+   "solution": "Ta có $x-4=(\\sqrt{x}-2)(\\sqrt{x}+2)$ nên $B=\\dfrac{(\\sqrt{x}+1)(\\sqrt{x}+2)+2\\sqrt{x}(\\sqrt{x}-2)-3x}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$.\n\nTử thức bằng $x+3\\sqrt{x}+2+2x-4\\sqrt{x}-3x=2-\\sqrt{x}$.\n\nVậy $B=\\dfrac{-(\\sqrt{x}-2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}=-\\dfrac{1}{\\sqrt{x}+2}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai2",
+   "type": "tl",
+   "title": "Tính xác suất từ mẫu số liệu",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất từ mẫu số liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thống kê điểm kiểm tra môn Toán của một nhóm gồm $20$ học sinh được kết quả như sau.\n\n<table><tr><td>$7$</td><td>$9$</td><td>$8$</td><td>$10$</td><td>$7$</td><td>$7$</td><td>$10$</td><td>$8$</td><td>$9$</td><td>$7$</td></tr><tr><td>$8$</td><td>$6$</td><td>$7$</td><td>$9$</td><td>$6$</td><td>$8$</td><td>$9$</td><td>$5$</td><td>$8$</td><td>$9$</td></tr></table>\n\na) Có bao nhiêu học sinh được $8$ điểm?\n\nb) Chọn ngẫu nhiên một học sinh trong nhóm. Tính xác suất của biến cố $A$: \"Học sinh được chọn đạt từ $8$ điểm trở lên\".",
+   "options": [],
+   "answer": "a) $5$ học sinh; b) $\\dfrac{3}{5}$",
+   "solution": "a) Điểm $8$ xuất hiện $5$ lần nên có $5$ học sinh được $8$ điểm.\n\nb) Có $5$ học sinh được $8$ điểm, $5$ học sinh được $9$ điểm và $2$ học sinh được $10$ điểm nên có $5+5+2=12$ kết quả thuận lợi cho biến cố $A$.\n\nCác kết quả là đồng khả năng nên $P(A)=\\dfrac{12}{20}=\\dfrac{3}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai3a",
+   "type": "tl",
+   "title": "Tìm điểm thuộc parabol khi biết tung độ",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Tìm điểm thuộc parabol khi biết tung độ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tọa độ tất cả các điểm thuộc đồ thị hàm số $y=x^2$ có tung độ bằng $4$.",
+   "options": [],
+   "answer": "$(2;4)$ và $(-2;4)$",
+   "solution": "Thay $y=4$ vào $y=x^2$ ta được $x^2=4$, suy ra $x=2$ hoặc $x=-2$.\n\nVậy các điểm cần tìm là $(2;4)$ và $(-2;4)$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai3b",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức của hai nghiệm",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Tính giá trị biểu thức của hai nghiệm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho phương trình $x^2-x-1=0$ có hai nghiệm $x_1$, $x_2$. Không giải phương trình, tính giá trị của biểu thức $C=x_1^2-x_1x_2^2+2026$.",
+   "options": [],
+   "answer": "$C=2028$",
+   "solution": "Theo định lí Viète, $x_1x_2=-1$.\n\nVì $x_1$, $x_2$ là nghiệm của phương trình nên $x_1^2=x_1+1$ và $x_2^2=x_2+1$.\n\nDo đó $C=x_1+1-x_1(x_2+1)+2026=1-x_1x_2+2026=1+1+2026=2028$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai4",
+   "type": "tl",
+   "title": "Giải bài toán mua bán bằng hệ phương trình",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán mua bán bằng hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hãng hàng không khai thác tuyến bay từ Hà Nội đến Phú Quốc. Hãng bán hai loại vé: hạng thương gia giá $5$ triệu đồng một vé và hạng phổ thông giá $2$ triệu đồng một vé. Trong một chuyến bay, hãng bán được $130$ vé và tổng số tiền thu được từ bán vé là $320$ triệu đồng. Hỏi số vé mỗi loại đã bán được trong chuyến bay đó là bao nhiêu?",
+   "options": [],
+   "answer": "$20$ vé hạng thương gia và $110$ vé hạng phổ thông",
+   "solution": "Gọi $x$, $y$ lần lượt là số vé hạng thương gia và số vé hạng phổ thông đã bán, $x,y\\in\\mathbb{N}$.\n\nTheo đề bài, ta có hệ phương trình $\\begin{cases}x+y=130\\\\5x+2y=320\\end{cases}$.\n\nTừ phương trình thứ nhất suy ra $y=130-x$. Thay vào phương trình thứ hai ta được $5x+2(130-x)=320$, suy ra $3x=60$, do đó $x=20$, $y=110$ (thỏa mãn điều kiện).\n\nVậy hãng đã bán được $20$ vé hạng thương gia và $110$ vé hạng phổ thông.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai5",
+   "type": "tl",
+   "title": "Chứng minh tứ giác nội tiếp và tính độ dài theo bán kính",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh tứ giác nội tiếp và tính độ dài theo bán kính",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho đường tròn $(O;R)$ có hai đường kính $AB$, $CD$ vuông góc với nhau. Lấy điểm $M$ trên cung nhỏ $BC$ ($M$ khác $B$ và $C$). Đường thẳng $AM$ cắt đường thẳng $CD$ tại $K$.\n\n<img src=\"/assets/img/ngan-hang/ts26aa-h03.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">\n\na) Chứng minh tứ giác $OKMB$ nội tiếp và $\\widehat{MBK}=2\\widehat{MAC}$.\n\nb) Tiếp tuyến của $(O;R)$ tại $D$ cắt đường thẳng $MB$ tại $N$. Biết diện tích tam giác $CNK$ bằng $\\dfrac{4R^2}{9}$. Tính giá trị của biểu thức $T=MA^2+3MB\\cdot MN$ theo $R$.",
+   "options": [],
+   "answer": "b) $T=\\dfrac{34R^2}{5}$",
+   "solution": "a) Vì $AB\\perp CD$ nên tam giác $OKB$ vuông tại $O$, do đó $O$ thuộc đường tròn đường kính $KB$.\n\nGóc $AMB$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{KMB}=90^\\circ$, do đó $M$ thuộc đường tròn đường kính $KB$.\n\nVậy tứ giác $OKMB$ nội tiếp đường tròn đường kính $KB$.\n\nHai góc nội tiếp $MBK$ và $MOK$ cùng chắn một cung nên $\\widehat{MBK}=\\widehat{MOK}=\\widehat{MOC}$.\n\nGóc nội tiếp $MAC$ và góc ở tâm $MOC$ cùng chắn cung nhỏ $MC$ nên $\\widehat{MOC}=2\\widehat{MAC}$. Vậy $\\widehat{MBK}=2\\widehat{MAC}$.\n\nb) Kẻ $NH\\perp AB$ tại $H$. Tứ giác $ODNH$ có ba góc vuông nên là hình chữ nhật, suy ra $NH=OD=R$ và $DN=OH$.\n\nHai tam giác vuông $BHN$ và $KOA$ có $NH=AO=R$ và $\\widehat{BNH}=90^\\circ-\\widehat{NBH}=90^\\circ-\\widehat{ABM}=\\widehat{OAK}$ nên bằng nhau, suy ra $BH=OK$ và $BN=AK$.\n\nDo đó $DN=OB+BH=R+OK$. Khoảng cách từ $N$ đến đường thẳng $CD$ bằng $DN$ nên $S_{CNK}=\\dfrac{1}{2}CK\\cdot DN=\\dfrac{1}{2}(R-OK)(R+OK)=\\dfrac{R^2-OK^2}{2}$.\n\nTừ $\\dfrac{R^2-OK^2}{2}=\\dfrac{4R^2}{9}$ suy ra $OK^2=\\dfrac{R^2}{9}$, tức là $OK=\\dfrac{R}{3}$.\n\nTheo định lí Pythagore, $AK=\\sqrt{R^2+\\dfrac{R^2}{9}}=\\dfrac{R\\sqrt{10}}{3}$.\n\nHai tam giác vuông $AOK$ và $AMB$ có chung góc nhọn tại $A$ nên đồng dạng, suy ra $\\dfrac{AO}{AM}=\\dfrac{OK}{MB}=\\dfrac{AK}{AB}=\\dfrac{\\sqrt{10}}{6}$.\n\nDo đó $MA=\\dfrac{6R}{\\sqrt{10}}$, $MB=\\dfrac{2R}{\\sqrt{10}}$ và $MN=MB+BN=\\dfrac{2R}{\\sqrt{10}}+\\dfrac{R\\sqrt{10}}{3}=\\dfrac{16R}{3\\sqrt{10}}$.\n\nVậy $T=\\dfrac{36R^2}{10}+3\\cdot\\dfrac{2R}{\\sqrt{10}}\\cdot\\dfrac{16R}{3\\sqrt{10}}=\\dfrac{18R^2}{5}+\\dfrac{16R^2}{5}=\\dfrac{34R^2}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai6a",
+   "type": "tl",
+   "title": "Tính diện tích mặt cầu",
+   "lesson": "g9/spheres",
+   "skill": "Tính diện tích mặt cầu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Quả bóng đá theo tiêu chuẩn FIFA có dạng hình cầu với bán kính bằng $11$ cm. Tính diện tích bề mặt của quả bóng đó (lấy $\\pi\\approx 3{,}14$).",
+   "options": [],
+   "answer": "$1519{,}76$ cm²",
+   "solution": "Diện tích bề mặt của quả bóng là $S=4\\pi R^2\\approx 4\\cdot 3{,}14\\cdot 11^2=1519{,}76$ (cm²).",
+   "variant": false
+  },
+  {
+   "code": "ts26aa",
+   "anchor": "bai6b",
+   "type": "tl",
+   "title": "Tìm chi phí nhỏ nhất với các hình quạt tròn",
+   "lesson": "g9/arc-length-sector-area",
+   "skill": "Tìm chi phí nhỏ nhất với các hình quạt tròn",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Mảnh đất của bác An có dạng hình vuông $ABCD$ cạnh bằng $8$ m. Trên mảnh đất đó, bác An làm hồ nước là hình quạt tròn $MAK$ có tâm $A$, bán kính $AM$; khu trồng hoa là các hình quạt tròn $PBN$, $RCQ$, $HDS$ lần lượt có tâm là $B$, $C$, $D$ và có cùng bán kính, trong đó $MN=2$ m (như hình vẽ). Biết rằng mỗi mét vuông làm hồ nước chi phí hết $300$ nghìn đồng và mỗi mét vuông trồng hoa chi phí hết $200$ nghìn đồng.\n\n<img src=\"/assets/img/ngan-hang/ts26aa-h02.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"300\">\n\nTính tổng chi phí nhỏ nhất để bác An làm hồ nước và khu trồng hoa (đơn vị: nghìn đồng, lấy $\\pi\\approx 3{,}14$).",
+   "options": [],
+   "answer": "Khoảng $5652$ nghìn đồng",
+   "solution": "Gọi $x$ (m) là bán kính của hồ nước, $0<x<6$. Bán kính của mỗi khu trồng hoa là $8-2-x=6-x$ (m).\n\nMỗi hình quạt tròn ứng với góc ở tâm $90^\\circ$ nên diện tích hồ nước là $\\dfrac{\\pi x^2}{4}$ (m²), tổng diện tích trồng hoa là $\\dfrac{3\\pi(6-x)^2}{4}$ (m²).\n\nTổng chi phí là $T=300\\cdot\\dfrac{\\pi x^2}{4}+200\\cdot\\dfrac{3\\pi(6-x)^2}{4}=75\\pi\\left[x^2+2(6-x)^2\\right]$ (nghìn đồng).\n\nTa có $x^2+2(6-x)^2=3x^2-24x+72=3(x-4)^2+24\\ge 24$.\n\nDo đó $T\\ge 75\\pi\\cdot 24=1800\\pi\\approx 5652$. Dấu bằng xảy ra khi $x=4$ (thỏa mãn điều kiện).\n\nVậy tổng chi phí nhỏ nhất khoảng $5652$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Nhận biết phương trình bậc nhất hai ẩn",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận biết phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào dưới đây là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$3x^2-2y=2$",
+    "$2x+y=1$",
+    "$2xy+3y=-11$",
+    "$5x-2\\sqrt{y}=4$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình $2x+y=1$ có dạng $ax+by=c$ với $a=2$, $b=1$, $c=1$ nên là phương trình bậc nhất hai ẩn.\n\nCác phương trình còn lại chứa $x^2$, $xy$ hoặc $\\sqrt{y}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Giải phương trình bậc hai",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của phương trình $x^2-9x+8=0$ là",
+   "options": [
+    "$x=1$ và $x=8$",
+    "$x=-1$ và $x=-8$",
+    "$x=-1$ và $x=8$",
+    "$x=1$ và $x=-8$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình có $a+b+c=1-9+8=0$ nên có hai nghiệm $x=1$ và $x=8$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Áp dụng tính chất của bất đẳng thức",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Áp dụng tính chất của bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $a>b$. Khẳng định nào dưới đây đúng?",
+   "options": [
+    "$5-4a>5-4b$",
+    "$3a-4<3b-4$",
+    "$2a+1>2b+1$",
+    "$a-4<b-4$"
+   ],
+   "answer": "C",
+   "solution": "Nhân hai vế của $a>b$ với số dương $2$ ta được $2a>2b$. Cộng hai vế với $1$ ta được $2a+1>2b+1$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Tính độ dài cung tròn",
+   "lesson": "g9/arc-length-sector-area",
+   "skill": "Tính độ dài cung tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong một đường tròn bán kính $12$ cm, độ dài của cung có số đo $60^\\circ$ là",
+   "options": [
+    "$48\\pi$ cm",
+    "$36\\pi$ cm",
+    "$4\\pi$ cm",
+    "$2\\pi$ cm"
+   ],
+   "answer": "C",
+   "solution": "Độ dài cung là $l=\\dfrac{60}{180}\\cdot\\pi\\cdot 12=4\\pi$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Tính góc của tứ giác nội tiếp",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tính góc của tứ giác nội tiếp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tứ giác $ABCD$ nội tiếp đường tròn và $\\widehat{ABC}=45^\\circ$ (như hình vẽ). Số đo của $\\widehat{ADC}$ bằng\n\n<img src=\"/assets/img/ngan-hang/ts26ab-h05.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"200\">",
+   "options": [
+    "$120^\\circ$",
+    "$135^\\circ$",
+    "$45^\\circ$",
+    "$90^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Tổng hai góc đối của tứ giác nội tiếp bằng $180^\\circ$ nên $\\widehat{ADC}=180^\\circ-45^\\circ=135^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Tính xác suất khi gieo xúc xắc",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất khi gieo xúc xắc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Gieo một con xúc xắc cân đối và đồng chất một lần. Xác suất của biến cố \"Số chấm xuất hiện trên con xúc xắc không lớn hơn $4$\" là",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Không gian mẫu có $6$ kết quả đồng khả năng. Có $4$ kết quả thuận lợi là $1$, $2$, $3$, $4$.\n\nVậy xác suất cần tìm là $\\dfrac{4}{6}=\\dfrac{2}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Tính giá trị biểu thức chứa căn bậc hai",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Tính giá trị biểu thức chứa căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của biểu thức $\\dfrac{\\sqrt{125}-2\\sqrt{5}}{\\sqrt{45}}$ bằng",
+   "options": [
+    "$1$",
+    "$-\\dfrac{7}{3}$",
+    "$-1$",
+    "$\\dfrac{7}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{\\sqrt{125}-2\\sqrt{5}}{\\sqrt{45}}=\\dfrac{5\\sqrt{5}-2\\sqrt{5}}{3\\sqrt{5}}=1$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Tìm điều kiện xác định của căn thức bậc hai",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Tìm điều kiện xác định của căn thức bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện của $x$ để biểu thức $\\sqrt{x-4}$ có nghĩa là",
+   "options": [
+    "$x\\le 4$",
+    "$x\\ge -4$",
+    "$x\\le -4$",
+    "$x\\ge 4$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức $\\sqrt{x-4}$ có nghĩa khi $x-4\\ge 0$, tức là $x\\ge 4$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Tìm hệ số a của hàm số y = ax² khi biết một điểm",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Tìm hệ số a của hàm số y = ax² khi biết một điểm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $y=ax^2$ có đồ thị đi qua điểm $A(1;2)$. Giá trị của $a$ bằng",
+   "options": [
+    "$1$",
+    "$-1$",
+    "$2$",
+    "$-2$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x=1$, $y=2$ vào $y=ax^2$ ta được $2=a\\cdot 1^2$, suy ra $a=2$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Tính giá trị biểu thức khi biết một nghiệm",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Tính giá trị biểu thức khi biết một nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho phương trình $x^2+3bx+2c=0$. Biết rằng $x=2$ là một nghiệm của phương trình đã cho, giá trị của biểu thức $3b+c$ bằng",
+   "options": [
+    "$-2$",
+    "$-4$",
+    "$2$",
+    "$4$"
+   ],
+   "answer": "A",
+   "solution": "Thay $x=2$ vào phương trình ta được $4+6b+2c=0$.\n\nSuy ra $2(3b+c)=-4$, do đó $3b+c=-2$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Giải phương trình tích",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình tích",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của phương trình $(2x-4)(x+3)=0$ là",
+   "options": [
+    "$x=2$ và $x=3$",
+    "$x=-2$ và $x=-3$",
+    "$x=2$ và $x=-3$",
+    "$x=-2$ và $x=3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $(2x-4)(x+3)=0$ khi $2x-4=0$ hoặc $x+3=0$.\n\nVậy phương trình có hai nghiệm $x=2$ và $x=-3$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc13",
+   "type": "mc",
+   "title": "Tính giá trị biểu thức của hai nghiệm",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Tính giá trị biểu thức của hai nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $x_1$, $x_2$ là hai nghiệm của phương trình $x^2+4x-1=0$. Giá trị của biểu thức $x_1+x_2+x_1x_2$ bằng",
+   "options": [
+    "$5$",
+    "$3$",
+    "$-3$",
+    "$-5$"
+   ],
+   "answer": "D",
+   "solution": "Theo định lí Viète, $x_1+x_2=-4$ và $x_1x_2=-1$.\n\nVậy $x_1+x_2+x_1x_2=-4+(-1)=-5$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc14",
+   "type": "mc",
+   "title": "Giải bất phương trình bậc nhất một ẩn",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của bất phương trình $3x-6<0$ là",
+   "options": [
+    "$x<-2$",
+    "$x<2$",
+    "$x>2$",
+    "$x>-2$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $3x-6<0$, suy ra $3x<6$, do đó $x<2$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc15",
+   "type": "mc",
+   "title": "Tính thể tích hình cầu",
+   "lesson": "g9/spheres",
+   "skill": "Tính thể tích hình cầu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thể tích của hình cầu có bán kính $9$ cm là",
+   "options": [
+    "$81\\pi$ cm³",
+    "$972\\pi$ cm³",
+    "$108\\pi$ cm³",
+    "$2916\\pi$ cm³"
+   ],
+   "answer": "B",
+   "solution": "Thể tích của hình cầu là $V=\\dfrac{4}{3}\\pi R^3=\\dfrac{4}{3}\\pi\\cdot 9^3=972\\pi$ (cm³).",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc16",
+   "type": "mc",
+   "title": "Tính tỉ số lượng giác khi biết hai cạnh của tam giác vuông",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tính tỉ số lượng giác khi biết hai cạnh của tam giác vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB=6$ cm và $BC=10$ cm. Giá trị của $\\sin B$ bằng",
+   "options": [
+    "$\\dfrac{4}{5}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{4}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Theo định lí Pythagore, $AC=\\sqrt{10^2-6^2}=8$ (cm).\n\nVậy $\\sin B=\\dfrac{AC}{BC}=\\dfrac{8}{10}=\\dfrac{4}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc17",
+   "type": "mc",
+   "title": "Tính độ dài đoạn tiếp tuyến",
+   "lesson": "g9/line-circle-positions",
+   "skill": "Tính độ dài đoạn tiếp tuyến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đường tròn tâm $O$, bán kính $8$ cm và điểm $M$ nằm ngoài đường tròn $(O)$ sao cho $MO=17$ cm. Vẽ tiếp tuyến $MA$ của đường tròn $(O)$ với $A$ là tiếp điểm (như hình vẽ). Độ dài của đoạn thẳng $MA$ bằng\n\n<img src=\"/assets/img/ngan-hang/ts26ab-h06.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"240\">",
+   "options": [
+    "$9$ cm",
+    "$17$ cm",
+    "$225$ cm",
+    "$15$ cm"
+   ],
+   "answer": "D",
+   "solution": "Vì $MA$ là tiếp tuyến tại $A$ nên $MA\\perp OA$.\n\nTheo định lí Pythagore, $MA=\\sqrt{MO^2-OA^2}=\\sqrt{17^2-8^2}=\\sqrt{225}=15$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc18",
+   "type": "mc",
+   "title": "Tính góc nội tiếp khi biết góc ở tâm",
+   "lesson": "g9/inscribed-angles",
+   "skill": "Tính góc nội tiếp khi biết góc ở tâm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trên đường tròn $(O)$, lấy các điểm phân biệt $A$, $B$, $C$ sao cho $\\widehat{AOB}=100^\\circ$ (như hình vẽ). Số đo của $\\widehat{ACB}$ bằng\n\n<img src=\"/assets/img/ngan-hang/ts26ab-h07.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"200\">",
+   "options": [
+    "$25^\\circ$",
+    "$80^\\circ$",
+    "$100^\\circ$",
+    "$50^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Góc nội tiếp $ACB$ và góc ở tâm $AOB$ cùng chắn cung nhỏ $AB$ nên $\\widehat{ACB}=\\dfrac{1}{2}\\widehat{AOB}=50^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc19",
+   "type": "mc",
+   "title": "Tìm tần số của một giá trị",
+   "lesson": "g9/frequency-tables-charts",
+   "skill": "Tìm tần số của một giá trị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thống kê điểm kiểm tra môn Ngữ văn của $20$ học sinh lớp 9C như sau.\n\n<table><tr><td>$7$</td><td>$5$</td><td>$5$</td><td>$7$</td><td>$9$</td><td>$8$</td><td>$8$</td><td>$8$</td><td>$6$</td><td>$8$</td></tr><tr><td>$8$</td><td>$6$</td><td>$7$</td><td>$7$</td><td>$6$</td><td>$8$</td><td>$9$</td><td>$9$</td><td>$7$</td><td>$5$</td></tr></table>\n\nTần số của giá trị $7$ trong mẫu số liệu trên là",
+   "options": [
+    "$7$",
+    "$5$",
+    "$4$",
+    "$6$"
+   ],
+   "answer": "B",
+   "solution": "Giá trị $7$ xuất hiện $2$ lần ở hàng thứ nhất và $3$ lần ở hàng thứ hai.\n\nVậy tần số của giá trị $7$ là $5$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "mc20",
+   "type": "mc",
+   "title": "Giải bài toán giảm giá bằng hệ phương trình",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán giảm giá bằng hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn Loan đi siêu thị mua bơ và sữa hộp. Số tiền phải trả theo giá niêm yết khi mua $4$ kg bơ và $2$ hộp sữa là $184\\,000$ đồng. Khi trả tiền, giá của bơ được giảm $5\\%$ so với giá niêm yết nên Loan chỉ trả $177\\,000$ đồng. Giá niêm yết của mỗi kilôgam bơ và mỗi hộp sữa lần lượt là",
+   "options": [
+    "$36\\,000$ đồng và $20\\,000$ đồng",
+    "$30\\,000$ đồng và $32\\,000$ đồng",
+    "$35\\,000$ đồng và $22\\,000$ đồng",
+    "$22\\,000$ đồng và $35\\,000$ đồng"
+   ],
+   "answer": "C",
+   "solution": "Gọi $x$, $y$ (nghìn đồng) lần lượt là giá niêm yết của mỗi kilôgam bơ và mỗi hộp sữa, $x>0$, $y>0$.\n\nTheo đề bài, ta có hệ phương trình $\\begin{cases}4x+2y=184\\\\4\\cdot 0{,}95x+2y=177\\end{cases}$.\n\nTrừ từng vế ta được $0{,}2x=7$, suy ra $x=35$, $y=22$ (thỏa mãn điều kiện).\n\nVậy giá niêm yết của mỗi kilôgam bơ là $35\\,000$ đồng, của mỗi hộp sữa là $22\\,000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Tính chiều cao và khoảng cách bằng tỉ số lượng giác",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Tính chiều cao và khoảng cách bằng tỉ số lượng giác",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một người quan sát đỉnh của một tòa tháp từ hai vị trí khác nhau trên mặt đất. Tại vị trí $C$, người đó nhìn thấy đỉnh tháp $A$ dưới góc $30^\\circ$ so với phương nằm ngang. Tại vị trí $B$, người đó nhìn thấy đỉnh tháp $A$ dưới góc $60^\\circ$ so với phương nằm ngang. Biết rằng khoảng cách từ chân tháp $H$ đến điểm $C$ là $100$ m và ba điểm $H$, $B$, $C$ thẳng hàng (như hình vẽ).\n\n<img src=\"/assets/img/ngan-hang/ts26ab-h09.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"380\">",
+   "options": [
+    "Chiều cao của tòa tháp (làm tròn đến hàng đơn vị) là $58$ m.",
+    "Tam giác $ABC$ cân tại $B$.",
+    "Điểm $C$ cách đỉnh tháp một khoảng (làm tròn đến hàng đơn vị) là $115$ m.",
+    "Khoảng cách giữa hai điểm $B$ và $C$ (làm tròn đến hàng đơn vị) là $60$ m."
+   ],
+   "answer": "TTTF",
+   "solution": "a) Đúng.\n\n$AH=CH\\cdot\\tan 30^\\circ=\\dfrac{100\\sqrt{3}}{3}\\approx 58$ (m).\n\nb) Đúng.\n\nGóc $ABH$ là góc ngoài tại $B$ của tam giác $ABC$ nên $\\widehat{BAC}=60^\\circ-30^\\circ=30^\\circ=\\widehat{ACB}$. Vậy tam giác $ABC$ cân tại $B$.\n\nc) Đúng.\n\n$AC=\\dfrac{CH}{\\cos 30^\\circ}=\\dfrac{200\\sqrt{3}}{3}\\approx 115$ (m).\n\nd) Sai.\n\n$BC=AB=\\dfrac{AH}{\\sin 60^\\circ}=\\dfrac{200}{3}\\approx 67$ (m).",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "bai1a",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn bậc hai của số",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn bậc hai của số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Rút gọn biểu thức $M=3\\sqrt{147}-4\\sqrt{12}-2\\sqrt{27}$.",
+   "options": [],
+   "answer": "$M=7\\sqrt{3}$",
+   "solution": "Ta có $M=3\\cdot 7\\sqrt{3}-4\\cdot 2\\sqrt{3}-2\\cdot 3\\sqrt{3}=21\\sqrt{3}-8\\sqrt{3}-6\\sqrt{3}=7\\sqrt{3}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "bai2a",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức của hai nghiệm",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Tính giá trị biểu thức của hai nghiệm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $x_1$, $x_2$ là hai nghiệm của phương trình $x^2-3x-9=0$. Không giải phương trình, tính giá trị của biểu thức $P=\\dfrac{x_1}{x_2-5}+\\dfrac{x_2}{x_1-5}$.",
+   "options": [],
+   "answer": "$P=12$",
+   "solution": "Theo định lí Viète, $x_1+x_2=3$ và $x_1x_2=-9$.\n\nTa có $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=9+18=27$.\n\nDo đó $P=\\dfrac{x_1(x_1-5)+x_2(x_2-5)}{(x_1-5)(x_2-5)}=\\dfrac{x_1^2+x_2^2-5(x_1+x_2)}{x_1x_2-5(x_1+x_2)+25}=\\dfrac{27-15}{-9-15+25}=12$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "bai2b",
+   "type": "tl",
+   "title": "Giải bài toán tăng giảm phần trăm bằng hệ phương trình",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán tăng giảm phần trăm bằng hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bác Năm dự định xây ngôi nhà với diện tích $80$ m². Bác dự tính tiền vật liệu xây dựng và tiền công thợ theo mét vuông xây dựng, với tổng chi phí là $640$ triệu đồng. Khi thực hiện, giá vật liệu cho mỗi mét vuông tăng thêm $10\\%$ so với dự tính, tiền công thợ cho mỗi mét vuông giảm $10\\%$ so với dự tính, vì vậy bác Năm phải trả thêm $32$ triệu đồng so với dự tính. Hỏi thực tế bác Năm phải trả bao nhiêu tiền vật liệu và bao nhiêu tiền công thợ cho mỗi mét vuông xây dựng?",
+   "options": [],
+   "answer": "$6{,}6$ triệu đồng tiền vật liệu và $1{,}8$ triệu đồng tiền công thợ",
+   "solution": "Gọi $x$, $y$ (triệu đồng) lần lượt là tiền vật liệu và tiền công thợ dự tính cho mỗi mét vuông xây dựng, $x>0$, $y>0$.\n\nTheo dự tính, $80(x+y)=640$ nên $x+y=8$.\n\nThực tế, $80(1{,}1x+0{,}9y)=640+32$ nên $1{,}1x+0{,}9y=8{,}4$.\n\nThay $y=8-x$ ta được $1{,}1x+0{,}9(8-x)=8{,}4$, suy ra $0{,}2x=1{,}2$, do đó $x=6$, $y=2$ (thỏa mãn điều kiện).\n\nVậy thực tế, với mỗi mét vuông, bác Năm phải trả $1{,}1\\cdot 6=6{,}6$ triệu đồng tiền vật liệu và $0{,}9\\cdot 2=1{,}8$ triệu đồng tiền công thợ.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "bai3",
+   "type": "tl",
+   "title": "Tính xác suất khi lần lượt lấy hai tấm thẻ",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất khi lần lượt lấy hai tấm thẻ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hộp chứa $4$ tấm thẻ cùng loại được đánh số $1$; $2$; $5$; $7$. Bạn Minh và bạn Hùng lần lượt mỗi người lấy ngẫu nhiên một tấm thẻ từ hộp, không trả lại. Tính xác suất của biến cố \"Tích các số ghi trên hai tấm thẻ được lấy ra là số lẻ\".",
+   "options": [],
+   "answer": "$\\dfrac{1}{2}$",
+   "solution": "Có $4$ cách lấy thẻ của Minh, sau đó còn $3$ cách lấy thẻ của Hùng nên không gian mẫu có $4\\cdot 3=12$ kết quả đồng khả năng.\n\nTích là số lẻ khi cả hai số đều lẻ. Các kết quả thuận lợi là $(1;5)$, $(5;1)$, $(1;7)$, $(7;1)$, $(5;7)$, $(7;5)$, có $6$ kết quả.\n\nVậy xác suất cần tìm là $\\dfrac{6}{12}=\\dfrac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ab",
+   "anchor": "bai4",
+   "type": "tl",
+   "title": "Chứng minh bốn điểm thuộc một đường tròn và tính diện tích tứ giác",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh bốn điểm thuộc một đường tròn và tính diện tích tứ giác",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Từ điểm $A$ nằm ngoài đường tròn $(O;R)$ với $OA=2R$, vẽ hai tiếp tuyến $AB$, $AC$ của đường tròn $(O)$ ($B$, $C$ là hai tiếp điểm). Vẽ đường kính $BD$ của đường tròn $(O)$, tia $AD$ cắt đường tròn $(O)$ tại điểm thứ hai là $E$. Gọi $K$ là giao điểm của hai đường thẳng $OA$ và $BC$.\n\n<img src=\"/assets/img/ngan-hang/ts26ab-h10.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"380\">\n\na) Chứng minh $OA$ vuông góc với $BC$ và bốn điểm $A$, $B$, $K$, $E$ cùng thuộc một đường tròn.\n\nb) Chứng minh $AK\\cdot AO=AE\\cdot AD$.\n\nc) Vẽ $CH$ vuông góc với $BD$ tại $H$. Gọi $M$ là giao điểm của $CH$ và $AD$; $I$ là giao điểm của $BD$ và $AC$; tia $IM$ cắt $AB$ tại $N$. Tính diện tích của tứ giác $ANOC$ theo $R$.",
+   "options": [],
+   "answer": "c) $S_{ANOC}=\\dfrac{3\\sqrt{3}R^2}{4}$",
+   "solution": "a) Ta có $AB=AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB=OC=R$ nên $OA$ là đường trung trực của $BC$, suy ra $OA\\perp BC$ tại $K$.\n\nGóc $BED$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{BED}=90^\\circ$, suy ra $\\widehat{AEB}=90^\\circ$.\n\nHai tam giác $AKB$ và $AEB$ vuông tại $K$ và $E$ nên bốn điểm $A$, $B$, $K$, $E$ cùng thuộc đường tròn đường kính $AB$.\n\nb) Hai tam giác vuông $AKB$ và $ABO$ có chung góc nhọn tại $A$ nên đồng dạng, suy ra $AK\\cdot AO=AB^2$.\n\nHai tam giác vuông $AEB$ và $ABD$ có chung góc nhọn tại $A$ nên đồng dạng, suy ra $AE\\cdot AD=AB^2$.\n\nVậy $AK\\cdot AO=AE\\cdot AD$.\n\nc) Ta có $CH\\perp BD$ và $AB\\perp BD$ nên $CH\\parallel AB$.\n\nVì $HM\\parallel AB$ nên $\\dfrac{HM}{AB}=\\dfrac{DH}{DB}=\\dfrac{DH}{2R}$.\n\nGóc $BCD$ là góc nội tiếp chắn nửa đường tròn nên $CD\\perp BC$, mà $OA\\perp BC$ nên $CD\\parallel OA$, suy ra $\\widehat{HDC}=\\widehat{BOA}$.\n\nHai tam giác vuông $HDC$ và $BOA$ có $\\widehat{HDC}=\\widehat{BOA}$ nên đồng dạng, suy ra $\\dfrac{HC}{AB}=\\dfrac{DH}{OB}=\\dfrac{DH}{R}$.\n\nDo đó $HC=2HM$, tức là $M$ là trung điểm của $HC$.\n\nVì $HC\\parallel AB$ nên $\\dfrac{HM}{BN}=\\dfrac{IM}{IN}=\\dfrac{MC}{NA}$. Mà $HM=MC$ nên $BN=NA$, tức là $N$ là trung điểm của $AB$.\n\nTheo định lí Pythagore, $AB=AC=\\sqrt{4R^2-R^2}=R\\sqrt{3}$, suy ra $AN=\\dfrac{R\\sqrt{3}}{2}$.\n\nVậy $S_{ANOC}=S_{AON}+S_{AOC}=\\dfrac{1}{2}AN\\cdot OB+\\dfrac{1}{2}AC\\cdot OC=\\dfrac{\\sqrt{3}R^2}{4}+\\dfrac{\\sqrt{3}R^2}{2}=\\dfrac{3\\sqrt{3}R^2}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai1a",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức chứa căn bậc hai",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Tính giá trị biểu thức chứa căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính $A=\\sqrt{9}-\\sqrt{50}+5\\sqrt{2}+3$.",
+   "options": [],
+   "answer": "$A=6$",
+   "solution": "Ta có $A=3-5\\sqrt{2}+5\\sqrt{2}+3=6$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai1c",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn",
+   "lesson": "g9/review-radical-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức $B=\\dfrac{3}{\\sqrt{x}+2}+\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}+\\dfrac{x-7\\sqrt{x}-6}{x-4}$ với $x\\ge 0$ và $x\\ne 4$.",
+   "options": [],
+   "answer": "$B=2$",
+   "solution": "Ta có $B=\\dfrac{3(\\sqrt{x}-2)+(\\sqrt{x}+2)^2+x-7\\sqrt{x}-6}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$.\n\nTử thức bằng $3\\sqrt{x}-6+x+4\\sqrt{x}+4+x-7\\sqrt{x}-6=2x-8$.\n\nVậy $B=\\dfrac{2(x-4)}{x-4}=2$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai2a",
+   "type": "tl",
+   "title": "Tìm điểm thuộc parabol và tính khoảng cách đến gốc tọa độ",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Tìm điểm thuộc parabol và tính khoảng cách đến gốc tọa độ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên mặt phẳng tọa độ $Oxy$ (đơn vị trên các trục là centimét), cho đồ thị hàm số $y=x^2$. Tìm tọa độ điểm $C$ trên đồ thị có hoành độ bằng $\\sqrt{5}$ và tính độ dài đoạn $OC$, với $O$ là gốc tọa độ.",
+   "options": [],
+   "answer": "$C(\\sqrt{5};5)$; $OC=\\sqrt{30}$ cm",
+   "solution": "Với $x=\\sqrt{5}$ thì $y=(\\sqrt{5})^2=5$ nên $C(\\sqrt{5};5)$.\n\nTheo định lí Pythagore, $OC=\\sqrt{(\\sqrt{5})^2+5^2}=\\sqrt{30}$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai2b",
+   "type": "tl",
+   "title": "Chứng minh hai nghiệm trái dấu và tính giá trị biểu thức",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Chứng minh hai nghiệm trái dấu và tính giá trị biểu thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho phương trình $x^2+5x-4=0$. Chứng minh rằng phương trình đã cho có hai nghiệm $x_1$, $x_2$ trái dấu và tính giá trị của biểu thức $P=\\dfrac{x_1}{x_2}+\\dfrac{x_2}{x_1}$.",
+   "options": [],
+   "answer": "$P=-\\dfrac{33}{4}$",
+   "solution": "Ta có $\\Delta=5^2-4\\cdot 1\\cdot(-4)=41>0$ nên phương trình có hai nghiệm phân biệt.\n\nTheo định lí Viète, $x_1+x_2=-5$ và $x_1x_2=-4$.\n\nVì $x_1x_2<0$ nên hai nghiệm trái dấu.\n\nVậy $P=\\dfrac{x_1^2+x_2^2}{x_1x_2}=\\dfrac{(x_1+x_2)^2-2x_1x_2}{x_1x_2}=\\dfrac{25+8}{-4}=-\\dfrac{33}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai3",
+   "type": "tl",
+   "title": "Tính xác suất khi rút một tấm thẻ",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất khi rút một tấm thẻ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hộp có $10$ tấm thẻ cùng loại, trên mỗi thẻ có ghi một trong các số tự nhiên từ $1$ đến $10$; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử \"Rút ngẫu nhiên một tấm thẻ từ hộp\".\n\na) Mô tả không gian mẫu của phép thử. Không gian mẫu có bao nhiêu phần tử?\n\nb) Tính xác suất của biến cố $E$: \"Rút được tấm thẻ mà tổng tất cả các số trên $9$ tấm thẻ còn lại trong hộp là một số chia hết cho $3$\".",
+   "options": [],
+   "answer": "a) $\\Omega=\\{1;2;3;\\ldots;10\\}$, có $10$ phần tử; b) $\\dfrac{2}{5}$",
+   "solution": "a) Không gian mẫu là $\\Omega=\\{1;2;3;\\ldots;10\\}$, có $10$ phần tử.\n\nb) Tổng các số trên $10$ tấm thẻ là $1+2+\\cdots+10=55$. Nếu rút được thẻ ghi số $n$ thì tổng các số trên $9$ tấm thẻ còn lại là $55-n$.\n\nVì $55$ chia cho $3$ dư $1$ nên $55-n$ chia hết cho $3$ khi $n$ chia cho $3$ dư $1$. Các kết quả thuận lợi là $1$, $4$, $7$, $10$.\n\nVậy $P(E)=\\dfrac{4}{10}=\\dfrac{2}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai4a",
+   "type": "tl",
+   "title": "Tính khoảng cách bằng tỉ số lượng giác",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Tính khoảng cách bằng tỉ số lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ một vị trí $A$ cao $35$ m trên tòa nhà, người ta nhìn thấy một ô tô ở vị trí $C$ dưới một góc nghiêng $60^\\circ$ (góc tạo bởi tia $AC$ và tia $Ax$ theo phương nằm ngang, như hình vẽ). Tính khoảng cách từ ô tô đến vị trí $B$ của tòa nhà theo đơn vị mét (làm tròn kết quả đến chữ số thập phân thứ nhất).\n\n<img src=\"/assets/img/ngan-hang/ts26ac-h02.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"320\">",
+   "options": [],
+   "answer": "$20{,}2$ m",
+   "solution": "Vì $Ax\\parallel BC$ nên $\\widehat{ACB}=\\widehat{CAx}=60^\\circ$ (hai góc so le trong).\n\nTam giác $ABC$ vuông tại $B$ nên $BC=\\dfrac{AB}{\\tan 60^\\circ}=\\dfrac{35}{\\sqrt{3}}\\approx 20{,}2$ (m).",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai4b",
+   "type": "tl",
+   "title": "Tính diện tích hình quạt tròn",
+   "lesson": "g9/arc-length-sector-area",
+   "skill": "Tính diện tích hình quạt tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một bãi cỏ hình quạt tròn có bán kính $R=20$ m, ứng với góc ở tâm là $135^\\circ$. Tính diện tích bãi cỏ nói trên theo đơn vị mét vuông (lấy $\\pi\\approx 3{,}14$).",
+   "options": [],
+   "answer": "$471$ m²",
+   "solution": "Diện tích bãi cỏ là $S=\\dfrac{135}{360}\\cdot\\pi\\cdot 20^2\\approx\\dfrac{3}{8}\\cdot 3{,}14\\cdot 400=471$ (m²).",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai4c",
+   "type": "tl",
+   "title": "Tính thể tích ống cống hình trụ rỗng",
+   "lesson": "g9/cylinders-and-cones",
+   "skill": "Tính thể tích ống cống hình trụ rỗng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một ống cống thoát nước bằng bê tông có dạng hình trụ rỗng, với chiều cao bằng $2$ m, đường kính đường tròn đáy ngoài bằng $1$ m, bề dày $0{,}1$ m (như hình vẽ). Thể tích bê tông cần dùng để sản xuất ống cống trên là bao nhiêu mét khối (lấy $\\pi\\approx 3{,}14$ và làm tròn kết quả đến chữ số thập phân thứ hai)?\n\n<img src=\"/assets/img/ngan-hang/ts26ac-h04.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"180\">",
+   "options": [],
+   "answer": "$0{,}57$ m³",
+   "solution": "Bán kính đáy ngoài là $1:2=0{,}5$ (m), bán kính đáy trong là $0{,}5-0{,}1=0{,}4$ (m).\n\nThể tích bê tông là $V=\\pi\\cdot 0{,}5^2\\cdot 2-\\pi\\cdot 0{,}4^2\\cdot 2=0{,}18\\pi\\approx 0{,}18\\cdot 3{,}14\\approx 0{,}57$ (m³).",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai5a",
+   "type": "tl",
+   "title": "Giải bài toán tính tuổi bằng hệ phương trình",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán tính tuổi bằng hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chị hơn em $6$ tuổi. Biết rằng bảy năm sau, tổng số tuổi của hai chị em là $32$. Hỏi hiện nay tuổi của mỗi người là bao nhiêu?",
+   "options": [],
+   "answer": "Chị $12$ tuổi, em $6$ tuổi",
+   "solution": "Gọi $x$, $y$ lần lượt là số tuổi hiện nay của chị và em, $x,y\\in\\mathbb{N}^*$.\n\nChị hơn em $6$ tuổi nên $x-y=6$.\n\nBảy năm sau, tổng số tuổi của hai chị em là $32$ nên $(x+7)+(y+7)=32$, tức là $x+y=18$.\n\nGiải hệ $\\begin{cases}x-y=6\\\\x+y=18\\end{cases}$ ta được $x=12$, $y=6$ (thỏa mãn điều kiện).\n\nVậy hiện nay chị $12$ tuổi, em $6$ tuổi.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai5b",
+   "type": "tl",
+   "title": "Giải bài toán năng suất bằng phương trình bậc hai",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán năng suất bằng phương trình bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cơ sở may mặc nhận may $480$ bộ đồng phục học sinh. Theo kế hoạch, số bộ đồng phục cơ sở may mỗi ngày là bằng nhau và dự kiến hoàn thành trong một số ngày quy định. Tuy nhiên, sau khi may được $120$ bộ, cơ sở đã nâng cấp dây chuyền sản xuất nên năng suất mỗi ngày tăng thêm $10$ bộ. Do đó, cơ sở đã hoàn thành công việc sớm hơn $3$ ngày so với dự kiến. Hỏi theo kế hoạch ban đầu, mỗi ngày cơ sở may được bao nhiêu bộ đồng phục?",
+   "options": [],
+   "answer": "$30$ bộ",
+   "solution": "Gọi $x$ là số bộ đồng phục cơ sở may mỗi ngày theo kế hoạch, $x\\in\\mathbb{N}^*$.\n\nSố bộ còn lại sau khi may được $120$ bộ là $480-120=360$ (bộ).\n\nThời gian may $360$ bộ theo kế hoạch là $\\dfrac{360}{x}$ (ngày), trên thực tế là $\\dfrac{360}{x+10}$ (ngày).\n\nCơ sở hoàn thành sớm hơn $3$ ngày nên $\\dfrac{360}{x}-\\dfrac{360}{x+10}=3$.\n\nQuy đồng và rút gọn ta được $x^2+10x-1200=0$. Phương trình có hai nghiệm $x=30$ (thỏa mãn điều kiện) và $x=-40$ (loại).\n\nVậy theo kế hoạch, mỗi ngày cơ sở may được $30$ bộ đồng phục.",
+   "variant": false
+  },
+  {
+   "code": "ts26ac",
+   "anchor": "bai6",
+   "type": "tl",
+   "title": "Chứng minh các hệ thức với đường cao và đường kính",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh các hệ thức với đường cao và đường kính",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho tam giác nhọn $ABC$ $(AB<AC)$ nội tiếp đường tròn $(O)$, có các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$.\n\n<img src=\"/assets/img/ngan-hang/ts26ac-h06.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">\n\na) Chứng minh rằng bốn điểm $B$, $C$, $E$, $F$ cùng nằm trên một đường tròn.\n\nb) Dựng các đường kính $AM$ và $BN$ của đường tròn $(O)$. Chứng minh rằng $\\widehat{ABE}=\\widehat{NBC}$ và $AH\\cdot CM=BH\\cdot CN$.\n\nc) Các đường thẳng $EF$ và $AO$ cắt nhau tại $G$, các đường thẳng $DF$ và $BO$ cắt nhau tại $K$. Chứng minh rằng $EG=DK$.",
+   "options": [],
+   "answer": "Lời giải chi tiết ở phần hướng dẫn",
+   "solution": "a) Hai tam giác $BEC$ và $BFC$ vuông tại $E$ và $F$ nên bốn điểm $B$, $C$, $E$, $F$ cùng nằm trên đường tròn đường kính $BC$.\n\nb) Góc $BCN$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{BCN}=90^\\circ$. Hai góc nội tiếp $BNC$ và $BAC$ cùng chắn cung nhỏ $BC$ nên $\\widehat{BNC}=\\widehat{BAC}$.\n\nDo đó $\\widehat{NBC}=90^\\circ-\\widehat{BNC}=90^\\circ-\\widehat{BAC}=\\widehat{ABE}$.\n\nTa có $CN\\perp BC$ và $AH\\perp BC$ nên $CN\\parallel AH$. Góc $BAN$ là góc nội tiếp chắn nửa đường tròn nên $AN\\perp AB$, mà $CH\\perp AB$ nên $AN\\parallel CH$. Vậy tứ giác $AHCN$ là hình bình hành, suy ra $AH=CN$.\n\nChứng minh tương tự với đường kính $AM$, tứ giác $BHCM$ là hình bình hành, suy ra $BH=CM$.\n\nVậy $AH\\cdot CM=CN\\cdot BH$.\n\nc) Tứ giác $BCEF$ nội tiếp nên $\\widehat{AEF}=180^\\circ-\\widehat{FEC}=\\widehat{ABC}$.\n\nTam giác $OAC$ cân tại $O$ và $\\widehat{AOC}=2\\widehat{ABC}$ nên $\\widehat{OAC}=90^\\circ-\\widehat{ABC}$.\n\nDo đó $\\widehat{AEG}+\\widehat{EAG}=90^\\circ$, tức là tam giác $AEG$ vuông tại $G$. Suy ra $EG=AE\\cdot\\cos\\widehat{ABC}$. Mà $AE=AB\\cdot\\cos\\widehat{BAC}$ nên $EG=AB\\cdot\\cos\\widehat{BAC}\\cdot\\cos\\widehat{ABC}$.\n\nTương tự, tứ giác $ACDF$ nội tiếp đường tròn đường kính $AC$ nên $\\widehat{BDF}=\\widehat{BAC}$, và $\\widehat{OBC}=90^\\circ-\\widehat{BAC}$ nên tam giác $BDK$ vuông tại $K$.\n\nSuy ra $DK=BD\\cdot\\cos\\widehat{BAC}=AB\\cdot\\cos\\widehat{ABC}\\cdot\\cos\\widehat{BAC}$.\n\nVậy $EG=DK$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai1-1",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức chứa căn bậc hai",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Tính giá trị biểu thức chứa căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính giá trị của biểu thức $T=3\\sqrt{2}+\\sqrt{9}-\\sqrt{18}$.",
+   "options": [],
+   "answer": "$T=3$",
+   "solution": "Ta có $T=3\\sqrt{2}+3-3\\sqrt{2}=3$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai1-3",
+   "type": "tl",
+   "title": "Giải bất phương trình bậc nhất một ẩn",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải bất phương trình $2x-3\\le 0$.",
+   "options": [],
+   "answer": "$x\\le\\dfrac{3}{2}$",
+   "solution": "Ta có $2x-3\\le 0$, suy ra $2x\\le 3$, do đó $x\\le\\dfrac{3}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai2-1",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn và giải bất phương trình",
+   "lesson": "g9/review-radical-expressions",
+   "skill": "Rút gọn biểu thức chứa căn và giải bất phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho biểu thức $M=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}+\\dfrac{2}{\\sqrt{x}-1}-\\dfrac{2}{x-1}$ với $x\\ge 0$, $x\\ne 1$.\n\na) Rút gọn biểu thức $M$.\n\nb) Tìm tất cả các giá trị của $x$ để $M<\\dfrac{1}{2}$.",
+   "options": [],
+   "answer": "a) $M=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}$; b) $0\\le x<1$",
+   "solution": "a) Ta có $M=\\dfrac{\\sqrt{x}(\\sqrt{x}-1)+2(\\sqrt{x}+1)-2}{(\\sqrt{x}-1)(\\sqrt{x}+1)}=\\dfrac{x+\\sqrt{x}}{(\\sqrt{x}-1)(\\sqrt{x}+1)}=\\dfrac{\\sqrt{x}}{\\sqrt{x}-1}$.\n\nb) Ta có $M-\\dfrac{1}{2}=\\dfrac{2\\sqrt{x}-(\\sqrt{x}-1)}{2(\\sqrt{x}-1)}=\\dfrac{\\sqrt{x}+1}{2(\\sqrt{x}-1)}$.\n\nVì $\\sqrt{x}+1>0$ nên $M<\\dfrac{1}{2}$ khi $\\sqrt{x}-1<0$, tức là $\\sqrt{x}<1$.\n\nKết hợp với điều kiện ta được $0\\le x<1$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai2-2",
+   "type": "tl",
+   "title": "Tìm số nguyên nhỏ nhất thỏa mãn bất đẳng thức chứa hai nghiệm",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Tìm số nguyên nhỏ nhất thỏa mãn bất đẳng thức chứa hai nghiệm",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Gọi $x_1$, $x_2$ là hai nghiệm của phương trình $x^2-3x-6=0$. Không giải phương trình, hãy tìm số nguyên $k$ nhỏ nhất thỏa mãn $2x_1^2-x_1x_2^2+7k\\ge 0$.",
+   "options": [],
+   "answer": "$k=-4$",
+   "solution": "Theo định lí Viète, $x_1+x_2=3$ và $x_1x_2=-6$.\n\nVì $x_1$ là nghiệm của phương trình nên $x_1^2=3x_1+6$. Mặt khác, $x_1x_2^2=(x_1x_2)x_2=-6x_2$.\n\nDo đó $2x_1^2-x_1x_2^2+7k=6x_1+12+6x_2+7k=6(x_1+x_2)+12+7k=30+7k$.\n\nTa có $30+7k\\ge 0$ khi $k\\ge-\\dfrac{30}{7}\\approx -4{,}3$.\n\nVậy số nguyên $k$ nhỏ nhất là $k=-4$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai3",
+   "type": "tl",
+   "title": "Giải bài toán năng suất bằng phương trình bậc hai",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán năng suất bằng phương trình bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Theo kế hoạch, một đội xe thực hiện nhiệm vụ chở $120$ tấn lương thực đến vùng bị ảnh hưởng bởi thiên tai trong một số ngày quy định, mỗi ngày đội xe chở số tấn lương thực như nhau. Do được tăng cường thêm phương tiện, mỗi ngày đội xe chở thêm được $10$ tấn lương thực so với kế hoạch. Nhờ vậy, đội xe đã hoàn thành nhiệm vụ sớm hơn $2$ ngày so với kế hoạch. Hỏi theo kế hoạch, mỗi ngày đội xe phải chở bao nhiêu tấn lương thực?",
+   "options": [],
+   "answer": "$20$ tấn mỗi ngày",
+   "solution": "Gọi $x$ (tấn) là khối lượng lương thực đội xe phải chở mỗi ngày theo kế hoạch, $x>0$.\n\nThời gian chở theo kế hoạch là $\\dfrac{120}{x}$ (ngày), trên thực tế là $\\dfrac{120}{x+10}$ (ngày).\n\nĐội xe hoàn thành sớm hơn $2$ ngày nên $\\dfrac{120}{x}-\\dfrac{120}{x+10}=2$.\n\nQuy đồng và rút gọn ta được $x^2+10x-600=0$. Phương trình có hai nghiệm $x=20$ (thỏa mãn điều kiện) và $x=-30$ (loại).\n\nVậy theo kế hoạch, mỗi ngày đội xe phải chở $20$ tấn lương thực.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai4-1",
+   "type": "tl",
+   "title": "Tính thể tích và diện tích xung quanh hình nón",
+   "lesson": "g9/cylinders-and-cones",
+   "skill": "Tính thể tích và diện tích xung quanh hình nón",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính thể tích và diện tích xung quanh của hình nón có chiều cao $h=12$ cm và bán kính đáy $r=5$ cm.",
+   "options": [],
+   "answer": "$V=100\\pi$ cm³; $S_{xq}=65\\pi$ cm²",
+   "solution": "Thể tích của hình nón là $V=\\dfrac{1}{3}\\pi r^2h=\\dfrac{1}{3}\\pi\\cdot 5^2\\cdot 12=100\\pi$ (cm³).\n\nĐộ dài đường sinh là $l=\\sqrt{h^2+r^2}=\\sqrt{12^2+5^2}=13$ (cm).\n\nDiện tích xung quanh của hình nón là $S_{xq}=\\pi rl=\\pi\\cdot 5\\cdot 13=65\\pi$ (cm²).",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai4-2",
+   "type": "tl",
+   "title": "Tính xác suất chọn được số nguyên tố",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất chọn được số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Xét phép thử \"Chọn ngẫu nhiên một số tự nhiên lớn hơn $10$ và nhỏ hơn $27$\".\n\na) Viết không gian mẫu của phép thử đó.\n\nb) Tính xác suất của biến cố $A$: \"Số tự nhiên được chọn là số nguyên tố\".",
+   "options": [],
+   "answer": "a) $\\Omega=\\{11;12;13;\\ldots;26\\}$; b) $\\dfrac{5}{16}$",
+   "solution": "a) Không gian mẫu là $\\Omega=\\{11;12;13;\\ldots;26\\}$.\n\nb) Không gian mẫu có $26-11+1=16$ kết quả đồng khả năng.\n\nCác kết quả thuận lợi cho biến cố $A$ là $11$, $13$, $17$, $19$, $23$, có $5$ kết quả.\n\nVậy $P(A)=\\dfrac{5}{16}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ad",
+   "anchor": "bai5",
+   "type": "tl",
+   "title": "Chứng minh trung điểm và tính độ dài theo hai bán kính",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh trung điểm và tính độ dài theo hai bán kính",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Từ điểm $M$ nằm bên ngoài đường tròn $(O;R)$, kẻ hai tiếp tuyến $MA$ và $MB$ với đường tròn $(O;R)$ ($A$, $B$ là các tiếp điểm).\n\na) Chứng minh tứ giác $AOBM$ nội tiếp.\n\nb) Kẻ đường kính $AC$ của đường tròn $(O;R)$, kẻ $BH$ vuông góc với $AC$ tại $H$. Gọi $K$ là giao điểm của $MC$ và $BH$, $D$ là giao điểm của hai đường thẳng $BC$ và $AM$. Chứng minh tam giác $MBD$ cân tại $M$ và $K$ là trung điểm của $BH$.\n\nc) Gọi $r$ là bán kính đường tròn nội tiếp tam giác $MAB$. Tính độ dài đoạn thẳng $BH$ theo $r$ và $R$.",
+   "options": [],
+   "answer": "c) $BH=\\dfrac{2(R-r)\\sqrt{2Rr-r^2}}{R}$",
+   "solution": "a) Vì $MA$, $MB$ là tiếp tuyến nên hai tam giác $MAO$ và $MBO$ vuông tại $A$ và $B$. Do đó bốn điểm $A$, $O$, $B$, $M$ cùng thuộc đường tròn đường kính $OM$, tức là tứ giác $AOBM$ nội tiếp.\n\nb) Góc $ABC$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{ABC}=90^\\circ$, suy ra tam giác $ABD$ vuông tại $B$.\n\nTa có $MA=MB$ (tính chất hai tiếp tuyến cắt nhau) nên $\\widehat{MAB}=\\widehat{MBA}$. Do đó $\\widehat{MDB}=90^\\circ-\\widehat{MAB}=90^\\circ-\\widehat{MBA}=\\widehat{MBD}$.\n\nVậy tam giác $MBD$ cân tại $M$, suy ra $MD=MB=MA$.\n\nTa có $BH\\perp AC$ và $AD\\perp AC$ nên $BH\\parallel AD$, suy ra $\\dfrac{KH}{MA}=\\dfrac{CK}{CM}=\\dfrac{KB}{MD}$.\n\nMà $MA=MD$ nên $KH=KB$, tức là $K$ là trung điểm của $BH$.\n\nc) Gọi $J$ là giao điểm của $OM$ và $AB$, $I$ là giao điểm của đoạn thẳng $OM$ với đường tròn $(O)$. Vì $MA=MB$, $OA=OB$ nên $OM$ là đường trung trực của $AB$.\n\nTa có $\\widehat{MAI}=90^\\circ-\\widehat{OAI}=90^\\circ-\\widehat{OIA}=\\widehat{IAJ}$ nên $AI$ là tia phân giác của góc $MAB$. Mặt khác, $MI$ là tia phân giác của góc $AMB$ nên $I$ là tâm đường tròn nội tiếp tam giác $MAB$.\n\nDo đó $IJ=r$, suy ra $OJ=R-r$.\n\nTheo định lí Pythagore, $AJ=\\sqrt{R^2-(R-r)^2}=\\sqrt{2Rr-r^2}$ nên $AB=2\\sqrt{2Rr-r^2}$.\n\n$OJ$ là đường trung bình của tam giác $ABC$ nên $BC=2OJ=2(R-r)$.\n\nDiện tích tam giác vuông $ABC$ bằng $\\dfrac{1}{2}BH\\cdot AC=\\dfrac{1}{2}AB\\cdot BC$ nên $BH=\\dfrac{AB\\cdot BC}{AC}=\\dfrac{2(R-r)\\sqrt{2Rr-r^2}}{R}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Rút gọn biểu thức chứa căn bậc hai của số",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn bậc hai của số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả rút gọn biểu thức $A=3\\sqrt{8}-\\sqrt{2}$ là",
+   "options": [
+    "$\\sqrt{2}$",
+    "$2\\sqrt{2}$",
+    "$5\\sqrt{2}$",
+    "$11\\sqrt{2}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $A=3\\cdot 2\\sqrt{2}-\\sqrt{2}=5\\sqrt{2}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Giải bất phương trình bậc nhất một ẩn",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của bất phương trình $2x-4<0$ là",
+   "options": [
+    "$x<2$",
+    "$x>2$",
+    "$x>4$",
+    "$x<4$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $2x-4<0$, suy ra $2x<4$, do đó $x<2$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Kiểm tra điểm thuộc parabol",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Kiểm tra điểm thuộc parabol",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị của hàm số $y=2x^2$ đi qua điểm nào sau đây?",
+   "options": [
+    "$(1;4)$",
+    "$(-1;2)$",
+    "$(1;-2)$",
+    "$(-1;-2)$"
+   ],
+   "answer": "B",
+   "solution": "Với $x=-1$ thì $y=2\\cdot(-1)^2=2$ nên đồ thị đi qua điểm $(-1;2)$.\n\nVới $x=1$ thì $y=2$ nên các điểm còn lại không thuộc đồ thị.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Tính tỉ số lượng giác khi biết hai cạnh của tam giác vuông",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tính tỉ số lượng giác khi biết hai cạnh của tam giác vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$. Biết $AB=3$ cm, $AC=4$ cm. Giá trị của $\\tan C$ bằng",
+   "options": [
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{4}{3}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{4}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Tam giác $ABC$ vuông tại $A$ nên $\\tan C=\\dfrac{AB}{AC}=\\dfrac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Tính diện tích mặt cầu",
+   "lesson": "g9/spheres",
+   "skill": "Tính diện tích mặt cầu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hình cầu có bán kính bằng $2$ cm. Diện tích mặt cầu bằng",
+   "options": [
+    "$8\\pi$ cm²",
+    "$4\\pi$ cm²",
+    "$16$ cm²",
+    "$16\\pi$ cm²"
+   ],
+   "answer": "D",
+   "solution": "Diện tích mặt cầu là $S=4\\pi R^2=4\\pi\\cdot 2^2=16\\pi$ (cm²).",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Tính tần số tương đối",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Tính tần số tương đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bảng sau thống kê điểm kiểm tra cuối học kì 2 của $100$ học sinh khối 9 ở một trường THCS.\n\n<table><tr><th>Điểm</th><td>$5$</td><td>$6$</td><td>$7$</td><td>$8$</td><td>$9$</td><td>$10$</td></tr><tr><th>Tần số</th><td>$12$</td><td>$16$</td><td>$22$</td><td>$18$</td><td>$30$</td><td>$2$</td></tr></table>\n\nĐiểm $9$ có tần số tương đối là",
+   "options": [
+    "$40\\%$",
+    "$30\\%$",
+    "$3\\%$",
+    "$9\\%$"
+   ],
+   "answer": "B",
+   "solution": "Tần số tương đối của điểm $9$ là $\\dfrac{30}{100}\\cdot 100\\%=30\\%$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai9",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn",
+   "lesson": "g9/review-radical-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $x>0$ và $x\\ne 9$. Rút gọn biểu thức $A=\\left(\\dfrac{1}{\\sqrt{x}+3}+\\dfrac{3}{x-9}\\right)\\cdot\\dfrac{x-9}{3x}$.",
+   "options": [],
+   "answer": "$A=\\dfrac{1}{3\\sqrt{x}}$",
+   "solution": "Ta có $\\dfrac{1}{\\sqrt{x}+3}+\\dfrac{3}{x-9}=\\dfrac{\\sqrt{x}-3+3}{x-9}=\\dfrac{\\sqrt{x}}{x-9}$.\n\nVậy $A=\\dfrac{\\sqrt{x}}{x-9}\\cdot\\dfrac{x-9}{3x}=\\dfrac{\\sqrt{x}}{3x}=\\dfrac{1}{3\\sqrt{x}}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai10",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức của hai nghiệm",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Tính giá trị biểu thức của hai nghiệm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết phương trình $x^2-3x-6=0$ có hai nghiệm $x_1$, $x_2$. Không giải phương trình, tính giá trị của biểu thức $T=\\dfrac{2x_1}{x_2+1}+\\dfrac{2x_2}{x_1+1}$.",
+   "options": [],
+   "answer": "$T=-24$",
+   "solution": "Theo định lí Viète, $x_1+x_2=3$ và $x_1x_2=-6$.\n\nTa có $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=9+12=21$.\n\nDo đó $T=\\dfrac{2(x_1^2+x_2^2+x_1+x_2)}{x_1x_2+(x_1+x_2)+1}=\\dfrac{2(21+3)}{-6+3+1}=-24$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai11",
+   "type": "tl",
+   "title": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải hệ phương trình $\\begin{cases}2x-y=3\\\\x+2y=4\\end{cases}$.",
+   "options": [],
+   "answer": "$(2;1)$",
+   "solution": "Từ phương trình thứ nhất suy ra $y=2x-3$.\n\nThay vào phương trình thứ hai ta được $x+2(2x-3)=4$, suy ra $5x=10$, do đó $x=2$.\n\nKhi đó $y=2\\cdot 2-3=1$.\n\nVậy hệ phương trình có nghiệm $(2;1)$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai12a",
+   "type": "tl",
+   "title": "Tính xác suất khi rút thẻ từ hai hộp",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất khi rút thẻ từ hai hộp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có hai hộp I và II, mỗi hộp đựng $3$ tấm thẻ cùng loại; $3$ tấm thẻ trong hộp I được đánh số $1$; $2$; $3$ và $3$ tấm thẻ trong hộp II được đánh số $4$; $5$; $6$. Rút ngẫu nhiên từ mỗi hộp ra một tấm thẻ. Viết không gian mẫu của phép thử và tính xác suất của biến cố $A$: \"Tổng hai số trên hai thẻ rút ra là một số lẻ\".",
+   "options": [],
+   "answer": "$P(A)=\\dfrac{5}{9}$",
+   "solution": "Kí hiệu $(a;b)$ là kết quả rút được thẻ số $a$ từ hộp I và thẻ số $b$ từ hộp II.\n\nKhông gian mẫu là $\\Omega=\\{(1;4);(1;5);(1;6);(2;4);(2;5);(2;6);(3;4);(3;5);(3;6)\\}$, có $9$ kết quả đồng khả năng.\n\nCác kết quả thuận lợi cho biến cố $A$ là $(1;4)$, $(1;6)$, $(2;5)$, $(3;4)$, $(3;6)$, có $5$ kết quả.\n\nVậy $P(A)=\\dfrac{5}{9}$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai12b",
+   "type": "tl",
+   "title": "Giải bài toán chuyển động bằng phương trình bậc hai",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán chuyển động bằng phương trình bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một người lái ô tô đi từ địa điểm $A$ đến địa điểm $B$ cách nhau $180$ km trong một thời gian dự định trước. Sau khi đi được $1$ giờ, ô tô gặp sự cố nên phải dừng lại $20$ phút, sau đó tiếp tục đi đến địa điểm $B$. Để đến địa điểm $B$ đúng thời gian đã định, người lái ô tô phải tăng vận tốc thêm $12$ km/h so với vận tốc ban đầu trên quãng đường còn lại. Tính vận tốc ban đầu của ô tô đó.",
+   "options": [],
+   "answer": "$60$ km/h",
+   "solution": "Đổi $20$ phút $=\\dfrac{1}{3}$ giờ. Gọi $x$ (km/h) là vận tốc ban đầu của ô tô, $0<x<180$.\n\nQuãng đường còn lại sau $1$ giờ là $180-x$ (km).\n\nThời gian đi quãng đường còn lại theo dự định là $\\dfrac{180-x}{x}$ (giờ), trên thực tế là $\\dfrac{180-x}{x+12}$ (giờ).\n\nÔ tô đến $B$ đúng thời gian đã định nên $\\dfrac{180-x}{x}-\\dfrac{180-x}{x+12}=\\dfrac{1}{3}$.\n\nQuy đồng và rút gọn ta được $x^2+48x-6480=0$. Phương trình có hai nghiệm $x=60$ (thỏa mãn điều kiện) và $x=-108$ (loại).\n\nVậy vận tốc ban đầu của ô tô là $60$ km/h.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai13",
+   "type": "tl",
+   "title": "Chứng minh hệ thức và quan hệ vuông góc với hai tiếp tuyến",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh hệ thức và quan hệ vuông góc với hai tiếp tuyến",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho đường tròn $(O)$ và điểm $A$ nằm ngoài đường tròn $(O)$, từ điểm $A$ kẻ các tiếp tuyến $AM$, $AN$ với đường tròn $(O)$ ($M$, $N$ là các tiếp điểm). Đường thẳng $AO$ cắt đường tròn $(O)$ tại hai điểm phân biệt $P$ và $Q$ ($P$ nằm giữa $A$ và $Q$).\n\na) Chứng minh bốn điểm $A$, $M$, $O$, $N$ cùng thuộc một đường tròn.\n\nb) Gọi $H$ là giao điểm của $MN$ với $OA$, $I$ là trung điểm của $AH$. Đường thẳng $MI$ cắt $(O)$ tại điểm $J$ ($J$ khác $M$). Chứng minh $AP\\cdot AQ=AM^2$ và $HJ$ vuông góc với $MI$.",
+   "options": [],
+   "answer": "Lời giải chi tiết ở phần hướng dẫn",
+   "solution": "a) Vì $AM$, $AN$ là tiếp tuyến nên hai tam giác $AMO$ và $ANO$ vuông tại $M$ và $N$. Do đó bốn điểm $A$, $M$, $O$, $N$ cùng thuộc đường tròn đường kính $OA$.\n\nb) Gọi $R$ là bán kính của đường tròn $(O)$. Ta có $AP\\cdot AQ=(OA-R)(OA+R)=OA^2-R^2=OA^2-OM^2=AM^2$.\n\nVì $AM=AN$ và $OM=ON$ nên $OA$ là đường trung trực của $MN$, suy ra $MH\\perp OA$ tại $H$.\n\nHai tam giác vuông $OHM$ và $OMA$ có chung góc nhọn tại $O$ nên đồng dạng, suy ra $OH\\cdot OA=OM^2=R^2$.\n\nĐặt $OH=a$, $IH=IA=b$. Khi đó $R^2=a(a+2b)$ nên $IP\\cdot IQ=(IO-R)(IO+R)=(a+b)^2-R^2=(a+b)^2-a(a+2b)=b^2=IH^2$.\n\nTứ giác $MJPQ$ nội tiếp nên $\\widehat{IJP}=180^\\circ-\\widehat{MJP}=\\widehat{IQM}$. Hai tam giác $IJP$ và $IQM$ có chung góc tại $I$ và $\\widehat{IJP}=\\widehat{IQM}$ nên đồng dạng, suy ra $IJ\\cdot IM=IP\\cdot IQ=IH^2$.\n\nHai tam giác $IJH$ và $IHM$ có chung góc tại $I$ và $\\dfrac{IJ}{IH}=\\dfrac{IH}{IM}$ nên đồng dạng, suy ra $\\widehat{IJH}=\\widehat{IHM}=90^\\circ$.\n\nVậy $HJ\\perp MI$.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai14a",
+   "type": "tl",
+   "title": "Tìm thể tích lớn nhất của hình nón nội tiếp hình cầu",
+   "lesson": "g9/spheres",
+   "skill": "Tìm thể tích lớn nhất của hình nón nội tiếp hình cầu",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Một hình nón nội tiếp một hình cầu bán kính bằng $6$ dm, hình nón có đỉnh và đường tròn đáy nằm trên mặt cầu (như hình vẽ). Tính thể tích lớn nhất của hình nón đó.\n\n<img src=\"/assets/img/ngan-hang/ts26ae-h01.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"195\">",
+   "options": [],
+   "answer": "$\\dfrac{256\\pi}{3}$ dm³",
+   "solution": "Gọi $h$ (dm) là chiều cao và $r$ (dm) là bán kính đáy của hình nón, $0<h<12$.\n\nKhoảng cách từ tâm hình cầu đến mặt đáy của hình nón bằng $|h-6|$ nên $r^2=6^2-(h-6)^2=h(12-h)$.\n\nThể tích của hình nón là $V=\\dfrac{1}{3}\\pi r^2h=\\dfrac{1}{3}\\pi h^2(12-h)$.\n\nTa có $256-h^2(12-h)=h^3-12h^2+256=(h-8)^2(h+4)\\ge 0$ với mọi $h>0$, suy ra $h^2(12-h)\\le 256$.\n\nDấu bằng xảy ra khi $h=8$.\n\nVậy thể tích lớn nhất của hình nón là $\\dfrac{256\\pi}{3}$ dm³.",
+   "variant": false
+  },
+  {
+   "code": "ts26ae",
+   "anchor": "bai14b",
+   "type": "tl",
+   "title": "Tìm giá trị nhỏ nhất của biểu thức hai biến",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tìm giá trị nhỏ nhất của biểu thức hai biến",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho các số thực dương $a$, $b$ thỏa mãn $a+b+ab=3$. Tìm giá trị nhỏ nhất của biểu thức $P=\\dfrac{2a^2b^2+3}{ab}-\\dfrac{4}{a^2+b^2}+3$.",
+   "options": [],
+   "answer": "$6$",
+   "solution": "Ta có $ab\\le\\dfrac{(a+b)^2}{4}$ nên $3=a+b+ab\\le a+b+\\dfrac{(a+b)^2}{4}$, suy ra $(a+b)^2+4(a+b)-12\\ge 0$, tức là $(a+b-2)(a+b+6)\\ge 0$.\n\nVì $a+b+6>0$ nên $a+b\\ge 2$. Do đó $ab=3-(a+b)\\le 1$.\n\nMặt khác, $a^2+b^2\\ge\\dfrac{(a+b)^2}{2}\\ge 2$ nên $\\dfrac{4}{a^2+b^2}\\le 2$.\n\nĐặt $t=ab$, $0<t\\le 1$. Ta có $P=2t+\\dfrac{3}{t}-\\dfrac{4}{a^2+b^2}+3\\ge 2t+\\dfrac{3}{t}+1$.\n\nTa có $2t+\\dfrac{3}{t}-5=\\dfrac{2t^2-5t+3}{t}=\\dfrac{(1-t)(3-2t)}{t}\\ge 0$ với $0<t\\le 1$ nên $P\\ge 6$.\n\nDấu bằng xảy ra khi $a=b=1$.\n\nVậy giá trị nhỏ nhất của $P$ là $6$.",
+   "variant": false
+  }
+ ]
+}
