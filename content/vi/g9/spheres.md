@@ -12,7 +12,7 @@ minutes: 20
 
 Archimedes (287–212 TCN) có rất nhiều phát minh, nhưng ông coi kết quả về hình cầu và hình trụ là quan trọng nhất: thể tích hình cầu bằng $\dfrac23$ thể tích hình trụ ngoại tiếp nó, và diện tích mặt cầu cũng bằng $\dfrac23$ diện tích toàn phần của hình trụ đó. Ông muốn khắc hình một quả cầu trong hình trụ lên mộ mình; khoảng năm 75 TCN, Cicero đã tìm thấy ngôi mộ nhờ hình vẽ ấy (theo MacTutor, Đại học St Andrews).
 
-Hình cầu ở quanh ta: quả bóng đá, viên bi, quả cam, và cả Trái Đất nơi ta đang đứng. Muốn biết vỏ một quả bóng rộng bao nhiêu, hay một viên bi chứa bao nhiêu kim loại, ta cần những công thức đúng. Archimedes đã tìm ra chúng từ rất lâu rồi, và ta sẽ đi theo phát hiện ấy. Biết công thức, ta chỉ cần đo bán kính là tính được, khỏi phải bóc vỏ hay cắt xẻ.
+Hãy nhìn một quả bóng đá và một viên bi bằng kim loại. Cần bao nhiêu vật liệu để phủ kín quả bóng? Viên bi chiếm bao nhiêu chỗ? Nếu coi cả hai là hình cầu, bạn chỉ cần đo bán kính của mỗi vật để trả lời.
 
 ## Hình cầu và mặt cắt
 
@@ -161,13 +161,13 @@ Vậy đường xích đạo dài khoảng $40\,030$ km và diện tích bề m�
 - Mặt phẳng cách tâm $d<R$ cắt hình cầu theo hình tròn bán kính $\sqrt{R^2-d^2}$; qua tâm thì được đường tròn lớn.
 - $S=4\pi R^2$ (bằng $4$ hình tròn lớn); $V=\dfrac43\pi R^3$.
 - Hình cầu bằng $\dfrac23$ hình trụ ngoại tiếp (cả thể tích lẫn diện tích toàn phần).
-Quay lại câu hỏi đầu bài: biết bán kính, ta tính được vỏ một quả bóng và lượng kim loại trong một viên bi. Điều đáng nhớ là hình cầu luôn nằm gọn trong hình trụ ngoại tiếp theo một tỉ lệ cố định. Bạn làm thêm vài bài luyện tập để quen tay nhé.
+Với quả bóng, ta tính diện tích mặt cầu để biết phần vỏ cần phủ. Với viên bi đặc, ta tính thể tích hình cầu để biết thể tích kim loại. Cả hai phép tính đều bắt đầu từ bán kính.
 
 Mọi công thức của hình cầu chỉ cần đến bán kính, nên bạn hãy tìm bán kính trước tiên. Mặt cắt của hình cầu luôn là hình tròn, và định lí Pythagore giúp tìm bán kính của nó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đề cho bán kính hay đường kính của hình cầu?
+**Gợi ý cho bài đầu.** Trước khi thay số, hãy xem đề cho bán kính hay đường kính. Nếu biết đường kính, bạn tìm bán kính bằng cách nào?
 
 :::exercise
 Tính diện tích mặt cầu và thể tích của hình cầu có bán kính $5$ cm (làm tròn kết quả đến hàng phần trăm).

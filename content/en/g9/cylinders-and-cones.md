@@ -10,9 +10,9 @@ minutes: 20
 - Solve real-life problems: water tanks, painting columns, conical hats, sand piles.
 :::
 
-On the roofs of many Vietnamese homes stands a cylindrical water tank. In the fields, the conical hat (nón lá) shades the farmer from the sun. On building sites, poured sand forms a cone by itself. Very everyday questions follow. How many litres does the tank hold, and how many days will it last? How much leaf does one hat need? How many lorry loads will the sand pile take?
+How many litres of water can a cylindrical tank on a rooftop hold? How many days will that supply last? How many leaves does it take to make a Vietnamese conical hat (nón lá)? How many lorry loads would it take to move a cone-shaped pile of sand?
 
-To answer them, we need to measure the first two "round" solids: the cylinder and the cone. Once we can measure them, a few sums replace a lot of guessing.
+Try estimating by eye. What would you measure to get a better estimate? For the hat, you need the curved surface area. For the water tank and the sand pile, you need the volume.
 
 ## The cylinder
 
@@ -233,7 +233,7 @@ So about $1571$ cm² of leaf is needed for one layer, and the flat sector has an
 - Cone: $l=\sqrt{r^2+h^2}$, $S_{\text{curved}}=\pi rl$, $S_{\text{total}}=\pi rl+\pi r^2$, $V=\dfrac13\pi r^2h$.
 - Unrolled: the curved surface of a cylinder is a $2\pi r\times h$ rectangle; that of a cone is a sector of radius $l$ with arc length $2\pi r$.
 - A cone and a cylinder with the same base and height: $V_{\text{cone}}=\dfrac13V_{\text{cylinder}}$.
-Back to the opening questions: the tank, the hat and the sand pile can all be worked out with these formulae, as long as we remember what the radius, the height and the slant height are. A few practice problems will make them familiar.
+To estimate the capacity of the tank or the volume of the sand pile, measure the base radius and the vertical height. To find the area to cover with leaves, use the base radius and the slant height of the hat.
 
 Cylinders and cones are both made by rotating a flat shape about an axis. Identifying the base radius and the height comes first; the rest is choosing the right formula.
 
@@ -241,7 +241,7 @@ Cylinders and cones are both made by rotating a flat shape about an axis. Identi
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
 
-**A question to start with.** When you unroll the cylinder, which dimension equals the base circumference?
+**A question to start with.** Imagine peeling the label off a cylindrical tin and laying it flat as a rectangle. Which edge of the label goes all the way round the base?
 
 :::exercise
 A cylinder has base radius $3$ cm and height $10$ cm. Find its curved surface area and volume (give your answers to 2 decimal places).

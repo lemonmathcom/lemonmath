@@ -10,13 +10,13 @@ minutes: 20
 - Giải các bài toán thực tế: bồn nước, sơn cột, nón lá, đống cát.
 :::
 
-Trên mái nhà nhiều gia đình Việt Nam có một chiếc bồn nước hình trụ. Ngoài đồng, chiếc nón lá che nắng cho người nông dân. Ở công trường, cát đổ xuống tự tạo thành một đống hình nón. Từ đó nảy ra những câu hỏi rất đời thường. Bồn chứa được bao nhiêu lít, đủ dùng mấy ngày? Làm một chiếc nón cần bao nhiêu lá? Đống cát cần mấy chuyến xe?
+Một chiếc bồn nước hình trụ trên mái nhà chứa được bao nhiêu lít nước? Từng ấy nước đủ dùng trong mấy ngày? Để làm một chiếc nón lá, người thợ cần bao nhiêu lá? Muốn chở hết một đống cát hình nón, xe phải đi mấy chuyến?
 
-Để trả lời, ta phải biết đo hai hình khối "tròn" đầu tiên: hình trụ và hình nón. Biết đo rồi, chỉ cần vài phép tính là ta ước được lượng nước, lượng lá hay lượng cát.
+Thử đoán bằng mắt rồi nghĩ xem bạn cần đo những gì. Với chiếc nón, ta cần biết diện tích mặt xung quanh. Với bồn nước và đống cát, ta cần tính thể tích.
 
 ## Hình trụ
 
-Hãy lấy một hình chữ nhật $OABO'$ và quayມັນ một vòng quanh cạnh $OO'$ cố định. Hình khối quét ra gọi là **hình trụ**. Hai cạnh $OA$, $O'B$ quét thành hai **mặt đáy** là hai hình tròn bằng nhau, nằm trên hai mặt phẳng song song. Cạnh $AB$ quét thành **mặt xung quanh**, và mỗi vị trí của $AB$ là một **đường sinh**. Độ dài $AB$ là **chiều cao** $h$, độ dài $OA$ là **bán kính đáy** $r$.
+Lấy hình chữ nhật $OABO'$, giữ cố định cạnh $OO'$ rồi quay hình chữ nhật một vòng quanh cạnh đó. Khối mà hình chữ nhật quét ra là một **hình trụ**. Hai cạnh $OA$ và $O'B$ quét thành hai **mặt đáy** là hai hình tròn bằng nhau, nằm trên hai mặt phẳng song song. Cạnh $AB$ quét thành **mặt xung quanh**. Mỗi vị trí của $AB$ là một **đường sinh**. Độ dài $AB$ là **chiều cao** $h$, còn độ dài $OA$ là **bán kính đáy** $r$.
 
 :::diagram Hình trụ bán kính đáy $r$, chiều cao $h$
 alt: Hình trụ đứng với hai đáy hình tròn tâm O và O', bán kính r, chiều cao h; nửa sau của đáy dưới vẽ nét đứt
@@ -233,13 +233,13 @@ Vậy cần khoảng $1571$ cm² lá cho một lớp, và hình quạt trải ph
 - Hình nón: $l=\sqrt{r^2+h^2}$, $S_{xq}=\pi rl$, $S_{tp}=\pi rl+\pi r^2$, $V=\dfrac13\pi r^2h$.
 - Trải phẳng: mặt xung quanh hình trụ là hình chữ nhật $2\pi r\times h$; của hình nón là hình quạt bán kính $l$, cung dài $2\pi r$.
 - Nón và trụ cùng đáy, cùng chiều cao: $V_{\text{nón}}=\dfrac13V_{\text{trụ}}$.
-Quay lại các câu hỏi đầu bài: bồn nước, nón lá và đống cát đều tính được bằng những công thức này, miễn là ta nhớ bán kính, chiều cao và đường sinh là gì. Bạn hãy luyện tập vài bài để quen tay.
+Muốn ước tính sức chứa của bồn nước và thể tích đống cát, hãy đo bán kính đáy và chiều cao. Với chiếc nón lá, để tính diện tích cần phủ lá, bạn cần bán kính đáy và độ dài đường sinh.
 
 Hình trụ và hình nón đều được tạo ra khi quay một hình phẳng quanh một trục. Nhận đúng bán kính đáy và chiều cao là bước đầu tiên, phần còn lại chỉ là chọn đúng công thức.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu trải mặt xung quanh hình trụ, chiều nào của hình chữ nhật bằng chu vi đáy?
+**Gợi ý cho bài đầu.** Hãy tưởng tượng bạn bóc nhãn một chiếc lon và trải phẳng thành hình chữ nhật. Cạnh nào của nhãn vừa đủ quấn một vòng quanh đáy lon?
 
 :::exercise
 Một hình trụ có bán kính đáy $3$ cm và chiều cao $10$ cm. Tính diện tích xung quanh và thể tích (làm tròn kết quả đến hàng phần trăm).

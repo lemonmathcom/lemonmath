@@ -12,7 +12,7 @@ minutes: 20
 
 Archimedes (287–212 BC) made a great many discoveries, but he regarded his result on the sphere and the cylinder as the most important: the volume of a sphere is $\dfrac23$ of the volume of the cylinder circumscribed about it, and the surface area of the sphere is also $\dfrac23$ of the total surface area of that cylinder. He wanted a sphere inside a cylinder carved on his tomb; around 75 BC, Cicero found the tomb thanks to that figure (according to MacTutor, University of St Andrews).
 
-Spheres are all around us: a football, a marble, an orange, and the Earth itself. How much material does it take to cover a ball? How much metal is inside a ball bearing? Archimedes found a neat way to answer both, and once you know it, you can work them out from the radius alone.
+Picture a football and a solid metal ball bearing. How much material would cover the football? How much space does the ball bearing take up? If you model each object as a sphere, the only measurement you need is its radius.
 
 ## The sphere and its cross-sections
 
@@ -161,13 +161,13 @@ So the equator is about $40\,030$ km long and the surface area of the Earth is a
 - A plane at distance $d<R$ from the centre cuts the sphere in a disc of radius $\sqrt{R^2-d^2}$; through the centre it gives a great circle.
 - $S=4\pi R^2$ (four great-circle discs); $V=\dfrac43\pi R^3$.
 - A sphere is $\dfrac23$ of its circumscribed cylinder (both volume and total surface area).
-Back to the opening question: from the radius alone, we can find the material covering a ball and the metal inside a ball bearing. What to remember is that a sphere always sits snugly inside its circumscribed cylinder in a fixed proportion. A few practice problems will make it your own.
+Use surface area to find how much material covers the football. Use volume to find how much metal is in the solid ball bearing. Both calculations start with the radius.
 
 Every formula for a sphere needs only the radius, so find the radius first. A slice through a sphere is always a circle, and Pythagoras' theorem gives its radius.
 
 ## Practice
 
-**A question to start with.** Does the question give the radius or the diameter of the sphere?
+**A question to start with.** Before you substitute any numbers, check whether you have the radius or the diameter. If you know the diameter, how can you find the radius?
 
 :::exercise
 Find the surface area and the volume of a sphere with radius $5$ cm (give your answers to 2 decimal places).
