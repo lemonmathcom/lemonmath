@@ -53,6 +53,8 @@ A positive result is an increase, a negative one a decrease. We divide by the **
 :::example Reading a pie chart
 A pie chart shows the breakfast choices of $200$ students at the canteen: bread rolls $45\%$, sticky rice $30\%$, noodle soup $15\%$, other $10\%$. Find the number of students in each group. Which group is twice as large as the noodle soup group?
 
+![Pie chart: bread rolls 45%, sticky rice 30%, noodle soup 15%, other 10%.](/assets/img/illustrations/g8-breakfast-pie-en.svg)
+
 **Solution.** The number of students in each group is the percentage times $200$:
 $$200\cdot0.45=90,\quad 200\cdot0.3=60,\quad 200\cdot0.15=30,\quad 200\cdot0.1=20.$$
 We see that $60=2\cdot30$, so the sticky rice group is twice as large as the noodle soup group.

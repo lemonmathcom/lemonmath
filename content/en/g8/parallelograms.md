@@ -119,6 +119,8 @@ Next we use the property of the diagonals.
 :::example Diagonals
 The parallelogram $ABCD$ has diagonals meeting at $O$, with $AC=10$ cm, $BD=8$ cm and $AB=6$ cm. Find the perimeter of triangle $OAB$.
 
+![Parallelogram ABCD, AC = 10 cm, BD = 8 cm, AB = 6 cm; diagonals meet at O.](/assets/img/illustrations/g8-parallelogram-diagonals.svg)
+
 **Solution.** The diagonals bisect each other, so
 $$OA=\dfrac{AC}{2}=5\ (\text{cm}),\qquad OB=\dfrac{BD}{2}=4\ (\text{cm}).$$
 The perimeter of triangle $OAB$ is $OA+OB+AB=5+4+6=15$ (cm).

@@ -374,6 +374,8 @@ b) The range of $f$ is $[-4, +\infty)$.
 c) $f$ is increasing on the interval $(-1, 3)$.
 d) $f(x)<0$ if and only if $-1<x<3$.
 
+![Graph of the parabola y = x² − 2x − 3 on coordinate axes.](/assets/img/illustrations/g10-practice-parabola.svg)
+
 ::hint
 **What you need:** reading values, the lowest point and where the graph rises or falls.
 

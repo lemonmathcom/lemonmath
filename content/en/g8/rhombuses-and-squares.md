@@ -127,6 +127,8 @@ Next we find a side from the two diagonals.
 :::example Finding a side from the diagonals
 Rhombus $ABCD$ has $AC=8$ cm and $BD=6$ cm. Find the side $AB$ and the perimeter.
 
+![Rhombus ABCD with diagonals AC of length 8 cm and BD of length 6 cm.](/assets/img/illustrations/g8-rhombus-ac8-bd6.svg)
+
 **Solution.** The diagonals meet at the midpoint $O$ of each and are perpendicular, so $OA=\dfrac{8}{2}=4$ cm, $OB=\dfrac{6}{2}=3$ cm and triangle $OAB$ has a right angle at $O$. By Pythagoras' theorem,
 $$AB^2=OA^2+OB^2=16+9=25,\quad\text{so}\quad AB=5\ (\text{cm}).$$
 The perimeter is $4\cdot5=20$ (cm).

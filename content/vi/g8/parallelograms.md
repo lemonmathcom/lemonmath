@@ -119,6 +119,8 @@ Tiếp theo ta dùng tính chất đường chéo.
 :::example Đường chéo
 Hình bình hành $ABCD$ có hai đường chéo cắt nhau tại $O$, với $AC=10$ cm, $BD=8$ cm và $AB=6$ cm. Tính chu vi tam giác $OAB$.
 
+![Hình bình hành ABCD, AC = 10 cm, BD = 8 cm, AB = 6 cm, hai đường chéo gặp nhau ở O.](/assets/img/illustrations/g8-parallelogram-diagonals.svg)
+
 **Lời giải.** Hai đường chéo cắt nhau tại trung điểm của mỗi đường nên
 $$OA=\dfrac{AC}{2}=5\ (\text{cm}),\qquad OB=\dfrac{BD}{2}=4\ (\text{cm}).$$
 Chu vi tam giác $OAB$ là $OA+OB+AB=5+4+6=15$ (cm).
