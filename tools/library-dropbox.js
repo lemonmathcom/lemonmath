@@ -304,16 +304,16 @@ function renderDropboxPage(lang, page) {
       }).join('');
       const size = fileSize(lang, downloadBytes(file));
       const title = fileTitle(file);
-      const description = file.reviewed ? ` <span lang="vi">${esc(file.reviewed.description)}</span>` : '';
       const companionPath = file.reviewed?.companion;
       const companion = companionPath
         ? ` <a href="${esc(dropboxDownloadUrl(companionPath))}" lang="vi">${esc(reviewedTitles[companionPath].title)}</a>`
         : '';
       // hover = scrollable quick preview, click = the whole document with the download button (10/12/2026)
+      // The row is the link alone, without size or description (24/12/2026); the viewer's download button shows the size.
       const preview = previewFor(file);
       const viewer = preview
         ? ` data-dropbox-preview="${esc(preview)}" data-preview-kind="${esc(fileKind(file))}" data-preview-size="${esc(size)}"` : '';
-      return `<li${viewer}><a href="${esc(download)}"${preview ? ' data-preview-open' : ''} lang="vi">${esc(title)}</a> <span>(${size})</span>${online}${description}${companion}</li>`;
+      return `<li${viewer}><a href="${esc(download)}"${preview ? ' data-preview-open' : ''} lang="vi">${esc(title)}</a>${online}${companion}</li>`;
     }).join('')}</ul>${navigation}</div>${hasDropboxPreviews(page) ? renderPreviewPanel(lang) : ''}`;
 }
 

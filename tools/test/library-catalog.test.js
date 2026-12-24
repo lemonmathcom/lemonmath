@@ -31,3 +31,19 @@ test('Reviewed worksheets and lesson plans are routed to the correct folders', (
     if (/Giáo án Toán/.test(t)) assert.equal(k,'giao-an-bai-giang');
   }
 });
+
+test('folder pages list each file by its link alone, without size or description', () => {
+  const { renderDropboxPage } = require('../library-dropbox');
+  for (const lang of ['vi', 'en']) {
+    for (const page of dropboxPages(lang, { library:'resources', exam:'papers' })) {
+      if (!page.files) continue;
+      const list = renderDropboxPage(lang, page).split('dropbox-archive-files">')[1].split('</ul>')[0];
+      const rows = list.split('<li').slice(1);
+      assert.equal(rows.length, page.files.length);
+      for (const row of rows) {
+        const text = row.slice(row.indexOf('>') + 1).replace(/<a [^>]*>.*?<\/a>/g, '').replace(/<[^>]+>/g, '').trim();
+        assert.equal(text, '', page.dir + ': ' + text);
+      }
+    }
+  }
+});
