@@ -1,0 +1,13 @@
+{
+  "bucket": "lemonmath-assets",
+  "origin": "https://tai-lieu.lemonmath.com/",
+  "prefix": "hinh-web/",
+  "folders": [
+    "assets/img/library/",
+    "assets/img/dropbox-toan/",
+    "assets/img/dropbox/",
+    "assets/img/ngan-hang/",
+    "assets/question-bank-figures/"
+  ],
+  "direct": ["assets/img/library/"]
+}

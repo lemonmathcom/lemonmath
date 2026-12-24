@@ -82,6 +82,13 @@ jobs:
           KEY=$(node -p "require('./data/curriculum.json').site.indexnow || ''")
           if [ -n "$KEY" ] && ! curl -sf -m 30 -o /dev/null "https://lemonmath.com/$KEY.txt"; then rm -f /tmp/sitemap-truoc.xml; echo "Lần đầu có khoá IndexNow: gửi mọi trang."; fi
 
+      # Picture folders of site/r2-images.json: sent to R2 when new or changed, checked there, then left out of the
+      # version uploaded to Workers (24/12/2026, 20,000 files per version on the free plan). A failure stops the run
+      # before the deploy, so the live site stays as it is.
+      - name: Pictures to R2
+        if: steps.cf.outputs.ok == 'true'
+        run: node tools/r2-images.js publish dist
+
       - name: Deploy to Cloudflare Workers
         if: steps.cf.outputs.ok == 'true'
         run: |
