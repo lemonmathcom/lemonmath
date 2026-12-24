@@ -5,6 +5,8 @@ biểu thức; góc có mũ như trong đáp án của Sở. Dùng cho các bộ
 
     html = to_html('Vậy S = πx²/4 (m²).')
 
+24/12/2026: hệ phương trình viết <sys>x + y = 5|x − y = 1</sys>; vectơ viết mũi tên ghép U+20D7 ngay sau tên ("AB⃗", "u⃗"); căn bậc ba viết ∛.
+
 Chữ tiếng Việt giữ nguyên; chỉ những đoạn là toán (có phép tính, biến, tên điểm) thành công thức. `slashes(text)` trả các dấu
 gạch chéo còn sót trong phần chữ (để kiểm: chỉ được là đơn vị như m/s, ngày tháng).
 """
@@ -18,10 +20,10 @@ RELS = '=<>≥≤≈≠⇔⇒→∈'
 SEPS = set(RELS) | set('+−±×:;,⊥')
 OPS = set(RELS) | set('+−±×·/⊥')
 FUNCS = {'sin', 'cos', 'tan', 'cot', 'lim', 'max', 'min', 'ln', 'log'}
-UNITS = {'m', 'cm', 'dm', 'km', 'mm', 'kg', 'g', 'l', 's', 'h', 'ha', 'ml', 'ms'}
+UNITS = {'N', 'm', 'cm', 'dm', 'km', 'mm', 'kg', 'g', 'l', 's', 'h', 'ha', 'ml', 'ms'}
 NOT_MATH = {'SAI', 'TP', 'HCM', 'THPT', 'THCS', 'TNR', 'VN'}
 TOKEN = re.compile(
-    r'(?P<chem>\ue000.*?\ue001)|(?P<sub><sub>.*?</sub>)|(?P<sup><sup>.*?</sup>)|(?P<tag></?(?:b|i)>|<br/>)'
+    r'(?P<cu>(?<![A-Za-zÀ-ỹ])(?:km/h|hải lí/giờ|người/ngày)(?![A-Za-zÀ-ỹ])|(?<![\w,])1[0-2][A-E](?![\w′]))|(?P<sys><sys>.*?</sys>)|(?P<chem>\ue000.*?\ue001)|(?P<sub><sub>.*?</sub>)|(?P<sup><sup>.*?</sup>)|(?P<tag></?(?:b|i)>|<br/>)'
     r'|(?P<num>\d+(?:' + NBSP + r'\d{3})*(?:,\d+)?)'
     r'|(?P<word>[πΔℓα-ω]|[^\W\d_²³⁴₀-₄πΔℓα-ω]+(?:\u0304)?)|(?P<sp>[ ' + NBSP + r']+)|(?P<ch>.)', re.S)
 # chemistry in a problem about balancing an equation: "xFe + yO₂ → Fe₃O₄" keeps its symbols upright
@@ -77,6 +79,9 @@ def mark(ts):
     prev = lambda i: next((ts[j] for j in range(i - 1, -1, -1) if ts[j].k != 'sp'), None)
     follow = lambda i: next((ts[j] for j in range(i + 1, n) if ts[j].k != 'sp'), None)
     for i, t in enumerate(ts):
+        if t.k == 'cu':                                             # km/h, lớp 12A stay as they are written, also in "(km/h)"
+            t.unit = True
+            continue
         if t.k == 'word' and re.fullmatch('[a-d]', t.s):          # "a)" is a label, "câu a" too
             p, f = prev(i), follow(i)
             if f and f.s == ')' and i + 1 < n and ts[i + 1].s == ')' and (p is None or p.s != '(' and p.s not in OPS and not p.math) or p and p.s in ('câu', 'ý'):
@@ -100,9 +105,9 @@ def mark(ts):
                 t.unit = True
                 ts[i - 1].unit = True
                 continue
-        if t.k in ('num', 'sub', 'sup') or is_var(t):
+        if t.k in ('num', 'sub', 'sup', 'sys') or is_var(t):
             t.math = True
-        elif t.k == 'ch' and (t.s in OPS or t.s in '√∠°|∞′' or t.s in SUPS or t.s in SUBS):
+        elif t.k == 'ch' and (t.s in OPS or t.s in '√∛∠°|∞′\u20d7' or t.s in SUPS or t.s in SUBS):
             t.math = True
     for i, t in enumerate(ts):                    # m², cm³: the exponent belongs to the unit
         if t.k == 'ch' and t.s in SUPS and i and ts[i - 1].unit:
@@ -121,7 +126,7 @@ def mark(ts):
                 j = close_of(ts, i)
                 if j is None:
                     continue
-                inner = [x for x in ts[i + 1:j] if x.k != 'sp']
+                inner = [x for x in ts[i + 1:j] if x.k not in ('sp', 'cu')]
                 if inner and all(x.math or x.unit or (x.k == 'ch' and x.s in ';,…') for x in inner) and any(x.math for x in inner):
                     label = len(inner) == 1 and inner[0].k == 'num' and ts[i - 1].k == 'sp' if i else False
                     if label and not (prev(i) and prev(i).math):
@@ -170,13 +175,21 @@ def atoms(ts):
         elif t.s == '′':
             base = out.pop()
             out.append(('sup', base, [('prime',)] * (not base[1].isupper() if base[0] == 'id' else 1) + [('op', '′')]) if base[0] != 'sup' else ('sup', base[1], base[2] + [('op', '′')]))
-        elif t.s == '√':
+        elif t.k == 'sys':
+            out.append(('sys', [atoms_all(x) for x in t.s[5:-6].split('|')]))
+        elif t.s == '\u20d7':
+            name = [out.pop()]                                      # "B′C′⃗", "A′C⃗": the arrow covers both points
+            while out and out[-1][0] == 'sup' and out[-1][1][0] == 'id' and out[-1][1][1].isupper() and out[-1][2][-1] == ('op', '′'):
+                name.insert(0, out.pop())
+            out.append(('vec', name))
+        elif t.s in '√∛':
+            kind = 'sqrt' if t.s == '√' else 'cbrt'
             if ts[i + 1].s == '(':
                 j = close_of(ts, i + 1)
-                out.append(('sqrt', fractions(atoms(ts[i + 2:j]))))
+                out.append((kind, fractions(atoms(ts[i + 2:j]))))
                 i = j + 1
                 continue
-            out.append(('sqrt', atoms([ts[i + 1]])))
+            out.append((kind, atoms([ts[i + 1]])))
             i += 2
             continue
         elif t.s == '∠':
@@ -240,10 +253,12 @@ def fractions(ns):
 
 # the hat over the name of an angle, as wide as the name, and the gap Chrome leaves after a small root sign (closed by script)
 CSS = '''
+mtd { text-align: left; padding: .08em 0; } mtable { text-align: left; }
 .goc { padding-top: .3em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M2 18 50 3 98 18' fill='none' stroke='black' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") top/100% .3em no-repeat; }
 '''
-SCRIPT = '''() => document.querySelectorAll('msqrt').forEach((r) => {
-  const gap = r.getBoundingClientRect().right - r.lastElementChild.getBoundingClientRect().right;
+SCRIPT = '''() => document.querySelectorAll('msqrt, mroot').forEach((r) => {
+  const inside = r.tagName === 'mroot' ? r.firstElementChild : r.lastElementChild;
+  const gap = r.getBoundingClientRect().right - inside.getBoundingClientRect().right;
   if (gap > 1.5) r.style.marginRight = (1 - gap) + 'px';
 })'''
 
@@ -254,7 +269,7 @@ def esc(s):
 
 def tall(ns):
     """Does a bracket round these need to grow?"""
-    return any(n[0] in ('frac', 'sqrt') or n[0] in ('sup', 'sub') and tall([n[1]]) or n[0] == 'group' and tall(n[2]) for n in ns)
+    return any(n[0] in ('frac', 'sqrt', 'cbrt') or n[0] in ('sup', 'sub') and tall([n[1]]) or n[0] == 'group' and tall(n[2]) for n in ns)
 
 
 def mml(ns):
@@ -313,6 +328,14 @@ def one(n, before=None, after=None):
         return f'<m{k}>{base}{row(n[2])}</m{k}>'
     if k == 'sqrt':
         return f'<msqrt>{mml(n[1])}</msqrt>'
+    if k == 'cbrt':
+        return f'<mroot>{row(n[1])}<mn>3</mn></mroot>'
+    if k == 'vec':
+        wide = 'true' if len(n[1]) > 1 or n[1][0][0] != 'id' or len(n[1][0][1]) > 1 else 'false'
+        return f'<mover accent="true">{row(n[1])}<mo stretchy="{wide}">→</mo></mover>'
+    if k == 'sys':
+        rows = ''.join(f'<mtr><mtd>{row(x)}</mtd></mtr>' for x in n[1])
+        return f'<mrow><mo form="prefix" stretchy="true">{{</mo><mtable displaystyle="true" columnalign="left" rowspacing="0.15em">{rows}</mtable></mrow>'
     if k == 'angle':
         return f'<mrow class="goc">{one(("id", n[1]))}</mrow>'      # the hat is drawn by the style sheet (GOC)
     if k == 'group':
@@ -363,7 +386,7 @@ def to_html(text):
             # break long lines at ⇔, = and so on: one <math> per piece
             pieces, cur = [], []
             for i, x in enumerate(ns):
-                long = sum(y[0] != 'sp' for y in cur) > 3 or any(y[0] in ('frac', 'sqrt') for y in cur)
+                long = sum(y[0] != 'sp' for y in cur) > 3 or any(y[0] in ('frac', 'sqrt', 'cbrt') for y in cur)
                 if x[0] == 'op' and (x[1] in '⇔⇒' and cur or x[1] in '=≈' and long):
                     pieces.append(cur)
                     cur = []

@@ -97,7 +97,9 @@ details p:last-child{margin-bottom:0}summary{cursor:pointer;padding:11px 0;font-
 </style>${analytics}</head><body>
 <header><a href="/vi/">Lemonmath</a><a href="/vi/on-thi/">Ôn thi Toán</a></header>
 <main><h1>${title}</h1>
-<p><strong>Mới · 10 đề ôn mỗi lớp theo cấu trúc đề chung TP.HCM (kiểm tra ngày 22/12/2026)</strong><br>
+<p><strong>Mới · Hải Phòng kiểm tra chiều 29/12/2026: lịch và 10 đề ôn mỗi lớp</strong><br>
+${grades.map(g=>`<a href="hai-phong-2026/${g}/">Toán ${g} · Đề và lời giải</a>`).join(' · ')}</p>
+<p><strong>10 đề ôn mỗi lớp theo cấu trúc đề chung TP.HCM (kiểm tra ngày 22/12/2026)</strong><br>
 ${grades.map(g=>`<a href="tphcm-2026/${g}/">Toán ${g} · Đề và lời giải</a>`).join(' · ')}</p>
 <p><strong>Đề chính thức ngày 22/12/2026 và lời giải tham khảo:</strong> <a href="tphcm-2026/de-that/12/">Toán 12</a> · <a href="tphcm-2026/de-that/9/">Toán 9</a></p>
 <p><strong>10 đề luyện mỗi lớp theo mẫu Hà Nội ngày 18/12/2026</strong><br>
@@ -121,6 +123,7 @@ module.exports = async function buildReview(out, analytics, siteUrl = 'https://l
   }
   write('', reviewHome(analytics, siteUrl + '/' + root));
   require('./hcm22/page')(out, analytics, siteUrl);
+  require('./hp29/page')(out, analytics, siteUrl);
   for (const [grade, info] of Object.entries({
     5: '40 phút · 4 trang · 8 câu trắc nghiệm và 4 bài tự luận',
     9: '90 phút · 2 trang · 5 bài tự luận',

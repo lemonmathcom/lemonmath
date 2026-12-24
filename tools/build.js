@@ -1089,7 +1089,8 @@ const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me
 /* "Mới bổ sung" (20/12/2026, owner: "danh sách các tài liệu mới được bổ sung ở một góc nhỏ hơn, hiển thị được nhiều nhất các
  * tài liệu, bài viết mới bổ sung mà không làm rối trang đầu"): one small box under the grades, newest first, one line each
  * (date + title), about six lines high; the rest scrolls inside the box. Sources: the library (ngay_dang), articles for
- * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12). */
+ * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12),
+ * the Hai Phong papers (24/12). */
 function newBox(lang, d) {
   const vi = lang === 'vi', items = [];
   const add = (date, title, href, titleLang) => { if (/^\d{4}-\d{2}-\d{2}$/.test(date || '') && title && href) items.push({ date, title, href, titleLang }); };
@@ -1097,6 +1098,7 @@ function newBox(lang, d) {
   if (vi && hn.available) add('2026-12-18', 'Đề và lời giải Toán Hà Nội 18/12/2026 · Lớp 5, 9, 12', '/vi/on-hk1/ha-noi-2026/');
   add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
   if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12', '/' + require('./hcm22/page').ROOT + '/');
+  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra 29/12 · Lớp 5, 9, 12', '/' + require('./hp29/page').ROOT + '/');
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
   latestDocuments(lang, 40).forEach((x) => add(x.date, x.title, x.href, lang === x.titleLang ? '' : x.titleLang));
@@ -3303,6 +3305,7 @@ async function main() {
   const reviewDir = await require('./hk1')(OUT, ANALYTICS, site.url);
   urls.push({lang: 'vi', dir: reviewDir, altDir: null});
   for (const dir of [require('./hcm22/page').ROOT, ...['5', '9', '12'].map(g => require('./hcm22/page').ROOT + '/' + g)]) urls.push({lang: 'vi', dir, altDir: null});
+  for (const g of ['', '/5', '/9', '/12']) urls.push({lang: 'vi', dir: require('./hp29/page').ROOT + g, altDir: null});
   urls.push(...require('./hcm22/de-that/page')(OUT, ANALYTICS, site.url).map((dir) => ({lang: 'vi', dir, altDir: null})));
   require('./hn18/render')(OUT, ANALYTICS);
   urls.push(...require('./hn18/render').sitemap(OUT));

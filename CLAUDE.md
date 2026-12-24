@@ -296,3 +296,8 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 
 ## Chữ cái phương án trong lời giải thích (23/12/2026, chủ dự án đồng ý rà và sửa)
 - tools/qa/fixmc.py (rải đều đáp án khi nhận bài) đổi chỗ hai phương án nhưng trước đây chỉ đổi chữ A–D đứng sau vài từ, nên khoảng 110 câu trắc nghiệm mỗi bản ghi nhầm chữ trong lời giải thích (lớp 3, 5, 7, 8 nhiều nhất). Đã sửa cả hai bản; nay `relabel` đổi mọi chữ ngoài công thức. Đổi chỗ phương án bằng tay thì phải sửa chữ trong lời giải thích.
+
+## Đề ôn học kì 1 Hải Phòng (24/12/2026, chủ dự án: "Có soạn và đăng luôn hôm nay đi nha, hãy tham khảo và tận dụng các đề, cấu trúc Hải Phòng có trên mạng")
+- Trang /vi/on-hk1/hai-phong-2026/ và /5/, /9/, /12/ (tools/hp29/page.js, gọi từ tools/hk1.js): lịch ngày 29/12/2026 theo trang của Sở, 10 đề PDF mỗi lớp kèm đáp án, đề số 1 làm ngay trên màn hình, bảng nội dung cần ôn nối tới bài học. Sở không công bố số câu nên mỗi trang ghi rõ khung đề dựa vào đâu; có tin chính thức thì sửa `basis`, `topics` trong page.js. Cách dựng lại, nguồn: tools/hp29/README.md.
+- tools/footer/toan_mathml.py nay đặt được hệ phương trình `<sys>…|…</sys>`, mũi tên vectơ (U+20D7 ngay sau tên, phủ cả "B′C′"), căn bậc ba ∛, đơn vị ghép (km/h, người/ngày) và tên lớp (12A) giữ kiểu chữ thường.
+- Đề HTML trên trang dùng MathML với phông rút gọn 21 KB (tools/hp29/src/web.py), không cần KaTeX.

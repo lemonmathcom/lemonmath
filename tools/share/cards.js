@@ -9,11 +9,13 @@ const PRACTICE = 'Có đáp án và thang điểm · In được ngay';
 const CARDS = {
   'vi/on-hk1': { file: 'on-hk1', top: 'Ôn Toán học kì 1', big: 'Lớp 5 · 9 · 12', note: 'Đề ôn có lời giải · In được ngay' },
   'vi/on-hk1/ha-noi-2026': { file: 'ha-noi-2026', top: 'Đề Toán học kì 1 Hà Nội', big: 'Lớp 5 · 9 · 12', note: 'Ngày 18/12/2026 · Đáp án và lời giải' },
-  'vi/on-hk1/tphcm-2026': { file: 'tphcm-2026', top: 'Đề ôn Toán học kì 1 TP.HCM', big: 'Lớp 5 · 9 · 12', note: 'Mỗi lớp 10 đề · Có lời giải từng câu' }
+  'vi/on-hk1/tphcm-2026': { file: 'tphcm-2026', top: 'Đề ôn Toán học kì 1 TP.HCM', big: 'Lớp 5 · 9 · 12', note: 'Mỗi lớp 10 đề · Có lời giải từng câu' },
+  'vi/on-hk1/hai-phong-2026': { file: 'hai-phong-2026', top: 'Đề ôn Toán học kì 1 Hải Phòng', big: 'Lớp 5 · 9 · 12', note: 'Kiểm tra 29/12/2026 · Có lời giải từng câu' }
 };
 for (const g of [5, 9, 12]) {
   CARDS['vi/on-hk1/ha-noi-2026/' + (g === 12 ? '12/1216' : g)] = { file: 'ha-noi-2026-' + g, top: 'Đề học kì 1 Hà Nội 18/12/2026', big: 'Toán ' + g, note: 'Đáp án và lời giải từng câu' };
   CARDS['vi/on-hk1/tphcm-2026/' + g] = { file: 'tphcm-2026-' + g, top: '10 đề ôn học kì 1 TP.HCM', big: 'Toán ' + g, note: 'Theo cấu trúc đề chung · Có lời giải' };
+  CARDS['vi/on-hk1/hai-phong-2026/' + g] = { file: 'hai-phong-2026-' + g, top: '10 đề ôn học kì 1 Hải Phòng', big: 'Toán ' + g, note: PRACTICE };
   CARDS['vi/on-hk1/luyen-2026/' + g] = { file: 'luyen-2026-' + g, top: '10 đề luyện học kì 1 theo mẫu Hà Nội', big: 'Toán ' + g, note: PRACTICE };
 }
 CARDS['vi/on-hk1/tphcm-2026/de-that'] = { file: 'tphcm-2026-de-that', top: 'Đề Toán học kì 1 TP.HCM', big: 'Lớp 9 · 12', note: 'Đề kiểm tra 22/12/2026 · Lời giải từng câu' };
