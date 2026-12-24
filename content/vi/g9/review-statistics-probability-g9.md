@@ -11,7 +11,7 @@ minutes: 25
 - Phân biệt xác suất lí thuyết với xác suất thực nghiệm và trình bày một bài thống kê, xác suất như trong đề thi vào lớp 10.
 :::
 
-Giả sử một lớp có $20$ bạn làm bài kiểm tra Toán và điểm của các bạn là các số nguyên từ $5$ đến $10$. Cô giáo chỉ ghi lại điểm của từng bạn trên một tờ giấy. Muốn biết điểm nào xuất hiện nhiều nhất và có bao nhiêu phần trăm số bạn đạt từ $8$ điểm trở lên, ta phải sắp xếp dữ liệu thành một bảng. Nếu cô chọn ngẫu nhiên một bạn để lên bảng chữa bài, khả năng bạn đó đạt từ $8$ điểm trở lên là bao nhiêu?
+Cô giáo ghi điểm kiểm tra Toán của $20$ bạn trong lớp lên một tờ giấy. Điểm của mỗi bạn là một số nguyên từ $5$ đến $10$. Bạn sẽ lập bảng thế nào để biết điểm nào xuất hiện nhiều nhất và bao nhiêu phần trăm số bạn đạt từ $8$ điểm trở lên? Nếu cô chọn ngẫu nhiên một bạn lên bảng chữa bài, khả năng bạn ấy đạt từ $8$ điểm trở lên là bao nhiêu?
 
 Câu hỏi đầu thuộc về **thống kê** (sắp xếp và mô tả dữ liệu đã có), câu hỏi sau thuộc về **xác suất** (đo khả năng xảy ra của một sự kiện). Trong đề thi vào lớp 10, hai nội dung này thường chỉ chiếm một ý nhỏ, nhưng là những ý rất dễ lấy điểm nếu nắm chắc khái niệm và trình bày gọn.
 
@@ -196,11 +196,11 @@ Vậy xác suất thực nghiệm là $0{,}48$, gần với xác suất lí thuy
 - $P(\overline A)=1-P(A)$; với hai lần thực hiện, hãy lập bảng các cặp để đếm.
 - Xác suất thực nghiệm $=\dfrac{\text{số lần }A\text{ xảy ra}}{\text{tổng số lần thử}}$, gần với xác suất lí thuyết khi số lần thử lớn.
 
-Chuyên đề này nối lại thống kê và xác suất, hai cách nhìn dữ liệu bổ sung cho nhau. Đọc kĩ câu hỏi xem đề hỏi tần số, tần số tương đối hay xác suất sẽ giúp bạn tránh những nhầm lẫn đáng tiếc.
+Nhìn vào biểu đồ điểm, bạn có thể đếm số bạn đạt từng mức điểm hoặc tính tỉ lệ của nhóm đó trong lớp. Hai câu hỏi này lần lượt hỏi về tần số và tần số tương đối. Khi chọn ngẫu nhiên một bạn trong lớp, ta có thể dùng tỉ lệ ấy để tính xác suất chọn được một bạn thuộc nhóm đó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cộng các tần số lại, bạn cần thu được tổng nào?
+**Gợi ý cho bài đầu.** Hãy cộng các tần số trước khi tính phần trăm. Tổng bạn vừa tìm được có bằng số học sinh trong đề bài không?
 
 :::exercise
 Điểm kiểm tra của $20$ học sinh được cho bởi bảng tần số sau:

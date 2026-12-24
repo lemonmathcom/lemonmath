@@ -11,7 +11,7 @@ minutes: 25
 - Tell theoretical probability from experimental probability and present a statistics or probability question as in the grade 10 entrance paper.
 :::
 
-Suppose $20$ students in a class take a maths test and their marks are whole numbers from $5$ to $10$. The teacher has only written down each student's mark on a sheet of paper. To find out which mark occurs most often and what percentage of the students got $8$ or more, we have to arrange the data in a table. And if the teacher picks one student at random to solve a problem on the board, how likely is it that the student got $8$ or more?
+A teacher writes down the maths test marks of $20$ students. Each mark is a whole number from $5$ to $10$. How would you organise the marks in a table to find the most common mark and the percentage of students who scored $8$ or more? If the teacher picks one student at random to work at the board, how likely is it that the student scored $8$ or more?
 
 The first question belongs to **statistics** (arranging and describing data we already have) and the second to **probability** (measuring how likely an event is). In the grade 10 entrance paper these two topics usually make up only a small part of a question, but they are easy marks if you know the ideas well and present them neatly.
 
@@ -196,11 +196,11 @@ So the experimental probability is $0.48$, close to the theoretical probability 
 - $P(\overline A)=1-P(A)$; for two trials, make a table of the pairs to count.
 - Experimental probability $=\dfrac{\text{number of times }A\text{ happens}}{\text{total number of trials}}$, close to the theoretical probability when the number of trials is large.
 
-This review brings statistics and probability together, two views of data that complement each other. Read each question carefully to see whether it asks for a frequency, a relative frequency or a probability.
+Look at the chart of test marks. How many students earned a particular mark? What fraction of the class is that? These questions ask for the frequency and relative frequency. If each student is equally likely to be chosen, that fraction also gives the probability of picking someone with that mark.
 
 ## Practice
 
-**A question to start with.** What should all the frequencies add up to?
+**A question to start with.** Add up the frequencies before you calculate any percentages. Does the total match the number of students in the question?
 
 :::exercise
 The marks of $20$ students are given by this frequency table:

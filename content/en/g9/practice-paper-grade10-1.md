@@ -11,9 +11,9 @@ minutes: 30
 - Revise the topics covered so far: expressions with roots, word problems with equations, systems of equations, parabolas and lines, circle geometry and simple inequalities.
 :::
 
-Suppose you have finished revising the topics and there is one week left before the exam. The question is no longer "what do I know?" but "how many marks can I score when I sit in front of a real paper, for $120$ minutes, with no notes?" Only a timed mock paper can answer that, and, more importantly, it shows where the marks are being lost.
+You have a week to go before the exam and have revised each topic. How many marks could you score in $120$ minutes without notes? Try a timed paper. As you mark your work, look for the steps where you lost marks and the questions that took the most time.
 
-This lesson has two parts. The first is about **how to sit a mock paper**: planning time, marking, keeping an error log. The second is **paper 1**, with five questions and a solution after each one. I wrote this paper myself following the common structure of grade 10 entrance papers; it is not the paper of any particular province. Attempt the paper first (set a $120$-minute timer) and only then open the solutions to mark it.
+The first part explains **how to sit a mock paper**, including how to plan your time, mark your work and keep an error log. The second part is **paper 1**, with five questions and a solution after each one. LemonMath based this practice paper on common grade 10 entrance exam formats across several provinces. Set a timer for $120$ minutes and leave the solutions closed until you finish the whole paper.
 
 ## How to sit a mock paper
 
@@ -97,13 +97,13 @@ So the student scores $6.5$ marks and should give priority to revising word prob
 - Check the solution back in the question to catch sign slips.
 - Mark with the marking guide and keep an error log by cause; revise first the group of mistakes that loses the most marks.
 
-Doing a practice paper to time gets you used to the rhythm of the exam room without the pressure of the real day. The most valuable thing after each paper is not the score but the mistakes you note down for next time.
+A timed practice paper helps you learn to pace yourself. After marking your work, choose one mistake from your error log. What step will you check next time to avoid making the same mistake?
 
 ## Practice
 
 Below is **paper 1**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and planning after the paper.
 
-**A question to start with.** When would a denominator in the expression be zero?
+**A question to start with.** Before finding a common denominator, look at each denominator in turn. Which values of the variable would make it zero?
 
 :::exercise
 **Question 1.** ($2.0$ marks) Given the expression

@@ -11,9 +11,9 @@ minutes: 30
 - Ôn lại các chuyên đề đã học: biểu thức chứa căn, bài toán lập phương trình, hệ phương trình, parabol và đường thẳng, hình học đường tròn, bất đẳng thức đơn giản.
 :::
 
-Giả sử bạn đã ôn xong các chuyên đề và còn một tuần nữa là thi. Câu hỏi bây giờ không còn là "mình biết những gì" mà là "mình làm được bao nhiêu điểm khi ngồi trước một đề thật, trong $120$ phút, không được xem tài liệu". Chỉ có làm đề thử đúng giờ mới trả lời được câu hỏi đó, và quan trọng hơn là cho ta biết điểm đang mất ở đâu.
+Còn một tuần nữa là thi và bạn đã ôn xong từng chuyên đề. Nếu có $120$ phút để làm cả đề mà không xem tài liệu, bạn sẽ được bao nhiêu điểm? Hãy thử bấm giờ làm bài. Khi chấm, để ý xem bạn mất điểm ở bước nào và câu nào khiến bạn mất nhiều thời gian nhất.
 
-Bài này gồm hai phần. Phần đầu nói về **cách làm một đề thi thử**: chia thời gian, chấm điểm, ghi sổ lỗi. Phần sau là **đề số 1** gồm $5$ bài, với lời giải sau mỗi bài. Đề này do mình tự biên soạn theo cấu trúc phổ biến của đề thi vào lớp 10, không phải đề của một tỉnh cụ thể. Hãy tự làm đề trước (đặt đồng hồ $120$ phút), rồi mới mở lời giải để chấm.
+Phần đầu hướng dẫn **cách làm một đề thi thử**, từ chia thời gian đến chấm bài và ghi sổ lỗi. Phần sau là **đề số 1** gồm $5$ bài, mỗi bài đều có lời giải. LemonMath biên soạn đề này theo cấu trúc thường gặp của đề thi vào lớp 10. Đây là đề luyện tập chung cho nhiều địa phương. Bạn hãy đặt đồng hồ $120$ phút và chỉ mở lời giải sau khi làm xong cả đề.
 
 ## Cách làm một đề thi thử
 
@@ -97,13 +97,13 @@ Vậy bạn đó được $6{,}5$ điểm và nên ưu tiên ôn bài toán lậ
 - Thử lại nghiệm vào đề bài để phát hiện sai dấu.
 - Chấm theo barem và ghi sổ lỗi theo nguyên nhân; ôn trước nhóm lỗi mất nhiều điểm nhất.
 
-Làm đề thử đúng giờ giúp bạn quen nhịp phòng thi mà không cần áp lực của ngày thi thật. Điều quý nhất sau mỗi đề không phải là điểm số, mà là sổ lỗi bạn ghi lại để lần sau làm tốt hơn.
+Luyện đề có bấm giờ giúp bạn quen với thời gian làm bài trong phòng thi. Khi chấm xong, hãy chọn một lỗi trong sổ và ghi rõ lần sau bạn sẽ kiểm tra bước nào để tránh lặp lại lỗi đó.
 
 ## Luyện tập
 
 Dưới đây là **đề số 1**. Hãy đặt đồng hồ $120$ phút, làm bài rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi, các bài còn lại là bài tập chấm điểm và lập kế hoạch sau khi làm đề.
 
-**Gợi ý cho bài đầu.** Các mẫu số của biểu thức sẽ bằng không trong trường hợp nào?
+**Gợi ý cho bài đầu.** Trước khi quy đồng, hãy xem xét từng mẫu số. Giá trị nào của biến làm cho mẫu số đó bằng không?
 
 :::exercise
 **Bài 1.** ($2{,}0$ điểm) Cho biểu thức

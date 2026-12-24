@@ -11,7 +11,7 @@ minutes: 25
 - Biết trình bày bài hình có hệ thức lượng và tỉ số lượng giác như trong đề thi vào lớp 10.
 :::
 
-Giả sử bạn đứng cách chân một cây $12$ m, nhìn thấy ngọn cây dưới góc nâng $35^\circ$ so với phương ngang, và mắt bạn cách mặt đất $1{,}6$ m. Cây cao bao nhiêu mét? Ta không thể trèo lên đo, nhưng nhờ một tam giác vuông ẩn trong tình huống này mà chỉ cần thước dây và một dụng cụ đo góc là đủ.
+Bạn đứng cách gốc cây $12$ m và nhìn lên ngọn cây dưới góc nâng $35^\circ$ so với phương ngang. Mắt bạn cách mặt đất $1{,}6$ m. Làm thế nào để đo chiều cao của cây chỉ với thước dây và dụng cụ đo góc? Hãy hình dung một đường ngang từ mắt bạn đến thân cây. Từ đó lên ngọn cây còn bao xa? Để tính chiều cao của cây, bạn cần cộng thêm đoạn nào?
 
 Đây là cách người ta đo chiều cao các toà nhà, ngọn núi, hay độ rộng con sông mà không cần đến tận nơi. Trong đề thi vào lớp 10, các bài như vậy thường nằm ở bài hình học, và mọi công cụ chỉ là hệ thức lượng và tỉ số lượng giác trong tam giác vuông.
 
@@ -188,11 +188,11 @@ Vậy xe cách chân toà nhà khoảng $85{,}8$ m.
 - Góc nâng và góc hạ được đo so với phương ngang; nhớ cộng chiều cao của mắt khi đo chiều cao vật.
 - Giữ nhiều chữ số khi tính, chỉ làm tròn ở kết quả cuối.
 
-Hệ thức lượng trong tam giác vuông giúp ta đo chiều cao tòa nhà hay bề rộng con sông mà không cần chạm tới. Một hình vẽ có ghi đủ góc và cạnh đã biết luôn là bước đầu tiên của lời giải.
+Muốn đo chiều cao một toà nhà hay bề rộng một con sông từ xa, hãy phác hình rồi ghi các góc và độ dài đã biết. Khi xác định được tam giác vuông và cạnh cần tìm, bạn sẽ dễ chọn hệ thức phù hợp hơn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cạnh nào đối diện đỉnh góc vuông?
+**Gợi ý cho bài đầu.** Hãy tìm góc vuông trên hình. Cạnh nào nằm đối diện với góc ấy?
 
 :::exercise
 Tam giác $ABC$ vuông tại $A$ có $AB=5$ và $AC=12$. Tính $\sin B$, $\cos B$, $\tan B$, $\cot B$.

@@ -11,7 +11,7 @@ minutes: 25
 - Present a geometry question that uses these relations and ratios as in the grade 10 entrance paper.
 :::
 
-Suppose you stand $12$ m from the foot of a tree and see the top of the tree at an angle of elevation of $35^\circ$ above the horizontal, with your eyes $1.6$ m above the ground. How tall is the tree? We cannot climb up to measure it, but a right-angled triangle hidden in this situation means a tape measure and an instrument for measuring angles are enough.
+You stand $12$ m from the foot of a tree. The angle of elevation to the treetop is $35^\circ$, and your eyes are $1.6$ m above the ground. How could you measure the height of the tree with just a tape measure and an angle-measuring tool? Picture a horizontal line from your eyes to the trunk. How far is it from there to the top? What length must you add to get the full height?
 
 This is how people measure the heights of buildings and mountains, or the width of a river, without going there. In the grade 10 entrance paper, such problems usually appear in the geometry question, and every tool is a relation or a trigonometric ratio in a right-angled triangle.
 
@@ -188,11 +188,11 @@ So the car is about $85.8$ m from the foot of the building.
 - Angles of elevation and depression are measured from the horizontal; remember to add the height of the eyes when measuring the height of an object.
 - Keep many digits during the calculation and round only the final result.
 
-The relations in a right-angled triangle let us measure the height of a building or the width of a river without touching it. A sketch showing every known angle and side is always the first step.
+To measure the height of a building or the width of a river from a distance, sketch the situation and label the known angles and lengths. Once you find the right-angled triangle and the side you need, you can choose a suitable formula.
 
 ## Practice
 
-**A question to start with.** Which side lies opposite the right angle?
+**A question to start with.** Locate the right angle in the triangle. Which side is opposite it?
 
 :::exercise
 Triangle $ABC$ is right-angled at $A$ with $AB=5$ and $AC=12$. Find $\sin B$, $\cos B$, $\tan B$, $\cot B$.
