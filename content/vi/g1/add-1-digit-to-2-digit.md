@@ -17,9 +17,9 @@ young: true
 🖍️ 4
 :::
 
-Em có $13$ bút. Thêm $4$ bút rời. Gộp $3+4=7$ bút rời, được $17$ bút.
+Em có $13$ chiếc bút màu, gồm một bó mười chiếc và ba chiếc rời. Em lấy thêm $4$ chiếc nữa. Gộp các bút rời lại, em có $3+4=7$ chiếc rời. Tính cả bó, em có $17$ chiếc bút.
 
-Cộng đơn vị với đơn vị. Khi chưa đủ chục mới, giữ nguyên hàng chục.
+Em cộng các đơn vị trước. Nếu số bút rời chưa đủ bó thành một chục mới thì số chục vẫn giữ nguyên.
 
 ## Cùng làm 1
 
@@ -45,7 +45,7 @@ Cộng đơn vị với đơn vị. Khi chưa đủ chục mới, giữ nguyên 
 $40+5=\square$
 
 ::hint
-Chỉ cộng các đơn vị rời.
+Bốn chục tròn có mấy đơn vị rời? Thêm năm đơn vị thì số chục có thay đổi không?
 
 ::solution
 Đơn vị · $0+5=5$. Chục · $4+0=4$. $40+5=45$.
@@ -55,7 +55,7 @@ Chỉ cộng các đơn vị rời.
 $32+7=\square$
 
 ::hint
-Chỉ cộng các đơn vị rời.
+Em gộp hai đơn vị với bảy đơn vị trước. Có cần thay đổi ba chục không?
 
 ::solution
 Đơn vị · $2+7=9$. Chục · $3+0=3$. $32+7=39$.
@@ -67,7 +67,7 @@ Chỉ cộng các đơn vị rời.
 $63+6=\square$
 
 ::hint
-Chỉ cộng các đơn vị rời.
+Em cộng ba với sáu ở hàng đơn vị nhé. Sáu chục vẫn giữ nguyên.
 
 ::solution
 Đơn vị · $3+6=9$. Chục · $6+0=6$. $63+6=69$.
@@ -77,7 +77,7 @@ Chỉ cộng các đơn vị rời.
 $81+8=\square$
 
 ::hint
-Chỉ cộng các đơn vị rời.
+Em cộng một đơn vị với tám đơn vị rồi ghép kết quả với tám chục.
 
 ::solution
 Đơn vị · $1+8=9$. Chục · $8+0=8$. $81+8=89$.
@@ -85,8 +85,8 @@ Chỉ cộng các đơn vị rời.
 
 ## Tóm tắt
 
-- Cộng đơn vị với đơn vị.
-- Khi chưa đủ chục mới, giữ nguyên hàng chục.
+- Em cộng các chữ số ở hàng đơn vị trước.
+- Nếu chưa đủ một chục mới, em giữ nguyên chữ số hàng chục.
 
 ## Em tự kiểm tra
 
@@ -123,7 +123,7 @@ Cộng hàng đơn vị: $3+6=9$, giữ nguyên hàng chục là $5$. Có $59$ c
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bó mười que, đặt hai que rời.
-2. Con thêm năm que.
-3. Đếm lại và viết phép cộng.
+1. Bố mẹ và con bó mười que tính thành một bó rồi đặt hai que rời bên cạnh.
+2. Con thêm năm que vào nhóm que rời.
+3. Cả nhà đếm tất cả số que rồi cùng viết phép cộng.
 :::

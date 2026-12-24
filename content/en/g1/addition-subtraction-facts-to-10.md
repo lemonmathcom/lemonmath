@@ -15,13 +15,13 @@ young: true
 🧦 1 3
 :::
 
-The first two pairs make $4$ socks. Add a pair to make $6$. How many remain if you remove that pair?
+Two pairs give you $4$ socks. Add another pair and you have $6$. How many socks are left if you put that last pair away?
 
-Check subtraction with addition. If $4+2=6$, then $6-2=4$.
+You can use addition to check subtraction. Knowing $4+2=6$ tells you that $6-2=4$.
 
 ## Look closely 1
 
-What do you notice?
+Five dots split into two blue dots and three yellow dots. Which additions and subtractions can you write with those three numbers?
 
 ![A part–whole diagram splits 5 dots into 2 blue dots and 3 yellow dots.](/assets/img/lesson-figures/fact-family-235.svg)
 
@@ -49,7 +49,7 @@ Crawling out means taking away. We have $7-3=4$. We can check: $4+3=7$. There ar
 $5+5=\square$
 
 ::hint
-Try swapping the parts of the addition.
+Hold up both hands. Each has five fingers. How many fingers are there altogether?
 
 ::solution
 Count on $5$ from $5$. $5+5=10$.
@@ -59,7 +59,7 @@ Count on $5$ from $5$. $5+5=10$.
 $10-5=\square$
 
 ::hint
-Try swapping the parts of the addition.
+Think about the addition you just did. Hide one hand. How many fingers can you still see?
 
 ::solution
 Count back $5$ from $10$. $10-5=5$.
@@ -71,7 +71,7 @@ Count back $5$ from $10$. $10-5=5$.
 $8-3=\square$
 
 ::hint
-Try swapping the parts of the addition.
+Try thinking backwards. What do you add to three to make eight?
 
 ::solution
 Count back $3$ from $8$. $8-3=5$.
@@ -81,7 +81,7 @@ Count back $3$ from $8$. $8-3=5$.
 $3+5=\square$
 
 ::hint
-Try swapping the parts of the addition.
+Look at the subtraction above. What happens if you put the two parts back together?
 
 ::solution
 Count on $5$ from $3$. $3+5=8$.
@@ -89,8 +89,8 @@ Count on $5$ from $3$. $3+5=8$.
 
 ## Summary
 
-- Check subtraction with addition.
-- If $4+2=6$, then $6-2=4$.
+- Check a subtraction by adding back what you took away.
+- Knowing $4+2=6$ tells you that $6-2=4$.
 
 ## Check yourself
 
@@ -140,7 +140,7 @@ We have $8-5=3$. There are $3$ balloons left.
 ## Play with your family
 
 :::game
-1. Write $3,4,7$ on cards.
-2. Make two additions and two subtractions.
-3. Try another set.
+1. Write $3,4,7$ on three cards, one number per card.
+2. Use the three cards to make two addition facts and two subtraction facts together.
+3. Choose a new set of cards and play again.
 :::

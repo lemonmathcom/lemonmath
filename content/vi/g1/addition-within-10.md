@@ -16,13 +16,13 @@ young: true
 🐤 2
 :::
 
-Có $3$ chú gà. Thêm $2$ chú chạy đến. Đếm tiếp bốn, năm.
+Trong sân có $3$ chú gà con. Thêm $2$ chú chạy về tổ. Em đếm tiếp nhé, bốn, năm!
 
-Thêm vào thì cộng. Em viết $3+2=5$.
+Để biết có tất cả bao nhiêu chú gà, em dùng phép cộng. Em viết $3+2=5$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Từ số ba trên tia số, em bước sang phải hai bước thì đến số nào?
 
 :::graph Trên tia số: từ 3 đếm thêm 2 bước đến 5
 alt: Tia số có các điểm 3, 4, 5; đoạn từ 3 đến 5 cho thấy đếm thêm hai bước
@@ -36,7 +36,7 @@ point: (5, 0) "5" below
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Em đếm xem bên trái có mấy con gà, bên phải có mấy con vịt. Em dùng phép cộng nào để biết có tất cả bao nhiêu con?
 
 ![Bốn con gà bên trái và năm con vịt bên phải](/assets/img/g1/g1-addition-within-10-01.svg)
 
@@ -64,7 +64,7 @@ Em nhận ra điều gì?
 $2+4=\square$
 
 ::hint
-Bắt đầu ở số lớn rồi đếm thêm.
+Em thử bắt đầu từ bốn rồi đếm thêm hai bước nhé.
 
 ::solution
 Đếm thêm $4$ từ $2$. $2+4=6$.
@@ -74,7 +74,7 @@ Bắt đầu ở số lớn rồi đếm thêm.
 $7+2=\square$
 
 ::hint
-Bắt đầu ở số lớn rồi đếm thêm.
+Sau số bảy, em đếm tiếp hai số nào?
 
 ::solution
 Đếm thêm $2$ từ $7$. $7+2=9$.
@@ -86,7 +86,7 @@ Bắt đầu ở số lớn rồi đếm thêm.
 $0+8=\square$
 
 ::hint
-Bắt đầu ở số lớn rồi đếm thêm.
+Nếu em đã có tám đồ vật và không thêm gì cả, số đồ vật có thay đổi không?
 
 ::solution
 Đếm thêm $8$ từ $0$. $0+8=8$.
@@ -96,7 +96,7 @@ Bắt đầu ở số lớn rồi đếm thêm.
 $6+4=\square$
 
 ::hint
-Bắt đầu ở số lớn rồi đếm thêm.
+Em bắt đầu từ sáu. Giơ bốn ngón tay rồi đếm tiếp, mỗi ngón ứng với một bước.
 
 ::solution
 Đếm thêm $4$ từ $6$. $6+4=10$.
@@ -104,8 +104,8 @@ Bắt đầu ở số lớn rồi đếm thêm.
 
 ## Tóm tắt
 
-- Thêm vào thì cộng.
-- Em viết $3+2=5$.
+- Khi gộp hai nhóm để tìm xem có tất cả bao nhiêu, em dùng phép cộng.
+- Có ba chú gà, thêm hai chú nữa. Em viết $3+2=5$.
 
 ## Em tự kiểm tra
 
@@ -150,7 +150,7 @@ Vườn nhà Na có $4$ con bướm vàng. Thêm $5$ con bướm trắng bay đ�
 ## Chơi cùng bố mẹ
 
 :::game
-1. Con lấy ba chiếc tất.
-2. Bố mẹ thêm vài chiếc.
-3. Con nói phép cộng trước khi đếm lại.
+1. Con đặt ba chiếc tất trước mặt.
+2. Bố mẹ đặt thêm vài chiếc tất bên cạnh.
+3. Con đọc to phép cộng rồi đếm tất cả số tất để kiểm tra.
 :::

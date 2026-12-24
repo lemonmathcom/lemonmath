@@ -16,9 +16,9 @@ young: true
 🍋 6
 :::
 
-Start with $16$ lemons. Take $4$ of the $6$ loose lemons. That leaves $2$ loose and one bag of ten.
+There are $16$ lemons on the table. Take $4$ of the $6$ loose lemons away. You still have $2$ loose lemons and a full bag of ten.
 
-Subtract from the ones when there are enough. We get $16-4=12$.
+There are enough loose lemons to take away, so you can subtract in the ones place. You get $16-4=12$.
 
 ## Try together 1
 
@@ -44,7 +44,7 @@ Eating some means subtracting, so work out $19-7$. Ones · $9-7=2$. Tens · keep
 $45-5=\square$
 
 ::hint
-Cross out loose sticks.
+If you take away all five loose lemons, how many loose ones are left? Do the four bags of ten change?
 
 ::solution
 Ones · $5-5=0$. Tens · $4-0=4$. $45-5=40$.
@@ -54,7 +54,7 @@ Ones · $5-5=0$. Tens · $4-0=4$. $45-5=40$.
 $79-7=\square$
 
 ::hint
-Cross out loose sticks.
+Take seven away from nine ones. Keep the seven tens as they are.
 
 ::solution
 Ones · $9-7=2$. Tens · $7-0=7$. $79-7=72$.
@@ -66,7 +66,7 @@ Ones · $9-7=2$. Tens · $7-0=7$. $79-7=72$.
 $38-4=\square$
 
 ::hint
-Cross out loose sticks.
+Are eight ones enough to take away four? Put the ones that are left with the three tens.
 
 ::solution
 Ones · $8-4=4$. Tens · $3-0=3$. $38-4=34$.
@@ -76,7 +76,7 @@ Ones · $8-4=4$. Tens · $3-0=3$. $38-4=34$.
 $99-8=\square$
 
 ::hint
-Cross out loose sticks.
+Take eight away from nine ones first. Do the nine tens change?
 
 ::solution
 Ones · $9-8=1$. Tens · $9-0=9$. $99-8=91$.
@@ -84,8 +84,8 @@ Ones · $9-8=1$. Tens · $9-0=9$. $99-8=91$.
 
 ## Summary
 
-- Subtract from the ones when there are enough.
-- We get $16-4=12$.
+- When you have enough ones, subtract in the ones place and keep the tens the same.
+- For the bag of lemons and the loose lemons, write $16-4=12$.
 
 ## Check yourself
 
@@ -127,7 +127,7 @@ Subtract the ones: $8-6=2$, keep $2$ tens. So $28-6=22$. There are $22$ ducks le
 ## Play with your family
 
 :::game
-1. Put out a ten and six loose sticks.
-2. Hide some loose sticks.
-3. Count and work out how many were hidden.
+1. Place one bundle of ten sticks and six loose sticks on the table.
+2. Close your eyes while a parent hides a few loose sticks.
+3. Open your eyes, count the sticks left and work out how many were hidden.
 :::

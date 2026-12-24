@@ -17,9 +17,9 @@ young: true
 ✏️ 3
 :::
 
-Lan has $12$ pencils. Nam has $13$. Two tens and five ones make $25$.
+Lan has $12$ pencils and Nam has $13$. Together they have two bundles of ten and five loose pencils. That makes $25$ pencils in all.
 
-Line up the matching places. Add ones first, then tens.
+Write ones under ones and tens under tens. Add the column on the right first, then the column on the left.
 
 ## Try together 1
 
@@ -45,7 +45,7 @@ Putting two amounts together means adding. Ones: $3+4=7$. Tens: $2+1=3$. They co
 $30+52=\square$
 
 ::hint
-Line up tens and ones.
+Line up the digits, then add zero and two in the ones column first.
 
 ::solution
 Ones · $0+2=2$. Tens · $3+5=8$. $30+52=82$.
@@ -55,7 +55,7 @@ Ones · $0+2=2$. Tens · $3+5=8$. $30+52=82$.
 $63+26=\square$
 
 ::hint
-Line up tens and ones.
+Add three and six in the ones column. Then put six tens and two tens together.
 
 ::solution
 Ones · $3+6=9$. Tens · $6+2=8$. $63+26=89$.
@@ -67,7 +67,7 @@ Ones · $3+6=9$. Tens · $6+2=8$. $63+26=89$.
 $54+12=\square$
 
 ::hint
-Line up tens and ones.
+Add four and two on the right. Which two digits do you add on the left?
 
 ::solution
 Ones · $4+2=6$. Tens · $5+1=6$. $54+12=66$.
@@ -77,7 +77,7 @@ Ones · $4+2=6$. Tens · $5+1=6$. $54+12=66$.
 $31+48=\square$
 
 ::hint
-Line up tens and ones.
+Start by adding one and eight. Then move to the tens column and add three and four.
 
 ::solution
 Ones · $1+8=9$. Tens · $3+4=7$. $31+48=79$.
@@ -85,8 +85,8 @@ Ones · $1+8=9$. Tens · $3+4=7$. $31+48=79$.
 
 ## Summary
 
-- Line up the matching places.
-- Add ones first, then tens.
+- Write the ones in one column and the tens in another.
+- Add the ones first, then the tens.
 
 ## Check yourself
 
@@ -128,7 +128,7 @@ Add the ones: $4+4=8$. Add the tens: $3+3=6$. There are $68$ children.
 ## Play with your family
 
 :::game
-1. Each player takes a ten and a few sticks.
-2. Combine and count.
-3. Keep fewer than ten loose sticks in total.
+1. Each player takes a bundle of ten sticks and a few loose sticks.
+2. Group the loose sticks together and the bundles together, then count all the sticks.
+3. Each round, choose fewer than ten loose sticks between you.
 :::

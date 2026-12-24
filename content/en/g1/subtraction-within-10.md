@@ -15,13 +15,13 @@ young: true
 🍓 5
 :::
 
-Cover $2$ berries. How many can you still see? There are $3$.
+Cover $2$ strawberries with your hand. How many can you still see? Count to check that there are $3$ left.
 
-Subtract when you take some away. Write $5-2=3$.
+Subtract to find how many are left after you take some away. Write $5-2=3$.
 
 ## Look closely 1
 
-What do you notice?
+Start at seven on the number line. Where do you land after two hops to the left?
 
 :::graph On the number line: from 7 count back 2 steps to 5
 alt: A number line with the points 7, 6, 5; the stretch from 7 back to 5 shows counting back two steps
@@ -35,7 +35,7 @@ point: (5, 0) "5" below
 
 ## Look closely 2
 
-What do you notice?
+Four of the nine balloons are blowing away. What subtraction shows how many are left?
 
 ![Nine balloons, four of them drifting away in the wind](/assets/img/g1/g1-subtraction-within-10-01.svg)
 
@@ -63,7 +63,7 @@ Blown away means fewer left. Work out $8-3=5$. There are $5$ socks left on the l
 $6-6=\square$
 
 ::hint
-Count back one step at a time.
+You have six berries and take all six away. Are any left?
 
 ::solution
 Count back $6$ from $6$. $6-6=0$.
@@ -73,7 +73,7 @@ Count back $6$ from $6$. $6-6=0$.
 $9-2=\square$
 
 ::hint
-Count back one step at a time.
+Start at nine and count back two steps, one number at a time.
 
 ::solution
 Count back $2$ from $9$. $9-2=7$.
@@ -85,7 +85,7 @@ Count back $2$ from $9$. $9-2=7$.
 $10-4=\square$
 
 ::hint
-Count back one step at a time.
+Hold up all ten fingers and fold down four. How many are still up?
 
 ::solution
 Trade one ten. Ones · $10-4=6$. Tens · $1-0-1=0$. $10-4=6$.
@@ -95,7 +95,7 @@ Trade one ten. Ones · $10-4=6$. Tens · $1-0-1=0$. $10-4=6$.
 $8-0=\square$
 
 ::hint
-Count back one step at a time.
+Taking away zero means nothing leaves the group. Does eight change?
 
 ::solution
 Count back $0$ from $8$. $8-0=8$.
@@ -103,8 +103,8 @@ Count back $0$ from $8$. $8-0=8$.
 
 ## Summary
 
-- Subtract when you take some away.
-- Write $5-2=3$.
+- Subtract to find how many are left when you take some away.
+- Cover two of the five berries. Write $5-2=3$.
 
 ## Check yourself
 
@@ -149,7 +149,7 @@ Taking away means subtracting. We have $9-4=5$. The monkey has $5$ bananas left.
 ## Play with your family
 
 :::game
-1. Lay out six spoons and close your eyes.
-2. A parent hides two.
-3. Say the subtraction and check.
+1. Put six spoons on the table and close your eyes.
+2. Ask a parent to hide two of the spoons.
+3. Open your eyes, say the subtraction and count the spoons left to check.
 :::

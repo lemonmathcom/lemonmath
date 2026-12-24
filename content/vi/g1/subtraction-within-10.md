@@ -15,13 +15,13 @@ young: true
 🍓 5
 :::
 
-Em che $2$ quả bằng tay. Mấy quả còn nhìn thấy? Em đếm được $3$ quả.
+Em lấy tay che $2$ quả dâu nhé. Em còn nhìn thấy mấy quả? Đếm lại xem có đúng $3$ quả không nào.
 
-Bớt đi thì trừ. Em viết $5-2=3$.
+Để biết còn lại bao nhiêu sau khi bớt đi, em dùng phép trừ. Em viết $5-2=3$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Từ số bảy trên tia số, em lùi hai bước sang trái thì đến số nào?
 
 :::graph Trên tia số: từ 7 đếm lùi 2 bước về 5
 alt: Tia số có các điểm 7, 6, 5; đoạn từ 7 về 5 cho thấy đếm lùi hai bước
@@ -35,7 +35,7 @@ point: (5, 0) "5" below
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Trong chín quả bóng bay, có bốn quả bị gió thổi đi. Em viết phép trừ nào để tìm số bóng còn lại?
 
 ![Chín quả bóng bay, bốn quả đang bị gió thổi bay đi](/assets/img/g1/g1-subtraction-within-10-01.svg)
 
@@ -63,7 +63,7 @@ Bị gió thổi bay thì bớt đi. Em tính $8-3=5$. Còn $5$ chiếc tất tr
 $6-6=\square$
 
 ::hint
-Đếm lùi từng bước. Dừng khi đã bớt đủ.
+Có sáu quả mà em lấy đi cả sáu thì còn quả nào không?
 
 ::solution
 Đếm lùi $6$ từ $6$. $6-6=0$.
@@ -73,7 +73,7 @@ $6-6=\square$
 $9-2=\square$
 
 ::hint
-Đếm lùi từng bước. Dừng khi đã bớt đủ.
+Em bắt đầu từ chín rồi đếm lùi hai bước, mỗi bước một số.
 
 ::solution
 Đếm lùi $2$ từ $9$. $9-2=7$.
@@ -85,7 +85,7 @@ $9-2=\square$
 $10-4=\square$
 
 ::hint
-Đếm lùi từng bước. Dừng khi đã bớt đủ.
+Em giơ cả mười ngón tay lên rồi gập bốn ngón xuống. Còn mấy ngón đang giơ?
 
 ::solution
 Đổi một chục. Đơn vị · $10-4=6$. Chục · $1-0-1=0$. $10-4=6$.
@@ -95,7 +95,7 @@ $10-4=\square$
 $8-0=\square$
 
 ::hint
-Đếm lùi từng bước. Dừng khi đã bớt đủ.
+Em có tám quả. Nếu không lấy đi quả nào thì số quả có thay đổi không?
 
 ::solution
 Đếm lùi $0$ từ $8$. $8-0=8$.
@@ -103,8 +103,8 @@ $8-0=\square$
 
 ## Tóm tắt
 
-- Bớt đi thì trừ.
-- Em viết $5-2=3$.
+- Muốn biết còn lại bao nhiêu sau khi bớt đi, em dùng phép trừ.
+- Có năm quả dâu, che hai quả. Em viết $5-2=3$.
 
 ## Em tự kiểm tra
 
@@ -149,7 +149,7 @@ Bớt đi thì dùng phép trừ. Ta có $9-4=5$. Chú khỉ còn $5$ quả chu�
 ## Chơi cùng bố mẹ
 
 :::game
-1. Con bày sáu cái thìa rồi nhắm mắt.
-2. Bố mẹ cất hai cái.
-3. Con nói phép trừ và kiểm tra.
+1. Con đặt sáu cái thìa lên bàn rồi nhắm mắt lại.
+2. Bố mẹ cất đi hai cái thìa.
+3. Con mở mắt, đọc phép trừ rồi đếm số thìa còn lại để kiểm tra.
 :::

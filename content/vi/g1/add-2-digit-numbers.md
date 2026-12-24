@@ -17,9 +17,9 @@ young: true
 ✏️ 3
 :::
 
-Lan có $12$ bút. Nam có $13$ bút. Gộp hai bó và năm bút rời được $25$ bút.
+Lan có $12$ chiếc bút, còn Nam có $13$ chiếc. Hai bạn góp bút lại được hai bó chục và năm chiếc rời. Vậy cả hai có $25$ chiếc bút.
 
-Viết các chữ số cùng hàng thẳng cột. Cộng đơn vị trước, chục sau.
+Khi đặt tính, em viết đơn vị dưới đơn vị, chục dưới chục. Em cộng cột bên phải trước rồi mới cộng cột bên trái.
 
 ## Cùng làm 1
 
@@ -45,7 +45,7 @@ Gộp hai số thì cộng. Hàng đơn vị: $3+4=7$. Hàng chục: $2+1=3$. Ha
 $30+52=\square$
 
 ::hint
-Xếp chục dưới chục, đơn vị dưới đơn vị.
+Em đặt tính cho thẳng cột rồi cộng không với hai ở hàng đơn vị trước nhé.
 
 ::solution
 Đơn vị · $0+2=2$. Chục · $3+5=8$. $30+52=82$.
@@ -55,7 +55,7 @@ Xếp chục dưới chục, đơn vị dưới đơn vị.
 $63+26=\square$
 
 ::hint
-Xếp chục dưới chục, đơn vị dưới đơn vị.
+Em cộng ba với sáu ở hàng đơn vị trước. Tiếp theo, em gộp sáu chục với hai chục.
 
 ::solution
 Đơn vị · $3+6=9$. Chục · $6+2=8$. $63+26=89$.
@@ -67,7 +67,7 @@ Xếp chục dưới chục, đơn vị dưới đơn vị.
 $54+12=\square$
 
 ::hint
-Xếp chục dưới chục, đơn vị dưới đơn vị.
+Ở cột bên phải, em cộng bốn với hai. Sang cột bên trái, em cộng hai số nào?
 
 ::solution
 Đơn vị · $4+2=6$. Chục · $5+1=6$. $54+12=66$.
@@ -77,7 +77,7 @@ Xếp chục dưới chục, đơn vị dưới đơn vị.
 $31+48=\square$
 
 ::hint
-Xếp chục dưới chục, đơn vị dưới đơn vị.
+Em cộng một với tám trước rồi chuyển sang cột chục để cộng ba với bốn.
 
 ::solution
 Đơn vị · $1+8=9$. Chục · $3+4=7$. $31+48=79$.
@@ -85,8 +85,8 @@ Xếp chục dưới chục, đơn vị dưới đơn vị.
 
 ## Tóm tắt
 
-- Viết các chữ số cùng hàng thẳng cột.
-- Cộng đơn vị trước, chục sau.
+- Khi đặt tính, em viết các chữ số cùng hàng thẳng cột với nhau.
+- Em cộng hàng đơn vị trước rồi mới cộng hàng chục.
 
 ## Em tự kiểm tra
 
@@ -128,7 +128,7 @@ Cộng hàng đơn vị: $4+4=8$. Cộng hàng chục: $3+3=6$. Có $68$ bạn.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Mỗi người lấy một bó mười và vài que rời.
-2. Gộp hai phần rồi đếm.
-3. Giữ số que rời dưới mười.
+1. Mỗi người lấy một bó mười que tính và vài que rời.
+2. Cả nhà gộp các que rời với nhau, gộp các bó chục với nhau rồi đếm tất cả.
+3. Mỗi lượt, cả nhà nhớ chọn sao cho tổng số que rời ít hơn mười nhé.
 :::

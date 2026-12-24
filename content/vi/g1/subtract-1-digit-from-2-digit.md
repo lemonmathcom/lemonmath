@@ -16,9 +16,9 @@ young: true
 🍋 6
 :::
 
-Có $16$ quả. Lấy $4$ trong $6$ quả rời. Còn $2$ quả rời và một túi mười.
+Trên bàn có $16$ quả chanh. Em lấy đi $4$ quả trong số $6$ quả rời. Vậy em còn $2$ quả rời và một túi mười quả vẫn nguyên vẹn.
 
-Bớt ở hàng đơn vị khi đủ. Ta có $16-4=12$.
+Vì có đủ quả rời để lấy đi, em chỉ cần trừ ở hàng đơn vị. Ta có $16-4=12$.
 
 ## Cùng làm 1
 
@@ -44,7 +44,7 @@ Bớt ở hàng đơn vị khi đủ. Ta có $16-4=12$.
 $45-5=\square$
 
 ::hint
-Gạch bớt các que rời.
+Nếu lấy hết năm quả rời thì còn mấy quả rời? Bốn túi chục có thay đổi không?
 
 ::solution
 Đơn vị · $5-5=0$. Chục · $4-0=4$. $45-5=40$.
@@ -54,7 +54,7 @@ Gạch bớt các que rời.
 $79-7=\square$
 
 ::hint
-Gạch bớt các que rời.
+Em lấy chín đơn vị bớt đi bảy đơn vị. Nhớ giữ nguyên bảy chục nhé.
 
 ::solution
 Đơn vị · $9-7=2$. Chục · $7-0=7$. $79-7=72$.
@@ -66,7 +66,7 @@ Gạch bớt các que rời.
 $38-4=\square$
 
 ::hint
-Gạch bớt các que rời.
+Tám đơn vị có đủ để bớt đi bốn đơn vị không? Em thử tính rồi ghép với ba chục.
 
 ::solution
 Đơn vị · $8-4=4$. Chục · $3-0=3$. $38-4=34$.
@@ -76,7 +76,7 @@ Gạch bớt các que rời.
 $99-8=\square$
 
 ::hint
-Gạch bớt các que rời.
+Em bớt tám trong chín đơn vị trước. Chín chục có thay đổi không?
 
 ::solution
 Đơn vị · $9-8=1$. Chục · $9-0=9$. $99-8=91$.
@@ -84,8 +84,8 @@ Gạch bớt các que rời.
 
 ## Tóm tắt
 
-- Bớt ở hàng đơn vị khi đủ.
-- Ta có $16-4=12$.
+- Khi có đủ đơn vị để bớt, em trừ ở hàng đơn vị và giữ nguyên hàng chục.
+- Với túi chanh và các quả rời, em viết $16-4=12$.
 
 ## Em tự kiểm tra
 
@@ -127,7 +127,7 @@ Bớt ở hàng đơn vị: $8-6=2$, giữ nguyên $2$ chục. Vậy $28-6=22$. 
 ## Chơi cùng bố mẹ
 
 :::game
-1. Đặt một bó mười và sáu que rời.
-2. Bố mẹ cất vài que rời.
-3. Con đếm rồi tìm số que đã cất.
+1. Bố mẹ và con đặt một bó mười que tính và sáu que rời lên bàn.
+2. Con nhắm mắt để bố mẹ cất đi vài que rời.
+3. Con mở mắt, đếm số que còn lại rồi tìm xem bố mẹ đã cất mấy que.
 :::

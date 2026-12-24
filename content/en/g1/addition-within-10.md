@@ -16,13 +16,13 @@ young: true
 🐤 2
 :::
 
-There are $3$ chicks. Another $2$ come running. Count on, four, five.
+There are $3$ chicks in the yard. Then $2$ more come running home. Count on with them. Four, five!
 
-Add to find how many altogether. Write $3+2=5$.
+Add to find out how many chicks there are altogether. Write $3+2=5$.
 
 ## Look closely 1
 
-What do you notice?
+Start at three on the number line. Where do you land after two hops to the right?
 
 :::graph On the number line: from 3 count on 2 steps to 5
 alt: A number line with the points 3, 4, 5; the stretch from 3 to 5 shows counting on two steps
@@ -36,7 +36,7 @@ point: (5, 0) "5" below
 
 ## Look closely 2
 
-What do you notice?
+Count the chickens on the left and the ducks on the right. How can you add to find the total number of birds?
 
 ![Four chickens on the left and five ducks on the right](/assets/img/g1/g1-addition-within-10-01.svg)
 
@@ -64,7 +64,7 @@ Count the candles on both cakes together. We have $4+5=9$. There are $9$ candles
 $2+4=\square$
 
 ::hint
-Start at the larger number and count on.
+Try starting at four and counting on two more.
 
 ::solution
 Count on $4$ from $2$. $2+4=6$.
@@ -74,7 +74,7 @@ Count on $4$ from $2$. $2+4=6$.
 $7+2=\square$
 
 ::hint
-Start at the larger number and count on.
+Which two numbers come after seven?
 
 ::solution
 Count on $2$ from $7$. $7+2=9$.
@@ -86,7 +86,7 @@ Count on $2$ from $7$. $7+2=9$.
 $0+8=\square$
 
 ::hint
-Start at the larger number and count on.
+You have eight objects. If you add nothing, does the number change?
 
 ::solution
 Count on $8$ from $0$. $0+8=8$.
@@ -96,7 +96,7 @@ Count on $8$ from $0$. $0+8=8$.
 $6+4=\square$
 
 ::hint
-Start at the larger number and count on.
+Start at six and hold up four fingers. Count on once for each finger.
 
 ::solution
 Count on $4$ from $6$. $6+4=10$.
@@ -104,8 +104,8 @@ Count on $4$ from $6$. $6+4=10$.
 
 ## Summary
 
-- Add to find how many altogether.
-- Write $3+2=5$.
+- Add to find how many things there are in two groups together.
+- Three chicks and two more give you $3+2=5$.
 
 ## Check yourself
 
@@ -150,7 +150,7 @@ Count on $5$ from $4$. $4+5=9$. There are $9$ butterflies.
 ## Play with your family
 
 :::game
-1. Take three socks.
-2. Add a few more.
-3. Say the addition before counting them all.
+1. Lay three socks in front of you.
+2. Ask a parent to put a few more socks beside them.
+3. Say the addition out loud, then count all the socks to check.
 :::

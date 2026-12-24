@@ -15,13 +15,13 @@ young: true
 🧦 1 3
 :::
 
-Hai đôi đầu có $4$ chiếc. Thêm một đôi được $6$ chiếc. Cất đôi ấy còn mấy chiếc?
+Hai đôi tất có $4$ chiếc. Thêm một đôi nữa là có $6$ chiếc. Nếu em cất đôi vừa thêm đi thì còn mấy chiếc tất?
 
-Dùng phép cộng để thử phép trừ. Từ $4+2=6$ suy ra $6-2=4$.
+Em có thể dùng phép cộng để kiểm tra phép trừ. Biết $4+2=6$, em suy ra ngay $6-2=4$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Năm chấm được tách thành hai chấm xanh và ba chấm vàng. Từ ba số ấy, em viết được những phép cộng và phép trừ nào?
 
 ![Sơ đồ tách 5 chấm thành 2 chấm xanh và 3 chấm vàng.](/assets/img/lesson-figures/fact-family-235.svg)
 
@@ -49,7 +49,7 @@ Chui ra thì bớt đi. Ta có $7-3=4$. Có thể thử lại: $4+3=7$. Còn $4$
 $5+5=\square$
 
 ::hint
-Thử đổi chỗ hai phần của phép cộng.
+Em xoè cả hai bàn tay. Mỗi bàn có năm ngón, vậy cả hai bàn có bao nhiêu ngón?
 
 ::solution
 Đếm thêm $5$ từ $5$. $5+5=10$.
@@ -59,7 +59,7 @@ Thử đổi chỗ hai phần của phép cộng.
 $10-5=\square$
 
 ::hint
-Thử đổi chỗ hai phần của phép cộng.
+Em nhớ lại phép cộng vừa làm nhé. Che một bàn tay đi thì còn thấy mấy ngón?
 
 ::solution
 Đếm lùi $5$ từ $10$. $10-5=5$.
@@ -71,7 +71,7 @@ Thử đổi chỗ hai phần của phép cộng.
 $8-3=\square$
 
 ::hint
-Thử đổi chỗ hai phần của phép cộng.
+Em thử nghĩ ngược lại xem ba cộng mấy thì được tám?
 
 ::solution
 Đếm lùi $3$ từ $8$. $8-3=5$.
@@ -81,7 +81,7 @@ Thử đổi chỗ hai phần của phép cộng.
 $3+5=\square$
 
 ::hint
-Thử đổi chỗ hai phần của phép cộng.
+Em nhìn lại phép trừ ngay trên. Nếu gộp phần vừa bớt với phần còn lại thì được bao nhiêu?
 
 ::solution
 Đếm thêm $5$ từ $3$. $3+5=8$.
@@ -89,8 +89,8 @@ Thử đổi chỗ hai phần của phép cộng.
 
 ## Tóm tắt
 
-- Dùng phép cộng để thử phép trừ.
-- Từ $4+2=6$ suy ra $6-2=4$.
+- Em cộng phần đã bớt với phần còn lại để kiểm tra phép trừ.
+- Biết $4+2=6$, em suy ra $6-2=4$.
 
 ## Em tự kiểm tra
 
@@ -140,7 +140,7 @@ Ta có $8-5=3$. Còn lại $3$ quả bóng bay.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Viết ba thẻ số $3,4,7$.
-2. Cùng lập hai phép cộng và hai phép trừ.
-3. Đổi bộ thẻ.
+1. Bố mẹ và con viết ba số $3,4,7$ lên ba thẻ, mỗi thẻ một số.
+2. Cả nhà dùng ba thẻ ấy để lập hai phép cộng và hai phép trừ.
+3. Đổi sang một bộ thẻ khác rồi chơi tiếp nhé.
 :::

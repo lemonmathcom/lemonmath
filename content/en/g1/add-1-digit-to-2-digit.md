@@ -17,9 +17,9 @@ young: true
 🖍️ 4
 :::
 
-You have $13$ crayons. Add $4$ loose ones. Now you have $3+4=7$ loose crayons and $17$ in all.
+You have $13$ crayons in all. Ten are in a bundle and three are loose. Add $4$ more loose crayons. Now you have $3+4=7$ loose crayons and $17$ crayons altogether.
 
-Add ones to ones. Keep the tens if no new ten is made.
+Add the ones first. If there are too few loose crayons to make another bundle of ten, the tens stay the same.
 
 ## Try together 1
 
@@ -45,7 +45,7 @@ Getting more means adding. Ones: $2+4=6$. Keep the tens as $2$. Bi has $26$ stic
 $40+5=\square$
 
 ::hint
-Add just the loose ones.
+How many loose ones are there in forty? Will adding five ones change the tens?
 
 ::solution
 Ones · $0+5=5$. Tens · $4+0=4$. $40+5=45$.
@@ -55,7 +55,7 @@ Ones · $0+5=5$. Tens · $4+0=4$. $40+5=45$.
 $32+7=\square$
 
 ::hint
-Add just the loose ones.
+Put two ones and seven ones together. Do you need to change the three tens?
 
 ::solution
 Ones · $2+7=9$. Tens · $3+0=3$. $32+7=39$.
@@ -67,7 +67,7 @@ Ones · $2+7=9$. Tens · $3+0=3$. $32+7=39$.
 $63+6=\square$
 
 ::hint
-Add just the loose ones.
+Add three and six in the ones place. Keep the six tens as they are.
 
 ::solution
 Ones · $3+6=9$. Tens · $6+0=6$. $63+6=69$.
@@ -77,7 +77,7 @@ Ones · $3+6=9$. Tens · $6+0=6$. $63+6=69$.
 $81+8=\square$
 
 ::hint
-Add just the loose ones.
+Add one and eight in the ones place, then put the result with the eight tens.
 
 ::solution
 Ones · $1+8=9$. Tens · $8+0=8$. $81+8=89$.
@@ -85,8 +85,8 @@ Ones · $1+8=9$. Tens · $8+0=8$. $81+8=89$.
 
 ## Summary
 
-- Add ones to ones.
-- Keep the tens if no new ten is made.
+- Add the digits in the ones place first.
+- If the ones do not make a new ten, keep the tens digit the same.
 
 ## Check yourself
 
@@ -123,7 +123,7 @@ Add the ones: $3+6=9$, keep the tens as $5$. There are $59$ sparrows.
 ## Play with your family
 
 :::game
-1. Bundle ten sticks and leave two loose.
-2. Add five sticks.
-3. Count and write the sum.
+1. Bundle ten sticks together and place two loose sticks beside the bundle.
+2. Add five more sticks to the loose ones.
+3. Count all the sticks together and write the addition.
 :::
