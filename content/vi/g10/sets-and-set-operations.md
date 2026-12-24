@@ -17,13 +17,13 @@ Lớp có $40$ bạn: $25$ bạn thích bóng đá, $20$ bạn thích cầu lôn
 Là $8$ bạn. Số bạn thích ít nhất một môn là $40-3=37$, còn $25+20=45$ đã đếm hai lần những bạn thích cả hai. Vậy số bạn thích cả hai là $45-37=8$. Vẽ hai vòng tròn chồng lên nhau, bạn sẽ thấy ngay vì sao, và đó chính là phép giao của hai tập hợp.
 :::
 
-Lớp 10A có $38$ học sinh. Có $21$ bạn tham gia câu lạc bộ bóng rổ, $17$ bạn tham gia câu lạc bộ cờ vua và $5$ bạn không tham gia câu lạc bộ nào. Cộng $21+17=38$ thì vừa bằng sĩ số, nhưng vẫn có $5$ bạn đứng ngoài. Vậy có bao nhiêu bạn tham gia cả hai câu lạc bộ?
+Lớp 10A có $38$ học sinh. Trong lớp có $21$ bạn tham gia câu lạc bộ bóng rổ, $17$ bạn tham gia câu lạc bộ cờ vua và $5$ bạn không tham gia câu lạc bộ nào. Tổng số thành viên trên hai danh sách là $21+17=38$, vừa bằng sĩ số lớp. Vậy vì sao vẫn có $5$ bạn không có tên trong danh sách nào? Có bao nhiêu bạn tham gia cả hai câu lạc bộ?
 
-Chỗ vướng nằm ở những bạn chơi cả hai môn: khi cộng $21+17$, mỗi bạn ấy bị đếm hai lần. Muốn gỡ cho gọn, ta cần ngôn ngữ **tập hợp**: gom các bạn bóng rổ thành một tập, các bạn cờ vua thành một tập, rồi xem hai tập "chồng lên nhau" thế nào. Ngôn ngữ này bạn sẽ dùng suốt ba năm cấp ba, từ tập nghiệm của bất phương trình đến xác suất, nên học kĩ bây giờ là rất đáng.
+Khi cộng $21+17$, bạn đã đếm mỗi bạn có tên trong cả hai danh sách hai lần. Hãy coi danh sách thành viên mỗi câu lạc bộ là một **tập hợp**. Phần chung của hai tập hợp cho biết những bạn nào chơi cả hai môn.
 
 ## Tập hợp và phần tử
 
-Ta bắt đầu từ một việc nhỏ: thử mô tả nhóm các ước dương của $12$. Ta có thể kể hết ra: $1, 2, 3, 4, 6, 12$. Ta cũng có thể chỉ nói quy tắc chọn: "các số tự nhiên khác $0$ chia hết $12$". Hai cách nói khác nhau nhưng mô tả cùng một nhóm số:
+Bạn có thể mô tả các ước dương của $12$ theo những cách nào? Một cách là liệt kê tất cả các ước ấy: $1, 2, 3, 4, 6, 12$. Cách khác là nêu quy tắc chọn những số tự nhiên khác $0$ mà $12$ chia hết cho chúng. Hai cách này cho cùng một tập hợp:
 
 $$\{1; 2; 3; 4; 6; 12\}=\{x\in\mathbb{N}^* \mid 12 \text{ chia hết cho } x\}.$$
 
@@ -251,11 +251,11 @@ Phần lớn lỗi ở bài này không do không hiểu, mà do viết vội. B
 - Với khoảng, đoạn: vẽ lên trục số và xét riêng từng đầu mút.
 - $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
-Trở lại lớp 10A: phép cộng $21+17$ vừa bằng sĩ số mà vẫn có $5$ bạn đứng ngoài, vì $5$ bạn chơi cả hai môn đã bị đếm hai lần. Mỗi khi đếm hai nhóm có phần chung, bạn hãy tự hỏi: phần chung đã bị đếm mấy lần?
+Ở lớp 10A, tổng $21+17$ bằng sĩ số lớp dù có $5$ bạn không tham gia câu lạc bộ nào. Lí do là $5$ bạn tham gia cả hai câu lạc bộ đều được tính hai lần. Khi cộng số phần tử của hai tập hợp, bạn cần làm gì với phần giao để mỗi phần tử chỉ được tính một lần?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Dấu sao ở tập số tự nhiên loại đi số nào?
+**Gợi ý cho bài đầu.** Trước khi liệt kê các phần tử, hãy nhìn dấu sao trong kí hiệu tập số tự nhiên. Dấu sao ấy loại đi số nào?
 
 :::exercise
 Liệt kê các phần tử của mỗi tập hợp.

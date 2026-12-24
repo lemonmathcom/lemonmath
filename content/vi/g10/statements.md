@@ -17,13 +17,13 @@ Câu "Mọi số lẻ lớn hơn $1$ đều là số nguyên tố" sai. Theo b�
 Chỉ cần **một** ví dụ: $9=3\cdot 3$ là số lẻ lớn hơn $1$ nhưng không phải số nguyên tố. Một câu nói về "mọi" số chỉ cần một phản ví dụ là đổ. Ngược lại, muốn chứng tỏ nó đúng thì thử bao nhiêu ví dụ cũng chưa đủ. Bài này giải thích vì sao.
 :::
 
-Bạn An đưa ra một khẳng định: "Với mọi số tự nhiên $n$, số $n^2-n+11$ là số nguyên tố." An thử $n=0, 1, 2, 3, 4, 5$ và được $11, 11, 13, 17, 23, 31$, toàn là số nguyên tố. An có được phép kết luận khẳng định của mình là đúng không?
+An khẳng định: "Với mọi số tự nhiên $n$, số $n^2-n+11$ là số nguyên tố." Thử lần lượt $n=0, 1, 2, 3, 4, 5$, An thu được $11, 11, 13, 17, 23, 31$. Cả sáu kết quả đều là số nguyên tố. Liệu An đã có thể kết luận rằng khẳng định của mình đúng chưa?
 
-Sáu lần thử, sáu lần đúng, nghe rất thuyết phục. Nhưng khẳng định của An nói về **mọi** số tự nhiên, mà số tự nhiên thì nhiều vô kể. Vậy cần bao nhiêu bằng chứng mới đủ để tin một câu như thế, và cần bao nhiêu để bác bỏ nó? Muốn trả lời rõ ràng, trước hết ta phải nói cho thật chính xác thế nào là một câu "đúng" hay "sai". Cách nghĩ chính xác này sẽ theo bạn suốt môn Toán, vì mọi định lí đều là những câu như vậy.
+Hãy để ý hai chữ "với **mọi**". An mới thử sáu trường hợp, còn các số tự nhiên thì nhiều vô kể. Nếu thử thêm vài trường hợp nữa, ta có chứng minh được điều An nói không? Ngược lại, cần tìm bao nhiêu trường hợp để bác bỏ khẳng định ấy?
 
 ## Mệnh đề là gì?
 
-Ta bắt đầu bằng một việc rất đời thường. Bạn đọc bốn câu sau và tự hỏi: câu nào ta có thể trả lời "đúng" hoặc "sai"?
+Hãy đọc bốn câu dưới đây và thử che cột bên phải. Với mỗi câu, bạn có thể kết luận câu đó đúng hay sai không?
 
 | Câu | Đúng hay sai? |
 |---|---|
@@ -230,11 +230,11 @@ Những lỗi dưới đây rất "người": chúng đến từ cách ta vẫn 
 - $\overline{\forall x,\ P(x)}$ là $\exists x,\ \overline{P(x)}$; $\overline{\exists x,\ P(x)}$ là $\forall x,\ \overline{P(x)}$.
 - Một phản ví dụ đủ để bác bỏ mệnh đề "với mọi"; vài ví dụ không đủ để chứng minh nó.
 
-Trở lại với An: mười một lần thử đúng vẫn không cứu được khẳng định, vì chỉ một số $n=11$ đã đủ bác bỏ nó. Lần sau gặp câu nói về "mọi" số, bạn hãy nhớ: muốn tin thì cần một lí do chung, muốn bác thì chỉ cần một phản ví dụ.
+An chỉ cần thử đến $n=11$ là gặp một phản ví dụ. Để chứng minh một khẳng định đúng với mọi số tự nhiên, ta cần lập luận bao quát mọi trường hợp. Để bác bỏ nó, một phản ví dụ là đủ.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Câu nào có thể xác định được là đúng hay sai?
+**Gợi ý cho bài đầu.** Trước khi tính, hãy xem câu nào đưa ra một khẳng định mà bạn có thể xác định là đúng hay sai.
 
 :::exercise
 Câu nào dưới đây là mệnh đề? Nếu là mệnh đề thì đúng hay sai?

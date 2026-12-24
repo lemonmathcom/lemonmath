@@ -17,13 +17,13 @@ A class has $40$ students: $25$ like football, $20$ like badminton and $3$ like 
 It is $8$. The students who like at least one sport number $40-3=37$, while $25+20=45$ counts the ones who like both twice. So $45-37=8$ like both. Draw two overlapping circles and you will see why: that overlap is the intersection of two sets.
 :::
 
-Class 10A has $38$ students. $21$ of them are in the basketball club, $17$ are in the chess club and $5$ are in no club at all. Adding $21+17=38$ gives exactly the class size, yet $5$ students are left out. So how many students are in both clubs?
+Class 10A has $38$ students. The basketball club lists $21$ members from the class, the chess club lists $17$ and $5$ students belong to neither club. The two lists have $21+17=38$ entries in total, exactly the class size. How can $5$ students still be missing from both lists? How many belong to both clubs?
 
-The trouble lies with the students who play both: when we add $21+17$, each of them is counted twice. To sort this out neatly we need the language of **sets**: put the basketball players in one set, the chess players in another, and look at how the two sets overlap. You will use this language for the rest of secondary school, from solution sets of inequalities to probability, so it is well worth learning carefully now.
+When you add $21+17$, you count everyone on both lists twice. Think of the members of the two clubs as two **sets**. Their overlap shows who belongs to both clubs.
 
 ## Sets and elements
 
-We start with something small: try to describe the group of positive divisors of $12$. We can list them all: $1, 2, 3, 4, 6, 12$. Or we can give only the rule for choosing them: "the non-zero natural numbers that divide $12$". The two descriptions are different, but they describe the same group of numbers:
+How could you describe the positive divisors of $12$? You can list them all: $1, 2, 3, 4, 6, 12$. Or you can give a rule. Take all non-zero natural numbers that divide $12$. Both descriptions give the same set:
 
 $$\{1, 2, 3, 4, 6, 12\}=\{x\in\mathbb{N}^* \mid x \text{ divides } 12\}.$$
 
@@ -251,13 +251,13 @@ Most mistakes in this topic come not from misunderstanding but from writing too 
 - With intervals: draw them on a number line and check each endpoint separately.
 - $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
-Back to class 10A: $21+17$ came to exactly the class size and yet $5$ students were left out, because the $5$ who play both games had been counted twice. Whenever you count two groups that overlap, ask yourself: how many times has the overlap been counted?
+In class 10A, the sum $21+17$ equals the class size even though $5$ students belong to neither club. That is because the $5$ students in both clubs were counted twice. When you add the sizes of two sets, how should you account for the overlap so that each member counts just once?
 
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first, and for the interval questions draw the number line on paper; drawing before writing brackets saves a lot of slips. Then open the solution and compare.
 
-**A question to start with.** Which number does the star exclude from the natural numbers?
+**A question to start with.** Before listing the elements, look at the star in the symbol for the natural numbers. Which number does it leave out?
 
 :::exercise
 List the elements of each set.

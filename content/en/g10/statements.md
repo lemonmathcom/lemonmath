@@ -17,13 +17,13 @@ The claim "Every odd number greater than $1$ is prime" is false. How many exampl
 Just **one**: $9=3\cdot 3$ is odd, greater than $1$ and not prime. A claim about "every" number falls with a single counter-example, while no number of examples can prove it true. This lesson explains why.
 :::
 
-An makes a claim: "For every natural number $n$, the number $n^2-n+11$ is prime." He tries $n=0, 1, 2, 3, 4, 5$ and gets $11, 11, 13, 17, 23, 31$, all of them primes. Is An allowed to conclude that his claim is true?
+An claims, "For every natural number $n$, the number $n^2-n+11$ is prime." He tests $n=0, 1, 2, 3, 4, 5$ and gets $11, 11, 13, 17, 23, 31$. All six results are prime. Has An proved his claim?
 
-Six tries, six successes: that sounds convincing. But An's claim is about **every** natural number, and there are endlessly many of those. So how much evidence is enough to believe a sentence like this, and how much does it take to knock it down? To answer clearly, we first have to say very precisely what it means for a sentence to be "true" or "false". This careful way of thinking will stay with you through all of mathematics, because every theorem is a sentence of this kind.
+Look closely at the word "**every**". An has tried six numbers, but the natural numbers go on forever. Would testing a few more prove the claim? How many examples would it take to disprove it?
 
 ## What is a statement?
 
-We start with something quite ordinary. Read these four sentences and ask yourself: for which ones can we answer "true" or "false"?
+Cover the right-hand column and read the four sentences below. For each one, can you say whether it is true or false?
 
 | Sentence | True or false? |
 |---|---|
@@ -230,13 +230,13 @@ These mistakes are very human: they come from the way we talk every day. In math
 - $\overline{\forall x,\ P(x)}$ is $\exists x,\ \overline{P(x)}$; $\overline{\exists x,\ P(x)}$ is $\forall x,\ \overline{P(x)}$.
 - One counter-example disproves a "for all" statement; a few examples do not prove it.
 
-Back to An: eleven successful tries could not save his claim, because the single value $n=11$ was enough to knock it down. Next time you meet a sentence about "every" number, remember: to believe it you need a general reason; to reject it you need just one counter-example.
+The single value $n=11$ gives An a counterexample. To prove a claim about every natural number, you need an argument that covers all cases. To disprove it, one counterexample is enough.
 
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; with true-or-false questions, get into the habit of looking for a counter-example before you believe a claim. Then open the solution and compare.
 
-**A question to start with.** Which sentences can be judged true or false?
+**A question to start with.** Before doing any arithmetic, which sentences make a claim you can judge to be true or false?
 
 :::exercise
 Which of these are statements? For each statement, is it true or false?
