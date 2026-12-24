@@ -17,9 +17,9 @@ You have $100$ thousand đồng for notebooks at $10$ thousand đồng each and 
 More than $100$: there are $121$ ways (buying nothing counts). Buying $x$ notebooks and $y$ pens needs $10x+5y\le 100$. With $x=0$ there are $21$ choices of $y$, with $x=1$ there are $19$, …, with $x=10$ just $1$; together that makes $121$. Each way is a point in the solution region of a linear inequality in two variables, which you will draw in this lesson.
 :::
 
-Your class has $300$ thousand dong to buy cinema tickets for a school outing. An adult ticket costs $60$ thousand dong and a student ticket costs $30$ thousand dong. Is there enough money for $3$ adult and $4$ student tickets? What about $4$ adult and $3$ student tickets?
+Your class has $300$ thousand dong for cinema tickets on a school outing. An adult ticket costs $60$ thousand dong and a student ticket costs $30$ thousand dong. Can the class afford $3$ adult tickets and $4$ student tickets? What if you buy $4$ adult tickets and $3$ student tickets instead?
 
-You can answer both questions by multiplying and adding. But what if your teacher asks, "Which ways of buying can we afford?" Notice that each way of buying is a **pair** of numbers: the number of adult tickets and the number of student tickets. Rather than testing pairs one by one for ever, we will find a way to see all the "affordable" pairs at once, and it turns out to be a region of the coordinate plane.
+Multiplying and adding will tell you whether each choice fits the budget. But what if your teacher asks for every combination the class can afford? Record each choice as a **pair** of numbers, adult tickets first and student tickets second. How could you show all the affordable pairs on the coordinate plane?
 
 ## What is a linear inequality in two variables?
 
@@ -34,7 +34,7 @@ Let $x$ be the number of adult tickets and $y$ the number of student tickets. Th
 | $(3, 4)$ | $300$ | yes (exactly) |
 | $(4, 3)$ | $330$ | no |
 
-Every test comes down to one question: is $60x+30y$ more than $300$ or not? Put briefly, the condition "we can afford it" is exactly $60x+30y\le 300$. This is an inequality with **two** unknowns, each appearing only to the first power. Let us give this kind of inequality a name.
+Look at the table. What calculation do all the rows have in common? We compare $60x+30y$ with $300$. The tickets fit the budget when $60x+30y\le 300$. This inequality has **two** variables, each raised to the first power.
 
 :::definition Linear inequality in two variables
 A **linear inequality in two variables** $x, y$ is an inequality of one of the forms
@@ -227,11 +227,11 @@ One thing to notice when you read the picture: the shaded region holds infinitel
 - Choosing the side: substitute a point **not on the boundary** (usually $O$); if true, take the side containing it.
 - Real problems: name the unknowns, write the inequality, and remember $x, y\ge 0$ and whole numbers when needed.
 
-Back to your class's question: every way of buying tickets within the budget is a whole-number point in the shaded triangle. One line and one test point, and we can see every choice at once.
+Each point with whole-number coordinates in the shaded triangle, including its edges, represents a choice within the budget. The boundary line and one test point tell you which side of the line meets the budget condition.
 
 ## Practice
 
-**A question to start with.** Which variable takes the first number in each pair?
+**A question to start with.** Before substituting, look at the order of the numbers in each pair. Which variable does the first number represent?
 
 :::exercise
 Which of the pairs $(2, -1)$, $(0, 3)$, $(6, 1)$ are solutions of $x-2y\ge 4$?

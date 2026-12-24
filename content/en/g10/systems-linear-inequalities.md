@@ -19,7 +19,7 @@ Some of each: $2$ of A and $6$ of B earn $3\cdot 2+2\cdot 6=18$ million đồng,
 
 The school craft club makes bracelets and necklaces to raise money. Each day the club has $10$ units of beads and $8$ hours of work. A bracelet needs $2$ units of beads and $1$ hour; a necklace needs $1$ unit of beads and $2$ hours. Each bracelet makes a profit of $30$ thousand dong and each necklace $40$ thousand dong. How many of each should the club make to earn the most?
 
-Worrying only about beads would be easy, and so would worrying only about hours. The hard part is that **both** limits must hold **at the same time**: more bracelets use up beads, more necklaces use up hours. When several conditions must all be true together, we have a system of inequalities. By the end of this lesson you will find the most profitable plan without guessing.
+Making more bracelets uses up beads quickly, while making more necklaces takes more time. The club has to meet **both** limits **at the same time**. Write an inequality for each limit, then find the plans that satisfy the whole system. Which of those plans earns the most?
 
 ## Systems and their solution region
 
@@ -34,7 +34,7 @@ Before any rule, let us simply try things, the way someone in the club would. Le
 | $(2, 3)$ | $7$: yes | $8$: yes | yes |
 | $(3, 3)$ | $9$: yes | $9$: no | no |
 
-Look at the two plans that fail: $(5, 1)$ has enough hours but not enough beads, and $(3, 3)$ is the other way round. Missing just one condition is enough to sink a plan. To work, it must satisfy **all** the conditions. That is exactly what the word "system" means.
+Why does the table rule out $(5, 1)$ and $(3, 3)$? The first plan leaves enough time but needs too many beads. The second uses fewer beads but takes too long. A workable plan must satisfy **all** the conditions in the system.
 
 :::definition System of linear inequalities in two variables
 A **system of linear inequalities in two variables** consists of two or more linear inequalities in the same unknowns $x, y$.
@@ -227,13 +227,13 @@ point: (5, 0.5) "(5, 0.5)" below-right
 - Over a polygonal region, $F=ax+by$ has its maximum and minimum at vertices: compute $F$ at each vertex and compare.
 - Real problems: name the unknowns, add $x\ge 0$, $y\ge 0$, and answer with a sentence and units.
 
-The opening question looked as if it needed endless trial and error, yet comparing four vertices was enough: $4$ bracelets and $2$ necklaces give the most profit. Remember just one thing: the region is the common part, and the answer sits at a vertex.
+The solution region is where the regions for the individual inequalities overlap. For the craft club, comparing the profits at the four vertices shows that $4$ bracelets and $2$ necklaces give the highest profit.
 
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; whenever there is a region, sketch it on paper, and the picture will show you which vertices to find. Then open the solution and compare.
 
-**A question to start with.** Is satisfying one inequality enough?
+**A question to start with.** If a pair satisfies the first inequality, what else must you check before you can say it solves the system?
 
 :::exercise
 Which of $(2, 1)$, $(0, 0)$, $(5, 1)$ are solutions of the system $\begin{cases} x+y\ge 2\\ x-y\le 3 \end{cases}$?

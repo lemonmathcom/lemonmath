@@ -19,7 +19,7 @@ Mỗi loại một ít: $2$ sản phẩm A và $6$ sản phẩm B cho lãi $3\cd
 
 Câu lạc bộ thủ công của trường làm vòng tay và dây chuyền để bán gây quỹ. Mỗi ngày câu lạc bộ có $10$ đơn vị hạt cườm và $8$ giờ công. Một vòng tay cần $2$ đơn vị hạt cườm và $1$ giờ công; một dây chuyền cần $1$ đơn vị hạt cườm và $2$ giờ công. Mỗi vòng tay lãi $30$ nghìn đồng, mỗi dây chuyền lãi $40$ nghìn đồng. Nên làm bao nhiêu chiếc mỗi loại để lãi nhiều nhất?
 
-Nếu chỉ lo hạt cườm thì dễ, chỉ lo giờ công cũng dễ. Cái khó là phải lo **cả hai** giới hạn **cùng một lúc**: làm nhiều vòng tay thì tốn hạt cườm, làm nhiều dây chuyền thì tốn giờ công. Khi nhiều điều kiện phải đúng cùng nhau như thế, ta có một hệ bất phương trình. Học xong bài này, bạn sẽ tìm ra phương án lãi nhất mà không phải đoán mò.
+Làm thêm vòng tay thì nhanh hết hạt cườm, còn làm thêm dây chuyền thì nhanh hết giờ công. Bạn cần tính đến **cả hai** giới hạn **cùng một lúc**. Ta sẽ viết mỗi giới hạn thành một bất phương trình rồi tìm những phương án thoả mãn cả hệ. Trong số đó, phương án nào cho lãi cao nhất?
 
 ## Hệ bất phương trình và miền nghiệm
 
@@ -34,7 +34,7 @@ Trước khi học quy tắc nào, ta cứ thử như một người trong câu 
 | $(2; 3)$ | $7$: có | $8$: có | có |
 | $(3; 3)$ | $9$: có | $9$: không | không |
 
-Bạn để ý hai phương án bị loại: $(5; 1)$ đủ giờ công nhưng thiếu hạt cườm, còn $(3; 3)$ thì ngược lại. Hụt một điều kiện thôi là phương án đã không làm được. Muốn làm được, nó phải thoả mãn **tất cả** các điều kiện. Đó chính là ý của chữ "hệ".
+Vì sao bảng trên loại hai phương án $(5; 1)$ và $(3; 3)$? Phương án đầu đủ giờ công nhưng thiếu hạt cườm. Phương án sau đủ hạt cườm nhưng thiếu giờ công. Muốn thực hiện được, phương án phải thoả mãn **tất cả** các điều kiện của hệ.
 
 :::definition Hệ bất phương trình bậc nhất hai ẩn
 **Hệ bất phương trình bậc nhất hai ẩn** gồm hai hay nhiều bất phương trình bậc nhất với cùng hai ẩn $x, y$.
@@ -227,11 +227,11 @@ point: (5, 0.5) "(5; 0,5)" below-right
 - Trên miền đa giác, $F=ax+by$ đạt lớn nhất và nhỏ nhất tại các đỉnh: tính $F$ ở từng đỉnh rồi so sánh.
 - Bài toán thực tế: đặt ẩn, thêm $x\ge 0$, $y\ge 0$, trả lời bằng câu có đơn vị.
 
-Câu hỏi đầu bài tưởng phải thử rất nhiều phương án, hoá ra chỉ cần so bốn đỉnh: làm $4$ vòng tay và $2$ dây chuyền là lãi nhất. Bạn nhớ một điều thôi: miền nghiệm là phần chung, và đáp án nằm ở các đỉnh.
+Miền nghiệm là phần chung của các miền thoả mãn từng bất phương trình. Với bài toán của câu lạc bộ, ta so sánh tiền lãi tại bốn đỉnh của miền này. Làm $4$ vòng tay và $2$ dây chuyền cho lãi cao nhất.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thỏa một bất phương trình đã đủ để kết luận chưa?
+**Gợi ý cho bài đầu.** Nếu một cặp số thoả mãn bất phương trình đầu tiên, bạn còn phải kiểm tra điều gì trước khi kết luận cặp số đó là nghiệm của hệ?
 
 :::exercise
 Cặp nào trong $(2; 1)$, $(0; 0)$, $(5; 1)$ là nghiệm của hệ $\begin{cases} x+y\ge 2\\ x-y\le 3 \end{cases}$?

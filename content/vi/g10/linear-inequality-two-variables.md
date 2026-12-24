@@ -17,9 +17,9 @@ Bạn có $100$ nghìn đồng để mua vở giá $10$ nghìn đồng một quy
 Hơn $100$: có tới $121$ cách (kể cả cách không mua gì). Mua $x$ quyển vở và $y$ chiếc bút thì phải có $10x+5y\le 100$. Với $x=0$ có $21$ cách chọn $y$, với $x=1$ có $19$ cách, …, với $x=10$ còn $1$ cách; cộng lại được $121$. Mỗi cách là một điểm trong miền nghiệm của một bất phương trình bậc nhất hai ẩn, thứ ta sẽ vẽ trong bài này.
 :::
 
-Lớp bạn có $300$ nghìn đồng để mua vé xem phim ngoại khóa. Vé người lớn giá $60$ nghìn đồng, còn vé học sinh giá $30$ nghìn đồng. Việc mua $3$ vé người lớn và $4$ vé học sinh có đủ tiền không? Còn $4$ vé người lớn và $3$ vé học sinh thì sao?
+Lớp bạn có $300$ nghìn đồng để mua vé xem phim cho buổi ngoại khoá. Mỗi vé người lớn giá $60$ nghìn đồng, mỗi vé học sinh giá $30$ nghìn đồng. Lớp có đủ tiền mua $3$ vé người lớn và $4$ vé học sinh không? Nếu đổi thành $4$ vé người lớn và $3$ vé học sinh thì sao?
 
-Hai câu này, bạn cứ nhân rồi cộng là trả lời được. Nhưng nếu cô giáo hỏi "lớp mình có những cách mua nào?" thì sao? Để ý rằng mỗi cách mua là một **cặp** số: số vé người lớn và số vé học sinh. Thay vì thử từng cặp mãi, ta sẽ tìm một cách nhìn thấy cùng lúc tất cả các cặp "mua được", và cách đó hoá ra là một vùng trên mặt phẳng toạ độ.
+Chỉ cần nhân rồi cộng là bạn kiểm tra được từng phương án. Nhưng nếu cô giáo hỏi lớp có thể mua vé theo những cách nào thì sao? Hãy ghi mỗi cách mua thành một **cặp** số, số vé người lớn trước và số vé học sinh sau. Trên mặt phẳng toạ độ, làm thế nào để nhận ra ngay những cặp vừa với số tiền của lớp?
 
 ## Bất phương trình bậc nhất hai ẩn là gì?
 
@@ -34,7 +34,7 @@ Gọi $x$ là số vé người lớn, $y$ là số vé học sinh. Khi đó s�
 | $(3; 4)$ | $300$ | có (vừa đủ) |
 | $(4; 3)$ | $330$ | không |
 
-Bạn thấy không, mọi phép thử đều quy về một câu hỏi: $60x+30y$ có vượt quá $300$ hay không. Nói gọn lại, điều kiện "đủ tiền" chính là $60x+30y\le 300$. Đây là một bất phương trình có **hai** ẩn, và mỗi ẩn chỉ có bậc nhất. Ta đặt tên cho loại bất phương trình này.
+Nhìn lại bảng, bạn thấy các cách mua vé đều được kiểm tra bằng phép tính nào? Ta so sánh $60x+30y$ với $300$. Lớp đủ tiền mua vé khi $60x+30y\le 300$. Bất phương trình này có **hai** ẩn, mỗi ẩn đều có bậc nhất.
 
 :::definition Bất phương trình bậc nhất hai ẩn
 **Bất phương trình bậc nhất hai ẩn** $x, y$ là bất phương trình có một trong các dạng
@@ -227,11 +227,11 @@ Bạn để ý một điều khi đọc hình: miền tô màu chứa vô số �
 - Chọn phía: thay một điểm **không nằm trên bờ** (thường là $O$); đúng thì lấy phía chứa điểm đó.
 - Bài toán thực tế: đặt ẩn, viết bất phương trình, nhớ điều kiện $x, y\ge 0$ và nguyên nếu cần.
 
-Quay lại câu hỏi của lớp bạn: tất cả các cách mua vé vừa túi tiền chính là những điểm có toạ độ nguyên trong tam giác tô màu. Một đường thẳng, một điểm kiểm tra, thế là ta thấy được mọi lựa chọn cùng một lúc.
+Trong tam giác tô màu, kể cả trên các cạnh, mỗi điểm có toạ độ nguyên biểu diễn một cách mua vé trong ngân sách. Bạn có thể dùng đường biên và một điểm kiểm tra để xác định phía nào thoả mãn điều kiện về số tiền.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Số đứng trước trong mỗi cặp thay cho ẩn nào?
+**Gợi ý cho bài đầu.** Trước khi thay số, hãy nhìn thứ tự hai số trong mỗi cặp. Số thứ nhất ứng với ẩn nào?
 
 :::exercise
 Trong các cặp $(2; -1)$, $(0; 3)$, $(6; 1)$, cặp nào là nghiệm của bất phương trình $x-2y\ge 4$?
