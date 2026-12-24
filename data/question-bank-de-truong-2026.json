@@ -1,0 +1,1943 @@
+{
+ "about": "Câu tách từ đề kiểm tra, đề thi thử năm học 2025-2026 và 2026-2027 của các trường; đã giải lại từng câu.",
+ "documents": {
+  "dt26aa": {
+   "grade": 0,
+   "title": "Đề giữa học kì 1 Toán 10 năm học 2026-2027, Trường THPT Thuận Thành số 2, Bắc Ninh",
+   "source": "Đề giữa học kì 1 Toán 10 năm học 2026-2027, Trường THPT Thuận Thành số 2, Bắc Ninh",
+   "href": ""
+  },
+  "dt26ab": {
+   "grade": 0,
+   "title": "Đề cuối học kì 2 Toán 11 năm học 2025-2026, Trường THPT Nguyễn Thiện Thuật, Khánh Hòa",
+   "source": "Đề cuối học kì 2 Toán 11 năm học 2025-2026, Trường THPT Nguyễn Thiện Thuật, Khánh Hòa",
+   "href": ""
+  },
+  "dt26ac": {
+   "grade": 0,
+   "title": "Đề khảo sát chất lượng Toán 12 lần 2 năm học 2025-2026, Trường THPT chuyên KHTN, Hà Nội",
+   "source": "Đề khảo sát chất lượng Toán 12 lần 2 năm học 2025-2026, Trường THPT chuyên KHTN, Hà Nội",
+   "href": ""
+  },
+  "dt26ad": {
+   "grade": 0,
+   "title": "Đề giữa học kì 1 Toán 9 năm học 2026-2027, Trường THCS Tân Bình, Hải Phòng",
+   "source": "Đề giữa học kì 1 Toán 9 năm học 2026-2027, Trường THCS Tân Bình, Hải Phòng",
+   "href": ""
+  },
+  "dt26ae": {
+   "grade": 0,
+   "title": "Đề thi thử vào lớp 10 lần 3 năm học 2025-2026, Trường THCS Thọ Lộc, Hà Nội",
+   "source": "Đề thi thử vào lớp 10 lần 3 năm học 2025-2026, Trường THCS Thọ Lộc, Hà Nội",
+   "href": ""
+  },
+  "dt26af": {
+   "grade": 0,
+   "title": "Đề thi thử vào lớp 10 lần 1 năm học 2025-2026, Trường THPT Gang Thép, Thái Nguyên",
+   "source": "Đề thi thử vào lớp 10 lần 1 năm học 2025-2026, Trường THPT Gang Thép, Thái Nguyên",
+   "href": ""
+  }
+ },
+ "questions": [
+  {
+   "code": "dt26aa",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Nhận biết hai vectơ bằng nhau",
+   "lesson": "g10/vector-basics",
+   "skill": "Nhận biết hai vectơ bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mệnh đề nào sau đây đúng?",
+   "options": [
+    "Hai vectơ được gọi là bằng nhau nếu chúng ngược hướng và có cùng độ dài",
+    "Hai vectơ được gọi là bằng nhau nếu chúng có cùng độ dài",
+    "Hai vectơ được gọi là bằng nhau nếu chúng cùng hướng và có cùng độ dài",
+    "Hai vectơ được gọi là bằng nhau nếu chúng cùng phương và có cùng độ dài"
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa, hai vectơ bằng nhau nếu chúng cùng hướng và có cùng độ dài.\n\nHai vectơ cùng phương và cùng độ dài có thể ngược hướng, khi đó chúng không bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "b-mc1",
+   "type": "mc",
+   "title": "Nhận biết hai vectơ đối nhau",
+   "lesson": "g10/vector-sum-difference",
+   "skill": "Nhận biết hai vectơ đối nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mệnh đề nào sau đây đúng?",
+   "options": [
+    "Hai vectơ được gọi là đối nhau nếu chúng ngược hướng và có cùng độ dài",
+    "Hai vectơ được gọi là đối nhau nếu chúng có cùng độ dài",
+    "Hai vectơ được gọi là đối nhau nếu chúng cùng hướng và có cùng độ dài",
+    "Hai vectơ được gọi là đối nhau nếu chúng cùng phương và có cùng độ dài"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, hai vectơ đối nhau nếu chúng ngược hướng và có cùng độ dài.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Nhận biết bất phương trình bậc nhất hai ẩn",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Nhận biết bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các bất phương trình sau, bất phương trình nào là bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x^2+5y>3$",
+    "$2x+3y<5$",
+    "$3x^2+2x-4>0$",
+    "$2x-5y+3z\\le 0$"
+   ],
+   "answer": "B",
+   "solution": "Bất phương trình $2x+3y<5$ có dạng $ax+by<c$ với $a=2$, $b=3$, $c=5$ nên là bất phương trình bậc nhất hai ẩn.\n\nHai bất phương trình $2x^2+5y>3$ và $3x^2+2x-4>0$ chứa $x^2$. Bất phương trình $2x-5y+3z\\le 0$ có ba ẩn.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "b-mc2",
+   "type": "mc",
+   "title": "Nhận biết bất phương trình bậc nhất hai ẩn",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Nhận biết bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các bất phương trình sau, bất phương trình nào là bất phương trình bậc nhất hai ẩn $x$, $y$?",
+   "options": [
+    "$3x-2y^3>0$",
+    "$3x^2-2y<-6$",
+    "$3x-2y<0$",
+    "$3xy-2y>-6$"
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình $3x-2y<0$ có dạng $ax+by<c$ với $a=3$, $b=-2$, $c=0$ nên là bất phương trình bậc nhất hai ẩn.\n\nCác bất phương trình còn lại chứa $y^3$, $x^2$ hoặc tích $xy$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Nhận biết mệnh đề",
+   "lesson": "g10/statements",
+   "skill": "Nhận biết mệnh đề",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phát biểu sau, phát biểu nào là mệnh đề?",
+   "options": [
+    "Các em hãy cố gắng học tập!",
+    "Hôm nay trời đẹp quá!",
+    "Bạn có khỏe không?",
+    "$3$ là số nguyên tố"
+   ],
+   "answer": "D",
+   "solution": "Mệnh đề là câu khẳng định có tính đúng hoặc sai.\n\nCâu \"$3$ là số nguyên tố\" là câu khẳng định đúng nên là mệnh đề. Ba câu còn lại là câu cầu khiến, câu cảm thán và câu hỏi nên không phải mệnh đề.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Nhận biết tập con",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Nhận biết tập con",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $A=\\{1;3;5\\}$. Tập hợp nào sau đây là tập con của tập $A$?",
+   "options": [
+    "$\\{1;3;5;6\\}$",
+    "$\\{1;2;3\\}$",
+    "$\\{0;1;5\\}$",
+    "$\\{1;3\\}$"
+   ],
+   "answer": "D",
+   "solution": "Mọi phần tử của tập $\\{1;3\\}$ đều thuộc $A$ nên $\\{1;3\\}\\subset A$.\n\nBa tập còn lại lần lượt chứa $6$, $2$, $0$ là các số không thuộc $A$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Nhận biết công thức diện tích tam giác",
+   "lesson": "g10/triangle-relations",
+   "skill": "Nhận biết công thức diện tích tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $BC=a$, $AC=b$, $AB=c$ và diện tích $S$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$S=\\dfrac{1}{2}bc\\sin C$",
+    "$S=\\dfrac{1}{2}ac\\sin A$",
+    "$S=\\dfrac{1}{2}bc\\sin B$",
+    "$S=\\dfrac{1}{2}bc\\sin A$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích tam giác bằng nửa tích độ dài hai cạnh nhân với sin của góc xen giữa hai cạnh đó.\n\nGóc xen giữa hai cạnh $b$ và $c$ là góc $A$ nên $S=\\dfrac{1}{2}bc\\sin A$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Hệ thức giữa hai góc bù nhau",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Hệ thức giữa hai góc bù nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho góc $\\alpha$ thỏa mãn $90^\\circ<\\alpha<180^\\circ$. Đẳng thức nào sau đây sai?",
+   "options": [
+    "$\\cos(180^\\circ-\\alpha)=-\\cos\\alpha$",
+    "$\\sin(180^\\circ-\\alpha)=\\sin\\alpha$",
+    "$\\cot(180^\\circ-\\alpha)=\\cot\\alpha$",
+    "$\\tan(180^\\circ-\\alpha)=-\\tan\\alpha$"
+   ],
+   "answer": "C",
+   "solution": "Hai góc $\\alpha$ và $180^\\circ-\\alpha$ bù nhau nên có sin bằng nhau, còn côsin, tang, côtang đối nhau.\n\nDo đó $\\cot(180^\\circ-\\alpha)=-\\cot\\alpha$. Vì $90^\\circ<\\alpha<180^\\circ$ nên $\\cot\\alpha\\ne 0$, vậy đẳng thức $\\cot(180^\\circ-\\alpha)=\\cot\\alpha$ sai.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Đọc miền nghiệm của bất phương trình bậc nhất hai ẩn",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Đọc miền nghiệm của bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Miền nghiệm của bất phương trình nào sau đây được biểu diễn bởi nửa mặt phẳng không bị gạch (kể cả đường thẳng $d$) trong hình vẽ?\n\n<img src=\"/assets/img/ngan-hang/dt26aa-h01.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"215\">",
+   "options": [
+    "$2x-y\\ge 3$",
+    "$-x+2y\\le 3$",
+    "$2x+y\\le 3$",
+    "$2x-y\\le 3$"
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng $d$ đi qua hai điểm $\\left(\\dfrac{3}{2};0\\right)$ và $(0;-3)$ nên có phương trình $2x-y=3$.\n\nPhần không bị gạch chứa gốc tọa độ $O(0;0)$. Ta có $2\\cdot 0-0=0\\le 3$ nên bất phương trình cần tìm là $2x-y\\le 3$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Xét dấu các giá trị lượng giác của góc nhọn",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Xét dấu các giá trị lượng giác của góc nhọn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho góc $\\alpha$ thỏa mãn $0^\\circ<\\alpha<90^\\circ$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\cos\\alpha>0$",
+    "$\\sin\\alpha<0$",
+    "$\\tan\\alpha<0$",
+    "$\\cot\\alpha<0$"
+   ],
+   "answer": "A",
+   "solution": "Khi $0^\\circ<\\alpha<90^\\circ$, các giá trị $\\sin\\alpha$, $\\cos\\alpha$, $\\tan\\alpha$, $\\cot\\alpha$ đều dương. Vậy khẳng định đúng là $\\cos\\alpha>0$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Nhận biết hệ bất phương trình bậc nhất hai ẩn",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Nhận biết hệ bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ nào sau đây là hệ bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases}3x^3-2y>1\\\\5x+4y\\le 2\\end{cases}$",
+    "$\\begin{cases}4x-3y\\le 1\\\\2x+9y>-5\\end{cases}$",
+    "$\\begin{cases}-6x+2y\\ge 5\\\\6xy-5y\\le 1\\end{cases}$",
+    "$\\begin{cases}7x-2y^2>5\\\\4x+3y\\le 1\\end{cases}$"
+   ],
+   "answer": "B",
+   "solution": "Hai bất phương trình $4x-3y\\le 1$ và $2x+9y>-5$ đều là bất phương trình bậc nhất hai ẩn.\n\nMỗi hệ còn lại có một bất phương trình chứa $x^3$, $xy$ hoặc $y^2$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Kiểm tra điểm thuộc miền nghiệm của hệ",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Kiểm tra điểm thuộc miền nghiệm của hệ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điểm nào sau đây không thuộc miền nghiệm của hệ bất phương trình $\\begin{cases}y>0\\\\5x-y+4<0\\end{cases}$?",
+   "options": [
+    "$(0;0)$",
+    "$(-1;4)$",
+    "$(-3;4)$",
+    "$(-2;4)$"
+   ],
+   "answer": "A",
+   "solution": "Điểm $(0;0)$ có $y=0$, không thỏa mãn $y>0$ nên không thuộc miền nghiệm.\n\nCác điểm $(-1;4)$, $(-3;4)$, $(-2;4)$ có $y=4>0$ và $5x-y+4$ lần lượt bằng $-5$, $-15$, $-10$, đều nhỏ hơn $0$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tính diện tích, bán kính nội tiếp khi biết ba cạnh",
+   "lesson": "g10/triangle-relations",
+   "skill": "Tính diện tích, bán kính nội tiếp khi biết ba cạnh",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ có các cạnh $a=6$, $b=8$, $c=10$. Gọi $p$ là nửa chu vi, $S$ là diện tích và $r$ là bán kính đường tròn nội tiếp của tam giác.",
+   "options": [
+    "Nửa chu vi $p=16$.",
+    "Diện tích tam giác được tính bởi công thức $S=\\sqrt{p(p-a)(p-b)(p-c)}$.",
+    "Diện tích tam giác $S=24$.",
+    "Bán kính đường tròn nội tiếp tam giác $ABC$ là $r=4$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Sai.\n\n$p=\\dfrac{6+8+10}{2}=12$.\n\nb) Đúng.\n\nĐây là công thức Heron.\n\nc) Đúng.\n\n$S=\\sqrt{12\\cdot 6\\cdot 4\\cdot 2}=\\sqrt{576}=24$.\n\nd) Sai.\n\nTừ $S=pr$ suy ra $r=\\dfrac{S}{p}=\\dfrac{24}{12}=2$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Xác định miền nghiệm của bất phương trình bậc nhất hai ẩn",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Xác định miền nghiệm của bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho bất phương trình $3x-4y\\le -3$.",
+   "options": [
+    "Bất phương trình đã cho là bất phương trình bậc nhất hai ẩn.",
+    "Cặp số $(2;1)$ là một nghiệm của bất phương trình đã cho.",
+    "Miền nghiệm của bất phương trình đã cho là nửa mặt phẳng chứa gốc tọa độ, có bờ là đường thẳng $d\\colon 3x-4y=-3$.",
+    "Miền nghiệm của bất phương trình đã cho chứa đường thẳng $d\\colon 3x-4y=-3$."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Đúng.\n\nBất phương trình có dạng $ax+by\\le c$ với $a=3$, $b=-4$, $c=-3$.\n\nb) Sai.\n\n$3\\cdot 2-4\\cdot 1=2>-3$.\n\nc) Sai.\n\nTại gốc tọa độ, $3\\cdot 0-4\\cdot 0=0>-3$ nên miền nghiệm không chứa gốc tọa độ.\n\nd) Đúng.\n\nBất phương trình có dấu \"$\\le$\" nên miền nghiệm kể cả bờ $d$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "b-tf2",
+   "type": "tf",
+   "title": "Xác định miền nghiệm của bất phương trình bậc nhất hai ẩn",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Xác định miền nghiệm của bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "NB"
+   ],
+   "prompt": "Cho bất phương trình $3x+2y\\ge 6$.",
+   "options": [
+    "Cặp số $(0;0)$ là một nghiệm của bất phương trình đã cho.",
+    "Miền nghiệm của bất phương trình đã cho là nửa mặt phẳng chứa gốc tọa độ, có bờ là đường thẳng $\\Delta\\colon 3x+2y=6$.",
+    "Miền nghiệm của bất phương trình đã cho chứa đường thẳng $\\Delta\\colon 3x+2y=6$.",
+    "Bất phương trình đã cho là bất phương trình bậc nhất hai ẩn."
+   ],
+   "answer": "FFTT",
+   "solution": "a) Sai.\n\n$3\\cdot 0+2\\cdot 0=0<6$.\n\nb) Sai.\n\nCặp số $(0;0)$ không là nghiệm nên miền nghiệm không chứa gốc tọa độ.\n\nc) Đúng.\n\nBất phương trình có dấu \"$\\ge$\" nên miền nghiệm kể cả bờ $\\Delta$.\n\nd) Đúng.\n\nBất phương trình có dạng $ax+by\\ge c$ với $a=3$, $b=2$, $c=6$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tính khoảng cách không đo trực tiếp được bằng định lí sin",
+   "lesson": "g10/triangle-relations",
+   "skill": "Tính khoảng cách không đo trực tiếp được bằng định lí sin",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một người đi dọc bờ biển từ vị trí $A$ đến vị trí $B$ và quan sát một ngọn hải đăng. Góc nghiêng của phương quan sát từ các vị trí $A$, $B$ tới ngọn hải đăng với đường đi của người quan sát lần lượt là $45^\\circ$ và $75^\\circ$. Biết khoảng cách giữa hai vị trí $A$, $B$ là $30$ m (như hình vẽ). Ngọn hải đăng cách bờ biển bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?\n\n<img src=\"/assets/img/ngan-hang/dt26aa-h02.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"300\">",
+   "options": [],
+   "answer": "41",
+   "solution": "Gọi $C$ là vị trí ngọn hải đăng, $H$ là hình chiếu vuông góc của $C$ trên đường thẳng $AB$.\n\nTam giác $ABC$ có $\\widehat{A}=45^\\circ$, $\\widehat{ABC}=180^\\circ-75^\\circ=105^\\circ$ nên $\\widehat{C}=180^\\circ-45^\\circ-105^\\circ=30^\\circ$.\n\nTheo định lí sin, $\\dfrac{BC}{\\sin 45^\\circ}=\\dfrac{AB}{\\sin 30^\\circ}$, suy ra $BC=\\dfrac{30\\sin 45^\\circ}{\\sin 30^\\circ}=30\\sqrt{2}$ (m).\n\nTam giác $BCH$ vuông tại $H$ nên $CH=BC\\sin 75^\\circ=30\\sqrt{2}\\sin 75^\\circ\\approx 41$ (m).",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tìm giao của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tìm giao của hai khoảng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai tập hợp $A=(-3;4)$ và $B=[1;+\\infty)$. Biết $A\\cap B=[a;b)$. Tính $a+b$.",
+   "options": [],
+   "answer": "5",
+   "solution": "Ta có $A\\cap B=(-3;4)\\cap[1;+\\infty)=[1;4)$.\n\nSuy ra $a=1$, $b=4$. Vậy $a+b=5$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tính côsin khi biết sin của góc nhọn",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Tính côsin khi biết sin của góc nhọn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\sin x=\\dfrac{3}{5}$ với $0^\\circ<x<90^\\circ$. Biết $\\cos x=\\dfrac{a}{b}$, trong đó $a$, $b$ là các số nguyên dương và $\\dfrac{a}{b}$ là phân số tối giản. Tính $a+b$.",
+   "options": [],
+   "answer": "9",
+   "solution": "Ta có $\\cos^2x=1-\\sin^2x=1-\\dfrac{9}{25}=\\dfrac{16}{25}$.\n\nVì $0^\\circ<x<90^\\circ$ nên $\\cos x>0$, do đó $\\cos x=\\dfrac{4}{5}$.\n\nSuy ra $a=4$, $b=5$. Vậy $a+b=9$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "bai1",
+   "type": "tl",
+   "title": "Tìm giao của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tìm giao của hai khoảng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai tập hợp $A=[1;3]$ và $B=(-1;2)$. Tìm tập hợp $C$ là giao của hai tập hợp $A$ và $B$.",
+   "options": [],
+   "answer": "$C=[1;2)$",
+   "solution": "Số thực $x$ thuộc $A\\cap B$ khi $1\\le x\\le 3$ và $-1<x<2$, tức là $1\\le x<2$.\n\nVậy $C=A\\cap B=[1;2)$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "bai2",
+   "type": "tl",
+   "title": "Tính sin, tang khi biết côsin của góc tù",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Tính sin, tang khi biết côsin của góc tù",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho góc $\\alpha$ thỏa mãn $90^\\circ<\\alpha<180^\\circ$ và $\\cos\\alpha=-\\dfrac{1}{3}$. Tính $\\sin\\alpha$ và $\\tan\\alpha$.",
+   "options": [],
+   "answer": "$\\sin\\alpha=\\dfrac{2\\sqrt{2}}{3}$; $\\tan\\alpha=-2\\sqrt{2}$",
+   "solution": "Vì $90^\\circ<\\alpha<180^\\circ$ nên $\\sin\\alpha>0$.\n\nDo đó $\\sin\\alpha=\\sqrt{1-\\cos^2\\alpha}=\\sqrt{1-\\dfrac{1}{9}}=\\dfrac{2\\sqrt{2}}{3}$.\n\nSuy ra $\\tan\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\dfrac{2\\sqrt{2}}{3}:\\left(-\\dfrac{1}{3}\\right)=-2\\sqrt{2}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "bai3",
+   "type": "tl",
+   "title": "Chứng minh đẳng thức vectơ và tính độ dài vectơ trong hình vuông",
+   "lesson": "g10/vector-sum-difference",
+   "skill": "Chứng minh đẳng thức vectơ và tính độ dài vectơ trong hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình vuông $ABCD$ có độ dài cạnh bằng $1$.\n\na) Chứng minh rằng $\\overrightarrow{AB}-\\overrightarrow{DA}=\\overrightarrow{AC}$.\n\nb) Tính độ dài của vectơ $\\overrightarrow{AB}-\\overrightarrow{DA}$.",
+   "options": [],
+   "answer": "b) $\\sqrt{2}$",
+   "solution": "a) Vì $-\\overrightarrow{DA}=\\overrightarrow{AD}$ nên $\\overrightarrow{AB}-\\overrightarrow{DA}=\\overrightarrow{AB}+\\overrightarrow{AD}$.\n\n$ABCD$ là hình vuông nên theo quy tắc hình bình hành, $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$. Vậy $\\overrightarrow{AB}-\\overrightarrow{DA}=\\overrightarrow{AC}$.\n\nb) Theo câu a), $|\\overrightarrow{AB}-\\overrightarrow{DA}|=|\\overrightarrow{AC}|=AC=\\sqrt{1^2+1^2}=\\sqrt{2}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26aa",
+   "anchor": "bai4",
+   "type": "tl",
+   "title": "Lập phương án sản xuất để lãi cao nhất",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Lập phương án sản xuất để lãi cao nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng sản xuất hai loại sản phẩm là sản phẩm loại I và sản phẩm loại II. Mỗi kg sản phẩm loại I cần $2$ kg nguyên liệu và $30$ giờ, thu lãi được $40$ nghìn đồng. Mỗi kg sản phẩm loại II cần $4$ kg nguyên liệu và $15$ giờ, thu lãi được $30$ nghìn đồng. Xưởng có tối đa $200$ kg nguyên liệu và $1200$ giờ làm việc. Gọi $x$, $y$ lần lượt là số kg sản phẩm loại I và loại II mà xưởng sản xuất.\n\na) Lập các bất phương trình theo $x$ và $y$ thể hiện điều kiện về tổng số nguyên liệu và tổng thời gian sản xuất của xưởng.\n\nb) Nên sản xuất mỗi loại sản phẩm bao nhiêu kg để có mức lãi cao nhất?",
+   "options": [],
+   "answer": "a) $2x+4y\\le 200$; $30x+15y\\le 1200$; b) $20$ kg loại I và $40$ kg loại II",
+   "solution": "a) Tổng số nguyên liệu cần dùng là $2x+4y$ (kg) nên $2x+4y\\le 200$.\n\nTổng thời gian sản xuất là $30x+15y$ (giờ) nên $30x+15y\\le 1200$.\n\nb) Vì $x\\ge 0$, $y\\ge 0$ nên ta có hệ $\\begin{cases}x+2y\\le 100\\\\2x+y\\le 80\\\\x\\ge 0\\\\y\\ge 0\\end{cases}$.\n\nMiền nghiệm của hệ là miền tứ giác $OABC$ với $O(0;0)$, $A(0;50)$, $B(20;40)$, $C(40;0)$.\n\nTiền lãi là $F=40x+30y$ (nghìn đồng). Tại $O$, $A$, $B$, $C$, giá trị của $F$ lần lượt là $0$, $1500$, $2000$, $1600$.\n\nVậy xưởng nên sản xuất $20$ kg sản phẩm loại I và $40$ kg sản phẩm loại II, khi đó lãi cao nhất là $2$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Tính gia tốc tức thời từ vận tốc",
+   "lesson": "g11/second-derivative",
+   "skill": "Tính gia tốc tức thời từ vận tốc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một chất điểm chuyển động có vận tốc $v(t)=t^2-t+2$, trong đó $v$ tính bằng m/s và $t$ tính bằng giây. Gia tốc tức thời của chuyển động là",
+   "options": [
+    "$a(t)=2t$",
+    "$a(t)=2t-1$",
+    "$a(t)=t^2-1$",
+    "$a(t)=2t+2$"
+   ],
+   "answer": "B",
+   "solution": "Gia tốc tức thời là đạo hàm của vận tốc nên $a(t)=v'(t)=2t-1$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Nhận biết công thức thể tích khối chóp",
+   "lesson": "g11/volumes",
+   "skill": "Nhận biết công thức thể tích khối chóp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Công thức tính thể tích $V$ của khối chóp có diện tích đáy $S$ và chiều cao $h$ là",
+   "options": [
+    "$V=\\dfrac{2}{3}S\\cdot h$",
+    "$V=\\dfrac{4}{3}S\\cdot h$",
+    "$V=\\dfrac{1}{3}S\\cdot h$",
+    "$V=S\\cdot h$"
+   ],
+   "answer": "C",
+   "solution": "Thể tích của khối chóp bằng một phần ba tích của diện tích đáy và chiều cao, tức là $V=\\dfrac{1}{3}S\\cdot h$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Giải phương trình mũ cùng cơ số",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Giải phương trình mũ cùng cơ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập nghiệm của phương trình $6^{3x+1}=6^{2x+1}$ là",
+   "options": [
+    "$\\{-1\\}$",
+    "$\\{0\\}$",
+    "$\\{0;1\\}$",
+    "$\\{1\\}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $6^{3x+1}=6^{2x+1}\\Leftrightarrow 3x+1=2x+1\\Leftrightarrow x=0$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Tính đạo hàm của tổng",
+   "lesson": "g11/differentiation-rules",
+   "skill": "Tính đạo hàm của tổng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $y=\\sin x+x$ có đạo hàm là",
+   "options": [
+    "$y'=\\cos x+1$",
+    "$y'=-\\cos x+1$",
+    "$y'=\\sin x+1$",
+    "$y'=\\cos x+x$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $(\\sin x)'=\\cos x$ và $(x)'=1$ nên $y'=\\cos x+1$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Tính thể tích khối lăng trụ đứng",
+   "lesson": "g11/volumes",
+   "skill": "Tính thể tích khối lăng trụ đứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thể tích của khối lăng trụ đứng có đáy là tam giác vuông cân với cạnh góc vuông bằng $2$ và chiều cao bằng $3$ là",
+   "options": [
+    "$3$",
+    "$2$",
+    "$6$",
+    "$\\sqrt{3}$"
+   ],
+   "answer": "C",
+   "solution": "Diện tích đáy là $\\dfrac{1}{2}\\cdot 2\\cdot 2=2$.\n\nThể tích khối lăng trụ là $V=2\\cdot 3=6$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Tìm tập xác định của hàm số lôgarit",
+   "lesson": "g11/exp-log-functions",
+   "skill": "Tìm tập xác định của hàm số lôgarit",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập xác định $D$ của hàm số $y=\\log_5(2x-4)$ là",
+   "options": [
+    "$D=(2;+\\infty)$",
+    "$D=\\mathbb{R}\\setminus\\{2\\}$",
+    "$D=(-2;+\\infty)$",
+    "$D=\\mathbb{R}$"
+   ],
+   "answer": "A",
+   "solution": "Hàm số xác định khi $2x-4>0\\Leftrightarrow x>2$. Vậy $D=(2;+\\infty)$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Nhận biết đường thẳng vuông góc với mặt phẳng trong lăng trụ đứng",
+   "lesson": "g11/line-perpendicular-plane",
+   "skill": "Nhận biết đường thẳng vuông góc với mặt phẳng trong lăng trụ đứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình lăng trụ đứng $ABC.A'B'C'$. Đường thẳng $CC'$ vuông góc với mặt phẳng nào sau đây?\n\n<img src=\"/assets/img/ngan-hang/dt26ab-h01.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"190\">",
+   "options": [
+    "$(ACC'A')$",
+    "$(ABB'A')$",
+    "$(BCC'B')$",
+    "$(ABC)$"
+   ],
+   "answer": "D",
+   "solution": "Lăng trụ đứng có các cạnh bên vuông góc với mặt đáy nên $CC'\\perp(ABC)$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Nhận biết hai đường thẳng vuông góc trong hình lập phương",
+   "lesson": "g11/perpendicular-lines-space",
+   "skill": "Nhận biết hai đường thẳng vuông góc trong hình lập phương",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình lập phương $ABCD.EFGH$. Cặp đường thẳng nào sau đây vuông góc với nhau?\n\n<img src=\"/assets/img/ngan-hang/dt26ab-h02.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"200\">",
+   "options": [
+    "$BC$ và $EH$",
+    "$AC$ và $CF$",
+    "$AC$ và $HF$",
+    "$AB$ và $CD$"
+   ],
+   "answer": "C",
+   "solution": "$BDHF$ là hình chữ nhật nên $HF\\parallel BD$. Mà $AC\\perp BD$ (hai đường chéo của hình vuông $ABCD$) nên $AC\\perp HF$.\n\n$BC\\parallel EH$ và $AB\\parallel CD$ nên hai cặp này không vuông góc. Tam giác $ACF$ có ba cạnh là đường chéo của ba mặt nên là tam giác đều, do đó góc giữa $AC$ và $CF$ bằng $60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Áp dụng công thức nhân xác suất",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Áp dụng công thức nhân xác suất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai học sinh cùng giải một bài tập toán một cách độc lập. Xác suất giải đúng bài tập của hai học sinh lần lượt là $\\dfrac{1}{2}$ và $\\dfrac{2}{3}$. Xác suất để cả hai học sinh đều giải đúng bài tập bằng",
+   "options": [
+    "$\\dfrac{5}{6}$",
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{1}{6}$",
+    "$\\dfrac{1}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Hai học sinh giải bài độc lập nên theo công thức nhân, xác suất cần tìm là $\\dfrac{1}{2}\\cdot\\dfrac{2}{3}=\\dfrac{1}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Tính khoảng cách từ đỉnh đến mặt đáy",
+   "lesson": "g11/distances-space",
+   "skill": "Tính khoảng cách từ đỉnh đến mặt đáy",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $AB=3$ và $SD=5$. Biết $SA$ vuông góc với mặt phẳng đáy. Khoảng cách từ điểm $S$ đến mặt phẳng $(ABCD)$ bằng\n\n<img src=\"/assets/img/ngan-hang/dt26ab-h03.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"250\">",
+   "options": [
+    "$5$",
+    "$3$",
+    "$\\sqrt{34}$",
+    "$4$"
+   ],
+   "answer": "D",
+   "solution": "Vì $SA\\perp(ABCD)$ nên khoảng cách từ $S$ đến $(ABCD)$ bằng $SA$.\n\nTam giác $SAD$ vuông tại $A$ có $AD=3$, $SD=5$ nên $SA=\\sqrt{SD^2-AD^2}=\\sqrt{25-9}=4$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Áp dụng công thức cộng xác suất cho hai biến cố xung khắc",
+   "lesson": "g11/addition-rule",
+   "skill": "Áp dụng công thức cộng xác suất cho hai biến cố xung khắc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $A$, $B$ là hai biến cố xung khắc. Biết $P(A)=\\dfrac{1}{3}$, $P(A\\cup B)=\\dfrac{1}{2}$. Tính $P(B)$.",
+   "options": [
+    "$\\dfrac{5}{6}$",
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{1}{6}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $A$, $B$ xung khắc nên $P(A\\cup B)=P(A)+P(B)$.\n\nSuy ra $P(B)=P(A\\cup B)-P(A)=\\dfrac{1}{2}-\\dfrac{1}{3}=\\dfrac{1}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Tính khoảng cách giữa hai mặt phẳng song song",
+   "lesson": "g11/distances-space",
+   "skill": "Tính khoảng cách giữa hai mặt phẳng song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình lập phương $ABCD.EFGH$ có độ dài cạnh bằng $7$. Khoảng cách giữa hai mặt phẳng $(ABFE)$ và $(DCGH)$ bằng\n\n<img src=\"/assets/img/ngan-hang/dt26ab-h04.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"200\">",
+   "options": [
+    "$14$",
+    "$7\\sqrt{2}$",
+    "$49$",
+    "$7$"
+   ],
+   "answer": "D",
+   "solution": "Hai mặt phẳng $(ABFE)$ và $(DCGH)$ song song, đường thẳng $AD$ vuông góc với cả hai mặt phẳng đó.\n\nVậy khoảng cách giữa hai mặt phẳng bằng $AD=7$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tính góc, thể tích và khoảng cách trong hình chóp tứ giác đều",
+   "lesson": "g11/distances-space",
+   "skill": "Tính góc, thể tích và khoảng cách trong hình chóp tứ giác đều",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O$ với $AB=2$, $SO\\perp(ABCD)$, góc giữa $SA$ và mặt phẳng đáy bằng $60^\\circ$.\n\n<img src=\"/assets/img/ngan-hang/dt26ab-h05.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"280\">",
+   "options": [
+    "Diện tích đáy $S_{ABCD}=2$.",
+    "Khoảng cách từ điểm $S$ đến $(ABCD)$ là $\\sqrt{6}$.",
+    "Thể tích khối chóp $V_{S.ABCD}=4\\sqrt{6}$.",
+    "Khoảng cách giữa hai đường thẳng $SA$ và $BC$ là $\\sqrt{21}$."
+   ],
+   "answer": "FTFF",
+   "solution": "a) Sai.\n\n$S_{ABCD}=2^2=4$.\n\nb) Đúng.\n\nGóc giữa $SA$ và mặt phẳng đáy là $\\widehat{SAO}=60^\\circ$. Ta có $AO=\\dfrac{AC}{2}=\\sqrt{2}$ nên $SO=AO\\tan 60^\\circ=\\sqrt{6}$.\n\nc) Sai.\n\n$V_{S.ABCD}=\\dfrac{1}{3}\\cdot 4\\cdot\\sqrt{6}=\\dfrac{4\\sqrt{6}}{3}$.\n\nd) Sai.\n\nVì $BC\\parallel AD$ nên $BC\\parallel(SAD)$, do đó $d(SA,BC)=d(B,(SAD))=2d(O,(SAD))$.\n\nGọi $M$ là trung điểm của $AD$, $K$ là hình chiếu vuông góc của $O$ trên $SM$. Khi đó $AD\\perp(SOM)$ nên $OK\\perp(SAD)$.\n\nTam giác $SOM$ vuông tại $O$ có $OM=1$, $SO=\\sqrt{6}$ nên $OK=\\dfrac{1\\cdot\\sqrt{6}}{\\sqrt{1+6}}=\\dfrac{\\sqrt{42}}{7}$. Vậy $d(SA,BC)=\\dfrac{2\\sqrt{42}}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Tính đạo hàm và viết phương trình tiếp tuyến của hàm số bậc hai",
+   "lesson": "g11/differentiation-rules",
+   "skill": "Tính đạo hàm và viết phương trình tiếp tuyến của hàm số bậc hai",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=f(x)=-x^2+2x+3$.",
+   "options": [
+    "$f'(x)=-2x+2$.",
+    "$f'(3)=-3$.",
+    "Tập nghiệm của phương trình $f'(x)=0$ là $S=\\{-1;3\\}$.",
+    "Tiếp tuyến của đồ thị hàm số tại điểm có hoành độ $x_0=3$ có phương trình $y=-4x+1$."
+   ],
+   "answer": "TFFF",
+   "solution": "a) Đúng.\n\n$f'(x)=-2x+2$.\n\nb) Sai.\n\n$f'(3)=-2\\cdot 3+2=-4$.\n\nc) Sai.\n\n$f'(x)=0\\Leftrightarrow -2x+2=0\\Leftrightarrow x=1$ nên $S=\\{1\\}$.\n\nd) Sai.\n\nTa có $f(3)=0$, $f'(3)=-4$ nên tiếp tuyến có phương trình $y=-4(x-3)$, tức là $y=-4x+12$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Tính xác suất của biến cố hợp khi gieo xúc xắc",
+   "lesson": "g11/addition-rule",
+   "skill": "Tính xác suất của biến cố hợp khi gieo xúc xắc",
+   "levels": [
+    "NB",
+    "NB",
+    "NB",
+    "TH"
+   ],
+   "prompt": "Gieo một con xúc xắc cân đối và đồng chất một lần. Gọi $A$ là biến cố \"Số chấm xuất hiện trên xúc xắc là số nguyên tố\" và $B$ là biến cố \"Số chấm xuất hiện trên xúc xắc chia hết cho $2$\".",
+   "options": [
+    "$A$ và $B$ là hai biến cố xung khắc.",
+    "$A=\\{2;3;5\\}$; $B=\\{2;4;6\\}$.",
+    "$P(A)=P(B)=\\dfrac{1}{2}$.",
+    "$P(A\\cup B)=1$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Sai.\n\nKhi xuất hiện mặt $2$ chấm thì cả $A$ và $B$ cùng xảy ra nên hai biến cố không xung khắc.\n\nb) Đúng.\n\nCác số nguyên tố từ $1$ đến $6$ là $2$, $3$, $5$; các số chia hết cho $2$ là $2$, $4$, $6$.\n\nc) Đúng.\n\n$P(A)=P(B)=\\dfrac{3}{6}=\\dfrac{1}{2}$.\n\nd) Sai.\n\n$A\\cup B=\\{2;3;4;5;6\\}$ nên $P(A\\cup B)=\\dfrac{5}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Khảo sát tính chất và đồ thị của hàm số lôgarit",
+   "lesson": "g11/exp-log-functions",
+   "skill": "Khảo sát tính chất và đồ thị của hàm số lôgarit",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=\\log_3(x-4)$.\n\n<img src=\"/assets/img/ngan-hang/dt26ab-h06.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">",
+   "options": [
+    "Hàm số có tập xác định $D=(4;+\\infty)$.",
+    "Hàm số đã cho nghịch biến trên khoảng $(4;+\\infty)$.",
+    "Phương trình $y=1$ có nghiệm là $x=7$.",
+    "Đồ thị của hàm số $y=\\log_3(x-4)$ có dạng như hình vẽ."
+   ],
+   "answer": "TFTT",
+   "solution": "a) Đúng.\n\nHàm số xác định khi $x-4>0\\Leftrightarrow x>4$.\n\nb) Sai.\n\nCơ số $3>1$ nên hàm số đồng biến trên khoảng $(4;+\\infty)$.\n\nc) Đúng.\n\n$\\log_3(x-4)=1\\Leftrightarrow x-4=3\\Leftrightarrow x=7$.\n\nd) Đúng.\n\nĐồ thị cắt trục hoành tại điểm $(5;0)$, nằm bên phải đường thẳng $x=4$ và đi lên từ trái sang phải, phù hợp với hình vẽ.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tìm chi phí nhỏ nhất khi xây bể hình lăng trụ",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Tìm chi phí nhỏ nhất khi xây bể hình lăng trụ",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Một thợ xây cần xây một bể nước hình lăng trụ đứng có đáy là tam giác đều, chứa được $1$ m³ nước. Biết rằng chi phí để làm nắp đậy, tường xung quanh và đáy dưới đều là $1$ triệu đồng trên $1$ m². Hỏi người thợ xây cần ít nhất bao nhiêu triệu đồng để hoàn thành công việc (kết quả làm tròn đến hàng phần chục)?",
+   "options": [],
+   "answer": "6,5",
+   "solution": "Gọi $x$ (m) là độ dài cạnh đáy, $h$ (m) là chiều cao của bể, với $x>0$, $h>0$.\n\nThể tích bể là $\\dfrac{x^2\\sqrt{3}}{4}\\cdot h=1$ nên $h=\\dfrac{4}{x^2\\sqrt{3}}$.\n\nTổng diện tích nắp, đáy và tường xung quanh là $S(x)=2\\cdot\\dfrac{x^2\\sqrt{3}}{4}+3xh=\\dfrac{\\sqrt{3}}{2}x^2+\\dfrac{4\\sqrt{3}}{x}$.\n\nTa có $S'(x)=\\sqrt{3}x-\\dfrac{4\\sqrt{3}}{x^2}$; $S'(x)=0\\Leftrightarrow x^3=4\\Leftrightarrow x=\\sqrt[3]{4}$.\n\n$S'(x)<0$ khi $0<x<\\sqrt[3]{4}$ và $S'(x)>0$ khi $x>\\sqrt[3]{4}$ nên $S(x)$ nhỏ nhất tại $x=\\sqrt[3]{4}$, giá trị nhỏ nhất là $S(\\sqrt[3]{4})\\approx 6{,}5$ (m²).\n\nVậy người thợ cần ít nhất khoảng $6{,}5$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tính xác suất để tích các số trên thẻ là số chẵn",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Tính xác suất để tích các số trên thẻ là số chẵn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hộp A đựng $5$ tấm thẻ được đánh số từ $1$ đến $5$, hộp B đựng $6$ tấm thẻ được đánh số từ $1$ đến $6$, hai thẻ khác nhau ở mỗi hộp đánh hai số khác nhau. Chọn ngẫu nhiên từ hộp A một tấm thẻ và từ hộp B hai tấm thẻ. Tính xác suất để tích ba số ghi trên ba tấm thẻ thu được là số chẵn.",
+   "options": [],
+   "answer": "0,88",
+   "solution": "Gọi $X$ là biến cố \"Chọn được thẻ mang số lẻ từ hộp A\", $Z$ là biến cố \"Chọn được hai thẻ mang số lẻ từ hộp B\".\n\nTa có $P(X)=\\dfrac{3}{5}$ và $P(Z)=\\dfrac{C_3^2}{C_6^2}=\\dfrac{3}{15}=\\dfrac{1}{5}$.\n\nTích ba số là số lẻ khi cả ba số đều lẻ. Hai biến cố $X$, $Z$ độc lập nên xác suất để tích là số lẻ bằng $P(XZ)=\\dfrac{3}{5}\\cdot\\dfrac{1}{5}=\\dfrac{3}{25}$.\n\nVậy xác suất để tích là số chẵn bằng $1-\\dfrac{3}{25}=0{,}88$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tính góc giữa hai mặt phẳng",
+   "lesson": "g11/perpendicular-planes",
+   "skill": "Tính góc giữa hai mặt phẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác đều $ABC$ cạnh $a$, $I$ là trung điểm của $BC$, $D$ là điểm đối xứng với $A$ qua $I$. Vẽ đoạn thẳng $SD$ có độ dài bằng $\\dfrac{a\\sqrt{6}}{2}$ và vuông góc với mặt phẳng $(ABC)$. Tính số đo (đơn vị: độ) của góc giữa hai mặt phẳng $(SAB)$ và $(SAC)$.",
+   "options": [],
+   "answer": "90",
+   "solution": "Ta có $BC\\perp AD$ và $BC\\perp SD$ nên $BC\\perp(SAD)$, suy ra $BC\\perp SA$.\n\nKẻ $IK\\perp SA$ tại $K$. Khi đó $SA\\perp(BKC)$ nên góc giữa hai mặt phẳng $(SAB)$ và $(SAC)$ là góc giữa hai đường thẳng $BK$ và $CK$.\n\nTa có $AI=\\dfrac{a\\sqrt{3}}{2}$, $AD=a\\sqrt{3}$, $SA=\\sqrt{AD^2+SD^2}=\\sqrt{3a^2+\\dfrac{3a^2}{2}}=\\dfrac{3a\\sqrt{2}}{2}$.\n\nHai tam giác vuông $AKI$ và $ADS$ đồng dạng nên $\\dfrac{IK}{SD}=\\dfrac{AI}{SA}$, suy ra $IK=\\dfrac{AI\\cdot SD}{SA}=\\dfrac{a}{2}$.\n\nTam giác $BKC$ có trung tuyến $KI=\\dfrac{a}{2}=\\dfrac{BC}{2}$ nên vuông tại $K$. Vậy góc giữa hai mặt phẳng $(SAB)$ và $(SAC)$ bằng $90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tính khoảng cách giữa hai đường thẳng chéo nhau",
+   "lesson": "g11/distances-space",
+   "skill": "Tính khoảng cách giữa hai đường thẳng chéo nhau",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có $SA\\perp(ABCD)$, $SA=3$, $ABCD$ là hình vuông cạnh bằng $1$. Tính khoảng cách giữa hai đường thẳng $AC$ và $SB$ (kết quả làm tròn đến hàng phần trăm).",
+   "options": [],
+   "answer": "0,69",
+   "solution": "Qua $B$ kẻ đường thẳng song song với $AC$, gọi $E$ là hình chiếu vuông góc của $A$ trên đường thẳng đó.\n\nKhi đó $AC\\parallel(SBE)$ nên $d(AC,SB)=d(A,(SBE))$.\n\nGọi $O$ là tâm hình vuông. Tứ giác $AEBO$ có $AO\\parallel EB$, $BO\\perp AC$, $AE\\perp EB$ nên là hình chữ nhật, suy ra $AE=BO=\\dfrac{\\sqrt{2}}{2}$.\n\nKẻ $AH\\perp SE$ tại $H$. Vì $BE\\perp AE$ và $BE\\perp SA$ nên $BE\\perp(SAE)$, do đó $BE\\perp AH$. Suy ra $AH\\perp(SBE)$.\n\nTam giác $SAE$ vuông tại $A$ nên $\\dfrac{1}{AH^2}=\\dfrac{1}{SA^2}+\\dfrac{1}{AE^2}=\\dfrac{1}{9}+2=\\dfrac{19}{9}$.\n\nVậy $d(AC,SB)=AH=\\dfrac{3}{\\sqrt{19}}\\approx 0{,}69$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tính gia tốc tức thời khi biết vận tốc",
+   "lesson": "g11/second-derivative",
+   "skill": "Tính gia tốc tức thời khi biết vận tốc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một chất điểm có phương trình chuyển động $s(t)=\\dfrac{t^3}{3}-2t^2+2t+1$, trong đó $t>0$, $t$ tính bằng giây, $s(t)$ tính bằng mét. Tính gia tốc tức thời (đơn vị: m/s²) của chất điểm tại thời điểm mà vận tốc tức thời của chất điểm bằng $7$ m/s.",
+   "options": [],
+   "answer": "6",
+   "solution": "Vận tốc và gia tốc tức thời của chất điểm là $v(t)=s'(t)=t^2-4t+2$, $a(t)=v'(t)=2t-4$.\n\n$v(t)=7\\Leftrightarrow t^2-4t-5=0\\Leftrightarrow t=-1$ hoặc $t=5$. Vì $t>0$ nên $t=5$.\n\nGia tốc cần tìm là $a(5)=2\\cdot 5-4=6$ (m/s²).",
+   "variant": false
+  },
+  {
+   "code": "dt26ab",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tính xác suất trả lời sai tất cả các câu",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Tính xác suất trả lời sai tất cả các câu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một câu trắc nghiệm có $4$ phương án, trong đó có $1$ phương án đúng. Một học sinh tô ngẫu nhiên $5$ câu trắc nghiệm, mỗi câu tô một phương án và các câu độc lập với nhau. Xác suất để học sinh đó tô sai cả $5$ câu bằng bao nhiêu (kết quả làm tròn đến hàng phần trăm)?",
+   "options": [],
+   "answer": "0,24",
+   "solution": "Xác suất tô sai mỗi câu là $\\dfrac{3}{4}$.\n\nCác câu được tô độc lập nên xác suất tô sai cả $5$ câu là $\\left(\\dfrac{3}{4}\\right)^5=\\dfrac{243}{1024}\\approx 0{,}24$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Tìm vectơ chỉ phương của đường thẳng",
+   "lesson": "g12/line-equation-space",
+   "skill": "Tìm vectơ chỉ phương của đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho đường thẳng $d\\colon\\begin{cases}x=3-2t\\\\y=-1+2t\\\\z=2-t\\end{cases}$ $(t\\in\\mathbb{R})$. Vectơ nào sau đây là một vectơ chỉ phương của đường thẳng $d$?",
+   "options": [
+    "$\\overrightarrow{u_1}=(-2;2;-1)$",
+    "$\\overrightarrow{u_2}=(3;-1;2)$",
+    "$\\overrightarrow{u_3}=(2;-2;-1)$",
+    "$\\overrightarrow{u_4}=(-2;-1;-1)$"
+   ],
+   "answer": "A",
+   "solution": "Các hệ số của $t$ trong phương trình tham số lần lượt là $-2$, $2$, $-1$ nên $\\overrightarrow{u_1}=(-2;2;-1)$ là một vectơ chỉ phương của $d$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Tìm tiệm cận xiên của đồ thị hàm số",
+   "lesson": "g12/asymptotes",
+   "skill": "Tìm tiệm cận xiên của đồ thị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường tiệm cận xiên của đồ thị hàm số $y=\\dfrac{-5x^2+3x+1}{x-1}$ có phương trình là",
+   "options": [
+    "$y=5x+2$",
+    "$y=-5x+2$",
+    "$y=-5-2x$",
+    "$y=-5x-2$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $y=\\dfrac{-5x^2+3x+1}{x-1}=-5x-2-\\dfrac{1}{x-1}$.\n\nVì $\\lim\\limits_{x\\to\\pm\\infty}[y-(-5x-2)]=\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{-1}{x-1}=0$ nên tiệm cận xiên là đường thẳng $y=-5x-2$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Giải bất phương trình lôgarit cơ số nhỏ hơn 1",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Giải bất phương trình lôgarit cơ số nhỏ hơn 1",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập nghiệm của bất phương trình $\\log_{\\frac{1}{2}}(2x-5)\\ge 1$ là",
+   "options": [
+    "$\\left(\\dfrac{5}{2};\\dfrac{11}{4}\\right)$",
+    "$\\left(\\dfrac{5}{2};\\dfrac{11}{4}\\right]$",
+    "$\\left(\\dfrac{11}{4};+\\infty\\right)$",
+    "$\\left[\\dfrac{11}{4};+\\infty\\right)$"
+   ],
+   "answer": "B",
+   "solution": "Vì cơ số $\\dfrac{1}{2}<1$ nên $\\log_{\\frac{1}{2}}(2x-5)\\ge 1\\Leftrightarrow 0<2x-5\\le\\dfrac{1}{2}\\Leftrightarrow\\dfrac{5}{2}<x\\le\\dfrac{11}{4}$.\n\nVậy tập nghiệm là $\\left(\\dfrac{5}{2};\\dfrac{11}{4}\\right]$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Tính góc của tam giác tạo bởi các cạnh hình chóp",
+   "lesson": "g11/line-perpendicular-plane",
+   "skill": "Tính góc của tam giác tạo bởi các cạnh hình chóp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$. Cạnh bên $SA$ vuông góc với mặt phẳng đáy, $SA=a$. Số đo của góc $\\widehat{BSD}$ bằng",
+   "options": [
+    "$120^\\circ$",
+    "$45^\\circ$",
+    "$90^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì $SA\\perp(ABCD)$ nên các tam giác $SAB$, $SAD$ vuông tại $A$, suy ra $SB=SD=\\sqrt{a^2+a^2}=a\\sqrt{2}$.\n\n$ABCD$ là hình vuông cạnh $a$ nên $BD=a\\sqrt{2}$.\n\nTam giác $SBD$ có ba cạnh bằng nhau nên là tam giác đều. Vậy $\\widehat{BSD}=60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Viết phương trình mặt phẳng đi qua ba điểm",
+   "lesson": "g12/plane-equation",
+   "skill": "Viết phương trình mặt phẳng đi qua ba điểm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho ba điểm $A(1;3;5)$, $B(2;1;0)$, $C(-2;0;3)$. Phương trình mặt phẳng $(ABC)$ là",
+   "options": [
+    "$11x-17y+9z-5=0$",
+    "$11x-17y+9z+5=0$",
+    "$11x+17y-9z+5=0$",
+    "$17x+11y-9z+5=0$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\overrightarrow{AB}=(1;-2;-5)$, $\\overrightarrow{AC}=(-3;-3;-2)$ nên $[\\overrightarrow{AB},\\overrightarrow{AC}]=(-11;17;-9)$.\n\nMặt phẳng $(ABC)$ đi qua $A(1;3;5)$ và nhận $\\overrightarrow{n}=(11;-17;9)$ làm vectơ pháp tuyến nên có phương trình $11(x-1)-17(y-3)+9(z-5)=0$, tức là $11x-17y+9z-5=0$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Tính xác suất có điều kiện",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Tính xác suất có điều kiện",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai biến cố $A$, $B$ sao cho $P(A)=0{,}5$; $P(B)=0{,}4$; $P(A\\mid B)=0{,}3$. Khi đó $P(B\\mid A)$ bằng",
+   "options": [
+    "$\\dfrac{3}{25}$",
+    "$\\dfrac{4}{25}$",
+    "$\\dfrac{6}{25}$",
+    "$\\dfrac{1}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $P(AB)=P(B)\\cdot P(A\\mid B)=0{,}4\\cdot 0{,}3=0{,}12$.\n\nVậy $P(B\\mid A)=\\dfrac{P(AB)}{P(A)}=\\dfrac{0{,}12}{0{,}5}=0{,}24=\\dfrac{6}{25}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Tính tích phân của hàm phân thức bằng cách tách",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính tích phân của hàm phân thức bằng cách tách",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $I=\\displaystyle\\int_1^2\\dfrac{1}{2x^2+5x+3}\\,dx=\\ln\\dfrac{a}{b}$ với $a$, $b$ là các số nguyên lớn hơn $1$ và phân số $\\dfrac{a}{b}$ tối giản. Giá trị $T=a+b$ bằng",
+   "options": [
+    "$28$",
+    "$29$",
+    "$12$",
+    "$10$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{1}{2x^2+5x+3}=\\dfrac{1}{(x+1)(2x+3)}=\\dfrac{1}{x+1}-\\dfrac{2}{2x+3}$.\n\nTrên đoạn $[1;2]$, một nguyên hàm của $\\dfrac{1}{x+1}$ là $\\ln(x+1)$, một nguyên hàm của $\\dfrac{2}{2x+3}$ là $\\ln(2x+3)$.\n\nDo đó $I=\\left[\\ln(x+1)-\\ln(2x+3)\\right]\\Big|_1^2=\\ln\\dfrac{3}{7}-\\ln\\dfrac{2}{5}=\\ln\\dfrac{15}{14}$.\n\nSuy ra $a=15$, $b=14$. Vậy $T=29$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Tính trung vị của mẫu số liệu ghép nhóm",
+   "lesson": "g11/grouped-central-tendency",
+   "skill": "Tính trung vị của mẫu số liệu ghép nhóm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thống kê chi phí tiêu dùng hằng tháng của $20$ hộ gia đình được cho trong bảng sau.\n\n<table><tr><th>Chi phí (triệu đồng)</th><td>$[5;10)$</td><td>$[10;15)$</td><td>$[15;20)$</td><td>$[20;25)$</td><td>$[25;30)$</td></tr><tr><th>Số hộ gia đình</th><td>$1$</td><td>$3$</td><td>$8$</td><td>$5$</td><td>$3$</td></tr></table>\n\nTrung vị của mẫu số liệu trên bằng",
+   "options": [
+    "$18{,}75$",
+    "$18{,}25$",
+    "$18$",
+    "$13{,}75$"
+   ],
+   "answer": "A",
+   "solution": "Cỡ mẫu $n=20$ nên $\\dfrac{n}{2}=10$. Tần số tích lũy của hai nhóm đầu là $4$, của ba nhóm đầu là $12$ nên trung vị thuộc nhóm $[15;20)$.\n\nVậy $M_e=15+\\dfrac{10-4}{8}\\cdot 5=18{,}75$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Tính giá trị hàm số tại điểm liên tục",
+   "lesson": "g11/continuity",
+   "skill": "Tính giá trị hàm số tại điểm liên tục",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hàm số $f(x)$ xác định trên khoảng $(-\\infty;2)$ và $f(x)=\\dfrac{ax^2+2x-5}{x^2-3x+2}$ với mọi $x<2$, $x\\ne 1$ ($a$ là hằng số). Biết rằng $f(x)$ liên tục tại điểm $x=1$. Giá trị của $f(1)$ bằng",
+   "options": [
+    "$-6$",
+    "$-8$",
+    "$2$",
+    "$3$"
+   ],
+   "answer": "B",
+   "solution": "Hàm số liên tục tại $x=1$ nên $\\lim\\limits_{x\\to 1}f(x)=f(1)$ là số hữu hạn.\n\nKhi $x\\to 1$, mẫu số dần tới $0$ và $ax^2+2x-5=f(x)\\cdot(x^2-3x+2)$ cũng dần tới $0$. Suy ra $a+2-5=0$, tức là $a=3$.\n\nVới $a=3$ và $x\\ne 1$ ta có $f(x)=\\dfrac{(x-1)(3x+5)}{(x-1)(x-2)}=\\dfrac{3x+5}{x-2}$.\n\nVậy $f(1)=\\lim\\limits_{x\\to 1}\\dfrac{3x+5}{x-2}=-8$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Tìm số điểm cực tiểu từ đồ thị đạo hàm",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tìm số điểm cực tiểu từ đồ thị đạo hàm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$. Đồ thị của hàm số $y=f'(x)$ là đồ thị của một hàm số bậc ba như hình vẽ.\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h01.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"220\">\n\nSố điểm cực tiểu của hàm số $y=f(x)$ là",
+   "options": [
+    "$3$",
+    "$1$",
+    "$2$",
+    "$0$"
+   ],
+   "answer": "D",
+   "solution": "Từ đồ thị, $f'(x)=0$ khi $x=-1$ hoặc $x=2$.\n\nKhi $x$ đi qua $-1$, $f'(x)$ đổi dấu từ dương sang âm nên $x=-1$ là điểm cực đại. Khi $x$ đi qua $2$, $f'(x)$ không đổi dấu nên $x=2$ không là điểm cực trị.\n\nVậy hàm số không có điểm cực tiểu.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Tính diện tích phần tô màu theo cấp số nhân",
+   "lesson": "g11/geometric-progressions",
+   "skill": "Tính diện tích phần tô màu theo cấp số nhân",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình vuông có cạnh bằng $3$. Chia hình vuông đó thành $9$ hình vuông bằng nhau và tô màu hình vuông ở chính giữa. Với mỗi hình vuông nhỏ chưa được tô màu, lại chia thành $9$ hình vuông bằng nhau và tô màu hình vuông ở chính giữa. Cứ như thế, quá trình trên được lặp lại. Tính diện tích phần được tô màu sau $3$ lần chia.\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h02.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"170\">",
+   "options": [
+    "$\\dfrac{217}{81}$",
+    "$\\dfrac{161}{81}$",
+    "$\\dfrac{217}{729}$",
+    "$\\dfrac{512}{81}$"
+   ],
+   "answer": "A",
+   "solution": "Hình vuông ban đầu có diện tích $9$.\n\nSau mỗi lần chia, phần chưa tô màu còn lại $\\dfrac{8}{9}$ so với trước đó. Diện tích phần chưa tô màu sau $3$ lần chia là $9\\cdot\\left(\\dfrac{8}{9}\\right)^3=\\dfrac{512}{81}$.\n\nVậy diện tích phần được tô màu là $9-\\dfrac{512}{81}=\\dfrac{217}{81}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tính xác suất từ kết quả khảo sát độc giả",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Tính xác suất từ kết quả khảo sát độc giả",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một thư viện khảo sát $200$ độc giả chia làm hai nhóm tuổi: nhóm trẻ (dưới $35$ tuổi) và nhóm trung niên (từ $35$ tuổi trở lên). Mỗi độc giả chỉ chọn đọc một trong ba loại sách: văn học, khoa học và ẩm thực. Kết quả cho thấy có $120$ người thuộc nhóm trẻ, $80$ người chọn đọc sách văn học, số người thuộc nhóm trung niên chọn đọc sách khoa học là $20$ người. Biết rằng hai biến cố \"độc giả thuộc nhóm trung niên\" và \"độc giả chọn đọc sách văn học\" là hai biến cố độc lập. Chọn ngẫu nhiên một độc giả được khảo sát.",
+   "options": [
+    "Xác suất để độc giả được chọn thuộc nhóm trẻ bằng $0{,}6$.",
+    "Xác suất để độc giả được chọn thuộc nhóm trung niên và đọc sách văn học là $0{,}2$.",
+    "Trong số các độc giả chọn đọc sách văn học, có đúng $48$ người thuộc nhóm trẻ.",
+    "Biết rằng người được chọn thuộc nhóm trung niên, xác suất để người đó đọc sách ẩm thực là $35\\%$."
+   ],
+   "answer": "TFTT",
+   "solution": "a) Đúng.\n\nXác suất cần tìm là $\\dfrac{120}{200}=0{,}6$.\n\nb) Sai.\n\nNhóm trung niên có $200-120=80$ người. Hai biến cố độc lập nên xác suất cần tìm là $\\dfrac{80}{200}\\cdot\\dfrac{80}{200}=0{,}16$.\n\nc) Đúng.\n\nSố người trung niên đọc sách văn học là $0{,}16\\cdot 200=32$. Số người trẻ đọc sách văn học là $80-32=48$.\n\nd) Đúng.\n\nSố người trung niên đọc sách ẩm thực là $80-32-20=28$. Xác suất cần tìm là $\\dfrac{28}{80}=35\\%$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Khảo sát mô hình tăng trưởng của quần thể vi khuẩn",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Khảo sát mô hình tăng trưởng của quần thể vi khuẩn",
+   "levels": [
+    "NB",
+    "TH",
+    "VD",
+    "VD"
+   ],
+   "prompt": "Một nhóm nghiên cứu quan sát sự phát triển của một quần thể vi khuẩn trong môi trường nuôi cấy hạn chế.\n\nGiai đoạn $1$ (từ $t=0$ đến $t=3$ giờ): số lượng vi khuẩn tăng trưởng theo hàm số $N(t)=50e^{0{,}8t}$, với $t$ tính bằng giờ, $N$ tính bằng triệu cá thể.\n\nGiai đoạn $2$ (sau $3$ giờ): do nguồn dinh dưỡng cạn kiệt, tốc độ tăng trưởng giảm dần, số lượng vi khuẩn tuân theo hàm số $M(t)=A-Be^{-0{,}6t}$ (triệu cá thể).\n\nBiết rằng tại thời điểm $t=3$, số lượng vi khuẩn và tốc độ tăng trưởng tính theo hai hàm số trên bằng nhau.",
+   "options": [
+    "Số lượng vi khuẩn tại thời điểm bắt đầu là $50$ triệu cá thể.",
+    "Tốc độ tăng trưởng của vi khuẩn tại thời điểm $t=3$ lớn hơn $440$ triệu cá thể/giờ.",
+    "Giá trị $B=\\dfrac{200}{3}$.",
+    "Số lượng vi khuẩn tối đa (ngưỡng bão hòa) mà môi trường này có thể duy trì là $1285$ triệu cá thể (kết quả làm tròn đến hàng đơn vị)."
+   ],
+   "answer": "TTFF",
+   "solution": "a) Đúng.\n\n$N(0)=50e^0=50$ (triệu cá thể).\n\nb) Đúng.\n\n$N'(t)=40e^{0{,}8t}$ nên $N'(3)=40e^{2{,}4}\\approx 440{,}9$ (triệu cá thể/giờ).\n\nc) Sai.\n\n$M'(t)=0{,}6Be^{-0{,}6t}$. Từ $M'(3)=N'(3)$ ta có $0{,}6Be^{-1{,}8}=40e^{2{,}4}$, suy ra $B=\\dfrac{200}{3}e^{4{,}2}$.\n\nd) Sai.\n\nTừ $M(3)=N(3)$ ta có $A=50e^{2{,}4}+Be^{-1{,}8}=50e^{2{,}4}+\\dfrac{200}{3}e^{2{,}4}=\\dfrac{350}{3}e^{2{,}4}\\approx 1286$.\n\nKhi $t\\to+\\infty$ thì $M(t)\\to A$ và $M(t)<A$ nên ngưỡng bão hòa khoảng $1286$ triệu cá thể.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Xét mặt cầu, mặt phẳng tiếp xúc và tập hợp tiếp điểm",
+   "lesson": "g12/sphere-equation",
+   "skill": "Xét mặt cầu, mặt phẳng tiếp xúc và tập hợp tiếp điểm",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S)\\colon(x+1)^2+(y-2)^2+(z-1)^2=9$ và điểm $A(1;-2;5)$.",
+   "options": [
+    "Mặt cầu $(S)$ có tâm $I(-1;2;-1)$ và bán kính $R=3$.",
+    "Điểm $A$ nằm ngoài mặt cầu.",
+    "Phương trình mặt phẳng tiếp xúc với mặt cầu $(S)$ tại $T(-2;0;3)$ là $x+2y-2z+8=0$.",
+    "Xét các điểm $M$ thuộc $(S)$ sao cho đường thẳng $AM$ tiếp xúc với $(S)$, điểm $M$ luôn thuộc một mặt phẳng cố định có phương trình là $2x-4y+4z+3=0$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Sai.\n\nMặt cầu $(S)$ có tâm $I(-1;2;1)$ và bán kính $R=3$.\n\nb) Đúng.\n\n$\\overrightarrow{IA}=(2;-4;4)$ nên $IA=\\sqrt{4+16+16}=6>3$.\n\nc) Đúng.\n\nMặt phẳng tiếp xúc tại $T$ nhận $\\overrightarrow{IT}=(-1;-2;2)$ làm vectơ pháp tuyến nên có phương trình $-(x+2)-2(y-0)+2(z-3)=0$, tức là $x+2y-2z+8=0$.\n\nd) Sai.\n\nVì $AM$ tiếp xúc với $(S)$ tại $M$ nên $IM\\perp AM$, do đó $\\overrightarrow{IA}\\cdot\\overrightarrow{IM}=IM^2=9$.\n\nGọi $M(x;y;z)$, ta có $2(x+1)-4(y-2)+4(z-1)=9$, tức là $2x-4y+4z-3=0$. Vậy $M$ thuộc mặt phẳng $2x-4y+4z-3=0$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Tính quãng đường, khoảng cách từ đồ thị vận tốc",
+   "lesson": "g12/integral-applications",
+   "skill": "Tính quãng đường, khoảng cách từ đồ thị vận tốc",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Hai xe $A$ và $B$ khởi hành cùng một lúc, bên cạnh nhau, đi cùng chiều trên cùng một con đường. Đồ thị biểu diễn vận tốc $v_A(t)$ (km/h) của xe $A$ là một đường parabol, đồ thị biểu diễn vận tốc $v_B(t)$ (km/h) của xe $B$ là một đường thẳng như hình vẽ, với $t$ tính bằng giờ.\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h03.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"200\">",
+   "options": [
+    "Phương trình vận tốc của xe $B$ là $v_B(t)=15t$.",
+    "Vận tốc lớn nhất của xe $A$ trong $4$ giờ đầu là $80$ km/h.",
+    "Quãng đường xe $A$ đi được trong $3$ giờ đầu là $120$ km.",
+    "Khoảng cách lớn nhất giữa hai xe trong $4$ giờ đầu là $\\dfrac{160}{3}$ km."
+   ],
+   "answer": "FTFF",
+   "solution": "a) Sai.\n\nĐường thẳng đi qua $O$ và điểm $(3;60)$ nên $v_B(t)=20t$.\n\nb) Đúng.\n\nParabol cắt trục hoành tại $t=0$ và $t=4$ nên $v_A(t)=kt(4-t)$. Từ $v_A(3)=60$ suy ra $3k=60$, tức là $k=20$. Vậy $v_A(t)=80t-20t^2$, đạt giá trị lớn nhất tại $t=2$ là $v_A(2)=80$ (km/h).\n\nc) Sai.\n\nQuãng đường xe $A$ đi được trong $3$ giờ đầu là $\\displaystyle\\int_0^3(80t-20t^2)\\,dt=\\left(40t^2-\\dfrac{20t^3}{3}\\right)\\Big|_0^3=180$ (km).\n\nd) Sai.\n\nHiệu quãng đường đi được của hai xe là $h(t)=\\displaystyle\\int_0^t[v_A(x)-v_B(x)]\\,dx=\\displaystyle\\int_0^t(60x-20x^2)\\,dx=30t^2-\\dfrac{20t^3}{3}$.\n\nTa có $h'(t)=60t-20t^2=0$ khi $t=0$ hoặc $t=3$; $h(0)=0$, $h(3)=90$, $h(4)=\\dfrac{160}{3}$. Vậy khoảng cách lớn nhất giữa hai xe trong $4$ giờ đầu là $90$ km.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tính tang của góc giữa đường thẳng và mặt phẳng",
+   "lesson": "g11/orthogonal-projection-angle",
+   "skill": "Tính tang của góc giữa đường thẳng và mặt phẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chóp tam giác $S.ABC$ có đáy $ABC$ là tam giác vuông tại $B$, cạnh bên $SA$ vuông góc với mặt phẳng đáy. Biết $AB=\\sqrt{3}$, $BC=1$ và góc nhị diện $[S,BC,A]$ có số đo bằng $60^\\circ$. Tang của góc giữa đường thẳng $SC$ và mặt phẳng $(ABC)$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "1,5",
+   "solution": "Ta có $BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$, suy ra $BC\\perp SB$. Do đó $\\widehat{SBA}$ là một góc phẳng của góc nhị diện $[S,BC,A]$, tức là $\\widehat{SBA}=60^\\circ$.\n\nSuy ra $SA=AB\\tan 60^\\circ=\\sqrt{3}\\cdot\\sqrt{3}=3$.\n\nTam giác $ABC$ vuông tại $B$ nên $AC=\\sqrt{3+1}=2$.\n\nHình chiếu vuông góc của $SC$ trên $(ABC)$ là $AC$ nên góc giữa $SC$ và $(ABC)$ là $\\widehat{SCA}$. Vậy $\\tan\\widehat{SCA}=\\dfrac{SA}{AC}=\\dfrac{3}{2}=1{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tìm độ dài ngắn nhất của đoạn thẳng đi qua một điểm trong góc vuông",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Tìm độ dài ngắn nhất của đoạn thẳng đi qua một điểm trong góc vuông",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Nhân dịp Nô-en, gia đình bạn An cùng nhau trang trí nhà cửa. Tại góc phòng khách, bạn An dự kiến để một cây thông ở vị trí $M$ cách hai bức tường vuông góc với nhau lần lượt là $1$ m và $2$ m. Để căn phòng sáng hơn, bạn An lắp thêm dây đèn led $AB$ thẳng dưới sàn nhà, đi qua vị trí đặt cây thông, hai đầu dây chạm vào hai bức tường. Hỏi độ dài dây đèn ngắn nhất bạn An cần dùng là bao nhiêu mét (kết quả làm tròn đến hàng phần chục)?\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h04.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">",
+   "options": [],
+   "answer": "4,2",
+   "solution": "Gọi $\\alpha$ $(0^\\circ<\\alpha<90^\\circ)$ là góc giữa $AB$ và bức tường chứa $A$. Khoảng cách từ $M$ đến bức tường chứa $A$ bằng $1$ m nên $MA=\\dfrac{1}{\\sin\\alpha}$. Khoảng cách từ $M$ đến bức tường chứa $B$ bằng $2$ m nên $MB=\\dfrac{2}{\\cos\\alpha}$.\n\nĐộ dài dây đèn là $L(\\alpha)=\\dfrac{1}{\\sin\\alpha}+\\dfrac{2}{\\cos\\alpha}$.\n\nTa có $L'(\\alpha)=-\\dfrac{\\cos\\alpha}{\\sin^2\\alpha}+\\dfrac{2\\sin\\alpha}{\\cos^2\\alpha}=0\\Leftrightarrow\\tan^3\\alpha=\\dfrac{1}{2}\\Leftrightarrow\\tan\\alpha=\\dfrac{1}{\\sqrt[3]{2}}$.\n\n$L'(\\alpha)$ đổi dấu từ âm sang dương khi $\\alpha$ đi qua giá trị này nên $L$ đạt giá trị nhỏ nhất tại đó.\n\nVới $\\tan\\alpha=\\dfrac{1}{\\sqrt[3]{2}}$, ta tính được $L=\\sqrt{(1+\\sqrt[3]{4})^3}\\approx 4{,}2$ (m).",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tính thể tích khối tròn xoay và chi phí sản xuất",
+   "lesson": "g12/integral-applications",
+   "skill": "Tính thể tích khối tròn xoay và chi phí sản xuất",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Trên mặt phẳng vẽ hai nửa đường tròn đường kính $AB$, $AD$ với $AB=2AD=4$ cm như hình vẽ. Cho biết $\\widehat{BAC}=30^\\circ$. Hình phẳng $(H)$ là phần tô đậm nằm giữa hai nửa đường tròn và hai đường thẳng $AB$, $AC$. Một kĩ sư cần chế tạo chi tiết máy bằng thép có dạng khối tròn xoay sinh ra khi quay hình phẳng $(H)$ quanh trục $AB$. Biết chi phí sản xuất là $15$ nghìn đồng/cm³. Giá tiền sản xuất một chi tiết máy là bao nhiêu nghìn đồng (kết quả làm tròn đến hàng đơn vị)?\n\n<img src=\"/assets/img/ngan-hang/dt26ac-h05.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"260\">",
+   "options": [],
+   "answer": "192",
+   "solution": "Chọn hệ trục tọa độ $Oxy$ có gốc $O$ trùng $A$, tia $Ox$ trùng tia $AB$, đơn vị trên mỗi trục là $1$ cm.\n\nNửa đường tròn đường kính $AB$ có phương trình $y=\\sqrt{4x-x^2}$. Tam giác $ABC$ vuông tại $C$ nên $AC=4\\cos 30^\\circ=2\\sqrt{3}$, suy ra $C(3;\\sqrt{3})$ và đường thẳng $AC$ có phương trình $y=\\dfrac{x}{\\sqrt{3}}$.\n\nPhần nằm trong góc $BAC$ và nửa đường tròn đường kính $AB$, khi quay quanh $AB$, tạo thành khối có thể tích $V_1=\\pi\\displaystyle\\int_0^3\\dfrac{x^2}{3}\\,dx+\\pi\\displaystyle\\int_3^4(4x-x^2)\\,dx=3\\pi+\\dfrac{5\\pi}{3}=\\dfrac{14\\pi}{3}$ (cm³).\n\nPhần nằm trong góc $BAC$ và nửa đường tròn đường kính $AD$ đồng dạng với phần trên theo tỉ số $\\dfrac{1}{2}$ nên khối tương ứng có thể tích $V_2=\\dfrac{V_1}{8}=\\dfrac{7\\pi}{12}$ (cm³).\n\nThể tích chi tiết máy là $V=V_1-V_2=\\dfrac{49\\pi}{12}$ (cm³).\n\nGiá tiền sản xuất là $15\\cdot\\dfrac{49\\pi}{12}\\approx 192$ (nghìn đồng).",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Áp dụng công thức xác suất toàn phần",
+   "lesson": "g12/total-probability-bayes",
+   "skill": "Áp dụng công thức xác suất toàn phần",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong giải đấu của trường, lớp 12A có lịch thi đấu hai trận vào thứ Năm và Chủ nhật. Xác suất lớp 12A thắng trận thứ Năm là $40\\%$, xác suất thắng trận Chủ nhật là $50\\%$. Khả năng thắng của đội phụ thuộc vào kết quả trận trước: nếu thắng trận thứ Năm thì xác suất thắng trận Chủ nhật cao gấp ba lần so với trường hợp không thắng trận thứ Năm. Xác suất để đội bóng lớp 12A thắng đúng một trận trong hai ngày đó là $\\dfrac{a}{b}$, với $a$, $b$ là các số nguyên dương và $\\dfrac{a}{b}$ tối giản. Giá trị $2a+b$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "44",
+   "solution": "Gọi $A$ là biến cố \"Thắng trận thứ Năm\", $B$ là biến cố \"Thắng trận Chủ nhật\". Đặt $P(B\\mid\\overline{A})=p$ thì $P(B\\mid A)=3p$.\n\nTheo công thức xác suất toàn phần, $P(B)=P(A)\\cdot P(B\\mid A)+P(\\overline{A})\\cdot P(B\\mid\\overline{A})$ nên $0{,}5=0{,}4\\cdot 3p+0{,}6p=1{,}8p$, suy ra $p=\\dfrac{5}{18}$.\n\nXác suất để thắng đúng một trận là $P(A\\overline{B})+P(\\overline{A}B)=0{,}4\\cdot\\left(1-\\dfrac{15}{18}\\right)+0{,}6\\cdot\\dfrac{5}{18}=\\dfrac{1}{15}+\\dfrac{1}{6}=\\dfrac{7}{30}$.\n\nSuy ra $a=7$, $b=30$. Vậy $2a+b=44$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tìm bán kính đường tròn cố định chứa tiếp điểm",
+   "lesson": "g12/sphere-equation",
+   "skill": "Tìm bán kính đường tròn cố định chứa tiếp điểm",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho mặt phẳng $(P)\\colon x-y+2z-15=0$ và hai điểm $A(-2;1;0)$, $B(2;1;3)$. Mặt cầu $(S)$ đi qua $A$, $B$ và tiếp xúc với mặt phẳng $(P)$ tại điểm $H$. Biết rằng $H$ luôn thuộc một đường tròn cố định. Tìm bán kính của đường tròn đó.",
+   "options": [],
+   "answer": "6",
+   "solution": "Đường thẳng $AB$ có vectơ chỉ phương $\\overrightarrow{AB}=(4;0;3)$ nên có phương trình tham số $x=-2+4t$, $y=1$, $z=3t$.\n\nGọi $C$ là giao điểm của $AB$ và $(P)$. Thay vào phương trình $(P)$ ta được $(-2+4t)-1+6t-15=0$, suy ra $t=1{,}8$.\n\nDo đó $CA=1{,}8\\cdot AB=1{,}8\\cdot 5=9$ và $CB=0{,}8\\cdot 5=4$.\n\nMặt phẳng $(CAH)$ cắt $(S)$ theo một đường tròn đi qua $A$, $B$ và tiếp xúc với $CH$ tại $H$. Hai tam giác $CHA$ và $CBH$ đồng dạng nên $CH^2=CA\\cdot CB=36$, suy ra $CH=6$.\n\nĐiểm $C$ cố định nên $H$ luôn thuộc đường tròn tâm $C$, bán kính $6$ trong mặt phẳng $(P)$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ac",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đếm số cách dán tem có ít nhất một bì thư trùng số",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Đếm số cách dán tem có ít nhất một bì thư trùng số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Có $6$ bì thư được đánh số từ $1$ đến $6$ và $6$ con tem cũng được đánh số từ $1$ đến $6$. Người ta dán các con tem vào các bì thư (mỗi bì thư chỉ dán $1$ con tem). Hỏi có bao nhiêu cách dán sao cho có ít nhất một bì thư được dán con tem có số trùng với số trên bì thư?",
+   "options": [],
+   "answer": "455",
+   "solution": "Số cách dán tùy ý là $6!=720$.\n\nGọi $D_n$ là số cách dán $n$ con tem vào $n$ bì thư sao cho không có bì thư nào trùng số với tem. Ta có $D_1=0$, $D_2=1$.\n\nXét bì thư số $1$ được dán con tem số $k\\ne 1$, có $n-1$ cách chọn $k$. Nếu con tem số $1$ dán vào bì thư số $k$ thì còn $D_{n-2}$ cách dán các tem còn lại; nếu không thì còn $D_{n-1}$ cách. Do đó $D_n=(n-1)(D_{n-1}+D_{n-2})$.\n\nSuy ra $D_3=2$, $D_4=9$, $D_5=44$, $D_6=265$.\n\nVậy số cách dán cần tìm là $720-265=455$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Áp dụng tính chất của bất đẳng thức",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Áp dụng tính chất của bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $a<b$. Khẳng định nào sau đây sai?",
+   "options": [
+    "$4a<4b$",
+    "$a-3<b+3$",
+    "$a-5<b-5$",
+    "$-2a<-2b$"
+   ],
+   "answer": "D",
+   "solution": "Nhân hai vế của $a<b$ với số âm $-2$ thì bất đẳng thức đổi chiều: $-2a>-2b$. Vậy khẳng định $-2a<-2b$ sai.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Tìm góc nhọn khi biết tỉ số lượng giác",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tìm góc nhọn khi biết tỉ số lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm góc nhọn $x$ (làm tròn đến phút). Khẳng định nào sau đây sai?",
+   "options": [
+    "$\\sin x=0{,}4258$ thì $x\\approx 25^\\circ 12'$",
+    "$\\cot x=0{,}8965$ thì $x\\approx 48^\\circ 7'$",
+    "$\\cos x=0{,}6127$ thì $x\\approx 52^\\circ 13'$",
+    "$\\tan x=1{,}4226$ thì $x\\approx 54^\\circ 53'$"
+   ],
+   "answer": "D",
+   "solution": "Dùng máy tính cầm tay, với $\\tan x=1{,}4226$ ta được $x\\approx 54^\\circ 54'$ nên khẳng định $x\\approx 54^\\circ 53'$ sai.\n\nBa khẳng định còn lại đúng.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Giải bài toán chuyển động ngược chiều",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán chuyển động ngược chiều",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai người đi xe đạp xuất phát đồng thời từ hai thành phố cách nhau $38$ km. Họ đi ngược chiều và gặp nhau sau $2$ giờ. Hỏi vận tốc của người thứ nhất, biết rằng đến khi gặp nhau người thứ nhất đã đi được nhiều hơn người thứ hai $2$ km?",
+   "options": [
+    "$7$ km/h",
+    "$9$ km/h",
+    "$8$ km/h",
+    "$10$ km/h"
+   ],
+   "answer": "D",
+   "solution": "Gọi $x$, $y$ (km/h) lần lượt là vận tốc của người thứ nhất và người thứ hai, $x>y>0$.\n\nTheo đề bài, $\\begin{cases}2x+2y=38\\\\2x-2y=2\\end{cases}$.\n\nCộng từng vế hai phương trình ta được $4x=40$, suy ra $x=10$, $y=9$ (thỏa mãn điều kiện).\n\nVậy vận tốc của người thứ nhất là $10$ km/h.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Giải bất phương trình bậc nhất một ẩn",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của bất phương trình $-3x+3>9$ là",
+   "options": [
+    "$x<-3$",
+    "$x>-3$",
+    "$x<-2$",
+    "$x>-2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $-3x+3>9$, suy ra $-3x>6$, do đó $x<-2$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ phương trình $\\begin{cases}\\dfrac{5x}{6}=\\dfrac{y}{3}-4\\\\2x-3y=-3\\end{cases}$ có nghiệm là $(x;y)$ thì giá trị của $x+y$ là",
+   "options": [
+    "$9$",
+    "$-9$",
+    "$-3$",
+    "$3$"
+   ],
+   "answer": "B",
+   "solution": "Nhân hai vế của phương trình thứ nhất với $6$ ta được $5x-2y=-24$.\n\nHệ trở thành $\\begin{cases}5x-2y=-24\\\\2x-3y=-3\\end{cases}$, hay $\\begin{cases}15x-6y=-72\\\\4x-6y=-6\\end{cases}$.\n\nTrừ từng vế ta được $11x=-66$, suy ra $x=-6$, $y=-3$.\n\nVậy $x+y=-9$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ phương trình $\\begin{cases}2x+3y=-1\\\\3x-4y=7\\end{cases}$ có nghiệm là",
+   "options": [
+    "$(1;-1)$",
+    "$(-1;1)$",
+    "$\\left(\\dfrac{2}{3};1\\right)$",
+    "$(1;1)$"
+   ],
+   "answer": "A",
+   "solution": "Từ hệ suy ra $\\begin{cases}8x+12y=-4\\\\9x-12y=21\\end{cases}$. Cộng từng vế ta được $17x=17$, suy ra $x=1$.\n\nThay vào phương trình $2x+3y=-1$ ta được $y=-1$. Vậy hệ có nghiệm $(1;-1)$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Tỉ số lượng giác của hai góc phụ nhau",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác của hai góc phụ nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\alpha$ và $\\beta$ là hai góc nhọn thỏa mãn $\\alpha+\\beta=90^\\circ$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\tan\\alpha=\\sin\\beta$",
+    "$\\tan\\alpha=\\cos\\beta$",
+    "$\\tan\\alpha=\\tan\\beta$",
+    "$\\tan\\alpha=\\cot\\beta$"
+   ],
+   "answer": "D",
+   "solution": "Hai góc phụ nhau thì tang góc này bằng côtang góc kia. Vậy $\\tan\\alpha=\\cot\\beta$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Giải tam giác vuông khi biết hai cạnh",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Giải tam giác vuông khi biết hai cạnh",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $BC=26$ cm, $AB=10$ cm. Tính $AC$ và $\\widehat{B}$ (số đo góc làm tròn đến độ).",
+   "options": [
+    "$AC=24$ cm; $\\widehat{B}\\approx 67^\\circ$",
+    "$AC=22$ cm; $\\widehat{B}\\approx 67^\\circ$",
+    "$AC=24$ cm; $\\widehat{B}\\approx 66^\\circ$",
+    "$AC=24$ cm; $\\widehat{B}\\approx 68^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Theo định lí Pythagore, $AC=\\sqrt{26^2-10^2}=\\sqrt{576}=24$ (cm).\n\nTa có $\\cos B=\\dfrac{AB}{BC}=\\dfrac{10}{26}$ nên $\\widehat{B}\\approx 67^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Giải bài toán làm chung công việc",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán làm chung công việc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đội công nhân thứ nhất làm một mình thì sau $10$ ngày hoàn thành một công việc. Đội công nhân thứ hai làm một mình thì sau $15$ ngày hoàn thành công việc đó. Nếu cả hai đội cùng làm thì sau bao nhiêu ngày công việc hoàn thành (năng suất của mỗi đội không đổi)?",
+   "options": [
+    "$5$ ngày",
+    "$8$ ngày",
+    "$25$ ngày",
+    "$6$ ngày"
+   ],
+   "answer": "D",
+   "solution": "Mỗi ngày, đội thứ nhất làm được $\\dfrac{1}{10}$ công việc, đội thứ hai làm được $\\dfrac{1}{15}$ công việc.\n\nMỗi ngày cả hai đội làm được $\\dfrac{1}{10}+\\dfrac{1}{15}=\\dfrac{1}{6}$ công việc.\n\nVậy cả hai đội cùng làm thì sau $6$ ngày công việc hoàn thành.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tìm số có hai chữ số bằng cách lập hệ phương trình",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Tìm số có hai chữ số bằng cách lập hệ phương trình",
+   "levels": [
+    "TH",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Một số tự nhiên có hai chữ số. Biết rằng $3$ lần chữ số hàng chục nhỏ hơn $2$ lần chữ số hàng đơn vị là $4$. Nếu đổi chỗ hai chữ số thì ta được số mới bằng $\\dfrac{7}{4}$ số ban đầu. Gọi số cần tìm là $\\overline{xy}$ $(x,y\\in\\mathbb{N};\\ 1\\le x\\le 9;\\ 0\\le y\\le 9)$.",
+   "options": [
+    "Số cần tìm là số chia hết cho $8$.",
+    "Số cần tìm và số mới lần lượt là $\\overline{xy}=10x+y$ và $\\overline{yx}=10y+x$.",
+    "Phương trình thể hiện liên hệ giữa số mới và số ban đầu sau khi thu gọn là $x-2y=0$.",
+    "Phương trình thể hiện liên hệ giữa hai chữ số là $3x-2y=4$."
+   ],
+   "answer": "TTFF",
+   "solution": "a) Đúng.\n\nTừ các phương trình ở câu c) và d) ta có hệ $\\begin{cases}2x-y=0\\\\2y-3x=4\\end{cases}$. Giải hệ ta được $x=4$, $y=8$. Số cần tìm là $48$, chia hết cho $8$.\n\nb) Đúng.\n\nĐây là cách viết số có hai chữ số thành tổng theo hàng chục và hàng đơn vị.\n\nc) Sai.\n\nTa có $10y+x=\\dfrac{7}{4}(10x+y)$, suy ra $40y+4x=70x+7y$, tức là $66x-33y=0$. Thu gọn được $2x-y=0$.\n\nd) Sai.\n\n$3$ lần chữ số hàng chục nhỏ hơn $2$ lần chữ số hàng đơn vị là $4$ nên $2y-3x=4$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Xét tính đúng sai của các bất đẳng thức",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Xét tính đúng sai của các bất đẳng thức",
+   "levels": [
+    "TH",
+    "NB",
+    "TH",
+    "NB"
+   ],
+   "prompt": "Cho $a$, $b$, $c$ là các số thực khác $0$.",
+   "options": [
+    "Nếu $a>b>c$ thì $\\dfrac{8}{a}<\\dfrac{8}{b}<\\dfrac{8}{c}$.",
+    "Nếu $a-2c>b-2c$ thì $a>b$.",
+    "Nếu $a>b>0$ thì $\\dfrac{11}{a}>\\dfrac{11}{b}$.",
+    "Nếu $a>b$ thì $20a<20b$."
+   ],
+   "answer": "FTFF",
+   "solution": "a) Sai.\n\nVới $a=2$, $b=1$, $c=-1$ thì $a>b>c$ nhưng $\\dfrac{8}{b}=8>\\dfrac{8}{c}=-8$.\n\nb) Đúng.\n\nCộng hai vế của $a-2c>b-2c$ với $2c$ ta được $a>b$.\n\nc) Sai.\n\nVì $a>b>0$ nên $ab>0$. Chia hai vế của $a>b$ cho $ab$ ta được $\\dfrac{1}{b}>\\dfrac{1}{a}$, suy ra $\\dfrac{11}{a}<\\dfrac{11}{b}$.\n\nd) Sai.\n\nNhân hai vế của $a>b$ với số dương $20$ ta được $20a>20b$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Tính đường cao, diện tích tam giác có góc tù",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Tính đường cao, diện tích tam giác có góc tù",
+   "levels": [
+    "TH",
+    "TH",
+    "NB",
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $\\widehat{B}=30^\\circ$, $\\widehat{A}=15^\\circ$, $AB=15$ cm. Kẻ $AH\\perp BC$ tại $H$ ($H$ thuộc đường thẳng $BC$).",
+   "options": [
+    "$\\widehat{HAC}=45^\\circ$.",
+    "$AH=7{,}5$ cm.",
+    "Tam giác $ABC$ là tam giác nhọn.",
+    "Diện tích tam giác $ABC$ xấp xỉ $20$ cm² (làm tròn đến hàng đơn vị)."
+   ],
+   "answer": "TTFF",
+   "solution": "a) Đúng.\n\nTam giác $ABH$ vuông tại $H$ có $\\widehat{B}=30^\\circ$ nên $\\widehat{BAH}=60^\\circ$. Suy ra $\\widehat{HAC}=\\widehat{BAH}-\\widehat{BAC}=60^\\circ-15^\\circ=45^\\circ$.\n\nb) Đúng.\n\n$AH=AB\\sin 30^\\circ=15\\cdot\\dfrac{1}{2}=7{,}5$ (cm).\n\nc) Sai.\n\n$\\widehat{ACB}=180^\\circ-30^\\circ-15^\\circ=135^\\circ$ nên tam giác $ABC$ là tam giác tù, $C$ nằm giữa $B$ và $H$.\n\nd) Sai.\n\n$BH=AB\\cos 30^\\circ=\\dfrac{15\\sqrt{3}}{2}$ (cm). Tam giác $AHC$ vuông cân tại $H$ nên $HC=AH=7{,}5$ cm, suy ra $BC=BH-HC=\\dfrac{15\\sqrt{3}-15}{2}$ (cm).\n\nDiện tích tam giác $ABC$ là $\\dfrac{1}{2}\\cdot AH\\cdot BC\\approx 21$ (cm²).",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tìm nghiệm nguyên lớn nhất của bất phương trình",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Tìm nghiệm nguyên lớn nhất của bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm nghiệm nguyên lớn nhất của bất phương trình $\\dfrac{2x-1}{4}-\\dfrac{x+7}{6}\\ge\\dfrac{1}{2}x-1$.",
+   "options": [],
+   "answer": "-3",
+   "solution": "Nhân hai vế của bất phương trình với $12$ ta được $3(2x-1)-2(x+7)\\ge 6x-12$.\n\nSuy ra $4x-17\\ge 6x-12$, tức là $-2x\\ge 5$, do đó $x\\le -2{,}5$.\n\nVậy nghiệm nguyên lớn nhất là $x=-3$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Giải phương trình đưa về phương trình tích",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình đưa về phương trình tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tổng các nghiệm của phương trình $4x^2-25-4(2x+5)=0$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Ta có $4x^2-25-4(2x+5)=(2x-5)(2x+5)-4(2x+5)=(2x+5)(2x-9)$.\n\nPhương trình trở thành $(2x+5)(2x-9)=0$, suy ra $x=-\\dfrac{5}{2}$ hoặc $x=\\dfrac{9}{2}$.\n\nVậy tổng các nghiệm là $-\\dfrac{5}{2}+\\dfrac{9}{2}=2$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tính diện tích tứ giác theo hai đường chéo",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Tính diện tích tứ giác theo hai đường chéo",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tứ giác lồi $ABCD$ có hai đường chéo cắt nhau tại $O$. Biết $\\widehat{AOD}=70^\\circ$, $AC=5{,}3$ cm, $BD=4$ cm. Diện tích tứ giác $ABCD$ là bao nhiêu cm² (kết quả làm tròn đến hàng phần trăm)?",
+   "options": [],
+   "answer": "9,96",
+   "solution": "Kẻ $AH\\perp BD$ tại $H$, $CK\\perp BD$ tại $K$.\n\nHai góc $\\widehat{AOD}$ và $\\widehat{BOC}$ đối đỉnh nên $\\widehat{BOC}=\\widehat{AOD}=70^\\circ$. Các tam giác $AOH$, $COK$ vuông nên $AH=OA\\sin 70^\\circ$, $CK=OC\\sin 70^\\circ$.\n\nDiện tích tứ giác là $S=S_{ABD}+S_{CBD}=\\dfrac{1}{2}BD\\cdot(AH+CK)=\\dfrac{1}{2}BD\\cdot(OA+OC)\\sin 70^\\circ=\\dfrac{1}{2}BD\\cdot AC\\cdot\\sin 70^\\circ$.\n\nVậy $S=\\dfrac{1}{2}\\cdot 4\\cdot 5{,}3\\cdot\\sin 70^\\circ\\approx 9{,}96$ (cm²).",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tìm hệ số của hệ phương trình khi biết nghiệm",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Tìm hệ số của hệ phương trình khi biết nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết hệ phương trình $\\begin{cases}ax+by=9\\\\(a-2)x+(2b+1)y=5\\end{cases}$ có nghiệm là $(3;-1)$. Giá trị của $P=3a-4b$ là bao nhiêu?",
+   "options": [],
+   "answer": "18",
+   "solution": "Thay $x=3$, $y=-1$ vào hệ ta được $\\begin{cases}3a-b=9\\\\3(a-2)-(2b+1)=5\\end{cases}$, hay $\\begin{cases}3a-b=9\\\\3a-2b=12\\end{cases}$.\n\nTrừ từng vế ta được $b=-3$, suy ra $a=2$.\n\nVậy $P=3\\cdot 2-4\\cdot(-3)=18$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ad",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tính chiều cao con dốc",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Tính chiều cao con dốc",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hằng ngày bạn Lan đi từ nhà (điểm $A$) đến trường (điểm $B$) phải đi qua một con dốc như hình vẽ. Cho biết khoảng cách từ nhà đến trường là $AB=626$ m, $\\widehat{A}=5^\\circ$, $\\widehat{B}=7^\\circ$. Tính chiều cao $HC$ (đơn vị: mét) của con dốc (kết quả làm tròn đến hàng đơn vị).\n\n<img src=\"/assets/img/ngan-hang/dt26ad-h02.png\" alt=\"Hình minh hoạ của câu hỏi\" width=\"420\">",
+   "options": [],
+   "answer": "32",
+   "solution": "Tam giác $AHC$ vuông tại $H$ nên $AH=HC\\cdot\\cot 5^\\circ$. Tam giác $BHC$ vuông tại $H$ nên $BH=HC\\cdot\\cot 7^\\circ$.\n\nMà $AH+BH=AB=626$ nên $HC(\\cot 5^\\circ+\\cot 7^\\circ)=626$.\n\nVậy $HC=\\dfrac{626}{\\cot 5^\\circ+\\cot 7^\\circ}\\approx 32$ (m).",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai1-1",
+   "type": "tl",
+   "title": "Tính tổng và tỉ số phần trăm từ bảng số liệu",
+   "lesson": "g9/frequency-tables-charts",
+   "skill": "Tính tổng và tỉ số phần trăm từ bảng số liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong đợt thi đua thu gom kế hoạch nhỏ, số vỏ lon các lớp khối 9 của một trường thu gom được cho trong bảng sau.\n\n<table><tr><th>Lớp</th><td>9A</td><td>9B</td><td>9C</td><td>9D</td></tr><tr><th>Số vỏ lon</th><td>$274$</td><td>$280$</td><td>$370$</td><td>$516$</td></tr></table>\n\na) Tính tổng số vỏ lon khối 9 đã thu gom được.\n\nb) Tính tỉ số phần trăm của số vỏ lon lớp 9B thu gom được so với số vỏ lon cả khối 9 thu gom được (kết quả làm tròn đến chữ số thập phân thứ hai).",
+   "options": [],
+   "answer": "a) $1440$ vỏ lon; b) $19{,}44\\%$",
+   "solution": "a) Tổng số vỏ lon khối 9 đã thu gom được là $274+280+370+516=1440$ (vỏ lon).\n\nb) Tỉ số phần trăm cần tìm là $\\dfrac{280}{1440}\\cdot 100\\%\\approx 19{,}44\\%$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai1-2",
+   "type": "tl",
+   "title": "Tính xác suất khi viết ngẫu nhiên số có hai chữ số",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất khi viết ngẫu nhiên số có hai chữ số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $40$. Tìm số phần tử của tập hợp $M$ gồm các kết quả có thể xảy ra. Sau đó, tính xác suất của mỗi biến cố sau:\n\na) \"Số được viết ra có tổng chữ số hàng chục và chữ số hàng đơn vị bằng $9$\".\n\nb) \"Số được viết ra là tổng của hai số tự nhiên liên tiếp\".",
+   "options": [],
+   "answer": "$M$ có $59$ phần tử; a) $\\dfrac{6}{59}$; b) $\\dfrac{30}{59}$",
+   "solution": "Ta có $M=\\{41;42;43;\\ldots;99\\}$ nên số phần tử của $M$ là $99-41+1=59$. Các kết quả là đồng khả năng.\n\na) Có $6$ kết quả thuận lợi là $45$, $54$, $63$, $72$, $81$, $90$. Vậy xác suất của biến cố là $\\dfrac{6}{59}$.\n\nb) Tổng của hai số tự nhiên liên tiếp $n+(n+1)=2n+1$ là số lẻ. Ngược lại, mỗi số lẻ trong $M$ đều viết được dưới dạng đó.\n\nCác kết quả thuận lợi là $41$; $43$; $45$; …; $99$, có $(99-41):2+1=30$ kết quả. Vậy xác suất của biến cố là $\\dfrac{30}{59}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai2",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn và so sánh với một số",
+   "lesson": "g9/review-radical-expressions",
+   "skill": "Rút gọn biểu thức chứa căn và so sánh với một số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hai biểu thức $A=\\dfrac{x+3}{\\sqrt{x}-2}$ và $B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}-2}-\\dfrac{3\\sqrt{x}+6}{x-4}$ với $x>0$, $x\\ne 4$.\n\na) Tính giá trị của biểu thức $A$ khi $x=16$.\n\nb) Rút gọn biểu thức $B$.\n\nc) So sánh $\\dfrac{A}{B}$ với $3$.",
+   "options": [],
+   "answer": "a) $\\dfrac{19}{2}$; b) $B=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$; c) $\\dfrac{A}{B}>3$",
+   "solution": "a) Với $x=16$ (thỏa mãn điều kiện), $A=\\dfrac{16+3}{\\sqrt{16}-2}=\\dfrac{19}{2}$.\n\nb) Ta có $\\dfrac{3\\sqrt{x}+6}{x-4}=\\dfrac{3(\\sqrt{x}+2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}=\\dfrac{3}{\\sqrt{x}-2}$.\n\nDo đó $B=\\dfrac{\\sqrt{x}+3}{\\sqrt{x}-2}-\\dfrac{3}{\\sqrt{x}-2}=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}$.\n\nc) Ta có $\\dfrac{A}{B}=\\dfrac{x+3}{\\sqrt{x}-2}\\cdot\\dfrac{\\sqrt{x}-2}{\\sqrt{x}}=\\dfrac{x+3}{\\sqrt{x}}$.\n\nXét hiệu $\\dfrac{A}{B}-3=\\dfrac{x-3\\sqrt{x}+3}{\\sqrt{x}}=\\dfrac{\\left(\\sqrt{x}-\\dfrac{3}{2}\\right)^2+\\dfrac{3}{4}}{\\sqrt{x}}>0$ với mọi $x>0$, $x\\ne 4$.\n\nVậy $\\dfrac{A}{B}>3$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai3-2",
+   "type": "tl",
+   "title": "Giải bài toán mua hàng bằng bất phương trình",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bài toán mua hàng bằng bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bạn Mai có $100\\,000$ đồng để mua hai loại vở. Vở loại I giá $7000$ đồng một quyển, vở loại II giá $5000$ đồng một quyển. Hỏi Mai mua được nhiều nhất bao nhiêu quyển vở loại I, biết Mai đã mua $5$ quyển vở loại II?",
+   "options": [],
+   "answer": "$10$ quyển vở",
+   "solution": "Gọi $x$ là số quyển vở loại I mà Mai mua, $x\\in\\mathbb{N}$.\n\nTổng số tiền mua vở là $7000x+5\\cdot 5000=7000x+25\\,000$ (đồng).\n\nMai có $100\\,000$ đồng nên $7000x+25\\,000\\le 100\\,000$, suy ra $x\\le\\dfrac{75}{7}\\approx 10{,}7$.\n\nVì $x$ là số tự nhiên lớn nhất thỏa mãn nên $x=10$. Vậy Mai mua được nhiều nhất $10$ quyển vở loại I.",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai4-1",
+   "type": "tl",
+   "title": "Tính chu vi và diện tích công viên hình quạt tròn",
+   "lesson": "g9/arc-length-sector-area",
+   "skill": "Tính chu vi và diện tích công viên hình quạt tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một công viên có dạng hình quạt tròn $OAB$ giới hạn bởi hai bán kính $OA$, $OB$ sao cho $OA=50$ m, $\\widehat{AOB}=72^\\circ$. Lấy $\\pi\\approx 3{,}14$.\n\na) Nếu người ta làm hàng rào xung quanh công viên thì hàng rào có chiều dài bao nhiêu mét?\n\nb) Người ta trồng cỏ trong công viên với diện tích bằng $30\\%$ diện tích công viên. Tính diện tích trồng cỏ.",
+   "options": [],
+   "answer": "a) $162{,}8$ m; b) $471$ m²",
+   "solution": "a) Độ dài cung $AB$ là $\\dfrac{72}{180}\\cdot\\pi\\cdot 50\\approx\\dfrac{72}{180}\\cdot 3{,}14\\cdot 50=62{,}8$ (m).\n\nChiều dài hàng rào là $62{,}8+2\\cdot 50=162{,}8$ (m).\n\nb) Diện tích công viên là $\\dfrac{72}{360}\\cdot\\pi\\cdot 50^2\\approx\\dfrac{72}{360}\\cdot 3{,}14\\cdot 2500=1570$ (m²).\n\nDiện tích trồng cỏ là $30\\%\\cdot 1570=471$ (m²).",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai4-2",
+   "type": "tl",
+   "title": "Chứng minh bốn điểm thuộc đường tròn và tìm vị trí để tổng lớn nhất",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh bốn điểm thuộc đường tròn và tìm vị trí để tổng lớn nhất",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho đường tròn $(O;R)$ đường kính $PQ$. Gọi $D$ là trung điểm của đoạn $OQ$, qua $D$ kẻ dây $AB$ của đường tròn $(O)$ vuông góc với đường kính $PQ$. Lấy $M$ là một điểm bất kì trên cung nhỏ $AP$ ($M$ khác $A$ và $P$), dây $MQ$ cắt dây $AB$ tại $I$.\n\na) Chứng minh bốn điểm $D$, $I$, $M$, $P$ cùng nằm trên một đường tròn.\n\nb) Chứng minh $QI\\cdot QM=QB^2$ và tính $\\widehat{APB}$.\n\nc) Gọi $C$ là điểm nằm trên dây $MB$ sao cho $AM=CM$. Xác định vị trí của điểm $M$ trên cung nhỏ $AP$ để tổng $S=MP+MA$ có giá trị lớn nhất.",
+   "options": [],
+   "answer": "b) $\\widehat{APB}=60^\\circ$; c) $M$ là điểm chính giữa cung nhỏ $AP$, khi đó $S=2R$",
+   "solution": "a) Vì $AB\\perp PQ$ tại $D$ nên tam giác $PDI$ vuông tại $D$, do đó $D$ thuộc đường tròn đường kính $PI$.\n\nGóc $PMQ$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{PMI}=90^\\circ$, do đó $M$ thuộc đường tròn đường kính $PI$.\n\nVậy bốn điểm $D$, $I$, $M$, $P$ cùng nằm trên đường tròn đường kính $PI$.\n\nb) Hai tam giác vuông $QDI$ và $QMP$ có chung góc nhọn tại $Q$ nên đồng dạng, suy ra $\\dfrac{QI}{QP}=\\dfrac{QD}{QM}$, tức là $QI\\cdot QM=QD\\cdot QP$.\n\nGóc $PBQ$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{PBQ}=90^\\circ$. Hai tam giác vuông $QDB$ và $QBP$ có chung góc nhọn tại $Q$ nên đồng dạng, suy ra $QD\\cdot QP=QB^2$.\n\nVậy $QI\\cdot QM=QB^2$.\n\nTam giác $OAD$ vuông tại $D$ có $\\cos\\widehat{AOD}=\\dfrac{OD}{OA}=\\dfrac{1}{2}$ nên $\\widehat{AOD}=60^\\circ$. Tam giác $OAB$ cân tại $O$ có đường cao $OD$ nên $\\widehat{AOB}=2\\cdot 60^\\circ=120^\\circ$. Góc nội tiếp $APB$ và góc ở tâm $AOB$ cùng chắn cung nhỏ $AB$ nên $\\widehat{APB}=60^\\circ$.\n\nc) $PQ$ là đường trung trực của $AB$ nên $PA=PB$. Mà $\\widehat{APB}=60^\\circ$ nên tam giác $APB$ đều.\n\nHai góc nội tiếp $AMB$ và $APB$ cùng chắn một cung nên $\\widehat{AMB}=60^\\circ$. Mà $AM=CM$ nên tam giác $AMC$ đều.\n\nHai tam giác $AMP$ và $ACB$ có $AM=AC$, $AP=AB$, $\\widehat{MAP}=60^\\circ-\\widehat{PAC}=\\widehat{CAB}$ nên bằng nhau (c.g.c), suy ra $MP=CB$.\n\nDo đó $S=MP+MA=CB+MC=MB$.\n\nVì $MB$ là dây của đường tròn $(O;R)$ nên $MB\\le 2R$. Dấu bằng xảy ra khi $MB$ là đường kính. Khi đó $\\widehat{MAB}=90^\\circ$ nên $\\widehat{MAP}=30^\\circ$, và $\\widehat{MPB}=90^\\circ$ nên $\\widehat{MPA}=30^\\circ$, suy ra $MA=MP$.\n\nVậy $S$ lớn nhất bằng $2R$ khi $M$ là điểm chính giữa cung nhỏ $AP$.",
+   "variant": false
+  },
+  {
+   "code": "dt26ae",
+   "anchor": "bai5",
+   "type": "tl",
+   "title": "Tìm kích thước đáy để hình hộp có thể tích lớn nhất",
+   "lesson": "g9/review-word-problems-equations",
+   "skill": "Tìm kích thước đáy để hình hộp có thể tích lớn nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình hộp chữ nhật có chiều cao $8$ cm, diện tích xung quanh là $192$ cm². Tính các kích thước của đáy để hình hộp có thể tích lớn nhất.",
+   "options": [],
+   "answer": "Đáy là hình vuông cạnh $6$ cm",
+   "solution": "Gọi $a$, $b$ (cm) là hai kích thước của đáy, $a>0$, $b>0$.\n\nDiện tích xung quanh là $2(a+b)\\cdot 8=192$ nên $a+b=12$, suy ra $b=12-a$.\n\nThể tích của hình hộp là $V=8ab=8a(12-a)=288-8(a-6)^2\\le 288$.\n\nDấu bằng xảy ra khi $a=6$, khi đó $b=6$.\n\nVậy hình hộp có thể tích lớn nhất bằng $288$ cm³ khi đáy là hình vuông cạnh $6$ cm.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai1a",
+   "type": "tl",
+   "title": "Giải phương trình bậc hai",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Không sử dụng máy tính cầm tay, giải phương trình $2x^2-5x+3=0$.",
+   "options": [],
+   "answer": "$x_1=\\dfrac{3}{2}$; $x_2=1$",
+   "solution": "Ta có $\\Delta=(-5)^2-4\\cdot 2\\cdot 3=1>0$ nên phương trình có hai nghiệm phân biệt.\n\n$x_1=\\dfrac{5+1}{2\\cdot 2}=\\dfrac{3}{2}$; $x_2=\\dfrac{5-1}{2\\cdot 2}=1$.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai1b",
+   "type": "tl",
+   "title": "Giải hệ phương trình bằng phương pháp thế",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình bằng phương pháp thế",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Không sử dụng máy tính cầm tay, giải hệ phương trình $\\begin{cases}2x+y=5\\\\3x-2y=-3\\end{cases}$.",
+   "options": [],
+   "answer": "$(1;3)$",
+   "solution": "Từ phương trình thứ nhất suy ra $y=5-2x$.\n\nThay vào phương trình thứ hai ta được $3x-2(5-2x)=-3$, suy ra $7x=7$, do đó $x=1$.\n\nKhi đó $y=5-2\\cdot 1=3$. Vậy hệ phương trình có nghiệm $(1;3)$.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai2",
+   "type": "tl",
+   "title": "Rút gọn biểu thức chứa căn và tính giá trị",
+   "lesson": "g9/review-radical-expressions",
+   "skill": "Rút gọn biểu thức chứa căn và tính giá trị",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho biểu thức $P=\\left(\\dfrac{\\sqrt{x}}{x-4}+\\dfrac{2}{2-\\sqrt{x}}+\\dfrac{1}{\\sqrt{x}+2}\\right):\\left(\\sqrt{x}-2+\\dfrac{10-x}{\\sqrt{x}+2}\\right)$ với $x\\ge 0$, $x\\ne 4$.\n\na) Rút gọn biểu thức $P$.\n\nb) Tính giá trị của biểu thức $P$ với $x=2025$.",
+   "options": [],
+   "answer": "a) $P=\\dfrac{1}{2-\\sqrt{x}}$; b) $P=-\\dfrac{1}{43}$",
+   "solution": "a) Ta có $\\dfrac{\\sqrt{x}}{x-4}+\\dfrac{2}{2-\\sqrt{x}}+\\dfrac{1}{\\sqrt{x}+2}=\\dfrac{\\sqrt{x}-2(\\sqrt{x}+2)+(\\sqrt{x}-2)}{(\\sqrt{x}-2)(\\sqrt{x}+2)}=\\dfrac{-6}{(\\sqrt{x}-2)(\\sqrt{x}+2)}$.\n\n$\\sqrt{x}-2+\\dfrac{10-x}{\\sqrt{x}+2}=\\dfrac{x-4+10-x}{\\sqrt{x}+2}=\\dfrac{6}{\\sqrt{x}+2}$.\n\nDo đó $P=\\dfrac{-6}{(\\sqrt{x}-2)(\\sqrt{x}+2)}\\cdot\\dfrac{\\sqrt{x}+2}{6}=\\dfrac{-1}{\\sqrt{x}-2}=\\dfrac{1}{2-\\sqrt{x}}$.\n\nb) Với $x=2025$ (thỏa mãn điều kiện), $\\sqrt{x}=45$ nên $P=\\dfrac{1}{2-45}=-\\dfrac{1}{43}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai4",
+   "type": "tl",
+   "title": "Giải bài toán tuổi trung bình bằng hệ phương trình",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán tuổi trung bình bằng hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một trường học có $78$ giáo viên gồm cả thầy giáo và cô giáo, tuổi trung bình của họ là $43$. Tính số thầy giáo và số cô giáo của trường đó, biết rằng tuổi trung bình của các thầy giáo là $39$ tuổi, tuổi trung bình của các cô giáo là $45$ tuổi.",
+   "options": [],
+   "answer": "$26$ thầy giáo và $52$ cô giáo",
+   "solution": "Gọi $x$, $y$ lần lượt là số thầy giáo và số cô giáo của trường, $x,y\\in\\mathbb{N}^*$; $x,y<78$.\n\nTrường có $78$ giáo viên nên $x+y=78$.\n\nTổng số tuổi của tất cả giáo viên là $39x+45y=43\\cdot 78=3354$.\n\nTa có hệ $\\begin{cases}x+y=78\\\\39x+45y=3354\\end{cases}$. Từ phương trình thứ nhất, $x=78-y$. Thay vào phương trình thứ hai ta được $39(78-y)+45y=3354$, suy ra $6y=312$, do đó $y=52$, $x=26$ (thỏa mãn điều kiện).\n\nVậy trường có $26$ thầy giáo và $52$ cô giáo.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai5a",
+   "type": "tl",
+   "title": "Kiểm tra số liệu của biểu đồ hình quạt tròn",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Kiểm tra số liệu của biểu đồ hình quạt tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả xếp loại học tập cuối học kì I của lớp 9A được biểu diễn bằng biểu đồ hình quạt tròn với các tỉ lệ: Tốt $15\\%$, Khá $45\\%$, Đạt $40\\%$. Biết lớp 9A có $40$ học sinh, trong đó có $6$ học sinh xếp loại Tốt, $19$ học sinh xếp loại Khá và $15$ học sinh xếp loại Đạt. Theo em, thông tin trong biểu đồ có chính xác không? Hãy giải thích.",
+   "options": [],
+   "answer": "Không chính xác",
+   "solution": "Theo biểu đồ, số học sinh xếp loại Khá là $45\\%\\cdot 40=18$, khác với số liệu thực tế là $19$ học sinh.\n\nSố học sinh xếp loại Đạt theo biểu đồ là $40\\%\\cdot 40=16$, cũng khác với số liệu thực tế là $15$ học sinh.\n\nVậy thông tin trong biểu đồ không chính xác.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai5b",
+   "type": "tl",
+   "title": "Tính xác suất khi quay tấm bìa hình tròn",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất khi quay tấm bìa hình tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một tấm bìa hình tròn đồng chất được chia thành $10$ hình quạt bằng nhau, trong đó có $4$ hình quạt ghi chữ \"Phần thưởng\". Quay tấm bìa quanh tâm và xem mũi tên cố định chỉ vào hình quạt nào khi tấm bìa dừng lại. Biết rằng mũi tên không chỉ vào vạch phân cách giữa các hình quạt. Tính xác suất để khi quay ngẫu nhiên một lần, mũi tên chỉ vào hình quạt ghi chữ \"Phần thưởng\".",
+   "options": [],
+   "answer": "$0{,}4$",
+   "solution": "Có $10$ kết quả có thể xảy ra, các kết quả này là đồng khả năng vì các hình quạt bằng nhau.\n\nCó $4$ kết quả thuận lợi cho biến cố \"Mũi tên chỉ vào hình quạt ghi chữ Phần thưởng\".\n\nVậy xác suất cần tìm là $\\dfrac{4}{10}=0{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai6a",
+   "type": "tl",
+   "title": "Tính giá trị biểu thức lượng giác trong tam giác vuông",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Tính giá trị biểu thức lượng giác trong tam giác vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$. Biết $BH=3$ cm, $CH=4$ cm. Tính giá trị của biểu thức $Q=\\tan B+\\cot C$.",
+   "options": [],
+   "answer": "$Q=\\dfrac{4\\sqrt{3}}{3}$",
+   "solution": "Hai tam giác vuông $HBA$ và $HAC$ có $\\widehat{B}=\\widehat{HAC}$ (cùng phụ với $\\widehat{C}$) nên đồng dạng, suy ra $AH^2=BH\\cdot CH=12$, do đó $AH=2\\sqrt{3}$ (cm).\n\nTa có $\\tan B=\\dfrac{AH}{BH}=\\dfrac{2\\sqrt{3}}{3}$ và $\\cot C=\\dfrac{CH}{AH}=\\dfrac{4}{2\\sqrt{3}}=\\dfrac{2\\sqrt{3}}{3}$.\n\nVậy $Q=\\dfrac{2\\sqrt{3}}{3}+\\dfrac{2\\sqrt{3}}{3}=\\dfrac{4\\sqrt{3}}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai6c",
+   "type": "tl",
+   "title": "Tính bán kính hai hình tròn tiếp xúc ngoài",
+   "lesson": "g9/two-circle-positions",
+   "skill": "Tính bán kính hai hình tròn tiếp xúc ngoài",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bác An làm một vườn hoa gồm hai hình tròn tâm $A$ và tâm $B$ tiếp xúc ngoài với nhau. Biết khoảng cách $AB=5$ m và diện tích của vườn hoa là $13{,}48\\pi$ m². Tính bán kính của mỗi hình tròn.",
+   "options": [],
+   "answer": "$3{,}2$ m và $1{,}8$ m",
+   "solution": "Gọi $x$ (m) là bán kính của hình tròn tâm $A$, $0<x<5$. Hai hình tròn tiếp xúc ngoài nên bán kính của hình tròn tâm $B$ là $5-x$ (m).\n\nDiện tích vườn hoa là $\\pi x^2+\\pi(5-x)^2=13{,}48\\pi$, suy ra $x^2+(5-x)^2=13{,}48$, tức là $x^2-5x+5{,}76=0$.\n\nTa có $\\Delta=(-5)^2-4\\cdot 5{,}76=1{,}96>0$ nên phương trình có hai nghiệm $x_1=\\dfrac{5+1{,}4}{2}=3{,}2$; $x_2=\\dfrac{5-1{,}4}{2}=1{,}8$ (đều thỏa mãn điều kiện).\n\nVậy bán kính của hai hình tròn là $3{,}2$ m và $1{,}8$ m.",
+   "variant": false
+  },
+  {
+   "code": "dt26af",
+   "anchor": "bai7",
+   "type": "tl",
+   "title": "Chứng minh hình chữ nhật và ba điểm thẳng hàng",
+   "lesson": "g9/review-circle-geometry",
+   "skill": "Chứng minh hình chữ nhật và ba điểm thẳng hàng",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho tam giác $ABC$ $(AB<AC)$ nội tiếp đường tròn $(O)$ đường kính $BC$, $AH$ là đường cao của tam giác $ABC$. Đường tròn đường kính $AH$ cắt cạnh $AB$, cạnh $AC$ và đường tròn $(O)$ lần lượt tại các điểm $D$, $E$ và $I$ ($D$, $E$, $I$ khác $A$). Đường thẳng $AI$ cắt đường thẳng $BC$ tại điểm $M$.\n\na) Chứng minh tứ giác $ADHE$ là hình chữ nhật.\n\nb) Chứng minh ba điểm $M$, $D$, $E$ thẳng hàng.",
+   "options": [],
+   "answer": "Lời giải chi tiết ở phần hướng dẫn",
+   "solution": "a) Các góc $ADH$, $AEH$ là góc nội tiếp chắn nửa đường tròn đường kính $AH$ nên $\\widehat{ADH}=\\widehat{AEH}=90^\\circ$.\n\nGóc $BAC$ là góc nội tiếp chắn nửa đường tròn đường kính $BC$ nên $\\widehat{DAE}=\\widehat{BAC}=90^\\circ$.\n\nTứ giác $ADHE$ có ba góc vuông nên là hình chữ nhật.\n\nb) Gọi $K$ là trung điểm của $AH$. Vì $ADHE$ là hình chữ nhật nên $K$ cũng là trung điểm của $DE$, do đó $D$, $K$, $E$ thẳng hàng.\n\nTa có $KI=KA$ (bán kính của đường tròn đường kính $AH$) và $OI=OA$ (bán kính của đường tròn $(O)$) nên $OK$ là đường trung trực của $AI$, suy ra $OK\\perp AM$.\n\nMặt khác, $AH\\perp BC$ nên $AK\\perp OM$. Do đó $K$ là trực tâm của tam giác $AOM$, suy ra $MK\\perp OA$.\n\nTam giác $KAE$ cân tại $K$ nên $\\widehat{AED}=\\widehat{KAE}=\\widehat{HAC}$. Tam giác $OAC$ cân tại $O$ nên $\\widehat{OAC}=\\widehat{OCA}$.\n\nSuy ra $\\widehat{AED}+\\widehat{OAE}=\\widehat{HAC}+\\widehat{HCA}=90^\\circ$, do đó $DE\\perp OA$.\n\nHai đường thẳng $MK$ và $DE$ cùng đi qua $K$ và cùng vuông góc với $OA$ nên trùng nhau. Vậy ba điểm $M$, $D$, $E$ thẳng hàng.",
+   "variant": false
+  }
+ ]
+}

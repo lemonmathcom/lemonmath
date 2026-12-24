@@ -39,7 +39,7 @@ const lemonmathBank = fs.existsSync(lemonmathFile) ? JSON.parse(fs.readFileSync(
 // Same shape, several files: school outlines split by hand (decuong) and documents turned into questions by the
 // Gemini program on the owner's computer (tailieu, imported with tools/qa/gemini_nhap.py).
 const outlineBank = { documents: {}, questions: [] };
-for (const name of ['question-bank-decuong.json', 'question-bank-tailieu.json', 'question-bank-thpt-2026.json']) {
+for (const name of ['question-bank-decuong.json', 'question-bank-tailieu.json', 'question-bank-thpt-2026.json', 'question-bank-de-truong-2026.json']) {
   const file = path.join(__dirname, '..', 'data', name);
   if (!fs.existsSync(file)) continue;
   const part = JSON.parse(fs.readFileSync(file, 'utf8'));
