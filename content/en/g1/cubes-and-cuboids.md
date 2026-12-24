@@ -48,6 +48,30 @@ segment E F dashed
 segment E H dashed
 :::
 
+:::diagram A cuboid
+alt: A cuboid seen from an angle, with a long rectangular front face and dashed hidden edges
+point A 0,0 ""
+point B 4,0 ""
+point C 4,2 ""
+point D 0,2 ""
+point E 1,1 ""
+point F 5,1 ""
+point G 5,3 ""
+point H 1,3 ""
+segment A B
+segment B C
+segment C D
+segment D A
+segment D H
+segment C G
+segment H G
+segment B F
+segment F G
+segment A E dashed
+segment E F dashed
+segment E H dashed
+:::
+
 ## Try together 1
 
 :::example What shape is a die?

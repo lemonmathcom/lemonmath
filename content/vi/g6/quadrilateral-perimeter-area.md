@@ -152,6 +152,8 @@ Với hình bình hành, hãy tìm đúng cặp "cạnh và chiều cao ứng v�
 :::example Chu vi và diện tích hình bình hành
 Một hình bình hành có hai cạnh kề nhau dài $10$ cm và $6$ cm. Chiều cao ứng với cạnh $10$ cm là $5$ cm. Tính chu vi và diện tích của hình bình hành.
 
+![Hình bình hành có đáy 10 cm, cạnh bên 6 cm và đường cao vuông góc với đáy ghi 5 cm.](/assets/img/illustrations/g6-parallelogram-10-6.svg)
+
 **Lời giải.**
 
 Chu vi của hình bình hành là
@@ -168,6 +170,8 @@ Hình thoi cần cạnh để tính chu vi, nhưng cần hai đường chéo đ�
 :::example Chu vi và diện tích hình thoi
 Một hình thoi có cạnh dài $5$ cm, hai đường chéo dài $8$ cm và $6$ cm. Tính chu vi và diện tích của hình thoi.
 
+![Hình thoi cạnh 5 cm, hai đường chéo vuông góc dài 8 cm và 6 cm.](/assets/img/illustrations/g6-rhombus-diagonals.svg)
+
 **Lời giải.**
 
 Hình thoi có bốn cạnh bằng nhau nên chu vi là
@@ -183,6 +187,8 @@ Sang hình thang, chu vi và diện tích dùng những số liệu khác nhau.
 
 :::example Chu vi và diện tích hình thang cân
 Một hình thang cân có hai đáy dài $9$ m và $15$ m, mỗi cạnh bên dài $5$ m, chiều cao $4$ m. Tính chu vi và diện tích của hình thang.
+
+![Hình thang cân có hai đáy 9 m và 15 m, hai cạnh bên 5 m và chiều cao 4 m.](/assets/img/illustrations/g6-trapezium-9-15.svg)
 
 **Lời giải.**
 

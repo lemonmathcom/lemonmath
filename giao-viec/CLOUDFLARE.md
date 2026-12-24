@@ -48,6 +48,7 @@ Xem kết quả: `gh run view --log` (tìm các dòng "==").
 ## Tài liệu tải về (R2)
 
 - Bucket `lemonmath-assets` phục vụ địa chỉ công khai `https://tai-lieu.lemonmath.com/<đường dẫn file>` và lưu hình minh họa cho API phiếu bài tập.
+- Từ 24/12/2026, `hinh-web/` trong bucket này giữ hình của ngân hàng câu hỏi và ảnh bìa Thư viện; deploy.yml tự tải lên, không sửa bằng tay (mục "Hình nằm ở kho R2" trong CLAUDE.md).
 - Chỉ đưa lên tài liệu do Lemonmath làm hoặc được phép đăng (quy định kho TaiLieuToan trong CLAUDE.md: kho là nguyên
   liệu, không đăng lại nguyên file).
 - Tải lên từ máy chủ dự án: `tools/r2/TAI-LEN-R2.bat` (rclone, đồng bộ thư mục `Dropbox\Lemonmath.com\tai-lieu-r2`

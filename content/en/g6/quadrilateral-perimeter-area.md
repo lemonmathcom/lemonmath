@@ -152,6 +152,8 @@ With a parallelogram, find the right pair: "a side and the height that goes with
 :::example Perimeter and area of a parallelogram
 A parallelogram has adjacent sides of $10$ cm and $6$ cm. The height corresponding to the $10$ cm side is $5$ cm. Find the perimeter and the area of the parallelogram.
 
+![A parallelogram with base 10 cm, side 6 cm and perpendicular height 5 cm.](/assets/img/illustrations/g6-parallelogram-10-6.svg)
+
 **Solution.**
 
 The perimeter of the parallelogram is
@@ -168,6 +170,8 @@ A rhombus needs its side for the perimeter, but its two diagonals for the area.
 :::example Perimeter and area of a rhombus
 A rhombus has sides of $5$ cm and diagonals of $8$ cm and $6$ cm. Find the perimeter and the area of the rhombus.
 
+![A rhombus with side 5 cm and perpendicular diagonals 8 cm and 6 cm.](/assets/img/illustrations/g6-rhombus-diagonals.svg)
+
 **Solution.**
 
 A rhombus has four equal sides, so the perimeter is
@@ -183,6 +187,8 @@ For a trapezium, perimeter and area use different measurements.
 
 :::example Perimeter and area of an isosceles trapezium
 An isosceles trapezium has bases of $9$ m and $15$ m, legs of $5$ m each and a height of $4$ m. Find the perimeter and the area of the trapezium.
+
+![An isosceles trapezium with bases 9 m and 15 m, legs 5 m and height 4 m.](/assets/img/illustrations/g6-trapezium-9-15.svg)
 
 **Solution.**
 

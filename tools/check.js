@@ -11,7 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const katex = require('../assets/tex-style.js').patch(require('katex')); // SGK style: a/b -> stacked fraction, range under max/min/lim
 const { marked } = require('marked');
-const { render } = require('./render.js');
+const { render, SA_KEY } = require('./render.js');
 const ROOT = path.resolve(__dirname, '..');
 
 let args = process.argv.slice(2);
@@ -39,8 +39,10 @@ function stats(file) {
   if (!meta.minutes) problem(file + ': thiếu minutes');
   const warns = [];
   let r;
-  try { r = render(body, { marked, katex, lang, paper: meta.type === 'paper', warn: (w) => warns.push(w) }); } catch (e) { problem(file + ': ' + e.message); return null; }
+  try { r = render(body, { marked, katex, lang, paper: meta.type === 'paper', pack: meta.type === 'pack', warn: (w) => warns.push(w) }); } catch (e) { problem(file + ': ' + e.message); return null; }
   warns.forEach((w) => problem(file + ': ' + w));
+  // "$P(X \\le 4) = $" or "$ x_1$": a space just inside the dollar signs leaves the formula as plain text on the page (found 24/12/2026)
+  [...body.matchAll(/\\\$|\$\$[\s\S]*?\$\$|\$((?:\\.|[^$\\\n])+)\$/g)].forEach((f) => { if (f[1] && f[1] !== f[1].trim()) problem(file + ': công thức "' + f[0].slice(0, 60) + '" có dấu cách sát dấu $ nên không hiện thành công thức'); });
   // cognitive levels (GDPT 2018): "::mc VD", "::tf NB TH VD VDC" (one per statement); untagged is allowed
   [...body.matchAll(/^:::quiz[^\n]*\n([\s\S]*?)^:::[ \t]*$/gm)].forEach((b) => require('./render.js').parseQuiz(b[1]).forEach((i, k) => {
     if (i.lv.length && i.lv.length !== (i.type === 'tf' ? 4 : 1)) problem(file + ': câu quiz thứ ' + (k + 1) + ' (::' + i.type + ') ghi ' + i.lv.length + ' mức độ, cần ' + (i.type === 'tf' ? '4 (mỗi ý một mức)' : '1'));
@@ -53,7 +55,7 @@ function stats(file) {
   const exBoxes = body.match(/^:::exercise[^\n]*\n[\s\S]*?^:::[ \t]*$/gm) || [];
   const nEx = exBoxes.length ? exBoxes.length : practice ? (practice[1].match(/^\d+\.\s/gm) || []).length : 0;
   const nSol = exBoxes.length ? exBoxes.filter((b) => /^::solution[ \t]*$/m.test(b)).length : solution ? (solution[1].match(/^\d+\.\s/gm) || []).length : 0;
-  exBoxes.forEach((b, k) => { if (meta.type !== 'paper' && !/^::hint[ \t]*$/m.test(b)) problem(file + ': bài tập ' + (k + 1) + ' thiếu phần ::hint (kiến thức và gợi ý các bước)'); });
+  exBoxes.forEach((b, k) => { if (meta.type !== 'paper' && meta.type !== 'pack' && !/^::hint[ \t]*$/m.test(b)) problem(file + ': bài tập ' + (k + 1) + ' thiếu phần ::hint (kiến thức và gợi ý các bước)'); });
   const s = {
     lang, file, meta, sections: r.headings.length, math: r.math, words: body.split(/\s+/).length,
     examples: count(/^:::example/gm), figures: count(/^:::(graph|diagram)/gm), exercises: nEx, solutions: nSol,
@@ -63,6 +65,22 @@ function stats(file) {
     if (!s.goals) problem(file + ': thiếu hộp :::goals');
     if (s.sections < 4) problem(file + ': chỉ có ' + s.sections + ' mục ## (cần ≥ 4)');
     if (s.words < 700) problem(file + ': bài hướng dẫn quá ngắn (' + s.words + ' từ, cần ≥ 700)');
+    return s;
+  }
+  if (meta.type === 'pack') { // practice packs made by tools/goi-luyen/chuyen.py: theory and examples, a marked quiz and/or worked exercises
+    if (meta.textlang && (!['vi', 'en'].includes(meta.textlang) || meta.textlang === lang)) problem(file + ': textlang chỉ ghi khi đề bài khác ngôn ngữ của trang (vi hoặc en)');
+    if (meta.textlang && !body.includes('<div lang="' + meta.textlang + '">')) problem(file + ': phần tiếng ' + meta.textlang + ' cần nằm trong <div lang="' + meta.textlang + '">');
+    const it = [].concat(...[...body.matchAll(/^:::quiz[^\n]*\n([\s\S]*?)^:::[ \t]*$/gm)].map((b) => require('./render.js').parseQuiz(b[1])));
+    s.quiz = it.length + '';
+    it.forEach((i, k) => {
+      if (i.type === 'mc' && (i.opts.length !== 4 || !/^[A-D]$/.test(i.key))) problem(file + ': câu thứ ' + (k + 1) + ' cần 4 phương án và ::key A–D');
+      if (i.type === 'sa' && !i.key.split(/\s*\|\s*/).every((x) => SA_KEY.test(x) && x.length <= 7)) problem(file + ': câu thứ ' + (k + 1) + ' có ::key "' + i.key + '" không hợp lệ (số hoặc phân số, tối đa 7 kí tự)');
+      if (!i.expl) problem(file + ': câu thứ ' + (k + 1) + ' thiếu lời giải sau ::key');
+      if (i.lv.length !== 1) problem(file + ': câu thứ ' + (k + 1) + ' thiếu mức độ nhận thức');
+    });
+    if (nSol !== nEx) problem(file + ': số lời giải (' + nSol + ') khác số bài (' + nEx + ')');
+    const rubrics = (body.match(/^:::rubric\b/gm) || []).length;
+    if (rubrics && rubrics !== nEx) problem(file + ': ' + rubrics + ' thang điểm cho ' + nEx + ' bài');
     return s;
   }
   if (meta.type === 'test') { // international practice paper (SAT, ACT, AP ...): :::quiz test, one mark per question
@@ -78,7 +96,7 @@ function stats(file) {
     it.forEach((i, k) => {
       if (i.type === 'mc' && (i.opts.length !== 4 || !/^[A-D]$/.test(i.key))) problem(file + ': câu thứ ' + (k + 1) + ' cần 4 phương án và ::key A–D');
       if (i.type === 'tf') problem(file + ': câu thứ ' + (k + 1) + ': đề quốc tế không dùng câu đúng/sai (::tf)');
-      if (i.type === 'sa' && (!/^-?\d+([.,]\d+)?$/.test(i.key) || i.key.length > 6)) problem(file + ': câu thứ ' + (k + 1) + ' (tự điền) có ::key "' + i.key + '" không hợp lệ (số, tối đa 6 kí tự)');
+      if (i.type === 'sa' && !i.key.split(/\s*\|\s*/).every((x) => SA_KEY.test(x) && x.length <= 7)) problem(file + ': câu thứ ' + (k + 1) + ' (tự điền) có ::key "' + i.key + '" không hợp lệ (số hoặc phân số, tối đa 7 kí tự)');
       if (!i.expl) problem(file + ': câu thứ ' + (k + 1) + ' thiếu lời giải sau ::key');
     });
     return s;

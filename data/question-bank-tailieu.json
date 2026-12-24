@@ -1480,6 +1480,11 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI KÌ 2 – BỘ SÁCH: KẾT NỐI TRI THỨC VỚI CUỘC SỐNG MÔN: TOÁN – LỚP 6"
+  },
+  "gntmli": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2025 – 2026 MÔN TOÁN HỌC 9 – TRƯỜNG TH&THCS SUỐI TIÊN"
   }
  },
  "questions": [
@@ -87877,6 +87882,317 @@
    ],
    "answer": "D",
    "solution": "Phân thức đại số là biểu thức có dạng $\\dfrac{A}{B}$ với $A, B$ là các đa thức và $B \\neq 0$. Biểu thức $\\dfrac{x+y}{0}$ có mẫu bằng 0 nên không phải là phân thức đại số.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-15",
+   "type": "tl",
+   "title": "Câu 15a",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy so sánh hai số sau: $-10{,}186$ và $-10{,}08$.",
+   "options": [],
+   "answer": "$-10{,}186<-10{,}08$",
+   "solution": "Ta có: $10{,}186 > 10{,}08$\nNên $-10{,}186 < -10{,}08$.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-16",
+   "type": "tl",
+   "title": "Câu 15b",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tính giá trị biểu thức số thập phân",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính giá trị của biểu thức: $2{,}5 \\cdot (-0{,}124) + 10{,}124 \\cdot 2{,}5$.",
+   "options": [],
+   "answer": "25",
+   "solution": "$2{,}5 \\cdot (-0{,}124) + 10{,}124 \\cdot 2{,}5$\n$= 2{,}5 \\cdot [(-0{,}124) + 10{,}124]$\n$= 2{,}5 \\cdot 10$\n$= 25$.",
+   "variant": false
+  },
+  {
+   "code": "gntmli",
+   "anchor": "gntmli-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Trắc nghiệm căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đẳng thức nào sau đây không đúng?",
+   "options": [
+    "$\\sqrt{16} + \\sqrt{144} = 16$.",
+    "$\\sqrt{0{,}64} \\cdot \\sqrt{9} = 2{,}4$.",
+    "$\\sqrt{(-18)^2} \\cdot \\sqrt{(-6)^2} = 108$.",
+    "$\\sqrt{(-3)^2} \\cdot \\sqrt{7^2} = -21$."
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt{(-3)^2} \\cdot \\sqrt{7^2} = |-3| \\cdot |7| = 3 \\cdot 7 = 21$, do đó đẳng thức ở phương án D không đúng.",
+   "variant": false
+  },
+  {
+   "code": "gpvguj",
+   "anchor": "gpvguj-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Hệ số tự do của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ số tự do của đa thức $-x^7 - 12 - 4x^5 + 10x - 13$ là:",
+   "options": [
+    "-1",
+    "-4",
+    "-13",
+    "-25"
+   ],
+   "answer": "D",
+   "solution": "Thu gọn đa thức ta có: $-x^7 - 4x^5 + 10x - 25$. Hệ số tự do của đa thức là $-25$.",
+   "variant": false
+  },
+  {
+   "code": "hokb4s",
+   "anchor": "hokb4s-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Phân số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nghịch đảo của phân số $\\dfrac{3}{5}$ là",
+   "options": [
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{-3}{5}$",
+    "$\\dfrac{-5}{3}$",
+    "$\\dfrac{3}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số nghịch đảo của $\\dfrac{3}{5}$ là $\\dfrac{5}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "hokb4s",
+   "anchor": "hokb4s-001-10",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/line-segments",
+   "skill": "Độ dài đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho đường thẳng xy. Lấy điểm O thuộc đường thẳng xy. Trên tia Oy, lấy hai điểm A và B sao cho $OA = 3\\text{cm}$; $OB = 8\\text{cm}$. Tính độ dài đoạn thẳng AB.",
+   "options": [],
+   "answer": "5",
+   "solution": "Vì A và B cùng thuộc tia Oy và $OA < OB$ ($3 < 8$) nên điểm A nằm giữa O và B. Ta có: $OA + AB = OB \\Rightarrow 3 + AB = 8 \\Rightarrow AB = 8 - 3 = 5$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "li2dwd",
+   "anchor": "li2dwd-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Hình học không gian",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình chóp tam giác đều có diện tích xung quanh là $30cm^2$, trung đoạn của hình chóp tam giác đều là $5cm$. Độ dài cạnh đáy là",
+   "options": [
+    "6cm",
+    "12cm",
+    "4cm",
+    "1,5cm"
+   ],
+   "answer": "C",
+   "solution": "Gọi $a$ là độ dài cạnh đáy. Diện tích xung quanh là $3\\cdot\\dfrac12\\cdot a\\cdot 5=30$, suy ra $a=4$ cm.",
+   "variant": false
+  },
+  {
+   "code": "ubinia",
+   "anchor": "ubinia-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chỉ ra đáp án SAI. Từ tỉ lệ thức $\\dfrac{5}{9} = \\dfrac{35}{63}$ ta có tỉ lệ thức sau:",
+   "options": [
+    "$\\dfrac{5}{35} = \\dfrac{9}{63}$",
+    "$\\dfrac{63}{9} = \\dfrac{35}{5}$",
+    "$\\dfrac{63}{35} = \\dfrac{9}{5}$",
+    "$\\dfrac{35}{63} = \\dfrac{9}{5}$"
+   ],
+   "answer": "D",
+   "solution": "Từ $\\dfrac{5}{9} = \\dfrac{35}{63}$, các tỉ lệ thức đúng là $\\dfrac{5}{35} = \\dfrac{9}{63}$, $\\dfrac{63}{9} = \\dfrac{35}{5}$, $\\dfrac{63}{35} = \\dfrac{9}{5}$. Đáp án D sai vì $\\dfrac{35}{63} = \\dfrac{5}{9} \\neq \\dfrac{9}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "ubinia",
+   "anchor": "ubinia-006-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho x và y là hai đại lượng tỉ lệ nghịch. Biết khi x = 5 thì y = 10. Hệ số tỉ lệ là:",
+   "options": [
+    "2",
+    "5",
+    "10",
+    "50"
+   ],
+   "answer": "D",
+   "solution": "Vì x và y là hai đại lượng tỉ lệ nghịch nên $a = x \\cdot y = 5 \\cdot 10 = 50$.",
+   "variant": false
+  },
+  {
+   "code": "ubinia",
+   "anchor": "ubinia-006-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/angles-and-opposite-sides",
+   "skill": "Quan hệ góc và cạnh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác MNP có $MN < MP < NP$. Trong các khẳng định sau, câu nào đúng?",
+   "options": [
+    "$\\hat{P} < \\hat{N} < \\hat{M}$",
+    "$\\hat{N} < \\hat{P} < \\hat{M}$",
+    "$\\hat{M} < \\hat{P} < \\hat{N}$",
+    "$\\hat{P} < \\hat{M} < \\hat{N}$"
+   ],
+   "answer": "A",
+   "solution": "Trong tam giác, góc đối diện với cạnh nhỏ hơn thì nhỏ hơn. Cạnh $MN < MP < NP$ nên góc đối diện tương ứng là $\\hat{P} < \\hat{N} < \\hat{M}$.",
+   "variant": false
+  },
+  {
+   "code": "ubinia",
+   "anchor": "ubinia-006-16",
+   "type": "tl",
+   "title": "Câu 16",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biết 30 người thợ xây xong một ngôi nhà hết 90 ngày. Hỏi 15 người thợ xây ngôi nhà đó hết bao nhiêu ngày? (giả sử năng suất làm việc của mỗi người thợ là như nhau).",
+   "options": [],
+   "answer": "180",
+   "solution": "Gọi x là số ngày 15 người thợ xây xong ngôi nhà ($x > 0$). Vì số người thợ và số ngày là hai đại lượng tỉ lệ nghịch nên ta có: $30 \\cdot 90 = 15 \\cdot x \\implies x = \\dfrac{30 \\cdot 90}{15} = 180$. Vậy 15 người thợ xây xong ngôi nhà hết 180 ngày.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một xe ô tô chạy với vận tốc $60$ km/h. Hàm số biểu thị quãng đường $S(t)$ (km) mà ô tô đi được trong thời gian $t$ (h) là:",
+   "options": [
+    "$S(t) = \\dfrac{60}{t}$",
+    "$S(t) = 60t$",
+    "$S(t) = 60 - t$",
+    "$S(t) = 60 + t$"
+   ],
+   "answer": "B",
+   "solution": "Quãng đường bằng vận tốc nhân với thời gian, nên $S(t) = 60t$.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/pythagoras-theorem",
+   "skill": "Định lí Pythagore",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $MNP$ vuông tại $P$, áp dụng định lí Pythagore ta có:",
+   "options": [
+    "$MN^2 = MP^2 - NP^2$",
+    "$MP^2 = MN^2 + NP^2$",
+    "$MN^2 = MP^2 + NP^2$",
+    "$NP^2 = MN^2 + MP^2$"
+   ],
+   "answer": "C",
+   "solution": "Trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Với tam giác $MNP$ vuông tại $P$, cạnh huyền là $MN$, nên $MN^2 = MP^2 + NP^2$.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/thales-theorem-triangle",
+   "skill": "Định lí Thalès",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu $\\triangle ABC$ có $MN // BC$ ($M \\in AB, N \\in AC$) theo định lí Thalès ta có:",
+   "options": [
+    "$\\dfrac{AM}{AB} = \\dfrac{AN}{NC}$",
+    "$\\dfrac{AB}{MB} = \\dfrac{AN}{NC}$",
+    "$\\dfrac{AM}{MB} = \\dfrac{AN}{NC}$",
+    "$\\dfrac{AM}{MB} = \\dfrac{AN}{AC}$"
+   ],
+   "answer": "C",
+   "solution": "Theo định lí Thalès, nếu một đường thẳng song song với một cạnh của tam giác và cắt hai cạnh còn lại thì nó định ra trên hai cạnh đó những đoạn thẳng tương ứng tỉ lệ. Do đó $\\dfrac{AM}{MB} = \\dfrac{AN}{NC}$.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tam giác đồng dạng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu $\\triangle ABC \\sim \\triangle MNP$ theo tỉ số đồng dạng là $k = \\dfrac{2}{5}$ thì $\\triangle MNP \\sim \\triangle ABC$ theo tỉ số đồng dạng là:",
+   "options": [
+    "$k' = \\dfrac{2}{5}$",
+    "$k' = 2$",
+    "$k' = \\dfrac{5}{2}$",
+    "$k' = 5$"
+   ],
+   "answer": "C",
+   "solution": "Nếu $\\triangle ABC \\sim \\triangle MNP$ theo tỉ số $k$ thì $\\triangle MNP \\sim \\triangle ABC$ theo tỉ số $\\dfrac{1}{k}$. Vậy $k' = \\dfrac{1}{2/5} = \\dfrac{5}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "wexvkc",
+   "anchor": "wexvkc-003-17",
+   "type": "tl",
+   "title": "Bài 6",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho các số thực $x, y, z$ thoả mãn: $x^2 + y^2 + z^2 + xy + 3x - 3y + 9 = 0$. Tính giá trị của biểu thức: $P = (x + y + 1)^{2025} + (x + 2)^{2026}$.",
+   "options": [],
+   "answer": "$2$",
+   "solution": "Nhân hai vế với $2$ và hoàn thành bình phương, ta được $(x+y)^2+(x+3)^2+(y-3)^2+2z^2=0$. Mỗi số hạng đều không âm nên $x=-3$, $y=3$, $z=0$. Do đó $P=1^{2025}+(-1)^{2026}=2$.",
    "variant": false
   }
  ]

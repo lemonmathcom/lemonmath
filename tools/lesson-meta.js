@@ -98,7 +98,11 @@ const programmes = {
   'ib-ai': ['IB Math AI', 'IB Maths AI'],
   igcse: ['IGCSE 0580', 'IGCSE 0580'],
   olympiad: ['Olympic Toán', 'Maths Olympiad'],
-  'study-skills': ['Ôn thi', 'Study skills']
+  sat: ['SAT Math', 'SAT Math'],
+  'study-skills': ['Ôn thi', 'Study skills'],
+  'algebra-1': ['Algebra 1', 'Algebra 1'],
+  'toan-tu-duy': ['Toán tư duy', 'Thinking maths'],
+  'hoc-sinh-gioi-thcs': ['Chuyên đề HSG', 'Gifted maths']
 };
 
 function lessonMeta(lang, ls) {
@@ -110,7 +114,7 @@ function lessonMeta(lang, ls) {
   let title;
   if (g.exam) {
     const label = programmes[g.id]?.[i] || g[lang];
-    const named = (vi && /ôn thi/i.test(name)) || g.id === 'danh-gia-nang-luc' ||
+    const named = (vi && /ôn thi/i.test(name)) || name.startsWith(label) || g.id === 'danh-gia-nang-luc' ||
       /\b(SAT|ACT|IGCSE|Olympic|Olympiad|A-level|AP|IB)\b/i.test(name);
     title = named ? name : label + ' – ' + name;
     if (!examples && meta.type !== 'guide' && duration && title.length + duration.length < 59) title += ' (' + duration + ')';

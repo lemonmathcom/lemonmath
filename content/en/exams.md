@@ -18,7 +18,7 @@ Read [Revision that works](lesson:evidence-based-revision) first. It takes about
 
 ## Two languages, an advantage for international exams
 
-Every lesson exists in Vietnamese and in English with the same numbers. If you study in the Vietnamese system and are preparing for the SAT, AP or IB, read the Vietnamese version to understand the idea, then switch to the English version to learn the vocabulary and the way real questions are worded.
+Every lesson exists in Vietnamese and in English with the same numbers. The extra practice packs for the SAT, AP, A-level and Algebra 1 keep their questions in English on both versions of the site. If you study in the Vietnamese system and are preparing for the SAT, AP or IB, read the Vietnamese version to understand the idea, then switch to the English version to learn the vocabulary and the way real questions are worded.
 
 ## Where does the exam information come from?
 

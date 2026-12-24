@@ -480,9 +480,9 @@ So $\sqrt{x_1}+\sqrt{x_2}=\sqrt{10}$.
 ## Mini test
 
 :::warmup
-? For the roots of $x^2-7x+10=0$, $ x_1+x_2=?$
+? For the roots of $x^2-7x+10=0$, $x_1+x_2=?$
 = $7$
-? For the roots of $x^2-7x+10=0$, $ x_1x_2=?$
+? For the roots of $x^2-7x+10=0$, $x_1x_2=?$
 = $10$
 ? Fill the gap. $2^2-7\cdot2+10=?$
 = $0$
