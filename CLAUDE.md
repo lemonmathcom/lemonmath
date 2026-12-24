@@ -341,3 +341,7 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - tools/short-answer.js kiểm khi dựng web: câu chưa đạt tạm đăng dạng tự luận và có tên trong nhật kí build; `node --test tools/test/short-answers.test.js` thì báo lỗi. tools/check.js kiểm cùng quy tắc cho bài học và đề. Bộ sinh câu tự động (question-gen.js) đổi câu lớp 6–12 có đáp số dài thành trắc nghiệm.
 - Không áp dụng cho lớp 1–5 và các kì thi quốc tế (SAT, AP, IGCSE…): không dùng phiếu này.
 - Phần III của trang đề lớp 6–12 có dòng dặn về 4 ô và hàng làm tròn (`cellNote` trong assets/document-parts.js).
+
+## Tên đề của trường trong Thư viện (24/12/2026, chủ dự án: "tên file kiểu kí hiệu chữ cái này cần được đặt lại thành tên có nghĩa để tiện tra cứu", "nên thống nhất để tên thế này")
+- Khuôn tên: "Đề kiểm tra cuối học kỳ 1 Toán 9 Trường THCS Bình Hòa 2023–2024 có đáp án"; dòng mô tả: "Tài liệu đề thi, Trường THCS Bình Hòa, 2023–2024. Tệp có mục đáp án." Ghi ở data/library-dropbox-titles.json (khoá là đường dẫn gốc, kèm grade và examCollection); tệp chưa có mục ở đó hoặc ở library-dropbox-classified.json thì trang hiện nguyên tên gốc.
+- Tên trường, kì, năm học lấy từ phần đề trong tệp, không đoán theo chữ viết tắt hay theo ma trận: ma trận của vài đề cuối kì 1 ghi nhầm "giữa học kì 1". Đã làm đủ 20 đề "… KTCK1 TOÁN 9 - 2324" (các trường ở Củ Chi).
