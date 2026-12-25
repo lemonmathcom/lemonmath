@@ -15,7 +15,7 @@ young: true
 🧦 1 3
 :::
 
-Hai đôi tất có $4$ chiếc. Thêm một đôi nữa là có $6$ chiếc. Nếu em cất đôi vừa thêm đi thì còn mấy chiếc tất?
+Hai đôi tất có $4$ chiếc. Thêm một đôi nữa là có $6$ chiếc. Nếu em cất đôi vừa thêm đi thì còn bao nhiêu chiếc tất?
 
 Em có thể dùng phép cộng để kiểm tra phép trừ. Biết $4+2=6$, em suy ra ngay $6-2=4$.
 
@@ -39,7 +39,7 @@ Năm chấm được tách thành hai chấm xanh và ba chấm vàng. Từ ba s
 
 ## Cùng làm 3
 
-:::example Có $7$ mèo con ngủ trong giỏ. $3$ con chui ra chơi đuổi bóng. Hỏi còn mấy mèo con trong giỏ?
+:::example Có $7$ mèo con ngủ trong giỏ. $3$ con chui ra chơi đuổi bóng. Hỏi còn bao nhiêu mèo con trong giỏ?
 Chui ra thì bớt đi. Ta có $7-3=4$. Có thể thử lại: $4+3=7$. Còn $4$ mèo con trong giỏ.
 :::
 
@@ -59,7 +59,7 @@ Em xoè cả hai bàn tay. Mỗi bàn có năm ngón, vậy cả hai bàn có ba
 $10-5=\square$
 
 ::hint
-Em nhớ lại phép cộng vừa làm nhé. Che một bàn tay đi thì còn thấy mấy ngón?
+Em nhớ lại phép cộng vừa làm nhé. Che một bàn tay đi thì còn thấy bao nhiêu ngón?
 
 ::solution
 Đếm lùi $5$ từ $10$. $10-5=5$.
@@ -71,7 +71,7 @@ Em nhớ lại phép cộng vừa làm nhé. Che một bàn tay đi thì còn th
 $8-3=\square$
 
 ::hint
-Em thử nghĩ ngược lại xem ba cộng mấy thì được tám?
+Em thử nghĩ ngược lại xem ba cộng bao nhiêu thì được tám?
 
 ::solution
 Đếm lùi $3$ từ $8$. $8-3=5$.
@@ -132,7 +132,7 @@ $6-4=\square$
 $6-4=2$.
 
 ::sa TH
-Tiệc sinh nhật của An có $8$ quả bóng bay. Bỗng $5$ quả nổ bụp làm cả nhóm bật cười. Hỏi còn lại mấy quả bóng bay?
+Tiệc sinh nhật của An có $8$ quả bóng bay. Bỗng $5$ quả nổ bụp làm cả nhóm bật cười. Hỏi còn lại bao nhiêu quả bóng bay?
 ::key 3
 Ta có $8-5=3$. Còn lại $3$ quả bóng bay.
 :::

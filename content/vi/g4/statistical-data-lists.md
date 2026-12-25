@@ -44,7 +44,7 @@ Mỗi khi gặp một dãy số liệu, em làm ba việc theo thứ tự: đế
 Ta bắt đầu với một dãy ngắn: số bàn thắng của đội bóng lớp em.
 
 :::example Số bàn thắng
-Đội bóng lớp em ghi được số bàn thắng trong $7$ trận là: $2, 0, 3, 1, 3, 2, 4$. Hỏi: a) Đội đã đá mấy trận? b) Trận nhiều bàn thắng nhất có mấy bàn? c) Có mấy trận ghi đúng $2$ bàn?
+Đội bóng lớp em ghi được số bàn thắng trong $7$ trận là: $2, 0, 3, 1, 3, 2, 4$. Hỏi: a) Đội đã đá bao nhiêu trận? b) Trận nhiều bàn thắng nhất có bao nhiêu bàn? c) Có bao nhiêu trận ghi đúng $2$ bàn?
 
 **Lời giải.** Mỗi số cho một trận. Ta đếm số số, tìm số lớn nhất và đếm số $2$:
 
@@ -86,7 +86,7 @@ Vậy lớp $4$C đông nhất, cả khối có $128$ học sinh.
 Nếu một số xuất hiện nhiều lần, em hãy đánh dấu mỗi lần gặp số đó để đếm cho đủ nhé.
 
 :::example Số lần xuất hiện
-Cho dãy số liệu $6, 9, 4, 9, 7$. Có mấy số liệu? Số nào xuất hiện nhiều lần nhất?
+Cho dãy số liệu $6, 9, 4, 9, 7$. Có bao nhiêu số liệu? Số nào xuất hiện nhiều lần nhất?
 
 **Lời giải.** Đếm các số, kể cả số lặp lại: $6, 9, 4, 9, 7$ có $5$ số. Số $9$ xuất hiện $2$ lần, các số khác chỉ $1$ lần. Vậy có $5$ số liệu và số $9$ xuất hiện nhiều lần nhất.
 
@@ -128,13 +128,13 @@ Quay lại câu hỏi đầu bài: sáu bạn cho sáu số, bạn Hà đọc nh
 **Gợi ý cho bài đầu.** Dãy có bao nhiêu số liệu?
 
 :::exercise
-Cho dãy số liệu $4, 8, 6, 9, 5$. Dãy có mấy số? Số lớn nhất và số nhỏ nhất là số nào?
+Cho dãy số liệu $4, 8, 6, 9, 5$. Dãy có bao nhiêu số? Số lớn nhất và số nhỏ nhất là số nào?
 
 ::hint
 **Kiến thức:** đếm từng số; so sánh để tìm số lớn nhất và nhỏ nhất.
 
 **Gợi ý các bước:**
-1. Em đếm được mấy số?
+1. Em đếm được bao nhiêu số?
 2. So sánh các số với nhau.
 
 ::solution
@@ -174,7 +174,7 @@ Em hãy nhớ lại bài trước (rút về đơn vị): $5$ hộp bút có $30
 **Kiến thức:** rút về một hộp; số bút trong nhiều hộp bằng số bút một hộp nhân số hộp.
 
 **Gợi ý các bước:**
-1. Chia đều $30$ cái bút vào $5$ hộp thì mỗi hộp có mấy cái?
+1. Chia đều $30$ cái bút vào $5$ hộp thì mỗi hộp có bao nhiêu cái?
 2. Nhân kết quả lần lượt với $1$, $2$, $3$, $4$.
 
 ::solution
@@ -192,15 +192,15 @@ Vậy mỗi hộp có $6$ cái bút, và dãy số bút trong $1$, $2$, $3$, $4$
 
 :::exercise
 Điểm kiểm tra của $6$ bạn là: $8, 9, 7, 10, 9, 8$.
-a) Có mấy bạn được $9$ điểm?
-b) Điểm cao nhất hơn điểm thấp nhất mấy điểm?
-c) Có mấy bạn được từ $9$ điểm trở lên?
+a) Có bao nhiêu bạn được $9$ điểm?
+b) Điểm cao nhất hơn điểm thấp nhất bao nhiêu điểm?
+c) Có bao nhiêu bạn được từ $9$ điểm trở lên?
 
 ::hint
 **Kiến thức:** đếm số lần một số xuất hiện; so sánh bằng phép trừ.
 
 **Gợi ý các bước:**
-1. Có mấy bạn được điểm $9$?
+1. Có bao nhiêu bạn được điểm $9$?
 2. Tìm số lớn nhất, nhỏ nhất rồi trừ.
 3. Đếm các số $9$ và $10$.
 
@@ -368,7 +368,7 @@ Số $7$ xuất hiện bao nhiêu lần trong dãy $7, 3, 7, 5, 7, 4$?
 Số $7$ ở vị trí thứ nhất, thứ ba và thứ năm, tức $3$ lần.
 
 ::sa NB
-Nam ghi số lần mèo đòi ăn mỗi ngày trong một tuần: $3$; $4$; $3$; $5$; $3$; $4$; $3$. Hỏi có mấy ngày mèo đòi ăn đúng $3$ lần?
+Nam ghi số lần mèo đòi ăn mỗi ngày trong một tuần: $3$; $4$; $3$; $5$; $3$; $4$; $3$. Hỏi có bao nhiêu ngày mèo đòi ăn đúng $3$ lần?
 ::key 4
 Trong dãy số liệu, số $3$ xuất hiện $4$ lần. Vậy có $4$ ngày mèo đòi ăn đúng $3$ lần.
 :::

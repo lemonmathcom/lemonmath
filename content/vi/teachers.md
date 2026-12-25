@@ -53,7 +53,7 @@ Hãy vẽ 6 hộp, mỗi hộp có 8 bút chì. Một em cộng từng nhóm, em
 
 Cắt hai băng giấy dài bằng nhau. Tô 3 trong 4 phần bằng nhau ở băng thứ nhất. Chia băng thứ hai thành 12 phần bằng nhau. Từ bài học song ngữ, ghép “tử số” với *numerator* và “mẫu số” với *denominator*.
 
-**Kiểm tra cuối giờ.** Phải tô mấy phần để hai dải màu dài bằng nhau? Đặt hai băng cạnh nhau để thấy $\frac34=\frac9{12}$. Cả tử và mẫu cùng nhân với 3.
+**Kiểm tra cuối giờ.** Phải tô bao nhiêu phần để hai dải màu dài bằng nhau? Đặt hai băng cạnh nhau để thấy $\frac34=\frac9{12}$. Cả tử và mẫu cùng nhân với 3.
 
 ### 3. Chu vi hình chữ nhật
 
@@ -61,7 +61,7 @@ Cắt hai băng giấy dài bằng nhau. Tô 3 trong 4 phần bằng nhau ở b�
 
 Chọn một câu nhận biết và một câu vận dụng ở mục luyện theo mức. Cho từng cặp dùng bút chỉ lần lượt bốn cạnh của một khu vườn hình chữ nhật dài 14 m, rộng 9 m trên hình vẽ.
 
-**Kiểm tra cuối giờ.** Nếu một em ghi 23 m, hỏi em đã đi qua mấy cạnh. Đi hết một vòng dài $2\times(14+9)=46$ m.
+**Kiểm tra cuối giờ.** Nếu một em ghi 23 m, hỏi em đã đi qua bao nhiêu cạnh. Đi hết một vòng dài $2\times(14+9)=46$ m.
 
 ### 4. So sánh số thập phân
 

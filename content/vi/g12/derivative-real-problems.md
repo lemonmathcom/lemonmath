@@ -189,7 +189,7 @@ Hãy chọn ẩn và ghi rõ những giá trị mà ẩn có thể nhận trong 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn cần lấy đạo hàm mấy lần để tìm vận tốc, rồi thêm mấy lần nữa để tìm gia tốc?
+**Gợi ý cho bài đầu.** Bạn cần lấy đạo hàm bao nhiêu lần để tìm vận tốc, rồi thêm bao nhiêu lần nữa để tìm gia tốc?
 
 :::exercise
 Một vật chuyển động trên đường thẳng với quãng đường $s(t)=t^3-6t^2+9t$ (mét) sau $t$ giây. Tìm các thời điểm vận tốc bằng $0$, và tính gia tốc tại các thời điểm đó.

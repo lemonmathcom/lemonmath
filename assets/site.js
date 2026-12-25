@@ -847,7 +847,7 @@
       [6.5, 'Khá', '{B} hiểu bài khá vững và làm đúng phần lớn các câu, giỏi lắm! Những câu còn sai chính là món quà của hôm nay: sửa xong là {b} tiến thêm một bậc.',
         ['Lemon vỗ tay cho {b} bằng cả hai chiếc lá! 🍃👏', 'Lemon tự hào về {b} lắm. Thêm một chút cẩn thận nữa là lên Giỏi ngay thôi! ✨', 'Ly nước chanh của {b} thơm rồi đấy, thêm chút đường nữa là tuyệt! 🍹']],
       [8, 'Giỏi', '{B} nắm bài rất chắc và làm cẩn thận, Lemon vui quá! Chỉ còn vài chi tiết nhỏ nữa thôi là trọn vẹn.',
-        ['Giỏi quá {b} ơi! Lemon phải đeo kính râm vì {b} toả sáng. 😎🍋', 'Lemon tự hào về {b} vô cùng. Công sức luyện tập của {b} đang nở hoa đấy! 🌼', 'Suýt tuyệt đối rồi! Lần sau mình "vắt" nốt mấy điểm còn lại nha {b}. 🍋💛']],
+        ['Giỏi quá {b} ơi! Lemon phải đeo kính râm vì {b} toả sáng. 😎🍋', 'Lemon tự hào về {b} vô cùng. Công sức luyện tập của {b} đang nở hoa đấy! 🌼', 'Suýt tuyệt đối rồi! Lần sau mình "vắt" nốt những điểm còn lại nha {b}. 🍋💛']],
       [9, 'Xuất sắc', 'Một bài làm xuất sắc! {B} hiểu sâu và gần như không mắc lỗi nào. Lemon biết {b} đã chăm chỉ thế nào để có ngày hôm nay.',
         ['Xuất sắc! Lemon xin ngả mũ trước {b}. 🎩🍋', 'Lemon hãnh diện về {b} lắm lắm! Ngọt như chanh ngâm mật ong. 🍯', 'Chỉ cách điểm 10 một cái chớp mắt thôi. {B} tuyệt lắm! 👀✨']],
       [10, 'Tuyệt đối', 'Điểm tuyệt đối! {B} làm đúng tất cả, không sót một câu nào. Lemon mừng muốn rơi nước mắt luôn rồi!',

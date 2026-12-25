@@ -539,7 +539,7 @@ module.exports = ({ G, ri, pick, N, fr, round }) => {
     const heads=flips.filter((value)=>value==='N').length;
     const answer=inverse?flips.length-heads:heads;
     return number('Đếm tần số của kết quả tung đồng xu','Nhật ký tung đồng xu: '+flips.join(' ')+
-      '. N là ngửa, S là sấp. Mặt '+(inverse?'sấp':'ngửa')+' xuất hiện mấy lần?',
+      '. N là ngửa, S là sấp. Mặt '+(inverse?'sấp':'ngửa')+' xuất hiện bao nhiêu lần?',
     answer,'Đếm số chữ '+(inverse?'S':'N')+' trong nhật ký: '+n(answer)+' lần.',[0,flips.length-answer,answer-1,answer+1]);
   }
 

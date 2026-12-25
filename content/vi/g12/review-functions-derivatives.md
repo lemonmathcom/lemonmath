@@ -118,7 +118,7 @@ Vậy có $2$ đường tiệm cận, chọn **A**. Phương án B tính nhầm 
 
 ## Bảng biến thiên và đọc đồ thị
 
-Bảng biến thiên và đồ thị cho ta khá nhiều thông tin: khoảng đơn điệu, cực trị, giá trị lớn nhất, nhỏ nhất. Riêng **số nghiệm** của phương trình $f(x)=k$ thì cần nghĩ thêm một chút. Nghiệm của phương trình là hoành độ giao điểm, nên số nghiệm chính là số giao điểm của đồ thị với đường thẳng nằm ngang $y=k$. Bạn cứ hình dung kéo một thanh ngang lên xuống và đếm xem nó cắt đồ thị ở mấy chỗ.
+Bảng biến thiên và đồ thị cho ta khá nhiều thông tin: khoảng đơn điệu, cực trị, giá trị lớn nhất, nhỏ nhất. Riêng **số nghiệm** của phương trình $f(x)=k$ thì cần nghĩ thêm một chút. Nghiệm của phương trình là hoành độ giao điểm, nên số nghiệm chính là số giao điểm của đồ thị với đường thẳng nằm ngang $y=k$. Bạn cứ hình dung kéo một thanh ngang lên xuống và đếm xem nó cắt đồ thị ở bao nhiêu chỗ.
 
 :::example Đúng/sai: đọc bảng biến thiên
 Cho hàm số $y=f(x)$ liên tục trên $\mathbb{R}$ và có bảng biến thiên:

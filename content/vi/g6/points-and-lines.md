@@ -212,7 +212,7 @@ Cho năm điểm, trong đó không có ba điểm nào thẳng hàng. Kẻ các
 
 *Hiểu đề.* Không có ba điểm nào thẳng hàng, nên mỗi cặp điểm cho đúng một đường thẳng, và hai cặp khác nhau cho hai đường thẳng khác nhau. Như vậy, đếm đường thẳng chính là đếm số cặp điểm.
 
-*Tìm cách giải.* Thay vì liệt kê, ta đếm: từ mỗi điểm kẻ được bao nhiêu đường thẳng, rồi chú ý mỗi đường thẳng bị đếm mấy lần.
+*Tìm cách giải.* Thay vì liệt kê, ta đếm: từ mỗi điểm kẻ được bao nhiêu đường thẳng, rồi chú ý mỗi đường thẳng bị đếm bao nhiêu lần.
 
 *Giải.* Từ mỗi điểm, nối với $4$ điểm còn lại, ta được $4$ đường thẳng. Có $5$ điểm, nên ta đếm được $5\cdot4=20$ đường thẳng.
 

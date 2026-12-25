@@ -21,19 +21,19 @@ Mười đơn vị gộp thành một chục, mười chục gộp thành một 
 
 ## Em xem hình 1
 
-Nhìn từ trái sang phải, em cần mấy khối như khối trước để ghép thành khối kế tiếp?
+Nhìn từ trái sang phải, em cần bao nhiêu khối như khối trước để ghép thành khối kế tiếp?
 
 ![Bốn khối đếm lần lượt biểu diễn 1, 10, 100 và 1 000](/assets/img/g2/g2-ones-tens-hundreds-thousands-01.svg)
 
 ## Cùng làm 1
 
-:::example $10$ bằng mấy chục?
+:::example $10$ bằng bao nhiêu chục?
 $1$ chục là $10$. Đọc là mười.
 :::
 
 ## Cùng làm 2
 
-:::example Mười chục bằng mấy trăm?
+:::example Mười chục bằng bao nhiêu trăm?
 Mười chục là một trăm. $100$.
 :::
 
@@ -46,10 +46,10 @@ $6$ bó là $6$ chục. $6$ chục là $60$. Chi có $60$ bông hoa hồng.
 ## Em thử làm
 
 :::exercise
-Mười trăm bằng mấy nghìn?
+Mười trăm bằng bao nhiêu nghìn?
 
 ::hint
-Hãy hình dung mười hộp, mỗi hộp một trăm chiếc bút. Tất cả có mấy nghìn chiếc?
+Hãy hình dung mười hộp, mỗi hộp một trăm chiếc bút. Tất cả có bao nhiêu nghìn chiếc?
 
 ::solution
 Mười trăm là một nghìn. $1000$.
@@ -68,10 +68,10 @@ $5$ chục là $50$. Đọc là năm mươi.
 ## Em làm tiếp
 
 :::exercise
-$200$ bằng mấy trăm?
+$200$ bằng bao nhiêu trăm?
 
 ::hint
-Mỗi hộp có một trăm chiếc bút. Em cần mấy hộp để có đủ số bút đã cho?
+Mỗi hộp có một trăm chiếc bút. Em cần bao nhiêu hộp để có đủ số bút đã cho?
 
 ::solution
 $2$ trăm là $200$. Đọc là hai trăm.

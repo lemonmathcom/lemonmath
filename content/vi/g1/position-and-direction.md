@@ -141,12 +141,12 @@ D. Không ai.
 Thứ tự: Lan, Mai, Nam. Mai ở giữa.
 
 ::sa VD
-Hàng có $5$ bạn. Mai đứng thứ ba từ đầu hàng. Có mấy bạn đứng sau Mai?
+Hàng có $5$ bạn. Mai đứng thứ ba từ đầu hàng. Có bao nhiêu bạn đứng sau Mai?
 ::key 2
 Mai thứ ba. Sau Mai là bạn thứ tư và thứ năm.
 
 ::sa TH
-Hàng có $6$ bạn. Nam đứng thứ tư từ đầu hàng. Có mấy bạn đứng trước Nam?
+Hàng có $6$ bạn. Nam đứng thứ tư từ đầu hàng. Có bao nhiêu bạn đứng trước Nam?
 ::key 3
 Nam là thứ tư, nên trước Nam có ba bạn.
 :::

@@ -21,7 +21,7 @@ Lan nhẩm ngay ra $25\%$ của $240$ nghìn đồng cũng là $60$ nghìn đồ
 Thương trong phép chia số $a$ cho số $b$ ($b\ne0$) gọi là **tỉ số** của $a$ và $b$, kí hiệu $a:b$ hoặc $\dfrac{a}{b}$.
 :::
 
-Tỉ số cho biết số $a$ gấp mấy lần số $b$, hoặc $a$ bằng mấy phần $b$. Ví dụ, lớp có $15$ bạn nam và $20$ bạn nữ thì tỉ số giữa số bạn nam và số bạn nữ là $\dfrac{15}{20}=\dfrac34$, nghĩa là cứ $3$ bạn nam thì có $4$ bạn nữ.
+Tỉ số cho biết số $a$ gấp mấy lần số $b$, hoặc $a$ bằng bao nhiêu phần $b$. Ví dụ, lớp có $15$ bạn nam và $20$ bạn nữ thì tỉ số giữa số bạn nam và số bạn nữ là $\dfrac{15}{20}=\dfrac34$, nghĩa là cứ $3$ bạn nam thì có $4$ bạn nữ.
 
 Khác với phân số, trong tỉ số $\dfrac{a}{b}$ thì $a$ và $b$ có thể là số nguyên, phân số hay số thập phân. Chẳng hạn $\dfrac{1{,}5}{2}$ là một tỉ số, dù nó không phải là một phân số.
 

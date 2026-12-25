@@ -62,7 +62,7 @@ function table(t,q,c,vals,k,unit,group,success,divide=false){
   const total=n*k, items=Array.from({length:n},(_,i)=>k*(i+1));
   const label=divide?`${total} ${unit}`:`${n} ${group}`;
   return [label,['grid',k,n,total],`Mỗi ô thay cho một ${unit}. Mỗi hàng là một ${group} gồm ${k} ${unit}. ${divide?'Có tất cả '+total+' '+unit:'Có '+n+' '+group}.`,
-    divide?`Tìm xem ${total} ${unit} xếp được mấy nhóm, mỗi nhóm ${k} ${unit}.`:`Các nhóm đều nhau. Mỗi hàng có ${k} ô. Em cộng ${k} với chính nó cho đủ ${n} số hạng.`,
+    divide?`Tìm xem ${total} ${unit} xếp được bao nhiêu nhóm, mỗi nhóm ${k} ${unit}.`:`Các nhóm đều nhau. Mỗi hàng có ${k} ô. Em cộng ${k} với chính nó cho đủ ${n} số hạng.`,
     `Đếm theo từng hàng, em được ${items.join(', ')}. ${k} × ${n} = ${total}.`,
     divide?`Từ phép nhân, suy ra ${total} ÷ ${k} = ${n}. ${success(n,total)}`:success(n,total)
   ];

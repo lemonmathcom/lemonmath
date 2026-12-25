@@ -129,7 +129,7 @@ $$\begin{aligned} B_1\approx53{,}13^\circ &\Rightarrow C_1\approx96{,}87^\circ,\
 Vậy có **hai** tam giác thoả mãn dữ kiện.
 :::
 
-Không cần nhớ thuộc lòng, nhưng nếu muốn biết trước có mấy tam giác, bạn có thể dùng quy tắc nhanh này: biết $A$ nhọn, $a$, $b$, hãy tính $b\sin A$. Nếu $a<b\sin A$ thì không có tam giác; nếu $a=b\sin A$ thì có một tam giác (vuông tại $B$); nếu $b\sin A<a<b$ thì có hai tam giác; nếu $a\ge b$ thì chỉ có một.
+Không cần nhớ thuộc lòng, nhưng nếu muốn biết trước có bao nhiêu tam giác, bạn có thể dùng quy tắc nhanh này: biết $A$ nhọn, $a$, $b$, hãy tính $b\sin A$. Nếu $a<b\sin A$ thì không có tam giác; nếu $a=b\sin A$ thì có một tam giác (vuông tại $B$); nếu $b\sin A<a<b$ thì có hai tam giác; nếu $a\ge b$ thì chỉ có một.
 
 ## Diện tích tam giác
 

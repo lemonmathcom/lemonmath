@@ -177,7 +177,7 @@ Tính $18\times4$.
 **Kiến thức:** tích hàng đơn vị từ $10$ trở lên thì nhớ sang hàng chục.
 
 **Gợi ý các bước:**
-1. Tính $8\times4$. Em viết chữ số nào ở hàng đơn vị và nhớ mấy chục?
+1. Tính $8\times4$. Em viết chữ số nào ở hàng đơn vị và nhớ bao nhiêu chục?
 2. Tính $1\times4$ rồi cộng số nhớ.
 
 ::solution
@@ -203,7 +203,7 @@ Tính $25\times3$.
 **Kiến thức:** nhân hàng đơn vị trước, nhớ rồi nhân hàng chục.
 
 **Gợi ý các bước:**
-1. Tính $5\times3$. Em cần nhớ mấy chục?
+1. Tính $5\times3$. Em cần nhớ bao nhiêu chục?
 2. Tính $2\times3$ rồi cộng nhớ.
 
 ::solution
@@ -255,7 +255,7 @@ Mỗi túi có $23$ viên bi. Hỏi $4$ túi như thế có bao nhiêu viên bi?
 **Kiến thức:** nhiều túi bằng nhau thì dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Mỗi túi có $23$ viên bi. Với $4$ túi như thế, em có mấy nhóm bằng nhau?
+1. Mỗi túi có $23$ viên bi. Với $4$ túi như thế, em có bao nhiêu nhóm bằng nhau?
 2. Tính $23\times4$ rồi ghi đáp số có đơn vị.
 
 ::solution

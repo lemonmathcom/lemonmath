@@ -198,7 +198,7 @@ Hình chóp đều có đáy là đa giác đều và các mặt bên là nhữn
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ở ý đầu, đáy hình chóp có mấy cạnh? Điều đó cho bạn biết gì về số mặt bên? Các cạnh bên có nhất thiết dài bằng cạnh đáy không?
+**Gợi ý cho bài đầu.** Ở ý đầu, đáy hình chóp có bao nhiêu cạnh? Điều đó cho bạn biết gì về số mặt bên? Các cạnh bên có nhất thiết dài bằng cạnh đáy không?
 
 :::exercise
 Mỗi khẳng định sau đúng hay sai?

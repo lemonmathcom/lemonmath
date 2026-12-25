@@ -78,7 +78,7 @@ D. $21$
 Ba tuần lễ có $3\times7=21$ ngày. Thêm $4$ ngày: $21+4=25$ ngày. Phương án D quên $4$ ngày lẻ.
 
 ::mc TH
-Có $37$ cái bút chì được xếp vào các hộp, mỗi hộp $5$ cái, xếp được càng nhiều hộp đầy càng tốt. Hỏi còn thừa mấy cái bút chì?
+Có $37$ cái bút chì được xếp vào các hộp, mỗi hộp $5$ cái, xếp được càng nhiều hộp đầy càng tốt. Hỏi còn thừa bao nhiêu cái bút chì?
 A. $2$
 B. $7$
 C. $3$
@@ -150,7 +150,7 @@ D. $3$
 Khi gấp, cột bốn ô cuộn lại thành một vòng: $1$, $2$, $3$, $4$ đi vòng quanh hình lập phương. Hai ô liền nhau trong vòng thì kề nhau, hai ô cách một ô thì đối diện. Vậy mặt $1$ đối diện mặt $3$ (mặt $2$ đối diện mặt $4$, mặt $5$ đối diện mặt $6$).
 
 ::mc VD
-Năm nay bố $38$ tuổi, con $8$ tuổi. Hỏi sau mấy năm nữa tuổi bố gấp đúng $3$ lần tuổi con?
+Năm nay bố $38$ tuổi, con $8$ tuổi. Hỏi sau bao nhiêu năm nữa tuổi bố gấp đúng $3$ lần tuổi con?
 A. $7$
 B. $5$
 C. $10$
@@ -222,7 +222,7 @@ D. $15$
 Bạn thứ nhất bắt tay $4$ bạn, bạn thứ hai bắt tay thêm $3$ bạn mới, rồi $2$, rồi $1$: $4+3+2+1=10$. Phương án B đếm mỗi cái bắt tay hai lần ($5\times4$).
 
 ::mc VDC
-Kim có $9$ đồng xu, gồm loại $2$ xu và loại $5$ xu, tất cả được $30$ xu. Kim có mấy đồng xu loại $5$ xu?
+Kim có $9$ đồng xu, gồm loại $2$ xu và loại $5$ xu, tất cả được $30$ xu. Kim có bao nhiêu đồng xu loại $5$ xu?
 A. $5$
 B. $3$
 C. $6$

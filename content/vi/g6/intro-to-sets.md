@@ -12,7 +12,7 @@ numbers: loose
 - Đếm đúng số phần tử của một tập hợp, nhớ rằng mỗi phần tử chỉ viết một lần.
 :::
 
-Tổ $1$ lớp $6$A có $6$ bạn: An, Bình, Chi, Dũng, Hà và Khoa. Thứ Hai, cô giáo thông báo: "Nhóm trực nhật tuần này gồm An, Chi và Khoa." Cả lớp hiểu ngay đó là những bạn nào. Còn nếu cô chỉ nói "mấy bạn chăm chỉ" thì mỗi người sẽ hiểu một kiểu. Làm sao để mô tả một nhóm đối tượng sao cho ai nghe cũng hiểu giống nhau?
+Tổ $1$ lớp $6$A có $6$ bạn: An, Bình, Chi, Dũng, Hà và Khoa. Thứ Hai, cô giáo thông báo: "Nhóm trực nhật tuần này gồm An, Chi và Khoa." Cả lớp hiểu ngay đó là những bạn nào. Còn nếu cô chỉ nói "những bạn chăm chỉ" thì mỗi người sẽ hiểu một kiểu. Làm sao để mô tả một nhóm đối tượng sao cho ai nghe cũng hiểu giống nhau?
 
 ## Tập hợp và phần tử
 
@@ -83,7 +83,7 @@ Gọi $M$ là tập hợp các tháng dương lịch có đúng $30$ ngày (mỗ
 :::
 
 :::example Chữ số lặp lại
-Viết tập hợp $D$ các chữ số của số $1221$ và cho biết $D$ có mấy phần tử.
+Viết tập hợp $D$ các chữ số của số $1221$ và cho biết $D$ có bao nhiêu phần tử.
 
 **Lời giải.** Số $1221$ có bốn chữ số: $1$, $2$, $2$, $1$. Mỗi chữ số khác nhau chỉ viết một lần nên $D=\{1;2\}$. Tập hợp $D$ có $2$ phần tử, không phải $4$.
 :::
@@ -170,7 +170,7 @@ $$C=\{x\mid x\text{ là số tròn chục, }x\ne0\text{ và }x\le50\}.$$
 :::
 
 :::exercise
-**Bài 4.** Giỏ trái cây có $5$ quả cam, $3$ quả táo và $4$ quả xoài. Viết tập hợp $F$ các loại quả trong giỏ và cho biết $F$ có mấy phần tử.
+**Bài 4.** Giỏ trái cây có $5$ quả cam, $3$ quả táo và $4$ quả xoài. Viết tập hợp $F$ các loại quả trong giỏ và cho biết $F$ có bao nhiêu phần tử.
 
 ::hint
 **Kiến thức:** phần tử là *loại quả*, không phải từng quả.
@@ -202,7 +202,7 @@ Các chữ số là $4$, $5$, $5$, $4$. Vậy $G=\{4;5\}$ và $G$ có $2$ phần
 :::
 
 :::exercise
-**Bài 6.** Viết tập hợp $N$ các tháng dương lịch có đúng $31$ ngày (ghi bằng số thứ tự của tháng) và cho biết $N$ có mấy phần tử.
+**Bài 6.** Viết tập hợp $N$ các tháng dương lịch có đúng $31$ ngày (ghi bằng số thứ tự của tháng) và cho biết $N$ có bao nhiêu phần tử.
 
 ::hint
 **Kiến thức:** tháng $2$ có $28$ hoặc $29$ ngày; các tháng $4$, $6$, $9$, $11$ có $30$ ngày.

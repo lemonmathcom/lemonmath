@@ -443,7 +443,7 @@ Một hộp có $5$ bi đỏ và $3$ bi xanh. Cần bỏ thêm bao nhiêu bi và
 
 **Gợi ý các bước:**
 1. Số bi đỏ và xanh hiện có là bao nhiêu?
-2. Số bi đó ứng với mấy phần trong $3$ phần bằng nhau?
+2. Số bi đó ứng với bao nhiêu phần trong $3$ phần bằng nhau?
 3. Tìm số bi của một phần.
 
 ::solution

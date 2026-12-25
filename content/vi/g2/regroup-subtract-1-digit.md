@@ -54,7 +54,7 @@ Một quả rời chưa đủ để lấy bảy. Em mở một túi rồi đếm
 $46-9=\square$
 
 ::hint
-Sáu quả rời chưa đủ để lấy chín. Nếu mở một túi, còn mấy túi nguyên?
+Sáu quả rời chưa đủ để lấy chín. Nếu mở một túi, còn bao nhiêu túi nguyên?
 
 ::solution
 Đổi một chục. Đơn vị · $16-9=7$. Chục · $4-0-1=3$. $46-9=37$.

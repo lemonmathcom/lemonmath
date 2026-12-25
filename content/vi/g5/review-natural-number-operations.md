@@ -113,7 +113,7 @@ Vậy kết quả là $3\,700$ và $600$.
 :::
 
 :::example Chuẩn bị liên hoan lớp
-Lớp 5A có $36$ bạn. Buổi liên hoan, mỗi bạn được $2$ chiếc bánh và $1$ cốc nước cam. Mỗi hộp bánh có $8$ chiếc, giá $45\,000$ đồng. Mỗi chai nước cam rót được $6$ cốc, giá $18\,000$ đồng. Hỏi lớp cần mua mấy hộp bánh, mấy chai nước và hết tất cả bao nhiêu tiền?
+Lớp 5A có $36$ bạn. Buổi liên hoan, mỗi bạn được $2$ chiếc bánh và $1$ cốc nước cam. Mỗi hộp bánh có $8$ chiếc, giá $45\,000$ đồng. Mỗi chai nước cam rót được $6$ cốc, giá $18\,000$ đồng. Hỏi lớp cần mua bao nhiêu hộp bánh, bao nhiêu chai nước và hết tất cả bao nhiêu tiền?
 
 **Lời giải.** Số bánh cần có là $2\times36=72$ (chiếc). Số hộp bánh cần mua là:
 $$72:8=9\ (\text{hộp}).$$

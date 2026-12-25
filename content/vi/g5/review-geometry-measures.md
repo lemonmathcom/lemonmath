@@ -342,7 +342,7 @@ Một tấm bìa hình chữ nhật dài $90$ cm, rộng $60$ cm được cắt 
 **Kiến thức:** xếp các hình vuông thành hàng và cột, như xếp gạch lát nền.
 
 **Gợi ý các bước:**
-1. Dọc chiều dài xếp được mấy hình vuông? Dọc chiều rộng xếp được mấy hình vuông?
+1. Dọc chiều dài xếp được bao nhiêu hình vuông? Dọc chiều rộng xếp được bao nhiêu hình vuông?
 2. Nhân hai số vừa tìm. Thử lại bằng diện tích.
 
 ::solution

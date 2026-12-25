@@ -17,7 +17,7 @@
       "game": "Chừa lối cho người đi",
       "goal": "Trong cổng thành tưởng tượng của em, tường có 4 hàng, mỗi hàng 7 ô. Lối đi rộng 3 ô, cao 2 ô. Cần bao nhiêu viên gạch vuông?",
       "paper": "Vẽ 4 hàng, mỗi hàng 7 ô. Xóa 3 ô giữa ở từng hàng trong hai hàng dưới. Đếm những ô còn lại.",
-      "question": "Nếu lối đi cao thêm một hàng, em bớt mấy viên?",
+      "question": "Nếu lối đi cao thêm một hàng, em bớt bao nhiêu viên?",
       "answer": "Mỗi hàng cửa chiếm 3 ô. Em bớt 3 viên, còn 19 viên."
     },
     "en": {
@@ -51,7 +51,7 @@
       "second": "Cậu dựng một chiếc gậy rồi đo cả bóng gậy lẫn bóng cây. Bí quyết nằm ở chữ “cùng”. Cây và gậy cùng đứng thẳng trên đất bằng, cùng hứng nắng một lúc. Bóng cây dài gấp mấy lần bóng gậy thì cây cũng cao gấp bấy nhiêu lần gậy.",
       "game": "Đổi nắng, đo bóng",
       "goal": "Trong trò chơi này gậy cao 1 m. Thử hai vị trí Mặt Trời. Bóng thay đổi, còn cây thì sao?",
-      "paper": "Vẽ gậy cao 1 m có bóng dài 2 m. Cùng lúc ấy bóng cây dài 8 m. Xếp mấy bóng gậy mới vừa bóng cây?",
+      "paper": "Vẽ gậy cao 1 m có bóng dài 2 m. Cùng lúc ấy bóng cây dài 8 m. Xếp bao nhiêu bóng gậy mới vừa bóng cây?",
       "question": "Nếu bóng gậy chỉ dài nửa mét thì bóng cây dài bao nhiêu?",
       "answer": "Cây cao gấp 4 lần gậy. Bốn đoạn nửa mét nối tiếp nhau dài 2 m."
     },
@@ -81,13 +81,13 @@
     ],
     "vi": {
       "title": "Bảng nhân có thể hát được không?",
-      "hook": "Nếu gấp sách lại, em còn nhớ sáu nhân bốn bằng mấy không? Thử gõ nhịp lên bàn xem!",
+      "hook": "Nếu gấp sách lại, em còn nhớ sáu nhân bốn bằng bao nhiêu không? Thử gõ nhịp lên bàn xem!",
       "first": "Có một cuốn sách toán mà người đọc có thể ngân nga. Theo danh mục của Viện Nghiên cứu Hán Nôm, Phạm Hữu Chung soạn cuốn Cửu chương lập thành toán pháp. Sách in lần đầu năm 1713, khi nước ta còn ở thời Lê.",
       "second": "Bên trong là những bài ca viết bằng chữ Nôm. Người đọc gặp cả bảng nhân lẫn cách tính diện tích ruộng và hình tròn. Hơn ba trăm năm sau, em thử tự đặt một điệu đọc cho phép nhân nhé. Ao sen dưới đây là trò mới của Lemonmath.",
       "game": "Gõ nhịp cho sen nở",
       "goal": "Mỗi nhịp nở một hàng 6 bông. Chạm từng nhịp và đọc to tổng số bông. Sau bốn nhịp, ao có bao nhiêu bông?",
       "paper": "Vẽ 4 hàng, mỗi hàng 6 chấm. Gõ nhịp và đếm thêm 6 sau mỗi hàng.",
-      "question": "Muốn có 36 bông thì thêm mấy hàng nữa?",
+      "question": "Muốn có 36 bông thì thêm bao nhiêu hàng nữa?",
       "answer": "Thêm 2 hàng, vì 24 + 6 + 6 = 36."
     },
     "en": {
@@ -153,9 +153,9 @@
       "first": "Năm 1936, sau những năm học ở Pháp, Hoàng Xuân Hãn về nước và dạy ở Trường Bưởi tại Hà Nội. Học trò nhớ thầy thường bước vào lớp mà chẳng cần mang theo dụng cụ vẽ. Thầy có thể vẽ đường tròn rất đều bằng tay.",
       "second": "Khi học trò còn bí, thầy kiên nhẫn để các bạn tự suy nghĩ. Ta cùng thử một câu hỏi về nét phấn ấy nhé. Điều gì cần giữ nguyên để đầu bút đi một vòng mà nét vẽ vẫn tròn đều?",
       "game": "Chiếc compa tí hon",
-      "goal": "Giữ đầu nhọn ở tâm O. Thử hai độ mở rồi quay compa. Nếu từ tâm đến nét vẽ là 3 ô, đi xuyên qua tâm từ mép này sang mép kia dài mấy ô?",
+      "goal": "Giữ đầu nhọn ở tâm O. Thử hai độ mở rồi quay compa. Nếu từ tâm đến nét vẽ là 3 ô, đi xuyên qua tâm từ mép này sang mép kia dài bao nhiêu ô?",
       "paper": "Đặt một sợi chỉ lên giấy, giữ một đầu cố định. Kéo căng chỉ, đặt bút ở đầu kia rồi vẽ một vòng.",
-      "question": "Nếu bán kính là 5 ô thì đường kính dài mấy ô?",
+      "question": "Nếu bán kính là 5 ô thì đường kính dài bao nhiêu ô?",
       "answer": "Hai bán kính nối thẳng qua tâm tạo thành một đường kính. Vậy 5 + 5 = 10 ô."
     },
     "en": {
@@ -327,13 +327,13 @@
     ],
     "vi": {
       "title": "Bốn cái cây, sáu sợi dây",
-      "hook": "Nếu nối từng cặp cây ở bốn góc sân vuông, em cần mấy sợi dây? Có cần mua từng ấy cỡ dây không?",
+      "hook": "Nếu nối từng cặp cây ở bốn góc sân vuông, em cần bao nhiêu sợi dây? Có cần mua từng ấy cỡ dây không?",
       "first": "Vũ Hà Văn kể rằng cô giáo tiểu học đã nhận ra ông có năng khiếu toán và nói với bố mẹ ông. Nhiều năm sau, ở Budapest, ông tham gia một câu lạc bộ toán. Một bài toán về các khoảng cách khác nhau khiến ông đặc biệt tò mò.",
       "second": "Sau này ông nghiên cứu cả tổ hợp và xác suất. Năm 2008, ông nhận giải Pólya. Ta cùng thử một câu hỏi nhỏ gợi từ buổi sinh hoạt câu lạc bộ ấy. Đếm số cặp và đếm số độ dài khác nhau có giống nhau không?",
       "game": "Nối các góc sân",
-      "goal": "Bốn cây A, B, C, D ở bốn đỉnh hình vuông. Mỗi cặp cây nối bằng một sợi dây kéo thẳng. Hãy nối quanh sân rồi nối chéo. Cần mấy độ dài dây khác nhau?",
+      "goal": "Bốn cây A, B, C, D ở bốn đỉnh hình vuông. Mỗi cặp cây nối bằng một sợi dây kéo thẳng. Hãy nối quanh sân rồi nối chéo. Cần bao nhiêu độ dài dây khác nhau?",
       "paper": "Vẽ hình vuông. Nối từng cặp đỉnh đúng một lần. Dùng sợi chỉ so các đoạn, gom những đoạn bằng nhau.",
-      "question": "Nếu sân là hình chữ nhật dài 4 m, rộng 3 m thì có mấy độ dài?",
+      "question": "Nếu sân là hình chữ nhật dài 4 m, rộng 3 m thì có bao nhiêu độ dài?",
       "answer": "Ba độ dài. Hai cạnh dài bằng nhau, hai cạnh ngắn bằng nhau, còn hai đường chéo bằng nhau và dài hơn cả hai loại cạnh."
     },
     "en": {
@@ -401,7 +401,7 @@
       "title": "Một ước mơ từ Thái Nguyên",
       "hook": "Hôm nay em thử làm cô giáo nhé. Hai bạn cùng đếm 12 chiếc cúc áo, nhưng một bạn viết 3 × 4, bạn kia viết 4 × 3. Em giải thích thế nào?",
       "first": "Khi còn đi học ở Thái Nguyên, Lê Thị Thanh Nhàn mơ trở thành cô giáo dạy toán. Năm 16 tuổi, cô vào đại học. Ban ngày cô lên giảng đường, buổi tối học thêm ngoại ngữ. Tốt nghiệp năm 1990, cô được giữ lại trường giảng dạy.",
-      "second": "Cô tiếp tục nghiên cứu đại số giao hoán và nhận giải thưởng Kovalevskaia năm 2011. Để bắt đầu làm quen với chữ “giao hoán”, em hãy thử đổi chỗ hai số trong một phép nhân. Mấy chiếc cúc áo sẽ giúp em giải thích cho cả lớp.",
+      "second": "Cô tiếp tục nghiên cứu đại số giao hoán và nhận giải thưởng Kovalevskaia năm 2011. Để bắt đầu làm quen với chữ “giao hoán”, em hãy thử đổi chỗ hai số trong một phép nhân. Vài chiếc cúc áo sẽ giúp em giải thích cho cả lớp.",
       "game": "Xoay khay cúc áo",
       "goal": "Xếp đủ 12 cúc thành 3 hàng đều nhau. Xoay khay một phần tư vòng rồi đếm lại số hàng và số cúc mỗi hàng. Tổng thay đổi thế nào?",
       "paper": "Vẽ 3 hàng, mỗi hàng 4 chấm trên một tờ giấy nhỏ. Xoay tờ giấy để các hàng thành cột và đếm lại.",

@@ -14,7 +14,7 @@ description: "Toán lớp 2 • Gộp cho đủ chục, bớt về 10, cộng tr
 ⭐ 8
 :::
 
-Mai cất nhãn dán trong một cuốn sổ nhỏ, đến giờ bạn ấy đã có $28$ cái. Chiều Chủ nhật, khi Mai sang thăm bà, bà tặng thêm cho Mai $15$ cái nhãn dán lấp lánh. Mỗi trang mới trong sổ dán vừa đúng $40$ cái. Mai háo hức tự hỏi: liệu bây giờ mình đã đủ nhãn để dán kín cả trang chưa, và nếu đủ thì còn thừa mấy cái để dành cho trang sau?
+Mai cất nhãn dán trong một cuốn sổ nhỏ, đến giờ bạn ấy đã có $28$ cái. Chiều Chủ nhật, khi Mai sang thăm bà, bà tặng thêm cho Mai $15$ cái nhãn dán lấp lánh. Mỗi trang mới trong sổ dán vừa đúng $40$ cái. Mai háo hức tự hỏi: liệu bây giờ mình đã đủ nhãn để dán kín cả trang chưa, và nếu đủ thì còn thừa bao nhiêu cái để dành cho trang sau?
 
 Em không cần đếm từng cái một đâu. Đọc hết cuốn cẩm nang này, với hai mẹo nhỏ mà người lớn vẫn dùng hằng ngày, em sẽ trả lời được câu hỏi của Mai chỉ trong vài bước nhẹ nhàng.
 
@@ -32,7 +32,7 @@ Trong phép trừ $9-2=7$, số $9$ ta lấy ra để bớt gọi là **số b�
 :::
 
 :::note Cộng qua 10: gộp cho đủ chục trước
-Muốn tính $8+5$, em nhìn xem số $8$ còn thiếu mấy để đủ một chục. Số $8$ thiếu $2$, nên em tách $5=2+3$.
+Muốn tính $8+5$, em nhìn xem số $8$ còn thiếu bao nhiêu để đủ một chục. Số $8$ thiếu $2$, nên em tách $5=2+3$.
 1. $8+2=10$, đĩa đầu đã đủ một chục.
 2. $10+3=13$, em cộng tiếp phần còn lại.
 
@@ -92,7 +92,7 @@ c) $8+6$.
 **Kiến thức:** tách số thứ hai để số thứ nhất đủ $10$, rồi cộng tiếp phần còn lại.
 
 **Các bước gợi ý**
-1. Số thứ nhất còn thiếu mấy để đủ một chục?
+1. Số thứ nhất còn thiếu bao nhiêu để đủ một chục?
 2. Tách số thứ hai thành phần còn thiếu ấy và phần còn lại.
 
 **Lời giải**
@@ -120,7 +120,7 @@ c) $12-7$.
 **Kiến thức:** bớt trước phần đơn vị lẻ để còn đúng $10$, rồi bớt nốt phần còn lại.
 
 **Các bước gợi ý**
-1. Phải bớt mấy để còn đúng $10$?
+1. Phải bớt bao nhiêu để còn đúng $10$?
 2. Tách số trừ thành phần ấy và phần còn lại.
 
 **Lời giải**
@@ -269,7 +269,7 @@ c) $7+5$.
 **Kiến thức:** tách số thứ hai để số thứ nhất đủ $10$.
 
 **Các bước gợi ý**
-1. Số thứ nhất còn thiếu mấy để đủ $10$?
+1. Số thứ nhất còn thiếu bao nhiêu để đủ $10$?
 2. Cộng tiếp phần còn lại.
 
 ::solution
@@ -295,7 +295,7 @@ c) $13-9$.
 **Kiến thức:** bớt vừa đủ để còn $10$, rồi bớt nốt phần còn lại.
 
 **Các bước gợi ý**
-1. Phải bớt mấy để còn $10$?
+1. Phải bớt bao nhiêu để còn $10$?
 2. Tách số trừ thành hai phần.
 
 ::solution
@@ -389,7 +389,7 @@ Ta được đúng số bị trừ $54$, nên phép trừ đã cho là đúng.
 ### Vận dụng
 
 :::exercise Vận dụng
-Mai có $28$ cái nhãn dán. Bà tặng thêm Mai $15$ cái. Mỗi trang sổ dán được $40$ cái. Hỏi Mai có đủ nhãn để dán kín một trang không? Nếu đủ thì còn thừa mấy cái?
+Mai có $28$ cái nhãn dán. Bà tặng thêm Mai $15$ cái. Mỗi trang sổ dán được $40$ cái. Hỏi Mai có đủ nhãn để dán kín một trang không? Nếu đủ thì còn thừa bao nhiêu cái?
 
 ::hint
 **Kiến thức:** tìm số nhãn Mai có bây giờ, rồi so sánh với $40$.

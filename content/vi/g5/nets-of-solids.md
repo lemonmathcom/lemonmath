@@ -176,10 +176,10 @@ Hình khai triển giống như mở một chiếc hộp ra thành tấm phẳng
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi trải phẳng chiếc hộp hình lập phương, em đếm được mấy mặt vuông?
+**Gợi ý cho bài đầu.** Khi trải phẳng chiếc hộp hình lập phương, em đếm được bao nhiêu mặt vuông?
 
 :::exercise
-Hình lập phương có cạnh $4$ cm. Hình khai triển của nó gồm mấy hình vuông? Diện tích mỗi hình vuông là bao nhiêu? Tính diện tích của cả hình khai triển.
+Hình lập phương có cạnh $4$ cm. Hình khai triển của nó gồm bao nhiêu hình vuông? Diện tích mỗi hình vuông là bao nhiêu? Tính diện tích của cả hình khai triển.
 
 ::hint
 **Kiến thức:** hình lập phương có $6$ mặt là $6$ hình vuông bằng nhau.
@@ -288,7 +288,7 @@ Hình nào dưới đây là hình khai triển của hình lập phương? A: b
 
 **Gợi ý các bước:**
 1. Tưởng tượng gập hàng ngang thành các mặt xung quanh.
-2. Xem hàng ngang có thể có nhiều nhất mấy hình vuông.
+2. Xem hàng ngang có thể có nhiều nhất bao nhiêu hình vuông.
 
 ::solution
 Muốn biết một hình có phải là hình khai triển của hình lập phương hay không, ta thử tưởng tượng gập nó lại: phải được đúng $6$ mặt, không có hai hình vuông nào chồng lên nhau.

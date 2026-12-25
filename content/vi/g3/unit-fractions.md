@@ -66,7 +66,7 @@ Vậy $\dfrac{1}{2}$ chiếc bánh lớn hơn $\dfrac{1}{8}$ chiếc bánh.
 
 ## Một phần mấy của một số
 
-Em thử chia đều $12$ cái kẹo thành $3$ phần. Mỗi phần được mấy cái?
+Em thử chia đều $12$ cái kẹo thành $3$ phần. Mỗi phần được bao nhiêu cái?
 
 :::objects 12 cái kẹo chia thành 3 phần bằng nhau
 🍬 4 3
@@ -123,7 +123,7 @@ $\dfrac{1}{5}$ của $30$ là $30:5=6$.
 Lớp có $24$ bạn. $\dfrac{1}{4}$ số bạn đi xe đạp đến trường. Hỏi có bao nhiêu bạn đi xe đạp?
 
 ::hint
-Để tìm $\dfrac{1}{4}$ của $24$, em thử chia đều cả lớp thành bốn nhóm. Một nhóm có mấy bạn?
+Để tìm $\dfrac{1}{4}$ của $24$, em thử chia đều cả lớp thành bốn nhóm. Một nhóm có bao nhiêu bạn?
 
 ::solution
 Số bạn đi xe đạp là: $24:4=6$ (bạn).
@@ -135,7 +135,7 @@ Số bạn đi xe đạp là: $24:4=6$ (bạn).
 Mai có một sợi ruy băng dài $18$ cm. Mai cắt lấy $\dfrac{1}{3}$ sợi ruy băng. Đoạn Mai cắt dài bao nhiêu xăng-ti-mét?
 
 ::hint
-Đoạn Mai cắt bằng $\dfrac{1}{3}$ sợi ruy băng dài $18$ cm. Em cần chia độ dài ấy thành mấy phần bằng nhau?
+Đoạn Mai cắt bằng $\dfrac{1}{3}$ sợi ruy băng dài $18$ cm. Em cần chia độ dài ấy thành bao nhiêu phần bằng nhau?
 
 ::solution
 Đoạn ruy băng Mai cắt dài: $18:3=6$ (cm).
@@ -177,7 +177,7 @@ D. Không biết được
 Chia càng ít phần thì mỗi phần càng to, nên $\dfrac{1}{3}$ lớn hơn $\dfrac{1}{6}$.
 
 ::sa TH
-Có $20$ quả cam. $\dfrac{1}{5}$ số cam là mấy quả?
+Có $20$ quả cam. $\dfrac{1}{5}$ số cam là bao nhiêu quả?
 ::key 4
 $20:5=4$ quả.
 :::
@@ -188,7 +188,7 @@ $20:5=4$ quả.
 **Cần có:** một tờ giấy vuông và một nắm kẹo hoặc hạt đậu.
 
 1. Con gấp đôi tờ giấy vuông sao cho hai nửa chồng khít lên nhau. Mỗi nửa là $\dfrac{1}{2}$ tờ giấy.
-2. Con gấp đôi thêm một lần rồi mở ra. Con đếm được mấy phần bằng nhau? Mỗi phần là $\dfrac{1}{4}$ tờ giấy.
+2. Con gấp đôi thêm một lần rồi mở ra. Con đếm được bao nhiêu phần bằng nhau? Mỗi phần là $\dfrac{1}{4}$ tờ giấy.
 3. Bố mẹ đưa con $12$ cái kẹo để chia đều cho $3$ người. Con chia xong rồi đọc “$\dfrac{1}{3}$ của $12$ là $4$”.
 4. Cả nhà đổi số kẹo và số người rồi thi xem ai chia đều nhanh hơn.
 

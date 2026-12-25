@@ -44,7 +44,7 @@ Biết giá trị của nhiều đơn vị, muốn tìm giá trị của số đ
 
 ## Ví dụ
 
-Với các gói kẹo như nhau, em sẽ tìm số kẹo trong mấy gói trước?
+Với các gói kẹo như nhau, em sẽ tìm số kẹo trong bao nhiêu gói trước?
 
 :::example Gói kẹo
 Có $6$ gói kẹo như nhau chứa $48$ viên kẹo. Hỏi $9$ gói kẹo như thế chứa bao nhiêu viên kẹo?
@@ -159,7 +159,7 @@ Vậy với $45\,000$ đồng mua được $9$ quả cam.
 - **Chia nhầm số.** **Dòng sai** $24\,000:7$. **Vì sao?** Phải chia cho số quyển đã biết giá, tức $4$. **Sửa lại** $24\,000:4=6\,000$.
 - **Quên đơn vị.** Sai: "Đáp số: $42\,000$". Đúng: "Đáp số: $42\,000$ đồng".
 
-Chỗ này nhiều bạn hay nhầm, nhất là lúc vội. Em đọc lại đề xem số nào ứng với mấy quyển rồi hãy tính.
+Chỗ này nhiều bạn hay nhầm, nhất là lúc vội. Em đọc lại đề xem số nào ứng với bao nhiêu quyển rồi hãy tính.
 :::
 
 ## Thuật ngữ
@@ -187,7 +187,7 @@ Quay lại chuyện mẹ mua vở, nếu chỉ biết số tiền mẹ mang theo
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn biết giá một quyển vở, em chia tổng số tiền cho mấy?
+**Gợi ý cho bài đầu.** Muốn biết giá một quyển vở, em chia tổng số tiền cho bao nhiêu?
 
 :::exercise
 Mua $3$ quyển vở hết $18\,000$ đồng. Hỏi một quyển vở giá bao nhiêu tiền?
@@ -196,7 +196,7 @@ Mua $3$ quyển vở hết $18\,000$ đồng. Hỏi một quyển vở giá bao 
 **Kiến thức:** giá một đơn vị bằng tổng tiền chia cho số đơn vị.
 
 **Gợi ý các bước:**
-1. Số tiền đã cho ứng với mấy quyển vở?
+1. Số tiền đã cho ứng với bao nhiêu quyển vở?
 2. Chia $18\,000$ cho $3$.
 
 ::solution
@@ -371,7 +371,7 @@ Vậy mỗi phút vòi chảy được $15$ lít; $8$ phút chảy được $120
 Mua $6$ hộp bánh như nhau hết $90\,000$ đồng. Mai có $130\,000$ đồng. Hỏi Mai mua được nhiều nhất bao nhiêu hộp bánh như thế và còn thừa bao nhiêu tiền?
 
 ::hint
-**Kiến thức:** tìm giá một hộp; rồi xem $130\,000$ đồng đủ mua mấy hộp.
+**Kiến thức:** tìm giá một hộp; rồi xem $130\,000$ đồng đủ mua bao nhiêu hộp.
 
 **Gợi ý các bước:**
 1. Tính giá một hộp bánh.

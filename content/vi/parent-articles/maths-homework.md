@@ -11,11 +11,11 @@ date: 2026-12-13
 
 Bố mẹ thử kéo ghế lại gần, để cây bút trong tay con và hỏi “Con chỉ mẹ xem con làm đến đâu rồi nhé?”
 
-Giả sử đề bài là “Có 12 cái bánh, chia đều vào 3 đĩa. Mỗi đĩa có mấy cái bánh?”
+Giả sử đề bài là “Có 12 cái bánh, chia đều vào 3 đĩa. Mỗi đĩa có bao nhiêu cái bánh?”
 
-**Nếu con đã viết $12:3$ rồi dừng lại**, có thể con chỉ đang quên một phép tính. Bố mẹ thử hỏi “Mỗi đĩa 3 cái thì cả 3 đĩa được mấy cái?” Con tính được 9. Còn 3 cái bánh. Cứ để con chia nốt.
+**Nếu con đã viết $12:3$ rồi dừng lại**, có thể con chỉ đang quên một phép tính. Bố mẹ thử hỏi “Mỗi đĩa 3 cái thì cả 3 đĩa được bao nhiêu cái?” Con tính được 9. Còn 3 cái bánh. Cứ để con chia nốt.
 
-**Nếu con chưa hiểu chữ “đều”**, hỏi thêm “Con phải dùng phép tính gì?” có khi chỉ làm cả hai ngồi chờ nhau. Lấy 6 chiếc nắp chai và 3 cái đĩa. Bố mẹ đặt vào mỗi đĩa một nắp, rồi làm thêm một lượt. Đếm cùng con xem mỗi đĩa có mấy nắp. Sau đó, đưa con 12 chiếc nắp để con thử lại với số trong đề.
+**Nếu con chưa hiểu chữ “đều”**, hỏi thêm “Con phải dùng phép tính gì?” có khi chỉ làm cả hai ngồi chờ nhau. Lấy 6 chiếc nắp chai và 3 cái đĩa. Bố mẹ đặt vào mỗi đĩa một nắp, rồi làm thêm một lượt. Đếm cùng con xem mỗi đĩa có bao nhiêu nắp. Sau đó, đưa con 12 chiếc nắp để con thử lại với số trong đề.
 
 Khi con nói “4 cái”, bố mẹ có thể hỏi “Làm sao mình biết đã chia hết cả 12 cái rồi?” Con có thể đếm, cộng $4+4+4$ hoặc tính $4\times3$. Cách nào cũng cho bố mẹ biết con đã kiểm tra ra sao.
 

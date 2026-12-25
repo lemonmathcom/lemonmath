@@ -104,7 +104,7 @@ $$47\times99=47\times(100-1)=47\times100-47\times1=4700-47=4653.$$
 :::
 
 :::example Chia có dư
-Có $100$ cái kẹo chia đều cho $7$ bạn. Mỗi bạn được nhiều nhất bao nhiêu cái và còn dư mấy cái?
+Có $100$ cái kẹo chia đều cho $7$ bạn. Mỗi bạn được nhiều nhất bao nhiêu cái và còn dư bao nhiêu cái?
 
 **Lời giải.** Ta có $7\times14=98$ và $7\times15=105>100$. Vậy mỗi bạn được nhiều nhất $14$ cái, còn dư $100-98=2$ cái. Viết $100=7\times14+2$, với $0<2<7$.
 :::
@@ -175,7 +175,7 @@ $68+27+32+73=(68+32)+(27+73)=100+100=200$.
 **Kiến thức:** cộng cùng một số vào số bị trừ và số trừ thì hiệu không đổi.
 
 **Gợi ý các bước:**
-1. Cần cộng thêm mấy vào $998$ để được số tròn?
+1. Cần cộng thêm bao nhiêu vào $998$ để được số tròn?
 2. Cộng số đó vào cả hai số.
 
 ::solution

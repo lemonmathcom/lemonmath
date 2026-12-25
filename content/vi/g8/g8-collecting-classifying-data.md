@@ -17,7 +17,7 @@ Trường bạn định mua dụng cụ cho câu lạc bộ thể thao. Nhà tr�
 
 ## Cùng khám phá
 
-Mười hai phiếu đầu tiên ghi: Bóng đá, Cầu lông, Bóng đá, Bóng rổ, Bóng đá, Bơi, Cầu lông, Bóng đá, Đá cầu, Cầu lông, Bóng đá, Bóng rổ. Bạn hãy đếm xem mỗi môn xuất hiện mấy lần.
+Mười hai phiếu đầu tiên ghi: Bóng đá, Cầu lông, Bóng đá, Bóng rổ, Bóng đá, Bơi, Cầu lông, Bóng đá, Đá cầu, Cầu lông, Bóng đá, Bóng rổ. Bạn hãy đếm xem mỗi môn xuất hiện bao nhiêu lần.
 
 Đếm bằng cách gạch từng nét, ta được: Bóng đá $5$ lần, Cầu lông $3$ lần, Bóng rổ $2$ lần, Bơi $1$ lần, Đá cầu $1$ lần. Tổng là $5+3+2+1+1=12$, đúng bằng số phiếu. Danh sách dài đã biến thành một bảng ngắn, và ta thấy ngay bóng đá được chọn nhiều nhất. Các mục sau gọi tên và hệ thống hoá từng bước này.
 

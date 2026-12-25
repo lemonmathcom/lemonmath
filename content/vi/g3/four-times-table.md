@@ -84,7 +84,7 @@ $$36:4=9.$$
 Vậy $36:4=9$.
 :::
 
-Trước khi nhân, em hãy xem mỗi nhóm có bao nhiêu vật và có tất cả mấy nhóm như thế.
+Trước khi nhân, em hãy xem mỗi nhóm có bao nhiêu vật và có tất cả bao nhiêu nhóm như thế.
 
 :::example Chỗ ngồi
 Mỗi bàn có $4$ bạn ngồi. Hỏi $6$ bàn như vậy có bao nhiêu bạn ngồi?
@@ -138,7 +138,7 @@ Em đã tìm được số chân của cả đàn chó bằng cách đếm theo 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu đã biết hai lần bốn, em thêm mấy để được ba lần bốn?
+**Gợi ý cho bài đầu.** Nếu đã biết hai lần bốn, em thêm bao nhiêu để được ba lần bốn?
 
 :::exercise
 Tính:
@@ -253,7 +253,7 @@ c) $40:4$.
 ::solution
 Bài giải
 
-Phép chia cho $4$ là phép tính ngược của phép nhân với $4$. Em nghĩ: "$4$ nhân mấy bằng số bị chia?".
+Phép chia cho $4$ là phép tính ngược của phép nhân với $4$. Em nghĩ: "$4$ nhân bao nhiêu bằng số bị chia?".
 
 a) Ta có $4\times3=12$ nên $12:4=3$.
 

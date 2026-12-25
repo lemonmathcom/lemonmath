@@ -13,7 +13,7 @@ minutes: 25
 
 Bạn đã bao giờ phải kê một mẩu giấy dưới chân bàn để bàn khỏi cập kênh chưa? Một chiếc ghế đẩu ba chân thường không gặp rắc rối ấy, ngay cả khi nền nhà hơi gồ ghề.
 
-Hãy hình dung mỗi đầu chân ghế là một điểm. Ba điểm không thẳng hàng xác định được mấy mặt phẳng? Nếu thêm một chân thứ tư, liệu đầu chân đó có nhất thiết nằm trên cùng mặt phẳng với ba điểm ban đầu không?
+Hãy hình dung mỗi đầu chân ghế là một điểm. Ba điểm không thẳng hàng xác định được bao nhiêu mặt phẳng? Nếu thêm một chân thứ tư, liệu đầu chân đó có nhất thiết nằm trên cùng mặt phẳng với ba điểm ban đầu không?
 
 ## Mặt phẳng và các tính chất thừa nhận
 

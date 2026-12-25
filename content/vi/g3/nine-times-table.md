@@ -50,14 +50,14 @@ Em thử cộng hai chữ số của từng tích có hai chữ số trong bản
 
 ## Từ nhân sang chia
 
-Bây giờ bà có $45$ cái bánh, mỗi khay xếp được $9$ cái. Em thử tính ngược lại xem bà cần mấy khay nhé.
+Bây giờ bà có $45$ cái bánh, mỗi khay xếp được $9$ cái. Em thử tính ngược lại xem bà cần bao nhiêu khay nhé.
 
 :::objects 45 cái bánh xếp thành 5 khay
 🧁 9 5
 :::
 
 :::example Tính $45:9$
-**Lời giải.** Em tìm xem mấy nhóm $9$ thì được $45$. Trong bảng nhân $9$ có $9\times5=45$.
+**Lời giải.** Em tìm xem bao nhiêu nhóm $9$ thì được $45$. Trong bảng nhân $9$ có $9\times5=45$.
 
 Vậy $45:9=5$. Bà cần $5$ khay.
 :::
@@ -103,7 +103,7 @@ Số bánh là: $9\times6=54$ (cái bánh).
 Tính: $18:9$, $63:9$, $81:9$.
 
 ::hint
-Em tìm từng số bị chia trong bảng nhân $9$. Lấy $9$ nhân với mấy thì được số đó?
+Em tìm từng số bị chia trong bảng nhân $9$. Lấy $9$ nhân với bao nhiêu thì được số đó?
 
 ::solution
 $9\times2=18$ nên $18:9=2$.
@@ -114,7 +114,7 @@ $9\times9=81$ nên $81:9=9$.
 :::
 
 :::exercise
-Có $72$ quả cam xếp đều vào $9$ cái giỏ. Hỏi mỗi giỏ có mấy quả cam?
+Có $72$ quả cam xếp đều vào $9$ cái giỏ. Hỏi mỗi giỏ có bao nhiêu quả cam?
 
 ::hint
 Em chia đều $72$ quả cam vào $9$ giỏ. Muốn tìm số cam trong mỗi giỏ, em tính thế nào?
@@ -161,7 +161,7 @@ D. $72$
 $10\times8=80$, bớt đi $8$ được $72$. Phương án A là $9+8$.
 
 ::sa TH
-Có $36$ cái bánh, mỗi khay $9$ cái. Cần mấy khay?
+Có $36$ cái bánh, mỗi khay $9$ cái. Cần bao nhiêu khay?
 ::key 4
 $9\times4=36$ nên $36:9=4$ khay.
 :::

@@ -112,7 +112,7 @@ $$S_{\text{xq}}=2{,}25\times4=9\ (\text{m}^2),\qquad S_{\text{tp}}=2{,}25\times6
 Vậy diện tích xung quanh là $9\ \text{m}^2$ và diện tích toàn phần là $13{,}5\ \text{m}^2$.
 :::
 
-Trong thực tế, nhiều đồ vật không có đủ $6$ mặt, chẳng hạn một cái thùng không nắp. Em đếm xem cần tính mấy mặt rồi hãy nhân.
+Trong thực tế, nhiều đồ vật không có đủ $6$ mặt, chẳng hạn một cái thùng không nắp. Em đếm xem cần tính bao nhiêu mặt rồi hãy nhân.
 
 :::example Thùng không nắp
 Bác Hải làm một cái thùng tôn hình lập phương không có nắp, cạnh $3$ dm. Bác sơn toàn bộ mặt ngoài của thùng. Hỏi diện tích cần sơn là bao nhiêu đề-xi-mét vuông?

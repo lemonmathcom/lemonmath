@@ -132,7 +132,7 @@ Vậy $PT=12$ cm (tangent $\perp$ radius).
 
 ## Bài tập tương tự
 
-**Gợi ý cho bài đầu.** Từ một đỉnh, bạn chia được lục giác lồi thành mấy tam giác?
+**Gợi ý cho bài đầu.** Từ một đỉnh, bạn chia được lục giác lồi thành bao nhiêu tam giác?
 
 :::exercise
 Tính tổng các góc trong của một lục giác, và số đo mỗi góc trong của lục giác đều.

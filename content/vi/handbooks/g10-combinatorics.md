@@ -96,7 +96,7 @@ $$\begin{array}{c}1\quad1\\1\quad2\quad1\\1\quad3\quad3\quad1\\1\quad4\quad6\qua
 ### Dạng 1. Quy tắc cộng, quy tắc nhân, sơ đồ hình cây
 
 **Phương pháp.**
-1. Đọc kĩ xem công việc được hoàn thành theo mấy **phương án** (mỗi phương án làm xong là xong việc) hay qua mấy **công đoạn** (phải làm lần lượt tất cả).
+1. Đọc kĩ xem công việc được hoàn thành theo bao nhiêu **phương án** (mỗi phương án làm xong là xong việc) hay qua bao nhiêu **công đoạn** (phải làm lần lượt tất cả).
 2. Đếm số cách của từng phương án hoặc từng công đoạn.
 3. Các phương án thì cộng, các công đoạn thì nhân. Khi số cách của bước sau phụ thuộc vào bước trước, vẽ sơ đồ hình cây và đếm số nhánh cuối.
 

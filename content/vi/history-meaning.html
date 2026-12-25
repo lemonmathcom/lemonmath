@@ -304,7 +304,7 @@ section:has(figure) .scene{display:none}
 <p>Mỗi lần ghé qua rồi rời một vùng, ta dùng hai đầu cầu. Chỉ nơi bắt đầu và nơi kết thúc có thể lẻ một đầu. Thế mà bốn vùng có lần lượt 5, 3, 3 và 3 đầu cầu. Do đó mọi lộ trình đều thất bại. Ta vừa loại trừ tất cả các đường đi mà không cần đi thử hết.</p>
 <p>Thế kỉ XIX, Galois nghiên cứu những phép hoán đổi nghiệm bảo toàn các quan hệ đại số để tìm hiểu khi nào một phương trình giải được bằng căn thức. Bài toán rất khác, nhưng có một điểm chung. Khi giữ lại đúng quan hệ quan trọng, ta có thể nhận ra những bài toán giống nhau bên dưới vẻ ngoài khác nhau. Nếu đổi câu hỏi sang tìm đường ngắn nhất thì phải đưa độ dài trở lại bản đồ.</p>
 <aside class="puzzle"><h3>Cứu chuyến đi bộ</h3>
-<p>Nếu được xây thêm một cầu nối hai vùng khác nhau trong bốn vùng có số đầu cầu lẻ, sẽ còn mấy vùng lẻ?</p><details><summary>Cho em một gợi ý</summary>
+<p>Nếu được xây thêm một cầu nối hai vùng khác nhau trong bốn vùng có số đầu cầu lẻ, sẽ còn bao nhiêu vùng lẻ?</p><details><summary>Cho em một gợi ý</summary>
 <p>Mỗi đầu cầu mới làm số đầu cầu của một vùng tăng thêm 1.</p></details><details><summary>Xem lời giải</summary>
 <p>Hai vùng có thêm một đầu cầu sẽ trở thành chẵn. Còn hai vùng lẻ nên nếu đi hết mỗi cầu đúng một lần, ta phải xuất phát ở một vùng lẻ và kết thúc ở vùng lẻ kia.</p></details><div class="print"><b>Lời giải. </b>Hai vùng có thêm một đầu cầu sẽ trở thành chẵn. Còn hai vùng lẻ nên nếu đi hết mỗi cầu đúng một lần, ta phải xuất phát ở một vùng lẻ và kết thúc ở vùng lẻ kia.</div></aside><a class="more" href="https://lemonmath.com/vi/lich-su-toan-hoc/the-gioi/euler/">Khám phá bài toán của Euler →</a>
 <div class="refs"><a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Topology_in_mathematics/">MacTutor · Bảy cây cầu và tôpô học</a> <a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Development_group_theory/">Sự phát triển của lí thuyết nhóm</a></div></section>
@@ -469,14 +469,14 @@ why:'Số 0 giữ chỗ cho một hàng trống. Nhờ vậy người khác có 
 },
 {
 id:'dai-so',title:'Giải mã ba túi bi',
-steps:['Có 19 viên bi, gồm ba túi bằng nhau và bốn viên rời. Mỗi túi giấu mấy viên?',
+steps:['Có 19 viên bi, gồm ba túi bằng nhau và bốn viên rời. Mỗi túi giấu bao nhiêu viên?',
 'Để riêng bốn viên màu cam. Còn 19 − 4 = 15 viên trong ba túi.',
 'Chia 15 viên thành ba nhóm bằng nhau. Kiểm tra lại bằng cách gộp cả ba nhóm và bốn viên rời.',
 'Thử đổi tổng thành 31. Vẫn bớt 4 rồi chia 3, mỗi túi giờ có 9 viên.'],
 art:s=>many(3,i=>group(62+103*i,68,box(-42,-44,84,90,'#d6f2de',22)+path('M-29 -30H29',teal,3)+
  (s<2?txt(0,17,'?',34):many(s===2?5:9,j=>group(-21+21*(j%3),-14+19*Math.floor(j/3),dot(0,0),'pop')))))+
  many(4,j=>dot(134+j*21,131,s?'#db781c':teal))+txt(165,167,['? + ? + ? + 4 = 19','19 − 4 = 15','3 × 5 + 4 = 19','3 × 9 + 4 = 31'][s],18),
-quiz:['Có 25 viên cả thảy thì mỗi túi có mấy viên?','8 viên','7 viên',1,'Hãy cất bốn viên rời đi trước khi chia đều.'],
+quiz:['Có 25 viên cả thảy thì mỗi túi có bao nhiêu viên?','8 viên','7 viên',1,'Hãy cất bốn viên rời đi trước khi chia đều.'],
 why:'Đại số giúp ta nhận ra điều giữ nguyên khi dữ kiện thay đổi. Cùng một cách làm giải được cả họ bài toán.'
 },
 {
@@ -1519,7 +1519,7 @@ function expedition(k,m){
   return pick('Chọn chiều cao cây để cây và cọc có cùng tỉ lệ giữa bóng và chiều cao.',join(15,124,315,124,teal)+many(2,i=>{
    let x=i?124:30,y=124-18*(i?h:1),end=x+(i?144:36);
    return join(x,124,end,124,plum,7)+join(x,124,x,y,'#905733',7)+join(x,y,end,124,red,2)+(i?circ(x,y,12,teal):'')+txt(x+26,Math.max(16,y-7),i?(v||'?')+' m':'1 m',14)+txt((x+end)/2,148,i?'8 m':'2 m')
-  }),[2,3,4,6],4,'Bóng cọc dài gấp đôi cọc. Một nửa của 8 là mấy?','8 : 2 = 4 m. Đo bóng cùng lúc trên nền phẳng giúp ta đo gián tiếp một vật cao.','So độ nghiêng của hai đường đỏ.',x=>x+' m');
+  }),[2,3,4,6],4,'Bóng cọc dài gấp đôi cọc. Một nửa của 8 là bao nhiêu?','8 : 2 = 4 m. Đo bóng cùng lúc trên nền phẳng giúp ta đo gián tiếp một vật cao.','So độ nghiêng của hai đường đỏ.',x=>x+' m');
  }
  case 2:
   return trial('Trồng đủ 3 hàng sen, mỗi hàng đúng 4 bông.',grid(4,3,(j)=>circ(0,0,16,j<sum?teal:sky)+(j<sum?many(5,a=>circ(7*Math.sin(a*1.257),7*Math.cos(a*1.257),5,'#ffacbb'))+circ(0,0,5,sun):''),49,42)+label(sum+' / 12 bông'),[[2,'Trồng 2',sum>10],[4,'Trồng 4',sum>8]],sum===12,'Mỗi lần trồng 4 là được một hàng.','4 + 4 + 4 = 3 × 4. Phép nhân kể lại cả một dãy cộng ngắn gọn.','Đã đủ '+Math.floor(sum/4)+' hàng.');
@@ -1583,14 +1583,14 @@ function expedition(k,m){
   return adjust('Cho cùng số chuông vào 3 hộp để cả 3 hộp và 2 chuông rời có 17 chiếc.',grid(3,1,()=>box(-40,-39,80,78,sky)+dots(sum,-23,-19,3,23,plum),92)+dots(2,156,131,2,18,plum)+label('3 × '+sum+' + 2 = '+(3*sum+2)),6,5,'Cất 2 chiếc rời, rồi chia phần còn lại làm 3.','17 − 2 = 15. Mỗi hộp có 15 : 3 = 5 chuông. Làm ngược từng bước giúp tìm số bị giấu.','Mỗi lần bấm thêm hoặc bớt một chiếc trong từng hộp.');
  case 18:{
   const fence=v||6;
-  return pick('Đặt rào để bên trái có 10 cây mỗi hàng. Bên phải còn mấy cây mỗi hàng?',grid(12,4,(j,x)=>circ(0,0,10,x<fence?teal:coral)+circ(2,-3,4,sun),24)+join(21+24*fence,19,21+24*fence,133,ink,4)+label('4 × '+fence+' + 4 × '+(12-fence)),[8,10,11],10,'Đếm hai cột cuối từ phải sang trái.','4 × 12 = 4 × 10 + 4 × 2 = 48. Tách số thành phần tròn chục giúp tính nhẩm.','Chọn vị trí rào.',x=>'Sau cây '+x);
+  return pick('Đặt rào để bên trái có 10 cây mỗi hàng. Bên phải còn bao nhiêu cây mỗi hàng?',grid(12,4,(j,x)=>circ(0,0,10,x<fence?teal:coral)+circ(2,-3,4,sun),24)+join(21+24*fence,19,21+24*fence,133,ink,4)+label('4 × '+fence+' + 4 × '+(12-fence)),[8,10,11],10,'Đếm hai cột cuối từ phải sang trái.','4 × 12 = 4 × 10 + 4 × 2 = 48. Tách số thành phần tròn chục giúp tính nhẩm.','Chọn vị trí rào.',x=>'Sau cây '+x);
  }
  case 19:{
   const good=[];for(const x of m)if(x===[5,8][good.length])good.push(x);
-  return trial('Lấp đầy hai giỏ tiếp theo. Cộng hai giỏ ngay trước mỗi chỗ trống.',grid(5,1,(i)=>{const a=[1,2,3,...good][i];return box(-26,-30,52,62,a?cream:sky)+dots(a||0,-16,-17,3,16,red)+txt(0,57,a||'?',19)},61),[4,5,7,8].map(x=>[x,x+' quả']),good.length===2,'2 + 3 được mấy? Sau đó cộng số ấy với 3.','1, 2, 3, 5, 8. Một quy tắc ngắn có thể sinh ra cả một dãy dài.',''+(n>0&&v!==good.at(-1)?'Thử lại nhé. ':'')+'Chọn số táo của giỏ trống đầu tiên.');
+  return trial('Lấp đầy hai giỏ tiếp theo. Cộng hai giỏ ngay trước mỗi chỗ trống.',grid(5,1,(i)=>{const a=[1,2,3,...good][i];return box(-26,-30,52,62,a?cream:sky)+dots(a||0,-16,-17,3,16,red)+txt(0,57,a||'?',19)},61),[4,5,7,8].map(x=>[x,x+' quả']),good.length===2,'2 + 3 được bao nhiêu? Sau đó cộng số ấy với 3.','1, 2, 3, 5, 8. Một quy tắc ngắn có thể sinh ra cả một dãy dài.',''+(n>0&&v!==good.at(-1)?'Thử lại nhé. ':'')+'Chọn số táo của giỏ trống đầu tiên.');
  }
  case 20:
-  return pick('Điền ô giữa để hàng và cột qua tâm đều được 15.',grid(3,3,j=>box(-20,-20,40,40,j===4?sun:leaf)+txt(0,6,[8,1,6,3,v||'?',7,4,9,2][j],19),44)+label('3 + '+(v||'?')+' + 7 = '+(v?v+10:'?')),[2,4,5,8],5,'Hàng giữa đã có 3 và 7. Từ 10 tới 15 còn thiếu mấy?','3 + 5 + 7 và 1 + 5 + 9 cùng bằng 15. Cả hai đường chéo cũng vậy!','Thử cộng theo cả hai hướng.');
+  return pick('Điền ô giữa để hàng và cột qua tâm đều được 15.',grid(3,3,j=>box(-20,-20,40,40,j===4?sun:leaf)+txt(0,6,[8,1,6,3,v||'?',7,4,9,2][j],19),44)+label('3 + '+(v||'?')+' + 7 = '+(v?v+10:'?')),[2,4,5,8],5,'Hàng giữa đã có 3 và 7. Từ 10 tới 15 còn thiếu bao nhiêu?','3 + 5 + 7 và 1 + 5 + 9 cùng bằng 15. Cả hai đường chéo cũng vậy!','Thử cộng theo cả hai hướng.');
  case 21:{
   const z=28+n;
   return trial('Quay thêm 3 nấc từ 28. Theo dõi bánh chục khi bánh đơn vị về 0.',grid(2,1,j=>circ(0,0,46,j?sky:sun,ink,2)+many(10,a=>circ(38*Math.cos(a*.6283),38*Math.sin(a*.6283),4,teal))+txt(0,10,j?z%10:Math.floor(z/10),32)+txt(0,68,j?'Đơn vị':'Chục'),115)+label('28 + '+n+' = '+z),[[1,'Quay 1 nấc']],n===3,'Nhìn cả hai bánh khi 29 chuyển sang 30.','10 đơn vị đổi được 1 chục. Máy tính của Pascal làm bước nhớ này bằng bánh răng.',z===30?'Tách! Bánh chục vừa nhảy từ 2 lên 3.':'Mỗi nấc thêm một đơn vị.');

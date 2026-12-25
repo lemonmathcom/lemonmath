@@ -40,7 +40,7 @@ Mỗi mét có $10$ dm. Hai mét có $20$ dm.
 ## Em thử làm
 
 :::exercise
-$3$ dm bằng mấy cm?
+$3$ dm bằng bao nhiêu cm?
 
 ::hint
 Mỗi đề-xi-mét dài mười xăng-ti-mét. Em đếm thêm từng chục cho đủ ba đoạn nhé.
@@ -50,10 +50,10 @@ Ba lần mười. $3$ dm $=30$ cm.
 :::
 
 :::exercise
-$40$ dm bằng mấy m?
+$40$ dm bằng bao nhiêu m?
 
 ::hint
-Cứ mười đề-xi-mét được một mét. Em có thể chia độ dài đã cho thành mấy nhóm như thế?
+Cứ mười đề-xi-mét được một mét. Em có thể chia độ dài đã cho thành bao nhiêu nhóm như thế?
 
 ::solution
 Bốn chục dm bằng $4$ m.
@@ -72,7 +72,7 @@ Dùng thước mét. Đọc số mét.
 :::
 
 :::exercise
-$1$ km bằng mấy m?
+$1$ km bằng bao nhiêu m?
 
 ::hint
 Em nhớ lại cách đổi từ ki-lô-mét sang mét ở cuối phần giảng nhé.

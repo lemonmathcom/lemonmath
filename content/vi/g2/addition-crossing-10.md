@@ -22,13 +22,13 @@ Gộp cho đủ một chục rồi cộng tiếp, ta được $8+5=10+3=13$.
 
 ## Em xem hình 1
 
-Khi hộp đầy, còn mấy cái kẹo bên ngoài?
+Khi hộp đầy, còn bao nhiêu cái kẹo bên ngoài?
 
 ![Gộp cho đủ 10: 8 + 5. Chuyển 2 cái kẹo sang hộp để làm đầy 10 ô.](/assets/img/lemonmath80/vi/LM-004-g2-addition-crossing-10.svg)
 
 ## Em xem hình 2
 
-Mỗi chặng trên tia số dài mấy bước?
+Mỗi chặng trên tia số dài bao nhiêu bước?
 
 :::graph Trên tia số: từ 8, nhảy 2 bước đến 10, rồi nhảy 3 bước đến 13
 alt: Tia số từ 0 đến 20, đánh dấu các điểm 8, 10 và 13; đoạn từ 8 đến 10 và từ 10 đến 13
@@ -54,7 +54,7 @@ Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 
 ## Cùng làm 3
 
-:::example Trên bánh sinh nhật của bà có hai hàng nến, hàng trên $7$ cây và hàng dưới $8$ cây. Hỏi có tất cả mấy cây nến?
+:::example Trên bánh sinh nhật của bà có hai hàng nến, hàng trên $7$ cây và hàng dưới $8$ cây. Hỏi có tất cả bao nhiêu cây nến?
 Gộp cho đủ $1$ chục trước. Em lấy $3$ cây ở hàng $8$ gộp với $7$ được $10$, rồi cộng thêm $5$ được $15$. Có $15$ cây nến.
 :::
 
@@ -64,7 +64,7 @@ Gộp cho đủ $1$ chục trước. Em lấy $3$ cây ở hàng $8$ gộp với
 $6+8=\square$
 
 ::hint
-Số đầu còn thiếu mấy để đủ một chục?
+Số đầu còn thiếu bao nhiêu để đủ một chục?
 
 ::solution
 Tách $8=4+4$. $6+4=10$. $10+4=14$. $6+8=14$.
@@ -74,7 +74,7 @@ Tách $8=4+4$. $6+4=10$. $10+4=14$. $6+8=14$.
 $8+3=\square$
 
 ::hint
-Sau khi bù cho đủ mười, em còn cộng thêm mấy?
+Sau khi bù cho đủ mười, em còn cộng thêm bao nhiêu?
 
 ::solution
 Tách $3=2+1$. $8+2=10$. $10+1=11$. $8+3=11$.
@@ -96,7 +96,7 @@ Tách $8=1+7$. $9+1=10$. $10+7=17$. $9+8=17$.
 $7+7=\square$
 
 ::hint
-Em lấy mấy đơn vị từ số thứ hai để số đầu đủ mười?
+Em lấy bao nhiêu đơn vị từ số thứ hai để số đầu đủ mười?
 
 ::solution
 Tách $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.

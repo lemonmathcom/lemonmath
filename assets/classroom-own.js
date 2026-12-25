@@ -42,7 +42,7 @@
         'Công thức viết giữa hai dấu $, ví dụ $x^2 - 4 = 0$. Đề chưa nhận hình vẽ.'],
       sample: 'Dán đề mẫu để xem thử',
       sampleText: 'Câu 1. Tập nghiệm của phương trình $x^2 - 4 = 0$ là\nA. $\\{2\\}$\nB. $\\{-2\\}$\nC. $\\{-2; 2\\}$\nD. $\\varnothing$\nĐáp án: C\nLời giải: $x^2 = 4$ nên $x = 2$ hoặc $x = -2$.\n\nCâu 2. Cho hàm số $y = 2x + 1$. Mỗi ý sau đúng hay sai?\na) Đồ thị đi qua điểm $(0; 1)$.\nb) Hàm số nghịch biến trên $\\mathbb{R}$.\nc) Khi $x = 1$ thì $y = 3$.\nd) Đồ thị song song với đường thẳng $y = 2x$.\nĐáp án: Đ S Đ Đ\n\nCâu 3. Tính giá trị của $\\dfrac{3}{4} + 0{,}5$.\nĐáp án: 1,25\n\nCâu 4 (1 điểm). Giải phương trình $2x - 6 = 0$. Trình bày lời giải đầy đủ.\nLời giải: $2x = 6$ (0,5 điểm), $x = 3$ (0,5 điểm).',
-      preview: function (n) { return 'Xem trước: ' + n + ' câu'; }, fix: 'Thầy cô sửa mấy chỗ này trước khi lưu nhé:',
+      preview: function (n) { return 'Xem trước: ' + n + ' câu'; }, fix: 'Thầy cô sửa những chỗ này trước khi lưu nhé:',
       sorted: 'Lemonmath xếp câu theo phần: trắc nghiệm, đúng sai, trả lời ngắn, rồi tự luận.',
       errs: { noKey: function (n) { return 'Câu ' + n + ' chưa có dòng “Đáp án:”.'; }, badMc: function (n) { return 'Câu ' + n + ': đáp án trắc nghiệm là một chữ A, B, C hoặc D.'; },
         badTf: function (n) { return 'Câu ' + n + ': đáp án đúng sai cần đủ bốn ý, ví dụ Đ S Đ S.'; }, fewOpts: function (n) { return 'Câu ' + n + ': trắc nghiệm cần đủ bốn phương án A, B, C, D.'; },

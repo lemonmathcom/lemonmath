@@ -20,7 +20,7 @@ Em nhớ phép tính nào trong bảng nhân $6$ cho kết quả bằng số bú
 
 Từ $6\times4=24$, ta cũng viết được các phép chia $24:6=4$ và $24:4=6$. Em nhìn phép chia $24:6=4$: số $24$ là **số bị chia**, số $6$ là **số chia**, còn số $4$ là **thương**. Mỗi số có một cái tên riêng. Biết tên rồi, khi đọc đề em sẽ biết mình đang đi tìm số nào.
 
-Em thử hình dung cô xếp $24$ cây bút vào các hộp, mỗi hộp $6$ cây. Muốn biết xếp được mấy hộp, ta tính $24:6=4$. Vậy là em đã tìm được số hộp của cô.
+Em thử hình dung cô xếp $24$ cây bút vào các hộp, mỗi hộp $6$ cây. Muốn biết xếp được bao nhiêu hộp, ta tính $24:6=4$. Vậy là em đã tìm được số hộp của cô.
 
 ![Bốn hộp, mỗi hộp có sáu cây bút. Tổng cộng 24 cây bút.](/assets/img/lesson-figures/missing-numbers-multiply-divide.svg)
 

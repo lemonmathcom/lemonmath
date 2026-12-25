@@ -265,7 +265,7 @@ a) $3\ \text{dam}^2=?\ \text{m}^2$; b) $5\ \text{hm}^2=?\ \text{dam}^2$; c) $40\
 **Kiến thức:** hai đơn vị đo diện tích liền nhau hơn kém nhau $100$ lần.
 
 **Gợi ý các bước:**
-1. Trên bảng đơn vị đo diện tích, em cần đi qua mấy bậc?
+1. Trên bảng đơn vị đo diện tích, em cần đi qua bao nhiêu bậc?
 2. Mỗi bậc nhân hoặc chia $100$.
 
 ::solution

@@ -11,7 +11,7 @@ minutes: 20
 - Thử lại phép chia bằng phép nhân và giải bài toán có lời văn bằng phép chia.
 :::
 
-Giả sử một trường tiểu học mua $1\,248$ quyển vở để chia đều cho $4$ lớp. Em sẽ tính thế nào để biết mỗi lớp được mấy quyển?
+Giả sử một trường tiểu học mua $1\,248$ quyển vở để chia đều cho $4$ lớp. Em sẽ tính thế nào để biết mỗi lớp được bao nhiêu quyển?
 
 Em nhìn chữ số hàng nghìn của $1\,248$ nhé. Nếu chưa đủ để chia cho mỗi lớp một nghìn quyển, em đổi nghìn ra trăm rồi gộp với số trăm đã có. Ta tiếp tục chia đến hàng đơn vị.
 
@@ -222,7 +222,7 @@ Tính: $9\,125:5$.
 **Kiến thức:** thử lại bằng phép nhân.
 
 **Gợi ý các bước:**
-1. Bắt đầu với $9$ chia cho $5$. Em còn dư mấy nghìn?
+1. Bắt đầu với $9$ chia cho $5$. Em còn dư bao nhiêu nghìn?
 2. Hạ từng chữ số và chia tiếp. Đến cuối, em thử lại bằng phép nhân.
 
 ::solution

@@ -26,7 +26,7 @@ Em cùng Mai đếm bánh nhé. Mỗi khi Mai xếp đầy thêm một hộp, s�
 
 Cứ thêm một hộp là có thêm $3$ chiếc bánh. Vậy $5$ hộp có $15$ chiếc bánh. Ta dùng phép nhân $3\times 5=15$ để tính tổng số bánh trong các nhóm bằng nhau.
 
-Bây giờ em thử tính ngược lại nhé. Mai có $15$ chiếc bánh, xếp mỗi hộp $3$ chiếc. Mai xếp được $5$ hộp vì $15:3=5$. Trên tia số dưới đây, mỗi bước nhảy ứng với mấy chiếc bánh?
+Bây giờ em thử tính ngược lại nhé. Mai có $15$ chiếc bánh, xếp mỗi hộp $3$ chiếc. Mai xếp được $5$ hộp vì $15:3=5$. Trên tia số dưới đây, mỗi bước nhảy ứng với bao nhiêu chiếc bánh?
 
 :::graph Trên tia số: nhảy 5 lần, mỗi lần 3 đơn vị, đến 15
 alt: Tia số từ 0 đến 16, đánh dấu các điểm 0, 3, 6, 9, 12 và 15; đoạn từ 0 đến 15 được tô đậm
@@ -83,7 +83,7 @@ $$24:3=8.$$
 Vậy $24:3=8$.
 :::
 
-Mỗi nhóm có bao nhiêu vật? Có mấy nhóm như thế? Biết hai điều này, em có thể nhân để tìm tổng số vật.
+Mỗi nhóm có bao nhiêu vật? Có bao nhiêu nhóm như thế? Biết hai điều này, em có thể nhân để tìm tổng số vật.
 
 :::example Làm bó hoa
 Mỗi bó có $3$ bông hoa. Cô Lan làm $9$ bó. Hỏi cô Lan có tất cả bao nhiêu bông hoa?
@@ -236,7 +236,7 @@ Vậy dấu cần điền vào chỗ trống là dấu $>$.
 :::
 
 :::exercise
-Cô giáo chia đều $15$ cái bút cho $3$ bạn. Hỏi mỗi bạn được mấy cái bút?
+Cô giáo chia đều $15$ cái bút cho $3$ bạn. Hỏi mỗi bạn được bao nhiêu cái bút?
 
 ::hint
 **Kiến thức:** chia đều thì dùng phép chia.

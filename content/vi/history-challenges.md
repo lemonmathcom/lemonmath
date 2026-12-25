@@ -12,7 +12,7 @@ Bạn thích chia bánh, xếp sỏi hay lăn bánh xe? Hãy đoán trước, r�
 Trong [quyển VII của bộ *Cơ sở*](https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/propVII2.html), Euclid tìm ước chung lớn nhất bằng cách trừ liên tiếp. Bạn thử đặt hai sợi dây cạnh nhau, rồi tưởng tượng cắt bớt sợi dài theo đúng chiều dài của sợi ngắn.
 
 :::exercise Lớp 6 · Ước chung lớn nhất
-Có hai sợi dây dài 252 cm và 105 cm. Cắt cả hai thành các đoạn dài bằng nhau, mỗi đoạn dài một số nguyên xăng-ti-mét, không để thừa dây. Mỗi đoạn dài nhất được bao nhiêu? Khi ấy có tất cả mấy đoạn?
+Có hai sợi dây dài 252 cm và 105 cm. Cắt cả hai thành các đoạn dài bằng nhau, mỗi đoạn dài một số nguyên xăng-ti-mét, không để thừa dây. Mỗi đoạn dài nhất được bao nhiêu? Khi ấy có tất cả bao nhiêu đoạn?
 ::hint
 Cắt từ sợi dài hai đoạn bằng sợi ngắn. Nếu cả hai sợi ban đầu đều chia vừa thành các đoạn cùng cỡ, phần còn lại có chia vừa theo cỡ ấy không?
 ::solution

@@ -55,7 +55,7 @@ Bây giờ cô có $32$ cây bút màu và xếp mỗi hộp $8$ cây. Em thử 
 :::
 
 :::example Tính $32:8$
-**Lời giải.** Em tìm xem mấy nhóm $8$ thì được $32$. Trong bảng nhân $8$ có $8\times4=32$.
+**Lời giải.** Em tìm xem bao nhiêu nhóm $8$ thì được $32$. Trong bảng nhân $8$ có $8\times4=32$.
 
 Vậy $32:8=4$. Cô cần $4$ hộp.
 :::
@@ -101,7 +101,7 @@ Số chân là: $8\times4=32$ (cái chân).
 Tính: $16:8$, $40:8$, $64:8$.
 
 ::hint
-Em dò từng số bị chia trong bảng nhân $8$. Lấy $8$ nhân với mấy thì được số đó?
+Em dò từng số bị chia trong bảng nhân $8$. Lấy $8$ nhân với bao nhiêu thì được số đó?
 
 ::solution
 $8\times2=16$ nên $16:8=2$.
@@ -112,7 +112,7 @@ $8\times8=64$ nên $64:8=8$.
 :::
 
 :::exercise
-Có $56$ học sinh chia đều thành các nhóm, mỗi nhóm $8$ bạn. Hỏi có mấy nhóm?
+Có $56$ học sinh chia đều thành các nhóm, mỗi nhóm $8$ bạn. Hỏi có bao nhiêu nhóm?
 
 ::hint
 Mỗi nhóm có $8$ bạn. Em chia tổng số học sinh cho số bạn trong mỗi nhóm nhé.
@@ -159,7 +159,7 @@ D. $64$
 $8\times7=56$. Phương án C là $8+7$.
 
 ::sa TH
-Có $48$ cây bút, mỗi hộp $8$ cây. Cần mấy hộp?
+Có $48$ cây bút, mỗi hộp $8$ cây. Cần bao nhiêu hộp?
 ::key 6
 $8\times6=48$ nên $48:8=6$ hộp.
 :::
@@ -169,7 +169,7 @@ $8\times6=48$ nên $48:8=6$ hộp.
 :::game
 **Cần có:** giấy, bút và một chiếc đồng hồ đếm giây (điện thoại cũng được).
 
-1. Bố mẹ vẽ một chú bạch tuộc rồi đố con “$3$ con bạch tuộc có mấy chân?”
+1. Bố mẹ vẽ một chú bạch tuộc rồi đố con “$3$ con bạch tuộc có bao nhiêu chân?”
 2. Con trả lời rồi vẽ thêm các con còn thiếu để đếm lại số chân theo nhóm. Con đếm $8,\ 16,\ 24$.
 3. Bố mẹ chọn số bạch tuộc khác từ $1$ đến $10$ rồi đố tiếp.
 4. Đổi vai để con ra đề. Thỉnh thoảng bố mẹ thử trả lời sai xem con có phát hiện ra không nhé.

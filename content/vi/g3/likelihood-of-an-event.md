@@ -234,7 +234,7 @@ c) lấy được thẻ ghi số lớn hơn $5$.
 
 **Gợi ý các bước:**
 1. Các số trong hộp là $2$, $4$, $6$, $8$.
-2. Với mỗi ý, em thử lần lượt từng số. Có mấy thẻ phù hợp?
+2. Với mỗi ý, em thử lần lượt từng số. Có bao nhiêu thẻ phù hợp?
 
 ::solution
 a) Các số $2$, $4$, $6$, $8$ đều là số chẵn. Lấy tấm thẻ nào cũng được thẻ ghi số chẵn. Vậy sự kiện này là chắc chắn.
@@ -384,7 +384,7 @@ d) Chắc chắn lấy được bi đỏ hoặc bi xanh.
 a) Đúng: bi đỏ có trong hộp. b) Sai: bi đỏ vẫn có thể được lấy ra. c) Đúng: không có bi vàng. d) Đúng: mọi viên trong hộp đều là đỏ hoặc xanh.
 
 ::sa TH
-Một hộp có $5$ bi đỏ và $3$ bi xanh. Lấy ra một viên. Có thể lấy được mấy màu bi khác nhau?
+Một hộp có $5$ bi đỏ và $3$ bi xanh. Lấy ra một viên. Có thể lấy được bao nhiêu màu bi khác nhau?
 ::key 2
 Hộp có bi đỏ và bi xanh nên có thể lấy được $2$ màu.
 

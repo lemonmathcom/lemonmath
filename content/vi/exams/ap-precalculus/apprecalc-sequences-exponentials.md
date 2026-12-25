@@ -124,7 +124,7 @@ Cấp số cộng đi với mô hình tuyến tính, còn cấp số nhân đi v
 
 ## Bài tập tương tự
 
-**Gợi ý cho bài đầu.** Từ số hạng đầu đến số hạng cần tìm có mấy lần nhân?
+**Gợi ý cho bài đầu.** Từ số hạng đầu đến số hạng cần tìm có bao nhiêu lần nhân?
 
 :::exercise
 Một cấp số nhân có $g_1=2$ và công bội $r=-3$. Tính $g_5$.

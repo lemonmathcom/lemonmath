@@ -151,7 +151,7 @@ Hỗn số gồm một phần nguyên và một phân số nhỏ hơn 1. Em có 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nhìn vào mẫu số, em biết một đơn vị được chia thành mấy phần bằng nhau?
+**Gợi ý cho bài đầu.** Nhìn vào mẫu số, em biết một đơn vị được chia thành bao nhiêu phần bằng nhau?
 
 :::exercise
 Đổi các hỗn số sau thành phân số: a) $2\dfrac{1}{5}$; b) $6\dfrac{3}{4}$.

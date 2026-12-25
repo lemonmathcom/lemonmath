@@ -61,7 +61,7 @@ Thay câu "mình không làm được" bằng một kế hoạch nhỏ: "Mình l
 
 ## Dành cho phụ huynh
 
-Sự bình tĩnh của bố mẹ dễ lan sang con. Trước kì thi, những lời có ích nhất nói về sự cố gắng và chuẩn bị ("con đã luyện kĩ phần này rồi"), không phải về kết quả hay chuyện so sánh. Sau kì thi, bố mẹ hãy hỏi con cảm thấy thế nào, đừng hỏi con được mấy điểm. Nếu nỗi lo của con có vẻ mạnh hơn hẳn bình thường, hoặc không giảm sau mùa thi, hãy nhờ nhà trường hoặc nhân viên y tế hỗ trợ. Hồi hộp trước kì thi là chuyện thường, và có những cách cụ thể để đi qua nó.
+Sự bình tĩnh của bố mẹ dễ lan sang con. Trước kì thi, những lời có ích nhất nói về sự cố gắng và chuẩn bị ("con đã luyện kĩ phần này rồi"), không phải về kết quả hay chuyện so sánh. Sau kì thi, bố mẹ hãy hỏi con cảm thấy thế nào, đừng hỏi con được bao nhiêu điểm. Nếu nỗi lo của con có vẻ mạnh hơn hẳn bình thường, hoặc không giảm sau mùa thi, hãy nhờ nhà trường hoặc nhân viên y tế hỗ trợ. Hồi hộp trước kì thi là chuyện thường, và có những cách cụ thể để đi qua nó.
 
 ## Nguồn tham khảo
 

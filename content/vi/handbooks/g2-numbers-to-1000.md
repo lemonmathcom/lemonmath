@@ -31,7 +31,7 @@ $$10\ \text{đơn vị}=1\ \text{chục},\quad 10\ \text{chục}=1\ \text{trăm}
 :::
 
 :::definition Số có ba chữ số
-Số có ba chữ số cho biết có mấy trăm, mấy chục, mấy đơn vị, viết lần lượt từ trái sang phải. Ví dụ, $2$ trăm, $3$ chục và $4$ đơn vị tạo thành số $234$, đọc là "hai trăm ba mươi tư".
+Số có ba chữ số cho biết có bao nhiêu trăm, bao nhiêu chục, bao nhiêu đơn vị, viết lần lượt từ trái sang phải. Ví dụ, $2$ trăm, $3$ chục và $4$ đơn vị tạo thành số $234$, đọc là "hai trăm ba mươi tư".
 
 Nếu một hàng không có gì, em viết chữ số $0$ vào hàng đó để giữ chỗ: $4$ trăm, $0$ chục và $6$ đơn vị tạo thành số $406$, đọc là "bốn trăm linh sáu".
 :::
@@ -498,7 +498,7 @@ Nếu còn bước nào em thấy lạ, em mở lại bài học ấy, đếm l�
 - [Phép trừ (không nhớ, có nhớ) trong phạm vi 1000](lesson:subtract-within-1000-no-regrouping)
 
 :::note Gửi bố mẹ
-Số lớn sẽ trở nên gần gũi khi con được nhìn thấy chúng. Bố mẹ để con bó ống hút hoặc que kem thành từng bó mười, rồi gom mười bó vào một cốc để được một trăm; sau đó cùng con xếp một số như $346$. Số nhà, số trang sách hay giá tiền đều là dịp tốt để hỏi con "có mấy trăm? mấy chục?". Khi con so sánh hai số, bố mẹ mời con nói xem con đã nhìn hàng nào trước. Mỗi tuần hai, ba lần, mỗi lần vài phút như thế là đủ.
+Số lớn sẽ trở nên gần gũi khi con được nhìn thấy chúng. Bố mẹ để con bó ống hút hoặc que kem thành từng bó mười, rồi gom mười bó vào một cốc để được một trăm; sau đó cùng con xếp một số như $346$. Số nhà, số trang sách hay giá tiền đều là dịp tốt để hỏi con "có bao nhiêu trăm? bao nhiêu chục?". Khi con so sánh hai số, bố mẹ mời con nói xem con đã nhìn hàng nào trước. Mỗi tuần hai, ba lần, mỗi lần vài phút như thế là đủ.
 :::
 
 Khi em thấy đã sẵn sàng, hãy thử bài ôn tập chương [Các số trong phạm vi 1000](review:g2-numbers-to-1000) và chương [Phép cộng, phép trừ trong phạm vi 1000](review:g2-add-subtract-within-1000). Em cũng có thể chọn mức luyện tập bên dưới.

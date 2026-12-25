@@ -229,7 +229,7 @@ Hình thoi có bốn cạnh bằng nhau và hai đường chéo vuông góc. N�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn thử viết chu vi hình thoi thành tổng độ dài các cạnh bằng nhau. Muốn tìm độ dài một cạnh, bạn chia tổng đó cho mấy?
+**Gợi ý cho bài đầu.** Bạn thử viết chu vi hình thoi thành tổng độ dài các cạnh bằng nhau. Muốn tìm độ dài một cạnh, bạn chia tổng đó cho bao nhiêu?
 
 :::exercise
 Hình thoi $ABCD$ có chu vi $36$ cm và $\widehat{A}=110^\circ$. Tính cạnh $AB$ và các góc còn lại.

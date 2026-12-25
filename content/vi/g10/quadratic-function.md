@@ -208,7 +208,7 @@ Giá trị $x=10$ thuộc khoảng $(0; 20)$, nên nó dùng được. Vậy chu
 :::
 
 :::warning Những sai lầm thường gặp
-Mấy chỗ dưới đây không khó, nhưng lại rất dễ trượt khi bạn làm vội. Đọc chậm một lần ngay bây giờ, lần sau bạn sẽ nhận ra chúng từ xa.
+Những chỗ dưới đây không khó, nhưng lại rất dễ trượt khi bạn làm vội. Đọc chậm một lần ngay bây giờ, lần sau bạn sẽ nhận ra chúng từ xa.
 - **Quên dấu trừ ở hoành độ đỉnh.** Sai: với $y=x^2-4x+3$, $x_I=\frac{b}{2a}=-2$. Đúng: $x_I=-\frac{b}{2a}=2$.
 - **Nói "giá trị nhỏ nhất" khi $a<0$.** Với $y=-x^2+2x+3$, đỉnh cho giá trị **lớn nhất** $4$; hàm số không có giá trị nhỏ nhất. Hãy xem dấu của $a$ trước.
 - **Quên điều kiện của biến trong bài toán thực tế.** Ở bài chuồng gà cần $0<x<20$; nếu hoành độ đỉnh nằm ngoài khoảng đó thì không dùng được đỉnh.

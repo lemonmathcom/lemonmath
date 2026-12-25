@@ -44,7 +44,7 @@ Có một việc Desmos không làm thay bạn được: đọc đề. Với bà
 
 ## Nhập câu tự điền đáp số
 
-Khoảng một phần tư số câu không có phương án để chọn, bạn phải tự gõ đáp số. Hướng dẫn trên màn hình Bluebook quy định cách nhập. Nhiều bạn mất điểm oan ở đây chỉ vì nhập sai cách, nên bạn nhớ mấy điểm chính sau:
+Khoảng một phần tư số câu không có phương án để chọn, bạn phải tự gõ đáp số. Hướng dẫn trên màn hình Bluebook quy định cách nhập. Nhiều bạn mất điểm oan ở đây chỉ vì nhập sai cách, nên bạn nhớ những điểm chính sau:
 
 - Đáp số dương được dùng tối đa 5 kí tự, đáp số âm tối đa 6 kí tự kể cả dấu trừ.
 - Được nhập phân số (`7/2`) và số thập phân (`3.5`). Hỗn số như $3\tfrac12$ không được chấp nhận: hãy gõ `7/2` hoặc `3.5`.

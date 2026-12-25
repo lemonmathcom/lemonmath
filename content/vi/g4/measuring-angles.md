@@ -144,7 +144,7 @@ Cho các góc có số đo $35^\circ$, $90^\circ$, $120^\circ$, $180^\circ$, $75
 - $180^\circ$ là góc bẹt.
 :::
 
-Quay lại mặt đồng hồ, em đếm xem hai kim cách nhau mấy khoảng giữa các vạch chỉ giờ.
+Quay lại mặt đồng hồ, em đếm xem hai kim cách nhau bao nhiêu khoảng giữa các vạch chỉ giờ.
 
 :::example Góc giữa hai kim đồng hồ
 Lúc $2$ giờ và lúc $5$ giờ, hai kim đồng hồ tạo thành góc bao nhiêu độ? Đó là góc gì?

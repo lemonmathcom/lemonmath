@@ -332,7 +332,7 @@ module.exports = {
         `Đong ${f(y)} ml nước cốt và ${f(4*y)} ml nước lọc. Tổng đúng ${f(x)} ml.`
       ]
     }),
-    C("Tỉ lệ bánh xe đạp", "Bạn đánh dấu hai bánh xe mô hình. Mỗi khi bánh trước quay 3 vòng, bánh sau quay 4 vòng. Nếu tỉ lệ đó giữ nguyên, từ số vòng bánh trước bạn dự đoán bánh sau quay mấy vòng?", "Bánh trước", [6,9,15], (x,i) => {
+    C("Tỉ lệ bánh xe đạp", "Bạn đánh dấu hai bánh xe mô hình. Mỗi khi bánh trước quay 3 vòng, bánh sau quay 4 vòng. Nếu tỉ lệ đó giữ nguyên, từ số vòng bánh trước bạn dự đoán bánh sau quay bao nhiêu vòng?", "Bánh trước", [6,9,15], (x,i) => {
       const y=x/3*4
       return [`${f(x)} vòng`, B([x,y],'Trước','Sau'),
         `Hai cột biểu diễn số vòng của hai bánh trong cùng một quãng đường.`,
@@ -370,7 +370,7 @@ module.exports = {
         `Chuẩn bị ${f(4*x+6)} m dây nếu hai đầu vừa chạm nhau. Tuần tự cộng bốn cạnh cũng được kết quả ấy.`
       ]
     }),
-    C("Bánh quy trong khay", "Tiệm làm hai khay bánh vuông, mỗi khay x hàng, mỗi hàng x chiếc. Bếp để riêng thêm 3 chiếc cho khách nếm chung. Tổng cộng phải nướng mấy chiếc?", "Số hàng", [3,5,7], (x,i) => {
+    C("Bánh quy trong khay", "Tiệm làm hai khay bánh vuông, mỗi khay x hàng, mỗi hàng x chiếc. Bếp để riêng thêm 3 chiếc cho khách nếm chung. Tổng cộng phải nướng bao nhiêu chiếc?", "Số hàng", [3,5,7], (x,i) => {
       return [`${f(x)} hàng`, G(x,x,x*x),
         `Một khay có ${f(x)} hàng và ${f(x)} cột. Có hai khay như thế.`,
         `Mỗi khay có x × x = x² ô. Nhân đôi số ô rồi mới cộng phần để nếm.`,

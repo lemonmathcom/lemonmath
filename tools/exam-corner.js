@@ -268,7 +268,7 @@ module.exports = function examCorner(ctx) {
     const puzzles = [
       ['Điền số tiếp theo của dãy: 2, 5, 10, 17, 26, …', 'Hiệu hai số liền nhau lần lượt là 3, 5, 7, 9, nên hiệu tiếp theo là 11. Số tiếp theo là 26 + 11 = 37.'],
       ['An, Bình, Chi mỗi bạn thích một loại quả khác nhau: cam, táo hoặc chanh. An không thích cam, cũng không thích chanh. Chi không thích cam. Mỗi bạn thích quả gì?', 'An không thích cam, không thích chanh, nên An thích táo. Chi không thích cam, táo đã là của An, nên Chi thích chanh. Còn lại Bình thích cam.'],
-      ['Năm nay mẹ 36 tuổi, con 8 tuổi. Sau mấy năm nữa thì tuổi mẹ gấp 3 lần tuổi con?', 'Mẹ luôn hơn con 28 tuổi. Khi tuổi mẹ gấp 3 lần tuổi con, hiệu 28 tuổi bằng 2 lần tuổi con, nên con 14 tuổi. Vậy sau 14 − 8 = 6 năm nữa.'],
+      ['Năm nay mẹ 36 tuổi, con 8 tuổi. Sau bao nhiêu năm nữa thì tuổi mẹ gấp 3 lần tuổi con?', 'Mẹ luôn hơn con 28 tuổi. Khi tuổi mẹ gấp 3 lần tuổi con, hiệu 28 tuổi bằng 2 lần tuổi con, nên con 14 tuổi. Vậy sau 14 − 8 = 6 năm nữa.'],
       ['Vừa gà vừa chó có 20 con, đếm được 56 chân. Có bao nhiêu con chó?', 'Nếu cả 20 con đều là gà thì có 40 chân, còn thiếu 16 chân. Mỗi con chó hơn con gà 2 chân, nên có 16 : 2 = 8 con chó (và 12 con gà).'],
       ['Ngày 1 tháng 6 của một năm là thứ Hai. Ngày 1 tháng 7 năm đó là thứ mấy?', 'Tháng 6 có 30 ngày, mà 30 = 4 × 7 + 2. Sau 30 ngày, thứ trong tuần tiến thêm 2 ngày, nên ngày 1/7 là thứ Tư.'],
       ['Tìm số tự nhiên nhỏ nhất chia cho 2 dư 1, chia cho 3 dư 2, chia cho 5 dư 4.', 'Thêm 1 vào số cần tìm thì được số chia hết cho cả 2, 3 và 5. Số nhỏ nhất như vậy là 30, nên số cần tìm là 29.']

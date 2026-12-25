@@ -261,7 +261,7 @@ An và Bình chia một số tiền theo tỉ lệ $3:5$. Bình nhận nhiều h
 **Kiến thức cần dùng:** chia theo tỉ lệ là chia thành các phần bằng nhau.
 
 **Các bước:**
-1. An nhận $3$ phần, Bình nhận $5$ phần. Phần chênh lệch là mấy phần?
+1. An nhận $3$ phần, Bình nhận $5$ phần. Phần chênh lệch là bao nhiêu phần?
 2. Tìm giá trị một phần, rồi tổng số phần.
 
 ::solution

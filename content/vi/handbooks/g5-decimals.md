@@ -280,7 +280,7 @@ d) $2$ kg $50$ g $=\ ?$ kg.
 **Kiến thức:** $1$ cm $=0{,}01$ m và $1$ g $=0{,}001$ kg.
 
 **Các bước gợi ý**
-1. Mẫu số $10$ hay $100$ cho em biết số thập phân có mấy chữ số sau dấu phẩy?
+1. Mẫu số $10$ hay $100$ cho em biết số thập phân có bao nhiêu chữ số sau dấu phẩy?
 2. Ở câu c) và d), viết đơn vị bé thành phân số của đơn vị lớn trước.
 
 ::solution

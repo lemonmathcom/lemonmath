@@ -48,14 +48,14 @@ Vậy $6\times4=24$.
 
 ## Từ nhân sang chia
 
-Giờ mẹ có $24$ quả trứng và xếp mỗi hộp $6$ quả. Em thử tính ngược lại xem mẹ cần mấy hộp nhé.
+Giờ mẹ có $24$ quả trứng và xếp mỗi hộp $6$ quả. Em thử tính ngược lại xem mẹ cần bao nhiêu hộp nhé.
 
 :::objects 24 quả trứng xếp thành 4 hộp
 🥚 6 4
 :::
 
 :::example Tính $24:6$
-**Lời giải.** Em tìm xem mấy nhóm $6$ thì được $24$. Trong bảng nhân $6$ có $6\times4=24$.
+**Lời giải.** Em tìm xem bao nhiêu nhóm $6$ thì được $24$. Trong bảng nhân $6$ có $6\times4=24$.
 
 Vậy $24:6=4$. Mẹ cần $4$ hộp.
 :::
@@ -101,7 +101,7 @@ Số quả trứng là: $6\times5=30$ (quả).
 Tính: $18:6$, $36:6$, $54:6$.
 
 ::hint
-Em dò từng số bị chia trong bảng nhân $6$. Lấy $6$ nhân với mấy thì được số đó?
+Em dò từng số bị chia trong bảng nhân $6$. Lấy $6$ nhân với bao nhiêu thì được số đó?
 
 ::solution
 $6\times3=18$ nên $18:6=3$.
@@ -112,7 +112,7 @@ $6\times9=54$ nên $54:6=9$.
 :::
 
 :::exercise
-Có $42$ cái bánh, xếp vào các đĩa, mỗi đĩa $6$ cái. Hỏi cần mấy cái đĩa?
+Có $42$ cái bánh, xếp vào các đĩa, mỗi đĩa $6$ cái. Hỏi cần bao nhiêu cái đĩa?
 
 ::hint
 Mỗi đĩa đựng $6$ cái bánh. Em chia tổng số bánh cho số bánh trên mỗi đĩa để tìm số đĩa nhé.
@@ -159,7 +159,7 @@ D. $48$
 $6\times7=42$, thêm $6$ nữa được $48$. Phương án A là $6+8$.
 
 ::sa TH
-Có $30$ quả trứng, mỗi hộp $6$ quả. Cần mấy hộp?
+Có $30$ quả trứng, mỗi hộp $6$ quả. Cần bao nhiêu hộp?
 ::key 5
 $6\times5=30$ nên $30:6=5$ hộp.
 :::

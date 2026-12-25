@@ -5,7 +5,7 @@
     "answer": 1,
     "vi": {
       "title": "Ai còn thiếu cốc?",
-      "question": "Có 8 bạn đến chơi. Mỗi bạn cần 1 cái cốc. Trên bàn có 5 cái cốc. Em cần lấy thêm mấy cái cốc?",
+      "question": "Có 8 bạn đến chơi. Mỗi bạn cần 1 cái cốc. Trên bàn có 5 cái cốc. Em cần lấy thêm bao nhiêu cái cốc?",
       "choices": [
         "2 cốc",
         "3 cốc",
@@ -24,8 +24,8 @@
         "Em viết 8 − 5 = 3. Vậy em lấy thêm 3 cái cốc.",
         "Em đếm lại nhé. 5 + 3 = 8. Vừa đủ cho 8 bạn!"
       ],
-      "why": "Lúc dọn bàn, em ghép từng đôi. Một bạn, một cốc. Em biết cần lấy thêm mấy cốc. Ai cũng có nước uống.",
-      "practice": "Thêm một bạn nữa đến chơi. Bây giờ có 9 bạn. Trên bàn vẫn chỉ có 5 cốc. Em cần lấy thêm mấy cốc?",
+      "why": "Lúc dọn bàn, em ghép từng đôi. Một bạn, một cốc. Em biết cần lấy thêm bao nhiêu cốc. Ai cũng có nước uống.",
+      "practice": "Thêm một bạn nữa đến chơi. Bây giờ có 9 bạn. Trên bàn vẫn chỉ có 5 cốc. Em cần lấy thêm bao nhiêu cốc?",
       "solution": "Em tính 9 − 5 = 4. Em lấy thêm 4 cốc. Đếm lại, 5 + 4 = 9. Đủ cả 9 bạn rồi!"
     },
     "en": {
@@ -66,7 +66,7 @@
         "12 nghìn đồng",
         "15 nghìn đồng"
       ],
-      "hint": "Em lấy 20 que tính. Mỗi que là một nghìn đồng. Để riêng 8 que, rồi 7 que nữa. Còn lại mấy que?",
+      "hint": "Em lấy 20 que tính. Mỗi que là một nghìn đồng. Để riêng 8 que, rồi 7 que nữa. Còn lại bao nhiêu que?",
       "feedback": [
         "Đúng rồi! Lan nhận lại 5 nghìn đồng.",
         "Em mới trả tiền vở ô li. Em còn phải trả tiền vở nào?",
@@ -119,7 +119,7 @@
         "24 cm",
         "40 cm"
       ],
-      "hint": "Đặt ngón tay ở một góc thiệp. Đi men theo mép thiệp. Dừng khi về đúng góc ban đầu. Em đã đi qua mấy cạnh?",
+      "hint": "Đặt ngón tay ở một góc thiệp. Đi men theo mép thiệp. Dừng khi về đúng góc ban đầu. Em đã đi qua bao nhiêu cạnh?",
       "feedback": [
         "Em mới đi qua hai cạnh. Em đã về góc ban đầu chưa?",
         "Hai cạnh dài cộng lại được 24 cm. Còn hai cạnh nào chưa có dây?",
@@ -168,7 +168,7 @@
     "answer": 0,
     "vi": {
       "title": "Xếp sách vào ba ngăn",
-      "question": "Góc đọc có 36 quyển sách. Truyện chiếm 1/3 tổng số sách. Sách khoa học chiếm 1/4 tổng số sách. Truyện ở ngăn đầu. Sách khoa học ở ngăn thứ hai. Mỗi quyển chỉ thuộc một nhóm. Ngăn thứ ba dành cho các sách còn lại. Em cần chừa chỗ cho mấy quyển ở ngăn đó?",
+      "question": "Góc đọc có 36 quyển sách. Truyện chiếm 1/3 tổng số sách. Sách khoa học chiếm 1/4 tổng số sách. Truyện ở ngăn đầu. Sách khoa học ở ngăn thứ hai. Mỗi quyển chỉ thuộc một nhóm. Ngăn thứ ba dành cho các sách còn lại. Em cần chừa chỗ cho bao nhiêu quyển ở ngăn đó?",
       "choices": [
         "15 quyển",
         "9 quyển",
@@ -280,7 +280,7 @@
         "12 bạn",
         "24 bạn"
       ],
-      "hint": "Nếu gói 6 túi thì mỗi túi được mấy quyển vở, mấy bút chì? Có thể tách mỗi túi ấy thành hai túi giống nhau nữa không?",
+      "hint": "Nếu gói 6 túi thì mỗi túi được bao nhiêu quyển vở, bao nhiêu bút chì? Có thể tách mỗi túi ấy thành hai túi giống nhau nữa không?",
       "feedback": [
         "6 túi chia vừa, nhưng mỗi túi có 8 vở và 10 bút. Thử chia đôi từng túi.",
         "Chính xác! Mỗi bạn được 4 vở và 5 bút chì.",
@@ -293,7 +293,7 @@
         "Thử gói 12 túi. Mỗi túi có 48 : 12 = 4 vở và 60 : 12 = 5 bút. Kiểm tra lại, 12 × 4 = 48 và 12 × 5 = 60. Vậy 12 túi vừa đủ và là nhiều nhất."
       ],
       "why": "Khi số bạn đăng ký nhận quà tăng, em biết ngay có thể chia nhỏ các phần nữa hay cần chuẩn bị thêm đồ.",
-      "practice": "Nếu có 36 quyển vở và 54 bút chì, em gói được nhiều nhất mấy túi giống nhau? Mỗi túi có gì?",
+      "practice": "Nếu có 36 quyển vở và 54 bút chì, em gói được nhiều nhất bao nhiêu túi giống nhau? Mỗi túi có gì?",
       "solution": "Ghép một bút với một vở, còn 54 − 36 = 18 bút nên có nhiều nhất 18 túi. Chia thử, 36 : 18 = 2 và 54 : 18 = 3. Đúng 18 túi, mỗi túi có 2 vở và 3 bút."
     },
     "en": {
@@ -439,9 +439,9 @@
         "4 xe",
         "6 xe"
       ],
-      "hint": "Tạm coi cả 10 xe đều là xe đạp. So với 24 bánh thực tế, em còn thiếu mấy bánh? Mỗi lần đổi một xe đạp thành xe ba bánh, tổng tăng bao nhiêu?",
+      "hint": "Tạm coi cả 10 xe đều là xe đạp. So với 24 bánh thực tế, em còn thiếu bao nhiêu bánh? Mỗi lần đổi một xe đạp thành xe ba bánh, tổng tăng bao nhiêu?",
       "feedback": [
-        "Nếu có 2 xe ba bánh và 8 xe đạp thì chỉ có 22 bánh. Em còn thiếu mấy bánh?",
+        "Nếu có 2 xe ba bánh và 8 xe đạp thì chỉ có 22 bánh. Em còn thiếu bao nhiêu bánh?",
         "Đúng! Mỗi xe ba bánh góp thêm đúng 1 bánh so với xe đạp.",
         "6 là số xe đạp. Nếu 6 xe có ba bánh thì tổng sẽ là 26 bánh."
       ],
@@ -452,7 +452,7 @@
         "Thử lại cả hai dòng của phiếu. Có 6 + 4 = 10 xe và 6 × 2 + 4 × 3 = 24 bánh."
       ],
       "why": "Khi phiếu chỉ có hai số tổng, em vẫn tìm được số xe từng loại. Kiểm tra cả số xe lẫn số bánh giúp em phát hiện nếu ghi nhầm hai cột.",
-      "practice": "Một phiếu khác ghi 12 xe cùng hai loại trên và 29 bánh. Có mấy xe mỗi loại?",
+      "practice": "Một phiếu khác ghi 12 xe cùng hai loại trên và 29 bánh. Có bao nhiêu xe mỗi loại?",
       "solution": "Nếu đều là xe đạp thì có 12 × 2 = 24 bánh. Có thêm 29 − 24 = 5 bánh nên có 5 xe ba bánh. Còn 12 − 5 = 7 xe đạp. Kiểm tra, 7 × 2 + 5 × 3 = 29."
     },
     "en": {
@@ -545,7 +545,7 @@
         "5 ghế",
         "10 ghế"
       ],
-      "hint": "Viết số ghế ba hàng đầu. Từ hàng 1 đến hàng 15 có mấy lần thêm 2 ghế? Thử ghép hàng đầu với hàng cuối.",
+      "hint": "Viết số ghế ba hàng đầu. Từ hàng 1 đến hàng 15 có bao nhiêu lần thêm 2 ghế? Thử ghép hàng đầu với hàng cuối.",
       "feedback": [
         "Nếu em tính 15 lần tăng, hãy xem lại. Hàng đầu đã có sẵn 12 ghế.",
         "Hãy kiểm tra tổng bằng số ghế của hàng giữa nhân với 15.",

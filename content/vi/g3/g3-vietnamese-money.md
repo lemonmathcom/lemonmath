@@ -155,7 +155,7 @@ Làm quen với tiền giúp em tự tin hơn khi mua đồ. Lần tới đi ch�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi nhóm có mấy tờ? Mỗi tờ bao nhiêu nghìn đồng?
+**Gợi ý cho bài đầu.** Mỗi nhóm có bao nhiêu tờ? Mỗi tờ bao nhiêu nghìn đồng?
 
 :::exercise
 Em đếm số tiền:

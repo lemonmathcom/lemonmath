@@ -15,7 +15,7 @@ Trong một đề UKMT hay AMC, gần một phần tư số câu có hình vẽ.
 
 ## Góc: những sự kiện cần thuộc
 
-Gần như mọi bài tính góc đều chỉ dùng mấy sự kiện sau: các góc trên một đường thẳng có tổng $180^\circ$, các góc quanh một điểm có tổng $360^\circ$, hai đường thẳng song song tạo ra các góc so le trong bằng nhau, và tam giác cân có hai góc ở đáy bằng nhau.
+Gần như mọi bài tính góc đều chỉ dùng vài sự kiện sau: các góc trên một đường thẳng có tổng $180^\circ$, các góc quanh một điểm có tổng $360^\circ$, hai đường thẳng song song tạo ra các góc so le trong bằng nhau, và tam giác cân có hai góc ở đáy bằng nhau.
 
 :::theorem Tổng các góc của đa giác
 Tổng ba góc của một tam giác là $180^\circ$. Một đa giác lồi $n$ cạnh chia được thành $n-2$ tam giác, nên tổng các góc trong của nó là
@@ -64,7 +64,7 @@ $$a^2+b^2=c^2.$$
 Ngược lại, nếu ba cạnh của một tam giác thỏa mãn $a^2+b^2=c^2$ thì tam giác đó vuông.
 :::
 
-Các đề thi rất thích những tam giác vuông có ba cạnh đều là số nguyên, gọi là **bộ ba Pythagore**. Nên thuộc lòng mấy bộ sau: $(3, 4, 5)$, $(5, 12, 13)$, $(8, 15, 17)$, $(7, 24, 25)$. Nhân cả ba số với cùng một số cũng được bộ ba mới, chẳng hạn $(6, 8, 10)$ hay $(9, 12, 15)$. Nhận ra chúng giúp bạn khỏi phải khai căn.
+Các đề thi rất thích những tam giác vuông có ba cạnh đều là số nguyên, gọi là **bộ ba Pythagore**. Nên thuộc lòng những bộ sau: $(3, 4, 5)$, $(5, 12, 13)$, $(8, 15, 17)$, $(7, 24, 25)$. Nhân cả ba số với cùng một số cũng được bộ ba mới, chẳng hạn $(6, 8, 10)$ hay $(9, 12, 15)$. Nhận ra chúng giúp bạn khỏi phải khai căn.
 
 :::example Chiếc thang trượt
 Một chiếc thang dài $13$ m dựa vào tường, chân thang cách chân tường $5$ m. Đầu thang trượt xuống sao cho nó chỉ còn cao $5$ m so với mặt đất. Chân thang đã trượt ra xa thêm bao nhiêu mét?

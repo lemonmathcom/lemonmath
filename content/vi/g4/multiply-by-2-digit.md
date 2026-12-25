@@ -156,7 +156,7 @@ Nhân với số có hai chữ số tạo ra hai tích riêng, và tích riêng 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ số hai ở hàng nào trong thừa số thứ hai? Nó chỉ mấy chục?
+**Gợi ý cho bài đầu.** Chữ số hai ở hàng nào trong thừa số thứ hai? Nó chỉ bao nhiêu chục?
 
 :::exercise
 Đặt tính rồi tính: $43\times21$.
@@ -277,7 +277,7 @@ Mỗi ngày một cửa hàng bán được $125$ ổ bánh mì. Hỏi trong $30
 **Kiến thức:** nhân với $30$: nhân với $3$ rồi nhân với $10$.
 
 **Gợi ý các bước:**
-1. Số ngày bán bánh gồm mấy chục?
+1. Số ngày bán bánh gồm bao nhiêu chục?
 2. Tính $125\times3$, rồi viết thêm một chữ số 0.
 
 ::solution

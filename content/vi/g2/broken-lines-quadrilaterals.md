@@ -21,7 +21,7 @@ Muốn biết đường gấp khúc dài bao nhiêu, em cộng độ dài từng
 
 ## Em xem hình 1
 
-Lần tay theo đường gấp khúc. Em đi qua mấy đoạn và đổi hướng ở những điểm nào?
+Lần tay theo đường gấp khúc. Em đi qua bao nhiêu đoạn và đổi hướng ở những điểm nào?
 
 :::diagram Đường kiến bò: A đến B, B đến C, C đến D
 alt: Đường gồm ba đoạn thẳng nối liền AB, BC và CD gấp lại ở B và C; đoạn AB dài 3 cm, đoạn BC dài 4 cm, đoạn CD dài 5 cm
@@ -63,7 +63,7 @@ label 0.6,3.4 "D"
 
 ## Cùng làm 1
 
-:::example Đường gấp khúc gồm hai đoạn $3$ cm và $4$ cm. Dài mấy cm?
+:::example Đường gấp khúc gồm hai đoạn $3$ cm và $4$ cm. Dài bao nhiêu cm?
 Cộng độ dài. $3+4=7$ cm.
 :::
 
@@ -149,7 +149,7 @@ Hình chữ nhật có 4 cạnh và 4 đỉnh. Đó là hình tứ giác.
 $9+8=17$ (cm).
 
 ::sa VD
-Kiến bò ba đoạn dài 4 cm, 6 cm và 5 cm. Tổng cộng mấy xăng-ti-mét?
+Kiến bò ba đoạn dài 4 cm, 6 cm và 5 cm. Tổng cộng bao nhiêu xăng-ti-mét?
 ::key 15
 $4+6+5=15$ (cm).
 :::

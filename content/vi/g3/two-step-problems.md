@@ -253,7 +253,7 @@ Có $36$ quả cam chia đều vào $4$ đĩa, rồi mỗi đĩa được thêm 
 **Kiến thức:** số quả mỗi đĩa lúc đầu tìm bằng phép chia.
 
 **Gợi ý các bước:**
-1. Chia $36$ cho $4$ để biết lúc đầu mỗi đĩa có mấy quả.
+1. Chia $36$ cho $4$ để biết lúc đầu mỗi đĩa có bao nhiêu quả.
 2. Mỗi đĩa được thêm $2$ quả nữa.
 
 ::solution
@@ -325,8 +325,8 @@ Có $38$ bạn đi tham quan bằng ô tô, mỗi xe chở nhiều nhất $7$ b�
 **Kiến thức:** nhớ lại phép chia có dư: số dư vẫn cần thêm một xe.
 
 **Gợi ý các bước:**
-1. Chia $38$ cho $7$. Em xếp đầy được mấy xe?
-2. Các bạn chưa có chỗ cần thêm mấy xe?
+1. Chia $38$ cho $7$. Em xếp đầy được bao nhiêu xe?
+2. Các bạn chưa có chỗ cần thêm bao nhiêu xe?
 
 ::solution
 Bài giải

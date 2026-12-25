@@ -1,7 +1,7 @@
 {
   "numbers-0-to-5": {
     "vi": [
-      "Na thấy trên giàn có một quả mướp, rồi một quả nữa và thêm một quả ở sau lá. Na viết số nào vào sổ để nhớ có mấy quả?",
+      "Na thấy trên giàn có một quả mướp, rồi một quả nữa và thêm một quả ở sau lá. Na viết số nào vào sổ để nhớ có bao nhiêu quả?",
       "Em giơ một ngón tay mỗi khi nghe nói đến một quả.",
       "Quả đầu tiên, em giơ một ngón và đếm “một”.",
       "Quả tiếp theo, em giơ thêm một ngón và đếm “hai”.",
@@ -19,7 +19,7 @@
   },
   "numbers-6-to-10": {
     "vi": [
-      "Bà may xong 6 chiếc cúc áo. Bà may thêm một chiếc, rồi thêm một chiếc nữa. Bây giờ áo có mấy chiếc cúc?",
+      "Bà may xong 6 chiếc cúc áo. Bà may thêm một chiếc, rồi thêm một chiếc nữa. Bây giờ áo có bao nhiêu chiếc cúc?",
       "Đếm tiếp từ số cúc đã may. Mỗi chiếc mới ứng với một số mới.",
       "Đặt ngón tay ở chiếc cúc thứ 6.",
       "Trượt tay sang chiếc tiếp theo. Sau 6 là 7.",
@@ -73,7 +73,7 @@
   },
   "number-bonds": {
     "vi": [
-      "Mai có 6 chiếc kẹp tóc. Mai để 2 chiếc trong túi, còn lại bỏ vào hộp. Trong hộp có mấy chiếc?",
+      "Mai có 6 chiếc kẹp tóc. Mai để 2 chiếc trong túi, còn lại bỏ vào hộp. Trong hộp có bao nhiêu chiếc?",
       "Dùng ngón tay làm kẹp tóc. Những ngón gập xuống là số kẹp trong túi.",
       "Giơ 6 ngón tay. Đó là tất cả số kẹp.",
       "Gập 2 ngón xuống để dành cho túi.",
@@ -127,7 +127,7 @@
   },
   "subtraction-within-10": {
     "vi": [
-      "Bể có 8 con cá. Chú chuyển 3 con sang bể khác. Em sửa số trên nhãn bể cũ thành mấy con?",
+      "Bể có 8 con cá. Chú chuyển 3 con sang bể khác. Em sửa số trên nhãn bể cũ thành bao nhiêu con?",
       "Vẽ một vòng tròn làm bể cũ. Dùng mỗi nét bút để chỉ một con cá.",
       "Vẽ 8 nét trong vòng tròn.",
       "Gạch đi 3 nét để chỉ những con đã chuyển đi. Đếm các nét chưa gạch.",
@@ -145,8 +145,8 @@
   },
   "addition-subtraction-facts-to-10": {
     "vi": [
-      "Giá có 10 móc treo mũ. Đã có 6 mũ. Còn chỗ treo mấy mũ nữa?",
-      "Nhớ xem cộng thêm mấy vào số móc đã dùng thì vừa đầy giá.",
+      "Giá có 10 móc treo mũ. Đã có 6 mũ. Còn chỗ treo bao nhiêu mũ nữa?",
+      "Nhớ xem cộng thêm bao nhiêu vào số móc đã dùng thì vừa đầy giá.",
       "Mỗi mũ dùng một móc. Có 6 móc đã dùng.",
       "Đếm tiếp “7, 8, 9, 10”. Em đếm thêm 4 lần, vậy 6 + 4 = 10.",
       "Từ phép cộng đó, em đọc phép trừ 10 − 6 = 4.",
@@ -271,7 +271,7 @@
   },
   "add-1-digit-to-2-digit": {
     "vi": [
-      "Cây khế có 24 quả. Tuần này mọc thêm 3 quả, không quả nào rụng. Bây giờ cây có mấy quả?",
+      "Cây khế có 24 quả. Tuần này mọc thêm 3 quả, không quả nào rụng. Bây giờ cây có bao nhiêu quả?",
       "Tách số quả ban đầu thành chục và đơn vị. Quả mới thêm vào nhóm nào?",
       "Số 24 gồm 2 chục và 4 đơn vị.",
       "Gộp 3 quả mới với 4 quả lẻ. Ta có 4 + 3 = 7.",
@@ -289,7 +289,7 @@
   },
   "add-2-digit-numbers": {
     "vi": [
-      "Đội xanh gấp 23 con hạc. Đội đỏ gấp 15 con hạc. Hai đội có tất cả mấy con để treo?",
+      "Đội xanh gấp 23 con hạc. Đội đỏ gấp 15 con hạc. Hai đội có tất cả bao nhiêu con để treo?",
       "Tưởng tượng cứ đủ mười con thì xâu thành một dây. Gộp riêng dây đầy và hạc lẻ.",
       "Tách 23 thành 2 chục và 3 đơn vị. Tách 15 thành 1 chục và 5 đơn vị.",
       "Gộp số hạc lẻ trước. Ta có 3 + 5 = 8 con.",
@@ -307,7 +307,7 @@
   },
   "subtract-1-digit-from-2-digit": {
     "vi": [
-      "Trong hộp có 38 viên phấn. Cô lấy ra 5 viên để lên bàn. Trong hộp còn mấy viên?",
+      "Trong hộp có 38 viên phấn. Cô lấy ra 5 viên để lên bàn. Trong hộp còn bao nhiêu viên?",
       "Chỉ lấy phấn từ nhóm viên lẻ trước. Có cần mở bó mười viên không?",
       "Số 38 gồm 3 chục và 8 viên lẻ.",
       "Lấy 5 viên từ 8 viên lẻ. Còn 8 − 5 = 3 viên lẻ.",
@@ -325,7 +325,7 @@
   },
   "subtract-2-digit-numbers": {
     "vi": [
-      "Vườn có 56 bắp ngô. Bác đã hái 24 bắp. Còn mấy bắp chưa hái?",
+      "Vườn có 56 bắp ngô. Bác đã hái 24 bắp. Còn bao nhiêu bắp chưa hái?",
       "Viết hai số sao cho đơn vị thẳng đơn vị, chục thẳng chục.",
       "Ở hàng đơn vị, lấy 6 − 4 = 2.",
       "Ở hàng chục, lấy 5 chục trừ 2 chục còn 3 chục.",
@@ -379,7 +379,7 @@
   },
   "how-many-more-or-fewer": {
     "vi": [
-      "Linh nhảy dây được 17 cái liên tiếp. Tâm đang nhảy và vừa được 11 cái. Tâm cần nhảy thêm mấy cái trong lượt này để bằng Linh?",
+      "Linh nhảy dây được 17 cái liên tiếp. Tâm đang nhảy và vừa được 11 cái. Tâm cần nhảy thêm bao nhiêu cái trong lượt này để bằng Linh?",
       "Vẽ hai hàng chấm thẳng nhau từ bên trái. Mỗi chấm là một lần nhảy.",
       "Hàng của Linh có 17 chấm. Hàng của Tâm có 11 chấm.",
       "Ghép mỗi chấm của Tâm với một chấm của Linh. Em ghép được 11 đôi.",
@@ -398,7 +398,7 @@
   "addition-crossing-10": {
     "vi": [
       "Một khay có 10 ô. Em đã xếp 8 viên đất nặn vào khay và còn 5 viên trên bàn. Có tất cả bao nhiêu viên?",
-      "Thử lấp đầy khay trước. Xem trên bàn còn lại mấy viên.",
+      "Thử lấp đầy khay trước. Xem trên bàn còn lại bao nhiêu viên.",
       "Khay thiếu 10 − 8 = 2 viên nữa thì đầy.",
       "Chia 5 viên trên bàn thành 2 viên bỏ vào khay và 3 viên để ngoài.",
       "Trong khay có 8 + 2 = 10 viên. Thêm 3 viên ngoài khay được 13 viên.",
@@ -415,7 +415,7 @@
   },
   "addition-facts-crossing-10": {
     "vi": [
-      "Hai bạn thu được 7 và 6 vỏ lon. Bạn đầu nhớ 7 + 7 = 14. Dựa vào đó, em tính nhanh xem cả hai thu được mấy vỏ lon?",
+      "Hai bạn thu được 7 và 6 vỏ lon. Bạn đầu nhớ 7 + 7 = 14. Dựa vào đó, em tính nhanh xem cả hai thu được bao nhiêu vỏ lon?",
       "So sánh số lon của bạn thứ hai với số lon của bạn đầu.",
       "Nếu mỗi bạn đều có 7 lon thì có 7 + 7 = 14 lon.",
       "Bạn thứ hai có 6 lon, ít hơn 7 lon đúng 1 lon.",
@@ -433,7 +433,7 @@
   },
   "adding-on-taking-away-problems": {
     "vi": [
-      "Hàng đầu có 12 chậu hoa. Hàng sau ít hơn hàng đầu 3 chậu. Bác mang thêm 2 chậu vào hàng sau. Lúc này hàng sau có mấy chậu?",
+      "Hàng đầu có 12 chậu hoa. Hàng sau ít hơn hàng đầu 3 chậu. Bác mang thêm 2 chậu vào hàng sau. Lúc này hàng sau có bao nhiêu chậu?",
       "Tìm số chậu hàng sau lúc đầu. Sau đó mới tính số vừa mang tới.",
       "Hàng sau ít hơn nên lấy 12 − 3 = 9 chậu.",
       "Bác thêm chậu vào hàng sau, số chậu tăng lên.",
@@ -452,7 +452,7 @@
   "subtraction-crossing-10": {
     "vi": [
       "Hộp có 13 viên bi. Em đem 8 viên ra sân. Trong hộp còn bao nhiêu viên?",
-      "Thử lấy bớt để trong hộp còn đúng một chục. Xem em cần lấy thêm mấy viên nữa.",
+      "Thử lấy bớt để trong hộp còn đúng một chục. Xem em cần lấy thêm bao nhiêu viên nữa.",
       "Lấy 3 viên trước, trong hộp còn 13 − 3 = 10 viên.",
       "Cần lấy 8 viên mà đã lấy 3 viên, vậy còn phải lấy 8 − 3 = 5 viên.",
       "Lấy tiếp 5 viên từ số bi trong hộp. Ta có 10 − 5 = 5.",
@@ -488,7 +488,7 @@
   "regroup-add-1-digit": {
     "vi": [
       "Sạp có 37 quả lê. Cô bày thêm 6 quả. Cần ghi bao nhiêu quả vào sổ?",
-      "Tìm xem mấy quả lẻ sẽ ghép thành một chục mới.",
+      "Tìm xem bao nhiêu quả lẻ sẽ ghép thành một chục mới.",
       "Viết 6 dưới chữ số 7 của 37 vì cả hai thuộc hàng đơn vị.",
       "Cộng 7 + 6 = 13. Viết 3 ở hàng đơn vị, nhớ 1 chục.",
       "Cộng 3 chục với 1 chục nhớ được 4 chục. Ta có 37 + 6 = 43.",
@@ -505,7 +505,7 @@
   },
   "regroup-add-2-digit": {
     "vi": [
-      "Phòng thay đồ có 36 áo trắng và 27 áo xanh. Mỗi áo cần một móc. Trên giá đã có 50 móc. Cô mang thêm một túi 15 móc. Khi treo hết áo, còn thừa mấy móc?",
+      "Phòng thay đồ có 36 áo trắng và 27 áo xanh. Mỗi áo cần một móc. Trên giá đã có 50 móc. Cô mang thêm một túi 15 móc. Khi treo hết áo, còn thừa bao nhiêu móc?",
       "Tính riêng số áo và số móc rồi so sánh. Khi cộng số áo, nhớ đổi mười đơn vị thành một chục.",
       "Viết 36 trên 27, thẳng cột đơn vị và cột chục. Cộng đơn vị, 6 + 7 = 13. Viết 3, nhớ 1 chục.",
       "Cộng chục, 3 + 2 + 1 = 6. Vậy cả phòng có 63 áo.",
@@ -523,7 +523,7 @@
   },
   "regroup-subtract-1-digit": {
     "vi": [
-      "Ngăn kéo có 42 chiếc đũa. Em lấy 7 chiếc làm đồ thủ công. Còn mấy chiếc trong ngăn?",
+      "Ngăn kéo có 42 chiếc đũa. Em lấy 7 chiếc làm đồ thủ công. Còn bao nhiêu chiếc trong ngăn?",
       "Thử xếp đũa thành bó mười. Nếu đũa lẻ chưa đủ, em mở một bó.",
       "Có 4 bó và 2 chiếc lẻ. Chỉ 2 chiếc thì chưa lấy đủ 7 chiếc.",
       "Mở 1 bó, còn 3 bó nguyên. Gộp 10 chiếc vừa mở với 2 chiếc lẻ được 12 chiếc.",
@@ -541,7 +541,7 @@
   },
   "regroup-subtract-2-digit": {
     "vi": [
-      "Xe chở 53 túi quà. Đến trường đầu tiên, cô chuyển xuống 26 túi. Trên xe còn mấy túi?",
+      "Xe chở 53 túi quà. Đến trường đầu tiên, cô chuyển xuống 26 túi. Trên xe còn bao nhiêu túi?",
       "Viết số túi chuyển xuống dưới số túi ban đầu. Trừ từ bên phải.",
       "Ở hàng đơn vị, 3 chưa đủ để trừ 6. Đổi 1 chục thành 10 đơn vị.",
       "Ta có 13 đơn vị và còn 4 chục. Trừ đơn vị, 13 − 6 = 7.",
@@ -613,7 +613,7 @@
   },
   "intro-to-multiplication": {
     "vi": [
-      "Mỗi bông hoa giấy cần 4 cánh. Em làm 3 bông giống nhau. Cần cắt tất cả mấy cánh?",
+      "Mỗi bông hoa giấy cần 4 cánh. Em làm 3 bông giống nhau. Cần cắt tất cả bao nhiêu cánh?",
       "Vẽ một vòng cho mỗi bông. Chấm số cánh bằng nhau vào từng vòng.",
       "Mỗi vòng có 4 chấm. Có 3 vòng nên ta cộng 4 + 4 + 4 = 12.",
       "Số 4 được lấy 3 lần. Viết gọn thành 4 × 3 = 12.",
@@ -649,7 +649,7 @@
   },
   "intro-to-division": {
     "vi": [
-      "Em chia đều 15 miếng ghép cho 5 bạn. Mỗi bạn được mấy miếng?",
+      "Em chia đều 15 miếng ghép cho 5 bạn. Mỗi bạn được bao nhiêu miếng?",
       "Vẽ một ô cho mỗi bạn. Mỗi lượt cho vào mỗi ô một chấm.",
       "Một lượt dùng 5 miếng. Hai lượt dùng 10 miếng.",
       "Ba lượt dùng đủ 15 miếng. Mỗi ô đã nhận 3 chấm.",
@@ -667,7 +667,7 @@
   },
   "division-facts-for-2": {
     "vi": [
-      "Có 20 ảnh nhỏ. An có thể dán 2 ảnh mỗi trang hoặc 5 ảnh mỗi trang. Mỗi cách cần mấy trang?",
+      "Có 20 ảnh nhỏ. An có thể dán 2 ảnh mỗi trang hoặc 5 ảnh mỗi trang. Mỗi cách cần bao nhiêu trang?",
       "Với từng cách, tìm số trang bằng cách chia tổng số ảnh cho số ảnh trên một trang.",
       "Nếu dán từng đôi, dùng bảng chia hai. Ta có 20 ÷ 2 = 10 trang.",
       "Nếu dán từng nhóm năm, dùng bảng chia năm. Ta có 20 ÷ 5 = 4 trang.",
@@ -704,7 +704,7 @@
   "ones-tens-hundreds-thousands": {
     "vi": [
       "Mỗi túi có 10 nút áo. Cứ 10 túi được một hộp. Cứ 10 hộp được một thùng. Một thùng đầy có bao nhiêu nút?",
-      "Vẽ một nút, một túi, một hộp rồi một thùng. Mỗi lần đổi sang gói lớn hơn, em gộp mấy nhóm?",
+      "Vẽ một nút, một túi, một hộp rồi một thùng. Mỗi lần đổi sang gói lớn hơn, em gộp bao nhiêu nhóm?",
       "Một nút là một đơn vị. Một túi có 10 nút, tức một chục.",
       "Một hộp có 10 chục nút. Mười chục là 100, tức một trăm.",
       "Một thùng có 10 trăm nút. Mười trăm là 1 000, tức một nghìn.",
@@ -865,7 +865,7 @@
   },
   "subtract-within-1000-no-regrouping": {
     "vi": [
-      "Xưởng có 462 chiếc cốc trắng. Các bạn đã vẽ lên 235 chiếc. Còn mấy chiếc chưa vẽ?",
+      "Xưởng có 462 chiếc cốc trắng. Các bạn đã vẽ lên 235 chiếc. Còn bao nhiêu chiếc chưa vẽ?",
       "Trừ số cốc đã vẽ khỏi số cốc ban đầu. Chú ý hàng đơn vị.",
       "Vì 2 bé hơn 5, đổi 1 chục thành 10 đơn vị. Bây giờ có 12 đơn vị và còn 5 chục.",
       "Trừ đơn vị, 12 − 5 = 7. Trừ chục, 5 − 3 = 2.",
@@ -883,7 +883,7 @@
   },
   "collecting-sorting-tallying": {
     "vi": [
-      "Tám bạn chọn con vật để vẽ. Cô ghi lần lượt thỏ, mèo, cá, cá, thỏ, cá, mèo, cá. Mỗi hình nhỏ trên biểu đồ ứng với một bạn. Em vẽ mấy hình ở mỗi hàng?",
+      "Tám bạn chọn con vật để vẽ. Cô ghi lần lượt thỏ, mèo, cá, cá, thỏ, cá, mèo, cá. Mỗi hình nhỏ trên biểu đồ ứng với một bạn. Em vẽ bao nhiêu hình ở mỗi hàng?",
       "Kẻ ba hàng có tên thỏ, mèo, cá. Mỗi lần đọc một tên, em đánh một gạch vào đúng hàng.",
       "Ba tên đầu là thỏ, mèo, cá. Lúc này mỗi hàng có một gạch.",
       "Tên tiếp theo lại là cá. Thêm một gạch vào hàng cá. Làm như vậy tới hết danh sách.",
@@ -955,9 +955,9 @@
   },
   "four-times-table": {
     "vi": [
-      "Đội múa có 32 bạn. Mỗi hàng xếp 4 bạn. Sân kẻ sẵn 7 hàng. Cần kẻ thêm mấy hàng?",
+      "Đội múa có 32 bạn. Mỗi hàng xếp 4 bạn. Sân kẻ sẵn 7 hàng. Cần kẻ thêm bao nhiêu hàng?",
       "Tìm số hàng đủ cho cả đội trước, rồi so với số đã kẻ.",
-      "Mỗi hàng có 4 bạn. Tìm xem 4 nhân mấy bằng 32.",
+      "Mỗi hàng có 4 bạn. Tìm xem 4 nhân bao nhiêu bằng 32.",
       "Trong bảng nhân bốn, 4 × 8 = 32. Vậy 32 ÷ 4 = 8 hàng.",
       "Đã kẻ 7 hàng, còn thiếu 8 − 7 = 1 hàng.",
       "Kẻ thêm 1 hàng. Bây giờ 8 hàng, mỗi hàng 4 bạn, vừa đủ chỗ cho cả đội."
@@ -991,7 +991,7 @@
   },
   "seven-times-table": {
     "vi": [
-      "Sổ tập đàn có 42 ô, mỗi ngày em tô một ô. Nếu tập mỗi ngày từ thứ hai, sau mấy tuần tròn em tô hết sổ?",
+      "Sổ tập đàn có 42 ô, mỗi ngày em tô một ô. Nếu tập mỗi ngày từ thứ hai, sau bao nhiêu tuần tròn em tô hết sổ?",
       "Khoanh từng nhóm bảy ngày từ thứ hai đến chủ nhật.",
       "Một tuần có 7 ngày nên em tô 7 ô mỗi tuần.",
       "Đếm theo tuần được 7, 14, 21, 28, 35, 42 ô.",
@@ -1027,7 +1027,7 @@
   },
   "nine-times-table": {
     "vi": [
-      "Một trang album tem có 9 ô. Em có 63 con tem, mỗi ô dán một con. Em cần mấy trang đầy?",
+      "Một trang album tem có 9 ô. Em có 63 con tem, mỗi ô dán một con. Em cần bao nhiêu trang đầy?",
       "Tìm trong bảng nhân chín một phép nhân có tích bằng số tem.",
       "Sáu trang chứa 9 × 6 = 54 con tem.",
       "Em còn 63 − 54 = 9 con. Số này vừa đủ thêm một trang.",
@@ -1064,7 +1064,7 @@
   "unit-fractions": {
     "vi": [
       "Một chiếc bánh được chia thành 8 miếng bằng nhau. Em lấy 1 miếng cho em bé. Em bé nhận được một phần mấy chiếc bánh?",
-      "Xem chiếc bánh nguyên được chia thành mấy phần. Các phần có bằng nhau không?",
+      "Xem chiếc bánh nguyên được chia thành bao nhiêu phần. Các phần có bằng nhau không?",
       "Cả chiếc bánh gồm 8 phần bằng nhau. Vì thế số viết dưới gạch ngang là 8.",
       "Em bé nhận 1 phần nên số viết trên gạch ngang là 1.",
       "Ghép lại thành 1/8, đọc là “một phần tám” chiếc bánh.",
@@ -1153,7 +1153,7 @@
   },
   "g3-cubes-and-cuboids": {
     "vi": [
-      "Hộp quà dạng khối hộp chữ nhật có ba kích thước 8 cm, 5 cm và 3 cm. Em dán một hình ngôi sao lên mỗi mặt, kể cả đáy. Cần mấy ngôi sao? Hộp có phải khối lập phương không?",
+      "Hộp quà dạng khối hộp chữ nhật có ba kích thước 8 cm, 5 cm và 3 cm. Em dán một hình ngôi sao lên mỗi mặt, kể cả đáy. Cần bao nhiêu ngôi sao? Hộp có phải khối lập phương không?",
       "Đếm các mặt theo cặp đối diện. Sau đó so ba kích thước.",
       "Mặt trên và mặt dưới là một cặp. Mặt trước và mặt sau là cặp tiếp theo.",
       "Mặt trái và mặt phải tạo thêm một cặp. Có 3 cặp, mỗi cặp 2 mặt, được 3 × 2 = 6 mặt.",
@@ -1207,7 +1207,7 @@
   },
   "division-with-remainders": {
     "vi": [
-      "Có 47 bạn đi tham quan. Mỗi xe nhỏ chở được nhiều nhất 8 bạn. Cần ít nhất mấy xe để không ai ở lại?",
+      "Có 47 bạn đi tham quan. Mỗi xe nhỏ chở được nhiều nhất 8 bạn. Cần ít nhất bao nhiêu xe để không ai ở lại?",
       "Tìm số xe đầy trước. Xem các bạn còn dư sẽ ngồi đâu.",
       "Vì 8 × 5 = 40 còn 8 × 6 = 48 lớn hơn 47, em xếp đầy được 5 xe.",
       "Tính 47 − 40 = 7. Ta viết 47 ÷ 8 được 5 dư 7.",
@@ -1405,8 +1405,8 @@
   },
   "area-square-centimetres": {
     "vi": [
-      "Một tấm thẻ hình chữ nhật dài 8 cm, rộng 5 cm. Em phủ kín mặt thẻ bằng các ô vuông cạnh 1 cm, không chồng lên nhau. Cần mấy ô và diện tích mặt thẻ là bao nhiêu?",
-      "Vẽ một hàng ô dọc theo chiều dài. Xem chiều rộng đủ cho mấy hàng như thế.",
+      "Một tấm thẻ hình chữ nhật dài 8 cm, rộng 5 cm. Em phủ kín mặt thẻ bằng các ô vuông cạnh 1 cm, không chồng lên nhau. Cần bao nhiêu ô và diện tích mặt thẻ là bao nhiêu?",
+      "Vẽ một hàng ô dọc theo chiều dài. Xem chiều rộng đủ cho bao nhiêu hàng như thế.",
       "Mỗi ô cạnh 1 cm có diện tích 1 cm². Dọc cạnh dài 8 cm, em xếp được 8 ô.",
       "Cạnh rộng 5 cm cho phép xếp 5 hàng như vậy.",
       "Có 8 × 5 = 40 ô. Mỗi ô chiếm 1 cm² nên diện tích mặt thẻ là 40 cm².",
@@ -1459,7 +1459,7 @@
   },
   "divide-4-digit-by-1-digit": {
     "vi": [
-      "Xưởng có 4 824 viên gạch. Chia đều cho 4 nhóm lát sân thì mỗi nhóm nhận mấy viên?",
+      "Xưởng có 4 824 viên gạch. Chia đều cho 4 nhóm lát sân thì mỗi nhóm nhận bao nhiêu viên?",
       "Tách tổng thành các phần dễ chia cho số nhóm.",
       "Tách 4 824 thành 4 000 + 800 + 24. Cả ba phần đều chia đều được cho 4 nhóm.",
       "Mỗi nhóm nhận 4 000 ÷ 4 = 1 000 viên rồi nhận 800 ÷ 4 = 200 viên.",
@@ -1513,7 +1513,7 @@
   },
   "addition-within-100000": {
     "vi": [
-      "Một trang trại có 35 000 cây giống. Buổi sáng chuyển đi 12 450 cây, buổi chiều chuyển đi 13 780 cây. Trang trại còn mấy cây giống?",
+      "Một trang trại có 35 000 cây giống. Buổi sáng chuyển đi 12 450 cây, buổi chiều chuyển đi 13 780 cây. Trang trại còn bao nhiêu cây giống?",
       "Gộp số cây chuyển đi hai buổi trước. Sau đó so với số cây ban đầu.",
       "Cộng phần nghìn, 12 000 + 13 000 = 25 000. Cộng phần còn lại, 450 + 780 = 1 230.",
       "Vậy đã chuyển đi 25 000 + 1 230 = 26 230 cây.",
@@ -1693,7 +1693,7 @@
   },
   "three-step-problems": {
     "vi": [
-      "Câu lạc bộ có 5 hộp, mỗi hộp 24 viên phấn. Sau khi dùng 12 viên, cô chia đều số còn lại vào 6 khay. Mỗi khay có mấy viên?",
+      "Câu lạc bộ có 5 hộp, mỗi hộp 24 viên phấn. Sau khi dùng 12 viên, cô chia đều số còn lại vào 6 khay. Mỗi khay có bao nhiêu viên?",
       "Vẽ ba ô ghi lúc đầu, còn lại, mỗi khay.",
       "Gộp các hộp bằng nhau. Lúc đầu có 24 × 5 = 120 viên.",
       "Bớt số đã dùng trước khi chia. Còn 120 − 12 = 108 viên.",
@@ -1981,7 +1981,7 @@
   },
   "divide-by-2-digit": {
     "vi": [
-      "Có 325 ảnh in. Mỗi trang bìa cài được tối đa 12 ảnh. Cần ít nhất mấy trang để cất hết?",
+      "Có 325 ảnh in. Mỗi trang bìa cài được tối đa 12 ảnh. Cần ít nhất bao nhiêu trang để cất hết?",
       "Thử xem còn ảnh nào sau khi xếp đầy các trang không.",
       "Xếp 20 trang được 12 × 20 = 240 ảnh. Còn 325 − 240 = 85 ảnh.",
       "Thêm 7 trang cất được 12 × 7 = 84 ảnh. Vẫn còn 1 ảnh.",
@@ -2071,7 +2071,7 @@
   },
   "event-frequency": {
     "vi": [
-      "Trong 8 buổi sáng, em ghi trời mưa hay khô theo thứ tự mưa, khô, khô, mưa, mưa, khô, mưa, khô. Có mấy buổi mưa?",
+      "Trong 8 buổi sáng, em ghi trời mưa hay khô theo thứ tự mưa, khô, khô, mưa, mưa, khô, mưa, khô. Có bao nhiêu buổi mưa?",
       "Gạch một nét mỗi khi đọc tới chữ “mưa”.",
       "Đọc từ trái sang phải. Buổi đầu có mưa nên ghi một nét.",
       "Buổi thứ 4, thứ 5 và thứ 7 cũng có mưa. Ghi thêm mỗi buổi một nét.",
@@ -2143,7 +2143,7 @@
   },
   "simplifying-fractions": {
     "vi": [
-      "Hai bể cùng cỡ chứa nước bằng 6/12 và 2/3 dung tích mỗi bể. Em muốn chia hai thang đo thành cùng số phần bằng nhau để cả hai mực nước đều nằm đúng vạch. Mỗi thang cần ít nhất mấy phần?",
+      "Hai bể cùng cỡ chứa nước bằng 6/12 và 2/3 dung tích mỗi bể. Em muốn chia hai thang đo thành cùng số phần bằng nhau để cả hai mực nước đều nằm đúng vạch. Mỗi thang cần ít nhất bao nhiêu phần?",
       "Rút gọn trước rồi tìm số chia hết cho cả hai mẫu.",
       "Chia cả tử và mẫu của 6/12 cho 6 được 1/2.",
       "Đếm thêm 2 từ số 0, lần lượt được 2, 4, 6. Trong ba số này, số đầu tiên chia hết cho 3 là 6.",
@@ -2215,7 +2215,7 @@
   },
   "fraction-of-an-amount": {
     "vi": [
-      "Trong 42 bạn đi tham quan, 2/7 số bạn chọn xem chim trước. Cô cần chuẩn bị mấy phiếu xem chim nếu mỗi bạn nhận một phiếu?",
+      "Trong 42 bạn đi tham quan, 2/7 số bạn chọn xem chim trước. Cô cần chuẩn bị bao nhiêu phiếu xem chim nếu mỗi bạn nhận một phiếu?",
       "Chia cả đoàn thành các phần bằng nhau theo mẫu số.",
       "Mẫu số 7 cho biết cần chia 42 bạn thành 7 phần.",
       "Mỗi phần có 42 : 7 = 6 bạn.",
@@ -2287,7 +2287,7 @@
   },
   "decimal-fractions": {
     "vi": [
-      "Em hoàn thành 7/20 bức tranh thêu. Trên bảng theo dõi có 100 ô bằng nhau. Em tô mấy ô để biểu diễn đúng phần đã làm?",
+      "Em hoàn thành 7/20 bức tranh thêu. Trên bảng theo dõi có 100 ô bằng nhau. Em tô bao nhiêu ô để biểu diễn đúng phần đã làm?",
       "Tìm số cần nhân với mẫu để được một trăm.",
       "Ta có 100 : 20 = 5. Mỗi phần cũ ứng với 5 ô.",
       "Nhân cả tử và mẫu của 7/20 với 5.",
@@ -2305,7 +2305,7 @@
   },
   "review-fraction-operations": {
     "vi": [
-      "Em có 3/5 kg hạt đậu. Em dành một nửa để gieo, chia đều phần gieo vào 3 luống. Mỗi luống nhận mấy ki-lô-gam?",
+      "Em có 3/5 kg hạt đậu. Em dành một nửa để gieo, chia đều phần gieo vào 3 luống. Mỗi luống nhận bao nhiêu ki-lô-gam?",
       "Phân biệt phần để gieo với phần cho một luống.",
       "Lấy nửa số đậu bằng cách nhân 3/5 × 1/2 = 3/10 kg.",
       "Chia phần đó cho 3 luống, tức nhân với 1/3.",
@@ -2341,7 +2341,7 @@
   },
   "mixed-numbers": {
     "vi": [
-      "Bác làm bánh cần 11/4 cốc yến mạch. Bác có cốc đong chia tư. Cần đong mấy cốc đầy và thêm bao nhiêu?",
+      "Bác làm bánh cần 11/4 cốc yến mạch. Bác có cốc đong chia tư. Cần đong bao nhiêu cốc đầy và thêm bao nhiêu?",
       "Gom từng nhóm bốn phần tư thành một cốc.",
       "Chia 11 cho 4 được 2 dư 3.",
       "Phần nguyên là 2 cốc đầy. Phần dư là 3 phần tư cốc.",
@@ -2611,7 +2611,7 @@
   },
   "percentage-of-an-amount": {
     "vi": [
-      "Một thư viện nhận 240 cuốn sách mới, trong đó 15% là sách khoa học. Cần dán nhãn khoa học lên mấy cuốn?",
+      "Một thư viện nhận 240 cuốn sách mới, trong đó 15% là sách khoa học. Cần dán nhãn khoa học lên bao nhiêu cuốn?",
       "Tách tỉ lệ thành phần mười và một nửa phần đó.",
       "Tìm 10% bằng cách lấy 240 : 10 = 24 cuốn.",
       "Tìm 5% bằng nửa số trên, tức 24 : 2 = 12 cuốn.",
@@ -2809,7 +2809,7 @@
   },
   "organising-data": {
     "vi": [
-      "Em ghi cỡ giày của các bạn lần lượt là 35, 36, 35, 37, 36, 35. Muốn xếp giày theo cỡ từ bé đến lớn, mỗi ngăn cần mấy đôi?",
+      "Em ghi cỡ giày của các bạn lần lượt là 35, 36, 35, 37, 36, 35. Muốn xếp giày theo cỡ từ bé đến lớn, mỗi ngăn cần bao nhiêu đôi?",
       "Mỗi cỡ dùng một dòng. Đọc từng phiếu và gạch một nét ở dòng tương ứng.",
       "Viết tên các ngăn theo thứ tự 35, 36, 37.",
       "Cỡ 35 có 3 nét, cỡ 36 có 2 nét và cỡ 37 có 1 nét.",
@@ -2827,7 +2827,7 @@
   },
   "g5-pie-charts": {
     "vi": [
-      "Biểu đồ quạt tròn ghi kết quả 60 lượt quay. Màu đỏ chiếm 35%, màu vàng 40%, còn lại là xanh. Có mấy lượt vào màu xanh?",
+      "Biểu đồ quạt tròn ghi kết quả 60 lượt quay. Màu đỏ chiếm 35%, màu vàng 40%, còn lại là xanh. Có bao nhiêu lượt vào màu xanh?",
       "Cả hình tròn ứng với tất cả các lượt quay.",
       "Đỏ và vàng chiếm 35% + 40% = 75%.",
       "Phần xanh chiếm 100% − 75% = 25%, tức một phần tư.",
@@ -2845,7 +2845,7 @@
   },
   "g5-review-numbers-fractions": {
     "vi": [
-      "Đội múa có 32 bạn. Có 3/8 số bạn cầm quạt, số còn lại cầm hoa. Mỗi bạn cầm hoa cần 2 bông. Mua mấy bông?",
+      "Đội múa có 32 bạn. Có 3/8 số bạn cầm quạt, số còn lại cầm hoa. Mỗi bạn cầm hoa cần 2 bông. Mua bao nhiêu bông?",
       "Tìm số bạn cầm quạt trước rồi trừ khỏi cả đội.",
       "Chia đội thành 8 phần đều nhau, mỗi phần có 32 : 8 = 4 bạn.",
       "Có 4 × 3 = 12 bạn cầm quạt. Còn 32 − 12 = 20 bạn cầm hoa.",
@@ -2881,7 +2881,7 @@
   },
   "g5-review-geometry-measures": {
     "vi": [
-      "Sàn kho dài 4 m, rộng 3 m. Gạch vuông cạnh 50 cm. Nếu lát khít, bỏ qua khe và không cắt gạch, cần mấy viên?",
+      "Sàn kho dài 4 m, rộng 3 m. Gạch vuông cạnh 50 cm. Nếu lát khít, bỏ qua khe và không cắt gạch, cần bao nhiêu viên?",
       "Đổi chiều dài cạnh viên gạch sang mét rồi đếm theo từng chiều.",
       "Cạnh gạch dài 50 cm = 0,5 m.",
       "Dọc chiều dài đặt được 4 : 0,5 = 8 viên.",
@@ -2917,7 +2917,7 @@
   },
   "g5-practice-paper-1": {
     "vi": [
-      "Vườn dâu hái được 36 kg, dành 1/4 số dâu làm mứt. Phần còn lại đóng hộp 0,5 kg. Cần mấy hộp?",
+      "Vườn dâu hái được 36 kg, dành 1/4 số dâu làm mứt. Phần còn lại đóng hộp 0,5 kg. Cần bao nhiêu hộp?",
       "Tìm số dâu còn để đóng hộp trước khi chia.",
       "Dâu làm mứt nặng 36 : 4 = 9 kg.",
       "Dâu để đóng hộp còn 36 − 9 = 27 kg.",
@@ -3079,7 +3079,7 @@
   },
   "highest-common-factor": {
     "vi": [
-      "Có 36 quyển truyện và 48 cây bút. Muốn chia hết thành nhiều phần quà giống hệt nhau nhất, mỗi phần có cả hai loại. Được mấy phần?",
+      "Có 36 quyển truyện và 48 cây bút. Muốn chia hết thành nhiều phần quà giống hệt nhau nhất, mỗi phần có cả hai loại. Được bao nhiêu phần?",
       "Số phần quà phải là ước của cả hai số lượng.",
       "Phân tích 36 = 2² × 3² và 48 = 2⁴ × 3.",
       "Giữ các thừa số chung với số mũ nhỏ hơn. Ước chung lớn nhất là 2² × 3 = 12.",
@@ -3277,7 +3277,7 @@
   },
   "g6-multiply-divide-fractions": {
     "vi": [
-      "Nhóm làm gốm có 5/6 kg men. Mỗi bát cần 1/12 kg. Nhóm dành 3/5 lượng men cho bát. Tráng được mấy bát?",
+      "Nhóm làm gốm có 5/6 kg men. Mỗi bát cần 1/12 kg. Nhóm dành 3/5 lượng men cho bát. Tráng được bao nhiêu bát?",
       "Tính khối lượng men dành cho bát trước khi chia.",
       "Lấy 3/5 của 5/6 kg bằng phép nhân 3/5 × 5/6 = 1/2 kg.",
       "Tìm số phần 1/12 kg trong 1/2 kg bằng phép chia.",
@@ -3295,7 +3295,7 @@
   },
   "two-fraction-problems": {
     "vi": [
-      "Thứ Hai, 24 học sinh đến phòng tin học, bằng 3/5 số học sinh cả lớp. Thứ Ba có 7/8 số học sinh cả lớp đến. Hôm thứ Ba cần mấy máy nếu mỗi bạn dùng một máy?",
+      "Thứ Hai, 24 học sinh đến phòng tin học, bằng 3/5 số học sinh cả lớp. Thứ Ba có 7/8 số học sinh cả lớp đến. Hôm thứ Ba cần bao nhiêu máy nếu mỗi bạn dùng một máy?",
       "Cả hai phân số đều lấy cả lớp làm mốc. Trước hết tìm số học sinh cả lớp.",
       "Ba phần bằng nhau có 24 bạn nên mỗi phần có 24 : 3 = 8 bạn.",
       "Cả lớp gồm 5 phần, tức 8 × 5 = 40 bạn.",
@@ -3421,7 +3421,7 @@
   },
   "data-collection": {
     "vi": [
-      "Thư viện cho mượn 12 truyện tranh, 8 sách khoa học và 6 tập thơ. Biểu đồ tranh dùng một hình quyển sách cho 2 cuốn thật. Mỗi dòng cần mấy hình?",
+      "Thư viện cho mượn 12 truyện tranh, 8 sách khoa học và 6 tập thơ. Biểu đồ tranh dùng một hình quyển sách cho 2 cuốn thật. Mỗi dòng cần bao nhiêu hình?",
       "Lập bảng với cột loại sách, số cuốn và số hình.",
       "Mỗi hình đại diện 2 cuốn nên chia số cuốn của từng dòng cho 2.",
       "Truyện tranh cần 12 : 2 = 6 hình. Sách khoa học cần 8 : 2 = 4 hình.",
@@ -3493,7 +3493,7 @@
   },
   "rational-number-operations": {
     "vi": [
-      "Bình có 1,5 lít sữa. Em dùng 1/3 lượng sữa làm bánh rồi rót phần còn lại vào cốc 1/4 lít. Rót đầy được mấy cốc?",
+      "Bình có 1,5 lít sữa. Em dùng 1/3 lượng sữa làm bánh rồi rót phần còn lại vào cốc 1/4 lít. Rót đầy được bao nhiêu cốc?",
       "Tính phần đã dùng trước khi chia phần còn lại cho dung tích một cốc.",
       "Làm bánh tốn 1,5 × 1/3 = 0,5 lít.",
       "Bình còn 1,5 − 0,5 = 1 lít.",
@@ -3835,7 +3835,7 @@
   },
   "dividing-polynomials": {
     "vi": [
-      "Xưởng chia đều 6x² + 9x chiếc bánh vào 3x khay, với x là số nguyên dương. Khi x = 2, mỗi khay có mấy bánh?",
+      "Xưởng chia đều 6x² + 9x chiếc bánh vào 3x khay, với x là số nguyên dương. Khi x = 2, mỗi khay có bao nhiêu bánh?",
       "Chia từng hạng tử cho cùng số khay.",
       "Phần đầu cho 6x² : (3x) = 2x bánh mỗi khay vì x² : x = x.",
       "Phần sau cho 9x : (3x) = 3 bánh mỗi khay.",
@@ -4358,7 +4358,7 @@
   "intro-functions-graphs": {
     "vi": [
       "Lúc 7, 8, 9 giờ, nhiệt kế lần lượt chỉ 22, 22, 25 °C. Nhiệt độ có là hàm số của giờ đo trong bảng này không?",
-      "Xem mỗi giờ có mấy số đo đi kèm.",
+      "Xem mỗi giờ có bao nhiêu số đo đi kèm.",
       "Gọi giờ đo là x, nhiệt độ là y. Các cặp là (7, 22), (8, 22), (9, 25).",
       "Mỗi giá trị x có đúng một giá trị y. Hai giờ khác nhau được phép có cùng nhiệt độ.",
       "Vậy y là hàm số của x trên ba giờ đo. Vẽ ba điểm với giờ trên trục ngang.",
@@ -4591,7 +4591,7 @@
   },
   "simultaneous-equation-problems": {
     "vi": [
-      "Bãi xe có 23 chiếc gồm xe đạp và xe ba bánh, tổng cộng 54 bánh xe. Có mấy chiếc mỗi loại?",
+      "Bãi xe có 23 chiếc gồm xe đạp và xe ba bánh, tổng cộng 54 bánh xe. Có bao nhiêu chiếc mỗi loại?",
       "Đặt ẩn cho số xe từng loại. Mỗi loại đóng góp bao nhiêu bánh?",
       "Gọi x là số xe đạp, y là số xe ba bánh. Ta có x + y = 23 và 2x + 3y = 54.",
       "Nhân phương trình đầu với 2 được 2x + 2y = 46.",
@@ -4645,7 +4645,7 @@
   },
   "linear-inequalities-one-unknown": {
     "vi": [
-      "Đội cần gom ít nhất 85 vỏ lon, đã có 19 chiếc. Mỗi buổi gom thêm 8 chiếc. Cần ít nhất mấy buổi nữa?",
+      "Đội cần gom ít nhất 85 vỏ lon, đã có 19 chiếc. Mỗi buổi gom thêm 8 chiếc. Cần ít nhất bao nhiêu buổi nữa?",
       "Viết điều kiện “ít nhất” bằng dấu lớn hơn hoặc bằng.",
       "Sau n buổi, tổng là 19 + 8n nên cần 19 + 8n ≥ 85.",
       "Trừ 19 rồi chia cho 8 dương, được n ≥ 66/8 = 8,25.",
@@ -4825,7 +4825,7 @@
   },
   "line-circle-positions": {
     "vi": [
-      "Trên bản vẽ, mép thước thẳng cách tâm đồng xu 12 mm theo phương vuông góc. Đồng xu có đường kính 24 mm. Mép thước gặp đường tròn ở mấy điểm?",
+      "Trên bản vẽ, mép thước thẳng cách tâm đồng xu 12 mm theo phương vuông góc. Đồng xu có đường kính 24 mm. Mép thước gặp đường tròn ở bao nhiêu điểm?",
       "Đổi đường kính thành bán kính rồi so với khoảng cách đến đường thẳng.",
       "Bán kính là 24 : 2 = 12 mm.",
       "Khoảng cách từ tâm đến mép thước cũng là 12 mm, đúng bằng bán kính.",
@@ -4897,7 +4897,7 @@
   },
   "vietes-theorem": {
     "vi": [
-      "Hai ngăn có tổng cộng 17 viên bi. Tích hai số bi là 60. Mỗi ngăn có mấy viên?",
+      "Hai ngăn có tổng cộng 17 viên bi. Tích hai số bi là 60. Mỗi ngăn có bao nhiêu viên?",
       "Dùng định lí Viète đảo để lập phương trình có hai nghiệm là hai số cần tìm.",
       "Với tổng 17 và tích 60, phương trình là x² − 17x + 60 = 0.",
       "Thử các cặp ước của 60. Ta có 5 × 12 = 60 và 5 + 12 = 17.",
@@ -4915,7 +4915,7 @@
   },
   "g9-equation-word-problems": {
     "vi": [
-      "Đội dự định xếp 72 ghế theo hàng đều nhau. Số ghế mỗi hàng nhiều hơn số hàng 1 chiếc. Cần mấy hàng?",
+      "Đội dự định xếp 72 ghế theo hàng đều nhau. Số ghế mỗi hàng nhiều hơn số hàng 1 chiếc. Cần bao nhiêu hàng?",
       "Gọi số hàng là x rồi viết số ghế mỗi hàng theo x.",
       "Số hàng x là số nguyên dương. Mỗi hàng có x + 1 ghế, nên x(x + 1) = 72.",
       "Chuyển vế được x² + x − 72 = 0. Vì 9 × 8 = 72 và 9 − 8 = 1, ta viết (x + 9)(x − 8) = 0.",
@@ -5294,7 +5294,7 @@
   "practice-paper-grade10-2": {
     "vi": [
       "Đề mô phỏng yêu cầu tính lối đi rộng đều x m quanh phía ngoài hồ vuông cạnh 6 m. Cả hồ và lối đi tạo thành hình vuông diện tích 100 m². Lối đi rộng bao nhiêu?",
-      "Kẻ một đoạn từ mép ngoài bên trái qua hồ đến mép ngoài bên phải. Em đi qua lối đi mấy lần?",
+      "Kẻ một đoạn từ mép ngoài bên trái qua hồ đến mép ngoài bên phải. Em đi qua lối đi bao nhiêu lần?",
       "Cạnh hình vuông lớn gồm x + 6 + x = 6 + 2x mét.",
       "Từ diện tích, cạnh lớn dương nên 6 + 2x = √100 = 10.",
       "Trừ 6 rồi chia cho 2, ta có x = 4/2 = 2 m.",
@@ -5347,7 +5347,7 @@
   },
   "sets-and-set-operations": {
     "vi": [
-      "Lớp có 40 bạn. Có 22 bạn chơi bóng đá, 18 bạn chơi cầu lông, 7 bạn chơi cả hai. Mấy bạn không chơi môn nào?",
+      "Lớp có 40 bạn. Có 22 bạn chơi bóng đá, 18 bạn chơi cầu lông, 7 bạn chơi cả hai. Có bao nhiêu bạn không chơi môn nào?",
       "Đừng đếm nhóm chơi cả hai môn hai lần.",
       "Tìm số bạn chơi ít nhất một môn trước, tức là số phần tử của hợp hai tập hợp.",
       "Khi cộng 22 và 18, mỗi bạn chơi cả hai môn được tính hai lần. Trừ đi một lượt của 7 bạn đó, ta còn 22 + 18 − 7 = 33 bạn.",
@@ -5365,7 +5365,7 @@
   },
   "linear-inequality-two-variables": {
     "vi": [
-      "An có đúng 100 nghìn đồng để mua bút và vở. Bút giá 5 nghìn, vở giá 10 nghìn. An lấy 6 quyển vở. An mua được nhiều nhất mấy cây bút?",
+      "An có đúng 100 nghìn đồng để mua bút và vở. Bút giá 5 nghìn, vở giá 10 nghìn. An lấy 6 quyển vở. An mua được nhiều nhất bao nhiêu cây bút?",
       "Tổng tiền bút và vở không được vượt số tiền đang có.",
       "Gọi x là số bút, y là số vở, đều là số tự nhiên. Ta có 5x + 10y ≤ 100.",
       "Thay y = 6 được 5x + 60 ≤ 100, nên 5x ≤ 40.",
@@ -5743,7 +5743,7 @@
   },
   "permutations-combinations": {
     "vi": [
-      "Lớp có 5 ảnh khác nhau. Có mấy cách chọn 2 ảnh để in nếu chưa cần sắp thứ tự? Nếu một ảnh làm bìa trước và ảnh kia làm bìa sau thì có mấy cách?",
+      "Lớp có 5 ảnh khác nhau. Có bao nhiêu cách chọn 2 ảnh để in nếu chưa cần sắp thứ tự? Nếu một ảnh làm bìa trước và ảnh kia làm bìa sau thì có bao nhiêu cách?",
       "Thử đổi chỗ hai ảnh. Việc đổi chỗ có tạo ra lựa chọn mới trong cả hai trường hợp không?",
       "Với hai bìa, ta có 5 cách chọn ảnh bìa trước. Còn 4 ảnh để chọn bìa sau.",
       "Vị trí có ý nghĩa nên dùng chỉnh hợp. Số cách làm bìa là 5 × 4 = 20.",
@@ -5851,7 +5851,7 @@
   },
   "trig-function-graphs": {
     "vi": [
-      "Theo mô hình, mực nước tại bãi biển là h(t) = 3 + 2 sin(πt/6) mét, với t là số giờ từ lúc bắt đầu đo. Nước cao nhất bao nhiêu mét và sau mấy giờ thì chu kì lặp lại?",
+      "Theo mô hình, mực nước tại bãi biển là h(t) = 3 + 2 sin(πt/6) mét, với t là số giờ từ lúc bắt đầu đo. Nước cao nhất bao nhiêu mét và sau bao nhiêu giờ thì chu kì lặp lại?",
       "Giá trị sin nằm từ −1 đến 1. Một chu kì ứng với góc tăng thêm 2π.",
       "Sin lớn nhất bằng 1, nên h lớn nhất là 3 + 2 × 1.",
       "Sau T giờ, góc tăng thêm πT/6. Giải πT/6 = 2π được T = 12 giờ.",
@@ -6877,7 +6877,7 @@
   },
   "review-trig-exp-log-sequences": {
     "vi": [
-      "Một trò chơi mô phỏng độ sáng đèn. Mỗi lần bấm, đèn giữ lại 80% độ sáng ngay trước đó. Cần bấm ít nhất mấy lần để còn dưới 40% mức ban đầu?",
+      "Một trò chơi mô phỏng độ sáng đèn. Mỗi lần bấm, đèn giữ lại 80% độ sáng ngay trước đó. Cần bấm ít nhất bao nhiêu lần để còn dưới 40% mức ban đầu?",
       "Gọi số lần bấm là n. Mỗi lần bấm tương ứng với một thừa số giống nhau.",
       "Ban đầu coi độ sáng là 1. Sau n lần, phần còn lại là 0,8ⁿ. Ta cần 0,8ⁿ < 0,4.",
       "Lấy lôgarit hai vế được n × ln(0,8) < ln(0,4). Vì ln(0,8) âm nên khi chia phải đảo chiều bất đẳng thức.",
@@ -7004,7 +7004,7 @@
   "number-shape-patterns": {
     "vi": [
       "Lan dành dụm mỗi tuần 3 nghìn đồng, tuần đầu tiên đã có sẵn 5 nghìn đồng. Đến tuần thứ năm, Lan có bao nhiêu nghìn đồng?",
-      "Từ tuần thứ nhất đến tuần thứ năm có mấy lần cộng thêm?",
+      "Từ tuần thứ nhất đến tuần thứ năm có bao nhiêu lần cộng thêm?",
       "Tuần thứ nhất: 5 nghìn đồng.",
       "Từ tuần thứ nhất đến tuần thứ năm có 4 bước, mỗi bước thêm 3 nghìn đồng.",
       "5 + 4 × 3 = 5 + 12 = 17.",
@@ -7021,7 +7021,7 @@
   },
   "us-customary-units": {
     "vi": [
-      "Một công thức làm bánh ở Mỹ ghi: cần 2 pound bột. Cửa hàng bán bột theo gói 1 ounce, 8 ounce và 16 ounce. Mẹ cần mấy gói 16 ounce?",
+      "Một công thức làm bánh ở Mỹ ghi: cần 2 pound bột. Cửa hàng bán bột theo gói 1 ounce, 8 ounce và 16 ounce. Mẹ cần bao nhiêu gói 16 ounce?",
       "1 pound bằng 16 ounce.",
       "Đổi 2 pound sang ounce.",
       "2 pound = 2 × 16 = 32 ounce.",

@@ -22,7 +22,7 @@ const skills = {
     return exercise(`Giải x − ${a} = ${b}. Một lời giải viết x = ${b} − ${a}.`,
       choose('Thêm số nào vào cả hai vế?', [`+${a}`,`−${a}`],`+${a}`,'Cộng cùng một số để triệt tiêu số bị trừ.'),
       number('Giá trị đúng của x?',x,`${b} + ${a} = ${x}.`),
-      number('Thế x vừa tìm. Vế trái bằng mấy?',b,`${x} − ${a} = ${b}.`));
+      number('Thế x vừa tìm. Vế trái bằng bao nhiêu?',b,`${x} − ${a} = ${b}.`));
   },
   'L7-14': n => {
     const a=3+n,b=a+2;

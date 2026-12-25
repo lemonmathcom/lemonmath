@@ -297,7 +297,7 @@ Một con xúc xắc có $6$ mặt, tổng số chấm của hai mặt đối di
 **Kiến thức:** $6$ mặt chia thành các cặp mặt đối diện.
 
 **Gợi ý các bước:**
-1. Ghép các mặt đối diện. Em được mấy cặp?
+1. Ghép các mặt đối diện. Em được bao nhiêu cặp?
 2. Mỗi cặp góp $7$ chấm vào tổng số chấm.
 
 ::solution

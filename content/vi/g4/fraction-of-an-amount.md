@@ -13,7 +13,7 @@ minutes: 20
 
 Lớp $4$A có $36$ học sinh. Giờ ra chơi, $\dfrac{5}{9}$ số học sinh của lớp đang chơi ngoài sân.
 
-Có bao nhiêu bạn đang chơi ngoài sân? Em thử hình dung xem muốn tìm $\dfrac{5}{9}$ của $36$, ta cần chia cả lớp thành mấy nhóm bằng nhau nhé.
+Có bao nhiêu bạn đang chơi ngoài sân? Em thử hình dung xem muốn tìm $\dfrac{5}{9}$ của $36$, ta cần chia cả lớp thành bao nhiêu nhóm bằng nhau nhé.
 
 ## Cùng khám phá
 
@@ -143,7 +143,7 @@ Vậy $\dfrac{1}{2}$ của $\dfrac{3}{4}$ m là $\dfrac{3}{8}$ m.
 ## Tóm tắt
 
 - Tìm $\dfrac{a}{b}$ của $n$: chia $n$ cho $b$ rồi nhân với $a$, hoặc tính $n\times\dfrac{a}{b}$.
-- Mẫu số cho em biết cần chia thành mấy phần bằng nhau. Tử số cho biết cần lấy mấy phần.
+- Mẫu số cho em biết cần chia thành bao nhiêu phần bằng nhau. Tử số cho biết cần lấy bao nhiêu phần.
 - Nếu $\dfrac{a}{b}$ bé hơn $1$ thì khi tìm phân số ấy của một số dương, em sẽ được kết quả bé hơn số ban đầu.
 - Tìm phân số của một phân số bằng phép nhân hai phân số.
 - Em nhớ ghi đúng đơn vị của đại lượng đề bài hỏi.
@@ -152,7 +152,7 @@ Muốn tìm phân số của một số, em lấy số đó nhân với phân s�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Để tìm một phần tư của hai mươi, em chia hai mươi thành mấy phần bằng nhau?
+**Gợi ý cho bài đầu.** Để tìm một phần tư của hai mươi, em chia hai mươi thành bao nhiêu phần bằng nhau?
 
 :::exercise
 Tìm $\dfrac{3}{4}$ của $20$.
@@ -185,7 +185,7 @@ Tìm $\dfrac{2}{5}$ của $30$.
 **Kiến thức:** $\dfrac{a}{b}$ của $n$ là $n:b\times a$.
 
 **Gợi ý các bước:**
-1. Em cần chia $30$ thành mấy phần bằng nhau?
+1. Em cần chia $30$ thành bao nhiêu phần bằng nhau?
 2. Nhân với tử số.
 
 ::solution

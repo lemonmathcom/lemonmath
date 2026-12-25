@@ -9,7 +9,7 @@ date: 2026-12-13
 
 Xếp bốn hàng kẹo, mỗi hàng ba cái. Nếu con đếm từng cái một, cứ chờ con đếm xong. Rồi hỏi “Nếu đếm theo hàng thì sao?”
 
-Mỗi hàng có 3 cái, lấy 4 lần. Con có thể đọc 3, 6, 9, 12 hoặc viết 3 + 3 + 3 + 3 = 12. Đó là phép nhân 3 × 4. Xoay khay một phần tư vòng. Giờ con thấy mấy hàng, mỗi hàng mấy cái? Có cần đếm lại từ đầu không?
+Mỗi hàng có 3 cái, lấy 4 lần. Con có thể đọc 3, 6, 9, 12 hoặc viết 3 + 3 + 3 + 3 = 12. Đó là phép nhân 3 × 4. Xoay khay một phần tư vòng. Giờ con thấy bao nhiêu hàng, mỗi hàng bao nhiêu cái? Có cần đếm lại từ đầu không?
 
 ## Một khay kẹo, hai phép tính
 

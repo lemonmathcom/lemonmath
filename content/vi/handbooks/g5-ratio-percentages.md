@@ -231,7 +231,7 @@ Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc t�
 
 Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
-**Tự kiểm tra.** Em vẽ sơ đồ đoạn thẳng cho con lợn đất của Mai và Hà nhé. Có tất cả mấy phần, mỗi phần là bao nhiêu tiền, và làm thế nào để tìm phần của Mai theo tỉ số phần trăm?
+**Tự kiểm tra.** Em vẽ sơ đồ đoạn thẳng cho con lợn đất của Mai và Hà nhé. Có tất cả bao nhiêu phần, mỗi phần là bao nhiêu tiền, và làm thế nào để tìm phần của Mai theo tỉ số phần trăm?
 
 ### Nhận biết
 

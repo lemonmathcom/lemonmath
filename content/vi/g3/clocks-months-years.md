@@ -149,7 +149,7 @@ Trong các tháng $3$, $6$, $8$, $11$, những tháng nào có $30$ ngày?
 Vậy tháng $6$ và tháng $11$ có $30$ ngày.
 :::
 
-Nếu muốn tính số ngày của mấy tháng liền nhau, em cộng những số nào?
+Nếu muốn tính số ngày của bao nhiêu tháng liền nhau, em cộng những số nào?
 
 :::example Kì nghỉ hè
 Kì nghỉ hè của một trường (số liệu giả định) bắt đầu từ ngày $1$ tháng $6$ và kết thúc vào hết ngày $31$ tháng $8$. Hỏi kì nghỉ hè có bao nhiêu ngày?
@@ -223,7 +223,7 @@ Kim ngắn của một đồng hồ ở gần số $8$ nhưng chưa tới số $
 **Kiến thức:** kim ngắn chưa tới số $8$ nghĩa là chưa tới $8$ giờ.
 
 **Gợi ý các bước:**
-1. Kim ngắn qua số nào? Kim dài chỉ mấy phút?
+1. Kim ngắn qua số nào? Kim dài chỉ bao nhiêu phút?
 2. Còn bao nhiêu phút nữa thì tới $8$ giờ?
 
 ::solution
@@ -250,7 +250,7 @@ Viết $6$ giờ $40$ phút theo cách đọc có từ "kém".
 
 **Gợi ý các bước:**
 1. Giờ tròn kế tiếp là mấy giờ?
-2. Em còn phải đếm thêm mấy phút để tới giờ tròn?
+2. Em còn phải đếm thêm bao nhiêu phút để tới giờ tròn?
 
 ::solution
 Muốn đọc giờ theo cách có từ "kém", ta lấy giờ tròn kế tiếp rồi trừ đi số phút còn thiếu.
@@ -388,7 +388,7 @@ Vậy trong $7$ ngày, Mai tập đàn tất cả $4$ giờ $5$ phút.
 :::
 
 :::exercise
-Em hãy nhớ lại bài chia cho số có một chữ số. Một năm thường có $365$ ngày, mà một tuần có $7$ ngày. Hỏi $365$ ngày là bao nhiêu tuần và còn dư mấy ngày?
+Em hãy nhớ lại bài chia cho số có một chữ số. Một năm thường có $365$ ngày, mà một tuần có $7$ ngày. Hỏi $365$ ngày là bao nhiêu tuần và còn dư bao nhiêu ngày?
 
 ::hint
 **Kiến thức:** chia $365$ cho $7$, thương là số tuần, số dư là số ngày lẻ.
@@ -398,7 +398,7 @@ Em hãy nhớ lại bài chia cho số có một chữ số. Một năm thườn
 2. Thử lại: thương $\times7+$ số dư.
 
 ::solution
-Để biết $365$ ngày là bao nhiêu tuần và còn dư mấy ngày, ta chia $365$ cho $7$ (vì một tuần có $7$ ngày).
+Để biết $365$ ngày là bao nhiêu tuần và còn dư bao nhiêu ngày, ta chia $365$ cho $7$ (vì một tuần có $7$ ngày).
 
 Ta có $365:7=52$ (dư $1$).
 

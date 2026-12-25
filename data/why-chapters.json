@@ -87,7 +87,7 @@
     {
       "vi": [
         "Xếp hoa vào lọ",
-        "Lọ có 4 bông hoa đỏ. Em cắm thêm 3 bông hoa vàng. Lọ có tất cả mấy bông hoa?",
+        "Lọ có 4 bông hoa đỏ. Em cắm thêm 3 bông hoa vàng. Lọ có tất cả bao nhiêu bông hoa?",
         "Dùng que tính làm hoa. Giữ các que đỏ khi thêm que vàng.",
         "Đặt 4 que đỏ lên bàn. Đếm đến 4.",
         "Đặt thêm từng que vàng. Đếm tiếp 5, 6, 7.",
@@ -107,7 +107,7 @@
     {
       "vi": [
         "Bưu thiếp đã gửi",
-        "An có 9 tấm bưu thiếp. An gửi cho ông bà 2 tấm. An còn mấy tấm để gửi bạn?",
+        "An có 9 tấm bưu thiếp. An gửi cho ông bà 2 tấm. An còn bao nhiêu tấm để gửi bạn?",
         "Vẽ 9 ô nhỏ. Mỗi ô là một tấm bưu thiếp.",
         "Gạch một ô cho tấm gửi ông. Gạch một ô cho tấm gửi bà.",
         "Hai tấm đã gửi đi. Em đếm các ô chưa gạch.",
@@ -381,8 +381,8 @@
     {
       "vi": [
         "Bánh vừa ra lò",
-        "Trên khay có 8 cái bánh. Mẹ thêm 7 cái vừa nướng. Cả khay có mấy cái bánh?",
-        "Từ 8 cần thêm mấy cái để đủ 10?",
+        "Trên khay có 8 cái bánh. Mẹ thêm 7 cái vừa nướng. Cả khay có bao nhiêu cái bánh?",
+        "Từ 8 cần thêm bao nhiêu cái để đủ 10?",
         "Tách 7 cái mới thành 2 cái và 5 cái.",
         "Đặt 2 cái vào khay trước. 8 + 2 = 10.",
         "Đặt nốt 5 cái. 10 + 5 = 15. Khay có 15 cái bánh.",
@@ -401,7 +401,7 @@
     {
       "vi": [
         "Thuyền giấy còn lại",
-        "Mai gấp 14 chiếc thuyền giấy. Mai tặng bạn 6 chiếc. Mai còn mấy chiếc?",
+        "Mai gấp 14 chiếc thuyền giấy. Mai tặng bạn 6 chiếc. Mai còn bao nhiêu chiếc?",
         "Thử bớt một ít để còn đúng 10 chiếc.",
         "Từ 14, bớt 4 thì còn 10.",
         "Mai cần tặng 6 chiếc. Đã bớt 4, còn phải bớt 6 − 4 = 2 chiếc.",
@@ -443,7 +443,7 @@
     {
       "vi": [
         "Rót đầy bình tưới",
-        "Bình tưới chứa đầy được 5 lít. Trong bình đã có 2 lít nước. Mỗi ca đầy chứa 1 lít. Cần rót thêm mấy ca đầy?",
+        "Bình tưới chứa đầy được 5 lít. Trong bình đã có 2 lít nước. Mỗi ca đầy chứa 1 lít. Cần rót thêm bao nhiêu ca đầy?",
         "Hãy đếm từ lượng đang có đến lúc đầy.",
         "Đã có 2 lít. Rót ca đầu được 3 lít.",
         "Ca tiếp theo đưa nước lên 4 lít. Thêm một ca nữa được 5 lít.",
@@ -485,7 +485,7 @@
     {
       "vi": [
         "Tàu đồ chơi bớt toa",
-        "Đoàn tàu đồ chơi có 42 toa. Em tháo 17 toa để cất đi. Còn mấy toa trên đường ray?",
+        "Đoàn tàu đồ chơi có 42 toa. Em tháo 17 toa để cất đi. Còn bao nhiêu toa trên đường ray?",
         "Tách 42 thành 4 chục và 2 đơn vị. Có thể bớt ngay 7 đơn vị không?",
         "Đổi 1 chục thành 10 đơn vị. Bây giờ có 3 chục và 12 đơn vị.",
         "Bớt 7 đơn vị. 12 − 7 = 5. Bớt tiếp 1 chục, còn 2 chục.",
@@ -507,7 +507,7 @@
     {
       "vi": [
         "Đường đi của kiến",
-        "Trên tranh, kiến bò từ A đến B dài 4 cm. Nó rẽ từ B đến C dài 3 cm, rồi rẽ đến D thêm 5 cm. Mỗi đoạn đều thẳng. Kiến bò tất cả mấy xăng-ti-mét?",
+        "Trên tranh, kiến bò từ A đến B dài 4 cm. Nó rẽ từ B đến C dài 3 cm, rồi rẽ đến D thêm 5 cm. Mỗi đoạn đều thẳng. Kiến bò tất cả bao nhiêu xăng-ti-mét?",
         "Đặt tay ở A rồi đi theo đường gấp khúc qua B, C đến D.",
         "Hai đoạn đầu dài 4 + 3 = 7 cm.",
         "Kiến còn bò đoạn cuối dài 5 cm. Em cộng thêm đoạn ấy.",
@@ -591,7 +591,7 @@
     {
       "vi": [
         "Bánh cho buổi họp",
-        "Có 6 đĩa. Mỗi đĩa đặt 5 cái bánh. Em cần lấy mấy cái bánh?",
+        "Có 6 đĩa. Mỗi đĩa đặt 5 cái bánh. Em cần lấy bao nhiêu cái bánh?",
         "Xếp 6 vòng tròn. Mỗi vòng vẽ 5 chấm.",
         "Đếm từng đĩa. Em được 5, 10, 15, 20, 25, 30.",
         "Mỗi nhóm đều có 5 cái. Có 6 nhóm nên viết 5 × 6 = 30.",
@@ -611,7 +611,7 @@
     {
       "vi": [
         "Ghép đôi găng tay",
-        "Trong giỏ có 18 chiếc găng tay, đủ cả tay trái và tay phải để ghép đôi. Mỗi bạn nhận một đôi. Mấy bạn nhận được găng?",
+        "Trong giỏ có 18 chiếc găng tay, đủ cả tay trái và tay phải để ghép đôi. Mỗi bạn nhận một đôi. Có bao nhiêu bạn nhận được găng?",
         "Đặt một chiếc trái cạnh một chiếc phải.",
         "Một đôi có 2 chiếc. Mỗi bạn cần 2 chiếc.",
         "Tìm số nhóm 2 chiếc nên em lấy 18 : 2 = 9.",
@@ -863,7 +863,7 @@
     {
       "vi": [
         "Gắn chân bàn đồ chơi",
-        "Em có 24 que bằng nhau. Mỗi bàn đồ chơi cần 4 que làm chân. Có đủ mặt bàn. Em làm được mấy bàn?",
+        "Em có 24 que bằng nhau. Mỗi bàn đồ chơi cần 4 que làm chân. Có đủ mặt bàn. Em làm được bao nhiêu bàn?",
         "Xếp từng nhóm 4 que. Mỗi nhóm đặt cạnh một mặt bàn.",
         "Mỗi que chỉ dùng cho một bàn. Các nhóm có số que bằng nhau.",
         "Tìm số nhóm bằng phép chia. Em nhớ 4 × 6 = 24.",
@@ -905,7 +905,7 @@
     {
       "vi": [
         "Một phần sáu hộp cam",
-        "Hộp có 36 quả cam. Bà muốn dùng một phần sáu số cam để vắt nước. Em lấy mấy quả?",
+        "Hộp có 36 quả cam. Bà muốn dùng một phần sáu số cam để vắt nước. Em lấy bao nhiêu quả?",
         "Một phần sáu nghĩa là chia đều thành 6 phần rồi lấy một phần.",
         "Đặt 6 chiếc đĩa. Chia đều 36 quả cam vào các đĩa.",
         "Mỗi đĩa có 36 : 6 = 6 quả. Ta dùng phép chia vì các phần phải bằng nhau.",
@@ -927,8 +927,8 @@
     {
       "vi": [
         "Đánh dấu giữa dây",
-        "Một đoạn dây dài 36 cm. Em muốn làm dấu ở chính giữa để treo hai đầu cao bằng nhau khi gập dây. Dấu cách một đầu mấy xăng-ti-mét?",
-        "Chập hai đầu dây lại. Nếp gập chia dây thành mấy phần bằng nhau?",
+        "Một đoạn dây dài 36 cm. Em muốn làm dấu ở chính giữa để treo hai đầu cao bằng nhau khi gập dây. Dấu cách một đầu bao nhiêu xăng-ti-mét?",
+        "Chập hai đầu dây lại. Nếp gập chia dây thành bao nhiêu phần bằng nhau?",
         "Dấu ở giữa chia dây thành 2 đoạn bằng nhau. Đó là trung điểm khi dây duỗi thẳng.",
         "Tìm độ dài một đoạn bằng cách lấy 36 : 2 = 18 cm.",
         "Duỗi dây dọc theo thước. Đặt một đầu ở vạch 0 và đánh dấu tại vạch 18 cm.",
@@ -969,7 +969,7 @@
     {
       "vi": [
         "Làm vòng tay",
-        "Em có 53 hạt gỗ. Mỗi vòng cần đúng 8 hạt. Em làm được nhiều nhất mấy vòng và còn mấy hạt?",
+        "Em có 53 hạt gỗ. Mỗi vòng cần đúng 8 hạt. Em làm được nhiều nhất bao nhiêu vòng và còn bao nhiêu hạt?",
         "Đọc bảng nhân 8. Tìm tích lớn nhất chưa vượt quá 53.",
         "8 × 6 = 48. Nếu làm 7 vòng thì cần 8 × 7 = 56 hạt, nhiều hơn số đang có.",
         "Sau 6 vòng còn 53 − 48 = 5 hạt.",
@@ -989,7 +989,7 @@
     {
       "vi": [
         "Nước cho ngày hội",
-        "Có 4 két, mỗi két 18 chai nước. Các bạn đã phát 25 chai. Còn lại mấy chai?",
+        "Có 4 két, mỗi két 18 chai nước. Các bạn đã phát 25 chai. Còn lại bao nhiêu chai?",
         "Em cần biết lúc đầu có tất cả bao nhiêu chai rồi mới bớt phần đã phát.",
         "Tách 18 thành 10 và 8. Bốn két có 10 × 4 = 40 chai và 8 × 4 = 32 chai.",
         "Gộp hai phần, 40 + 32 = 72 chai. Đó là kết quả của 18 × 4.",
@@ -1683,7 +1683,7 @@
     {
       "vi": [
         "Đặt đủ nhãn cho khay bánh",
-        "12 khay như nhau đựng vừa 144 chiếc bánh. Nếu làm 17 khay như thế và dán một nhãn cho mỗi bánh, em cần mấy nhãn?",
+        "12 khay như nhau đựng vừa 144 chiếc bánh. Nếu làm 17 khay như thế và dán một nhãn cho mỗi bánh, em cần bao nhiêu nhãn?",
         "Tìm số bánh trên một khay trước.",
         "Chia đều 144 bánh cho 12 khay. Mỗi khay có 144 : 12 = 12 bánh.",
         "17 khay có 17 × 12 = 204 bánh.",
@@ -1703,7 +1703,7 @@
     {
       "vi": [
         "Đọc được bao nhiêu trang mỗi ngày?",
-        "Trong 4 ngày, em lần lượt đọc 16, 22, 19 và 23 trang. Trung bình mỗi ngày em đọc mấy trang?",
+        "Trong 4 ngày, em lần lượt đọc 16, 22, 19 và 23 trang. Trung bình mỗi ngày em đọc bao nhiêu trang?",
         "Tưởng tượng chia đều toàn bộ số trang đã đọc cho 4 ngày.",
         "Hai ngày đầu em đọc 16 + 22 = 38 trang. Hai ngày sau đọc 19 + 23 = 42 trang.",
         "Cả 4 ngày em đọc 38 + 42 = 80 trang.",
@@ -1725,8 +1725,8 @@
     {
       "vi": [
         "Gian hàng nào đông hơn?",
-        "Biểu đồ cột ghi số khách. Cột trò chơi cao 7 ô, cột làm thiệp cao 4 ô. Hai cột cùng bắt đầu từ 0. Mỗi ô ứng với 2 khách. Gian nào đông hơn và hơn mấy khách?",
-        "Đọc xem một ô đại diện cho mấy người.",
+        "Biểu đồ cột ghi số khách. Cột trò chơi cao 7 ô, cột làm thiệp cao 4 ô. Hai cột cùng bắt đầu từ 0. Mỗi ô ứng với 2 khách. Gian nào đông hơn và hơn bao nhiêu khách?",
+        "Đọc xem một ô đại diện cho bao nhiêu người.",
         "Cột trò chơi cao hơn vì 7 lớn hơn 4. Gian trò chơi đông hơn.",
         "Hai cột chênh nhau 7 − 4 = 3 ô.",
         "Mỗi ô là 2 khách nên 3 ô là 3 × 2 = 6 khách.",
@@ -1871,7 +1871,7 @@
     {
       "vi": [
         "Cắt dây làm vòng tay",
-        "Em có 3/4 m dây. Mỗi vòng tay cần đúng 1/8 m, kể cả phần thắt nút. Em làm được mấy vòng?",
+        "Em có 3/4 m dây. Mỗi vòng tay cần đúng 1/8 m, kể cả phần thắt nút. Em làm được bao nhiêu vòng?",
         "Có bao nhiêu đoạn 1/8 m trong đoạn dây dài 3/4 m?",
         "Chia mỗi phần tư thành hai phần bằng nhau. Em có 3/4 m = 6/8 m.",
         "Dây dài 6 phần tám mét. Mỗi vòng dùng 1 phần tám mét nên có 6 đoạn.",
@@ -1893,7 +1893,7 @@
     {
       "vi": [
         "Đong bột làm bánh",
-        "Một mẻ bánh cần 2 và 1/3 cốc bột. Em đã đong 1 cốc đầy. Nếu chỉ còn cốc nhỏ bằng 1/3 cốc lớn, em cần đong thêm mấy cốc nhỏ đầy?",
+        "Một mẻ bánh cần 2 và 1/3 cốc bột. Em đã đong 1 cốc đầy. Nếu chỉ còn cốc nhỏ bằng 1/3 cốc lớn, em cần đong thêm bao nhiêu cốc nhỏ đầy?",
         "Hình dung một cốc lớn đổ vừa 3 cốc nhỏ.",
         "Hai cốc lớn chứa được 2 × 3 = 6 cốc nhỏ. Thêm 1/3 cốc lớn nữa là 7 cốc nhỏ.",
         "Em đã đong 1 cốc lớn, tức 3 cốc nhỏ.",
@@ -1913,7 +1913,7 @@
     {
       "vi": [
         "Đủ ghế cho buổi kể chuyện",
-        "Có 90 người nghe kể chuyện. Trong phòng đã kê 6 hàng, mỗi hàng 8 ghế. Mỗi hàng kê thêm có 7 ghế. Cần thêm mấy hàng để ai cũng có ghế?",
+        "Có 90 người nghe kể chuyện. Trong phòng đã kê 6 hàng, mỗi hàng 8 ghế. Mỗi hàng kê thêm có 7 ghế. Cần thêm bao nhiêu hàng để ai cũng có ghế?",
         "Tính số người chưa có chỗ trước.",
         "Phòng đã có 6 × 8 = 48 ghế.",
         "Mỗi người ngồi một ghế nên còn 90 − 48 = 42 người cần chỗ.",
@@ -1998,7 +1998,7 @@
       "vi": [
         "Hai hồ trên bản đồ",
         "Hồ Sen rộng 3 km². Hồ Trúc rộng 280 ha. Hồ nào rộng hơn và hơn bao nhiêu héc-ta?",
-        "Vẽ một ô vuông cạnh 1 km. Mỗi cạnh chia được mấy đoạn 100 m?",
+        "Vẽ một ô vuông cạnh 1 km. Mỗi cạnh chia được bao nhiêu đoạn 100 m?",
         "Vì 1 km = 1 000 m, mỗi cạnh có 10 đoạn dài 100 m.",
         "Có 10 × 10 = 100 ô nhỏ. Mỗi ô rộng 1 ha nên 1 km² = 100 ha.",
         "Hồ Sen rộng 3 × 100 = 300 ha. Hồ Sen rộng hơn hồ Trúc 300 − 280 = 20 ha.",
@@ -2103,7 +2103,7 @@
     {
       "vi": [
         "Từ bản đồ đến đường đi",
-        "Trên bản đồ tỉ lệ 1 : 50 000, đường thẳng từ cổng công viên đến hồ dài 6 cm. Đoạn đường thật dài mấy ki-lô-mét?",
+        "Trên bản đồ tỉ lệ 1 : 50 000, đường thẳng từ cổng công viên đến hồ dài 6 cm. Đoạn đường thật dài bao nhiêu ki-lô-mét?",
         "Tỉ lệ cho biết mỗi xăng-ti-mét trên bản đồ ứng với bao nhiêu xăng-ti-mét ngoài thực tế.",
         "1 cm trên bản đồ ứng với 50 000 cm ngoài thực tế.",
         "Đường trên bản đồ dài 6 cm nên ngoài thực tế dài 6 × 50 000 = 300 000 cm.",
@@ -2165,7 +2165,7 @@
     {
       "vi": [
         "Chở cát bằng xe đẩy",
-        "Cần chuyển 1 m³ cát. Mỗi chuyến xe đẩy chở tối đa 150 dm³. Cát không bị rơi hay nén lại. Cần ít nhất mấy chuyến?",
+        "Cần chuyển 1 m³ cát. Mỗi chuyến xe đẩy chở tối đa 150 dm³. Cát không bị rơi hay nén lại. Cần ít nhất bao nhiêu chuyến?",
         "Thử tính lượng cát sau 6 chuyến đầy.",
         "Đổi 1 m³ = 1 000 dm³ để dùng cùng đơn vị với xe.",
         "Chở đầy 6 chuyến được 6 × 150 = 900 dm³.",
@@ -2250,7 +2250,7 @@
       "vi": [
         "Đi xe đạp đến thư viện",
         "Đường đến thư viện dài 9 km. Minh đạp xe đều với vận tốc 12 km mỗi giờ, không dừng. Minh có đi hết đường trong 45 phút không?",
-        "Tìm xem 45 phút bằng mấy phần của một giờ.",
+        "Tìm xem 45 phút bằng bao nhiêu phần của một giờ.",
         "Một giờ có 60 phút. Vậy 45 phút bằng 45/60 = 3/4 giờ.",
         "Trong một giờ Minh đi 12 km. Trong 3/4 giờ Minh đi 12 × 3/4 = 9 km.",
         "Đường dài đúng 9 km nên Minh vừa kịp đến sau 45 phút.",
@@ -2271,7 +2271,7 @@
     {
       "vi": [
         "Chọn sách cho tủ lớp",
-        "40 bạn mỗi người chọn một loại sách. Biểu đồ hình quạt cho thấy 45% chọn truyện tranh, 30% chọn sách khoa học, còn lại chọn thơ. Có mấy bạn chọn thơ?",
+        "40 bạn mỗi người chọn một loại sách. Biểu đồ hình quạt cho thấy 45% chọn truyện tranh, 30% chọn sách khoa học, còn lại chọn thơ. Có bao nhiêu bạn chọn thơ?",
         "Cả hình tròn biểu diễn 100% số bạn.",
         "Hai nhóm đầu chiếm 45% + 30% = 75%.",
         "Phần hình quạt dành cho thơ chiếm 100% − 75% = 25%.",
@@ -2355,7 +2355,7 @@
     {
       "vi": [
         "In phiếu dự câu lạc bộ",
-        "Có 18 bạn thích Toán, 15 bạn thích Văn, trong đó 6 bạn thích cả hai. Mỗi bạn thích ít nhất một môn được phát một phiếu. Cần in mấy phiếu?",
+        "Có 18 bạn thích Toán, 15 bạn thích Văn, trong đó 6 bạn thích cả hai. Mỗi bạn thích ít nhất một môn được phát một phiếu. Cần in bao nhiêu phiếu?",
         "Vẽ hai vòng tròn giao nhau. Viết 6 vào phần chung.",
         "Cộng hai nhóm được 18 + 15 = 33 lượt đăng kí.",
         "Mỗi bạn ở phần chung được đếm hai lần. Để mỗi bạn chỉ có một phiếu, em bớt đi 6 lượt.",
@@ -2375,7 +2375,7 @@
     {
       "vi": [
         "Làm tranh ghép",
-        "Mỗi tấm tranh có 3 hàng, mỗi hàng 3 viên gạch vuông. Em thêm 2 viên làm chân đế cho mỗi tấm. Làm 4 tấm cần mấy viên?",
+        "Mỗi tấm tranh có 3 hàng, mỗi hàng 3 viên gạch vuông. Em thêm 2 viên làm chân đế cho mỗi tấm. Làm 4 tấm cần bao nhiêu viên?",
         "Tìm số viên cho một tấm trước. Đừng quên chân đế.",
         "Phần tranh dùng 3 × 3 = 3² = 9 viên.",
         "Cộng phần chân đế, mỗi tấm dùng 9 + 2 = 11 viên.",
@@ -2501,7 +2501,7 @@
     {
       "vi": [
         "Khung đèn sáu cạnh",
-        "Mặt đáy đèn lồng là hình lục giác đều cạnh 18 cm. Em uốn một sợi dây theo sáu cạnh để làm khung, hai đầu vừa chạm nhau. Cần mấy mét dây?",
+        "Mặt đáy đèn lồng là hình lục giác đều cạnh 18 cm. Em uốn một sợi dây theo sáu cạnh để làm khung, hai đầu vừa chạm nhau. Cần bao nhiêu mét dây?",
         "Từ một đỉnh, đi quanh khung và đếm số đoạn bằng nhau.",
         "Lục giác đều có 6 cạnh bằng nhau. Mỗi cạnh cần 18 cm dây.",
         "Cả vòng cần 6 × 18 = 108 cm.",
@@ -2585,7 +2585,7 @@
     {
       "vi": [
         "Đường chạy qua bóng cây",
-        "Đoạn đường ven hồ bằng 2/3 cả đường chạy. Trong đoạn ven hồ, 3/4 chiều dài có bóng cây. Đoạn ven hồ có bóng cây chiếm mấy phần cả đường chạy?",
+        "Đoạn đường ven hồ bằng 2/3 cả đường chạy. Trong đoạn ven hồ, 3/4 chiều dài có bóng cây. Đoạn ven hồ có bóng cây chiếm bao nhiêu phần cả đường chạy?",
         "Từ “trong” cho biết 3/4 chỉ tính trên đoạn ven hồ.",
         "Hãy chia cả đường chạy thành 12 phần bằng nhau. Ven hồ chiếm 2/3 của 12 phần, tức 8 phần.",
         "Trong 8 phần ấy, 3/4 có bóng cây. Ta có 8 : 4 × 3 = 6 phần.",
@@ -3405,7 +3405,7 @@
     {
       "vi": [
         "Thuê xe đạp theo giờ",
-        "Một điểm thuê xe tính 10 nghìn đồng lúc nhận xe và thêm 8 nghìn mỗi giờ trọn vẹn. Hóa đơn 42 nghìn đồng, không có phí khác. Em đã thuê mấy giờ trọn vẹn nếu trả đúng vào cuối giờ?",
+        "Một điểm thuê xe tính 10 nghìn đồng lúc nhận xe và thêm 8 nghìn mỗi giờ trọn vẹn. Hóa đơn 42 nghìn đồng, không có phí khác. Em đã thuê bao nhiêu giờ trọn vẹn nếu trả đúng vào cuối giờ?",
         "Bớt khoản trả một lần trước khi chia.",
         "Gọi x là số giờ. Mỗi giờ thêm 8 nghìn nên 10 + 8x = 42, tính theo nghìn đồng.",
         "Trừ 10 ở hai vế để chỉ giữ tiền theo giờ. Ta có 8x = 32.",
@@ -3573,7 +3573,7 @@
     {
       "vi": [
         "Vé xem kịch",
-        "Trong một buổi diễn giả định, vé người lớn giá 80 nghìn đồng, vé trẻ em 50 nghìn. Nhóm mua 10 vé hết 710 nghìn đồng. Có mấy vé mỗi loại?",
+        "Trong một buổi diễn giả định, vé người lớn giá 80 nghìn đồng, vé trẻ em 50 nghìn. Nhóm mua 10 vé hết 710 nghìn đồng. Có bao nhiêu vé mỗi loại?",
         "Nếu cả nhóm mua toàn vé trẻ em, tiền sẽ giảm bao nhiêu?",
         "Gọi x là số vé người lớn, y là số vé trẻ em. Ta có x + y = 10 và 80x + 50y = 710, tính theo nghìn đồng.",
         "Nhân phương trình đầu với 50 được 50x + 50y = 500. Đây là số tiền nếu toàn vé trẻ em.",
@@ -3615,7 +3615,7 @@
     {
       "vi": [
         "Đi hội vui",
-        "Em có 200 nghìn đồng. Giả sử vé vào hội là 20 nghìn và mỗi lượt chơi là 15 nghìn. Nếu chỉ chi cho hai khoản ấy, em chơi được nhiều nhất mấy lượt?",
+        "Em có 200 nghìn đồng. Giả sử vé vào hội là 20 nghìn và mỗi lượt chơi là 15 nghìn. Nếu chỉ chi cho hai khoản ấy, em chơi được nhiều nhất bao nhiêu lượt?",
         "Để riêng tiền vé trước khi tính số lượt.",
         "Gọi n là số lượt, một số nguyên không âm. Tổng tiền tính bằng nghìn đồng là 20 + 15n.",
         "Không chi quá 200 nên 20 + 15n ≤ 200. Trừ 20 ở cả hai vế, còn 15n ≤ 180.",
@@ -3635,7 +3635,7 @@
     {
       "vi": [
         "Đủ trang cho triển lãm",
-        "Nhóm cần ít nhất 95 trang ảnh. Đã làm 23 trang và mỗi buổi tiếp theo hoàn thành 10 trang. Nhóm cần ít nhất mấy buổi nữa nếu chỉ đăng ký theo buổi trọn vẹn?",
+        "Nhóm cần ít nhất 95 trang ảnh. Đã làm 23 trang và mỗi buổi tiếp theo hoàn thành 10 trang. Nhóm cần ít nhất bao nhiêu buổi nữa nếu chỉ đăng ký theo buổi trọn vẹn?",
         "Số buổi phải là số nguyên. Sau khi chia, nhớ kiểm tra cả hai số nguyên gần kết quả.",
         "Gọi n là số buổi mới. Muốn đủ trang, cần 23 + 10n ≥ 95.",
         "Trừ 23 rồi chia cho 10 được n ≥ 72 : 10 = 7,2.",
@@ -3909,7 +3909,7 @@
     {
       "vi": [
         "Lót đĩa tròn",
-        "Đĩa tròn vừa khít trong hộp vuông cạnh trong 18 cm, tiếp xúc cả bốn cạnh. Cần cắt miếng lót tròn có bán kính bằng bán kính đĩa. Em mở compa mấy cm?",
+        "Đĩa tròn vừa khít trong hộp vuông cạnh trong 18 cm, tiếp xúc cả bốn cạnh. Cần cắt miếng lót tròn có bán kính bằng bán kính đĩa. Em mở compa bao nhiêu cm?",
         "Nối hai điểm tiếp xúc trên hai cạnh đối diện của hình vuông.",
         "Tâm đường tròn nội tiếp là giao điểm hai đường chéo của hình vuông.",
         "Đoạn nối hai điểm tiếp xúc đối diện qua tâm là đường kính. Nó dài đúng bằng cạnh hộp, tức 18 cm.",
@@ -3971,7 +3971,7 @@
     {
       "vi": [
         "Đong cát bằng phễu",
-        "Một cốc hình nón và một hộp hình trụ có cùng bán kính đáy 3 cm và cùng chiều cao 12 cm. Cần đổ mấy cốc cát đầy ngang miệng để đầy hộp? Giả sử không rơi vãi, không nén cát.",
+        "Một cốc hình nón và một hộp hình trụ có cùng bán kính đáy 3 cm và cùng chiều cao 12 cm. Cần đổ bao nhiêu cốc cát đầy ngang miệng để đầy hộp? Giả sử không rơi vãi, không nén cát.",
         "So sánh hai công thức thể tích trước khi thay số.",
         "Hộp trụ có thể tích π × 3² × 12 = 108π cm³.",
         "Cốc nón có cùng đáy và chiều cao nên thể tích bằng một phần ba, tức 36π cm³.",
@@ -4035,8 +4035,8 @@
     {
       "vi": [
         "In thẻ cho hai câu lạc bộ",
-        "Có 24 bạn tham gia câu lạc bộ sách, 18 bạn tham gia câu lạc bộ cờ và 7 bạn tham gia cả hai. Mỗi bạn tham gia ít nhất một câu lạc bộ nhận đúng một thẻ. Cần in mấy thẻ?",
-        "Hãy hình dung hai danh sách đặt cạnh nhau. Một bạn chơi cờ và đọc sách sẽ xuất hiện mấy lần?",
+        "Có 24 bạn tham gia câu lạc bộ sách, 18 bạn tham gia câu lạc bộ cờ và 7 bạn tham gia cả hai. Mỗi bạn tham gia ít nhất một câu lạc bộ nhận đúng một thẻ. Cần in bao nhiêu thẻ?",
+        "Hãy hình dung hai danh sách đặt cạnh nhau. Một bạn chơi cờ và đọc sách sẽ xuất hiện bao nhiêu lần?",
         "Cộng số tên trên hai danh sách được 24 + 18 = 42 lượt ghi tên. Một lượt ghi tên chưa chắc là một người khác.",
         "Có 7 bạn nằm ở phần giao, nghĩa là có tên ở cả hai danh sách. Mỗi bạn trong nhóm này bị tính thừa một lần.",
         "Bớt đúng phần đếm thừa. Số bạn thuộc hợp của hai nhóm là 42 − 7 = 35. Em in 35 thẻ.",
@@ -4139,7 +4139,7 @@
     {
       "vi": [
         "Vẽ tranh trên mảng tường tam giác",
-        "Một mảng tường hình tam giác có hai cạnh dài 8 m và 5 m tạo thành góc 30°. Mỗi hộp màu phủ được 4 m² khi sơn một lớp. Cần ít nhất mấy hộp để phủ một lớp lên cả mảng tường nếu không hao hụt?",
+        "Một mảng tường hình tam giác có hai cạnh dài 8 m và 5 m tạo thành góc 30°. Mỗi hộp màu phủ được 4 m² khi sơn một lớp. Cần ít nhất bao nhiêu hộp để phủ một lớp lên cả mảng tường nếu không hao hụt?",
         "Chọn cạnh dài làm đáy. Tưởng tượng thả một đường vuông góc từ đỉnh đối diện xuống đáy.",
         "Đáy dài 8 m. Cạnh 5 m nằm nghiêng nên chỉ một phần độ dài ấy tạo nên chiều cao. Gọi chiều cao là h.",
         "Trong tam giác vuông vừa tạo, sin 30° = h/5. Vậy h = 5 × 0,5 = 2,5 m.",
@@ -4246,7 +4246,7 @@
       "vi": [
         "Làm vườn sát chân tường",
         "Lớp có 24 m lưới để rào ba cạnh một luống rau hình chữ nhật. Cạnh thứ tư dựa vào một bức tường đủ dài. Dùng hết lưới, em chọn kích thước nào để có diện tích trồng lớn nhất?",
-        "Gọi khoảng cách từ tường đến cạnh rào đối diện là x. Có mấy cạnh cùng dùng chiều dài x?",
+        "Gọi khoảng cách từ tường đến cạnh rào đối diện là x. Có bao nhiêu cạnh cùng dùng chiều dài x?",
         "Hai cạnh vuông góc với tường dùng 2x mét lưới. Cạnh song song với tường còn 24 − 2x mét. Vì mọi cạnh đều dương nên 0 < x < 12.",
         "Diện tích bằng tích hai kích thước. Ta có S = x(24 − 2x) = −2x² + 24x. Viết lại thành S = 72 − 2(x − 6)². Em có thể khai triển để kiểm tra.",
         "Bình phương luôn không âm. Muốn S lớn nhất, hãy để phần bị trừ bằng 0. Điều đó xảy ra khi x = 6 m, nằm trong khoảng cho phép.",
@@ -4392,7 +4392,7 @@
       "vi": [
         "Chọn ô thưởng trên bàn cờ",
         "Em gieo độc lập hai con xúc xắc cân đối, một trắng và một đen. Mỗi con có các mặt từ 1 đến 6. Em được chọn trước một tổng để nhận thưởng nếu gieo trúng. Nên chọn tổng 7 hay tổng 8 để có xác suất cao hơn?",
-        "Ghi số trên con trắng trước, số trên con đen sau. Với mỗi số trên con trắng, thử tìm xem con đen cần ra mấy chấm.",
+        "Ghi số trên con trắng trước, số trên con đen sau. Với mỗi số trên con trắng, thử tìm xem con đen cần ra bao nhiêu chấm.",
         "Mỗi kết quả của con trắng đi cùng 6 kết quả của con đen. Vậy có 6 × 6 = 36 cặp đồng khả năng. Cặp (1, 6) và (6, 1) là hai kết quả khác nhau vì màu xúc xắc khác nhau.",
         "Tổng 7 có các cặp (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1). Có 6 cặp nên xác suất là 6/36.",
         "Tổng 8 có các cặp (2, 6), (3, 5), (4, 4), (5, 3), (6, 2). Khi con trắng ra 1, con đen phải ra 7, điều không thể xảy ra. Chỉ còn 5 cặp nên xác suất là 5/36.",
@@ -4414,7 +4414,7 @@
       "vi": [
         "Canh lúc cabin ngang trục quay",
         "Một vòng đu quay mất 12 phút. Cabin khởi hành từ điểm thấp nhất. Sau t phút, độ cao tính bằng mét là h(t) = 14 − 12 cos(πt/6). Trong vòng đầu, em có thể chụp cabin ở độ cao 14 m vào những phút nào?",
-        "Thay độ cao muốn chụp vào h(t). Trên một vòng tròn, có mấy điểm có hoành độ bằng 0?",
+        "Thay độ cao muốn chụp vào h(t). Trên một vòng tròn, có bao nhiêu điểm có hoành độ bằng 0?",
         "Đặt 14 − 12 cos(πt/6) = 14. Trừ 14 hai bên rồi chia cho −12, ta được cos(πt/6) = 0.",
         "Trong một vòng từ 0 đến 2π, cos bằng 0 tại π/2 và 3π/2. Đây là hai lần cabin ngang tâm bánh xe.",
         "Nhân từng góc với 6/π để tìm t. Ta có t = 3 phút khi đi lên và t = 9 phút khi đi xuống.",
@@ -4582,7 +4582,7 @@
       "vi": [
         "Quả bóng nảy đi được bao xa?",
         "Trong một mô hình, quả bóng thả từ độ cao 10 m. Sau mỗi lần chạm đất, bóng nảy lên bằng nửa độ cao ngay trước đó rồi lại rơi xuống. Nếu quá trình tiếp tục mãi, tổng quãng đường tiến tới bao nhiêu mét?",
-        "Vẽ một mũi tên cho lần rơi đầu tiên. Từ lần nảy đầu, mỗi độ cao có mấy mũi tên đi qua?",
+        "Vẽ một mũi tên cho lần rơi đầu tiên. Từ lần nảy đầu, mỗi độ cao có bao nhiêu mũi tên đi qua?",
         "Bóng đi xuống 10 m lần đầu. Các độ cao nảy lên là 5 m, 2,5 m, 1,25 m và cứ thế giảm một nửa.",
         "Tổng độ cao đi lên sau n lần nảy là 5 × [1 − (1/2)ⁿ] : (1 − 1/2). Đây là tổng cấp số nhân có công bội 1/2.",
         "Khi n tăng mãi, (1/2)ⁿ tiến tới 0. Tổng đường đi lên tiến tới 5 : (1 − 1/2) = 10 m. Đường đi xuống sau mỗi lần nảy dài đúng bằng đường đi lên.",
@@ -4622,7 +4622,7 @@
   "exp-log": [
     {
       "vi": [
-        "Thẻ nhớ đầy sau mấy lần tăng?",
+        "Thẻ nhớ đầy sau bao nhiêu lần tăng?",
         "Ngày đầu dự án hoạt hình, thư mục có 3 GB dữ liệu. Sau mỗi đợt dựng phim, tổng dung lượng gấp đôi đợt trước. Thẻ nhớ trống chứa được 80 GB. Từ đợt thứ mấy em cần chỗ lưu khác?",
         "Quy ước trước khi dựng là đợt 0. Viết dung lượng sau n đợt dưới dạng lũy thừa.",
         "Mỗi đợt nhân dung lượng với 2. Sau n đợt, thư mục chiếm 3 × 2ⁿ GB. Ta cần tìm n nhỏ nhất sao cho 3 × 2ⁿ > 80.",
@@ -4646,7 +4646,7 @@
         "Tại cùng một điểm, cường độ âm sau khi chỉnh loa gấp 100 lần ban đầu. Độ tăng mức cường độ âm là ΔL = 10 log₁₀(I₂/I₁) dB, với I₁ và I₂ lần lượt là cường độ trước và sau. Nếu mức ban đầu là 45 dB, máy sẽ chỉ bao nhiêu?",
         "Đổi cụm “gấp bao nhiêu lần” thành một tỉ số. Tìm số mũ của 10 cho tỉ số ấy.",
         "Vì I₂ = 100 × I₁, chia hai vế cho I₁ ta được I₂/I₁ = 100.",
-        "Lôgarit cơ số 10 của 100 trả lời câu hỏi “10 mũ mấy bằng 100?”. Vì 10² = 100 nên log₁₀(100) = 2.",
+        "Lôgarit cơ số 10 của 100 trả lời câu hỏi “10 mũ bao nhiêu bằng 100?”. Vì 10² = 100 nên log₁₀(100) = 2.",
         "Mức tăng là 10 × 2 = 20 dB. Máy ban đầu chỉ 45 dB nên số mới là 45 + 20 = 65 dB.",
         "Kiểm tra ngược bằng 10^((65 − 45)/10) = 100. Ghi 65 dB vào bảng đo và ghi riêng tỉ số cường độ là 100 lần."
       ],
@@ -5004,7 +5004,7 @@
       "vi": [
         "Quả táo thứ hai",
         "Giỏ có 6 quả táo đỏ và 4 quả táo xanh. An lấy ngẫu nhiên từng quả, không bỏ lại. Biết quả đầu là táo đỏ, xác suất quả thứ hai cũng đỏ bằng bao nhiêu?",
-        "Vẽ các quả táo rồi gạch đi đúng quả đã lấy. Khi lấy lần sau, tay An có thể chạm vào mấy quả?",
+        "Vẽ các quả táo rồi gạch đi đúng quả đã lấy. Khi lấy lần sau, tay An có thể chạm vào bao nhiêu quả?",
         "Điều em đã biết là một quả đỏ đã ra khỏi giỏ. Số táo đỏ còn lại là 6 − 1 = 5 quả.",
         "Cả 4 quả xanh vẫn ở trong giỏ. Tổng cộng còn 5 + 4 = 9 quả có cơ hội được lấy như nhau.",
         "Trong 9 khả năng có 5 khả năng lấy được táo đỏ. Xác suất cần tìm là 5/9.",
@@ -5065,7 +5065,7 @@
     {
       "vi": [
         "Sơn phông sân khấu hình vòm",
-        "Mép trên của tấm phông là parabol y = 4 − x², mép dưới nằm trên trục ngang y = 0. Đơn vị trên hai trục là mét. Một hộp sơn phủ được 10 m². Sơn một lớp trên một mặt phông, bỏ qua hao hụt, cần ít nhất mấy hộp?",
+        "Mép trên của tấm phông là parabol y = 4 − x², mép dưới nằm trên trục ngang y = 0. Đơn vị trên hai trục là mét. Một hộp sơn phủ được 10 m². Sơn một lớp trên một mặt phông, bỏ qua hao hụt, cần ít nhất bao nhiêu hộp?",
         "Tìm hai đầu chân vòm bằng cách cho chiều cao bằng 0. Hình có đối xứng không?",
         "Giải 4 − x² = 0 được x = −2 và x = 2. Ở giữa hai điểm đó, chiều cao của mỗi dải thẳng đứng là 4 − x².",
         "Hai nửa vòm bằng nhau. Tính diện tích nửa bên phải bằng tích phân từ 0 đến 2 của 4 − x² rồi nhân đôi.",

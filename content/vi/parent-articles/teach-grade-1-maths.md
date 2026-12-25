@@ -7,9 +7,9 @@ order: 1
 date: 2026-12-13
 ---
 
-Lúc dọn cơm, bố mẹ nhờ con lấy đũa. “Hôm nay nhà mình có bốn người. Con lấy giúp mẹ mấy đôi nhỉ?”
+Lúc dọn cơm, bố mẹ nhờ con lấy đũa. “Hôm nay nhà mình có bốn người. Con lấy giúp mẹ bao nhiêu đôi nhỉ?”
 
-Để con đặt một đôi cạnh mỗi bát. Còn bát nào chưa có đũa không? Có đôi nào thừa ra không? Con có thể quay lại lấy thêm hoặc cất bớt. Xong việc, thử hỏi “Thế bốn đôi là mấy chiếc?”
+Để con đặt một đôi cạnh mỗi bát. Còn bát nào chưa có đũa không? Có đôi nào thừa ra không? Con có thể quay lại lấy thêm hoặc cất bớt. Xong việc, thử hỏi “Thế bốn đôi là bao nhiêu chiếc?”
 
 ## 1. Nói chuyện về số mỗi ngày
 
@@ -17,9 +17,9 @@ Nhóm nghiên cứu của Đại học Chicago (Levine và cộng sự, 2010) gh
 
 Với con lớp 1, bố mẹ cứ đưa con số vào câu chuyện hằng ngày.
 
-- “Nếu bà ăn cơm cùng mình thì con lấy thêm mấy đôi đũa?”
-- “Con có 7 viên bi, cho em 2 viên thì còn mấy viên?”
-- “Còn mấy phút nữa thì 8 giờ? Kim dài đang chỉ số mấy?”
+- “Nếu bà ăn cơm cùng mình thì con lấy thêm bao nhiêu đôi đũa?”
+- “Con có 7 viên bi, cho em 2 viên thì còn bao nhiêu viên?”
+- “Còn bao nhiêu phút nữa thì 8 giờ? Kim dài đang chỉ số mấy?”
 
 Không cần bắt con trả lời ngay. Điều quan trọng là con thấy Toán có mặt ở khắp nơi, và bố mẹ thích nói về nó.
 

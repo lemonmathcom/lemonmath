@@ -19,7 +19,7 @@ Em hãy nhìn các đơn vị ghi sau mỗi số. Mi-li-mét cho biết bút ch�
 
 ### Cùng khám phá
 
-Em nhìn trên thước kẻ nhé. Trong đoạn dài $1$ xăng-ti-mét (cm) giữa hai vạch số liền nhau, em đếm được mấy khoảng nhỏ bằng nhau? Có $10$ khoảng như thế. Mỗi khoảng dài $1$ **mi-li-mét**, viết tắt là mm.
+Em nhìn trên thước kẻ nhé. Trong đoạn dài $1$ xăng-ti-mét (cm) giữa hai vạch số liền nhau, em đếm được bao nhiêu khoảng nhỏ bằng nhau? Có $10$ khoảng như thế. Mỗi khoảng dài $1$ **mi-li-mét**, viết tắt là mm.
 
 ![Thước từ 0 đến 2 cm, mỗi xăng-ti-mét chia thành 10 phần bằng nhau. Hai ngoặc chỉ độ dài 1 mm và 1 cm.](/assets/img/lesson-figures/millimetre-ruler.svg)
 

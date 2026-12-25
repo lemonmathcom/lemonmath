@@ -381,7 +381,7 @@ const UI = {
       // the returning learner's card in plain sentences (18/12/2026, owner: a pupil could not tell what "Bạn 1 ⇄ Lớp 12" meant)
       hello: 'Chào bạn!', helloName: 'Chào {n}!', inGrade: 'Bạn đang học ', parentInGrade: 'Con bạn đang học ', goLesson: 'Bài: ',
       goStartG: 'Bắt đầu học {g}', goStartSub: 'Lemon gợi ý bài nên học hôm nay', todayLink: 'Hôm nay nên học gì? Xem gợi ý', mistakes: 'Ôn lại những câu đã làm sai', parentGo: 'Xem bài của con', parentCorner: 'Góc phụ huynh', parentJourney: 'Xem hành trình học của con',
-      teacherIntro: 'Mấy chỗ thầy cô hay dùng:', allGrades: 'Xem tất cả các lớp', soon: 'Lớp này đang soạn bài, xem trước lộ trình nhé.' },
+      teacherIntro: 'Những chỗ thầy cô hay dùng:', allGrades: 'Xem tất cả các lớp', soon: 'Lớp này đang soạn bài, xem trước lộ trình nhé.' },
     today: { h: 'Hôm nay học gì?', review: 'Ôn lại', next: 'Học tiếp', start: 'Bắt đầu', practise: 'Luyện thêm', all: 'Xem cả hành trình học',
       whyReview: (s) => 'Lần trước ' + s + ' điểm. Làm lại bài kiểm tra cuối bài nhé.', whyFresh: (n) => 'Em học bài này ' + n + ' ngày trước. Ôn lại lúc này là nhớ lâu nhất.', whyFresh1: 'Em học bài này hôm qua. Ôn lại lúc này là nhớ lâu nhất.',
       whyNext: (ch) => ch, whyStart: 'Bài đầu tiên của lớp. Học xong nhớ làm bài kiểm tra cuối bài.', whyPractise: () => 'Chọn mức độ rồi làm vài câu cả chương, có gợi ý từng bước.',

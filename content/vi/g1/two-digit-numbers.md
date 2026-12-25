@@ -1,6 +1,6 @@
 ---
 title: Số có hai chữ số
-description: Em học đọc, viết số có hai chữ số, biết mỗi số gồm mấy chục và mấy đơn vị, và nhận ra chữ số nào ở hàng chục, hàng đơn vị.
+description: Em học đọc, viết số có hai chữ số, biết mỗi số gồm bao nhiêu chục và bao nhiêu đơn vị, và nhận ra chữ số nào ở hàng chục, hàng đơn vị.
 minutes: 15
 young: true
 ---
@@ -22,7 +22,7 @@ Với số có hai chữ số, em luôn đọc từ trái sang phải. Nhìn và
 
 ## Em xem hình 1
 
-Em đếm được mấy bó chục và mấy que tính lẻ trong hình?
+Em đếm được bao nhiêu bó chục và bao nhiêu que tính lẻ trong hình?
 
 ![Ba bó que tính, mỗi bó mười que, và bốn que lẻ](/assets/img/g1/g1-two-digit-numbers-01.svg)
 

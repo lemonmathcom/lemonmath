@@ -13,11 +13,11 @@ minutes: 20
 
 Em đặt một sợi dây xanh dài $6$ m cạnh một sợi dây đỏ dài $24$ m sao cho hai đầu bên trái bằng nhau. Dây đỏ dài hơn dây xanh $18$ m. Vậy dây đỏ dài gấp mấy lần dây xanh?
 
-Lần này, em thử dùng sợi dây xanh làm thước đo. Phải đặt dây xanh nối tiếp nhau mấy lượt mới vừa hết chiều dài dây đỏ?
+Lần này, em thử dùng sợi dây xanh làm thước đo. Phải đặt dây xanh nối tiếp nhau bao nhiêu lượt mới vừa hết chiều dài dây đỏ?
 
 ## Cùng khám phá
 
-Tưởng tượng em cắt dây đỏ dài $24$ m thành từng đoạn dài bằng dây xanh, mỗi đoạn $6$ m. Em đếm được mấy đoạn?
+Tưởng tượng em cắt dây đỏ dài $24$ m thành từng đoạn dài bằng dây xanh, mỗi đoạn $6$ m. Em đếm được bao nhiêu đoạn?
 $$24:6=4.$$
 Vậy sợi dây đỏ gồm $4$ đoạn $6$ m, tức là sợi dây đỏ dài gấp $4$ lần sợi dây xanh. Em thử lại bằng phép nhân: $6\times 4=24$. Đúng.
 
@@ -60,7 +60,7 @@ $$28:7=4\ \text{(lần)}.$$
 :::
 
 :::diagram Sơ đồ đoạn thẳng: Bình có $7$ quyển, Hà có $28$ quyển
-alt: Hai đoạn thẳng: đoạn của Bình là một phần ghi 7; đoạn của Hà dài 28, các nét đứt chia nó thành những phần dài bằng đoạn của Bình; câu hỏi là có mấy phần như thế
+alt: Hai đoạn thẳng: đoạn của Bình là một phần ghi 7; đoạn của Hà dài 28, các nét đứt chia nó thành những phần dài bằng đoạn của Bình; câu hỏi là có bao nhiêu phần như thế
 point P1 0,1.6 ""
 point P2 2,1.6 ""
 point P3 2,2.4 ""
@@ -97,7 +97,7 @@ label 4,-1 "28"
 label 10,0.4 "gấp ? lần"
 :::
 
-Trong hình, em đặt đoạn $7$ của Bình nối tiếp nhau dọc theo đoạn $28$ của Hà, đặt được bao nhiêu lần thì số truyện của Hà gấp số truyện của Bình bấy nhiêu lần. Việc đếm xem đặt được mấy lần chính là phép chia, nên em tính $28:7=4$.
+Trong hình, em đặt đoạn $7$ của Bình nối tiếp nhau dọc theo đoạn $28$ của Hà, đặt được bao nhiêu lần thì số truyện của Hà gấp số truyện của Bình bấy nhiêu lần. Việc đếm xem đặt được bao nhiêu lần chính là phép chia, nên em tính $28:7=4$.
 
 Em hãy phân biệt hai câu hỏi trên cùng một cặp số.
 
@@ -164,7 +164,7 @@ Muốn biết số lớn gấp mấy lần số bé, em lấy số lớn chia ch
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em có mười tám que tính. Cứ sáu que bó thành một bó thì được mấy bó?
+**Gợi ý cho bài đầu.** Em có mười tám que tính. Cứ sáu que bó thành một bó thì được bao nhiêu bó?
 
 :::exercise
 $18$ gấp mấy lần $6$?
@@ -173,7 +173,7 @@ $18$ gấp mấy lần $6$?
 **Kiến thức:** lấy số lớn chia cho số bé.
 
 **Gợi ý các bước:**
-1. Phép chia $18:6$ cho em biết có mấy nhóm sáu.
+1. Phép chia $18:6$ cho em biết có bao nhiêu nhóm sáu.
 
 ::solution
 Muốn biết $18$ gấp mấy lần $6$, ta lấy $18$ chia cho $6$:

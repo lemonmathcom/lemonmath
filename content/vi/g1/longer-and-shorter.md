@@ -90,7 +90,7 @@ Em đọc số ở đầu kia của đoạn thẳng rồi viết thêm cm sau s�
 ## Em làm tiếp
 
 :::exercise
-Hai dải dài $3$ cm và $5$ cm. Nối lại dài mấy cm?
+Hai dải dài $3$ cm và $5$ cm. Nối lại dài bao nhiêu cm?
 
 ::hint
 Khi nối hai dải lại, em gộp độ dài của chúng. Em sẽ dùng phép tính nào?
@@ -100,7 +100,7 @@ $3+5=8$ cm.
 :::
 
 :::exercise
-Bút dài $9$ cm. Gọt mất $1$ cm. Còn dài mấy cm?
+Bút dài $9$ cm. Gọt mất $1$ cm. Còn dài bao nhiêu cm?
 
 ::hint
 Sau khi gọt, bút ngắn đi. Em cần bớt bao nhiêu xăng-ti-mét từ độ dài ban đầu?
@@ -158,6 +158,6 @@ $8+7=15$ (cm).
 
 :::game
 1. Cả nhà cùng xếp kẹp giấy nối sát nhau dọc theo chiếc bút chì.
-2. Mỗi người đoán xem bút dài mấy xăng-ti-mét.
+2. Mỗi người đoán xem bút dài bao nhiêu xăng-ti-mét.
 3. Đo lại bằng thước để xem ai đoán gần đúng nhất.
 :::

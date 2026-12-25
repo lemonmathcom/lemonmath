@@ -156,7 +156,7 @@ Em thử lấy tổng số vở bán trong hai tháng trừ đi số vở bán t
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cộng xong hàng đơn vị, em viết chữ số nào và nhớ mấy sang hàng chục?
+**Gợi ý cho bài đầu.** Cộng xong hàng đơn vị, em viết chữ số nào và nhớ bao nhiêu sang hàng chục?
 
 :::exercise
 Tính $46\,285+27\,639$.

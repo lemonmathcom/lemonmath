@@ -141,7 +141,7 @@ Một người nuôi cá muốn biết trong ao có khoảng bao nhiêu con cá.
 *Giải.* Gọi $N$ là số cá trong ao ($N>0$). Tỉ lệ cá mang dấu trong mẫu là $\dfrac8{80}=\dfrac1{10}$, còn trong cả ao là $\dfrac{50}N$. Ta có
 $$\frac{50}N\approx\frac1{10},\qquad\text{suy ra}\qquad N\approx50\cdot10=500.$$
 
-*Nhìn lại.* Cách làm này chỉ hợp lí khi cá mang dấu đã bơi lẫn đều với cá khác, và trong mấy ngày ấy số cá trong ao không thay đổi nhiều. Nếu lần sau chỉ bắt được $5$ con mang dấu trong $80$ con, ước lượng sẽ thành $50\cdot16=800$ con: một thay đổi nhỏ ở mẫu có thể làm ước lượng thay đổi khá nhiều.
+*Nhìn lại.* Cách làm này chỉ hợp lí khi cá mang dấu đã bơi lẫn đều với cá khác, và trong những ngày ấy số cá trong ao không thay đổi nhiều. Nếu lần sau chỉ bắt được $5$ con mang dấu trong $80$ con, ước lượng sẽ thành $50\cdot16=800$ con: một thay đổi nhỏ ở mẫu có thể làm ước lượng thay đổi khá nhiều.
 
 Vậy trong ao có khoảng $500$ con cá.
 :::

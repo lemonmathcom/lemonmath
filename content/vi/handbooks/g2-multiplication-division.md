@@ -15,7 +15,7 @@ description: "Toán lớp 2 • Nhóm bằng nhau, bảng nhân 2, bảng nhân 
 
 Trước bữa tối, Mai giúp bố dọn mâm cơm cho cả nhà. Trên mâm có $5$ cái bát, và cạnh mỗi bát Mai cẩn thận đặt một đôi đũa, tức là $2$ chiếc đũa. Hỏi Mai cần lấy trong ngăn kéo ra bao nhiêu chiếc đũa?
 
-Ăn xong, Mai rửa sạch $10$ chiếc đũa rồi xếp lại vào ngăn kéo thành từng đôi. Mai sẽ xếp được mấy đôi? Hai câu hỏi nhỏ này thật ra là một ý tưởng được nhìn từ hai phía, và trong cuốn cẩm nang này em sẽ hiểu vì sao.
+Ăn xong, Mai rửa sạch $10$ chiếc đũa rồi xếp lại vào ngăn kéo thành từng đôi. Mai sẽ xếp được bao nhiêu đôi? Hai câu hỏi nhỏ này thật ra là một ý tưởng được nhìn từ hai phía, và trong cuốn cẩm nang này em sẽ hiểu vì sao.
 
 ## Kiến thức cần nhớ
 
@@ -54,8 +54,8 @@ Cũng vì thế mà em thử lại phép chia bằng phép nhân: lấy thương
 
 :::tip Khi nào nhân, khi nào chia?
 Em tự hỏi xem đề bài đã cho biết điều gì.
-- Biết mỗi nhóm có mấy vật và có mấy nhóm, cần tìm tất cả: em làm **phép nhân**.
-- Biết tất cả và cần chia đều, hoặc cần tìm chia được mấy nhóm bằng nhau: em làm **phép chia**.
+- Biết mỗi nhóm có bao nhiêu vật và có bao nhiêu nhóm, cần tìm tất cả: em làm **phép nhân**.
+- Biết tất cả và cần chia đều, hoặc cần tìm chia được bao nhiêu nhóm bằng nhau: em làm **phép chia**.
 :::
 
 ## Bốn dạng toán và ví dụ
@@ -77,7 +77,7 @@ b) $5+5+5$.
 
 **Các bước gợi ý**
 1. Số nào được cộng lặp lại?
-2. Số đó được viết mấy lần?
+2. Số đó được viết bao nhiêu lần?
 
 **Lời giải**
 
@@ -131,7 +131,7 @@ b) $30:5$;
 
 c) $45:5$.
 
-**Kiến thức:** muốn chia cho $2$, em hỏi "hai nhân mấy bằng số bị chia?"; muốn chia cho $5$, em hỏi "năm nhân mấy?".
+**Kiến thức:** muốn chia cho $2$, em hỏi "hai nhân bao nhiêu bằng số bị chia?"; muốn chia cho $5$, em hỏi "năm nhân bao nhiêu?".
 
 **Các bước gợi ý**
 1. Tìm trong bảng nhân $2$ hoặc bảng nhân $5$ phép nhân có tích bằng số bị chia.
@@ -157,9 +157,9 @@ Vậy kết quả lần lượt là $8$; $6$; $9$.
 :::example
 Bà nướng $12$ chiếc bánh.
 
-a) Bà chia đều số bánh vào $2$ đĩa. Hỏi mỗi đĩa có mấy chiếc bánh?
+a) Bà chia đều số bánh vào $2$ đĩa. Hỏi mỗi đĩa có bao nhiêu chiếc bánh?
 
-b) Hôm khác, bà xếp $12$ chiếc bánh vào các hộp, mỗi hộp $2$ chiếc. Hỏi bà cần mấy cái hộp?
+b) Hôm khác, bà xếp $12$ chiếc bánh vào các hộp, mỗi hộp $2$ chiếc. Hỏi bà cần bao nhiêu cái hộp?
 
 **Kiến thức:** chia đều và chia thành các nhóm bằng nhau là hai kiểu câu hỏi khác nhau, nhưng đều giải bằng cùng một phép chia.
 
@@ -211,7 +211,7 @@ Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc t�
 
 **Vì sao?** Nếu thương là $5$ thì $5\times5$ phải bằng $20$, nhưng $5\times5=25$.
 
-**Sửa lại.** Tìm năm nhân mấy bằng $20$: $5\times4=20$, nên $20:5=4$.
+**Sửa lại.** Tìm năm nhân bao nhiêu bằng $20$: $5\times4=20$, nên $20:5=4$.
 :::
 
 :::warning
@@ -246,7 +246,7 @@ c) $2+2+2+2+2+2+2+2$.
 
 **Các bước gợi ý**
 1. Tìm số được cộng lặp lại.
-2. Đếm xem số đó xuất hiện mấy lần.
+2. Đếm xem số đó xuất hiện bao nhiêu lần.
 
 ::solution
 a) Số $5$ được cộng $4$ lần, nên $5+5+5+5=5\times4=20$.
@@ -325,7 +325,7 @@ d) $20:2$.
 **Kiến thức:** tìm phép nhân trong bảng có tích bằng số bị chia.
 
 **Các bước gợi ý**
-1. Hỏi "hai nhân mấy?" hoặc "năm nhân mấy?".
+1. Hỏi "hai nhân bao nhiêu?" hoặc "năm nhân bao nhiêu?".
 2. Lấy thương nhân với số chia để thử lại.
 
 ::solution
@@ -369,10 +369,10 @@ Mai dọn mâm cơm cho $5$ người, cạnh mỗi bát đặt $2$ chiếc đũa
 
 a) Hỏi Mai cần bao nhiêu chiếc đũa?
 
-b) Ăn xong, Mai xếp $10$ chiếc đũa lại thành từng đôi. Hỏi Mai xếp được mấy đôi đũa?
+b) Ăn xong, Mai xếp $10$ chiếc đũa lại thành từng đôi. Hỏi Mai xếp được bao nhiêu đôi đũa?
 
 ::hint
-**Kiến thức:** câu a) hỏi tất cả của các nhóm bằng nhau; câu b) hỏi số đó chia được mấy nhóm $2$ chiếc.
+**Kiến thức:** câu a) hỏi tất cả của các nhóm bằng nhau; câu b) hỏi số đó chia được bao nhiêu nhóm $2$ chiếc.
 
 **Các bước gợi ý**
 1. Câu a): làm phép nhân.
@@ -401,7 +401,7 @@ Mỗi lốc sữa chua có $5$ hộp. Mẹ mua $6$ lốc để cả nhà ăn tro
 **Kiến thức:** có $6$ nhóm, mỗi nhóm $5$ hộp, nên ta làm phép nhân.
 
 **Các bước gợi ý**
-1. Mỗi nhóm có mấy hộp, có mấy nhóm?
+1. Mỗi nhóm có bao nhiêu hộp, có bao nhiêu nhóm?
 2. Dùng bảng nhân $5$.
 
 ::solution
@@ -423,7 +423,7 @@ Trong giờ thể dục, $18$ bạn đứng thành từng đôi để chơi trò
 
 **Các bước gợi ý**
 1. Viết phép chia cho $2$.
-2. Hỏi "hai nhân mấy bằng $18$?".
+2. Hỏi "hai nhân bao nhiêu bằng $18$?".
 
 ::solution
 Bài giải
@@ -467,7 +467,7 @@ c) Ta có $5\times9=45$. Vì $45<50$ nên $5\times9<50$.
 :::
 
 :::exercise Vận dụng cao
-Một cửa hàng hoa có $40$ bông hồng. Cô bán hoa bó thành các bó, mỗi bó $5$ bông, rồi bán đi $3$ bó. Hỏi cửa hàng còn lại mấy bó hoa?
+Một cửa hàng hoa có $40$ bông hồng. Cô bán hoa bó thành các bó, mỗi bó $5$ bông, rồi bán đi $3$ bó. Hỏi cửa hàng còn lại bao nhiêu bó hoa?
 
 ::hint
 **Kiến thức:** tìm số bó hoa bó được trước, rồi bớt đi số bó đã bán.

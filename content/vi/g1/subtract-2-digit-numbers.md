@@ -34,7 +34,7 @@ Em trừ đơn vị với đơn vị trước, rồi trừ chục với chục. 
 
 ## Cùng làm 3
 
-:::example Cuốn truyện tranh của Lan có $58$ trang. Lan đã đọc $24$ trang. Hỏi còn mấy trang chưa đọc?
+:::example Cuốn truyện tranh của Lan có $58$ trang. Lan đã đọc $24$ trang. Hỏi còn bao nhiêu trang chưa đọc?
 Tìm số trang chưa đọc thì em tính $58-24$. Đơn vị · $8-4=4$. Chục · $5-2=3$. Còn $34$ trang chưa đọc.
 :::
 
@@ -44,7 +44,7 @@ Tìm số trang chưa đọc thì em tính $58-24$. Đơn vị · $8-4=4$. Chụ
 $78-30=\square$
 
 ::hint
-Em bớt đi mấy đơn vị? Chữ số hàng đơn vị có thay đổi không?
+Em bớt đi bao nhiêu đơn vị? Chữ số hàng đơn vị có thay đổi không?
 
 ::solution
 Đơn vị · $8-0=8$. Chục · $7-3=4$. $78-30=48$.
@@ -76,7 +76,7 @@ Em bắt đầu từ cột bên phải. Trừ xong các đơn vị, em chuyển 
 $84-60=\square$
 
 ::hint
-Em giữ nguyên số đơn vị. Ở hàng chục, em cần bớt đi mấy chục?
+Em giữ nguyên số đơn vị. Ở hàng chục, em cần bớt đi bao nhiêu chục?
 
 ::solution
 Đơn vị · $4-0=4$. Chục · $8-6=2$. $84-60=24$.

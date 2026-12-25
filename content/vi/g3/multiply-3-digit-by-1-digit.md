@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn bằng phép nhân hoặc phép chia các số có ba chữ số.
 :::
 
-Em nhìn lên kệ của cửa hàng kẹo nhé. Mỗi hộp có $124$ viên kẹo, trên kệ có $3$ hộp như thế. Có tất cả bao nhiêu viên kẹo? Nếu chia đều số kẹo ấy vào $3$ túi thì mỗi túi có mấy viên?
+Em nhìn lên kệ của cửa hàng kẹo nhé. Mỗi hộp có $124$ viên kẹo, trên kệ có $3$ hộp như thế. Có tất cả bao nhiêu viên kẹo? Nếu chia đều số kẹo ấy vào $3$ túi thì mỗi túi có bao nhiêu viên?
 
 Em thử đoán xem mỗi túi có bao nhiêu viên so với mỗi hộp ban đầu. Ta nhân để tìm tổng số kẹo, rồi chia đều để kiểm tra dự đoán nhé.
 
@@ -206,7 +206,7 @@ Vậy $213\times3=639$.
 **Kiến thức:** nếu tích ở một hàng từ $10$ trở lên, viết chữ số hàng đơn vị và nhớ.
 
 **Gợi ý các bước:**
-1. Tính $2\times 4$ rồi đến $5\times 4$. Em nhớ mấy trăm?
+1. Tính $2\times 4$ rồi đến $5\times 4$. Em nhớ bao nhiêu trăm?
 
 ::solution
 Đặt tính rồi nhân lần lượt từng hàng, bắt đầu từ hàng đơn vị.
@@ -234,7 +234,7 @@ Vậy $152\times4=608$.
 **Kiến thức:** có chữ số $0$ ở giữa, vẫn phải cộng số nhớ.
 
 **Gợi ý các bước:**
-1. Tính $7\times 3$ rồi xem em cần cộng thêm mấy chục ở hàng tiếp theo.
+1. Tính $7\times 3$ rồi xem em cần cộng thêm bao nhiêu chục ở hàng tiếp theo.
 
 ::solution
 Đặt tính rồi nhân lần lượt từng hàng, bắt đầu từ hàng đơn vị.
@@ -289,7 +289,7 @@ Vậy $5$ thùng có tất cả $625$ quyển sách.
 **Kiến thức:** chia từ hàng trăm sang hàng chục rồi hàng đơn vị.
 
 **Gợi ý các bước:**
-1. Chia đều $6$ trăm thành $3$ phần, mỗi phần có mấy trăm?
+1. Chia đều $6$ trăm thành $3$ phần, mỗi phần có bao nhiêu trăm?
 
 ::solution
 Đặt tính rồi chia lần lượt từ hàng trăm, đến hàng chục, rồi hàng đơn vị.
@@ -317,7 +317,7 @@ Vậy $639:3=213$.
 **Kiến thức:** nếu một hàng chia được $0$, vẫn phải viết chữ số $0$ vào thương.
 
 **Gợi ý các bước:**
-1. Ở hàng chục, $0$ chia $4$ được mấy? Em viết chữ số nào vào thương?
+1. Ở hàng chục, $0$ chia $4$ được bao nhiêu? Em viết chữ số nào vào thương?
 
 ::solution
 Đặt tính rồi chia lần lượt từ hàng trăm, đến hàng chục, rồi hàng đơn vị.
@@ -345,7 +345,7 @@ Em nhớ lại phép chia có dư. Tính $725:6$ và thử lại.
 **Kiến thức:** số dư phải bé hơn số chia.
 
 **Gợi ý các bước:**
-1. $7$ trăm chia $6$ được $1$ trăm, dư $1$ trăm. Đổi phần dư ra chục rồi hạ chữ số hàng chục. Em có mấy chục?
+1. $7$ trăm chia $6$ được $1$ trăm, dư $1$ trăm. Đổi phần dư ra chục rồi hạ chữ số hàng chục. Em có bao nhiêu chục?
 
 ::solution
 Hàng trăm: $7$ chia $6$ được $1$, dư $1$ trăm. Hàng chục: $12$ chục chia $6$ được $2$ chục, dư $0$. Hàng đơn vị: $5$ chia $6$ được $0$, dư $5$. Vậy

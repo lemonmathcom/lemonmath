@@ -16,7 +16,7 @@ Giữa sân nhà đầy nắng, có $3$ chú gà con đang mải mê mổ thóc.
 🐤 2
 :::
 
-Ít phút sau, khi nắng đã gắt hơn, $1$ chú gà con lững thững đi về chuồng nghỉ. Hỏi trên sân còn mấy chú gà con? Trong câu chuyện ngắn này có hai việc đã xảy ra: có gà chạy đến và có gà đi về. Mỗi việc ấy đều viết được thành một phép tính nhỏ, và khi biết cách viết, em sẽ tìm ra đáp số mà không cần chạy quanh sân đếm lại từng chú gà.
+Ít phút sau, khi nắng đã gắt hơn, $1$ chú gà con lững thững đi về chuồng nghỉ. Hỏi trên sân còn bao nhiêu chú gà con? Trong câu chuyện ngắn này có hai việc đã xảy ra: có gà chạy đến và có gà đi về. Mỗi việc ấy đều viết được thành một phép tính nhỏ, và khi biết cách viết, em sẽ tìm ra đáp số mà không cần chạy quanh sân đếm lại từng chú gà.
 
 ## Kiến thức cần nhớ
 
@@ -157,7 +157,7 @@ Vậy bốn phép tính là $3+4=7$, $4+3=7$, $7-4=3$, $7-3=4$.
 :::
 
 :::example
-Trên cành cây có $6$ chú chim đang đậu. Sau đó có $3$ chú chim bay đi. Hỏi trên cành còn lại mấy chú chim?
+Trên cành cây có $6$ chú chim đang đậu. Sau đó có $3$ chú chim bay đi. Hỏi trên cành còn lại bao nhiêu chú chim?
 
 **Kiến thức:** chim bay đi là bớt khỏi nhóm, nên ta làm phép trừ.
 
@@ -292,7 +292,7 @@ b) $\square+3=8$;
 c) $9-\square=5$.
 
 ::hint
-**Kiến thức:** đếm thêm từ số đã biết đến số cần đạt, rồi đếm xem đã đi mấy bước.
+**Kiến thức:** đếm thêm từ số đã biết đến số cần đạt, rồi đếm xem đã đi bao nhiêu bước.
 
 **Các bước gợi ý**
 1. Em bắt đầu ở số bé hơn.
@@ -357,7 +357,7 @@ Vậy bốn phép tính là $2+5=7$, $5+2=7$, $7-2=5$, $7-5=2$.
 ### Vận dụng
 
 :::exercise Vận dụng
-Nam có $4$ viên bi. Bạn cho Nam thêm $3$ viên bi nữa. Hỏi bây giờ Nam có mấy viên bi?
+Nam có $4$ viên bi. Bạn cho Nam thêm $3$ viên bi nữa. Hỏi bây giờ Nam có bao nhiêu viên bi?
 
 ::hint
 **Kiến thức:** có thêm đồ vật thì ta làm phép cộng.
@@ -379,7 +379,7 @@ $4+3=7$ (viên bi)
 :::
 
 :::exercise Vận dụng
-Ở một bữa tiệc có $10$ quả bóng bay. Sau đó có $4$ quả bóng bay mất. Hỏi còn lại mấy quả bóng bay?
+Ở một bữa tiệc có $10$ quả bóng bay. Sau đó có $4$ quả bóng bay mất. Hỏi còn lại bao nhiêu quả bóng bay?
 
 ::hint
 **Kiến thức:** có đồ vật đi mất thì ta làm phép trừ.
@@ -450,7 +450,7 @@ Vậy số cần điền là $4$, vì $4+4=8$.
 :::
 
 :::exercise Vận dụng cao
-Dưới ao có $5$ con vịt. Sau đó có thêm $3$ con vịt xuống ao, rồi lại có $2$ con vịt bơi lên bờ. Hỏi dưới ao bây giờ có mấy con vịt?
+Dưới ao có $5$ con vịt. Sau đó có thêm $3$ con vịt xuống ao, rồi lại có $2$ con vịt bơi lên bờ. Hỏi dưới ao bây giờ có bao nhiêu con vịt?
 
 ::hint
 **Kiến thức:** có hai việc xảy ra lần lượt. Em tính từng bước một.
@@ -478,7 +478,7 @@ $8-2=6$ (con vịt)
 Nếu còn loại phép tính nào em thấy chưa vững, em mở bài học tương ứng bên dưới và thử thêm vài phép tính với đồ vật thật bày trên bàn: cứ đều đặn từng chút một, việc đếm sẽ dần trở thành nhớ thuộc lòng.
 
 :::game Gửi bố mẹ: cùng con luyện tập ở nhà
-1. Bố mẹ biến những lúc bình thường trong ngày thành câu chuyện nhỏ: "Trong rổ có $4$ quả táo. Bỏ thêm $2$ quả nữa này. Bây giờ có mấy quả?" Rồi để con dùng chính những quả táo thật mà làm thử.
+1. Bố mẹ biến những lúc bình thường trong ngày thành câu chuyện nhỏ: "Trong rổ có $4$ quả táo. Bỏ thêm $2$ quả nữa này. Bây giờ có bao nhiêu quả?" Rồi để con dùng chính những quả táo thật mà làm thử.
 2. Trước khi con chọn phép cộng hay phép trừ, bố mẹ hỏi con xem nhóm đồ vật nhiều lên hay ít đi.
 3. Chơi trò "ba số, bốn phép tính" với ba số như $3$, $5$, $8$, xem con viết được bao nhiêu phép tính.
 4. Mỗi ngày vài phút hiệu quả hơn một buổi thật dài. Khi con làm sai, bố mẹ nhẹ nhàng hỏi "con đếm thế nào?" rồi cùng con đếm lại thật bình tĩnh.

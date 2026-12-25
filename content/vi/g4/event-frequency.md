@@ -44,7 +44,7 @@ Vì sao tổng luôn khớp? Vì mỗi lần thử cho đúng một kết quả,
 Ta bắt đầu bằng cách đếm trực tiếp từ dãy kết quả của Nam.
 
 :::example Đếm từ dãy kết quả
-Tung đồng xu $10$ lần được: N, S, S, N, N, S, N, N, S, N. Hỏi mặt ngửa và mặt sấp mỗi mặt xuất hiện mấy lần?
+Tung đồng xu $10$ lần được: N, S, S, N, N, S, N, N, S, N. Hỏi mặt ngửa và mặt sấp mỗi mặt xuất hiện bao nhiêu lần?
 
 **Lời giải.** Ta đếm từng mặt, đánh dấu để không sót và không đếm trùng:
 $$\text{ngửa: } 6\ \text{lần},\qquad \text{sấp: } 4\ \text{lần}.$$
@@ -54,7 +54,7 @@ Kiểm tra: $6+4=10$ lần tung. Vậy ngửa $6$ lần, sấp $4$ lần.
 Lần này có ba kết quả khác nhau thay vì hai, nên em cần chú ý hơn để không lẫn màu.
 
 :::example Lấy bi
-Trong hộp có bi đỏ, bi xanh và bi vàng. Hà lấy một viên ra xem rồi bỏ lại, làm $12$ lần. Kết quả lần lượt là: Đ, X, Đ, Đ, V, X, Đ, V, Đ, X, Đ, Đ. Mỗi màu xuất hiện mấy lần?
+Trong hộp có bi đỏ, bi xanh và bi vàng. Hà lấy một viên ra xem rồi bỏ lại, làm $12$ lần. Kết quả lần lượt là: Đ, X, Đ, Đ, V, X, Đ, V, Đ, X, Đ, Đ. Mỗi màu xuất hiện bao nhiêu lần?
 
 **Lời giải.** Đếm từng màu trong dãy:
 $$\text{Đỏ: } 7\ \text{lần},\qquad \text{Xanh: } 3\ \text{lần},\qquad \text{Vàng: } 2\ \text{lần}.$$
@@ -70,7 +70,7 @@ Gieo một con xúc xắc $20$ lần, ta được số lần xuất hiện của
 |---|---|---|---|---|---|---|
 | Số lần | $3$ | $4$ | $2$ | $5$ | $3$ | $3$ |
 
-Hỏi: a) Mặt nào xuất hiện nhiều nhất, mấy lần? b) Mặt nào ít nhất? c) Các mặt chẵn ($2$, $4$, $6$) xuất hiện tất cả mấy lần?
+Hỏi: a) Mặt nào xuất hiện nhiều nhất, bao nhiêu lần? b) Mặt nào ít nhất? c) Các mặt chẵn ($2$, $4$, $6$) xuất hiện tất cả bao nhiêu lần?
 
 **Lời giải.** Trước hết kiểm tra bảng: $3+4+2+5+3+3=20$, đúng bằng số lần gieo.
 
@@ -86,7 +86,7 @@ Vậy các mặt chẵn xuất hiện $12$ lần.
 Có khi ta chỉ biết tổng số lần thử và số lần của một sự kiện. Vậy số lần của sự kiện còn lại tìm thế nào?
 
 :::example Tìm số lần còn thiếu
-Tung đồng xu $15$ lần, mặt ngửa xuất hiện $9$ lần. Mặt sấp xuất hiện mấy lần?
+Tung đồng xu $15$ lần, mặt ngửa xuất hiện $9$ lần. Mặt sấp xuất hiện bao nhiêu lần?
 
 **Lời giải.** Mỗi lần tung cho ngửa hoặc sấp, nên số lần ngửa cộng số lần sấp bằng $15$. Vậy số lần sấp là:
 $$15-9=6\ \text{(lần)}.$$
@@ -127,7 +127,7 @@ Quay lại đồng xu của Nam: đếm kĩ, ta biết mặt ngửa xuất hiệ
 **Gợi ý cho bài đầu.** Em ghi lại mỗi lần xuất hiện mặt ngửa bằng cách nào?
 
 :::exercise
-Tung đồng xu $8$ lần được: N, N, S, N, S, S, N, N. Mỗi mặt xuất hiện mấy lần?
+Tung đồng xu $8$ lần được: N, N, S, N, S, S, N, N. Mỗi mặt xuất hiện bao nhiêu lần?
 
 ::hint
 **Kiến thức:** đếm từng mặt rồi kiểm tra tổng bằng $8$.
@@ -151,7 +151,7 @@ Vậy mặt ngửa xuất hiện $5$ lần, mặt sấp xuất hiện $3$ lần.
 :::
 
 :::exercise
-Rút một thẻ từ ba loại thẻ A, B, C rồi trả lại, làm $10$ lần: A, B, A, C, A, B, A, A, C, B. Mỗi loại thẻ được rút mấy lần?
+Rút một thẻ từ ba loại thẻ A, B, C rồi trả lại, làm $10$ lần: A, B, A, C, A, B, A, A, C, B. Mỗi loại thẻ được rút bao nhiêu lần?
 
 ::hint
 **Kiến thức:** đếm lần lượt từng loại thẻ.
@@ -198,7 +198,7 @@ Vậy tổng số lần gieo là $12$ lần, và mặt $2$ xuất hiện nhiều
 :::
 
 :::exercise
-Tung đồng xu $20$ lần, mặt ngửa xuất hiện $11$ lần. Mặt sấp xuất hiện mấy lần?
+Tung đồng xu $20$ lần, mặt ngửa xuất hiện $11$ lần. Mặt sấp xuất hiện bao nhiêu lần?
 
 ::hint
 **Kiến thức:** số lần ngửa cộng số lần sấp bằng số lần tung.
@@ -249,7 +249,7 @@ Lan đếm dãy Đ, X, Đ, Đ, X và nói: "Đ xuất hiện $4$ lần, X xuất
 **Kiến thức:** tổng số lần phải bằng số lần thử.
 
 **Gợi ý các bước:**
-1. Đếm có mấy lần thử.
+1. Đếm có bao nhiêu lần thử.
 2. Em thử gạch một vạch cho mỗi chữ đã đếm.
 
 ::solution
@@ -304,7 +304,7 @@ Vậy có $4$ người đi bộ; xe máy và ô tô đi qua tất cả $14$ chi�
 :::
 
 :::exercise Thử thách
-Gieo một con xúc xắc $20$ lần, các mặt chẵn xuất hiện tất cả $12$ lần. Biết mặt $2$ xuất hiện $5$ lần, mặt $6$ xuất hiện $3$ lần. Hỏi mặt $4$ xuất hiện mấy lần? Các mặt lẻ xuất hiện tất cả mấy lần?
+Gieo một con xúc xắc $20$ lần, các mặt chẵn xuất hiện tất cả $12$ lần. Biết mặt $2$ xuất hiện $5$ lần, mặt $6$ xuất hiện $3$ lần. Hỏi mặt $4$ xuất hiện bao nhiêu lần? Các mặt lẻ xuất hiện tất cả bao nhiêu lần?
 
 ::hint
 **Kiến thức:** các mặt chẵn là $2$, $4$, $6$; tổng các mặt chẵn là $12$ lần.
@@ -342,7 +342,7 @@ D. $10$ lần.
 $10-6=4$. Phương án C là cộng thay vì trừ.
 
 ::mc NB
-Trong dãy Đ, X, Đ, Đ, X, kí hiệu Đ xuất hiện mấy lần?
+Trong dãy Đ, X, Đ, Đ, X, kí hiệu Đ xuất hiện bao nhiêu lần?
 A. $2$ lần.
 B. $3$ lần.
 C. $5$ lần.
@@ -378,12 +378,12 @@ d) Các mặt chẵn xuất hiện tất cả $10$ lần.
 a) Đúng. b) Đúng: $2$ lần là ít nhất. c) Đúng: $3+4+2+5+3+3=20$. d) Sai: $4+5+3=12$ lần.
 
 ::sa TH
-Tung đồng xu $15$ lần, ngửa xuất hiện $9$ lần. Sấp xuất hiện mấy lần?
+Tung đồng xu $15$ lần, ngửa xuất hiện $9$ lần. Sấp xuất hiện bao nhiêu lần?
 ::key 6
 $15-9=6$.
 
 ::sa TH
-Gieo xúc xắc $20$ lần với số lần các mặt $1$ đến $6$ là $3, 4, 2, 5, 3, 3$. Các mặt chẵn xuất hiện tất cả mấy lần?
+Gieo xúc xắc $20$ lần với số lần các mặt $1$ đến $6$ là $3, 4, 2, 5, 3, 3$. Các mặt chẵn xuất hiện tất cả bao nhiêu lần?
 ::key 12
 Mặt $2$, $4$, $6$: $4+5+3=12$.
 :::

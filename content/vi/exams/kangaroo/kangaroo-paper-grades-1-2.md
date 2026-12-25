@@ -21,7 +21,7 @@ Mọi dữ kiện đều nằm sẵn trong lời đề bài, nên em không cầ
 | Phần C | câu 17–24: khó nhất, dành cho bạn nhỏ kiên nhẫn |
 
 1. Em đọc mỗi câu hai lần cho thật chắc. Rồi vẽ nhanh ra giấy: chấm tròn cho người, gạch cho bậc thang, vòng tròn cho đồng xu.
-2. Gặp câu nào khó quá thì em cứ bỏ qua, lát nữa bình tĩnh quay lại. Các câu khó dần, nên mấy câu cuối có thể làm lâu nhất, em đừng lo.
+2. Gặp câu nào khó quá thì em cứ bỏ qua, lát nữa bình tĩnh quay lại. Các câu khó dần, nên những câu cuối có thể làm lâu nhất, em đừng lo.
 3. Chọn một đáp án cho mỗi câu, rồi nộp bài để xem điểm.
 4. Sau đó, em cùng bố mẹ đọc lời giải thật thong thả. Câu sai chỉ là một câu đố em chưa giải xong thôi.
 

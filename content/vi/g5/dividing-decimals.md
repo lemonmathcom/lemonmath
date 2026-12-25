@@ -197,7 +197,7 @@ Tính: a) $6{,}3:0{,}7$; b) $9{,}6:0{,}16$; c) $15:0{,}6$.
 **Kiến thức:** chuyển dấu phẩy ở cả số bị chia và số chia sang phải cùng số chữ số, rồi chia.
 
 **Gợi ý các bước:**
-1. Số chia có mấy chữ số sau dấu phẩy?
+1. Số chia có bao nhiêu chữ số sau dấu phẩy?
 2. Chuyển dấu phẩy ở số bị chia (thêm chữ số $0$ nếu thiếu), rồi chia.
 
 ::solution

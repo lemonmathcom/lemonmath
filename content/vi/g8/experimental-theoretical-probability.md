@@ -250,7 +250,7 @@ Vậy xác suất khoảng $35\%$ và dự đoán khoảng $21$ ngày nắng nó
 :::
 
 :::exercise
-Giả sử một cầu thủ sút phạt đền $30$ lần và ghi bàn $24$ lần. Ước lượng xác suất cầu thủ ghi bàn mỗi lần sút. Trong $10$ lần sút tới, dự đoán cầu thủ ghi được khoảng mấy bàn? Kết quả đó có chắc chắn không?
+Giả sử một cầu thủ sút phạt đền $30$ lần và ghi bàn $24$ lần. Ước lượng xác suất cầu thủ ghi bàn mỗi lần sút. Trong $10$ lần sút tới, dự đoán cầu thủ ghi được khoảng bao nhiêu bàn? Kết quả đó có chắc chắn không?
 
 ::hint
 **Kiến thức:** dự đoán chỉ là ước lượng.

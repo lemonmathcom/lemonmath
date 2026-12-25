@@ -362,7 +362,7 @@ Vậy số em thích bóng đá bằng $\dfrac{15}{40}$, rút gọn là $\dfrac{
 :::
 
 :::exercise
-Một băng giấy được chia thành $8$ phần bằng nhau và tô màu $6$ phần. Một băng giấy khác cùng độ dài được chia thành $12$ phần bằng nhau. Phải tô màu mấy phần thì được phân số bằng với phân số băng giấy thứ nhất?
+Một băng giấy được chia thành $8$ phần bằng nhau và tô màu $6$ phần. Một băng giấy khác cùng độ dài được chia thành $12$ phần bằng nhau. Phải tô màu bao nhiêu phần thì được phân số bằng với phân số băng giấy thứ nhất?
 
 ::hint
 **Kiến thức:** rút gọn $\dfrac{6}{8}$, rồi đổi sang mẫu số $12$.
@@ -497,7 +497,7 @@ Rút gọn $\dfrac{24}{36}$ đến phân số tối giản, rồi tính tổng c
 $\dfrac{24}{36}=\dfrac{2}{3}$ và $2+3=5$.
 
 ::sa TH
-Chiếc bánh được cắt thành $24$ miếng bằng nhau, cả nhà đã ăn $18$ miếng. Viết phân số tối giản chỉ phần bánh đã ăn. Hỏi tử số của phân số đó là mấy?
+Chiếc bánh được cắt thành $24$ miếng bằng nhau, cả nhà đã ăn $18$ miếng. Viết phân số tối giản chỉ phần bánh đã ăn. Hỏi tử số của phân số đó là bao nhiêu?
 ::key 3
 Phần bánh đã ăn là $\dfrac{18}{24}$. Chia cả tử số và mẫu số cho $6$ được $\dfrac{3}{4}$. Tử số là $3$.
 :::

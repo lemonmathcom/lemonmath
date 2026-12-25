@@ -283,7 +283,7 @@ Giả sử hai thùng chứa tất cả $150$ lít nước. Lượng nước ở
 **Kiến thức:** thùng thứ nhất có $2$ phần, thùng thứ hai có $3$ phần.
 
 **Gợi ý các bước:**
-1. Em vẽ mấy phần cho mỗi thùng?
+1. Em vẽ bao nhiêu phần cho mỗi thùng?
 2. Tìm tổng số phần, giá trị một phần, rồi lượng nước mỗi thùng. Nhớ ghi đơn vị.
 
 ::solution
@@ -424,7 +424,7 @@ Giả sử một cửa hàng có số gạo nếp ít hơn số gạo tẻ $120$
 **Kiến thức:** "ít hơn $120$ kg" là hiệu của hai số; gạo nếp có $3$ phần, gạo tẻ có $8$ phần.
 
 **Gợi ý các bước:**
-1. Trên sơ đồ, số lớn hơn số bé mấy phần bằng nhau?
+1. Trên sơ đồ, số lớn hơn số bé bao nhiêu phần bằng nhau?
 2. Tìm một phần, rồi khối lượng mỗi loại gạo. Nhớ ghi đơn vị.
 
 ::solution

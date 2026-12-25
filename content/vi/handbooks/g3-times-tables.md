@@ -9,7 +9,7 @@ description: "Toán lớp 3 • Bảng nhân, bảng chia 3, 4, 6, 7, 8, 9, tìm
 
 ## Mở đầu
 
-Để chuẩn bị cho buổi văn nghệ cuối kì, lớp em kê ghế trong hội trường của trường, mỗi hàng $8$ cái ghế, cho đến khi có đủ $7$ hàng ghế ngay ngắn chờ các bố mẹ đến xem. Vậy lớp em đã kê tất cả bao nhiêu cái ghế? Và nếu cô giáo muốn đổi lại thành mỗi hàng $7$ cái ghế cho đẹp hơn, thì chỗ ghế ấy sẽ xếp được mấy hàng?
+Để chuẩn bị cho buổi văn nghệ cuối kì, lớp em kê ghế trong hội trường của trường, mỗi hàng $8$ cái ghế, cho đến khi có đủ $7$ hàng ghế ngay ngắn chờ các bố mẹ đến xem. Vậy lớp em đã kê tất cả bao nhiêu cái ghế? Và nếu cô giáo muốn đổi lại thành mỗi hàng $7$ cái ghế cho đẹp hơn, thì chỗ ghế ấy sẽ xếp được bao nhiêu hàng?
 
 Em hoàn toàn có thể đếm từng cái ghế một, và cuối cùng em vẫn ra đáp số. Nhưng khi đã thuộc bảng nhân, bảng chia, em trả lời được cả hai câu hỏi chỉ trong chốc lát, câu thứ nhất bằng một phép nhân và câu thứ hai bằng một phép chia. Cuốn cẩm nang nhỏ này gom lại cho em mọi điều cần biết để làm được như thế.
 
@@ -89,15 +89,15 @@ Số bông hồng cô đã dùng là: $8\times7=56$ (bông).
 :::example
 Bà có $63$ cái bánh giầy.
 
-a) Bà xếp mỗi đĩa $9$ cái. Hỏi bà xếp được mấy đĩa?
+a) Bà xếp mỗi đĩa $9$ cái. Hỏi bà xếp được bao nhiêu đĩa?
 
-b) Bà chia đều $63$ cái bánh cho $7$ đứa cháu. Hỏi mỗi cháu được mấy cái?
+b) Bà chia đều $63$ cái bánh cho $7$ đứa cháu. Hỏi mỗi cháu được bao nhiêu cái?
 
 **Kiến thức:** mỗi phép chia được trả lời bằng một phép nhân: em tìm phép nhân có tích bằng $63$.
 
 **Các bước gợi ý**
-1. Câu a): em tự hỏi $9$ nhân với mấy thì được $63$?
-2. Câu b): em tự hỏi $7$ nhân với mấy thì được $63$?
+1. Câu a): em tự hỏi $9$ nhân với bao nhiêu thì được $63$?
+2. Câu b): em tự hỏi $7$ nhân với bao nhiêu thì được $63$?
 
 **Lời giải**
 
@@ -276,7 +276,7 @@ d) $42:6$.
 **Kiến thức:** sau mỗi phép chia là một phép nhân.
 
 **Các bước gợi ý**
-1. Em tự hỏi: số chia nhân với mấy thì được số bị chia?
+1. Em tự hỏi: số chia nhân với bao nhiêu thì được số bị chia?
 2. Tìm phép nhân đó trong bảng nhân.
 
 ::solution
@@ -362,7 +362,7 @@ c) $\dfrac19$ của $63$ l.
 **Kiến thức:** muốn tìm một phần mấy của một số, em lấy số đó chia cho số ở dưới gạch ngang.
 
 **Các bước gợi ý**
-1. Đọc số ở dưới gạch ngang: số đó cho biết cần chia thành mấy phần bằng nhau.
+1. Đọc số ở dưới gạch ngang: số đó cho biết cần chia thành bao nhiêu phần bằng nhau.
 2. Thực hiện phép chia và giữ nguyên đơn vị.
 
 ::solution
@@ -395,7 +395,7 @@ $$8\times6=48\ \text{(cái)}.$$
 :::
 
 :::exercise Vận dụng
-Trong giờ thể dục, $63$ bạn học sinh xếp thành các đội, mỗi đội $7$ bạn. Hỏi có tất cả mấy đội?
+Trong giờ thể dục, $63$ bạn học sinh xếp thành các đội, mỗi đội $7$ bạn. Hỏi có tất cả bao nhiêu đội?
 
 ::hint
 **Kiến thức:** chia thành các nhóm có số lượng như nhau là phép chia.
@@ -460,7 +460,7 @@ Trong hội trường có $7$ hàng ghế, mỗi hàng $8$ cái ghế.
 
 a) Hỏi có tất cả bao nhiêu cái ghế?
 
-b) Cô giáo xếp lại chỗ ghế đó thành các hàng, mỗi hàng $7$ cái. Hỏi lúc này có mấy hàng ghế, và nhiều hơn lúc trước mấy hàng?
+b) Cô giáo xếp lại chỗ ghế đó thành các hàng, mỗi hàng $7$ cái. Hỏi lúc này có bao nhiêu hàng ghế, và nhiều hơn lúc trước bao nhiêu hàng?
 
 ::hint
 **Kiến thức:** câu a) là các nhóm bằng nhau nên em dùng phép nhân; ở câu b) số ghế được chia thành các hàng $7$ cái nên em dùng phép chia.

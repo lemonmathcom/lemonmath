@@ -38,13 +38,13 @@ point: (5, 0) "5" below
 
 ## Em xem hình 2
 
-Em nhìn kĩ cả bể nhé. Em thấy mấy con cá?
+Em nhìn kĩ cả bể nhé. Em thấy bao nhiêu con cá?
 
 ![Bể cá có nước, rong và sỏi nhưng không có cá](/assets/img/g1/g1-numbers-0-to-5-03.svg)
 
 ## Cùng làm 1
 
-:::example Có mấy quả? 🍐🍐
+:::example Có bao nhiêu quả? 🍐🍐
 Một, hai. Có $2$ quả.
 :::
 
@@ -79,7 +79,7 @@ Bốn viết là $4$.
 ## Em làm tiếp
 
 :::exercise
-Sau $4$ là mấy?
+Sau $4$ là số nào?
 
 ::hint
 Em tìm số bốn trên tia số. Đi sang phải một bước, em gặp số nào?
@@ -143,7 +143,7 @@ Số đứng ngay sau số $3$ là số nào?
 Sau $3$ là $2$, rồi đến $1$.
 
 ::sa TH
-Có $5$ chú vịt trên bờ. $3$ chú lạch bạch xuống ao tắm. Hỏi còn mấy chú vịt trên bờ?
+Có $5$ chú vịt trên bờ. $3$ chú lạch bạch xuống ao tắm. Hỏi còn bao nhiêu chú vịt trên bờ?
 ::key 2
 Em giơ $5$ ngón tay làm $5$ chú vịt, rồi gập $3$ ngón lại. Đếm các ngón còn giơ: một, hai. Còn $2$ chú vịt trên bờ.
 :::

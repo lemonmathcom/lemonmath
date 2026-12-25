@@ -36,7 +36,7 @@ point: (5, 0) "5" below
 
 ## Em xem hình 2
 
-Em đếm xem bên trái có mấy con gà, bên phải có mấy con vịt. Em dùng phép cộng nào để biết có tất cả bao nhiêu con?
+Em đếm xem bên trái có bao nhiêu con gà, bên phải có bao nhiêu con vịt. Em dùng phép cộng nào để biết có tất cả bao nhiêu con?
 
 ![Bốn con gà bên trái và năm con vịt bên phải](/assets/img/g1/g1-addition-within-10-01.svg)
 
@@ -54,7 +54,7 @@ Em đếm xem bên trái có mấy con gà, bên phải có mấy con vịt. Em 
 
 ## Cùng làm 3
 
-:::example Bánh kem nhỏ có $4$ cây nến. Bánh kem lớn có $5$ cây nến. Hỏi cả hai chiếc có tất cả mấy cây nến?
+:::example Bánh kem nhỏ có $4$ cây nến. Bánh kem lớn có $5$ cây nến. Hỏi cả hai chiếc có tất cả bao nhiêu cây nến?
 Đếm gộp số nến của hai bánh. Ta có $4+5=9$. Cả hai chiếc có $9$ cây nến.
 :::
 
@@ -142,7 +142,7 @@ Tính $7+3$.
 Từ $7$ đếm thêm $3$ số: tám, chín, mười.
 
 ::sa TH
-Vườn nhà Na có $4$ con bướm vàng. Thêm $5$ con bướm trắng bay đến. Trong vườn có tất cả mấy con bướm?
+Vườn nhà Na có $4$ con bướm vàng. Thêm $5$ con bướm trắng bay đến. Trong vườn có tất cả bao nhiêu con bướm?
 ::key 9
 Đếm thêm $5$ từ $4$. $4+5=9$. Có $9$ con bướm.
 :::

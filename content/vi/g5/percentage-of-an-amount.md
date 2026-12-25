@@ -12,7 +12,7 @@ minutes: 15
 
 Thư viện trường có $200$ quyển sách. $35\%$ số sách là truyện tranh. Thư viện có bao nhiêu quyển truyện tranh?
 
-Em còn nhớ $35\%$ nghĩa là $35$ phần trong $100$ phần bằng nhau chứ? Để biết có bao nhiêu quyển truyện tranh, ta thử tìm xem mỗi phần ứng với mấy quyển sách. Em còn có thể dùng cách này để tính số tiền phải trả khi mua hàng giảm giá.
+Em còn nhớ $35\%$ nghĩa là $35$ phần trong $100$ phần bằng nhau chứ? Để biết có bao nhiêu quyển truyện tranh, ta thử tìm xem mỗi phần ứng với bao nhiêu quyển sách. Em còn có thể dùng cách này để tính số tiền phải trả khi mua hàng giảm giá.
 
 ## Cùng khám phá
 

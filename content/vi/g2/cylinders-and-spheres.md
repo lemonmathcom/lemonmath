@@ -53,7 +53,7 @@ Bóng tròn đều mọi phía. Đó là khối cầu.
 ## Em thử làm
 
 :::exercise
-Khối trụ có mấy đáy?
+Khối trụ có bao nhiêu đáy?
 
 ::hint
 Em nhìn cả phía trên và phía dưới chiếc lon rồi đếm các mặt tròn phẳng.

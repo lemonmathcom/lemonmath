@@ -94,7 +94,7 @@ Vậy các điểm $A$, $B$, $C$ thuộc đồ thị của hàm số $y=2x^2$; �
 
 ### Dạng 2. Phương trình bậc hai một ẩn
 
-Biệt thức cho biết phương trình có mấy nghiệm trước khi bạn bắt tay vào tính.
+Biệt thức cho biết phương trình có bao nhiêu nghiệm trước khi bạn bắt tay vào tính.
 
 :::example
 Giải các phương trình sau:

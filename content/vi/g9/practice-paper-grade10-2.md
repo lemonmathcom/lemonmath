@@ -263,7 +263,7 @@ Bạn đó còn thiếu $1{,}0$ điểm để đạt mục tiêu. Theo kinh nghi
 **Kiến thức:** tính số giờ cần ôn, chia cho số giờ mỗi tuần rồi làm tròn lên.
 
 **Gợi ý các bước:**
-1. Tính xem $1{,}0$ điểm gồm mấy lần $0{,}5$ điểm.
+1. Tính xem $1{,}0$ điểm gồm bao nhiêu lần $0{,}5$ điểm.
 2. Nhân với $5$ giờ rồi chia cho $3$.
 
 ::solution

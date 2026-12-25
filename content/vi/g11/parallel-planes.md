@@ -111,7 +111,7 @@ Vậy tam giác $MNP$ có ba cạnh bằng ba cạnh của tam giác $ABC$ nên 
 :::
 
 :::example Đếm yếu tố của lăng trụ
-Hình lăng trụ có đáy là ngũ giác có bao nhiêu đỉnh, cạnh, mặt? Hình hộp có mấy cặp mặt song song?
+Hình lăng trụ có đáy là ngũ giác có bao nhiêu đỉnh, cạnh, mặt? Hình hộp có bao nhiêu cặp mặt song song?
 
 **Lời giải.** Với $n=5$: $2n=10$ đỉnh, $3n=15$ cạnh, $n+2=7$ mặt ($5$ mặt bên và $2$ đáy). Hình hộp có $6$ mặt chia thành các cặp mặt đối diện song song nhau: $\dfrac62=3$ cặp.
 

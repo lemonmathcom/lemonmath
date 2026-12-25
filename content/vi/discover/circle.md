@@ -13,7 +13,7 @@ Hình chữ nhật thì em đếm được bao nhiêu ô vuông. Nhưng hình tr
 ## Câu hỏi lớn
 
 :::guess
-Một hình tròn có bán kính $10$ cm. Một hình vuông có cạnh $10$ cm. Em đoán xem diện tích hình tròn gấp khoảng mấy lần diện tích hình vuông?
+Một hình tròn có bán kính $10$ cm. Một hình vuông có cạnh $10$ cm. Em đoán xem diện tích hình tròn gấp khoảng bao nhiêu lần diện tích hình vuông?
 ::reveal
 Khoảng $3$ lần. Hình vuông có diện tích $100$ cm², còn hình tròn có diện tích $314$ cm².
 :::

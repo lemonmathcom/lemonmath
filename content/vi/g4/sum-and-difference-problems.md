@@ -181,7 +181,7 @@ Biết tổng và hiệu, em tìm được số lớn và số bé bằng một 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu che phần hơn của đoạn dài, em thấy mấy đoạn bằng nhau?
+**Gợi ý cho bài đầu.** Nếu che phần hơn của đoạn dài, em thấy bao nhiêu đoạn bằng nhau?
 
 :::exercise
 Tổng của hai số là $84$, hiệu của hai số là $12$. Tìm hai số đó.

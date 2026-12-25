@@ -27,7 +27,7 @@ Mỗi người $4$ bút. $8:2=4$.
 
 ## Cùng làm 2
 
-:::example Xếp $10$ cam, mỗi đĩa $5$ quả. Cần mấy đĩa?
+:::example Xếp $10$ cam, mỗi đĩa $5$ quả. Cần bao nhiêu đĩa?
 Hai đĩa vừa đủ. $10:5=2$.
 :::
 
@@ -37,7 +37,7 @@ Hai đĩa vừa đủ. $10:5=2$.
 Chia đều $6$ bánh cho $3$ bạn.
 
 ::hint
-Mỗi lượt, em phát cho mỗi bạn một chiếc bánh. Khi hết bánh, mỗi bạn có mấy chiếc?
+Mỗi lượt, em phát cho mỗi bạn một chiếc bánh. Khi hết bánh, mỗi bạn có bao nhiêu chiếc?
 
 ::solution
 $6:3=2$. Mỗi bạn hai chiếc.
@@ -47,7 +47,7 @@ $6:3=2$. Mỗi bạn hai chiếc.
 Xếp $12$ hoa, mỗi lọ $2$ bông.
 
 ::hint
-Cứ hai bông hoa, em cắm vào một lọ. Em đếm xem cần mấy lọ nhé.
+Cứ hai bông hoa, em cắm vào một lọ. Em đếm xem cần bao nhiêu lọ nhé.
 
 ::solution
 $12:2=6$. Cần sáu lọ.
@@ -114,7 +114,7 @@ $16:2=\square$
 $16:2=8$.
 
 ::sa TH
-Nam xếp đều $15$ chiếc bánh trung thu vào $5$ hộp. Hỏi mỗi hộp có mấy chiếc bánh?
+Nam xếp đều $15$ chiếc bánh trung thu vào $5$ hộp. Hỏi mỗi hộp có bao nhiêu chiếc bánh?
 ::key 3
 Chia đều $15$ chiếc bánh cho $5$ hộp, ta có $15:5=3$ (chiếc). Mỗi hộp có $3$ chiếc bánh.
 :::

@@ -359,7 +359,7 @@ Một kho gạo (số liệu giả định) chia đều $93\,600$ kg gạo vào 
 **Kiến thức:** "chia đều" nghĩa là dùng phép chia.
 
 **Gợi ý các bước:**
-1. Gạo được chia đều. Em cần tìm số ki-lô-gam gạo trong mấy bao?
+1. Gạo được chia đều. Em cần tìm số ki-lô-gam gạo trong bao nhiêu bao?
 2. Lấy $93\,600$ chia cho $9$.
 3. Nhân kết quả với $9$ xem có đủ số gạo ban đầu không.
 

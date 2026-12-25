@@ -187,7 +187,7 @@ Vậy $H(2; 1; 2)$, $\overrightarrow{MH}=(2; 1; -2)$ và $MH=\sqrt{4+1+4}=3$. S�
 - **Kết luận "song song" chỉ vì không cắt nhau.** **Dòng sai** $d_1$, $d_3$ không có điểm chung nên song song. **Vì sao?** Trong không gian còn có trường hợp chéo nhau. **Sửa lại** Muốn song song thì $\vec{u}_1$, $\vec{u}_2$ còn phải cùng phương.
 - **Viết phương trình chính tắc khi có toạ độ bằng $0$.** **Dòng sai** viết $\Delta$ ở Ví dụ 1 thành $\dfrac{x-1}{2}=\dfrac{y+2}{0}=\dfrac{z-3}{-1}$. **Vì sao?** Ta không chia được cho $0$. **Sửa lại** Dùng phương trình tham số.
 - **Dùng vectơ pháp tuyến làm vectơ chỉ phương cho đường thẳng song song với mặt phẳng.** **Dòng sai** đường thẳng song song với $(P)$ nhận $\vec{n}_P$ làm vectơ chỉ phương. **Vì sao?** $\vec{n}_P$ vuông góc với $(P)$. **Sửa lại** $\vec{n}_P$ là vectơ chỉ phương của đường thẳng **vuông góc** với $(P)$.
-Mấy chỗ này nhiều bạn hay nhầm ở lần đầu, nên đừng lo nếu bạn cũng vậy. Làm xong, bạn thử thay kết quả vào đề để kiểm tra.
+Những chỗ này nhiều bạn hay nhầm ở lần đầu, nên đừng lo nếu bạn cũng vậy. Làm xong, bạn thử thay kết quả vào đề để kiểm tra.
 :::
 
 ## Thuật ngữ

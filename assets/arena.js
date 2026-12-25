@@ -162,7 +162,7 @@
     times: function (r) {
       var a = ri(r, 2, 9), b = ri(r, 2, 10), p = a * b;
       if (r() < 0.6) return Q(Pr().calc, a + ' ' + TIMES + ' ' + b, optsP(r, p, [a * (b + 1), a * (b - 1), p + 1, (a + 1) * b, p - 1]));
-      return Q(Pr().calc, p + ' ' + DIV + ' ' + a, optsP(r, b, [b + 1, b - 1, a === b ? b + 2 : a, b + 2]), vi ? 'Nhẩm ngược bảng nhân: ' + a + ' nhân mấy bằng ' + p + '?' : 'Think backwards: ' + a + ' times what is ' + p + '?');
+      return Q(Pr().calc, p + ' ' + DIV + ' ' + a, optsP(r, b, [b + 1, b - 1, a === b ? b + 2 : a, b + 2]), vi ? 'Nhẩm ngược bảng nhân: ' + a + ' nhân bao nhiêu bằng ' + p + '?' : 'Think backwards: ' + a + ' times what is ' + p + '?');
     },
     mul: function (r) {
       var b = ri(r, 2, 9);
