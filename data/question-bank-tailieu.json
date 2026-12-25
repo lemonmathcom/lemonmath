@@ -93700,6 +93700,80 @@
    "answer": "TFTT",
    "solution": "Có thể dùng biểu đồ cột hoặc biểu đồ tranh để so sánh nhiệt độ giữa các vùng trong môn Địa lí. Vì $33>29>20$, Hà Nội có nhiệt độ cao nhất trong mẫu.",
    "variant": false
+  },
+  {
+   "code": "2m4tio",
+   "anchor": "2m4tio-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g12/asymptotes",
+   "skill": "Đếm số đường tiệm cận",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số $f$ liên tục trên mỗi khoảng $(-\\infty;3)$ và $(3;+\\infty)$. Khi $x$ tăng trên khoảng thứ nhất, giá trị hàm tăng từ $-\\infty$ đến giới hạn $1$. Trên khoảng thứ hai, giá trị hàm giảm từ $+\\infty$ đến giới hạn $2$. Đồ thị có tổng cộng bao nhiêu tiệm cận đứng và ngang?",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\lim_{x\\to3^+}f(x)=+\\infty$ và $\\lim_{x\\to+\\infty}f(x)=2$, đồ thị có tiệm cận đứng $x=3$ và tiệm cận ngang $y=2$. Hàm liên tục ở mọi điểm khác và không có giới hạn hữu hạn tại âm vô cực, nên chỉ có hai đường này.",
+   "variant": false
+  },
+  {
+   "code": "47bsl2",
+   "anchor": "47bsl2-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Cực trị từ bảng biến thiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $f$ có đạo hàm dương trên $(-\\infty;-1)$ và $(2;+\\infty)$, âm trên $(-1;2)$ và bằng không tại $-1$ và $2$. Biết $f(-1)=4$ và $f(2)=-5$. Hàm số đạt cực tiểu tại giá trị nào của $x$?",
+   "options": [
+    "$x = 2$",
+    "$x = 4$",
+    "$x = -5$",
+    "$x = -1$"
+   ],
+   "answer": "A",
+   "solution": "Đạo hàm đổi dấu từ âm sang dương tại $x=2$. Đây là hoành độ điểm cực tiểu, còn $-5$ là giá trị cực tiểu.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-003-07",
+   "type": "tl",
+   "title": "2",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Ứng dụng hàm số mũ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hàm số $E(t)=2000\\cdot3^{0{,}1t}$ với $t\\ge0$ tính bằng giờ. Nếu chỉ xét thời gian theo từng bước $0{,}1$ giờ, thời điểm sớm nhất để $E(t)>2E(0)$ là bao nhiêu giờ?",
+   "options": [],
+   "answer": "6,4",
+   "solution": "Bất phương trình tương đương $3^{0{,}1t}>2$, tức $t>10\\log_3 2\\approx6{,}3093$. Bội nhỏ nhất của $0{,}1$ lớn hơn ngưỡng đó là $6{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "fgsofx",
+   "anchor": "fgsofx-007-07",
+   "type": "tl",
+   "title": "Câu 3b",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A=\\dfrac{x-\\sqrt{x}+2}{x-4}+\\dfrac{2}{\\sqrt{x}+2}+\\dfrac{1}{\\sqrt{x}-2}$ với $x\\ge0$ và $x\\ne4$. Tính $A$ khi $x=2025$.",
+   "options": [],
+   "answer": "$\\frac{45}{43}$",
+   "solution": "Đặt $t=\\sqrt{x}$. Quy đồng được $A=\\frac{t^2-t+2+2(t-2)+(t+2)}{(t-2)(t+2)}=\\frac{t}{t-2}$. Với $x=2025$, ta có $t=45$ và $A=\\frac{45}{43}$.",
+   "variant": false
   }
  ]
 }

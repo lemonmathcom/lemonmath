@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 55746,
+  "questionCount": 55750,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -70534,6 +70534,17 @@
     "431b5a9f0891b15a8788e26b": {"source":"[[LM0]]Số liệu này không có ý nghĩa thực tế, vì chỉ dùng trong Toán học.[[LM1]]\n","en":"[[LM0]]This data has no practical meaning because it is only used in Mathematics.[[LM1]]\n"},
     "dc74fe312f226ed7945e0e04": {"source":"[[LM0]]Dữ liệu này có thể được biểu diễn bằng biểu đồ cột hoặc biểu đồ tranh.[[LM1]]\n","en":"[[LM0]]This data can be represented by a bar chart or a pictograph.[[LM1]]\n"},
     "4f8afcd25c3e6c8bc21b8d0b": {"source":"[[LM0]]Số liệu trên cho thấy nhiệt độ trung bình của Hà Nội cao nhất trong ba thành phố.[[LM1]]\n","en":"[[LM0]]The data above shows that the average temperature of Hanoi is the highest among the three cities.[[LM1]]\n"},
-    "f76525953cdd6027385e68f6": {"source":"[[LM0]]Có thể dùng biểu đồ cột hoặc biểu đồ tranh để so sánh nhiệt độ giữa các vùng trong môn Địa lí. Vì [[LM1]], Hà Nội có nhiệt độ cao nhất trong mẫu.[[LM2]]\n","en":"[[LM0]]A bar chart or pictograph can compare regional temperatures in geography. Since [[LM1]], Hanoi has the highest temperature in the sample.[[LM2]]\n"}
+    "f76525953cdd6027385e68f6": {"source":"[[LM0]]Có thể dùng biểu đồ cột hoặc biểu đồ tranh để so sánh nhiệt độ giữa các vùng trong môn Địa lí. Vì [[LM1]], Hà Nội có nhiệt độ cao nhất trong mẫu.[[LM2]]\n","en":"[[LM0]]A bar chart or pictograph can compare regional temperatures in geography. Since [[LM1]], Hanoi has the highest temperature in the sample.[[LM2]]\n"},
+    "6365415167c807f8694a97b4": {"source":"[[LM0]]Hàm số [[LM1]] liên tục trên mỗi khoảng [[LM2]] và [[LM3]]. Khi [[LM4]] tăng trên khoảng thứ nhất, giá trị hàm tăng từ [[LM5]] đến giới hạn [[LMONE6]]. Trên khoảng thứ hai, giá trị hàm giảm từ [[LM7]] đến giới hạn [[LM8]]. Đồ thị có tổng cộng bao nhiêu tiệm cận đứng và ngang?[[LM9]]\n","en":"[[LM0]]The function [[LM1]] is continuous on each of the intervals [[LM2]] and [[LM3]]. As [[LM4]] increases on the first interval, the function increases from [[LM5]] toward [[LMONE6]]. On the second interval, the function decreases from [[LM7]] toward [[LM8]]. How many vertical and horizontal asymptotes does the graph have in total?[[LM9]]\n"},
+    "c876b347fdb72fe78151a70a": {"source":"[[LM0]]Vì [[LM1]] và [[LM2]], đồ thị có tiệm cận đứng [[LM3]] và tiệm cận ngang [[LM4]]. Hàm liên tục ở mọi điểm khác và không có giới hạn hữu hạn tại âm vô cực, nên chỉ có hai đường này.[[LM5]]\n","en":"[[LM0]]Since [[LM1]] and [[LM2]], the graph has vertical asymptote [[LM3]] and horizontal asymptote [[LM4]]. The function is continuous everywhere else and has no finite limit at negative infinity, so these are the only two.[[LM5]]\n"},
+    "d58551d0678ab6c1bb0e87b7": {"source":"Đếm số đường tiệm cận","en":"Counting asymptotes"},
+    "7ddcdae4912376762b180172": {"source":"[[LM0]]Hàm số [[LM1]] có đạo hàm dương trên [[LM2]] và [[LM3]], âm trên [[LM4]] và bằng không tại [[LM5]] và [[LM6]]. Biết [[LM7]] và [[LM8]]. Hàm số đạt cực tiểu tại giá trị nào của [[LM9]]?[[LM10]]\n","en":"[[LM0]]The derivative of [[LM1]] is positive on [[LM2]] and [[LM3]], negative on [[LM4]] and zero at [[LM5]] and [[LM6]]. Given [[LM7]] and [[LM8]], at what value of [[LM9]] does the function attain a local minimum?[[LM10]]\n"},
+    "f96bf5ca379e1dc71a333afc": {"source":"[[LM0]]Đạo hàm đổi dấu từ âm sang dương tại [[LM1]]. Đây là hoành độ điểm cực tiểu, còn [[LM2]] là giá trị cực tiểu.[[LM3]]\n","en":"[[LM0]]The derivative changes from negative to positive at [[LM1]]. This is the horizontal coordinate of the local minimum, while [[LM2]] is the minimum value there.[[LM3]]\n"},
+    "1350d5bad259a5d0c262979e": {"source":"Cực trị từ bảng biến thiên","en":"Extrema from a variation table"},
+    "06bce340ad8b254e92aa29de": {"source":"[[LM0]]Cho hàm số [[LM1]] với [[LM2]] tính bằng giờ. Nếu chỉ xét thời gian theo từng bước [[LM3]] giờ, thời điểm sớm nhất để [[LM4]] là bao nhiêu giờ?[[LM5]]\n","en":"[[LM0]]Consider [[LM1]] with [[LM2]] measured in hours. If time is checked only in steps of [[LM3]] hours, what is the earliest time in hours at which [[LM4]]?[[LM5]]\n"},
+    "64e056b16c0ef10fcd55c5a8": {"source":"[[LM0]]Bất phương trình tương đương [[LM1]], tức [[LM2]]. Bội nhỏ nhất của [[LM3]] lớn hơn ngưỡng đó là [[LM4]].[[LM5]]\n","en":"[[LM0]]The inequality is equivalent to [[LM1]], or [[LM2]]. The smallest multiple of [[LM3]] exceeding this threshold is [[LM4]].[[LM5]]\n"},
+    "d6c65405345eec98a176b778": {"source":"Ứng dụng hàm số mũ","en":"Applications of exponential functions"},
+    "c2645570bdff23e9482e3afe": {"source":"[[LM0]]Cho [[LM1]] với [[LM2]] và [[LM3]]. Tính [[LM4]] khi [[LM5]].[[LM6]]\n","en":"[[LM0]]Given [[LM1]] with [[LM2]] and [[LM3]], evaluate [[LM4]] when [[LM5]].[[LM6]]\n"},
+    "1b4c3681b7ea99603b8fbd45": {"source":"[[LM0]]Đặt [[LM1]]. Quy đồng được [[LM2]]. Với [[LM3]], ta có [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Let [[LM1]]. Using a common denominator gives [[LM2]]. For [[LM3]], we have [[LM4]] and [[LM5]].[[LM6]]\n"}
   }
 }
