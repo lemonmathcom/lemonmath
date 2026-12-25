@@ -654,7 +654,7 @@
         go: '📺 Cho cả lớp làm trực tiếp', back: '📺 Mở lại màn hình lớp', noMc: 'Thầy cô nhập số câu cho ít nhất một phần, và chọn bài có câu hỏi của phần đó nhé.', err: 'Chưa kết nối được máy chủ lớp học. Thầy cô kiểm tra mạng rồi thử lại.',
         hint: 'Làm trực tiếp dùng các câu thầy cô đã chọn (hoặc số câu ở trên nếu để máy chọn ngẫu nhiên), tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn; câu tự luận không dùng được. Khi tích hai ô đảo ở trên, mỗi học sinh nhận một thứ tự riêng trên máy của mình; số mã đề chỉ dùng cho bản in. Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
         at: 'Vào bài', pin: 'Mã bài kiểm tra', scan: 'Quét QR và nhập mã bài kiểm tra, hoặc mở link để vào bài.', rejoin: 'Học sinh có thể dùng QR hoặc link để vào lại.', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
-        minShort: 'phút', show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
+        minShort: 'phút', hideAns: 'Thu gọn bảng', showAns: 'Hiện đáp án từng câu', awayMany: 'Rời trang từ 3 lần', show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
         sureEnd: 'Kết thúc bài làm của cả lớp ngay bây giờ?', sureClose: 'Đóng lớp sẽ xoá toàn bộ bài làm của lớp này. Thầy cô đã chép điểm chưa?', leave: 'Lớp đang mở.',
         ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.', order: 'Bảng dùng thứ tự câu và phương án gốc, nên số câu trên máy học sinh có thể khác.',
         mix: { qo: 'Mỗi học sinh nhận thứ tự câu hỏi và phương án riêng.', q: 'Mỗi học sinh nhận thứ tự câu hỏi riêng.', o: 'Mỗi học sinh nhận thứ tự phương án riêng.', '': 'Cả lớp làm cùng một thứ tự câu hỏi và phương án.' },
@@ -664,7 +664,7 @@
         go: '📺 Run it live for the class', back: '📺 Back to the class screen', noMc: 'Enter a number of questions for at least one part, and choose lessons that have questions of that kind.', err: 'Could not reach the class server. Check your connection and try again.',
         hint: 'The live test uses the questions you picked (or the numbers above when the computer picks at random), up to 30 multiple choice, 10 true/false and 12 short answer; written questions cannot be used. With the two shuffle boxes ticked, every student gets their own order on their device; the number of versions is for the printed test only. Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
         at: 'Join the test', pin: 'Test code', scan: 'Scan the QR code and enter the test code, or open the link to join.', rejoin: 'Students can use the QR code or link to rejoin.', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
-        minShort: 'min', show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
+        minShort: 'min', hideAns: 'Collapse the board', showAns: 'Show each answer', awayMany: 'Left the page 3+ times', show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
         sureEnd: 'End the test for the whole class now?', sureClose: 'Closing the class deletes all of its answers. Have you copied the scores?', leave: 'The class is still open.',
         ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.', order: 'The board uses the original question and option order, so question numbers on students’ devices can differ.',
         mix: { qo: 'Every student gets their own order of questions and options.', q: 'Every student gets their own order of questions.', o: 'Every student gets their own order of options.', '': 'The whole class gets the same order of questions and options.' },
@@ -706,7 +706,7 @@
       btn.addEventListener('click', function () { if (room) { ov.hidden = false; d.documentElement.classList.add('lv-open'); } else create(); });
 
       function open(r) {
-        room = r; room.P = {}; room.reveal = false; room.anon = false;
+        room = r; room.P = {}; room.reveal = false; room.anon = false; room.compact = false;
         var joinAddress = app.getAttribute('data-join');
         room.link = new URL(/^https?:\/\//.test(joinAddress) ? joinAddress : 'https://' + joinAddress + '/');
         room.link.searchParams.set('m', room.pin);
@@ -801,7 +801,7 @@
           '<div class="lv-join">' + (st === 'lobby' ? L.at : link) + ' · ' + L.pin + ' <b class="lv-pin">' + pinText() + '</b>' +
           (st === 'run' ? '<small>' + L.rejoin + '</small>' : '') + '</div>' +
           '<div class="lv-clock" id="lv-clock">' + (st === 'run' ? clock() : st === 'end' ? L.ended : '') + '</div><div class="lv-btns">' +
-          (st === 'lobby' ? b('lv-start', L.start, ' ') : '') + (st === 'run' ? b('lv-reveal', room.reveal ? L.hide : L.show) : '') + (st !== 'lobby' ? b('lv-anon', room.anon ? L.named : L.anon) : '') +
+          (st === 'lobby' ? b('lv-start', L.start, ' ') : '') + (st === 'run' ? b('lv-reveal', room.reveal ? L.hide : L.show) : '') + (st !== 'lobby' ? b('lv-anon', room.anon ? L.named : L.anon) + b('lv-compact', room.compact ? L.showAns : L.hideAns) : '') +
           (st === 'run' ? b('lv-end', L.end, ' ') : '') + (st === 'end' ? b('lv-copy', L.copy) + b('lv-tosc', L.toSc, ' ') : '') + (d.documentElement.requestFullscreen ? b('lv-full', L.full) : '') + (st !== 'run' ? b('lv-close', L.close) : '') +
           '</div></header><main class="lv-main">' +
           (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + link + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
@@ -812,6 +812,7 @@
         var on = function (id, fn) { var x = $('#' + id, ov); if (x) x.addEventListener('click', fn); };
         on('lv-start', begin); on('lv-end', function () { if (window.confirm(L.sureEnd)) finish(); });
         on('lv-reveal', function () { room.reveal = !room.reveal; frame(); }); on('lv-anon', function () { room.anon = !room.anon; frame(); });
+        on('lv-compact', function () { room.compact = !room.compact; frame(); });   // only names, scores and times left (25/12/2026, owner)
         on('lv-full', function () { if (d.fullscreenElement) d.exitFullscreen(); else d.documentElement.requestFullscreen().catch(function () {}); });
         on('lv-close', close); on('lv-copy', copy); on('lv-tosc', toScores);
         /* quick choices for the time before Start (25/12/2026, owner: "thêm nút chọn số phút trước khi bắt đầu"); the box stays for any other number */
@@ -837,20 +838,21 @@
         ps.forEach(function (p, i) { p.i = i; });
         if (show) ps = ps.slice().sort(function (a, b) { return total(b) - total(a) || a.i - b.i; });
         var okBy = room.items.map(function (it, i) { return ps.reduce(function (s, p) { return s + pts(it, ans(p, i)) / MAXP[it.y]; }, 0); });
-        $('#lv-board', ov).innerHTML = '<thead><tr><th>#</th><th class="l">' + L.name + '</th>' + (showCode ? '<th>' + T.code + '</th>' : '') + room.items.map(function (it, i) { return '<th><button type="button" class="k-' + it.y + '" data-q="' + i + '">' + (i + 1) + '</button></th>'; }).join('') + (show ? '<th>' + L.score + '</th>' : '') + '<th class="lv-away" title="' + esc(L.awayTip) + '">' + L.away + '</th></tr></thead><tbody>' +
+        $('#lv-board', ov).innerHTML = '<thead><tr><th>#</th><th class="l">' + L.name + '</th>' + (showCode ? '<th>' + T.code + '</th>' : '') + (room.compact ? '' : room.items.map(function (it, i) { return '<th><button type="button" class="k-' + it.y + '" data-q="' + i + '">' + (i + 1) + '</button></th>'; }).join('')) + (show ? '<th>' + L.score + '</th>' : '') + '<th class="lv-away" title="' + esc(L.awayTip) + '">' + L.away + '</th></tr></thead><tbody>' +
           ps.map(function (p, r) {
             var code = room.assigned ? room.codes[room.assignments[p.id]] : p.v;
-            return '<tr><td>' + (r + 1) + '</td><td class="l">' + who(p, p.i) + (p.d ? ' <span class="lv-done" title="' + L.done + '">✓</span>' : '') + '</td>' + (showCode ? '<td>' + esc(code || '—') + '</td>' : '') + room.items.map(function (it, i) {
+            return '<tr><td>' + (r + 1) + '</td><td class="l">' + who(p, p.i) + (p.d ? ' <span class="lv-done" title="' + L.done + '">✓</span>' : '') + '</td>' + (showCode ? '<td>' + esc(code || '—') + '</td>' : '') + (room.compact ? [] : room.items).map(function (it, i) {
               var a = ans(p, i), on = has(it, a), g = on ? pts(it, a) / MAXP[it.y] : 0;
               return '<td class="' + (!on ? '' : !show ? 'on' : g === 1 ? 'ok' : g === 0 ? 'no' : 'half') + '">' + (show && on ? (it.y === 'mc' ? a : it.y === 'tf' ? tfRight(it, a) + '/4' : g ? '✓' : '✗') : '') + '</td>';
             }).join('') + (show ? '<td class="s">' + fmt(s10(p), 1) + '</td>' : '') + '<td class="lv-away' + (p.o >= 3 ? ' hi' : '') + '">' + (typeof p.o === 'number' ? p.o : '') + '</td></tr>';
-          }).join('') + '</tbody>' + (show && ps.length ? '<tfoot><tr><td></td><td class="l"' + (showCode ? ' colspan="2"' : '') + '>' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td><td></td></tr></tfoot>' : '');
+          }).join('') + '</tbody>' + (show && ps.length && !room.compact ? '<tfoot><tr><td></td><td class="l"' + (showCode ? ' colspan="2"' : '') + '>' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td><td></td></tr></tfoot>' : '');
         var stats = $('#lv-stats', ov);
         if (st === 'end' && ps.length) {
           var xs = ps.map(s10).sort(function (a, b) { return a - b; }), m = xs.length, mean = xs.reduce(function (a, b) { return a + b; }, 0) / m, med = m % 2 ? xs[(m - 1) / 2] : (xs[m / 2 - 1] + xs[m / 2]) / 2;
           var hard = okBy.map(function (c, i) { return { i: i, c: c }; }).sort(function (a, b) { return a.c - b.c; }).slice(0, 3).filter(function (h) { return h.c < ps.length - 1e-9; }).map(function (h) { return L.q + ' ' + (h.i + 1) + ' (' + Math.round(100 * h.c / ps.length) + '%)'; }).join(', ');
           var box = function (l, v) { return '<div class="sc-stat"><b>' + v + '</b><span>' + l + '</span></div>'; };
-          stats.innerHTML = '<div class="sc-stats">' + box(L.n, m) + box(L.mean, fmt(mean)) + box(L.med, fmt(med)) + box(L.pass, Math.round(100 * xs.filter(function (x) { return x >= 5; }).length / m) + '%') + '</div>' + (hard ? '<p class="lv-hard"><b>' + L.hard + ':</b> ' + hard + '</p>' : '');
+          stats.innerHTML = '<div class="sc-stats">' + box(L.n, m) + box(L.mean, fmt(mean)) + box(L.med, fmt(med)) + box(L.pass, Math.round(100 * xs.filter(function (x) { return x >= 5; }).length / m) + '%') +
+            (ps.some(function (p) { return typeof p.o === 'number'; }) ? box(L.awayMany, ps.filter(function (p) { return p.o >= 3; }).length) : '') + '</div>' + (hard ? '<p class="lv-hard"><b>' + L.hard + ':</b> ' + hard + '</p>' : '');
         } else stats.innerHTML = '';
       }
       ov = null;

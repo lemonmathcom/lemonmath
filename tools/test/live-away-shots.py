@@ -78,6 +78,10 @@ with sync_playwright() as pw:
     t.click('#lv-end'); t.wait_for_selector('#lv-stats .sc-stats')
     time.sleep(1)
     t.screenshot(path=f'{OUT}/man-chieu-ket-thuc.png')
+    t.click('#lv-compact'); time.sleep(1)
+    head = t.eval_on_selector_all('#lv-board thead th', 'hs => hs.map(h => h.textContent)')
+    check(head == ['#', 'Học sinh', 'Điểm', 'Rời trang'], 'collapsed board: ' + ' | '.join(head))
+    t.screenshot(path=f'{OUT}/man-chieu-thu-gon.png')
 
     l = phone(); l.goto(SITE + '/vi/lop-12/derivative-applications/monotonicity-extrema/')
     l.wait_for_selector('.qz-minus')
