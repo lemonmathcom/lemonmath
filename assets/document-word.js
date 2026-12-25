@@ -507,7 +507,7 @@ function footer(info, { qr }, code, through) {
   const link = (content) => `<w:hyperlink r:id="rIdSource">${content}</w:hyperlink>`;
   const main = run(info.prompt, small) + link(run(info.label, { ...small, color: '2F6B4A' }));
   const numbers = field('PAGE', small) + run('/', small) + field(through ? 'NUMPAGES' : 'SECTIONPAGES', small);
-  const examCode = code ? run((vi ? 'Mã đề thi ' : 'Test code ') + code, small) : '';
+  const examCode = code ? run((vi ? 'Mã đề ' : 'Test code ') + code, small) : '';
   const widths = [contentWidth - 1474 - 700, 1474, 700];
   const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>${right ? '<w:jc w:val="right"/>' : ''}<w:rPr><w:sz w:val="14"/></w:rPr></w:pPr>${content}</w:p>`;
   const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>${content}</w:tc>`;
