@@ -90857,6 +90857,230 @@
    "answer": "A",
    "solution": "Biến cố \"Cả A và B cùng xảy ra\" là biến cố giao của A và B, kí hiệu là $A \\cap B$.",
    "variant": false
+  },
+  {
+   "code": "54kzjt",
+   "anchor": "54kzjt-001-12",
+   "type": "tl",
+   "title": "Bài 5a",
+   "lesson": "g8/triangle-midline",
+   "skill": "Đường trung bình của tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại $A$. Gọi $M, N, P$ lần lượt là trung điểm $AB, AC, BC$. Tính $AP$ biết $MN = 8\\text{ cm}$.",
+   "options": [],
+   "answer": "8 cm",
+   "solution": "Vì $MN$ là đường trung bình nên $BC=2MN=16\\text{ cm}$. Trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $AP=BC/2=8\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "5vijme",
+   "anchor": "5vijme-001-04",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc và hệ số đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xác định bậc và hệ số cao nhất của đa thức $P(x) = -2x^4 - 6x^2 + 3x + 1$.",
+   "options": [],
+   "answer": "bậc 4; hệ số cao nhất -2",
+   "solution": "Đa thức $P(x) = -2x^4 - 6x^2 + 3x + 1$ có số mũ lớn nhất của biến là $4$ nên có bậc là $4$, hệ số của lũy thừa bậc cao nhất là $-2$. Vậy đa thức có bậc $4$ và hệ số cao nhất là $-2$.",
+   "variant": false
+  },
+  {
+   "code": "5wurtp",
+   "anchor": "5wurtp-009-18",
+   "type": "tl",
+   "title": "Bài 4b",
+   "lesson": "g7/intro-to-probability",
+   "skill": "Tính xác suất của biến cố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp có 5 chiếc thẻ cùng loại được đánh số lần lượt từ 1 đến 5. Lấy ngẫu nhiên một chiếc thẻ từ hộp. Xét biến cố $A$: \"Thẻ lấy ra được ghi số 3\". Tính xác suất của biến cố ngẫu nhiên $A$.",
+   "options": [],
+   "answer": "1/5",
+   "solution": "Có 5 kết quả có thể xảy ra và có đồng khả năng khi lấy ngẫu nhiên một thẻ.\n\nChỉ có 1 kết quả thuận lợi cho biến cố $A$ là thẻ ghi số 3.\n\nVậy xác suất của biến cố $A$ là: $P(A) = \\dfrac{1}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "64gvzc",
+   "anchor": "64gvzc-001-12",
+   "type": "tl",
+   "title": "Câu 12",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một người đi xe máy từ A đến B với vận tốc trung bình là 40km/h. Lúc về, người đó đi với vận tốc trung bình là 30km/h, nên thời gian về nhiều hơn thời gian đi là 45 phút. Tính độ dài quãng đường AB.",
+   "options": [],
+   "answer": "90 km",
+   "solution": "Gọi $x$ là quãng đường tính bằng kilômét. Thời gian về nhiều hơn thời gian đi nên $\\frac{x}{30}-\\frac{x}{40}=\\frac{45}{60}$. Suy ra $x=90$.",
+   "variant": false
+  },
+  {
+   "code": "7jsl6k",
+   "anchor": "7jsl6k-001-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai ô tô cùng chở hàng từ kho đến các cửa hàng bán lẻ. Ô tô thứ nhất cứ 12 ngày thì đến kho nhận hàng một lần; Ô tô thứ hai cứ 16 ngày đến kho nhận hàng một lần. Lần đầu tiên cả hai xe cùng đến nhận hàng một ngày. Hỏi sau ít nhất bao nhiêu ngày thì hai ô tô lại cùng đến kho nhận hàng.",
+   "options": [],
+   "answer": "48",
+   "solution": "Số ngày cần tìm là bội chung nhỏ nhất của $12=2^2\\cdot3$ và $16=2^4$, tức là $2^4\\cdot3=48$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "a2pdzg",
+   "anchor": "a2pdzg-009-18",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Làm tròn số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho biết $1\\text{ inch} \\approx 2{,}54\\text{ cm}$. Tính độ dài đường chéo của màn hình máy laptop $11\\text{inch}$ bằng đơn vị cm và làm tròn đến độ chính xác $d = 0{,}5$.",
+   "options": [],
+   "answer": "28 cm",
+   "solution": "Đường chéo dài khoảng $11\\cdot 2{,}54=27{,}94$ cm. Làm tròn đến hàng đơn vị cho sai số làm tròn không quá $0{,}5$ cm, nên kết quả là $28$ cm.",
+   "variant": false
+  },
+  {
+   "code": "axjjkh",
+   "anchor": "axjjkh-012-15",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Ứng dụng hệ thức Viète",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho phương trình: $3x^2 - 6x - 1 = 0$. Biết phương trình có hai nghiệm $x_1, x_2$. Không giải phương trình, hãy tính: $B = 9x_1^2x_2 + 9x_2^2x_1$",
+   "options": [],
+   "answer": "-6",
+   "solution": "Theo định lí Viète, $x_1+x_2=2$ và $x_1x_2=-\\frac13$. Do đó $B=9x_1x_2(x_1+x_2)=9\\cdot(-\\frac13)\\cdot2=-6$.",
+   "variant": false
+  },
+  {
+   "code": "c6wibe",
+   "anchor": "c6wibe-001-01",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g11/geometric-progressions",
+   "skill": "Cấp số nhân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho cấp số nhân có $u_2 = 2$ và công bội $q = 6$. Tìm số hạng đầu $u_1$ và $u_3$ của cấp số nhân này.",
+   "options": [],
+   "answer": "$u_1=\\frac13,\\ u_3=12$",
+   "solution": "Theo định nghĩa cấp số nhân, $u_1=u_2/q=2/6=1/3$ và $u_3=u_2q=2\\cdot6=12$.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-16",
+   "type": "tl",
+   "title": "Câu 16",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tứ giác nội tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ giác $ABCD$ nội tiếp đường tròn tâm $O$. Tính số đo của góc $A$, góc $B$ biết $\\widehat{C} = 60^\\circ$, $\\widehat{D} = 75^\\circ$.",
+   "options": [],
+   "answer": "$\\widehat{A} = 120^\\circ$; $\\widehat{B} = 105^\\circ$",
+   "solution": "Vì tứ giác $ABCD$ nội tiếp đường tròn tâm $O$ nên tổng hai góc đối diện bằng $180^\\circ$. Ta có: $\\widehat{A} + \\widehat{C} = 180^\\circ \\Rightarrow \\widehat{A} = 180^\\circ - 60^\\circ = 120^\\circ$. Tương tự: $\\widehat{B} + \\widehat{D} = 180^\\circ \\Rightarrow \\widehat{B} = 180^\\circ - 75^\\circ = 105^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-19",
+   "type": "tl",
+   "title": "Câu 19",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một bể bơi có đáy là hình chữ nhật, có diện tích đáy $300 \\text{ m}^2$ và chu vi đáy là $74 \\text{ m}$. Tính các kích thước đáy của bể bơi này.",
+   "options": [],
+   "answer": "$25 \\text{ m}$ và $12 \\text{ m}$",
+   "solution": "Gọi hai kích thước đáy là $x$ và $y$ (m). Ta có: $x+y = 74:2 = 37$ và $xy = 300$. Vậy $x, y$ là nghiệm của phương trình $t^2 - 37t + 300 = 0$. Giải phương trình ta được $t_1 = 25, t_2 = 12$. Vậy các kích thước đáy là $25$ m và $12$ m.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-09",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Sắp xếp số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chiều cao của bốn bạn học sinh là: $1{,}451\\text{ m}; 1{,}405\\text{ m}; 1{,}54\\text{ m}$ và $1{,}450\\text{ m}$. Hãy sắp xếp chiều cao các bạn theo thứ tự từ cao đến thấp.",
+   "options": [],
+   "answer": "$1{,}54\\text{ m}; 1{,}451\\text{ m}; 1{,}450\\text{ m}; 1{,}405\\text{ m}$",
+   "solution": "Ta so sánh các số thập phân biểu thị chiều cao:\nVì $1{,}54 > 1{,}451 > 1{,}450 > 1{,}405$.\nVậy sắp xếp chiều cao theo thứ tự từ cao đến thấp là: $1{,}54\\text{ m}; 1{,}451\\text{ m}; 1{,}450\\text{ m}; 1{,}405\\text{ m}$.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-18",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một trường học dự định trồng cây xanh quanh sân trường. Ngày thứ nhất trồng được $\\dfrac{2}{7}$ số cây dự định. Ngày thứ hai trồng được $\\dfrac{3}{5}$ số cây còn lại. Sau hai ngày còn lại $48$ cây chưa trồng. Tính tổng số cây nhà trường dự định trồng.",
+   "options": [],
+   "answer": "$168$ cây",
+   "solution": "Sau hai ngày, phần cây chưa trồng là $(1-\\frac27)(1-\\frac35)=\\frac27$ tổng số cây dự định. Vậy số cây dự định trồng là $48\\div\\frac27=168$.",
+   "variant": false
+  },
+  {
+   "code": "fcr6xq",
+   "anchor": "fcr6xq-001-01",
+   "type": "tl",
+   "title": "Bài 1.1",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Kiểm tra nghiệm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kiểm tra xem $x = 3$ có phải là nghiệm của phương trình $-5x + 15 = 0$ hay không.",
+   "options": [],
+   "answer": "x = 3 là nghiệm",
+   "solution": "Thay $x = 3$ vào vế trái của phương trình $-5x + 15 = 0$, ta có:\n$(-5) \\cdot 3 + 15 = -15 + 15 = 0$.\nVậy $x = 3$ là nghiệm của phương trình đã cho.",
+   "variant": false
+  },
+  {
+   "code": "fgxlaw",
+   "anchor": "fgxlaw-001-10",
+   "type": "tl",
+   "title": "Bài 1.1",
+   "lesson": "g8/monomials",
+   "skill": "Thu gọn đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thu gọn các biểu thức, xác định hệ số, bậc của đơn thức $A = \\dfrac{3}{2}x^2y^3 \\cdot (-2xy^2)$",
+   "options": [],
+   "answer": "$A=-3x^3y^5$; hệ số $-3$; bậc $8$.",
+   "solution": "Ta có $A = \\left(\\dfrac{3}{2} \\cdot (-2)\\right) \\cdot (x^2 \\cdot x) \\cdot (y^3 \\cdot y^2) = -3x^3y^5$. Đơn thức có hệ số là -3, bậc là $3+5=8$.",
+   "variant": false
   }
  ]
 }
