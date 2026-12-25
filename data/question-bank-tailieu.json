@@ -1535,6 +1535,11 @@
    "grade": 0,
    "href": "",
    "title": "KIỂM TRA GIỮA KÌ II NĂM HỌC 2025 - 2026 Môn: TOÁN - Lớp 9 – TRƯỜNG TH&THCS PHỔ CHÂU"
+  },
+  "63bps3": {
+   "grade": 0,
+   "href": "",
+   "title": "HƯỚNG DẪN CHẤM KIỂM TRA CUỐI KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 9 – TRƯỜNG TH&THCS PHỔ CHÂU"
   }
  },
  "questions": [
@@ -92365,6 +92370,538 @@
    ],
    "answer": "C",
    "solution": "Giá trị thứ ba ứng với $x=2$, nên $f(2)=-1$.",
+   "variant": false
+  },
+  {
+   "code": "2m4tio",
+   "anchor": "2m4tio-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tìm cực trị từ bảng biến thiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đạo hàm của $f$ đổi dấu từ dương sang âm tại $-1$ và từ âm sang dương tại $1$. Biết $f(-1)=3$, $f(1)=-1$. Giá trị cực tiểu của hàm số là bao nhiêu?",
+   "options": [
+    "$3$",
+    "$1$",
+    "$0$",
+    "$-1$"
+   ],
+   "answer": "D",
+   "solution": "Đạo hàm đổi dấu từ âm sang dương tại $x=1$, nên giá trị cực tiểu là $f(1)=-1$.",
+   "variant": false
+  },
+  {
+   "code": "54kzjt",
+   "anchor": "54kzjt-001-07",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Vẽ đồ thị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vẽ đồ thị của hàm số $y = x - 3$.",
+   "options": [],
+   "answer": "$(0;-3), (3;0)$",
+   "solution": "Cho $x=0$ được $y=-3$. Cho $y=0$ được $x=3$. Đánh dấu hai điểm $(0;-3)$ và $(3;0)$ rồi vẽ đường thẳng qua hai điểm đó.",
+   "variant": false
+  },
+  {
+   "code": "54kzjt",
+   "anchor": "54kzjt-001-10",
+   "type": "tl",
+   "title": "Bài 3b",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng có $705$ tấn gạo và mỗi ngày bán $20$ tấn hoặc bán hết số còn lại nếu không đủ. Cần ít nhất bao nhiêu ngày để bán hết?",
+   "options": [],
+   "answer": "36",
+   "solution": "Sau $35$ ngày đã bán $35\\cdot20=700$ tấn. Còn $5$ tấn phải bán ngày hôm sau, nên cần $36$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "63bps3",
+   "anchor": "63bps3-001-03",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình hoặc hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một tấm bảng hình chữ nhật có diện tích là $6 \\text{ m}^2$. Chi phí làm viền là $120$ nghìn đồng/mét, chi phí làm mặt bảng là $80$ nghìn đồng/$\\text{m}^2$. Hãy tìm kích thước của tấm bảng để chi phí làm bảng là nhỏ nhất.",
+   "options": [],
+   "answer": "$\\sqrt6\\,\\text{m}\\times\\sqrt6\\,\\text{m}$",
+   "solution": "Chi phí mặt bảng cố định. Với hai cạnh $x,y>0$ tính bằng mét, ta có $xy=6$ và chu vi $2(x+y)\\ge4\\sqrt{xy}=4\\sqrt6$. Chi phí viền nhỏ nhất khi $x=y=\\sqrt6$.",
+   "variant": false
+  },
+  {
+   "code": "7jcydf",
+   "anchor": "7jcydf-001-11",
+   "type": "tl",
+   "title": "Câu 10b",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Bài toán thực tế hàm số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vật rơi tự do, quãng đường rơi (tính bằng mét) được sau $t$ giây là: $s = 5t^2$.\n- Tính quãng đường sau 3 giây.\n- Sau bao lâu vật rơi được $80\\text{ m}$.",
+   "options": [],
+   "answer": "a) $45\\text{ m}$; b) $4\\text{ s}$",
+   "solution": "Thay $t=3$ được $s=5\\cdot3^2=45$ mét. Giải $5t^2=80$ với $t\\ge0$ được $t=4$ giây.",
+   "variant": false
+  },
+  {
+   "code": "7tf3y5",
+   "anchor": "7tf3y5-001-22",
+   "type": "tl",
+   "title": "Bài 7",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Bài toán tư duy số học",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho một đường tròn, trên đường tròn lấy 2024 chấm xanh liền nhau, sau đó lấy tiếp 2023 chấm đỏ liền nhau. Người ta viết số 1 vào giữa hai chấm đỏ, viết số -1 vào giữa hai chấm xanh và viết số 0 vào giữa hai chấm khác màu. Hỏi tổng các số trên đường tròn bằng bao nhiêu?",
+   "options": [],
+   "answer": "-1",
+   "solution": "Có $2023-1=2022$ cặp đỏ liền nhau và $2024-1=2023$ cặp xanh liền nhau. Hai cặp khác màu đóng góp không. Tổng là $2022-2023=-1$.",
+   "variant": false
+  },
+  {
+   "code": "bfjzwp",
+   "anchor": "bfjzwp-001-11",
+   "type": "tl",
+   "title": "Câu 11",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về tỉ số phần trăm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Vườn có $750$ cây bưởi, xoài và ổi. Bưởi chiếm $40\\%$ tổng số cây và số cây bưởi bằng $\\frac53$ số cây xoài. Tính số cây từng loại theo thứ tự trên và tỉ lệ phần trăm cây xoài trong vườn.",
+   "options": [],
+   "answer": "$300;180;270;\\ 24\\%$",
+   "solution": "Số cây bưởi là $750\\cdot40\\%=300$, số cây xoài là $300\\cdot3/5=180$, số cây ổi là $750-300-180=270$. Tỉ lệ cây xoài là $180/750=24\\%$.",
+   "variant": false
+  },
+  {
+   "code": "bfjzwp",
+   "anchor": "bfjzwp-001-13",
+   "type": "tl",
+   "title": "Câu 13",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "So sánh phân số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $Q = \\dfrac{1}{5} - \\dfrac{2}{5^2} + \\dfrac{3}{5^3} - \\dfrac{4}{5^4} + ... + \\dfrac{2025}{5^{2025}} - \\dfrac{2026}{5^{2026}}$. So sánh $Q$ với $\\dfrac{5}{36}$.",
+   "options": [],
+   "answer": "$Q < \\dfrac{5}{36}$",
+   "solution": "Nhân tổng với $5$ rồi cộng lại với tổng ban đầu, ta có $6Q=1-1/5+1/5^2-\\cdots-1/5^{2025}-2026/5^{2026}$. Theo công thức tổng cấp số nhân, $6Q=\\frac56(1-5^{-2026})-2026/5^{2026}<\\frac56$. Vậy $Q<\\frac5{36}$.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập hợp và các phép toán",
+   "levels": [
+    "VD",
+    "VD",
+    "VD",
+    "VD"
+   ],
+   "prompt": "Cho các tập hợp $A=(-5;+\\infty); B=\\{x \\in \\mathbb{R} | -9 \\le x \\le 15\\}; C=\\{x \\in \\mathbb{R} | x \\le 8\\}$ và tập khác rỗng $D=(2m-1; m+4)$. Khi đó, xét tính đúng sai của các mệnh đề sau",
+   "options": [
+    "$A \\cap B = [-5;15]$",
+    "$A \\cup B = [-9;+\\infty)$",
+    "Tập $A \\cap C$ chứa đúng 13 số nguyên",
+    "Tập hợp tất cả các giá trị của $m$ để $D \\subset A \\setminus C$ là $\\dfrac{9}{2} < m < 5$"
+   ],
+   "answer": "FTTF",
+   "solution": "Ta có $A\\cap B=(-5;15]$ và $A\\cup B=[-9;+\\infty)$. Các số nguyên từ $-4$ đến $8$ trong $A\\cap C$ có tổng cộng $13$ số. Vì $A\\setminus C=(8;+\\infty)$ và đầu trái của $D$ là đầu mở, điều kiện là $8\\le 2m-1<m+4$, tức $\\frac92\\le m<5$.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-003-01",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Các phép toán tập hợp",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A=\\{a;b;c;d\\}$ và $B=\\{a;b;d;e;f\\}$. Trong một nhóm, số học sinh biết chơi bóng chuyền, bóng đá và cả hai môn lần lượt là $|A|,|B|,|A\\cap B|$. Mỗi học sinh biết chơi ít nhất một môn. Xét tính đúng sai của từng phát biểu.",
+   "options": [
+    "Số phần tử của tập $A$ là $4$.",
+    "$A \\cap B = \\{a; b\\}$.",
+    "$A \\setminus B = \\{e; f\\}$.",
+    "Nhóm có $6$ học sinh."
+   ],
+   "answer": "TFFT",
+   "solution": "Ta có $|A|=4$, $A\\cap B=\\{a;b;d\\}$ và $A\\setminus B=\\{c\\}$. Số học sinh là $4+5-3=6$.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-003-02",
+   "type": "tf",
+   "title": "Câu 3",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Ứng dụng hệ bất phương trình",
+   "levels": [
+    "TH",
+    "VD",
+    "VDC",
+    "VDC"
+   ],
+   "prompt": "Một cơ sở kinh doanh đồ uống pha chế hai loại nước uống theo công thức như sau: Trong $1$ lít nước uống loại thứ I có $0{,}7$ lít nước anh đào, $0{,}3$ lít nước cam và giá bán là $25$ nghìn đồng/lít. Trong $1$ lít nước uống loại thứ II có $0{,}4$ lít nước anh đào, $0{,}6$ lít nước cam và giá bán là $20$ nghìn đồng/lít. Biết cơ sở kinh doanh đó có $100$ lít nước anh đào và $120$ lít nước cam. Gọi $x, y \\ge 0$ lần lượt là số lít nước uống loại thứ I và nước uống loại thứ II mà cơ sở kinh doanh dự định pha chế.",
+   "options": [
+    "Nếu cơ sở kinh doanh chỉ pha duy nhất nước uống loại thứ II mà không pha nước uống loại thứ I thì cơ sở đó pha được tối đa $200$ lít nước uống loại thứ II.",
+    "Hệ bất phương trình biểu diễn các điều kiện của $x, y$ là $\\left\\{ \\begin{aligned} &x \\ge 0 \\\\ &y \\ge 0 \\\\ &0{,}7x + 0{,}3y \\le 100 \\\\ &0{,}6x + 0{,}4y \\le 120 \\end{aligned} \\right.$.",
+    "Cơ sở kinh doanh đó cần pha chế $40$ lít nước uống loại thứ I và $180$ lít nước uống loại thứ II để số tiền thu được nhiều nhất.",
+    "Số tiền cơ sở kinh doanh thu được nhiều nhất khi bán hai loại nước theo cách pha chế đó là $4{,}5$ triệu đồng."
+   ],
+   "answer": "TFTF",
+   "solution": "Các ràng buộc là $x,y\\ge0$, $0{,}7x+0{,}4y\\le100$, $0{,}3x+0{,}6y\\le120$. Khi $x=0$ thì $y\\le200$ và đạt được dấu bằng. Tại các đỉnh $(0;0),(1000/7;0),(40;180),(0;200)$, doanh thu $25x+20y$ tính bằng nghìn đồng lần lượt là $0;25000/7;4600;4000$. Lớn nhất là $4{,}6$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-003-05",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Các phép toán tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A=(-\\infty;6]$ và $B=[1;8)$. Lần lượt tìm $A\\cap B$, $A\\cup B$, $A\\setminus B$ và $\\mathbb R\\setminus A$.",
+   "options": [],
+   "answer": "$[1;6],\\ (-\\infty;8),\\ (-\\infty;1),\\ (6;+\\infty)$",
+   "solution": "Phần chung là $[1;6]$ và hợp là $(-\\infty;8)$. Loại các phần tử của $B$ khỏi $A$ còn $(-\\infty;1)$. Phần bù của $A$ là $(6;+\\infty)$.",
+   "variant": false
+  },
+  {
+   "code": "c4owur",
+   "anchor": "c4owur-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Góc và khoảng cách giữa hai đường thẳng",
+   "levels": [
+    "TH",
+    "TH",
+    "VD",
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho hai đường thẳng $\\Delta_1: x - y - 3 = 0$ và $\\Delta_2: \\begin{cases} x = -1 - t \\\\ y = 2 + 2t \\end{cases}$.",
+   "options": [
+    "Một vectơ chỉ phương của đường thẳng $\\Delta_2$ là $\\vec{u}_{\\Delta_2} = (-1; 2)$.",
+    "Điểm $A(1; 2)$ thuộc đường thẳng $\\Delta_2$.",
+    "Cosin góc tạo bởi hai đường thẳng $\\Delta_1$ và $\\Delta_2$ bằng $\\dfrac{\\sqrt{10}}{10}$.",
+    "Đường tròn tâm $I(2; 1)$ và tiếp xúc với đường thẳng $\\Delta_1$ có bán kính bằng $2$."
+   ],
+   "answer": "TFTF",
+   "solution": "Đường thẳng thứ hai có vectơ chỉ phương $(-1;2)$. Khi $y=2$ thì $t=0$ và $x=-1$ nên điểm đã cho không thuộc đường thẳng. Đường thẳng thứ nhất có vectơ chỉ phương $(1;1)$ nên cosin góc giữa hai đường là $|-1+2|/\\sqrt{10}=\\sqrt{10}/10$. Bán kính bằng khoảng cách từ tâm đến đường thẳng thứ nhất, tức $|2-1-3|/\\sqrt2=\\sqrt2$.",
+   "variant": false
+  },
+  {
+   "code": "cscgwl",
+   "anchor": "cscgwl-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Hệ phương trình bậc nhất hai ẩn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điều kiện cần và đủ nào của $m$ và $n$ để hệ phương trình $\\left\\{\\begin{matrix} mx + (n - 1)y = 3\\\\ 2x + 3y = -2 \\end{matrix}\\right.$ là hệ phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$m \\neq 0$ và $n \\neq 1$",
+    "$m \\neq 0$ hoặc $n \\neq 1$",
+    "$m = 0$ và $n \\in \\mathbb{R}$",
+    "$m = 0$ và $n = 1$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình thứ hai luôn bậc nhất. Ở phương trình đầu, hai hệ số $m$ và $n-1$ không được đồng thời bằng không. Vì vậy $m\\ne0$ hoặc $n\\ne1$.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-14",
+   "type": "tf",
+   "title": "Câu 2a",
+   "lesson": "g11/continuity",
+   "skill": "Tính liên tục của hàm số",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho $f(x)=x^2+1$ khi $x\\ge0$ và $f(x)=2x-1$ khi $x<0$.",
+   "options": [
+    "Hàm số $y = f(x)$ liên tục tại $x = 2$.",
+    "$f(0) = 2$.",
+    "$\\lim_{x \\to 0^+} f(x) = -1$.",
+    "Hàm số $y = f(x)$ gián đoạn tại $x = 0$."
+   ],
+   "answer": "TFFT",
+   "solution": "Gần $x=2$ hàm là đa thức nên liên tục. Ta có $f(0)=1$. Giới hạn phải tại không là $1$, còn giới hạn trái là $-1$, nên hàm gián đoạn tại không.",
+   "variant": false
+  },
+  {
+   "code": "e3uyaz",
+   "anchor": "e3uyaz-001-14",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hai đa thức $P(x) = -3x^4 + 5x^2 - 2x - x^2 + 4$ và $Q(x) = 2x^3 - 7x^2 + 11$.\na) Thu gọn và sắp xếp đa thức $P(x)$ theo số mũ giảm dần của biến.\nb) Xác định bậc và hệ số cao nhất của hai đa thức $P(x)$ và $Q(x)$.\nc) Tính $P(x) + Q(x)$.\nd) Tìm nghiệm của đa thức $M(x) = 2x - 4$.",
+   "options": [],
+   "answer": "a) $-3x^4 + 4x^2 - 2x + 4$; b) $P(x)$ bậc 4, hệ số cao nhất $-3$; $Q(x)$ bậc 3, hệ số cao nhất $2$; c) $-3x^4 + 2x^3 - 3x^2 - 2x + 15$; d) $x = 2$",
+   "solution": "Gộp hạng tử đồng dạng được $P(x)=-3x^4+4x^2-2x+4$. Hạng tử bậc cao nhất của hai đa thức lần lượt là $-3x^4$ và $2x^3$. Cộng theo từng bậc được $P(x)+Q(x)=-3x^4+2x^3-3x^2-2x+15$. Cuối cùng, $2x-4=0$ cho $x=2$.",
+   "variant": false
+  },
+  {
+   "code": "elfhgv",
+   "anchor": "elfhgv-001-21",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g8/squares-identities",
+   "skill": "Tìm giá trị lớn nhất và nhỏ nhất của biểu thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho các số thực $x, y$ thỏa mãn $x^2 + y^2 = 5$. Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $P = 3x^2 - 4xy + 2025$.",
+   "options": [],
+   "answer": "$P_{\\max}=2045,\\ P_{\\min}=2020$",
+   "solution": "Từ $x^2+y^2=5$ suy ra $P-2020=(2x-y)^2\\ge0$ và $2045-P=(x+2y)^2\\ge0$. Giá trị nhỏ nhất đạt tại $(1;2)$ và giá trị lớn nhất đạt tại $(2;-1)$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-003-03",
+   "type": "tf",
+   "title": "2",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Xác suất của biến cố",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Hai cầu thủ sút phạt đền. Hai cú sút độc lập, mỗi người đá một lần, xác suất ghi bàn của cầu thủ thứ nhất là $0{,}6$ và xác suất ghi bàn của cầu thủ thứ hai là $0{,}9$. Gọi $A$ là biến cố: “Cầu thủ thứ nhất ghi bàn”, $B$ là biến cố: “Cầu thủ thứ hai ghi bàn”.",
+   "options": [
+    "Xác suất để cầu thủ thứ hai không ghi bàn là 0,1.",
+    "Xác suất để cả hai cầu thủ không ghi bàn là 0,54.",
+    "Xác suất để cầu thủ thứ nhất hoặc cầu thủ thứ hai ghi bàn là 0,54.",
+    "AB là biến cố: “Cầu thủ thứ nhất ghi bàn hoặc cầu thủ thứ hai ghi bàn”;"
+   ],
+   "answer": "TFFF",
+   "solution": "Xác suất cầu thủ thứ hai sút hỏng là $1-0{,}9=0{,}1$. Xác suất cả hai sút hỏng là $0{,}4\\cdot0{,}1=0{,}04$, nên xác suất có ít nhất một người ghi bàn là $0{,}96$. Biến cố $AB$ nghĩa là cả hai cùng ghi bàn.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-20",
+   "type": "tl",
+   "title": "Câu 20",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Biểu đồ Ven",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một buổi thi tuyển học sinh giỏi cấp trường, lớp $10A$ có $35$ học sinh trong đó có $18$ học sinh đăng ký thi môn Toán, $12$ học sinh đăng ký thi môn Vật lí, và có $15$ học sinh không đăng ký thi môn nào. Tìm số học sinh lớp $10A$ đăng ký cả hai môn Toán và Vật lí?",
+   "options": [],
+   "answer": "10",
+   "solution": "Có $35-15=20$ học sinh đăng ký ít nhất một môn. Cộng số đăng ký từng môn thì học sinh thi cả hai được tính hai lần, nên có $18+12-20=10$ học sinh thi cả hai.",
+   "variant": false
+  },
+  {
+   "code": "f5lpo5",
+   "anchor": "f5lpo5-008-17",
+   "type": "tl",
+   "title": "Câu 17",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một chiếc bánh chưng nặng $0{,}8$ kg gồm $0{,}5$ kg gạo, $0{,}125$ kg đậu xanh, $0{,}04$ kg lá dong và phần còn lại là thịt. Tính khối lượng thịt.",
+   "options": [],
+   "answer": "0,135 kg",
+   "solution": "Trừ khối lượng các thành phần còn lại, ta được $0{,}8-0{,}5-0{,}125-0{,}04=0{,}135$ kg.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/approximations-errors",
+   "skill": "Sai số tương đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một phép đo cho kết quả $1215\\pm5$ m. Cận trên nào sau đây đủ để bảo đảm sai số tương đối không vượt quá cận đó?",
+   "options": [
+    "0,0042%",
+    "0,41%",
+    "0,0041%",
+    "0,42%"
+   ],
+   "answer": "D",
+   "solution": "Sai số tuyệt đối không quá $5$ m và độ dài thật ít nhất là $1210$ m. Do đó sai số tương đối không quá $5/1210\\approx0{,}4132\\%<0{,}42\\%$. Cận $0{,}41\\%$ không đủ.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-002-01",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g10/central-tendency",
+   "skill": "Thống kê",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Sản lượng chè (kg/sào) của các hộ có các giá trị $111;112;113;114;115;116;117$ với tần số tương ứng $1;3;4;2;5;4;1$. Xét tính đúng sai của từng phát biểu.",
+   "options": [
+    "Mốt của mẫu số liệu là 115.",
+    "Sản lượng chè (kg/sào) thấp nhất của các hộ gia đình trên là 111.",
+    "Số trung bình của mẫu số liệu là $\\bar{x} = 114,15$.",
+    "Tứ phân vị thứ nhất của mẫu số liệu là $Q_1 = 112,5$."
+   ],
+   "answer": "TTTF",
+   "solution": "Mốt là $115$ vì có tần số lớn nhất, giá trị nhỏ nhất là $111$. Trung bình là $2283/20=114{,}15$. Trong mẫu đã sắp xếp, giá trị thứ năm và thứ sáu đều là $113$ nên $Q_1=113$.",
+   "variant": false
+  },
+  {
+   "code": "fiau4r",
+   "anchor": "fiau4r-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g11/addition-rule",
+   "skill": "Công thức cộng xác suất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên một kệ sách chỉ có hai loại sách toán và văn. Xác suất để lấy được 2 quyển toán là $\\dfrac{7}{22}$, xác suất để lấy được 2 quyển văn là $\\dfrac{5}{33}$. Xác suất để lấy được hai quyển sách cùng loại trên kệ là",
+   "options": [
+    "$\\dfrac{31}{66}$",
+    "$\\dfrac{12}{55}$",
+    "$\\dfrac{35}{66}$",
+    "$\\dfrac{35}{726}$"
+   ],
+   "answer": "A",
+   "solution": "Hai biến cố lấy hai sách toán và lấy hai sách văn xung khắc, nên xác suất cần tìm là $\\frac7{22}+\\frac5{33}=\\frac{31}{66}$.",
+   "variant": false
+  },
+  {
+   "code": "fiau4r",
+   "anchor": "fiau4r-006-02",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Bài toán lãi suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khoản tiết kiệm hưởng lãi suất cố định $7{,}5\\%$ mỗi năm, lãi nhập vào vốn cuối mỗi năm. Nếu không rút tiền, sau ít nhất bao nhiêu năm số dư đạt ít nhất gấp đôi vốn ban đầu?",
+   "options": [],
+   "answer": "10",
+   "solution": "Sau $n$ năm, số dư gấp $1{,}075^n$ lần vốn ban đầu. Vì $1{,}075^9\\approx1{,}917<2$ và $1{,}075^{10}\\approx2{,}061>2$, cần ít nhất $10$ năm.",
+   "variant": false
+  },
+  {
+   "code": "fl35nw",
+   "anchor": "fl35nw-001-19",
+   "type": "tl",
+   "title": "Bài 2.1",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Vẽ đồ thị",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vẽ đồ thị hàm số $y=-2x+4$.",
+   "options": [],
+   "answer": "$(0;4),(2;0)$",
+   "solution": "Cho $x=0$ được $y=4$, cho $y=0$ được $x=2$. Vẽ đường thẳng qua hai điểm $(0;4)$ và $(2;0)$.",
+   "variant": false
+  },
+  {
+   "code": "fl35nw",
+   "anchor": "fl35nw-001-20",
+   "type": "tl",
+   "title": "Bài 2.2",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán thực tế",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Xe khởi hành với bình xăng đầy. Sau $x$ km, lượng xăng còn lại là $y=ax+b$ lít nếu chưa đổ thêm. Sau $60$ km còn $27$ lít, sau $80$ km còn $21$ lít. Tìm $a,b$ và tổng số lít xăng tối thiểu cần đổ thêm trong hành trình $700$ km với mức tiêu hao không đổi.",
+   "options": [],
+   "answer": "$a=-0{,}3,\\ b=45;\\ 165\\text{ L}$",
+   "solution": "Ta có $a=(21-27)/(80-60)=-0{,}3$ và $b=27+0{,}3\\cdot60=45$. Cả hành trình cần $700\\cdot0{,}3=210$ lít, nên phải đổ thêm $210-45=165$ lít.",
+   "variant": false
+  },
+  {
+   "code": "fl35nw",
+   "anchor": "fl35nw-001-24",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g8/experimental-theoretical-probability",
+   "skill": "Xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong mẫu ngẫu nhiên gồm $85$ học sinh, có $17$ em cao $160$ cm. Ước lượng xác suất học sinh được chọn cao $160$ cm và số học sinh có chiều cao đó trong trường gồm $632$ em.",
+   "options": [],
+   "answer": "$0{,}2;126$",
+   "solution": "Tần suất mẫu là $17/85=0{,}2$. Nhân với quy mô toàn trường được $632\\cdot0{,}2=126{,}4$, tức khoảng $126$ học sinh.",
+   "variant": false
+  },
+  {
+   "code": "frrgdp",
+   "anchor": "frrgdp-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/equation-of-a-line",
+   "skill": "Vị trí tương đối và góc",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ Oxy, cho hai đường thẳng $\\Delta_1: x-y-3=0$ và $\\Delta_2: \\begin{cases} x=1-t \\\\ y=2+2t \\end{cases}$.",
+   "options": [
+    "Một vectơ chỉ phương của đường thẳng $\\Delta_2$ là $\\vec{u}=(-1; 2)$.",
+    "Điểm $A(1; 2)$ không thuộc đường thẳng $\\Delta_2$.",
+    "Cosin góc tạo bởi hai đường thẳng $\\Delta_1$ và $\\Delta_2$ bằng $\\frac{\\sqrt{10}}{10}$.",
+    "Đường tròn tâm $I(2; 1)$ và tiếp xúc với đường thẳng $\\Delta_1$ có bán kính bằng $\\sqrt{2}$."
+   ],
+   "answer": "TFTT",
+   "solution": "Đường thẳng thứ hai có vectơ chỉ phương $(-1;2)$. Khi $y=2$ thì $t=0$ và $x=1$ nên điểm đã cho thuộc đường thẳng. Đường thẳng thứ nhất có vectơ chỉ phương $(1;1)$ nên cosin góc giữa hai đường là $|-1+2|/\\sqrt{10}=\\sqrt{10}/10$. Bán kính bằng khoảng cách từ tâm đến đường thẳng thứ nhất, tức $|2-1-3|/\\sqrt2=\\sqrt2$.",
    "variant": false
   }
  ]
