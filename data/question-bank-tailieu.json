@@ -92903,6 +92903,803 @@
    "answer": "TFTT",
    "solution": "Đường thẳng thứ hai có vectơ chỉ phương $(-1;2)$. Khi $y=2$ thì $t=0$ và $x=1$ nên điểm đã cho thuộc đường thẳng. Đường thẳng thứ nhất có vectơ chỉ phương $(1;1)$ nên cosin góc giữa hai đường là $|-1+2|/\\sqrt{10}=\\sqrt{10}/10$. Bán kính bằng khoảng cách từ tâm đến đường thẳng thứ nhất, tức $|2-1-3|/\\sqrt2=\\sqrt2$.",
    "variant": false
+  },
+  {
+   "code": "2ypoaf",
+   "anchor": "2ypoaf-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình nào dưới đây có đúng một trục đối xứng nếu chỉ xét hình thang cân có hai đáy không bằng nhau?",
+   "options": [
+    "Hình vuông",
+    "Hình bình hành",
+    "Hình thoi",
+    "Hình thang cân"
+   ],
+   "answer": "D",
+   "solution": "Hình thang cân có hai đáy không bằng nhau chỉ có một trục đối xứng là đường trung trực chung của hai đáy. Hình vuông có bốn trục, hình thoi có ít nhất hai, còn hình bình hành không thể có đúng một trục.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Vị trí của điểm và đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đường tròn $(A; 3\\text{cm})$ và một điểm $C$ bất kì. Biết rằng $AC = 4\\text{cm}$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "Điểm $C$ nằm trong đường tròn $(A; 3\\text{cm})$.",
+    "Điểm $C$ nằm ngoài đường tròn $(A; 3\\text{cm})$.",
+    "Điểm $C$ nằm trên đường tròn $(A; 3\\text{cm})$.",
+    "Điểm $C$ trùng với tâm đường tròn."
+   ],
+   "answer": "B",
+   "solution": "Ta có bán kính $R = 3\\text{cm}$ và khoảng cách $AC = 4\\text{cm}$. Vì $4 > 3$ nên khoảng cách lớn hơn bán kính, suy ra điểm $C$ nằm ngoài đường tròn. Vậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/line-circle-positions",
+   "skill": "Tiếp tuyến của đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường thẳng $a$ được gọi là tiếp tuyến của đường tròn $(O)$ khi",
+   "options": [
+    "đường thẳng đi qua tâm đường tròn.",
+    "chúng không giao nhau.",
+    "khoảng cách từ $O$ đến đường thẳng $a$ bằng bán kính của đường tròn $(O)$.",
+    "chúng có hai điểm chung."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa, đường thẳng là tiếp tuyến của đường tròn khi khoảng cách từ tâm đến đường thẳng bằng bán kính của đường tròn. Vậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "37yvjy",
+   "anchor": "37yvjy-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Nhận biết dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dãy dữ liệu sau, đâu là dãy số liệu?",
+   "options": [
+    "Các trò chơi dân gian yêu thích của học sinh.",
+    "Màu sắc của các bông hoa hồng.",
+    "Chiều cao của năm học sinh tính bằng cm, gồm $135;142;138;147;156$.",
+    "Tên các môn học."
+   ],
+   "answer": "C",
+   "solution": "Chiều cao là đại lượng đo được bằng số. Các dãy khác chỉ gồm tên hoặc màu sắc.",
+   "variant": false
+  },
+  {
+   "code": "37yvjy",
+   "anchor": "37yvjy-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/line-graphs",
+   "skill": "Đọc biểu đồ đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trên biểu đồ đoạn thẳng mô tả nhiệt độ theo thời gian, trục ngang thường biểu diễn gì?",
+   "options": [
+    "Thời gian",
+    "Nhiệt độ",
+    "Đơn vị nhiệt độ",
+    "Tên biểu đồ"
+   ],
+   "answer": "A",
+   "solution": "Trục ngang biểu diễn các thời điểm, còn trục đứng biểu diễn nhiệt độ đo được.",
+   "variant": false
+  },
+  {
+   "code": "3d4qiv",
+   "anchor": "3d4qiv-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Tính chất hình chóp đều",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn câu trả lời đúng",
+   "options": [
+    "Tổng số cạnh bên và cạnh đáy của một hình chóp tam giác đều là 8 cạnh",
+    "Đáy của hình chóp tứ giác đều là hình chữ nhật có hai cạnh kề không bằng nhau.",
+    "Mặt bên của hình chóp tam giác đều là hình tam giác cân",
+    "Đường thẳng hạ vuông góc từ đỉnh đến mặt đáy của hình chóp tam giác đều gọi là trung đoạn của hình chóp đó."
+   ],
+   "answer": "C",
+   "solution": "Các cạnh bên của hình chóp tam giác đều bằng nhau nên mỗi mặt bên là một tam giác cân. Hình có sáu cạnh và đoạn vuông góc từ đỉnh đến đáy là đường cao.",
+   "variant": false
+  },
+  {
+   "code": "3jycnr",
+   "anchor": "3jycnr-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Phép thử ngẫu nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong xác suất, phép thử có kết quả không thể dự đoán chắc chắn trước khi thực hiện được gọi là gì?",
+   "options": [
+    "Không gian mẫu",
+    "Biến cố chắc chắn",
+    "Phép thử ngẫu nhiên",
+    "Biến cố không thể"
+   ],
+   "answer": "C",
+   "solution": "Phép thử ngẫu nhiên có nhiều kết quả có thể xảy ra và ta không biết chắc kết quả nào sẽ xuất hiện.",
+   "variant": false
+  },
+  {
+   "code": "3x3f5f",
+   "anchor": "3x3f5f-001-r10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Phân loại dữ liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các dãy dữ liệu sau đây, dữ liệu nào là số liệu liên tục?",
+   "options": [
+    "Số học sinh của mỗi lớp khối 8",
+    "Tên các bạn tổ 1 lớp 8A",
+    "Số năm làm việc đã hoàn thành, chỉ tính theo năm tròn",
+    "Nhiệt độ trung bình (độ C) của các ngày trong năm"
+   ],
+   "answer": "D",
+   "solution": "Nhiệt độ là đại lượng liên tục. Số học sinh và số năm tròn là dữ liệu rời rạc, còn tên là dữ liệu định tính.",
+   "variant": false
+  },
+  {
+   "code": "4j4353",
+   "anchor": "4j4353-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/monomials",
+   "skill": "Khái niệm đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điền vào chỗ trống: \".... là biểu thức đại số chỉ gồm một số hoặc một biến, hoặc có dạng tích của những số và biến.\"",
+   "options": [
+    "Đơn thức thu gọn.",
+    "Đơn thức.",
+    "Đa thức.",
+    "Đơn thức đồng dạng."
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa SGK, đơn thức là biểu thức đại số chỉ gồm một số hoặc một biến, hoặc có dạng tích của những số và biến.",
+   "variant": false
+  },
+  {
+   "code": "5wurtp",
+   "anchor": "5wurtp-013-09",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố và xác suất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp có năm thẻ như nhau đánh số từ $1$ đến $5$. Rút ngẫu nhiên một thẻ. Gọi $A$ là biến cố rút được số $3$ và $B$ là biến cố rút được số nhỏ hơn $6$. Phân loại hai biến cố và tính xác suất của biến cố ngẫu nhiên.",
+   "options": [],
+   "answer": "$A$ ngẫu nhiên, $B$ chắc chắn, $P(A)=1/5$.",
+   "solution": "Chỉ một trong năm kết quả đồng khả năng thuận lợi cho $A$ nên $A$ là biến cố ngẫu nhiên và $P(A)=1/5$. Mọi thẻ đều mang số nhỏ hơn sáu nên $B$ chắc chắn xảy ra.",
+   "variant": false
+  },
+  {
+   "code": "664czv",
+   "anchor": "664czv-004-20",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g10/counting-rules",
+   "skill": "Quy tắc đếm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một mẫu áo có ba màu trắng, xanh, đen và mỗi màu có bốn cỡ S, M, L, XL. Mô tả sơ đồ cây theo màu rồi theo cỡ. Cần mua bao nhiêu áo để có đúng một chiếc cho mỗi kết hợp?",
+   "options": [],
+   "answer": "12",
+   "solution": "Từ gốc vẽ ba nhánh trắng, xanh, đen. Mỗi nhánh tách thành bốn nhánh S, M, L, XL. Số lá là $3\\times4=12$, nên cần mua từng ấy áo.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố và hợp số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Định nghĩa đầy đủ của hợp số là gì?",
+   "options": [
+    "Số tự nhiên có đúng ba ước dương.",
+    "Số tự nhiên lớn hơn 1, có nhiều hơn 2 ước.",
+    "Số tự nhiên có 4 ước.",
+    "Số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó."
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa SGK, hợp số là số tự nhiên lớn hơn 1, có nhiều hơn 2 ước. Vậy ta chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "7jcydf",
+   "anchor": "7jcydf-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tứ giác nội tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Loại tứ giác nào sau đây luôn nội tiếp được một đường tròn?",
+   "options": [
+    "Hình chữ nhật",
+    "Hình thang",
+    "Hình bình hành",
+    "Hình thoi"
+   ],
+   "answer": "A",
+   "solution": "Hai góc đối của hình chữ nhật có tổng $90^\\circ+90^\\circ=180^\\circ$, nên hình chữ nhật luôn nội tiếp được đường tròn.",
+   "variant": false
+  },
+  {
+   "code": "7jmnk6",
+   "anchor": "7jmnk6-010-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "skill": "Sự đồng quy của ba đường trung trực",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ba điểm đánh dấu trên ba hòn núi tạo thành một tam giác trên bản đồ. Muốn đặt cột đèn cách đều ba điểm đó thì chọn vị trí nào?",
+   "options": [
+    "Trọng tâm của tam giác",
+    "Trực tâm của tam giác",
+    "Giao điểm của ba đường phân giác của tam giác",
+    "Giao điểm của ba đường trung trực của tam giác"
+   ],
+   "answer": "D",
+   "solution": "Các điểm cách đều hai đầu một cạnh nằm trên đường trung trực của cạnh đó. Vì vậy giao điểm ba đường trung trực cách đều cả ba đỉnh.",
+   "variant": false
+  },
+  {
+   "code": "7ryvcm",
+   "anchor": "7ryvcm-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với biểu thức không có dấu ngoặc, thứ tự ưu tiên phép tính nào sau đây đúng?",
+   "options": [
+    "Nhân và chia $\\rightarrow$ Lũy thừa $\\rightarrow$ Cộng và trừ.",
+    "Cộng và trừ $\\rightarrow$ Nhân và chia $\\rightarrow$ Lũy thừa.",
+    "Lũy thừa $\\rightarrow$ Nhân và chia $\\rightarrow$ Cộng và trừ.",
+    "Cộng và trừ $\\rightarrow$ Nhân và chia $\\rightarrow$ Nhân và chia."
+   ],
+   "answer": "C",
+   "solution": "Đối với biểu thức không có dấu ngoặc, thứ tự thực hiện phép tính là: Lũy thừa $\\rightarrow$ Nhân và chia $\\rightarrow$ Cộng và trừ.",
+   "variant": false
+  },
+  {
+   "code": "7yeoer",
+   "anchor": "7yeoer-009-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/line-symmetry",
+   "skill": "Tâm đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình nào sau đây không có tâm đối xứng?",
+   "options": [
+    "Hình chữ nhật",
+    "Hình bình hành",
+    "Hình thoi",
+    "Hình thang cân có hai đáy không bằng nhau"
+   ],
+   "answer": "D",
+   "solution": "Ba hình đầu có tâm đối xứng là giao điểm hai đường chéo. Hình thang cân có hai đáy không bằng nhau không có tâm đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "av2fbl",
+   "anchor": "av2fbl-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Nhận biết tứ giác nội tiếp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào sau đây là sai khi nói về tứ giác nội tiếp?",
+   "options": [
+    "Hình chữ nhật là một tứ giác nội tiếp.",
+    "Trong một tứ giác nội tiếp, tổng hai góc đối bằng $180^\\circ$.",
+    "Hai góc đối trong một tứ giác nội tiếp luôn bằng nhau.",
+    "Bốn đỉnh của tứ giác nội tiếp luôn cùng thuộc một đường tròn."
+   ],
+   "answer": "C",
+   "solution": "Hai góc đối của tứ giác nội tiếp có tổng $180^\\circ$. Chúng chỉ bằng nhau khi cả hai cùng bằng $90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "av2fbl",
+   "anchor": "av2fbl-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/regular-polygons",
+   "skill": "Khẳng định về đa giác đều",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai?",
+   "options": [
+    "Lục giác đều là lục giác có sáu góc bằng nhau và sáu cạnh bằng nhau.",
+    "Hình thoi là đa giác đều có các góc bằng nhau.",
+    "Ngũ giác có năm cạnh bằng nhau và năm góc bằng nhau là ngũ giác đều.",
+    "Hình chữ nhật có hai cạnh kề không bằng nhau không phải là đa giác đều."
+   ],
+   "answer": "B",
+   "solution": "Hình thoi có bốn cạnh bằng nhau nhưng không nhất thiết có bốn góc bằng nhau. Chỉ hình thoi là hình vuông mới là đa giác đều.",
+   "variant": false
+  },
+  {
+   "code": "axjjkh",
+   "anchor": "axjjkh-012-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Hàm số y = ax^2",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết luận nào sau đây là sai khi nói về đồ thị của hàm số $y = ax^2$ ($a \\neq 0$)?",
+   "options": [
+    "Đồ thị hàm số nhận trục tung làm trục đối xứng.",
+    "Với $a>0$, điểm $O$ là điểm cao nhất của đồ thị.",
+    "Với $a<0$, điểm $O$ là điểm cao nhất của đồ thị.",
+    "Nếu điểm $(x; y)$ thuộc đồ thị hàm số thì điểm $(-x; y)$ cũng thuộc đồ thị hàm số."
+   ],
+   "answer": "B",
+   "solution": "Với $a>0$ ta có $ax^2\\ge0$, dấu bằng xảy ra khi $x=0$. Vậy gốc tọa độ là điểm thấp nhất.",
+   "variant": false
+  },
+  {
+   "code": "axjjkh",
+   "anchor": "axjjkh-012-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với phương trình bậc hai hệ số thực có $\\Delta\\ge0$, kết luận nào về nghiệm thực luôn đúng?",
+   "options": [
+    "Phương trình vô nghiệm.",
+    "Phương trình có nghiệm kép.",
+    "Phương trình có nghiệm.",
+    "Phương trình có hai nghiệm phân biệt."
+   ],
+   "answer": "C",
+   "solution": "Nếu $\\Delta=0$ thì có nghiệm kép, nếu $\\Delta>0$ thì có hai nghiệm phân biệt. Cả hai trường hợp đều có nghiệm thực.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Phân loại dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Dãy dữ liệu về cân nặng (đơn vị: kilôgam) của 7 học sinh lớp 7A: 25; 30; 32; 28; 29; 31; 27 thuộc loại dữ liệu nào?",
+   "options": [
+    "Dữ liệu thứ bậc",
+    "Dữ liệu định tính",
+    "Dữ liệu không là số",
+    "Dữ liệu định lượng"
+   ],
+   "answer": "D",
+   "solution": "Dữ liệu về cân nặng là số liệu nên thuộc loại dữ liệu định lượng.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nghiệm của hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu cặp số $(2; 1)$ thỏa mãn phương trình $x + y = 3$ và cũng thỏa mãn phương trình $2x - y = 3$ thì:",
+   "options": [
+    "Cặp số $(2; 1)$ không phải là nghiệm của hệ.",
+    "Cặp số $(2;1)$ chỉ thỏa mãn đúng một phương trình.",
+    "Cặp số $(2; 1)$ là nghiệm của hệ phương trình.",
+    "Hệ phương trình vô nghiệm."
+   ],
+   "answer": "C",
+   "solution": "Vì $2+1=3$ và $2\\cdot2-1=3$, cặp số đã cho thỏa mãn đồng thời cả hai phương trình nên là nghiệm của hệ.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Tính chất đối xứng của đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các phát biểu sau đây, phát biểu nào sai?",
+   "options": [
+    "Đường tròn có vô số trục đối xứng.",
+    "Mỗi trục đối xứng của đường tròn đều đi qua tâm.",
+    "Mỗi đường thẳng đi qua tâm đường tròn là một trục đối xứng của đường tròn đó.",
+    "Đường tròn có duy nhất một trục đối xứng."
+   ],
+   "answer": "D",
+   "solution": "Mọi đường thẳng đi qua tâm đều là trục đối xứng, nên đường tròn có vô số trục đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/vector-basics",
+   "skill": "Vectơ trong hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình vuông $ABCD$ cạnh $a$. Mệnh đề nào sau đây đúng?",
+   "options": [
+    "$|\\vec{AB}|=2a$",
+    "$|\\vec{AC}|=a$",
+    "$\\vec{AB}, \\vec{BC}$ cùng hướng.",
+    "$|\\vec{AC}| = |\\vec{BD}|$"
+   ],
+   "answer": "D",
+   "solution": "Hai đường chéo của hình vuông có cùng độ dài $a\\sqrt2$, nên $|\\vec{AC}|=|\\vec{BD}|$.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề phủ định",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mệnh đề phủ định của mệnh đề $P$: \"$2025$ là năm nhuận dương lịch\" là",
+   "options": [
+    "$\\overline{P}$: \"Năm $2025$ không phải là năm nhuận dương lịch\"",
+    "$\\overline{P}$: \"Năm $2025$ là năm nhuận âm lịch\"",
+    "Năm $2025$ có ít hơn $365$ ngày.",
+    "$\\overline{P}$: \"Năm $2025$ có $366$ ngày\""
+   ],
+   "answer": "A",
+   "solution": "Phủ định mệnh đề một năm là năm nhuận dương lịch là mệnh đề năm đó không phải năm nhuận dương lịch.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Vị trí đồ thị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ngoại trừ gốc tọa độ, đồ thị $y=2x^2$ nằm ở đâu so với trục hoành?",
+   "options": [
+    "Phía trên.",
+    "Phía dưới.",
+    "Cắt.",
+    "Song song."
+   ],
+   "answer": "A",
+   "solution": "Khi $x\\ne0$ ta có $2x^2>0$, nên mọi điểm còn lại đều ở phía trên trục hoành.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g9/inscribed-angles",
+   "skill": "Góc nội tiếp",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Xét góc nội tiếp có số đo không quá $90^\\circ$. Mỗi phát biểu sau có luôn đúng không?",
+   "options": [
+    "Góc bằng số đo cung bị chắn.",
+    "Góc bằng nửa góc ở tâm chắn cùng cung.",
+    "Góc bằng nửa số đo cung lớn.",
+    "Góc luôn chắn nửa đường tròn."
+   ],
+   "answer": "FTFF",
+   "solution": "Góc nội tiếp bằng nửa số đo cung bị chắn, cũng là nửa góc ở tâm chắn cùng cung. Với góc $30^\\circ$, cung bị chắn chỉ có số đo $60^\\circ$, nên các ý còn lại không đúng nói chung.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/parallel-projection",
+   "skill": "Phép chiếu song song",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong phép chiếu song song không làm suy biến các hình và không làm trùng các đường thẳng đang xét, phát biểu nào sai?",
+   "options": [
+    "Ảnh của tam giác là tam giác.",
+    "Ảnh của hình bình hành là hình bình hành.",
+    "Ảnh của hình tròn luôn là hình tròn.",
+    "Ảnh của hai đường thẳng song song là hai đường thẳng song song."
+   ],
+   "answer": "C",
+   "solution": "Phép chiếu song song bảo toàn tính song song trong điều kiện đã cho nhưng có thể biến hình tròn thành hình elip.",
+   "variant": false
+  },
+  {
+   "code": "dfkh3c",
+   "anchor": "dfkh3c-007-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Đặc điểm hình phẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Loại tứ giác nào luôn có bốn cạnh bằng nhau và bốn góc vuông?",
+   "options": [
+    "Hình chữ nhật",
+    "Hình thoi",
+    "Hình thang cân",
+    "Hình vuông"
+   ],
+   "answer": "D",
+   "solution": "Hình có bốn cạnh bằng nhau và bốn góc vuông là hình vuông. Vậy chọn phương án D.",
+   "variant": false
+  },
+  {
+   "code": "dvqva7",
+   "anchor": "dvqva7-011-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/parallelograms",
+   "skill": "Dấu hiệu nhận biết hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào sai?",
+   "options": [
+    "Tứ giác có hai cạnh đối song song và bằng nhau là hình bình hành.",
+    "Hình thang có hai cạnh bên song song là hình bình hành.",
+    "Hình thang có hai đường chéo bằng nhau là hình bình hành.",
+    "Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường là hình bình hành."
+   ],
+   "answer": "C",
+   "solution": "Hình thang cân có hai đáy không bằng nhau có hai đường chéo bằng nhau nhưng không phải hình bình hành. Đó là phản ví dụ cho C.",
+   "variant": false
+  },
+  {
+   "code": "eqneoi",
+   "anchor": "eqneoi-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Quy tắc chuyển vế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây đúng?",
+   "options": [
+    "Nếu $a > b$ thì $-a > -b$.",
+    "Nếu $a < b$ và $a < c$ thì $b < c$.",
+    "Nếu $a < b$ và $c > b$ thì $a < c$.",
+    "Nếu $a > b$ và $a > c$ thì $b > c$."
+   ],
+   "answer": "C",
+   "solution": "Vì $a<b$ và $b<c$ nên theo tính chất bắc cầu ta có $a<c$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g11/line-perpendicular-plane",
+   "skill": "Quan hệ vuông góc trong không gian",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đường thẳng phân biệt $d, \\Delta$ và mặt phẳng $(\\alpha)$, trong đó $d \\perp (\\alpha)$. Chọn mệnh đề sai.",
+   "options": [
+    "Nếu $\\Delta \\parallel d$ thì $\\Delta \\parallel (\\alpha)$.",
+    "Nếu $\\Delta \\perp (\\alpha)$ thì $\\Delta \\parallel d$.",
+    "Nếu $\\Delta \\parallel (\\alpha)$ thì $\\Delta \\perp d$.",
+    "Nếu $\\Delta \\parallel d$ thì $\\Delta \\perp (\\alpha)$."
+   ],
+   "answer": "A",
+   "solution": "Nếu $\\Delta\\parallel d$ và $d\\perp(\\alpha)$ thì $\\Delta\\perp(\\alpha)$. Vì vậy khẳng định A sai.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g11/lines-planes-space",
+   "skill": "Mệnh đề về mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các mệnh đề sau, mệnh đề nào sai?",
+   "options": [
+    "Có một và chỉ một mặt phẳng đi qua hai đường thẳng cắt nhau.",
+    "Tồn tại 4 điểm không cùng thuộc một mặt phẳng.",
+    "Nếu một đường thẳng đi qua hai điểm phân biệt của một mặt phẳng thì mọi điểm của đường thẳng đều thuộc mặt phẳng đó.",
+    "Có duy nhất một mặt phẳng đi qua ba điểm phân biệt bất kỳ."
+   ],
+   "answer": "D",
+   "solution": "Nếu ba điểm phân biệt thẳng hàng thì có vô số mặt phẳng chứa đường thẳng đi qua chúng. Vì vậy phát biểu về tính duy nhất là sai.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g11/lines-planes-space",
+   "skill": "Tìm giao tuyến hai mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Gọi $\\Delta$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\Delta$ đi qua $S$ và song song với $BC$.",
+    "$\\Delta$ đi qua $S$ và song song với $CD$.",
+    "$\\Delta$ đi qua $S$ và song song với $BD$.",
+    "$\\Delta$ đi qua $S$ và song song với $AD$."
+   ],
+   "answer": "B",
+   "solution": "Hai mặt phẳng có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB,CD$. Giao tuyến đi qua $S$ và song song với $CD$.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g11/lines-planes-space",
+   "skill": "Quan hệ trong không gian",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $G, N$ theo thứ tự là trọng tâm các tam giác $SAD, ACD$. Khi đó các mệnh đề sau đúng hay sai?",
+   "options": [
+    "Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua S và song song với CD",
+    "Giao điểm của SG và mặt phẳng $(ABCD)$ thuộc cạnh CD",
+    "Đường thẳng BG và đường thẳng SC song song với nhau",
+    "Đường thẳng NG song song với mặt phẳng $(SAC)$"
+   ],
+   "answer": "TFFT",
+   "solution": "Vì $AB\\parallel CD$, giao tuyến đi qua $S$ và song song với $CD$. Đường thẳng $SG$ cắt đáy tại trung điểm $AD$, không thuộc $CD$. Nếu $BG\\parallel SC$ thì $G$ thuộc mặt phẳng $(SBC)$, mâu thuẫn vì $(SBC)$ cắt $(SAD)$ theo đường qua $S$ song song với $AD$ và không chứa trọng tâm $G$. Cuối cùng $\\vec{NG}=\\frac13\\vec{CS}$ và $N$ không thuộc $(SAC)$, nên $NG\\parallel(SAC)$.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề kéo theo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$. Gọi $P$ là mệnh đề tam giác vuông tại $A$, $Q$ là mệnh đề $AB^2+AC^2=BC^2$. Phát biểu nào diễn đạt trực tiếp $P\\Rightarrow Q$?",
+   "options": [
+    "$P$ khi và chỉ khi $Q$.",
+    "Nếu $P$ thì $Q$.",
+    "Nếu $P$ thì không $Q$.",
+    "Nếu $Q$ thì $P$."
+   ],
+   "answer": "B",
+   "solution": "Trong $P\\Rightarrow Q$, giả thiết là $P$ và kết luận là $Q$, nên đọc là nếu $P$ thì $Q$.",
+   "variant": false
+  },
+  {
+   "code": "f5lpo5",
+   "anchor": "f5lpo5-008-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với $a>0$, căn bậc hai số học của $a$ là gì?",
+   "options": [
+    "$\\sqrt{a}$.",
+    "$-\\sqrt{a}$.",
+    "$\\sqrt{a}$ và $-\\sqrt{a}$.",
+    "$-a$."
+   ],
+   "answer": "A",
+   "solution": "Căn bậc hai số học là căn không âm, kí hiệu $\\sqrt a$.",
+   "variant": false
+  },
+  {
+   "code": "f5lpo5",
+   "anchor": "f5lpo5-008-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Thu thập dữ liệu",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho số liệu giả định về nhiệt độ trung bình tháng bảy (độ C) của Hà Nội, Thành phố Hồ Chí Minh và Đà Lạt lần lượt là $33;29;20$. Xét tính đúng sai của từng phát biểu.",
+   "options": [
+    "Số liệu đã cho có thể giúp môn Địa lí tìm hiểu sự khác biệt về khí hậu giữa các vùng.",
+    "Số liệu này không có ý nghĩa thực tế, vì chỉ dùng trong Toán học.",
+    "Dữ liệu này có thể được biểu diễn bằng biểu đồ cột hoặc biểu đồ tranh.",
+    "Số liệu trên cho thấy nhiệt độ trung bình của Hà Nội cao nhất trong ba thành phố."
+   ],
+   "answer": "TFTT",
+   "solution": "Có thể dùng biểu đồ cột hoặc biểu đồ tranh để so sánh nhiệt độ giữa các vùng trong môn Địa lí. Vì $33>29>20$, Hà Nội có nhiệt độ cao nhất trong mẫu.",
+   "variant": false
   }
  ]
 }
