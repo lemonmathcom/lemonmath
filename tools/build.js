@@ -913,7 +913,7 @@ function examsPage(lang, intro) {
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), collectionId)) + '">' + esc(collectionTitle[lang]) + '</a></p>' +
     (lang === 'vi' ? examCorner.hubCards(d, relDir, esc, examsDir) : '') +
-    examDrillLinks(lang, d) + ['bank', 'vn', 'intl', 'sets', 'skills'].map(block).join('\n') +
+    examDrillLinks(lang, d) + ['bank', 'vn', 'intl', 'uni', 'sets', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: intro.meta.title + ' | ' + site.name, description: intro.meta.description, body, wide: true, level: 'exam',

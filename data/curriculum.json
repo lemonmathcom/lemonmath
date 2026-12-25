@@ -6910,6 +6910,275 @@
         }
       ],
       "status": "full"
+    },
+    {
+      "id": "university-maths",
+      "group": "uni",
+      "icon": "integral",
+      "vi": "Toán đại học năm nhất",
+      "en": "First-year university maths",
+      "facts": {
+        "vi": "Giải tích 1 và Đại số tuyến tính của học kì đầu, xếp theo đề cương các trường kĩ thuật và kinh tế.",
+        "en": "Calculus 1 and linear algebra for your first term, in the order engineering and economics courses teach them."
+      },
+      "summary": {
+        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, tờ công thức và đề ôn cuối kì có lời giải.",
+        "en": "A bridge from Grade 12, 11 calculus lessons, 10 linear algebra lessons, formula sheets and end-of-term papers with solutions."
+      },
+      "chapters": [
+        {
+          "id": "uni-bridge",
+          "icon": "star",
+          "vi": "Cầu nối lớp 12 lên năm nhất",
+          "en": "From Grade 12 to first year",
+          "summary": {
+            "vi": "Cách học ở đại học, ngôn ngữ toán học, chứng minh, số phức và hàm ngược: những thứ giáo trình năm nhất coi như bạn đã biết.",
+            "en": "How university maths is taught, the language of maths, proofs, complex numbers and inverse functions: what first-year courses assume you know."
+          },
+          "lessons": [
+            {
+              "id": "uni-how-to-study",
+              "vi": "Học Toán năm nhất thế nào cho nhẹ nhàng",
+              "en": "How to study first-year university maths",
+              "minutes": 20
+            },
+            {
+              "id": "uni-logic-sets-maps",
+              "vi": "Mệnh đề, lượng từ, tập hợp và ánh xạ",
+              "en": "Logic, quantifiers, sets and maps",
+              "minutes": 45
+            },
+            {
+              "id": "uni-proofs",
+              "vi": "Đọc và viết một chứng minh",
+              "en": "Reading and writing proofs",
+              "minutes": 45
+            },
+            {
+              "id": "uni-complex-numbers",
+              "vi": "Số phức",
+              "en": "Complex numbers",
+              "minutes": 50
+            },
+            {
+              "id": "uni-functions-inverse",
+              "vi": "Hàm số sơ cấp, hàm hợp và hàm ngược",
+              "en": "Elementary, composite and inverse functions",
+              "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "uni-calculus-limits",
+          "icon": "function",
+          "vi": "Giải tích 1: giới hạn và đạo hàm",
+          "en": "Calculus 1: limits and derivatives",
+          "summary": {
+            "vi": "Giới hạn dãy và hàm theo cách định nghĩa chặt chẽ, vô cùng bé, đạo hàm, định lí giá trị trung bình, L'Hôpital, Taylor và khảo sát hàm số.",
+            "en": "Rigorous limits of sequences and functions, infinitesimals, derivatives, the mean value theorems, L'Hôpital's rule, Taylor series and curve sketching."
+          },
+          "lessons": [
+            {
+              "id": "uni-sequence-limits",
+              "vi": "Giới hạn của dãy số",
+              "en": "Limits of sequences",
+              "minutes": 50
+            },
+            {
+              "id": "uni-function-limits-continuity",
+              "vi": "Giới hạn hàm số, vô cùng bé và tính liên tục",
+              "en": "Limits of functions, infinitesimals and continuity",
+              "minutes": 50
+            },
+            {
+              "id": "uni-derivatives-differentials",
+              "vi": "Đạo hàm và vi phân",
+              "en": "Derivatives and differentials",
+              "minutes": 50
+            },
+            {
+              "id": "uni-mean-value-lhopital",
+              "vi": "Định lí giá trị trung bình và quy tắc L'Hôpital",
+              "en": "Mean value theorems and L'Hôpital's rule",
+              "minutes": 50
+            },
+            {
+              "id": "uni-taylor",
+              "vi": "Khai triển Taylor và Maclaurin",
+              "en": "Taylor and Maclaurin expansions",
+              "minutes": 50
+            },
+            {
+              "id": "uni-curve-sketching",
+              "vi": "Cực trị, lồi lõm và khảo sát hàm số",
+              "en": "Extrema, convexity and curve sketching",
+              "minutes": 50
+            }
+          ]
+        },
+        {
+          "id": "uni-calculus-integrals",
+          "icon": "integral",
+          "vi": "Giải tích 1: tích phân và hàm nhiều biến",
+          "en": "Calculus 1: integrals and functions of several variables",
+          "summary": {
+            "vi": "Các phương pháp tính nguyên hàm, tích phân xác định và ứng dụng, tích phân suy rộng, đạo hàm riêng và cực trị hàm nhiều biến.",
+            "en": "Techniques of integration, definite integrals and their uses, improper integrals, partial derivatives and extrema of functions of several variables."
+          },
+          "lessons": [
+            {
+              "id": "uni-integration-techniques",
+              "vi": "Các phương pháp tính nguyên hàm",
+              "en": "Techniques of integration",
+              "minutes": 55
+            },
+            {
+              "id": "uni-definite-integral-applications",
+              "vi": "Tích phân xác định và ứng dụng",
+              "en": "Definite integrals and applications",
+              "minutes": 50
+            },
+            {
+              "id": "uni-improper-integrals",
+              "vi": "Tích phân suy rộng",
+              "en": "Improper integrals",
+              "minutes": 45
+            },
+            {
+              "id": "uni-multivariable-differential",
+              "vi": "Hàm nhiều biến: đạo hàm riêng và vi phân",
+              "en": "Functions of several variables: partial derivatives",
+              "minutes": 50
+            },
+            {
+              "id": "uni-multivariable-extrema",
+              "vi": "Cực trị hàm nhiều biến",
+              "en": "Extrema of functions of several variables",
+              "minutes": 50
+            }
+          ]
+        },
+        {
+          "id": "uni-linear-algebra-matrices",
+          "icon": "brackets",
+          "vi": "Đại số tuyến tính: ma trận và hệ phương trình",
+          "en": "Linear algebra: matrices and linear systems",
+          "summary": {
+            "vi": "Ma trận, định thức, phương pháp Gauss, ma trận nghịch đảo và hạng: bộ công cụ giải mọi hệ phương trình tuyến tính.",
+            "en": "Matrices, determinants, Gaussian elimination, inverses and rank: the toolkit for every system of linear equations."
+          },
+          "lessons": [
+            {
+              "id": "uni-matrices",
+              "vi": "Ma trận và các phép toán",
+              "en": "Matrices and matrix operations",
+              "minutes": 45
+            },
+            {
+              "id": "uni-determinants",
+              "vi": "Định thức",
+              "en": "Determinants",
+              "minutes": 50
+            },
+            {
+              "id": "uni-linear-systems",
+              "vi": "Hệ phương trình tuyến tính và phương pháp Gauss",
+              "en": "Linear systems and Gaussian elimination",
+              "minutes": 50
+            },
+            {
+              "id": "uni-inverse-rank",
+              "vi": "Ma trận nghịch đảo và hạng của ma trận",
+              "en": "Inverse matrices and rank",
+              "minutes": 50
+            }
+          ]
+        },
+        {
+          "id": "uni-linear-algebra-spaces",
+          "icon": "vector",
+          "vi": "Đại số tuyến tính: không gian véc-tơ và ánh xạ tuyến tính",
+          "en": "Linear algebra: vector spaces and linear maps",
+          "summary": {
+            "vi": "Không gian véc-tơ, cơ sở và số chiều, ánh xạ tuyến tính, trị riêng và chéo hoá, không gian Euclide và dạng toàn phương.",
+            "en": "Vector spaces, bases and dimension, linear maps, eigenvalues and diagonalisation, inner product spaces and quadratic forms."
+          },
+          "lessons": [
+            {
+              "id": "uni-vector-spaces",
+              "vi": "Không gian véc-tơ và không gian con",
+              "en": "Vector spaces and subspaces",
+              "minutes": 45
+            },
+            {
+              "id": "uni-basis-dimension",
+              "vi": "Độc lập tuyến tính, cơ sở và số chiều",
+              "en": "Linear independence, basis and dimension",
+              "minutes": 50
+            },
+            {
+              "id": "uni-linear-maps",
+              "vi": "Ánh xạ tuyến tính",
+              "en": "Linear maps",
+              "minutes": 50
+            },
+            {
+              "id": "uni-eigen",
+              "vi": "Trị riêng, véc-tơ riêng và chéo hoá",
+              "en": "Eigenvalues, eigenvectors and diagonalisation",
+              "minutes": 50
+            },
+            {
+              "id": "uni-euclidean-spaces",
+              "vi": "Không gian Euclide và quá trình Gram–Schmidt",
+              "en": "Inner product spaces and the Gram–Schmidt process",
+              "minutes": 50
+            },
+            {
+              "id": "uni-quadratic-forms",
+              "vi": "Dạng toàn phương",
+              "en": "Quadratic forms",
+              "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "uni-review",
+          "icon": "target",
+          "vi": "Tờ công thức và đề ôn cuối kì",
+          "en": "Formula sheets and end-of-term papers",
+          "summary": {
+            "vi": "Hai tờ công thức một trang để in, hai đề ôn cuối kì tự luận có thang điểm và lời giải từng câu.",
+            "en": "Two one-page formula sheets to print and two written end-of-term papers with marks and full solutions."
+          },
+          "lessons": [
+            {
+              "id": "uni-calculus-1-formula-sheet",
+              "vi": "Tờ công thức Giải tích 1",
+              "en": "Calculus 1 formula sheet",
+              "minutes": 10
+            },
+            {
+              "id": "uni-linear-algebra-formula-sheet",
+              "vi": "Tờ công thức Đại số tuyến tính",
+              "en": "Linear algebra formula sheet",
+              "minutes": 10
+            },
+            {
+              "id": "uni-calculus-1-final",
+              "vi": "Đề ôn cuối kì Giải tích 1",
+              "en": "Calculus 1 end-of-term practice paper",
+              "minutes": 90
+            },
+            {
+              "id": "uni-linear-algebra-final",
+              "vi": "Đề ôn cuối kì Đại số tuyến tính",
+              "en": "Linear algebra end-of-term practice paper",
+              "minutes": 90
+            }
+          ]
+        }
+      ]
     }
   ]
 }
