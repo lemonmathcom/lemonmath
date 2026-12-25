@@ -59,7 +59,7 @@
   /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
   var T2 = vi ? {
     tqLead: function (n, nh) {
-      return 'Ngân hàng đề có <strong>' + fmtN(n + nh) + ' câu hỏi</strong> kèm đáp án và lời giải' + (nh ? ' (' + fmtN(n) + ' câu trong các bài học và ' + fmtN(nh) + ' câu trong Ngân hàng câu hỏi)' : '') + '. Chọn bài học, lấy câu theo số lượng hoặc ma trận rồi in đề.';
+      return 'Ngân hàng đề có <strong>' + fmtN(n + nh) + ' câu hỏi</strong> kèm đáp án và lời giải. Bạn chọn bài học, lấy câu theo số lượng hoặc ma trận rồi in đề.';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
     partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
@@ -653,21 +653,23 @@
       var L = vi ? {
         go: '📺 Cho cả lớp làm trực tiếp', back: '📺 Mở lại màn hình lớp', noMc: 'Thầy cô nhập số câu cho ít nhất một phần, và chọn bài có câu hỏi của phần đó nhé.', err: 'Chưa kết nối được máy chủ lớp học. Thầy cô kiểm tra mạng rồi thử lại.',
         hint: 'Làm trực tiếp dùng các câu thầy cô đã chọn (hoặc số câu ở trên nếu để máy chọn ngẫu nhiên), tối đa 30 câu nhiều lựa chọn, 10 câu đúng sai, 12 câu trả lời ngắn; câu tự luận không dùng được. Khi tích hai ô đảo ở trên, mỗi học sinh nhận một thứ tự riêng trên máy của mình; số mã đề chỉ dùng cho bản in. Điểm tính như đề thi tốt nghiệp rồi quy về thang 10.', parts: ['nhiều lựa chọn', 'đúng sai', 'trả lời ngắn'], stT: 'Đúng', stF: 'Sai', keyIs: 'Đáp số đúng',
-        at: 'Vào bài', pin: 'Mã lớp', scan: 'Quét QR và nhập mã lớp, hoặc mở link để vào bài.', rejoin: 'Học sinh có thể dùng QR hoặc link để vào lại.', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
-        show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
+        at: 'Vào bài', pin: 'Mã bài kiểm tra', scan: 'Quét QR và nhập mã bài kiểm tra, hoặc mở link để vào bài.', rejoin: 'Học sinh có thể dùng QR hoặc link để vào lại.', joined: 'đã vào lớp', nobody: 'Chưa có ai vào. Học sinh mở địa chỉ trên bằng điện thoại.', min: 'Thời gian (phút)', start: '▶ Bắt đầu', end: '■ Kết thúc', close: 'Đóng lớp', full: '⛶ Toàn màn hình',
+        minShort: 'phút', show: 'Hiện đúng sai', hide: 'Ẩn đúng sai', anon: 'Ẩn tên', named: 'Hiện tên', done: 'đã nộp', name: 'Học sinh', score: 'Điểm', right: '% đúng', q: 'Câu', stu: 'HS',
         sureEnd: 'Kết thúc bài làm của cả lớp ngay bây giờ?', sureClose: 'Đóng lớp sẽ xoá toàn bộ bài làm của lớp này. Thầy cô đã chép điểm chưa?', leave: 'Lớp đang mở.',
         ended: 'Đã kết thúc', n: 'Số bài', mean: 'Trung bình', med: 'Trung vị', pass: 'Từ 5 trở lên', hard: 'Câu sai nhiều nhất', tap: 'Bấm vào số câu để chiếu câu hỏi và xem lớp chọn gì.', order: 'Bảng dùng thứ tự câu và phương án gốc, nên số câu trên máy học sinh có thể khác.',
         mix: { qo: 'Mỗi học sinh nhận thứ tự câu hỏi và phương án riêng.', q: 'Mỗi học sinh nhận thứ tự câu hỏi riêng.', o: 'Mỗi học sinh nhận thứ tự phương án riêng.', '': 'Cả lớp làm cùng một thứ tự câu hỏi và phương án.' },
-        copy: 'Chép bảng điểm', copied: 'Đã chép', toSc: 'Viết nhận xét gửi phụ huynh', toScDone: 'Đã đưa điểm xuống mục Phân tích điểm ở dưới.', chose: 'lượt chọn', blank: 'Chưa trả lời', x: 'Đóng', expl: 'Giải thích'
+        copy: 'Chép bảng điểm', copied: 'Đã chép', toSc: 'Viết nhận xét gửi phụ huynh', toScDone: 'Đã đưa điểm xuống mục Phân tích điểm ở dưới.', chose: 'lượt chọn', blank: 'Chưa trả lời', x: 'Đóng', expl: 'Giải thích',
+        away: 'Rời trang', awayTip: 'Số lần em rời khỏi trang (mở ứng dụng khác, chuyển thẻ, tải lại) trong lúc làm bài. Học sinh được báo trước điều này. Một hai lần có thể do điện thoại; nhiều lần thì thầy cô nên hỏi lại em.'
       } : {
         go: '📺 Run it live for the class', back: '📺 Back to the class screen', noMc: 'Enter a number of questions for at least one part, and choose lessons that have questions of that kind.', err: 'Could not reach the class server. Check your connection and try again.',
         hint: 'The live test uses the questions you picked (or the numbers above when the computer picks at random), up to 30 multiple choice, 10 true/false and 12 short answer; written questions cannot be used. With the two shuffle boxes ticked, every student gets their own order on their device; the number of versions is for the printed test only. Marks follow the graduation exam and are scaled to 10.', parts: ['multiple choice', 'true/false', 'short answer'], stT: 'True', stF: 'False', keyIs: 'Correct answer',
-        at: 'Join the test', pin: 'Class code', scan: 'Scan the QR code and enter the class code, or open the link to join.', rejoin: 'Students can use the QR code or link to rejoin.', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
-        show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
+        at: 'Join the test', pin: 'Test code', scan: 'Scan the QR code and enter the test code, or open the link to join.', rejoin: 'Students can use the QR code or link to rejoin.', joined: 'joined', nobody: 'Nobody yet. Students open the address above on their phones.', min: 'Time (minutes)', start: '▶ Start', end: '■ End', close: 'Close class', full: '⛶ Full screen',
+        minShort: 'min', show: 'Show right/wrong', hide: 'Hide right/wrong', anon: 'Hide names', named: 'Show names', done: 'handed in', name: 'Student', score: 'Score', right: '% right', q: 'Q', stu: 'S',
         sureEnd: 'End the test for the whole class now?', sureClose: 'Closing the class deletes all of its answers. Have you copied the scores?', leave: 'The class is still open.',
         ended: 'Finished', n: 'Papers', mean: 'Mean', med: 'Median', pass: '5 or above', hard: 'Most missed', tap: 'Click a question number to show the question and what the class chose.', order: 'The board uses the original question and option order, so question numbers on students’ devices can differ.',
         mix: { qo: 'Every student gets their own order of questions and options.', q: 'Every student gets their own order of questions.', o: 'Every student gets their own order of options.', '': 'The whole class gets the same order of questions and options.' },
-        copy: 'Copy the scores', copied: 'Copied', toSc: 'Write notes to parents', toScDone: 'The scores are now in “Analyse class scores” below.', chose: 'chose', blank: 'No answer', x: 'Close', expl: 'Explanation'
+        copy: 'Copy the scores', copied: 'Copied', toSc: 'Write notes to parents', toScDone: 'The scores are now in “Analyse class scores” below.', chose: 'chose', blank: 'No answer', x: 'Close', expl: 'Explanation',
+        away: 'Left page', awayTip: 'How many times the student left the page (another app, another tab, reloading) while working. Students are told about this beforehand. Once or twice can be the phone; many times is worth a quiet word.'
       };
       var room = null, ov = null, es = null, pollT = 0, tickT = 0, lastSync = 0, queued = false, KEY = 'lm-live-host';
       var btn = el('button', 'btn btn-outline'); btn.type = 'button'; btn.id = 'tq-live'; btn.textContent = L.go;
@@ -803,7 +805,8 @@
           (st === 'run' ? b('lv-end', L.end, ' ') : '') + (st === 'end' ? b('lv-copy', L.copy) + b('lv-tosc', L.toSc, ' ') : '') + (d.documentElement.requestFullscreen ? b('lv-full', L.full) : '') + (st !== 'run' ? b('lv-close', L.close) : '') +
           '</div></header><main class="lv-main">' +
           (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + link + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
-            '<p><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p>' + (room.mix ? '<p id="lv-mix">' + mixText() + '</p>' : '') + '</div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
+            '<p class="lv-minrow"><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p>' +
+            '<p class="lv-mins" role="group" aria-label="' + esc(L.min) + '">' + [5, 10, 15, 20, 30, 45].map(function (m) { return '<button type="button" class="btn btn-outline" data-min="' + m + '" aria-pressed="' + (m === room.min) + '">' + m + ' ' + L.minShort + '</button>'; }).join('') + '</p>' + (room.mix ? '<p id="lv-mix">' + mixText() + '</p>' : '') + '</div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
             : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + (room.codes.length || (room.mix && (room.mix.q || room.mix.o)) ? ' ' + L.order : '') + '</p>') +
           '</main>';
         var on = function (id, fn) { var x = $('#' + id, ov); if (x) x.addEventListener('click', fn); };
@@ -811,6 +814,11 @@
         on('lv-reveal', function () { room.reveal = !room.reveal; frame(); }); on('lv-anon', function () { room.anon = !room.anon; frame(); });
         on('lv-full', function () { if (d.fullscreenElement) d.exitFullscreen(); else d.documentElement.requestFullscreen().catch(function () {}); });
         on('lv-close', close); on('lv-copy', copy); on('lv-tosc', toScores);
+        /* quick choices for the time before Start (25/12/2026, owner: "thêm nút chọn số phút trước khi bắt đầu"); the box stays for any other number */
+        var minBox = $('#lv-min', ov), mins = Array.prototype.slice.call(ov.querySelectorAll('.lv-mins button'));
+        var markMin = function () { var v = parseInt(minBox.value, 10); mins.forEach(function (x) { x.setAttribute('aria-pressed', String(+x.getAttribute('data-min') === v)); }); };
+        mins.forEach(function (x) { x.addEventListener('click', function () { minBox.value = x.getAttribute('data-min'); room.min = +minBox.value; markMin(); }); });
+        if (minBox) minBox.addEventListener('input', markMin);
         draw();
       }
       function draw() { if (queued || !room) return; queued = true; setTimeout(function () { queued = false; if (room) paint(); }, 150); }
@@ -829,14 +837,14 @@
         ps.forEach(function (p, i) { p.i = i; });
         if (show) ps = ps.slice().sort(function (a, b) { return total(b) - total(a) || a.i - b.i; });
         var okBy = room.items.map(function (it, i) { return ps.reduce(function (s, p) { return s + pts(it, ans(p, i)) / MAXP[it.y]; }, 0); });
-        $('#lv-board', ov).innerHTML = '<thead><tr><th>#</th><th class="l">' + L.name + '</th>' + (showCode ? '<th>' + T.code + '</th>' : '') + room.items.map(function (it, i) { return '<th><button type="button" class="k-' + it.y + '" data-q="' + i + '">' + (i + 1) + '</button></th>'; }).join('') + (show ? '<th>' + L.score + '</th>' : '') + '</tr></thead><tbody>' +
+        $('#lv-board', ov).innerHTML = '<thead><tr><th>#</th><th class="l">' + L.name + '</th>' + (showCode ? '<th>' + T.code + '</th>' : '') + room.items.map(function (it, i) { return '<th><button type="button" class="k-' + it.y + '" data-q="' + i + '">' + (i + 1) + '</button></th>'; }).join('') + (show ? '<th>' + L.score + '</th>' : '') + '<th class="lv-away" title="' + esc(L.awayTip) + '">' + L.away + '</th></tr></thead><tbody>' +
           ps.map(function (p, r) {
             var code = room.assigned ? room.codes[room.assignments[p.id]] : p.v;
             return '<tr><td>' + (r + 1) + '</td><td class="l">' + who(p, p.i) + (p.d ? ' <span class="lv-done" title="' + L.done + '">✓</span>' : '') + '</td>' + (showCode ? '<td>' + esc(code || '—') + '</td>' : '') + room.items.map(function (it, i) {
               var a = ans(p, i), on = has(it, a), g = on ? pts(it, a) / MAXP[it.y] : 0;
               return '<td class="' + (!on ? '' : !show ? 'on' : g === 1 ? 'ok' : g === 0 ? 'no' : 'half') + '">' + (show && on ? (it.y === 'mc' ? a : it.y === 'tf' ? tfRight(it, a) + '/4' : g ? '✓' : '✗') : '') + '</td>';
-            }).join('') + (show ? '<td class="s">' + fmt(s10(p), 1) + '</td>' : '') + '</tr>';
-          }).join('') + '</tbody>' + (show && ps.length ? '<tfoot><tr><td></td><td class="l"' + (showCode ? ' colspan="2"' : '') + '>' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '');
+            }).join('') + (show ? '<td class="s">' + fmt(s10(p), 1) + '</td>' : '') + '<td class="lv-away' + (p.o >= 3 ? ' hi' : '') + '">' + (typeof p.o === 'number' ? p.o : '') + '</td></tr>';
+          }).join('') + '</tbody>' + (show && ps.length ? '<tfoot><tr><td></td><td class="l"' + (showCode ? ' colspan="2"' : '') + '>' + L.right + '</td>' + okBy.map(function (c) { var pc = Math.round(100 * c / ps.length); return '<td class="' + (pc < 50 ? 'lo' : '') + '">' + pc + '</td>'; }).join('') + '<td></td><td></td></tr></tfoot>' : '');
         var stats = $('#lv-stats', ov);
         if (st === 'end' && ps.length) {
           var xs = ps.map(s10).sort(function (a, b) { return a - b; }), m = xs.length, mean = xs.reduce(function (a, b) { return a + b; }, 0) / m, med = m % 2 ? xs[(m - 1) / 2] : (xs[m / 2 - 1] + xs[m / 2]) / 2;

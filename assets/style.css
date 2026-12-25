@@ -342,6 +342,7 @@ a.card:hover { transform: translateY(-3px); }
 .qz-tf td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .qz-tf td:nth-child(n+2) { width: 5.5em; white-space: nowrap; }
 .qz-sa input { font: inherit; padding: 8px 10px; width: 12em; max-width: 100%; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.qz-minus { min-width: 44px; min-height: 40px; margin-left: 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: 700 1.15rem var(--font); cursor: pointer; vertical-align: middle; }
 .qz-expl { margin-top: .5em; padding: 6px 10px; border-radius: 10px; background: var(--surface2); }
 .qz-report { margin: .4em 0 0; font-size: .85em; text-align: right; }
 .qz-report a { color: var(--muted, inherit); }
@@ -1066,7 +1067,10 @@ button.off-link { border: 0; padding: 4px 0; background: transparent; font-famil
 @media (max-width: 420px) { .jn-opts.c4 { grid-template-columns: 1fr 1fr; } .jn-opts.c2 { grid-template-columns: 1fr; } }
 .lv-back { position: fixed; right: 16px; bottom: 16px; z-index: 150; box-shadow: 0 4px 14px rgba(0, 0, 0, .3); }
 @media print { .lv-back { display: none !important; } }
-.lv-board td.half { background: #F59E0B; color: #1f1f24; } .lv-board th button.k-tf { border-style: dashed; } .lv-board th button.k-sa { border-radius: 999px; }
+.lv-board td.half { background: #F59E0B; color: #1f1f24; }
+.lv-mins { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; } .lv-mins .btn { min-width: 76px; padding: 8px 12px; } .lv-mins .btn[aria-pressed="true"] { background: var(--lemon); color: var(--lemon-ink); border-color: var(--lemon-ink); }
+.lv-board th.lv-away { font-size: .8rem; font-weight: 700; color: var(--muted); white-space: nowrap; cursor: help; } .lv-board td.lv-away { background: none; color: var(--muted); padding-left: 10px; } .lv-board td.lv-away.hi { background: #FEE2E2; color: #991B1B; }
+.jn-away-note { font-size: .88rem; color: var(--muted); margin: 6px 0 10px; } .jn-wait .jn-away-note { font-size: .92rem; max-width: 32em; margin: 14px auto 0; } .lv-board th button.k-tf { border-style: dashed; } .lv-board th button.k-sa { border-radius: 999px; }
 .lv-opts li u { text-decoration: none; padding: 1px 8px; border-radius: 6px; background: #16A34A; color: #fff; } .lv-opts li i { white-space: nowrap; font-size: .8em; }
 .jn-part { margin: 1.2em 0 .5em; font-size: 1.15rem; }
 .jn-tf { display: grid; gap: 8px; margin-top: 10px; } .jn-st { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border: 2px solid var(--line); border-radius: 12px; } .jn-stx { flex: 1; min-width: 0; overflow-x: auto; } .jn-stx p { display: inline; margin: 0; } .jn-stb { display: flex; gap: 6px; flex: none; }
@@ -1995,7 +1999,7 @@ details.jn-expl summary { cursor: pointer; font-weight: 700; }
 }
 @media print {
   .home-start { display: block; }
-  .home-lemon, .home-audiences, .home-quick { display: none; }
+  .home-lemon, .home-audiences, .home-quick, .home-code, .qz-minus { display: none; }
   .home-exams .cards { grid-template-columns: 1fr 1fr; }
 }
 /* Allow long labels to wrap when the browser enlarges text. */
@@ -2498,6 +2502,11 @@ body:has(.print-lesson) .foot-print { display: none; }
 .home-simple .home-audiences b { display: none; }
 .home-simple .home-grades h2 { text-align: center; }
 .home-simple .gbadge { display: none; }
+/* "Có mã bài kiểm tra?": one small row under the three buttons that opens the live test with the code filled in (25/12/2026) */
+.home-code { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 10px; margin: -4px 0 18px; font-size: 1rem; }
+.home-code label { font-weight: 700; }
+.home-code input { width: 8.5em; min-height: 44px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); font: 700 1.15rem var(--font); letter-spacing: .08em; text-align: center; }
+.home-code .btn { min-height: 44px; }
 /* "Học tiếp": a plain underlined text link under "Học sinh" (column 1, row 2), only on a device that has opened a lesson
    (20/12/2026, owner: "học tiếp chỉ nên là 1 đường link, không nên là 1 nút"; before: a green Duolingo-like button) */
 .home-simple .home-audiences a.home-continue { grid-column: 1; grid-row: 2; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
