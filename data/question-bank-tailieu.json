@@ -93774,6 +93774,260 @@
    "answer": "$\\frac{45}{43}$",
    "solution": "Đặt $t=\\sqrt{x}$. Quy đồng được $A=\\frac{t^2-t+2+2(t-2)+(t+2)}{(t-2)(t+2)}=\\frac{t}{t-2}$. Với $x=2025$, ta có $t=45$ và $A=\\frac{45}{43}$.",
    "variant": false
+  },
+  {
+   "anchor": "becvzj-002-16",
+   "code": "becvzj",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g12/sphere-equation",
+   "skill": "Ứng dụng hình học không gian tọa độ",
+   "levels": [
+    "TH"
+   ],
+   "variant": false,
+   "prompt": "Trong hệ tọa độ $Oxyz$ với đơn vị kilômét, vùng phủ sóng gồm các điểm trên và trong mặt cầu $x^2+y^2+z^2-4x-6y-2z+5=0$. Khoảng cách lớn nhất giữa hai điểm thuộc vùng phủ sóng là bao nhiêu kilômét?",
+   "options": [],
+   "answer": "6",
+   "solution": "Hoàn thành bình phương được $(x-2)^2+(y-3)^2+(z-1)^2=9$. Bán kính bằng $3$ km, nên khoảng cách lớn nhất là đường kính $2\\cdot3=6$ km."
+  },
+  {
+   "anchor": "becvzj-002-18",
+   "code": "becvzj",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g12/angle-formulas-space",
+   "skill": "Công thức tính góc trong không gian",
+   "levels": [
+    "TH"
+   ],
+   "variant": false,
+   "prompt": "Trong không gian $Oxyz$, tính góc giữa hai mặt phẳng $(P):x+2y+z+10=0$ và $(Q):-x+y+2z+13=0$ theo đơn vị độ.",
+   "options": [],
+   "answer": "60",
+   "solution": "Hai vectơ pháp tuyến là $(1;2;1)$ và $(-1;1;2)$. Cosin góc giữa hai mặt phẳng là $\\frac{|-1+2+2|}{\\sqrt6\\sqrt6}=\\frac12$, nên góc bằng $60^\\circ$."
+  },
+  {
+   "anchor": "ci5o4b-001-13",
+   "code": "ci5o4b",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Khảo sát hàm số",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "variant": false,
+   "prompt": "Cho $f(x)=-x^3+3x^2-1$. Xét tính đúng sai của từng phát biểu.",
+   "options": [
+    "Hàm số đã cho đồng biến trên $(0; 2)$.",
+    "Điểm cực tiểu của đồ thị hàm số là $A(0; -1)$.",
+    "Giá trị nhỏ nhất của hàm số trên $[0; 2]$ bằng $3$.",
+    "Đường thẳng $y = 1$ cắt đồ thị hàm số tại ba điểm phân biệt."
+   ],
+   "answer": "TTFT",
+   "solution": "Ta có $f^\\prime(x)=3x(2-x)$, dương trên $(0;2)$ và âm ở hai khoảng ngoài. Cực tiểu là $(0;-1)$, cực đại là $(2;3)$. Trên $[0;2]$ giá trị nhỏ nhất là $-1$. Vì $-1<1<3$ và hai nhánh ngoài đi đến vô cực trái dấu, đường thẳng $y=1$ cắt đồ thị tại ba điểm."
+  },
+  {
+   "anchor": "d5xsgy-001-04",
+   "code": "d5xsgy",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/integral-applications",
+   "skill": "Diện tích hình phẳng",
+   "levels": [
+    "NB"
+   ],
+   "variant": false,
+   "prompt": "Cho $f$ liên tục trên $[a;b]$ với $a<b$. Công thức nào luôn cho diện tích hình phẳng giới hạn bởi đồ thị $y=f(x)$, trục hoành và hai đường thẳng $x=a,x=b$?",
+   "options": [
+    "$S = \\pi \\int_{a}^{b} [f(x)]^2 dx$",
+    "$S = \\pi \\int_{a}^{b} |f(x)| dx$",
+    "$S = \\int_{a}^{b} f(x) dx$",
+    "$S = \\int_{a}^{b} |f(x)| dx$"
+   ],
+   "answer": "D",
+   "solution": "Khoảng cách từ điểm trên đồ thị đến trục hoành là $|f(x)|$. Vì thế diện tích là $S=\\int_a^b|f(x)|\\,dx$."
+  },
+  {
+   "anchor": "d5xsgy-001-10",
+   "code": "d5xsgy",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính chất tích phân",
+   "levels": [
+    "TH"
+   ],
+   "variant": false,
+   "prompt": "Nếu $\\int_{0}^{1} f(x) dx = 4$ thì $\\int_{0}^{1} 2f(x) dx$ bằng",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "answer": "C",
+   "solution": "Theo tính tuyến tính, $\\int_0^1 2f(x)\\,dx=2\\int_0^1 f(x)\\,dx=2\\cdot4=8$."
+  },
+  {
+   "anchor": "d5xsgy-001-11",
+   "code": "d5xsgy",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm cơ bản",
+   "levels": [
+    "TH"
+   ],
+   "variant": false,
+   "prompt": "Biết $\\int f(x) dx = \\dfrac{3^x}{\\ln 3} + C$ ($C$ là hằng số). Khẳng định nào sau đây đúng?",
+   "options": [
+    "$f(x) = \\dfrac{3^x}{\\ln 3}$",
+    "$f(x) = \\dfrac{3^x}{\\ln 3} + C$",
+    "$f(x) = 3^x + C$",
+    "$f(x) = 3^x$"
+   ],
+   "answer": "D",
+   "solution": "Lấy đạo hàm một nguyên hàm của $f$ ta được $f(x)=\\frac{3^x\\ln3}{\\ln3}=3^x$."
+  },
+  {
+   "anchor": "d5xsgy-001-12",
+   "code": "d5xsgy",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm cơ bản",
+   "levels": [
+    "NB"
+   ],
+   "variant": false,
+   "prompt": "Họ tất cả các nguyên hàm của hàm số $f(x) = 2x + 6$ là",
+   "options": [
+    "$2x^2 + 6x + C$",
+    "$x^2 + C$",
+    "$2x^2 + C$",
+    "$x^2 + 6x + C$"
+   ],
+   "answer": "D",
+   "solution": "Lấy nguyên hàm từng hạng tử được $\\int(2x+6)\\,dx=x^2+6x+C$, với $C$ là hằng số tùy ý."
+  },
+  {
+   "anchor": "d5xsgy-001-15",
+   "code": "d5xsgy",
+   "type": "tf",
+   "title": "Câu 15",
+   "lesson": "g12/line-equation-space",
+   "skill": "Phương trình đường thẳng",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "variant": false,
+   "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1;1;2)$ và $B(0;3;4)$. Gọi $d$ là đường thẳng qua hai điểm đó.",
+   "options": [
+    "$\\vec{AB}=(-1;2;2)$.",
+    "Một vectơ chỉ phương của $d$ là $\\vec u=(1;-2;-2)$.",
+    "Phương trình chính tắc của $d$ là $\\frac{x-1}{1}=\\frac{y-1}{-2}=\\frac{z-2}{-2}$.",
+    "Một phương trình tham số của $d$ là $\\begin{cases}x=-t\\\\y=3+2t\\\\z=4+2t\\end{cases}$."
+   ],
+   "answer": "TTTT",
+   "solution": "Trừ tọa độ được $\\vec{AB}=(-1;2;2)$. Vectơ đối cũng là vectơ chỉ phương. Phương trình chính tắc dùng điểm $A$ và vectơ đối, còn phương trình tham số dùng điểm $B$ và $\\vec{AB}$. Cả bốn khẳng định đều đúng."
+  },
+  {
+   "anchor": "dilvvb-009-09",
+   "code": "dilvvb",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/prime-numbers",
+   "skill": "Hợp số",
+   "levels": [
+    "NB"
+   ],
+   "variant": false,
+   "prompt": "Trong các số $2; 7; 11; 21$, số nào là hợp số?",
+   "options": [
+    "2",
+    "7",
+    "21",
+    "11"
+   ],
+   "answer": "C",
+   "solution": "Ta có $21=3\\cdot7$ nên đây là hợp số. Ba số còn lại đều là số nguyên tố."
+  },
+  {
+   "anchor": "dilvvb-009-12",
+   "code": "dilvvb",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/set-of-integers",
+   "skill": "Thứ tự trong số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "variant": false,
+   "prompt": "Dãy nào sau đây được sắp xếp theo thứ tự tăng dần?",
+   "options": [
+    "$0;-20;-15;-12;8$",
+    "$-15;-12;-20;0;8$",
+    "$8;0;-12;-15;-20$",
+    "$-20;-15;-12;0;8$"
+   ],
+   "answer": "D",
+   "solution": "So sánh các số nguyên, ta có $-20<-15<-12<0<8$."
+  },
+  {
+   "anchor": "dilvvb-009-13",
+   "code": "dilvvb",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Bài toán thực tế lũy thừa",
+   "levels": [
+    "NB",
+    "TH",
+    "VD",
+    "VD"
+   ],
+   "variant": false,
+   "prompt": "Một chiếc ô tô đang di chuyển với vận tốc ban đầu là $10\\text{ km/h}$. Sau mỗi giờ, vận tốc tăng gấp đôi. Xét tính đúng sai các mệnh đề sau:",
+   "options": [
+    "Sau 1 giờ, ô tô chạy $20\\text{ km/h}$.",
+    "Sau 2 giờ, ô tô chạy $30\\text{ km/h}$.",
+    "Sau 3 giờ, ô tô chạy $80\\text{ km/h}$.",
+    "Sau 4 giờ, ô tô chạy $160\\text{ km/h}$."
+   ],
+   "answer": "TFTT",
+   "solution": "Sau $n$ giờ, vận tốc tính bằng km/h là $10\\cdot2^n$. Sau bốn giờ đầu, các vận tốc tương ứng là $20;40;80;160$ km/h. Chỉ phát biểu thứ hai sai."
+  },
+  {
+   "anchor": "dilvvb-009-14",
+   "code": "dilvvb",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB",
+    "TH",
+    "VD",
+    "VD"
+   ],
+   "variant": false,
+   "prompt": "Xét tính đúng sai của từng phát biểu về số nguyên tố.",
+   "options": [
+    "11 là số nguyên tố.",
+    "15 là số nguyên tố.",
+    "17 là số nguyên tố.",
+    "21 là số nguyên tố."
+   ],
+   "answer": "TFTF",
+   "solution": "Các số $11$ và $17$ chỉ có hai ước dương. Vì $15=3\\cdot5$ và $21=3\\cdot7$, hai số này là hợp số."
   }
  ]
 }
