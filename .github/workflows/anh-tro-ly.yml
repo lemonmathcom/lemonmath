@@ -1,0 +1,41 @@
+name: Ảnh thử làm bài trực tiếp (tạm, nhánh thử)
+
+# Temporary: only on the branch thu/anh-tro-ly. Builds the site against a local stand-in for Firebase, takes screenshots in
+# Chrome and keeps them on the branch anh-tro-ly. Never deploys.
+on:
+  push:
+    branches: ['thu/anh-tro-ly']
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - run: |
+          npm ci
+          pip install --quiet playwright
+      - name: Build against the stand-in
+        run: |
+          nohup node tools/dev/mock-live.js > /tmp/mock.log 2>&1 &
+          LIVE_DB=http://localhost:9099 OUT_DIR=/tmp/lm-dist NODE_OPTIONS=--max-old-space-size=6144 npm run build
+      - name: Screenshots
+        run: |
+          nohup python3 -m http.server 8124 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
+          sleep 2
+          CHROME=$(command -v google-chrome) python3 tools/test/live-away-shots.py http://localhost:8124 /tmp/anh
+      - name: Keep the screenshots on the branch anh-tro-ly
+        if: always()
+        run: |
+          [ -d /tmp/anh ] || exit 0
+          cd /tmp/anh
+          git init -q -b anh-tro-ly && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -q -m "Ảnh thử (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anh-tro-ly
