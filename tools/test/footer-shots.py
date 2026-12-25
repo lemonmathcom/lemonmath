@@ -124,6 +124,29 @@ with sync_playwright() as pw:
         page.goto(SITE + path)
         every_page(printed(page, f'1-cua-lemonmath-{i + 1}', 800), path)
 
+    # 1b. a printable chapter pack (25/12/2026, chủ dự án: "Ở gói in theo chương chưa thấy có"): print and Word
+    for lang, path in (('vi', '/vi/lop-10/combinatorics/goi-in/'), ('en', '/grade-10/combinatorics/print-pack/')):
+        page.goto(SITE + path)
+        page.wait_for_timeout(800)
+        page.screenshot(path=os.path.join(OUT, f'1b-goi-in-{lang}-man-hinh.png'))
+        pdf = printed(page, f'1b-goi-in-{lang}', 800)
+        foot(pdf, f'1b-goi-in-{lang}-chan-trang')
+        foot(pdf, f'1b-goi-in-{lang}-trang-1', page=0)
+        every_page(pdf, f'gói in theo chương {path} (in)')
+        try:
+            with page.expect_download(timeout=120000) as dl:
+                page.click('[data-ws-word]')
+            docx_path = os.path.join(OUT, f'1b-goi-in-{lang}.docx')
+            dl.value.save_as(docx_path)
+            import docx
+            d = docx.Document(docx_path)
+            ftext = ' '.join(p.text for s in d.sections for p in s.footer.paragraphs) + ' ' + ' '.join(
+                c.text for s in d.sections for t in s.footer.tables for r in t.rows for c in r.cells)
+            pics = sum(len(s.footer.part.related_parts) for s in d.sections)
+            check(('Lemonmath' in ftext) and pics > 0, f'gói in theo chương {path} (Word): chân trang có chữ "{ftext.strip()[:80]}" và {pics} ảnh')
+        except Exception as e:
+            check(False, f'gói in theo chương {path} (Word): lỗi {e}')
+
     # 2. a paper of the library
     page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
     pdf = printed(page, '2-phieu-thu-vien', 800)
