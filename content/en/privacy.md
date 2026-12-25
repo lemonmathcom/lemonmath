@@ -3,7 +3,7 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*Updated on 19 December 2026.* (The previous version took effect on 13 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
+*Updated on 25 December 2026.* (The previous version took effect on 19 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
 
 When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, or sign up for new-materials emails, and only what that feature needs. It deletes it once it is no longer needed.
 
