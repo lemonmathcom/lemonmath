@@ -1515,6 +1515,26 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ 2 – BỘ SÁCH KNTT VỚI CS MÔN TOÁN – LỚP 9"
+  },
+  "47krso": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I - MÔN TOÁN LỚP 10 – TRƯỜNG THPT NGUYỄN HUỆ"
+  },
+  "av2fbl": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối học kì II năm học 2025 - 2026 môn Toán 9 - Trường TH&THCS Quang Hanh"
+  },
+  "borcwf": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI KÌ II NĂM HỌC 2025-2026 MÔN: TOÁN 7 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "c6vfdl": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA KÌ II NĂM HỌC 2025 - 2026 Môn: TOÁN - Lớp 9 – TRƯỜNG TH&THCS PHỔ CHÂU"
   }
  },
  "questions": [
@@ -91368,6 +91388,983 @@
    ],
    "answer": "FTTF",
    "solution": "Ta có $y=(x-1)^2-4$. Parabol có trục đối xứng $x=1$, đỉnh $(1;-4)$ và mở lên. Hàm số nghịch biến khi $x<1$, đồng biến khi $x>1$ và có giá trị nhỏ nhất là $-4$.",
+   "variant": false
+  },
+  {
+   "code": "2m4tio",
+   "anchor": "2m4tio-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tìm khoảng nghịch biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $f$ có đạo hàm dương trên $(-\\infty;0)$ và $(2;+\\infty)$, âm trên $(0;2)$. Hàm số nghịch biến trên khoảng nào sau đây?",
+   "options": [
+    "$(0;2)$",
+    "$(-3;1)$",
+    "$(2;+\\infty)$",
+    "$(-\\infty;1)$"
+   ],
+   "answer": "A",
+   "solution": "Vì $f^\\prime(x)<0$ trên $(0;2)$ nên hàm số nghịch biến trên khoảng này.",
+   "variant": false
+  },
+  {
+   "code": "2ypoaf",
+   "anchor": "2ypoaf-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn biểu thức sử dụng đúng thứ tự các dấu ngoặc:",
+   "options": [
+    "$100 : \\{2 \\cdot [30-(12 + 7)]\\}$",
+    "$100 : [2 \\cdot (30 - \\{12 + 7\\})]$",
+    "$100 : (2 \\cdot \\{30 - [12 + 7]\\})$",
+    "$100 : (2 \\cdot [30 - \\{12 + 7\\}])$"
+   ],
+   "answer": "A",
+   "solution": "Theo quy ước, từ trong ra ngoài lần lượt dùng ngoặc tròn, ngoặc vuông rồi ngoặc nhọn. Chỉ A theo thứ tự này.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Phép biến đổi căn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các phép biến đổi sau, đâu là phép biến đổi Căn thức bậc hai của một tích?",
+   "options": [
+    "$\\dfrac{C}{A + \\sqrt{B}} = \\dfrac{C(A - \\sqrt{B})}{A^2 - B}$ với $A^2 \\neq B; B \\ge 0$",
+    "$\\sqrt{A \\cdot B} = \\sqrt{A} \\cdot \\sqrt{B}$ với $A \\ge 0; B \\ge 0$",
+    "$\\sqrt{\\dfrac{A}{B}} = \\dfrac{\\sqrt{A}}{\\sqrt{B}}$ với $A \\ge 0; B > 0$",
+    "$\\dfrac{C}{\\sqrt{A} + \\sqrt{B}} = \\dfrac{C(\\sqrt{A} - \\sqrt{B})}{A - B}$ với $A \\ge 0; B \\ge 0; A \\neq B$"
+   ],
+   "answer": "B",
+   "solution": "Phép biến đổi căn thức bậc hai của một tích là $\\sqrt{A \\cdot B} = \\sqrt{A} \\cdot \\sqrt{B}$ với $A \\ge 0; B \\ge 0$. Vậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Trục căn thức ở mẫu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đâu là phép biến đổi căn thức bậc hai Trục căn thức ở mẫu?",
+   "options": [
+    "$\\sqrt{A \\cdot B} = \\sqrt{A} \\cdot \\sqrt{B}$ với $A \\ge 0; B \\ge 0$",
+    "$\\dfrac{A}{\\sqrt{B}} = \\dfrac{A\\sqrt{B}}{B}$ với $B > 0$",
+    "$\\sqrt{A^2B} = A\\sqrt{B}$ với $A \\ge 0; B \\ge 0$",
+    "$\\sqrt{\\dfrac{A}{B}} = \\dfrac{\\sqrt{A}}{\\sqrt{B}}$ với $A \\ge 0; B > 0$"
+   ],
+   "answer": "B",
+   "solution": "Phép biến đổi trục căn thức ở mẫu có dạng $\\dfrac{A}{\\sqrt{B}} = \\dfrac{A\\sqrt{B}}{B}$ với $B > 0$. Vậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "37yvjy",
+   "anchor": "37yvjy-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Phân tích dữ liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cân nặng ghi được của sáu học sinh (kg) là $536;35{,}5;32{,}4;45{,}2;29{,}5;34{,}8$. Số liệu nào có khả năng bị ghi nhầm nhất?",
+   "options": [
+    "536",
+    "29,5",
+    "45,2",
+    "32,4"
+   ],
+   "answer": "A",
+   "solution": "Số đo $536$ kg lớn bất thường so với các số đo còn lại nên cần kiểm tra lại.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/experimental-theoretical-probability",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo xúc xắc $50$ lần. Các mặt từ $1$ đến $6$ lần lượt xuất hiện $10;8;6;12;4;10$ lần. Xác suất thực nghiệm gieo được số chấm lẻ là bao nhiêu?",
+   "options": [
+    "$0{,}4$",
+    "$0{,}5$",
+    "$0{,}6$",
+    "$0{,}7$"
+   ],
+   "answer": "A",
+   "solution": "Các mặt lẻ xuất hiện $10+6+4=20$ lần, nên xác suất thực nghiệm là $20/50=0{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/analysing-charts",
+   "skill": "Phân tích số liệu thống kê",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ở lớp 8A, tỉ lệ rèn luyện tốt, khá, đạt và chưa đạt lần lượt là $80{,}5\\%;15\\%;4{,}5\\%;0\\%$. Số học sinh loại tốt gấp bao nhiêu lần số học sinh loại khá (làm tròn đến hàng phần mười)?",
+   "options": [
+    "$17{,}7$",
+    "$5{,}4$",
+    "$18$",
+    "$20$"
+   ],
+   "answer": "B",
+   "solution": "Tỉ số cần tìm là $80{,}5/15\\approx5{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/grouped-frequency-tables",
+   "skill": "Ghép nhóm số liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thời gian gọi điện (phút) được chia theo các khoảng $[0{,}5;2{,}5),[2{,}5;4{,}5),[4{,}5;6{,}5),[6{,}5;8{,}5),[8{,}5;10{,}5)$ với tần số tương ứng $6;14;20;12;8$. Mẫu có bao nhiêu nhóm?",
+   "options": [
+    "6 nhóm",
+    "5 nhóm",
+    "7 nhóm",
+    "8 nhóm"
+   ],
+   "answer": "B",
+   "solution": "Mỗi khoảng là một nhóm. Có năm khoảng nên có năm nhóm.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-17",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giải bài toán sau: Hưởng ứng phong trào trồng cây xanh vì môi trường xanh sạch đẹp. Một công ty môi trường đô thị dự định trồng $600$ cây xanh trong thời gian quy định. Do mỗi ngày họ trồng được nhiều hơn dự định $30$ cây nên công việc được hoàn thành sớm hơn quy định $1$ ngày. Tính số ngày công ty đó dự định hoàn thành công việc.",
+   "options": [],
+   "answer": "5 ngày",
+   "solution": "Gọi $n>1$ là số ngày dự định. Ta có $600/(n-1)-600/n=30$, suy ra $(n-5)(n+4)=0$. Chỉ $n=5$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "47krso",
+   "anchor": "47krso-004-02",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Các phép toán tập hợp",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho hai tập hợp $A = [4m - 2; 4m + 3]$ và $B = [3m + 1; 3m + 6]$ (với $m$ là tham số thực). Tìm tất cả các giá trị của $m$ để $A \\cup B$ là một đoạn có độ dài bằng $7$.",
+   "options": [],
+   "answer": "$m=1$ hoặc $m=5$",
+   "solution": "Hai đoạn cùng dài $5$, khoảng cách giữa hai đầu trái là $|m-3|$. Để hợp là một đoạn dài $7$, cần và đủ $|m-3|=2$, vì $2<5$ nên hai đoạn giao nhau. Suy ra $m=1$ hoặc $m=5$.",
+   "variant": false
+  },
+  {
+   "code": "55hzif",
+   "anchor": "55hzif-001-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Học sinh của một trường THCS đồng diễn thể dục, khi xếp thành $12$ hàng, $18$ hàng, $28$ hàng đều vừa đủ. Hỏi trường đó có bao nhiêu học sinh, biết trường đó có khoảng $500$ đến $600$ học sinh?",
+   "options": [],
+   "answer": "504",
+   "solution": "Số học sinh là bội chung của $12,18,28$. Bội chung nhỏ nhất là $2^2\\cdot3^2\\cdot7=252$. Trong khoảng từ $500$ đến $600$ chỉ có $2\\cdot252=504$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "5zjcmy",
+   "anchor": "5zjcmy-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/set-of-integers",
+   "skill": "Bài toán thực tế số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một người có $5$ triệu đồng và nợ $7$ triệu đồng. Sau khi trừ khoản nợ, số dư tính bằng triệu đồng là bao nhiêu?",
+   "options": [
+    "$-2$",
+    "2",
+    "12",
+    "$-12$"
+   ],
+   "answer": "A",
+   "solution": "Số dư tính bằng triệu đồng là $5-7=-2$.",
+   "variant": false
+  },
+  {
+   "code": "664czv",
+   "anchor": "664czv-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/counting-rules",
+   "skill": "Quy tắc đếm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một trường THPT được cử một học sinh đi trại hè thành phố. Nhà trường quyết định chọn một học sinh là bí thư Đoàn xuất sắc của khối 11 hoặc khối 12. Hỏi nhà trường có bao nhiêu cách chọn, biết rằng khối 11 có 9 bí thư Đoàn xuất sắc, khối 12 có 10 bí thư Đoàn xuất sắc?",
+   "options": [
+    "90",
+    "19",
+    "10",
+    "9"
+   ],
+   "answer": "B",
+   "solution": "Hai khối không có học sinh chung nên theo quy tắc cộng có $9+10=19$ cách chọn.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Phép biến đổi căn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các phép biến đổi sau, đâu là phép biến đổi căn thức bậc hai của một thương?",
+   "options": [
+    "$\\dfrac{C}{A + \\sqrt{B}} = \\dfrac{C(A - \\sqrt{B})}{A^2 - B}$ với $A^2 \\neq B; B \\ge 0$",
+    "$\\sqrt{A \\cdot B} = \\sqrt{A} \\cdot \\sqrt{B}$ với $A \\ge 0; B \\ge 0$",
+    "$\\sqrt{\\dfrac{A}{B}} = \\dfrac{\\sqrt{A}}{\\sqrt{B}}$ với $A \\ge 0; B > 0$",
+    "$\\dfrac{C}{\\sqrt{A} + \\sqrt{B}} = \\dfrac{C(\\sqrt{A} - \\sqrt{B})}{A - B}$ với $A \\ge 0; B \\ge 0; A \\neq B$"
+   ],
+   "answer": "C",
+   "solution": "Phép biến đổi căn thức bậc hai của một thương là $\\sqrt{\\dfrac{A}{B}} = \\dfrac{\\sqrt{A}}{\\sqrt{B}}$ với $A \\ge 0; B > 0$.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Trục căn thức ở mẫu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đâu không phải là phép biến đổi căn thức bậc hai trục căn thức ở mẫu?",
+   "options": [
+    "$\\dfrac{C}{A + \\sqrt{B}} = \\dfrac{C(A - \\sqrt{B})}{A^2 - B}$ với $A^2 \\neq B; B \\ge 0$",
+    "$\\dfrac{A}{\\sqrt{B}} = \\dfrac{A\\sqrt{B}}{B}$ với $B > 0$",
+    "$\\sqrt{A^2B} = A\\sqrt{B}$ với $A \\ge 0; B \\ge 0$",
+    "$\\dfrac{C}{\\sqrt{A} - \\sqrt{B}} = \\dfrac{C(\\sqrt{A} + \\sqrt{B})}{A - B}$ với $A \\ge 0; B \\ge 0; A \\neq B$"
+   ],
+   "answer": "C",
+   "solution": "Phép biến đổi $\\sqrt{A^2B} = A\\sqrt{B}$ là đưa thừa số ra ngoài dấu căn, không phải là phép trục căn thức ở mẫu.",
+   "variant": false
+  },
+  {
+   "code": "7jcydf",
+   "anchor": "7jcydf-001-09",
+   "type": "tf",
+   "title": "Câu 9",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Gieo xúc xắc $50$ lần. Các mặt từ $1$ đến $6$ lần lượt xuất hiện $7;9;8;10;6;10$ lần. Xét tính đúng sai của từng phát biểu.",
+   "options": [
+    "Tổng số lần gieo là 50",
+    "Mặt 4 và 6 xuất hiện nhiều nhất",
+    "Xác suất thực nghiệm của mặt năm là $\\frac{6}{50}$.",
+    "Xác suất thực nghiệm gieo được số chẵn là $\\frac{21}{50}$."
+   ],
+   "answer": "TTTF",
+   "solution": "Tổng tần số là $50$. Hai mặt $4$ và $6$ cùng xuất hiện nhiều nhất với $10$ lần mỗi mặt. Mặt năm xuất hiện sáu lần, còn các mặt chẵn xuất hiện $9+10+10=29$ lần nên xác suất thực nghiệm tương ứng là $6/50$ và $29/50$.",
+   "variant": false
+  },
+  {
+   "code": "7ryvcm",
+   "anchor": "7ryvcm-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết số nguyên âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là số nguyên âm?",
+   "options": [
+    "$-11$",
+    "$-12{,}2$",
+    "$6$",
+    "$0$"
+   ],
+   "answer": "A",
+   "solution": "Chỉ $-11$ vừa là số nguyên vừa nhỏ hơn không.",
+   "variant": false
+  },
+  {
+   "code": "7svkde",
+   "anchor": "7svkde-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "So sánh các số chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số $a = 3\\sqrt{2}$; $b = (2\\sqrt{3} - \\sqrt{7})(2\\sqrt{3} + \\sqrt{7})$ và $c = 2\\sqrt{3}$ theo giá trị giảm dần thì thứ tự đúng sẽ là",
+   "options": [
+    "$a; b$ và $c$",
+    "$b; a$ và $c$",
+    "$c; b$ và $a$",
+    "$b; c$ và $a$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $a=\\sqrt{18}$, $b=12-7=5=\\sqrt{25}$ và $c=\\sqrt{12}$. Vì $25>18>12$ nên $b>a>c$.",
+   "variant": false
+  },
+  {
+   "code": "aaqkje",
+   "anchor": "aaqkje-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Thể tích hình chóp tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hình chóp tam giác đều có chiều cao $h$, diện tích đáy $S$, chu vi đáy $C$ và trung đoạn $d$. Thể tích hình chóp là bao nhiêu?",
+   "options": [
+    "$V = \\dfrac{1}{2} \\cdot C \\cdot d$",
+    "$V = \\dfrac{1}{2} \\cdot S \\cdot h$",
+    "$V = \\dfrac{1}{3} \\cdot S \\cdot h$",
+    "$V = \\dfrac{1}{3} \\cdot C \\cdot h$"
+   ],
+   "answer": "C",
+   "solution": "Thể tích hình chóp bằng một phần ba tích diện tích đáy với chiều cao, nên $V=\\frac13 Sh$.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau khẳng định nào đúng?",
+   "options": [
+    "$\\dfrac{-4}{11} > \\dfrac{7}{-11}$",
+    "$\\dfrac{-4}{11} < \\dfrac{7}{-11}$",
+    "$\\dfrac{-4}{11} > \\dfrac{7}{11}$",
+    "$\\dfrac{-4}{11}=\\dfrac{7}{11}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{7}{-11} = \\dfrac{-7}{11}$.\nVì $-4 > -7$ và mẫu số dương $11$ nên $\\dfrac{-4}{11} > \\dfrac{-7}{11}$. Do đó $\\dfrac{-4}{11} > \\dfrac{7}{-11}$.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/data-collection",
+   "skill": "Đọc bảng thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sáu bạn lần lượt mua nước cam, dưa hấu, chanh, dứa, cam và dưa hấu. Có bao nhiêu loại nước khác nhau?",
+   "options": [
+    "$5$",
+    "$4$",
+    "$3$",
+    "$2$"
+   ],
+   "answer": "B",
+   "solution": "Có bốn loại là cam, dưa hấu, chanh và dứa.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-19",
+   "type": "tl",
+   "title": "Câu 19",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán về tỉ số phần trăm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bác An gửi tiền tiết kiệm là $250$ triệu đồng vào ngân hàng với lãi suất một năm là $6{,}0\\%$. Vậy sau một năm, bác An có thể rút được cả vốn và lãi là bao nhiêu tiền?",
+   "options": [],
+   "answer": "$265$ triệu đồng",
+   "solution": "Tiền lãi tính bằng triệu đồng là $250\\cdot6\\%=15$. Cả vốn và lãi là $250+15=265$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "aifjnl",
+   "anchor": "aifjnl-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau đây, cách viết cho ta phân số là:",
+   "options": [
+    "$\\frac{12}{0}$",
+    "$\\frac{-4}{5{,}5}$",
+    "$\\frac{3}{-5}$",
+    "$\\frac{4{,}4}{11{,}5}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Trong các phương án trên, chỉ có $\\dfrac{3}{-5}$ thỏa mãn điều kiện này.",
+   "variant": false
+  },
+  {
+   "code": "aifjnl",
+   "anchor": "aifjnl-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/points-and-lines",
+   "skill": "Kí hiệu đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kí hiệu đường thẳng a song song với đường thẳng b là:",
+   "options": [
+    "$a \\parallel B$",
+    "$A \\parallel b$",
+    "$A \\parallel B$",
+    "$a \\parallel b$"
+   ],
+   "answer": "D",
+   "solution": "Giữ nguyên tên hai đường thẳng và dùng kí hiệu song song, ta được $a\\parallel b$.",
+   "variant": false
+  },
+  {
+   "code": "ammapu",
+   "anchor": "ammapu-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Vị trí tương đối của hai đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho hai đường thẳng $\\Delta_1: x + 2y - 3 = 0$ và $\\Delta_2: 2x + 4y - 1 = 0$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\Delta_1 \\equiv \\Delta_2$",
+    "$\\Delta_1 \\parallel \\Delta_2$",
+    "$\\Delta_1 \\perp \\Delta_2$",
+    "Hai đường thẳng cắt nhau nhưng không vuông góc."
+   ],
+   "answer": "B",
+   "solution": "Hai đường thẳng có cùng vectơ pháp tuyến $(1;2)$ nhưng lần lượt có phương trình $x+2y=3$ và $x+2y=1/2$. Vì vậy chúng song song và phân biệt.",
+   "variant": false
+  },
+  {
+   "code": "av2fbl",
+   "anchor": "av2fbl-001-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai đội công nhân cùng làm chung một công việc thì hoàn thành sau 12 giờ, nếu làm riêng thì thời gian hoàn thành công việc của đội thứ hai ít hơn đội thứ nhất là 7 giờ. Hỏi nếu làm riêng thì thời gian để đội 1 hoàn thành công việc là bao nhiêu?",
+   "options": [],
+   "answer": "28 giờ",
+   "solution": "Gọi $t>7$ là số giờ đội thứ nhất cần. Theo năng suất, $1/t+1/(t-7)=1/12$. Suy ra $(t-28)(t-3)=0$. Chỉ $t=28$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "axjjkh",
+   "anchor": "axjjkh-012-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Hàm số y = ax^2",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hàm số sau đây, hàm số nào có dạng $y = ax^2$ ($a \\neq 0$)?",
+   "options": [
+    "$y = x^2 \\cdot \\dfrac{-1}{2}$",
+    "$y=x^2+1$",
+    "$y = \\dfrac{2}{x^2}$",
+    "$y=2x$"
+   ],
+   "answer": "A",
+   "solution": "Hàm số có dạng $y = ax^2$ ($a \\neq 0$) là hàm số $y = x^2 \\cdot \\dfrac{-1}{2}$. Do đó chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g9/line-circle-positions",
+   "skill": "Vị trí tương đối của đường thẳng và đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đường thẳng $a$ và đường tròn $(O; R)$. Gọi $d$ là khoảng cách từ $O$ đến $a$. Điều kiện cần và đủ để $a$ cắt đường tròn tại hai điểm phân biệt là gì?",
+   "options": [
+    "$d > R$",
+    "$d = R$",
+    "$d < R$",
+    "$d = 0$"
+   ],
+   "answer": "C",
+   "solution": "Đường thẳng $a$ cắt đường tròn $(O; R)$ khi khoảng cách từ tâm $O$ đến đường thẳng nhỏ hơn bán kính ($d < R$).",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề phủ định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề phủ định của mệnh đề $P: \\exists x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} > x$ là",
+   "options": [
+    "$\\overline{P}: \\forall x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} > x$",
+    "$\\overline{P}: \\exists x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} \\le x$",
+    "$\\overline{P}: \\exists x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} < x$",
+    "$\\overline{P}: \\forall x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} \\le x$"
+   ],
+   "answer": "D",
+   "solution": "Phủ định của mệnh đề tồn tại ($\\exists$) là mệnh đề với mọi ($\\forall$), phủ định của dấu $>$ là dấu $\\le$. Vậy mệnh đề phủ định là $\\forall x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} \\le x$.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Hệ bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ bất phương trình nào sau đây là hệ bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} x > 5 \\\\ xy < 7 \\end{cases}$",
+    "$\\begin{cases} x \\ge 5 \\\\ x + y < 7 \\end{cases}$",
+    "$\\begin{cases} x^2 > 5 \\\\ x^2 + y < 7 \\end{cases}$",
+    "$\\begin{cases} y^2 > 5 \\\\ x + y^2 < 7 \\end{cases}$"
+   ],
+   "answer": "B",
+   "solution": "Chỉ hệ B gồm hai bất phương trình bậc nhất. Các hệ khác chứa tích hai ẩn hoặc bình phương của một ẩn.",
+   "variant": false
+  },
+  {
+   "code": "borcwf",
+   "anchor": "borcwf-001-04",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tính giá trị của đa thức",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho đa thức $f(x) = x^8 - 101x^7 + 101x^6 - 101x^5 + \\dots + 101x^2 - 101x + 125$. Tính giá trị của đa thức $f(x)$ tại $x = 100$.",
+   "options": [],
+   "answer": "25",
+   "solution": "Với $x=100$, thay $101=x+1$ rồi khai triển. Các lũy thừa từ bậc hai trở lên triệt tiêu từng cặp, còn lại $125-x=25$.",
+   "variant": false
+  },
+  {
+   "code": "c6vfdl",
+   "anchor": "c6vfdl-001-04",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Quãng đường từ A đến B dài $200$ km. Hai xe cùng khởi hành đi từ A đến B, vận tốc xe thứ nhất lớn hơn vận tốc xe thứ hai là $10$ km/h nên xe thứ nhất đến sớm hơn xe thứ hai một giờ. Tính vận tốc của mỗi xe.",
+   "options": [],
+   "answer": "vận tốc xe thứ nhất là 50 km/h, vận tốc xe thứ hai là 40 km/h",
+   "solution": "Gọi $v>0$ là vận tốc xe thứ hai tính bằng km/h. Ta có $200/v-200/(v+10)=1$, suy ra $(v-40)(v+50)=0$. Vậy xe thứ hai chạy $40$ km/h và xe thứ nhất chạy $50$ km/h.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g11/grouped-data",
+   "skill": "Mẫu số liệu ghép nhóm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian làm bài (phút) được chia thành các nhóm $[0;4),[4;8),[8;12),[12;16),[16;20)$ với số học sinh lần lượt là $2;4;7;4;3$. Bao nhiêu học sinh hoàn thành trước $12$ phút?",
+   "options": [
+    "6",
+    "7",
+    "13",
+    "17"
+   ],
+   "answer": "C",
+   "solution": "Ba nhóm đầu có tổng cộng $2+4+7=13$ học sinh.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g11/grouped-data",
+   "skill": "Mẫu số liệu ghép nhóm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm thi được chia thành các khoảng $[0;10),[10;20),\\ldots,[90;100)$ với tần số lần lượt là $1;2;4;6;15;12;10;6;3;1$. Nhóm nào chứa mốt?",
+   "options": [
+    "45",
+    "55",
+    "$[50; 60)$",
+    "$[40; 50)$"
+   ],
+   "answer": "D",
+   "solution": "Tần số lớn nhất là $15$, ứng với nhóm $[40;50)$.",
+   "variant": false
+  },
+  {
+   "code": "dzetc3",
+   "anchor": "dzetc3-001-11",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Giải bài toán thực tế bằng đa thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng trong kho có $7x+3y-1$ kiện hàng. Ngày thứ nhất cửa hàng xuất đi $2x-y$ kiện hàng. Ngày thứ hai cửa hàng nhập vào $x+2$ kiện hàng. Hỏi sau hai ngày trong kho có bao nhiêu kiện hàng (viết kết quả dưới dạng đa thức thu gọn).",
+   "options": [],
+   "answer": "$6x+4y+1$",
+   "solution": "Lấy số ban đầu trừ số xuất rồi cộng số nhập, ta được $(7x+3y-1)-(2x-y)+(x+2)=6x+4y+1$.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điền dấu thích hợp vào chỗ chấm $508{,}99 \\dots 509{,}01$.",
+   "options": [
+    "$>$",
+    "$<$",
+    "$=$",
+    "$\\ge$"
+   ],
+   "answer": "B",
+   "solution": "So sánh phần nguyên ta có $508<509$, nên $508{,}99<509{,}01$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g11/orthogonal-projection-angle",
+   "skill": "Góc giữa đường thẳng và mặt phẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, cạnh bên bằng $\\sqrt{2}a$. Độ lớn của góc giữa đường thẳng $SA$ và mặt phẳng đáy bằng",
+   "options": [
+    "$75^\\circ$",
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Gọi $O$ là tâm đáy. Vì $SO\\perp(ABCD)$, góc cần tìm là $\\widehat{SAO}$. Ta có $\\cos\\widehat{SAO}=AO/SA=(a\\sqrt2/2)/(a\\sqrt2)=1/2$, nên góc bằng $60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g11/perpendicular-planes",
+   "skill": "Quan hệ vuông góc trong không gian",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, cạnh bên $SA$ vuông góc với đáy $(ABCD)$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$CD \\perp (SBC)$",
+    "$BC \\perp (SAB)$",
+    "$BD \\perp (SAD)$",
+    "$SC \\perp (ABC)$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $BC \\perp AB$ (đáy là hình vuông) và $BC \\perp SA$ ($SA \\perp (ABCD)$). Suy ra $BC \\perp (SAB)$.",
+   "variant": false
+  },
+  {
+   "code": "etwb4l",
+   "anchor": "etwb4l-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Cực trị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đạo hàm của $f$ bằng không tại $-1;0;1$. Trên bốn khoảng liên tiếp do ba điểm này chia trục số, dấu đạo hàm lần lượt là $+,-,-,+$. Hàm số có bao nhiêu điểm cực trị?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": "C",
+   "solution": "Đạo hàm chỉ đổi dấu tại $-1$ và $1$, nên có hai điểm cực trị.",
+   "variant": false
+  },
+  {
+   "code": "etwb4l",
+   "anchor": "etwb4l-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g12/grouped-range-iqr",
+   "skill": "Số đặc trưng mẫu số liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chiều cao (cm) được chia thành các nhóm $[150;155),[155;160),[160;165),[165;170)$ với tần số lần lượt là $9;20;7;4$. Giá trị đại diện của nhóm chứa mốt là bao nhiêu?",
+   "options": [
+    "160",
+    "157,5",
+    "162,5",
+    "168,5"
+   ],
+   "answer": "B",
+   "solution": "Nhóm $[155;160)$ có tần số lớn nhất. Trung điểm của nhóm là $(155+160)/2=157{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "etwb4l",
+   "anchor": "etwb4l-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g12/grouped-range-iqr",
+   "skill": "Số đặc trưng mẫu số liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tuổi thọ ắc quy (năm) được chia thành sáu nhóm có độ rộng $0{,}5$, từ $[2;2{,}5)$ đến $[4{,}5;5)$ với tần số lần lượt là $4;9;14;11;7;5$. Khoảng biến thiên của mẫu ghép nhóm bằng bao nhiêu năm?",
+   "options": [
+    "10",
+    "2,25",
+    "3",
+    "2,5"
+   ],
+   "answer": "C",
+   "solution": "Lấy đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu, ta được $5-2=3$ năm.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hằng ngày, mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (mét) của mực nước trong kênh được tính tại thời điểm $t$ (giờ) trong một ngày ($0 \\le t < 24$) cho bởi công thức $h = 3\\cos\\left(\\dfrac{\\pi t}{9} + \\dfrac{\\pi}{3}\\right) + 12$. Gọi $S$ là tập hợp các thời điểm $t$ có độ sâu của mực nước trong kênh $h = 10,5$ (mét). Tổng tất cả các phần tử của tập hợp $S$ bằng:",
+   "options": [
+    "14",
+    "15",
+    "33",
+    "20"
+   ],
+   "answer": "C",
+   "solution": "Điều kiện độ sâu tương đương $\\cos(\\pi t/9+\\pi/3)=-1/2$. Suy ra $t=3+18k$ hoặc $t=9+18k$ với $k\\in\\mathbb Z$. Trong một ngày ta có $t=3;9;21$, tổng là $33$.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Hệ bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ bất phương trình nào sau đây là hệ bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} x^2 + y^2 > 4 \\\\ x \\leq 0 \\end{cases}$",
+    "$\\begin{cases} 2x - 5y^2 > 0 \\\\ x > 0 \\end{cases}$",
+    "$\\begin{cases} x - y \\geq 0 \\\\ x < 4 \\end{cases}$",
+    "$\\begin{cases} 3x^2 + y \\geq 0 \\\\ 5x - y < 0 \\end{cases}$"
+   ],
+   "answer": "C",
+   "solution": "Hệ bất phương trình bậc nhất hai ẩn gồm các bất phương trình bậc nhất hai ẩn. Hệ $\\begin{cases} x - y \\geq 0 \\\\ x < 4 \\end{cases}$ thoả mãn.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-19",
+   "type": "tl",
+   "title": "Câu 19",
+   "lesson": "g10/vector-sum-difference",
+   "skill": "Độ dài vectơ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$, có $AB = 3, AC = 4$. Tính độ dài các véctơ:\na) $\\vec{u} = \\vec{AC} + \\vec{CB}$;\nb) $\\vec{v} = \\vec{AC} - \\vec{AB}$.",
+   "options": [],
+   "answer": "a) 3; b) 5",
+   "solution": "Theo quy tắc cộng vectơ, $\\vec u=\\vec{AB}$ và $\\vec v=\\vec{BC}$. Vì tam giác vuông tại $A$, ta có $|\\vec u|=3$ và $|\\vec v|=\\sqrt{3^2+4^2}=5$.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề toán học",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các mệnh đề sau, mệnh đề nào Đúng?",
+   "options": [
+    "$3 - 2 < 0$.",
+    "Số 18 là một số lẻ.",
+    "Phương trình $x^2 - 7x + 6 = 0$ có nghiệm.",
+    "$\\dfrac{\\sqrt{2}}{2}$ là số hữu tỷ."
+   ],
+   "answer": "C",
+   "solution": "A sai vì $3-2=1 > 0$. B sai vì 18 là số chẵn. C đúng vì phương trình $x^2 - 7x + 6 = 0$ có nghiệm $x=1$ và $x=6$. D sai vì $\\dfrac{\\sqrt{2}}{2}$ là số vô tỷ.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/triangle-relations",
+   "skill": "Công thức diện tích",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác có các cạnh $a,b,c$, nửa chu vi $p$, bán kính ngoại tiếp $R$ và bán kính nội tiếp $r$. Công thức nào luôn đúng cho diện tích $S$?",
+   "options": [
+    "$S = \\sqrt{p(p-a)(p-b)(p-c)}$",
+    "$S = pR$",
+    "$S = \\dfrac{1}{2}ab \\cos C$",
+    "$S = \\dfrac{abc}{4r}$"
+   ],
+   "answer": "A",
+   "solution": "Công thức Heron là $S = \\sqrt{p(p-a)(p-b)(p-c)}$, đây là mệnh đề đúng.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-002-04",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g10/central-tendency",
+   "skill": "Thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm môn Tiếng Anh của 11 học sinh được ghi lại ở bảng sau:\n\n65, 57, 55, 37, 62, 70, 73, 49, 65, 41, 64\n\na) Tính điểm trung bình của các học sinh trên.\nb) Tính trung vị của mẫu số liệu trên.",
+   "options": [],
+   "answer": "a) 58; b) 62",
+   "solution": "Tổng điểm là $638$, nên trung bình là $638/11=58$. Dãy tăng dần là $37;41;49;55;57;62;64;65;65;70;73$. Trung vị là giá trị thứ sáu, bằng $62$.",
+   "variant": false
+  },
+  {
+   "code": "fiau4r",
+   "anchor": "fiau4r-006-01",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g11/distances-space",
+   "skill": "Khoảng cách",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh bằng $5\\sqrt{3}$. Tính khoảng cách giữa hai đường thẳng $AB$ và $CC'$.",
+   "options": [],
+   "answer": "$7{,}5$",
+   "solution": "Gọi $H$ là trung điểm $AB$. Khi đó $CH\\perp AB$ vì đáy là tam giác đều, và $CH\\perp CC^\\prime$ vì lăng trụ đứng. Khoảng cách cần tìm là $CH=5\\sqrt3\\cdot\\sqrt3/2=7{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "frrgdp",
+   "anchor": "frrgdp-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/functions",
+   "skill": "Tính giá trị hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $f$ nhận các giá trị $-2;5;-1;4$ lần lượt tại $x=0;1;2;3$. Tính $f(2)$.",
+   "options": [
+    "$f(2)=-2$",
+    "$f(2)=4$",
+    "$f(2)=-1$",
+    "$f(2)=5$"
+   ],
+   "answer": "C",
+   "solution": "Giá trị thứ ba ứng với $x=2$, nên $f(2)=-1$.",
    "variant": false
   }
  ]
