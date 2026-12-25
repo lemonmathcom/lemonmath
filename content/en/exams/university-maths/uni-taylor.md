@@ -1,6 +1,6 @@
 ---
 title: Taylor's formula and Maclaurin expansions
-description: Taylor polynomials, the Peano and Lagrange remainders, Maclaurin expansions of the basic functions, and using them for hard limits and estimates with error bounds.
+description: Taylor polynomials, the Peano and Lagrange remainders, Maclaurin expansions of basic functions, and using them for hard limits and estimates with error bounds.
 minutes: 55
 ---
 
