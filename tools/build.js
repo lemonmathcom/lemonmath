@@ -906,6 +906,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
+    (lang === 'vi' ? '<a class="btn" href="/vi/on-thi/2027/">Ôn thi 2027 theo mốc điểm và 34 Sở</a> ' : '') +
     (lang === 'vi' ? '<a class="btn" href="/assets/luyen-de-moi/index.html">Bộ 5 đề mới có lời giải</a> ' : '') +
     (lang === 'vi' ? '<a class="btn btn-ghost" href="' + relDir(d, 'vi/on-hk1') + '">Ôn học kì I · Lớp 5, 9, 12</a> ' : '') +
     '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
@@ -1079,6 +1080,7 @@ function questionBankPage(lang, bank) {
   const library = relDir(d, libraryDir(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
     '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
+    (lang === 'vi' ? '<p><a class="btn" href="/vi/on-thi/2027/theo-sach/">2.924 câu hỏi theo sách</a></p>' : '') +
     renderQuestionBank(lang, bank, relFile(d, lang === 'en' ? 'assets/question-bank-data-en.json' : 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
@@ -1140,6 +1142,7 @@ function homePage(lang) {
   const more = exams.filter((e) => e !== pastPaperTrack && !featured.has(e.id));
   const examSection = '<section id="exams" class="grades home-exams" aria-labelledby="exams-h">' +
     '<div class="home-heading"><h2 id="exams-h">' + esc(T.examsHome) + '</h2><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsAll) + ' →</a></div>' +
+    (lang === 'vi' ? '<p><a class="btn" href="/vi/on-thi/2027/">Ôn thi 2027 · Vào lớp 10 và tốt nghiệp THPT</a></p>' : '') +
     examCards(exams.filter((e) => featured.has(e.id))) +
     (more.length ? '<details class="home-more"><summary>' + esc(T.moreExams(more.length)) + '</summary>' + examCards(more) + '</details>' : '') +
     '</section>\n';
@@ -3277,6 +3280,7 @@ async function main() {
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
     questionBankPage(lang, localizedBank);
+    if (lang === 'vi') require('./on-thi-2027')({put,shell,examsDir});
     examsPage(lang, examsIntro[lang]);
     if (lang === 'vi') examCorner({ shell, put, relDir, esc, abs, crumbLD, homeDir, examsDir, journeyDir, toolsDir, lessons, lessonDir, chapterDir, seoTitle, pageActions, modified: isoDay(gitDate('tools/exam-corner.js')), ROOT });
     diagnosticPage(lang);
