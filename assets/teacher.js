@@ -627,7 +627,7 @@
       // shown as A4 pages, exactly as the PDF; download or print from the bar above the pages (assets/paper.js)
       out.innerHTML = '';
       if (!window.lmPaper) { msg.textContent = T.loadErr; return; }
-      var paper = window.lmPaper.make({ docs: docs, file: window.lmPaper.slug(title) || (vi ? 'de-kiem-tra' : 'test'), title: title, teacher: true });
+      var paper = window.lmPaper.make({ docs: docs, file: window.lmPaper.slug(title) || (vi ? 'Đề kiểm tra' : 'Test'), title: title, teacher: true });
       var editTest = el('button', 'tool-link', vi ? 'Sửa thiết lập đề' : 'Edit test settings');
       editTest.type = 'button'; editTest.id = 'tq-edit';
       editTest.onclick = function () { gradeSel.focus(); app.scrollIntoView({ block: 'start' }); };

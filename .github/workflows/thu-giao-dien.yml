@@ -40,6 +40,8 @@ jobs:
           if [ -f tools/test/exam-corner-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/exam-corner-shots.py http://localhost:8125 /tmp/anh; fi
           # online practice papers and their answer pages (23/12/2026)
           if [ -f tools/test/paper-page-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/paper-page-shots.py http://localhost:8125 /tmp/anh; fi
+          # the "(Đề … có NN trang)" line and the names of the exported files (25/12/2026)
+          if [ -f tools/test/export-names-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/export-names-shots.py http://localhost:8125 /tmp/anh; fi
       - name: Keep the screenshots on the branch anh-thu-giao-dien
         if: always()
         run: |

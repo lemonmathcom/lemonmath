@@ -398,7 +398,7 @@ function wsUI(root, B) {
     function showPaper() {
       var box = $('ws-paper');
       if (!current || box.firstChild) return;
-      var paper = root.lmPaper.make({ docs: current.docs, file: (root.lmPaper.slug(current.title) || S.file) + '-' + o.seed,
+      var paper = root.lmPaper.make({ docs: current.docs, file: root.lmPaper.slug(current.title || S.defTitle, o.seed),
         title: current.title, kind: 'worksheet', language: current.language });
       box.appendChild(paper.el);
     }

@@ -1399,7 +1399,7 @@
       // the test itself, as A4 pages + PDF: made once, then moved back in each time the board refreshes
       if (paperOn && window.lmPaper && $('#cr-paperbox')) {
         if (!paperEl) {
-          var pp = window.lmPaper.make({ docs: paperDocs(a, items, r.class.name), file: (window.lmPaper.slug(a.title) || (vi ? 'bai-tap' : 'assignment')) + '-' + a.code, title: a.title, kind: a.mode === 'test' ? 'test' : 'document', teacher: true });
+          var pp = window.lmPaper.make({ docs: paperDocs(a, items, r.class.name), file: window.lmPaper.slug(a.title || (vi ? 'Bài tập' : 'Assignment'), a.code), title: a.title, kind: a.mode === 'test' ? 'test' : 'document', teacher: true });
           paperEl = el('section', 'cr-paper', '<h3>' + T.paperH + '</h3><p class="tool-mini">' + T.paperLead + (a.shuffle ? T.paperShuf : '') + '</p>');
           paperEl.appendChild(pp.el);
         }

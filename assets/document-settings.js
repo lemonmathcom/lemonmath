@@ -169,7 +169,7 @@
     return box;
   }
 
-  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '', showKind = true } = {}) {
+  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '', showKind = true, noun = '' } = {}) {
     const text = (field) => typeof settings[field] === 'string' ? settings[field].slice(0, 100) : '';
     const add = (parent, tag, value) => {
       if (!value) return;
@@ -211,6 +211,7 @@
       if (kind === 'test') {
         add(school, 'em', '\u00a0');
         school.lastElementChild.className = 'lm-doc-page-count';
+        school.lastElementChild.dataset.noun = noun || documentNoun(title, kind);
       }
       const examName = details('examName').trim().toLocaleUpperCase(language);
       const titleUpper = title.trim().toLocaleUpperCase(language);
@@ -256,16 +257,48 @@
     else container.prepend(next);
   }
 
+  /* Tên loại tài liệu và tên tệp xuất (25/12/2026, chủ dự án: "Đề thi hay Phiếu hay Tài liệu, hay chuyên đề hay Đề kiểm tra,
+   * đề ôn tập thì chỗ khoanh tròn phải thống nhất và đồng bộ với tên tài liệu xuất ra"). The line under the school name
+   * ("(Đề ôn tập có 03 trang)") names the kind of document its title starts with, and the PDF or Word file carries that same
+   * title, with its accents, as its name (the sibling rule for the Thư viện: tên file có dấu, không tên trang web). */
+  const NOUNS = ['Đề kiểm tra', 'Bài kiểm tra', 'Đề ôn tập', 'Đề ôn thi', 'Đề thi thử', 'Đề luyện thi', 'Đề luyện tập', 'Đề luyện', 'Đề tham khảo',
+    'Đề minh họa', 'Đề minh hoạ', 'Đề khảo sát', 'Đề cương', 'Đề thi', 'Phiếu học tập', 'Phiếu bài tập', 'Phiếu ôn tập', 'Phiếu luyện tập',
+    'Phiếu', 'Chuyên đề', 'Tài liệu', 'Cẩm nang', 'Bài tập'];
+  function documentNoun(title, kind = 'test') {
+    const t = String(title || '').normalize('NFC').trim().replace(/^(?:tuyển chọn|tuyển câu từ|tuyển tập|bộ)\s+/iu, '');
+    const lower = t.toLocaleLowerCase('vi');
+    for (const noun of NOUNS) {
+      const n = noun.toLocaleLowerCase('vi');
+      if (lower.startsWith(n) && (lower.length === n.length || /[\s,.:;·–(-]/u.test(lower[n.length]))) return noun;
+    }
+    if (/^đề\s+(?:hsg|học sinh giỏi|olympic|chọn|tuyển sinh|vào)/u.test(lower)) return 'Đề thi';
+    if (/^đề(?:\s|$)/u.test(lower)) return 'Đề';
+    if (kind === 'test') {
+      if (lower.includes('kiểm tra')) return 'Đề kiểm tra';
+      if (lower.includes('thi thử')) return 'Đề thi thử';
+      if (lower.includes('ôn tập')) return 'Đề ôn tập';
+    }
+    return { worksheet: 'Phiếu', document: 'Tài liệu' }[kind] || 'Đề';
+  }
+
+  // "Đề ôn tập số 1 – Kiểm tra học kì 1 · Toán 6", "0116" -> "Đề ôn tập số 1 – Kiểm tra học kì 1 - Toán 6 - 0116"
+  // (accents kept; only the characters Windows refuses in a file name are taken out)
+  function fileName(...parts) {
+    const name = parts.map((part) => String(part ?? '').normalize('NFC').replace(/\s*·\s*/g, ' - ').replace(/[\/\\]+/g, '-')
+      .replace(/[<>:"|?*\u0000-\u001f]+/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean).join(' - ');
+    return Array.from(name).slice(0, 120).join('').replace(/[\s.\-–]+$/u, '').trim();
+  }
+
   function pageCount(container, count, language = document.documentElement.lang) {
     const slot = container.querySelector('.lm-doc-page-count');
     if (!slot) return;
     const number = String(count).padStart(2, '0');
-    slot.textContent = language === 'vi' ? `(Đề thi có ${number} trang)` : `(${number} pages)`;
+    slot.textContent = language === 'vi' ? `(${slot.dataset.noun || 'Đề'} có ${number} trang)` : `(${number} pages)`;
   }
 
   function pageLabel(index, count, code, language = document.documentElement.lang) {
     const page = `${language === 'vi' ? 'Trang' : 'Page'} ${index}/${count}`;
-    return code ? page + (language === 'vi' ? ` - Mã đề thi ${code}` : ` - Test code ${code}`) : page;
+    return code ? page + (language === 'vi' ? ` - Mã đề ${code}` : ` - Test code ${code}`) : page;
   }
 
   const logo = new URL('lemonmath-mark.svg', source).href;
@@ -367,7 +400,7 @@
     }
     if (code) {
       const line = document.createElement('div');
-      line.textContent = (info.language === 'vi' ? 'Mã đề thi ' : 'Test code ') + code;
+      line.textContent = (info.language === 'vi' ? 'Mã đề ' : 'Test code ') + code;
       foot.querySelector('.lm-doc-footer-page').append(line);
     }
     if (mini) {
@@ -595,6 +628,6 @@
       }, 4000), { once: true });
     }
   } else preparePageFooter();
-  window.lmDocument = { settings, footerOn, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
+  window.lmDocument = { settings, footerOn, editor, applyHeader, pageCount, pageLabel, documentNoun, fileName, removeSiteLinks, pdfLibraries, downloadWord,
     footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: ensureFooter, text: T };
 })();

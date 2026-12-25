@@ -35,9 +35,9 @@
       key?.remove();
       const sections = [[...snapshot.children]];
       if (key) sections.push([key]);
-      const filename = document.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd')
-        .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 72);
-      await tools.downloadWord(sections, filename || 'worksheet', { exam: kind === 'test', credit: document.body.dataset.docCredit });
+      // named after the sheet's own title, with its accents (25/12/2026)
+      const filename = tools.fileName(title.textContent);
+      await tools.downloadWord(sections, filename || (document.documentElement.lang === 'vi' ? 'Phiếu bài tập' : 'Worksheet'), { exam: kind === 'test', credit: document.body.dataset.docCredit });
       status.hidden = true;
     } catch (error) {
       console.error(error);

@@ -270,7 +270,8 @@
       var title = box.getAttribute('data-title') || d.title;
       var paper = window.lmPaper.make({
         docs: docs(), title: title, language: vi ? 'vi' : 'en', kind: 'test',
-        file: 'lemonmath-' + (box.getAttribute('data-file') || window.lmPaper.slug(title) || (vi ? 'de-luyen' : 'practice-paper')),
+        // the file is named after the paper itself, with its accents and no site name (25/12/2026)
+        file: window.lmPaper.slug(title) || (vi ? 'Đề luyện' : 'Practice paper'),
         credit: d.body.getAttribute('data-doc-credit') || ''
       });
       out.hidden = false;

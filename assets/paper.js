@@ -239,8 +239,10 @@
       var subtitle = first.querySelector('p:not(.tq-fields)');
       if (!doc.key && title) {
         if (doc.code) first.setAttribute('data-exam-code', doc.code);
+        // the page-count line names the same kind of document as the file name (25/12/2026): both come from options.title
         window.lmDocument.applyHeader(first, settings, { language: language, kind: kind, title: title.textContent,
-          subtitle: subtitle && subtitle.textContent, duration: doc.duration });
+          subtitle: subtitle && subtitle.textContent, duration: doc.duration,
+          noun: window.lmDocument.documentNoun(options.title || title.textContent, kind) });
         title.hidden = true;
         if (subtitle) subtitle.hidden = true;
         first.classList.add('lm-doc-paper-head');
@@ -390,8 +392,8 @@
 
   function make(o) {
     o = o || {};
-    o.file = o.file || (vi ? 'tai-lieu' : 'document');
     var documentTools = window.lmDocument;
+    o.file = o.file || documentTools.fileName(o.title) || (vi ? 'Tài liệu' : 'Document');
     var docs = (o.docs || []).filter(function (x) { return x && x.blocks && x.blocks.length; });
     var split = docs.some(function (x) { return x.key; }) && docs.some(function (x) { return !x.key; });
     var btn = function (k, w, label, main) { return '<button type="button" class="btn' + (main ? '' : ' btn-outline') + '" data-lp="' + k + '" data-w="' + w + '" disabled>' + label + '</button>'; };
@@ -469,7 +471,7 @@
       var action = b.getAttribute('data-lp');
       if (action === 'print') { printPages(list, o.title || o.file); return; }
       busy = true; syncButtons();
-      var f = { file: o.file + (split && testOnly ? (vi ? '-chi-de' : '-test-only') : split && keyOnly ? (vi ? '-dap-an' : '-answers') : ''), title: o.title };
+      var f = { file: documentTools.fileName(o.file, split && testOnly ? (vi ? 'Chỉ đề' : 'Test only') : split && keyOnly ? (vi ? 'Đáp án' : 'Answers') : ''), title: o.title };
       var pending;
       if (action === 'word') {
         say(documentTools.text.wordBusy);
@@ -483,9 +485,10 @@
     });
     return { el: view, ready: ready };
   }
-  // a file name from a title: no accents, no spaces ("Kiểm tra ngày 1/12" -> "kiem-tra-ngay-1-12")
-  function slug(s) {
-    return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
+  // a file name from a title, with its accents (25/12/2026, chủ dự án: tên file có dấu, đồng bộ với tên tài liệu):
+  // "Kiểm tra ngày 1/12" -> "Kiểm tra ngày 1-12"; the parts after it are joined with " - " ("Kiểm tra ngày 1-12 - AB12CD")
+  function slug() {
+    return window.lmDocument.fileName.apply(null, arguments);
   }
   window.lmPaper = { make: make, slug: slug };
 })();

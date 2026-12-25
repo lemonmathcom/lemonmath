@@ -96,7 +96,7 @@ def builder(br, lang):
     headers = page.locator('#tq-out .tq-head .tq-code').all_text_contents()
     codes = [header.rsplit(' ', 1)[-1] for header in headers]
     feet = page.locator('#tq-out .lp-page:not([data-key]) .lm-doc-footer-page > div').all_text_contents()
-    v = {'vi': 'Mã đề thi', 'en': 'Test code'}[lang]
+    v = {'vi': 'Mã đề', 'en': 'Test code'}[lang]
     check(len(codes) == len(set(codes)) == 2 and all(re.fullmatch(r'(?=.*[A-Z])(?=.*[0-9])[A-Z0-9]{4}', c) for c in codes), 'builder: two distinct four-character codes containing letters and digits')
     feet = [f for f in feet if not re.fullmatch(r'\d+/\d+', f)]   # the page number sits in the same cell (22/12/2026)
     check({f.rsplit(' ', 1)[-1] for f in feet} == set(codes), 'builder: each test page footer has a generated code')
