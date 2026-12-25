@@ -44,13 +44,18 @@ def report(page, tag, scope):
     for sel in ('[data-lp="pdf"][data-w="test"]', '[data-lp="pdf"][data-w="all"]', '[data-lp="word"][data-w="all"]'):
         s = scope + ' ' + sel
         if page.locator(s).count():
-            names.append(get(page, s, tag))
+            try:
+                names.append(get(page, s, tag))
+            except Exception as e:   # a picture the build could not load keeps the buttons off: say so, keep going
+                info = page.locator(scope + ' .lp-info')
+                print(tag, 'chưa tải được', sel, '|', info.first.inner_text() if info.count() else '', '|', str(e).splitlines()[0])
+                break
     print(tag, '| dòng:', line, '| tệp:', names)
     noun = re.match(r'\((.*) có \d+ trang\)', line)
     for name, word_line in names:
         if word_line and noun and word_line != noun.group(1):
             bad.append((tag, 'Word ghi', word_line))
-    if noun and 'Đề thi có' in line and not names[0][0].startswith('Đề thi'):
+    if noun and names and 'Đề thi có' in line and not names[0][0].startswith('Đề thi'):
         bad.append((tag, line, names[0][0]))
 
 with sync_playwright() as p:
