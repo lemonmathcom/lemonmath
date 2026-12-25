@@ -109,7 +109,7 @@ const UI = {
     teachClassLead: 'If you teach the same class each week, a teacher account keeps the class list, assignments and results together.', teachClassSignup: 'Create a teacher account',
     studentResults: 'My class results', studentResultsDesc: 'View your classroom scores and submitted work with your student code and PIN.',
     hwTitle: 'Homework from your teacher', hwDesc: 'Open the homework your teacher set, choose your name and type your personal code.',
-    joinTitle: 'Join your class', joinDesc: 'Enter the class code your teacher shows on the screen to take the test together with your class.',
+    joinTitle: 'Join a test', joinDesc: 'Enter the test code your teacher shows on the screen to take the test together with your class.',
     teachPartsH: 'What the Maths Teaching Assistant offers',
     teachParts: {
       home: ['Maths Teaching Assistant', 'Everything for teachers in one place'],
@@ -313,7 +313,7 @@ const UI = {
     teachClassLead: 'Nếu thường xuyên giao bài cho cùng một lớp, thầy cô có thể dùng tài khoản giáo viên để lưu danh sách lớp, bài đã giao và kết quả ở cùng một chỗ.', teachClassSignup: 'Tạo tài khoản giáo viên',
     studentResults: 'Kết quả của em', studentResultsDesc: 'Dùng mã học sinh và PIN để xem điểm và tiến độ nộp bài trong lớp.',
     hwTitle: 'Làm bài thầy cô giao', hwDesc: 'Mở bài thầy cô giao, chọn tên của bạn và nhập mã cá nhân.',
-    joinTitle: 'Vào lớp làm bài', joinDesc: 'Nhập mã lớp thầy cô chiếu trên màn hình để làm bài kiểm tra cùng cả lớp.',
+    joinTitle: 'Vào làm bài kiểm tra', joinDesc: 'Nhập mã bài kiểm tra thầy cô chiếu trên màn hình để làm bài cùng cả lớp.',
     teachPartsH: 'Trợ lý Giảng dạy Toán gồm những gì',
     teachParts: {
       home: ['Trợ lý Giảng dạy Toán', 'Mọi công cụ cho thầy cô ở một chỗ'],

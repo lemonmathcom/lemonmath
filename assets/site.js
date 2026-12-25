@@ -1597,3 +1597,24 @@
   if (!window.matchMedia || !window.matchMedia('(max-width: 640px)').matches) return;
   Array.prototype.forEach.call(document.querySelectorAll('details.foot-col[open]'), function (x) { x.open = false; });
 })();
+
+/* A minus key beside every short-answer box in lessons and papers (25/12/2026, owner: the number keyboard of some phones has
+ * no "-" key). It puts a minus in front of the number or takes it away, as in the live test (assets/short-answer.js). */
+(function () {
+  var vi = document.documentElement.lang === 'vi';
+  Array.prototype.forEach.call(document.querySelectorAll('.qz-sa input[inputmode="decimal"]'), function (input) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'qz-minus'; b.textContent = '−';
+    b.setAttribute('aria-label', vi ? 'Thêm hoặc bỏ dấu trừ ở đầu số' : 'Toggle leading minus sign');
+    b.addEventListener('mousedown', function (e) { if (document.activeElement === input) e.preventDefault(); });   // keep the phone keyboard open
+    b.addEventListener('click', function () {
+      if (input.disabled || input.readOnly) return;
+      var v = input.value, lead = v.match(/^\s*/)[0].length, c = v.charAt(lead);
+      if (c === '-' || c === '−') input.value = v.slice(0, lead) + v.slice(lead + 1);
+      else if (v.length < (input.maxLength > 0 ? input.maxLength : 99)) input.value = v.slice(0, lead) + '-' + v.slice(lead);
+      input.focus();
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    input.insertAdjacentElement('afterend', b);
+  });
+})();

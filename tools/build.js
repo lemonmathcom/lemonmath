@@ -1208,6 +1208,11 @@ function homePage(lang) {
     '<a class="home-continue" href="#grades" hidden>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + ' <span class="hc-arrow" aria-hidden="true">➜</span></a>' +
     '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var a=document.currentScript.previousElementSibling;a.setAttribute("href",l.u);if(l.t)a.setAttribute("title",l.t);a.hidden=false;}catch(e){}})();</script>' +
     '</nav>' +
+    // a short way into a live test (25/12/2026, owner: "cần một lối vào ngắn gọn, tại đó cho nhập mã bài kiểm tra … có thể ở ngay
+    // trên trang chính"): type the 6-digit code here, the join page opens with it filled in and asks only for the name
+    (LIVE_DB ? '<form class="home-code" action="' + relDir(d, joinDir(lang)) + '" method="get"><label for="hc-m">' + esc(lang === 'vi' ? 'Có mã bài kiểm tra?' : 'Have a test code?') + '</label>' +
+      '<input id="hc-m" name="m" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="123 456" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*">' +
+      '<button class="btn" type="submit">' + esc(lang === 'vi' ? 'Vào bài' : 'Join') + '</button></form>' : '') +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
