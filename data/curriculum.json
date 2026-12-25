@@ -19,7 +19,7 @@
     "live": {
       "firebase": "https://lemonmathlive-default-rtdb.asia-southeast1.firebasedatabase.app"
     },
-    "api": "https://lemonmath-api.chanh101.workers.dev",
+    "api": "https://api.lemonmath.com",
     "math": {
       "mode": "hybrid",
       "keep": 25
