@@ -2325,6 +2325,11 @@
    "grade": 0,
    "href": "",
    "title": "HƯỚNG DẪN CHẤM KIỂM TRA GIỮA HỌC KỲ I MÔN TOÁN HỌC 9 – TRƯỜNG TH&THCS SUỐI TIÊN"
+  },
+  "hmv2nb": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ THI HỌC KỲ II KHỐI 11 NĂM HỌC 2024 - 2025 MÔN TOÁN – SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ NỘI TRƯỜNG THPT HOÀNG VĂN THỤ"
   }
  },
  "questions": [
@@ -107626,6 +107631,543 @@
    "options": [],
    "answer": "(1; 1)",
    "solution": "Cộng từng vế của hai phương trình trong hệ, ta được: $(2x+y) + (5x-y) = 3+4$, suy ra $7x=7$, hay $x=1$. Thay $x=1$ vào phương trình thứ nhất, ta được $2(1)+y=3$, suy ra $2+y=3$, hay $y=1$. Vậy hệ phương trình đã cho có nghiệm là $(1; 1)$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/sequences-intro",
+   "skill": "Dãy số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho dãy số $(u_n)$, biết $u_n = (-1)^n \\cdot 2n$. Mệnh đề nào sau đây sai?",
+   "options": [
+    "$u_4 = -8$",
+    "$u_3 = -6$",
+    "$u_1 = -2$",
+    "$u_2 = 4$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $u_n = (-1)^n \\cdot 2n$.\n$u_1 = (-1)^1 \\cdot 2(1) = -2$.\n$u_2 = (-1)^2 \\cdot 2(2) = 4$.\n$u_3 = (-1)^3 \\cdot 2(3) = -6$.\n$u_4 = (-1)^4 \\cdot 2(4) = 8$.\nVậy $u_4 = 8$, nên khẳng định $u_4 = -8$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/vector-sum-difference",
+   "skill": "Tổng hiệu vectơ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho ba điểm phân biệt $A, B, C$. Khẳng định nào sau đây là sai?",
+   "options": [
+    "$\\vec{AB} - \\vec{AC} = \\vec{CB}$",
+    "$\\vec{AB} + \\vec{BC} = \\vec{AC}$",
+    "$\\vec{AB} + \\vec{BC} = \\vec{CA}$",
+    "$\\vec{AB} + \\vec{BA} = \\vec{0}$"
+   ],
+   "answer": "C",
+   "solution": "Theo quy tắc cộng vectơ, $\\vec{AB} + \\vec{BC} = \\vec{AC}$. Do đó khẳng định $\\vec{AB} + \\vec{BC} = \\vec{CA}$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-19",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giải phương trình $\\sqrt{2x^2+6x-11} = x+2$.",
+   "options": [],
+   "answer": "x = 3",
+   "solution": "Vế phải không âm nên $x\\ge -2$. Bình phương hai vế được $2x^2+6x-11=(x+2)^2$, tức là $(x-3)(x+5)=0$. Loại $x=-5$ vì vế phải âm. Với $x=3$, hai vế đều bằng $5$.",
+   "variant": false
+  },
+  {
+   "code": "7yeoer",
+   "anchor": "7yeoer-009-17",
+   "type": "tl",
+   "title": "Câu 17",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "a) Sắp xếp các số nguyên sau theo thứ tự tăng dần: $28; -9; 0; -15$.\n\nb) Sắp xếp các số nguyên sau theo thứ tự giảm dần: $30; -45; -1; -12$.",
+   "options": [],
+   "answer": "a) $-15; -9; 0; 28$\nb) $30; -1; -12; -45$",
+   "solution": "a) Các số nguyên được sắp xếp theo thứ tự tăng dần là: $-15; -9; 0; 28$.\n\nb) Các số nguyên được sắp xếp theo thứ tự giảm dần là: $30; -1; -12; -45$.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-22",
+   "type": "sa",
+   "title": "Câu 4 (Phần III)",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tam giác đồng dạng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cột đèn cao 7 m có bóng trên mặt đất dài 3 m. Cùng lúc đó, một người đứng gần cột đèn có bóng dài 0,6 m. Hỏi người đó cao bao nhiêu mét? (Giả định cột đèn và người đều vuông góc với mặt đất).",
+   "options": [],
+   "answer": "1,4",
+   "solution": "Gọi $h$ là chiều cao của người đó tính bằng mét. Hai tam giác đồng dạng nên $\\dfrac{h}{0,6}=\\dfrac{7}{3}$, suy ra $h=1,4$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g11/trig-function-graphs",
+   "skill": "Tập giá trị hàm số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tập giá trị của hàm số $y = 4\\sin^2\\dfrac{x}{2} - 1$ là $[a; b]$. Tính giá trị của biểu thức $P = b - a$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Ta có $0 \\le \\sin^2\\dfrac{x}{2} \\le 1 \\Rightarrow 0 \\le 4\\sin^2\\dfrac{x}{2} \\le 4 \\Rightarrow -1 \\le 4\\sin^2\\dfrac{x}{2} - 1 \\le 3$. Vậy tập giá trị là $[-1; 3]$, suy ra $a = -1, b = 3$. $P = 3 - (-1) = 4$.",
+   "variant": false
+  },
+  {
+   "code": "ufvfth",
+   "anchor": "ufvfth-009-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu $3x + \\dfrac{1}{2} = \\dfrac{3}{5}$ thì",
+   "options": [
+    "$x = \\dfrac{1}{10}$",
+    "$x = \\dfrac{-1}{30}$",
+    "$x = \\dfrac{1}{30}$",
+    "$x = \\dfrac{-2}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $3x + \\dfrac{1}{2} = \\dfrac{3}{5} \\Rightarrow 3x = \\dfrac{3}{5} - \\dfrac{1}{2} = \\dfrac{6}{10} - \\dfrac{5}{10} = \\dfrac{1}{10} \\Rightarrow x = \\dfrac{1}{10} : 3 = \\dfrac{1}{30}$.",
+   "variant": false
+  },
+  {
+   "code": "plupwc",
+   "anchor": "plupwc-006-19",
+   "type": "mc",
+   "title": "Câu 19",
+   "lesson": "g9/inscribed-angles",
+   "skill": "Góc nội tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC có $\\widehat{A} = 60^\\circ$ nội tiếp đường tròn (O; R). Ta tính được số đo của góc BOC bằng",
+   "options": [
+    "$110^\\circ$",
+    "$120^\\circ$",
+    "$130^\\circ$",
+    "$100^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Góc $\\widehat{BOC}$ là góc ở tâm chắn cung $BC$, góc $\\widehat{A}$ là góc nội tiếp chắn cung $BC$. Do đó $\\widehat{BOC} = 2\\widehat{A} = 2 \\cdot 60^\\circ = 120^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-21",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g11/sequences-intro",
+   "skill": "Dãy số truy hồi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $u_1=1$ và $u_n=u_{n-1}+n^2$ với $n\\ge2$. Viết $5$ số hạng đầu của dãy số.",
+   "options": [],
+   "answer": "1; 5; 14; 30; 55",
+   "solution": "Ta có:\n$u_1 = 1$.\n$u_2 = u_1 + 2^2 = 1 + 4 = 5$.\n$u_3 = u_2 + 3^2 = 5 + 9 = 14$.\n$u_4 = u_3 + 4^2 = 14 + 16 = 30$.\n$u_5 = u_4 + 5^2 = 30 + 25 = 55$.\nVậy 5 số hạng đầu là 1; 5; 14; 30; 55.",
+   "variant": false
+  },
+  {
+   "code": "peqxya",
+   "anchor": "peqxya-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Từ $ad=bc$ với $a,b,c,d$ khác không, lập được bao nhiêu dạng tỉ lệ thức nếu dùng mỗi chữ đúng một lần và không tính việc đổi chỗ hai vế?",
+   "options": [
+    "4 tỉ lệ thức",
+    "2 tỉ lệ thức",
+    "3 tỉ lệ thức",
+    "1 tỉ lệ thức"
+   ],
+   "answer": "A",
+   "solution": "Từ đẳng thức $ad = bc$, ta viết được 4 tỉ lệ thức là: $\\dfrac{a}{b} = \\dfrac{c}{d}$; $\\dfrac{a}{c} = \\dfrac{b}{d}$; $\\dfrac{d}{b} = \\dfrac{c}{a}$; $\\dfrac{d}{c} = \\dfrac{b}{a}$.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Tính chất hai đường thẳng song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khi đường thẳng $a$ cắt hai đường thẳng song song $b$ và $c$, phương án nào liệt kê đầy đủ nhất các tính chất đúng dưới đây?",
+   "options": [
+    "Hai góc so le trong bằng nhau",
+    "Hai góc đồng vị bằng nhau",
+    "Hai góc trong cùng phía bù nhau",
+    "Cả ba ý trên"
+   ],
+   "answer": "D",
+   "solution": "Khi một đường thẳng cắt hai đường thẳng song song thì các cặp góc so le trong bằng nhau, đồng vị bằng nhau và trong cùng phía bù nhau.",
+   "variant": false
+  },
+  {
+   "code": "peaugr",
+   "anchor": "peaugr-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Nhận biết bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây không phải là bất phương trình bậc nhất một ẩn?",
+   "options": [
+    "$x + 2 > 0$",
+    "$3x - 4 < 0$",
+    "$\\dfrac{1}{x} - 2y \\leq 3$",
+    "$\\dfrac{2}{3}x + 7 \\geq 0$"
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình $\\dfrac{1}{x} - 2y \\leq 3$ chứa ẩn ở mẫu và có hai ẩn $x, y$ nên không phải bất phương trình bậc nhất một ẩn.",
+   "variant": false
+  },
+  {
+   "code": "q5yvdt",
+   "anchor": "q5yvdt-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Phân thức nghịch đảo",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne3$ và $x\\ne\\dfrac{1}{5}$, phân thức nghịch đảo của $\\dfrac{1-5x}{x-3}$ là gì?",
+   "options": [
+    "$\\dfrac{5-1}{3-x}$",
+    "$\\dfrac{1-5x}{-(x-3)}$",
+    "$\\dfrac{x-3}{1-5x}$",
+    "$\\dfrac{-(1-5x)}{-3}$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức nghịch đảo của phân thức $\\dfrac{A}{B}$ là $\\dfrac{B}{A}$. Do đó, phân thức nghịch đảo của phân thức $\\dfrac{1-5x}{x-3}$ là $\\dfrac{x-3}{1-5x}$.",
+   "variant": false
+  },
+  {
+   "code": "hwrazd",
+   "anchor": "hwrazd-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Khái niệm phép thử",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương án nào định nghĩa đúng phép thử ngẫu nhiên?",
+   "options": [
+    "phép thử luôn cho cùng một kết quả.",
+    "phép thử có thể cho nhiều kết quả khác nhau và không biết trước kết quả.",
+    "phép tính số học.",
+    "phép đo độ dài."
+   ],
+   "answer": "B",
+   "solution": "Phép thử ngẫu nhiên là phép thử mà ta không biết trước kết quả của nó, mặc dù ta đã biết tập hợp tất cả các kết quả có thể xảy ra của phép thử đó.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của biểu thức $\\dfrac{x}{x-2} + \\dfrac{6}{x+3} + \\dfrac{-x}{x-2}$ tại $x=3$ là",
+   "options": [
+    "$1$",
+    "$2$",
+    "$-2$",
+    "$\\dfrac{-1}{2}$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức rút gọn là $\\left(\\dfrac{x}{x-2} + \\dfrac{-x}{x-2}\\right) + \\dfrac{6}{x+3} = 0 + \\dfrac{6}{x+3} = \\dfrac{6}{x+3}$. Thay $x=3$ vào ta được $\\dfrac{6}{3+3} = \\dfrac{6}{6} = 1$.",
+   "variant": false
+  },
+  {
+   "code": "lbl3tu",
+   "anchor": "lbl3tu-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ đẳng thức $3 \\cdot 16 = 12 \\cdot 4$ ta lập được tỉ lệ thức nào sau đây?",
+   "options": [
+    "$\\dfrac{3}{16} = \\dfrac{12}{4}$",
+    "$\\dfrac{3}{12} = \\dfrac{16}{4}$",
+    "$\\dfrac{3}{4} = \\dfrac{12}{16}$",
+    "$\\dfrac{16}{3} = \\dfrac{4}{12}$"
+   ],
+   "answer": "C",
+   "solution": "Từ đẳng thức $3 \\cdot 16 = 12 \\cdot 4$, chia cả hai vế cho $4 \\cdot 16$ ta được tỉ lệ thức $\\dfrac{3}{4} = \\dfrac{12}{16}$.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho bốn số $-3; 7; x; y$ với $y \\neq 0$ và $-3y = 7x$, một tỉ lệ thức đúng được thiết lập từ bốn số trên là",
+   "options": [
+    "$\\dfrac{3}{7} = \\dfrac{x}{y}$",
+    "$\\dfrac{-3}{7} = \\dfrac{x}{y}$",
+    "$\\dfrac{y}{x} = \\dfrac{-4}{7}$",
+    "$\\dfrac{7}{3} = \\dfrac{x}{y}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $-3y = 7x$. Chia cả hai vế cho $7y$ (với $y \\neq 0$), ta được $\\dfrac{-3}{7} = \\dfrac{x}{y}$.",
+   "variant": false
+  },
+  {
+   "code": "peaugr",
+   "anchor": "peaugr-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho phương trình $\\dfrac{2}{2x+2} + \\dfrac{1}{x} = \\dfrac{1}{1+x}$. Điều kiện xác định của phương trình đã cho là:",
+   "options": [
+    "$x \\neq 0; x \\neq -1$",
+    "$x \\neq -1$",
+    "$x \\neq 1; x \\neq -1$",
+    "$x \\neq 0$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $2x+2 = 2(x+1)$. Điều kiện xác định là $x \\neq 0$ và $x+1 \\neq 0$, tức là $x \\neq -1$. Vậy $x \\neq 0; x \\neq -1$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-027-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Đường trung trực của đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương án nào định nghĩa đầy đủ đường trung trực của đoạn thẳng $AB$?",
+   "options": [
+    "Đường thẳng vuông góc với $AB$.",
+    "Đường thẳng đi qua trung điểm của $AB$.",
+    "Đường thẳng vuông góc với $AB$ tại trung điểm của $AB$.",
+    "Cả A, B, C đều sai."
+   ],
+   "answer": "C",
+   "solution": "Đường thẳng vuông góc với một đoạn thẳng tại trung điểm của nó gọi là đường trung trực của đoạn thẳng đó.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê phần tử tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $M = \\{x \\in \\mathbb{N} | 17 \\le x \\le 21\\}$, viết tập hợp $M$ bằng cách liệt kê các phần tử ta được:",
+   "options": [
+    "$M = \\{18; 19; 20; 21\\}$",
+    "$M = \\{17; 18; 19; 20\\}$",
+    "$M = \\{17; 18; 19; 20; 21\\}$",
+    "$M = \\{18; 19; 20\\}$"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp $M$ gồm các số tự nhiên $x$ thỏa mãn $17 \\le x \\le 21$ là $M = \\{17; 18; 19; 20; 21\\}$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-20",
+   "type": "tl",
+   "title": "Bài 3.1",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tất cả các nghiệm của các phương trình sau: a) $3x-5=5x-1$; b) $4(x-3)+16=4(1+4x)$.",
+   "options": [],
+   "answer": "a) $x=-2$; b) $x=0$",
+   "solution": "a) $3x-5=5x-1 \\Leftrightarrow 3x-5x = -1+5 \\Leftrightarrow -2x=4 \\Leftrightarrow x=-2$.\n\nb) $4(x-3)+16=4(1+4x) \\Leftrightarrow 4x-12+16=4+16x \\Leftrightarrow 4x+4=4+16x \\Leftrightarrow 12x=0 \\Leftrightarrow x=0$.",
+   "variant": false
+  },
+  {
+   "code": "vzwp4s",
+   "anchor": "vzwp4s-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Miền nghiệm bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào sau đây thuộc miền nghiệm của bất phương trình $2x-3y > 0$?",
+   "options": [
+    "$(-1;7)$.",
+    "$(5;-8)$.",
+    "$(1;4)$.",
+    "$(-3;5)$."
+   ],
+   "answer": "B",
+   "solution": "Thay lần lượt tọa độ của bốn điểm vào $2x-3y$ được $-23;34;-10;-21$. Chỉ có $34>0$, nên chọn điểm $(5;-8)$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết các số sau theo thứ tự giảm dần: $-120,341; 36,095; 36,1; -120,34$.",
+   "options": [
+    "$36,095 > 36,1 > -120,34 > -120,341$",
+    "$36,095 > 36,1 > -120,341 > -120,34$",
+    "$36,1 > 36,095 > -120,341 > -120,34$",
+    "$36,1 > 36,095 > -120,34 > -120,341$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $36,1 > 36,095$ và $-120,34 > -120,341$. Do đó thứ tự giảm dần là $36,1 > 36,095 > -120,34 > -120,341$.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/line-circle-positions",
+   "skill": "Vị trí tương đối của đường thẳng và đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường thẳng và đường tròn có 1 điểm chung thì",
+   "options": [
+    "Đường thẳng có hai điểm chung với đường tròn.",
+    "đường thẳng là tiếp tuyến của đường tròn.",
+    "Đường thẳng không có điểm chung với đường tròn.",
+    "Đường thẳng đi qua tâm của đường tròn."
+   ],
+   "answer": "B",
+   "solution": "Đường thẳng và đường tròn có $1$ điểm chung thì đường thẳng là tiếp tuyến của đường tròn. Vậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "ufvfth",
+   "anchor": "ufvfth-009-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $12 \\cdot \\left(\\dfrac{1}{3}\\right)^2 + \\dfrac{2}{3}$ là",
+   "options": [
+    "$\\dfrac{26}{3}$",
+    "$2$",
+    "$12$",
+    "$\\dfrac{50}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $12 \\cdot \\left(\\dfrac{1}{3}\\right)^2 + \\dfrac{2}{3} = 12 \\cdot \\dfrac{1}{9} + \\dfrac{2}{3} = \\dfrac{12}{9} + \\dfrac{2}{3} = \\dfrac{4}{3} + \\dfrac{2}{3} = \\dfrac{6}{3} = 2$.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Tìm nghiệm của hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cặp số nào là nghiệm của hệ phương trình $\\begin{cases} x + 2y = 1 \\\\ 3x - 2y = 3 \\end{cases}$?",
+   "options": [
+    "$(-1; 0)$",
+    "$(0; -1)$",
+    "$(1; 0)$",
+    "$(0; 1)$"
+   ],
+   "answer": "C",
+   "solution": "Thay lần lượt các cặp số vào hệ phương trình. Với $(1; 0)$, ta có: $\\begin{cases} 1 + 2(0) = 1 \\\\ 3(1) - 2(0) = 3 \\end{cases}$ (đúng). Vậy $(1; 0)$ là nghiệm của hệ.",
+   "variant": false
+  },
+  {
+   "code": "hmv2nb",
+   "anchor": "hmv2nb-002-02",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Biến cố hợp, giao",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai biến cố $A$ và $B$ liên quan đến một phép thử. Biến cố “Cả $A$ và $B$ đều xảy ra” được gọi là",
+   "options": [
+    "Biến cố đối của $A$.",
+    "Biến cố giao của $A$ và $B$.",
+    "Biến cố hợp của $A$ và $B$.",
+    "Biến cố đối của $B$."
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, biến cố “Cả $A$ và $B$ đều xảy ra” chính là biến cố giao của $A$ và $B$, ký hiệu là $AB$ hoặc $A \\cap B$.",
    "variant": false
   }
  ]
