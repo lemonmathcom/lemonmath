@@ -116398,6 +116398,64 @@
    "answer": "FTFF",
    "solution": "Nhân phương trình thứ hai với $2$ được $4x-12y=8$. Trừ hai phương trình ban đầu được $0x=1$, vô lí. Do đó hệ vô nghiệm.",
    "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Công thức diện tích xung quanh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Công thức nào tính được diện tích xung quanh cho cả hình chóp tam giác đều và hình chóp tứ giác đều?",
+   "options": [
+    "Tích nửa chu vi đáy và đường cao của hình chóp.",
+    "Tích nửa chu vi đáy và trung đoạn.",
+    "Tích chu vi đáy và trung đoạn.",
+    "Tổng chu vi đáy và trung đoạn."
+   ],
+   "answer": "B",
+   "solution": "Các mặt bên là các tam giác có cùng chiều cao bằng trung đoạn $d$. Cộng diện tích các mặt bên được $S=\\dfrac12 Pd$, với $P$ là chu vi đáy.",
+   "variant": false
+  },
+  {
+   "code": "jll7mb",
+   "anchor": "jll7mb-003-05",
+   "type": "tl",
+   "title": "16b",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Phân tích số liệu",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số lượt đăng ký bóng đá, bóng bàn, bóng chuyền, cầu lông, điền kinh, cờ vua và bơi lần lượt là $20;15;40;28;10;20;22$. Tính tổng số lượt đăng ký và tỉ lệ phần trăm lượt đăng ký bóng chuyền, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "$(155;25,8\\%)$",
+   "solution": "$20+15+40+28+10+20+22=155$. $\\dfrac{40}{155}\\cdot100\\%\\approx25,8\\%$.",
+   "variant": false
+  },
+  {
+   "code": "plupwc",
+   "anchor": "plupwc-006-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g9/grouped-frequency-tables",
+   "skill": "Vẽ biểu đồ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khi vẽ biểu đồ cột biểu diễn tần số tương đối của các nhóm có độ rộng bằng nhau, sau khi ghi các nhóm trên trục ngang và chọn thang đo trên trục đứng, cần vẽ các cột như thế nào?",
+   "options": [
+    "Các cột có cùng chiều cao.",
+    "Các cột có chiều cao tỉ lệ với tần số tương đối từng nhóm.",
+    "Các cột có chiều cao tỉ lệ nghịch với tần số tương đối.",
+    "Chiều cao mỗi cột bằng tổng tần số tương đối."
+   ],
+   "answer": "B",
+   "solution": "Trục đứng biểu diễn tần số tương đối. Theo cùng một thang đo, nhóm có tần số tương đối gấp đôi thì cột cao gấp đôi.",
+   "variant": false
   }
  ]
 }

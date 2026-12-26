@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 56851,
+  "questionCount": 56854,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -72871,6 +72871,18 @@
     "fee31ebb14171a7e62bab4a8": {"source":"[[LM0]]Trừ từng vế phương trình thứ nhất cho phương trình thứ hai của hệ, ta được [[LM1]].[[LM2]]\n","en":"[[LM0]]Subtracting the second equation from the first gives [[LM1]].[[LM2]]\n"},
     "b43aa8b8ff01d4f1739a7f9d": {"source":"[[LM0]]Phương trình [[LM1]] vô số nghiệm.[[LM2]]\n","en":"[[LM0]]The equation [[LM1]] has infinitely many solutions.[[LM2]]\n"},
     "58a6c415f145872b49cc5482": {"source":"[[LM0]]Nghiệm tổng quát của hệ phương trình đã cho là [[LM1]] với [[LM2]] tùy ý.[[LM3]]\n","en":"[[LM0]]The general solution is [[LM1]] for arbitrary [[LM2]].[[LM3]]\n"},
-    "2693393225ba1450cdec36ca": {"source":"[[LM0]]Nhân phương trình thứ hai với [[LM1]] được [[LM2]]. Trừ hai phương trình ban đầu được [[LM3]], vô lí. Do đó hệ vô nghiệm.[[LM4]]\n","en":"[[LM0]]Multiplying the second equation by [[LM1]] gives [[LM2]]. Subtracting the original equations gives [[LM3]], a contradiction. Thus the system has no solution.[[LM4]]\n"}
+    "2693393225ba1450cdec36ca": {"source":"[[LM0]]Nhân phương trình thứ hai với [[LM1]] được [[LM2]]. Trừ hai phương trình ban đầu được [[LM3]], vô lí. Do đó hệ vô nghiệm.[[LM4]]\n","en":"[[LM0]]Multiplying the second equation by [[LM1]] gives [[LM2]]. Subtracting the original equations gives [[LM3]], a contradiction. Thus the system has no solution.[[LM4]]\n"},
+    "aa8b15355c2ab7f72f605437": {"source":"[[LM0]]Công thức nào tính được diện tích xung quanh cho cả hình chóp tam giác đều và hình chóp tứ giác đều?[[LM1]]\n","en":"[[LM0]]Which formula gives the lateral surface area of both regular triangular and regular square pyramids?[[LM1]]\n"},
+    "8c85773f7812fd0c46f04327": {"source":"[[LM0]]Các mặt bên là các tam giác có cùng chiều cao bằng trung đoạn [[LM1]]. Cộng diện tích các mặt bên được [[LM2]], với [[LM3]] là chu vi đáy.[[LM4]]\n","en":"[[LM0]]The lateral faces are triangles of equal altitude, the slant height [[LM1]]. Summing their areas gives [[LM2]], where [[LM3]] is the base perimeter.[[LM4]]\n"},
+    "e5332aa3c159de6587f1e698": {"source":"Công thức diện tích xung quanh","en":"Lateral surface area formula"},
+    "a3ca63eaf5a50da8c5139d1f": {"source":"[[LM0]]Số lượt đăng ký bóng đá, bóng bàn, bóng chuyền, cầu lông, điền kinh, cờ vua và bơi lần lượt là [[LM1]]. Tính tổng số lượt đăng ký và tỉ lệ phần trăm lượt đăng ký bóng chuyền, làm tròn đến hàng phần mười.[[LM2]]\n","en":"[[LM0]]The registration counts for soccer, table tennis, volleyball, badminton, athletics, chess and swimming are [[LM1]], respectively. Find the total number of registrations and the volleyball percentage, rounded to the nearest tenth of a percent.[[LM2]]\n"},
+    "26af74616c82598c8f146093": {"source":"Phân tích số liệu","en":"Data analysis"},
+    "48ddaa544bd117f69e7cb48f": {"source":"[[LM0]]Khi vẽ biểu đồ cột biểu diễn tần số tương đối của các nhóm có độ rộng bằng nhau, sau khi ghi các nhóm trên trục ngang và chọn thang đo trên trục đứng, cần vẽ các cột như thế nào?[[LM1]]\n","en":"[[LM0]]When drawing a relative frequency bar chart for equal-width classes, how should the bars be drawn after labeling the horizontal axis and choosing the vertical scale?[[LM1]]\n"},
+    "7cde596e751c9668b084de46": {"source":"[[LM0]]Các cột có cùng chiều cao.[[LM1]]\n","en":"[[LM0]]All bars have equal height.[[LM1]]\n"},
+    "c5ad2b0e94d3d8ca178b482f": {"source":"[[LM0]]Các cột có chiều cao tỉ lệ với tần số tương đối từng nhóm.[[LM1]]\n","en":"[[LM0]]Bar heights are proportional to the respective relative frequencies.[[LM1]]\n"},
+    "c37a0834977aebfb6937d214": {"source":"[[LM0]]Các cột có chiều cao tỉ lệ nghịch với tần số tương đối.[[LM1]]\n","en":"[[LM0]]Bar heights are inversely proportional to the respective relative frequencies.[[LM1]]\n"},
+    "752ace3d4d509cf6226d9db9": {"source":"[[LM0]]Chiều cao mỗi cột bằng tổng tần số tương đối.[[LM1]]\n","en":"[[LM0]]Each bar has height equal to the sum of all relative frequencies.[[LM1]]\n"},
+    "1a7019fbb4ff1c63a1667bd3": {"source":"[[LM0]]Trục đứng biểu diễn tần số tương đối. Theo cùng một thang đo, nhóm có tần số tương đối gấp đôi thì cột cao gấp đôi.[[LM1]]\n","en":"[[LM0]]The vertical axis represents relative frequency. On the same scale, twice the relative frequency means twice the bar height.[[LM1]]\n"},
+    "5dde84804e8705b1440d9f0b": {"source":"Vẽ biểu đồ","en":"Drawing charts"}
   }
 }
