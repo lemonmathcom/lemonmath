@@ -1096,7 +1096,7 @@ const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me
  * (date + title), about six lines high; the rest scrolls inside the box. Sources: the library (ngay_dang), articles for
  * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12),
  * the Hai Phong papers (24/12). */
-function newBox(lang, d) {
+function newBox(lang, d, latestCount) {
   let bankNotice = '';
   const vi = lang === 'vi', items = [];
   const add = (date, title, href, titleLang) => { if (/^\d{4}-\d{2}-\d{2}$/.test(date || '') && title && href) items.push({ date, title, href, titleLang }); };
@@ -1112,14 +1112,14 @@ function newBox(lang, d) {
       return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
     }).sort().pop();
     const root = '/vi/on-thi/2027/';
-    const { docs, bank } = require('../data/on-thi-2027.json');
+    const { docs } = require('../data/on-thi-2027.json');
     const exams = Object.keys(require('../data/de-vao-10-2027.json'));
     const practice = Object.keys(docs).filter(k => /-de-luyen-\d+$/.test(k));
     const provinces = practice.filter(k => k.endsWith('-01')).length;
-    const count = Object.values(bank).reduce((n, rows) => n + rows.length, 0).toLocaleString('vi-VN');
+    const count = latestCount.toLocaleString('vi-VN');
     const day = updated('data/on-thi-2027.json', 'data/hinh-2027.json');
     add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
-    bankNotice = '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?sach=all" title="Xem các câu theo sách vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong> vào ngân hàng câu hỏi</a>';
+    if (latestCount) bankNotice = '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong> vào ngân hàng câu hỏi</a>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
@@ -1137,7 +1137,7 @@ function newBox(lang, d) {
     list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + esc(x.title) + '</a></li>').join('') +
     '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
 }
-function homePage(lang) {
+function homePage(lang, latestCount) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
   const levelBlock = (lvl) => {
@@ -1240,7 +1240,7 @@ function homePage(lang) {
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
-    newBox(lang, d) +
+    newBox(lang, d, latestCount) +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
@@ -3288,6 +3288,12 @@ async function main() {
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
   const viPublicBank = require('./question-bank').addBookQuestions(questionBank);
   await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
+  let latestCount = 0;
+  try {
+    latestCount = await require('./question-bank-updates').update(OUT, viPublicBank);
+  } catch (err) {
+    console.warn('Cannot verify the previous question bank. Omitting the notice:', err.message);
+  }
   await writeQuestionBank(OUT, grades, 'en', englishQuestionBank);
   figureReport(questionBank);
 
@@ -3351,7 +3357,7 @@ async function main() {
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
-    homePage(lang);   // last: the home page counts lessons, practice questions and print packs made above
+    homePage(lang, latestCount);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 

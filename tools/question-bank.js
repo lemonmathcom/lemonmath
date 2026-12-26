@@ -1050,6 +1050,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
       <label>${esc(T.type)} <select name="dang" aria-controls="qb-results">${options(Object.entries(T.types))}</select></label>
       <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>
       <div class="qb-filter-actions">
+        ${lang === 'vi' ? '<label class="qb-latest" hidden><input type="checkbox" name="moi" value="1" aria-controls="qb-results"> Chỉ xem câu vừa bổ sung</label>' : ''}
         <button class="btn btn-ghost" type="button" data-qb-clear>${esc(T.clear)}</button>
         <button class="btn btn-ghost" type="button" data-qb-open-drafts aria-haspopup="dialog">${esc(T.draft.open)}</button>
       </div>
