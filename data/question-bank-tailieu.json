@@ -2330,6 +2330,16 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ THI HỌC KỲ II KHỐI 11 NĂM HỌC 2024 - 2025 MÔN TOÁN – SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ NỘI TRƯỜNG THPT HOÀNG VĂN THỤ"
+  },
+  "jjzkyx": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ II NĂM HỌC: 2024 – 2025 MÔN: TOÁN – KHỐI: 7 – UBND HUYỆN CHỢ GẠO, TRƯỜNG THCS THỊ TRẤN CHỢ GẠO"
+  },
+  "mkjhcc": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra giữa học kỳ I năm học 2025 - 2026 môn Toán lớp 9 Mã đề 103 – UBND PHƯỜNG QUANG HANH TH&THCS QUANG HANH"
   }
  },
  "questions": [
@@ -108168,6 +108178,1114 @@
    ],
    "answer": "B",
    "solution": "Theo định nghĩa, biến cố “Cả $A$ và $B$ đều xảy ra” chính là biến cố giao của $A$ và $B$, ký hiệu là $AB$ hoặc $A \\cap B$.",
+   "variant": false
+  },
+  {
+   "code": "wn7tlh",
+   "anchor": "wn7tlh-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "So sánh số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây đúng?",
+   "options": [
+    "$-1,4<-1,25$",
+    "$-1,4>-1,25$",
+    "$-1,4=-1,25$",
+    "Cả A, B, C đều sai"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $-1,4 = -1,40$. Vì $-1,40 < -1,25$ nên $-1,4 < -1,25$. Vậy khẳng định A đúng.",
+   "variant": false
+  },
+  {
+   "code": "fxbykc",
+   "anchor": "fxbykc-020-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/squares-identities",
+   "skill": "Nhận biết hằng đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đẳng thức nào sau đây là hằng đẳng thức?",
+   "options": [
+    "$a(b+c) = ab + c$",
+    "$a + 1 = 2a - 2$",
+    "$a^2 + 1 = 2a$",
+    "$a(a - 2) = a^2 - 2a$"
+   ],
+   "answer": "D",
+   "solution": "Đẳng thức $a(a-2) = a^2 - 2a$ đúng với mọi $a$ nên là hằng đẳng thức.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình lăng trụ đứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mỗi mặt bên của hình lăng trụ đứng là:",
+   "options": [
+    "Hình chữ nhật.",
+    "Hình thang có đúng một cặp cạnh đối song song.",
+    "Hình bình hành không có góc vuông.",
+    "Hình tam giác."
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất của hình lăng trụ đứng, tất cả các mặt bên của nó đều là hình chữ nhật.",
+   "variant": false
+  },
+  {
+   "code": "lbl3tu",
+   "anchor": "lbl3tu-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đa thức nào dưới đây là đa thức một biến?",
+   "options": [
+    "$\\dfrac{1}{3}x^4 - 2x^2 + 1$.",
+    "$xy + 1$.",
+    "$2xy$.",
+    "$x^2 - y^2$."
+   ],
+   "answer": "A",
+   "solution": "Đa thức $\\dfrac{1}{3}x^4 - 2x^2 + 1$ chỉ chứa một biến là $x$ nên là đa thức một biến.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/approximations-errors",
+   "skill": "Quy tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy quy tròn số gần đúng $a$ biết $a = 9,25 \\pm 0,01$.",
+   "options": [
+    "9,2",
+    "9,3",
+    "9,251",
+    "9,250"
+   ],
+   "answer": "B",
+   "solution": "Độ chính xác $d = 0,01$ (hàng phần trăm), nên ta quy tròn số đến hàng phần mười. Số 9,25 quy tròn đến hàng phần mười là 9,3.",
+   "variant": false
+  },
+  {
+   "code": "lnw7gf",
+   "anchor": "lnw7gf-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g11/arithmetic-progressions",
+   "skill": "Nhận biết cấp số cộng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dãy số sau, dãy số nào là một cấp số cộng?",
+   "options": [
+    "$0; 2; 4; 6; 8$",
+    "$-2; 0; 4; 7; 10$",
+    "$3; -1; -5; -10; -14$",
+    "$1; -3; -7; -11; -14$"
+   ],
+   "answer": "A",
+   "solution": "Dãy số $0; 2; 4; 6; 8$ là cấp số cộng với công sai $d = 2$.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, biểu thức số là",
+   "options": [
+    "$15 - x + y$",
+    "$2 - (3,4 + 5)$",
+    "$3x - 2$",
+    "$3x - \\dfrac{y}{2} + 1$"
+   ],
+   "answer": "B",
+   "solution": "Biểu thức số là biểu thức chỉ chứa các số và các phép tính. Vậy $2 - (3,4 + 5)$ là biểu thức số.",
+   "variant": false
+  },
+  {
+   "code": "4bmice",
+   "anchor": "4bmice-009-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$x = -2$ là nghiệm của đa thức:",
+   "options": [
+    "$P(x) = -3x^3 + 6$",
+    "$Q(x) = -2x^2 + 4$",
+    "$M(x) = x^2 - 4$",
+    "$N(x) = -x + 3$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = -2$ vào $M(x) = x^2 - 4$: $(-2)^2 - 4 = 4 - 4 = 0$. Vậy $x = -2$ là nghiệm của $M(x)$.",
+   "variant": false
+  },
+  {
+   "code": "4tinqd",
+   "anchor": "4tinqd-008-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phân số sau phân số nào là phân số tối giản?",
+   "options": [
+    "$\\dfrac{26}{39}$",
+    "$\\dfrac{15}{12}$",
+    "$\\dfrac{27}{42}$",
+    "$\\dfrac{3}{16}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số $\\dfrac{3}{16}$ có tử và mẫu là nguyên tố cùng nhau nên là phân số tối giản.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Nhận biết bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho bất đẳng thức: $2a + b \\geq 3a$. Vế trái của bất đẳng thức là:",
+   "options": [
+    "$3a$",
+    "$b$",
+    "$2a$",
+    "$2a + b$"
+   ],
+   "answer": "D",
+   "solution": "Bất đẳng thức có dạng $A \\geq B$, trong đó $A$ là vế trái, $B$ là vế phải. Ở đây vế trái là $2a + b$.",
+   "variant": false
+  },
+  {
+   "code": "lnw7gf",
+   "anchor": "lnw7gf-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g11/trig-formulas",
+   "skill": "Công thức lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Công thức nào sau đây là đúng?",
+   "options": [
+    "$\\cos 2a = \\cos^2 a + \\sin^2 a$",
+    "$\\cos 2a = \\cos^2 a - \\sin^2 a$",
+    "$\\cos 2a = \\cos a - \\sin a$",
+    "$\\cos 2a = 2\\cos a$"
+   ],
+   "answer": "B",
+   "solution": "Công thức nhân đôi: $\\cos 2a = \\cos^2 a - \\sin^2 a$.",
+   "variant": false
+  },
+  {
+   "code": "ndrtmk",
+   "anchor": "ndrtmk-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$x = -2$ là nghiệm của đa thức nào sau đây",
+   "options": [
+    "$P(x) = -x^3 + 1$",
+    "$Q(x) = -x + 2$",
+    "$M(x) = -x - 2$",
+    "$N(x) = -x + 3$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = -2$ vào các đa thức: $M(-2) = -(-2) - 2 = 2 - 2 = 0$. Vậy $x = -2$ là nghiệm của $M(x)$.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nào là phân số tối giản trong các phân số sau?",
+   "options": [
+    "$\\dfrac{2}{10}$",
+    "$\\dfrac{-6}{15}$",
+    "$\\dfrac{-4}{10}$",
+    "$\\dfrac{-2}{5}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số $\\dfrac{-2}{5}$ có tử và mẫu là hai số nguyên tố cùng nhau nên là phân số tối giản.",
+   "variant": false
+  },
+  {
+   "code": "ulvsie",
+   "anchor": "ulvsie-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Nhận dạng hàm số bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hàm số sau, hàm số nào là hàm số bậc nhất?",
+   "options": [
+    "$y=x^3-3$",
+    "$y=-x+6$",
+    "$y=\\sqrt{x}$",
+    "$y=0x+7$"
+   ],
+   "answer": "B",
+   "solution": "Hàm số bậc nhất có dạng $y=ax+b$ với $a \\neq 0$. Hàm số $y=-x+6$ có $a=-1 \\neq 0$ nên là hàm số bậc nhất.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g11/arithmetic-progressions",
+   "skill": "Nhận biết cấp số cộng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dãy số sau, dãy số nào là một cấp số cộng?",
+   "options": [
+    "$1; 3; 5; 7; 9$",
+    "$1; 3; 7; 11; 15$",
+    "$1; 3; 6; 9; 12$",
+    "$1; 2; 4; 6; 8$"
+   ],
+   "answer": "A",
+   "solution": "Dãy số $1; 3; 5; 7; 9$ là cấp số cộng với số hạng đầu $u_1 = 1$ và công sai $d = 2$.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đa thức nào sau đây là đa thức một biến?",
+   "options": [
+    "$x^3 - 2x + 1$",
+    "$xy - 3x + 1$",
+    "$3x^2y + x - 1$",
+    "$x^3 - 2z - 3$"
+   ],
+   "answer": "A",
+   "solution": "Đa thức một biến là đa thức chỉ chứa biến đó (ví dụ biến $x$).\nDo đó đa thức $x^3 - 2x + 1$ là đa thức một biến.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/real-exponents",
+   "skill": "Luỹ thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với a là số thực dương tuỳ ý, $\\sqrt[3]{a}$ bằng",
+   "options": [
+    "$a^6$",
+    "$a^{\\frac{1}{3}}$",
+    "$a^{\\frac{3}{2}}$",
+    "$a^{\\frac{2}{3}}$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa luỹ thừa với số mũ hữu tỉ, $\\sqrt[n]{a^m} = a^{\\frac{m}{n}}$. Vậy $\\sqrt[3]{a} = a^{\\frac{1}{3}}$.",
+   "variant": false
+  },
+  {
+   "code": "tiectz",
+   "anchor": "tiectz-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các kết quả sau, kết quả nào đúng?",
+   "options": [
+    "$\\sqrt{144}=12$",
+    "$\\sqrt{36}=-6$",
+    "$\\sqrt{16}=8$",
+    "$\\sqrt{10}=5$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt{144}=12$ là đúng. Các phương án còn lại sai vì $\\sqrt{36}=6$, $\\sqrt{16}=4$, $\\sqrt{10} \\approx 3{,}16$.",
+   "variant": false
+  },
+  {
+   "code": "tvbxzb",
+   "anchor": "tvbxzb-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn câu đúng:",
+   "options": [
+    "$\\dfrac{11}{-12} < \\dfrac{-22}{12}$",
+    "$\\dfrac{8}{3} < \\dfrac{-9}{3}$",
+    "$\\dfrac{7}{8} < \\dfrac{9}{8}$",
+    "$\\dfrac{6}{5} < \\dfrac{4}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{7}{8} < \\dfrac{9}{8}$ là khẳng định đúng vì $7 < 9$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Tam giác cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $\\widehat{A}=90^\\circ$. Tam giác này chắc chắn thuộc loại nào?",
+   "options": [
+    "Tam giác vuông cân",
+    "Tam giác vuông",
+    "Tam giác cân",
+    "Tam giác đều"
+   ],
+   "answer": "B",
+   "solution": "Tam giác có một góc bằng 90 độ là tam giác vuông.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho phương trình $ax^2+bx+c=0$ ($a \\neq 0$) có biệt thức $\\Delta=b^2-4ac$. Điều kiện cần và đủ để phương trình có nghiệm thực là gì?",
+   "options": [
+    "$\\Delta < 0$.",
+    "$\\Delta = 0$.",
+    "$\\Delta \\ge 0$.",
+    "$\\Delta > 0$."
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc hai có nghiệm khi $\\Delta \\ge 0$.",
+   "variant": false
+  },
+  {
+   "code": "hfjtol",
+   "anchor": "hfjtol-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với $y=ax$ và $a\\ne0$, khẳng định nào luôn đúng?",
+   "options": [
+    "x tỉ lệ thuận với y theo hệ số tỉ lệ a",
+    "y tỉ lệ thuận với x",
+    "y tỉ lệ nghịch với x theo hệ số tỉ lệ a",
+    "$xy=a$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, nếu $y=ax$ ($a \\neq 0$) thì y tỉ lệ thuận với x theo hệ số tỉ lệ a.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g11/geometric-progressions",
+   "skill": "Nhận biết cấp số nhân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Dãy số nào sau đây không phải là cấp số nhân?",
+   "options": [
+    "$1; -2; 4; -8; 16$",
+    "$1; 2; 4; 8; 16$",
+    "$1; 2; 3; 4; 5$",
+    "$1; -1; 1; -1; 1$"
+   ],
+   "answer": "C",
+   "solution": "Dãy số $1; 2; 3; 4; 5$ không phải là cấp số nhân vì tỉ số giữa các số hạng liên tiếp không bằng nhau ($2/1 \\neq 3/2$).",
+   "variant": false
+  },
+  {
+   "code": "t4wxlf",
+   "anchor": "t4wxlf-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Tia phân giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $Om$ là tia phân giác của góc $xOy$, biết góc $xOm = 50^\\circ$. Góc $xOy$ có số đo là:",
+   "options": [
+    "$120^\\circ$",
+    "$25^\\circ$",
+    "$50^\\circ$",
+    "$100^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì $Om$ là tia phân giác nên $\\widehat{xOy} = 2 \\cdot \\widehat{xOm} = 2 \\cdot 50^\\circ = 100^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "jjzkyx",
+   "anchor": "jjzkyx-006-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\Delta ABC$, chọn câu trả lời đúng trong các câu sau:",
+   "options": [
+    "$AC = AB + BC$",
+    "$AC > AB + BC$",
+    "$AC < AB + BC$",
+    "$AC < AB - BC$"
+   ],
+   "answer": "C",
+   "solution": "Theo bất đẳng thức tam giác, trong một tam giác, độ dài mỗi cạnh nhỏ hơn tổng độ dài hai cạnh còn lại. Do đó $AC < AB + BC$.",
+   "variant": false
+  },
+  {
+   "code": "mkjhcc",
+   "anchor": "mkjhcc-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận dạng phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x - 3y = 4$",
+    "$2x + 3y^2 = 0$",
+    "$xy - x = 1$",
+    "$x^3 + y = 5$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc nhất hai ẩn có dạng $ax + by = c$ với $a, b$ không đồng thời bằng 0. Phương trình $2x - 3y = 4$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/exp-log-functions",
+   "skill": "Hàm số mũ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số nào dưới đây đồng biến trên $\\mathbb{R}$?",
+   "options": [
+    "$y = 2026^x$",
+    "$y = \\left(\\dfrac{2025}{2026}\\right)^x$",
+    "$y = 2026$",
+    "$y = \\left(\\dfrac{1}{2026}\\right)^x$"
+   ],
+   "answer": "A",
+   "solution": "Hàm số mũ $y = a^x$ đồng biến trên $\\mathbb{R}$ khi $a > 1$. Ở đây $2026 > 1$ nên $y = 2026^x$ đồng biến.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Tập hợp số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn đáp án đúng:",
+   "options": [
+    "$-7 \\in \\mathbb{N}$",
+    "$-7\\notin\\mathbb{Z}$",
+    "$-7 \\notin \\mathbb{Q}$",
+    "$\\{-1;0;\\dfrac{1}{2}\\}\\subset\\mathbb{Q}$"
+   ],
+   "answer": "D",
+   "solution": "Các số $-1;0;\\dfrac{1}{2}$ đều hữu tỉ, nên $\\{-1;0;\\dfrac{1}{2}\\}\\subset\\mathbb{Q}$.",
+   "variant": false
+  },
+  {
+   "code": "tiectz",
+   "anchor": "tiectz-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Tập hợp số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $\\mathbb{I}$ là tập hợp các số vô tỉ. Chọn khẳng định sai.",
+   "options": [
+    "$-\\dfrac{4}{9} \\in \\mathbb{R}$",
+    "$-\\dfrac{2}{3} \\in \\mathbb{Q}$",
+    "$\\dfrac{1}{9} \\in \\mathbb{I}$",
+    "$-2 \\in \\mathbb{Z}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{1}{9}$ là số hữu tỉ nên $\\dfrac{1}{9} \\in \\mathbb{Q}$, không thuộc tập hợp số vô tỉ $\\mathbb{I}$. Vậy C sai.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g8/pythagoras-theorem",
+   "skill": "Định lí Pythagore",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các độ dài sau, độ dài ba cạnh của một tam giác vuông là:",
+   "options": [
+    "$7$ cm, $8$ cm, $9$ cm",
+    "$5$ cm, $5$ cm, $8$ cm",
+    "$5$ cm, $13$ cm, $12$ cm",
+    "$\\sqrt{2}$ cm, $\\sqrt{2}$ cm, $4$ cm"
+   ],
+   "answer": "C",
+   "solution": "Kiểm tra bộ ba cạnh: $5^2 + 12^2 = 25 + 144 = 169 = 13^2$. Đây là bộ ba cạnh của tam giác vuông.",
+   "variant": false
+  },
+  {
+   "code": "2jijjz",
+   "anchor": "2jijjz-004-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Nhận biết bất phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào dưới đây là bất phương trình bậc nhất một ẩn?",
+   "options": [
+    "$x^2 + 1 > 0$",
+    "$-3x + 7 \\leq 0$",
+    "$-1 + x^2 > 0$",
+    "$x^3 > 0$"
+   ],
+   "answer": "B",
+   "solution": "Bất phương trình bậc nhất một ẩn có dạng $ax+b > 0$ (hoặc $<, \\leq, \\geq$) với $a \\neq 0$. Chỉ có $-3x+7 \\leq 0$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "jjzkyx",
+   "anchor": "jjzkyx-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $x$ và $y$ là hai đại lượng tỉ lệ nghịch theo hệ số tỉ lệ $-4$. Công thức biểu diễn $y$ theo $x$ là:",
+   "options": [
+    "$y = -\\dfrac{4}{x}$",
+    "$y = \\dfrac{x}{4}$",
+    "$y = \\dfrac{1}{-4x}$",
+    "$y = -4x$"
+   ],
+   "answer": "A",
+   "solution": "Vì $x$ và $y$ tỉ lệ nghịch theo hệ số tỉ lệ $-4$ nên $xy = -4$, suy ra $y = -\\dfrac{4}{x}$.",
+   "variant": false
+  },
+  {
+   "code": "q5yvdt",
+   "anchor": "q5yvdt-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tìm điều kiện xác định của phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với điều kiện nào của $x$ thì phân thức $\\dfrac{-3}{6x+24}$ được xác định?",
+   "options": [
+    "$x \\neq -4$",
+    "$x \\neq 3$",
+    "$x \\neq 4$",
+    "$x \\neq 2$"
+   ],
+   "answer": "A",
+   "solution": "Phân thức $\\dfrac{-3}{6x+24}$ được xác định khi $6x+24 \\neq 0 \\Leftrightarrow 6x \\neq -24 \\Leftrightarrow x \\neq -4$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc trong tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $MHK$ vuông tại $H$. Ta có:",
+   "options": [
+    "$\\widehat{M} + \\widehat{K} > 90^\\circ$",
+    "$\\widehat{M} + \\widehat{K} = 90^\\circ$",
+    "$\\widehat{M} + \\widehat{K} < 90^\\circ$",
+    "$\\widehat{M} + \\widehat{K} = 180^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Trong tam giác vuông, tổng hai góc nhọn bằng $90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "peaugr",
+   "anchor": "peaugr-004-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC vuông tại A. Tỉ số lượng giác nào sau đây là đúng?",
+   "options": [
+    "$\\sin C = \\dfrac{AC}{BC}$",
+    "$\\tan C = \\dfrac{AC}{BC}$",
+    "$\\cos B = \\dfrac{AB}{BC}$",
+    "$\\cot B = \\dfrac{AC}{AB}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $AB$ là cạnh kề của góc $B$ và $BC$ là cạnh huyền nên $\\cos B=\\dfrac{AB}{BC}$.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại A. Tỉ số $\\sin B = ?$",
+   "options": [
+    "$\\dfrac{AB}{BC}$",
+    "$\\dfrac{AC}{BC}$",
+    "$\\dfrac{AB}{AC}$",
+    "$\\dfrac{AC}{AB}$"
+   ],
+   "answer": "B",
+   "solution": "Trong tam giác vuông, sin của một góc nhọn bằng cạnh đối chia cạnh huyền. Với góc B, cạnh đối là AC, cạnh huyền là BC. Vậy $\\sin B = \\dfrac{AC}{BC}$.",
+   "variant": false
+  },
+  {
+   "code": "w7cwxg",
+   "anchor": "w7cwxg-001-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Tính xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tung đồng xu cân đối $50$ lần và thấy có $25$ lần xuất hiện mặt sấp. Xác suất thực nghiệm của sự kiện đồng xu xuất hiện mặt sấp là: (Viết kết quả dưới dạng số thập phân)",
+   "options": [],
+   "answer": "0,5",
+   "solution": "Xác suất thực nghiệm của sự kiện đồng xu xuất hiện mặt sấp là:\n$\\dfrac{25}{50} = \\dfrac{1}{2} = 0{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/pythagoras-theorem",
+   "skill": "Định lí Pythagore",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác ABC vuông tại A. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$AB^2 + BC^2 = AC^2$",
+    "$AB^2 + AC^2 = BC^2$",
+    "$AC^2 + BC^2 = AB^2$",
+    "$AB + AC = BC$"
+   ],
+   "answer": "B",
+   "solution": "Theo định lí Pythagore, trong tam giác vuông tại A, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông: $BC^2 = AB^2 + AC^2$.",
+   "variant": false
+  },
+  {
+   "code": "mncdni",
+   "anchor": "mncdni-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây viết được dưới dạng số thập phân hữu hạn?",
+   "options": [
+    "$\\dfrac{7}{39}$",
+    "$\\dfrac{3}{21}$",
+    "$\\dfrac{7}{25}$",
+    "$\\dfrac{-4}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số tối giản có mẫu dương mà mẫu không có ước nguyên tố khác 2 và 5 thì viết được dưới dạng số thập phân hữu hạn. $\\dfrac{7}{25} = \\dfrac{7}{5^2}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "hfjtol",
+   "anchor": "hfjtol-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bộ ba nào sau đây có thể là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "4cm; 5cm; 6cm",
+    "2,3cm; 2,4cm; 4,7cm",
+    "7cm; 4cm; 2cm",
+    "2cm; 2cm; 5cm"
+   ],
+   "answer": "A",
+   "solution": "Kiểm tra bất đẳng thức tam giác: A. $4+5 > 6$ (đúng). B. $2,3+2,4 = 4,7$ (không thỏa mãn). C. $4+2 < 7$ (không thỏa mãn). D. $2+2 < 5$ (không thỏa mãn).",
+   "variant": false
+  },
+  {
+   "code": "huvurt",
+   "anchor": "huvurt-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Nhận biết đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây không phải là đa thức?",
+   "options": [
+    "$\\sqrt{2}x + x^2 - 5$",
+    "$\\sqrt{2}\\cdot x$",
+    "$-35$",
+    "$7-\\dfrac{3}{8x}$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức $7-\\dfrac{3}{8x}$ có biến ở mẫu và không xác định tại $x=0$, nên không phải là đa thức.",
+   "variant": false
+  },
+  {
+   "code": "q5yvdt",
+   "anchor": "q5yvdt-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Nhận biết phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$0x+2=2$",
+    "$5x+2y=0$",
+    "$\\dfrac{2}{3x}+4=0$",
+    "$\\dfrac{2x}{3}+1=0$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $\\dfrac{2x}{3}+1=0$ có dạng $ax+b=0$ với $a = \\dfrac{2}{3} \\neq 0$ và ẩn $x$, nên đây là phương trình bậc nhất một ẩn.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Hệ thức lượng tam giác vuông",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cái thang dài 6m được đặt tạo với mặt đất một góc $60^o$ vậy chân thang cách chân tường bao nhiêu mét?",
+   "options": [
+    "$3m$",
+    "$3,2m$",
+    "$7,8m$",
+    "$0,4m$"
+   ],
+   "answer": "A",
+   "solution": "Khoảng cách từ chân thang đến chân tường là cạnh kề của góc $60^o$. Ta có: $x = 6 \\cdot \\cos 60^o = 6 \\cdot 0,5 = 3$ (m).",
+   "variant": false
+  },
+  {
+   "code": "w7cwxg",
+   "anchor": "w7cwxg-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Kết quả có thể của phép thử",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hộp bút màu có nhiều màu: màu xanh, màu vàng, màu đỏ, màu đen, màu hồng, màu cam. Hỏi nếu rút bất kỳ một cây bút màu thì có thể xảy ra mấy kết quả?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "D",
+   "solution": "Hộp bút có $6$ loại màu khác nhau nên khi rút bất kỳ một cây bút màu thì có thể xảy ra $6$ kết quả tương ứng với $6$ màu.",
+   "variant": false
+  },
+  {
+   "code": "jjzkyx",
+   "anchor": "jjzkyx-006-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/medians-angle-bisectors",
+   "skill": "Đường trung tuyến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ba đường trung tuyến của một tam giác cắt nhau tại một điểm, điểm đó gọi là:",
+   "options": [
+    "Trọng tâm của tam giác",
+    "Điểm cách đều ba cạnh của tam giác",
+    "Trực tâm của tam giác",
+    "Điểm cách đều ba đỉnh của tam giác"
+   ],
+   "answer": "A",
+   "solution": "Ba đường trung tuyến của một tam giác cắt nhau tại một điểm, điểm đó gọi là trọng tâm của tam giác.",
+   "variant": false
+  },
+  {
+   "code": "tvbxzb",
+   "anchor": "tvbxzb-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cặp phân số bằng nhau là",
+   "options": [
+    "$\\dfrac{2}{5}$ và $\\dfrac{1}{3}$",
+    "$\\dfrac{1}{3}$ và $\\dfrac{3}{9}$",
+    "$\\dfrac{3}{9}$ và $\\dfrac{4}{10}$",
+    "$\\dfrac{1}{3}$ và $\\dfrac{4}{10}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{1}{3} = \\dfrac{1 \\cdot 3}{3 \\cdot 3} = \\dfrac{3}{9}$. Vậy cặp phân số bằng nhau là $\\dfrac{1}{3}$ và $\\dfrac{3}{9}$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các bất phương trình sau, bất phương trình nào là bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x - 9y > 10$",
+    "$3x^2 + 6x - 10 > 0$",
+    "$\\dfrac{2}{x} - y > 1$",
+    "$x - y - 7z \\leq 0$"
+   ],
+   "answer": "A",
+   "solution": "Bất phương trình bậc nhất hai ẩn có dạng $ax + by + c > 0$ (hoặc $\\geq, <, \\leq$). Chỉ có $2x - 9y > 10$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/arithmetic-progressions",
+   "skill": "Số hạng cấp số cộng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho cấp số cộng với $u_1 = -5$ và công sai $d = 7$. Tìm số hạng thứ 12 của cấp số cộng.",
+   "options": [
+    "$u_{12} = -420$",
+    "$u_{12} = 72$",
+    "$u_{12} = 79$",
+    "$u_{12} = -385$"
+   ],
+   "answer": "B",
+   "solution": "Số hạng tổng quát của cấp số cộng là $u_n = u_1 + (n-1)d$. Với $n=12$, ta có $u_{12} = -5 + (12-1) \\cdot 7 = -5 + 11 \\cdot 7 = -5 + 77 = 72$.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC vuông tại A, có $AB = 4, AC = 3$ và $BC = 5$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\sin B = \\frac{4}{5}$",
+    "$\\sin B = \\frac{5}{4}$",
+    "$\\sin B = \\frac{3}{5}$",
+    "$\\sin B = \\frac{4}{3}$"
+   ],
+   "answer": "C",
+   "solution": "$\\sin B=\\dfrac{AC}{BC}=\\dfrac{3}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "jzrvsh",
+   "anchor": "jzrvsh-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Nhận biết bất phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$3x - 2y \\ge 6$.",
+    "$x^2 - 3y \\le 6$.",
+    "$3xy - y \\le 6$.",
+    "$\\dfrac{3}{x} - \\dfrac{2}{y} \\ge 6$."
+   ],
+   "answer": "A",
+   "solution": "Bất phương trình bậc nhất hai ẩn có dạng $ax + by \\le c$ (hoặc $\\ge, <, >$). Chỉ có $3x - 2y \\ge 6$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn khẳng định đúng?",
+   "options": [
+    "$\\dfrac{-2}{4} < \\dfrac{-3}{4}$",
+    "$\\dfrac{-4}{5} < \\dfrac{-3}{5}$",
+    "$\\dfrac{1}{4} < \\dfrac{-3}{4}$",
+    "$\\dfrac{-1}{6} < \\dfrac{-5}{6}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-4}{5} = -0,8$ và $\\dfrac{-3}{5} = -0,6$. Vì $-0,8 < -0,6$ nên $\\dfrac{-4}{5} < \\dfrac{-3}{5}$ là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn ?",
+   "options": [
+    "$xy\\ge0$.",
+    "$2x + y^2 \\le 2$.",
+    "$x^2 < 1$.",
+    "$x + y < 1$."
+   ],
+   "answer": "D",
+   "solution": "Chỉ có $x+y<1$ là bất phương trình bậc nhất hai ẩn. Các phương án còn lại chứa $xy$, $y^2$ hoặc $x^2$.",
+   "variant": false
+  },
+  {
+   "code": "t4wxlf",
+   "anchor": "t4wxlf-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Tính chất đường thẳng song song",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khi một đường thẳng cắt hai đường thẳng song song, khẳng định nào sau đây không phải lúc nào cũng đúng?",
+   "options": [
+    "Hai góc so le trong bằng nhau",
+    "Hai góc đồng vị bằng nhau",
+    "Hai góc trong cùng phía bù nhau",
+    "Hai góc đồng vị bù nhau"
+   ],
+   "answer": "D",
+   "solution": "Hai góc đồng vị bằng nhau, nên chúng chỉ bù nhau khi mỗi góc bằng $90^\\circ$.",
    "variant": false
   }
  ]
