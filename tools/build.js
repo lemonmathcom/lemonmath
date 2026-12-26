@@ -1097,6 +1097,7 @@ const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me
  * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12),
  * the Hai Phong papers (24/12). */
 function newBox(lang, d) {
+  let bankNotice = '';
   const vi = lang === 'vi', items = [];
   const add = (date, title, href, titleLang) => { if (/^\d{4}-\d{2}-\d{2}$/.test(date || '') && title && href) items.push({ date, title, href, titleLang }); };
   const hn = require('./hn18/render');
@@ -1118,7 +1119,7 @@ function newBox(lang, d) {
     const count = Object.values(bank).reduce((n, rows) => n + rows.length, 0).toLocaleString('vi-VN');
     const day = updated('data/on-thi-2027.json', 'data/hinh-2027.json');
     add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
-    add(day, 'Ngân hàng câu hỏi · Thêm ' + count + ' câu có lời giải theo sách', '/vi/ngan-hang-cau-hoi/?sach=all');
+    bankNotice = '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?sach=all" title="Xem các câu theo sách vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong> vào ngân hàng câu hỏi</a>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
@@ -1132,7 +1133,7 @@ function newBox(lang, d) {
   const list = items.map((x, i) => ({ x, i })).sort((a, b) => b.x.date.localeCompare(a.x.date) || a.i - b.i).map(({ x }) => x)
     .filter((x) => !seen.has(x.href) && seen.add(x.href)).slice(0, 40);
   const day = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
-  return '<section class="home-new" aria-labelledby="new-h"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
+  return '<section class="home-new" aria-labelledby="new-h"><div class="hn-head"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2>' + bankNotice + '</div><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
     list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + esc(x.title) + '</a></li>').join('') +
     '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
 }
