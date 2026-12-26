@@ -72883,6 +72883,8 @@
     "c37a0834977aebfb6937d214": {"source":"[[LM0]]Các cột có chiều cao tỉ lệ nghịch với tần số tương đối.[[LM1]]\n","en":"[[LM0]]Bar heights are inversely proportional to the respective relative frequencies.[[LM1]]\n"},
     "752ace3d4d509cf6226d9db9": {"source":"[[LM0]]Chiều cao mỗi cột bằng tổng tần số tương đối.[[LM1]]\n","en":"[[LM0]]Each bar has height equal to the sum of all relative frequencies.[[LM1]]\n"},
     "1a7019fbb4ff1c63a1667bd3": {"source":"[[LM0]]Trục đứng biểu diễn tần số tương đối. Theo cùng một thang đo, nhóm có tần số tương đối gấp đôi thì cột cao gấp đôi.[[LM1]]\n","en":"[[LM0]]The vertical axis represents relative frequency. On the same scale, twice the relative frequency means twice the bar height.[[LM1]]\n"},
-    "5dde84804e8705b1440d9f0b": {"source":"Vẽ biểu đồ","en":"Drawing charts"}
+    "5dde84804e8705b1440d9f0b": {"source":"Vẽ biểu đồ","en":"Drawing charts"},
+    "88d9ce5b09833c2038ce339d": {"source":"[[LM0]]Giả sử nhiệt độ trung bình tháng [[LM1]] tại Hà Nội, TP. Hồ Chí Minh và Đà Lạt lần lượt là [[LM2]], [[LM3]] và [[LM4]]. Xét tính đúng sai của từng khẳng định.[[LM5]]\n","en":"[[LM0]]Suppose the average temperatures in July (month [[LM1]]) in Hanoi, Ho Chi Minh City and Da Lat are [[LM2]], [[LM3]] and [[LM4]], respectively. Decide whether each statement is true or false.[[LM5]]\n"},
+    "13fec2a554e63b96a51e2d12": {"source":"[[LM0]]Dữ liệu này giúp so sánh nhiệt độ giữa các địa phương trong môn Địa lí.[[LM1]]\n","en":"[[LM0]]In geography, these data can help us compare temperatures across locations.[[LM1]]\n"}
   }
 }

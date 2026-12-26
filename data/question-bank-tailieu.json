@@ -111708,7 +111708,7 @@
    "options": [
     "$86^\\circ$",
     "$94^\\circ$",
-    "Đáp án khác",
+    "$47^\\circ$",
     "$43^\\circ$"
    ],
    "answer": "D",
@@ -116364,9 +116364,9 @@
     "TH",
     "TH"
    ],
-   "prompt": "Dựa vào bảng sau cho biết nhiệt độ trung bình của ba thành phố trong tháng 7 (°C): Hà Nội (33), TP. Hồ Chí Minh (29), Đà Lạt (20). Hãy chọn đúng hoặc sai cho mỗi ý a, b, c, d dưới đây:",
+   "prompt": "Giả sử nhiệt độ trung bình tháng 7 tại Hà Nội, TP. Hồ Chí Minh và Đà Lạt lần lượt là $33^\\circ C$, $29^\\circ C$ và $20^\\circ C$. Xét tính đúng sai của từng khẳng định.",
    "options": [
-    "Số liệu trong bảng có thể giúp môn Địa lí tìm hiểu sự khác biệt về khí hậu giữa các vùng.",
+    "Dữ liệu này giúp so sánh nhiệt độ giữa các địa phương trong môn Địa lí.",
     "Số liệu này không có ý nghĩa thực tế, vì chỉ dùng trong Toán học",
     "Dữ liệu này có thể được biểu diễn bằng biểu đồ cột hoặc biểu đồ tranh.",
     "Số liệu trên cho thấy nhiệt độ trung bình của Hà Nội cao nhất trong ba thành phố."
