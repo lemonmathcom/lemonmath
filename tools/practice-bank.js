@@ -17,7 +17,7 @@ function practiceBank(base, extra, needsContext) {
 
   function add(items, file, lessonId) {
     items.forEach((item, at) => {
-      if (!item.e?.trim() || !item.q?.trim() || (file !== 'base' && needsContext.test(item.q)) ||
+      if (item.legacy || !item.e?.trim() || !item.q?.trim() || (file !== 'base' && needsContext.test(item.q)) ||
           asksForParameterM(item.q + ' ' + (item.o || []).join(' '))) return;
       if (item.y === 'mc' && (!/^[A-D]$/.test(item.k) || item.o?.length !== 4)) return;
       if (item.y === 'tf' && (!/^[TF]{4}$/.test(item.k) || item.o?.length !== 4)) return;

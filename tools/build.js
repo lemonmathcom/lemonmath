@@ -2333,9 +2333,14 @@ function writeBank(lang, questionBank) {
   const uid = { n: 9000 };
   const md = (t, where) => resolveLinks(render(t, { marked, katex: fake, lang, uid, warn: () => {} }).html, dir, lang, where + ' (ngân hàng câu hỏi)').trim();
   const one = (t, where) => { const h = md(t, where); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 3) === -1 ? h.slice(3, -4) : h; };
+  // A word such as "above" can describe height or refer to another exercise.
+  // Use published quiz IDs for English school lessons, keeping old live-test
+  // positions readable and appending newly eligible questions at the end.
+  const published = lang === 'en' && questionBank ? require('./question-bank').lessonQuizIds(questionBank) : null;
   const index = [];
   tracks.forEach((g) => {
     const out = { name: gName(lang, g), chapters: [], items: [] }, baseOf = new Map();
+    const added = [], align = published && !g.exam;
     let li = 0;
     g.chapters.forEach((ch) => {
       const rows = [];
@@ -2344,20 +2349,26 @@ function writeBank(lang, questionBank) {
         if (C.meta.type === 'paper' || C.meta.textlang) return;
         const n = { mc: 0, tf: 0, sa: 0 };
         const re = /^:::quiz[ \t]*[^\n]*\n([\s\S]*?)^:::[ \t]*$/gm;
-        let m;
+        let m, number = 0;
         while ((m = re.exec(C.body))) {
           // A/B rounds may rely on a table outside the quiz. Keep the pair in its lesson.
-          if (/^:::quiz[ \t]+retry[ \t]*$/m.test(m[0])) continue;
-          parseQuiz(m[1]).forEach((it) => {
+          const quiz = parseQuiz(m[1]);
+          if (/^:::quiz[ \t]+retry[ \t]*$/m.test(m[0])) { number += quiz.length; continue; }
+          quiz.forEach((it) => {
+            number++;
             if (!it.key || !it.q || (it.type !== 'sa' && it.opts.length !== 4)) return;
             if (it.type === 'sa' && /[|/]/.test(it.key)) return; // a fraction answer: only the lesson page can mark it
-            if (BANK_CONTEXT.test(it.q)) return; // the question leans on another question of its own test
+            const previouslyIncluded = !BANK_CONTEXT.test(it.q);
+            const selectable = align ? published.delete('g' + g.n + '/' + ls.id + '#cau-' + number) : previouslyIncluded;
+            if (!selectable && !previouslyIncluded) return;
             try {
               const row = { l: li, y: it.type, q: md(it.q, C.rel), k: it.key, e: it.expl ? md(it.expl, C.rel) : '' };
               if (it.type !== 'sa') row.o = it.opts.map((o) => one(it.type === 'mc' ? o.replace(/\.\s*$/, '') : o, C.rel));
               if (it.type === 'mc') { row.c = optCols(it.opts); if (it.opts.some((o) => BANK_FIXED.test(o))) row.x = 1; }
               if (it.lv.length) row.v = it.type === 'tf' ? it.lv : it.lv[0]; // cognitive level(s): NB, TH, VD, VDC
-              out.items.push(row); n[it.type]++;
+              if (!selectable) { row.legacy = true; row.l = -1; }
+              (previouslyIncluded ? out.items : added).push(row);
+              if (selectable) n[it.type]++;
             } catch (e) { warn(C.rel + ': bỏ qua một câu khi lập ngân hàng câu hỏi (' + e.message + ').'); }
           });
         }
@@ -2365,6 +2376,7 @@ function writeBank(lang, questionBank) {
       });
       if (rows.length) out.chapters.push({ id: ch.id, t: ch[lang], lessons: rows });
     });
+    out.items.push(...added);
     const key = g.exam ? g.id : 'g' + g.n;
     const extended = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : null;
     const nh = extended?.total || 0;
@@ -2401,7 +2413,7 @@ function writeBank(lang, questionBank) {
     }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
-    index.push({ id: key, name: out.name, n: out.items.length, ...(nh ? { nh } : {}), ...(g.exam ? { exam: true } : {}) });
+    index.push({ id: key, name: out.name, n: out.items.filter(it => !it.legacy).length, ...(nh ? { nh } : {}), ...(g.exam ? { exam: true } : {}) });
   });
   if (extra) {
     const left = [...extra.byLesson.keys()].filter((k) => !used.has(k));
@@ -2410,8 +2422,9 @@ function writeBank(lang, questionBank) {
   }
   fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
   fs.writeFileSync(path.join(OUT, dir, 'bank', 'index.json'), JSON.stringify(index));
+  if (published?.size) throw Error('Unmatched English lesson questions: ' + [...published].slice(0, 10).join(', '));
   const school = index.filter(g => !g.exam);
-  if (lang === 'vi') {
+  if (questionBank) {
     const byGrade = new Map();
     for (const q of questionBank.questions) byGrade.set('g' + q.grade, (byGrade.get('g' + q.grade) || 0) + 1);
     for (const g of school) {
@@ -3364,10 +3377,10 @@ async function main() {
   if (errors.length) report();
 
   const typedBank = await prepareQuestionBank(grades);
-  const { stackBank } = require('./question-bank.js');
+  const { stackBank, distinctSchoolBank, addBookQuestions } = require('./question-bank.js');
   const englishSource = stackBank(require('./question-bank-english').localize(translationSource(typedBank)));
   const questionBank = stackBank(typedBank);
-  const englishQuestionBank = { ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) };
+  const englishQuestionBank = distinctSchoolBank({ ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) });
   console.log(`Validated ${questionBank.questions.length} questions in both languages.`);
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
@@ -3375,7 +3388,6 @@ async function main() {
   // read by the next build, so that it only asks the network about new images (tools/figure-rules.js, 23/12/2026)
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
   const viSchoolBank = require('./question-bank').addVietnamesePapers(questionBank, grades);
-  const { distinctSchoolBank, addBookQuestions } = require('./question-bank');
   const viPublicBank = distinctSchoolBank(addBookQuestions(viSchoolBank));
   await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
   let latestCount = 0;

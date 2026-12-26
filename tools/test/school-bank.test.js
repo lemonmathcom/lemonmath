@@ -18,3 +18,15 @@ test('School search and test selection count one copy across papers, retaining s
   assert.equal(rows.length, 1); // The lesson quiz comes from the base file.
   assert.equal(rows[0].s, 'a');
 });
+
+test('English bank preserves quiz positions and counts repeated sources once', () => {
+  const { lessonQuizIds } = require('../question-bank');
+  const q = { code: 'a', anchor: 'x', grade: 4, language: 'en', teacherKey: 'shared',
+    prompt: 'Dots above the line', tags: [{lesson: 'g4/plot'}] };
+  const quiz = { ...q, code: 'bai-4-plot', sourceKind: 'lesson', anchor: 'cau-5' };
+  const bank = distinctSchoolBank({ questions: [q, { ...q, code: 'b', prompt: 'Dots over the line' },
+    quiz, { ...quiz, anchor: 'cau-7' }] });
+  assert.equal(bank.counts.questions, 3);
+  assert.deepEqual([...lessonQuizIds(bank)], ['g4/plot#cau-5', 'g4/plot#cau-7']);
+  assert.equal(bank.draftCopies[0].code, 'b');
+});

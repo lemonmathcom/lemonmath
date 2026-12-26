@@ -82,9 +82,8 @@
     verH: 'Mã đề, xáo trộn và in'
   } : {
     tqLead: function (n, nh, total) {
-      return 'The question bank has <strong>' + fmtN(total) + ' questions</strong>. ' +
-        (total === n + nh ? '' : 'The test builder offers <strong>' + fmtN(n + nh) + ' questions</strong>, including lesson exercises. ') +
-        'Choose lessons, pick questions by count or matrix, then print the test.';
+      return 'The Grades 1–12 question bank has <strong>' + fmtN(total) + ' questions</strong> for building tests. ' +
+        'Choose a grade or a separate exam collection above.';
     },
     tl: 'Part IV. Written answers', partNames: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'], partWord: 'PART',
     partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.', 'Show your working on your answer paper.'],
@@ -177,7 +176,7 @@
       }) : Promise.resolve(null);
       return Promise.all([base, nh]).then(function (v) {
         var b = v[0], x = v[1], items = [], chapters = b.chapters, src = [];
-        b.items.forEach(function (it, i) { it.ref = i; items.push(it); });
+        b.items.forEach(function (it, i) { if (!it.legacy) { it.ref = i; items.push(it); } });
         if (x) {
           var map = {};
           x.idx.chapters.forEach(function (ch) { ch.lessons.forEach(function (ls) { if (ls.b >= 0) map[ls.b] = ls.i; }); });

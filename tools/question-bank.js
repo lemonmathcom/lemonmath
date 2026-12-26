@@ -1259,6 +1259,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
 function lessonQuiz(q) {
   return q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor);
 }
+const lessonQuizIds = bank => new Set(bank.questions.filter(lessonQuiz).map(q => q.tags[0].lesson + '#' + q.anchor));
 function selectionKey(q) {
   if (q.sourceKind === 'book') return 'book:' + q.anchor;
   if (lessonQuiz(q)) return q.code + '#' + q.anchor;
@@ -1388,7 +1389,7 @@ function stackBank(bank) {
   }) };
 }
 
-module.exports = { distinctSchoolBank, lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+module.exports = { lessonQuizIds, distinctSchoolBank, lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
 
 module.exports.addBookQuestions = bank => require('./book-questions').merge(bank, markup, optionMarkup);
 
