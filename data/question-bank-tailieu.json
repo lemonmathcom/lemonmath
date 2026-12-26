@@ -2185,6 +2185,31 @@
    "grade": 0,
    "href": "",
    "title": "Đề khảo sát chất lượng học kì II năm học 2025 - 2026 môn Toán lớp 8 – UBND Xã Nam Lý - Trường THCS Hòa Hậu"
+  },
+  "w7cwxg": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối kỳ II môn Toán lớp 6 năm học 2024-2025 trường THCS Đại Đồng - Đông Phương – Trường THCS Đại Đồng - Đông Phương, huyện Kiến Thụy"
+  },
+  "hmudrw": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ 2 NĂM HỌC 2025 - 2026 MÔN: TOÁN 12 – TRƯỜNG THPT TRẦN CAO VÂN"
+  },
+  "jbzbth": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2024 - 2025 MÔN: TOÁN 10 – SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ NỘI, TRƯỜNG THPT MINH HÀ"
+  },
+  "vy74kf": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì I năm học 2025-2026 môn Toán lớp 11 – Trường THPT Pleiku, Gia Lai"
+  },
+  "rnahs2": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG TH&THCS QUANG HANH"
   }
  },
  "questions": [
@@ -101988,6 +102013,658 @@
    ],
    "answer": "B",
    "solution": "Ta có: $3\\dfrac{2}{5} = \\dfrac{3 \\times 5 + 2}{5} = \\dfrac{17}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "tiectz",
+   "anchor": "tiectz-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là số hữu tỉ âm?",
+   "options": [
+    "$\\sqrt{2}$",
+    "$\\dfrac{3}{5}$",
+    "-7",
+    "3,5"
+   ],
+   "answer": "C",
+   "solution": "Vì $-7=\\dfrac{-7}{1}<0$ nên $-7$ là số hữu tỉ âm.",
+   "variant": false
+  },
+  {
+   "code": "hdh2hq",
+   "anchor": "hdh2hq-008-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai số học",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dùng máy tính cầm tay, tính giá trị gần đúng của $\\sqrt{9998}$ (làm tròn đến hai chữ số thập phân).",
+   "options": [],
+   "answer": "99,99",
+   "solution": "Ta có $\\sqrt{9998}\\approx99{,}9899995$. Làm tròn đến hàng phần trăm được $99{,}99$.",
+   "variant": false
+  },
+  {
+   "code": "w7cwxg",
+   "anchor": "w7cwxg-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất của sự kiện",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xác suất của một biến cố chắc chắn bằng bao nhiêu?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "answer": "A",
+   "solution": "Biến cố chắc chắn luôn xảy ra nên có xác suất bằng $1$.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho 9?",
+   "options": [
+    "235",
+    "168",
+    "322",
+    "423"
+   ],
+   "answer": "D",
+   "solution": "Số chia hết cho 9 là số có tổng các chữ số chia hết cho 9. Ta có $4+2+3=9$, chia hết cho 9.",
+   "variant": false
+  },
+  {
+   "code": "peaugr",
+   "anchor": "peaugr-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tính chất bất đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a > b$. Kết luận nào sau đây không đúng?",
+   "options": [
+    "$3a > 3b$",
+    "$-2a < -2b$",
+    "$a - b > 0$",
+    "$a - 2 < b - 2$"
+   ],
+   "answer": "D",
+   "solution": "Vì $a > b$ nên $a-2 > b-2$. Vậy D sai.",
+   "variant": false
+  },
+  {
+   "code": "jhhnrt",
+   "anchor": "jhhnrt-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào là số vô tỉ trong các số sau:",
+   "options": [
+    "$\\dfrac{15}{7}$",
+    "$\\sqrt{13}$",
+    "$0$",
+    "$0{,}23$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{15}{7}$ là số hữu tỉ, $0$ là số hữu tỉ, $0{,}23$ là số hữu tỉ. $\\sqrt{13}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Họ tất cả các nguyên hàm của hàm số $f(x) = \\sin x - 2x$ là",
+   "options": [
+    "$\\cos x - 2 + C$",
+    "$\\cos x + x^2 + C$",
+    "$-\\cos x - x^2 + C$",
+    "$\\cos x - x^2 + C$"
+   ],
+   "answer": "C",
+   "solution": "$\\int (\\sin x - 2x) dx = -\\cos x - x^2 + C$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt cầu $(S): (x+1)^2+(y-2)^2+z^2=9$ có bán kính bằng",
+   "options": [
+    "3",
+    "81",
+    "18",
+    "9"
+   ],
+   "answer": "A",
+   "solution": "Phương trình mặt cầu có dạng $(x-a)^2+(y-b)^2+(z-c)^2=R^2$. Ở đây $R^2=9$, suy ra $R=3$.",
+   "variant": false
+  },
+  {
+   "code": "mncdni",
+   "anchor": "mncdni-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số biểu diễn số hữu tỉ $\\dfrac{-1}{2}$ là:",
+   "options": [
+    "$\\dfrac{-2}{4}$",
+    "$\\dfrac{-6}{18}$",
+    "$\\dfrac{2}{8}$",
+    "$\\dfrac{4}{8}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{-1}{2} = \\dfrac{-1 \\cdot 2}{2 \\cdot 2} = \\dfrac{-2}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "2jijjz",
+   "anchor": "2jijjz-004-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong tam giác vuông, giá trị của $\\sin 30^\\circ$ bằng:",
+   "options": [
+    "0",
+    "$\\frac{\\sqrt{2}}{2}$",
+    "$\\frac{\\sqrt{3}}{2}$",
+    "$\\frac{1}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Giá trị lượng giác đặc biệt: $\\sin 30^\\circ = \\frac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "72n7jv",
+   "anchor": "72n7jv-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây là biểu thức số?",
+   "options": [
+    "$a + b$",
+    "$x + 5$",
+    "$2x + 3$",
+    "$3 + 5$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức số là biểu thức chỉ chứa các số và các phép tính. Trong các phương án trên, $3 + 5$ là biểu thức số.",
+   "variant": false
+  },
+  {
+   "code": "umu6un",
+   "anchor": "umu6un-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn cách so sánh đúng?",
+   "options": [
+    "-2/4 < -3/4",
+    "-4/5 < -3/5",
+    "1/4 < -3/4",
+    "-1/6 < -5/6"
+   ],
+   "answer": "B",
+   "solution": "Ta có -4/5 = -0,8 và -3/5 = -0,6. Vì -0,8 < -0,6 nên -4/5 < -3/5 là đúng.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nào sau đây bằng $\\dfrac{1}{3}$?",
+   "options": [
+    "$\\dfrac{13}{20}$",
+    "$\\dfrac{3}{9}$",
+    "$\\dfrac{6}{8}$",
+    "$\\dfrac{10}{75}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{3}{9} = \\dfrac{3:3}{9:3} = \\dfrac{1}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm phân số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số đối của phân số $-\\dfrac{10}{75}$ là",
+   "options": [
+    "$\\dfrac{16}{25}$",
+    "$\\dfrac{25}{16}$",
+    "$\\dfrac{6}{8}$",
+    "$\\dfrac{10}{75}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số đối của $-\\dfrac{10}{75}$ là $\\dfrac{10}{75}$.",
+   "variant": false
+  },
+  {
+   "code": "umu6un",
+   "anchor": "umu6un-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau đây, cách viết nào cho ta phân số?",
+   "options": [
+    "17/6",
+    "9/0",
+    "0,5/3,6",
+    "5/4,5"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a,b\\in\\mathbb{Z}$ và $b\\ne0$. Chỉ $\\dfrac{17}{6}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Xét số $25*$ thay * bởi chữ số nào thì $25*$ chia hết cho 2?",
+   "options": [
+    "0; 2; 4; 6; 8.",
+    "0; 1; 3; 5; 7.",
+    "0; 1; 2; 3; 4.",
+    "6; 7; 8; 9."
+   ],
+   "answer": "A",
+   "solution": "Số chia hết cho 2 là số có chữ số tận cùng là 0, 2, 4, 6, 8. Vậy * có thể là 0, 2, 4, 6, 8.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tổng các góc tứ giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ giác $ABCD$ có $\\hat{A}=50^\\circ, \\hat{B}=100^\\circ, \\hat{C}=90^\\circ$. Tính số đo của $\\hat{D}$ (đơn vị: độ)?",
+   "options": [],
+   "answer": "120",
+   "solution": "$\\hat{D} = 360^\\circ - (50^\\circ + 100^\\circ + 90^\\circ) = 360^\\circ - 240^\\circ = 120^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "4bmice",
+   "anchor": "4bmice-009-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x trong tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số $x$ thỏa mãn $\\dfrac{x}{3} = \\dfrac{2,5}{1,5}$ là số:",
+   "options": [
+    "$\\dfrac{9}{5}$",
+    "$5$",
+    "$\\dfrac{5}{9}$",
+    "$\\dfrac{1}{5}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{x}{3} = \\dfrac{2,5}{1,5} \\Rightarrow x = \\dfrac{3 \\cdot 2,5}{1,5} = \\dfrac{7,5}{1,5} = 5$.",
+   "variant": false
+  },
+  {
+   "code": "tvbxzb",
+   "anchor": "tvbxzb-005-16",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính một cách hợp lí: $\\dfrac{-5}{8} + \\dfrac{12}{7} + \\dfrac{13}{8} + \\dfrac{2}{7}$.",
+   "options": [],
+   "answer": "3",
+   "solution": "$\\left(\\dfrac{-5}{8} + \\dfrac{13}{8}\\right) + \\left(\\dfrac{12}{7} + \\dfrac{2}{7}\\right) = \\dfrac{8}{8} + \\dfrac{14}{7} = 1 + 2 = 3$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $E = \\{x \\in \\mathbb{Z} \\mid -1 < x \\leq 3\\}$ bằng tập nào sau đây?",
+   "options": [
+    "{0;1;2;3}",
+    "[0;3]",
+    "(-1;3]",
+    "{-1;0;1;2;3}"
+   ],
+   "answer": "A",
+   "solution": "Ta có $-1 < x \\leq 3$ và $x \\in \\mathbb{Z}$ nên $x \\in \\{0; 1; 2; 3\\}$. Vậy $E = \\{0; 1; 2; 3\\}$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tỉ số chu vi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC\\sim\\Delta DEF$ với $\\dfrac{AB}{DE}=k\\ne1$. Tỉ số chu vi của tam giác $ABC$ và tam giác $DEF$ theo thứ tự đó bằng bao nhiêu?",
+   "options": [
+    "$\\dfrac{1}{k}$",
+    "$\\dfrac{1}{k^2}$",
+    "$k$",
+    "$k^2$"
+   ],
+   "answer": "C",
+   "solution": "Tỉ số chu vi của hai tam giác đồng dạng bằng tỉ số đồng dạng $k$.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/dot-product",
+   "skill": "Góc giữa hai vectơ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác đều $ABC$, góc giữa hai vectơ $\\vec{AB}$ và $\\vec{AC}$ bằng:",
+   "options": [
+    "$120^\\circ$",
+    "$30^\\circ$",
+    "$90^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Góc giữa hai vectơ $\\vec{AB}$ và $\\vec{AC}$ chính là góc $A$ của tam giác đều, bằng $60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/angle-trig-values",
+   "skill": "Đổi đơn vị góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc có số đo $132^\\circ$ đổi sang rađian là:",
+   "options": [
+    "$\\dfrac{11\\pi}{15}$",
+    "$\\dfrac{15\\pi}{11}$",
+    "$\\dfrac{15}{11}$",
+    "$\\dfrac{11}{15}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $132^\\circ = 132 \\cdot \\dfrac{\\pi}{180} = \\dfrac{132}{180}\\pi = \\dfrac{11}{15}\\pi$.",
+   "variant": false
+  },
+  {
+   "code": "mncdni",
+   "anchor": "mncdni-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tính góc trong tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\widehat{A} = 50^\\circ; \\widehat{B} = 100^\\circ$. Số đo của góc $C$ là:",
+   "options": [
+    "$130^\\circ$",
+    "$50^\\circ$",
+    "$80^\\circ$",
+    "$30^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Ta có tổng ba góc trong một tam giác bằng $180^\\circ$. Suy ra $\\widehat{C} = 180^\\circ - (50^\\circ + 100^\\circ) = 30^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "otqchz",
+   "anchor": "otqchz-011-18",
+   "type": "tl",
+   "title": "Câu 18",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm hai số x, y biết: $\\dfrac{x}{2} = \\dfrac{y}{5}$ và $x + y = 14$.",
+   "options": [],
+   "answer": "$x=4$; $y=10$",
+   "solution": "Áp dụng tính chất dãy tỉ số bằng nhau, ta có: $\\dfrac{x}{2} = \\dfrac{y}{5} = \\dfrac{x + y}{2 + 5} = \\dfrac{14}{7} = 2$. Suy ra x = 2 × 2 = 4; y = 2 × 5 = 10.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Nhận biết số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào không là số hữu tỉ?",
+   "options": [
+    "$\\sqrt{5}$",
+    "0,25",
+    "$-1\\dfrac{1}{2}$",
+    "$-\\dfrac{3}{8}$"
+   ],
+   "answer": "A",
+   "solution": "Số hữu tỉ là số viết được dưới dạng $\\dfrac{a}{b}$ ($a, b \\in \\mathbb{Z}, b \\neq 0$). Số $\\sqrt{5}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Quan hệ chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $M = 56 + x$ (với $x \\in \\mathbb{N}$), để $M \\vdots 7$ thì $x$ bằng",
+   "options": [
+    "40",
+    "42",
+    "44",
+    "45"
+   ],
+   "answer": "B",
+   "solution": "Ta có $56 \\vdots 7$. Để $M = 56 + x$ chia hết cho 7 thì $x$ phải chia hết cho 7. Trong các đáp án trên, chỉ có $42 \\vdots 7$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một ô tô đi với vận tốc không đổi $x>0$ (km/h). Thời gian đi hết $150$ km tính bằng giờ là bao nhiêu?",
+   "options": [
+    "$150x$",
+    "$\\dfrac{150}{x}$",
+    "$\\dfrac{x}{150}$",
+    "$150x^2$"
+   ],
+   "answer": "B",
+   "solution": "Thời gian = Quãng đường / Vận tốc = $150/x$.",
+   "variant": false
+  },
+  {
+   "code": "hmfbei",
+   "anchor": "hmfbei-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Cộng trừ số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{2}{7} + \\dfrac{3}{11}$ là:",
+   "options": [
+    "$\\dfrac{5}{18}$",
+    "$-\\dfrac{1}{77}$",
+    "$-\\dfrac{1}{3}$",
+    "$\\dfrac{43}{77}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{2}{7} + \\dfrac{3}{11} = \\dfrac{22}{77} + \\dfrac{21}{77} = \\dfrac{43}{77}$.",
+   "variant": false
+  },
+  {
+   "code": "li2dwd",
+   "anchor": "li2dwd-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Hằng đẳng thức lập phương",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để biểu thức $x^3 + 3x^2 + 3x + m$ là lập phương của một tổng thì giá trị của $m$ là",
+   "options": [
+    "1",
+    "8",
+    "27",
+    "64"
+   ],
+   "answer": "A",
+   "solution": "Ta có hằng đẳng thức $(x+1)^3 = x^3 + 3x^2 + 3x + 1$. Để biểu thức đã cho là lập phương của một tổng thì $m = 1$.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Không dùng máy tính cầm tay, tính giá trị của biểu thức $K = \\tan 76^\\circ - \\cot 14^\\circ$ bằng",
+   "options": [
+    "$K = 0$",
+    "$K = 1$",
+    "$K = 2$",
+    "$K = 3$"
+   ],
+   "answer": "A",
+   "solution": "Vì $76^\\circ + 14^\\circ = 90^\\circ$ nên $\\tan 76^\\circ = \\cot 14^\\circ$. Do đó $K = \\cot 14^\\circ - \\cot 14^\\circ = 0$.",
+   "variant": false
+  },
+  {
+   "code": "rnahs2",
+   "anchor": "rnahs2-001-r05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tính góc tứ giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ giác $ABCD$ có $\\hat{A}=65^\\circ$, $\\hat{B}=117^\\circ$, $\\hat{C}=71^\\circ$. Tính $\\hat{D}$.",
+   "options": [
+    "$97^\\circ$",
+    "$107^\\circ$",
+    "$117^\\circ$",
+    "$127^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Tổng các góc trong một tứ giác bằng $360^\\circ$. Ta có $\\hat{D} = 360^\\circ - (65^\\circ + 117^\\circ + 71^\\circ) = 360^\\circ - 253^\\circ = 107^\\circ$.",
    "variant": false
   }
  ]
