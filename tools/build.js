@@ -923,35 +923,44 @@ function examsPage(lang, intro) {
 
 function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
 function schoolPaperLinks() {
-  return '<details class="box"><summary>Đề Toán 5 Tây Ninh và 4 đề thi thử THPT theo mã đề năm 2025</summary><ul>' +
+  return '<details class="box"><summary>Đề Toán lớp 5, lớp 8 và khảo sát tốt nghiệp THPT có lời giải</summary><ul>' +
     Object.values(schoolDocs()).map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
 }
 function schoolPapers() {
   const { questions } = require('./question-bank').vietnamesePapers(grades, true);
   for (const [code, doc] of Object.entries(schoolDocs())) {
     const dir = doc.href.slice(1, -1), lang = 'vi', primary = code === 'tn5tnh';
-    const info = primary ? 'Sở GD&ĐT Tây Ninh · Ngày 24/12/2026 · 40 phút · 10 câu, mỗi câu 1 điểm.' :
-      'Đề luyện tập năm học 2025–2026 theo cấu trúc đề tốt nghiệp THPT 2025. Đây là đề thi thử, không phải đề thi chính thức của Bộ GDĐT. Thời gian gợi ý 90 phút.';
+    const info = doc.info || (primary ? 'Sở GD&ĐT Tây Ninh · Ngày 24/12/2026 · 40 phút · 10 câu, mỗi câu 1 điểm.' :
+      'Đề luyện tập năm học 2025–2026 theo cấu trúc đề tốt nghiệp THPT 2025. Đây là đề thi thử, không phải đề thi chính thức của Bộ GDĐT. Thời gian gợi ý 90 phút.');
     const rows = questions.filter(q => q.code === code);
-    if (rows.length !== (primary ? 10 : 22)) throw Error('Thiếu câu ' + code);
+    if (rows.length !== (doc.parts ? doc.parts.reduce((sum, part) => sum + part[1], 0) : primary ? 10 : 22)) throw Error('Thiếu câu ' + code);
     const parts = primary ? [['tl','Đề bài']] : [['mc','Phần I. Trắc nghiệm nhiều lựa chọn'],['tf','Phần II. Đúng hay sai'],['sa','Phần III. Trả lời ngắn']];
-    const renderParts = answers => parts.map(([type, label]) => '<h3>' + label + '</h3>' +
-      rows.filter(q => q.type === type).map((q,i) => {
+    const groups = doc.parts ? doc.parts.map(([label, count], i) => {
+      const start = doc.parts.slice(0, i).reduce((n, p) => n + p[1], 0);
+      return [label, rows.slice(start, start + count)];
+    }) : parts.map(([type, label]) => [label, rows.filter(q => q.type === type)]);
+    const renderParts = answers => groups.map(([label, group]) => '<h3>' + label + '</h3>' +
+      group.map((q,i) => {
+        const type = q.type;
+        const number = code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1;
         const id = q.anchor, ref = answers ? 'giai-' : 'de-', other = answers ? 'de-' : 'giai-';
         const list = q.options.length ? '<ol class="worksheet-choice-list" type="' + (type === 'tf' ? 'a' : 'A') + '">' +
           q.options.map(x => '<li>' + x + '</li>').join('') + '</ol>' : '';
-        return '<section id="' + ref + id + '"><h4>Câu ' + (i + 1) + '</h4>' +
+        return '<section id="' + ref + id + '"><h4>Câu ' + number + '</h4>' +
           (answers ? '<p><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</p>' + q.explanation : q.prompt + list) +
           '<a class="no-print" href="#' + other + id + '">' + (answers ? 'Về câu hỏi' : 'Xem lời giải') + '</a></section>';
       }).join('')).join('');
-    const scans = primary ? '<details class="no-print"><summary>Xem hai trang đề gốc</summary>' + [1,2].map(i =>
+    const scans = doc.scans ? '<details class="no-print"><summary>' +
+      (code === 'badinh' ? 'Xem đề gốc và bốn trang hướng dẫn chấm' : 'Xem bốn trang đề gốc') + '</summary>' +
+      doc.scans.map((file,i) => '<img loading="lazy" style="display:block;max-width:100%;height:auto;margin:1rem auto" src="/assets/img/ngan-hang/' + esc(file) +
+      '" alt="' + (code === 'badinh' && i ? 'Hướng dẫn chấm trang ' + i : 'Đề gốc trang ' + (i+1)) + '">').join('') + '</details>' : primary ? '<details class="no-print"><summary>Xem hai trang đề gốc</summary>' + [1,2].map(i =>
       '<img loading="lazy" width="1080" height="1440" style="max-width:100%;height:auto" src="/assets/img/ngan-hang/tay-ninh-lop-5-trang-' + i + '.jpg" alt="Đề gốc trang ' + i + '">').join('') + '</details>' : '';
     const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
       '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) +
       '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a></p>' +
       renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' + schoolPaperLinks();
     put(lang,dir,null,shell({ lang,dir,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(doc.title + ' + đáp án'),
-      description:info,body,math:true,level:primary?'primary':'high' }), '2026-12-26');
+      description:info,body,math:true,level:primary?'primary':code==='badinh'?'middle':'high' }), '2026-12-26');
   }
 }
 

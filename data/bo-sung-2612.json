@@ -1,5 +1,70 @@
 {
  "documents": {
+  "ptkhta": {
+   "title": "Khảo sát tốt nghiệp THPT môn Toán lần 1 · Phú Thọ · Mã 115",
+   "grade": 0,
+   "href": "/vi/tai-lieu/khao-sat-toan-phu-tho-lan-1-ma-115-2026-2027/",
+   "info": "Sở GD&ĐT tỉnh Phú Thọ · Khối thi đua số 1 · Năm học 2026–2027 · 90 phút. Lời giải tham khảo do LemonMath biên soạn.",
+   "scans": [
+    "ptkhta-trang-1.jpg",
+    "ptkhta-trang-2.jpg",
+    "ptkhta-trang-3.jpg",
+    "ptkhta-trang-4.jpg"
+   ],
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm nhiều lựa chọn",
+     12
+    ],
+    [
+     "Phần II. Trắc nghiệm đúng sai",
+     4
+    ],
+    [
+     "Phần III. Trả lời ngắn",
+     6
+    ]
+   ]
+  },
+  "badinh": {
+   "title": "Đề cuối học kì I Toán 8 · THCS Ba Đình · 2026–2027",
+   "grade": 0,
+   "href": "/vi/tai-lieu/toan-8-ba-dinh-hoc-ki-1-2026-2027/",
+   "info": "Trường THCS Ba Đình · Ngày 18/12/2026 · 90 phút. Lời giải theo hướng dẫn chấm của trường, bổ sung các bước chứng minh.",
+   "scans": [
+    "badinh-trang-1.jpg",
+    "badinh-trang-2.jpg",
+    "badinh-trang-3.jpg",
+    "badinh-trang-4.jpg",
+    "badinh-trang-5.jpg"
+   ],
+   "parts": [
+    [
+     "Bài I. Rút gọn biểu thức (1,5 điểm)",
+     3
+    ],
+    [
+     "Bài II. Phân tích đa thức thành nhân tử (1,5 điểm)",
+     3
+    ],
+    [
+     "Bài III. Tìm x (1,5 điểm)",
+     3
+    ],
+    [
+     "Bài IV. Sân chơi (1 điểm)",
+     2
+    ],
+    [
+     "Bài V. Hình học (4 điểm)",
+     4
+    ],
+    [
+     "Bài VI. Chứng minh (0,5 điểm)",
+     1
+    ]
+   ]
+  },
   "tn5tnh": {
    "title": "Đề chính thức Toán 5 Tây Ninh cuối học kì I năm học 2026–2027",
    "grade": 0,
@@ -5490,6 +5555,706 @@
    "answer": "315 m²",
    "solution": "Chiều cao là 15 × 2 = 30 (m). Diện tích mảnh đất là (15 + 20) × 30 : 2 = 525 (m²). Phần đất trồng cây chiếm 3 trong 5 phần bằng nhau, nên diện tích cần tìm là 525 : 5 × 3 = 315 (m²).",
    "options": [],
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Tập xác định của hàm cô tang",
+   "skill": "Tập xác định của hàm cô tang",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập xác định của hàm số $y=\\cot x$ là tập nào?",
+   "options": [
+    "$\\mathbb R\\setminus\\{\\pi/2+k\\pi:k\\in\\mathbb Z\\}$",
+    "$\\mathbb R\\setminus\\{k\\pi:k\\in\\mathbb Z\\}$",
+    "$\\mathbb R\\setminus\\{2k\\pi:k\\in\\mathbb Z\\}$",
+    "$\\mathbb R\\setminus\\{\\pi/2+2k\\pi:k\\in\\mathbb Z\\}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\cot x=\\dfrac{\\cos x}{\\sin x}$ nên phải có $\\sin x\\ne0$. Các nghiệm của $\\sin x=0$ là $x=k\\pi$ với $k\\in\\mathbb Z$. Loại tất cả các giá trị này được tập B.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Nhóm chứa tứ phân vị thứ nhất",
+   "skill": "Nhóm chứa tứ phân vị thứ nhất",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khảo sát thời gian xem điện thoại mỗi ngày của một số học sinh khối 11. Các nhóm thời gian (phút) $[0;20),[20;40),[40;60),[60;80),[80;100)$ lần lượt có $5,9,12,10,6$ học sinh. Tứ phân vị thứ nhất thuộc nhóm nào?",
+   "options": [
+    "$[20;40)$",
+    "$[60;80)$",
+    "$[40;60)$",
+    "$[0;20)$"
+   ],
+   "answer": "A",
+   "solution": "Cỡ mẫu là $n=5+9+12+10+6=42$. Mốc $n/4=10{,}5$ lớn hơn tần số tích lũy của nhóm đầu là 5 và nhỏ hơn tần số tích lũy của nhóm thứ hai là 14. Vậy $Q_1$ thuộc $[20;40)$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Giá trị nhỏ nhất trên đoạn",
+   "skill": "Giá trị nhỏ nhất trên đoạn",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $f$ liên tục trên $[-1;3]$ với bảng biến thiên sau. Tìm giá trị nhỏ nhất trên đoạn đó.\n\n$\\begin{array}{c|ccccccc}x&-1&&0&&2&&3\\\\\\hline f^\\prime(x)&&+&0&-&0&+&\\\\\\hline f(x)&0&\\nearrow&5&\\searrow&1&\\nearrow&4\\end{array}$",
+   "options": [
+    "5",
+    "0",
+    "1",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Trên mỗi khoảng giữa hai mốc liên tiếp, hàm số đơn điệu. So sánh $f(-1)=0$, $f(0)=5$, $f(2)=1$ và $f(3)=4$, ta được giá trị nhỏ nhất là $0$ tại đầu mút trái.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Công bội của cấp số nhân",
+   "skill": "Công bội của cấp số nhân",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho cấp số nhân $(u_n)$ có $u_3=2$, $u_4=6$. Tìm công bội.",
+   "options": [
+    "$3$",
+    "$\\dfrac13$",
+    "$-4$",
+    "$4$"
+   ],
+   "answer": "A",
+   "solution": "Hai số hạng liên tiếp thỏa mãn $u_4=u_3q$. Vì $u_3\\ne0$ nên $q=6/2=3$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Khoảng nghịch biến của hàm bậc ba",
+   "skill": "Khoảng nghịch biến của hàm bậc ba",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=ax^3+bx^2+cx+d$ với $a\\ne0$ có đồ thị như hình vẽ. Hàm số nghịch biến trên khoảng nào dưới đây?\n\n<img src=\"/assets/img/ngan-hang/ptkhta-mc5.svg\" alt=\"Khoảng nghịch biến của hàm bậc ba\" width=\"320\">",
+   "options": [
+    "$(1;+\\infty)$",
+    "$(-1;1)$",
+    "$(-\\infty;1)$",
+    "$(-\\infty;0)$"
+   ],
+   "answer": "A",
+   "solution": "Đọc đồ thị từ trái sang phải, hàm giảm đến $x=-1$, tăng từ $-1$ đến $1$ rồi giảm khi $x>1$. Chỉ khoảng $(1;+\\infty)$ trong bốn lựa chọn nằm trọn trong một khoảng nghịch biến.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Trung điểm trong không gian",
+   "skill": "Trung điểm trong không gian",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho $A(1;-1;2)$ và $B(-1;5;-4)$. Tìm tọa độ trung điểm $M$ của $AB$.",
+   "options": [
+    "$(-2;6;-6)$",
+    "$(0;4;-2)$",
+    "$(-1;3;-3)$",
+    "$(0;2;-1)$"
+   ],
+   "answer": "D",
+   "solution": "Lấy trung bình cộng từng cặp tọa độ tương ứng. Ta có $M\\left(\\dfrac{1-1}{2};\\dfrac{-1+5}{2};\\dfrac{2-4}{2}\\right)=(0;2;-1)$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Đường thẳng song song mặt phẳng",
+   "skill": "Đường thẳng song song mặt phẳng",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thang với đáy lớn $AB$. Gọi $M,N$ lần lượt là trung điểm của $AD,SA$. Mặt phẳng nào song song với $MN$?\n\n<img src=\"/assets/img/ngan-hang/ptkhta-mc7.svg\" alt=\"Đường thẳng song song mặt phẳng\" width=\"340\">",
+   "options": [
+    "$(SAD)$",
+    "$(SAC)$",
+    "$(SBC)$",
+    "$(SBD)$"
+   ],
+   "answer": "D",
+   "solution": "Trong tam giác $SAD$, đường trung bình $MN$ song song với $SD$. Hai mặt phẳng $(SAD)$ và $(SBD)$ cắt nhau theo $SD$. Do $MN$ nằm trong $(SAD)$ và không cắt $SD$ nên $MN\\parallel(SBD)$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Quy tắc hình hộp",
+   "skill": "Quy tắc hình hộp",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Tính $\\overrightarrow{B'A'}+\\overrightarrow{B'C'}+\\overrightarrow{B'B}$.\n\n<img src=\"/assets/img/ngan-hang/ptkhta-mc8.svg\" alt=\"Quy tắc hình hộp\" width=\"310\">",
+   "options": [
+    "$\\overrightarrow{B'D'}$",
+    "$\\overrightarrow{B'D}$",
+    "$\\overrightarrow{DB'}$",
+    "$\\overrightarrow{BD'}$"
+   ],
+   "answer": "B",
+   "solution": "Trên mặt $A'B'C'D'$, hai vectơ đầu có tổng là $\\overrightarrow{B'D'}$. Do $\\overrightarrow{B'B}=\\overrightarrow{D'D}$ nên tổng cần tìm là $\\overrightarrow{B'D'}+\\overrightarrow{D'D}=\\overrightarrow{B'D}$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Bất phương trình lôgarit",
+   "skill": "Bất phương trình lôgarit",
+   "lesson": "g11/exp-log-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập nghiệm của $\\log_{\\frac12}(x-3)\\le1$.",
+   "options": [
+    "$(7/2;+\\infty)$",
+    "$[7/2;+\\infty)$",
+    "$(-\\infty;\\log_2 7)$",
+    "$(-\\infty;7/2)$"
+   ],
+   "answer": "B",
+   "solution": "Điều kiện $x>3$. Vì cơ số $1/2$ nằm giữa 0 và 1 nên khi bỏ lôgarit phải đổi chiều bất đẳng thức. Ta có $x-3\\ge 1/2$, tức $x\\ge7/2$, thỏa điều kiện.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Tiệm cận đứng",
+   "skill": "Tiệm cận đứng",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm tiệm cận đứng của đồ thị $y=\\dfrac{2x+1}{x+1}$.",
+   "options": [
+    "$y=2$",
+    "$x=-1$",
+    "$x=1$",
+    "$y=-1$"
+   ],
+   "answer": "B",
+   "solution": "Viết $y=2-\\dfrac1{x+1}$. Khi $x$ tiến đến $-1$ từ hai phía, phân thức tiến tới vô cực với dấu trái nhau. Tiệm cận đứng là $x=-1$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Hai biến cố độc lập",
+   "skill": "Hai biến cố độc lập",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $A,B$ độc lập, $P(A)=0{,}4$, $P(B)=0{,}3$. Tính $P(AB)$.",
+   "options": [
+    "0,58",
+    "0,7",
+    "0,12",
+    "0,1"
+   ],
+   "answer": "C",
+   "solution": "Độc lập cho phép nhân hai xác suất. Vì $AB=A\\cap B$ nên $P(AB)=0{,}4\\cdot0{,}3=0{,}12$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm của hệ bất phương trình",
+   "skill": "Kiểm tra nghiệm của hệ bất phương trình",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cặp số nào là nghiệm của hệ $\\begin{cases}x+y+3>0\\\\-x+2y-3<0\\end{cases}$?",
+   "options": [
+    "$(1;0)$",
+    "$(-5;0)$",
+    "$(0;-5)$",
+    "$(-2;-3)$"
+   ],
+   "answer": "A",
+   "solution": "Với $(1;0)$, hai vế trái lần lượt là $4>0$ và $-4<0$. Ba cặp còn lại đều cho $x+y+3=-2$, vi phạm điều kiện thứ nhất.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Xác suất mở tủ trong ba lần thử",
+   "skill": "Xác suất mở tủ trong ba lần thử",
+   "lesson": "g10/events-classical-probability",
+   "levels": [
+    "VD",
+    "TH",
+    "NB",
+    "VD"
+   ],
+   "prompt": "Tủ có 9 nút ghi các số từ 1 đến 9. Muốn mở tủ phải bấm 3 nút khác nhau theo thứ tự tăng và có tổng bằng 15. Sau 3 lần sai liên tiếp, tủ bị khóa. Bác An chỉ nhớ điều kiện tăng nên chọn ngẫu nhiên các dãy tăng, không thử lại dãy đã bấm. Xét các mệnh đề sau.",
+   "options": [
+    "Xác suất mở tủ ở lần đầu là $\\dfrac{2}{21}$.",
+    "Có 504 dãy tăng gồm 3 số phân biệt chọn từ $\\{1;2;\\ldots;9\\}$.",
+    "Bấm lần lượt 1, 6, 8 thì mở được tủ.",
+    "Xác suất bác An mở được tủ là $\\dfrac{6246}{23821}$."
+   ],
+   "answer": "TFTT",
+   "solution": "a) Đúng. Có $\\binom93=84$ dãy tăng. Tám dãy đúng là 159, 168, 249, 258, 267, 348, 357 và 456. Vậy xác suất lần đầu là $8/84=2/21$.\n\nb) Sai. Số $9\\cdot8\\cdot7=504$ tính cả các thứ tự khác. Mỗi bộ ba chỉ có một thứ tự tăng.\n\nc) Đúng. Ta có $1<6<8$ và $1+6+8=15$.\n\nd) Đúng. Có 76 dãy sai. Xác suất mở được trong tối đa ba lần bằng xác suất bù của việc chọn ba dãy sai liên tiếp, tức $1-\\dfrac{76}{84}\\cdot\\dfrac{75}{83}\\cdot\\dfrac{74}{82}=\\dfrac{6246}{23821}$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Đọc bảng biến thiên và xác định hệ số",
+   "skill": "Đọc bảng biến thiên và xác định hệ số",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $f(x)=ax^3+bx^2+cx+d$ với $a\\ne0$ và bảng biến thiên sau.\n\n$\\begin{array}{c|ccccccc}x&-\\infty&&-2&&2&&+\\infty\\\\\\hline f^\\prime(x)&&+&0&-&0&+&\\\\\\hline f(x)&-\\infty&\\nearrow&1&\\searrow&-3&\\nearrow&+\\infty\\end{array}$",
+   "options": [
+    "Hàm số nghịch biến trên $(-2;2)$.",
+    "Điểm cực tiểu của đồ thị hàm số là $x=2$.",
+    "Đồ thị hàm số có tâm đối xứng $I(0;-1)$.",
+    "$12a+c-d=4b$."
+   ],
+   "answer": "TFTF",
+   "solution": "a) Đúng. Đạo hàm âm trên $(-2;2)$.\n\nb) Sai theo cách viết của đề. $x=2$ là điểm cực tiểu của hàm số, còn điểm cực tiểu của đồ thị phải có đủ hai tọa độ $(2;-3)$.\n\nc) Đúng. Tâm đối xứng của đồ thị bậc ba là trung điểm hai điểm cực trị $(-2;1)$ và $(2;-3)$, tức $I(0;-1)$.\n\nd) Sai. Vì $f'(\\pm2)=0$ nên $12a+4b+c=12a-4b+c=0$. Suy ra $b=0$ và $12a+c=0$. Từ tâm đối xứng có $d=-1$. Do đó $12a+c-d=1$ trong khi $4b=0$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Khảo sát hàm nồng độ theo thời gian",
+   "skill": "Khảo sát hàm nồng độ theo thời gian",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Theo mô hình trong đề, sau khi kết thúc truyền kháng sinh, nồng độ thuốc trong huyết tương là $C(t)=10te^{-0{,}25t}$, tính bằng $\\mu\\mathrm{g}/\\mathrm{mL}$, với $t\\ge0$ tính bằng giờ.",
+   "options": [
+    "Nồng độ luôn tăng trong 5 giờ đầu.",
+    "Tốc độ thay đổi tại $t=8$ là $-10e^{-2}\\,\\mu\\mathrm{g}/\\mathrm{mL}/\\mathrm{h}$.",
+    "Nồng độ cực đại làm tròn đến hàng phần trăm là $14{,}72\\,\\mu\\mathrm{g}/\\mathrm{mL}$.",
+    "Theo ngưỡng giả định trong đề, tổng thời gian nồng độ đạt ít nhất $10\\,\\mu\\mathrm{g}/\\mathrm{mL}$ dài hơn $7{,}1$ giờ."
+   ],
+   "answer": "FTTT",
+   "solution": "Ta có $C'(t)=10e^{-t/4}(1-t/4)$.\n\na) Sai. Đạo hàm dương khi $0\\le t<4$ và âm khi $t>4$. Trong giờ thứ năm nồng độ giảm.\n\nb) Đúng. $C'(8)=10e^{-2}(1-2)=-10e^{-2}$.\n\nc) Đúng. Đạo hàm đổi dấu từ dương sang âm tại $4$. Khi đó $C(4)=40/e\\approx14{,}72$.\n\nd) Đúng. Giải $te^{-t/4}=1$ trên hai khoảng đơn điệu bằng chia đôi. Nghiệm thứ nhất nằm giữa $1{,}429$ và $1{,}430$, nghiệm thứ hai nằm giữa $8{,}613$ và $8{,}614$. Nồng độ từ 10 trở lên trong khoảng giữa hai nghiệm, dài hơn $8{,}613-1{,}430=7{,}183$ giờ.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Tọa độ hình hộp và cực tiểu khoảng cách",
+   "skill": "Tọa độ hình hộp và cực tiểu khoảng cách",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH",
+    "TH",
+    "NB",
+    "VD"
+   ],
+   "prompt": "Cho hình hộp $ABCD.A'B'C'D'$ với $A(0;0;0),B(3;0;0),D(0;3;0),D'(0;3;-3)$. Xét tính đúng sai.",
+   "options": [
+    "Chu vi tam giác $AA'D'$ bằng $6+3\\sqrt3$.",
+    "$\\left\\lVert\\overrightarrow{AC'}-2\\overrightarrow{AD'}\\right\\rVert=3\\sqrt3$.",
+    "Đỉnh $A'$ có tọa độ $(0;0;-3)$.",
+    "Điểm $M(x;y;z)$ thuộc $(Oyz)$ làm $MA^2-MD^2+MB^2$ nhỏ nhất thì $x+2y+z=6$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Sai. $\\overrightarrow{AA'}=\\overrightarrow{DD'}=(0;0;-3)$. Tam giác $AA'D'$ vuông tại $A'$, hai cạnh góc vuông dài 3, nên chu vi là $6+3\\sqrt2$.\n\nb) Đúng. $C'=(3;3;-3)$, do đó $\\overrightarrow{AC'}-2\\overrightarrow{AD'}=(3;-3;3)$ có độ dài $3\\sqrt3$.\n\nc) Đúng. Cộng $\\overrightarrow{DD'}$ vào tọa độ $A$ được $A'(0;0;-3)$.\n\nd) Sai. Vì $x=0$, biểu thức bằng $y^2+z^2-(y-3)^2-z^2+9+y^2+z^2=(y+3)^2+z^2-9$. Giá trị nhỏ nhất đạt tại $M(0;-3;0)$, khi đó $x+2y+z=-6$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm hình chữ nhật trên lưới",
+   "skill": "Đếm hình chữ nhật trên lưới",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bảng $12\\times12$ gồm 144 ô vuông cạnh 1 cm. Có bao nhiêu hình chữ nhật diện tích $24\\,\\mathrm{cm}^2$ được ghép từ các ô vuông liền kề trong bảng?\n\n<img src=\"/assets/img/ngan-hang/ptkhta-sa1.svg\" alt=\"Đếm hình chữ nhật trên lưới\" width=\"260\">",
+   "options": [],
+   "answer": "248",
+   "solution": "Với hai cạnh nguyên $a,b$ không quá 12 và $ab=24$, các cặp không xét thứ tự là $(2,12),(3,8),(4,6)$.\n\nHình kích thước $a\\times b$ có $13-a$ cách chọn hàng bắt đầu và $13-b$ cách chọn cột bắt đầu. Hai cạnh khác nhau nên mỗi cặp cho hai hướng. Tổng số là $2(11\\cdot1+10\\cdot5+9\\cdot7)=248$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tối ưu số máy gia công",
+   "skill": "Tối ưu số máy gia công",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Nhà máy có 50 máy CNC và cần sản xuất 20 000 sản phẩm. Mỗi máy làm 40 sản phẩm mỗi giờ, chi phí khởi động một lần là 400 nghìn đồng mỗi máy. Lương của cả đội giám sát là 500 nghìn đồng mỗi giờ. Kích hoạt đồng thời bao nhiêu máy để tổng chi phí khởi động và giám sát thấp nhất?",
+   "options": [],
+   "answer": "25",
+   "solution": "Gọi số máy là $n\\in\\{1,\\ldots,50\\}$. Thời gian chạy là $20000/(40n)=500/n$ giờ. Chi phí tính theo nghìn đồng là $400n+250000/n$.\n\nTheo bất đẳng thức trung bình cộng và trung bình nhân, chi phí ít nhất là $2\\sqrt{400\\cdot250000}=20000$. Dấu bằng xảy ra khi $400n=250000/n$, tức $n=25$, thỏa điều kiện.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đa giác đều có các đỉnh cùng màu",
+   "skill": "Đa giác đều có các đỉnh cùng màu",
+   "lesson": "g10/events-classical-probability",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Từ 24 đỉnh của một đa giác đều, chọn ngẫu nhiên 12 đỉnh tô xanh, còn lại tô đỏ. Chọn đều và độc lập một đa giác trong tập tất cả đa giác đều có đỉnh thuộc 24 đỉnh ban đầu, kể cả đa giác ban đầu. Gọi $p$ là xác suất các đỉnh của đa giác được chọn cùng màu. Tính $1000p$ làm tròn đến hàng đơn vị.",
+   "options": [],
+   "answer": "98",
+   "solution": "Một đa giác đều $k$ đỉnh phải có bước nhảy bằng $24/k$ đỉnh trên đường tròn. Do đó $k$ thuộc $\\{3,4,6,8,12,24\\}$. Mỗi giá trị cho $24/k$ đa giác khác nhau vì có 24 cách chọn đỉnh đầu nhưng mỗi đa giác được đếm $k$ lần. Tổng số là $8+6+4+3+2+1=24$.\n\nVới một đa giác cố định có $k\\le12$, xác suất toàn xanh là $\\binom{12}{k}/\\binom{24}{k}$. Toàn đỏ có cùng xác suất. Trường hợp $k=24$ không thể đơn sắc.\n\nLấy trung bình có trọng số, $p=\\dfrac1{24}\\sum_{k\\in\\{3,4,6,8,12\\}}\\dfrac{24}{k}\\cdot\\dfrac{2\\binom{12}{k}}{\\binom{24}{k}}\\approx0{,}0982123$. Vậy $1000p\\approx98{,}2123$, làm tròn được 98.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách nhỏ nhất giữa hai vật chuyển động",
+   "skill": "Khoảng cách nhỏ nhất giữa hai vật chuyển động",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong cuộc diễn tập cứu hộ, chọn hệ $Oxyz$ có gốc ở trạm điều khiển trên mặt biển, đơn vị mét. Hai drone xuất phát cùng lúc. Chiếc thứ nhất từ $A(50;0;15)$ theo hướng $(0;1;0)$ với tốc độ 6 m/s. Chiếc thứ hai từ $B(0;80;25)$ theo hướng $(4;-3;0)$ với tốc độ 10 m/s. Cả hai giữ nguyên vận tốc. Khoảng cách nhỏ nhất bằng bao nhiêu mét, làm tròn đến hàng phần mười?",
+   "options": [],
+   "answer": "10,4",
+   "solution": "Vectơ $(4;-3;0)$ có độ dài 5 nên vận tốc thứ hai là $(8;-6;0)$. Sau $t$ giây, hai vị trí là $(50;6t;15)$ và $(8t;80-6t;25)$.\n\nBình phương khoảng cách $d^2=(50-8t)^2+(12t-80)^2+100=208t^2-2720t+9000$. Parabol có đỉnh tại $t=1360/208=85/13>0$. Vậy $d_{\\min}=\\sqrt{9000-1360^2/208}\\approx10{,}3775$ m, làm tròn được $10{,}4$ m.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khoảng cách giữa hai đường thẳng chéo nhau",
+   "skill": "Khoảng cách giữa hai đường thẳng chéo nhau",
+   "lesson": "g11/distances-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh 2, $SA\\perp(ABCD)$ và $SC=2\\sqrt5$. Gọi $M,N$ lần lượt là trung điểm $SA,BC$. Tính khoảng cách giữa $BD$ và $MN$, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.",
+   "options": [],
+   "answer": "0,45",
+   "solution": "Vì $AC^2=8$ nên $SA=\\sqrt{20-8}=2\\sqrt3$. Đặt $A(0;0;0)$, $B(2;0;0)$, $D(0;2;0)$, $S(0;0;2\\sqrt3)$. Khi đó $M(0;0;\\sqrt3)$ và $N(2;1;0)$.\n\nHai vectơ chỉ phương là $(-1;1;0)$ và $(2;1;-\\sqrt3)$. Vectơ $\\vec n=(1;1;\\sqrt3)$ vuông góc với cả hai vì hai tích vô hướng đều bằng 0. Chiếu $\\overrightarrow{BM}=(-2;0;\\sqrt3)$ lên phương này, ta được $d=\\dfrac{|-2+3|}{\\sqrt{1+1+3}}=\\dfrac1{\\sqrt5}\\approx0{,}45$.",
+   "variant": false
+  },
+  {
+   "code": "ptkhta",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tối đa hóa tiền lãi của xưởng mộc",
+   "skill": "Tối đa hóa tiền lãi của xưởng mộc",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xưởng có tối đa 200 giờ máy và 156 dm³ gỗ mỗi tuần. Một tượng Rồng dùng 5 giờ và 4 dm³ gỗ, lãi 400 nghìn đồng. Một tượng Phượng dùng 4 giờ và 3 dm³ gỗ, lãi 310 nghìn đồng. Mỗi tuần phải làm ít nhất 12 tượng Phượng và bán hết sản phẩm. Tính lãi tối đa trong một tuần theo triệu đồng, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "15,8",
+   "solution": "Gọi $x,y$ là số tượng Rồng, Phượng. Ta có $5x+4y\\le200$, $4x+3y\\le156$, $x\\ge0,y\\ge12$, với $x,y$ nguyên.\n\nNhân bất đẳng thức thứ nhất với 40 và thứ hai với 50 rồi cộng, ta có $400x+310y\\le40\\cdot200+50\\cdot156=15800$ nghìn đồng. Để đạt dấu bằng, giải hệ $5x+4y=200$, $4x+3y=156$, được $x=24,y=20$. Phương án này hợp lệ nên lãi tối đa là $15{,}8$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Thu gọn hạng tử đồng dạng",
+   "skill": "Thu gọn hạng tử đồng dạng",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Rút gọn $3x-y+2x$.",
+   "options": [],
+   "answer": "$5x-y$",
+   "solution": "Các hạng tử $3x$ và $2x$ có cùng phần biến $x$. Nhóm chúng lại, ta có $3x-y+2x=(3+2)x-y=5x-y$. Hạng tử $-y$ không đồng dạng với $x$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Rút gọn bằng hiệu hai bình phương",
+   "skill": "Rút gọn bằng hiệu hai bình phương",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Rút gọn $(x-3)(x+3)-x^2+5$.",
+   "options": [],
+   "answer": "$-4$",
+   "solution": "Theo hằng đẳng thức $(a-b)(a+b)=a^2-b^2$, ta có $(x-3)(x+3)=x^2-9$. Thay vào biểu thức được $x^2-9-x^2+5=-4$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Khai triển bình phương một hiệu",
+   "skill": "Khai triển bình phương một hiệu",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn $x(6-x)+(x-1)^2$.",
+   "options": [],
+   "answer": "$4x+1$",
+   "solution": "Nhân phân phối được $x(6-x)=6x-x^2$. Khai triển $(x-1)^2=x^2-2x+1$. Cộng hai kết quả, các hạng tử bậc hai triệt tiêu, còn $6x-2x+1=4x+1$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl4",
+   "type": "tl",
+   "title": "Đặt nhân tử chung",
+   "skill": "Đặt nhân tử chung",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân tích $x^2-5x$ thành nhân tử.",
+   "options": [],
+   "answer": "$x(x-5)$",
+   "solution": "Hai hạng tử đều có nhân tử $x$. Viết $x^2=x\\cdot x$ và $5x=x\\cdot5$, rồi đặt $x$ ra ngoài ngoặc được $x(x-5)$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl5",
+   "type": "tl",
+   "title": "Phân tích hiệu hai bình phương",
+   "skill": "Phân tích hiệu hai bình phương",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân tích $x^2-16$ thành nhân tử.",
+   "options": [],
+   "answer": "$(x-4)(x+4)$",
+   "solution": "Vì $16=4^2$, ta viết $x^2-16=x^2-4^2$. Áp dụng hiệu hai bình phương, thu được $(x-4)(x+4)$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl6",
+   "type": "tl",
+   "title": "Nhóm hạng tử thành bình phương",
+   "skill": "Nhóm hạng tử thành bình phương",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích $x^2-4x-y^2+4$ thành nhân tử.",
+   "options": [],
+   "answer": "$(x-2-y)(x-2+y)$",
+   "solution": "Nhóm ba hạng tử $x^2-4x+4=(x-2)^2$. Biểu thức trở thành $(x-2)^2-y^2$. Dùng hiệu hai bình phương với $a=x-2,b=y$ được $(x-2-y)(x-2+y)$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl7",
+   "type": "tl",
+   "title": "Tìm x bằng phép nhân phân phối",
+   "skill": "Tìm x bằng phép nhân phân phối",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết $x(x+2)-x^2=6$.",
+   "options": [],
+   "answer": "$x=3$",
+   "solution": "Khai triển vế trái được $x^2+2x-x^2=6$. Rút gọn còn $2x=6$. Chia hai vế cho 2, được $x=3$. Thử lại $3(3+2)-3^2=6$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl8",
+   "type": "tl",
+   "title": "Đưa phương trình về dạng tích",
+   "skill": "Đưa phương trình về dạng tích",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết $x^2-4+x(x-2)=0$.",
+   "options": [],
+   "answer": "$x=2$ hoặc $x=-1$",
+   "solution": "Tách $x^2-4=(x-2)(x+2)$. Khi đó $(x-2)(x+2)+x(x-2)=(x-2)(2x+2)$. Tích này bằng 0 khi $x-2=0$ hoặc $2x+2=0$. Vậy $x\\in\\{2;-1\\}$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl9",
+   "type": "tl",
+   "title": "Dùng tổng hai lập phương để tìm x",
+   "skill": "Dùng tổng hai lập phương để tìm x",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $x$ biết $(2x+1)(4x^2-2x+1)-4x(2x^2+1)=0$.",
+   "options": [],
+   "answer": "$x=\\dfrac14$",
+   "solution": "Vì $(a+b)(a^2-ab+b^2)=a^3+b^3$, tích thứ nhất bằng $(2x)^3+1=8x^3+1$. Tích thứ hai bằng $8x^3+4x$. Lấy hiệu được $1-4x=0$, suy ra $x=1/4$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl10",
+   "type": "tl",
+   "title": "Diện tích sân sau khi mở rộng",
+   "skill": "Diện tích sân sau khi mở rộng",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sân chơi hình vuông cạnh $x$ mét, $x>0$, được mở rộng về một phía thêm 2 m để thành hình chữ nhật. Viết đa thức $S$ biểu thị diện tích mới theo $x$ và xác định bậc.\n\n<img src=\"/assets/img/ngan-hang/badinh-tl10.svg\" alt=\"Diện tích sân sau khi mở rộng\" width=\"330\">",
+   "options": [],
+   "answer": "$S=x^2+2x$ (m²), bậc 2.",
+   "solution": "Một cạnh vẫn dài $x$ mét, cạnh kia dài $x+2$ mét. Do đó $S=x(x+2)=x^2+2x$ (m²). Số mũ cao nhất của $x$ là 2 và hệ số của $x^2$ bằng 1, nên đa thức bậc 2.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl11",
+   "type": "tl",
+   "title": "Tính giá trị đa thức diện tích",
+   "skill": "Tính giá trị đa thức diện tích",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sân chơi hình vuông ban đầu có cạnh 7 m. Mở rộng sân về một phía thêm 2 m để được hình chữ nhật. Tính diện tích sân mới.",
+   "options": [],
+   "answer": "63 m²",
+   "solution": "Thay $x=7$ vào $S=x(x+2)$, ta được $S=7(7+2)=7\\cdot9=63$ m². Có thể kiểm tra bằng cách cộng diện tích cũ 49 m² với phần mở rộng 14 m².",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl12",
+   "type": "tl",
+   "title": "Đo khoảng cách qua hồ",
+   "skill": "Đo khoảng cách qua hồ",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai điểm $B,C$ bị ngăn cách bởi hồ nước. Chọn $A$ trên bờ, lấy $M,N$ lần lượt là trung điểm $AB,AC$. Đo được $MN=42$ m. Tính khoảng cách thực tế giữa $B,C$.\n\n<img src=\"/assets/img/ngan-hang/badinh-tl12.svg\" alt=\"Đo khoảng cách qua hồ\" width=\"360\">",
+   "options": [],
+   "answer": "84 m",
+   "solution": "Trong tam giác $ABC$, $M,N$ là trung điểm hai cạnh nên $MN$ là đường trung bình. Do đó $MN\\parallel BC$ và $MN=\\dfrac12BC$. Suy ra $BC=2MN=2\\cdot42=84$ m.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl13",
+   "type": "tl",
+   "title": "Bài V.2a · Chứng minh hình chữ nhật",
+   "skill": "Bài V.2a · Chứng minh hình chữ nhật",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$ với $H\\in BC$. Gọi $D,I$ lần lượt là trung điểm $AB,AH$. Trên tia đối của tia $DH$ lấy $M$ sao cho $DM=DH$. Chứng minh $AHBM$ là hình chữ nhật.\n\n<img src=\"/assets/img/ngan-hang/badinh-tl13.svg\" alt=\"Bài V.2a · Chứng minh hình chữ nhật\" width=\"445\">",
+   "options": [],
+   "answer": "$AHBM$ là hình chữ nhật.",
+   "solution": "Trong tứ giác $AHBM$, hai đường chéo $AB$ và $HM$ cắt nhau tại $D$. Theo giả thiết, $DA=DB$ và $DH=DM$, nên chúng cắt nhau tại trung điểm mỗi đường. Suy ra $AHBM$ là hình bình hành. Vì $AH\\perp BC$ và $B,H,C$ thẳng hàng nên $\\widehat{AHB}=90^\\circ$. Hình bình hành có một góc vuông là hình chữ nhật.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl14",
+   "type": "tl",
+   "title": "Bài V.2b · Chứng minh hình thoi",
+   "skill": "Bài V.2b · Chứng minh hình thoi",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$ với $H\\in BC$. Gọi $D,I$ lần lượt là trung điểm $AB,AH$. Trên tia đối của tia $DH$ lấy $M$ sao cho $DM=DH$. Đường thẳng $DI$ cắt $AC$ tại $E$. Chứng minh $E$ là trung điểm $AC$ và $ADHE$ là hình thoi.\n\n<img src=\"/assets/img/ngan-hang/badinh-tl14.svg\" alt=\"Bài V.2b · Chứng minh hình thoi\" width=\"445\">",
+   "options": [],
+   "answer": "$AE=EC$ và $ADHE$ là hình thoi.",
+   "solution": "Trong tam giác $ABH$, $DI$ là đường trung bình nên $DE\\parallel BH$, tức $DE\\parallel BC$. Vì $D$ là trung điểm $AB$ nên $E$ là trung điểm $AC$.\n\nTam giác $ABC$ cân tại $A$ nên đường cao $AH$ cũng là trung tuyến. Do đó $H$ là trung điểm $BC$. Áp dụng định lí đường trung bình được $DH\\parallel AC$ và $HE\\parallel AB$. Vậy $ADHE$ là hình bình hành.\n\nHai đường chéo $AH,DE$ vuông góc vì $AH\\perp BC$ và $DE\\parallel BC$. Suy ra $ADHE$ là hình thoi.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl15",
+   "type": "tl",
+   "title": "Bài V.2c · Chứng minh hai đường thẳng song song",
+   "skill": "Bài V.2c · Chứng minh hai đường thẳng song song",
+   "lesson": "g8/thales-theorem-triangle",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$ với $H\\in BC$. Gọi $D,I$ lần lượt là trung điểm $AB,AH$. Trên tia đối của tia $DH$ lấy $M$ sao cho $DM=DH$. Đường thẳng $DI$ cắt $AC$ tại $E$. Đường thẳng $MC$ cắt $AB$ tại $K$, đường thẳng $ME$ cắt $AH$ tại $J$. Chứng minh $JK\\parallel BC$.\n\n<img src=\"/assets/img/ngan-hang/badinh-tl15.svg\" alt=\"Bài V.2c · Chứng minh hai đường thẳng song song\" width=\"445\">",
+   "options": [],
+   "answer": "$JK\\parallel BC$.",
+   "solution": "Vì $D$ là trung điểm $AB$ và $MH$ nên $AHBM$ là hình bình hành. Do đó $AM\\parallel BH$ và $AM=BH=HC$ vì $AH$ là trung tuyến. Suy ra $AMCH$ là hình bình hành, nên hai đường chéo $MC$ và $AH$ cắt nhau tại $I$.\n\nTrong tam giác $MAH$, $AD$ và $MI$ là hai trung tuyến, nên $K$ là trọng tâm và $AK/AD=2/3$.\n\nĐường trung bình $DI$ của tam giác $ABH$ song song $BC$, nên $E$ là trung điểm $AC$ và $IE=HC/2=AM/2$. Hai tam giác $JIE$ và $JAM$ đồng dạng, do đó $JI/JA=IE/AM=1/2$. Vì $AI=AJ+JI$, ta có $AJ/AI=2/3$.\n\nTrong tam giác $ADI$, từ $AK/AD=AJ/AI$ suy ra $KJ\\parallel DI$ theo định lí Thalès đảo. Vậy $KJ\\parallel BC$.",
+   "variant": false
+  },
+  {
+   "code": "badinh",
+   "anchor": "tl16",
+   "type": "tl",
+   "title": "Hai số đối nhau trong ba số thực",
+   "skill": "Hai số đối nhau trong ba số thực",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho ba số thực $a,b,c$ thỏa mãn $(a+b+c)^3=a^3+b^3+c^3$. Chứng minh trong ba số luôn tồn tại hai số đối nhau.",
+   "options": [],
+   "answer": "$a=-b$ hoặc $b=-c$ hoặc $c=-a$.",
+   "solution": "Khai triển theo tổng $(a+b)+c$, rồi trừ $a^3+b^3+c^3$, ta được\n\n$$\\begin{aligned}\n&(a+b+c)^3-a^3-b^3-c^3\\\\\n&=3ab(a+b)+3c(a+b)^2+3c^2(a+b)\\\\\n&=3(a+b)(ab+ac+bc+c^2)\\\\\n&=3(a+b)(a+c)(b+c).\n\\end{aligned}$$\n\nTheo giả thiết, vế trái bằng 0. Một trong ba thừa số $a+b,a+c,b+c$ phải bằng 0. Hai số trong tổng đó là hai số đối nhau.",
    "variant": false
   }
  ]
