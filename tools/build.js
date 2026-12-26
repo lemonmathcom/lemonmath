@@ -1405,7 +1405,16 @@ function topicSetsLine(lang, d, g) {
   const sets = g.exam ? [] : examTracks.filter((e) => (e.forGrades || []).includes(g.n) && !otherOnly(lang, e) && isFull(e));
   return sets.map((e) => '<p class="pack-link"><a href="' + relDir(d, gradeDir(lang, e)) + '">🧩 ' + esc(e[lang]) + '</a> <small>' + esc(e.summary[lang]) + '</small></p>\n').join('');
 }
+const grade12Topics = [["tam-ti-cu","Tâm tỉ cự"],["to-hop-vecto","Tổ hợp vectơ"],["hop-khong-nap","Tối ưu thể tích"]];
 function gradePage(lang, g) {
+  if (lang === 'vi' && !g.exam && g.n === 12) {
+    for (const [slug] of grade12Topics) {
+      const dir = 'vi/' + slug;
+      fs.mkdirSync(path.join(OUT, dir), { recursive: true });
+      fs.copyFileSync(path.join(ROOT, 'tools', slug + '.html'), path.join(OUT, dir, 'index.html'));
+      urls.push({ lang, dir, altDir: null });
+    }
+  }
   if (lang === 'vi' && !g.exam && g.n === 5) {
     require('./primary-methods')(OUT, urls);
     const topic = path.join(OUT, 'vi', 'so-phan-bang-nhau');
@@ -1443,6 +1452,8 @@ function gradePage(lang, g) {
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     (lang === 'vi' && !g.exam ? require('./hn18/render').gradeLink(g.n) : '') +
     (lang === 'vi' && !g.exam && [2, 3, 4, 5].includes(g.n) ? '<p class="lead"><a href="../phuong-phap-tieu-hoc/"><strong>52 chuyên đề giải toán tiểu học</strong> · Tự thử, xem cách giải và luyện tập</a></p>' : '') +
+    (lang === 'vi' && !g.exam && g.n === 12 ? '<p class="pack-link">Chuyên đề tự luyện · ' +
+      grade12Topics.map(([slug, label]) => '<a href="../' + slug + '/">' + esc(label) + '</a>').join(' · ') + '</p>' : '') +
     (lang === 'vi' && !g.exam && [4, 5].includes(g.n) ? '<p class="lead"><a href="../so-phan-bang-nhau/"><strong>Chuyên đề số phần bằng nhau</strong> · Tô sơ đồ, giải toán tổng – tỉ và hiệu – tỉ, khám phá 6 cách học trên thế giới</a></p>' : '') +
     jump + (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
