@@ -2225,6 +2225,16 @@
    "grade": 0,
    "href": "",
    "title": "HƯỚNG DẪN CHẤM KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 Môn: TOÁN – Lớp 9 – TRƯỜNG TH&THCS PHỔ CHÂU"
+  },
+  "hwwcbk": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra học kì 1 năm học 2025-2026 môn Toán 7 - Trường THCS Nhân Hòa"
+  },
+  "huchw5": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ 2 MÔN TOÁN 10 NĂM HỌC 2025-2026 – TRƯỜNG THPT NGUYỄN TRÃI"
   }
  },
  "questions": [
@@ -103343,6 +103353,501 @@
    "options": [],
    "answer": "-0,5",
    "solution": "Áp dụng định lí cosin: $\\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc} = \\dfrac{7^2 + 8^2 - 13^2}{2 \\cdot 7 \\cdot 8} = \\dfrac{49 + 64 - 169}{112} = \\dfrac{-56}{112} = -0,5$.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g11/derivative-definition",
+   "skill": "Định nghĩa đạo hàm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $f$ có đạo hàm tại $x_0$. Hệ số góc của tiếp tuyến với đồ thị tại $M(x_0;f(x_0))$ là gì?",
+   "options": [
+    "$f'(x_0)$.",
+    "$x_0$.",
+    "$-f'(x_0)$.",
+    "$f(x_0)$."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, hệ số góc của tiếp tuyến của đồ thị hàm số $y=f(x)$ tại điểm có hoành độ $x_0$ là $f'(x_0)$.",
+   "variant": false
+  },
+  {
+   "code": "hwwcbk",
+   "anchor": "hwwcbk-003-04",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Làm tròn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một khu vực có diện tích $3359{,}82\\,\\text{km}^2$. Làm tròn diện tích đến đơn vị kilômét vuông.",
+   "options": [],
+   "answer": "3360",
+   "solution": "Chữ số hàng phần mười là $8$ nên diện tích làm tròn là $3360\\,\\text{km}^2$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tính giá trị phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho phân thức $P = \\dfrac{x^2-1}{5}$ tại $x = -1$ thì $P$ có giá trị bằng:",
+   "options": [
+    "-1.",
+    "$\\dfrac{2}{5}$.",
+    "$-7$.",
+    "0."
+   ],
+   "answer": "D",
+   "solution": "Thay $x = -1$ vào phân thức $P$, ta có: $P = \\dfrac{(-1)^2-1}{5} = \\dfrac{1-1}{5} = \\dfrac{0}{5} = 0$. Vậy $P = 0$.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g11/volumes",
+   "skill": "Thể tích khối lăng trụ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho khối lăng trụ có diện tích đáy $B$ và chiều cao $h$. Thể tích $V$ của khối lăng trụ đã cho được tính theo công thức nào dưới đây?",
+   "options": [
+    "$V = Bh$",
+    "$V = \\dfrac{1}{3}Bh$",
+    "$V = \\dfrac{4}{3}Bh$",
+    "$V = 6Bh$"
+   ],
+   "answer": "A",
+   "solution": "Thể tích khối lăng trụ là $V = B \\cdot h$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm cơ bản",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm nguyên hàm $F(x)$ của hàm số $f(x)=2x+1$ biết rằng $F(1)=0$.",
+   "options": [
+    "$F(x)=x^2+x$",
+    "$F(x)=2x^2+x-3$",
+    "$F(x)=x^2+x-2$",
+    "$F(x)=x^2+x+1$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $F(x) = \\int (2x+1) dx = x^2+x+C$.\n\nVì $F(1)=0$ nên $1^2+1+C=0 \\Rightarrow C=-2$.\n\nVậy $F(x)=x^2+x-2$.",
+   "variant": false
+  },
+  {
+   "code": "hwrazd",
+   "anchor": "hwrazd-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Tính chất đồ thị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị hàm số $y = -x^2$ có tính chất nào sau đây?",
+   "options": [
+    "Đối xứng qua trục Ox.",
+    "Đối xứng qua trục Oy.",
+    "Đối xứng qua đường thẳng y = x.",
+    "Đối xứng qua đường thẳng y = -x."
+   ],
+   "answer": "B",
+   "solution": "Đồ thị hàm số $y = ax^2$ ($a \\neq 0$) luôn nhận trục Oy làm trục đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "lyqdfi",
+   "anchor": "lyqdfi-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu $M$ là trung điểm của $AB$ và độ dài $MA = 4\\text{ cm}$ thì độ dài đoạn $AB$ là:",
+   "options": [
+    "$2\\text{ cm}$",
+    "$4\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$16\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $M$ là trung điểm của đoạn thẳng $AB$ nên $AB = 2 \\cdot MA = 2 \\cdot 4 = 8\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/differentiation-rules",
+   "skill": "Tính đạo hàm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $y = x^5 - 3x^4 + x + 1$ với $x \\in \\mathbb{R}$. Đạo hàm $y''$ của hàm số là",
+   "options": [
+    "$y'' = 5x^3 - 12x^2 + 1$",
+    "$y'' = 5x^4 - 12x^3$",
+    "$y'' = 20x^3 - 36x^2$",
+    "$y'' = 20x^2 - 36x^3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $y' = 5x^4 - 12x^3 + 1$. Suy ra $y'' = 20x^3 - 36x^2$.",
+   "variant": false
+  },
+  {
+   "code": "jhhnrt",
+   "anchor": "jhhnrt-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/direct-proportion",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $a$ thì",
+   "options": [
+    "$x = ay$",
+    "$y = ax$",
+    "$y = \\dfrac{a}{x}$",
+    "$y = \\dfrac{x}{a}$"
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa đại lượng tỉ lệ nghịch, nếu $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$ thì $y = \\dfrac{a}{x}$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-015-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nghiệm tổng quát của phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình $0x+7y=14$ có nghiệm tổng quát là",
+   "options": [
+    "$(x;2),\\ x\\in\\mathbb{R}$",
+    "$(2;y),\\ y\\in\\mathbb{R}$",
+    "$(x;0),\\ x\\in\\mathbb{R}$",
+    "$(0;y),\\ y\\in\\mathbb{R}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $0x+7y=14 \\iff 7y=14 \\iff y=2$. Vậy nghiệm tổng quát là $(x; 2)$ với $x \\in \\mathbb{R}$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-18",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính tích phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\int_{-1}^2 f(x) dx=3, \\int_{-1}^2 g(x) dx=-1$. Tính $I = \\int_{-1}^2 [x+2f(x)-3g(x)] dx$.",
+   "options": [],
+   "answer": "10,5",
+   "solution": "$I = \\int_{-1}^2 x dx + 2\\int_{-1}^2 f(x) dx - 3\\int_{-1}^2 g(x) dx = [\\frac{x^2}{2}]_{-1}^2 + 2(3) - 3(-1) = (2 - 0,5) + 6 + 3 = 1,5 + 9 = 10,5$.",
+   "variant": false
+  },
+  {
+   "code": "oftf46",
+   "anchor": "oftf46-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chữ nhật $ABCD$ có độ dài cạnh $AB = 8\\text{ cm}$ và độ dài cạnh $BC = 6\\text{ cm}$ thì chu vi của hình chữ nhật đó là:",
+   "options": [
+    "48 cm",
+    "28 cm",
+    "14 cm",
+    "24 cm"
+   ],
+   "answer": "B",
+   "solution": "Chu vi hình chữ nhật là $(8 + 6) \\cdot 2 = 28\\text{ (cm)}$. Vậy chọn đáp án B.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Kiểm tra nghiệm hệ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hệ phương trình $\\begin{cases} 4x-y=2 \\\\ x+3y=7 \\end{cases}$. Cặp số nào dưới đây là nghiệm của hệ phương trình đã cho?",
+   "options": [
+    "$(2; 2)$",
+    "$(1; 2)$",
+    "$(-1; -2)$",
+    "$(2; -2)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=1, y=2$ vào hệ: $4(1)-2=2$ (đúng), $1+3(2)=7$ (đúng).",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-09",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Thu gọn và tìm bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thu gọn $f(x)=8x^3-3x^2-8x^3+4x^2+1$ rồi tìm bậc của đa thức. Viết kết quả theo dạng (đa thức thu gọn; bậc).",
+   "options": [],
+   "answer": "$(x^2+1;2)$",
+   "solution": "Ta có: $f(x) = 8x^3 - 3x^2 - 8x^3 + 4x^2 + 1$\n$f(x) = (8x^3 - 8x^3) + (-3x^2 + 4x^2) + 1$\n$f(x) = x^2 + 1$.\nBậc của đa thức $f(x)$ là 2.",
+   "variant": false
+  },
+  {
+   "code": "lyqdfi",
+   "anchor": "lyqdfi-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Hai phân số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với $b\\ne0$ và $n\\ne0$, đẳng thức nào tương đương với $\\dfrac{a}{b}=\\dfrac{m}{n}$?",
+   "options": [
+    "$a \\cdot m = b \\cdot n$",
+    "$a \\cdot n = m \\cdot b$",
+    "$a + m = b + n$",
+    "$a - m = b - n$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa hai phân số bằng nhau, $\\dfrac{a}{b} = \\dfrac{m}{n}$ khi $a \\cdot n = b \\cdot m$.",
+   "variant": false
+  },
+  {
+   "code": "rm2fgh",
+   "anchor": "rm2fgh-004-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Tính xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nam tung một đồng xu có hai mặt N và S tổng cộng $15$ lần, trong đó mặt N xuất hiện $9$ lần. Xác suất thực nghiệm của mặt S là bao nhiêu?",
+   "options": [
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{5}{2}$",
+    "$\\dfrac{2}{5}$"
+   ],
+   "answer": "D",
+   "solution": "Số lần xuất hiện mặt S là $15 - 9 = 6$ (lần). Xác suất thực nghiệm xuất hiện mặt S là $\\dfrac{6}{15} = \\dfrac{2}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ là $-4$. Biểu diễn $y$ theo $x$ là",
+   "options": [
+    "$y = \\dfrac{1}{4}x$",
+    "$y = -4x$",
+    "$x = -4y$",
+    "$y = \\dfrac{-4}{x}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $-4$ nên $y = \\dfrac{-4}{x}$.",
+   "variant": false
+  },
+  {
+   "code": "jll7mb",
+   "anchor": "jll7mb-002-03",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức $x^2 - 6xy + 9y^2 - 1$ thành nhân tử, ta được?",
+   "options": [
+    "$(x-3y)(x+3y)$",
+    "$(x-9y+1)(x-9y+1)$",
+    "$(x-3y+1)(x-3y-1)$",
+    "$(x-9y)(x+9y)$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $x^2 - 6xy + 9y^2 - 1 = (x^2 - 6xy + 9y^2) - 1 = (x-3y)^2 - 1^2 = (x-3y-1)(x-3y+1)$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm cơ bản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $f(x)=\\dfrac{1}{\\cos^2 x}$. Khẳng định nào dưới đây đúng?",
+   "options": [
+    "$\\int f(x) dx = \\cos x + C$",
+    "$\\int f(x) dx = \\cot x + C$",
+    "$\\int f(x) dx = \\tan x + C$",
+    "$\\int f(x) dx = \\sin^2 x + C$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\int \\dfrac{1}{\\cos^2 x} dx = \\tan x + C$.",
+   "variant": false
+  },
+  {
+   "code": "q5yvdt",
+   "anchor": "q5yvdt-001-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Cộng trừ phân thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne2$, tính $\\dfrac{3x}{2(x-2)}-\\dfrac{3}{x-2}$.",
+   "options": [],
+   "answer": "$\\dfrac{3}{2}$",
+   "solution": "Ta có $\\dfrac{3x}{2(x-2)}-\\dfrac{3}{x-2} = \\dfrac{3x}{2(x-2)}-\\dfrac{3 \\cdot 2}{2(x-2)} = \\dfrac{3x-6}{2(x-2)} = \\dfrac{3(x-2)}{2(x-2)} = \\dfrac{3}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "huchw5",
+   "anchor": "huchw5-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g10/binomial-theorem",
+   "skill": "Khai triển nhị thức Newton",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Có bao nhiêu số hạng trong khai triển $(3x-1)^{17}$?",
+   "options": [
+    "18",
+    "35",
+    "34",
+    "16"
+   ],
+   "answer": "A",
+   "solution": "Số hạng trong khai triển nhị thức Newton của $(a+b)^n$ có số lượng là $n + 1$.\n\nVới khai triển $(3x-1)^{17}$, ta có $n = 17$ nên số các số hạng là $17 + 1 = 18$ số hạng.",
+   "variant": false
+  },
+  {
+   "code": "jzrvsh",
+   "anchor": "jzrvsh-001-19",
+   "type": "sa",
+   "title": "Câu 19",
+   "lesson": "g10/vector-sum-difference",
+   "skill": "Tổng hai vectơ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác đều $ABC$ có cạnh bằng $2$. Tính $|\\vec{AB}+\\vec{AC}|$ và làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "3,46",
+   "solution": "Gọi $M$ là trung điểm $BC$. $\\vec{AB} + \\vec{AC} = 2\\vec{AM}$. Độ dài là $2AM = 2 \\cdot \\sqrt{2^2 - 1^2} = 2\\sqrt{3} \\approx 3,46$.",
+   "variant": false
+  },
+  {
+   "code": "gkfzje",
+   "anchor": "gkfzje-001-03",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $(-500) : \\{110 - [4^2 + 3 \\cdot (-2)]\\} + 2025^0$",
+   "options": [],
+   "answer": "-4",
+   "solution": "Ta có: $(-500) : \\{110 - [16 + 3 \\cdot (-2)]\\} + 1 = (-500) : \\{110 - [16 - 6]\\} + 1 = (-500) : \\{110 - 10\\} + 1 = (-500) : 100 + 1 = -5 + 1 = -4$. Vậy kết quả là $-4$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Xác suất có điều kiện",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai biến cố $A,B$ với $P(A)=0{,}7$ và $P(A\\cap B)=0{,}4$. Tính $P(B\\mid A)$.",
+   "options": [
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{4}{7}$",
+    "$\\dfrac{3}{7}$",
+    "$\\dfrac{3}{4}$"
+   ],
+   "answer": "B",
+   "solution": "Theo công thức xác suất có điều kiện, $P(B\\mid A)=\\dfrac{P(A\\cap B)}{P(A)}=\\dfrac{0{,}4}{0{,}7}=\\dfrac{4}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "jfy2gy",
+   "anchor": "jfy2gy-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức đại số nào sau đây biểu thị diện tích hình chữ nhật có chiều dài $4\\text{ (cm)}$ và chiều rộng bằng $x\\text{ (cm)}$?",
+   "options": [
+    "$4x$",
+    "$4 + x$",
+    "$(4 + x) \\cdot 2$",
+    "$(4 + x) : 2$"
+   ],
+   "answer": "A",
+   "solution": "Diện tích hình chữ nhật bằng tích của chiều dài và chiều rộng: $4x$.",
    "variant": false
   }
  ]
