@@ -43,8 +43,23 @@ module.exports=function({put,shell,examsDir}){
   bookLinks.push('<strong>'+esc(name)+'</strong><p>'+parts.join(' · ')+'</p>');
  }
  page('theo-sach','Câu hỏi theo sách','2.924 câu tương tự có lời giải, sắp theo lớp, bộ sách, tập và bài học.',list(bookLinks)+'<h2>Luyện thêm theo chuyên đề</h2>'+extra);
- const sources=list(old.map(([t,urls])=>esc(t)+' · '+[...new Set(urls)].map(u=>'<a href="'+esc(u)+'">'+esc(new URL(u).hostname)+'</a>').join(' · ')));
- page('de-cu','Đề Toán vào lớp 10 năm 2025 và 2026','Chọn tên trang nguồn để xem bản đề của từng địa phương.',sources);
+ const originals=require('../data/de-vao-10-2027.json');
+ const sources=[];
+ for(const [slug,paper] of Object.entries(originals)){
+  const record=old.find(([_,u])=>u.includes(paper.urls[0])||u.includes(paper.urls[1]));
+  if(!record)throw Error(slug);
+  const label=record[0], id='de-cu/'+slug;
+  const photos=paper.pages.map(([file,w,h],j)=>{
+   const src='/assets/de-vao-10-2027/'+file;
+   return '<figure style="margin:1.5em 0"><a href="'+src+'"><img loading="lazy" width="'+w+'" height="'+h+'" style="width:100%;height:auto" src="'+src+'" alt="'+esc(label)+' · Trang '+(j+1)+'"></a><figcaption>Trang '+(j+1)+' · <a href="'+src+'">Mở ảnh gốc</a></figcaption></figure>';
+  }).join('');
+  const refs=paper.urls.map(u=>'<a href="'+esc(u)+'">'+esc(new URL(u).hostname)+'</a>').join(' · ');
+  const more=paper.tail?'<h2>Câu 35–40 · Bản dàn lại</h2>'+md(paper.tail).replace(/\[Hình: viên gạch[^\]]+\]/,'<svg viewBox="0 0 360 185" width="360" style="max-width:100%;height:auto" role="img" aria-label="Viên gạch bốn lỗ"><g stroke="#163956" stroke-width="2"><path fill="#ffe5bf" d="M35 65L195 15H310L150 65Z"/><path fill="#d99261" d="M150 65L310 15V125L150 175Z"/><path fill="#f7bd8e" d="M35 65H150V175H35Z"/><g fill="#643827"><circle cx="65" cy="94" r="16"/><circle cx="120" cy="94" r="16"/><circle cx="65" cy="146" r="16"/><circle cx="120" cy="146" r="16"/></g></g></svg>').replace(/\[Hình: tam giác[^\]]+\]/,'<svg viewBox="0 0 340 245" width="340" style="max-width:100%;height:auto" role="img" aria-label="Tam giác ABC"><path d="M35 208L192.65 13L305 208Z" fill="#d5f2ee" stroke="#183858" stroke-width="2"/><g font-size="15" fill="#183858"><text x="21" y="220">A</text><text x="307" y="220">B</text><text x="201" y="15">C</text><text x="69" y="195">51°</text><text x="252" y="195">60°</text><text x="150" y="231">130 m</text></g></svg>'):'';
+  page(id,label,'Chạm vào từng trang để phóng to. Dấu khoanh hoặc ghi chú viết tay trên bản chụp không phải đáp án chính thức.',
+   link('de-cu','Chọn đề khác')+'<p>Nguồn đề · '+refs+'</p>'+(paper.note?'<p>'+esc(paper.note)+'</p>':'')+photos+more);
+  sources.push(link(id,esc(label)));
+ }
+ page('de-cu','Đề Toán vào lớp 10 năm 2025 và 2026','57 đề tuyển sinh vào lớp 10. Chọn địa phương và năm học để xem đề kèm hình.',list(sources));
  const provinces=keys.filter(k=>k.endsWith('-de-luyen-01')).map(k=>k.split('-de-luyen')[0]);
  const region=p=>title(p+'-de-luyen-01').split('GD&ĐT ')[1].split(' – ')[0];
  const table=provinces.sort((a,b)=>region(a).localeCompare(region(b),'vi')).map(p=>'<tr><th scope="row">'+esc(region(p))+(docs[p]?'<br>'+link(p,'Cấu trúc'):'')+'</th>'+[1,2,3].map(i=>'<td>'+link(p+'-de-luyen-0'+i,'Đề 0'+i)+'</td>').join('')+'</tr>').join('');
