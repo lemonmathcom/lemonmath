@@ -59,9 +59,8 @@
   /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
   var T2 = vi ? {
     tqLead: function (n, nh, total) {
-      return 'Ngân hàng có <strong>' + fmtN(total) + ' câu hỏi</strong>. ' +
-        (total === n + nh ? '' : 'Có thể chọn <strong>' + fmtN(n + nh) + ' câu</strong> để tạo đề, tính cả câu luyện tập trong bài học. ') +
-        'Chọn bài học hoặc chương trong sách, rồi chọn câu theo số lượng hoặc ma trận để in đề.';
+      return 'Ngân hàng lớp 1–12 có <strong>' + fmtN(total) + ' câu hỏi</strong> để tạo đề. ' +
+        'Chọn lớp hoặc chọn một kỳ thi riêng trong danh sách trên.';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
     partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
@@ -155,7 +154,17 @@
     var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg'), list = $('#tq-plist'), moreBtn = $('#tq-more'), pmsg = $('#tq-pmsg');
     function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
     getJSON(bankUrl + 'index.json').then(function (list) {
-      list.forEach(function (g) { meta[g.id] = g; var o = el('option', '', esc(g.name) + ' (' + fmtN(g.n + (g.nh || 0)) + ')'); o.value = g.id; gradeSel.appendChild(o); });
+      var school = el('optgroup'), exams = el('optgroup');
+      school.label = vi ? 'Ngân hàng lớp 1–12' : 'Grades 1–12';
+      exams.label = vi ? 'Kỳ thi riêng' : 'Separate exam collections';
+      list.forEach(function (g) {
+        meta[g.id] = g;
+        var o = el('option', '', esc(g.name) + ' (' + fmtN(g.n + (g.nh || 0)) + ')');
+        o.value = g.id;
+        (g.exam || !/^g\d+$/.test(g.id) ? exams : school).appendChild(o);
+      });
+      if (school.children.length) gradeSel.appendChild(school);
+      if (exams.children.length) gradeSel.appendChild(exams);
     }).catch(function () { app.appendChild(el('p', 'tool-msg', T.loadErr)); });
 
     /* a grade's questions: the lessons' own (bank/<id>.json) and, on the Vietnamese page, the Ngân hàng câu hỏi's (bank/nh/).

@@ -1254,6 +1254,34 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
 </div>`;
 }
 
+// Keep the first occurrence in publication order, just as the test builder does.
+// Preserve the other records for drafts saved with their original source IDs.
+function lessonQuiz(q) {
+  return q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor);
+}
+function selectionKey(q) {
+  if (q.sourceKind === 'book') return 'book:' + q.anchor;
+  if (lessonQuiz(q)) return q.code + '#' + q.anchor;
+  return q.teacherKey || require('./question-bank-english').teacherKey(q);
+}
+function distinctSchoolBank(bank) {
+  const seen = new Set(), questions = [], draftCopies = [];
+  for (const q of bank.questions) {
+    const key = selectionKey(q);
+    if (seen.has(key)) {
+      draftCopies.push(q);
+      continue;
+    }
+    // Exam papers can cover earlier years. Use the same grade as the
+    // first lesson in the teacher tree, preserving the source and key.
+    const grade = Number(/^g(\d+)\//.exec(q.tags[0].lesson)?.[1]);
+    if (!grade) throw Error('Invalid lesson: ' + q.tags[0].lesson);
+    questions.push(grade === q.grade ? q : { ...q, grade, teacherKey: key });
+    seen.add(key);
+  }
+  return { ...bank, questions, draftCopies, counts: { ...bank.counts, questions: questions.length } };
+}
+
 /* The bank's questions for the teachers' test builder (Góc giáo viên, Vietnamese page; tools/build.js writeBank):
    one compact item per question, grouped by the lesson of its first label, in the same shape as the lessons'
    own questions (y type, q stem, o options, k key, e explanation, v level, c option columns, x keep A–D in place)
@@ -1280,11 +1308,11 @@ function teacherBankItems(bank, fixed) {
     const q = original.sourceKind === 'book' ? require('./book-questions').forTest(original, markup, optionMarkup) : original;
     // a lesson's own :::quiz question (lessonQuestions, anchor cau-N): the builder already has it from bank/<grade>.json;
     // the questions Lemonmath writes for the bank (lemonmathQuestions, anchor nh-…) are not in the lessons, so they stay
-    if (q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor)) continue;
+    if (lessonQuiz(q)) continue;
     const opts = q.options.map((o) => plain(o));
     // Generated questions may differ by their diagram and be used in more than
     // one lesson. A question in one lesson must not hide it from another.
-    const twin = q.sourceKind === 'book' ? 'book:' + q.anchor : q.teacherKey || require('./question-bank-english').teacherKey(q);
+    const twin = selectionKey(q);
     if (seen.has(twin)) continue;
     const row = { y: q.type, q: q.prompt.trim(), e: (q.explanation || '').trim() };
     const levels = q.tags.flatMap((tag) => tag.levels);
@@ -1360,7 +1388,7 @@ function stackBank(bank) {
   }) };
 }
 
-module.exports = { lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+module.exports = { distinctSchoolBank, lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
 
 module.exports.addBookQuestions = bank => require('./book-questions').merge(bank, markup, optionMarkup);
 

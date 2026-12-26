@@ -2391,7 +2391,7 @@ function writeBank(lang, questionBank) {
     }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
-    index.push(nh ? { id: key, name: out.name, n: out.items.length, nh } : { id: key, name: out.name, n: out.items.length });
+    index.push({ id: key, name: out.name, n: out.items.length, ...(nh ? { nh } : {}), ...(g.exam ? { exam: true } : {}) });
   });
   if (extra) {
     const left = [...extra.byLesson.keys()].filter((k) => !used.has(k));
@@ -2400,7 +2400,18 @@ function writeBank(lang, questionBank) {
   }
   fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
   fs.writeFileSync(path.join(OUT, dir, 'bank', 'index.json'), JSON.stringify(index));
-  return { n: index.reduce((a, b) => a + b.n, 0), nh: index.reduce((a, b) => a + (b.nh || 0), 0) };
+  const school = index.filter(g => !g.exam);
+  if (lang === 'vi') {
+    const byGrade = new Map();
+    for (const q of questionBank.questions) byGrade.set('g' + q.grade, (byGrade.get('g' + q.grade) || 0) + 1);
+    for (const g of school) {
+      const size = g.n + (g.nh || 0);
+      if (size !== byGrade.get(g.id)) throw Error('Số câu tạo đề ' + g.id + ' (' + size + ') khác ngân hàng (' + byGrade.get(g.id) + ')');
+      byGrade.delete(g.id);
+    }
+    if (byGrade.size) throw Error('Thiếu lớp trong công cụ tạo đề: ' + [...byGrade.keys()].join(', '));
+  }
+  return { n: school.reduce((a, b) => a + b.n, 0), nh: school.reduce((a, b) => a + (b.nh || 0), 0) };
 }
 
 /* bank/nh/ for one grade (see above); keep the index and rows for the practice index */
@@ -3354,7 +3365,8 @@ async function main() {
   // read by the next build, so that it only asks the network about new images (tools/figure-rules.js, 23/12/2026)
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
   const viSchoolBank = require('./question-bank').addVietnamesePapers(questionBank, grades);
-  const viPublicBank = require('./question-bank').addBookQuestions(viSchoolBank);
+  const { distinctSchoolBank, addBookQuestions } = require('./question-bank');
+  const viPublicBank = distinctSchoolBank(addBookQuestions(viSchoolBank));
   await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
   let latestCount = 0;
   try {

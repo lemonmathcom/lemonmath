@@ -767,7 +767,7 @@
 
   function draftQuestions(draft) {
     const questionsById = new Map();
-    for (const question of bank.questions) {
+    for (const question of bank.questions.concat(bank.draftCopies || [])) {
       const key = questionKey(question);
       questionsById.set(key, questionsById.has(key) ? null : question);
     }
