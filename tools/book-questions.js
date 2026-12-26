@@ -30,7 +30,7 @@ function merge(base, markup, optionMarkup) {
       const img = figures[key + ':' + index] || '';
       if (q.mo_ta_hinh && !img) throw Error('Missing figure ' + anchor);
       const figure = img + (q.mo_ta_hinh ? '<details><summary>Đọc mô tả hình</summary>' + html(q.mo_ta_hinh) + '</details>' : '');
-      const after = /(?:^|\n)(?:[a-z]\) )?Vẽ biểu đồ|Em hãy vẽ tất cả|Trước khi vẽ/i.test(q.de) ||
+      const after = ['KNTT-SBT7-T1-0129', 'KNTT-SBT7-T1-0224', 'KNTT-SBT6-T2-0513', 'KNTT-SBT9-T1-0006'].includes(q.id) || /(?:^|\n)(?:[a-z]\) )?Vẽ biểu đồ|Em hãy vẽ tất cả|Trước khi vẽ/i.test(q.de) ||
         q.mo_ta_hinh?.includes('hình đáp án') || /^(Em hãy vẽ|Vẽ |Hãy vẽ)/i.test(q.de);
       added.push({
         code, anchor, grade, type, book, title: 'Câu ' + n + ' · ' + q.bai_hoc,
