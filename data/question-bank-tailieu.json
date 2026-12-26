@@ -2510,6 +2510,11 @@
    "grade": 0,
    "href": "",
    "title": "ĐÁP ÁN TỰ LUẬN"
+  },
+  "samqpe": {
+   "grade": 0,
+   "href": "",
+   "title": "HƯỚNG DẪN CHẤM MÔN TOÁN"
   }
  },
  "questions": [
@@ -115471,6 +115476,399 @@
    "options": [],
    "answer": "(2024;4,5)",
    "solution": "$(12,4+16,8)-(10,2+14,5)=29,2-24,7=4,5>0$. Tổng doanh thu năm $2024$ cao hơn $4,5$ tỉ đồng.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g10/vectors-in-coordinates",
+   "skill": "Vectơ trong mặt phẳng toạ độ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi từ $O(0;0)$ với vectơ vận tốc không đổi $\\vec v=(20;35)$ km/h. Sau $2$ giờ xe đến $A(x_0;y_0)$. Tính $2x_0+y_0$.",
+   "options": [],
+   "answer": "150",
+   "solution": "$(x_0;y_0)=(2\\cdot20;2\\cdot35)=(40;70)$. $2x_0+y_0=2\\cdot40+70=150$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-22",
+   "type": "sa",
+   "title": "Câu 6",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Chiều cao cây (mét) sau $x$ năm là $h(x)$ với $h(1)=2$ và $h^\\prime(x)=1/x$ trên $[1;11]$. Sau bao nhiêu năm kể từ lúc trồng cây cao $4$ mét? Làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "7,39",
+   "solution": "$h(x)=2+\\int_1^x\\dfrac1t\\,dt=2+\\ln x$. $h(x)=4\\Leftrightarrow x=e^2\\approx7,39$.",
+   "variant": false
+  },
+  {
+   "code": "vzwp4s",
+   "anchor": "vzwp4s-005-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Bài toán tập hợp",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong kì thi học sinh giỏi cấp trường, lớp $10A$ có 14 học sinh thi học sinh giỏi môn Ngữ văn, 21 học sinh thi học sinh giỏi môn Toán. Tìm số học sinh thi học sinh giỏi cả hai môn Ngữ văn và Toán. Biết lớp $10A$ có 31 học sinh thi học sinh giỏi môn Toán hoặc Ngữ văn.",
+   "options": [],
+   "answer": "4",
+   "solution": "Số học sinh dự thi cả hai môn là $14+21-31=4$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một bài toán vận tải, tổng khối lượng người lái và hàng hóa không vượt quá $5250$ kg. Người lái nặng $65$ kg, mỗi thùng hàng nặng $10$ kg. Tính số thùng tối đa.",
+   "options": [],
+   "answer": "518",
+   "solution": "$10n+65\\le5250\\Rightarrow n\\le518,5$. Số nguyên lớn nhất thỏa mãn là $518$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-22",
+   "type": "sa",
+   "title": "Câu 6",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập hợp",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho hai tập hợp $A = \\{x \\in \\mathbb{R} \\mid (x^2-4)(x^2-7x+m-3)=0\\}$ và $B = (0; +\\infty)$ (với $m$ là tham số). Tìm điều kiện của $m$ để $A \\cap B$ có đúng 3 phần tử và tích của 3 phần tử đó bằng 24.",
+   "options": [],
+   "answer": "15",
+   "solution": "Ngoài nghiệm dương $2$, phương trình bậc hai phải có hai nghiệm dương phân biệt khác $2$. Theo Viète, $2(m-3)=24\\Rightarrow m=15$. Khi đó $x^2-7x+12=(x-3)(x-4)$ và $A\\cap B=\\{2;3;4\\}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "roqmrb",
+   "anchor": "roqmrb-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g12/definite-integrals",
+   "skill": "Ứng dụng tích phân",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một máy bay chạy đà với vận tốc $v(t)=3+2t$ m/s trong $40$ giây, với $t$ tính từ lúc bắt đầu chạy đà. Tính quãng đường theo mét.",
+   "options": [],
+   "answer": "1720",
+   "solution": "$s=\\int_0^{40}(3+2t)\\,dt=3\\cdot40+40^2=1720$ m.",
+   "variant": false
+  },
+  {
+   "code": "nprgx5",
+   "anchor": "nprgx5-004-07",
+   "type": "sa",
+   "title": "Câu 6",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Cực trị hàm số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Người ta thấy rằng trong vòng 4 năm tính từ đầu năm 2020, giá thành $P$ của một loại sản phẩm vào tháng thứ $t$ thay đổi theo công thức $P(t) = 50t^3 - 3750t^2 + 60000t + 100000$ (đồng) với $0 \\le t \\le 48$. Biết giá thành đạt cực đại, cực tiểu lần lượt tại thời điểm $t_1, t_2$. Khi đó giá trị của $6t_1 - t_2$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "20",
+   "solution": "$P^\\prime(t)=150(t-10)(t-40)$. Đạo hàm đổi dấu từ dương sang âm tại $t_1=10$ và từ âm sang dương tại $t_2=40$. Do đó $6t_1-t_2=20$.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giả sử hai biến cố Nam và Minh đạt danh hiệu học sinh xuất sắc độc lập với nhau và có xác suất lần lượt là $0,85$ và $0,9$. Tính xác suất ít nhất một bạn đạt danh hiệu, làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "0,99",
+   "solution": "$1-(1-0,85)(1-0,9)=0,985\\approx0,99$.",
+   "variant": false
+  },
+  {
+   "code": "lr4gqc",
+   "anchor": "lr4gqc-001-18",
+   "type": "sa",
+   "title": "Phần III, Câu 4",
+   "lesson": "g11/lines-planes-space",
+   "skill": "Giao điểm đường thẳng và mặt phẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi. Gọi $E$ là trung điểm của $SC$. Gọi $H$ là giao điểm của $AE$ với mặt phẳng $(SBD)$. Biết $HA = kHE$ khi đó giá trị của $k$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "2",
+   "solution": "Gọi $O$ là giao điểm hai đường chéo đáy. Trong tam giác $SAC$, hai trung tuyến $SO,AE$ cắt nhau tại trọng tâm $H$ vì $SO$ là giao tuyến của $(SAC)$ và $(SBD)$. Vậy $HA=2HE$ nên $k=2$.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một chiếc pizza có giá $210$ nghìn đồng. Chiếc đầu giảm $30\\%$, chiếc thứ hai giảm thêm $5\\%$ trên giá đã giảm của chiếc đầu. Tính tổng tiền hai chiếc theo nghìn đồng, làm tròn đến hàng đơn vị.",
+   "options": [],
+   "answer": "287",
+   "solution": "$210\\cdot0,7+210\\cdot0,7\\cdot0,95=286,65\\approx287$.",
+   "variant": false
+  },
+  {
+   "code": "nprgx5",
+   "anchor": "nprgx5-004-06",
+   "type": "sa",
+   "title": "Câu 5",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Ứng dụng đạo hàm thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm giá trị lớn nhất của hàm số $f(x)=0,025x^2(27-x)$ trên đoạn $[0;27]$.",
+   "options": [],
+   "answer": "72,9",
+   "solution": "$f^\\prime(x)=0,075x(18-x)$. Hàm số tăng trên $[0;18]$ và giảm trên $[18;27]$. Vậy $\\max f=f(18)=72,9$.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một bài toán giả định, mỗi phần thực phẩm loại I và loại II lần lượt chứa $277$ mg và $18$ mg canxi. Nếu $x,y$ là số phần mỗi loại thì điều kiện để tổng lượng canxi đạt ít nhất $1000$ mg có dạng $ax+by\\ge1000$. Tính $a-b$.",
+   "options": [],
+   "answer": "259",
+   "solution": "$277x+18y\\ge1000\\Rightarrow a-b=277-18=259$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-21",
+   "type": "sa",
+   "title": "Câu 5",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Hệ bất phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng sản xuất hai loại sản phẩm. Mỗi kg sản phẩm loại I cần 2 kg nguyên liệu và 30 giờ, đem lại mức lợi nhuận 40000 đồng. Mỗi kg sản phẩm loại II cần 3 kg nguyên liệu và 15 giờ, đem lại mức lợi nhuận 30000 đồng. Xưởng có 160 kg nguyên liệu và tối đa 1200 giờ làm việc. Giả sử $x, y$ lần lượt là số kg sản phẩm loại I và loại II mà xưởng sản xuất được. Hỏi xưởng cần sản xuất tổng bao nhiêu kilogam hai sản phẩm trên để thu mức lãi cao nhất.",
+   "options": [],
+   "answer": "60",
+   "solution": "Các ràng buộc là $x,y\\ge0$, $2x+3y\\le160$ và $2x+y\\le80$. Tính theo nghìn đồng, $40x+30y=5(2x+3y)+15(2x+y)\\le2000$. Dấu bằng khi $x=20,y=40$. Vậy $x+y=60$ kg.",
+   "variant": false
+  },
+  {
+   "code": "hmv2nb",
+   "anchor": "hmv2nb-002-10",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g11/addition-rule",
+   "skill": "Công thức cộng xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lớp 11 của một trường có $42$ học sinh, trong đó có $15$ bạn học khá môn Toán, $12$ bạn học khá môn Văn và $8$ bạn học khá cả hai môn Văn và Toán. Chọn ngẫu nhiên một học sinh trong lớp. Tính xác suất để học sinh đó học khá ít nhất một trong hai môn Văn hoặc Toán. (Kết quả cuối cùng làm tròn đến hàng phần trăm)",
+   "options": [],
+   "answer": "0,45",
+   "solution": "$P=\\dfrac{15+12-8}{42}=\\dfrac{19}{42}\\approx0,45$.",
+   "variant": false
+  },
+  {
+   "code": "o4jatt",
+   "anchor": "o4jatt-001-10",
+   "type": "sa",
+   "title": "Câu 5",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Một vườn cây có số cây dự định trồng. Ngày thứ nhất trồng được $\\dfrac{2}{7}$ số cây. Ngày thứ hai trồng được $\\dfrac{3}{5}$ số cây còn lại. Sau hai ngày còn lại 48 cây. Tính số cây dự định trồng.",
+   "options": [],
+   "answer": "168",
+   "solution": "Gọi số cây dự định trồng là $x$. Ta có $x(1-\\dfrac27)(1-\\dfrac35)=48\\Rightarrow\\dfrac27x=48\\Rightarrow x=168$.",
+   "variant": false
+  },
+  {
+   "code": "oftf46",
+   "anchor": "oftf46-001-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bội chung nhỏ nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số học sinh của một trường nằm trong khoảng từ $900$ đến $1000$ em. Nếu cho học sinh xếp hàng, mỗi hàng xếp $12$; $15$ và $16$ thì vừa đủ. Số học sinh của trường đó là:",
+   "options": [],
+   "answer": "960",
+   "solution": "Bội chung nhỏ nhất của $12;15;16$ là $240$. Bội duy nhất của $240$ trong đoạn $[900;1000]$ là $960$.",
+   "variant": false
+  },
+  {
+   "code": "hmv2nb",
+   "anchor": "hmv2nb-002-11",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Ứng dụng phương trình mũ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hàm số $Q(t)=4000e^{0,195t}$. Tìm $t$ để $Q(t)=100000$. Làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "16,5",
+   "solution": "$4000e^{0,195t}=100000\\Rightarrow t=\\dfrac{\\ln25}{0,195}\\approx16,5$.",
+   "variant": false
+  },
+  {
+   "code": "samqpe",
+   "anchor": "samqpe-001-02",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g11/exp-log-functions",
+   "skill": "Ứng dụng hàm mũ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hàm số $E(t)=2000e^{0,1t}$. Tìm $t$ để $E(t)=2E(0)$. Làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "6,9",
+   "solution": "$2000e^{0,1t}=4000\\Rightarrow t=10\\ln2\\approx6,9$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g9/arc-length-sector-area",
+   "skill": "Phép quay",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xét phép quay theo một chiều cố định từ vị trí ban đầu đến hết một vòng, kể cả hai đầu mút. Khoảng giá trị đầy đủ của góc quay $\\alpha$ là gì?",
+   "options": [
+    "$0^\\circ \\le \\alpha \\le 180^\\circ$.",
+    "$0^\\circ < \\alpha < 180^\\circ$.",
+    "$0^\\circ \\le \\alpha \\le 360^\\circ$.",
+    "$0^\\circ < \\alpha < 360^\\circ$."
+   ],
+   "answer": "C",
+   "solution": "Vị trí đầu ứng với $0^\\circ$, một vòng ứng với $360^\\circ$. Do đó $0^\\circ\\le\\alpha\\le360^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố chắc chắn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo một đồng xu hai mặt sấp và ngửa. Biến cố nào chắc chắn xảy ra?",
+   "options": [
+    "Xuất hiện mặt sấp.",
+    "Xuất hiện mặt sấp hoặc mặt ngửa.",
+    "Xuất hiện mặt ngửa.",
+    "Xuất hiện đồng thời cả hai mặt."
+   ],
+   "answer": "B",
+   "solution": "Không gian mẫu gồm mặt sấp và mặt ngửa. Biến cố B chứa cả hai kết quả.",
+   "variant": false
+  },
+  {
+   "code": "kle23o",
+   "anchor": "kle23o-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Thu thập dữ liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để so sánh phân bố điểm của hai lớp mà không ghi tên học sinh, cách nào cung cấp số liệu trực tiếp từ kết quả kiểm tra chính thức?",
+   "options": [
+    "Làm thí nghiệm.",
+    "Quan sát giờ ra chơi.",
+    "Xin giáo viên bảng tần số điểm đã ẩn danh của hai lớp.",
+    "Hỏi học sinh dự đoán điểm."
+   ],
+   "answer": "C",
+   "solution": "Bảng tần số điểm của giáo viên cho biết số học sinh đạt từng mức điểm mà không cần tên từng người.",
+   "variant": false
+  },
+  {
+   "code": "huvurt",
+   "anchor": "huvurt-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Nhận biết hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Quy ước hình thang là tứ giác có ít nhất một cặp cạnh đối song song. Khẳng định nào sau đây sai?",
+   "options": [
+    "Tứ giác có các cạnh đối song song là hình bình hành",
+    "Hình chữ nhật có hai cạnh kề bằng nhau là hình vuông",
+    "Hình thang có hai cạnh bên bằng nhau là hình thang cân",
+    "Hình thoi có hai đường chéo bằng nhau là hình vuông"
+   ],
+   "answer": "C",
+   "solution": "Hình bình hành không phải hình chữ nhật có hai cạnh bên bằng nhau nhưng hai góc kề một đáy không bằng nhau. Đó là phản ví dụ cho C.",
+   "variant": false
+  },
+  {
+   "code": "jfy2gy",
+   "anchor": "jfy2gy-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, em hãy chỉ ra biểu thức số.",
+   "options": [
+    "$15 - x + y$",
+    "$\\dfrac{3}{2}y - x + 1$",
+    "$3x - 2$",
+    "$2 - (3 \\cdot 4 + 5)$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức số chỉ chứa các số và các phép tính trên số. Do đó $2 - (3 \\cdot 4 + 5)$ là biểu thức số.",
    "variant": false
   }
  ]
