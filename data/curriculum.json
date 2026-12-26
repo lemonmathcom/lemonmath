@@ -7092,7 +7092,7 @@
         {
           "id": "uni-linear-algebra-spaces",
           "icon": "vector",
-          "vi": "Đại số tuyến tính: không gian véc-tơ và ánh xạ tuyến tính",
+          "vi": "Đại số tuyến tính: không gian vectơ và ánh xạ tuyến tính",
           "en": "Linear algebra: vector spaces and linear maps",
           "summary": {
             "vi": "Không gian véc-tơ, cơ sở và số chiều, ánh xạ tuyến tính, trị riêng và chéo hoá, không gian Euclide và dạng toàn phương.",
