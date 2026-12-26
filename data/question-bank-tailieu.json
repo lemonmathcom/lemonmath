@@ -2390,6 +2390,51 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I – MÔN TOÁN – LỚP 12 – BỘ SÁCH KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  "vz4w5u": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 9 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "t52r7z": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI HỌC KỲ I"
+  },
+  "hzb23l": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN: TOÁN – UBND PHƯỜNG QUANG HANH TH&THCS QUANG HANH"
+  },
+  "ttdnza": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KÌ II NĂM HỌC 2025 – 2026 MÔN: TOÁN – KHỐI: 7 – UBND HUYỆN CHỢ GẠO, TRƯỜNG THCS THỊ TRẤN CHỢ GẠO"
+  },
+  "tnju5h": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ 2 – NĂM HỌC: 2025-2026 MÔN TOÁN 12 – TRƯỜNG THPT NGUYỄN TRÃI"
+  },
+  "hb7bqe": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I MÔN TOÁN LỚP 9 TRƯỜNG THCS HẢI TRUNG – TRƯỜNG THCS HẢI TRUNG - UBND XÃ HẢI HẬU"
+  },
+  "4jtg2o": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HKI NĂM HỌC 2025 - 2026 MÔN TOÁN – Khối 12 – TRƯỜNG THPT NGUYỄN HUỆ BR-VT"
+  },
+  "likpkd": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KÌ 1 NĂM HỌC 2025 - 2026 MÔN: TOÁN 7 – TRƯỜNG THCS NHÂN HÒA"
+  },
+  "phvbv5": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ II – NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 10 – SỞ GD & ĐT TP ĐÀ NẴNG, TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
   }
  },
  "questions": [
@@ -111010,6 +111055,1131 @@
    "options": [],
    "answer": "90",
    "solution": "Số trang Nam đọc trong ngày thứ nhất là:\n$180 \\cdot \\dfrac{1}{2} = 90$ (trang).\nVậy ngày thứ nhất Nam đọc được $90$ trang.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Nhận biết bất phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn?",
+   "options": [
+    "$x-\\frac{1}{2y^2} < 0$",
+    "$y < x-10^2$",
+    "$\\frac{3}{4}-y < 1$",
+    "$0x+0y \\ge 8$"
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình bậc nhất một ẩn có dạng $ax+b < 0$ (hoặc $>, \\le, \\ge$) với $a \\ne 0$. Phương án C là $\\frac{3}{4}-y < 1 \\Leftrightarrow -y - \\frac{1}{4} < 0$, là bất phương trình bậc nhất một ẩn.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đẳng thức nào đúng với mọi góc mà hai vế đều xác định?",
+   "options": [
+    "$\\tan(180^\\circ - \\alpha) = \\tan \\alpha$",
+    "$\\cot(180^\\circ - \\alpha) = -\\cot \\alpha$",
+    "$\\sin(180^\\circ - \\alpha) = -\\sin \\alpha$",
+    "$\\cos(180^\\circ - \\alpha) = \\cos \\alpha$"
+   ],
+   "answer": "B",
+   "solution": "Theo công thức lượng giác của hai góc bù nhau, ta có $\\cot(180^\\circ - \\alpha) = -\\cot \\alpha$. Các đẳng thức còn lại đều sai.",
+   "variant": false
+  },
+  {
+   "code": "w7cwxg",
+   "anchor": "w7cwxg-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/data-collection",
+   "skill": "Phương pháp thu thập dữ liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để thu thập dữ liệu về nhiệt độ sôi của các chất lỏng, phương án nào liệt kê đầy đủ nhất các cách phù hợp dưới đây?",
+   "options": [
+    "Tìm kiếm trên Internet.",
+    "Thực hành thí nghiệm.",
+    "Cả A và B đều sai.",
+    "Cả A và B đều đúng."
+   ],
+   "answer": "D",
+   "solution": "Để thu thập dữ liệu về nhiệt độ sôi của một số chất lỏng, ta có thể tìm kiếm thông tin trên Internet hoặc tiến hành thực hành thí nghiệm trực tiếp. Do đó cả A và B đều đúng.",
+   "variant": false
+  },
+  {
+   "code": "vcqgkv",
+   "anchor": "vcqgkv-001-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc trong tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $MNP$ vuông tại $M$, biết $\\widehat{N} = 55^\\circ$. Số đo của góc $P$ là:",
+   "options": [
+    "$55^\\circ$",
+    "$45^\\circ$",
+    "$35^\\circ$",
+    "$125^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\triangle MNP$ vuông tại $M$ nên tổng hai góc nhọn bằng $90^\\circ$:\n$\\widehat{N} + \\widehat{P} = 90^\\circ$\n$55^\\circ + \\widehat{P} = 90^\\circ \\implies \\widehat{P} = 90^\\circ - 55^\\circ = 35^\\circ$.\nVậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "jzrvsh",
+   "anchor": "jzrvsh-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Hệ thức lượng giác cơ bản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hệ thức sau, hệ thức nào đúng?",
+   "options": [
+    "$\\sin^5 1^\\circ + \\cos^5 1^\\circ = 1$.",
+    "$\\sin^2 5^\\circ + \\cos^2 5^\\circ = 1$.",
+    "$\\sin^2 5^\\circ + \\cos^5 2^\\circ = 1$.",
+    "$\\sin^5 0^\\circ + \\cos^2 2^\\circ = 1$."
+   ],
+   "answer": "B",
+   "solution": "Theo hệ thức lượng giác cơ bản, với mọi góc $\\alpha$, ta có $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$. Do đó $\\sin^2 5^\\circ + \\cos^2 5^\\circ = 1$.",
+   "variant": false
+  },
+  {
+   "code": "vz4w5u",
+   "anchor": "vz4w5u-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Chuyển đổi số liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong biểu đồ hình quạt tròn, góc ở tâm tương ứng với $x\\%$ được tính bằng công thức nào?",
+   "options": [
+    "$\\dfrac{x}{100}\\cdot 180^\\circ$",
+    "$\\dfrac{x}{100}\\cdot 360^\\circ$",
+    "$\\dfrac{x}{100}\\cdot 120^\\circ$",
+    "$\\dfrac{x}{100}\\cdot 90^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Nguyên tắc chuyển đổi số liệu từ tỉ số phần trăm sang số đo cung là nhân tỉ lệ phần trăm đó với $360^{\\circ}$.",
+   "variant": false
+  },
+  {
+   "code": "72n7jv",
+   "anchor": "72n7jv-007-20",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "6 người làm xong một công việc trong 8 giờ. Hỏi 4 người làm xong công việc đó trong bao nhiêu giờ? Biết rằng năng suất làm việc của mỗi người là như nhau.",
+   "options": [],
+   "answer": "12",
+   "solution": "Gọi $x$ (giờ) là thời gian để 4 người làm xong công việc. Vì số người và thời gian là hai đại lượng tỉ lệ nghịch nên $6.8 = 4.x \\Rightarrow 48 = 4x \\Rightarrow x = 12$. Vậy 4 người làm xong công việc đó trong 12 giờ.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/line-circle-positions",
+   "skill": "Tính chất hai tiếp tuyến cắt nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai tiếp tuyến của đường tròn $(O; R)$ cắt nhau tại điểm M. Kết luận nào sau đây là đúng?",
+   "options": [
+    "Điểm M trùng với một trong hai tiếp điểm.",
+    "Khoảng cách từ điểm M đến hai tiếp điểm là không bằng nhau.",
+    "Điểm M cách đều hai tiếp điểm.",
+    "Điểm M trùng với tâm của đường tròn."
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất hai tiếp tuyến cắt nhau, điểm M cách đều hai tiếp điểm. Vậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g12/line-equation-space",
+   "skill": "Phương trình đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho đường thẳng $d: \\begin{cases} x=1-2t \\\\ y=-3+t \\\\ z=-5t \\end{cases} (t \\in \\mathbb{R})$. Véctơ chỉ phương của đường thẳng $d$ là",
+   "options": [
+    "$\\vec{u}(2;1;5)$",
+    "$\\vec{u}(2;-1;5)$",
+    "$\\vec{u}(1;-3;0)$",
+    "$\\vec{u}(-1;3;0)$"
+   ],
+   "answer": "B",
+   "solution": "Đường thẳng $d$ có VTCP là $\\vec{u}=(-2;1;-5)$. Véctơ $\\vec{u'}=(2;-1;5)$ cùng phương với $\\vec{u}$ nên cũng là một VTCP.",
+   "variant": false
+  },
+  {
+   "code": "3y4jyf",
+   "anchor": "3y4jyf-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bộ ba độ dài nào sau đây là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "$10\\text{ cm}, 12\\text{ cm}, 22\\text{ cm}$",
+    "$8\\text{ cm}, 21\\text{ cm}, 11\\text{ cm}$",
+    "$16\\text{ cm}, 10\\text{ cm}, 30\\text{ cm}$",
+    "$11\\text{ cm}, 13\\text{ cm}, 19\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Kiểm tra bất đẳng thức tam giác: A ($10+12=22$ loại), B ($8+11 < 21$ loại), C ($16+10 < 30$ loại), D ($11+13 > 19$ thỏa mãn).",
+   "variant": false
+  },
+  {
+   "code": "ndwdry",
+   "anchor": "ndwdry-009-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Xác định phép thử",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bạn Lan gieo một con xúc xắc và bạn Hòa gieo một đồng xu. Phép thử của trò chơi trên là:",
+   "options": [
+    "Bạn Lan gieo một con xúc xắc.",
+    "Bạn Hòa gieo một đồng xu.",
+    "Bạn Lan gieo một con xúc xắc và bạn Hòa gieo một đồng xu.",
+    "Bạn Lan gieo một đồng xu và bạn Hòa gieo một con xúc xắc."
+   ],
+   "answer": "C",
+   "solution": "Phép thử là toàn bộ hành động được thực hiện, ở đây là cả hai bạn cùng thực hiện hành động của mình.",
+   "variant": false
+  },
+  {
+   "code": "t52r7z",
+   "anchor": "t52r7z-006-01",
+   "type": "mc",
+   "title": "Câu 22",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Đọc bảng số liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Từ tháng $1$ đến tháng $6$, cửa hàng bán được lần lượt $24;17;32;21;35;27$ áo thể thao. Tháng nào bán được ít áo nhất?",
+   "options": [
+    "Tháng 1",
+    "Tháng 2",
+    "Tháng 3",
+    "Tháng 6"
+   ],
+   "answer": "B",
+   "solution": "Số nhỏ nhất là $17$, ứng với tháng $2$.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có $8$ xe chở hàng tiêu thụ tổng cộng $70$ lít xăng. Nếu mỗi xe dùng lượng xăng như nhau thì $13$ xe tiêu thụ bao nhiêu lít xăng?",
+   "options": [
+    "113,75 lít",
+    "225,5 lít",
+    "728 lít",
+    "43,1 lít"
+   ],
+   "answer": "A",
+   "solution": "Gọi số lít xăng tiêu thụ là $x$ (lít). Vì số xe và số lít xăng là hai đại lượng tỉ lệ thuận nên ta có: $\\dfrac{70}{8} = \\dfrac{x}{13} \\Rightarrow x = \\dfrac{70 \\cdot 13}{8} = 113,75$ (lít).",
+   "variant": false
+  },
+  {
+   "code": "hzb23l",
+   "anchor": "hzb23l-001-13",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: $(-x + 2)(1 + 3x) = 0$",
+   "options": [],
+   "answer": "x = 2; x = -1/3",
+   "solution": "Ta có $(-x + 2)(1 + 3x) = 0$\n\n$\\Leftrightarrow \\left[ \\begin{aligned} &-x + 2 = 0 \\\\ &1 + 3x = 0 \\end{aligned} \\right.$\n\n$\\Leftrightarrow \\left[ \\begin{aligned} &x = 2 \\\\ &x = -\\dfrac{1}{3}. \\end{aligned} \\right.$\n\nVậy tập nghiệm của phương trình là $S = \\left\\{ 2; -\\dfrac{1}{3} \\right\\}$.",
+   "variant": false
+  },
+  {
+   "code": "ttdnza",
+   "anchor": "ttdnza-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Gọi số đo ba góc của một tam giác là $a, b, c$ tỉ lệ với $2; 3; 4$. Ta có dãy tỉ số bằng nhau sau:",
+   "options": [
+    "$\\dfrac{a}{2} = \\dfrac{b}{4} = \\dfrac{c}{3}$",
+    "$\\dfrac{a}{3} = \\dfrac{b}{4} = \\dfrac{c}{2}$",
+    "$\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{4}$",
+    "$\\dfrac{a}{4} = \\dfrac{b}{2} = \\dfrac{c}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Ba số $a, b, c$ tỉ lệ với $2; 3; 4$ nghĩa là $\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "qfudmv",
+   "anchor": "qfudmv-013-03",
+   "type": "mc",
+   "title": "3",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "So sánh số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dãy số nào sau đây được sắp xếp theo thứ tự giảm dần?",
+   "options": [
+    "$2,(6); \\dfrac{7}{3}; 0; \\sqrt{5}; -3$",
+    "$2,(6); \\dfrac{7}{3}; -3; \\sqrt{5}; 0$",
+    "$-3; 0; \\dfrac{7}{3}; \\sqrt{5}; 2,(6)$",
+    "$2,(6); \\dfrac{7}{3}; \\sqrt{5}; 0; -3$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $2,(6) \\approx 2{,}67$; $\\dfrac{7}{3} \\approx 2{,}33$; $\\sqrt{5} \\approx 2{,}24$. Vậy thứ tự giảm dần là $2,(6) > \\dfrac{7}{3} > \\sqrt{5} > 0 > -3$.",
+   "variant": false
+  },
+  {
+   "code": "xr6in7",
+   "anchor": "xr6in7-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Nhân phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x,y,z$ khác không, tính $\\dfrac{18x^2y^2}{15z}\\cdot\\dfrac{5z^3}{9x^3y^2}$.",
+   "options": [
+    "$\\dfrac{2x^2}{3y}$",
+    "$\\dfrac{4z^3}{9x^2}$",
+    "$\\dfrac{2z^2}{3x}$",
+    "$\\dfrac{4x^2}{9y}$"
+   ],
+   "answer": "C",
+   "solution": "$\\dfrac{18x^2y^2}{15z} \\cdot \\dfrac{5z^3}{9x^3y^2} = \\dfrac{18 \\cdot 5 \\cdot x^2 \\cdot y^2 \\cdot z^3}{15 \\cdot 9 \\cdot z \\cdot x^3 \\cdot y^2} = \\dfrac{90x^2y^2z^3}{135x^3y^2z} = \\dfrac{2z^2}{3x}$.",
+   "variant": false
+  },
+  {
+   "code": "jfy2gy",
+   "anchor": "jfy2gy-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các bộ ba độ dài các đoạn thẳng dưới đây, bộ ba nào có thể là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "$2\\text{ cm}; 3\\text{ cm}; 4\\text{ cm}$",
+    "$2\\text{ cm}; 3\\text{ cm}; 1\\text{ cm}$",
+    "$2\\text{ cm}; 7\\text{ cm}; 4\\text{ cm}$",
+    "$2\\text{ cm}; 3\\text{ cm}; 8\\text{ cm}$"
+   ],
+   "answer": "A",
+   "solution": "Xét bộ ba $2\\text{ cm}; 3\\text{ cm}; 4\\text{ cm}$, ta có $2 + 3 > 4$ thỏa mãn bất đẳng thức tam giác.",
+   "variant": false
+  },
+  {
+   "code": "tnju5h",
+   "anchor": "tnju5h-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g12/line-equation-space",
+   "skill": "Vectơ chỉ phương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian Oxyz, vectơ nào sau đây là vectơ chỉ phương của đường thẳng $\\Delta: \\dfrac{x-5}{8} = \\dfrac{y-9}{6} = \\dfrac{z-12}{3}$?",
+   "options": [
+    "$\\vec{u}_1 = (8; 6; 3)$",
+    "$\\vec{u}_2 = (8; 6; -3)$",
+    "$\\vec{u}_3 = (-8; 6; -3)$",
+    "$\\vec{u}_4 = (5; 9; 12)$"
+   ],
+   "answer": "A",
+   "solution": "Đường thẳng $\\Delta$ có vectơ chỉ phương là $\\vec{u} = (8; 6; 3)$. Vậy $\\vec{u}_1 = (8; 6; 3)$ là một vectơ chỉ phương của đường thẳng.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Tính chất hình thang cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào sai?",
+   "options": [
+    "Tứ giác có hai cạnh đối bằng nhau luôn là hình thang cân.",
+    "Hình thang cân có hai cạnh bên bằng nhau.",
+    "Hình thang cân có hai đường chéo bằng nhau.",
+    "Hình thang cân có hai góc kề một đáy bằng nhau."
+   ],
+   "answer": "A",
+   "solution": "Một hình bình hành không phải hình chữ nhật có hai cạnh đối bằng nhau nhưng không có hai góc kề một đáy bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/parallelograms",
+   "skill": "Tính chất hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai?",
+   "options": [
+    "Tứ giác có hai cạnh đối song song và bằng nhau là hình bình hành",
+    "Hình thang có hai cạnh bên song song là hình bình hành",
+    "Hình thang có hai đường chéo bằng nhau là hình bình hành",
+    "Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường là hình bình hành"
+   ],
+   "answer": "C",
+   "solution": "Hình thang có hai đường chéo bằng nhau là hình thang cân, không nhất thiết là hình bình hành.",
+   "variant": false
+  },
+  {
+   "code": "roqmrb",
+   "anchor": "roqmrb-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/antiderivatives",
+   "skill": "Tính chất nguyên hàm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xét các hàm số $f(x), g(x)$ tùy ý, liên tục trên khoảng K. Mệnh đề nào dưới đây đúng?",
+   "options": [
+    "$\\int [f(x)-g(x)]dx = \\int f(x)dx - \\int g(x)dx$",
+    "$\\int [f(x)-g(x)]dx = \\int f(x)dx + \\int g(x)dx$",
+    "$\\int [f(x)-g(x)]dx = \\int g(x)dx - \\int f(x)dx$",
+    "$\\int [f(x)-g(x)]dx = \\int f(x)dx \\cdot \\int g(x)dx$"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất của nguyên hàm, ta có $\\int [f(x)-g(x)]dx = \\int f(x)dx - \\int g(x)dx$.",
+   "variant": false
+  },
+  {
+   "code": "tvfda4",
+   "anchor": "tvfda4-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/pythagoras-theorem",
+   "skill": "Định lí Pythagore",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bộ ba số đo nào dưới đây là độ dài ba cạnh của một tam giác vuông?",
+   "options": [
+    "$2\\text{cm}, 2\\text{cm}, 4\\text{cm}$",
+    "$4\\text{cm}, 5\\text{cm}, 6\\text{cm}$",
+    "$6\\text{cm}, 10\\text{cm}, 8\\text{cm}$",
+    "$10\\text{cm}, 11\\text{cm}, 12\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $6^2 + 8^2 = 36 + 64 = 100 = 10^2$. Theo định lí Pythagore đảo, bộ ba số $6\\text{cm}, 10\\text{cm}, 8\\text{cm}$ là độ dài ba cạnh của một tam giác vuông.",
+   "variant": false
+  },
+  {
+   "code": "hb7bqe",
+   "anchor": "hb7bqe-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào sau đây không phải là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x + 3y = 5$",
+    "$12x - 5y = 4$",
+    "$x + y = 0$",
+    "$0x + 0y = 3$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình bậc nhất hai ẩn là phương trình có dạng $ax + by = c$, trong đó $a, b, c$ là các số đã biết và $a$ hoặc $b$ khác 0. Xét phương trình $0x + 0y = 3$, cả hệ số của $x$ và $y$ đều bằng 0 nên đây không phải là phương trình bậc nhất hai ẩn.",
+   "variant": false
+  },
+  {
+   "code": "qqe2dm",
+   "anchor": "qqe2dm-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Cộng trừ số nguyên thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nhiệt độ buổi sáng của phòng ướp lạnh là $-9^{\\circ}\\text{C}$. Nhiệt độ buổi chiều của phòng ướp lạnh đó là bao nhiêu, biết nhiệt độ tăng $5^{\\circ}\\text{C}$ so với buổi sáng?",
+   "options": [
+    "$13^{\\circ}\\text{C}$",
+    "$4^{\\circ}\\text{C}$",
+    "$-4^{\\circ}\\text{C}$",
+    "$-13^{\\circ}\\text{C}$"
+   ],
+   "answer": "C",
+   "solution": "Nhiệt độ buổi chiều của phòng ướp lạnh là:\n$(-9) + 5 = -4 \\left(^{\\circ}\\text{C}\\right)$.\nVậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "7svkde",
+   "anchor": "7svkde-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện xác định, biểu thức $\\dfrac{a}{b^2}\\sqrt{\\dfrac{b^8}{a}}$ được rút gọn là:",
+   "options": [
+    "$-b^2\\sqrt{a}$",
+    "$-b^2\\sqrt{-a}$",
+    "$b^2\\sqrt{a}$",
+    "$b^2\\sqrt{-a}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{a}{b^2}\\sqrt{\\dfrac{b^8}{a}} = \\dfrac{a}{b^2} \\cdot \\dfrac{\\sqrt{b^8}}{\\sqrt{a}} = \\dfrac{a}{b^2} \\cdot \\dfrac{b^4}{\\sqrt{a}} = \\dfrac{a \\cdot b^4}{b^2 \\cdot \\sqrt{a}} = b^2 \\cdot \\sqrt{a}$.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tam giác đồng dạng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC \\sim \\Delta DEF$ và $\\widehat{A} = 70^\\circ; \\widehat{C} = 80^\\circ$ khi đó số đo của góc $\\widehat{E}$ bằng:",
+   "options": [
+    "$30^\\circ$",
+    "$70^\\circ$",
+    "$80^\\circ$",
+    "$75^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Trong $\\Delta ABC$, $\\widehat{B} = 180^\\circ - (\\widehat{A} + \\widehat{C}) = 180^\\circ - (70^\\circ + 80^\\circ) = 30^\\circ$. Vì $\\Delta ABC \\sim \\Delta DEF$ nên $\\widehat{B} = \\widehat{E} = 30^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "huvurt",
+   "anchor": "huvurt-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/rhombuses-and-squares",
+   "skill": "Tính chất hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thoi $ABCD$, có $\\widehat{B} = 86^\\circ$. Khi đó, số đo góc $ADB$ bằng:",
+   "options": [
+    "$86^\\circ$",
+    "$94^\\circ$",
+    "Đáp án khác",
+    "$43^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì $ABCD$ là hình thoi nên $BD$ là phân giác của góc $B$.\nDo đó $\\widehat{ABD} = \\dfrac{1}{2}\\widehat{B} = \\dfrac{86^\\circ}{2} = 43^\\circ$.\nVì hình thoi $ABCD$ có $AB = AD$ nên tam giác $ABD$ cân tại $A$, suy ra $\\widehat{ADB} = \\widehat{ABD} = 43^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "q5yvdt",
+   "anchor": "q5yvdt-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tỉ số đồng dạng của hai tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ đồng dạng với tam giác $A'B'C'$ theo tỉ số $\\dfrac{3}{5}$. Khi đó tam giác $A'B'C'$ đồng dạng với tam giác $ABC$ theo tỉ số là:",
+   "options": [
+    "$\\dfrac{9}{25}$",
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{25}{9}$"
+   ],
+   "answer": "B",
+   "solution": "Nếu tam giác $ABC$ đồng dạng với tam giác $A'B'C'$ theo tỉ số $k = \\dfrac{3}{5}$ thì tam giác $A'B'C'$ đồng dạng với tam giác $ABC$ theo tỉ số $\\dfrac{1}{k} = \\dfrac{5}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "huchw5",
+   "anchor": "huchw5-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/equation-of-a-line",
+   "skill": "Phương trình đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng với hệ tọa độ $Oxy$, cho đường thẳng $d$ có phương trình $3x + 2y - 1 = 0$. Xác định một vectơ pháp tuyến của đường thẳng $d$.",
+   "options": [
+    "$\\vec{n} = (3;2)$",
+    "$\\vec{n} = (-2;3)$",
+    "$\\vec{n} = (-3;2)$",
+    "$\\vec{n} = (2;3)$"
+   ],
+   "answer": "A",
+   "solution": "Đường thẳng $d$ có phương trình tổng quát là $3x + 2y - 1 = 0$.\n\nTừ phương trình, hệ số của $x$ là $3$ và hệ số của $y$ là $2$, suy ra vectơ pháp tuyến của đường thẳng là $\\vec{n} = (3; 2)$.",
+   "variant": false
+  },
+  {
+   "code": "hmv2nb",
+   "anchor": "hmv2nb-002-03",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g11/exp-log-functions",
+   "skill": "Hàm số mũ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = \\left(\\dfrac{1}{3}\\right)^x$. Tìm khẳng định sai trong các khẳng định sau.",
+   "options": [
+    "Đồ thị hàm số đi qua điểm $M(0;1)$.",
+    "Hàm số nghịch biến trên $\\mathbb{R}$.",
+    "Hàm số đồng biến trên $(0;+\\infty)$.",
+    "Tập xác định của hàm số là $\\mathbb{R}$."
+   ],
+   "answer": "C",
+   "solution": "Hàm số $y = \\left(\\dfrac{1}{3}\\right)^x$ có cơ số $0 < \\dfrac{1}{3} < 1$ nên nghịch biến trên $\\mathbb{R}$. Do đó khẳng định hàm số đồng biến trên $(0;+\\infty)$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "li2dwd",
+   "anchor": "li2dwd-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/rectangles",
+   "skill": "Tính chất hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các câu sau, câu nào sai?",
+   "options": [
+    "Trong hình bình hành, hai đường chéo cắt nhau tại trung điểm của mỗi đường.",
+    "Trong hình thoi, hai đường chéo vuông góc với nhau.",
+    "Trong hình chữ nhật, hai đường chéo vuông góc.",
+    "Đường trung bình của tam giác là đoạn thẳng nối trung điểm của hai cạnh."
+   ],
+   "answer": "C",
+   "solution": "Hai đường chéo của hình chữ nhật chỉ vuông góc với nhau khi hình chữ nhật đó là hình vuông.",
+   "variant": false
+  },
+  {
+   "code": "kle23o",
+   "anchor": "kle23o-001-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Dãy số liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các dãy dữ liệu sau, đâu là dãy số liệu?",
+   "options": [
+    "Các môn thể thao yêu thích của lớp 7A: Đá bóng, bóng rổ, cầu lông, bơi.",
+    "Đánh giá của 4 bạn học sinh về chất lượng bài giảng: Tốt, Xuất sắc, Khá, Trung bình.",
+    "Cân nặng (đơn vị kilogam) của 5 bạn trong lớp: 43, 42, 45, 48, 50.",
+    "Tên một số môn học của khối 7: Toán, Ngữ văn, Địa lí, …"
+   ],
+   "answer": "C",
+   "solution": "Dãy số liệu là dãy dữ liệu bao gồm các con số. Phương án C là dãy số liệu về cân nặng.",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Trắc nghiệm tổng các góc trong tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào sai?",
+   "options": [
+    "Tam giác tù là tam giác có ba góc tù;",
+    "Tam giác nhọn là tam giác có ba góc nhọn;",
+    "Tam giác vuông là tam giác có một góc vuông;",
+    "Trong tam giác vuông, tổng hai góc nhọn bằng $90^\\circ$."
+   ],
+   "answer": "A",
+   "solution": "Tổng ba góc bằng $180^\\circ$ nên một tam giác chỉ có thể có nhiều nhất một góc tù.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-18",
+   "type": "tl",
+   "title": "Câu 17b",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Công thức nhân xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng sản xuất có hai máy chạy độc lập với nhau. Xác suất để máy I và máy II chạy tốt lần lượt là 0,7 và 0,9. Tính xác suất của biến cố $C$: “Cả hai máy của xưởng sản xuất đều chạy tốt”.",
+   "options": [],
+   "answer": "0,63",
+   "solution": "Hai máy hoạt động độc lập nên $P(C)=0,7\\cdot0,9=0,63$.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/line-equation-space",
+   "skill": "Phương trình đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, phương trình đường thẳng đi qua hai điểm $A(1;2;3)$ và $B(2;4;5)$ là",
+   "options": [
+    "$\\dfrac{x-1}{1} = \\dfrac{y-2}{2} = \\dfrac{z-3}{2}$",
+    "$\\dfrac{x-1}{2} = \\dfrac{y-2}{4} = \\dfrac{z-3}{5}$",
+    "$\\dfrac{x+1}{1} = \\dfrac{y+2}{2} = \\dfrac{z+3}{2}$",
+    "$\\dfrac{x-1}{1} = \\dfrac{y-2}{2} = \\dfrac{z-2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Đường thẳng đi qua $A(1;2;3)$ và có VTCP $\\vec{AB}=(1;2;2)$ có phương trình $\\dfrac{x-1}{1} = \\dfrac{y-2}{2} = \\dfrac{z-3}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho mặt cầu (S) có đường kính MN biết $M(5;2;-9)$ và $N(1;0;1)$. Phương trình mặt cầu (S) là",
+   "options": [
+    "$(x+3)^2+(y+1)^2+(z-4)^2=30$",
+    "$(x-3)^2-(y-1)^2-(z+4)^2=30$",
+    "$(x-3)^2+(y-1)^2+(z+4)^2=30$",
+    "$(x-3)^2+(y-1)^2+(z+4)^2=\\sqrt{30}$"
+   ],
+   "answer": "C",
+   "solution": "Tâm $I$ là trung điểm MN: $I(\\frac{5+1}{2}; \\frac{2+0}{2}; \\frac{-9+1}{2}) = (3;1;-4)$. Bán kính $R = IM = \\sqrt{(5-3)^2+(2-1)^2+(-9+4)^2} = \\sqrt{4+1+25} = \\sqrt{30}$. Phương trình: $(x-3)^2+(y-1)^2+(z+4)^2=30$.",
+   "variant": false
+  },
+  {
+   "code": "jcjvef",
+   "anchor": "jcjvef-001-14",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bạn Nam mang theo $200000$ đồng vào nhà sách mua đồ dùng học tập. Bạn muốn mua $x$ cây bút, $6$ quyển tập. Biết giá niêm yết của bút $5500$ đồng/cây, quyển tập $10000$ đồng/quyển. Viết biểu thức biểu thị số tiền của bạn Nam phải trả khi mua $x$ cây bút, $6$ quyển tập.",
+   "options": [],
+   "answer": "5500x + 60000",
+   "solution": "Biểu thức biểu thị số tiền mua $x$ cây bút là $5500x$ (đồng).\n\nBiểu thức biểu thị số tiền mua $6$ quyển tập là $10000 \\cdot 6 = 60000$ (đồng).\n\nBiểu thức biểu thị tổng số tiền bạn Nam phải trả là $5500x + 60000$ (đồng).",
+   "variant": false
+  },
+  {
+   "code": "4jtg2o",
+   "anchor": "4jtg2o-001-19",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g12/vector-coordinate-operations",
+   "skill": "Tích vô hướng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng $28$. Giá trị của $\\vec{BA}.\\vec{DB}$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "-784",
+   "solution": "Ta có $\\vec{BA} \\cdot \\vec{DB} = \\vec{BA} \\cdot (-\\vec{BD}) = -\\vec{BA} \\cdot \\vec{BD} = -|\\vec{BA}| \\cdot |\\vec{BD}| \\cdot \\cos(\\vec{BA}, \\vec{BD})$.\nVì $ABCD$ là hình vuông cạnh $28$ nên $|\\vec{BA}| = 28$, $|\\vec{BD}| = 28\\sqrt{2}$ và góc $(\\vec{BA}, \\vec{BD}) = 45^\\circ$.\nDo đó $\\vec{BA} \\cdot \\vec{DB} = -28 \\cdot 28\\sqrt{2} \\cdot \\cos 45^\\circ = -784$.",
+   "variant": false
+  },
+  {
+   "code": "lbl3tu",
+   "anchor": "lbl3tu-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một thùng kín đựng 10 quả bóng màu xanh và 10 quả bóng màu đỏ có cùng hình dạng và kích thước. An lấy ngẫu nhiên một quả bóng trong thùng. Trong các biến cố sau, biến cố nào là biến cố chắc chắn?",
+   "options": [
+    "An lấy được quả bóng màu xanh.",
+    "An lấy được quả bóng màu đỏ.",
+    "An lấy được quả bóng màu xanh hoặc quả bóng màu đỏ.",
+    "An lấy được quả bóng màu vàng."
+   ],
+   "answer": "C",
+   "solution": "Trong thùng chỉ có bóng màu xanh và màu đỏ, nên khi lấy ngẫu nhiên một quả bóng thì chắc chắn sẽ lấy được quả bóng màu xanh hoặc quả bóng màu đỏ. Do đó đây là biến cố chắc chắn.",
+   "variant": false
+  },
+  {
+   "code": "likpkd",
+   "anchor": "likpkd-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tính giá trị biểu thức thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Nếu nhiệt độ $T$ ($^\\circ\\text{C}$) của môi trường không khí và độ cao $h$ (mét) được liên hệ bởi công thức: $T = 28 - \\dfrac{3}{500}h$ thì nhiệt độ trên một đỉnh núi cao $1068\\text{ m}$ (làm tròn kết quả với độ chính xác $0{,}05$) là",
+   "options": [
+    "$21{,}59^\\circ\\text{C}$.",
+    "$21{,}5^\\circ\\text{C}$.",
+    "$21{,}592^\\circ\\text{C}$.",
+    "$21{,}6^\\circ\\text{C}$."
+   ],
+   "answer": "D",
+   "solution": "Thay $h=1068$ được $T=28-\\dfrac{3}{500}\\cdot1068=21,592$. Làm tròn đến hàng phần mười được $21,6^\\circ\\mathrm{C}$.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/grouped-frequency-tables",
+   "skill": "Đọc bảng tần số ghép nhóm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cự li nhảy xa (mét) được chia thành các nhóm $[3,5;4),[4;4,5),[4,5;5),[5;5,5)$ với tần số tương ứng $5;11;10;6$. Có bao nhiêu nhóm số liệu?",
+   "options": [
+    "2 nhóm.",
+    "3 nhóm",
+    "4 nhóm.",
+    "5 nhóm."
+   ],
+   "answer": "C",
+   "solution": "Có $4$ khoảng, tương ứng với $4$ nhóm số liệu.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ phương trình $\\begin{cases} 3x+2y=-7 \\\\ 2x-3y=4 \\end{cases}$ có nghiệm là",
+   "options": [
+    "(-1;-2)",
+    "(2;1)",
+    "(1;2)",
+    "(-2;-1)"
+   ],
+   "answer": "A",
+   "solution": "Ta có hệ phương trình: $\\begin{cases} 3x+2y=-7 \\\\ 2x-3y=4 \\end{cases}$. Nhân phương trình thứ nhất với 3 và phương trình thứ hai với 2, ta được: $\\begin{cases} 9x+6y=-21 \\\\ 4x-6y=8 \\end{cases}$. Cộng hai phương trình vế theo vế: $13x = -13 \\Rightarrow x = -1$. Thay $x = -1$ vào phương trình đầu: $3(-1) + 2y = -7 \\Rightarrow -3 + 2y = -7 \\Rightarrow 2y = -4 \\Rightarrow y = -2$. Vậy nghiệm là $(-1; -2)$.",
+   "variant": false
+  },
+  {
+   "code": "igiejf",
+   "anchor": "igiejf-016-08",
+   "type": "tl",
+   "title": "Câu 14c",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Học sinh lớp 6A khi xếp thành 3 hàng, 5 hàng hay 9 hàng đều vừa đủ. Biết số học sinh của lớp từ 40 đến 50 học sinh. Tính số học sinh lớp 6A.",
+   "options": [],
+   "answer": "45",
+   "solution": "Số học sinh phải là bội chung của $3,5,9$. Bội chung nhỏ nhất là $45$, cũng là bội chung duy nhất từ $40$ đến $50$.",
+   "variant": false
+  },
+  {
+   "code": "phvbv5",
+   "anchor": "phvbv5-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Vị trí tương đối hai đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ Oxy, cho hai đường thẳng $\\Delta_1: 2x+y-3=0$ và $\\Delta_2: 2x+4y-1=0$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\Delta_1 // \\Delta_2$.",
+    "$\\Delta_1 \\perp \\Delta_2$.",
+    "$\\Delta_1$ và $\\Delta_2$ cắt nhau nhưng không vuông góc.",
+    "$\\Delta_1 \\equiv \\Delta_2$."
+   ],
+   "answer": "C",
+   "solution": "VTPT của $\\Delta_1$ là $\\vec{n_1}=(2; 1)$, VTPT của $\\Delta_2$ là $\\vec{n_2}=(2; 4)$. Ta thấy $\\dfrac{2}{2} \\neq \\dfrac{1}{4}$ nên hai đường thẳng cắt nhau. Tích vô hướng $\\vec{n_1} \\cdot \\vec{n_2} = 2(2)+1(4) = 8 \\neq 0$ nên không vuông góc.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g10/equation-of-a-line",
+   "skill": "Phương trình tham số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng $Oxy$, đường thẳng $\\Delta$ đi qua điểm $A(2; -3)$ và có một vectơ chỉ phương là $\\vec{u} = (1; 2)$. Phương trình nào dưới đây là phương trình tham số của đường thẳng $\\Delta$?",
+   "options": [
+    "$\\begin{cases} x = 2 + t \\\\ y = -3 + 2t \\end{cases}$",
+    "$\\begin{cases} x = 2 + 2t \\\\ y = -3 + t \\end{cases}$",
+    "$\\begin{cases} x = -4 + t \\\\ y = 2 + 2t \\end{cases}$",
+    "$\\begin{cases} x = 2 - 2t \\\\ y = -3 + t \\end{cases}$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình tham số đi qua $A(x_0; y_0)$ với vectơ chỉ phương $\\vec{u}=(a; b)$ là $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\end{cases}$. Thay số ta được $\\begin{cases} x = 2 + t \\\\ y = -3 + 2t \\end{cases}$.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g12/angle-formulas-space",
+   "skill": "Góc giữa hai đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho hai đường thẳng $d_1$ và $d_2$ có vectơ chỉ phương lần lượt là $\\vec{u_1}, \\vec{u_2}$. Gọi $\\varphi$ là góc giữa hai đường thẳng $d_1$ và $d_2$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\cos \\varphi = \\dfrac{|\\vec{u_1} \\cdot \\vec{u_2}|}{|\\vec{u_1}| + |\\vec{u_2}|}$",
+    "$\\cos \\varphi = \\dfrac{|\\vec{u_1} \\cdot \\vec{u_2}|}{|\\vec{u_1}| \\cdot |\\vec{u_2}|}$",
+    "$\\sin \\varphi = \\dfrac{|\\vec{u_1} \\cdot \\vec{u_2}|}{|\\vec{u_1}| \\cdot |\\vec{u_2}|}$",
+    "$\\cos \\varphi = \\dfrac{\\vec{u_1} \\cdot \\vec{u_2}}{|\\vec{u_1}| \\cdot |\\vec{u_2}|}$"
+   ],
+   "answer": "B",
+   "solution": "Góc giữa hai đường thẳng được tính bởi công thức $\\cos \\varphi = \\dfrac{|\\vec{u_1} \\cdot \\vec{u_2}|}{|\\vec{u_1}| \\cdot |\\vec{u_2}|}$.",
+   "variant": false
+  },
+  {
+   "code": "kuftat",
+   "anchor": "kuftat-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Quy tắc dấu ngoặc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thể hiện quy tắc dấu ngoặc ta được phép tính $\\left(\\dfrac{13}{23} + \\dfrac{-15}{4}\\right) + \\left(\\dfrac{10}{23} - \\dfrac{1}{4} - \\dfrac{2}{27}\\right)$ bằng:",
+   "options": [
+    "$\\dfrac{13}{23} + \\dfrac{-15}{4} - \\dfrac{10}{23} + \\dfrac{1}{4} + \\dfrac{2}{27}$",
+    "$\\dfrac{13}{23} + \\dfrac{-15}{4} + \\dfrac{10}{23} + \\dfrac{1}{4} - \\dfrac{2}{27}$",
+    "$\\dfrac{13}{23} + \\dfrac{-15}{4} + \\dfrac{10}{23} - \\dfrac{1}{4} - \\dfrac{2}{27}$",
+    "$\\dfrac{13}{23} + \\dfrac{-15}{4} + \\dfrac{10}{23} - \\dfrac{1}{4} + \\dfrac{2}{27}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng quy tắc dấu ngoặc (trước dấu ngoặc là dấu cộng thì giữ nguyên dấu các số hạng trong ngoặc): \n$\\left(\\dfrac{13}{23} + \\dfrac{-15}{4}\\right) + \\left(\\dfrac{10}{23} - \\dfrac{1}{4} - \\dfrac{2}{27}\\right) = \\dfrac{13}{23} + \\dfrac{-15}{4} + \\dfrac{10}{23} - \\dfrac{1}{4} - \\dfrac{2}{27}$. Vậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "l46ljq",
+   "anchor": "l46ljq-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lớp $8A$ có $40$ học sinh, trong đó $87,5\\%$ được xếp loại hạnh kiểm tốt. Có bao nhiêu học sinh được xếp loại tốt?",
+   "options": [
+    "$35$",
+    "$36$",
+    "$34$",
+    "$30$"
+   ],
+   "answer": "A",
+   "solution": "Số học sinh có hạnh kiểm tốt là: $40 \\times 87,5\\% = 35$ (học sinh).",
+   "variant": false
+  },
+  {
+   "code": "peqxya",
+   "anchor": "peqxya-006-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết $x$ và $y$ là hai đại lượng tỉ lệ thuận với nhau được liên hệ theo công thức $y = -5x$. Hệ số tỉ lệ $a$ là:",
+   "options": [
+    "-5",
+    "5",
+    "1",
+    "-1"
+   ],
+   "answer": "A",
+   "solution": "Công thức tổng quát của đại lượng tỉ lệ thuận là $y = ax$. Theo đề bài $y = -5x$, vậy hệ số tỉ lệ $a = -5$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Đọc bảng tần số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điểm kiểm tra từ $1$ đến $10$ của lớp $7A$ có tần số lần lượt là $0;0;3;1;6;8;12;5;6;2$. Điểm nào xuất hiện nhiều nhất?",
+   "options": [
+    "Điểm 5",
+    "Điểm 6",
+    "Điểm 7",
+    "Điểm 10"
+   ],
+   "answer": "C",
+   "solution": "Tần số cao nhất là $12$, ứng với điểm $7$.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Chọn biểu đồ thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để so sánh trực tiếp hai dãy số liệu theo từng nhóm bằng các cặp cột đặt cạnh nhau, ta dùng loại biểu đồ nào?",
+   "options": [
+    "Biểu đồ cột kép.",
+    "Biểu đồ cột.",
+    "Biểu đồ tranh.",
+    "Biểu đồ hình quạt tròn."
+   ],
+   "answer": "A",
+   "solution": "Để so sánh hai tập dữ liệu với nhau, ta thường dùng biểu đồ cột kép. Vậy chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "sb3qoe",
+   "anchor": "sb3qoe-005-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g6/line-symmetry",
+   "skill": "Nhận biết tâm đối xứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình nào có tâm đối xứng trong các hình sau?",
+   "options": [
+    "Hình vuông.",
+    "Hình tam giác đều.",
+    "Hình thang có đúng một cặp cạnh đối song song.",
+    "Tam giác vuông cân."
+   ],
+   "answer": "A",
+   "solution": "Giao điểm hai đường chéo là tâm đối xứng của hình vuông.",
+   "variant": false
+  },
+  {
+   "code": "n6b6gs",
+   "anchor": "n6b6gs-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Đọc dữ liệu bảng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tháng $9;10;11;12;1;2;3;4;5$, lớp $7A$ lần lượt được $80;90;70;80;80;90;80;70;80$ điểm thi đua. Những tháng nào đạt $80$ điểm?",
+   "options": [
+    "Tháng 9, 10, 1, 3, 5",
+    "Tháng 9, 12, 1, 3",
+    "Tháng 9, 12, 1, 3, 5",
+    "Tháng 11, 12, 1, 3, 5"
+   ],
+   "answer": "C",
+   "solution": "Đối chiếu hai dãy, các tháng đạt $80$ điểm là $9;12;1;3;5$.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Nhận biết biểu đồ tần số tương đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu đồ tần số tương đối là gì?",
+   "options": [
+    "biểu đồ biểu diễn bảng tần số tương đối.",
+    "số lần xuất hiện giá trị đó trong mẫu dữ liệu.",
+    "số giá trị của mẫu dữ liệu.",
+    "bảng thống kê cho biết tần số của các giá trị trong mẫu dữ liệu."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, biểu đồ tần số tương đối của một giá trị là biểu đồ biểu diễn bảng tần số tương đối. Vậy chọn phương án A.",
    "variant": false
   }
  ]
