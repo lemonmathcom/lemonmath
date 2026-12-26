@@ -169,7 +169,7 @@
     return box;
   }
 
-  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '', showKind = true, noun = '' } = {}) {
+  function header(settings, { answerKey = false, language = document.documentElement.lang, title = '', subtitle = '', kind = 'test', authority = '', duration = '', showKind = true, noun } = {}) {
     const text = (field) => typeof settings[field] === 'string' ? settings[field].slice(0, 100) : '';
     const add = (parent, tag, value) => {
       if (!value) return;
@@ -211,7 +211,9 @@
       if (kind === 'test') {
         add(school, 'em', '\u00a0');
         school.lastElementChild.className = 'lm-doc-page-count';
-        school.lastElementChild.dataset.noun = noun || documentNoun(title, kind);
+        const word = noun === undefined ? documentNoun(title, kind) : noun;
+        if (word) school.lastElementChild.dataset.noun = word;
+        else school.lastElementChild.remove();   // Chuyên đề, Cẩm nang, Đề cương: no page-count line (26/12/2026)
       }
       const examName = details('examName').trim().toLocaleUpperCase(language);
       const titleUpper = title.trim().toLocaleUpperCase(language);
@@ -261,22 +263,22 @@
    * đề ôn tập thì chỗ khoanh tròn phải thống nhất và đồng bộ với tên tài liệu xuất ra"). The line under the school name
    * ("(Đề ôn tập có 03 trang)") names the kind of document its title starts with, and the PDF or Word file carries that same
    * title, with its accents, as its name (the sibling rule for the Thư viện: tên file có dấu, không tên trang web). */
-  const NOUNS = ['Đề kiểm tra', 'Bài kiểm tra', 'Đề ôn tập', 'Đề ôn thi', 'Đề thi thử', 'Đề luyện thi', 'Đề luyện tập', 'Đề luyện', 'Đề tham khảo',
-    'Đề minh họa', 'Đề minh hoạ', 'Đề khảo sát', 'Đề cương', 'Đề thi', 'Phiếu học tập', 'Phiếu bài tập', 'Phiếu ôn tập', 'Phiếu luyện tập',
-    'Phiếu', 'Chuyên đề', 'Tài liệu', 'Cẩm nang', 'Bài tập'];
+  // 26/12/2026, chủ dự án: "Đề thi thử thì chỉ cần ghi Đề thi có 03 trang, Phiếu bài tập thì chỉ cần ghi Phiếu có 03 trang,
+  // Bài kiểm tra thì chỉ cần ghi Bài kiểm tra có 03 trang, Chuyên đề thì không cần ghi": each title start maps to a short
+  // word; '' means no page-count line at all.
+  const NOUNS = [['Đề kiểm tra', 'Đề kiểm tra'], ['Bài kiểm tra', 'Bài kiểm tra'], ['Đề ôn tập', 'Đề ôn tập'], ['Đề cương', ''],
+    ['Đề', 'Đề thi'], ['Phiếu', 'Phiếu'], ['Chuyên đề', ''], ['Cẩm nang', ''], ['Tài liệu', 'Tài liệu'], ['Bài tập', 'Bài tập']];
   function documentNoun(title, kind = 'test') {
     const t = String(title || '').normalize('NFC').trim().replace(/^(?:tuyển chọn|tuyển câu từ|tuyển tập|bộ)\s+/iu, '');
     const lower = t.toLocaleLowerCase('vi');
-    for (const noun of NOUNS) {
-      const n = noun.toLocaleLowerCase('vi');
+    for (const [start, noun] of NOUNS) {
+      const n = start.toLocaleLowerCase('vi');
       if (lower.startsWith(n) && (lower.length === n.length || /[\s,.:;·–(-]/u.test(lower[n.length]))) return noun;
     }
-    if (/^đề\s+(?:hsg|học sinh giỏi|olympic|chọn|tuyển sinh|vào)/u.test(lower)) return 'Đề thi';
-    if (/^đề(?:\s|$)/u.test(lower)) return 'Đề';
     if (kind === 'test') {
       if (lower.includes('kiểm tra')) return 'Đề kiểm tra';
-      if (lower.includes('thi thử')) return 'Đề thi thử';
       if (lower.includes('ôn tập')) return 'Đề ôn tập';
+      if (lower.includes('thi')) return 'Đề thi';
     }
     return { worksheet: 'Phiếu', document: 'Tài liệu' }[kind] || 'Đề';
   }

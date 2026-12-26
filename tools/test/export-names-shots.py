@@ -16,7 +16,7 @@ base, out = sys.argv[1].rstrip('/'), sys.argv[2]
 os.makedirs(out, exist_ok=True)
 PAPERS = [('de-thi-thu-12', '/vi/tai-lieu/thi-thu-tot-nghiep-toan-2026-can-tho-0116/'),
           ('de-on-tap-6', '/vi/tai-lieu/de-on-tap-so-2-kiem-tra-hoc-ki-1-toan-6/')]
-TITLES = ['Đề kiểm tra giữa kì 1 Toán 12', 'Phiếu bài tập tuần 3', 'Chuyên đề hàm số']
+TITLES = ['Đề kiểm tra giữa kì 1 Toán 12', 'Phiếu bài tập tuần 3', 'Chuyên đề hàm số', 'Bài kiểm tra cuối tuần']
 bad = []
 
 def get(page, sel, tag):
