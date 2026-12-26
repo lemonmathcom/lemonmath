@@ -2495,6 +2495,21 @@
    "grade": 0,
    "href": "",
    "title": "ĐÁP ÁN ĐỀ GỐC"
+  },
+  "t2nsc6": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ II NĂM HỌC 2025 – 2026 MÔN: TOÁN 9 – TRƯỜNG THCS NGUYỄN VĂN TIẾT"
+  },
+  "rfacer": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐÁP ÁN KIỂM TRA HỌC KÌ II NĂM HỌC 2025 - 2026 Môn: TOÁN, Khối 10 – TRƯỜNG THPT NGUYỄN HỮU HUÂN, SỞ GIÁO DỤC VÀ ĐÀO TẠO TP HỒ CHÍ MINH"
+  },
+  "ql4ofe": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐÁP ÁN TỰ LUẬN"
   }
  },
  "questions": [
@@ -114800,6 +114815,662 @@
    ],
    "answer": "C",
    "solution": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng cột xác định các nhóm số liệu cần biểu diễn. Vậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "ozkwpe",
+   "anchor": "ozkwpe-001-17",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/line-segments",
+   "skill": "Đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Điểm $A$ nằm giữa $M,N$ với $MN=16$ cm và $AN=10$ cm. Gọi $B$ là trung điểm của $AN$. Tính lần lượt $MA,BN,AB$ theo xăng-ti-mét.",
+   "options": [],
+   "answer": "(6;5;5)",
+   "solution": "$MA=MN-AN=16-10=6$ cm. $BN=AB=AN:2=5$ cm.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-21",
+   "type": "tl",
+   "title": "Câu 21",
+   "lesson": "g6/line-segments",
+   "skill": "Vẽ hình và tính độ dài",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên tia $Ax$ lấy $B,C$ sao cho $AB=3$ cm và $AC=4$ cm. Điểm nào nằm giữa hai điểm còn lại và $BC$ dài bao nhiêu xăng-ti-mét?",
+   "options": [],
+   "answer": "$(B;1)$",
+   "solution": "Vì $AB<AC$ nên $B$ nằm giữa $A$ và $C$. Suy ra $BC=AC-AB=4-3=1$ cm.",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-10",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tính giá trị biểu thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị của biểu thức $2x^2 - 3x + 7$ tại $x = -2$ và $x = 4$.",
+   "options": [],
+   "answer": "(21;27)",
+   "solution": "$2(-2)^2-3(-2)+7=21$. $2\\cdot4^2-3\\cdot4+7=27$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-004-08",
+   "type": "tl",
+   "title": "Câu 22a",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Khoảng cách và diện tích",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một thửa ruộng hình chữ nhật có hai cạnh nằm trên hai đường thẳng $d: 4x - 3y - 8 = 0$, $\\Delta: 3x + 4y - 1 = 0$ và có một đỉnh là $A(-5; -1)$. Hỏi diện tích của thửa ruộng bằng bao nhiêu?",
+   "options": [],
+   "answer": "20",
+   "solution": "Hai đường thẳng vuông góc vì $4\\cdot3+(-3)\\cdot4=0$. Khoảng cách từ $A$ tới hai đường là $\\dfrac{|-20+3-8|}{5}=5$ và $\\dfrac{|-15-4-1|}{5}=4$. Diện tích là $5\\cdot4=20$.",
+   "variant": false
+  },
+  {
+   "code": "mwyaxr",
+   "anchor": "mwyaxr-008-18",
+   "type": "tl",
+   "title": "Câu 18",
+   "lesson": "g7/congruent-triangles-sss",
+   "skill": "Hai tam giác bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC bằng tam giác DEF. Biết rằng BC = 5 cm, $\\widehat{ABC} = 50^\\circ$, $\\widehat{ACB} = 60^\\circ$. Tính: a) Độ dài đoạn thẳng EF. b) Số đo của góc EDF.",
+   "options": [],
+   "answer": "a) $5$ cm; b) $70^\\circ$",
+   "solution": "$EF=BC=5$ cm. $\\widehat{EDF}=\\widehat{BAC}=180^\\circ-50^\\circ-60^\\circ=70^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-05",
+   "type": "tl",
+   "title": "Câu 4a (Phần IV)",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình chữ nhật có chiều dài hơn chiều rộng $9$ m và diện tích $360$ mét vuông. Tính lần lượt chiều dài và chiều rộng theo mét.",
+   "options": [],
+   "answer": "(24;15)",
+   "solution": "Gọi chiều rộng là $x>0$. Ta có $x(x+9)=360\\Leftrightarrow(x-15)(x+24)=0$. Suy ra $x=15$ và chiều dài là $24$ m.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-17",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tính giá trị phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho phân thức $A = \\dfrac{2x+9}{-x}$. a) Tìm điều kiện xác định của phân thức A; b) Tính giá trị của phân thức A tại $x=3$.",
+   "options": [],
+   "answer": "a) $x \\neq 0$; b) $-5$",
+   "solution": "a) $-x\\ne0\\Leftrightarrow x\\ne0$. b) $A(3)=\\dfrac{2\\cdot3+9}{-3}=-5$.",
+   "variant": false
+  },
+  {
+   "code": "anubbh",
+   "anchor": "anubbh-001-17",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một tivi giá $20$ triệu đồng được giảm $5\\%$. Khách trả tiền mặt được giảm tiếp $2\\%$ trên giá đã giảm. Tính số tiền mặt phải trả theo triệu đồng.",
+   "options": [],
+   "answer": "18,62",
+   "solution": "$20(1-0,05)(1-0,02)=20\\cdot0,95\\cdot0,98=18,62$.",
+   "variant": false
+  },
+  {
+   "code": "jcjvef",
+   "anchor": "jcjvef-006-10",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Cộng trừ đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đa thức $A(x) = 7x^2 - 9x - 5$ và $B(x) = 4x^2 - 8x + 7$. Tính $A(x)-B(x)$.",
+   "options": [],
+   "answer": "$3x^2-x-12$",
+   "solution": "$A(x)-B(x)=(7-4)x^2+(-9+8)x-5-7=3x^2-x-12$.",
+   "variant": false
+  },
+  {
+   "code": "p6ipsg",
+   "anchor": "p6ipsg-008-12",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán bằng cách lập hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mạnh mua $5$ quyển vở và $2$ bút hết $62000$ đồng. Minh mua $3$ quyển vở và $4$ bút cùng loại hết $54000$ đồng. Tính lần lượt giá một quyển vở và một bút theo đồng.",
+   "options": [],
+   "answer": "(10000;6000)",
+   "solution": "Gọi hai đơn giá là $x,y$. Từ $5x+2y=62000$ và $3x+4y=54000$, khử $y$ được $7x=70000$. Vậy $x=10000,y=6000$.",
+   "variant": false
+  },
+  {
+   "code": "hwrazd",
+   "anchor": "hwrazd-001-17",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Lập bảng tần số tương đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm $5;6;7;8;9$ có tần số lần lượt là $6;10;12;8;4$. Viết các tần số tương đối tương ứng dưới dạng phần trăm.",
+   "options": [],
+   "answer": "$15\\%;25\\%;30\\%;20\\%;10\\%$",
+   "solution": "Tổng tần số là $40$. Chia từng tần số cho $40$ rồi nhân với $100\\%$ được $15\\%;25\\%;30\\%;20\\%;10\\%$.",
+   "variant": false
+  },
+  {
+   "code": "p6ipsg",
+   "anchor": "p6ipsg-008-11",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Định lí Viète",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "1. Tìm tọa độ giao điểm của Parabol $y=x^2$ và đường thẳng $y=-4x+5$. 2. Cho phương trình $x^2-4x-1=0$. Gọi $x_1, x_2$ là nghiệm của phương trình. Không giải phương trình hãy tính giá trị của biểu thức $A=x_1^2+x_2^2-x_1x_2$.",
+   "options": [],
+   "answer": "1) $(1;1),(-5;25)$; 2) $19$",
+   "solution": "1) $x^2+4x-5=(x-1)(x+5)=0\\Rightarrow(x;y)\\in\\{(1;1),(-5;25)\\}$. 2) $x_1+x_2=4,x_1x_2=-1\\Rightarrow A=(x_1+x_2)^2-3x_1x_2=16+3=19$.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-19",
+   "type": "tl",
+   "title": "Câu 18",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình chữ nhật có chiều dài hơn chiều rộng $37$ m và diện tích $7140$ mét vuông. Tính lần lượt chiều dài và chiều rộng theo mét.",
+   "options": [],
+   "answer": "(105;68)",
+   "solution": "Gọi chiều rộng là $x>0$. Ta có $x(x+37)=7140\\Leftrightarrow(x-68)(x+105)=0$. Suy ra $x=68$ và chiều dài là $105$ m.",
+   "variant": false
+  },
+  {
+   "code": "7jsl6k",
+   "anchor": "7jsl6k-001-13",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lý nếu có thể):\na) $238 + 26 - 38$\nb) $3\\cdot 25 - 3\\cdot 125$\nc) $\\{179 - [32 + (2^2\\cdot 5 - 13)]\\} : 20$\nd) $2358 - (215 + 2358) + (215 - 75)$",
+   "options": [],
+   "answer": "a) 226; b) -300; c) 7; d) -75",
+   "solution": "a) $(238-38)+26=226$. b) $3(25-125)=-300$. c) $(179-32-7):20=7$. d) $2358-215-2358+215-75=-75$.",
+   "variant": false
+  },
+  {
+   "code": "t2nsc6",
+   "anchor": "t2nsc6-006-07",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình chữ nhật có chiều dài hơn chiều rộng $15$ m và diện tích $100$ mét vuông. Tính lần lượt chiều dài và chiều rộng theo mét.",
+   "options": [],
+   "answer": "(20;5)",
+   "solution": "Gọi chiều rộng là $x>0$. Ta có $x(x+15)=100\\Leftrightarrow(x-5)(x+20)=0$. Suy ra $x=5$ và chiều dài là $20$ m.",
+   "variant": false
+  },
+  {
+   "code": "vz4w5u",
+   "anchor": "vz4w5u-001-08",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp chứa bốn quả bóng giống nhau đánh số $1;2;3;4$. Lấy ngẫu nhiên hai lần, mỗi lần một quả, có hoàn lại. Liệt kê các cặp kết quả có hai số bằng nhau.",
+   "options": [],
+   "answer": "$(1;1),(2;2),(3;3),(4;4)$",
+   "solution": "Vì có hoàn lại, mỗi số đều có thể xuất hiện hai lần. Các cặp có dạng $(i;i)$ với $i\\in\\{1;2;3;4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "rfacer",
+   "anchor": "rfacer-001-01",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Đếm số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ các chữ số $0, 1, 2, 3, 4, 5, 6, 7$ lập được bao nhiêu số tự nhiên chẵn có 4 chữ số đôi một khác nhau?",
+   "options": [],
+   "answer": "750",
+   "solution": "Nếu tận cùng là $0$ thì có $7\\cdot6\\cdot5=210$ số. Nếu tận cùng là $2,4,6$ thì chữ số đầu có $6$ cách chọn, nên có $3\\cdot6\\cdot6\\cdot5=540$ số. Tổng là $210+540=750$.",
+   "variant": false
+  },
+  {
+   "code": "wn43jo",
+   "anchor": "wn43jo-001-10",
+   "type": "tl",
+   "title": "Câu 10",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tính hợp lí",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính một cách hợp lí:\na) $A = \\dfrac{-8}{13} + \\dfrac{-7}{19} + \\dfrac{8}{13}$\nb) $B = 12,5 \\times 3,8 + 12,5 \\times 6,2$\nc) $C = \\left(\\dfrac{-5}{9} \\times \\dfrac{3}{11}\\right) + \\left(\\dfrac{-5}{9} \\times \\dfrac{8}{11}\\right) + \\dfrac{5}{9}$",
+   "options": [],
+   "answer": "a) $\\dfrac{-7}{19}$; b) $125$; c) $0$",
+   "solution": "a) $A=0-\\dfrac7{19}=-\\dfrac7{19}$. b) $B=12,5(3,8+6,2)=125$. c) $C=-\\dfrac59\\cdot\\dfrac{3+8}{11}+\\dfrac59=0$.",
+   "variant": false
+  },
+  {
+   "code": "rm2fgh",
+   "anchor": "rm2fgh-004-16",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên tia Ox lấy hai điểm A và B sao cho $OA = 6\\text{ cm}$; $OB = 12\\text{ cm}$.\na) Tính độ dài đoạn thẳng AB.\nb) Lấy M là trung điểm của OA, N là trung điểm của AB. Khi đó A có là trung điểm của đoạn thẳng MN không? Vì sao?",
+   "options": [],
+   "answer": "a) $6$ cm; b) $MA=AN=3$ cm",
+   "solution": "$AB=OB-OA=12-6=6$ cm. $A$ nằm giữa $M,N$ và $MA=AN=3$ cm nên $A$ là trung điểm của $MN$.",
+   "variant": false
+  },
+  {
+   "code": "t4wxlf",
+   "anchor": "t4wxlf-001-17",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g7/proportions",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $a, b, c$ là ba số khác 0 thỏa mãn: $\\dfrac{ab}{a+b} = \\dfrac{bc}{b+c} = \\dfrac{ca}{c+a}$ (với giả thiết các tỉ số đều có nghĩa). Tính giá trị của biểu thức $M = \\dfrac{ab+bc+ca}{a^2+b^2+c^2}$",
+   "options": [],
+   "answer": "1",
+   "solution": "Lấy nghịch đảo được $\\dfrac1a+\\dfrac1b=\\dfrac1b+\\dfrac1c=\\dfrac1c+\\dfrac1a$. Suy ra $a=b=c$ và $M=\\dfrac{3a^2}{3a^2}=1$.",
+   "variant": false
+  },
+  {
+   "code": "s2uxxe",
+   "anchor": "s2uxxe-014-15",
+   "type": "tl",
+   "title": "15",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Rút gọn các biểu thức sau: a) $\\sqrt{12} + \\sqrt{27} - \\sqrt{48}$; b) $\\dfrac{5\\sqrt{48} - 3\\sqrt{27} + 2\\sqrt{12}}{\\sqrt{3}}$; c) $2x - 5 + \\sqrt{x^2 - 4x + 4}$ với $x \\ge 2$.",
+   "options": [],
+   "answer": "a) $\\sqrt{3}$; b) $15$; c) $3x - 7$",
+   "solution": "a) $(2+3-4)\\sqrt3=\\sqrt3$. b) $5\\cdot4-3\\cdot3+2\\cdot2=15$. c) $x\\ge2\\Rightarrow2x-5+|x-2|=3x-7$.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-22",
+   "type": "tl",
+   "title": "Câu 6",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Có $10$ bạn dự định chia đều chi phí chuyến đi. Khi $2$ bạn rút lui, tổng chi phí giữ nguyên nên mỗi bạn còn lại trả thêm $25000$ đồng. Tính tổng chi phí theo đồng.",
+   "options": [],
+   "answer": "1000000",
+   "solution": "Gọi tổng chi phí là $x$. Ta có $\\dfrac{x}{8}-\\dfrac{x}{10}=25000\\Rightarrow x=1000000$.",
+   "variant": false
+  },
+  {
+   "code": "lffzvm",
+   "anchor": "lffzvm-001-15",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lớp có $40$ học sinh xếp thành ba loại Đạt, Khá và Tốt. Loại Đạt chiếm $40\\%$, số học sinh Khá bằng $\\dfrac78$ số học sinh Đạt. Tính số học sinh từng loại theo thứ tự trên và tỉ lệ phần trăm loại Tốt.",
+   "options": [],
+   "answer": "$(16;14;10;25\\%)$",
+   "solution": "$40\\cdot40\\%=16$. $16\\cdot\\dfrac78=14$. $40-16-14=10$. $\\dfrac{10}{40}\\cdot100\\%=25\\%$.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-18",
+   "type": "tl",
+   "title": "Bài 3b",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Thể tích hình hộp chữ nhật",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Người ta xây một cái bể hình hộp chữ nhật có chiều dài $2\\text{ m}$, chiều rộng $1{,}2\\text{ m}$, chiều cao $1\\text{ m}$. Nếu dùng một chiếc thùng hình hộp chữ nhật có kích thước $30\\text{ cm}$, $40\\text{ cm}$, $50\\text{ cm}$ thì cần bao nhiêu thùng nước để đổ đầy bể?",
+   "options": [],
+   "answer": "40",
+   "solution": "$\\dfrac{2\\cdot1,2\\cdot1}{0,3\\cdot0,4\\cdot0,5}=40$.",
+   "variant": false
+  },
+  {
+   "code": "n4yfh2",
+   "anchor": "n4yfh2-001-13",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g6/line-segments",
+   "skill": "Đoạn thẳng và trung điểm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai tia $Ox,Oy$ đối nhau. Lấy $A$ trên $Ox$, $B$ trên $Oy$ sao cho $OA=2$ cm và $OB=4$ cm. Gọi $I$ là trung điểm của $OB$. Tính $AB$ và xác định trung điểm của $IA$.",
+   "options": [],
+   "answer": "$(6\\ \\mathrm{cm};O)$",
+   "solution": "$AB=OA+OB=6$ cm. $O$ nằm giữa $I,A$ và $OI=OB:2=2=OA$ nên $O$ là trung điểm của $IA$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-19",
+   "type": "tl",
+   "title": "Câu 19",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán bằng cách lập hệ",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Người ta cho thêm 1 kg nước vào dung dịch A (của axit X) thì được dung dịch B có nồng độ axit là 20%. Sau đó lại cho thêm 1 kg axit X vào dung dịch B thì được dung dịch C có nồng độ axit là $33\\frac{1}{3}\\%$. Tính nồng độ axit của dung dịch A.",
+   "options": [],
+   "answer": "25%",
+   "solution": "Gọi $x$ là khối lượng dung dịch ban đầu theo kg. Khối lượng axit ban đầu là $0,2(x+1)$. Ta có $0,2(x+1)+1=(x+2)/3\\Rightarrow x=4$. Nồng độ ban đầu là $1/4=25\\%$.",
+   "variant": false
+  },
+  {
+   "code": "fcr6xq",
+   "anchor": "fcr6xq-001-05",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi và về cùng một quãng đường dài $x$ km. Thời gian hai lượt lần lượt là $\\dfrac{x}{35}$ giờ và $\\dfrac{x}{30}$ giờ. Tổng thời gian là $4$ giờ $8$ phút. Tính $x$.",
+   "options": [],
+   "answer": "$\\dfrac{868}{13}$",
+   "solution": "$\\dfrac{x}{35}+\\dfrac{x}{30}=4+\\dfrac8{60}\\Leftrightarrow\\dfrac{13x}{210}=\\dfrac{62}{15}\\Rightarrow x=\\dfrac{868}{13}$.",
+   "variant": false
+  },
+  {
+   "code": "ql4ofe",
+   "anchor": "ql4ofe-001-05",
+   "type": "tl",
+   "title": "Câu 4b",
+   "lesson": "g10/circles",
+   "skill": "Đường thẳng cắt đường tròn",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho điểm $M(1; 2)$ và đường tròn $(C): (x-2)^2 + (y-3)^2 = 4$. Phương trình đường thẳng $(d)$ qua điểm $M$ và cắt $(C)$ tại hai điểm phân biệt $A, B$ sao cho độ dài $AB$ ngắn nhất có dạng $(d): ax + by + c = 0$. Chuẩn hóa $a=1$. Tính $a+b+c$.",
+   "options": [],
+   "answer": "-1",
+   "solution": "Tâm là $I(2;3)$. Dây ngắn nhất khi khoảng cách từ $I$ đến đường thẳng qua $M$ lớn nhất, tức là khi đường thẳng vuông góc với $IM$. Do $\\vec{MI}=(1;1)$, phương trình là $x+y-3=0$. Vậy $a+b+c=-1$.",
+   "variant": false
+  },
+  {
+   "code": "swgmoi",
+   "anchor": "swgmoi-001-16",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn An đi xe đạp điện từ nhà đến trường. Thường ngày, An đi với vận tốc 15 km/h thì đến trường vừa kịp giờ vào lớp. Hôm nay, sau khi đi được 1/3 quãng đường với vận tốc bình thường, xe của An đột nhiên bị hỏng nên bạn phải dừng lại sửa xe mất 10 phút. Để đến trường đúng giờ như mọi ngày, trên quãng đường còn lại, An đã phải tăng vận tốc thêm 5 km/h so với vận tốc ban đầu. Hỏi quãng đường từ nhà An đến trường dài bao nhiêu ki-lô-mét?",
+   "options": [],
+   "answer": "15",
+   "solution": "Gọi quãng đường là $x$ km. Thời gian tiết kiệm trên phần đường còn lại bằng thời gian sửa xe nên $\\dfrac{2x}{3}\\left(\\dfrac1{15}-\\dfrac1{20}\\right)=\\dfrac{10}{60}\\Rightarrow x=15$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-004-03",
+   "type": "tl",
+   "title": "Câu 18",
+   "lesson": "g10/central-tendency",
+   "skill": "Các số đặc trưng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian (đơn vị: phút) hoàn thành một bài kiểm tra trực tuyến của $7$ học sinh lần lượt là:\n$40 \\quad 35 \\quad 49 \\quad 42 \\quad 40 \\quad 38 \\quad 43$\nĐối với mẫu số liệu trên, hãy tìm: số trung bình cộng, trung vị, tứ phân vị, mốt.",
+   "options": [],
+   "answer": "$\\bar x=41;Q_1=38;Q_2=40;Q_3=43;M_o=40$",
+   "solution": "Dãy tăng dần là $35;38;40;40;42;43;49$. Trung bình là $287:7=41$, trung vị là $40$. Trung vị hai nửa khi bỏ phần tử giữa là $38$ và $43$. Mốt là $40$ vì xuất hiện hai lần.",
+   "variant": false
+  },
+  {
+   "code": "plupwc",
+   "anchor": "plupwc-006-29",
+   "type": "tl",
+   "title": "Câu 29a",
+   "lesson": "g9/grouped-frequency-tables",
+   "skill": "Bảng tần số ghép nhóm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Các nhóm cân nặng (kg) $[2,9;3,1),[3,1;3,3),[3,3;3,5),[3,5;3,7)$ có tần số lần lượt $3;7;5;5$. Tính các tần số tương đối theo thứ tự trên.",
+   "options": [],
+   "answer": "$15\\%;35\\%;25\\%;25\\%$",
+   "solution": "Tổng tần số là $20$. Chia từng tần số cho $20$ rồi nhân với $100\\%$ được $15\\%;35\\%;25\\%;25\\%$.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-21",
+   "type": "tl",
+   "title": "Câu 3a",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hai biến cố độc lập $A,B$ với $P(A)=0,7$ và $P(A\\cap B)=0,56$. Tính $P(B)$.",
+   "options": [],
+   "answer": "0,8",
+   "solution": "$P(B)=\\dfrac{P(A\\cap B)}{P(A)}=\\dfrac{0,56}{0,7}=0,8$.",
+   "variant": false
+  },
+  {
+   "code": "okuynx",
+   "anchor": "okuynx-001-19",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g12/definite-integrals",
+   "skill": "Ứng dụng tích phân vào chuyển động",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Khi bắt đầu phanh, đầu xe cách hàng rào $48$ m. Vận tốc đến khi dừng là $v(t)=20-5t$ m/s với $t$ tính bằng giây. Khi xe dừng, đầu xe còn cách hàng rào bao nhiêu mét?",
+   "options": [],
+   "answer": "8",
+   "solution": "$v(t)=0\\Rightarrow t=4$. Quãng đường phanh là $\\int_0^4(20-5t)\\,dt=40$ m. Khoảng cách còn lại là $48-40=8$ m.",
+   "variant": false
+  },
+  {
+   "code": "ndrtmk",
+   "anchor": "ndrtmk-001-14",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $P(x)=-2x^4-7x^2+3x+x^2+1$ và $Q(x)=5x^3-3x^2-5$. Thu gọn $P(x)$ rồi tính $P(x)+Q(x)$.",
+   "options": [],
+   "answer": "$P=-2x^4-6x^2+3x+1;P+Q=-2x^4+5x^3-9x^2+3x-4$",
+   "solution": "$P(x)=-2x^4+(-7+1)x^2+3x+1=-2x^4-6x^2+3x+1$. $P(x)+Q(x)=-2x^4+5x^3+(-6-3)x^2+3x+1-5=-2x^4+5x^3-9x^2+3x-4$.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-22",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Hai ô tô cùng khởi hành cùng một lúc từ A đến B cách nhau 150 km. Biết vận tốc ô tô thứ nhất lớn hơn vận tốc ô tô thứ hai là 10 km/h và ô tô thứ nhất đến B trước ô tô thứ hai là 30 phút. Tính vận tốc của mỗi ô tô.",
+   "options": [],
+   "answer": "(60;50)",
+   "solution": "Gọi vận tốc xe thứ hai là $x>0$ km/h. Khi đó $\\dfrac{150}x-\\dfrac{150}{x+10}=0,5\\Rightarrow(x-50)(x+60)=0$. Vậy xe thứ nhất đi $60$ km/h và xe thứ hai đi $50$ km/h.",
+   "variant": false
+  },
+  {
+   "code": "lfp4i3",
+   "anchor": "lfp4i3-001-03",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/proportions",
+   "skill": "Bài toán tỉ lệ thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn An mua 74 chiếc bút bi loại I, loại II và loại III. Biết số tiền mua mỗi loại bút là như nhau và số bút mỗi loại tỉ lệ nghịch với 6, 5, 4 (tức là $6x = 5y = 4z$ với $x, y, z$ lần lượt là số bút loại I, loại II, loại III). Tính số bút mỗi loại bạn An đã mua.",
+   "options": [],
+   "answer": "(20;24;30)",
+   "solution": "$6x=5y=4z\\Rightarrow x:y:z=10:12:15$. $74:(10+12+15)=2\\Rightarrow(x;y;z)=(20;24;30)$.",
+   "variant": false
+  },
+  {
+   "code": "hzb23l",
+   "anchor": "hzb23l-001-18",
+   "type": "tl",
+   "title": "Câu 2b",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán bằng cách lập hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Để tổ chức đi tham quan hướng nghiệp cho 450 người gồm học sinh khối lớp 9 và giáo viên phụ trách, một trường đã thuê 11 chiếc xe gồm hai loại: loại 30 chỗ ngồi và loại 45 chỗ ngồi (không kể tài xế). Hỏi nhà trường cần thuê bao nhiêu xe mỗi loại? Biết rằng không có xe nào còn chỗ trống.",
+   "options": [],
+   "answer": "(3;8)",
+   "solution": "Gọi số xe hai loại theo thứ tự là $x,y$. Ta có $x+y=11$ và $30x+45y=450$. Suy ra $15y=120$, nên $y=8,x=3$.",
+   "variant": false
+  },
+  {
+   "code": "lr3apc",
+   "anchor": "lr3apc-001-12",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khối lớp có từ $400$ đến $500$ học sinh. Chia thành các nhóm có số học sinh bằng nhau theo từng cỡ nhóm $10;6;8$ thì đều vừa đủ. Tính số học sinh của khối lớp.",
+   "options": [],
+   "answer": "480",
+   "solution": "Bội chung nhỏ nhất của $10;6;8$ là $120$. Bội duy nhất của $120$ trong đoạn $[400;500]$ là $480$.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Học sinh của ba lớp 7 cần phải trồng 60 cây xanh. Lớp 7A, 7B, 7C lần lượt có 30; 40; 50 học sinh. Biết rằng số cây xanh tỉ lệ với số học sinh. Hỏi lớp 7A phải trồng bao nhiêu cây xanh?",
+   "options": [],
+   "answer": "15",
+   "solution": "$60\\cdot\\dfrac{30}{30+40+50}=15$.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-17",
+   "type": "tl",
+   "title": "Câu 17a",
+   "lesson": "g11/addition-rule",
+   "skill": "Công thức cộng xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tỉ lệ học sinh khá Văn, khá Toán và khá cả hai môn lần lượt là $19\\%;32\\%;7\\%$. Tính tỉ lệ học sinh khá ít nhất một môn.",
+   "options": [],
+   "answer": "$44\\%$",
+   "solution": "$19\\%+32\\%-7\\%=44\\%$.",
+   "variant": false
+  },
+  {
+   "code": "ksp42o",
+   "anchor": "ksp42o-009-05",
+   "type": "tl",
+   "title": "Câu 18b",
+   "lesson": "g8/analysing-charts",
+   "skill": "Phân tích biểu đồ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Doanh thu hai chi nhánh năm $2023$ là $10,2$ và $14,5$ tỉ đồng, năm $2024$ là $12,4$ và $16,8$ tỉ đồng. Năm nào tổng doanh thu cao hơn và cao hơn bao nhiêu tỉ đồng?",
+   "options": [],
+   "answer": "(2024;4,5)",
+   "solution": "$(12,4+16,8)-(10,2+14,5)=29,2-24,7=4,5>0$. Tổng doanh thu năm $2024$ cao hơn $4,5$ tỉ đồng.",
    "variant": false
   }
  ]
