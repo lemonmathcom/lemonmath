@@ -1120,9 +1120,9 @@ function newBox(lang, d, latestCount, totalCount) {
     const day = updated('data/on-thi-2027.json', 'data/hinh-2027.json');
     add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
     const total = totalCount.toLocaleString('vi-VN');
-    const recent = latestCount ? '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong> vào ngân hàng câu hỏi.</a>' : '';
+    const recent = latestCount ? '<span><a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong></a>.</span>' : '';
     bankNotice = '<div class="hn-counts">' + recent +
-      '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/">Hiện có <strong>' + total + '&nbsp;câu</strong> trong ngân hàng.</a></div>';
+      '<span>Hiện ngân hàng có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
