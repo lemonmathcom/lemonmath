@@ -1122,7 +1122,7 @@ function newBox(lang, d, latestCount, totalCount) {
     const total = totalCount.toLocaleString('vi-VN');
     const recent = latestCount ? '<span><a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong></a>.</span>' : '';
     bankNotice = '<div class="hn-counts">' + recent +
-      '<span>Hiện ngân hàng có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
+      '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
