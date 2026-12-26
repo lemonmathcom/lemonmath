@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 56854,
+  "questionCount": 56860,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "e03e7e7136e4b9c6e3d684fe": {"source":"[[LM0]]Chỉ đếm các chấm trong hộp A. Có [[LMONE1]] cây bút.[[LM2]]\n[[LM3]]Vậy chọn [[LM4]]B[[LM5]].[[LM6]]\n","en":"[[LM0]]Only count the dots in box A. There is [[LMONE1]] pen.[[LM2]]\n[[LM3]]So choose [[LM4]]B[[LM5]].[[LM6]]"},
@@ -73002,6 +73002,24 @@
     "1a7019fbb4ff1c63a1667bd3": {"source":"[[LM0]]Trục đứng biểu diễn tần số tương đối. Theo cùng một thang đo, nhóm có tần số tương đối gấp đôi thì cột cao gấp đôi.[[LM1]]\n","en":"[[LM0]]The vertical axis represents relative frequency. On the same scale, twice the relative frequency means twice the bar height.[[LM1]]\n"},
     "5dde84804e8705b1440d9f0b": {"source":"Vẽ biểu đồ","en":"Drawing charts"},
     "88d9ce5b09833c2038ce339d": {"source":"[[LM0]]Giả sử nhiệt độ trung bình tháng [[LM1]] tại Hà Nội, TP. Hồ Chí Minh và Đà Lạt lần lượt là [[LM2]], [[LM3]] và [[LM4]]. Xét tính đúng sai của từng khẳng định.[[LM5]]\n","en":"[[LM0]]Suppose the average temperatures in July (month [[LM1]]) in Hanoi, Ho Chi Minh City and Da Lat are [[LM2]], [[LM3]] and [[LM4]], respectively. Decide whether each statement is true or false.[[LM5]]\n"},
-    "13fec2a554e63b96a51e2d12": {"source":"[[LM0]]Dữ liệu này giúp so sánh nhiệt độ giữa các địa phương trong môn Địa lí.[[LM1]]\n","en":"[[LM0]]In geography, these data can help us compare temperatures across locations.[[LM1]]\n"}
+    "13fec2a554e63b96a51e2d12": {"source":"[[LM0]]Dữ liệu này giúp so sánh nhiệt độ giữa các địa phương trong môn Địa lí.[[LM1]]\n","en":"[[LM0]]In geography, these data can help us compare temperatures across locations.[[LM1]]\n"},
+    "76d8a2200d3fcc2babeb1996": {"source":"ĐỀ KIỂM TRA GIỮA HỌC KÌ II MÔN: TOÁN - LỚP [[LM0]] – TRƯỜNG TH&THCS SUỐI TIÊN","en":"Second-semester midterm mathematics test, Grade [[LM0]] – Suoi Tien Primary and Lower Secondary School"},
+    "253fc0cc0ecbb98835067da0": {"source":"UBND XÃ VIỆT KHÊ KIỂM TRA CUỐI HỌC KỲ [[LM0]], NĂM HỌC [[LM1]] - [[LM2]] TRƯỜNG THCS LẠI XUÂN Môn: TOÁN [[LM3]] Tiết [[LM4]]+[[LM5]] A. MA TRẬN ĐỀ KIỂM TRA CUỐI HỌC KỲ II","en":"Viet Khe Commune People's Committee – End-of-semester [[LM0]] test, school year [[LM1]]–[[LM2]] – Lai Xuan Lower Secondary School – Grade [[LM3]] mathematics, periods [[LM4]]+[[LM5]] – A. Second-semester final test blueprint"},
+    "e0cf7048e8737ac2fac68eeb": {"source":"TRƯỜNG THCS HẢI TRUNG TỔ KHTN ĐỀ KIỂM TRA HỌC KÌ I Năm học [[LM0]] – [[LM1]] Môn: Toán – Lớp [[LM2]] (Thời gian: [[LM3]] phút không kể thời gian giao đề)","en":"Hai Trung Lower Secondary School – Natural Sciences Department – First-semester final examination, school year [[LM0]]–[[LM1]] – Grade [[LM2]] mathematics ([[LM3]] minutes, excluding time for distributing papers)"},
+    "09fdd61689eaa4738e79637f": {"source":"x = -[[LMONE0]]; x = [[LM1]]","en":"x = -[[LMONE0]]; x = [[LM1]]"},
+    "8e29be6f4ad5acb922350e97": {"source":"[[LM0]]x = -[[LMONE1]]; x = [[LM2]][[LM3]]\n","en":"[[LM0]]x = -[[LMONE1]]; x = [[LM2]][[LM3]]\n"},
+    "690ddf943760fbb2d5f762dc": {"source":"[[LM0]]Ta có phương trình [[LM1]].[[LM2]]\n[[LM3]]Vì các hệ số [[LM4]], [[LM5]], [[LM6]] nên [[LM7]].[[LM8]]\n[[LM9]]Do đó phương trình có hai nghiệm phân biệt là:\n[[LM10]] và [[LM11]].[[LM12]]\n[[LM13]]Vậy tập nghiệm của phương trình là [[LM14]].[[LM15]]\n","en":"[[LM0]]Consider the equation [[LM1]].[[LM2]][[LM3]]The coefficients are [[LM4]], [[LM5]] and [[LM6]], so [[LM7]].[[LM8]][[LM9]]The two distinct roots are [[LM10]] and [[LM11]].[[LM12]][[LM13]]Thus the solution set is [[LM14]].[[LM15]]\n"},
+    "758a31a81152038ce74e8d07": {"source":"[[LM0]]Trong các biểu thức sau, đâu không phải là phân thức?[[LM1]]\n","en":"[[LM0]]Which of the following expressions is not an algebraic fraction?[[LM1]]\n"},
+    "e664b694952c275cdfa49494": {"source":"[[LM0]]Phân thức đại số là một biểu thức có dạng [[LM1]], trong đó [[LM2]] là những đa thức và [[LM3]] khác đa thức không. Ở phương án D, mẫu thức bằng [[LM4]] nên không phải là phân thức.[[LM5]]\n","en":"[[LM0]]An algebraic fraction has the form [[LM1]], where [[LM2]] are polynomials and [[LM3]] is not the zero polynomial. In D, the denominator is [[LM4]], so the expression is not an algebraic fraction.[[LM5]]\n"},
+    "97a1713a62da19ac28d7d700": {"source":"[[LM0]]Phân thức đại số là một biểu thức có dạng [[LM1]], trong đó [[LM2]] và [[LM3]] là những đa thức và [[LM4]] khác đa thức [[LM5]].\nXét phương án B, biểu thức có mẫu bằng [[LM6]] nên không phải là phân thức đại số.\nVậy chọn B.[[LM7]]\n","en":"[[LM0]]An algebraic fraction has the form [[LM1]], where [[LM2]] and [[LM3]] are polynomials and [[LM4]] is not the zero polynomial [[LM5]]. In B, the denominator is [[LM6]], so the expression is not an algebraic fraction. The answer is B.[[LM7]]\n"},
+    "e34bd9d593a69c19b6495ac6": {"source":"[[LM0]]Số nào dưới đây không là số tự nhiên?[[LM1]]\n","en":"[[LM0]]Which of the following is not a natural number?[[LM1]]\n"},
+    "e1a51dd92e2eb57f70b94d73": {"source":"[[LM0]]Các số [[LM1]], [[LM2]] và [[LM3]] đều là số tự nhiên, còn [[LM4]] nên [[LM5]] không phải là số tự nhiên.[[LM6]]\n","en":"[[LM0]]The numbers [[LM1]], [[LM2]] and [[LM3]] are natural numbers. Since [[LM4]], the number [[LM5]] is not a natural number.[[LM6]]\n"},
+    "ae3785a0d011abc79cb2dd52": {"source":"[[LM0]]Chỉ đa thức [[LM1]] chứa duy nhất biến [[LM2]]. Mỗi đa thức còn lại chứa hai biến.[[LM3]]\n","en":"[[LM0]]Only the polynomial [[LM1]] has just one variable, [[LM2]]. Each of the other polynomials has two variables.[[LM3]]\n"},
+    "bc243766194e1430ea34aeb5": {"source":"[[LM0]]Cho tam giác [[LM1]] có [[LM2]]. Theo định lí Pythagore đảo, kết luận nào luôn đúng?[[LM3]]\n","en":"[[LM0]]In triangle [[LM1]], [[LM2]]. By the converse of the Pythagorean theorem, which statement must be true?[[LM3]]\n"},
+    "953190e50bca25fbe7665cbf": {"source":"[[LM0]]Tam giác vuông tại B[[LM1]]\n","en":"[[LM0]]The triangle is right-angled at B.[[LM1]]\n"},
+    "9a547c621e49579a5d898687": {"source":"[[LM0]]Tam giác vuông tại C[[LM1]]\n","en":"[[LM0]]The triangle is right-angled at C.[[LM1]]\n"},
+    "8da287e5aa717029b8e0d698": {"source":"[[LM0]]Tam giác cân tại A[[LM1]]\n","en":"[[LM0]]The triangle is isosceles with vertex angle at A.[[LM1]]\n"},
+    "a0be4eed6225fcec009fe831": {"source":"[[LM0]]Tam giác vuông tại A[[LM1]]\n","en":"[[LM0]]The triangle is right-angled at A.[[LM1]]\n"},
+    "dfd08b024274673e4659e4a8": {"source":"[[LM0]]Ta có hệ thức [[LM1]], theo định lí Pythagore đảo, tam giác [[LM2]] vuông tại [[LM3]].[[LM4]]\n[[LM5]]Vậy chọn đáp án D.[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the converse of the Pythagorean theorem implies that triangle [[LM2]] is right-angled at [[LM3]].[[LM4]][[LM5]]The answer is D.[[LM6]]\n"}
   }
 }
