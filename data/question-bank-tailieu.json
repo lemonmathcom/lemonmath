@@ -2365,6 +2365,31 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA GIỮA KỲ II. NĂM HỌC 2025-2026 – TRƯỜNG THPT BÌNH DƯƠNG"
+  },
+  "xr6in7": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KỲ II - MÔN: TOÁN 8 - NĂM HỌC: 2025-2026 – SỞ GD&ĐT VĨNH LONG"
+  },
+  "pwth3x": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra, đánh giá giữa kì II môn Toán 7 năm học 2025-2026 – TRƯỜNG TH & THCS QUANG HANH"
+  },
+  "qeicgj": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KỲ I NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 12 – TRƯỜNG THPT LÊ HỒNG PHONG, TỔ TOÁN - KHTN"
+  },
+  "jmxkih": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra giữa học kỳ II năm học 2025-2026 môn Toán học 9 – Trường TH&THCS Suối Tiên"
+  },
+  "vmfkof": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I – MÔN TOÁN – LỚP 12 – BỘ SÁCH KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
   }
  },
  "questions": [
@@ -110062,6 +110087,929 @@
    ],
    "answer": "C",
    "solution": "Vì A, B độc lập nên $P(A \\cdot B) = P(A) \\cdot P(B) = \\dfrac{1}{3} \\cdot \\dfrac{1}{4} = \\dfrac{1}{12}$.",
+   "variant": false
+  },
+  {
+   "code": "xr6in7",
+   "anchor": "xr6in7-006-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Trừ phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả phép tính $\\dfrac{3x-3}{7} - \\dfrac{3x+5}{7}$ là",
+   "options": [
+    "$\\dfrac{-8}{7}$",
+    "$\\dfrac{6x-8}{7}$",
+    "$\\dfrac{6x+8}{7}$",
+    "$-\\dfrac{6x-8}{7}$"
+   ],
+   "answer": "A",
+   "solution": "$\\dfrac{3x-3}{7} - \\dfrac{3x+5}{7} = \\dfrac{3x-3-(3x+5)}{7} = \\dfrac{3x-3-3x-5}{7} = \\dfrac{-8}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "lyqdfi",
+   "anchor": "lyqdfi-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định đúng trong các khẳng định sau là",
+   "options": [
+    "$\\dfrac{-3}{15} < \\dfrac{-14}{15}$",
+    "$\\dfrac{-4}{-9} > 0$",
+    "$\\dfrac{11}{13} < \\dfrac{11}{15}$",
+    "$\\dfrac{-30}{29} > \\dfrac{9}{29}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-4}{-9} = \\dfrac{4}{9} > 0$ nên khẳng định B đúng.",
+   "variant": false
+  },
+  {
+   "code": "w7cwxg",
+   "anchor": "w7cwxg-001-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân âm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho các số thập phân $-5{,}8$; $-1{,}7$; $-6{,}7$; $-2{,}3$. Số thập phân lớn nhất là:",
+   "options": [],
+   "answer": "-1,7",
+   "solution": "Trong các số âm, số có giá trị tuyệt đối nhỏ nhất là số lớn nhất. Vì $1,7<2,3<5,8<6,7$ nên số lớn nhất là $-1,7$.",
+   "variant": false
+  },
+  {
+   "code": "p6te6n",
+   "anchor": "p6te6n-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g12/asymptotes",
+   "skill": "Đường tiệm cận",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị hàm số nào sau đây có đường tiệm cận xiên?",
+   "options": [
+    "$y=x^3+5x-3$",
+    "$y=\\dfrac{-x^2+x-2}{x+3}$",
+    "$y=\\dfrac{3x+1}{x-2}$",
+    "$y=x^2-5$"
+   ],
+   "answer": "B",
+   "solution": "Chia đa thức được $y=-x+4-\\dfrac{14}{x+3}$. Vì $\\dfrac{14}{x+3}\\to0$ khi $x\\to\\pm\\infty$, tiệm cận xiên là $y=-x+4$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g8/pythagoras-theorem",
+   "skill": "Định lí Pythagore",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC vuông tại A, $BC = 13\\text{ cm}$, $AC = 12\\text{ cm}$ thì $AB = \\dots\\text{ cm}$",
+   "options": [],
+   "answer": "5",
+   "solution": "Áp dụng định lí Pythagore: $AB^2 + AC^2 = BC^2 \\Rightarrow AB^2 + 12^2 = 13^2 \\Rightarrow AB^2 + 144 = 169 \\Rightarrow AB^2 = 25 \\Rightarrow AB = 5\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "nq2bo4",
+   "anchor": "nq2bo4-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong cách viết sau đây, cách viết nào cho ta phân số?",
+   "options": [
+    "$\\dfrac{1}{0,25}$",
+    "$\\dfrac{-6}{7}$",
+    "$\\dfrac{-5,6}{1,5}$",
+    "$\\dfrac{-4,8}{0}$"
+   ],
+   "answer": "B",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Trong các phương án trên, chỉ có $\\dfrac{-6}{7}$ là phân số.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $AB=5$ cm, $BC=12$ cm và $CA=13$ cm. Tính số đo góc $C$ (làm tròn kết quả đến độ).",
+   "options": [],
+   "answer": "23",
+   "solution": "Ta có $5^2+12^2=13^2$, nên tam giác $ABC$ vuông tại $B$. $\\sin C = \\frac{AB}{AC} = \\frac{5}{13} \\approx 0,3846$. Suy ra $C \\approx 22,6^\\circ \\approx 23^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "l7yaj4",
+   "anchor": "l7yaj4-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nào sau đây bằng với phân số $\\dfrac{-2}{3}$?",
+   "options": [
+    "$\\dfrac{4}{6}$",
+    "$\\dfrac{-6}{4}$",
+    "$\\dfrac{2}{-3}$",
+    "Cả B và C đều đúng"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{-2}{3} = \\dfrac{-2 \\cdot (-1)}{3 \\cdot (-1)} = \\dfrac{2}{-3}$. Vậy phân số bằng với $\\dfrac{-2}{3}$ là $\\dfrac{2}{-3}$.",
+   "variant": false
+  },
+  {
+   "code": "jjzkyx",
+   "anchor": "jjzkyx-006-13",
+   "type": "tl",
+   "title": "Bài 1.1",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các tỉ số nào sau đây lập được một tỉ lệ thức: $\\dfrac{3}{5}; \\dfrac{9}{15}; \\dfrac{6}{15}$?",
+   "options": [],
+   "answer": "3/5 = 9/15",
+   "solution": "Ta có: $\\dfrac{3}{5} = 0,6$; $\\dfrac{9}{15} = 0,6$; $\\dfrac{6}{15} = 0,4$. Vì $\\dfrac{3}{5} = \\dfrac{9}{15}$ nên hai tỉ số $\\dfrac{3}{5}$ và $\\dfrac{9}{15}$ lập được một tỉ lệ thức.",
+   "variant": false
+  },
+  {
+   "code": "jjzkyx",
+   "anchor": "jjzkyx-006-14",
+   "type": "tl",
+   "title": "Bài 1.2",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x, y",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $x, y$ biết: $3x = 4y$ và $x + y = 14$.",
+   "options": [],
+   "answer": "x = 8; y = 6",
+   "solution": "Ta có $3x = 4y \\Rightarrow \\dfrac{x}{4} = \\dfrac{y}{3}$. Áp dụng tính chất dãy tỉ số bằng nhau, ta có: $\\dfrac{x}{4} = \\dfrac{y}{3} = \\dfrac{x+y}{4+3} = \\dfrac{14}{7} = 2$. Suy ra $x = 2 \\cdot 4 = 8$ và $y = 2 \\cdot 3 = 6$. Vậy $x = 8, y = 6$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Nhận biết phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây không phải là phân thức đại số?",
+   "options": [
+    "$\\dfrac{0}{x-2}$",
+    "$\\dfrac{x+y}{2}$",
+    "$y^2-xy$",
+    "$\\dfrac{2x+3}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số là biểu thức có dạng $\\dfrac{A}{B}$ với $A, B$ là các đa thức và $B \\neq 0$. Biểu thức $\\dfrac{2x+3}{0}$ có mẫu bằng 0 nên không phải là phân thức.",
+   "variant": false
+  },
+  {
+   "code": "pwth3x",
+   "anchor": "pwth3x-001-02",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một trường học có 200 học sinh. Biết số học sinh xếp loại giỏi chiếm 22,5% tổng số học sinh. Tính số học sinh xếp loại giỏi của trường đó.",
+   "options": [],
+   "answer": "45",
+   "solution": "Số học sinh xếp loại giỏi là:\n$22{,}5\\% \\cdot 200 = \\dfrac{22{,}5}{100} \\cdot 200 = 45$ (học sinh).\nVậy số học sinh xếp loại giỏi là 45 học sinh.",
+   "variant": false
+  },
+  {
+   "code": "7tf3y5",
+   "anchor": "7tf3y5-001-17",
+   "type": "tl",
+   "title": "Bài 5a",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình học không gian thực tiễn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Anh An có một căn phòng với không gian bên trong là hình hộp chữ nhật có chiều dài 5 m, chiều rộng 4,5 m và chiều cao 3 m. Tính diện tích xung quanh không gian bên trong của căn phòng. (Đơn vị: mét vuông.)",
+   "options": [],
+   "answer": "57",
+   "solution": "Diện tích xung quanh là $S_{xq} = 2 \\times (5 + 4,5) \\times 3 = 2 \\times 9,5 \\times 3 = 57 \\text{ m}^2$.",
+   "variant": false
+  },
+  {
+   "code": "qeicgj",
+   "anchor": "qeicgj-001-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tìm khoảng đồng biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $f^\\prime(x)=-(x+4)(x+2)(x+1)^2$. Tính độ dài khoảng đồng biến lớn nhất của hàm số $f$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Đạo hàm dương khi $-4<x<-2$ và không dương bên ngoài khoảng này. Độ dài khoảng đồng biến là $-2-(-4)=2$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Hệ thức lượng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB=10$ cm, $C=40^\\circ$. Cạnh $BC$ có độ dài gần nhất với kết quả nào dưới đây?",
+   "options": [
+    "12,45 cm.",
+    "15,56 cm.",
+    "6,43 cm.",
+    "8 cm."
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\sin C = \\frac{AB}{BC} \\Rightarrow BC = \\frac{AB}{\\sin C} = \\frac{10}{\\sin 40^\\circ} \\approx 15,56$ cm. Vậy đáp án đúng là B.",
+   "variant": false
+  },
+  {
+   "code": "qlueqb",
+   "anchor": "qlueqb-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/right-triangle-side-angle-relations",
+   "skill": "Hệ thức lượng trong tam giác vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB=6$ cm, $AC=8$ cm, kẻ đường cao $AH$. Độ dài $BH$ bằng:",
+   "options": [
+    "$5$ cm",
+    "$4,8$ cm",
+    "$3,6$ cm",
+    "$6,4$ cm"
+   ],
+   "answer": "C",
+   "solution": "Ta có $BC = \\sqrt{AB^2+AC^2} = \\sqrt{6^2+8^2} = 10$ cm.\nÁp dụng hệ thức lượng: $AB^2 = BH \\cdot BC \\implies 6^2 = BH \\cdot 10 \\implies BH = 3,6$ cm.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g11/angle-trig-values",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây sai?",
+   "options": [
+    "$\\tan 135^\\circ = -1$",
+    "$\\cos \\dfrac{5\\pi}{6} = -\\dfrac{\\sqrt{3}}{2}$",
+    "$\\cot 120^\\circ = \\dfrac{1}{\\sqrt{3}}$",
+    "$\\sin \\dfrac{\\pi}{4} = \\dfrac{\\sqrt{2}}{2}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\cot 120^\\circ = \\cot(180^\\circ - 60^\\circ) = -\\cot 60^\\circ = -\\dfrac{1}{\\sqrt{3}}$. Vậy khẳng định C sai.",
+   "variant": false
+  },
+  {
+   "code": "3umchk",
+   "anchor": "3umchk-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình $\\cos x = \\cos a^\\circ$ có các nghiệm là",
+   "options": [
+    "$x = \\pm a^\\circ + k180^\\circ, k \\in \\mathbb{Z}$",
+    "$x = a^\\circ + k180^\\circ, k \\in \\mathbb{Z}$",
+    "$x = a^\\circ + k360^\\circ, k \\in \\mathbb{Z}$",
+    "$x = \\pm a^\\circ + k360^\\circ, k \\in \\mathbb{Z}$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $\\cos x = \\cos a^\\circ$ có nghiệm $x = \\pm a^\\circ + k360^\\circ, k \\in \\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "jjzkyx",
+   "anchor": "jjzkyx-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Lập tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $(-2) \\cdot 4 = 1 \\cdot (-8)$, ta có tỉ lệ thức:",
+   "options": [
+    "$\\dfrac{1}{4} = \\dfrac{-2}{-8}$",
+    "$\\dfrac{2}{1} = \\dfrac{4}{8}$",
+    "$\\dfrac{4}{8} = \\dfrac{2}{1}$",
+    "$\\dfrac{2}{4} = \\dfrac{1}{-8}$"
+   ],
+   "answer": "A",
+   "solution": "Từ đẳng thức $(-2) \\cdot 4 = 1 \\cdot (-8)$, ta có thể lập được tỉ lệ thức $\\dfrac{1}{4} = \\dfrac{-2}{-8}$ (vì $1 \\cdot (-8) = 4 \\cdot (-2) = -8$).",
+   "variant": false
+  },
+  {
+   "code": "mkjhcc",
+   "anchor": "mkjhcc-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình tích",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của phương trình $(2x - 1)(x + 3) = 0$ là:",
+   "options": [
+    "$x = -\\frac{1}{2}; x = -3$",
+    "$x = \\frac{1}{2}; x = 3$",
+    "$x = \\frac{1}{2}; x = -3$",
+    "$x = -\\frac{1}{2}; x = 3$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình $(2x - 1)(x + 3) = 0$ tương đương với:\n$2x - 1 = 0 \\iff x = \\frac{1}{2}$\n$x + 3 = 0 \\iff x = -3$\nVậy nghiệm là $x = \\frac{1}{2}$ và $x = -3$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho ba số $a, b, c$ tỉ lệ với $7; 8; 4$ ta có dãy tỉ số:",
+   "options": [
+    "$\\dfrac{a}{4} = \\dfrac{b}{7} = \\dfrac{c}{8}$",
+    "$\\dfrac{a}{8} = \\dfrac{b}{4} = \\dfrac{c}{7}$",
+    "$\\dfrac{a}{7} = \\dfrac{b}{4} = \\dfrac{c}{8}$",
+    "$\\dfrac{a}{7} = \\dfrac{b}{8} = \\dfrac{c}{4}$"
+   ],
+   "answer": "D",
+   "solution": "Ba số $a, b, c$ tỉ lệ với $7; 8; 4$ nghĩa là $\\dfrac{a}{7} = \\dfrac{b}{8} = \\dfrac{c}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-22",
+   "type": "tl",
+   "title": "Câu 19a",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tuấn gieo một con xúc xắc. Các mặt $1;2;3;4;5;6$ chấm lần lượt xuất hiện $9;12;10;8;6;5$ lần. Tuấn đã gieo bao nhiêu lần?",
+   "options": [],
+   "answer": "50",
+   "solution": "Tổng số lần gieo là $9+12+10+8+6+5=50$.",
+   "variant": false
+  },
+  {
+   "code": "eqneoi",
+   "anchor": "eqneoi-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai số học",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một mảnh vườn hình vuông có diện tích bằng $132\\text{ m}^2$. Độ dài của mảnh vườn đó là (làm tròn với độ chính xác $0{,}005$):",
+   "options": [
+    "$11{,}489$",
+    "$11{,}48$",
+    "$11{,}49$",
+    "$11{,}5$"
+   ],
+   "answer": "C",
+   "solution": "Độ dài cạnh của mảnh vườn hình vuông là $\\sqrt{132} \\approx 11{,}489125...$. Làm tròn đến độ chính xác $0{,}005$ (tức là làm tròn đến hàng phần trăm), ta được $11{,}49$.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-09",
+   "type": "sa",
+   "title": "Câu 4 (Phần III)",
+   "lesson": "g9/regular-polygons",
+   "skill": "Đa giác đều",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Người ta muốn làm một khung gỗ hình tam giác đều để đặt vừa khít một chiếc đồng hồ hình tròn có đường kính 50 cm. Độ dài các cạnh (phía bên trong) của khung gỗ phải bằng bao nhiêu cm? (Làm tròn kết quả đến hàng đơn vị).",
+   "options": [],
+   "answer": "87",
+   "solution": "Bán kính đường tròn nội tiếp $r = 25$ cm. Cạnh tam giác đều $a = 2r\\sqrt{3} = 50\\sqrt{3} \\approx 86,6$ cm. Làm tròn là 87 cm.",
+   "variant": false
+  },
+  {
+   "code": "wn7tlh",
+   "anchor": "wn7tlh-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa của số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\left[\\left(\\dfrac{1}{3}\\right)^2\\right]^4$ ta được:",
+   "options": [
+    "$\\left(\\dfrac{1}{3}\\right)^2$",
+    "$\\left(\\dfrac{1}{3}\\right)^8$",
+    "$\\left(\\dfrac{1}{3}\\right)^6$",
+    "$\\left(\\dfrac{1}{3}\\right)^4$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\left[\\left(\\dfrac{1}{3}\\right)^2\\right]^4 = \\left(\\dfrac{1}{3}\\right)^{2 \\cdot 4} = \\left(\\dfrac{1}{3}\\right)^8$.",
+   "variant": false
+  },
+  {
+   "code": "igiejf",
+   "anchor": "igiejf-016-09",
+   "type": "tl",
+   "title": "Câu 15a",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Để lát gạch nền một căn phòng có diện tích $30\\text{ m}^2$, chú Hùng sử dụng một loại gạch có kích thước như nhau, biết diện tích mỗi viên gạch là $0{,}25\\text{ m}^2$. Em hãy tính số viên gạch đủ để lát nền căn phòng đó.",
+   "options": [],
+   "answer": "120",
+   "solution": "Số viên gạch cần để lát nền căn phòng đó là:\n$30 : 0{,}25 = 120$ (viên).\n\nVậy số viên gạch cần dùng là $120$ viên.",
+   "variant": false
+  },
+  {
+   "code": "2jijjz",
+   "anchor": "2jijjz-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ phương trình $\\begin{cases} 1,5x - 0,6y = 0,3 \\\\ -2x + y = -2 \\end{cases}$ có nghiệm là:",
+   "options": [
+    "(0;0,5)",
+    "(-3;-8)",
+    "(1;0)",
+    "vô nghiệm"
+   ],
+   "answer": "B",
+   "solution": "Từ phương trình thứ hai: $y = 2x-2$. Thay vào phương trình thứ nhất: $1,5x - 0,6(2x-2) = 0,3 \\Rightarrow 1,5x - 1,2x + 1,2 = 0,3 \\Rightarrow 0,3x = -0,9 \\Rightarrow x=-3$. Suy ra $y = 2(-3)-2 = -8$.",
+   "variant": false
+  },
+  {
+   "code": "jzrvsh",
+   "anchor": "jzrvsh-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/vector-basics",
+   "skill": "Hướng của vectơ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AB, AC$. Hỏi cặp véctơ nào sau đây cùng hướng?",
+   "options": [
+    "$\\vec{AB}$ và $\\vec{MB}$.",
+    "$\\vec{MN}$ và $\\vec{CB}$.",
+    "$\\vec{MA}$ và $\\vec{MB}$.",
+    "$\\vec{AN}$ và $\\vec{CA}$."
+   ],
+   "answer": "A",
+   "solution": "Vectơ $\\vec{AB}$ và $\\vec{MB}$ đều nằm trên đường thẳng $AB$ và có cùng hướng từ $A$ đến $B$ (vì $M$ nằm giữa $A$ và $B$).",
+   "variant": false
+  },
+  {
+   "code": "sv2ub6",
+   "anchor": "sv2ub6-002-r04",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa của số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép nhân $\\left(-\\dfrac{1}{2}\\right)^3 \\cdot \\left(-\\dfrac{1}{2}\\right)^2$ là",
+   "options": [
+    "$\\dfrac{1}{32}$",
+    "$-\\dfrac{1}{32}$",
+    "$-\\dfrac{1}{16}$",
+    "$\\dfrac{1}{16}$"
+   ],
+   "answer": "B",
+   "solution": "$\\left(-\\dfrac{1}{2}\\right)^3 \\cdot \\left(-\\dfrac{1}{2}\\right)^2 = \\left(-\\dfrac{1}{2}\\right)^{3+2} = \\left(-\\dfrac{1}{2}\\right)^5 = -\\dfrac{1}{32}$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/vectors-in-coordinates",
+   "skill": "Vectơ chỉ phương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong mặt phẳng với hệ toạ độ $Oxy$, một vectơ chỉ phương của đường thẳng $d: \\begin{cases} x = 2025 + 2t \\\\ y = 2026 - 3t \\end{cases}$ là:",
+   "options": [
+    "(3; -2)",
+    "(3; 2)",
+    "(2; -3)",
+    "(2; 3)"
+   ],
+   "answer": "C",
+   "solution": "Đường thẳng có phương trình tham số $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\end{cases}$ có vectơ chỉ phương là $\\vec{u} = (a; b)$. Ở đây $\\vec{u} = (2; -3)$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-20",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình lượng giác $\\sin x = \\dfrac{\\sqrt{2}}{2}$.",
+   "options": [],
+   "answer": "$x=\\dfrac{\\pi}{4}+2k\\pi$; $x=\\dfrac{3\\pi}{4}+2k\\pi$ $(k\\in\\mathbb{Z})$",
+   "solution": "$\\sin x = \\dfrac{\\sqrt{2}}{2} \\Leftrightarrow \\sin x = \\sin \\dfrac{\\pi}{4}$.\nNghiệm của phương trình là $x = \\dfrac{\\pi}{4} + k2\\pi$ hoặc $x = \\pi - \\dfrac{\\pi}{4} + k2\\pi = \\dfrac{3\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "oqsyyn",
+   "anchor": "oqsyyn-011-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "So sánh số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm số lớn nhất trong dãy số: $\\dfrac{-10}{19}; \\dfrac{-9}{19}; \\dfrac{-8}{19}; \\dfrac{-7}{19}; \\dfrac{-6}{19}; \\dfrac{-5}{19}$.",
+   "options": [
+    "$\\dfrac{5}{19}$",
+    "$\\dfrac{-10}{19}$",
+    "$\\dfrac{7}{19}$",
+    "$\\dfrac{-5}{19}$"
+   ],
+   "answer": "D",
+   "solution": "Các phân số có cùng mẫu dương $19$. Tử số lớn nhất là $-5$, nên phân số lớn nhất là $\\dfrac{-5}{19}$.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Kiểm tra nghiệm của phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình nào dưới đây nhận cặp số $(-2; 4)$ làm nghiệm?",
+   "options": [
+    "$x - 2y = 0$",
+    "$2x + y = 0$",
+    "$x - y = 2$",
+    "$x + 2y + 1 = 0$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x = -2, y = 4$ vào các phương trình: A: $-2 - 2(4) = -10 \\neq 0$; B: $2(-2) + 4 = 0$ (đúng); C: $-2 - 4 = -6 \\neq 2$; D: $-2 + 2(4) + 1 = 7 \\neq 0$. Vậy phương trình B nhận cặp $(-2; 4)$ làm nghiệm.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Phép chia phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x,y$ khác không, tính $\\dfrac{8y^2}{9x^2}:\\dfrac{4y}{3x^2}$.",
+   "options": [
+    "$\\dfrac{32y^3}{27x^2}$",
+    "$\\dfrac{8y}{3}$",
+    "$\\dfrac{2y^2}{3}$",
+    "$\\dfrac{2y}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $\\dfrac{8y^2}{9x^2} : \\dfrac{4y}{3x^2} = \\dfrac{8y^2}{9x^2} \\cdot \\dfrac{3x^2}{4y} = \\dfrac{8y^2 \\cdot 3x^2}{9x^2 \\cdot 4y} = \\dfrac{24x^2y^2}{36x^2y} = \\dfrac{2y}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-06",
+   "type": "mc",
+   "title": "Đề 1 - Câu 6",
+   "lesson": "g6/data-collection",
+   "skill": "Đọc bảng thống kê",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Có $15$ học sinh nặng $39;40;41;42;43;45$ kg với số học sinh tương ứng là $1;4;3;4;1;2$. Có bao nhiêu học sinh nặng $42$ kg?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "A",
+   "solution": "Mức $42$ kg đứng thứ tư, có tần số $4$.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-17",
+   "type": "tl",
+   "title": "Câu 16",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tứ giác nội tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ giác ABCD nội tiếp đường tròn tâm O. Tính số đo của góc A, biết $\\widehat{C} = 110^\\circ$.",
+   "options": [],
+   "answer": "$70^\\circ$",
+   "solution": "Do tứ giác ABCD nội tiếp đường tròn nên tổng hai góc đối bằng $180^\\circ$.\nTa có $\\widehat{A} + \\widehat{C} = 180^\\circ$.\nSuy ra $\\widehat{A} = 180^\\circ - \\widehat{C} = 180^\\circ - 110^\\circ = 70^\\circ$.\nVậy $\\widehat{A} = 70^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-21",
+   "type": "tl",
+   "title": "Bài 3b",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán phân số thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bạn Nam đọc một cuốn truyện dày $180$ trang trong $3$ ngày. Ngày thứ nhất, Nam đọc được $\\dfrac{1}{2}$ tổng số trang. Ngày thứ hai, Nam đọc được bằng $60\\%$ số trang ngày thứ nhất.\nTính số trang Nam đọc trong ngày thứ hai.",
+   "options": [],
+   "answer": "54",
+   "solution": "Ngày thứ nhất Nam đọc $180:2=90$ trang. Ngày thứ hai Nam đọc $90\\cdot60\\%=54$ trang.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho ba số $a$, $b$, $c$ tỉ lệ với $6; 8; 7$ ta có dãy tỉ số:",
+   "options": [
+    "$\\dfrac{a}{7} = \\dfrac{b}{6} = \\dfrac{c}{8}$",
+    "$\\dfrac{a}{8} = \\dfrac{b}{7} = \\dfrac{c}{6}$",
+    "$\\dfrac{a}{6} = \\dfrac{b}{7} = \\dfrac{c}{8}$",
+    "$\\dfrac{a}{6} = \\dfrac{b}{8} = \\dfrac{c}{7}$"
+   ],
+   "answer": "D",
+   "solution": "Ba số $a$, $b$, $c$ tỉ lệ với $6; 8; 7$ ta có dãy tỉ số $\\dfrac{a}{6} = \\dfrac{b}{8} = \\dfrac{c}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tổng các góc trong tứ giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ giác ABCD, trong đó $\\widehat{A} + \\widehat{B} = 140^\\circ$. Tổng $\\widehat{C} + \\widehat{D}$ bằng bao nhiêu?",
+   "options": [
+    "$130^\\circ$.",
+    "$160^\\circ$.",
+    "$200^\\circ$.",
+    "$220^\\circ$."
+   ],
+   "answer": "D",
+   "solution": "Tổng các góc trong một tứ giác bằng $360^\\circ$. Do đó $\\widehat{C} + \\widehat{D} = 360^\\circ - (\\widehat{A} + \\widehat{B}) = 360^\\circ - 140^\\circ = 220^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "o4jatt",
+   "anchor": "o4jatt-001-01",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Sắp xếp chiều cao của bốn bạn theo thứ tự từ cao đến thấp: $1{,}54\\text{m}$; $1{,}451\\text{m}$; $1{,}450\\text{m}$; $1{,}405\\text{m}$.",
+   "options": [],
+   "answer": "$1{,}54\\text{m} > 1{,}451\\text{m} > 1{,}450\\text{m} > 1{,}405\\text{m}$",
+   "solution": "Ta có: $1{,}54 > 1{,}451 > 1{,}450 > 1{,}405$. Vậy thứ tự từ cao đến thấp là: $1{,}54\\text{m} > 1{,}451\\text{m} > 1{,}450\\text{m} > 1{,}405\\text{m}$.",
+   "variant": false
+  },
+  {
+   "code": "m5a4mq",
+   "anchor": "m5a4mq-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Tính chất hình thang cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình thang cân $ABCD$ có $\\widehat A=\\widehat B\\ne90^\\circ$. Cặp cạnh nào song song?",
+   "options": [
+    "$AD \\parallel BC$",
+    "$AB \\parallel CD$",
+    "$AC \\parallel BC$",
+    "$AD \\parallel CD$"
+   ],
+   "answer": "B",
+   "solution": "Hai góc bằng nhau và không vuông nằm kề cùng một đáy nên $AB\\parallel CD$.",
+   "variant": false
+  },
+  {
+   "code": "pf6hlm",
+   "anchor": "pf6hlm-009-07",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tìm giá trị nhỏ nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giá trị nhỏ nhất của biểu thức: $B = x^4 + (y-\\dfrac{2}{7})^6 - 2001$",
+   "options": [],
+   "answer": "-2001",
+   "solution": "Ta có $x^4 \\ge 0$ với mọi $x$ và $(y-\\dfrac{2}{7})^6 \\ge 0$ với mọi $y$.\nDo đó $B = x^4 + (y-\\dfrac{2}{7})^6 - 2001 \\ge 0 + 0 - 2001 = -2001$.\nDấu bằng xảy ra khi $x=0$ và $y-\\dfrac{2}{7}=0$, tức là $x=0$ và $y=\\dfrac{2}{7}$.\nVậy giá trị nhỏ nhất của $B$ là -2001.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/angles-and-opposite-sides",
+   "skill": "Quan hệ góc và cạnh",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\widehat{B} = 70^\\circ, \\widehat{A} = 50^\\circ, \\widehat{C} = 60^\\circ$. Em hãy chọn câu trả lời ĐÚNG nhất.",
+   "options": [
+    "$BC < AB < AC$",
+    "$AC < AB < BC$",
+    "$AC < BC < AB$",
+    "$AB < BC < AC$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\widehat{A} < \\widehat{C} < \\widehat{B}$ ($50^\\circ < 60^\\circ < 70^\\circ$). Theo quan hệ giữa góc và cạnh đối diện, ta có $BC < AB < AC$.",
+   "variant": false
+  },
+  {
+   "code": "vmfkof",
+   "anchor": "vmfkof-010-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Điểm cực trị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $f$ có đạo hàm trên $\\mathbb R$. Biết $f^\\prime(x)>0$ trên $(-\\infty;0)$ và $(2;+\\infty)$, còn $f^\\prime(x)<0$ trên $(0;2)$. Hàm số đạt cực tiểu tại giá trị nào của $x$?",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": "B",
+   "solution": "Đạo hàm đổi dấu từ âm sang dương tại $x=2$ nên hàm số đạt cực tiểu tại đó.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g11/line-perpendicular-plane",
+   "skill": "Đường thẳng vuông góc mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có tất cả các cạnh bên bằng nhau và $ABCD$ là hình vuông tâm $O$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$AB \\perp (SBC)$.",
+    "$SO \\perp (ABCD)$.",
+    "$SA \\perp (ABCD)$.",
+    "$AC \\perp (SBC)$."
+   ],
+   "answer": "B",
+   "solution": "Hình chóp có các cạnh bên bằng nhau và đáy là hình vuông thì chân đường cao hạ từ đỉnh $S$ trùng với tâm $O$ của đáy. Vậy $SO \\perp (ABCD)$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g10/triangle-relations",
+   "skill": "Hệ thức lượng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ có diện tích $S$ và các cạnh $BC=a, AC=b, AB=c$. Kí hiệu $p$ và $R$ lần lượt là nửa chu vi và bán kính đường tròn ngoại tiếp tam giác $ABC$. Công thức nào dưới đây đúng?",
+   "options": [
+    "$S = pR$",
+    "$S = \\dfrac{abc}{2R}$",
+    "$S = p(p-a)(p-b)(p-c)$",
+    "$S = \\dfrac{abc}{4R}$"
+   ],
+   "answer": "D",
+   "solution": "Công thức tính diện tích tam giác theo bán kính đường tròn ngoại tiếp là $S = \\dfrac{abc}{4R}$.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\dfrac{a}{b}=\\dfrac{c}{d}$ với $b,d,b-d,b+d$ khác không. Đẳng thức nào luôn đúng?",
+   "options": [
+    "$\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a+c}{b-d}$",
+    "$\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a-c}{d-b}$",
+    "$\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a-c}{b-d}$",
+    "$\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a-c}{b+d}$"
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất của tỉ lệ thức, ta có $\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a-c}{b-d}$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-20",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán phân số thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bạn Nam đọc một cuốn truyện dày $180$ trang trong $3$ ngày. Ngày thứ nhất, Nam đọc được $\\dfrac{1}{2}$ tổng số trang. Ngày thứ hai, Nam đọc được bằng $60\\%$ số trang ngày thứ nhất.\nTính số trang Nam đọc trong ngày thứ nhất.",
+   "options": [],
+   "answer": "90",
+   "solution": "Số trang Nam đọc trong ngày thứ nhất là:\n$180 \\cdot \\dfrac{1}{2} = 90$ (trang).\nVậy ngày thứ nhất Nam đọc được $90$ trang.",
    "variant": false
   }
  ]
