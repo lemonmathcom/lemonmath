@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phương pháp số phần bằng nhau • Toán tiểu học | LemonMath</title>
+<meta name="description" content="Thử chia chanh, tô sơ đồ tổng – tỉ và hiệu – tỉ, giải bài toán ẩn tổng và khám phá cách vẽ của sáu nền giáo dục.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f1;color:#103f38;font:17px/1.65 system-ui,sans-serif}main,header{width:min(940px,92%);margin:auto}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;padding:20px 0}a{color:#086454;text-underline-offset:4px}header a:first-child{font-weight:900;font-size:23px;text-decoration:none}article,section,details{background:white;border:1px solid #d4dfd6;border-radius:22px;padding:clamp(16px,4vw,36px);margin:20px 0}article{background:#103f38;color:#fffbe4;position:relative;overflow:hidden}article svg{float:right;width:31%}h1,h2,h3{line-height:1.2;letter-spacing:-.035em;margin:12px 0}h1{font-size:clamp(32px,5vw,54px)}h2{font-size:clamp(24px,4vw,34px)}small{font-weight:800;letter-spacing:.09em;color:#157768}article small{color:#ffe167}nav{clear:both;padding-top:12px}nav a,button{padding:10px 16px;border-radius:14px;background:#edf4ee;border:1px solid #bdd4c7;color:#104339;text-decoration:none;font:bold 16px system-ui;cursor:pointer}nav a:first-child,button:hover{background:#ffe476}button[aria-pressed=true],.action{background:#116354;color:white}.board{background:#f4f7f3;border-radius:16px;padding:18px;margin:18px 0}.bar{display:grid;grid-template-columns:42px repeat(var(--cols),1fr);gap:4px;align-items:center;margin:8px 0}.bar button{padding:0;min-height:52px;border-radius:7px;background:#fff;border:2px dashed #879e95}.bar button[aria-pressed=true]{background:#ffdf53;color:#183c35;border:2px solid #c89008}.bar:last-child button[aria-pressed=true]{background:#84e0c8;border-color:#258471}summary{cursor:pointer;font-weight:bold}details{padding:16px 20px;margin:10px 0}input{accent-color:#116354;max-width:100%}input[type=number]{width:90px;border:2px solid #92b6a5;padding:9px;border-radius:10px;font:inherit}output{display:block;font-weight:650;margin:12px 0}pre{font:bold clamp(12px,3vw,20px)/1.6 monospace;color:#116354;white-space:pre-wrap}footer{margin:30px 0 60px}button:focus-visible,a:focus-visible{outline:3px solid #dd6d28} @media(max-width:550px){article svg{width:30%}.board{padding:10px}.bar{gap:2px}nav a,button{padding:10px;font-size:14px}}
+</style>
+<header><a href="/vi/">🍋 LemonMath</a><a href="/vi/lop-5/">Toán lớp 5</a></header>
+<main><article>
+<svg viewBox="0 0 260 210" aria-hidden="true"><defs><g id="fruit" transform="rotate(-28)"><path fill="#ffdc41" d="M-48 0Q-44 -7 -40 -7C-21 -40 24 -33 39 -8Q52 0 40 7C18 40 -25 34 -41 7Z"/><path d="M-26 -10Q-17 -19 -4 -18" stroke="#fff5ab" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M36 -5Q28 -38 63 -34Q59 -9 36 -5" fill="#71d69b"/></g></defs><circle cx="130" cy="105" r="98" fill="#20574b"/><use href="#fruit" x="71" y="73"/><use href="#fruit" x="171" y="73"/><use href="#fruit" x="45" y="157"/><use href="#fruit" x="130" y="157"/><use href="#fruit" x="215" y="157"/></svg>
+<small>TOÁN TIỂU HỌC • LỚP 4–5</small><h1>Phương pháp số phần bằng nhau</h1>
+<p>Hai bạn có 30 quả chanh. An được 2 túi, Bình được 3 túi. Liệu em có thể biết mỗi bạn được bao nhiêu quả mà không mở túi?</p>
+<nav><a href="#thu">Thử tô sơ đồ</a><a href="#tap">Tự luyện</a><a href="#world">Vòng quanh thế giới</a></nav></article>
+<details><summary>Còn thiếu một manh mối. Em đoán là gì?</summary><p>Mỗi túi phải có <b>cùng số quả</b>. Nếu hai túi của An mỗi túi có 3 quả còn ba túi của Bình mỗi túi có 8 quả, tổng vẫn là 30! Từ đây, ta chỉ dùng các túi có số quả bằng nhau. Một túi là một phần.</p></details>
+<section id="thu"><small>01 / THÍ NGHIỆM</small><h2>Số đã biết nằm ở đâu?</h2>
+<p>An luôn có 2 túi. Mỗi ô là một túi có cùng số quả. Kéo thanh trượt để đổi số túi của Bình rồi thử cả hai cách cho dữ kiện.</p>
+<div class="row"><button id="sum">Biết tổng</button><button id="diff">Biết hiệu</button></div>
+<div class="board"><label>Bình có <b id="count"></b> túi &nbsp; <input type="range" id="slider" min="3" max="7" value="3"></label>
+<p id="task"></p><div id="bars"></div></div>
+<div class="row"><button id="check" class="action">Kiểm tra vùng tô</button><button id="hint">Gợi ý</button><button id="solve">Xem cách giải</button></div>
+<output id="feedback"></output><div id="work"></div>
+<details><summary>Vì sao không lấy 30 chia cho 2 bạn?</summary>Chia cho 2 sẽ cho số quả trung bình mỗi bạn. Trong đề ban đầu, An có 2 trong 5 túi nên nhận 2/5 tổng số quả. Còn 2/3 là tỉ số giữa số quả của An và của Bình. Hai phân số này so sánh với hai lượng khác nhau.</details></section>
+<section><h2>Ba câu hỏi để tự giải</h2><ol><li><b>Vẽ mấy ô?</b> Nếu A bằng 2/3 của B, vẽ A có 2 ô, B có 3 ô cùng cỡ.</li><li><b>Số đã biết ứng với mấy ô?</b> Tổng gồm cả hai hàng. Hiệu chỉ gồm phần dài hơn. Nếu biết riêng một hàng, hãy đếm ô của hàng đó.</li><li><b>Mỗi ô đáng giá bao nhiêu?</b> Chia số đã biết cho số ô vừa đếm. Nhân kết quả với số ô của từng hàng, rồi kiểm tra cả tỉ số lẫn dữ kiện ban đầu.</li></ol></section><section><small>02 / THÁO GỠ BÀI KHÓ</small><h2>Khi đề bài giấu số phần</h2>
+<details open><summary>Hiệu – tỉ • Đường đua ốc sên</summary>
+<p>Ốc Nâu bò được quãng đường bằng 3/5 quãng đường của Ốc Đốm. Đốm đi xa hơn Nâu 16 cm. Mỗi bạn bò được bao xa?</p>
+<pre>Nâu   ▢ ▢ ▢
+Đốm   ▢ ▢ ▢ ■ ■
+            └─┘ 16 cm</pre>
+<p>Che ba cặp ô bằng nhau, ta còn 5 − 3 = 2 ô. Một ô dài 16 : 2 = 8 cm. Nâu bò được 8 × 3 = 24 cm, Đốm bò được 8 × 5 = 40 cm. Thử lại, 40 − 24 = 16 cm và 24/40 = 3/5.</p></details>
+<details><summary>Ẩn tổng • Hàng rào quanh vườn</summary><p>Vườn hình chữ nhật có chu vi 64 m. Chiều rộng bằng 3/5 chiều dài. Tìm hai kích thước.</p>
+<pre>Rộng  ▢ ▢ ▢
+Dài   ▢ ▢ ▢ ▢ ▢</pre>
+<p>Đi hết một vòng, em đi qua mỗi loại cạnh hai lần. Hai hàng trên chỉ dài 64 : 2 = 32 m. Mỗi ô dài 32 : (3 + 5) = 4 m. Vườn rộng 12 m, dài 20 m. Kiểm tra bằng cách đi đủ bốn cạnh, 12 + 20 + 12 + 20 = 64 m.</p></details>
+<details><summary>Chuyển phần • Sau khi tặng bạn</summary><p>Mai và Hà có 42 nhãn vở. Mai tặng Hà 5 chiếc thì số nhãn của Mai bằng 3/4 số nhãn của Hà. Lúc đầu mỗi bạn có bao nhiêu?</p>
+<pre>Sau khi tặng
+Mai   ▢ ▢ ▢
+Hà    ▢ ▢ ▢ ▢</pre>
+<p>Không chiếc nào mất đi. Tổng vẫn là 42 nên mỗi ô là 42 : 7 = 6 chiếc. Sau khi tặng, Mai có 18, Hà có 24. Đi ngược lại, lúc đầu Mai có 18 + 5 = 23 chiếc và Hà có 24 − 5 = 19 chiếc.</p></details>
+<details><summary>Ba bạn • Làm sao để ô của Bình bằng nhau?</summary>
+<p>An có số thẻ bằng 2/3 của Bình. Bình có số thẻ bằng 2/5 của Chi. Cả ba có 60 thẻ. Có thể vẽ ngay 2, 3 và 5 ô không?</p>
+<p>Bình đang được vẽ bằng 3 ô ở cặp đầu và 2 ô ở cặp sau. Chia mỗi ô của cặp đầu thành 2, mỗi ô của cặp sau thành 3 để Bình có 6 ô ở cả hai hình.</p>
+<pre>An    ▪▪▪▪
+Bình  ▪▪▪▪▪▪
+Chi   ▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪</pre>
+<p>Một ô ứng với 60 : (4 + 6 + 15) = 2 thẻ. An có 8, Bình có 12 và Chi có 30 thẻ. Kiểm tra, 8/12 = 2/3 và 12/30 = 2/5.</p></details></section>
+<section id="tap"><small>03 / TỰ LUYỆN</small><h2>Em tìm được mấy ngôi sao?</h2><p id="score"></p><div id="quiz"></div></section><section id="world"><small>04 / VÒNG QUANH THẾ GIỚI</small><h2>Một bài toán, nhiều cách nhìn</h2>
+<p>Hãy mang 30 quả chanh chia theo tỉ lệ 2 : 3 đi du lịch. Các ví dụ dưới đây do LemonMath biên soạn dựa trên từng tài liệu. Mỗi nguồn minh họa một cách dạy, có cả tài liệu dành cho lớp lớn hơn.</p>
+<details open><summary>Việt Nam • Sơ đồ đoạn thẳng</summary><pre>An    |———|———|
+Bình  |———|———|———|</pre>Đếm khoảng giữa hai vạch. Hàng An có ba vạch nhưng chỉ có hai phần. Tổng số phần bằng nhau là 2 + 3 = 5. Giá trị một phần là 30 : 5 = 6 quả. An nhận 12 quả, Bình nhận 18 quả. <a href="https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1658/UserFiles/cac-bai-toan-tong-ti-lop-5-cac-bai-toan-tong-ti-lop-5-04dec284-8fee-4778-8f24-480971920e57.pdf">Bài tập tổng – tỉ</a>.</details>
+<details><summary>Singapore • Model method</summary><pre>5 ô → 30 quả
+1 ô →  6 quả
+3 ô → 18 quả</pre>Thử che hàng của An. Nếu chỉ biết Bình có 18 quả, em vẫn tìm được một ô bằng cách chia 18 cho 3, rồi nhân đôi để tìm số quả của An. <a href="https://www.singaporemath.com/pages/what-is-singapore-math">Singapore Math, giới thiệu phương pháp</a>.</details>
+<details><summary>Nhật Bản • Từ băng giấy đến đoạn thẳng</summary><pre>Phần   0   1   2   3   4   5
+Quả    0   6  12  18  24  30</pre>Gấp hoặc đánh dấu băng giấy thành năm đoạn bằng nhau. Đặt số phần và số quả trên hai dòng thẳng cột. Em có thể đọc ngay lượng của 2 phần và 3 phần. <a href="https://www.shinko-keirin.co.jp/keirinkan/sho/text_2020/sansu/file/sansu_pamphlet.pdf#page=16">Keirinkan, các dạng sơ đồ</a>.</details>
+<details><summary>Anh • Bar model</summary><pre>An    [ 6 ][ 6 ]      ⎫
+Bình  [ 6 ][ 6 ][ 6 ] ⎭ 30</pre>Dấu ngoặc ôm cả hai thanh. Nếu đặt số 30 trên riêng thanh của Bình, mỗi ô sẽ là 10 và cả hai sẽ có 50 quả. Vị trí ghi số làm thay đổi đề toán! <a href="https://www.ncetm.org.uk/media/0mzbcnny/ncetm_ks3_theme_3.pdf#page=6">NCETM, Key Stage 3</a>.</details>
+<details><summary>Mỹ • Tape diagram</summary><pre>[ A ][ A ][ B ][ B ][ B ]</pre>Nối hai dải thành một để đọc phần của mỗi bạn trong tổng. An lấy 2/5 của 30, Bình lấy 3/5 của 30. Thử đổi tổng thành 60, tỉ số giữa hai bạn vẫn là 2 : 3. <a href="https://cms-assets.illustrativemathematics.org/tldiorbhw7ytzbluhrv2sj47ty6a#page=4">Illustrative Mathematics, bài 16</a>.</details>
+<details><summary>Pháp • Schéma en barres</summary><pre>An    [  ][  ]
+Bình  [  ][  ][  ]</pre>Hãy vẽ trước khi tính. Mọi ô có cùng giá trị nên được vẽ bằng nhau. Thử chỉ vào phần chênh lệch và đặt một đề mới với hiệu là 6 quả. <a href="https://eduscol.education.gouv.fr/sites/default/files/document/guide-resolution-de-problemes-cours-moyen-90990.pdf#page=119">Éduscol, hướng dẫn giải toán</a>.</details>
+<details><summary>Úc • Tách phần đã biết</summary><pre>[ A ][ A ][ B ][ B ][ B ] + 4</pre>Thêm 4 quả để riêng làm nước chanh. Nếu cả giỏ có 34 quả, trước hết phải bỏ 4 quả ngoài sơ đồ, rồi mới chia 30 quả còn lại thành 5 phần. <a href="https://education.nsw.gov.au/content/dam/main-education/schooling/parents-and-carers/choosing-a-school-setting/selective-high-schools-and-opportunity-classes-parents/documents/shs-practice-tests/shs-practice-test-1/PT1_SHS_maths_answers_explained.pdf#page=6">NSW Department of Education, bài giải mẫu</a>.</details></section>
+<footer><b>Thử làm giáo viên.</b> Vẽ hai hàng 3 ô và 5 ô. Tự chọn giá trị một ô rồi viết hai đề có cùng đáp số, một đề cho tổng và một đề cho hiệu. Đổi đề với bạn và xem bạn tô những ô nào. <a href="#thu">Quay lại sơ đồ ↑</a></footer></main><script>
+'use strict';
+const el=id=>document.getElementById(id);
+let diff=false,n;
+function reset(){
+ n=Number(el('slider').value);
+ el('count').textContent=n;
+ el('sum').setAttribute('aria-pressed',!diff);
+ el('diff').setAttribute('aria-pressed',diff);
+ el('task').textContent=(diff?'Bình hơn An '+(n-2)*6:'Cả hai có '+(n+2)*6)+' quả. Chạm để tô đúng các ô ứng với số quả này. Chạm lần nữa để bỏ tô.';
+ el('bars').replaceChildren();
+ for(const [name,k] of [['An',2],['Bình',n]]){
+ const row=document.createElement('div');
+ row.className='bar';row.style.setProperty('--cols',n);row.textContent=name;
+ for(let i=1;i<=k;i++){
+ const b=document.createElement('button');
+ b.setAttribute('aria-label',name+' túi '+i);b.setAttribute('aria-pressed',false);
+ b.dataset.target=(!diff||i>2)?'true':'false';
+ b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');el('feedback').textContent='';el('work').textContent='';document.querySelectorAll('.bar button').forEach(x=>x.textContent='')};
+ row.append(b)}
+ el('bars').append(row)}
+ el('feedback').textContent=el('work').textContent='';
+}
+el('sum').onclick=()=>{diff=false;reset()};
+el('diff').onclick=()=>{diff=true;reset()};
+el('slider').oninput=reset;
+el('hint').onclick=()=>el('feedback').textContent=diff?'Ghép hai túi của An với hai túi đầu của Bình. Tô những túi chưa có đôi.':'Cả hai bạn cùng đổ chanh vào một giỏ. Túi nào được đổ vào?';
+function solve(){
+ const k=diff?n-2:n+2;
+ document.querySelectorAll('.bar button').forEach(x=>{x.setAttribute('aria-pressed',x.dataset.target);x.textContent=6});
+ el('work').innerHTML='<p>'+(diff?'Gạch đi hai cặp túi bằng nhau. Còn '+n+' − 2':'Gộp hai hàng, ta có 2 + '+n)+' = '+k+' phần.</p><p>Mỗi túi có '+6*k+' : '+k+' = 6 quả. An có 6 × 2 = 12 quả. Bình có 6 × '+n+' = '+6*n+' quả.</p><b>Thử lại, '+6*n+(diff?' − ':' + ')+'12 = '+6*k+' quả.</b>';
+}
+el('solve').onclick=()=>{el('feedback').textContent='';solve()};
+el('check').onclick=()=>{
+ if([...document.querySelectorAll('.bar button')].every(b=>b.getAttribute('aria-pressed')===b.dataset.target)){solve();el('feedback').textContent='Đúng rồi! Mỗi ô được tô là một phần của số đã biết.'}else el('hint').click()
+};
+reset();
+const qs=[
+['Có 36 bông hoa đỏ và vàng. Cứ 4 bông đỏ có 5 bông vàng. Có bao nhiêu bông đỏ?',16,'Tổng gồm cả hai màu.','36 : (4 + 5) = 4. Có 4 × 4 = 16 bông đỏ.'],
+['Số sách của Na và Tú có tỉ số 3 : 7. Tú hơn Na 24 quyển. Tú có mấy quyển?',42,'24 quyển nằm ở phần dài hơn của hàng Tú.','24 : (7 − 3) = 6. Tú có 6 × 7 = 42 quyển.'],
+['Một sợi dây dài 45 m được cắt làm hai đoạn. Đoạn ngắn bằng 2/3 đoạn dài. Đoạn ngắn dài mấy mét?',18,'2/3 so với đoạn dài. Cả dây gồm bao nhiêu phần?','45 : (2 + 3) × 2 = 18 m.'],
+['Sân hình chữ nhật có chu vi 90 m. Rộng bằng 4/5 dài. Chiều dài là bao nhiêu mét?',25,'Hai thanh biểu diễn nửa chu vi.','90 : 2 = 45. Chiều dài là 45 : 9 × 5 = 25 m.'],
+['Có 48 viên bi. Sau khi Sơn cho Lan 4 viên, Sơn có số bi gấp đôi Lan. Lúc đầu Sơn có mấy viên?',36,'Vẽ lúc sau với 2 phần và 1 phần. Trả lại Sơn 4 viên.','Lúc sau Sơn có 48 : 3 × 2 = 32 viên. Lúc đầu Sơn có 32 + 4 = 36 viên.'],
+['Ba giỏ có 54 quả. Giỏ A bằng 1/2 giỏ B, giỏ B bằng 2/3 giỏ C. Giỏ C có mấy quả?',27,'Cùng vẽ B bằng 2 ô trong cả hai cặp.','A, B, C lần lượt có 1, 2, 3 phần. C có 54 : 6 × 3 = 27 quả.']
+];
+const won=new Set();
+function score(){el('score').textContent='★ '+won.size+' / '+qs.length+(won.size===qs.length?' • Em đã hoàn thành cả sáu thử thách!':' • Giải đúng trước khi mở lời giải được một sao. Tải lại để chơi lại.')}
+score();
+qs.forEach(([q,a,h,s],i)=>{
+ const f=document.createElement('form');
+ f.innerHTML='<p><b>Bài '+(i+1)+'.</b> '+q+'</p><div class="row"><input type="number" min="0" required aria-label="Đáp số bài '+(i+1)+'"><button class="action">Thử đáp số</button><button type="button">Gợi ý</button><button type="button">Lời giải</button></div><output></output>';
+ const out=f.querySelector('output'),buttons=f.querySelectorAll('button');
+ let shown=false;
+ buttons[1].onclick=()=>out.textContent=h;
+ buttons[2].onclick=()=>{shown=true;out.textContent=s};
+ f.onsubmit=e=>{e.preventDefault();if(f.querySelector('input').valueAsNumber===a){if(!shown)won.add(i);score();out.textContent=(won.has(i)?'★ Chính xác! ':'Đúng rồi! ')+s}else out.textContent='Thử lại nhé. '+h};
+ el('quiz').append(f)
+});
+</script></html>
