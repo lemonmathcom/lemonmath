@@ -2080,7 +2080,7 @@
       run.signal.throwIfAborted();
       const names = {
         student: draftFilename(draft, 'phieu-hoc-sinh', 'pdf'),
-        teacher: draftFilename(draft, 'phieu-giao-vien', 'pdf')
+        teacher: draftFilename(draft, 'phieu-giao-vien', 'pdf').replace(/\.pdf$/, lang === 'vi' ? ' + đáp án.pdf' : '.pdf')
       };
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
@@ -2119,7 +2119,7 @@
       solutions?.remove();
       const sections = [[...snapshot.children]];
       if (solutions) sections.push([solutions]);
-      await settings.downloadWord(sections, filename, { imageProxy: root.dataset.pdfImageProxy, teacher: true });
+      await settings.downloadWord(sections, filename + (solutions && lang === 'vi' ? ' + đáp án' : ''), { imageProxy: root.dataset.pdfImageProxy, teacher: true });
       draftFeedback(preview, '');
     } catch (error) {
       console.error(error);

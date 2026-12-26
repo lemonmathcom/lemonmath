@@ -7,7 +7,8 @@ const root='vi/on-thi/2027';
 const keys=Object.keys(docs).sort((a,b)=>a.localeCompare(b,'vi',{numeric:true}));
 const title=k=>docs[k].split('\n')[0].replace(/^#\s*/,'').trim();
 const md=s=>render(s,{marked,katex,lang:'vi',warn:m=>console.warn(m)}).html;
-const link=(k,t)=>'<a href="/'+root+'/'+(k?k+'/':'')+'">'+t+'</a>';
+const hasAnswers=k=>k==='tinh-don-dieu'||/^## (?:Đáp án|Hướng dẫn chấm|Lời giải)|^\*{1,2}(?:Lời giải|Đáp án)[.*:]/mi.test(docs[k]||'');
+const link=(k,t)=>'<a href="/'+root+'/'+(k?k+'/':'')+'">'+t+(hasAnswers(k)?' + đáp án':'')+'</a>';
 const list=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
 const fold=(t,s)=>'<details><summary><strong>'+esc(t)+'</strong></summary>'+s+'</details>';
 module.exports=function({put,shell,examsDir}){

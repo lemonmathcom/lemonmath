@@ -2529,6 +2529,9 @@ body:has(.print-lesson) .foot-print { display: none; }
 .hn-list li { display: flex; gap: 8px; min-width: 0; }
 .hn-list time { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
 .hn-list a { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
+.hn-list a:has(.hn-answer) { display: flex; }
+.hn-list .hn-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.hn-list .hn-answer { white-space: pre; flex: none; }
 .hn-list a:hover { text-decoration: underline; }
 .hn-all { margin: 4px 0 0; font-size: .85rem; text-align: right; }
 .home-new + .home-quick { margin-top: 18px; }

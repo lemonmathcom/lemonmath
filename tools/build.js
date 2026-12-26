@@ -1103,8 +1103,8 @@ function newBox(lang, d, latestCount, totalCount) {
   const hn = require('./hn18/render');
   if (vi && hn.available) add('2026-12-18', 'Đề và lời giải Toán Hà Nội 18/12/2026 · Lớp 5, 9, 12', '/vi/on-hk1/ha-noi-2026/');
   add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
-  if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12', '/' + require('./hcm22/page').ROOT + '/');
-  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12', '/' + require('./hp29/page').ROOT + '/');
+  if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12 + đáp án', '/' + require('./hcm22/page').ROOT + '/');
+  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12 + đáp án', '/' + require('./hp29/page').ROOT + '/');
   if (vi) {
     // These collections have their own pages outside the library. Use the publication day in Vietnam.
     const updated = (...paths) => paths.map(file => {
@@ -1123,10 +1123,10 @@ function newBox(lang, d, latestCount, totalCount) {
     const recent = latestCount ? '<span><a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong></a>.</span>' : '';
     bankNotice = '<div class="hn-counts">' + recent +
       '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
-    add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
-    add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
-    add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
-    add(updated('data/nbv12-cd01.md'), '147 câu về tính đơn điệu của hàm số · Toán 12', root + 'tinh-don-dieu/');
+    add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
+    add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
+    add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
+    add(updated('data/nbv12-cd01.md'), '147 câu về tính đơn điệu của hàm số · Toán 12 + đáp án', root + 'tinh-don-dieu/');
   }
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
@@ -1135,9 +1135,12 @@ function newBox(lang, d, latestCount, totalCount) {
   const seen = new Set();
   const list = items.map((x, i) => ({ x, i })).sort((a, b) => b.x.date.localeCompare(a.x.date) || a.i - b.i).map(({ x }) => x)
     .filter((x) => !seen.has(x.href) && seen.add(x.href)).slice(0, 40);
+  const itemTitle = title => title.endsWith(' + đáp án')
+    ? '<span class="hn-title">' + esc(title.slice(0, -' + đáp án'.length)) + '</span><span class="hn-answer"> + đáp án</span>'
+    : esc(title);
   const day = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
   return '<section class="home-new" aria-labelledby="new-h"><div class="hn-head"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2>' + bankNotice + '</div><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
-    list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + esc(x.title) + '</a></li>').join('') +
+    list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + itemTitle(x.title) + '</a></li>').join('') +
     '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
 }
 function homePage(lang, latestCount, totalCount) {
