@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 56860,
+  "questionCount": 56867,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "e03e7e7136e4b9c6e3d684fe": {"source":"[[LM0]]Chỉ đếm các chấm trong hộp A. Có [[LMONE1]] cây bút.[[LM2]]\n[[LM3]]Vậy chọn [[LM4]]B[[LM5]].[[LM6]]\n","en":"[[LM0]]Only count the dots in box A. There is [[LMONE1]] pen.[[LM2]]\n[[LM3]]So choose [[LM4]]B[[LM5]].[[LM6]]"},
@@ -73020,6 +73020,8 @@
     "9a547c621e49579a5d898687": {"source":"[[LM0]]Tam giác vuông tại C[[LM1]]\n","en":"[[LM0]]The triangle is right-angled at C.[[LM1]]\n"},
     "8da287e5aa717029b8e0d698": {"source":"[[LM0]]Tam giác cân tại A[[LM1]]\n","en":"[[LM0]]The triangle is isosceles with vertex angle at A.[[LM1]]\n"},
     "a0be4eed6225fcec009fe831": {"source":"[[LM0]]Tam giác vuông tại A[[LM1]]\n","en":"[[LM0]]The triangle is right-angled at A.[[LM1]]\n"},
-    "dfd08b024274673e4659e4a8": {"source":"[[LM0]]Ta có hệ thức [[LM1]], theo định lí Pythagore đảo, tam giác [[LM2]] vuông tại [[LM3]].[[LM4]]\n[[LM5]]Vậy chọn đáp án D.[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the converse of the Pythagorean theorem implies that triangle [[LM2]] is right-angled at [[LM3]].[[LM4]][[LM5]]The answer is D.[[LM6]]\n"}
+    "dfd08b024274673e4659e4a8": {"source":"[[LM0]]Ta có hệ thức [[LM1]], theo định lí Pythagore đảo, tam giác [[LM2]] vuông tại [[LM3]].[[LM4]]\n[[LM5]]Vậy chọn đáp án D.[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the converse of the Pythagorean theorem implies that triangle [[LM2]] is right-angled at [[LM3]].[[LM4]][[LM5]]The answer is D.[[LM6]]\n"},
+    "6f1a093c56b98e9f8d0492bb": {"source":"[[LM0]]Căn bậc hai số học của [[LM1]] là bao nhiêu?[[LM2]]\n","en":"[[LM0]]What is the principal square root of [[LM1]]?[[LM2]]\n"},
+    "2e541f451bd1a6ab670d7d38": {"source":"[[LM0]]Hệ số của đơn thức [[LM1]] là:[[LM2]]\n","en":"[[LM0]]What is the coefficient of the monomial [[LM1]]?[[LM2]]\n"}
   }
 }

@@ -116592,6 +116592,143 @@
    "answer": "D",
    "solution": "Ta có hệ thức $AB^2+AC^2=BC^2$, theo định lí Pythagore đảo, tam giác $ABC$ vuông tại $A$.\n\nVậy chọn đáp án D.",
    "variant": false
+  },
+  {
+   "code": "hdh2hq",
+   "anchor": "hdh2hq-008-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Căn bậc hai số học",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc hai số học của 25 là bao nhiêu?",
+   "options": [],
+   "answer": "5",
+   "solution": "$\\sqrt{25} = 5$.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm giá trị phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$\\dfrac{3}{4}$ của 60 bằng:",
+   "options": [],
+   "answer": "45",
+   "solution": "$\\dfrac{3}{4} \\cdot 60 = 45$.",
+   "variant": false
+  },
+  {
+   "code": "nq2bo4",
+   "anchor": "nq2bo4-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số thập phân 0,75 là:",
+   "options": [
+    "7,5",
+    "-0,75",
+    "5,7",
+    "-5,7"
+   ],
+   "answer": "B",
+   "solution": "Số đối của 0,75 là -0,75.",
+   "variant": false
+  },
+  {
+   "code": "fxbykc",
+   "anchor": "fxbykc-020-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Hệ số của đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ số của đơn thức $6x^2y^3z$ là:",
+   "options": [
+    "8",
+    "7",
+    "6",
+    "5"
+   ],
+   "answer": "C",
+   "solution": "Đơn thức $6x^2y^3z$ có hệ số là 6.",
+   "variant": false
+  },
+  {
+   "code": "s2uxxe",
+   "anchor": "s2uxxe-014-05",
+   "type": "mc",
+   "title": "5",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị $\\sqrt{(5{,}1)^2}$ bằng",
+   "options": [
+    "5,1",
+    "-5,1",
+    "26,1",
+    "-26,1"
+   ],
+   "answer": "A",
+   "solution": "$\\sqrt{(5{,}1)^2}=|5{,}1|=5{,}1$.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Số đối của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số thập phân $3,15$ là",
+   "options": [
+    "3,15",
+    "-31,5",
+    "31,5",
+    "-3,15"
+   ],
+   "answer": "D",
+   "solution": "Số đối của $3,15$ là $-3,15$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Phép nhân số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $(-8)\\cdot(-25)$.",
+   "options": [
+    "200",
+    "$(-200)$",
+    "$(-33)$",
+    "33"
+   ],
+   "answer": "A",
+   "solution": "$(-8)\\cdot(-25)=8\\cdot25=200$.",
+   "variant": false
   }
  ]
 }
