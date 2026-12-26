@@ -3426,7 +3426,8 @@ async function main() {
     world.build(lang, { examBankDir, ROOT, UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, modified: isoDay(gitDate('data/world.json')) });
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
-    require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
+    const worldFeature = lang === 'vi' ? require('./world-exams')({ shell, esc, put, abs }) : '';
+    require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs, worldFeature });
     homePage(lang, latestCount, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
