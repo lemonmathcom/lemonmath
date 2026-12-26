@@ -7095,13 +7095,13 @@
           "vi": "Đại số tuyến tính: không gian vectơ và ánh xạ tuyến tính",
           "en": "Linear algebra: vector spaces and linear maps",
           "summary": {
-            "vi": "Không gian véc-tơ, cơ sở và số chiều, ánh xạ tuyến tính, trị riêng và chéo hoá, không gian Euclide và dạng toàn phương.",
+            "vi": "Không gian vectơ, cơ sở và số chiều, ánh xạ tuyến tính, trị riêng và chéo hoá, không gian Euclid và dạng toàn phương.",
             "en": "Vector spaces, bases and dimension, linear maps, eigenvalues and diagonalisation, inner product spaces and quadratic forms."
           },
           "lessons": [
             {
               "id": "uni-vector-spaces",
-              "vi": "Không gian véc-tơ và không gian con",
+              "vi": "Không gian vectơ và không gian con",
               "en": "Vector spaces and subspaces",
               "minutes": 45
             },
@@ -7119,13 +7119,13 @@
             },
             {
               "id": "uni-eigen",
-              "vi": "Trị riêng, véc-tơ riêng và chéo hoá",
+              "vi": "Trị riêng, vectơ riêng và chéo hoá",
               "en": "Eigenvalues, eigenvectors and diagonalisation",
               "minutes": 50
             },
             {
               "id": "uni-euclidean-spaces",
-              "vi": "Không gian Euclide và quá trình Gram–Schmidt",
+              "vi": "Không gian Euclid và quá trình Gram–Schmidt",
               "en": "Inner product spaces and the Gram–Schmidt process",
               "minutes": 50
             },
@@ -7143,7 +7143,7 @@
           "vi": "Tờ công thức và đề ôn cuối kì",
           "en": "Formula sheets and end-of-term papers",
           "summary": {
-            "vi": "Hai tờ công thức một trang để in, hai đề ôn cuối kì tự luận có thang điểm và lời giải từng câu.",
+            "vi": "Hai tờ công thức một trang để in, hai đề ôn cuối kì tự luận có lời giải từng câu.",
             "en": "Two one-page formula sheets to print and two written end-of-term papers with marks and full solutions."
           },
           "lessons": [
