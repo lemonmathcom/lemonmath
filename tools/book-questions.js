@@ -47,4 +47,39 @@ function merge(base, markup, optionMarkup) {
   return { ...base, books: volumes, questions, lessons, papers,
     counts: { ...base.counts, questions: questions.length, bookQuestions: added.length, lessons: Object.keys(lessons).length } };
 }
-module.exports = { volumes, merge };
+// Book exercises embed statements in the stem. Only the four-part format
+// can be graded automatically. Preserve other formats as written responses.
+function forTest(q, markup, optionMarkup) {
+  if (q.type !== 'tf' || q.options.length) return q;
+  const source = statements.get(q.anchor);
+  const parts = source?.split(/\n\s*[a-d]\)\s*/);
+  const keys = [...q.answers[0].matchAll(/([a-d])\)\s*(Đúng|Sai|Đ|S)/gi)];
+  if (parts?.length !== 5 || keys.map(m => m[1]).join('') !== 'abcd') return { ...q, type: 'tl' };
+  const stem = markup(source, q.code, undefined, true, true);
+  if (!q.prompt.startsWith(stem)) return { ...q, type: 'tl' };
+  return { ...q, prompt: markup(parts[0], q.code, undefined, true, true) + q.prompt.slice(stem.length),
+    options: parts.slice(1).map(s => optionMarkup(s, q.code, undefined, true, true)),
+    answers: [keys.map(m => /^Đ/i.test(m[2]) ? 'T' : 'F').join('')] };
+}
+const statements = new Map(Object.values(bank).flat().filter(q => q.loai === 'dung_sai').map(q => [q.id.toLowerCase(), q.de]));
+
+// Append chapters so that existing test references retain their file numbers.
+function chapters(questions) {
+  const byChapter = new Map(), seen = new Set();
+  for (const q of questions) {
+    if (q.sourceKind !== 'book') continue;
+    const { lesson, skill } = q.tags[0];
+    if (seen.has(lesson)) continue;
+    seen.add(lesson);
+    const key = JSON.stringify([q.book, skill]);
+    const volume = volumes.find(v => v.id === q.book);
+    if (!byChapter.has(key)) byChapter.set(key, {
+      grade: q.grade, id: 'sach-' + q.anchor, vi: volume.name + ' · ' + skill, lessons: []
+    });
+    byChapter.get(key).lessons.push({ id: lesson.split('/')[1], content: { vi: { meta: {
+      title: q.title.replace(/^Câu \d+ · /, '')
+    } } } });
+  }
+  return [...byChapter.values()];
+}
+module.exports = { volumes, merge, forTest, chapters };

@@ -1225,9 +1225,9 @@ function homePage(lang, latestCount, totalCount) {
   const num = (n) => Number(n || 0).toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-GB');
   const practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const packs = tracks.reduce((a, g) => a + g.chapters.filter((c) => c.pack && c.pack[lang]).length, 0);
-  const qTotal = BANK_TOTALS[lang] ? BANK_TOTALS[lang].n : 0;
+  const qTotal = totalCount;
   const counts = { lessons: num(lessons.length), questions: num(qTotal), papers: num(pastPaperCount), packs: num(packs), tools: num(TOOLS ? TOOLS.live.length : 0) };
-  const targets = [[homeDir(lang), '#grades', lessons.length], [practice ? toolDir(lang, practice) : null, '', qTotal], [pastPaperTrack ? examTarget(lang, pastPaperTrack) : null, '', pastPaperCount],
+  const targets = [[homeDir(lang), '#grades', lessons.length], [questionBankDir(lang), '', qTotal], [pastPaperTrack ? examTarget(lang, pastPaperTrack) : null, '', pastPaperCount],
     [teachersDir(lang), lang === 'vi' ? '#goi-in' : '#print-packs', packs], [TOOLS ? toolsDir(lang) : null, '', TOOLS && TOOLS.live.length], [offlineDir(lang), '', 1]];
   const strengths = '<section class="home-strengths" aria-labelledby="st-h"><h2 id="st-h">' + esc(T.strengthsH) + '</h2><ul>' +
     T.strengths(counts).map(([big, small], i) => {
@@ -2317,7 +2317,8 @@ function levelPractice(lang, d, ch, cls) {
 }
 function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
-  const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
+  const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers,
+    books: lang === 'vi' ? require('./book-questions').chapters(questionBank.questions) : [] } : null, used = new Set();
   const fake = { renderToString: (tex, o) => '<span class="tex"' + (o && o.displayMode ? ' data-d="1"' : '') + '>' + esc(tex) + '</span>' };
   const uid = { n: 9000 };
   const md = (t, where) => resolveLinks(render(t, { marked, katex: fake, lang, uid, warn: () => {} }).html, dir, lang, where + ' (ngân hàng câu hỏi)').trim();
@@ -2406,7 +2407,7 @@ function writeBank(lang, questionBank) {
 function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const idx = { name, chapters: [], src: [] }, srcAt = new Map(), files = [];
   let ui = 0, total = 0;
-  g.chapters.forEach((ch) => {
+  g.chapters.concat(extra.books.filter(ch => ch.grade === g.n)).forEach((ch) => {
     const lessons = [], items = [];
     ch.lessons.forEach((ls) => {
       const C = ls.content[lang], id = 'g' + g.n + '/' + ls.id;
@@ -2526,7 +2527,7 @@ function teachersPage(lang, page, questionBank) {
     teacherTasks(lang, d, packs) +
     '<p class="core-invite">' + spotLink(lang,d,'Tìm bước sai · Gửi liên kết hoặc in phiếu đầu giờ','Spot the error · Share or print a lesson starter') + '</p>' +
     coreSkills.link(lang, null, relDir(d, coreSkills.dir(lang))) +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-public="' + questionBank.questions.length + '" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
@@ -3374,7 +3375,8 @@ async function main() {
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
-    questionBankPage(lang, lang === 'vi' ? viPublicBank : localizedBank);
+    const publicBank = lang === 'vi' ? viPublicBank : localizedBank;
+    questionBankPage(lang, publicBank);
     if (lang === 'vi') require('./on-thi-2027')({put,shell,examsDir});
     examsPage(lang, examsIntro[lang]);
     if (lang === 'vi') examCorner({ shell, put, relDir, esc, abs, crumbLD, homeDir, examsDir, journeyDir, toolsDir, lessons, lessonDir, chapterDir, seoTitle, pageActions, modified: isoDay(gitDate('tools/exam-corner.js')), ROOT });
@@ -3390,7 +3392,7 @@ async function main() {
       fs.writeFileSync(path.join(OUT, dir, 'bai-luyen.json'), JSON.stringify(skillPractice.bank()));
     }
     // the practice data is written before the chapter pages, which link into it by level
-    if (teach[lang]) BANK_TOTALS[lang] = writeBank(lang, localizedBank);
+    if (teach[lang]) BANK_TOTALS[lang] = writeBank(lang, publicBank);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);
@@ -3411,7 +3413,7 @@ async function main() {
     if (puzzles) puzzles.build(lang);
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (discover) discover.build(lang);
-    if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
+    if (teach[lang]) teachersPage(lang, teach[lang], publicBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);
     if (API_URL) studentResultsPage(lang);
     if (teach[lang] && API_URL) { classroomPage(lang); homeworkPage(lang); }
@@ -3425,7 +3427,7 @@ async function main() {
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
-    homePage(lang, latestCount, viPublicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
+    homePage(lang, latestCount, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 

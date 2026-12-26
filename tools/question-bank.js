@@ -1276,14 +1276,15 @@ function teacherBankItems(bank, fixed) {
   const seen = new Set();
   const byLesson = new Map();
   let skipped = 0;
-  for (const q of bank.questions) {
+  for (const original of bank.questions) {
+    const q = original.sourceKind === 'book' ? require('./book-questions').forTest(original, markup, optionMarkup) : original;
     // a lesson's own :::quiz question (lessonQuestions, anchor cau-N): the builder already has it from bank/<grade>.json;
     // the questions Lemonmath writes for the bank (lemonmathQuestions, anchor nh-…) are not in the lessons, so they stay
     if (q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor)) continue;
     const opts = q.options.map((o) => plain(o));
     // Generated questions may differ by their diagram and be used in more than
     // one lesson. A question in one lesson must not hide it from another.
-    const twin = q.teacherKey || require('./question-bank-english').teacherKey(q);
+    const twin = q.sourceKind === 'book' ? 'book:' + q.anchor : q.teacherKey || require('./question-bank-english').teacherKey(q);
     if (seen.has(twin)) continue;
     const row = { y: q.type, q: q.prompt.trim(), e: (q.explanation || '').trim() };
     const levels = q.tags.flatMap((tag) => tag.levels);
