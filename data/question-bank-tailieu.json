@@ -98748,6 +98748,948 @@
    "answer": "B",
    "solution": "Ta có $P = (2^{-1})^{-5} : (2^2)^2 = 2^5 : 2^4 = 2^{5-4} = 2^1 = 2$.",
    "variant": false
+  },
+  {
+   "code": "3y4jyf",
+   "anchor": "3y4jyf-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/dividing-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne 0$, hãy tính $(6x^3-4x):(-2x)$.",
+   "options": [
+    "$-3x^2 - 2$",
+    "$x^2 - 2$",
+    "$-3x^2 + 2$",
+    "$x^2 + 2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(6x^3 - 4x) : (-2x) = \\dfrac{6x^3}{-2x} - \\dfrac{4x}{-2x} = -3x^2 + 2$.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Ký hiệu tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{5; 7; 9; 11\\}$. Cách viết nào sau đây là đúng?",
+   "options": [
+    "$5 \\notin A$",
+    "$7 \\in A$",
+    "$11 \\notin A$",
+    "$9 \\notin A$"
+   ],
+   "answer": "B",
+   "solution": "Vì 7 là một phần tử của tập hợp A nên $7 \\in A$ là cách viết đúng.",
+   "variant": false
+  },
+  {
+   "code": "sb3qoe",
+   "anchor": "sb3qoe-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Liệt kê phần tử tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp tất cả các số nguyên $x$ thoả mãn $-3 < x < 3$ là",
+   "options": [
+    "{-1; 1; 2}",
+    "{-2; 0; 2}",
+    "{-2; -1; 0; 1; 2}",
+    "{-2; -1; 1; 2}"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên $x$ thỏa mãn $-3 < x < 3$ là $\\{-2; -1; 0; 1; 2\\}$.",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đa thức $3x^5 - 4x + x^5 - 2x^2$ là:",
+   "options": [
+    "5",
+    "2",
+    "13",
+    "10"
+   ],
+   "answer": "A",
+   "solution": "Thu gọn đa thức: $3x^5 - 4x + x^5 - 2x^2 = (3x^5 + x^5) - 2x^2 - 4x = 4x^5 - 2x^2 - 4x$. Bậc của đa thức thu gọn là 5.",
+   "variant": false
+  },
+  {
+   "code": "ivarzl",
+   "anchor": "ivarzl-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hãy chọn phương án đúng. Tích $8^4 \\cdot 8^4$ bằng:",
+   "options": [
+    "8^8",
+    "64^8",
+    "16^6",
+    "8^6"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng công thức nhân hai lũy thừa cùng cơ số: $a^m \\cdot a^n = a^{m+n}$. Ta có: $8^4 \\cdot 8^4 = 8^{4+4} = 8^8$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-18",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn phân thức $B = \\dfrac{x^2+6x+9}{2x+6}$.",
+   "options": [],
+   "answer": "$\\dfrac{x+3}{2}$",
+   "solution": "Ta có $B = \\dfrac{x^2+6x+9}{2x+6} = \\dfrac{(x+3)^2}{2(x+3)}$.\n\nVới $x \\neq -3$, ta rút gọn được $B = \\dfrac{x+3}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "hmfbei",
+   "anchor": "hmfbei-002-06",
+   "type": "tl",
+   "title": "Câu 2a",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $\\dfrac{14}{5}x = \\dfrac{25}{7}$",
+   "options": [],
+   "answer": "$x=\\dfrac{125}{98}$",
+   "solution": "Ta có $\\dfrac{14}{5}x = \\dfrac{25}{7}$\n$x = \\dfrac{25}{7} : \\dfrac{14}{5}$\n$x = \\dfrac{125}{98}$.\nVậy $x = \\dfrac{125}{98}$.",
+   "variant": false
+  },
+  {
+   "code": "tiectz",
+   "anchor": "tiectz-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Giá trị tuyệt đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị tuyệt đối của $-\\dfrac{7}{5}$ là:",
+   "options": [
+    "$\\dfrac{5}{7}$",
+    "$-\\dfrac{7}{5}$",
+    "$-\\dfrac{5}{7}$",
+    "$\\dfrac{7}{5}$"
+   ],
+   "answer": "D",
+   "solution": "Giá trị tuyệt đối của $-\\dfrac{7}{5}$ là $|-\\dfrac{7}{5}| = \\dfrac{7}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "vlgu4g",
+   "anchor": "vlgu4g-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Nhân số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{-8}{6} \\cdot \\dfrac{5}{8}$ là:",
+   "options": [
+    "$-\\dfrac{5}{6}$",
+    "$-\\dfrac{13}{8}$",
+    "$\\dfrac{13}{6}$",
+    "$-\\dfrac{13}{6}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{-8}{6} \\cdot \\dfrac{5}{8} = \\dfrac{-8 \\cdot 5}{6 \\cdot 8} = \\dfrac{-5}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-19",
+   "type": "tl",
+   "title": "Câu 19a",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: $4x - 5 = 2x + 1$",
+   "options": [],
+   "answer": "x = 3",
+   "solution": "Ta có: $4x - 5 = 2x + 1 \\Leftrightarrow 4x - 2x = 1 + 5 \\Leftrightarrow 2x = 6 \\Leftrightarrow x = 3$. Vậy nghiệm của phương trình là $x = 3$.",
+   "variant": false
+  },
+  {
+   "code": "yrqgmv",
+   "anchor": "yrqgmv-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g11/volumes",
+   "skill": "Thể tích khối lăng trụ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho khối lăng trụ có diện tích đáy là $3a^2$ và chiều cao $2a$. Thể tích khối lăng trụ đã cho bằng",
+   "options": [
+    "$6a^3$",
+    "$3a^3$",
+    "$a^3$",
+    "$2a^3$"
+   ],
+   "answer": "A",
+   "solution": "Thể tích khối lăng trụ là $V = S \\cdot h = 3a^2 \\cdot 2a = 6a^3$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-027-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả làm tròn số $345{,}678$ với độ chính xác $0{,}5$ là",
+   "options": [
+    "$345{,}68$.",
+    "$345{,}7$.",
+    "$350$.",
+    "$346$."
+   ],
+   "answer": "D",
+   "solution": "Làm tròn số $345{,}678$ với độ chính xác $0{,}5$ (tức là làm tròn đến hàng đơn vị), ta được $346$.",
+   "variant": false
+  },
+  {
+   "code": "oqsyyn",
+   "anchor": "oqsyyn-011-22",
+   "type": "sa",
+   "title": "Câu 22",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Góc đối đỉnh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\widehat{xAy}$ đối đỉnh với $\\widehat{x'Ay'}$ và $\\widehat{xAy} = 60^\\circ$. Số đo $\\widehat{x'Ay'}$ là:",
+   "options": [],
+   "answer": "60",
+   "solution": "Hai góc đối đỉnh thì bằng nhau, nên $\\widehat{x'Ay'} = \\widehat{xAy} = 60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính tích phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu $\\int_2^5 f(x) dx = 3$ và $\\int_2^5 g(x) dx = -2$ thì $\\int_2^5 [f(x)-g(x)] dx$ bằng",
+   "options": [
+    "5",
+    "-5",
+    "1",
+    "-6"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\int_2^5 [f(x)-g(x)] dx = \\int_2^5 f(x) dx - \\int_2^5 g(x) dx = 3 - (-2) = 5$.",
+   "variant": false
+  },
+  {
+   "code": "rm2fgh",
+   "anchor": "rm2fgh-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác định kết quả có thể",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tung đồng xu một lần. Có bao nhiêu kết quả có thể xảy ra đối với mặt xuất hiện của đồng xu?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Khi tung một đồng xu, có 2 kết quả có thể xảy ra là mặt Sấp (S) hoặc mặt Ngửa (N).",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân thức $\\dfrac{x-4}{x+2}$ xác định khi:",
+   "options": [
+    "$x \\neq 0$",
+    "$x \\neq 2$",
+    "$x \\neq -2$",
+    "$x \\neq 4$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức xác định khi mẫu thức khác 0, tức là $x+2 \\neq 0 \\Leftrightarrow x \\neq -2$.",
+   "variant": false
+  },
+  {
+   "code": "3y4jyf",
+   "anchor": "3y4jyf-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tìm nghiệm đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm hai nghiệm của đa thức $A=x^2-4$.",
+   "options": [
+    "$x = 0$ và $x = 2$",
+    "$x = 0$ và $x = -2$",
+    "$x = -2$ và $x = 2$",
+    "$x = 1$ và $x = 3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $x^2-4=0\\iff x^2=4$. Suy ra $x=2$ hoặc $x=-2$.",
+   "variant": false
+  },
+  {
+   "code": "qfudmv",
+   "anchor": "qfudmv-013-02",
+   "type": "mc",
+   "title": "2",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào biểu diễn được dưới dạng số thập phân hữu hạn?",
+   "options": [
+    "$\\dfrac{6}{30}$",
+    "$\\dfrac{9}{7}$",
+    "$\\dfrac{-12}{28}$",
+    "$\\dfrac{7}{12}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{6}{30} = \\dfrac{1}{5} = 0{,}2$ là số thập phân hữu hạn.",
+   "variant": false
+  },
+  {
+   "code": "lnw7gf",
+   "anchor": "lnw7gf-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g11/geometric-progressions",
+   "skill": "Nhận biết cấp số nhân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dãy số sau dãy số nào là cấp số nhân?",
+   "options": [
+    "$1, 3, 5, 7$",
+    "$1, 2, 4, 8$",
+    "$1, 2, 3, 4$",
+    "$1, 2, 4, 6$"
+   ],
+   "answer": "B",
+   "solution": "Dãy số $1, 2, 4, 8$ là cấp số nhân với số hạng đầu $u_1 = 1$ và công bội $q = 2$.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Số tự nhiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho 17, $a, b$ là ba số lẻ liên tiếp tăng dần. Hai số $a, b$ là",
+   "options": [
+    "$a=19; b=21$",
+    "$a=18; b=19$",
+    "$a=16; b=15$",
+    "$a=15; b=13$"
+   ],
+   "answer": "A",
+   "solution": "Ba số lẻ liên tiếp tăng dần bắt đầu từ 17 là 17, 19, 21. Do đó $a=19, b=21$.",
+   "variant": false
+  },
+  {
+   "code": "okuynx",
+   "anchor": "okuynx-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính chất tích phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết $\\int_{1}^{5} f(x) \\mathrm{d}x = -4$, tính $\\int_{1}^{5} 3f(x) \\mathrm{d}x$.",
+   "options": [
+    "-12",
+    "-3",
+    "-6",
+    "-4"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\int_{1}^{5} 3f(x) \\mathrm{d}x = 3 \\int_{1}^{5} f(x) \\mathrm{d}x = 3(-4) = -12$.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-20",
+   "type": "tl",
+   "title": "Câu 1b",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Cộng đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đa thức: $A=x^2-3xy+5y^2$; $B=3x^2+xy-2y^2$. Tính A+B?",
+   "options": [],
+   "answer": "$4x^2 - 2xy + 3y^2$",
+   "solution": "$A + B = (x^2 - 3xy + 5y^2) + (3x^2 + xy - 2y^2) = (x^2 + 3x^2) + (-3xy + xy) + (5y^2 - 2y^2) = 4x^2 - 2xy + 3y^2$.",
+   "variant": false
+  },
+  {
+   "code": "tiectz",
+   "anchor": "tiectz-004-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số 2,375618 đến hàng phần trăm, được kết quả:",
+   "options": [
+    "2,37",
+    "2,38",
+    "2,375",
+    "2,3"
+   ],
+   "answer": "B",
+   "solution": "Số 2,375618 làm tròn đến hàng phần trăm (chữ số hàng phần nghìn là 5) nên ta tăng chữ số hàng phần trăm lên 1 đơn vị: 2,38.",
+   "variant": false
+  },
+  {
+   "code": "tvbxzb",
+   "anchor": "tvbxzb-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nghịch đảo của $\\dfrac{-7}{5}$ là:",
+   "options": [
+    "$\\dfrac{5}{7}$",
+    "$\\dfrac{7}{5}$",
+    "$\\dfrac{-7}{5}$",
+    "$\\dfrac{-5}{7}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số nghịch đảo của $\\dfrac{-7}{5}$ là $\\dfrac{5}{-7}$ hay $\\dfrac{-5}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "oy2ks3",
+   "anchor": "oy2ks3-007-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tính góc tứ giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tứ giác ABCD có góc A = góc C = 90 độ, góc B = 55 độ. Góc D của tứ giác bằng:",
+   "options": [
+    "110 độ",
+    "115 độ",
+    "120 độ",
+    "125 độ"
+   ],
+   "answer": "D",
+   "solution": "Tổng các góc trong một tứ giác là 360 độ. Góc D = 360 - (90 + 90 + 55) = 360 - 235 = 125 độ.",
+   "variant": false
+  },
+  {
+   "code": "ufvfth",
+   "anchor": "ufvfth-009-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Tính căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính $\\sqrt{\\dfrac{81}{49}}$ được kết quả là",
+   "options": [
+    "$\\dfrac{-9}{7}$",
+    "$\\dfrac{81}{49}$",
+    "$\\dfrac{7}{9}$",
+    "$\\dfrac{9}{7}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt{\\dfrac{81}{49}} = \\dfrac{\\sqrt{81}}{\\sqrt{49}} = \\dfrac{9}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Tính giá trị đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị của đa thức $P = 2x^3 + x^2 - 5$ tại $x = -2$.",
+   "options": [
+    "15",
+    "$-17$.",
+    "$-9$.",
+    "17."
+   ],
+   "answer": "B",
+   "solution": "Thay $x = -2$ vào đa thức $P$, ta có: $P = 2(-2)^3 + (-2)^2 - 5 = 2(-8) + 4 - 5 = -16 + 4 - 5 = -17$.",
+   "variant": false
+  },
+  {
+   "code": "jcjvef",
+   "anchor": "jcjvef-006-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị nào dưới đây là nghiệm của đa thức $P(x) = x^2 + 3x + 2$?",
+   "options": [
+    "-1",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": "A",
+   "solution": "Thay $x = -1$ vào đa thức ta có $P(-1) = (-1)^2 + 3(-1) + 2 = 1 - 3 + 2 = 0$. Vậy $-1$ là nghiệm của đa thức $P(x)$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Cộng trừ phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{5x}{7} - \\dfrac{4x}{7}$ là:",
+   "options": [
+    "$\\dfrac{-x}{7}$",
+    "$\\dfrac{x}{7}$",
+    "$x$",
+    "$-x$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{5x}{7} - \\dfrac{4x}{7} = \\dfrac{5x - 4x}{7} = \\dfrac{x}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "m4wcdf",
+   "anchor": "m4wcdf-010-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/gradient-of-a-line",
+   "skill": "Hệ số góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường thẳng $y= ax +b, (a \\neq 0)$ có hệ số góc $a < 0$ thì góc tạo bởi đường thẳng này và trục $Ox$ là:",
+   "options": [
+    "Góc nhọn",
+    "Góc tù",
+    "Góc vuông",
+    "Góc bẹt"
+   ],
+   "answer": "B",
+   "solution": "Khi hệ số góc $a < 0$, đường thẳng tạo với trục $Ox$ một góc tù.",
+   "variant": false
+  },
+  {
+   "code": "lr3apc",
+   "anchor": "lr3apc-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tính hợp lí",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $25 \\cdot 80 + 25 \\cdot 35 - 25 \\cdot 15$ là:",
+   "options": [
+    "2500",
+    "25000",
+    "25",
+    "87910"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $25 \\cdot 80 + 25 \\cdot 35 - 25 \\cdot 15 = 25 \\cdot (80 + 35 - 15) = 25 \\cdot 100 = 2500$.",
+   "variant": false
+  },
+  {
+   "code": "zqysqb",
+   "anchor": "zqysqb-006-20",
+   "type": "tl",
+   "title": "Câu 2.2c",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Quy tắc dấu ngoặc",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thực hiện phép tính: $-(123 - 1970 - 2412) + (123 - 1970)$",
+   "options": [],
+   "answer": "2412",
+   "solution": "Ta có: $-(123 - 1970 - 2412) + (123 - 1970) = -123 + 1970 + 2412 + 123 - 1970 = (-123 + 123) + (1970 - 1970) + 2412 = 0 + 0 + 2412 = 2412$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình bậc nhất $4-x=0$ có hệ số $a, b$ là:",
+   "options": [
+    "$a=4; b=0$",
+    "$a=4; b=-1$",
+    "$a=1; b=4$",
+    "$a=-1; b=4$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình có dạng $ax+b=0$. Ta có $4-x=0 \\Leftrightarrow -x+4=0$. Vậy $a=-1, b=4$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị $\\cot 35^\\circ 23'$ (kết quả làm tròn đến chữ số thập phân thứ ba) là",
+   "options": [
+    "1,408.",
+    "1,409.",
+    "1,407.",
+    "1,440."
+   ],
+   "answer": "A",
+   "solution": "Sử dụng máy tính cầm tay, $\\cot 35^\\circ 23' \\approx 1,408$. Vậy đáp án đúng là A.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/sign-of-quadratic",
+   "skill": "Bất phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bất phương trình $-x^2+2x+3>0$ có tập nghiệm dạng $S=(p;q)$. Tính $p+q$.",
+   "options": [],
+   "answer": "2",
+   "solution": "$-x^2+2x+3>0 \\Leftrightarrow x^2-2x-3<0 \\Leftrightarrow (x-3)(x+1)<0 \\Leftrightarrow x \\in (-1;3)$. Vậy $p=-1, q=3$. $p+q=2$.",
+   "variant": false
+  },
+  {
+   "code": "z2ofju",
+   "anchor": "z2ofju-004-05",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/squares-identities",
+   "skill": "Hằng đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khai triển hằng đẳng thức $(x+5)^2$ thu được",
+   "options": [
+    "$x^2-10x+25$",
+    "$x^2+10x+10$",
+    "$x^2+10x+25$",
+    "$x^2+5x+25$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng hằng đẳng thức bình phương của một tổng: $(x+5)^2 = x^2 + 2 \\cdot x \\cdot 5 + 5^2 = x^2+10x+25$.",
+   "variant": false
+  },
+  {
+   "code": "jcjvef",
+   "anchor": "jcjvef-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nào sau đây là nghiệm của đa thức $A(x) = x^2 - 3x + 2$?",
+   "options": [
+    "\\dfrac{3}{2}",
+    "-3",
+    "3",
+    "2"
+   ],
+   "answer": "D",
+   "solution": "Thay $x = 2$ vào đa thức ta có: $A(2) = 2^2 - 3\\cdot 2 + 2 = 4 - 6 + 2 = 0$. Vậy $2$ là nghiệm của đa thức $A(x)$.",
+   "variant": false
+  },
+  {
+   "code": "nq2bo4",
+   "anchor": "nq2bo4-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn phân số $\\dfrac{-48}{15}$ về phân số tối giản:",
+   "options": [
+    "$\\dfrac{-16}{5}$",
+    "$\\dfrac{-49}{9}$",
+    "$\\dfrac{-5}{16}$",
+    "$\\dfrac{5}{16}$"
+   ],
+   "answer": "A",
+   "solution": "Chia cả tử và mẫu cho 3: $\\dfrac{-48 : 3}{15 : 3} = \\dfrac{-16}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "qlueqb",
+   "anchor": "qlueqb-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Vị trí tương đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường cong Parabol $y=x^2$ và đường thẳng $y=2x-1$ có số điểm chung là:",
+   "options": [
+    "$4$",
+    "$3$",
+    "$2$",
+    "$1$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình hoành độ giao điểm: $x^2 = 2x-1 \\iff x^2-2x+1=0 \\iff (x-1)^2=0 \\iff x=1$. Vậy có 1 điểm chung.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Tính giá trị hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số bậc nhất $y = \\dfrac{1}{3}x + 6$, với $x = 3$ thì giá trị của $y$ là:",
+   "options": [
+    "$y = 5$.",
+    "$y = 6$.",
+    "$y = 7$.",
+    "$y = 8$."
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 3$ vào hàm số, ta có: $y = \\dfrac{1}{3} \\cdot 3 + 6 = 1 + 6 = 7$.",
+   "variant": false
+  },
+  {
+   "code": "hokb4s",
+   "anchor": "hokb4s-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Viết số thập phân dưới dạng phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số thập phân $0{,}75$ viết dưới dạng phân số tối giản là:",
+   "options": [
+    "\\dfrac{75}{100}",
+    "\\dfrac{3}{4}",
+    "\\dfrac{7}{5}",
+    "\\dfrac{15}{2}"
+   ],
+   "answer": "B",
+   "solution": "$0{,}75 = \\dfrac{75}{100} = \\dfrac{75:25}{100:25} = \\dfrac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "lffzvm",
+   "anchor": "lffzvm-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tỉ số phần trăm của 3 và 2 được viết là:",
+   "options": [
+    "$150\\%$",
+    "$\\dfrac{3}{2}\\%$",
+    "$\\dfrac{2}{3}\\cdot100\\%$",
+    "$15\\%$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{3}{2}\\cdot100\\%=150\\%$.",
+   "variant": false
+  },
+  {
+   "code": "jcjvef",
+   "anchor": "jcjvef-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Hệ số của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ số bậc cao nhất của đa thức $M(y) = 30 - 25y + 8y^2 - y^3$ là:",
+   "options": [
+    "30",
+    "-25",
+    "8",
+    "-1"
+   ],
+   "answer": "D",
+   "solution": "Sắp xếp đa thức theo lũy thừa giảm dần của biến: $M(y) = -y^3 + 8y^2 - 25y + 30$. Hệ số của bậc cao nhất (bậc 3) là $-1$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g10/counting-rules",
+   "skill": "Quy tắc nhân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một lớp có 17 học sinh nam, 18 học sinh nữ. Hỏi giáo viên có bao nhiêu cách chọn ra 1 bạn học sinh nam và 1 bạn học sinh nữ của lớp?",
+   "options": [
+    "1190",
+    "595",
+    "306",
+    "35"
+   ],
+   "answer": "C",
+   "solution": "Theo quy tắc nhân, số cách chọn là $17 \\times 18 = 306$ cách.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-015-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho phương trình $(x-2)(3x+5)=(2x-4)(x+1)$. Hỏi có bao nhiêu giá trị của x thỏa mãn phương trình đã cho?",
+   "options": [],
+   "answer": "2",
+   "solution": "$(x-2)(3x+5) = 2(x-2)(x+1) \\iff (x-2)(3x+5-2x-2)=0 \\iff (x-2)(x+3)=0$. Có 2 nghiệm $x=2, x=-3$.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g11/volumes",
+   "skill": "Thể tích khối lăng trụ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Công thức tính thể tích khối lăng trụ có diện tích đáy $S$, chiều cao $h$ là:",
+   "options": [
+    "$V = S \\cdot h$.",
+    "$V = 3S \\cdot h$.",
+    "$V = 2S \\cdot h$.",
+    "$V = \\dfrac{1}{3}S \\cdot h$."
+   ],
+   "answer": "A",
+   "solution": "Thể tích khối lăng trụ là $V = S \\cdot h$.",
+   "variant": false
+  },
+  {
+   "code": "igiejf",
+   "anchor": "igiejf-016-03",
+   "type": "tl",
+   "title": "Câu 13b",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số nguyên sau theo thứ tự tăng dần: $0; -3; 2; 5; -4; 4; 6$.",
+   "options": [],
+   "answer": "-4; -3; 0; 2; 4; 5; 6",
+   "solution": "Ta có $-4<-3<0<2<4<5<6$.",
+   "variant": false
   }
  ]
 }
