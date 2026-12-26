@@ -98321,6 +98321,433 @@
    "answer": "A",
    "solution": "Số lần xuất hiện mặt S là: $20 - 8 = 12$ (lần). Xác suất thực nghiệm xuất hiện mặt S là: $\\dfrac{12}{20} = \\dfrac{3}{5}$.",
    "variant": false
+  },
+  {
+   "code": "wojrse",
+   "anchor": "wojrse-003-07",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $120 - 5(2 + x) = 20$",
+   "options": [],
+   "answer": "18",
+   "solution": "Ta có:\n$120 - 5(2 + x) = 20$\n$5(2 + x) = 120 - 20$\n$5(2 + x) = 100$\n$2 + x = 100 : 5$\n$2 + x = 20$\n$x = 20 - 2$\n$x = 18$\nVậy $x = 18$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức nào sau đây không phải là đa thức một biến:",
+   "options": [
+    "$x^2$",
+    "$x^3 - 2x^2 + 3$",
+    "$xy^2$",
+    "$-7$"
+   ],
+   "answer": "C",
+   "solution": "Biểu thức $xy^2$ chứa hai biến $x$ và $y$ nên không phải là đa thức một biến.",
+   "variant": false
+  },
+  {
+   "code": "gkfzje",
+   "anchor": "gkfzje-001-02",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $3^2 \\cdot (-7) + (59 - 7^2) \\cdot 5$",
+   "options": [],
+   "answer": "-13",
+   "solution": "$3^2 \\cdot (-7) + (59 - 7^2) \\cdot 5 = 9 \\cdot (-7) + (59 - 49) \\cdot 5 = -63 + 10 \\cdot 5 = -63 + 50 = -13$",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình $5x^2 - 3x + 1 = 0$ có hệ số a, b, c lần lượt là",
+   "options": [
+    "5; -3 ; 1",
+    "-5; -3 ; 1",
+    "5; 3 ; 1",
+    "5; -3 ; -1"
+   ],
+   "answer": "A",
+   "solution": "Phương trình $5x^2 - 3x + 1 = 0$ có các hệ số $a=5, b=-3, c=1$.",
+   "variant": false
+  },
+  {
+   "code": "4tinqd",
+   "anchor": "4tinqd-008-25",
+   "type": "tl",
+   "title": "Câu 3.2",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết: $18 + 2(x - 1) = 40$",
+   "options": [],
+   "answer": "x = 12",
+   "solution": "Ta có:\n$18 + 2(x - 1) = 40$\n$2(x - 1) = 40 - 18$\n$2(x - 1) = 22$\n$x - 1 = 22 : 2$\n$x - 1 = 11$\n$x = 11 + 1$\n$x = 12$\nVậy $x = 12$.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-17",
+   "type": "tl",
+   "title": "Câu 17a",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Phép cộng phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\dfrac{3}{4} + \\dfrac{-1}{6}$",
+   "options": [],
+   "answer": "7/12",
+   "solution": "Ta có: $\\dfrac{3}{4} + \\dfrac{-1}{6} = \\dfrac{9}{12} + \\dfrac{-2}{12} = \\dfrac{9 + (-2)}{12} = \\dfrac{7}{12}$.",
+   "variant": false
+  },
+  {
+   "code": "vlgu4g",
+   "anchor": "vlgu4g-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $2 : \\left(\\dfrac{2024}{2023}\\right)^0$ là:",
+   "options": [
+    "2",
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{2023}{2024}$",
+    "$\\dfrac{4046}{2024}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\left(\\dfrac{2024}{2023}\\right)^0 = 1$. Do đó $2 : 1 = 2$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Tính chất hình thang cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thang cân ABCD có AB // CD và AC = 12cm, AB = 6cm. Tính BD?",
+   "options": [
+    "6cm.",
+    "7cm.",
+    "13cm.",
+    "12cm."
+   ],
+   "answer": "D",
+   "solution": "Trong hình thang cân, hai đường chéo bằng nhau. Do đó $BD = AC = 12cm$.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g8/rectangles",
+   "skill": "Dấu hiệu hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình bình hành ABCD, nếu AC = 7cm thì độ dài BD là bao nhiêu để hình bình hành ABCD là hình chữ nhật?",
+   "options": [],
+   "answer": "7",
+   "solution": "Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật. Vậy BD = AC = 7cm.",
+   "variant": false
+  },
+  {
+   "code": "nivaru",
+   "anchor": "nivaru-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Giá trị của biểu thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của biểu thức $A(x) = 2x + 6$ tại $x = -3$ là:",
+   "options": [
+    "-6",
+    "0",
+    "6",
+    "12"
+   ],
+   "answer": "B",
+   "solution": "Thay $x = -3$ vào biểu thức $A(x)$, ta có:\n$A(-3) = 2 \\cdot (-3) + 6 = -6 + 6 = 0$.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "4tinqd",
+   "anchor": "4tinqd-008-23",
+   "type": "tl",
+   "title": "Câu 2.2",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thực hiện phép tính: $135 \\cdot 3^2 - 3^2 \\cdot 130$",
+   "options": [],
+   "answer": "45",
+   "solution": "Ta có:\n$135 \\cdot 3^2 - 3^2 \\cdot 130$\n$= 135 \\cdot 9 - 9 \\cdot 130$\n$= 9 \\cdot (135 - 130)$\n$= 9 \\cdot 5$\n$= 45$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Mẫu thức chung",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu chung của phân thức $\\dfrac{2x}{x-1}$ và $\\dfrac{x+1}{x}$ là:",
+   "options": [
+    "$x$",
+    "$x-1$",
+    "$x(x-1)$",
+    "$2x(x+1)$"
+   ],
+   "answer": "C",
+   "solution": "Vì $x(x-1)$ chia hết cho cả $x-1$ và $x$ nên có thể chọn $x(x-1)$ làm mẫu thức chung.",
+   "variant": false
+  },
+  {
+   "code": "qpqci2",
+   "anchor": "qpqci2-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chu vi hình thoi $MNPQ$ có cạnh $MN = 5\\text{ cm}$ là:",
+   "options": [
+    "20 cm",
+    "25 cm",
+    "10 cm",
+    "15 cm"
+   ],
+   "answer": "A",
+   "solution": "Hình thoi có $4$ cạnh bằng nhau. Chu vi hình thoi là: $4 \\times 5 = 20\\text{ (cm)}$.",
+   "variant": false
+  },
+  {
+   "code": "s4a45o",
+   "anchor": "s4a45o-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, đâu là biểu thức số?",
+   "options": [
+    "$2-3\\cdot4$",
+    "$5x$",
+    "$4 - x$",
+    "$3 + xy$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức số là biểu thức chỉ chứa các số và các phép tính. Biểu thức $2 - 3\\cdot4$ là biểu thức số.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số thập phân nhỏ nhất trong các số thập phân $2,5; -8,9; -12,5; 0,02$ là",
+   "options": [
+    "2,5",
+    "-8,9",
+    "-12,5",
+    "0,02"
+   ],
+   "answer": "C",
+   "solution": "So sánh các số thập phân: $-12,5 < -8,9 < 0,02 < 2,5$. Vậy số nhỏ nhất là $-12,5$.",
+   "variant": false
+  },
+  {
+   "code": "ndrtmk",
+   "anchor": "ndrtmk-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Phép nhân đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $2x^3 \\cdot 5x^4$ ta thu được kết quả là:",
+   "options": [
+    "$10x^3$",
+    "$10x^4$",
+    "$10x^{12}$",
+    "$10x^7$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $2x^3 \\cdot 5x^4 = (2 \\cdot 5) \\cdot (x^3 \\cdot x^4) = 10x^{3+4} = 10x^7$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Nhận biết phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mẫu của phân thức $\\dfrac{x+1}{2x-3}$ là:",
+   "options": [
+    "$x+1$",
+    "$2x-3$",
+    "$2x$",
+    "$-3$"
+   ],
+   "answer": "B",
+   "solution": "Mẫu thức của phân thức $\\dfrac{A}{B}$ là $B$. Với phân thức $\\dfrac{x+1}{2x-3}$, mẫu thức là $2x-3$.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/exp-log-functions",
+   "skill": "Hàm số mũ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hàm số sau, hàm số nào là hàm số mũ?",
+   "options": [
+    "$y = x^2$.",
+    "$y = \\dfrac{1}{x}$.",
+    "$y = 2^x$.",
+    "$y = \\log_2 x$."
+   ],
+   "answer": "C",
+   "solution": "Hàm số mũ có dạng $y = a^x$ ($a > 0, a \\neq 1$). Vậy $y = 2^x$ là hàm số mũ.",
+   "variant": false
+  },
+  {
+   "code": "wvq2pl",
+   "anchor": "wvq2pl-008-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/squares-identities",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính $(x + 3)(x - 3) + (x - 3)^2$ bằng:",
+   "options": [
+    "$x^2 - 6x$",
+    "$2x^2 - 6x$",
+    "$18 - 6x$",
+    "$2x^2 + 6x$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $(x + 3)(x - 3) + (x - 3)^2 = (x^2 - 9) + (x^2 - 6x + 9) = 2x^2 - 6x$.",
+   "variant": false
+  },
+  {
+   "code": "gguknp",
+   "anchor": "gguknp-001-09",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự tăng dần: $-7; 11; 23; -15; 0; -3; 35; -21; 36$",
+   "options": [],
+   "answer": "-21; -15; -7; -3; 0; 11; 23; 35; 36",
+   "solution": "Sắp xếp các số theo thứ tự tăng dần là: $-21; -15; -7; -3; 0; 11; 23; 35; 36$.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình $x^2+7x+12=0$ là những số nào?",
+   "options": [
+    "$x_1=3; x_2=4$.",
+    "$x_1=-3; x_2=-4$.",
+    "$x_1=3; x_2=-4$.",
+    "$x_1=-3; x_2=4$."
+   ],
+   "answer": "B",
+   "solution": "Ta có $x^2+7x+12=0 \\iff (x+3)(x+4)=0 \\iff x=-3$ hoặc $x=-4$.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g11/real-exponents",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính giá trị biểu thức: $P = \\left(\\dfrac{1}{2}\\right)^{-5} : 4^2$.",
+   "options": [
+    "$P=1$.",
+    "$P=2$.",
+    "$P=4$.",
+    "$P=\\dfrac{1}{2}$."
+   ],
+   "answer": "B",
+   "solution": "Ta có $P = (2^{-1})^{-5} : (2^2)^2 = 2^5 : 2^4 = 2^{5-4} = 2^1 = 2$.",
+   "variant": false
   }
  ]
 }
