@@ -2972,6 +2972,8 @@ function writePwa() {
     fs.writeFileSync(path.join(OUT, LANG[lang].prefix, 'manifest.webmanifest'), JSON.stringify(m, null, 1));
   });
   fs.writeFileSync(path.join(OUT, 'offline.html'), recovery(site.name, true));
+  // Hash the final HTML for cached worksheets, review packs and the offline fallback.
+  checkPages(OUT, htmlFiles(OUT), CF_BEACON);
 
   /*
    * Offline packs. For every language and every grade (or exam track) that has lessons:
@@ -3424,6 +3426,7 @@ async function main() {
   shareTagsForLatePages();
   writeSitemap();
   writeLlms();
+  // Recheck the entire output including pages written after the offline packs.
   checkPages(OUT, htmlFiles(OUT), CF_BEACON);
   const size = sizeFuse();
   report();
