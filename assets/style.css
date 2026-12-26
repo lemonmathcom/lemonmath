@@ -229,6 +229,14 @@ a.card:hover { transform: translateY(-3px); }
 .prose table { border-collapse: collapse; margin: 1em 0; display: block; overflow-x: auto; max-width: 100%; }
 .prose th, .prose td { padding: 8px 14px; border: 2px solid var(--line); }
 .prose th { background: var(--lvl-soft); color: var(--lvl-ink); }
+/* Variation tables (tables with ↗ ↘) and pictures of variation tables and function graphs are drawn 25% smaller on screen
+   (26/12/2026, chủ dự án; classes and --lm-w set by tools/fn-figures.js). Tables: letters, formulas and padding shrink together,
+   KaTeX stays sharp text. Pictures keep max-width: 100%, so they still fit a phone. Print keeps its own sizes. */
+@media screen {
+  img.lm-fn, svg.lm-fn { width: var(--lm-w) !important; height: auto !important; }
+  table.lm-bbt { font-size: 75%; }
+  .prose table.lm-bbt th, .prose table.lm-bbt td { padding: 6px 10px; }
+}
 .prose code { padding: 2px 6px; border-radius: 6px; background: var(--surface2); font-size: .9em; }
 .ct-box { margin: 1em 0 1.2em; padding: 16px 18px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); }
 .ct-line { margin: .3em 0; font-size: 1.08em; } .ct-line a { font-weight: 700; }
@@ -636,6 +644,7 @@ pre { max-width: 100%; overflow-x: auto; padding: 12px 14px; border: 2px solid v
   .ws-link { gap: 10px; } .ws-link .btn { padding: 10px 16px; font-size: 1rem; }
   .toc { padding: 12px 14px; }
   .prose th, .prose td { padding: 7px 10px; }
+  .prose table.lm-bbt th, .prose table.lm-bbt td { padding: 5px 7px; }
   .box-title { padding: 8px 14px; }
   .katex-display > .katex { font-size: 1.02em; }
   .ll-meta { white-space: normal; text-align: right; }

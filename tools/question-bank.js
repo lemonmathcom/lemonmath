@@ -980,7 +980,9 @@ async function writeQuestionBank(out, grades, lang = 'vi', original) {
   const source = original || await prepareQuestionBank(grades);
   const bank = lang === 'en' && source.language !== 'en' ? require('./question-bank-english').localize(source) : source;
   const dataName = lang === 'en' ? 'question-bank-data-en' : 'question-bank-data';
-  const { missingFigures, selfChecked, unchecked, ...shown } = bank;   // these lists are for the build log only
+  const { missingFigures, selfChecked, unchecked, ...listed } = bank;   // these lists are for the build log only
+  // variation tables and graphs 25% smaller (tools/fn-figures.js), before the part names are hashed from their content
+  const shown = require('./fn-figures.js').markJson(listed, { roots: [out, path.resolve(__dirname, '..')] });
   const assets = path.join(out, 'assets');
   const data = JSON.stringify(shown);
   if (Buffer.byteLength(data) <= 8 * 1024 * 1024) {

@@ -192,13 +192,17 @@ function graph(body, o) {
     cfg.points.every((p) => p.p[1] === 0) && cfg.segs.every((g) => g.a[1] === 0 && g.b[1] === 0);
   if (nline) yr = [-1, 1];
   const padL = 30, padR = 14, padT = 12, padB = 26;
-  let pw = 440 - padL - padR;
+  // Graphs are drawn on a canvas 3/4 of the old 440 px (26/12/2026, chủ dự án: "giảm kích thước … đồ thị hàm số … xuống 25%").
+  // Only the drawing area shrinks: labels and tick numbers keep their pixel size, so they stay readable and sharp.
+  // Number lines keep the full width (they are not function graphs).
+  const ks = nline ? 1 : 0.75;
+  let pw = 440 * ks - padL - padR;
   const ratio = (yr[1] - yr[0]) / (xr[1] - xr[0]);
   let ph = pw * ratio;
   if (nline) { ph = 56; }
-  else if (cfg.shape === 'free' || ratio > 4 || ratio < 0.2) { ph = 260; } // units of very different size (money vs km, height vs time): fixed shape
-  else if (ph > 340) { pw = pw * 340 / ph; ph = 340; } // keep the true shape: make the picture narrower, never stretch it
-  const ph2 = nline ? ph : Math.max(120, ph);
+  else if (cfg.shape === 'free' || ratio > 4 || ratio < 0.2) { ph = 260 * ks; } // units of very different size (money vs km, height vs time): fixed shape
+  else if (ph > 340 * ks) { pw = pw * 340 * ks / ph; ph = 340 * ks; } // keep the true shape: make the picture narrower, never stretch it
+  const ph2 = nline ? ph : Math.max(120 * ks, ph);
   const W = Math.round(pw + padL + padR);
   const H = Math.round(ph2 + padT + padB);
   const X = (x) => padL + (x - xr[0]) / (xr[1] - xr[0]) * pw;
