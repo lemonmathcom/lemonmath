@@ -1442,7 +1442,7 @@ function gradePage(lang, g) {
     '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p>' + world.gradeLine(lang, ROOT, g, d, relDir, esc) + '</div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     (lang === 'vi' && !g.exam ? require('./hn18/render').gradeLink(g.n) : '') +
-    (lang === 'vi' && !g.exam && [2, 3, 4, 5].includes(g.n) ? '<p class="lead"><a href="../phuong-phap-tieu-hoc/"><strong>45 chuyên đề giải toán tiểu học</strong> · Tự thử, xem cách giải và luyện tập</a></p>' : '') +
+    (lang === 'vi' && !g.exam && [2, 3, 4, 5].includes(g.n) ? '<p class="lead"><a href="../phuong-phap-tieu-hoc/"><strong>49 chuyên đề giải toán tiểu học</strong> · Tự thử, xem cách giải và luyện tập</a></p>' : '') +
     (lang === 'vi' && !g.exam && [4, 5].includes(g.n) ? '<p class="lead"><a href="../so-phan-bang-nhau/"><strong>Chuyên đề số phần bằng nhau</strong> · Tô sơ đồ, giải toán tổng – tỉ và hiệu – tỉ, khám phá 6 cách học trên thế giới</a></p>' : '') +
     jump + (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +

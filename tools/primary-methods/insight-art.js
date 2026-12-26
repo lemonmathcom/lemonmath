@@ -11,5 +11,13 @@ module.exports=i=>{
  if(i===42)t=[8,4,2,1].map((v,j)=>many(v,k=>dot(160+(k-(v-1)/2)*29,15+j*27,9,v===1?y:k%2?g:b))).join('');
  if(i===43)for(let h=2;h>=0;h--)t+=many(2**h,k=>{const x=80+h*80,z=(k+.5)*108/2**h;return (h?line(x-80,(Math.floor(k/2)+.5)*216/2**h,x,z):'')+dot(x,z,9,h?k%2?b:g:y)});
  if(i===44)t=many(36,k=>box(106+18*(k%6),2+18*Math.floor(k/6),16,16,[7,10,25,28].includes(k)?g:'white'))+line(159,0,159,110)+line(104,55,214,55);
+ if(i===45||i===46)t=many(25,k=>{
+  const x=k%5,z=Math.floor(k/5),l=Math.max(x,z);
+  return box(111+x*20,6+z*20,18,18,i===45?[g,b,g,b,y][l]:x*z===0||x===4||z===4?(x%4===0&&z%4===0?y:g):'white')
+ });
+ if(i===47||i===48)t=(i===47?['4','+','5','−','6','+','7']:['73','→','37']).map((v,k)=>{
+  const w=i===47?40:82,x=160+w*(k-(i===47?3:1));
+  return box(x-w/2+2,28,w-4,54,k%2?y:g)+'<text x="'+x+'" y="64" text-anchor="middle" font-size="26" font-weight="800" fill="'+(k%2?d:'white')+'">'+v+'</text>'
+ }).join('');
  return '<svg viewBox="0 0 320 110" aria-hidden="true">'+t+'</svg>'
 };
