@@ -2210,6 +2210,21 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "lu32oq": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I MÔN TOÁN 9 – TRƯỜNG PTDTBT TH&THCS NẬM CHẠC"
+  },
+  "ombi7y": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ 1 NĂM HỌC 2025 – 2026 MÔN: TOÁN – LỚP 7 – Trường THCS Nguyễn Văn Tiết, UBND phường Lái Thiêu"
+  },
+  "oy5ecb": {
+   "grade": 0,
+   "href": "",
+   "title": "HƯỚNG DẪN CHẤM KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 Môn: TOÁN – Lớp 9 – TRƯỜNG TH&THCS PHỔ CHÂU"
   }
  },
  "questions": [
@@ -102665,6 +102680,669 @@
    ],
    "answer": "B",
    "solution": "Tổng các góc trong một tứ giác bằng $360^\\circ$. Ta có $\\hat{D} = 360^\\circ - (65^\\circ + 117^\\circ + 71^\\circ) = 360^\\circ - 253^\\circ = 107^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "4bmice",
+   "anchor": "4bmice-009-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Hệ số của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ số cao nhất của đa thức $\\dfrac{1}{3}x^3 + 2x^2 - \\dfrac{1}{3}x^3 - 5$ là:",
+   "options": [
+    "$\\dfrac{1}{3}$",
+    "$3$",
+    "$2$",
+    "$-\\dfrac{1}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Thu gọn đa thức: $(\\dfrac{1}{3}x^3 - \\dfrac{1}{3}x^3) + 2x^2 - 5 = 2x^2 - 5$. Hệ số cao nhất là 2.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức $8x^3 + 12x^2 + 6x + 1$ thành nhân tử ta được",
+   "options": [
+    "$(2x)^3 - 1$.",
+    "$(2x + 1)^3$.",
+    "$(2x - 1)^3$.",
+    "$(2x)^3 + 1$."
+   ],
+   "answer": "B",
+   "solution": "Ta có: $8x^3 + 12x^2 + 6x + 1 = (2x)^3 + 3(2x)^2(1) + 3(2x)(1)^2 + 1^3 = (2x + 1)^3$.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tính chất bất đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a > b$, khi đó ta có:",
+   "options": [
+    "$2a < 2b$",
+    "$-2a > -2b$",
+    "$2a - 3 > 2b - 3$",
+    "$3 - 5a > 3 - 5b$"
+   ],
+   "answer": "C",
+   "solution": "Vì $a > b$ nên nhân cả hai vế với 2 (số dương) ta được $2a > 2b$. Trừ cả hai vế cho 3 ta được $2a - 3 > 2b - 3$. Vậy C đúng.",
+   "variant": false
+  },
+  {
+   "code": "osvgx3",
+   "anchor": "osvgx3-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "An mua $x$ quyển sách với giá $10000$ đồng mỗi quyển. Biểu thức nào cho biết số tiền An phải trả theo đơn vị đồng?",
+   "options": [
+    "$10 000x$",
+    "$x + 10 000$",
+    "$\\dfrac{10 000}{x}$",
+    "$\\dfrac{x}{10 000}$"
+   ],
+   "answer": "A",
+   "solution": "Số tiền An phải trả là giá một quyển nhân với số quyển, tức là $10 000x$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lí nếu có thể):\n$\\dfrac{6}{14} : \\left(-\\dfrac{11}{7}\\right)$",
+   "options": [],
+   "answer": "$-\\dfrac{3}{11}$",
+   "solution": "$\\dfrac{6}{14} : \\left(-\\dfrac{11}{7}\\right) = \\dfrac{3}{7} \\cdot \\left(-\\dfrac{7}{11}\\right) = -\\dfrac{3}{11}$",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đa thức $A(x) = 2x^5 - 5x + x^6 - 6x^2$ là:",
+   "options": [
+    "$5$",
+    "$6$",
+    "$1$",
+    "$2$"
+   ],
+   "answer": "B",
+   "solution": "Sắp xếp đa thức theo lũy thừa giảm dần của biến: $A(x) = x^6 + 2x^5 - 6x^2 - 5x$.\nSố mũ lớn nhất của biến trong đa thức là $6$, nên bậc của đa thức là $6$.",
+   "variant": false
+  },
+  {
+   "code": "wjsvzr",
+   "anchor": "wjsvzr-002-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g11/logarithms",
+   "skill": "Lôgarit",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $a$ là số thực dương thì $\\ln(5a) - \\ln(3a)$ bằng",
+   "options": [
+    "$\\ln(2a)$",
+    "$\\ln\\left(\\frac{5}{3}\\right)$",
+    "$\\ln\\left(\\frac{3}{5}\\right)$",
+    "$\\ln 2$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\ln(5a) - \\ln(3a) = \\ln\\left(\\frac{5a}{3a}\\right) = \\ln\\left(\\frac{5}{3}\\right)$.",
+   "variant": false
+  },
+  {
+   "code": "z3crt2",
+   "anchor": "z3crt2-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/cube-roots",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả rút gọn biểu thức $\\sqrt[3]{(2 - \\sqrt{5})^3}$ là",
+   "options": [
+    "$\\sqrt{5} - 2$",
+    "$2 + \\sqrt{5}$",
+    "$-(2 + \\sqrt{5})$",
+    "$2 - \\sqrt{5}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt[3]{(2 - \\sqrt{5})^3} = 2 - \\sqrt{5}$. Vì $2 < \\sqrt{5}$ nên $2 - \\sqrt{5} < 0$.",
+   "variant": false
+  },
+  {
+   "code": "itgnux",
+   "anchor": "itgnux-008-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/parallelograms",
+   "skill": "Tính góc hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình bình hành DEFM biết góc E = $105^\\circ$. Số đo góc M bằng",
+   "options": [
+    "$180^\\circ$",
+    "$105^\\circ$",
+    "$125^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Trong hình bình hành, các góc đối bằng nhau. Góc M đối diện với góc E nên góc M = góc E = $105^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "kle23o",
+   "anchor": "kle23o-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/congruent-triangles-sss",
+   "skill": "Tam giác bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\triangle ABC\\cong\\triangle DEF$ và $\\widehat A=33^\\circ$. Khẳng định nào luôn đúng?",
+   "options": [
+    "$\\widehat{D}=33^\\circ$",
+    "$\\widehat{B}=33^\\circ$",
+    "$\\widehat{E}=33^\\circ$",
+    "$\\widehat{F}=33^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Hai góc tương ứng bằng nhau nên $\\widehat D=\\widehat A=33^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân vô hạn tuần hoàn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây có dạng thập phân vô hạn tuần hoàn khi thực hiện phép chia?",
+   "options": [
+    "$\\dfrac{5}{20}$",
+    "$\\dfrac{29}{58}$",
+    "$\\dfrac{26}{39}$",
+    "$\\dfrac{55}{100}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{26}{39} = \\dfrac{2}{3} = 0,(6)$ là số thập phân vô hạn tuần hoàn.",
+   "variant": false
+  },
+  {
+   "code": "z2ofju",
+   "anchor": "z2ofju-004-01",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức sau: $(x-4)(2x+3)-2x(x-3)-x+100$",
+   "options": [],
+   "answer": "88",
+   "solution": "Ta có: $(x-4)(2x+3)-2x(x-3)-x+100 = (2x^2+3x-8x-12) - (2x^2-6x) - x + 100 = 2x^2-5x-12-2x^2+6x-x+100 = (2x^2-2x^2) + (-5x+6x-x) + (-12+100) = 88$. Vậy biểu thức rút gọn bằng 88.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/cube-roots",
+   "skill": "Căn bậc ba",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn $\\sqrt[3]{234}$ đến hàng phần trăm.",
+   "options": [
+    "$\\sqrt[3]{234} \\approx 6,162$",
+    "$\\sqrt[3]{234} \\approx 6,16$",
+    "$\\sqrt[3]{234} \\approx 15,30$",
+    "$\\sqrt[3]{234} \\approx 15,29$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\sqrt[3]{234}\\approx6{,}162240$ nên kết quả làm tròn là $6{,}16$.",
+   "variant": false
+  },
+  {
+   "code": "ygjpov",
+   "anchor": "ygjpov-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Phép cộng phân thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $x^2\\ne2$, tính $\\dfrac{5x}{2-x^2}+\\dfrac{-5x-1}{2-x^2}$.",
+   "options": [
+    "$\\dfrac{-1}{2-x^2}$",
+    "$\\dfrac{1}{2-x^2}$",
+    "$\\dfrac{1}{x-2}$",
+    "$\\dfrac{10x-1}{2-x^2}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{5x + (-5x-1)}{2-x^2} = \\dfrac{-1}{2-x^2}$.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g10/triangle-relations",
+   "skill": "Diện tích tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $AB=c, AC=b, BC=a$. Diện tích tam giác $ABC$ bằng",
+   "options": [
+    "$\\dfrac{1}{2}bc \\sin B$",
+    "$\\dfrac{1}{2}ab \\cos C$",
+    "$\\dfrac{1}{2}ab \\sin C$",
+    "$2ab \\sin C$"
+   ],
+   "answer": "C",
+   "solution": "Công thức diện tích tam giác là $S = \\dfrac{1}{2}ab \\sin C$.",
+   "variant": false
+  },
+  {
+   "code": "ombi7y",
+   "anchor": "ombi7y-010-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Giá trị tuyệt đối của số thực",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với mọi số thực $x$, khẳng định nào sau đây là đúng?",
+   "options": [
+    "$|x| = 0$",
+    "$|x| = -x$",
+    "$|x| = x$",
+    "$|x|\\geq 0$"
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa, $|x|\\geq0$ với mọi số thực $x$.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Nhận biết đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, biểu thức nào không phải là đa thức?",
+   "options": [
+    "$x^2+2xy$",
+    "$x^2+2+5$",
+    "$xy^3z$",
+    "$xy+\\sqrt{xy}$"
+   ],
+   "answer": "D",
+   "solution": "Đa thức là tổng của những đơn thức. Biểu thức $xy+\\sqrt{xy}$ chứa căn thức của biến nên không phải là đa thức.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi và diện tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Diện tích hình chữ nhật $ABCD$ có $AB = 4\\text{cm}$, $AD = 5\\text{cm}$ là",
+   "options": [
+    "$10\\text{cm}^2$",
+    "$40\\text{cm}^2$",
+    "$9\\text{cm}^2$",
+    "$20\\text{cm}^2$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích hình chữ nhật là: $4 \\cdot 5 = 20\\left(\\text{cm}^2\\right)$.",
+   "variant": false
+  },
+  {
+   "code": "qfudmv",
+   "anchor": "qfudmv-013-01",
+   "type": "mc",
+   "title": "1",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính $x=\\left(\\dfrac{1}{2}\\right)^3$.",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{1}{8}$",
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{1}{16}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x=\\dfrac{1^3}{2^3}=\\dfrac{1}{8}$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-027-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân vô hạn tuần hoàn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây có dạng thập phân vô hạn tuần hoàn khi thực hiện phép chia?",
+   "options": [
+    "$\\dfrac{12}{25}$",
+    "$\\dfrac{19}{4}$",
+    "$\\dfrac{20}{9}$",
+    "$\\dfrac{33}{55}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{20}{9}=2{,}222\\ldots$ với chu kì $2$.",
+   "variant": false
+  },
+  {
+   "code": "ndwdry",
+   "anchor": "ndwdry-009-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Điểm thuộc đồ thị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào sau đây thuộc đồ thị hàm số $y=\\dfrac{1}{2}x^2$?",
+   "options": [
+    "(1; 0).",
+    "(0; 1).",
+    "(-1; 0).",
+    "(1; 0,5)."
+   ],
+   "answer": "D",
+   "solution": "Thay $x=1$ vào hàm số $y = \\dfrac{1}{2}x^2$, ta được $y = \\dfrac{1}{2} \\cdot 1^2 = 0,5$. Vậy điểm $(1; 0,5)$ thuộc đồ thị hàm số.",
+   "variant": false
+  },
+  {
+   "code": "7bsa36",
+   "anchor": "7bsa36-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Số đối của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{17}{11}$ là:",
+   "options": [
+    "$\\dfrac{-17}{11}$",
+    "$\\dfrac{17}{11}$",
+    "$\\dfrac{-11}{17}$",
+    "$\\dfrac{-7}{11}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của phân số $\\dfrac{a}{b}$ là $-\\dfrac{a}{b}$. Vậy số đối của $\\dfrac{17}{11}$ là $-\\dfrac{17}{11}$.",
+   "variant": false
+  },
+  {
+   "code": "fl35nw",
+   "anchor": "fl35nw-001-18",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Tính toán phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $2x\\ne y$, tính $\\dfrac{x}{2x-y}-\\dfrac{x-y}{y-2x}$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có: $\\dfrac{x}{2x-y} - \\dfrac{x-y}{y-2x} = \\dfrac{x}{2x-y} + \\dfrac{x-y}{2x-y} = \\dfrac{x + x - y}{2x - y} = \\dfrac{2x - y}{2x - y} = 1$ (với điều kiện $2x - y \\neq 0$).",
+   "variant": false
+  },
+  {
+   "code": "s4a45o",
+   "anchor": "s4a45o-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức biểu thị chu vi của hình chữ nhật có chiều rộng là $x$ (cm) và chiều dài là $y$ (cm) là:",
+   "options": [
+    "$xy$",
+    "$x + y$",
+    "$\\dfrac{x + y}{2}$",
+    "$2(x+y)$"
+   ],
+   "answer": "D",
+   "solution": "Chu vi hình chữ nhật bằng tổng chiều dài và chiều rộng nhân với 2, tức là $2(x+y)$.",
+   "variant": false
+  },
+  {
+   "code": "huvurt",
+   "anchor": "huvurt-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $xy\\ne0$, tính $(2x^2y-10xy^2+2xy):(2xy)$.",
+   "options": [
+    "$x - 5y$",
+    "$x - 5y + 1$",
+    "$5y - x + 1$",
+    "$2x - 5y$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $(2x^2y - 10xy^2 + 2xy) : 2xy = \\dfrac{2x^2y}{2xy} - \\dfrac{10xy^2}{2xy} + \\dfrac{2xy}{2xy} = x - 5y + 1$.",
+   "variant": false
+  },
+  {
+   "code": "mncdni",
+   "anchor": "mncdni-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Tam giác cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ cân tại $A$ và $\\widehat{B} = 70^\\circ$. Số đo của góc $A$ là:",
+   "options": [
+    "$40^\\circ$",
+    "$55^\\circ$",
+    "$70^\\circ$",
+    "$140^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\Delta ABC$ cân tại $A$ nên $\\widehat{B} = \\widehat{C} = 70^\\circ$. Suy ra $\\widehat{A} = 180^\\circ - (70^\\circ + 70^\\circ) = 40^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "oy5ecb",
+   "anchor": "oy5ecb-001-04",
+   "type": "tl",
+   "title": "Bài 2.2",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thu gọn biểu thức $\\sqrt{(2\\sqrt{2} - 3)^2} + \\sqrt{(2\\sqrt{2} + 3)^2}$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Ta có: $\\sqrt{(2\\sqrt{2} - 3)^2} + \\sqrt{(2\\sqrt{2} + 3)^2} = |2\\sqrt{2} - 3| + |2\\sqrt{2} + 3| = (3 - 2\\sqrt{2}) + (2\\sqrt{2} + 3) = 6$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tính giá trị phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của phân thức $\\dfrac{2x^2-1}{x+3}$ tại $x=-1$ là:",
+   "options": [
+    "$-\\dfrac{3}{4}$",
+    "$-\\dfrac{3}{2}$",
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{1}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Thay $x=-1$ vào phân thức, ta có: $\\dfrac{2(-1)^2-1}{-1+3} = \\dfrac{2-1}{2} = \\dfrac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "m4wcdf",
+   "anchor": "m4wcdf-010-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/similar-shapes",
+   "skill": "Hình đồng dạng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình vuông $A'B'C'D'$ là hình vuông $ABCD$ sau khi phóng to với $k=3$. Nếu độ dài cạnh của hình vuông $ABCD$ là $9\\text{cm}$ thì độ dài cạnh của hình vuông $A'B'C'D'$ là:",
+   "options": [
+    "3cm",
+    "18cm",
+    "27cm",
+    "30cm"
+   ],
+   "answer": "C",
+   "solution": "Độ dài cạnh mới là $9 \\times 3 = 27\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "jfy2gy",
+   "anchor": "jfy2gy-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biến cố sau, biến cố nào là chắc chắn?",
+   "options": [
+    "Một tuần có 10 ngày",
+    "Tung xúc xắc được số 6",
+    "Tung đồng xu được 2 mặt cùng lúc",
+    "Tung xúc xắc được số nhỏ hơn 7"
+   ],
+   "answer": "D",
+   "solution": "Xúc xắc có các mặt từ 1 đến 6 nên khi tung xúc xắc, số chấm xuất hiện chắc chắn nhỏ hơn 7.",
+   "variant": false
+  },
+  {
+   "code": "ivarzl",
+   "anchor": "ivarzl-001-15",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: a) $3 \\cdot 5^2 - 16 : 2^2$; b) $20 - [30 - (5 - 1)^2]$.",
+   "options": [],
+   "answer": "a) 71; b) 6",
+   "solution": "a) $3 \\cdot 5^2 - 16 : 2^2 = 3 \\cdot 25 - 16 : 4 = 75 - 4 = 71$.  b) $20 - [30 - (5 - 1)^2] = 20 - (30 - 4^2) = 20 - (30 - 16) = 20 - 14 = 6$.",
+   "variant": false
+  },
+  {
+   "code": "fyxhvp",
+   "anchor": "fyxhvp-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức $\\sqrt{(\\sqrt{3}+1)^2} + \\sqrt{(1-\\sqrt{3})^2}$ bằng",
+   "options": [
+    "$2\\sqrt{3}$",
+    "$3\\sqrt{3}$",
+    "$2$",
+    "$-2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt{(\\sqrt{3}+1)^2} + \\sqrt{(1-\\sqrt{3})^2} = |\\sqrt{3}+1| + |1-\\sqrt{3}| = \\sqrt{3}+1 + \\sqrt{3}-1 = 2\\sqrt{3}$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-19",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/triangle-relations",
+   "skill": "Hệ thức lượng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ có các cạnh $BC=a=13, AC=b=7, AB=c=8$. Tính $\\cos A$?",
+   "options": [],
+   "answer": "-0,5",
+   "solution": "Áp dụng định lí cosin: $\\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc} = \\dfrac{7^2 + 8^2 - 13^2}{2 \\cdot 7 \\cdot 8} = \\dfrac{49 + 64 - 169}{112} = \\dfrac{-56}{112} = -0,5$.",
    "variant": false
   }
  ]
