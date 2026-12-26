@@ -155,30 +155,31 @@
  "ben-tre-2025": {
   "pages": [
    [
-    "ben-tre-2025-1.jpg",
-    1533,
-    1889
+    "ben-tre-2025-goc-1.png",
+    1190,
+    1684
    ],
    [
-    "ben-tre-2025-2.jpg",
-    1536,
-    2048
+    "ben-tre-2025-goc-2.png",
+    1190,
+    1684
    ],
    [
-    "ben-tre-2025-3.jpg",
-    1536,
-    2048
+    "ben-tre-2025-goc-3.png",
+    1190,
+    1684
    ],
    [
-    "ben-tre-2025-4.png",
-    460,
-    613
+    "ben-tre-2025-goc-4.png",
+    1190,
+    1684
    ]
   ],
   "urls": [
+   "https://navi.edu.vn/thu-vien/wp-content/uploads/2025/06/de-thi-tuyen-sinh-lop-10-mon-toan-nam-2025-2026-so-gddt-ben-tre.pdf",
    "https://vietjack.com/de-thi-vao-10-mon-toan/de-thi-toan-vao-lop-10-nam-2025-ben-tre.jsp"
   ],
-  "note": "Ảnh trang đầu bị cắt phần tiêu đề và thời gian làm bài."
+  "note": "Mã đề 101 · 120 phút · 4 trang."
  },
  "binh-duong-2025": {
   "pages": [
@@ -245,30 +246,31 @@
  "can-tho-2026": {
   "pages": [
    [
-    "can-tho-2026-1.png",
-    1191,
-    1684
+    "can-tho-2026-goc-1.jpg",
+    800,
+    1062
    ],
    [
-    "can-tho-2026-2.png",
-    1191,
-    1684
+    "can-tho-2026-goc-2.jpg",
+    800,
+    1133
    ],
    [
-    "can-tho-2026-3.png",
-    1191,
-    1684
+    "can-tho-2026-goc-3.jpg",
+    800,
+    1064
    ],
    [
-    "can-tho-2026-4.png",
-    1191,
-    1684
+    "can-tho-2026-goc-4.jpg",
+    800,
+    943
    ]
   ],
   "urls": [
+   "https://dantri.com.vn/giao-duc/dap-an-de-thi-toan-lop-10-can-tho-nam-2026-20260629220108567.htm",
    "https://thcs.toanmath.com/2026/06/de-tuyen-sinh-lop-10-mon-toan-chung-nam-2026-2027-so-gddt-can-tho.html"
   ],
-  "note": "Bản dàn lại của giáo viên Trương Hoàng Vĩnh theo đề Cần Thơ."
+  "note": "Toán chung · Khóa ngày 29/6/2026 · 120 phút · 4 trang."
  },
  "cao-bang-2025": {
   "pages": [
@@ -1071,28 +1073,31 @@
  "tuyen-quang-2025": {
   "pages": [
    [
-    "tuyen-quang-2025-1.png",
-    480,
-    628
+    "tuyen-quang-2025-goc-1.jpg",
+    1020,
+    1336
    ],
    [
-    "tuyen-quang-2025-2.png",
-    440,
-    578
+    "tuyen-quang-2025-goc-2.jpg",
+    1020,
+    1340
    ],
    [
-    "tuyen-quang-2025-3.png",
-    480,
-    605
+    "tuyen-quang-2025-goc-3.jpg",
+    1020,
+    1293
+   ],
+   [
+    "tuyen-quang-2025-goc-4.jpg",
+    1020,
+    1382
    ]
   ],
   "urls": [
-   "https://vietjack.com/de-thi-vao-10-mon-toan/de-thi-toan-vao-lop-10-nam-2025-tuyen-quang.jsp",
-   "https://loigiaihay.com/de-thi-vao-10-mon-toan-tuyen-quang-2025-co-dap-an-va-loi-giai-chi-tiet-a185747.html",
-   "https://www.scribd.com/document/1012690339/003"
+   "https://giaoducthudo.giaoducthoidai.vn/de-thi-va-dap-an-mon-toan-thi-vao-10-tinh-tuyen-quang-nam-2025-178579.html",
+   "https://vietjack.com/de-thi-vao-10-mon-toan/de-thi-toan-vao-lop-10-nam-2025-tuyen-quang.jsp"
   ],
-  "tail": "**Câu 35:** Quãng đường $AB$ dài 12 km. Một người đi xe đạp từ $A$ đến $B$ với vận tốc không thay đổi. Khi từ $B$ trở về $A$ người đó tăng vận tốc thêm 4 km/h so với lúc đi, nên thời gian về ít hơn thời gian đi là 9 phút. Vận tốc của xe đạp khi đi từ $A$ đến $B$ là\n\nA. 12 km/h.  B. 15 km/h.  C. 10 km/h.  D. 16 km/h.\n\n**Câu 36:** Một viên gạch làm từ đất sét dạng hình hộp chữ nhật có đáy là hình vuông cạnh 8 cm và chiều cao 22 cm. Bên trong viên gạch có bốn lỗ dạng hình trụ bằng nhau xuyên qua hai đáy có đường kính là 2,5 cm. Thể tích đất sét (làm tròn đến hàng đơn vị của centimét khối) để làm một viên gạch là\n\n[Hình: viên gạch hình hộp chữ nhật đáy vuông, có bốn lỗ hình trụ xuyên qua hai đáy.]\n\nA. $976\\ \\text{cm}^3$.  B. $1300\\ \\text{cm}^3$.  C. $432\\ \\text{cm}^3$.  D. $1408\\ \\text{cm}^3$.\n\n**Câu 37:** Với $x > 0, y > 0, x \\ne y$ thì biểu thức $P = \\dfrac{x\\sqrt{y} + y\\sqrt{x}}{\\sqrt{xy}} : \\dfrac{1}{\\sqrt{y} - \\sqrt{x}}$ bằng\n\nA. $y - x$.  B. $\\sqrt{y} - \\sqrt{x}$.  C. $x - y$.  D. $\\sqrt{x} - \\sqrt{y}$.\n\n**Câu 38:** Cho phương trình $x^2 - mx - 2 = 0$ (với $m$ là tham số dương) có hai nghiệm $x_1, x_2$ thỏa mãn $x_1 - 2x_2 = 5$. Biết rằng $m$ có dạng $\\dfrac{a}{b}$ là phân số tối giản với mẫu số dương, hiệu $a^2 - b^2$ bằng\n\nA. 49.  B. 45.  C. 53.  D. 4.\n\n**Câu 39:** Gọi $A, B$ là các điểm thuộc đồ thị hàm số $y = 3x^2$ lần lượt có hoành độ $-1$ và $1$. Chu vi tam giác $OAB$ là\n\nA. $2\\sqrt{10}$ cm.  B. $\\sqrt{10} + 2$ cm.  C. $2\\sqrt{10} + 1$ cm.  D. $2\\sqrt{10} + 2$ cm.\n\n**Câu 40:** Từ hai vị trí $A, B$ cách nhau 130 m trên bờ biển, người ta quan sát chiếc thuyền đánh cá ở vị trí $C$ dưới góc nhìn tạo với phương $AB$ các góc lần lượt là $51^\\circ$ và $60^\\circ$ (như hình vẽ). Khoảng cách (làm tròn đến hàng phần nghìn của mét) của chiếc thuyền đến đường thẳng $AB$ là\n\n[Hình: tam giác $ABC$, $AB = 130$ m nằm ngang, $\\widehat{CAB} = 51^\\circ$, $\\widehat{CBA} = 60^\\circ$, $C$ ở trên.]\n\nA. 93,718 m.  B. 93,719 m.  C. 93,717 m.  D. 93,716 m.\n\n",
-  "note": "Nguồn ảnh lặp trang 3. Câu 35–40 được dàn lại từ bản chép và đối chiếu thêm với nguồn thứ hai."
+  "note": "Mã đề 003 · 90 phút · 40 câu · 4 trang."
  },
  "tuyen-quang-2026": {
   "pages": [
