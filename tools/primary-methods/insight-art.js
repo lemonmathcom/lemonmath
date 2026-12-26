@@ -1,0 +1,15 @@
+module.exports=i=>{
+ const g='#127865',b='#4862ab',y='#febd42',d='#18443b';
+ const many=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join('');
+ const box=(x,z,w,h,c)=>'<rect x="'+x+'" y="'+z+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="2"/>';
+ const dot=(x,z,r,c)=>'<circle cx="'+x+'" cy="'+z+'" r="'+r+'" fill="'+c+'"/>';
+ const line=(x,z,u,v)=>'<path d="M'+x+' '+z+' L'+u+' '+v+'" stroke="'+d+'" stroke-width="2"/>';
+ let t='';
+ if(i===39)t=box(49,20,221,29,g)+box(49,61,140,29,b)+box(189,61,81,29,y)+many(8,k=>dot(194+10*k,75,3,d));
+ if(i===40)t=box(127,15,120,80,y)+many(4,k=>line(67+k*60,15,67+k*60,95))+many(3,k=>line(67,15+k*40,247,15+k*40));
+ if(i===41)t='<path d="M160 4l57 26-57 26-57-26z" fill="'+y+'"/><path d="M103 30l57 26v50l-57-26z" fill="'+g+'"/><path d="M217 30l-57 26v50l57-26z" fill="'+b+'"/>'+many(3,k=>{const f=(k+1)/4;return line(103+57*f,30+26*f,103+57*f,80+26*f)+line(217-57*f,30+26*f,217-57*f,80+26*f)+line(103,30+50*f,160,56+50*f)+line(217,30+50*f,160,56+50*f)+line(103+57*f,30+26*f,160+57*f,4+26*f)+line(217-57*f,30+26*f,160-57*f,4+26*f)});
+ if(i===42)t=[8,4,2,1].map((v,j)=>many(v,k=>dot(160+(k-(v-1)/2)*29,15+j*27,9,v===1?y:k%2?g:b))).join('');
+ if(i===43)for(let h=2;h>=0;h--)t+=many(2**h,k=>{const x=80+h*80,z=(k+.5)*108/2**h;return (h?line(x-80,(Math.floor(k/2)+.5)*216/2**h,x,z):'')+dot(x,z,9,h?k%2?b:g:y)});
+ if(i===44)t=many(36,k=>box(106+18*(k%6),2+18*Math.floor(k/6),16,16,[7,10,25,28].includes(k)?g:'white'))+line(159,0,159,110)+line(104,55,214,55);
+ return '<svg viewBox="0 0 320 110" aria-hidden="true">'+t+'</svg>'
+};
