@@ -46,14 +46,14 @@ Lộ trình được xếp theo thứ tự các chương mà phần lớn trư�
 | Chương ở trường | Bài trên Lemonmath | Ở MIT |
 |---|---|---|
 | Đại số, chương 1: tập hợp, ánh xạ, số phức | [Mệnh đề, lượng từ, tập hợp và ánh xạ](lesson:uni-logic-sets-maps), [Số phức](lesson:uni-complex-numbers) | — |
-| Giải tích I, chương 1: phép tính vi phân hàm một biến | Từ [Hàm số sơ cấp, hàm hợp và hàm ngược](lesson:uni-functions-inverse) đến [Cực trị, lồi lõm và khảo sát hàm số](lesson:uni-curve-sketching) | 18.01 |
-| Giải tích I, chương 2: phép tính tích phân hàm một biến | [Các phương pháp tính nguyên hàm](lesson:uni-integration-techniques), [Tích phân xác định và ứng dụng](lesson:uni-definite-integral-applications), [Tích phân suy rộng](lesson:uni-improper-integrals) | 18.01 |
-| Giải tích I, chương 3: hàm nhiều biến | [Hàm nhiều biến: đạo hàm riêng và vi phân](lesson:uni-multivariable-differential), [Cực trị hàm nhiều biến](lesson:uni-multivariable-extrema) | 18.02 |
-| Đại số, chương 2: ma trận, định thức, hệ phương trình | Bốn bài từ [Ma trận và các phép toán](lesson:uni-matrices) đến [Ma trận nghịch đảo và hạng](lesson:uni-inverse-rank) | 18.06 |
-| Đại số, chương 3–4: không gian véc-tơ, ánh xạ tuyến tính | [Không gian véc-tơ](lesson:uni-vector-spaces), [Cơ sở và số chiều](lesson:uni-basis-dimension), [Ánh xạ tuyến tính](lesson:uni-linear-maps), [Trị riêng và chéo hoá](lesson:uni-eigen) | 18.06 |
-| Đại số, chương 5: không gian Euclide, dạng toàn phương | [Không gian Euclide](lesson:uni-euclidean-spaces), [Dạng toàn phương](lesson:uni-quadratic-forms) | 18.06 |
+| Giải tích I, chương 1: phép tính vi phân hàm một biến | Từ [Hàm số sơ cấp, hàm hợp và hàm ngược](lesson:uni-functions-inverse) đến [Khảo sát hàm số và tiệm cận](lesson:uni-curve-sketching) | 18.01 |
+| Giải tích I, chương 2: phép tính tích phân hàm một biến | [Các kĩ thuật tính tích phân bất định](lesson:uni-integration-techniques), [Tích phân xác định và ứng dụng](lesson:uni-definite-integral-applications), [Tích phân suy rộng](lesson:uni-improper-integrals) | 18.01 |
+| Giải tích I, chương 3: hàm nhiều biến | [Hàm nhiều biến: giới hạn, đạo hàm riêng và vi phân](lesson:uni-multivariable-differential), [Cực trị của hàm nhiều biến](lesson:uni-multivariable-extrema) | 18.02 |
+| Đại số, chương 2: ma trận, định thức, hệ phương trình | Bốn bài từ [Ma trận và các phép toán](lesson:uni-matrices) đến [Ma trận nghịch đảo và hạng của ma trận](lesson:uni-inverse-rank) | 18.06 |
+| Đại số, chương 3–4: không gian vectơ, ánh xạ tuyến tính | [Không gian vectơ và độc lập tuyến tính](lesson:uni-vector-spaces), [Cơ sở, số chiều và đổi toạ độ](lesson:uni-basis-dimension), [Ánh xạ tuyến tính](lesson:uni-linear-maps), [Trị riêng, vectơ riêng và chéo hoá](lesson:uni-eigen) | 18.06 |
+| Đại số, chương 5: không gian Euclid, dạng toàn phương | [Không gian Euclid, trực giao và bình phương tối thiểu](lesson:uni-euclidean-spaces), [Dạng toàn phương và ma trận đối xứng](lesson:uni-quadratic-forms) | 18.06 |
 
-Mỗi bài học có ví dụ giải đầy đủ, 8 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có hai tờ công thức một trang để in và hai đề ôn cuối kì tự luận có thang điểm.
+Mỗi bài học có ví dụ giải đầy đủ, 8 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có hai tờ công thức một trang để in và hai đề ôn cuối kì tự luận có lời giải chi tiết.
 
 ## Một cách học mỗi bài cho hiệu quả
 
@@ -75,7 +75,7 @@ Cách học dưới đây dựa trên những điều các nghiên cứu về tr
 
 - **Từ giữa kì:** mỗi cuối tuần làm lại bài kiểm tra mini của các bài đã học, kể cả bài cũ.
 - **Ba tuần trước kì thi:** in tờ công thức, tự viết lại từ trí nhớ rồi so với bản in để thấy chỗ còn quên.
-- **Hai tuần trước kì thi:** làm đề ôn cuối kì trong đúng thời gian quy định, tự chấm theo thang điểm.
+- **Hai tuần trước kì thi:** làm đề ôn cuối kì trong đúng thời gian quy định, tự chấm theo lời giải chi tiết.
 - **Tuần cuối:** chỉ ôn lại các lỗi trong sổ lỗi sai và những dạng bài mình còn chậm.
 
 :::terms

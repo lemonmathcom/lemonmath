@@ -46,14 +46,14 @@ The lessons follow the order of chapters taught in the first term by most engine
 | University chapter | Lemonmath lessons | At MIT |
 |---|---|---|
 | Algebra, chapter 1: sets, maps, complex numbers | [Logic, quantifiers, sets and maps](lesson:uni-logic-sets-maps), [Complex numbers](lesson:uni-complex-numbers) | — |
-| Calculus I, chapter 1: differential calculus of one variable | From [Elementary, composite and inverse functions](lesson:uni-functions-inverse) to [Extrema, convexity and curve sketching](lesson:uni-curve-sketching) | 18.01 |
-| Calculus I, chapter 2: integral calculus of one variable | [Techniques of integration](lesson:uni-integration-techniques), [Definite integrals and applications](lesson:uni-definite-integral-applications), [Improper integrals](lesson:uni-improper-integrals) | 18.01 |
-| Calculus I, chapter 3: functions of several variables | [Partial derivatives](lesson:uni-multivariable-differential), [Extrema of functions of several variables](lesson:uni-multivariable-extrema) | 18.02 |
-| Algebra, chapter 2: matrices, determinants, linear systems | Four lessons from [Matrices and matrix operations](lesson:uni-matrices) to [Inverse matrices and rank](lesson:uni-inverse-rank) | 18.06 |
-| Algebra, chapters 3–4: vector spaces, linear maps | [Vector spaces](lesson:uni-vector-spaces), [Basis and dimension](lesson:uni-basis-dimension), [Linear maps](lesson:uni-linear-maps), [Eigenvalues and diagonalisation](lesson:uni-eigen) | 18.06 |
-| Algebra, chapter 5: inner product spaces, quadratic forms | [Inner product spaces](lesson:uni-euclidean-spaces), [Quadratic forms](lesson:uni-quadratic-forms) | 18.06 |
+| Calculus I, chapter 1: differential calculus of one variable | From [Elementary, composite and inverse functions](lesson:uni-functions-inverse) to [Curve sketching and asymptotes](lesson:uni-curve-sketching) | 18.01 |
+| Calculus I, chapter 2: integral calculus of one variable | [Techniques of indefinite integration](lesson:uni-integration-techniques), [The definite integral and its applications](lesson:uni-definite-integral-applications), [Improper integrals](lesson:uni-improper-integrals) | 18.01 |
+| Calculus I, chapter 3: functions of several variables | [Functions of several variables: limits, partial derivatives, differentials](lesson:uni-multivariable-differential), [Extrema of functions of several variables](lesson:uni-multivariable-extrema) | 18.02 |
+| Algebra, chapter 2: matrices, determinants, linear systems | Four lessons from [Matrices and matrix operations](lesson:uni-matrices) to [Inverse matrices and the rank of a matrix](lesson:uni-inverse-rank) | 18.06 |
+| Algebra, chapters 3–4: vector spaces, linear maps | [Vector spaces and linear independence](lesson:uni-vector-spaces), [Basis, dimension and change of coordinates](lesson:uni-basis-dimension), [Linear maps](lesson:uni-linear-maps), [Eigenvalues, eigenvectors and diagonalisation](lesson:uni-eigen) | 18.06 |
+| Algebra, chapter 5: inner product spaces, quadratic forms | [Euclidean spaces, orthogonality and least squares](lesson:uni-euclidean-spaces), [Quadratic forms and symmetric matrices](lesson:uni-quadratic-forms) | 18.06 |
 
-Every lesson has fully worked examples, 8 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with two one-page formula sheets to print and two written end-of-term papers with mark schemes.
+Every lesson has fully worked examples, 8 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with two one-page formula sheets to print and two written end-of-term papers with full solutions.
 
 ## A way to study each lesson that works
 
@@ -75,7 +75,7 @@ First-year maths finals usually cover every chapter, with some questions that as
 
 - **From mid-term:** at the end of each week, retake the mini tests of the lessons you have covered, including the older ones.
 - **Three weeks before the exam:** print the formula sheet, write it out again from memory, then compare with the printout to see what you have forgotten.
-- **Two weeks before the exam:** sit the end-of-term practice paper under timed conditions and mark it with the mark scheme.
+- **Two weeks before the exam:** sit the end-of-term practice paper under timed conditions and mark it against the full solutions.
 - **The last week:** review only the mistakes in your notebook and the problem types where you are still slow.
 
 :::terms

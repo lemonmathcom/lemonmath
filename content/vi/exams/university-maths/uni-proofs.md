@@ -16,7 +16,7 @@ Thử nhìn biểu thức $n^2+n+41$. Với $n=0, 1, 2, \dots, 10$, bạn lần 
 Câu chuyện ấy cho thấy vì sao Toán đại học coi trọng chứng minh đến thế. Hàng chục ví dụ đúng chưa đủ để khẳng định điều gì cho *mọi* trường hợp. Một chứng minh thì làm được, vì nó đi từ những điều đã biết đến kết luận qua từng bước không thể bác bỏ. Tin vui là phần lớn chứng minh ở năm nhất chỉ dùng bốn khuôn mẫu, và bài này giới thiệu cả bốn.
 
 :::note Bài này trong đề cương
-Không thuộc riêng chương nào, nhưng được dùng ở mọi học phần: định lí về giới hạn trong Giải tích, các mệnh đề về không gian véc-tơ trong Đại số đều cần những kĩ thuật này.
+Không thuộc riêng chương nào, nhưng được dùng ở mọi học phần: định lí về giới hạn trong Giải tích, các mệnh đề về không gian vectơ trong Đại số đều cần những kĩ thuật này.
 :::
 
 ## Một chứng minh gồm những gì

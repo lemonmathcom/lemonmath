@@ -47,10 +47,10 @@ Luỹ thừa của $i$ lặp lại theo chu kì $4$: $i^1=i$, $i^2=-1$, $i^3=-i$
 
 ## Mặt phẳng phức, môđun và số phức liên hợp
 
-Mỗi số phức $z=a+bi$ ứng với một điểm $M(a; b)$ trên mặt phẳng toạ độ, gọi là **mặt phẳng phức**: trục hoành là trục thực, trục tung là trục ảo. Cộng hai số phức chính là cộng hai véc-tơ, và số phức liên hợp là điểm đối xứng qua trục thực.
+Mỗi số phức $z=a+bi$ ứng với một điểm $M(a; b)$ trên mặt phẳng toạ độ, gọi là **mặt phẳng phức**: trục hoành là trục thực, trục tung là trục ảo. Cộng hai số phức chính là cộng hai vectơ, và số phức liên hợp là điểm đối xứng qua trục thực.
 
 :::definition Môđun
-Môđun của $z=a+bi$ là độ dài của véc-tơ $\overrightarrow{OM}$:
+Môđun của $z=a+bi$ là độ dài của vectơ $\overrightarrow{OM}$:
 $$|z|=\sqrt{a^2+b^2}.$$
 Với mọi $z_1, z_2\in\mathbb{C}$: $|z_1z_2|=|z_1|\,|z_2|$, $z\overline{z}=|z|^2$, và $|z_1-z_2|$ là khoảng cách giữa hai điểm biểu diễn $z_1$, $z_2$.
 :::
