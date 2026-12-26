@@ -231,3 +231,11 @@
 .in-compare li { padding-block: .35rem; overflow-wrap: anywhere; }
 .in-compare li > div:last-child { font-size: .92em; }
 .in-compare li > div:last-child > strong { border-inline-start: .24rem solid #d69716; padding-inline-start: .45rem; display: block; }
+
+/* "Nhập mã bài kiểm tra của bạn": a small pill under the intro (26/12/2026) */
+.in-code { display: flex; align-items: center; gap: 4px; width: min(100%, 21rem); margin-top: .8rem; padding: 3px 3px 3px 14px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; background: rgba(255,255,255,.12); box-shadow: 0 6px 18px rgba(20,10,50,.25); }
+.in-code:focus-within { border-color: #fff; background: rgba(255,255,255,.18); }
+.in-code input { flex: 1; min-width: 0; min-height: 38px; padding: 0; border: 0; background: none; color: #fff; font: inherit; font-size: .95rem; letter-spacing: .02em; outline: none; }
+.in-code input::placeholder { color: #ddd3f7; opacity: 1; }
+.in-code button { flex: none; min-height: 38px; padding: 0 14px; border: 0; border-radius: 999px; background: #ffd83d; color: #2b2a33; font: 700 .9rem var(--font); cursor: pointer; white-space: nowrap; }
+.in-code button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }

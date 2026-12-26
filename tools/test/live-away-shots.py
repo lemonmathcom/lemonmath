@@ -33,7 +33,13 @@ with sync_playwright() as pw:
     phone = lambda: br.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True).new_page()
 
     for make, name in ((desk, 'trang-chu-may-tinh'), (phone, 'trang-chu-dien-thoai')):
-        p = make(); p.goto(SITE + '/vi/'); p.wait_for_selector('form.home-code')
+        p = make()
+        p.add_init_script("localStorage.setItem('lm-last', JSON.stringify({ u: '/vi/lop-9/', t: 'Lớp 9' }))")
+        p.goto(SITE + '/vi/'); p.wait_for_selector('.home-continue:not([hidden])')
+        check(p.locator('form.home-code').count() == 0, name + ': no code box on the home page')
+        p.screenshot(path=f'{OUT}/{name}.png'); p.context.close()
+    for make, name in ((desk, 'hoc-sinh-may-tinh'), (phone, 'hoc-sinh-dien-thoai')):
+        p = make(); p.goto(SITE + '/vi/insight/'); p.wait_for_selector('form.in-code')
         p.screenshot(path=f'{OUT}/{name}.png'); p.context.close()
 
     t = desk(); t.on('dialog', lambda d: d.accept())
@@ -51,8 +57,8 @@ with sync_playwright() as pw:
     for i, nm in enumerate(['Đức Anh', 'Khánh Chi', 'Hà Vy']):
         k = phone(); k.on('dialog', lambda d: d.accept())
         if i == 0:
-            k.goto(SITE + '/vi/'); k.fill('#hc-m', pin[:3] + ' ' + pin[3:]); k.click('form.home-code button')
-            k.wait_for_selector('#jn-name'); check(k.input_value('#jn-pin') == pin, 'home box opens the join page with the code')
+            k.goto(SITE + '/vi/insight/'); k.fill('form.in-code input', pin[:3] + ' ' + pin[3:]); k.click('form.in-code button')
+            k.wait_for_selector('#jn-name'); check(k.input_value('#jn-pin') == pin, 'the students page box opens the join page with the code')
             k.screenshot(path=f'{OUT}/dien-thoai-vao-bai.png')
         else:
             k.goto(SITE + '/vi/vao-lop/?m=' + pin); k.wait_for_selector('#jn-name')

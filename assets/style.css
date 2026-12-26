@@ -1999,7 +1999,7 @@ details.jn-expl summary { cursor: pointer; font-weight: 700; }
 }
 @media print {
   .home-start { display: block; }
-  .home-lemon, .home-audiences, .home-quick, .home-code, .qz-minus { display: none; }
+  .home-lemon, .home-audiences, .home-quick, .qz-minus { display: none; }
   .home-exams .cards { grid-template-columns: 1fr 1fr; }
 }
 /* Allow long labels to wrap when the browser enlarges text. */
@@ -2502,19 +2502,15 @@ body:has(.print-lesson) .foot-print { display: none; }
 .home-simple .home-audiences b { display: none; }
 .home-simple .home-grades h2 { text-align: center; }
 .home-simple .gbadge { display: none; }
-/* "Có mã bài kiểm tra?": one small row under the three buttons that opens the live test with the code filled in (25/12/2026) */
-.home-code { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 10px; margin: -4px 0 18px; font-size: 1rem; }
-.home-code label { font-weight: 700; }
-.home-code input { width: 8.5em; min-height: 44px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); font: 700 1.15rem var(--font); letter-spacing: .08em; text-align: center; }
-.home-code .btn { min-height: 44px; }
 /* "Học tiếp": a plain underlined text link under "Học sinh" (column 1, row 2), only on a device that has opened a lesson
    (20/12/2026, owner: "học tiếp chỉ nên là 1 đường link, không nên là 1 nút"; before: a green Duolingo-like button) */
 .home-simple .home-audiences a.home-continue { grid-column: 1; grid-row: 2; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-  min-height: 36px; margin-top: -6px; padding: 2px 4px; border: 0; border-radius: 6px; background: none; color: var(--link); font-size: 1rem;
+  min-height: 32px; margin-top: -6px; padding: 2px 4px; border: 0; border-radius: 6px; background: none; color: var(--link); font-size: .92rem;
   font-weight: 700; text-decoration: underline; text-underline-offset: 3px; box-shadow: none; }
 .home-simple .home-audiences a.home-continue[hidden] { display: none; }
 .home-simple .home-audiences a.home-continue:is(:hover, :focus-visible) { background: none; color: var(--link); text-decoration-thickness: 2px; }
 .hc-arrow { display: inline-block; animation: hc-nudge 1.2s ease-in-out infinite; }
+.hc-leaf { display: inline-block; margin-right: 1px; font-size: .9em; transform: rotate(-12deg); }
 @keyframes hc-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
 @media (prefers-reduced-motion: reduce) { .hc-arrow { animation: none; } }
 /* "Mới bổ sung": a small box, one line per item, about six lines high; the rest scrolls inside the box */
