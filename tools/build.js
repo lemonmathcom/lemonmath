@@ -1104,6 +1104,26 @@ function newBox(lang, d) {
   add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
   if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12', '/' + require('./hcm22/page').ROOT + '/');
   if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12', '/' + require('./hp29/page').ROOT + '/');
+  if (vi) {
+    // These collections have their own pages outside the library. Use the publication day in Vietnam.
+    const updated = (...paths) => paths.map(file => {
+      const stamp = gitDate(file);
+      return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
+    }).sort().pop();
+    const root = '/vi/on-thi/2027/';
+    const { docs, bank } = require('../data/on-thi-2027.json');
+    const exams = Object.keys(require('../data/de-vao-10-2027.json'));
+    const practice = Object.keys(docs).filter(k => /-de-luyen-\d+$/.test(k));
+    const provinces = practice.filter(k => k.endsWith('-01')).length;
+    const count = Object.values(bank).reduce((n, rows) => n + rows.length, 0).toLocaleString('vi-VN');
+    const day = updated('data/on-thi-2027.json', 'data/hinh-2027.json');
+    add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
+    add(day, 'Ngân hàng câu hỏi · Thêm ' + count + ' câu có lời giải theo sách', '/vi/ngan-hang-cau-hoi/?sach=all');
+    add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
+    add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
+    add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
+    add(updated('data/nbv12-cd01.md'), '147 câu về tính đơn điệu của hàm số · Toán 12', root + 'tinh-don-dieu/');
+  }
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
   latestDocuments(lang, 40).forEach((x) => add(x.date, x.title, x.href, lang === x.titleLang ? '' : x.titleLang));
