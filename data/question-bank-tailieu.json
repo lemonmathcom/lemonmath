@@ -2530,6 +2530,16 @@
    "grade": 0,
    "href": "",
    "title": "TRƯỜNG THCS HẢI TRUNG TỔ KHTN ĐỀ KIỂM TRA HỌC KÌ I Năm học 2025 – 2026 Môn: Toán – Lớp 6 (Thời gian: 90 phút không kể thời gian giao đề)"
+  },
+  "ysoqz7": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 6 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "ushb5x": {
+   "grade": 0,
+   "href": "",
+   "title": "TRƯỜNG THPT NGUYỄN TRÃI KIỂM TRA GIỮA HỌC KỲ II - NĂM HỌC 2025 - 2026"
   }
  },
  "questions": [
@@ -116728,6 +116738,386 @@
    ],
    "answer": "A",
    "solution": "$(-8)\\cdot(-25)=8\\cdot25=200$.",
+   "variant": false
+  },
+  {
+   "code": "gguknp",
+   "anchor": "gguknp-001-07",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $238 + 26 - 38$",
+   "options": [],
+   "answer": "226",
+   "solution": "Ta có: $238 + 26 - 38 = (238 - 38) + 26 = 200 + 26 = 226$.",
+   "variant": false
+  },
+  {
+   "code": "o4jatt",
+   "anchor": "o4jatt-001-02",
+   "type": "sa",
+   "title": "Câu 1b",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số nguyên $x$ thỏa mãn $24{,}50 < x < 25{,}36$.",
+   "options": [],
+   "answer": "25",
+   "solution": "Số nguyên duy nhất nằm giữa $24{,}50$ và $25{,}36$ là $25$.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính $2^3 \\cdot 3 - 2$ là:",
+   "options": [
+    "4.",
+    "16.",
+    "22.",
+    "25."
+   ],
+   "answer": "C",
+   "solution": "Ta có $2^3 \\cdot 3 - 2 = 8 \\cdot 3 - 2 = 24 - 2 = 22$.",
+   "variant": false
+  },
+  {
+   "code": "ysoqz7",
+   "anchor": "ysoqz7-001-09",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $25 + (34 - 25)$",
+   "options": [],
+   "answer": "34",
+   "solution": "Ta có: $25 + (34 - 25) = 25 + 34 - 25 = (25 - 25) + 34 = 0 + 34 = 34$.",
+   "variant": false
+  },
+  {
+   "code": "l7yaj4",
+   "anchor": "l7yaj4-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán về tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$25\\%$ của $80$ là bao nhiêu?",
+   "options": [
+    "$20$",
+    "$2$",
+    "$25$",
+    "$0$"
+   ],
+   "answer": "A",
+   "solution": "$25\\%$ của $80$ là $80 \\cdot 0,25 = 20$.",
+   "variant": false
+  },
+  {
+   "code": "xl3zna",
+   "anchor": "xl3zna-001-04",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x \\in \\mathbb{Z}$, biết $7^{2x-6} = 49$.",
+   "options": [],
+   "answer": "x = 4",
+   "solution": "$7^{2x-6}=49=7^2\\Rightarrow 2x-6=2\\Rightarrow x=4$.",
+   "variant": false
+  },
+  {
+   "code": "yhs4vx",
+   "anchor": "yhs4vx-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết: $(x - 5)\\cdot 16 = 0$.",
+   "options": [
+    "0",
+    "16",
+    "11",
+    "5"
+   ],
+   "answer": "D",
+   "solution": "Ta có $(x - 5)\\cdot 16 = 0 \\Rightarrow x - 5 = 0 \\Rightarrow x = 5$.",
+   "variant": false
+  },
+  {
+   "code": "xunvrl",
+   "anchor": "xunvrl-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Tính giá trị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = f(x) = 2x - 5$. Giá trị $f(-3)$ là:",
+   "options": [
+    "-10",
+    "-11",
+    "11",
+    "8"
+   ],
+   "answer": "B",
+   "solution": "Ta có $f(-3) = 2 \\cdot (-3) - 5 = -6 - 5 = -11$.",
+   "variant": false
+  },
+  {
+   "code": "xl3zna",
+   "anchor": "xl3zna-001-02",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm $x \\in \\mathbb{Z}$, biết $(x - 3) - 12 = 25$.",
+   "options": [],
+   "answer": "x = 40",
+   "solution": "$(x-3)-12=25\\Rightarrow x-15=25\\Rightarrow x=40$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết phân số $\\dfrac{846}{1000}$ dưới dạng số thập phân ta được:",
+   "options": [
+    "$8,46$",
+    "$0,0084$",
+    "$0,0846$",
+    "$0,846$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{846}{1000} = 0,846$.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\dfrac{x}{6} = \\dfrac{1}{2}$ thì $x$ bằng",
+   "options": [
+    "2",
+    "3",
+    "-2",
+    "-3"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{x}{6} = \\dfrac{1}{2} \\Rightarrow x = \\dfrac{1 \\cdot 6}{2} = 3$.",
+   "variant": false
+  },
+  {
+   "code": "gguknp",
+   "anchor": "gguknp-001-08",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $3 \\cdot 25 - 3 \\cdot 125$",
+   "options": [],
+   "answer": "-300",
+   "solution": "Ta có: $3 \\cdot 25 - 3 \\cdot 125 = 3 \\cdot (25 - 125) = 3 \\cdot (-100) = -300$.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Giá trị tuyệt đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của biểu thức $|-3,4| : |+1,7| - 0,2$ là",
+   "options": [
+    "-1,8",
+    "1,8",
+    "0",
+    "-2,2"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $|-3,4| : |+1,7| - 0,2 = 3,4 : 1,7 - 0,2 = 2 - 0,2 = 1,8$.",
+   "variant": false
+  },
+  {
+   "code": "h6dz3i",
+   "anchor": "h6dz3i-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp $A = \\{x \\in \\mathbb{N}^* \\mid x \\le 4\\}$. Số nào dưới đây là phần tử của A?",
+   "options": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "B",
+   "solution": "Tập hợp $A = \\{1; 2; 3; 4\\}$. Vậy 4 là phần tử của A.",
+   "variant": false
+  },
+  {
+   "code": "z2ofju",
+   "anchor": "z2ofju-004-08",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức sau: $(x-2)(3x+3)-3x(x-2)-3x+50$",
+   "options": [],
+   "answer": "44",
+   "solution": "Ta có: $(x-2)(3x+3)-3x(x-2)-3x+50 = (x-2)(3x+3-3x)-3x+50 = (x-2)(3)-3x+50 = 3x-6-3x+50 = 44$.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính tích phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tích phân $I = \\int_0^2 (2x+1) dx$ có giá trị bằng",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "2"
+   ],
+   "answer": "B",
+   "solution": "Ta có $I = \\int_0^2 (2x+1)dx = \\left. (x^2+x) \\right|_0^2 = (2^2+2) - (0^2+0) = 6$.",
+   "variant": false
+  },
+  {
+   "code": "u3obnj",
+   "anchor": "u3obnj-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nguyên tố lớn nhất nhỏ hơn 40 là",
+   "options": [
+    "31",
+    "38",
+    "39",
+    "37"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên tố nhỏ hơn 40 là 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37. Số lớn nhất trong các số này là 37.",
+   "variant": false
+  },
+  {
+   "code": "ushb5x",
+   "anchor": "ushb5x-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Phương trình mũ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghiệm của phương trình $7^x = 3$ là",
+   "options": [
+    "$x = \\frac{3}{7}$",
+    "$x = \\sqrt[3]{7}$",
+    "$x = \\log_7 3$",
+    "$x = \\log_3 7$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình $7^x = 3 \\iff x = \\log_7 3$.",
+   "variant": false
+  },
+  {
+   "code": "g3bera",
+   "anchor": "g3bera-006-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Số đối của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số thập phân $1,25$ có số đối là",
+   "options": [
+    "$-0,8$",
+    "$0,8$",
+    "$1,25$",
+    "$-1,25$"
+   ],
+   "answer": "D",
+   "solution": "Số đối của số thập phân $a$ là $-a$. Số đối của $1,25$ là $-1,25$. Vậy chọn đáp án D.",
+   "variant": false
+  },
+  {
+   "code": "nivaru",
+   "anchor": "nivaru-006-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ trong tỉ lệ thức $\\dfrac{x}{6} = \\dfrac{-7}{2}$.",
+   "options": [],
+   "answer": "x = -21",
+   "solution": "$\\dfrac{x}{6}=\\dfrac{-7}{2}\\Rightarrow 2x=-42\\Rightarrow x=-21$.",
    "variant": false
   }
  ]

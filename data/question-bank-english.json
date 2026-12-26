@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 56867,
+  "questionCount": 56887,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "e03e7e7136e4b9c6e3d684fe": {"source":"[[LM0]]Chỉ đếm các chấm trong hộp A. Có [[LMONE1]] cây bút.[[LM2]]\n[[LM3]]Vậy chọn [[LM4]]B[[LM5]].[[LM6]]\n","en":"[[LM0]]Only count the dots in box A. There is [[LMONE1]] pen.[[LM2]]\n[[LM3]]So choose [[LM4]]B[[LM5]].[[LM6]]"},
@@ -73022,6 +73022,17 @@
     "a0be4eed6225fcec009fe831": {"source":"[[LM0]]Tam giác vuông tại A[[LM1]]\n","en":"[[LM0]]The triangle is right-angled at A.[[LM1]]\n"},
     "dfd08b024274673e4659e4a8": {"source":"[[LM0]]Ta có hệ thức [[LM1]], theo định lí Pythagore đảo, tam giác [[LM2]] vuông tại [[LM3]].[[LM4]]\n[[LM5]]Vậy chọn đáp án D.[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the converse of the Pythagorean theorem implies that triangle [[LM2]] is right-angled at [[LM3]].[[LM4]][[LM5]]The answer is D.[[LM6]]\n"},
     "6f1a093c56b98e9f8d0492bb": {"source":"[[LM0]]Căn bậc hai số học của [[LM1]] là bao nhiêu?[[LM2]]\n","en":"[[LM0]]What is the principal square root of [[LM1]]?[[LM2]]\n"},
-    "2e541f451bd1a6ab670d7d38": {"source":"[[LM0]]Hệ số của đơn thức [[LM1]] là:[[LM2]]\n","en":"[[LM0]]What is the coefficient of the monomial [[LM1]]?[[LM2]]\n"}
+    "2e541f451bd1a6ab670d7d38": {"source":"[[LM0]]Hệ số của đơn thức [[LM1]] là:[[LM2]]\n","en":"[[LM0]]What is the coefficient of the monomial [[LM1]]?[[LM2]]\n"},
+    "6dd5ad4c26f2865e852dc5f0": {"source":"TRƯỜNG THPT NGUYỄN TRÃI KIỂM TRA GIỮA HỌC KỲ II - NĂM HỌC [[LM0]] - [[LM1]]","en":"Nguyen Trai High School – Second-semester midterm exam, school year [[LM0]]–[[LM1]]"},
+    "3429e65756a69aa9dc925db4": {"source":"[[LM0]]Tìm số nguyên [[LM1]] thỏa mãn [[LM2]].[[LM3]]\n","en":"[[LM0]]Find the integer [[LM1]] that satisfies [[LM2]].[[LM3]]\n"},
+    "fd76f07889222857d666d0aa": {"source":"[[LM0]]Số nguyên duy nhất nằm giữa [[LM1]] và [[LM2]] là [[LM3]].[[LM4]]\n","en":"[[LM0]]The only integer between [[LM1]] and [[LM2]] is [[LM3]].[[LM4]]\n"},
+    "f5bbaa963111a5eac4504cfd": {"source":"[[LM0]]Tìm số tự nhiên [[LM1]], biết: [[LM2]].[[LM3]]\n","en":"[[LM0]]Find the natural number [[LM1]] such that [[LM2]].[[LM3]]\n"},
+    "e33cc7997cc9bd75293f1e5e": {"source":"[[LM0]]Cho hàm số [[LM1]]. Giá trị [[LM2]] là:[[LM3]]\n","en":"[[LM0]]For the function [[LM1]], what is the value of [[LM2]]?[[LM3]]\n"},
+    "7f3325271c97537e75e473c3": {"source":"[[LM0]]Cho tập hợp [[LM1]]. Số nào dưới đây là phần tử của A?[[LM2]]\n","en":"[[LM0]]Given [[LM1]], which of the following numbers belongs to A?[[LM2]]\n"},
+    "7fb31ce922d727c3f0e36bd2": {"source":"[[LM0]]Tập hợp [[LM1]]. Vậy [[LM2]] là phần tử của A.[[LM3]]\n","en":"[[LM0]]We have [[LM1]], so [[LM2]] belongs to A.[[LM3]]\n"},
+    "df52a6ccacd6e848d9202a39": {"source":"[[LM0]]Tích phân [[LM1]] có giá trị bằng[[LM2]]\n","en":"[[LM0]]What is the value of the integral [[LM1]]?[[LM2]]\n"},
+    "7074554d2f84df3ed40c497a": {"source":"[[LM0]]Các số nguyên tố nhỏ hơn [[LM1]] là [[LM2]], [[LM3]], [[LM4]], [[LM5]], [[LM6]], [[LM7]], [[LM8]], [[LM9]], [[LM10]], [[LM11]], [[LM12]], [[LM13]]. Số lớn nhất trong các số này là [[LM14]].[[LM15]]\n","en":"[[LM0]]The prime numbers less than [[LM1]] are [[LM2]], [[LM3]], [[LM4]], [[LM5]], [[LM6]], [[LM7]], [[LM8]], [[LM9]], [[LM10]], [[LM11]], [[LM12]], [[LM13]]. The largest number among these is [[LM14]].[[LM15]]\n"},
+    "443ceb6c91a545491b488abd": {"source":"[[LM0]]Số thập phân [[LM1]] có số đối là[[LM2]]\n","en":"[[LM0]]What is the additive inverse of [[LM1]]?[[LM2]]\n"},
+    "d07eab1152493b2f0d223528": {"source":"[[LM0]]Số đối của số thập phân [[LM1]] là [[LM2]]. Số đối của [[LM3]] là [[LM4]]. Vậy chọn đáp án D.[[LM5]]\n","en":"[[LM0]]The opposite of the decimal number [[LM1]] is [[LM2]]. The opposite of [[LM3]] is [[LM4]]. Therefore, choose answer D.[[LM5]]\n"}
   }
 }
