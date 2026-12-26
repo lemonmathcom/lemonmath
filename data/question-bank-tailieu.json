@@ -114003,6 +114003,804 @@
    "answer": "C",
    "solution": "Áp dụng tính chất dãy tỉ số bằng nhau: $\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{e}{g} = \\dfrac{a+c+e}{b+d+g}$.",
    "variant": false
+  },
+  {
+   "code": "vzwp4s",
+   "anchor": "vzwp4s-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Hệ bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các hệ bất phương trình sau, hệ bất phương trình nào là hệ bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} y > 0 \\\\ -x+2y^2 < 0 \\end{cases}$.",
+    "$\\begin{cases} -x+y > -1 \\\\ x-2y < 3 \\end{cases}$.",
+    "$\\begin{cases}x+y>0\\\\xy<6\\end{cases}$.",
+    "$\\begin{cases} 3x-y > 0 \\\\ x+2y^3 > -10 \\end{cases}$."
+   ],
+   "answer": "B",
+   "solution": "Chỉ hệ B gồm toàn bất phương trình bậc nhất hai ẩn. Ba hệ còn lại chứa $y^2$, $xy$ hoặc $y^3$.",
+   "variant": false
+  },
+  {
+   "code": "2jijjz",
+   "anchor": "2jijjz-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận biết hệ phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ phương trình nào dưới đây là hệ hai phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} x+y=1 \\\\ y+z=-3 \\end{cases}$",
+    "$\\begin{cases} x+2y=3 \\\\ x-y^2=-1 \\end{cases}$",
+    "$\\begin{cases} -x+y=1 \\\\ 2y=1 \\end{cases}$",
+    "$\\begin{cases} x-y=2 \\\\ 0x+0y=0 \\end{cases}$"
+   ],
+   "answer": "C",
+   "solution": "Hệ hai phương trình bậc nhất hai ẩn có dạng $\\begin{cases} ax+by=c \\\\ a'x+b'y=c' \\end{cases}$. Trong các phương án, chỉ có hệ $\\begin{cases} -x+y=1 \\\\ 2y=1 \\end{cases}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "peaugr",
+   "anchor": "peaugr-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận biết hệ phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đâu là hệ phương trình bậc nhất hai ẩn trong các hệ phương trình sau?",
+   "options": [
+    "$\\begin{cases} -3x^2 + 15y = 3 \\\\ x - 5y = 0 \\end{cases}$",
+    "$\\begin{cases}\\dfrac{x^2}{3}+\\dfrac{y}{3}=4\\\\x-y=5\\end{cases}$",
+    "$\\begin{cases} x + y = -1 \\\\ 3x - 2y = 9 \\end{cases}$",
+    "$\\begin{cases} 3x + 15y = 3 \\\\ \\dfrac{x}{3} + y = 3x^2 \\end{cases}$"
+   ],
+   "answer": "C",
+   "solution": "Chỉ hệ C gồm hai phương trình bậc nhất hai ẩn. Mỗi hệ còn lại có một phương trình chứa $x^2$.",
+   "variant": false
+  },
+  {
+   "code": "lr3apc",
+   "anchor": "lr3apc-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình vuông $ABCD$. Khẳng định nào sau đây là sai?",
+   "options": [
+    "Hình vuông $ABCD$ có bốn cạnh bằng nhau: $AB = BC = CD = DA$.",
+    "Hình vuông $ABCD$ có bốn góc ở mỗi đỉnh $A, B, C, D$ bằng nhau.",
+    "Hình vuông $ABCD$ có hai đường chéo bằng nhau: $AC = BD$.",
+    "Hình vuông $ABCD$ có hai cặp cạnh đối song song: $AB$ và $BC$; $CD$ và $DA$."
+   ],
+   "answer": "D",
+   "solution": "Trong hình vuông $ABCD$, các cặp cạnh đối song song là $AB$ song song với $CD$, và $BC$ song song với $DA$. Khẳng định D sai vì $AB$ và $BC$ là hai cạnh kề nhau.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập hợp rỗng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tập hợp sau, tập hợp nào là tập hợp rỗng?",
+   "options": [
+    "$\\{x \\in \\mathbb{Q} | x^2-4x+1=0\\}$",
+    "$\\{x \\in \\mathbb{Z} | |x|<1\\}$",
+    "$\\{x \\in \\mathbb{Z} | 4x^2-5x+1=0\\}$",
+    "$\\{x \\in \\mathbb{R} | 2x^2-5x+3=0\\}$"
+   ],
+   "answer": "A",
+   "solution": "Xét phương trình $x^2-4x+1=0$. Ta có $\\Delta' = (-2)^2 - 1 = 3 > 0$. Phương trình có hai nghiệm $x = 2 \\pm \\sqrt{3}$. Vì $2 \\pm \\sqrt{3} \\notin \\mathbb{Q}$ nên tập hợp A là tập rỗng. Các tập còn lại đều có phần tử: B có $x=0$, C có $x=1$, D có $x=1$ và $x=1.5$.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận biết hệ phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hệ phương trình sau, hệ nào không phải là hệ hai phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$\\begin{cases} x-2y=3 \\\\ 0x+0y=5 \\end{cases}$",
+    "$\\begin{cases} 2x+0y=-6 \\\\ 5x+4y=-1 \\end{cases}$",
+    "$\\begin{cases} 5y=10 \\\\ 3x-2y=6 \\end{cases}$",
+    "$\\begin{cases} 4x+7y=-9 \\\\ -1,2x+3y=0 \\end{cases}$"
+   ],
+   "answer": "A",
+   "solution": "Hệ phương trình bậc nhất hai ẩn là hệ gồm hai phương trình bậc nhất hai ẩn. Ở phương án A, phương trình thứ hai $0x+0y=5$ không phải là phương trình bậc nhất hai ẩn.",
+   "variant": false
+  },
+  {
+   "code": "hzkdyo",
+   "anchor": "hzkdyo-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện các phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phát biểu nào sau đây là đúng?",
+   "options": [
+    "Thực hiện nhân chia trước, cộng trừ sau rồi đến lũy thừa.",
+    "Khi thực hiện các phép tính có dấu ngoặc ưu tiên ngoặc vuông trước.",
+    "Nếu chỉ có phép cộng, trừ thì ta thực hiện cộng trước trừ sau.",
+    "Với các biểu thức có dấu ngoặc, ta thực hiện phép tính trong ngoặc trước, ngoài ngoặc sau theo thứ tự $( ) \\to [ ] \\to \\{ \\}$."
+   ],
+   "answer": "D",
+   "solution": "Theo quy tắc thứ tự thực hiện các phép tính, với các biểu thức có dấu ngoặc, ta thực hiện theo thứ tự $( ) \\to [ ] \\to \\{ \\}$.",
+   "variant": false
+  },
+  {
+   "code": "q5yvdt",
+   "anchor": "q5yvdt-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Phân thức bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân thức nào dưới đây không bằng phân thức $\\dfrac{x^2-3x}{9-3x}$?",
+   "options": [
+    "$\\dfrac{-x^2+3x}{3x-9}$",
+    "$\\dfrac{x^2}{9}$",
+    "$\\dfrac{-x^3+3x^2}{3x^2-9x}$",
+    "$\\dfrac{-x}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Trên miền xác định chung, phân thức đã cho và các phương án A, C, D đều rút gọn thành $-\\dfrac{x}{3}$. Phương án B bằng $\\dfrac{x^2}{9}$ nên không đồng nhất với chúng.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tam giác đồng dạng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu $\\Delta ABC$ và $\\Delta DEF$ có $\\widehat{A} = \\widehat{D}$ và $\\widehat{C} = \\widehat{F}$ thì",
+   "options": [
+    "$\\Delta ABC \\sim \\Delta DEF$",
+    "$\\Delta ABC \\sim \\Delta EDF$",
+    "$\\Delta ABC \\sim \\Delta EFD$",
+    "$\\Delta ABC \\sim \\Delta FDE$"
+   ],
+   "answer": "A",
+   "solution": "Theo trường hợp đồng dạng góc-góc, nếu hai góc của tam giác này bằng hai góc của tam giác kia thì hai tam giác đó đồng dạng. Các đỉnh tương ứng phải viết theo thứ tự: $A$ tương ứng $D$, $C$ tương ứng $F$, suy ra $B$ tương ứng $E$. Vậy $\\Delta ABC \\sim \\Delta DEF$.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-06",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Đồ thị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = \\dfrac{x^2}{2}$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "Đồ thị hàm số đã cho nằm phía dưới trục hoành.",
+    "Đồ thị hàm số đã cho có trục đối xứng là $Ox$.",
+    "Đồ thị hàm số đi qua điểm $(-2;-2)$.",
+    "Đồ thị hàm số đã cho có điểm thấp nhất là gốc tọa độ $O$."
+   ],
+   "answer": "D",
+   "solution": "Với mọi số thực $x$, ta có $y=\\dfrac{x^2}{2}\\ge0$, dấu bằng chỉ xảy ra khi $x=0$. Do đó điểm thấp nhất là $O(0;0)$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho bất phương trình bậc nhất hai ẩn (1): $ax + by + c > 0$ với $a^2 + b^2 \\neq 0$. Chọn khẳng định đúng trong các khẳng định sau:",
+   "options": [
+    "Bất phương trình (1) có tập nghiệm là $\\mathbb{R}$.",
+    "Bất phương trình (1) chỉ có một nghiệm duy nhất.",
+    "Bất phương trình (1) vô nghiệm.",
+    "Mỗi cặp số $(x_0; y_0)$ là một nghiệm của bất phương trình (1) nếu $ax_0 + by_0 + c > 0$."
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa, một cặp số $(x_0; y_0)$ là nghiệm của bất phương trình nếu khi thay vào bất phương trình ta được một khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "jll7mb",
+   "anchor": "jll7mb-002-02",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/parallelograms",
+   "skill": "Nhận biết hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn phương án sai trong các phương án sau:",
+   "options": [
+    "Tứ giác có hai góc đối bằng nhau là hình bình hành.",
+    "Tứ giác có các cạnh đối bằng nhau là hình bình hành.",
+    "Tứ giác có các cạnh đối song song là hình bình hành.",
+    "Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường là hình bình hành."
+   ],
+   "answer": "A",
+   "solution": "Một hình diều có thể có một cặp góc đối bằng nhau mà không phải là hình bình hành.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g11/trig-function-graphs",
+   "skill": "Tập xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập xác định của hàm số $y = \\dfrac{1 - \\cos 3x}{\\sin x}$ là",
+   "options": [
+    "$D = \\mathbb{R} \\setminus \\{k2\\pi, k \\in \\mathbb{Z}\\}$",
+    "$D = \\mathbb{R} \\setminus \\{\\dfrac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}\\}$",
+    "$D = \\mathbb{R} \\setminus \\{\\dfrac{k\\pi}{2}, k \\in \\mathbb{Z}\\}$",
+    "$D = \\mathbb{R} \\setminus \\{k\\pi, k \\in \\mathbb{Z}\\}$"
+   ],
+   "answer": "D",
+   "solution": "Hàm số xác định khi $\\sin x \\neq 0 \\Leftrightarrow x \\neq k\\pi, k \\in \\mathbb{Z}$. Vậy tập xác định là $D = \\mathbb{R} \\setminus \\{k\\pi, k \\in \\mathbb{Z}\\}$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;3)$ và $B(5;4;-1)$. Phương trình mặt cầu đường kính $AB$ là",
+   "options": [
+    "$(x+3)^2+(y+3)^2+(z+1)^2=6$",
+    "$(x-3)^2+(y-3)^2+(z-1)^2=9$",
+    "$(x-3)^2+(y-3)^2+(z-1)^2=3$",
+    "$(x-3)^2+(y-3)^2+(z-1)^2=36$"
+   ],
+   "answer": "B",
+   "solution": "Tâm $I$ của mặt cầu là trung điểm của $AB$: $I\\left(\\dfrac{1+5}{2}; \\dfrac{2+4}{2}; \\dfrac{3-1}{2}\\right) = (3;3;1)$.\n\nBán kính $R$ bằng độ dài đoạn $IA$: $R^2 = IA^2 = (1-3)^2 + (2-3)^2 + (3-1)^2 = (-2)^2 + (-1)^2 + 2^2 = 4+1+4 = 9$.\n\nVậy phương trình mặt cầu là $(x-3)^2+(y-3)^2+(z-1)^2=9$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Tam giác cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $MNQ$ vuông tại $Q$, có $\\widehat N=45^\\circ$. Phân loại tam giác này theo cả góc và cạnh.",
+   "options": [
+    "Tam giác vuông cân",
+    "Tam giác vuông có ba cạnh khác nhau",
+    "Tam giác nhọn cân",
+    "Tam giác đều"
+   ],
+   "answer": "A",
+   "solution": "$\\widehat M=90^\\circ-45^\\circ=45^\\circ=\\widehat N$. Vậy tam giác vuông cân tại $Q$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Chỉnh hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các trường hợp sau, trường hợp nào thể hiện kết quả của chỉnh hợp chập 3 của 5 phần tử?",
+   "options": [
+    "Chọn ngẫu nhiên 3 học sinh từ 5 học sinh để quét lớp.",
+    "Chọn ngẫu nhiên 5 quyển sách bất kì từ giá sách.",
+    "Xếp 3 quyển sách vào giá sách có 3 ngăn chứa sách.",
+    "Chọn ngẫu nhiên 3 học sinh từ 5 học sinh và xếp thành một hàng dọc."
+   ],
+   "answer": "D",
+   "solution": "Chỉnh hợp chập $k$ của $n$ phần tử là việc chọn $k$ phần tử từ $n$ phần tử và sắp xếp chúng theo một thứ tự nhất định. Việc chọn 3 học sinh từ 5 học sinh và xếp thành hàng dọc có tính đến thứ tự, nên là chỉnh hợp.",
+   "variant": false
+  },
+  {
+   "code": "vzwp4s",
+   "anchor": "vzwp4s-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề phủ định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề phủ định của mệnh đề $A: \"\\exists x \\in \\mathbb{R}, (2025x-1)^2 = 0\"$ là",
+   "options": [
+    "$\\overline{A}: \"\\forall x \\in \\mathbb{R}, (2025x-1)^2 \\le 0\"$",
+    "$\\overline{A}: \"\\forall x \\in \\mathbb{R}, (2025x-1)^2 = 0\"$",
+    "$\\overline{A}: \"\\exists x \\in \\mathbb{R}, (2025x-1)^2 \\neq 0\"$",
+    "$\\overline{A}: \"\\forall x \\in \\mathbb{R}, (2025x-1)^2 \\neq 0\"$"
+   ],
+   "answer": "D",
+   "solution": "Phủ định của mệnh đề tồn tại $\\exists$ là mệnh đề với mọi $\\forall$, và phủ định của dấu bằng $=$ là dấu khác $\\neq$. Vậy mệnh đề phủ định là $\\forall x \\in \\mathbb{R}, (2025x-1)^2 \\neq 0$.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Đồ thị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = \\dfrac{-x^2}{2}$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "Đồ thị hàm số đã cho nằm phía trên trục hoành.",
+    "Đồ thị hàm số đã cho có trục đối xứng là $Oy$.",
+    "Đồ thị hàm số đã cho đi qua điểm $(-2; 2)$.",
+    "Đồ thị hàm số đã cho có điểm thấp nhất là gốc tọa độ $O$."
+   ],
+   "answer": "B",
+   "solution": "Hàm số $y = -\\dfrac{1}{2}x^2$ có hệ số $a = -\\dfrac{1}{2} < 0$ nên đồ thị nằm phía dưới trục hoành, có điểm cao nhất là gốc tọa độ $O$. Trục đối xứng của đồ thị là trục tung $Oy$. Thay $x = -2$ vào hàm số ta được $y = -\\dfrac{1}{2}(-2)^2 = -2 \\neq 2$. Vậy khẳng định B đúng.",
+   "variant": false
+  },
+  {
+   "code": "peqxya",
+   "anchor": "peqxya-006-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn ngẫu nhiên một số trong tập $\\{11;13;17;x\\}$ gồm bốn số tự nhiên phân biệt có hai chữ số nhỏ hơn $25$. Tìm tất cả giá trị của $x$ để chắc chắn chọn được số nguyên tố.",
+   "options": [
+    "$x \\in \\{12; 14; 15; 19\\}$",
+    "$x \\in \\{24; 19\\}$",
+    "$x \\in \\{23; 18\\}$",
+    "$x \\in \\{23; 19\\}$"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên tố có hai chữ số nhỏ hơn $25$ là $11;13;17;19;23$. Vì bốn số phải khác nhau nên $x$ chỉ có thể là $19$ hoặc $23$.",
+   "variant": false
+  },
+  {
+   "code": "lr3apc",
+   "anchor": "lr3apc-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Biểu diễn tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu diễn tập hợp $H = \\{2; 4; 6; 8; 10\\}$ bằng cách chỉ ra tính chất đặc trưng của nó là",
+   "options": [
+    "$H=\\{0;2;4;6;8;10\\}$",
+    "$H=\\{2k\\mid k\\in\\mathbb Z,1\\le k<5\\}$",
+    "$H=\\{2k\\mid k\\in\\mathbb Z,1\\le k\\le5\\}$",
+    "$H=\\{k\\in\\mathbb Z\\mid 0<k<10\\}$"
+   ],
+   "answer": "C",
+   "solution": "Thay $k=1;2;3;4;5$ vào $2k$ cho đúng năm phần tử $2;4;6;8;10$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho biểu thức $A = \\dfrac{\\tan \\alpha - \\sin \\alpha}{\\cos \\alpha - 1} \\cdot \\tan(90^\\circ - \\alpha)$ với $0^\\circ < \\alpha < 90^\\circ$. Rút gọn $A$.",
+   "options": [
+    "$A=1$",
+    "$A=-1$",
+    "$A=\\cot^2 \\alpha$",
+    "$A=\\tan^2 \\alpha$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $A = \\dfrac{\\frac{\\sin \\alpha}{\\cos \\alpha} - \\sin \\alpha}{\\cos \\alpha - 1} \\cdot \\cot \\alpha = \\dfrac{\\sin \\alpha (1 - \\cos \\alpha)}{\\cos \\alpha (\\cos \\alpha - 1)} \\cdot \\frac{\\cos \\alpha}{\\sin \\alpha} = \\dfrac{-\\sin \\alpha (\\cos \\alpha - 1)}{\\cos \\alpha (\\cos \\alpha - 1)} \\cdot \\frac{\\cos \\alpha}{\\sin \\alpha} = -1$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/angles-and-opposite-sides",
+   "skill": "Quan hệ giữa góc và cạnh đối diện",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta DEF$ có $DE < EF < DF$. Tìm khẳng định đúng?",
+   "options": [
+    "$\\widehat{D} < \\widehat{E} < \\widehat{F}$",
+    "$\\widehat{F} < \\widehat{D} < \\widehat{E}$",
+    "$\\widehat{D} < \\widehat{F} < \\widehat{E}$",
+    "$\\widehat{E} < \\widehat{F} < \\widehat{D}$"
+   ],
+   "answer": "B",
+   "solution": "Trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn.\nTheo giả thiết $DE < EF < DF$, ta có các góc đối diện tương ứng là:\n- Cạnh $DE$ đối diện với góc $\\widehat{F}$.\n- Cạnh $EF$ đối diện với góc $\\widehat{D}$.\n- Cạnh $DF$ đối diện với góc $\\widehat{E}$.\nDo đó $\\widehat{F} < \\widehat{D} < \\widehat{E}$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-024-01",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Nhận biết dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các dữ liệu sau, đâu không là dữ liệu định tính?",
+   "options": [
+    "Cân nặng của các bạn lớp 7A: $40\\text{ kg}; 43\\text{ kg}; 36\\text{ kg}; 39\\text{ kg}; 42\\text{ kg}, \\dots$",
+    "Tên địa phương như Hà Nội, Đà Nẵng, Hải Phòng.",
+    "Xếp loại học lực của học sinh: Xuất sắc, Giỏi, Khá, Đạt, Chưa đạt.",
+    "Thể loại sách yêu thích như truyện cười, truyện cổ tích, truyện tranh."
+   ],
+   "answer": "A",
+   "solution": "Cân nặng là dữ liệu định lượng (có thể đo lường bằng số thực). Các phương án B, C, D là dữ liệu định tính. Do đó, phương án A không phải là dữ liệu định tính.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Xác suất có điều kiện",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho A, B là hai biến cố ngẫu nhiên thỏa $P(A)>0$ và $0<P(B)<1$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$P(B|A) = \\dfrac{P(B)P(A|B)}{P(A)P(A|B) + P(A)P(A|\\overline{B})}$",
+    "$P(B|A) = \\dfrac{P(A)P(A|B)}{P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})}$",
+    "$P(B|A) = \\dfrac{P(B)P(B|A)}{P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})}$",
+    "$P(B|A) = \\dfrac{P(B)P(A|B)}{P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})}$"
+   ],
+   "answer": "D",
+   "solution": "Theo công thức Bayes, ta có $P(B|A) = \\dfrac{P(A|B)P(B)}{P(A)}$. Mà $P(A) = P(A|B)P(B) + P(A|\\overline{B})P(\\overline{B})$. Do đó $P(B|A) = \\dfrac{P(A|B)P(B)}{P(A|B)P(B) + P(A|\\overline{B})P(\\overline{B})}$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Vị trí tương đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho hai đường thẳng $d_1: x - 2y + 1 = 0$ và $d_2: -2x + 4y - 16 = 0$. Xét vị trí tương đối của $d_1$ và $d_2$.",
+   "options": [
+    "$d_1$ và $d_2$ trùng nhau.",
+    "$d_1$ và $d_2$ cắt nhau và không vuông góc.",
+    "$d_1$ và $d_2$ cắt nhau và vuông góc.",
+    "$d_1$ và $d_2$ song song."
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng $d_1$ có vectơ pháp tuyến $\\vec{n_1} = (1; -2)$. Đường thẳng $d_2$ có vectơ pháp tuyến $\\vec{n_2} = (-2; 4)$. Ta thấy $\\vec{n_2} = -2\\vec{n_1}$, nên hai đường thẳng song song hoặc trùng nhau. Xét điểm $M(1; 1)$ thuộc $d_1$ (vì $1 - 2(1) + 1 = 0$), thay vào $d_2$ ta có $-2(1) + 4(1) - 16 = -14 \\neq 0$. Vậy $d_1$ và $d_2$ song song.",
+   "variant": false
+  },
+  {
+   "code": "qpliay",
+   "anchor": "qpliay-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Ứng dụng đạo hàm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vật chuyển động theo quy luật $S(t) = -\\dfrac{1}{3}t^3 + 9t^2$ với $t$ (giây) là khoảng thời gian tính từ lúc bắt đầu chuyển động và $S$ (mét) là quãng đường vật đi được trong khoảng thời gian đó. Hỏi trong khoảng thời gian 10 giây, kể từ lúc bắt đầu chuyển động, vận tốc lớn nhất của vật đạt được bằng bao nhiêu?",
+   "options": [
+    "$216(m/s)$",
+    "$30(m/s)$",
+    "$486(m/s)$",
+    "$81(m/s)$"
+   ],
+   "answer": "D",
+   "solution": "Vận tốc là đạo hàm của quãng đường: $v(t) = S'(t) = -t^2 + 18t$. Xét hàm số $v(t) = -t^2 + 18t$ trên $[0;10]$. $v'(t) = -2t + 18$. $v'(t) = 0 \\Leftrightarrow t = 9$. $v(0) = 0$, $v(9) = -81 + 162 = 81$, $v(10) = -100 + 180 = 80$. Vậy vận tốc lớn nhất là $81 m/s$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hệ phương trình $\\begin{cases} x-2y=4 \\quad (1) \\\\ -2x+4y=-1 \\quad (2) \\end{cases}$ và các khẳng định sau: (i) Nhân hai vế của phương trình (1) với 2, rồi cộng từng vế với phương trình (2), ta nhận được phương trình $0x=3$. (ii) Nhân hai vế của phương trình (1) với 2, rồi cộng từng vế với phương trình (2), ta nhận được phương trình có vô số nghiệm. (iii) Hệ phương trình đã cho vô nghiệm. Có bao nhiêu khẳng định đúng trong các khẳng định trên?",
+   "options": [
+    "0.",
+    "1.",
+    "2.",
+    "3."
+   ],
+   "answer": "B",
+   "solution": "Cộng hai lần phương trình thứ nhất với phương trình thứ hai được $0=8-1=7$. Do đó cả (i) và (ii) đều sai, hệ vô nghiệm nên chỉ (iii) đúng.",
+   "variant": false
+  },
+  {
+   "code": "lyqdfi",
+   "anchor": "lyqdfi-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/points-and-lines",
+   "skill": "Điểm và đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dùng kí hiệu để ghi lại cách diễn đạt sau: “Đường thẳng $a$ đi qua điểm $M$ và điểm $P$ không nằm trên đường thẳng $a$. Điểm $O$ thuộc đường thẳng $a$ và không thuộc đường thẳng $b$”. Những kí hiệu đúng là:",
+   "options": [
+    "$M \\in a; P \\not\\in a; O \\in a; O \\not\\in b$",
+    "$M \\in a; P \\not\\in a; P \\not\\in a; O \\not\\in b$",
+    "$M \\not\\in a; P \\in a; O \\in a; O \\not\\in b$",
+    "$M \\not\\in a; P \\not\\in a; O \\in a; O \\in b$"
+   ],
+   "answer": "A",
+   "solution": "Đường thẳng $a$ đi qua điểm $M$ nghĩa là $M \\in a$.\nĐiểm $P$ không nằm trên đường thẳng $a$ nghĩa là $P \\not\\in a$.\nĐiểm $O$ thuộc đường thẳng $a$ nghĩa là $O \\in a$.\nĐiểm $O$ không thuộc đường thẳng $b$ nghĩa là $O \\not\\in b$.",
+   "variant": false
+  },
+  {
+   "code": "qqe2dm",
+   "anchor": "qqe2dm-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một lớp có $24$ học sinh nam và $18$ học sinh nữ. Chia lớp thành nhiều nhất bao nhiêu tổ để số nam bằng nhau giữa các tổ và số nữ cũng bằng nhau giữa các tổ?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "C",
+   "solution": "Gọi số tổ là $x$ (tổ). Theo đề bài, số học sinh nam và học sinh nữ được chia đều vào các tổ nên $x$ là ước chung của $24$ và $18$.\nĐể số tổ chia được nhiều nhất thì $x$ là ước chung lớn nhất của $24$ và $18$.\nTa có:\n$24 = 2^3 \\cdot 3$\n$18 = 2 \\cdot 3^2$\n$\\text{ƯCLN}(24, 18) = 2 \\cdot 3 = 6$.\nVậy số tổ chia được nhiều nhất là $6$ tổ.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập hợp",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mỗi học sinh của nhóm A đều thích môn Toán hoặc môn Tiếng Anh. Biết rằng có 15 bạn thích môn Toán, 10 bạn thích môn Tiếng Anh và 7 bạn thích cả hai môn. Hỏi nhóm A có bao nhiêu học sinh?",
+   "options": [
+    "17",
+    "32",
+    "25",
+    "18"
+   ],
+   "answer": "D",
+   "solution": "Gọi $T$ là tập hợp các bạn thích môn Toán, $E$ là tập hợp các bạn thích môn Tiếng Anh. Theo đề bài, $|T|=15$, $|E|=10$, $|T \\cap E|=7$. Số học sinh của nhóm A là $|T \\cup E| = |T| + |E| - |T \\cap E| = 15 + 10 - 7 = 18$.",
+   "variant": false
+  },
+  {
+   "code": "qlueqb",
+   "anchor": "qlueqb-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một công ty vận tải dự định điều một số xe tải để vận chuyển 24 tấn hàng. Thực tế khi đến nơi thì công ty bổ sung thêm 2 xe nữa nên mỗi xe chở ít đi 2 tấn so với dự định. Hỏi số xe dự định được điều động là bao nhiêu? Biết số lượng hàng chở ở mỗi xe như nhau và mỗi xe chở một lượt.",
+   "options": [
+    "$4$ xe",
+    "$5$ xe",
+    "$6$ xe",
+    "$7$ xe"
+   ],
+   "answer": "A",
+   "solution": "Gọi số xe dự định là $x$ (xe, $x>0$).\nSố hàng mỗi xe dự định chở là $\\dfrac{24}{x}$ (tấn).\nSố xe thực tế là $x+2$ (xe).\nSố hàng mỗi xe thực tế chở là $\\dfrac{24}{x+2}$ (tấn).\nTheo đề bài ta có phương trình: $\\dfrac{24}{x} - \\dfrac{24}{x+2} = 2 \\iff \\dfrac{12}{x} - \\dfrac{12}{x+2} = 1 \\iff 12(x+2) - 12x = x(x+2) \\iff x^2+2x-24=0 \\iff (x-4)(x+6)=0$. Vì $x>0$ nên $x=4$.",
+   "variant": false
+  },
+  {
+   "code": "t52r7z",
+   "anchor": "t52r7z-006-02",
+   "type": "mc",
+   "title": "Câu 23",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Chọn biểu đồ phù hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong thư viện, sách giáo khoa, tiểu thuyết, truyện tranh và sách tham khảo lần lượt chiếm $20\\%;18\\%;12\\%;50\\%$. Dùng biểu đồ nào để thể hiện các tỉ lệ này bằng những phần của một hình tròn?",
+   "options": [
+    "Biểu đồ cột.",
+    "Biểu đồ tranh.",
+    "Biểu đồ cột kép.",
+    "Biểu đồ hình quạt tròn."
+   ],
+   "answer": "D",
+   "solution": "Vì bảng số liệu biểu diễn tỉ lệ phần trăm của các thành phần trong một tổng thể nên biểu đồ hình quạt tròn là phù hợp nhất.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g10/central-tendency",
+   "skill": "Mốt",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Các cỡ giày $37;38;39;40;41;42;43$ bán được lần lượt $3;5;18;21;32;28;4$ đôi. Mốt của mẫu số liệu cỡ giày là bao nhiêu?",
+   "options": [
+    "41",
+    "43",
+    "39",
+    "38"
+   ],
+   "answer": "A",
+   "solution": "Cỡ $41$ có tần số lớn nhất là $32$, nên mốt là $41$.",
+   "variant": false
+  },
+  {
+   "code": "oqsyyn",
+   "anchor": "oqsyyn-011-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Biểu đồ hình quạt tròn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mỗi học sinh lớp $7D$ tham gia đúng một câu lạc bộ. Số học sinh tham gia bóng đá, âm nhạc, mỹ thuật và tin học lần lượt là $12;8;6;14$. Học sinh tham gia bóng đá chiếm bao nhiêu phần trăm cả lớp?",
+   "options": [
+    "20%",
+    "15%",
+    "30%",
+    "35%"
+   ],
+   "answer": "C",
+   "solution": "Tổng số học sinh là $12 + 8 + 6 + 14 = 40$. Tỉ lệ phần trăm là $\\dfrac{12}{40} \\times 100\\% = 30\\%$.",
+   "variant": false
+  },
+  {
+   "code": "plupwc",
+   "anchor": "plupwc-006-26",
+   "type": "mc",
+   "title": "Câu 26",
+   "lesson": "g9/cylinders-and-cones",
+   "skill": "Hình trụ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính chiều cao của hình trụ có diện tích xung quanh gấp đôi diện tích đáy và bán kính đáy là 3cm",
+   "options": [
+    "7(cm)",
+    "5(cm)",
+    "3(cm)",
+    "9(cm)"
+   ],
+   "answer": "C",
+   "solution": "Diện tích xung quanh $S_{xq} = 2\\pi Rh$. Diện tích đáy $S_d = \\pi R^2$. Theo đề bài $2\\pi Rh = 2(\\pi R^2) \\Rightarrow h = R = 3$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "qeicgj",
+   "anchor": "qeicgj-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Phân tích bảng biến thiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $f$ có tập xác định $\\mathbb{R}\\setminus\\{-1\\}$ và $f^\\prime(x)>0$ tại mọi điểm thuộc tập xác định. Khẳng định nào đúng?",
+   "options": [
+    "Hàm số đồng biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$",
+    "Hàm số có 2 cực trị",
+    "Hàm số nghịch biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$",
+    "Hàm số đồng biến trên $\\mathbb{R}$"
+   ],
+   "answer": "A",
+   "solution": "Đạo hàm dương trên từng khoảng $(-\\infty;-1)$ và $(-1;+\\infty)$ nên hàm số đồng biến trên mỗi khoảng đó.",
+   "variant": false
+  },
+  {
+   "code": "kle23o",
+   "anchor": "kle23o-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Đặc điểm biểu đồ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây sai?",
+   "options": [
+    "Biểu đồ hình quạt tròn dùng để so sánh các phần trong toàn bộ dữ liệu.",
+    "Tổng các tỉ số phần trăm của các số liệu thành phần phải bằng 100%.",
+    "Trong biểu đồ hình quạt tròn, mỗi nhóm dữ liệu luôn chiếm một nửa hình tròn.",
+    "Số liệu thống kê theo tiêu chí thống kê của mỗi đối tượng được ghi ở hình quạt tròn tương ứng."
+   ],
+   "answer": "C",
+   "solution": "Diện tích mỗi hình quạt tỉ lệ với tỉ trọng của nhóm tương ứng nên không nhất thiết bằng một nửa hình tròn.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/grouped-frequency-tables",
+   "skill": "Đọc biểu đồ tần số tương đối ghép nhóm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng cột xác định",
+   "options": [
+    "tần số tương đối của nhóm số liệu.",
+    "đơn vị độ dài phù hợp với các tần số tương đối.",
+    "các nhóm số liệu cần biểu diễn.",
+    "tiêu đề cho biểu đồ."
+   ],
+   "answer": "C",
+   "solution": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng cột xác định các nhóm số liệu cần biểu diễn. Vậy chọn phương án C.",
+   "variant": false
   }
  ]
 }
