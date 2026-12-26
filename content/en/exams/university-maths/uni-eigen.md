@@ -16,7 +16,7 @@ Most vectors are both stretched and turned by a matrix. Yet there are usually a 
 This is the part of Linear Algebra that other subjects use most. Search engines ranking web pages, vibrations of a bridge, and the long-term pattern of the weather or of market share all come down to finding eigenvalues. In this lesson you will see a calculation that looks very heavy, $A^{100}$, become light once $A$ has been diagonalised.
 
 :::note Where this sits in a syllabus
-This matches chapter 5 (eigenvalues, eigenvectors, diagonalisation) of a first-year Algebra course; at MIT it belongs to 18.06.
+This matches the section on eigenvalues, eigenvectors and diagonalisation at the end of chapter 4 of a first-year Algebra course; at MIT it belongs to 18.06.
 :::
 
 ## Eigenvalues and eigenvectors

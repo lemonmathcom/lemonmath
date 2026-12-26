@@ -16,7 +16,7 @@ Hầu hết các vectơ đều bị một ma trận vừa kéo dãn vừa làm l
 Đây là bài được dùng nhiều nhất của Đại số tuyến tính trong các ngành khác. Thứ hạng trang web của công cụ tìm kiếm, dao động của cây cầu, xu hướng dài hạn của thời tiết hay thị phần đều quy về việc tìm trị riêng. Ở bài này, bạn sẽ thấy một phép tính tưởng như rất nặng là $A^{100}$ trở nên nhẹ nhàng khi đã chéo hoá được $A$.
 
 :::note Bài này trong đề cương
-Ứng với chương 5 (trị riêng, vectơ riêng, chéo hoá ma trận) của học phần Đại số; ở MIT thuộc 18.06.
+Ứng với mục trị riêng, vectơ riêng và chéo hoá ở cuối chương 4 của học phần Đại số; ở MIT thuộc 18.06.
 :::
 
 ## Trị riêng và vectơ riêng
