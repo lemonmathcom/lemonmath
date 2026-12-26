@@ -1405,13 +1405,23 @@ function topicSetsLine(lang, d, g) {
   const sets = g.exam ? [] : examTracks.filter((e) => (e.forGrades || []).includes(g.n) && !otherOnly(lang, e) && isFull(e));
   return sets.map((e) => '<p class="pack-link"><a href="' + relDir(d, gradeDir(lang, e)) + '">🧩 ' + esc(e[lang]) + '</a> <small>' + esc(e.summary[lang]) + '</small></p>\n').join('');
 }
+function renderTopic(html, katex) {
+  if (/[\u20d0-\u20ff\ufffd\u25a1]/u.test(html)) throw Error('Use TeX for vector arrows');
+  if (!html.includes('/assets/katex/katex.min.css')) return html;
+  return html.replace(/\$\$([^$]+)\$\$|\$([^$]+)\$/g, (_, block, inline) => {
+    const tex = block || inline;
+    if (tex.includes('/')) throw Error('Use a stacked fraction in ' + tex);
+    return katex.renderToString(tex, { displayMode: !!block, throwOnError: true, strict: 'error', trust: false });
+  });
+}
 const grade12Topics = [["tam-ti-cu","Tâm tỉ cự"],["to-hop-vecto","Tổ hợp vectơ"],["hop-khong-nap","Tối ưu thể tích"]];
 function gradePage(lang, g) {
   if (lang === 'vi' && !g.exam && g.n === 12) {
     for (const [slug] of grade12Topics) {
       const dir = 'vi/' + slug;
       fs.mkdirSync(path.join(OUT, dir), { recursive: true });
-      fs.copyFileSync(path.join(ROOT, 'tools', slug + '.html'), path.join(OUT, dir, 'index.html'));
+      const source = fs.readFileSync(path.join(ROOT, 'tools', slug + '.html'), 'utf8');
+      fs.writeFileSync(path.join(OUT, dir, 'index.html'), renderTopic(source, katex));
       urls.push({ lang, dir, altDir: null });
     }
   }
