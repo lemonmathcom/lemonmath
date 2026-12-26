@@ -2270,6 +2270,21 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025 – 2026 MÔN: TOÁN 7 – PHÒNG VH – XH PHÚC YÊN"
+  },
+  "tvfda4": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG THCS BÌNH THẮNG"
+  },
+  "o4jatt": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA KÌ II NĂM HỌC 2025 - 2026 Môn: TOÁN – Lớp 6 – TRƯỜNG TH&THCS PHỔ CHÂU, UBND PHƯỜNG SA HUỲNH"
+  },
+  "tdfo6b": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG TH&THCS QUANG HANH"
   }
  },
  "questions": [
@@ -104863,6 +104878,780 @@
    ],
    "answer": "D",
    "solution": "So sánh phần nguyên: $5 > 2$. So sánh phần thập phân của các số có phần nguyên là 5: $5,123$ và $5,0789$. Ta thấy $5,1230 > 5,0789$. Vậy $5,123$ là số lớn nhất.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Tìm nghiệm phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị $x=0$ và $x=-1$ là nghiệm của phương trình nào sau đây?",
+   "options": [
+    "$x(x-1)=0$.",
+    "$x(x+1)=0$.",
+    "$x=0$.",
+    "$(x-1)(x+1)=0$."
+   ],
+   "answer": "B",
+   "solution": "Thay $x=0$ và $x=-1$ vào các phương trình, ta thấy phương trình $x(x+1)=0$ thỏa mãn vì $0(0+1)=0$ và $-1(-1+1)=0$. Vậy đáp án đúng là B.",
+   "variant": false
+  },
+  {
+   "code": "s4a45o",
+   "anchor": "s4a45o-006-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cặp tỉ số nào sau đây lập thành một tỉ lệ thức?",
+   "options": [
+    "$\\dfrac{1}{3}$ và $\\dfrac{4}{5}$",
+    "$\\dfrac{1}{3}$ và $\\dfrac{2}{6}$",
+    "$\\dfrac{2}{6}$ và $\\dfrac{4}{5}$",
+    "$\\dfrac{2}{6}$ và $\\dfrac{4}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $1\\cdot6=3\\cdot2=6$ nên $\\dfrac{1}{3}=\\dfrac{2}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "n6b6gs",
+   "anchor": "n6b6gs-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\hat{A} = 90^\\circ, \\hat{B} = 30^\\circ$. Số đo góc $C$ là",
+   "options": [
+    "$90^\\circ$",
+    "$60^\\circ$",
+    "$0^\\circ$",
+    "$30^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Trong tam giác ABC, ta có $\\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ$. Suy ra $\\hat{C} = 180^\\circ - 90^\\circ - 30^\\circ = 60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "sb3qoe",
+   "anchor": "sb3qoe-005-20",
+   "type": "tl",
+   "title": "Câu 20",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Bài toán thực tế số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nửa tháng đầu cửa hàng lãi $5$ triệu đồng, nửa tháng sau lỗ $2$ triệu đồng. Tính lợi nhuận cả tháng theo triệu đồng, dùng số âm để biểu thị khoản lỗ.",
+   "options": [],
+   "answer": "3",
+   "solution": "Số tiền lãi/lỗ của cửa hàng trong tháng là $5 + (-2) = 3$ (triệu đồng). Vậy cửa hàng lãi 3 triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "li2dwd",
+   "anchor": "li2dwd-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đa thức $3x^6 - 4x^4y^4 + 3y^5 + 4x^4y^4 + xy^6$ là",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $3x^6 - 4x^4y^4 + 3y^5 + 4x^4y^4 + xy^6 = 3x^6 + (-4+4)x^4y^4 + 3y^5 + xy^6 = 3x^6 + 3y^5 + xy^6$. Đa thức thu gọn có các hạng tử với bậc lần lượt là 6, 5, 7. Vậy bậc của đa thức là 7.",
+   "variant": false
+  },
+  {
+   "code": "tvfda4",
+   "anchor": "tvfda4-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne\\pm2$, rút gọn hoàn toàn phân thức $\\dfrac{15(x+2)}{6(x^2-4)}$.",
+   "options": [
+    "$\\dfrac{5}{2(x+2)}$",
+    "$\\dfrac{5}{2(x-2)}$",
+    "$\\dfrac{5(x-2)}{2(x+2)}$",
+    "Đáp án khác"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{15(x+2)}{6(x^2-4)} = \\dfrac{15(x+2)}{6(x-2)(x+2)} = \\dfrac{15}{6(x-2)} = \\dfrac{5}{2(x-2)}$.",
+   "variant": false
+  },
+  {
+   "code": "hzkdyo",
+   "anchor": "hzkdyo-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chu vi hình thoi MNPQ có cạnh $MN = 5\\text{ cm}$ là:",
+   "options": [
+    "$20\\text{ cm}$",
+    "$25\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$15\\text{ cm}$"
+   ],
+   "answer": "A",
+   "solution": "Chu vi hình thoi là tổng độ dài $4$ cạnh hoặc bằng độ dài một cạnh nhân với $4$. Chu vi hình thoi $MNPQ$ là: $5 \\cdot 4 = 20\\text{ (cm)}$.",
+   "variant": false
+  },
+  {
+   "code": "fk47lh",
+   "anchor": "fk47lh-013-21",
+   "type": "sa",
+   "title": "Câu 21",
+   "lesson": "g8/parallelograms",
+   "skill": "Hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình bình hành $ABCD$ có $\\hat A=2\\hat B$. Góc $D$ bằng bao nhiêu độ?",
+   "options": [],
+   "answer": "60",
+   "solution": "Trong hình bình hành $ABCD$, $\\hat{A} + \\hat{B} = 180^\\circ$. Mà $\\hat{A} = 2\\hat{B}$ nên $3\\hat{B} = 180^\\circ \\Rightarrow \\hat{B} = 60^\\circ$. Do đó $\\hat{D} = \\hat{B} = 60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-003-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Thể tích hình chóp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $4$ cm và chiều cao $3$ cm. Tính thể tích theo xentimét khối.",
+   "options": [],
+   "answer": "16",
+   "solution": "Diện tích đáy $S = 4^2 = 16$ cm$^2$. Thể tích $V = \\dfrac{1}{3} \\cdot S \\cdot h = \\dfrac{1}{3} \\cdot 16 \\cdot 3 = 16$ cm$^3$.",
+   "variant": false
+  },
+  {
+   "code": "o4jatt",
+   "anchor": "o4jatt-001-03",
+   "type": "sa",
+   "title": "Câu 1c",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán tỉ số phần trăm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính lượng nitơ có trong $50\\text{ kg}$ phân bón, biết phân bón chứa $12\\%$ nitơ.",
+   "options": [],
+   "answer": "6",
+   "solution": "Lượng nitơ có trong $50\\text{ kg}$ phân bón là: $50 \\cdot 12\\% = \\dfrac{50 \\cdot 12}{100} = 6\\text{ (kg)}$. Vậy lượng nitơ có trong $50\\text{ kg}$ phân bón là $6\\text{ kg}$.",
+   "variant": false
+  },
+  {
+   "code": "peaugr",
+   "anchor": "peaugr-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Kiểm tra nghiệm hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hệ phương trình $\\begin{cases} 2x - y = 3 \\\\ x + 3y = -2 \\end{cases}$. Cặp số nào dưới đây là nghiệm của hệ phương trình đã cho?",
+   "options": [
+    "$(2; 2)$",
+    "$(1; -1)$",
+    "$(-1; -2)$",
+    "$(2; -2)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=1, y=-1$ vào hệ: $2(1)-(-1)=3$ (đúng), $1+3(-1)=-2$ (đúng).",
+   "variant": false
+  },
+  {
+   "code": "rbfwua",
+   "anchor": "rbfwua-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các bộ ba độ dài các đoạn thẳng dưới đây, bộ ba nào có thể là độ dài ba cạnh của một tam giác",
+   "options": [
+    "2cm; 7cm; 4cm.",
+    "2cm; 3cm; 1cm.",
+    "2cm; 3cm; 8cm.",
+    "2cm; 3cm; 4cm."
+   ],
+   "answer": "D",
+   "solution": "Bộ ba cạnh là tam giác khi tổng hai cạnh nhỏ lớn hơn cạnh lớn nhất. Ta kiểm tra: $2+3=5 > 4$ (thỏa mãn).",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g8/parallelograms",
+   "skill": "Tính chất hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình bình hành ABCD, hai đường chéo AC và BD cắt nhau tại điểm O. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$OA = OC$ và $OB = OD$.",
+    "$AC \\perp BD$.",
+    "$OA = AB$.",
+    "$AC = BD$."
+   ],
+   "answer": "A",
+   "solution": "Trong hình bình hành, hai đường chéo cắt nhau tại trung điểm của mỗi đường, nên $OA = OC$ và $OB = OD$.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{x-1}{x^2-25}$ là",
+   "options": [
+    "$x \\neq 5$",
+    "$x \\neq 25$",
+    "$x \\neq -5$",
+    "$x \\neq 5; x \\neq -5$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức xác định khi mẫu thức khác 0, tức là $x^2-25 \\neq 0 \\Leftrightarrow (x-5)(x+5) \\neq 0 \\Leftrightarrow x \\neq 5$ và $x \\neq -5$.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tứ giác nội tiếp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình nào sau đây không nội tiếp được đường tròn?",
+   "options": [
+    "Hình vuông.",
+    "Hình chữ nhật.",
+    "Hình thoi có một góc nhọn.",
+    "Hình thang cân."
+   ],
+   "answer": "C",
+   "solution": "Hình vuông, hình chữ nhật, hình thang cân luôn nội tiếp được đường tròn. Hình thoi nói chung không nội tiếp được đường tròn (trừ khi nó là hình vuông).",
+   "variant": false
+  },
+  {
+   "code": "nq2bo4",
+   "anchor": "nq2bo4-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây bằng phân số $\\dfrac{-4}{-7}$?",
+   "options": [
+    "$\\dfrac{-4}{43}$",
+    "$\\dfrac{-19}{9}$",
+    "$\\dfrac{-4}{7}$",
+    "$\\dfrac{12}{21}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{-4}{-7} = \\dfrac{4}{7}$. Nhân cả tử và mẫu của $\\dfrac{4}{7}$ với 3 ta được $\\dfrac{4 \\cdot 3}{7 \\cdot 3} = \\dfrac{12}{21}$.",
+   "variant": false
+  },
+  {
+   "code": "itgnux",
+   "anchor": "itgnux-008-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Tính góc hình thang cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thang cân ABCD (AB // CD), biết góc C = $140^\\circ$. Số đo góc A là",
+   "options": [
+    "$40^\\circ$",
+    "$127^\\circ$",
+    "$120^\\circ$",
+    "$140^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì hình thang cân nên $\\hat D=\\hat C=140^\\circ$. Hai góc kề cạnh bên $AD$ bù nhau nên $\\hat A=180^\\circ-140^\\circ=40^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Phép toán tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai tập $A = \\{0; 1; 2; 4; 5; 6\\}$ và $B = \\{-1; 0; 1; 4\\}$. Tìm $A \\setminus B$.",
+   "options": [
+    "$\\{2; 5; 6\\}$",
+    "$\\{-1\\}$",
+    "$\\{-1; 0; 1; 2; 3; 4; 5; 6\\}$",
+    "$\\{0; 1; 4\\}$"
+   ],
+   "answer": "A",
+   "solution": "$A \\setminus B$ là tập hợp các phần tử thuộc $A$ nhưng không thuộc $B$. Các phần tử đó là $2, 5, 6$.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm của đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đoạn thẳng AB dài $12\\text{cm}$, M là trung điểm của đoạn thẳng AB. Khi đó khoảng giữa hai điểm A và M bằng",
+   "options": [
+    "$3\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$20\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì M là trung điểm của đoạn thẳng AB nên $AM = \\dfrac{AB}{2} = \\dfrac{12}{2} = 6\\text{ (cm)}$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Nhận biết phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào sau đây không phải là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$x^2+3=0$.",
+    "$x-2=0$.",
+    "$2x+1=0$.",
+    "$2x=0$."
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax+b=0$ với $a \\neq 0$. Phương trình $x^2+3=0$ là phương trình bậc hai, không phải phương trình bậc nhất.",
+   "variant": false
+  },
+  {
+   "code": "ivarzl",
+   "anchor": "ivarzl-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác đều $ABC$. Khẳng định nào sai?",
+   "options": [
+    "$AB=BC=CA$.",
+    "$\\widehat A=90^\\circ$.",
+    "$\\widehat A=\\widehat B=\\widehat C$.",
+    "$AB+BC=2AC$."
+   ],
+   "answer": "B",
+   "solution": "Mỗi góc của tam giác đều bằng $60^\\circ$, do đó $\\widehat A\\ne90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "oee54y",
+   "anchor": "oee54y-001-06",
+   "type": "tl",
+   "title": "Câu 2.2",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết: $2x - \\dfrac{1}{2} = 3\\dfrac{3}{4}$",
+   "options": [],
+   "answer": "$x=\\dfrac{17}{8}$",
+   "solution": "Ta có:\n$2x - \\dfrac{1}{2} = \\dfrac{15}{4}$\n$2x = \\dfrac{15}{4} + \\dfrac{1}{2}$\n$2x = \\dfrac{15}{4} + \\dfrac{2}{4}$\n$2x = \\dfrac{17}{4}$\n$x = \\dfrac{17}{4} : 2$\n$x = \\dfrac{17}{8}$.\n\nVậy $x = \\dfrac{17}{8}$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Cộng đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đa thức: $A = 4x^2 - 5xy + 3y^2$; $B = 3x^2 + 2xy$. Tổng $A + B$ là:",
+   "options": [
+    "$7x^2 - 7xy + 3y^2$.",
+    "$x^2 - 3xy + 3y^2$.",
+    "$7x^2 - 3xy + 3y^2$.",
+    "$7x^2 - 3xy + 5y^2$."
+   ],
+   "answer": "C",
+   "solution": "Ta có: $A + B = (4x^2 - 5xy + 3y^2) + (3x^2 + 2xy) = (4x^2 + 3x^2) + (-5xy + 2xy) + 3y^2 = 7x^2 - 3xy + 3y^2$.",
+   "variant": false
+  },
+  {
+   "code": "ivarzl",
+   "anchor": "ivarzl-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá một chiếc khẩu trang N95 là $30\\,000$ đồng. Tính số tiền cần có để mua $20$ chiếc khẩu trang N95 đó?",
+   "options": [
+    "$30\\,020$",
+    "$60\\,000$",
+    "$600\\,000$",
+    "$500\\,000$"
+   ],
+   "answer": "C",
+   "solution": "Số tiền cần có để mua $20$ chiếc khẩu trang N95 là: $30\\,000 \\cdot 20 = 600\\,000$ (đồng). Vậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-15",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết:\na) $x - \\dfrac{3}{4} = \\dfrac{5}{-7}$\nb) $|x| = 2$",
+   "options": [],
+   "answer": "a) $x=\\dfrac{1}{28}$; b) $x=\\pm2$",
+   "solution": "a) $x - \\dfrac{3}{4} = -\\dfrac{5}{7} \\Rightarrow x = -\\dfrac{5}{7} + \\dfrac{3}{4} = -\\dfrac{20}{28} + \\dfrac{21}{28} = \\dfrac{1}{28}$. b) $|x| = 2 \\Rightarrow x = 2$ hoặc $x = -2$.",
+   "variant": false
+  },
+  {
+   "code": "4bmice",
+   "anchor": "4bmice-009-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đa thức một biến thu gọn là",
+   "options": [
+    "$A(x) = x^4 - 2x^3 + 3x^2 - x + 1$",
+    "$A(x) = x^4 - 2x + 3x^2 - x + 1$",
+    "$A(x) = x^4 - 2x^3 + 3x^2 - x^4 + 1$",
+    "$A(x) = x^4 + \\dfrac{1}{2} - 2x^3 + 3x^2 - x + 1$"
+   ],
+   "answer": "A",
+   "solution": "Đa thức thu gọn là đa thức không còn các hạng tử đồng dạng. Đáp án A là đa thức đã thu gọn.",
+   "variant": false
+  },
+  {
+   "code": "hwwcbk",
+   "anchor": "hwwcbk-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Tính chất tam giác cân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\Delta ABC$ cân tại $B$, biết $AB = 10\\text{ cm}$. Độ dài cạnh $BC$ là",
+   "options": [
+    "$BC = 15\\text{ cm}$.",
+    "$BC = 20\\text{ cm}$.",
+    "$BC = 10\\text{ cm}$.",
+    "$BC = 5\\text{ cm}$."
+   ],
+   "answer": "C",
+   "solution": "Vì $\\Delta ABC$ cân tại $B$ nên $AB = BC$. Mà $AB = 10\\text{ cm}$ nên $BC = 10\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Trả lời ngắn - Diện tích hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một khu vườn hình bình hành độ dài đáy $30\\text{ m}$, chiều cao tương ứng $20\\text{ m}$. Người ta trồng cỏ toàn bộ vườn. Diện tích trồng cỏ là $\\dots\\text{ m}^2$.",
+   "options": [],
+   "answer": "600",
+   "solution": "Diện tích khu vườn hình bình hành là: $30 \\cdot 20 = 600\\left(\\text{m}^2\\right)$.",
+   "variant": false
+  },
+  {
+   "code": "oftf46",
+   "anchor": "oftf46-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước và bội của số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp các ước nguyên của số $11$ là",
+   "options": [
+    "\\{-11; -1; 1; 11\\}",
+    "\\{-11; -1\\}",
+    "\\{-11; -1; 0; 1; 11\\}",
+    "\\{1; 11\\}"
+   ],
+   "answer": "A",
+   "solution": "Vì $11$ là số nguyên tố nên các ước dương là $1$ và $11$. Tính cả các ước âm, ta được $\\{-11;-1;1;11\\}$.",
+   "variant": false
+  },
+  {
+   "code": "nq2bo4",
+   "anchor": "nq2bo4-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Phép nhân phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{-3}{7} \\cdot \\dfrac{14}{15}$ bằng:",
+   "options": [
+    "$\\dfrac{-4}{5}$",
+    "$\\dfrac{-2}{15}$",
+    "$\\dfrac{-2}{5}$",
+    "$\\dfrac{2}{5}$"
+   ],
+   "answer": "C",
+   "solution": "$\\dfrac{-3}{7} \\cdot \\dfrac{14}{15} = \\dfrac{-3 \\cdot 14}{7 \\cdot 15} = \\dfrac{-1 \\cdot 2}{1 \\cdot 5} = \\dfrac{-2}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "tdfo6b",
+   "anchor": "tdfo6b-001-16",
+   "type": "tl",
+   "title": "Bài 1.2c",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giải phương trình: $\\dfrac{6x+1}{3} - \\dfrac{x-2}{6} = \\dfrac{7}{2} - x$",
+   "options": [],
+   "answer": "x = 1",
+   "solution": "Nhân cả hai vế với 6: $2(6x+1) - (x-2) = 21 - 6x \\Rightarrow 12x + 2 - x + 2 = 21 - 6x \\Rightarrow 11x + 4 = 21 - 6x \\Rightarrow 17x = 17 \\Rightarrow x = 1$. Vậy phương trình có nghiệm x = 1.",
+   "variant": false
+  },
+  {
+   "code": "huchw5",
+   "anchor": "huchw5-006-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Hoán vị, chỉnh hợp, tổ hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một tổ có 5 nam, 4 nữ chọn ra 2 bạn trực lớp, hỏi có bao nhiêu cách chọn?",
+   "options": [
+    "5",
+    "18",
+    "4",
+    "36"
+   ],
+   "answer": "D",
+   "solution": "Tổng số học sinh của tổ là $5 + 4 = 9$ học sinh.\n\nSố cách chọn ra 2 bạn bất kỳ từ 9 bạn để trực lớp là số tổ hợp chập 2 của 9 phần tử:\n$C_9^2 = \\dfrac{9!}{2!7!} = 36$ cách.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Phép cộng phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giả sử các biểu thức đều có nghĩa, tổng hai phân thức $\\dfrac{-2x}{x+1}$ và $\\dfrac{x}{x+1}$ là",
+   "options": [
+    "$\\dfrac{x}{x+1}$",
+    "$\\dfrac{-x}{x+1}$",
+    "$\\dfrac{-3x}{x+1}$",
+    "$\\dfrac{-x}{2(x+1)}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-2x}{x+1} + \\dfrac{x}{x+1} = \\dfrac{-2x+x}{x+1} = \\dfrac{-x}{x+1}$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Công thức thể tích hình chóp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chóp tam giác đều có chiều cao $h$, thể tích $V$. Diện tích đáy $S$ bằng:",
+   "options": [
+    "$S = \\dfrac{h}{V}$.",
+    "$S = \\dfrac{V}{h}$.",
+    "$S = \\dfrac{3V}{h}$.",
+    "$S = \\dfrac{3h}{V}$."
+   ],
+   "answer": "C",
+   "solution": "Ta có công thức thể tích $V = \\dfrac{1}{3} \\cdot S \\cdot h$. Suy ra $S = \\dfrac{3V}{h}$.",
+   "variant": false
+  },
+  {
+   "code": "p6ipsg",
+   "anchor": "p6ipsg-008-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Tổng hai nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình nào sau đây có hai nghiệm thực có tổng bằng $3$?",
+   "options": [
+    "$2x^2+6x+1=0$",
+    "$2x^2-6x+1=0$",
+    "$x^2+3x-2=0$",
+    "$x^2-3x+4=0$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình $2x^2-6x+1=0$ có $\\Delta=36-8=28>0$ và tổng hai nghiệm là $-\\dfrac{-6}{2}=3$. Phương trình ở D có $\\Delta=9-16=-7<0$, còn A và C đều có tổng hai nghiệm bằng $-3$.",
+   "variant": false
+  },
+  {
+   "code": "roqmrb",
+   "anchor": "roqmrb-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g12/plane-equation",
+   "skill": "Phương trình mặt phẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, phương trình nào sau đây là phương trình tổng quát của mặt phẳng?",
+   "options": [
+    "$x-y+3z+1=0$",
+    "$x+\\frac{1}{z}+3y=0$",
+    "$2x-y^2+3z-1=0$",
+    "$xy+z=0$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình tổng quát của mặt phẳng có dạng $Ax+By+Cz+D=0$ với $A, B, C$ không đồng thời bằng 0. Chỉ có phương án A thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Số kết quả có thể",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tung một con xúc xắc có sáu mặt, số chấm ở mỗi mặt là một trong các số nguyên dương 1, 2, 3, 4, 5, 6. Có bao nhiêu kết quả có thể xảy ra đối với mặt xuất hiện của con xúc xắc?",
+   "options": [
+    "3",
+    "6",
+    "0",
+    "1"
+   ],
+   "answer": "B",
+   "solution": "Con xúc xắc có 6 mặt, mỗi mặt ứng với một số chấm từ 1 đến 6, nên có 6 kết quả có thể xảy ra.",
+   "variant": false
+  },
+  {
+   "code": "fxbykc",
+   "anchor": "fxbykc-020-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/squares-identities",
+   "skill": "Nhận biết hằng đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với A, B là các biểu thức. Hằng đẳng thức nào sau đây là bình phương của một tổng?",
+   "options": [
+    "$(A+B)^2 = A^2 + 2AB + B^2$",
+    "$(A-B)^2 = A^2 - 2AB + B^2$",
+    "$A^2 - B^2 = (A-B)(A+B)$",
+    "$(A+B)^3 = A^3 + 3A^2B + 3AB^2 + B^3$"
+   ],
+   "answer": "A",
+   "solution": "Hằng đẳng thức bình phương của một tổng là $(A+B)^2 = A^2 + 2AB + B^2$.",
+   "variant": false
+  },
+  {
+   "code": "lnw7gf",
+   "anchor": "lnw7gf-001-17",
+   "type": "tl",
+   "title": "Câu 17a",
+   "lesson": "g11/trig-formulas",
+   "skill": "Tính giá trị lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $\\sin a = \\dfrac{2}{\\sqrt{5}}$. Tính $\\cos 2a$.",
+   "options": [],
+   "answer": "-3/5",
+   "solution": "Ta có công thức $\\cos 2a = 1 - 2\\sin^2 a$. Thay $\\sin a = \\dfrac{2}{\\sqrt{5}}$ vào ta được: $\\cos 2a = 1 - 2\\left(\\dfrac{2}{\\sqrt{5}}\\right)^2 = 1 - 2\\left(\\dfrac{4}{5}\\right) = 1 - \\dfrac{8}{5} = -\\dfrac{3}{5}$.",
    "variant": false
   }
  ]
