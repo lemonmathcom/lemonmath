@@ -2285,6 +2285,16 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "m5a4mq": {
+   "grade": 0,
+   "href": "",
+   "title": "UBND PHƯỜNG QUANG HANH TRƯỜNG TH&THCS QUANG HANH (Đề thi có 02 trang) ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 Thời gian làm bài: 90 phút (không kể thời gian phát đề)"
+  },
+  "ulvsie": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ II NĂM HỌC 2025 – 2026 MÔN: TOÁN – Lớp 8 – TRƯỜNG THCS NGÔ CHÍ QUỐC"
   }
  },
  "questions": [
@@ -105652,6 +105662,528 @@
    "options": [],
    "answer": "-3/5",
    "solution": "Ta có công thức $\\cos 2a = 1 - 2\\sin^2 a$. Thay $\\sin a = \\dfrac{2}{\\sqrt{5}}$ vào ta được: $\\cos 2a = 1 - 2\\left(\\dfrac{2}{\\sqrt{5}}\\right)^2 = 1 - 2\\left(\\dfrac{4}{5}\\right) = 1 - \\dfrac{8}{5} = -\\dfrac{3}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-20",
+   "type": "tl",
+   "title": "Câu 18b",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số phần trăm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Huyện A quyên góp $72$ tấn rau. Khối lượng rau huyện B quyên góp bằng $\\dfrac{5}{6}$ của huyện A và bằng $\\dfrac{4}{5}$ của huyện C. Khối lượng rau huyện A quyên góp bằng bao nhiêu phần trăm của huyện C?",
+   "options": [],
+   "answer": "$96\\%$",
+   "solution": "Huyện B quyên góp $72\\cdot\\dfrac{5}{6}=60$ tấn. Huyện C quyên góp $60:\\dfrac{4}{5}=75$ tấn. Tỉ số phần trăm cần tìm là $\\dfrac{72}{75}\\cdot100\\%=96\\%$.",
+   "variant": false
+  },
+  {
+   "code": "m5a4mq",
+   "anchor": "m5a4mq-002-08",
+   "type": "tl",
+   "title": "Bài 3c",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kho có $480$ tấn gạo. Mỗi ngày người ta chuyển đi $20$ tấn. Sau bao nhiêu ngày trong kho còn lại $120$ tấn gạo?",
+   "options": [],
+   "answer": "18",
+   "solution": "Gọi $x$ là số ngày vận chuyển. Ta có $480-20x=120$, suy ra $x=(480-120):20=18$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số tối giản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phân số sau, phân số nào là phân số tối giản",
+   "options": [
+    "$\\dfrac{-4}{6}$",
+    "$\\dfrac{3}{9}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{10}{40}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số tối giản là phân số mà tử số và mẫu số không có ước chung nào khác 1 và -1. Ta thấy $\\dfrac{2}{3}$ là phân số tối giản.",
+   "variant": false
+  },
+  {
+   "code": "kvfwgh",
+   "anchor": "kvfwgh-006-17",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Vẽ đồ thị hàm số bậc nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giao điểm của đường thẳng $y=x-1$ với trục tung và trục hoành để vẽ đồ thị.",
+   "options": [],
+   "answer": "$A(0;-1),\\ B(1;0)$",
+   "solution": "Với $x=0$ ta có $y=-1$, nên giao điểm với trục tung là $A(0;-1)$. Với $y=0$ ta có $x=1$, nên giao điểm với trục hoành là $B(1;0)$. Kẻ đường thẳng qua hai điểm đó.",
+   "variant": false
+  },
+  {
+   "code": "ulvsie",
+   "anchor": "ulvsie-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tỉ số đồng dạng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu $\\Delta ABC \\sim \\Delta A'B'C'$ theo tỉ số $k=5$ thì $\\Delta A'B'C' \\sim \\Delta ABC$ theo tỉ số là:",
+   "options": [
+    "7",
+    "10",
+    "$\\dfrac{1}{5}$",
+    "$\\dfrac{1}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Nếu $\\Delta ABC \\sim \\Delta A'B'C'$ theo tỉ số $k$ thì $\\Delta A'B'C' \\sim \\Delta ABC$ theo tỉ số $\\dfrac{1}{k} = \\dfrac{1}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "lbl3tu",
+   "anchor": "lbl3tu-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức đại số biểu diễn quãng đường Lan đạp xe từ nhà đến trường với vận tốc $15\\text{ km/h}$ trong thời gian $x$ giờ là:",
+   "options": [
+    "$15x$.",
+    "$15 + x$.",
+    "$15 - x$.",
+    "$\\dfrac{15}{x}$"
+   ],
+   "answer": "A",
+   "solution": "Quãng đường đi được bằng tích của vận tốc và thời gian, nên biểu thức đại số biểu diễn quãng đường là $15x$.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Biến cố độc lập",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $A$ và $B$ là hai biến cố độc lập. Chọn mệnh đề đúng trong các mệnh đề sau:",
+   "options": [
+    "$P(A \\cup B) = P(A) + P(B)$.",
+    "$P(A \\cap B) = P(A) + P(B)$.",
+    "$P(A) = 1 - P(B)$.",
+    "$P(A \\cap B) = P(A) \\cdot P(B)$."
+   ],
+   "answer": "D",
+   "solution": "Hai biến cố $A$ và $B$ độc lập khi và chỉ khi $P(A \\cap B) = P(A) \\cdot P(B)$.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính $\\sqrt{3}(\\sqrt{192}-\\sqrt{75})$ là",
+   "options": [
+    "9",
+    "39",
+    "$39\\sqrt{3}$",
+    "$9\\sqrt{3}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt{3}(\\sqrt{192}-\\sqrt{75}) = \\sqrt{3}(\\sqrt{64 \\cdot 3} - \\sqrt{25 \\cdot 3}) = \\sqrt{3}(8\\sqrt{3}-5\\sqrt{3}) = \\sqrt{3}(3\\sqrt{3}) = 3 \\cdot 3 = 9$.",
+   "variant": false
+  },
+  {
+   "code": "nxfnrs",
+   "anchor": "nxfnrs-001-01",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị biểu thức: $3^3 - \\left(\\dfrac{6}{8}\\right)^0 + \\left(\\dfrac{1}{4}\\right)^5 \\cdot 4^7$",
+   "options": [],
+   "answer": "42",
+   "solution": "Ta có: $3^3 - \\left(\\dfrac{6}{8}\\right)^0 + \\left(\\dfrac{1}{4}\\right)^5 \\cdot 4^7 = 27 - 1 + \\dfrac{1}{4^5} \\cdot 4^7 = 26 + 4^{7-5} = 26 + 4^2 = 26 + 16 = 42$.",
+   "variant": false
+  },
+  {
+   "code": "hdh2hq",
+   "anchor": "hdh2hq-008-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Tiên đề Euclid",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Theo tiên đề Euclid: Qua một điểm không thuộc một đường thẳng cho trước có bao nhiêu đường thẳng song song với đường thẳng đó?",
+   "options": [
+    "Không có.",
+    "Hai.",
+    "Vô số.",
+    "Một."
+   ],
+   "answer": "D",
+   "solution": "Theo tiên đề Euclid, qua một điểm nằm ngoài một đường thẳng cho trước, chỉ có một đường thẳng song song với đường thẳng đó.",
+   "variant": false
+  },
+  {
+   "code": "vzwp4s",
+   "anchor": "vzwp4s-005-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g10/triangle-relations",
+   "skill": "Định lí cosin",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $a=13, b=14, c=15$. Tính $\\cos A$?",
+   "options": [
+    "$\\cos A = 1/3$.",
+    "$\\cos A = -3/5$.",
+    "$\\cos A = 1/2$.",
+    "$\\cos A = 3/5$."
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\cos A = \\dfrac{b^2+c^2-a^2}{2bc} = \\dfrac{14^2+15^2-13^2}{2 \\cdot 14 \\cdot 15} = \\dfrac{196+225-169}{420} = \\dfrac{252}{420} = \\dfrac{3}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Quan hệ vuông góc song song",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng, cho $a\\parallel b$ và $c\\perp a$. Khẳng định nào đúng?",
+   "options": [
+    "$b \\parallel c$",
+    "$a \\parallel c$",
+    "$c \\perp b$",
+    "$a \\perp b$"
+   ],
+   "answer": "C",
+   "solution": "Theo quan hệ giữa tính vuông góc và tính song song: Nếu một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó cũng vuông góc với đường thẳng kia. Do đó $c \\perp b$.",
+   "variant": false
+  },
+  {
+   "code": "p6te6n",
+   "anchor": "p6te6n-001-19",
+   "type": "sa",
+   "title": "Câu 19",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tính đơn điệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=f(x)$ có đạo hàm $f'(x)=(x+3)(x-2)(x+1)^2$. Khoảng nghịch biến của hàm số $y=f(x)$ là $(x_1;x_2)$. Tìm $P=x_2-x_1$",
+   "options": [],
+   "answer": "5",
+   "solution": "Trong khoảng $(-3;2)$, đạo hàm âm trừ tại $x=-1$ nơi đạo hàm bằng không. Ở ngoài đoạn $[-3;2]$, đạo hàm dương. Do đó khoảng nghịch biến lớn nhất là $(-3;2)$ và $P=2-(-3)=5$.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đẳng thức $5 \\cdot 14 = 35 \\cdot 2$ ta lập được tỉ lệ thức",
+   "options": [
+    "$\\dfrac{5}{35} = \\dfrac{14}{2}$",
+    "$\\dfrac{5}{35} = \\dfrac{2}{14}$",
+    "$\\dfrac{35}{5} = \\dfrac{2}{14}$",
+    "$\\dfrac{5}{14} = \\dfrac{2}{35}$"
+   ],
+   "answer": "B",
+   "solution": "Từ $5 \\cdot 14 = 35 \\cdot 2$, ta có thể lập được tỉ lệ thức $\\dfrac{5}{35} = \\dfrac{2}{14}$.",
+   "variant": false
+  },
+  {
+   "code": "lsddka",
+   "anchor": "lsddka-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận biết phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hệ thức sau, hệ thức nào không là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$3x+2y=0$",
+    "$y=2$",
+    "$0x+0y=5$",
+    "$x+y=3$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc nhất hai ẩn có dạng $ax+by=c$ với $a, b$ không đồng thời bằng 0. Ở phương án C, $a=0$ và $b=0$, nên không phải là phương trình bậc nhất hai ẩn.",
+   "variant": false
+  },
+  {
+   "code": "nivaru",
+   "anchor": "nivaru-006-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g7/proportions",
+   "skill": "Tính chất dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $\\dfrac{x}{6} = \\dfrac{y}{3}$ và $x + y = 36$. Tìm $x$ và $y$?",
+   "options": [],
+   "answer": "$x=24;\\ y=12$",
+   "solution": "Áp dụng tính chất dãy tỉ số bằng nhau, ta có:\n$\\dfrac{x}{6} = \\dfrac{y}{3} = \\dfrac{x + y}{6 + 3} = \\dfrac{36}{9} = 4$\nSuy ra:\n$x = 4 \\cdot 6 = 24$\n$y = 4 \\cdot 3 = 12$\nVậy $x = 24$ và $y = 12$.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/set-of-integers",
+   "skill": "So sánh số nguyên âm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nhỏ nhất trong các số: $-0,001; -9,123; -0,12; -9,9$ là",
+   "options": [
+    "-0,001",
+    "-9,123",
+    "-9,9",
+    "-0,12"
+   ],
+   "answer": "C",
+   "solution": "Trong các số âm, số nào có giá trị tuyệt đối lớn hơn thì số đó nhỏ hơn. Các số có giá trị tuyệt đối là $0,001; 9,123; 0,12; 9,9$. Số có giá trị tuyệt đối lớn nhất là $9,9$. Vậy số nhỏ nhất là $-9,9$.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu tung một đồng xu 17 lần liên tiếp, có 6 lần xuất hiện mặt S thì xác suất thực nghiệm xuất hiện mặt S bằng bao nhiêu?",
+   "options": [
+    "$\\dfrac{6}{17}$",
+    "$\\dfrac{17}{6}$",
+    "$\\dfrac{11}{17}$",
+    "$\\dfrac{17}{11}$"
+   ],
+   "answer": "A",
+   "solution": "Xác suất thực nghiệm xuất hiện mặt S là tỉ số giữa số lần xuất hiện mặt S và tổng số lần tung: $\\dfrac{6}{17}$.",
+   "variant": false
+  },
+  {
+   "code": "kvfwgh",
+   "anchor": "kvfwgh-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Nhận biết phân thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây không phải là phân thức đại số?",
+   "options": [
+    "$\\dfrac{x-3}{0}$",
+    "$\\dfrac{60}{x+1}$",
+    "$\\dfrac{1}{5x}$",
+    "$\\dfrac{0}{2x-5}$"
+   ],
+   "answer": "A",
+   "solution": "Phân thức đại số là một biểu thức có dạng $\\dfrac{A}{B}$, trong đó $A, B$ là những đa thức và $B \\neq 0$. Do đó biểu thức $\\dfrac{x-3}{0}$ có mẫu bằng $0$ nên không phải là phân thức đại số.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/data-collection",
+   "skill": "Dữ liệu hợp lý",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Năm $2026$, An ghi lại năm sinh của các thành viên gia đình: $1971$, $2021$, $1999$, $2050$. Giá trị nào không hợp lý?",
+   "options": [
+    "2050",
+    "1999",
+    "2021",
+    "1971"
+   ],
+   "answer": "A",
+   "solution": "Vì $2050>2026$ nên năm sinh $2050$ không hợp lý.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-18",
+   "type": "tl",
+   "title": "Câu 17b",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Phép nhân phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\dfrac{-5}{7} \\cdot \\dfrac{2}{11} + \\dfrac{-5}{7} \\cdot \\dfrac{9}{11}$",
+   "options": [],
+   "answer": "-5/7",
+   "solution": "Ta có: $\\dfrac{-5}{7} \\cdot \\dfrac{2}{11} + \\dfrac{-5}{7} \\cdot \\dfrac{9}{11} = \\dfrac{-5}{7} \\cdot \\left( \\dfrac{2}{11} + \\dfrac{9}{11} \\right) = \\dfrac{-5}{7} \\cdot \\dfrac{11}{11} = \\dfrac{-5}{7} \\cdot 1 = \\dfrac{-5}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "kvfwgh",
+   "anchor": "kvfwgh-006-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/experimental-theoretical-probability",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp có bốn thẻ ghi các số $2;3;4;5$. Rút ngẫu nhiên một thẻ với các khả năng như nhau. Xác suất rút được thẻ ghi số $2$ bằng bao nhiêu?",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$2$",
+    "$\\dfrac{1}{3}$",
+    "$\\dfrac{1}{4}$"
+   ],
+   "answer": "D",
+   "solution": "Hộp có $4$ tấm thẻ và chỉ có $1$ thẻ ghi số $2$. Do đó xác suất rút được thẻ ghi số $2$ là $\\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "m5a4mq",
+   "anchor": "m5a4mq-002-09",
+   "type": "tl",
+   "title": "Bài 4a",
+   "lesson": "g8/pythagoras-theorem",
+   "skill": "Định lí Pythagore",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta DEF$ nhọn có $DE < DF$, các đường cao $EM, FN$ cắt nhau tại $G$. Cho $DE = 20$ cm; $DM = 12$ cm. Tính $EM$.",
+   "options": [],
+   "answer": "$16\\text{ cm}$",
+   "solution": "Vì $EM$ là đường cao của $\\Delta DEF$ nên $\\Delta DEM$ vuông tại $M$. Áp dụng định lí Pythagore vào $\\Delta DEM$ vuông tại $M$, ta có: $EM^2 + DM^2 = DE^2$. Suy ra $EM^2 = 20^2 - 12^2 = 400 - 144 = 256$. Vậy $EM = \\sqrt{256} = 16$ cm.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau, số nhỏ hơn $-12,304$ là",
+   "options": [
+    "-12,403",
+    "-12,034",
+    "-12,043",
+    "-12,04"
+   ],
+   "answer": "A",
+   "solution": "Chỉ có $-12{,}403<-12{,}304$ vì $12{,}403>12{,}304$. Các số còn lại có giá trị tuyệt đối nhỏ hơn $12{,}304$.",
+   "variant": false
+  },
+  {
+   "code": "kvfwgh",
+   "anchor": "kvfwgh-006-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/similar-triangles",
+   "skill": "Hai tam giác đồng dạng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ đồng dạng với tam giác $A'B'C'$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$\\widehat{A} = \\widehat{B'}$",
+    "$\\widehat{B} = \\widehat{C'}$",
+    "$\\widehat{C} = \\widehat{B'}$",
+    "$\\widehat{B} = \\widehat{B'}$"
+   ],
+   "answer": "D",
+   "solution": "Nếu $\\triangle ABC \\sim \\triangle A'B'C'$ thì các góc tương ứng bằng nhau: $\\widehat{A} = \\widehat{A'}, \\widehat{B} = \\widehat{B'}, \\widehat{C} = \\widehat{C'}$.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-23",
+   "type": "tl",
+   "title": "Câu 20a",
+   "lesson": "g6/data-collection",
+   "skill": "Bảng thống kê",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cân nặng của $15$ học sinh tính theo kilôgam là $40;41;39;45;43;40;41;42;40;39;41;42;45;41;42$. Hãy ghi số học sinh tương ứng với từng mức cân nặng $39;40;41;42;43;45$ theo thứ tự này.",
+   "options": [],
+   "answer": "$2;3;4;3;1;2$",
+   "solution": "Đếm số lần xuất hiện của từng giá trị theo thứ tự đã cho, ta được $2;3;4;3;1;2$. Tổng số học sinh là $2+3+4+3+1+2=15$.",
+   "variant": false
+  },
+  {
+   "code": "kvfwgh",
+   "anchor": "kvfwgh-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$0x - 2 = 0$",
+    "$3x - 1 = 0$",
+    "$x^2 - 4 = 0$",
+    "$2x - 2x + 1 = 0$"
+   ],
+   "answer": "B",
+   "solution": "Chỉ $3x-1=0$ có dạng $ax+b=0$ với $a\\ne0$. Các phương án A và D có hệ số của $x$ bằng không, còn C là phương trình bậc hai.",
    "variant": false
   }
  ]
