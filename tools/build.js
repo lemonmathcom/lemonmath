@@ -499,13 +499,11 @@ const GVERIFY = (function () {
   if (!/^[A-Za-z0-9_-]{20,100}$/.test(v)) { fail('data/curriculum.json: "verify.google" chỉ là đoạn mã trong content="…" của thẻ google-site-verification.'); return ''; }
   return '<meta name="google-site-verification" content="' + v + '">';
 })();
+const { beacon, checkPages } = require('./page-analytics');
+const CF_BEACON = beacon(site.analytics?.cloudflare);
 const ANALYTICS = (function () {
   const a = site.analytics || {};
-  let out = '';
-  if (a.cloudflare) {
-    if (!/^[a-f0-9]{32}$/.test(a.cloudflare)) fail('data/curriculum.json: "analytics.cloudflare" phải là mã token 32 kí tự (0-9, a-f) của Cloudflare Web Analytics.');
-    else out += '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "' + a.cloudflare + '"}\'></script>\n';
-  }
+  let out = CF_BEACON;
   if (a.ga4) {
     if (!/^G-[A-Z0-9]{6,14}$/.test(a.ga4)) fail('data/curriculum.json: "analytics.ga4" phải có dạng "G-XXXXXXXXXX".');
     else out += '<script async src="https://www.googletagmanager.com/gtag/js?id=' + a.ga4 + '"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","' + a.ga4 + '");</script>\n';
@@ -3065,7 +3063,7 @@ function htmlFiles(dir) {
   (function walk(d) {
     fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
       const p = path.join(d, e.name);
-      if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html')) out.push(p);
+      if (e.isDirectory()) walk(p); else if (/\.html?$/i.test(e.name)) out.push(p);
     });
   })(dir);
   return out;
@@ -3426,6 +3424,7 @@ async function main() {
   shareTagsForLatePages();
   writeSitemap();
   writeLlms();
+  checkPages(OUT, htmlFiles(OUT), CF_BEACON);
   const size = sizeFuse();
   report();
   console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + size.stored + ' hình nằm ở kho R2 khi đăng)');
