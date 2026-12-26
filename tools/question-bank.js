@@ -67,7 +67,7 @@ const questionBankText = {
     // no counts in the lead (17/12/2026): "934 đề thi, tài liệu · 387 bài học" here read as a contradiction of the home page's
     // "903 đề thi · 489 bài học", which count other things; the number of questions shows under the filters
     lead: (count, lessons = 0) => lessons
-      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu các trường và bài học lớp 1–12, để bạn luyện đúng phần còn yếu.'
+      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu các trường, bài tập theo sách và bài học lớp 1–12, để bạn luyện đúng phần còn yếu.'
       : `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
     grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
     selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',
@@ -1045,6 +1045,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
   <section class="qb">
     <form class="qb-filters tool" hidden>
       <label>${esc(T.grade)} <select name="lop" aria-controls="qb-results">${options(grades.map((n) => [n, `${T.grade} ${n}`]))}</select></label>
+      ${bank.books ? `<label>Sách <select name="sach" aria-controls="qb-results">${option('', T.all)}${option('all', 'Tất cả câu theo sách')}${bank.books.map(b => `<option value="${esc(b.id)}" data-grade="${b.grade}">${esc(b.name)}</option>`).join('')}</select></label>` : ''}
       <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
       <label>${esc(T.type)} <select name="dang" aria-controls="qb-results">${options(Object.entries(T.types))}</select></label>
       <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>
@@ -1356,3 +1357,5 @@ function stackBank(bank) {
 }
 
 module.exports = { lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+
+module.exports.addBookQuestions = bank => require('./book-questions').merge(bank, markup, optionMarkup);

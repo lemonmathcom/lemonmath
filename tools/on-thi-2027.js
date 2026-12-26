@@ -1,5 +1,5 @@
 'use strict';
-const {docs,old,bank}=require('../data/on-thi-2027.json');
+const {docs,old}=require('../data/on-thi-2027.json');
 const {render,esc}=require('./render');
 const marked=require('marked').marked, katex=require('katex');
 const figures=require('../data/hinh-2027.json');
@@ -17,7 +17,6 @@ module.exports=function({put,shell,examsDir}){
   put('vi',dir,null,shell({lang:'vi',dir,altDir:examsDir('en'),noHreflang:true,math:true,
    title:t+' | LemonMath',description:lead,body:crumb+'<article class="prose"><h1>'+esc(t)+'</h1><p class="lead">'+esc(lead)+'</p>'+body+'<hr>'+crumb+'</article>'}),'2026-12-26');
  }
- const books=Object.entries(bank).sort((a,b)=>a[1][0].lop-b[1][0].lop);
  const extra=link('tinh-don-dieu','Toán 12 · Tính đơn điệu của hàm số (147 câu)');
  const mono=require('fs').readFileSync(require.resolve('../data/nbv12-cd01.md'),'utf8');
  const parts=mono.split(/^(?=## PHẦN |\*\*Câu \d+\*\*)/m);
@@ -28,28 +27,13 @@ module.exports=function({put,shell,examsDir}){
   return i<0?md(s):md(s.slice(0,i))+picture+fold('Đáp án và lời giải',md(s.slice(i)));
  });
  page('tinh-don-dieu','Tính đơn điệu của hàm số · Toán 12','147 câu tương tự do LemonMath biên soạn theo tài liệu nhóm NBV, gồm 82 câu trắc nghiệm, 22 câu đúng sai và 43 câu trả lời ngắn.',questions.join(''));
- const bookLinks=[];
- for(const [id,qs] of books){
-  const q=qs[0], name=q.sach+' Toán '+q.lop+' · '+q.bo_sach;
-  const parts=[];
-  for(const vol of new Set(qs.map(x=>x.tap))){
-   const rows=qs.filter(x=>x.tap===vol), k=id+'-tap-'+vol, chapters=new Map();
-   parts.push(link(k,'Tập '+vol+' ('+rows.length+' câu)'));
-   rows.forEach((x,i)=>{
-    if(!chapters.has(x.chuong)) chapters.set(x.chuong,new Map());
-    const lessons=chapters.get(x.chuong);
-    if(!lessons.has(x.bai_hoc)) lessons.set(x.bai_hoc,[]);
-    const img=figures[id+':'+qs.indexOf(x)]||'';
-    if(x.mo_ta_hinh&&!img)throw Error(id+' thiếu hình');
-    const after=/(?:^|\n)(?:[a-z]\) )?Vẽ biểu đồ|Em hãy vẽ tất cả|Trước khi vẽ/i.test(x.de)||x.mo_ta_hinh?.includes('hình đáp án')||/^(Em hãy vẽ|Vẽ |Hãy vẽ)/i.test(x.de);
-    const caption=x.mo_ta_hinh?fold('Đọc mô tả hình',md(x.mo_ta_hinh)):'';
-    lessons.get(x.bai_hoc).push('<h4>Câu '+(i+1)+' · '+esc(x.muc_do)+'</h4>'+md([x.de,...(x.lua_chon||[])].filter(Boolean).join('\n\n'))+(after?'':img+caption)+fold('Đáp án và lời giải',(after?img+caption:'')+md('**Đáp án**\n\n'+x.dap_an+'\n\n'+x.loi_giai)));
-   });
-   page(k,name+' · Tập '+vol,rows.length+' câu tương tự do LemonMath biên soạn. Chọn bài học để luyện, rồi mở lời giải để kiểm tra.',link('theo-sach','Chọn sách khác')+[...chapters].map(([c,lessons])=>'<h2>'+esc(c)+'</h2>'+[...lessons].map(([l,a])=>fold(l+' ('+a.length+' câu)',a.join(''))).join('')).join(''));
-  }
-  bookLinks.push('<strong>'+esc(name)+'</strong><p>'+parts.join(' · ')+'</p>');
+ // Keep old bookmarks working without listing a second bank in navigation or the sitemap.
+ function redirect(key,url){
+  const dest=esc(url);
+  put('vi',root+'/'+key,null,'<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url='+dest+'"><title>Ngân hàng câu hỏi</title><a href="'+dest+'">Ngân hàng câu hỏi</a></html>','',true);
  }
- page('theo-sach','Câu hỏi theo sách','2.924 câu tương tự có lời giải, sắp theo lớp, bộ sách, tập và bài học.',list(bookLinks)+'<h2>Luyện thêm theo chuyên đề</h2>'+extra);
+ redirect('theo-sach','/vi/ngan-hang-cau-hoi/?sach=all');
+ for(const book of require('./book-questions').volumes) redirect(book.id,book.url);
  const originals=require('../data/de-vao-10-2027.json');
  const sources=[];
  for(const [slug,paper] of Object.entries(originals)){
@@ -73,7 +57,7 @@ module.exports=function({put,shell,examsDir}){
  const note='Đề luyện do LemonMath biên soạn. Cấu trúc và điểm từng ý chỉ để tham khảo. Hình vẽ minh họa có thể không theo đúng tỉ lệ.';
  const track=(prefix,label)=>'<h2>'+label+'</h2>'+list(keys.filter(k=>k.startsWith(prefix+'-')&&!k.includes('-de-moc')).map(k=>link(k,md(title(k)).replace(/<\/?p>/g,''))))+list([7,8,9,10].map(n=>'Mốc '+n+' điểm · '+[1,2].map(i=>link(prefix+'-de-moc-'+n+'-so-'+i,'Đề '+i)).join(' · ')));
  page('','Ôn thi Toán 2027','Chọn chuyên đề theo mục tiêu điểm hoặc luyện đề theo tỉnh, thành phố.',
- '<p class="hero-actions"><a class="btn" href="#vao10">Vào lớp 10</a> <a class="btn" href="#thpt">Tốt nghiệp THPT</a> <a class="btn" href="#so">34 Sở</a></p>'+link('theo-sach','2.924 câu hỏi theo sách có lời giải')+
+ '<p class="hero-actions"><a class="btn" href="#vao10">Vào lớp 10</a> <a class="btn" href="#thpt">Tốt nghiệp THPT</a> <a class="btn" href="#so">34 Sở</a></p>'+
  '<section id="vao10">'+track('v10','Vào lớp 10 theo mốc điểm')+'</section><section id="thpt">'+track('thpt','Tốt nghiệp THPT theo mốc điểm')+extra+'</section><section id="so"><h2>Đề luyện vào lớp 10 theo 34 Sở</h2><p>'+note+'</p><p>'+link('lich-on','Lịch ôn')+' · '+link('de-cu','Đề 2025 và 2026')+' · '+link('de-2024-nguon','Nguồn đề 2024')+'</p><table><thead><tr><th>Địa phương</th><th>Tháng 2</th><th>Tháng 4</th><th>Tháng 5</th></tr></thead><tbody>'+table+'</tbody></table></section>');
  for(const k of keys){
   let s=docs[k].replace(/^#[^\n]*\n/,'');

@@ -1080,7 +1080,6 @@ function questionBankPage(lang, bank) {
   const library = relDir(d, libraryDir(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
     '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
-    (lang === 'vi' ? '<p><a class="btn" href="/vi/on-thi/2027/theo-sach/">2.924 câu hỏi theo sách</a></p>' : '') +
     renderQuestionBank(lang, bank, relFile(d, lang === 'en' ? 'assets/question-bank-data-en.json' : 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
@@ -3266,7 +3265,8 @@ async function main() {
   copyAssets();
   // read by the next build, so that it only asks the network about new images (tools/figure-rules.js, 23/12/2026)
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
-  await writeQuestionBank(OUT, grades, 'vi', questionBank);
+  const viPublicBank = require('./question-bank').addBookQuestions(questionBank);
+  await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
   await writeQuestionBank(OUT, grades, 'en', englishQuestionBank);
   figureReport(questionBank);
 
@@ -3279,7 +3279,7 @@ async function main() {
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
-    questionBankPage(lang, localizedBank);
+    questionBankPage(lang, lang === 'vi' ? viPublicBank : localizedBank);
     if (lang === 'vi') require('./on-thi-2027')({put,shell,examsDir});
     examsPage(lang, examsIntro[lang]);
     if (lang === 'vi') examCorner({ shell, put, relDir, esc, abs, crumbLD, homeDir, examsDir, journeyDir, toolsDir, lessons, lessonDir, chapterDir, seoTitle, pageActions, modified: isoDay(gitDate('tools/exam-corner.js')), ROOT });
