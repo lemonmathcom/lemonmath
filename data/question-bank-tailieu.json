@@ -2235,6 +2235,26 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ 2 MÔN TOÁN 10 NĂM HỌC 2025-2026 – TRƯỜNG THPT NGUYỄN TRÃI"
+  },
+  "lfp4i3": {
+   "grade": 0,
+   "href": "",
+   "title": "Hướng dẫn chấm kiểm tra cuối kì II năm học 2025-2026 môn Toán lớp 7 – Trường TH&THCS Phổ Châu"
+  },
+  "n6b6gs": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 7 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "hfjtol": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra học kì I Toán 7 - Trường THCS Hòa Hậu - Năm học 2025-2026"
+  },
+  "j3e4fq": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề khảo sát chất lượng học kì II môn Toán lớp 6 năm học 2025-2026 Trường THCS Hòa Hậu"
   }
  },
  "questions": [
@@ -103848,6 +103868,523 @@
    ],
    "answer": "A",
    "solution": "Diện tích hình chữ nhật bằng tích của chiều dài và chiều rộng: $4x$.",
+   "variant": false
+  },
+  {
+   "code": "qfudmv",
+   "anchor": "qfudmv-013-17",
+   "type": "sa",
+   "title": "17",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tam giác vuông cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ vuông cân tại $A$. Góc $B$ bằng bao nhiêu độ?",
+   "options": [],
+   "answer": "45",
+   "solution": "Vì $\\Delta ABC$ vuông cân tại A nên $\\widehat{A} = 90^\\circ$ và $\\widehat{B} = \\widehat{C} = (180^\\circ - 90^\\circ) : 2 = 45^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "w7cwxg",
+   "anchor": "w7cwxg-001-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nguyên $x$ thỏa mãn $\\dfrac{-9}{8} < \\dfrac{x}{8} < \\dfrac{-7}{8}$ là:",
+   "options": [],
+   "answer": "-8",
+   "solution": "Ta có $\\dfrac{-9}{8} < \\dfrac{x}{8} < \\dfrac{-7}{8}$, suy ra $-9 < x < -7$. Vì $x$ là số nguyên nên $x = -8$.",
+   "variant": false
+  },
+  {
+   "code": "lfp4i3",
+   "anchor": "lfp4i3-001-01",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tìm nghiệm đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đa thức $M(x)=2x^2-3x-2$. Tính $M(2)$ và cho biết $2$ có phải là nghiệm của đa thức không.",
+   "options": [],
+   "answer": "$M(2)=0,\\ x=2$",
+   "solution": "Ta có: $M(2) = 2 \\cdot 2^2 - 3 \\cdot 2 - 2 = 8 - 6 - 2 = 0$. Vậy $x = 2$ là nghiệm của đa thức $M(x)$.",
+   "variant": false
+  },
+  {
+   "code": "ndrtmk",
+   "anchor": "ndrtmk-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đa thức nào sau đây là đa thức một biến?",
+   "options": [
+    "$-x^2 + 3y + \\dfrac{1}{4}$",
+    "$25xy^3$",
+    "$-y^2 + 3x + \\dfrac{1}{4}$",
+    "$25x$"
+   ],
+   "answer": "D",
+   "solution": "Đa thức một biến là đa thức chỉ chứa một loại biến. Trong các phương án trên, $25x$ là đa thức một biến (biến x).",
+   "variant": false
+  },
+  {
+   "code": "vzwp4s",
+   "anchor": "vzwp4s-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g10/statements",
+   "skill": "Nhận biết mệnh đề",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào dưới đây không phải mệnh đề?",
+   "options": [
+    "12 là số chẵn.",
+    "10 là hợp số.",
+    "$x-10=0$.",
+    "Số 0 là số nguyên dương."
+   ],
+   "answer": "C",
+   "solution": "Chưa biết giá trị của $x$ thì chưa thể xác định $x-10=0$ đúng hay sai. Đây là một mệnh đề chứa biến.",
+   "variant": false
+  },
+  {
+   "code": "5q7lli",
+   "anchor": "5q7lli-008-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tính chất bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho bất đẳng thức $a < b$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "a + 2 > b + 2",
+    "a + 2 < b + 2",
+    "2a > 2b",
+    "-2a < -2b"
+   ],
+   "answer": "B",
+   "solution": "Khi cộng cùng một số vào hai vế của bất đẳng thức, chiều bất đẳng thức không đổi. Do đó $a < b \\Rightarrow a + 2 < b + 2$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-005-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Đường trung trực",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đường thẳng $a$ cắt đoạn thẳng $AB$ tại $I$. Điều kiện nào cần và đủ để $a$ là đường trung trực của $AB$?",
+   "options": [
+    "$a\\perp AB$.",
+    "$a\\perp AB$ và $IA=IB$.",
+    "$IA=IB$.",
+    "$IA<IB$."
+   ],
+   "answer": "B",
+   "solution": "Đường trung trực của đoạn thẳng là đường thẳng vuông góc với đoạn thẳng tại trung điểm của nó.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị nào của $x$ sau đây là nghiệm của đa thức $P(x) = x^3 + 5x^2 - 6$?",
+   "options": [
+    "$x = -1$",
+    "$x = 0$",
+    "$x = 1$",
+    "$x = 3$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 1$ vào đa thức $P(x)$, ta được:\n$P(1) = 1^3 + 5 \\cdot 1^2 - 6 = 1 + 5 - 6 = 0$.\nVậy $x = 1$ là nghiệm của đa thức $P(x)$.",
+   "variant": false
+  },
+  {
+   "code": "n6b6gs",
+   "anchor": "n6b6gs-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/intro-to-events",
+   "skill": "Kết quả thuận lợi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo một con xúc xắc cân đối, đồng chất 1 lần. Xét biến cố “Mặt xuất hiện của xúc xắc là số không vượt quá 4”. Những kết quả thuận lợi cho biến cố đó là:",
+   "options": [
+    "1;2;3;4",
+    "1;2;3",
+    "4;5;6",
+    "5;6"
+   ],
+   "answer": "A",
+   "solution": "Số không vượt quá 4 là các số nhỏ hơn hoặc bằng 4, tức là {1; 2; 3; 4}.",
+   "variant": false
+  },
+  {
+   "code": "oqsyyn",
+   "anchor": "oqsyyn-011-19",
+   "type": "sa",
+   "title": "Câu 19",
+   "lesson": "g7/congruent-triangles-sss",
+   "skill": "Tam giác bằng nhau",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $\\Delta DEF = \\Delta MNP$. Biết $EF + FD = 10\\text{cm}, NP - MP = 2\\text{cm}$. Độ dài cạnh $FD$ là:",
+   "options": [],
+   "answer": "4",
+   "solution": "Vì $\\Delta DEF = \\Delta MNP$ nên $EF=NP, FD=MP$. Ta có $NP+MP=10$ và $NP-MP=2$. Suy ra $MP = (10-2)/2 = 4\\text{cm}$. Vậy $FD=4\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-21",
+   "type": "tl",
+   "title": "Câu 20",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Bài toán thực tế số nguyên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Nửa tháng đầu cửa hàng lãi $5$ triệu đồng, nửa tháng sau lỗ $7$ triệu đồng. Tính lợi nhuận cả tháng theo triệu đồng, dùng số âm để biểu thị khoản lỗ.",
+   "options": [],
+   "answer": "-2",
+   "solution": "Lợi nhuận cả tháng là $5-7=-2$ triệu đồng, tức là cửa hàng lỗ $2$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "u756fd",
+   "anchor": "u756fd-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{x-2}{x^2-4}$ là:",
+   "options": [
+    "$x \\neq 4$",
+    "$x \\neq 2$",
+    "$x \\neq -2$",
+    "$x \\neq \\pm 2$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức xác định khi mẫu thức khác 0, tức là $x^2 - 4 \\neq 0 \\Leftrightarrow x^2 \\neq 4 \\Leftrightarrow x \\neq \\pm 2$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phương trình sau, phương trình nào là phương trình bậc nhất một ẩn?",
+   "options": [
+    "$0x - 5 = 0$",
+    "$x^2 - 4 = 0$",
+    "$2x + y = 3$",
+    "$3x + 1 = 0$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \\neq 0$. Phương trình $3x + 1 = 0$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "hfjtol",
+   "anchor": "hfjtol-001-17",
+   "type": "sa",
+   "title": "Bài 17",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tính $A = \\sqrt{1+2+3+...+2023+2024+2023+...+3+2+1}$",
+   "options": [],
+   "answer": "2024",
+   "solution": "Tổng $S = (1+2+...+2023) + 2024 + (2023+...+1) = 2 \\cdot \\dfrac{2023 \\cdot 2024}{2} + 2024 = 2023 \\cdot 2024 + 2024 = 2024 \\cdot (2023+1) = 2024^2$. Vậy $A = \\sqrt{2024^2} = 2024$.",
+   "variant": false
+  },
+  {
+   "code": "hzkdyo",
+   "anchor": "hzkdyo-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nguyên tố là:",
+   "options": [
+    "Số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+    "Số tự nhiên có nhiều hơn 2 ước.",
+    "Số tự nhiên có 4 ước.",
+    "Số tự nhiên nhỏ hơn hai."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.",
+   "variant": false
+  },
+  {
+   "code": "j3e4fq",
+   "anchor": "j3e4fq-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số $0{,}145$ đến hàng phần trăm ta được.",
+   "options": [
+    "0,146",
+    "0,15",
+    "0,145",
+    "0,14"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần nghìn của $0{,}145$ là $5$, nên khi làm tròn đến hàng phần trăm ta được $0{,}15$.",
+   "variant": false
+  },
+  {
+   "code": "roqmrb",
+   "anchor": "roqmrb-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g12/plane-equation",
+   "skill": "Điểm thuộc mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, điểm nào dưới đây thuộc mặt phẳng $(P): 2x-y+z-9=0$?",
+   "options": [
+    "$N(1;1;4)$",
+    "$Q(8;0;0)$",
+    "$H(2;1;6)$",
+    "$M(0;0;4)$"
+   ],
+   "answer": "C",
+   "solution": "Thay tọa độ $H(2;1;6)$ vào vế trái, ta được $2\\cdot2-1+6-9=0$. Vậy $H$ thuộc mặt phẳng đã cho.",
+   "variant": false
+  },
+  {
+   "code": "lffzvm",
+   "anchor": "lffzvm-001-14",
+   "type": "tl",
+   "title": "Câu 2c",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm x, biết: $2^x + 2^{x+1} + 2^{x+2} = 112$",
+   "options": [],
+   "answer": "x = 4",
+   "solution": "Ta có: $2^x + 2^x \\cdot 2 + 2^x \\cdot 2^2 = 112 \\Rightarrow 2^x \\cdot (1 + 2 + 4) = 112 \\Rightarrow 2^x \\cdot 7 = 112 \\Rightarrow 2^x = 112 : 7 \\Rightarrow 2^x = 16 \\Rightarrow 2^x = 2^4 \\Rightarrow x = 4$.",
+   "variant": false
+  },
+  {
+   "code": "itgnux",
+   "anchor": "itgnux-008-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đa thức $xyz + 3x^5y - 3x^2yz^3 - 1$ là",
+   "options": [
+    "3",
+    "7",
+    "5",
+    "6"
+   ],
+   "answer": "D",
+   "solution": "Đa thức $xyz + 3x^5y - 3x^2yz^3 - 1$ gồm các hạng tử: $xyz$ (bậc 3), $3x^5y$ (bậc 6), $-3x^2yz^3$ (bậc 6), $-1$ (bậc 0). Bậc của đa thức là bậc cao nhất trong các hạng tử, nên bậc là 6.",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố và kết quả thuận lợi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo ngẫu nhiên xúc xắc (có 6 mặt) một lần. Xét biến cố \"Mặt xuất hiện của xúc xắc có số là số chẵn\". Những kết quả thuận lợi cho biến cố trên là:",
+   "options": [
+    "2; 3; 4",
+    "2; 4; 6",
+    "2; 4; 5",
+    "2; 4; 6; 8"
+   ],
+   "answer": "B",
+   "solution": "Xúc xắc có 6 mặt đánh số từ 1 đến 6. Các số chẵn là 2, 4, 6.",
+   "variant": false
+  },
+  {
+   "code": "lffzvm",
+   "anchor": "lffzvm-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nghịch đảo của phân số $\\dfrac{-2}{3}$ là số",
+   "options": [
+    "$\\dfrac{3}{-2}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{-2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Tích $\\dfrac{-2}{3}\\cdot\\dfrac{3}{-2}=1$ nên hai phân số này nghịch đảo của nhau.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm giá trị của $x$, biết: $\\left(x - \\dfrac{1}{4}\\right)^3 = \\dfrac{-125}{64}$ (Kết quả ghi dưới dạng số thập phân).",
+   "options": [],
+   "answer": "-1",
+   "solution": "$\\left(x - \\dfrac{1}{4}\\right)^3 = \\left(-\\dfrac{5}{4}\\right)^3 \\Rightarrow x - \\dfrac{1}{4} = -\\dfrac{5}{4} \\Rightarrow x = -1$.",
+   "variant": false
+  },
+  {
+   "code": "hwrazd",
+   "anchor": "hwrazd-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Dạng phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Dạng tổng quát của phương trình bậc hai một ẩn là:",
+   "options": [
+    "$ax^2 + bx + c = 0 (a \\neq 0)$",
+    "$ax^2 + by + c = 0 (a \\neq 0)$",
+    "$ax^2 + bx^2 + c = 0 (a \\neq 0)$",
+    "$ax^2 + bx + cy = 0 (a \\neq 0)$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc hai một ẩn có dạng $ax^2 + bx + c = 0$ với $a \\neq 0$.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số 134; 768; 640; 295. Số chia hết cho 5 mà không chia hết cho 2 là",
+   "options": [
+    "134",
+    "768",
+    "640",
+    "295"
+   ],
+   "answer": "D",
+   "solution": "Số chia hết cho 5 có tận cùng là 0 hoặc 5. Số không chia hết cho 2 là số lẻ. Vậy số đó phải có tận cùng là 5. Trong các số trên, chỉ có 295 thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "hwwcbk",
+   "anchor": "hwwcbk-003-08",
+   "type": "sa",
+   "title": "Bài 4",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Tìm giá trị nhỏ nhất",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm giá trị nhỏ nhất của biểu thức $P = |x - 1| + |x - 10|$ với số thực $x$.",
+   "options": [],
+   "answer": "9",
+   "solution": "Ta có $P = |x - 1| + |10 - x| \\ge |x - 1 + 10 - x| = |9| = 9$. Dấu bằng xảy ra khi $(x - 1)(10 - x) \\ge 0 \\Leftrightarrow 1 \\le x \\le 10$. Vậy giá trị nhỏ nhất của $P$ là $9$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Trả lời ngắn - Bội của số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau: $-27; 45; 28; 54; -72$ có mấy số là bội của $-9$?",
+   "options": [],
+   "answer": "4",
+   "solution": "Các số là bội của $-9$ là các số chia hết cho $-9$. Trong các số $-27; 45; 28; 54; -72$, các số chia hết cho $-9$ gồm: $-27, 45, 54, -72$ (tổng cộng có 4 số, số 28 không phải).",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g11/volumes",
+   "skill": "Thể tích khối chóp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho khối chóp S.ABC có chiều cao bằng 5, đáy ABC có diện tích bằng 6. Thể tích khối chóp S.ABC bằng",
+   "options": [
+    "15",
+    "11",
+    "10",
+    "30"
+   ],
+   "answer": "C",
+   "solution": "Thể tích khối chóp có diện tích đáy $B$ và chiều cao $h$ là $V=\\dfrac{1}{3}Bh=\\dfrac{1}{3}\\cdot6\\cdot5=10$.",
    "variant": false
   }
  ]
