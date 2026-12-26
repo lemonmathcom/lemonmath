@@ -115870,6 +115870,534 @@
    "answer": "D",
    "solution": "Biểu thức số chỉ chứa các số và các phép tính trên số. Do đó $2 - (3 \\cdot 4 + 5)$ là biểu thức số.",
    "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Đồ thị hàm số bậc nhất",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho đường thẳng $d:y=2x-1$. Xét tính đúng sai của các khẳng định sau.",
+   "options": [
+    "$A(1;3)\\in d$",
+    "Hệ số góc của $d$ bằng $2$.",
+    "$d$ cắt đường thẳng $y=3$.",
+    "$d$ song song với đường thẳng $y=2x+7$."
+   ],
+   "answer": "FTTT",
+   "solution": "Khi $x=1$ thì $y=1$. Hệ số góc bằng $2$. Đường thẳng cắt $y=3$ tại $(2;3)$ và song song với $y=2x+7$ vì cùng hệ số góc nhưng khác tung độ gốc.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-08",
+   "type": "tf",
+   "title": "Câu 1 (Phần II)",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho phương trình bậc hai $x^2 + 3x + 2 = 0$ (1).",
+   "options": [
+    "Phương trình (1) có các hệ số $a=0; b=3; c=2$.",
+    "Phương trình (1) có nghiệm là $x_1 = -1; x_2 = -2$.",
+    "Gọi $x_1, x_2$ là hai nghiệm của phương trình (1), khi đó $x_1 + x_2 = -3$ và $x_1x_2 = 2$.",
+    "Giá trị của biểu thức $x_1^2 + x_2^2 + x_1x_2$ là 3."
+   ],
+   "answer": "FTTF",
+   "solution": "Các hệ số là $(a;b;c)=(1;3;2)$. Hai nghiệm là $-1;-2$, có tổng $-3$ và tích $2$. Do đó $x_1^2+x_2^2+x_1x_2=(x_1+x_2)^2-x_1x_2=9-2=7$.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-03",
+   "type": "tf",
+   "title": "Câu 1 (Phần II)",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho phương trình bậc hai $x^2 - 3x + 2 = 0$ (1).",
+   "options": [
+    "Phương trình (1) có các hệ số $a=1; b=3; c=2$.",
+    "Phương trình (1) có nghiệm là $x_1 = -1; x_2 = -2$.",
+    "Gọi $x_1, x_2$ là hai nghiệm của phương trình (1), khi đó $x_1 + x_2 = 3$ và $x_1x_2 = 2$.",
+    "Giá trị của biểu thức $x_1^2 + x_2^2 + x_1x_2$ là 3."
+   ],
+   "answer": "FFTF",
+   "solution": "Các hệ số là $(a;b;c)=(1;-3;2)$. Hai nghiệm là $1;2$, có tổng $3$ và tích $2$. Do đó $x_1^2+x_2^2+x_1x_2=(x_1+x_2)^2-x_1x_2=9-2=7$.",
+   "variant": false
+  },
+  {
+   "code": "li2dwd",
+   "anchor": "li2dwd-001-09",
+   "type": "tf",
+   "title": "Câu 9",
+   "lesson": "g8/angle-bisector-theorem",
+   "skill": "Tính chất đường phân giác",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Trong tam giác $ABC$ với $AB\\ne BC$, phân giác trong và ngoài tại $B$ cắt đường thẳng $AC$ lần lượt tại $M,N$. Xét xem mỗi đẳng thức sau có luôn đúng không.",
+   "options": [
+    "$\\dfrac{AB}{BC} = \\dfrac{MC}{MB}$",
+    "$\\dfrac{AB}{BC} = \\dfrac{MA}{MC}$",
+    "$\\dfrac{AB}{BC} = \\dfrac{NA}{NC}$",
+    "$\\dfrac{AB}{BC} = \\dfrac{NA}{AC}$"
+   ],
+   "answer": "FTTF",
+   "solution": "Theo định lí phân giác trong và ngoài, $\\dfrac{AB}{BC}=\\dfrac{MA}{MC}=\\dfrac{NA}{NC}$. Để bác bỏ hai đẳng thức còn lại, lấy $AB=3,BC=4,AC=5$. Khi đó $MC=20/7,BM=12\\sqrt2/7,NA=15$, nên $MC/MB\\ne3/4$ và $NA/AC\\ne3/4$.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Hàm số y = ax^2",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = 0,5x^2$. Chọn đúng hoặc sai cho mỗi ý sau:",
+   "options": [
+    "Đồ thị hàm số nhận trục Oy làm trục đối xứng.",
+    "Giá trị của hàm số khi x = -2 là y = -4.",
+    "Đồ thị nằm trên hoặc phía trên trục hoành.",
+    "Nếu đồ thị hàm số này đi qua điểm A(4; m), thì m = 8."
+   ],
+   "answer": "TFTT",
+   "solution": "Hàm số chẵn nên đồ thị đối xứng qua trục tung. Ta có $f(-2)=2$, $f(x)\\ge0$ với mọi $x$ và $f(4)=8$.",
+   "variant": false
+  },
+  {
+   "code": "nprgx5",
+   "anchor": "nprgx5-001-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Khảo sát hàm số",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hàm số $f(x) = 4x^3 - 15x^2 + 12x + 2$.",
+   "options": [
+    "$f'(x) = 12x^2 - 30x + 12$.",
+    "$f'(x) = 0$ có tập nghiệm là $S = \\{0,5; 2\\}$.",
+    "Đồ thị hàm số $y = \\dfrac{2026}{f(x)}$ có tất cả 5 đường tiệm cận.",
+    "Giá trị cực tiểu của hàm số $f(x)$ bằng 2."
+   ],
+   "answer": "TTFF",
+   "solution": "$f^\\prime(x)=12x^2-30x+12=6(2x-1)(x-2)$. Hai nghiệm là $0,5$ và $2$. Đạo hàm đổi từ âm sang dương tại $2$ nên giá trị cực tiểu là $f(2)=-2$. Hàm $2026/f(x)$ có nhiều nhất ba tiệm cận đứng và một tiệm cận ngang $y=0$, nên không có năm tiệm cận.",
+   "variant": false
+  },
+  {
+   "code": "hdju34",
+   "anchor": "hdju34-001-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g10/quadratic-function",
+   "skill": "Đồ thị hàm số bậc hai",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=x^2+2x-3$ có đồ thị là parabol (P).",
+   "options": [
+    "(P) có trục đối xứng là đường thẳng $x=-1$.",
+    "Tọa độ đỉnh của (P) là $(-1; -4)$.",
+    "Hàm số đồng biến trên khoảng $(-1; +\\infty)$ và nghịch biến trên khoảng $(-\\infty; -1)$.",
+    "Giá trị lớn nhất của hàm số là -4."
+   ],
+   "answer": "TTTF",
+   "solution": "$y=(x+1)^2-4$. Parabol có trục $x=-1$, đỉnh $(-1;-4)$, giảm trước đỉnh và tăng sau đỉnh. Giá trị nhỏ nhất là $-4$ và không có giá trị lớn nhất.",
+   "variant": false
+  },
+  {
+   "code": "iukmqn",
+   "anchor": "iukmqn-010-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Căn thức bậc hai",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho biểu thức $A = \\sqrt{2x+1}$. Hãy chọn đúng hoặc sai cho mỗi ý a), b), c), d).",
+   "options": [
+    "Giá trị biểu thức tại $x=4$ là 9",
+    "Tại $x=0$ tính được giá trị của biểu thức",
+    "Điều kiện xác định của biểu thức là $x \\le -\\dfrac{1}{2}$",
+    "Điều kiện xác định của biểu thức là $x \\ge -\\dfrac{1}{2}$"
+   ],
+   "answer": "FTFT",
+   "solution": "$2x+1\\ge0\\Leftrightarrow x\\ge-\\dfrac12$. $A(4)=3$, $A(0)=1$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-003-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Đồ thị hàm số bậc nhất",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho đường thẳng $d:y=2x-1$. Xét tính đúng sai của các khẳng định sau.",
+   "options": [
+    "$A(1;1)\\in d$",
+    "Hệ số góc của $d$ bằng $-1$.",
+    "$d$ cắt đường thẳng $y=3$.",
+    "$d$ song song với đường thẳng $y=2x+7$."
+   ],
+   "answer": "TFTT",
+   "solution": "Khi $x=1$ thì $y=1$. Hệ số góc bằng $2$. Đường thẳng cắt $y=3$ tại $(2;3)$ và song song với $y=2x+7$ vì cùng hệ số góc nhưng khác tung độ gốc.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Một cuộn dây dài $200$ m. Lần đầu cắt $50$ m, lần sau cắt $\\dfrac38$ chiều dài ban đầu. Xét tính đúng sai của từng khẳng định.",
+   "options": [
+    "Lần thứ nhất người bán đã cắt $\\dfrac{1}{4}$ cuộn dây.",
+    "Lần thứ hai cắt ít hơn lần thứ nhất.",
+    "Lần thứ hai người bán đã cắt 75 m.",
+    "Sau hai lần cắt, cuộn dây còn lại là 125 m."
+   ],
+   "answer": "TFTF",
+   "solution": "$50:200=\\dfrac14$. Lần hai cắt $200\\cdot\\dfrac38=75$ m, nhiều hơn lần đầu. Còn lại $200-50-75=75$ m.",
+   "variant": false
+  },
+  {
+   "code": "jfy2gy",
+   "anchor": "jfy2gy-001-09",
+   "type": "tf",
+   "title": "Câu 9",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hai đa thức $A(x) = 3x^2 + 2x - 1$ và $B(x) = x - 2$. Xét tính đúng sai của các khẳng định sau:",
+   "options": [
+    "Hệ số tự do của đa thức $B(x)$ là $-2$.",
+    "Bậc của đa thức $A(x)$ là $2$.",
+    "Kết quả của phép cộng $A(x) + B(x)$ là $3x^2 + 3x - 3$.",
+    "Đa thức $A(x)$ có nghiệm là $x = 0$."
+   ],
+   "answer": "TTTF",
+   "solution": "$B(0)=-2$. Đa thức $A$ có bậc $2$, $A+B=3x^2+3x-3$ và $A(0)=-1\\ne0$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-003-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g8/right-triangle-similarity",
+   "skill": "Tam giác đồng dạng",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại A có $AB=6$ cm, $AC=8$ cm. Đường cao AK ($K \\in BC$). Xét tính đúng sai của các mệnh đề sau:",
+   "options": [
+    "Cho $\\Delta ABC$ vuông tại A, theo định lí Pythagore $BC^2=AC^2+AB^2$.",
+    "$BC=10$ cm.",
+    "$\\Delta ACB \\sim \\Delta KBA$.",
+    "$AC^2=CK \\cdot BC$."
+   ],
+   "answer": "TTFT",
+   "solution": "Theo Pythagore, $BC^2=AB^2+AC^2=100$ nên $BC=10$ cm. Vì góc tại $B$ chung và $\\widehat A=\\widehat{AKB}=90^\\circ$, thứ tự đúng là $\\Delta ACB\\sim\\Delta KAB$. Hai góc nhọn khác nhau nên không thể đổi thứ tự. Hệ thức hình chiếu cho $AC^2=CK\\cdot BC$.",
+   "variant": false
+  },
+  {
+   "code": "mxps6x",
+   "anchor": "mxps6x-010-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "skill": "Tứ giác nội tiếp",
+   "levels": [
+    "NB",
+    "TH",
+    "NB",
+    "TH"
+   ],
+   "prompt": "Cho tứ giác ABCD nội tiếp đường tròn (O). Chọn đúng hoặc sai cho mỗi ý sau:",
+   "options": [
+    "Trong một đường tròn, góc nội tiếp chắn nửa đường tròn là góc vuông.",
+    "Đường tròn (O) là đường tròn nội tiếp tam giác ABC.",
+    "Nếu $\\widehat{A} + \\widehat{C} = 180^\\circ$ thì tứ giác ABCD nội tiếp được một đường tròn.",
+    "Bán kính đường tròn ngoại tiếp tam giác đều cạnh a bằng $\\dfrac{a\\sqrt{3}}{2}$."
+   ],
+   "answer": "TFTF",
+   "solution": "Góc nội tiếp chắn nửa đường tròn bằng $90^\\circ$. Đường tròn qua ba đỉnh là đường tròn ngoại tiếp. Hai góc đối bù nhau là dấu hiệu của tứ giác nội tiếp. Bán kính ngoại tiếp tam giác đều là $a/\\sqrt3$.",
+   "variant": false
+  },
+  {
+   "code": "jzrvsh",
+   "anchor": "jzrvsh-001-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề kéo theo",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho mệnh đề $P$: \"Tam giác $ABC$ vuông tại $A$\" và mệnh đề $Q$: \"Tam giác $ABC$ có $AB^2 + AC^2 = BC^2$\". Xét mệnh đề kéo theo $P \\Rightarrow Q$.",
+   "options": [
+    "Mệnh đề $P \\Rightarrow Q$ được phát biểu là: \"Nếu tam giác $ABC$ vuông tại $A$ thì tam giác $ABC$ có $AB^2 + AC^2 = BC^2$\".",
+    "$P$ là điều kiện cần để có $Q$.",
+    "Mệnh đề $P \\Rightarrow Q$ là mệnh đề đúng.",
+    "Mệnh đề đảo của mệnh đề $P \\Rightarrow Q$ là mệnh đề sai."
+   ],
+   "answer": "TTTF",
+   "solution": "Định lí Pythagore cho $P\\Rightarrow Q$, đúng như phát biểu đầu. Định lí đảo cho $Q\\Rightarrow P$, nên $P$ cũng là điều kiện cần của $Q$ và mệnh đề đảo đúng.",
+   "variant": false
+  },
+  {
+   "code": "nbbbna",
+   "anchor": "nbbbna-001-14",
+   "type": "tf",
+   "title": "Câu 2 (Phần II)",
+   "lesson": "g10/triangle-relations",
+   "skill": "Hệ thức lượng",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $AB = 6, BC = 4, AC = 8$. Gọi $R$ là bán kính đường tròn ngoại tiếp tam giác $ABC$. Khi đó, xét tính đúng sai của các mệnh đề sau:",
+   "options": [
+    "$\\cos B = \\dfrac{AB^2 + BC^2 - AC^2}{2AB.BC}$",
+    "Diện tích tam giác $ABC$ bằng $3\\sqrt{15}$",
+    "Góc $B$ là góc nhọn",
+    "$R(\\sin A + \\sin C) = 5$"
+   ],
+   "answer": "TTFT",
+   "solution": "Theo định lí cosin, $\\cos B=(36+16-64)/(2\\cdot6\\cdot4)=-1/4$ nên $B$ tù. Theo công thức Heron, $S=\\sqrt{9\\cdot3\\cdot5\\cdot1}=3\\sqrt{15}$. Theo định lí sin, $R(\\sin A+\\sin C)=(4+6)/2=5$.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Xác suất",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Một nhà xuất bản phát hành hai cuốn sách A và B. Thống kê cho thấy có 50% người thích cuốn sách A; 70% người thích cuốn sách B; 30% người thích cả hai cuốn sách A và cuốn sách B. Chọn ngẫu nhiên một người. Xét các biến cố: A: “Người được chọn thích cuốn sách A”. B: “Người được chọn thích cuốn sách B”.",
+   "options": [
+    "$P(A \\cap B) = 0,3$",
+    "Xác suất người đó không thích cuốn nào trong hai cuốn là $0,1$.",
+    "$P(A) = 0,5; P(B) = 0,7$",
+    "Xác suất sao cho người đó thích ít nhất một trong hai cuốn sách A hoặc B là 1,2"
+   ],
+   "answer": "TTTF",
+   "solution": "$P(A)=0,5;P(B)=0,7;P(A\\cap B)=0,3$. $P(A\\cup B)=0,5+0,7-0,3=0,9$. Xác suất không thích cuốn nào là $1-0,9=0,1$.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho $\\sin \\alpha = \\dfrac{1}{5}, 90^\\circ < \\alpha < 180^\\circ$. Xét tính đúng sai của các khẳng định sau:",
+   "options": [
+    "$\\cos \\alpha < 0$.",
+    "$\\tan \\alpha = -2\\sqrt{6}$.",
+    "$\\cot(180^\\circ - \\alpha) = 2\\sqrt{6}$.",
+    "$\\dfrac{\\tan^2 \\alpha + \\cot^2 \\alpha}{29\\sin^2 \\alpha + 4\\cos^2 \\alpha} = \\dfrac{23\\sqrt{6}}{12}$."
+   ],
+   "answer": "TFTF",
+   "solution": "$\\cos\\alpha=-\\sqrt{1-1/25}=-2\\sqrt6/5$. $\\tan\\alpha=-1/(2\\sqrt6)$, $\\cot(180^\\circ-\\alpha)=2\\sqrt6$. $\\dfrac{1/24+24}{29/25+96/25}=\\dfrac{577}{120}\\ne\\dfrac{23\\sqrt6}{12}$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Phân thức đại số",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hai phân thức: $A = \\dfrac{x^2+4x+4}{x-2}$; $B = \\dfrac{x+2}{x-2}$.",
+   "options": [
+    "Điều kiện xác định của biểu thức A là: $x \\neq 0$",
+    "Kết quả thực hiện phép tính $A + B$ là $\\dfrac{x^2+5x+6}{x-2}$",
+    "Giả sử các biểu thức đều có nghĩa, kết quả thực hiện phép tính $A : B$ là $x+2$",
+    "Tại $x = -3$, giá trị của biểu thức $A-B$ là $0,4$"
+   ],
+   "answer": "FTTF",
+   "solution": "$x\\ne2$. $A+B=\\dfrac{x^2+5x+6}{x-2}$. $A:B=x+2$ với $x\\ne\\pm2$. Khi $x=-3$ thì $A-B=-1/5-1/5=-0,4$.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Đường thẳng",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho hai đường thẳng $\\Delta_1: 2x+y-1=0$ và $\\Delta_2: \\begin{cases} x=2+t \\\\ y=1-t \\end{cases}$.",
+   "options": [
+    "Một vectơ chỉ phương của đường thẳng $\\Delta_2$ là $\\vec{u}=(1;-1)$.",
+    "Điểm $A(2;1)$ không thuộc đường thẳng $\\Delta_2$.",
+    "Cosin góc tạo bởi hai đường thẳng $\\Delta_1$ và $\\Delta_2$ bằng $\\dfrac{3\\sqrt{10}}{10}$.",
+    "Đường tròn tâm $I(2;1)$ và tiếp xúc với đường thẳng $\\Delta_1$ có bán kính bằng $\\dfrac{2\\sqrt{5}}{5}$."
+   ],
+   "answer": "TFTF",
+   "solution": "Đường thẳng thứ hai có vectơ chỉ phương $(1;-1)$ và đi qua $(2;1)$ khi $t=0$. Cosin góc giữa hai đường là $\\dfrac{|1+2|}{\\sqrt5\\sqrt2}=\\dfrac{3\\sqrt{10}}{10}$. Bán kính bằng khoảng cách $\\dfrac{|4+1-1|}{\\sqrt5}=\\dfrac4{\\sqrt5}$.",
+   "variant": false
+  },
+  {
+   "code": "mefvhw",
+   "anchor": "mefvhw-001-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Các phép toán trên tập hợp",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho các tập hợp $A=(-5;+\\infty), B=[-9;15], C=(-\\infty;8]$ và tập khác rỗng $D=(2m-1; m+4)$. Khi đó, xét tính đúng sai của các mệnh đề sau",
+   "options": [
+    "$A \\cap B = [-5;15]$",
+    "$A \\cup B = [-9;+\\infty)$",
+    "Tập $A \\cap C$ chứa đúng 13 số nguyên",
+    "Tập hợp tất cả các giá trị của $m$ để $D \\subset A \\cap C$ là $\\dfrac{9}{2} < m < 5$"
+   ],
+   "answer": "FTTF",
+   "solution": "$A\\cap B=(-5;15]$, $A\\cup B=[-9;+\\infty)$. $A\\cap C=(-5;8]$ chứa $13$ số nguyên từ $-4$ đến $8$. Với $D$ khác rỗng, cần $2m-1\\ge-5$, $m+4\\le8$ và $2m-1<m+4$, tức là $-2\\le m\\le4$.",
+   "variant": false
+  },
+  {
+   "code": "mwyaxr",
+   "anchor": "mwyaxr-008-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g7/g7-collecting-classifying-data",
+   "skill": "Đọc hiểu bảng số liệu",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Dựa vào bảng sau cho biết nhiệt độ trung bình của ba thành phố trong tháng 7 (°C): Hà Nội (33), TP. Hồ Chí Minh (29), Đà Lạt (20). Hãy chọn đúng hoặc sai cho mỗi ý a, b, c, d dưới đây:",
+   "options": [
+    "Số liệu trong bảng có thể giúp môn Địa lí tìm hiểu sự khác biệt về khí hậu giữa các vùng.",
+    "Số liệu này không có ý nghĩa thực tế, vì chỉ dùng trong Toán học",
+    "Dữ liệu này có thể được biểu diễn bằng biểu đồ cột hoặc biểu đồ tranh.",
+    "Số liệu trên cho thấy nhiệt độ trung bình của Hà Nội cao nhất trong ba thành phố."
+   ],
+   "answer": "TFTT",
+   "solution": "Dữ liệu nhiệt độ có thể dùng để so sánh các địa phương bằng biểu đồ cột hoặc biểu đồ tranh. Hà Nội có nhiệt độ cao nhất vì $33>29>20$.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình $\\begin{cases} 2x-6y=5 \\\\ 2x-6y=4 \\end{cases}$ bằng phương pháp cộng đại số theo các bước:",
+   "options": [
+    "Nhân hai vế của phương trình thứ hai với 2, ta được: $2x-6y=5, 2x-6y=4$.",
+    "Trừ từng vế phương trình thứ nhất cho phương trình thứ hai của hệ, ta được $0x=1$.",
+    "Phương trình $0x=1$ vô số nghiệm.",
+    "Nghiệm tổng quát của hệ phương trình đã cho là $(6x-5; 2x-4)$ với $x \\in \\mathbb{R}$ tùy ý."
+   ],
+   "answer": "FTFF",
+   "solution": "Nhân phương trình thứ hai với $2$ được $4x-12y=8$. Trừ hai phương trình ban đầu được $0x=1$, vô lí. Do đó hệ vô nghiệm.",
+   "variant": false
   }
  ]
 }
