@@ -1096,7 +1096,7 @@ const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me
  * (date + title), about six lines high; the rest scrolls inside the box. Sources: the library (ngay_dang), articles for
  * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12),
  * the Hai Phong papers (24/12). */
-function newBox(lang, d, latestCount) {
+function newBox(lang, d, latestCount, totalCount) {
   let bankNotice = '';
   const vi = lang === 'vi', items = [];
   const add = (date, title, href, titleLang) => { if (/^\d{4}-\d{2}-\d{2}$/.test(date || '') && title && href) items.push({ date, title, href, titleLang }); };
@@ -1119,7 +1119,10 @@ function newBox(lang, d, latestCount) {
     const count = latestCount.toLocaleString('vi-VN');
     const day = updated('data/on-thi-2027.json', 'data/hinh-2027.json');
     add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
-    if (latestCount) bankNotice = '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong> vào ngân hàng câu hỏi</a>';
+    const total = totalCount.toLocaleString('vi-VN');
+    const recent = latestCount ? '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong> vào ngân hàng câu hỏi.</a>' : '';
+    bankNotice = '<div class="hn-counts">' + recent +
+      '<a class="hn-bank" href="/vi/ngan-hang-cau-hoi/">Hiện có <strong>' + total + '&nbsp;câu</strong> trong ngân hàng.</a></div>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027', root + '#thpt');
@@ -1137,7 +1140,7 @@ function newBox(lang, d, latestCount) {
     list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + esc(x.title) + '</a></li>').join('') +
     '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
 }
-function homePage(lang, latestCount) {
+function homePage(lang, latestCount, totalCount) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
   const levelBlock = (lvl) => {
@@ -1240,7 +1243,7 @@ function homePage(lang, latestCount) {
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
-    newBox(lang, d, latestCount) +
+    newBox(lang, d, latestCount, totalCount) +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
@@ -3357,7 +3360,7 @@ async function main() {
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
-    homePage(lang, latestCount);   // last: the home page counts lessons, practice questions and print packs made above
+    homePage(lang, latestCount, viPublicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 
