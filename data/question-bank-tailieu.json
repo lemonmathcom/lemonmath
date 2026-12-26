@@ -1660,6 +1660,51 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA, ĐÁNH GIÁ CUỐI KÌ I NĂM HỌC 2025-2026 – TRƯỜNG THCS VẤN SƠN"
+  },
+  "qpqci2": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra giữa học kì I môn Toán 6 trường TH&THCS Quang Hanh"
+  },
+  "hyubwl": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ II NĂM HỌC 2024 - 2025 MÔN TOÁN HỌC LỚP 7 – UBND QUẬN TÂN PHÚ TRƯỜNG THCS LÊ LỢI"
+  },
+  "ornquc": {
+   "grade": 0,
+   "href": "",
+   "title": "HƯỚNG DẪN CHẤM KIỂM TRA CUỐI KỲ I NĂM HỌC 2025 - 2026 MÔN: TOÁN - KHỐI 6 – UBND HUYỆN CHỢ GẠO TRƯỜNG THCS TT CHỢ GẠO"
+  },
+  "wvq2pl": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KÌ 1 NĂM HỌC 2025 – 2026 MÔN: TOÁN 8 – TRƯỜNG THCS NGUYỄN VĂN TIẾT"
+  },
+  "nq2bo4": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ 2 MÔN TOÁN LỚP 6 NĂM HỌC 2025-2026 – THCS Nguyễn Văn Tiết"
+  },
+  "xeqlij": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa kì I năm học 2025-2026 môn Toán 8 - Trường TH&THCS Phổ Châu"
+  },
+  "gkfzje": {
+   "grade": 0,
+   "href": "",
+   "title": "Hướng dẫn chấm Môn Toán lớp 6"
+  },
+  "fyxhvp": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra cuối học kì I – TRƯỜNG THCS LÊ ĐÌNH CHINH"
+  },
+  "raypos": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025 – 2026 MÔN TOÁN HỌC 8 – TRƯỜNG TH&THCS SUỐI TIÊN"
   }
  },
  "questions": [
@@ -94737,6 +94782,855 @@
    "options": [],
    "answer": "276",
    "solution": "Ta có: $85 + 256 - 65 = (85 - 65) + 256 = 20 + 256 = 276$.",
+   "variant": false
+  },
+  {
+   "code": "qpqci2",
+   "anchor": "qpqci2-001-14",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên $x$ thỏa mãn: $x - 15 = 60$",
+   "options": [],
+   "answer": "75",
+   "solution": "Ta có:\n$x - 15 = 60$\n$x = 60 + 15$\n$x = 75$.\n\nVậy $x = 75$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tổng số đo 3 góc trong một tam giác bằng:",
+   "options": [
+    "90°",
+    "360°",
+    "180°",
+    "100°"
+   ],
+   "answer": "C",
+   "solution": "Tổng số đo 3 góc trong một tam giác bằng 180°.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số 15 được biểu diễn bởi các chữ số La Mã nào trong các đáp án sau?",
+   "options": [
+    "VI",
+    "XV",
+    "XIX",
+    "IX"
+   ],
+   "answer": "B",
+   "solution": "Số 15 trong hệ La Mã là XV.",
+   "variant": false
+  },
+  {
+   "code": "rm2fgh",
+   "anchor": "rm2fgh-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Nhận biết loại góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc có số đo bằng 180° là:",
+   "options": [
+    "Góc tù.",
+    "Góc vuông.",
+    "Góc nhọn.",
+    "Góc bẹt."
+   ],
+   "answer": "D",
+   "solution": "Góc có số đo bằng $180^\\circ$ là góc bẹt.",
+   "variant": false
+  },
+  {
+   "code": "wn43jo",
+   "anchor": "wn43jo-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán về tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $30\\%$ của 90:",
+   "options": [
+    "$3$",
+    "$27$",
+    "$30$",
+    "$270$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $30\\% \\times 90 = 0,3 \\times 90 = 27$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước và bội của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là ước của $(-9)$?",
+   "options": [
+    "0",
+    "-8",
+    "-3",
+    "18"
+   ],
+   "answer": "C",
+   "solution": "Ta có $(-9) \\vdots (-3)$ nên $-3$ là ước của $(-9)$.",
+   "variant": false
+  },
+  {
+   "code": "ornquc",
+   "anchor": "ornquc-001-04",
+   "type": "tl",
+   "title": "2.1a",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự giảm dần: $-15; 23; -7; 4$.",
+   "options": [],
+   "answer": "23; 4; -7; -15",
+   "solution": "Các số theo thứ tự giảm dần là: $23; 4; -7; -15$.",
+   "variant": false
+  },
+  {
+   "code": "wvq2pl",
+   "anchor": "wvq2pl-008-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Bậc của đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đơn thức $6x^3y^2z^9$ là:",
+   "options": [
+    "3",
+    "2",
+    "9",
+    "14"
+   ],
+   "answer": "D",
+   "solution": "Bậc của đơn thức $6x^3y^2z^9$ là tổng số mũ của các biến: $3 + 2 + 9 = 14$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Nhận biết số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số vô tỉ là",
+   "options": [
+    "$1,(05)$",
+    "$\\sqrt{49}$",
+    "$\\sqrt{7}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Số $\\sqrt{7}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "wn43jo",
+   "anchor": "wn43jo-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Phép tính với số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $0,25 \\times 100$ là:",
+   "options": [
+    "$2,5$",
+    "$250$",
+    "$25$",
+    "$0,0025$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $0,25 \\times 100 = 25$.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-11",
+   "type": "mc",
+   "title": "Đề 1 - Câu 11",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Phân loại góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc có số đo bằng 90° là:",
+   "options": [
+    "Góc tù.",
+    "Góc vuông.",
+    "Góc nhọn.",
+    "Góc bẹt."
+   ],
+   "answer": "B",
+   "solution": "Góc có số đo bằng $90^\\circ$ là góc vuông.",
+   "variant": false
+  },
+  {
+   "code": "nq2bo4",
+   "anchor": "nq2bo4-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Phép cộng số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $-0,25 + (-4,78)$ là:",
+   "options": [
+    "-5,30",
+    "5,03",
+    "-5",
+    "-5,03"
+   ],
+   "answer": "D",
+   "solution": "$-0,25 + (-4,78) = -(0,25 + 4,78) = -5,03$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/monomials",
+   "skill": "Xác định phần biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đơn thức $-6x^3y$ có phần biến là:",
+   "options": [
+    "$x^3y$.",
+    "$x^3$.",
+    "$y$.",
+    "$-6$."
+   ],
+   "answer": "A",
+   "solution": "Đơn thức $-6x^3y$ có hệ số là $-6$ và phần biến là $x^3y$.",
+   "variant": false
+  },
+  {
+   "code": "gkfzje",
+   "anchor": "gkfzje-001-04",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm số nguyên x",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm số nguyên $x$, biết: $x + 6 = 37 - 57$",
+   "options": [],
+   "answer": "-26",
+   "solution": "Ta có: $x + 6 = -20$. Suy ra $x = -20 - 6$. Do đó $x = -26$. Vậy $x = -26$.",
+   "variant": false
+  },
+  {
+   "code": "swgmoi",
+   "anchor": "swgmoi-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/gradient-of-a-line",
+   "skill": "Hệ số góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường thẳng y = 2x - 5 có hệ số góc bằng",
+   "options": [
+    "-5",
+    "1",
+    "2",
+    "5"
+   ],
+   "answer": "C",
+   "solution": "Đường thẳng y = ax + b có hệ số góc là a. Với y = 2x - 5, ta có a = 2.",
+   "variant": false
+  },
+  {
+   "code": "ivarzl",
+   "anchor": "ivarzl-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước và bội",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là ước của $60$?",
+   "options": [
+    "16",
+    "18",
+    "20",
+    "22"
+   ],
+   "answer": "C",
+   "solution": "Ta có $60$ chia hết cho $20$ nên $20$ là ước của $60$. Vậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "fyxhvp",
+   "anchor": "fyxhvp-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Căn bậc hai số học",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc hai số học của $(-3)^2$ là",
+   "options": [
+    "-3",
+    "3",
+    "-81",
+    "81"
+   ],
+   "answer": "B",
+   "solution": "Căn bậc hai số học của $(-3)^2$ là $\\sqrt{(-3)^2} = |-3| = 3$.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Bậc của đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biểu thức $A$ thỏa mãn $A = (4x^3y^4) \\cdot (12x^5y^7)$. Biểu thức $A$ là đơn thức bậc mấy?",
+   "options": [],
+   "answer": "19",
+   "solution": "$A = 48x^8y^{11}$. Bậc là $8+11=19$.",
+   "variant": false
+  },
+  {
+   "code": "xl3zna",
+   "anchor": "xl3zna-001-06",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $20 - (-6) \\cdot (-5) - 10$.",
+   "options": [],
+   "answer": "-20",
+   "solution": "Ta có: $20 - (-6) \\cdot (-5) - 10 = 20 - 30 - 10 = -10 - 10 = -20$.",
+   "variant": false
+  },
+  {
+   "code": "yhs4vx",
+   "anchor": "yhs4vx-007-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết $x - 20 = 42$.",
+   "options": [
+    "22",
+    "62",
+    "2",
+    "18"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x - 20 = 42 \\Rightarrow x = 42 + 20 \\Rightarrow x = 62$.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Các số nguyên tố có một chữ số là:",
+   "options": [
+    "1; 3; 5; 7.",
+    "3; 5; 7.",
+    "2; 3; 5; 9.",
+    "2; 3; 5; 7."
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên tố có một chữ số là 2, 3, 5, 7.",
+   "variant": false
+  },
+  {
+   "code": "hmfbei",
+   "anchor": "hmfbei-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Phép tính lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $5^{16} : 5^9$ là:",
+   "options": [
+    "5^{144}",
+    "5^{25}",
+    "5^{16}",
+    "5^7"
+   ],
+   "answer": "D",
+   "solution": "Ta có $5^{16} : 5^9 = 5^{16 - 9} = 5^7$.",
+   "variant": false
+  },
+  {
+   "code": "h6dz3i",
+   "anchor": "h6dz3i-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích số 40 ra thừa số nguyên tố ta được kết quả đúng là",
+   "options": [
+    "$2\\cdot4\\cdot5$",
+    "$2^3\\cdot5$",
+    "$5\\cdot8$",
+    "$4\\cdot10$"
+   ],
+   "answer": "B",
+   "solution": "$40 = 8 \\times 5 = 2^3 \\times 5$.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Phép chia căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $\\sqrt{0,36:0,25}$",
+   "options": [],
+   "answer": "1,2",
+   "solution": "$\\sqrt{0,36:0,25} = \\sqrt{0,36} : \\sqrt{0,25} = 0,6 : 0,5 = 1,2$.",
+   "variant": false
+  },
+  {
+   "code": "g3bera",
+   "anchor": "g3bera-008-02",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $(-4,5)\\cdot 7,2 + (-4,5)\\cdot 2,8$.",
+   "options": [],
+   "answer": "-45",
+   "solution": "Ta có: $(-4,5)\\cdot 7,2 + (-4,5)\\cdot 2,8 = (-4,5)\\cdot (7,2 + 2,8) = (-4,5)\\cdot 10 = -45$. Vậy kết quả là $-45$.",
+   "variant": false
+  },
+  {
+   "code": "mncdni",
+   "anchor": "mncdni-001-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số 74,382 với độ chính xác 0,05 là:",
+   "options": [],
+   "answer": "74,4",
+   "solution": "Độ chính xác 0,05 nghĩa là làm tròn đến hàng phần mười. Số 74,382 làm tròn đến hàng phần mười là 74,4.",
+   "variant": false
+  },
+  {
+   "code": "xl3zna",
+   "anchor": "xl3zna-001-09",
+   "type": "tl",
+   "title": "Bài 3d",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $600 - [(36 + 4^3) : 5^2]$.",
+   "options": [],
+   "answer": "596",
+   "solution": "Ta có: $600 - [(36 + 4^3) : 5^2] = 600 - [(36 + 64) : 25] = 600 - [100 : 25] = 600 - 4 = 596$.",
+   "variant": false
+  },
+  {
+   "code": "h6dz3i",
+   "anchor": "h6dz3i-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hình vuông, một đường chéo có độ dài 8cm. Khi đó độ dài đường chéo còn lại là",
+   "options": [
+    "8cm",
+    "4cm",
+    "16cm",
+    "32cm"
+   ],
+   "answer": "A",
+   "solution": "Hai đường chéo của hình vuông bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "z3crt2",
+   "anchor": "z3crt2-001-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Phép chia căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\sqrt{0,81 : 0,36}$",
+   "options": [],
+   "answer": "1,5",
+   "solution": "$\\sqrt{0,81 : 0,36} = \\sqrt{\\dfrac{0,81}{0,36}} = \\sqrt{\\dfrac{81}{36}} = \\dfrac{9}{6} = 1,5$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-027-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/theorems-and-proofs",
+   "skill": "Định lí và chứng minh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một định lí gồm",
+   "options": [
+    "Giả thiết và định nghĩa.",
+    "Định nghĩa và kết luận.",
+    "Giả thiết và kết luận.",
+    "Định nghĩa và chứng minh."
+   ],
+   "answer": "C",
+   "solution": "Một định lí gồm giả thiết và kết luận.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Số đối của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số thập phân $1,2$ và $-3,4$ lần lượt là",
+   "options": [
+    "-1,2 và 3,4",
+    "1,2 và 3,4",
+    "-1,2 và -3,4",
+    "1,2 và -3,4"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $1,2$ là $-1,2$. Số đối của $-3,4$ là $3,4$.",
+   "variant": false
+  },
+  {
+   "code": "hzkdyo",
+   "anchor": "hzkdyo-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Số phần tử của tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số phần tử của tập hợp $A = \\{0; 3; 4; 5; 6; 8\\}$ là:",
+   "options": [
+    "$6$",
+    "$5$",
+    "$4$",
+    "$8$"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp $A$ có các phần tử là $0; 3; 4; 5; 6; 8$. Vậy số phần tử của tập hợp $A$ là $6$.",
+   "variant": false
+  },
+  {
+   "code": "fxbykc",
+   "anchor": "fxbykc-020-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/squares-identities",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của biểu thức $x^2 + 2x + 1$ tại $x = 9$ là:",
+   "options": [
+    "120",
+    "100",
+    "140",
+    "180"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x^2 + 2x + 1 = (x+1)^2$. Thay $x=9$ vào biểu thức, ta được $(9+1)^2 = 10^2 = 100$.",
+   "variant": false
+  },
+  {
+   "code": "jhhnrt",
+   "anchor": "jhhnrt-001-10",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $\\dfrac{2}{3} = \\dfrac{1{,}5}{x}$",
+   "options": [],
+   "answer": "$x = 2{,}25$",
+   "solution": "Ta có:\n$\\dfrac{2}{3} = \\dfrac{1{,}5}{x}$\n$2x = 3 \\cdot 1{,}5$\n$2x = 4{,}5$\n$x = 4{,}5 : 2$\n$x = 2{,}25$\nVậy $x = 2{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "xl3zna",
+   "anchor": "xl3zna-001-08",
+   "type": "tl",
+   "title": "Bài 3c",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $47 \\cdot 69 - 31 \\cdot (-47)$.",
+   "options": [],
+   "answer": "4700",
+   "solution": "Ta có: $47 \\cdot 69 - 31 \\cdot (-47) = 47 \\cdot 69 + 31 \\cdot 47 = 47 \\cdot (69 + 31) = 47 \\cdot 100 = 4700$.",
+   "variant": false
+  },
+  {
+   "code": "tvbxzb",
+   "anchor": "tvbxzb-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{-3}{8}$ là",
+   "options": [
+    "$\\dfrac{3}{8}$",
+    "$\\dfrac{-3}{8}$",
+    "$\\dfrac{-8}{3}$",
+    "$-\\left(\\dfrac{-8}{3}\\right)$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của phân số $\\dfrac{-3}{8}$ là $\\dfrac{3}{8}$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm giá trị của $x > 0$, biết: $\\left|2x + \\dfrac{1}{5}\\right| = \\dfrac{1}{2}$ (Kết quả ghi dưới dạng số thập phân).",
+   "options": [],
+   "answer": "0,15",
+   "solution": "$2x + 0,2 = 0,5 \\Rightarrow 2x = 0,3 \\Rightarrow x = 0,15$.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/cube-roots",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả rút gọn biểu thức $\\sqrt[3]{(3-\\sqrt{10})^3}$ là",
+   "options": [
+    "$\\sqrt{10}-3$",
+    "$3-\\sqrt{10}$",
+    "$3+\\sqrt{10}$",
+    "$-(3+\\sqrt{10})$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\sqrt[3]{(3-\\sqrt{10})^3} = 3-\\sqrt{10}$.",
+   "variant": false
+  },
+  {
+   "code": "hzkdyo",
+   "anchor": "hzkdyo-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Phần tử thuộc tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $B = \\{2; 3; 4; 5\\}$. Chọn đáp án sai trong các đáp án sau?",
+   "options": [
+    "$2 \\in B$",
+    "$5 \\in B$",
+    "$1 \\notin B$",
+    "$6 \\in B$"
+   ],
+   "answer": "D",
+   "solution": "Ta thấy $6$ không thuộc tập hợp $B$ nên $6 \\in B$ là khẳng định sai.",
+   "variant": false
+  },
+  {
+   "code": "l7yaj4",
+   "anchor": "l7yaj4-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số đo góc sau, góc nào là góc tù?",
+   "options": [
+    "$90^\\circ$",
+    "$80^\\circ$",
+    "$120^\\circ$",
+    "$180^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Góc tù là góc có số đo lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$. Trong các phương án, $120^\\circ$ là góc tù.",
+   "variant": false
+  },
+  {
+   "code": "z3crt2",
+   "anchor": "z3crt2-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bất phương trình $3x - 5 > 4x + 2$ có nghiệm là",
+   "options": [
+    "$x > -7$",
+    "$x < -7$",
+    "$x < 7$",
+    "$x \\le -7$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $3x - 5 > 4x + 2 \\Rightarrow 3x - 4x > 2 + 5 \\Rightarrow -x > 7 \\Rightarrow x < -7$.",
+   "variant": false
+  },
+  {
+   "code": "jhhnrt",
+   "anchor": "jhhnrt-001-07",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị biểu thức: $\\sqrt{0{,}49} + \\sqrt{0{,}81} - \\sqrt{0{,}01}$",
+   "options": [],
+   "answer": "$1{,}5$",
+   "solution": "Ta có:\n$\\sqrt{0{,}49} + \\sqrt{0{,}81} - \\sqrt{0{,}01}$\n$= 0{,}7 + 0{,}9 - 0{,}1$\n$= 1{,}5$\nVậy kết quả là $1{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "jhhnrt",
+   "anchor": "jhhnrt-001-09",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $x + 0{,}5 = \\dfrac{-3}{2}$",
+   "options": [],
+   "answer": "$x = -2$",
+   "solution": "Ta có:\n$x + 0{,}5 = \\dfrac{-3}{2}$\n$x + \\dfrac{1}{2} = \\dfrac{-3}{2}$\n$x = \\dfrac{-3}{2} - \\dfrac{1}{2}$\n$x = \\dfrac{-4}{2}$\n$x = -2$\nVậy $x = -2$.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bất phương trình $3x+5 > 4x+2$ có nghiệm là",
+   "options": [
+    "$x > -3$",
+    "$x < -3$",
+    "$x < 3$",
+    "$x \\le -3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $3x + 5 > 4x + 2 \\Leftrightarrow 3x - 4x > 2 - 5 \\Leftrightarrow -x > -3 \\Leftrightarrow x < 3$.",
    "variant": false
   }
  ]
