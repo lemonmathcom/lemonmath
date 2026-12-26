@@ -2295,6 +2295,11 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ II NĂM HỌC 2025 – 2026 MÔN: TOÁN – Lớp 8 – TRƯỜNG THCS NGÔ CHÍ QUỐC"
+  },
+  "uoi2yx": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 9 – TRƯỜNG TH&THCS QUANG HANH"
   }
  },
  "questions": [
@@ -106184,6 +106189,274 @@
    ],
    "answer": "B",
    "solution": "Chỉ $3x-1=0$ có dạng $ax+b=0$ với $a\\ne0$. Các phương án A và D có hệ số của $x$ bằng không, còn C là phương trình bậc hai.",
+   "variant": false
+  },
+  {
+   "code": "s6f2hz",
+   "anchor": "s6f2hz-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/function-limits",
+   "skill": "Giới hạn hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y=f(x)$ xác định trên $\\mathbb{R}$ thỏa mãn $\\lim_{x \\to 3} \\dfrac{f(x)-f(3)}{x-3} = 2$. Kết luận nào chắc chắn đúng?",
+   "options": [
+    "$f'(2)=3$.",
+    "$f'(x)=2$.",
+    "$f'(3)=2$.",
+    "$f'(x)=3$."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa đạo hàm tại một điểm, ta có $f'(3) = \\lim_{x \\to 3} \\dfrac{f(x)-f(3)}{x-3} = 2$. Vậy đáp án đúng là C.",
+   "variant": false
+  },
+  {
+   "code": "swgmoi",
+   "anchor": "swgmoi-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/thales-theorem-triangle",
+   "skill": "Định lí Thalès",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác ABC, đường thẳng HK song song với BC cắt AB tại H và AC tại K. Biết AH = 4 cm, HB = 6 cm, AK = 5 cm. Độ dài AC là:",
+   "options": [
+    "7,5 cm",
+    "12 cm",
+    "12,5 cm",
+    "15 cm"
+   ],
+   "answer": "C",
+   "solution": "Ta có $AB=AH+HB=4+6=10$ cm. Do $HK\\parallel BC$, theo định lí Thalès, $\\dfrac{AH}{AB}=\\dfrac{AK}{AC}$. Suy ra $AC=\\dfrac{10\\cdot5}{4}=12{,}5$ cm.",
+   "variant": false
+  },
+  {
+   "code": "uoi2yx",
+   "anchor": "uoi2yx-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Không gian mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hộp chứa 5 quả bóng có kích thước, khối lượng như nhau, được đánh số lần lượt 1; 2; 3; 4; 5. Xét phép thử: Lấy ngẫu nhiên 1 quả bóng từ trong hộp. Không gian mẫu của phép thử có số phần tử là",
+   "options": [
+    "3.",
+    "4.",
+    "5.",
+    "6."
+   ],
+   "answer": "C",
+   "solution": "Không gian mẫu là $\\Omega = \\{1; 2; 3; 4; 5\\}$. Số phần tử là 5.",
+   "variant": false
+  },
+  {
+   "code": "huvurt",
+   "anchor": "huvurt-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Hằng đẳng thức đáng nhớ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đẳng thức nào sau đây đúng với mọi giá trị thực của các biến?",
+   "options": [
+    "$(A + B)^3 = A^3 + 3A^2B + 3AB^2 + B^3$",
+    "$(A - B)^3 = B^3 - 3A^2B + 3AB^2 - A^3$",
+    "$X^3 + Y^3 = (X + Y)^3$",
+    "$A^2 + B^2 = (A + B)^2$"
+   ],
+   "answer": "A",
+   "solution": "Theo hằng đẳng thức lập phương của một tổng ta có: $(A + B)^3 = A^3 + 3A^2B + 3AB^2 + B^3$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/squares-identities",
+   "skill": "Nhận biết hằng đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu đẳng thức dưới đây là đồng nhất thức?\n1) $x + 2 = 3x + 1$.\n2) $(x - y)(x + y) = x^2 - y^2$.\n3) $x - 2 = 2x + 1$.\n4) $x^2 - 1 = 3x$.",
+   "options": [
+    "1.",
+    "2.",
+    "3.",
+    "4."
+   ],
+   "answer": "A",
+   "solution": "Chỉ có đẳng thức 2 là hằng đẳng thức (hiệu hai bình phương). Các đẳng thức còn lại chỉ đúng với một số giá trị của x.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt cầu $(S): (x-1)^2 + (y-1)^2 + (z+2)^2 = 16$ có tâm I và bán kính R là",
+   "options": [
+    "$I(1;1;2), R=4$",
+    "$I(0;-1;2), R=4$",
+    "$I(0;1;-2), R=4$",
+    "$I(1;1;-2), R=4$"
+   ],
+   "answer": "D",
+   "solution": "Mặt cầu $(x-a)^2+(y-b)^2+(z-c)^2=R^2$ có tâm $I(a;b;c)$ và bán kính $R$. Ở đây $a=1, b=1, c=-2, R^2=16 \\implies R=4$.",
+   "variant": false
+  },
+  {
+   "code": "hmudrw",
+   "anchor": "hmudrw-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Xác suất có điều kiện",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho A, B là hai biến cố thỏa $P(B)=0,4; P(A|B)=0,8; P(A|\\overline{B})=0,3$. Tính $P(A)$ ta được kết quả bằng",
+   "options": [
+    "0,5",
+    "0,4",
+    "0,6",
+    "0,32"
+   ],
+   "answer": "A",
+   "solution": "Ta có $P(A) = P(A|B)P(B) + P(A|\\overline{B})P(\\overline{B}) = 0,8 \\cdot 0,4 + 0,3 \\cdot (1-0,4) = 0,32 + 0,3 \\cdot 0,6 = 0,32 + 0,18 = 0,5$.",
+   "variant": false
+  },
+  {
+   "code": "wjsvzr",
+   "anchor": "wjsvzr-002-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Bất phương trình lôgarit",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tập nghiệm của bất phương trình $\\log_5(x-2) < \\log_5(7-2x)$ là",
+   "options": [
+    "$(3; +\\infty)$",
+    "$(2; 3)$",
+    "$(-\\infty; 3)$",
+    "$(3; 7/2)$"
+   ],
+   "answer": "B",
+   "solution": "Điều kiện: $x-2 > 0$ và $7-2x > 0 \\iff 2 < x < 3{,}5$. Bất phương trình tương đương $x-2 < 7-2x \\iff 3x < 9 \\iff x < 3$. Kết hợp điều kiện ta được $2 < x < 3$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g12/line-equation-space",
+   "skill": "Vectơ chỉ phương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, một vectơ chỉ phương của đường thẳng $d:\\begin{cases} x=1+t \\\\ y=-3t \\\\ z=2-t \\end{cases}$ là",
+   "options": [
+    "$\\vec{u}=(-1;3;-1)$",
+    "$\\vec{u}=(1;-3;-1)$",
+    "$\\vec{u}=(1;0;2)$",
+    "$\\vec{u}=(1;-3;2)$"
+   ],
+   "answer": "B",
+   "solution": "Đường thẳng $d$ có vectơ chỉ phương là hệ số của $t$, tức là $\\vec{u}=(1;-3;-1)$.",
+   "variant": false
+  },
+  {
+   "code": "l7yaj4",
+   "anchor": "l7yaj4-001-11",
+   "type": "tl",
+   "title": "Câu 11",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng có $600$ kg gạo. Buổi sáng bán được $\\dfrac{2}{3}$ số gạo đó. Tính số gạo còn lại của cửa hàng.",
+   "options": [],
+   "answer": "$200\\text{ kg}$",
+   "solution": "Số gạo còn lại chiếm số phần là: $1 - \\dfrac{2}{3} = \\dfrac{1}{3}$ (tổng số gạo).\nSố gạo còn lại là: $600 \\cdot \\dfrac{1}{3} = 200$ (kg).\nVậy cửa hàng còn lại $200$ kg gạo.",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tam giác cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$\\Delta ABC$ cân tại $A$ có $\\widehat{A} = 50^\\circ$ thì góc ở đáy bằng:",
+   "options": [
+    "$75^\\circ$",
+    "$35^\\circ$",
+    "$65^\\circ$",
+    "$55^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Tam giác $ABC$ cân tại $A$ nên hai góc ở đáy bằng nhau và bằng $\\widehat{B} = \\widehat{C} = \\dfrac{180^\\circ - \\widehat{A}}{2} = \\dfrac{180^\\circ - 50^\\circ}{2} = 65^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/medians-angle-bisectors",
+   "skill": "Đường phân giác trong tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điểm $O$ nằm bên trong tam giác $ABC$ và cách đều ba cạnh. Điểm $O$ luôn là giao điểm của các đường nào?",
+   "options": [
+    "Ba đường cao.",
+    "Ba đường trung tuyến.",
+    "Ba đường phân giác.",
+    "Ba đường trung trực."
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất, giao điểm của ba đường phân giác trong tam giác là điểm cách đều ba cạnh của tam giác đó.",
+   "variant": false
+  },
+  {
+   "code": "ygjpov",
+   "anchor": "ygjpov-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Phép nhân phân thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $x\\ne\\pm4$, rút gọn $\\dfrac{3x+12}{4x-16}\\cdot\\dfrac{8-2x}{x+4}$.",
+   "options": [
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{3}{2(x-4)}$",
+    "$\\dfrac{-3}{2(x-4)}$",
+    "$\\dfrac{-3}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{3(x+4)}{4(x-4)} \\cdot \\dfrac{-2(x-4)}{x+4} = \\dfrac{3 \\cdot (-2)}{4} = \\dfrac{-6}{4} = \\dfrac{-3}{2}$.",
    "variant": false
   }
  ]
