@@ -2310,6 +2310,21 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ 1 – NĂM HỌC: 2025-2026 – TRƯỜNG THPT NGUYỄN TRÃI"
+  },
+  "tzxigm": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KỲ 2 NĂM HỌC 2019 – 2020 MÔN: TOÁN 9 – PHÒNG GIÁO DỤC VÀ ĐÀO TẠO QUẬN"
+  },
+  "ng35mf": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì II năm học 2025-2026 môn Toán 9 trường TH&THCS Quang Hanh"
+  },
+  "rg5rjr": {
+   "grade": 0,
+   "href": "",
+   "title": "HƯỚNG DẪN CHẤM KIỂM TRA GIỮA HỌC KỲ I MÔN TOÁN HỌC 9 – TRƯỜNG TH&THCS SUỐI TIÊN"
   }
  },
  "questions": [
@@ -107078,6 +107093,539 @@
    ],
    "answer": "B",
    "solution": "Theo bất đẳng thức tam giác, tổng hai cạnh bất kỳ phải lớn hơn cạnh còn lại. Kiểm tra: A. $4+2 < 9$ (loại); B. $4+5 > 7$ (thỏa mãn); C. $2+4 < 7$ (loại); D. $3+2 = 5$ (loại).",
+   "variant": false
+  },
+  {
+   "code": "plupwc",
+   "anchor": "plupwc-006-23",
+   "type": "mc",
+   "title": "Câu 23",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Tần số tương đối",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Điện năng tiêu thụ (kWh) của $20$ hộ gia đình lần lượt là $165;85;65;65;70;50;45;100;45;100;100;100;100;90;53;70;140;41;50;150$. Tần số tương đối của mức tiêu thụ $100$ kWh là bao nhiêu?",
+   "options": [
+    "25%",
+    "20%",
+    "5%",
+    "17%"
+   ],
+   "answer": "A",
+   "solution": "Có $5$ trong số $20$ hộ tiêu thụ $100$ kWh. Tần số tương đối là $\\dfrac{5}{20}=25\\%$.",
+   "variant": false
+  },
+  {
+   "code": "tzxigm",
+   "anchor": "tzxigm-001-01",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải phương trình: $5x^2 + 2x - 24 = 0$.",
+   "options": [],
+   "answer": "$x_1 = 2; x_2 = -2,4$",
+   "solution": "Ta có phương trình $5x^2 + 2x - 24 = 0$. Tính biệt thức $\\Delta' = 1^2 - 5 \\cdot (-24) = 1 + 120 = 121 > 0$. Phương trình có hai nghiệm phân biệt: $x_1 = \\frac{-1 + \\sqrt{121}}{5} = \\frac{-1 + 11}{5} = 2$ và $x_2 = \\frac{-1 - 11}{5} = -2,4$.",
+   "variant": false
+  },
+  {
+   "code": "jhhnrt",
+   "anchor": "jhhnrt-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/proportions",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ đẳng thức $3 \\cdot 4 = 2 \\cdot 6$ ta suy ra được tỉ lệ thức nào?",
+   "options": [
+    "$\\dfrac{3}{4} = \\dfrac{2}{6}$",
+    "$\\dfrac{3}{6} = \\dfrac{2}{4}$",
+    "$\\dfrac{3}{6} = \\dfrac{4}{2}$",
+    "$\\dfrac{3}{2} = \\dfrac{4}{6}$"
+   ],
+   "answer": "B",
+   "solution": "Từ đẳng thức $3 \\cdot 4 = 2 \\cdot 6$, chia cả hai vế cho $6 \\cdot 4$ ta được tỉ lệ thức $\\dfrac{3}{6} = \\dfrac{2}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "ppqm77",
+   "anchor": "ppqm77-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tính góc trong tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "$\\Delta ABC$ có $\\hat{A} = 60^\\circ; \\hat{B} = 55^\\circ$. Số đo góc C là",
+   "options": [
+    "$115^\\circ$",
+    "$130^\\circ$",
+    "$65^\\circ$",
+    "$125^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Tổng ba góc trong một tam giác bằng $180^\\circ$. Ta có: $\\hat{C} = 180^\\circ - (\\hat{A} + \\hat{B}) = 180^\\circ - (60^\\circ + 55^\\circ) = 180^\\circ - 115^\\circ = 65^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-015-19",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\dfrac{19}{37} \\cdot \\dfrac{4}{9} + \\left(\\dfrac{2}{3}\\right)^2 \\cdot \\dfrac{18}{37}$",
+   "options": [],
+   "answer": "4/9",
+   "solution": "$\\dfrac{19}{37} \\cdot \\dfrac{4}{9} + \\dfrac{4}{9} \\cdot \\dfrac{18}{37} = \\dfrac{4}{9} \\cdot \\left(\\dfrac{19}{37} + \\dfrac{18}{37}\\right) = \\dfrac{4}{9} \\cdot 1 = \\dfrac{4}{9}$.",
+   "variant": false
+  },
+  {
+   "code": "2jijjz",
+   "anchor": "2jijjz-004-22",
+   "type": "tl",
+   "title": "Câu 21b",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giải hệ phương trình bằng phương pháp cộng đại số: $\\begin{cases} 3x + 2y = 6 \\\\ 2x - 2y = 14 \\end{cases}$",
+   "options": [],
+   "answer": "(4; -3)",
+   "solution": "Cộng hai phương trình: $5x = 20 \\Rightarrow x=4$. Thay vào phương trình thứ hai: $2(4) - 2y = 14 \\Rightarrow 8 - 2y = 14 \\Rightarrow -2y = 6 \\Rightarrow y=-3$. Vậy nghiệm là (4; -3).",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Nhận biết phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào dưới đây không phải là phân thức đại số?",
+   "options": [
+    "$\\dfrac{2}{x}$",
+    "$\\dfrac{x}{x+1}$",
+    "$x^2 - 4$",
+    "$\\dfrac{x+1}{0}$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số là biểu thức có dạng $\\dfrac{A}{B}$ với $A, B$ là các đa thức và $B$ khác đa thức không. Biểu thức $\\dfrac{x+1}{0}$ có mẫu bằng 0 nên không phải là phân thức đại số.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tỉ số đồng dạng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\Delta ABC \\sim \\Delta DEF$ với $k=\\dfrac{AB}{DE}$. Đẳng thức nào luôn đúng?",
+   "options": [
+    "$k = \\dfrac{AB}{BC}$",
+    "$k = \\dfrac{AC}{DF}$",
+    "$k = \\dfrac{DE}{AB}$",
+    "$k = \\dfrac{DE}{DF}$"
+   ],
+   "answer": "B",
+   "solution": "Nếu $\\Delta ABC \\sim \\Delta DEF$ theo tỉ số $k$ thì các cạnh tương ứng tỉ lệ: $\\dfrac{AB}{DE} = \\dfrac{BC}{EF} = \\dfrac{AC}{DF} = k$.",
+   "variant": false
+  },
+  {
+   "code": "otqchz",
+   "anchor": "otqchz-011-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bình mua $2$ hộp phấn màu giá $x$ đồng mỗi hộp và $3$ hộp bút bi giá $y$ đồng mỗi hộp. Biểu thức nào cho biết tổng số tiền Bình phải trả (đồng)?",
+   "options": [
+    "$2x+2y$",
+    "$3x+3y$",
+    "$3x+2y$",
+    "$2x+3y$"
+   ],
+   "answer": "D",
+   "solution": "Tiền phấn là $2x$ đồng và tiền bút là $3y$ đồng. Tổng số tiền là $2x+3y$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "sx2bda",
+   "anchor": "sx2bda-007-20",
+   "type": "tl",
+   "title": "Câu 20a",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $a,b,c$ biết $\\dfrac{a}{7}=\\dfrac{b}{3}=\\dfrac{c}{4}$ và $b+c=35$.",
+   "options": [],
+   "answer": "$a=35; b=15; c=20$",
+   "solution": "Tỉ số chung là $\\dfrac{b+c}{3+4}=\\dfrac{35}{7}=5$. Suy ra $a=35; b=15; c=20$.",
+   "variant": false
+  },
+  {
+   "code": "jll7mb",
+   "anchor": "jll7mb-003-03",
+   "type": "tl",
+   "title": "15",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $x-y=3$. Tính giá trị của biểu thức sau: $M=x^3-y^3-9xy$.",
+   "options": [],
+   "answer": "27",
+   "solution": "Thay $9xy=3xy(x-y)$ vào biểu thức, ta được $M=x^3-y^3-3xy(x-y)=(x-y)^3=27$.",
+   "variant": false
+  },
+  {
+   "code": "s4a45o",
+   "anchor": "s4a45o-006-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các bộ ba độ dài đoạn thẳng dưới đây, bộ ba nào có thể là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "2 cm; 3 cm; 5 cm",
+    "4 cm; 10 cm; 5 cm",
+    "7 cm; 8 cm; 10 cm",
+    "12 cm; 11 cm; 24 cm"
+   ],
+   "answer": "C",
+   "solution": "Tổng hai cạnh ngắn nhất phải lớn hơn cạnh dài nhất. Chỉ phương án C thỏa mãn vì $7+8>10$, còn $2+3=5$, $4+5<10$ và $12+11<24$.",
+   "variant": false
+  },
+  {
+   "code": "oqsyyn",
+   "anchor": "oqsyyn-011-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Gọi $\\mathbb{I}$ là tập hợp các số vô tỉ. Khẳng định nào sau đây sai?",
+   "options": [
+    "$\\sqrt{3}\\notin\\mathbb{I}$",
+    "$81 \\notin \\mathbb{I}$",
+    "$-1,5(01) \\notin \\mathbb{I}$",
+    "$\\sqrt{2} \\in \\mathbb{I}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $3$ không phải số chính phương nên $\\sqrt{3}$ là số vô tỉ. Do đó $\\sqrt{3}\\in\\mathbb{I}$ và phát biểu A sai.",
+   "variant": false
+  },
+  {
+   "code": "jzrvsh",
+   "anchor": "jzrvsh-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/statements",
+   "skill": "Nhận biết mệnh đề",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phát biểu sau, phát biểu nào KHÔNG là một mệnh đề Toán học?",
+   "options": [
+    "2 là số nguyên âm.",
+    "11 là số nguyên tố.",
+    "Số 6 chia hết cho 2.",
+    "Nhà văn Nam Cao quê ở Hà Nam."
+   ],
+   "answer": "D",
+   "solution": "Phát biểu D nói về quê quán của một nhà văn. Ba phát biểu còn lại đều là mệnh đề toán học, kể cả phát biểu sai về số $2$.",
+   "variant": false
+  },
+  {
+   "code": "ygjpov",
+   "anchor": "ygjpov-001-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne10$ và $x\\ne-2$, rút gọn $\\dfrac{4x+8}{(x-10)^3} : \\dfrac{(x+2)^2}{2x-20}$.",
+   "options": [],
+   "answer": "$\\dfrac{8}{(x-10)^2(x+2)}$",
+   "solution": "Ta có: $\\dfrac{4x+8}{(x-10)^3} : \\dfrac{(x+2)^2}{2x-20} = \\dfrac{4(x+2)}{(x-10)^3} \\cdot \\dfrac{2(x-10)}{(x+2)^2} = \\dfrac{4(x+2) \\cdot 2(x-10)}{(x-10)^3 \\cdot (x+2)^2} = \\dfrac{8}{(x-10)^2(x+2)}$",
+   "variant": false
+  },
+  {
+   "code": "2jijjz",
+   "anchor": "2jijjz-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình $(2x + 1)(3x - 1) = 0$ có nghiệm là:",
+   "options": [
+    "$x=\\frac{1}{2}$ và $x=\\frac{1}{3}$",
+    "$x=-\\frac{1}{2}$ và $x=-\\frac{1}{3}$",
+    "$x=-\\frac{1}{2}$ và $x=\\frac{1}{3}$",
+    "$x=\\frac{1}{2}$ và $x=-\\frac{1}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình tương đương $2x+1=0$ hoặc $3x-1=0$. Suy ra $x=-\\frac{1}{2}$ hoặc $x=\\frac{1}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-23",
+   "type": "tl",
+   "title": "Câu 19b",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tuấn gieo một con xúc xắc. Các mặt $1;2;3;4;5;6$ chấm lần lượt xuất hiện $9;12;10;8;6;5$ lần. Mặt $5$ chấm xuất hiện bao nhiêu lần?",
+   "options": [],
+   "answer": "6",
+   "solution": "Số thứ năm trong dãy tần số là $6$, nên mặt $5$ chấm xuất hiện $6$ lần.",
+   "variant": false
+  },
+  {
+   "code": "wwrdvf",
+   "anchor": "wwrdvf-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Tia phân giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\widehat{xOy} = 80^\\circ$ và tia $Om$ là tia phân giác của $\\widehat{xOy}$. Khi đó góc $\\widehat{xOm}$ có số đo là",
+   "options": [
+    "$90^\\circ$",
+    "$40^\\circ$",
+    "$120^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Vì $Om$ là tia phân giác của $\\widehat{xOy}$ nên $\\widehat{xOm} = \\dfrac{1}{2} \\widehat{xOy} = \\dfrac{1}{2} \\cdot 80^\\circ = 40^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-004-01",
+   "type": "tl",
+   "title": "Câu 17a",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Quy tắc đếm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp $A = \\{1; 2; 3; 4; 5; 6; 7; 8; 9\\}$. Từ các phần tử của tập $A$ có thể lập được bao nhiêu số tự nhiên chẵn gồm $4$ chữ số khác nhau?",
+   "options": [],
+   "answer": "1344",
+   "solution": "Số cần tìm $\\overline{a_1a_2a_3a_4}$. $a_4 \\in \\{2, 4, 6, 8\\}$ (4 cách). $a_1$ có 8 cách, $a_2$ có 7 cách, $a_3$ có 6 cách. Tổng $4 \\cdot 8 \\cdot 7 \\cdot 6 = 1344$.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/squares-identities",
+   "skill": "Nhận biết hằng đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đẳng thức nào sau đây là hằng đẳng thức?",
+   "options": [
+    "$x + 1 = 3x - 1$.",
+    "$x - 2 = 2x + 1$.",
+    "$x^3 - 1 = 3x + 2$.",
+    "$(x - 2)(x + 2) = x^2 - 4$."
+   ],
+   "answer": "D",
+   "solution": "Hằng đẳng thức là đẳng thức đúng với mọi giá trị của biến. Đẳng thức $(x - 2)(x + 2) = x^2 - 4$ là hằng đẳng thức hiệu hai bình phương, đúng với mọi x.",
+   "variant": false
+  },
+  {
+   "code": "peqxya",
+   "anchor": "peqxya-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a,b,c,d$ là các số dương thỏa mãn $\\dfrac{a}{b}=\\dfrac{c}{d}$. Khẳng định nào luôn đúng?",
+   "options": [
+    "$\\dfrac{a}{b}=\\dfrac{a+b}{c+d}$",
+    "$\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a+c}{b+d}$",
+    "$\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a+d}{b+c}$",
+    "$\\dfrac{a}{c} = \\dfrac{d}{b}$"
+   ],
+   "answer": "B",
+   "solution": "Theo tính chất của dãy tỉ số bằng nhau, ta có $\\dfrac{a}{b} = \\dfrac{c}{d} = \\dfrac{a+c}{b+d}$.",
+   "variant": false
+  },
+  {
+   "code": "qakdcd",
+   "anchor": "qakdcd-001-01",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị biểu thức: $-\\dfrac{3}{4} + \\dfrac{2}{3} : \\dfrac{4}{5}$",
+   "options": [],
+   "answer": "1/12",
+   "solution": "Ta có $-\\dfrac{3}{4} + \\dfrac{2}{3} : \\dfrac{4}{5} = -\\dfrac{3}{4} + \\dfrac{2}{3} \\cdot \\dfrac{5}{4} = -\\dfrac{3}{4} + \\dfrac{5}{6} = -\\dfrac{9}{12} + \\dfrac{10}{12} = \\dfrac{1}{12}$. Vậy giá trị biểu thức là $\\dfrac{1}{12}$.",
+   "variant": false
+  },
+  {
+   "code": "ng35mf",
+   "anchor": "ng35mf-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/inscribed-angles",
+   "skill": "Góc nội tiếp và cung bị chắn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đường tròn $(O; R)$. Lấy $A, B, C$ thuộc đường tròn $(O; R)$. Góc nội tiếp $\\widehat{ABC}$ chắn cung nào?",
+   "options": [
+    "Cung $BC$",
+    "Cung $AC$ chứa $B$",
+    "Cung $AC$ không chứa $B$",
+    "Cung $AB$"
+   ],
+   "answer": "C",
+   "solution": "Hai cạnh của góc nội tiếp $\\widehat{ABC}$ cắt đường tròn tại $A$ và $C$ ngoài đỉnh $B$. Cung bị chắn là cung $AC$ không chứa $B$.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số tối giản",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các phân số $\\dfrac{4}{5}; \\dfrac{6}{9}; \\dfrac{12}{20}; \\dfrac{33}{18}$, phân số nào là phân số tối giản?",
+   "options": [
+    "$\\dfrac{4}{5}$.",
+    "$\\dfrac{6}{9}$.",
+    "$\\dfrac{12}{20}$.",
+    "$\\dfrac{33}{18}$."
+   ],
+   "answer": "A",
+   "solution": "Phân số $\\dfrac{4}{5}$ có tử và mẫu là hai số nguyên tố cùng nhau nên là phân số tối giản. Các phân số còn lại chưa tối giản.",
+   "variant": false
+  },
+  {
+   "code": "yuver6",
+   "anchor": "yuver6-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g10/vector-basics",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai điểm phân biệt $E,F$ và trung điểm $I$ của đoạn $EF$. Khẳng định nào đúng?",
+   "options": [
+    "$\\vec{IE} + \\vec{IF} = \\vec{0}$",
+    "$\\vec{IE} = \\vec{IF}$",
+    "$\\vec{FI} - \\vec{EI} = \\vec{0}$",
+    "$\\vec{IE}+\\vec{IF}=\\vec{EF}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $I$ là trung điểm của $EF$ nên $\\vec{IE}$ và $\\vec{IF}$ là hai vectơ đối nhau, do đó $\\vec{IE} + \\vec{IF} = \\vec{0}$.",
+   "variant": false
+  },
+  {
+   "code": "nivaru",
+   "anchor": "nivaru-006-16",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc và hệ số của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đa thức $M(x) = -2x^2 + 2x^3 + x^2 - 2x^3 - 1$. Hãy viết lần lượt bậc, hệ số tự do và hệ số cao nhất của đa thức thành một bộ ba.",
+   "options": [],
+   "answer": "(2; -1; -1)",
+   "solution": "Thu gọn được $M(x)=-x^2-1$. Đa thức có bậc $2$, hệ số tự do $-1$ và hệ số cao nhất $-1$.",
+   "variant": false
+  },
+  {
+   "code": "huvurt",
+   "anchor": "huvurt-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/parallelograms",
+   "skill": "Dấu hiệu nhận biết hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tứ giác $ABCD$ là hình bình hành nếu:",
+   "options": [
+    "$\\widehat{A} = \\widehat{C}$",
+    "$\\widehat{A} = \\widehat{C}, \\widehat{B} = \\widehat{D}$",
+    "$\\widehat{B} = \\widehat{D}$",
+    "$AB \\parallel CD, BC = AD$"
+   ],
+   "answer": "B",
+   "solution": "Tứ giác có các góc đối bằng nhau là hình bình hành, tức là $\\widehat{A} = \\widehat{C}$ và $\\widehat{B} = \\widehat{D}$.",
+   "variant": false
+  },
+  {
+   "code": "rg5rjr",
+   "anchor": "rg5rjr-001-02",
+   "type": "tl",
+   "title": "Câu 1b",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình: $\\begin{cases} 2x+y=3 \\\\ 5x-y=4 \\end{cases}$.",
+   "options": [],
+   "answer": "(1; 1)",
+   "solution": "Cộng từng vế của hai phương trình trong hệ, ta được: $(2x+y) + (5x-y) = 3+4$, suy ra $7x=7$, hay $x=1$. Thay $x=1$ vào phương trình thứ nhất, ta được $2(1)+y=3$, suy ra $2+y=3$, hay $y=1$. Vậy hệ phương trình đã cho có nghiệm là $(1; 1)$.",
    "variant": false
   }
  ]
