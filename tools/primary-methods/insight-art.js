@@ -19,5 +19,8 @@ module.exports=i=>{
   const w=i===47?40:82,x=160+w*(k-(i===47?3:1));
   return box(x-w/2+2,28,w-4,54,k%2?y:g)+'<text x="'+x+'" y="64" text-anchor="middle" font-size="26" font-weight="800" fill="'+(k%2?d:'white')+'">'+v+'</text>'
  }).join('');
+ if(i===49)t=many(5,j=>many(j+2,k=>box(70+j*37,88-k*16,32,14,j===2?y:j%2?b:g)));
+ if(i===50)t=many(49,k=>box(107+k%7*15,3+15*Math.floor(k/7),14,14,k<35?g:k%7<5?y:'#bc4536'));
+ if(i===51)t=line(20,73,300,73)+many(5,j=>dot([35,60,110,235,285][j],73,10,[g,b,y,b,g][j]))+line(110,62,110,15)+box(110,15,34,21,'#bc4536');
  return '<svg viewBox="0 0 320 110" aria-hidden="true">'+t+'</svg>'
 };
