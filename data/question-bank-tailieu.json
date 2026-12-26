@@ -2435,6 +2435,51 @@
    "grade": 0,
    "href": "",
    "title": "KIỂM TRA GIỮA HỌC KÌ II – NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 10 – SỞ GD & ĐT TP ĐÀ NẴNG, TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
+  },
+  "goako2": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KÌ II-NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 9 – TRƯỜNG THCS QUANG TRUNG"
+  },
+  "njq64r": {
+   "grade": 0,
+   "href": "",
+   "title": "HD CHẤM ĐỀ KIỂM TRA CUỐI KỲ 2 NĂM HỌC 2025-2026-MÔN TOÁN LỚP 11 – TRƯỜNG THPT QUẾ SƠN"
+  },
+  "z4ij4p": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ II – KHỐI 10 NĂM HỌC 2024 - 2025 – TRƯỜNG THPT HOÀNG VĂN THỤ"
+  },
+  "ljjkzs": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN TOÁN 7 TRƯỜNG THCS NHÂN HÒA"
+  },
+  "npky5f": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KỲ 2 NĂM HỌC 2019 – 2020 MÔN: TOÁN 9 – ỦY BAN NHÂN DÂN QUẬN 9 PHÒNG GIÁO DỤC VÀ ĐÀO TẠO"
+  },
+  "s5xlxt": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐÁP ÁN VÀ HƯỚNG DẪN CHẤM ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2025 – 2026 MÔN TOÁN 7 – TRƯỜNG THCS NHÂN HÒA"
+  },
+  "s2debw": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KỲ II NĂM HỌC 2025-2026 MÔN TOÁN 8 – TRƯỜNG THCS HÀ HUY TẬP"
+  },
+  "hfbgrx": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "hoq3th": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ 2 NĂM HỌC 2025 - 2026 MÔN: TOÁN 11 – SỞ GD&ĐT HẢI PHÒNG TRƯỜNG THPT AN HẢI"
   }
  },
  "questions": [
@@ -112180,6 +112225,907 @@
    ],
    "answer": "A",
    "solution": "Theo định nghĩa, biểu đồ tần số tương đối của một giá trị là biểu đồ biểu diễn bảng tần số tương đối. Vậy chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "goako2",
+   "anchor": "goako2-001-02",
+   "type": "tl",
+   "title": "Câu 1b",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải hệ phương trình: $\\begin{cases} x - y = 6 \\\\ 2x + y = 3 \\end{cases}$.",
+   "options": [],
+   "answer": "(x; y) = (3; -3)",
+   "solution": "Cộng từng vế của hai phương trình ta được: $(x - y) + (2x + y) = 6 + 3 \\Leftrightarrow 3x = 9 \\Leftrightarrow x = 3$. Thay $x = 3$ vào phương trình thứ nhất, ta được: $3 - y = 6 \\Leftrightarrow y = -3$. Vậy hệ phương trình có nghiệm duy nhất $(x; y) = (3; -3)$.",
+   "variant": false
+  },
+  {
+   "code": "7jmnk6",
+   "anchor": "7jmnk6-010-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g7/dividing-polynomials",
+   "skill": "Phép chia đa thức một biến",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho đa thức $h(x) = x^3 + 3x^2 + 5x + m$ ($m$ là hệ số). Tìm $m$ để đa thức chia hết cho $x + 1$.",
+   "options": [],
+   "answer": "3",
+   "solution": "Để đa thức $h(x) = x^3 + 3x^2 + 5x + m$ chia hết cho $x + 1$ thì theo định lý Bê-du, ta phải có $h(-1) = 0$. Thay $x = -1$ vào đa thức, ta được: $(-1)^3 + 3(-1)^2 + 5(-1) + m = 0 \\Leftrightarrow -1 + 3 - 5 + m = 0 \\Leftrightarrow -3 + m = 0 \\Leftrightarrow m = 3$.",
+   "variant": false
+  },
+  {
+   "code": "peqxya",
+   "anchor": "peqxya-006-18",
+   "type": "tl",
+   "title": "Câu 18",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình hộp chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp kín hình hộp chữ nhật dài $8$ cm, rộng $5$ cm, cao $3$ cm. Bỏ qua mép dán, cần bao nhiêu xăng-ti-mét vuông giấy để làm hộp?",
+   "options": [],
+   "answer": "158",
+   "solution": "$S=2(8\\cdot5+8\\cdot3+5\\cdot3)=158\\ \\mathrm{cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-20",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Xác suất có điều kiện",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lớp 12C có 30 học sinh, trong đó có 16 bạn nam còn lại là nữ. Có 3 bạn tên Thanh, trong đó có 2 bạn nữ và 1 bạn nam. Thầy giáo gọi ngẫu nhiên 1 bạn lên bảng. Tính xác suất để bạn được gọi tên Thanh, với điều kiện bạn đó là nữ. (Kết quả làm tròn đến hàng phần trăm)",
+   "options": [],
+   "answer": "0,14",
+   "solution": "Số học sinh nữ là $30-16=14$. Số bạn nữ tên Thanh là 2. Xác suất là $2/14 = 1/7 \\approx 0,14$.",
+   "variant": false
+  },
+  {
+   "code": "lffzvm",
+   "anchor": "lffzvm-001-13",
+   "type": "tl",
+   "title": "Câu 2b",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết: $\\dfrac{2}{5} + \\dfrac{1}{5} : x = \\dfrac{4}{3}$",
+   "options": [],
+   "answer": "x = 3/14",
+   "solution": "Ta có: $\\dfrac{1}{5} : x = \\dfrac{4}{3} - \\dfrac{2}{5} \\Rightarrow \\dfrac{1}{5} : x = \\dfrac{20}{15} - \\dfrac{6}{15} \\Rightarrow \\dfrac{1}{5} : x = \\dfrac{14}{15} \\Rightarrow x = \\dfrac{1}{5} : \\dfrac{14}{15} \\Rightarrow x = \\dfrac{1}{5} \\cdot \\dfrac{15}{14} \\Rightarrow x = \\dfrac{3}{14}$.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-20",
+   "type": "tl",
+   "title": "Câu 20",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số học sinh khối 6 của trường THCS trong khoảng từ 100 đến 150 học sinh. Khi xếp hàng 8, hàng 10, hàng 12 đều vừa đủ. Tính số học sinh khối 6 của trường?",
+   "options": [],
+   "answer": "120",
+   "solution": "Gọi số học sinh là $a$ ($100 \\le a \\le 150$). Vì xếp hàng 8, 10, 12 vừa đủ nên $a \\in BC(8, 10, 12)$. BCNN(8, 10, 12) = 120. $BC(8, 10, 12) = \\{0; 120; 240; ...\\}$. Vì $100 \\le a \\le 150$ nên $a = 120$.",
+   "variant": false
+  },
+  {
+   "code": "njq64r",
+   "anchor": "njq64r-001-02",
+   "type": "tl",
+   "title": "Câu 2 (Đề 101 và 103)",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Xác suất biến cố độc lập",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi A là biến cố: “Bạn Minh đạt giải”. B là biến cố “Bạn Huy đạt giải”. Biết A, B là 2 biến cố độc lập và $P(A) = 0,9$; $P(B) = 0,8$. Tính xác suất của biến cố “Cả hai bạn đạt giải”.",
+   "options": [],
+   "answer": "0,72",
+   "solution": "Biến cố “Cả hai bạn đạt giải” là biến cố $A \\cap B$.\nVì A, B độc lập nên $P(A \\cap B) = P(A) \\cdot P(B) = 0,9 \\cdot 0,8 = 0,72$.\nVậy xác suất cần tìm là $0,72$.",
+   "variant": false
+  },
+  {
+   "code": "njq64r",
+   "anchor": "njq64r-001-05",
+   "type": "tl",
+   "title": "Câu 2 (Đề 102 và 104)",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Xác suất biến cố độc lập",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi A là biến cố: “Bạn Minh đạt giải”. B là biến cố “Bạn Huy đạt giải”. Biết A, B là 2 biến cố độc lập và $P(A) = 0,8$; $P(B) = 0,7$. Tính xác suất của biến cố “Cả hai bạn đạt giải”.",
+   "options": [],
+   "answer": "0,56",
+   "solution": "Biến cố “Cả hai bạn đạt giải” là biến cố $A \\cap B$.\nVì A, B độc lập nên $P(A \\cap B) = P(A) \\cdot P(B) = 0,8 \\cdot 0,7 = 0,56$.\nVậy xác suất cần tìm là $0,56$.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-19",
+   "type": "tl",
+   "title": "Câu 19a",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình: $\\begin{cases} 2x + 3y = -2 \\\\ 5x + 2y = 6 \\end{cases}$",
+   "options": [],
+   "answer": "x = 2; y = -2",
+   "solution": "Nhân phương trình (1) với 2 và phương trình (2) với 3: $\\begin{cases} 4x + 6y = -4 \\\\ 15x + 6y = 18 \\end{cases}$. Trừ hai phương trình: $11x = 22 \\Rightarrow x = 2$. Thay $x=2$ vào (1): $2(2) + 3y = -2 \\Rightarrow 3y = -6 \\Rightarrow y = -2$. Vậy nghiệm là $(2; -2)$.",
+   "variant": false
+  },
+  {
+   "code": "wkmi6n",
+   "anchor": "wkmi6n-008-20",
+   "type": "sa",
+   "title": "Câu 2 (Phần III)",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tam giác đồng dạng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại A và $\\Delta A'B'C'$ vuông tại A' có AB = 6 cm, AC = 8 cm. Biết $\\Delta A'B'C' \\sim \\Delta ABC$ theo tỉ số $k = 0,5$. Tính độ dài cạnh huyền $B'C'$ (đơn vị: cm).",
+   "options": [],
+   "answer": "5",
+   "solution": "Trong $\\Delta ABC$, $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{6^2 + 8^2} = 10$ cm. Vì $\\Delta A'B'C' \\sim \\Delta ABC$ theo tỉ số $k=0,5$ nên $B'C' = k \\cdot BC = 0,5 \\cdot 10 = 5$ cm.",
+   "variant": false
+  },
+  {
+   "code": "qakdcd",
+   "anchor": "qakdcd-001-02",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị biểu thức: $\\dfrac{5}{11} \\cdot \\dfrac{7}{9} + \\dfrac{5}{11} \\cdot \\dfrac{2}{9} + \\dfrac{-5}{11}$",
+   "options": [],
+   "answer": "0",
+   "solution": "Ta có $\\dfrac{5}{11} \\cdot \\dfrac{7}{9} + \\dfrac{5}{11} \\cdot \\dfrac{2}{9} + \\dfrac{-5}{11} = \\dfrac{5}{11} \\left(\\dfrac{7}{9} + \\dfrac{2}{9}\\right) - \\dfrac{5}{11} = \\dfrac{5}{11} \\cdot 1 - \\dfrac{5}{11} = 0$. Vậy giá trị biểu thức là $0$.",
+   "variant": false
+  },
+  {
+   "code": "mtfolo",
+   "anchor": "mtfolo-001-10",
+   "type": "tl",
+   "title": "Câu 1b",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\dfrac{2}{15} \\cdot \\dfrac{6}{13} + \\dfrac{2}{15} \\cdot \\dfrac{11}{13} - \\dfrac{2}{15} \\cdot \\dfrac{4}{13}$",
+   "options": [],
+   "answer": "2/15",
+   "solution": "$\\dfrac{2}{15}\\left(\\dfrac{6}{13}+\\dfrac{11}{13}-\\dfrac{4}{13}\\right)=\\dfrac{2}{15}\\cdot1=\\dfrac{2}{15}$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-004-05",
+   "type": "tl",
+   "title": "Câu 19b",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Khoảng cách từ điểm đến đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đường thẳng $\\Delta: 3x - 4y + 3 = 0$. Tính khoảng cách từ điểm $A(2; 1)$ đến đường thẳng $\\Delta$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Khoảng cách từ điểm $A(2; 1)$ đến đường thẳng $\\Delta$ là:\n$d(A, \\Delta) = \\dfrac{|3 \\cdot 2 - 4 \\cdot 1 + 3|}{\\sqrt{3^2 + (-4)^2}} = \\dfrac{|6 - 4 + 3|}{\\sqrt{25}} = \\dfrac{5}{5} = 1$.\n\nVậy khoảng cách từ điểm $A$ đến đường thẳng $\\Delta$ bằng $1$.",
+   "variant": false
+  },
+  {
+   "code": "rfmfud",
+   "anchor": "rfmfud-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Phương trình mũ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết tổng các nghiệm của phương trình $3^{x^2} = \\left(\\dfrac{1}{81}\\right)^{x-x^2}$ bằng $\\dfrac{c}{d}$ ($c, d$ là số nguyên dương và $\\dfrac{c}{d}$ là phân số tối giản). Tính tổng hai số $c$ và $d$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Phương trình: $3^{x^2} = (3^{-4})^{x-x^2} \\Leftrightarrow x^2 = -4x + 4x^2 \\Leftrightarrow 3x^2 - 4x = 0 \\Leftrightarrow x(3x-4) = 0$. Nghiệm là $x=0, x=4/3$. Tổng là $4/3$. $c=4, d=3$. $c+d=7$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Nhân chia phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả thực hiện phép tính $\\left( \\dfrac{1}{x-3} + \\dfrac{1}{x+3} \\right) \\cdot \\dfrac{x^2-9}{x}$ với $(x \\neq 3; x \\neq -3; x \\neq 0)$ là:",
+   "options": [],
+   "answer": "2",
+   "solution": "$\\left( \\dfrac{1}{x-3} + \\dfrac{1}{x+3} \\right) \\cdot \\dfrac{x^2-9}{x} = \\left( \\dfrac{x+3 + x-3}{(x-3)(x+3)} \\right) \\cdot \\dfrac{(x-3)(x+3)}{x} = \\dfrac{2x}{(x-3)(x+3)} \\cdot \\dfrac{(x-3)(x+3)}{x} = \\dfrac{2x}{x} = 2$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-19",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g12/angle-formulas-space",
+   "skill": "Góc giữa đường và mặt",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian với hệ trục tọa độ $Oxyz$, cho đường thẳng $\\Delta: \\dfrac{x-3}{-1} = \\dfrac{y-4}{-2} = \\dfrac{z+3}{1}$ và mặt phẳng $(P): 2x+y+z-1=0$. Góc giữa $\\Delta$ và $(P)$ là bao nhiêu độ?",
+   "options": [],
+   "answer": "30",
+   "solution": "VTCP $\\vec{u}=(-1;-2;1)$, VTPT $\\vec{n}=(2;1;1)$. $\\sin \\alpha = \\frac{|-1\\cdot 2 + (-2)\\cdot 1 + 1\\cdot 1|}{\\sqrt{1+4+1}\\sqrt{4+1+1}} = \\frac{|-3|}{6} = 0,5$. Vậy $\\alpha = 30^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "kekg3f",
+   "anchor": "kekg3f-001-21",
+   "type": "tl",
+   "title": "Câu 21",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Bài toán đếm",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho tập hợp $A = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$. Từ $A$ lập được bao nhiêu số tự nhiên có 4 chữ số đôi một khác nhau và không có hai chữ số liên tiếp nào cùng lẻ?",
+   "options": [],
+   "answer": "1224",
+   "solution": "Có $4$ chữ số chẵn và $5$ chữ số lẻ. Nếu không có chữ số lẻ, có $4!=24$ số. Nếu có một chữ số lẻ, có $4\\cdot5\\cdot4\\cdot3\\cdot2=480$ số. Nếu có hai chữ số lẻ thì có $3$ cách chọn hai vị trí không kề nhau, cho $3\\cdot5\\cdot4\\cdot4\\cdot3=720$ số. Tổng là $24+480+720=1224$.",
+   "variant": false
+  },
+  {
+   "code": "nprgx5",
+   "anchor": "nprgx5-004-05",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g12/asymptotes",
+   "skill": "Đường tiệm cận",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khoảng cách từ gốc tọa độ $O$ đến đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{2x^2 - 3x - 21}{x-4}$ bằng bao nhiêu (làm tròn kết quả đến hàng phần trăm)?",
+   "options": [],
+   "answer": "2,24",
+   "solution": "Thực hiện phép chia đa thức: $2x^2 - 3x - 21 = (x-4)(2x+5) - 1$. Vậy tiệm cận xiên là $y = 2x + 5$ hay $2x - y + 5 = 0$. Khoảng cách từ $O(0;0)$ đến đường thẳng là $d = \\dfrac{|2(0) - 0 + 5|}{\\sqrt{2^2 + (-1)^2}} = \\dfrac{5}{\\sqrt{5}} = \\sqrt{5} \\approx 2,24$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-15",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lí nếu có thể):\n$\\left(\\dfrac{2}{5} + 10\\%\\right) : \\left(-\\dfrac{3}{5}\\right)$",
+   "options": [],
+   "answer": "-5/6",
+   "solution": "$\\left(\\dfrac{2}{5} + \\dfrac{1}{10}\\right) : \\left(-\\dfrac{3}{5}\\right) = \\left(\\dfrac{4}{10} + \\dfrac{1}{10}\\right) \\cdot \\left(-\\dfrac{5}{3}\\right) = \\dfrac{5}{10} \\cdot \\left(-\\dfrac{5}{3}\\right) = \\dfrac{1}{2} \\cdot \\left(-\\dfrac{5}{3}\\right) = -\\dfrac{5}{6}$",
+   "variant": false
+  },
+  {
+   "code": "okuynx",
+   "anchor": "okuynx-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính tích phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $\\int_{2}^{3} \\dfrac{x^2-2x+1}{x} \\mathrm{d}x = \\dfrac{1}{a} + b\\ln 3 - c\\ln 2$, với $a,b,c \\in \\mathbb{N}^*$, tính $S = 2a+b+c$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Ta có $\\int_{2}^{3} \\left(x - 2 + \\dfrac{1}{x}\\right) \\mathrm{d}x = \\left(\\dfrac{x^2}{2} - 2x + \\ln|x|\\right)\\Big|_2^3 = \\left(\\dfrac{9}{2} - 6 + \\ln 3\\right) - (2 - 4 + \\ln 2) = \\dfrac{3}{2} + \\ln 3 - \\ln 2$. Suy ra $a=2, b=1, c=1$. Khi đó $S = 2(2) + 1 + 1 = 6$.",
+   "variant": false
+  },
+  {
+   "code": "tzxigm",
+   "anchor": "tzxigm-001-03",
+   "type": "tl",
+   "title": "Câu 1c",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: $x^4 + 3x^2 - 28 = 0$.",
+   "options": [],
+   "answer": "x = 2; x = -2",
+   "solution": "Đặt $t = x^2$ ($t \\ge 0$). Phương trình trở thành $t^2 + 3t - 28 = 0$.\nTa có $\\Delta = 3^2 - 4 \\cdot 1 \\cdot (-28) = 9 + 112 = 121 > 0$.\nPhương trình có hai nghiệm phân biệt:\n$t_1 = \\dfrac{-3 + 11}{2} = 4$ (nhận).\n$t_2 = \\dfrac{-3 - 11}{2} = -7$ (loại).\nVới $t = 4$, ta có $x^2 = 4 \\Leftrightarrow x = \\pm 2$.\nVậy tập nghiệm của phương trình là $S = \\{2; -2\\}$.",
+   "variant": false
+  },
+  {
+   "code": "z4ij4p",
+   "anchor": "z4ij4p-001-19",
+   "type": "tl",
+   "title": "Câu 19a",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình sau: $\\sqrt{x+3} = \\sqrt{6x^2-x-1}$",
+   "options": [],
+   "answer": "$x\\in\\{-\\dfrac{2}{3};1\\}$",
+   "solution": "Bình phương hai vế được $x+3=6x^2-x-1$. Giải phương trình bậc hai với $\\Delta=100$, được $x=-\\dfrac{2}{3}$ hoặc $x=1$. Với $x=-\\dfrac{2}{3}$, ta có $6x^2-x-1=\\dfrac{7}{3}$ không âm và hai vế ban đầu bằng nhau, nhận. Với $x=1$, ta có $6x^2-x-1=4$ không âm và hai vế ban đầu bằng nhau, nhận. Vậy $x=-\\dfrac{2}{3}$ hoặc $x=1$.",
+   "variant": false
+  },
+  {
+   "code": "4jtg2o",
+   "anchor": "4jtg2o-001-20",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g12/asymptotes",
+   "skill": "Tiệm cận",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Khoảng cách từ gốc tọa độ $O$ đến đường tiệm cận xiên của đồ thị hàm số $y=\\dfrac{x^2+4x+7}{x+1}$ bằng bao nhiêu (làm tròn kết quả đến hàng phần trăm)?",
+   "options": [],
+   "answer": "2,12",
+   "solution": "Ta biến đổi $y = \\dfrac{x^2+4x+7}{x+1} = x + 3 + \\dfrac{4}{x+1}$.\nĐường tiệm cận xiên của đồ thị hàm số là $\\Delta: y = x + 3 \\iff x - y + 3 = 0$.\nKhoảng cách từ gốc tọa độ $O(0; 0)$ đến đường tiệm cận xiên $\\Delta$ là:\n$d(O, \\Delta) = \\dfrac{|0 - 0 + 3|}{\\sqrt{1^2 + (-1)^2}} = \\dfrac{3}{\\sqrt{2}} \\approx 2,12$.",
+   "variant": false
+  },
+  {
+   "code": "ljjkzs",
+   "anchor": "ljjkzs-001-01",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (hợp lí nếu có thể):\n$\\left(-\\dfrac{1}{3}\\right)^2 \\cdot \\dfrac{4}{11} + \\dfrac{7}{11} \\cdot \\dfrac{1}{9}$",
+   "options": [],
+   "answer": "1/9",
+   "solution": "Ta có: $\\left(-\\dfrac{1}{3}\\right)^2 \\cdot \\dfrac{4}{11} + \\dfrac{7}{11} \\cdot \\dfrac{1}{9} = \\dfrac{1}{9} \\cdot \\dfrac{4}{11} + \\dfrac{7}{11} \\cdot \\dfrac{1}{9} = \\dfrac{1}{9} \\cdot \\left(\\dfrac{4}{11} + \\dfrac{7}{11}\\right) = \\dfrac{1}{9} \\cdot \\dfrac{11}{11} = \\dfrac{1}{9} \\cdot 1 = \\dfrac{1}{9}$.",
+   "variant": false
+  },
+  {
+   "code": "7svkde",
+   "anchor": "7svkde-001-15",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Giải phương trình chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: $\\sqrt{x^2 - 6x + 9} = x - 2$.",
+   "options": [],
+   "answer": "x = 2,5",
+   "solution": "Phương trình $\\sqrt{x^2 - 6x + 9} = x - 2 \\Leftrightarrow \\sqrt{(x-3)^2} = x - 2 \\Leftrightarrow |x-3| = x - 2$. Điều kiện $x - 2 \\ge 0 \\Leftrightarrow x \\ge 2$. Trường hợp 1: $x - 3 = x - 2 \\Leftrightarrow -3 = -2$ (vô nghiệm). Trường hợp 2: $x - 3 = -(x - 2) \\Leftrightarrow x - 3 = -x + 2 \\Leftrightarrow 2x = 5 \\Leftrightarrow x = 2{,}5$. Đối chiếu điều kiện $x \\ge 2$ (thỏa mãn). Vậy $x = 2{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "npky5f",
+   "anchor": "npky5f-001-02",
+   "type": "tl",
+   "title": "1b",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình: $\\begin{cases} 5x - 2y = 4 \\\\ 4x + 3y = 17 \\end{cases}$.",
+   "options": [],
+   "answer": "$x = 2; y = 3$",
+   "solution": "Nhân phương trình thứ nhất với 3 và phương trình thứ hai với 2, ta được: $\\begin{cases} 15x - 6y = 12 \\\\ 8x + 6y = 34 \\end{cases}$. Cộng hai phương trình vế theo vế: $23x = 46 \\Rightarrow x = 2$. Thay $x=2$ vào phương trình $5x - 2y = 4$, ta được: $5(2) - 2y = 4 \\Rightarrow 10 - 2y = 4 \\Rightarrow 2y = 6 \\Rightarrow y = 3$. Vậy hệ phương trình có nghiệm $(x; y) = (2; 3)$.",
+   "variant": false
+  },
+  {
+   "code": "jmxkih",
+   "anchor": "jmxkih-001-04",
+   "type": "sa",
+   "title": "Câu 4 (Phần III)",
+   "lesson": "g9/regular-polygons",
+   "skill": "Đa giác đều",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Người ta muốn làm một khung gỗ hình tam giác đều để đặt vừa khít một chiếc đồng hồ hình tròn có đường kính 40 cm. Độ dài các cạnh (phía bên trong) của khung gỗ phải bằng bao nhiêu cm? (Làm tròn kết quả đến hàng đơn vị).",
+   "options": [],
+   "answer": "69",
+   "solution": "Bán kính đường tròn nội tiếp tam giác đều là $r = 20$ cm. Công thức bán kính đường tròn nội tiếp tam giác đều cạnh $a$ là $r = \\dfrac{a\\sqrt{3}}{6}$. Suy ra $a = \\dfrac{6r}{\\sqrt{3}} = 2r\\sqrt{3} = 40\\sqrt{3} \\approx 69,28$ cm. Làm tròn đến hàng đơn vị là 69 cm.",
+   "variant": false
+  },
+  {
+   "code": "lr3apc",
+   "anchor": "lr3apc-001-13",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình chữ nhật",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Sân nhà bà Thu hình chữ nhật có chiều dài 15 m và chiều rộng 9 m. Bà Thu mua loại gạch lát nền hình vuông có cạnh 50 cm để lát sân. Biết rằng, mỗi thùng có 5 viên gạch. Hỏi bà Thu cần mua bao nhiêu thùng gạch để đủ lát sân?",
+   "options": [],
+   "answer": "108",
+   "solution": "Diện tích sân là: $15 \\cdot 9 = 135 \\text{ (m}^2) = 1350000 \\text{ (cm}^2)$.\nDiện tích một viên gạch là: $50 \\cdot 50 = 2500 \\text{ (cm}^2)$.\nSố viên gạch cần dùng là: $1350000 : 2500 = 540 \\text{ (viên)}$.\nSố thùng gạch cần mua là: $540 : 5 = 108 \\text{ (thùng)}$.",
+   "variant": false
+  },
+  {
+   "code": "pf6hlm",
+   "anchor": "pf6hlm-001-01",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình: $\\begin{cases}2x+3y=-2\\\\3x-2y=-3\\end{cases}$.",
+   "options": [],
+   "answer": "x = -1; y = 0",
+   "solution": "$2(2x+3y)+3(3x-2y)=-4-9\\Rightarrow13x=-13\\Rightarrow x=-1$. $-2+3y=-2\\Rightarrow y=0$.",
+   "variant": false
+  },
+  {
+   "code": "p6te6n",
+   "anchor": "p6te6n-001-20",
+   "type": "sa",
+   "title": "Câu 20",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Ứng dụng đạo hàm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một bể chứa $120$ lít nước tinh khiết. Mỗi phút bơm thêm $30$ lít nước và hòa tan $15$ gam chất tan. Giả sử không có nước thoát ra và thể tích chất tan không đáng kể. Tìm giới hạn của nồng độ (gam/lít) khi thời gian tăng vô hạn.",
+   "options": [],
+   "answer": "0,5",
+   "solution": "Sau $t$ phút, nồng độ là $f(t)=\\dfrac{15t}{120+30t}$. Do đó $\\lim_{t\\to+\\infty}f(t)=\\dfrac{15}{30}=0,5$.",
+   "variant": false
+  },
+  {
+   "code": "qakdcd",
+   "anchor": "qakdcd-001-07",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $\\left|\\dfrac{-5}{4} + 3x\\right| - \\dfrac{1}{3} = \\dfrac{1}{2}$",
+   "options": [],
+   "answer": "$x\\in\\{\\dfrac{5}{36};\\dfrac{25}{36}\\}$",
+   "solution": "$\\left|3x-\\dfrac54\\right|=\\dfrac12+\\dfrac13=\\dfrac56\\Rightarrow3x=\\dfrac54\\pm\\dfrac56\\Rightarrow x\\in\\left\\{\\dfrac5{36};\\dfrac{25}{36}\\right\\}$.",
+   "variant": false
+  },
+  {
+   "code": "lu32oq",
+   "anchor": "lu32oq-007-20",
+   "type": "tl",
+   "title": "Câu 19b",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình: $\\begin{cases} 3(x + 7) = 4(y + 3) \\\\ 4x - 2y + 7 = 0 \\end{cases}$",
+   "options": [],
+   "answer": "x = -1; y = 1,5",
+   "solution": "Biến đổi hệ: $\\begin{cases} 3x + 21 = 4y + 12 \\\\ 4x - 2y = -7 \\end{cases} \\Leftrightarrow \\begin{cases} 3x - 4y = -9 \\\\ 4x - 2y = -7 \\end{cases}$. Nhân phương trình (2) với 2: $\\begin{cases} 3x - 4y = -9 \\\\ 8x - 4y = -14 \\end{cases}$. Trừ hai phương trình: $5x = -5 \\Rightarrow x = -1$. Thay $x=-1$ vào (2): $4(-1) - 2y = -7 \\Rightarrow -2y = -3 \\Rightarrow y = 1{,}5$. Vậy nghiệm là $(-1; 1{,}5)$.",
+   "variant": false
+  },
+  {
+   "code": "s5xlxt",
+   "anchor": "s5xlxt-001-04",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $x$, biết: $\\left|x - \\dfrac{1}{2}\\right| - \\sqrt{9} = \\dfrac{1}{2}$",
+   "options": [],
+   "answer": "$x\\in\\{-3;4\\}$",
+   "solution": "$\\left|x-\\dfrac12\\right|=\\sqrt9+\\dfrac12=\\dfrac72\\Rightarrow x=\\dfrac12\\pm\\dfrac72\\Rightarrow x\\in\\{-3;4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Trả lời ngắn - Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một quyển sách có $231$ trang được đánh từ trang $1$. Để đánh số trang của quyển sách đó người ta phải dùng tất cả bao nhiêu chữ số?",
+   "options": [],
+   "answer": "585",
+   "solution": "Có $9$ trang dùng một chữ số, $90$ trang dùng hai chữ số và $231-99=132$ trang dùng ba chữ số. Tổng số chữ số là $9+90\\cdot2+132\\cdot3=585$.",
+   "variant": false
+  },
+  {
+   "code": "ij6ltz",
+   "anchor": "ij6ltz-021-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi từ $A$ đến $B$ với tốc độ $42$ km/h và về cùng đường với tốc độ $36$ km/h. Thời gian hai lượt chênh nhau $60$ phút. Tính quãng đường $AB$ theo kilômét.",
+   "options": [],
+   "answer": "252",
+   "solution": "Gọi $x$ là quãng đường theo kilômét. Ta có $\\dfrac{x}{36}-\\dfrac{x}{42}=\\dfrac{60}{60}\\Rightarrow x=252$.",
+   "variant": false
+  },
+  {
+   "code": "qakdcd",
+   "anchor": "qakdcd-001-04",
+   "type": "tl",
+   "title": "Bài 1d",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị biểu thức: $\\sqrt{\\dfrac{4}{25}} + |-0{,}75| - \\dfrac{9}{5} \\cdot \\left(-\\dfrac{1}{3}\\right)^2 + \\dfrac{13}{4}$",
+   "options": [],
+   "answer": "4,2",
+   "solution": "$\\dfrac25+\\dfrac34-\\dfrac95\\cdot\\dfrac19+\\dfrac{13}4=\\dfrac15+4=4,2$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-21",
+   "type": "tl",
+   "title": "Bài 1.3",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất biến cố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn ngẫu nhiên, đồng khả năng một số tự nhiên có hai chữ số. Tính xác suất để số được chọn là số tròn chục.",
+   "options": [],
+   "answer": "0,1",
+   "solution": "Tập hợp các số tự nhiên có hai chữ số nhỏ hơn 100 là $\\{10; 11; 12; \\dots; 99\\}$.\nSố phần tử của không gian mẫu là: $n(\\Omega) = 99 - 10 + 1 = 90$.\nCác số tự nhiên tròn chục có hai chữ số là $\\{10; 20; 30; 40; 50; 60; 70; 80; 90\\}$.\nSố kết quả thuận lợi cho biến cố $A$ là: $n(A) = 9$.\nXác suất của biến cố $A$ là:\n$P(A) = \\dfrac{n(A)}{n(\\Omega)} = \\dfrac{9}{90} = \\dfrac{1}{10} = 0{,}1$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-22",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g11/arithmetic-progressions",
+   "skill": "Cấp số cộng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Người ta trồng cây theo các hàng ngang với quy luật: ở hàng thứ nhất có 1 cây, ở hàng thứ hai có 2 cây, ở hàng thứ ba có 3 cây,… ở hàng thứ $n$ có $n$ cây. Biết rằng người ta trồng hết 4950 cây. Hỏi số hàng cây được trồng theo cách trên là bao nhiêu?",
+   "options": [],
+   "answer": "99",
+   "solution": "Tổng số cây là tổng của cấp số cộng $1, 2, 3, ..., n$ với $u_1=1, d=1$. Tổng là $S_n = \\dfrac{n(n+1)}{2} = 4950 \\Leftrightarrow n^2 + n - 9900 = 0$.\nGiải phương trình bậc hai: $\\Delta = 1^2 - 4(1)(-9900) = 39601 = 199^2$.\n$n = \\dfrac{-1 + 199}{2} = 99$ (nhận) hoặc $n = -100$ (loại).\nVậy có 99 hàng cây.",
+   "variant": false
+  },
+  {
+   "code": "s2debw",
+   "anchor": "s2debw-006-05",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi từ $A$ đến $B$ với tốc độ $50$ km/h và về cùng đường với tốc độ $60$ km/h. Thời gian hai lượt chênh nhau $30$ phút. Tính quãng đường $AB$ theo kilômét.",
+   "options": [],
+   "answer": "150",
+   "solution": "Gọi $x$ là quãng đường theo kilômét. Ta có $\\dfrac{x}{50}-\\dfrac{x}{60}=\\dfrac{30}{60}\\Rightarrow x=150$.",
+   "variant": false
+  },
+  {
+   "code": "nh44a6",
+   "anchor": "nh44a6-003-09",
+   "type": "tl",
+   "title": "Câu 18 (Đề 621)",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế về BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khối lớp có từ $700$ đến $800$ học sinh. Chia thành các nhóm có số học sinh bằng nhau theo từng cỡ nhóm $20;24;30$ thì đều vừa đủ. Tính số học sinh của khối lớp.",
+   "options": [],
+   "answer": "720",
+   "solution": "Bội chung nhỏ nhất của $20;24;30$ là $120$. Bội duy nhất của $120$ trong đoạn $[700;800]$ là $720$.",
+   "variant": false
+  },
+  {
+   "code": "l46ljq",
+   "anchor": "l46ljq-001-12",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g8/experimental-theoretical-probability",
+   "skill": "Xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hộp có $10$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số nguyên dương không vượt quá $10$, hai thẻ khác nhau thì ghi hai số khác nhau. Lấy ngẫu nhiên một chiếc thẻ từ trong hộp, ghi lại số của thẻ lấy ra và bỏ lại thẻ đó vào hộp. \n a) Tính xác suất của biến cố “Thẻ lấy ra ghi số nguyên tố”. \n b) Sau $20$ lần lấy thẻ liên tiếp, thẻ ghi số $3$ được lấy ra $4$ lần. Tính xác suất thực nghiệm của biến cố “Thẻ lấy ra ghi số $3$” trong trò chơi trên.",
+   "options": [],
+   "answer": "a) $2/5$; b) $1/5$",
+   "solution": "a) Các số nguyên tố từ $1$ đến $10$ là {2; 3; 5; 7} (4 số). Xác suất là $4/10 = 2/5$. \n b) Xác suất thực nghiệm là $4/20 = 1/5$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-20",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi từ $A$ đến $B$ với tốc độ $60$ km/h và về cùng đường với tốc độ $40$ km/h. Thời gian hai lượt chênh nhau $60$ phút. Tính quãng đường $AB$ theo kilômét.",
+   "options": [],
+   "answer": "120",
+   "solution": "Gọi $x$ là quãng đường theo kilômét. Ta có $\\dfrac{x}{40}-\\dfrac{x}{60}=\\dfrac{60}{60}\\Rightarrow x=120$.",
+   "variant": false
+  },
+  {
+   "code": "sb3qoe",
+   "anchor": "sb3qoe-005-24",
+   "type": "tl",
+   "title": "Câu 18 (ĐỀ 214)",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khối lớp có từ $800$ đến $900$ học sinh. Chia thành các nhóm có số học sinh bằng nhau theo từng cỡ nhóm $15;20;35$ thì đều vừa đủ. Tính số học sinh của khối lớp.",
+   "options": [],
+   "answer": "840",
+   "solution": "Bội chung nhỏ nhất của $15;20;35$ là $420$. Bội duy nhất của $420$ trong đoạn $[800;900]$ là $840$.",
+   "variant": false
+  },
+  {
+   "code": "vy74kf",
+   "anchor": "vy74kf-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình $\\cos x = \\cos \\dfrac{\\pi}{3}$ có nghiệm là",
+   "options": [
+    "$x = \\dfrac{\\pi}{3} + k\\pi, x = \\dfrac{2\\pi}{3} + k\\pi, k \\in \\mathbb{Z}$",
+    "$x = \\dfrac{\\pi}{3} + k2\\pi, x = -\\dfrac{\\pi}{3} + k2\\pi, k \\in \\mathbb{Z}$",
+    "$x = \\dfrac{\\pi}{3} + k2\\pi, x = -\\dfrac{\\pi}{3} + k\\pi, k \\in \\mathbb{Z}$",
+    "$x = \\dfrac{\\pi}{3} + k2\\pi, x = \\dfrac{2\\pi}{3} + k2\\pi, k \\in \\mathbb{Z}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\cos x = \\cos \\dfrac{\\pi}{3} \\Leftrightarrow x = \\pm \\dfrac{\\pi}{3} + k2\\pi, k \\in \\mathbb{Z}$. Vậy nghiệm của phương trình là $x = \\dfrac{\\pi}{3} + k2\\pi$ hoặc $x = -\\dfrac{\\pi}{3} + k2\\pi, k \\in \\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-22",
+   "type": "tl",
+   "title": "Bài 3c",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số phần trăm thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn Nam đọc một cuốn truyện dày $180$ trang trong $3$ ngày. Ngày thứ nhất, Nam đọc được $\\dfrac{1}{2}$ tổng số trang. Ngày thứ hai, Nam đọc được bằng $60\\%$ số trang ngày thứ nhất.\nTính tỉ số phần trăm số trang Nam đọc ngày thứ hai so với tổng số trang Nam đọc vào ngày thứ nhất và ngày thứ ba? (Kết quả làm tròn đến hàng phần mười)",
+   "options": [],
+   "answer": "$42,9\\%$",
+   "solution": "Ngày đầu Nam đọc $180:2=90$ trang, ngày thứ hai đọc $90\\cdot60\\%=54$ trang. Tổng số trang của ngày đầu và ngày thứ ba là $180-54=126$. Tỉ số phần trăm cần tìm là $\\dfrac{54}{126}\\cdot100\\%\\approx42,9\\%$.",
+   "variant": false
+  },
+  {
+   "code": "jv53i6",
+   "anchor": "jv53i6-001-08",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi từ $A$ đến $B$ với tốc độ $50$ km/h và về cùng đường với tốc độ $40$ km/h. Thời gian hai lượt chênh nhau $36$ phút. Tính quãng đường $AB$ theo kilômét.",
+   "options": [],
+   "answer": "120",
+   "solution": "Gọi $x$ là quãng đường theo kilômét. Ta có $\\dfrac{x}{40}-\\dfrac{x}{50}=\\dfrac{36}{60}\\Rightarrow x=120$.",
+   "variant": false
+  },
+  {
+   "code": "hfbgrx",
+   "anchor": "hfbgrx-001-17",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Giải phương trình: $\\dfrac{x-5}{100} + \\dfrac{x-4}{101} + \\dfrac{x-3}{102} = \\dfrac{x-100}{5} + \\dfrac{x-101}{4} + \\dfrac{x-102}{3}$",
+   "options": [],
+   "answer": "x = 105",
+   "solution": "Trừ $1$ ở mỗi phân số của cả hai vế rồi đặt nhân tử chung, ta được $(x-105)\\left(\\dfrac1{100}+\\dfrac1{101}+\\dfrac1{102}-\\dfrac15-\\dfrac14-\\dfrac13\\right)=0$. Vì hệ số trong ngoặc âm nên $x=105$.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-22",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Giải phương trình sau: $\\dfrac{7-x}{223} - 1 = \\dfrac{6-x}{224} + \\dfrac{1-x}{229}$.",
+   "options": [],
+   "answer": "x = 230",
+   "solution": "Viết $7-x=(230-x)-223$ và biến đổi tương tự ở vế phải, ta được $(230-x)\\left(\\dfrac1{223}-\\dfrac1{224}-\\dfrac1{229}\\right)=0$. Hệ số trong ngoặc âm nên $x=230$.",
+   "variant": false
+  },
+  {
+   "code": "goako2",
+   "anchor": "goako2-001-08",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có hai túi: Túi I và túi II, mỗi túi đều chứa 4 tấm thẻ được đánh số 1; 2; 3; 4. Rút ngẫu nhiên từ mỗi túi ra một tấm thẻ và nhân hai số ghi trên hai tấm thẻ với nhau. Tính xác suất của biến cố A: “Kết quả nhận được là một số lẻ”.",
+   "options": [],
+   "answer": "1/4",
+   "solution": "Không gian mẫu là tập hợp các cặp $(a; b)$ với $a, b \\in \\{1; 2; 3; 4\\}$. Số phần tử của không gian mẫu là $4 \\times 4 = 16$. Tích hai số là số lẻ khi và chỉ khi cả hai số đều là số lẻ. Các số lẻ trong tập $\\{1; 2; 3; 4\\}$ là $\\{1; 3\\}$. Vậy số cách chọn thẻ từ túi I là số lẻ là 2 cách, số cách chọn thẻ từ túi II là số lẻ là 2 cách. Số kết quả thuận lợi cho biến cố A là $2 \\times 2 = 4$. Xác suất của biến cố A là $P(A) = \\dfrac{4}{16} = \\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "kmhrwa",
+   "anchor": "kmhrwa-026-03",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Tìm giá trị thỏa mãn",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm $x, y$ thỏa mãn $\\left(2x - \\dfrac{1}{6}\\right)^2 + \\sqrt{3y + 12} \\le 0$ (với $y \\ge -4$).",
+   "options": [],
+   "answer": "$(x;y)=(\\dfrac1{12};-4)$",
+   "solution": "Hai số hạng đều không âm nên cùng bằng không. Do đó $2x-\\dfrac16=0$ và $3y+12=0$, suy ra $x=\\dfrac1{12},y=-4$.",
+   "variant": false
+  },
+  {
+   "code": "lnw7gf",
+   "anchor": "lnw7gf-001-18",
+   "type": "tl",
+   "title": "Câu 17b",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giải phương trình $\\sin\\left(3x + \\dfrac{\\pi}{3}\\right) = \\sin 2x$.",
+   "options": [],
+   "answer": "$x = -\\dfrac{\\pi}{3} + k2\\pi$ hoặc $x = \\dfrac{\\pi}{15} + k\\dfrac{2\\pi}{5}$",
+   "solution": "Phương trình $\\sin\\left(3x + \\dfrac{\\pi}{3}\\right) = \\sin 2x$ tương đương với:\n$\\left[ \\begin{aligned} &3x + \\dfrac{\\pi}{3} = 2x + k2\\pi \\\\ &3x + \\dfrac{\\pi}{3} = \\pi - 2x + k2\\pi \\end{aligned} \\right. \\Leftrightarrow \\left[ \\begin{aligned} &x = -\\dfrac{\\pi}{3} + k2\\pi \\\\ &5x = \\dfrac{2\\pi}{3} + k2\\pi \\end{aligned} \\right. \\Leftrightarrow \\left[ \\begin{aligned} &x = -\\dfrac{\\pi}{3} + k2\\pi \\\\ &x = \\dfrac{2\\pi}{15} + k\\dfrac{2\\pi}{5} \\end{aligned} \\right. (k \\in \\mathbb{Z})$.\nVậy nghiệm của phương trình là $x = -\\dfrac{\\pi}{3} + k2\\pi$ và $x = \\dfrac{2\\pi}{15} + k\\dfrac{2\\pi}{5}$ với $k \\in \\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "hoq3th",
+   "anchor": "hoq3th-002-02",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g11/union-intersection-events",
+   "skill": "Xác suất biến cố",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho tập hợp $A=\\{1; 2; 3; ...; 10\\}$. Chọn ngẫu nhiên ba số từ $A$. Tìm xác suất để trong ba số chọn ra không có hai số nào là hai số nguyên liên tiếp.",
+   "options": [],
+   "answer": "7/15",
+   "solution": "Với ba số không liên tiếp từng đôi $a<b<c$, bộ $(a,b-1,c-2)$ gồm ba số phân biệt tăng dần từ $1$ đến $8$ và phép đổi này có thể đảo ngược. Xác suất là $\\dfrac{\\binom83}{\\binom{10}3}=\\dfrac7{15}$.",
+   "variant": false
+  },
+  {
+   "code": "oy5ecb",
+   "anchor": "oy5ecb-003-01",
+   "type": "tl",
+   "title": "Câu 5",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán bằng cách lập hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Theo kế hoạch, hai xí nghiệp phải sản xuất tổng cộng 300 sản phẩm. Thực tế, xí nghiệp I sản xuất vượt mức 15%, xí nghiệp II sản xuất vượt mức 10%, nên cả hai xí nghiệp sản xuất được 336 sản phẩm. Tính số sản phẩm mỗi xí nghiệp phải làm theo kế hoạch. Viết kết quả theo thứ tự xí nghiệp I, xí nghiệp II.",
+   "options": [],
+   "answer": "(120; 180)",
+   "solution": "Gọi $x$ là sản lượng kế hoạch của xí nghiệp I. Ta có $1,15x+1,10(300-x)=336\\Rightarrow0,05x=6\\Rightarrow x=120$. Xí nghiệp II dự kiến làm $300-120=180$ sản phẩm.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-003-20",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng cách lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe đi từ $A$ đến $B$ với tốc độ $50$ km/h và về cùng đường với tốc độ $40$ km/h. Thời gian hai lượt chênh nhau $30$ phút. Tính quãng đường $AB$ theo kilômét.",
+   "options": [],
+   "answer": "100",
+   "solution": "Gọi $x$ là quãng đường theo kilômét. Ta có $\\dfrac{x}{40}-\\dfrac{x}{50}=\\dfrac{30}{60}\\Rightarrow x=100$.",
+   "variant": false
+  },
+  {
+   "code": "ugs3mo",
+   "anchor": "ugs3mo-001-06",
+   "type": "sa",
+   "title": "18",
+   "lesson": "g10/triangle-relations",
+   "skill": "Hệ thức lượng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ thỏa mãn $b^2+c^2-a^2 = \\sqrt{3}bc$. Tính $\\sin(B+C)$.",
+   "options": [],
+   "answer": "0,5",
+   "solution": "Ta có $b^2+c^2-a^2 = 2bc \\cos A$. Theo đề bài $2bc \\cos A = \\sqrt{3}bc \\Rightarrow \\cos A = \\dfrac{\\sqrt{3}}{2} \\Rightarrow A=30^\\circ$. Suy ra $\\sin(B+C) = \\sin(180^\\circ-A) = \\sin 30^\\circ = 0,5$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-21",
+   "type": "tl",
+   "title": "Bài 3.2",
+   "lesson": "g8/g8-equation-word-problems",
+   "skill": "Giải bài toán bằng lập phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai thư viện có tất cả 15000 cuốn sách. Nếu chuyển từ thư viện thứ nhất sang thư viện thứ hai 3000 cuốn thì số sách của hai thư viện bằng nhau. Tính số sách lúc đầu của mỗi thư viện.",
+   "options": [],
+   "answer": "(10500; 4500)",
+   "solution": "Sau khi chuyển, mỗi thư viện có $15000:2=7500$ cuốn. Ban đầu thư viện thứ nhất có $7500+3000=10500$ cuốn và thư viện thứ hai có $7500-3000=4500$ cuốn.",
    "variant": false
   }
  ]
