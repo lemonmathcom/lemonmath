@@ -2255,6 +2255,21 @@
    "grade": 0,
    "href": "",
    "title": "Đề khảo sát chất lượng học kì II môn Toán lớp 6 năm học 2025-2026 Trường THCS Hòa Hậu"
+  },
+  "sem2hn": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì I môn Toán lớp 10 năm học 2025-2026 Trường THPT Nguyễn Huệ – SỞ GD&ĐT HỒ CHÍ MINH TRƯỜNG THPT NGUYỄN HUỆ"
+  },
+  "zolp62": {
+   "grade": 0,
+   "href": "",
+   "title": "HD CHẤM KIỂM TRA HỌC KÌ II NĂM HỌC 2025-2026 MÔN: TOÁN 7 – PHÒNG VH-XH PHƯỜNG PHÚC YÊN"
+  },
+  "veil3g": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025 – 2026 MÔN: TOÁN 7 – PHÒNG VH – XH PHÚC YÊN"
   }
  },
  "questions": [
@@ -104385,6 +104400,469 @@
    ],
    "answer": "C",
    "solution": "Thể tích khối chóp có diện tích đáy $B$ và chiều cao $h$ là $V=\\dfrac{1}{3}Bh=\\dfrac{1}{3}\\cdot6\\cdot5=10$.",
+   "variant": false
+  },
+  {
+   "code": "sem2hn",
+   "anchor": "sem2hn-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề phủ định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề phủ định của mệnh đề $P: \"\\exists x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} > x\"$ là",
+   "options": [
+    "$\\overline{P}: \"\\forall x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} > x\"$",
+    "$\\overline{P}: \"\\forall x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} \\le x\"$",
+    "$\\overline{P}: \"\\exists x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} \\le x\"$",
+    "$\\overline{P}: \"\\exists x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} < x\"$"
+   ],
+   "answer": "B",
+   "solution": "Phủ định của $\\exists$ là $\\forall$, phủ định của $>$ là $\\le$. Vậy mệnh đề phủ định là $\\forall x \\in \\mathbb{R}\\setminus\\{0\\}: \\dfrac{1}{x} \\le x$.",
+   "variant": false
+  },
+  {
+   "code": "iukmqn",
+   "anchor": "iukmqn-010-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Bất phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây là bất phương trình một ẩn? Hãy chọn câu đúng?",
+   "options": [
+    "$x^2+2x-3 < 0$",
+    "$y < 10-2x$",
+    "$\\dfrac{3}{4}x-y < 1$",
+    "$x^2+3y \\ge 8$"
+   ],
+   "answer": "A",
+   "solution": "Bất phương trình $x^2+2x-3 < 0$ chỉ chứa một ẩn $x$. Các phương án còn lại chứa hai ẩn $x$ và $y$.",
+   "variant": false
+  },
+  {
+   "code": "itgnux",
+   "anchor": "itgnux-008-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Tính chất hình thang cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thang cân $ABCD$ có $AB\\parallel CD$ và $AB\\ne CD$. Hai góc nào lần lượt bằng góc $D$ và góc $A$?",
+   "options": [
+    "góc B và góc C",
+    "góc C và góc A",
+    "góc C và góc B",
+    "góc A và góc C"
+   ],
+   "answer": "C",
+   "solution": "Trong hình thang cân ABCD (AB // CD), hai góc kề một đáy bằng nhau. Do đó góc D = góc C và góc A = góc B.",
+   "variant": false
+  },
+  {
+   "code": "n5actm",
+   "anchor": "n5actm-007-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tính chất bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu $a < b$ thì $2a+1 \\quad ? \\quad 2b+1$. Dấu thích hợp điền vào ô trống là",
+   "options": [
+    "$\\geq$.",
+    "$=$.",
+    "$<$.",
+    "$>$."
+   ],
+   "answer": "C",
+   "solution": "Nhân cả hai vế của bất đẳng thức $a < b$ với 2 ta được $2a < 2b$, cộng 1 vào cả hai vế ta được $2a+1 < 2b+1$. Vậy đáp án đúng là C.",
+   "variant": false
+  },
+  {
+   "code": "hwrazd",
+   "anchor": "hwrazd-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g9/cylinders-and-cones",
+   "skill": "Định nghĩa đường sinh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường sinh của hình nón là",
+   "options": [
+    "đoạn nối hai điểm trên đáy.",
+    "đoạn nối đỉnh với một điểm bất kỳ trên đường tròn đáy.",
+    "đoạn nối tâm đáy với một điểm trên đáy.",
+    "đường kính đáy."
+   ],
+   "answer": "B",
+   "solution": "Đường sinh của hình nón là đoạn nối đỉnh với một điểm bất kỳ trên đường tròn đáy.",
+   "variant": false
+  },
+  {
+   "code": "jbzbth",
+   "anchor": "jbzbth-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Hệ bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào sau đây không thuộc miền nghiệm của hệ bất phương trình $\\begin{cases} x - y + 2 > 0 \\\\ 2x + y - 1 < 0 \\end{cases}$?",
+   "options": [
+    "(1;5)",
+    "(0;0)",
+    "(0;-3)",
+    "(1;-7)"
+   ],
+   "answer": "A",
+   "solution": "Tại $(1;5)$, ta có $1-5+2=-2<0$ nên bất phương trình thứ nhất không thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-003-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Thiết lập hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình chữ nhật có hai cạnh dài $3$ cm và $x$ cm. Công thức nào biểu diễn diện tích $y$ tính theo xentimét vuông?",
+   "options": [
+    "$y=2(3+x)$",
+    "$y=x^3$",
+    "$y=2 \\cdot 3x$",
+    "$y=3x$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích hình chữ nhật bằng tích hai kích thước: $y=3 \\cdot x = 3x$.",
+   "variant": false
+  },
+  {
+   "code": "kvfwgh",
+   "anchor": "kvfwgh-006-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Rút gọn biểu thức phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne\\pm3$, tính $\\dfrac{x^2-9}{2x+6}\\cdot\\dfrac{3}{x-3}$.",
+   "options": [],
+   "answer": "$\\dfrac{3}{2}$",
+   "solution": "Phân tích thành nhân tử rồi rút gọn: $\\dfrac{(x-3)(x+3)}{2(x+3)}\\cdot\\dfrac{3}{x-3}=\\dfrac{3}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "qlg7kv",
+   "anchor": "qlg7kv-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/conditional-probability-intro",
+   "skill": "Xác suất có điều kiện",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai biến cố $A$ và $B$ bất kì, với $P(B)>0$. Khi đó",
+   "options": [
+    "$P(A|B)=\\dfrac{P(A)}{P(B)}$",
+    "$P(A|B)=\\dfrac{P(AB)}{P(A)}$",
+    "$P(A\\mid B)=P(A)\\cdot P(B)$",
+    "$P(A|B)=\\dfrac{P(AB)}{P(B)}$"
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa xác suất có điều kiện, ta có $P(A|B)=\\dfrac{P(AB)}{P(B)}$.",
+   "variant": false
+  },
+  {
+   "code": "lffzvm",
+   "anchor": "lffzvm-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Khái niệm phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau, cách viết nào cho ta phân số là:",
+   "options": [
+    "$\\dfrac{2}{0}$",
+    "$\\dfrac{-3}{2,5}$",
+    "$\\dfrac{2}{-3}$",
+    "$\\dfrac{3,12}{2,4}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Chỉ có $\\dfrac{2}{-3}$ thỏa mãn điều kiện này.",
+   "variant": false
+  },
+  {
+   "code": "xeqlij",
+   "anchor": "xeqlij-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Định nghĩa đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điền vào chỗ trống: “ Đơn thức là biểu thức đại số gồm một số hoặc một biến, hoặc có dạng ... của những số và biến.”",
+   "options": [
+    "tổng.",
+    "hiệu.",
+    "tích.",
+    "thương."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa đơn thức, đơn thức là biểu thức đại số gồm một số hoặc một biến, hoặc có dạng tích của những số và biến.",
+   "variant": false
+  },
+  {
+   "code": "zolp62",
+   "anchor": "zolp62-001-06",
+   "type": "tl",
+   "title": "2c",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tìm nghiệm đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm nghiệm của đa thức $x \\cdot M(x)$, biết $M(x) = 3x + 6$.",
+   "options": [],
+   "answer": "$x=0$; $x=-2$",
+   "solution": "Ta có $x \\cdot M(x) = x(3x + 6)$. \n Để $x(3x + 6) = 0$ thì $x = 0$ hoặc $3x + 6 = 0$. \n Suy ra $x = 0$ hoặc $3x = -6 \\Rightarrow x = -2$. \n Vậy nghiệm của đa thức là $x = 0$ và $x = -2$.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau cách viết nào cho ta phân số?",
+   "options": [
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{5}{0,2}$",
+    "$\\dfrac{5}{0}$",
+    "$\\dfrac{1,2}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Trong các phương án trên, chỉ có $\\dfrac{3}{2}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức đại số nào sau đây biểu thị chu vi hình chữ nhật có chiều dài bằng $9\\text{ (cm)}$ và chiều rộng bằng $x\\text{ (cm)}$?",
+   "options": [
+    "$9+x$",
+    "$2(9-x)$",
+    "$9x$",
+    "$2(9+x)$"
+   ],
+   "answer": "D",
+   "solution": "Chu vi hình chữ nhật bằng tổng chiều dài và chiều rộng nhân với 2, tức là $2(9+x)$.",
+   "variant": false
+  },
+  {
+   "code": "p6ipsg",
+   "anchor": "p6ipsg-008-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện để biểu thức $\\sqrt{\\dfrac{1}{2x-4}}$ có nghĩa là:",
+   "options": [
+    "$x \\le 2$",
+    "$x \\ge 2$",
+    "$x > 2$",
+    "$x \\ne 2$"
+   ],
+   "answer": "C",
+   "solution": "Biểu thức $\\sqrt{\\dfrac{1}{2x-4}}$ có nghĩa khi $\\dfrac{1}{2x-4} \\ge 0$. Vì $1 > 0$ nên $2x-4 > 0 \\Leftrightarrow 2x > 4 \\Leftrightarrow x > 2$.",
+   "variant": false
+  },
+  {
+   "code": "veil3g",
+   "anchor": "veil3g-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x trong tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của $x$ thỏa mãn tỉ lệ thức $\\dfrac{-x}{30} = \\dfrac{-1}{2}$ là",
+   "options": [
+    "$-15$",
+    "$15$",
+    "$\\dfrac{1}{15}$",
+    "$\\dfrac{1}{-15}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-x}{30} = \\dfrac{-1}{2} \\Rightarrow -x = \\dfrac{-1}{2} \\cdot 30 \\Rightarrow -x = -15 \\Rightarrow x = 15$. Vậy $x = 15$.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-19",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: $(3x+2)(2-6x)=0$",
+   "options": [],
+   "answer": "$x=-\\dfrac{2}{3}$; $x=\\dfrac{1}{3}$",
+   "solution": "Phương trình $(3x+2)(2-6x)=0$ tương đương với $3x+2=0$ hoặc $2-6x=0$. Với $3x+2=0 \\implies x=-2/3$. Với $2-6x=0 \\implies 6x=2 \\implies x=1/3$. Vậy phương trình có hai nghiệm $x=-2/3$ và $x=1/3$.",
+   "variant": false
+  },
+  {
+   "code": "lr3apc",
+   "anchor": "lr3apc-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Quan hệ chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho các số nguyên dương $a,b,k$ với $a=bk$ và $k>1$. Khẳng định nào sai?",
+   "options": [
+    "$a$ chia hết cho $b$.",
+    "$a$ là ước của $b$.",
+    "$a$ là bội của $b$.",
+    "$b$ là ước của $a$."
+   ],
+   "answer": "B",
+   "solution": "Vì $a=bk$ nên $a$ là bội của $b$. Hơn nữa $a>b>0$ nên $a$ không thể là ước của $b$.",
+   "variant": false
+  },
+  {
+   "code": "zpqs4u",
+   "anchor": "zpqs4u-003-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/parallelograms",
+   "skill": "Hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính chất nào sau đây không đúng với mọi hình bình hành?",
+   "options": [
+    "Các cạnh đối bằng nhau",
+    "Hai đường chéo bằng nhau",
+    "Các góc đối bằng nhau",
+    "Các cạnh đối song song"
+   ],
+   "answer": "B",
+   "solution": "Trong hình bình hành, hai đường chéo cắt nhau tại trung điểm mỗi đường, không nhất thiết bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $k$, ta có:",
+   "options": [
+    "$y = kx$",
+    "$y=k+x$",
+    "$y = \\dfrac{k}{x}$",
+    "$y=kx+1$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa đại lượng tỉ lệ thuận, nếu đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $k$ thì $y = kx$.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số thành tổng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết số 4723 thành tổng các giá trị các chữ số của nó:",
+   "options": [
+    "$4\\cdot 10000 + 7\\cdot 100 + 2\\cdot 10 + 3$",
+    "$4\\cdot 100 + 7\\cdot 10 + 2\\cdot 1 + 3$",
+    "$4\\cdot 1000 + 7\\cdot 100 + 2\\cdot 100 + 3$",
+    "$4\\cdot 1000 + 7\\cdot 100 + 2\\cdot 10 + 3$"
+   ],
+   "answer": "D",
+   "solution": "Theo giá trị từng hàng, ta có $4723=4\\cdot1000+7\\cdot100+2\\cdot10+3$.",
+   "variant": false
+  },
+  {
+   "code": "htxmhj",
+   "anchor": "htxmhj-005-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/proportions",
+   "skill": "Tìm số hữu tỉ trong tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số hữu tỉ $x$ trong tỉ lệ thức sau: $\\dfrac{-4}{x} = \\dfrac{x}{-49}$",
+   "options": [],
+   "answer": "$x=\\pm14$",
+   "solution": "Với $x\\ne0$, nhân chéo ta được $x^2=(-4)\\cdot(-49)=196$. Vậy $x=14$ hoặc $x=-14$.",
+   "variant": false
+  },
+  {
+   "code": "nt5y2r",
+   "anchor": "nt5y2r-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số thập phân $2,1923; 5,123; 2,91; 5,0789$ số thập phân lớn nhất là",
+   "options": [
+    "2,1923",
+    "2,91",
+    "5,0789",
+    "5,123"
+   ],
+   "answer": "D",
+   "solution": "So sánh phần nguyên: $5 > 2$. So sánh phần thập phân của các số có phần nguyên là 5: $5,123$ và $5,0789$. Ta thấy $5,1230 > 5,0789$. Vậy $5,123$ là số lớn nhất.",
    "variant": false
   }
  ]
