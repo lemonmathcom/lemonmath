@@ -31,7 +31,7 @@ function draw(sliding=false){
  const v=[9,14,42,36],ops=['+ 5','× 3','− 6'];
  picture=svg(repeat(4,i=>dot(39+94*i,80,i<3-n?'#fff':'#ffdb71',27)+label(39+94*i,85,i<3-n?'?':v[i])+(i<3?label(86+94*i,42,ops[i])+label(86+94*i,85,'→'):'')));
  controls=n<3?['− 5','+ 6','× 3','÷ 3','− 6','+ 5'].map((x,i)=>button(x,i)).join(''):'';
- result=n===3?'Đúng! Số ban đầu là 9. Chạy xuôi để kiểm tra.':msg||'Em đang ở số '+v[3-n]+'. Phép nào hoàn tác bước '+ops[2-n]+'?';break}
+ result=n===3?'Đúng! Số ban đầu là 9. Chạy xuôi để kiểm tra.':msg||'Em đang ở số '+v[3-n]+'. Phép nào làm ngược lại bước '+ops[2-n]+'?';break}
  case 4:case 5:{
  const rows=id===4?8/(2**n):7,cols=id===4?5*2**n:16,w=Math.min(16,310/cols,118/rows);
  picture=svg(repeat(rows*cols,i=>{const r=Math.floor(i/cols),c=i%cols;return box(180-cols*w/2+c*w,68-rows*w/2+r*w,w-1.6,w-1.6,(id===4?(n?c<cols/2:r%2===0):c<cut)?jade:gold)})+label(180,149,rows+' hàng × '+cols+' cột'));

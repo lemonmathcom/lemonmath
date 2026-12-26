@@ -41,10 +41,11 @@ module.exports=(out,urls)=>{
  if(!item)return;
  const [slug,name,grade,title,desc,q,tip,why,more,world,links,quiz]=item;
  const js=read(i>8?'explore.js':'lab.js')+'\n'+quizJS;
+ const [ask,help,explain,example]=require('./dialogue')[slug];
  const next=lessons[i+1]||(i>8?['ghep-cap','Ôn từ bài ghép cặp']:null);
  page(root+'/'+slug,name,desc,`<div class="hero"><small>${i>8?'NÂNG CAO · ':''}${String(i+1).padStart(2,'0')} / 15 · LỚP ${grade}</small><h1>${name}</h1><p>${desc}</p></div>
- <section><small>01 / EM THỬ SỨC</small><h2>${title}</h2><p>${q}</p><div id="lab"><div id="picture"></div><div id="controls"></div><output id="result"></output><button id="again">Làm lại ↻</button></div></section>
- <section><small>02 / GIẢI MÃ</small><h2>${tip}</h2><p>${why}</p><p class="note">${more}</p></section>
+ <section><small>01 / EM THỬ SỨC</small><h2>${title}</h2><p>${q}</p><div class="note"><b>${ask}</b><details><summary>Cho em một gợi ý</summary>${help}</details></div><div id="lab"><div id="picture"></div><div id="controls"></div><output id="result"></output><button id="again">Làm lại ↻</button></div></section>
+ <section><small>02 / VÌ SAO NHỈ?</small><h2>${tip}</h2><p>${why}</p><details><summary>Thử nghĩ thêm một chút</summary><p>${more}</p></details><div class="note"><b>Kể cho bạn nghe</b><p>${explain}</p><details><summary>Thử nghe một cách giải thích</summary>${example}</details></div></section>
  <section><b id="score" aria-live="polite">0 / 3 ★</b><small>03 / TỰ LUYỆN</small><h2>Ba thử thách</h2>
  ${quiz.map(([question,answer,hint,solution],j)=>`<form data-answer="${answer}" data-solution="${solution}" data-hint="${hint}"><p><b>Bài ${j+1}.</b> ${question}</p><div class="row"><input aria-label="Đáp số bài ${j+1}" type="number" min="0" required><button type="submit">Kiểm tra</button></div><output></output><details><summary>Gợi ý</summary>${hint}</details><details><summary>Xem lời giải</summary>${solution}</details></form>`).join('')}</section>
  <section class="refs"><small>04 / VÒNG QUANH THẾ GIỚI</small><h2>Cùng tìm hiểu thêm</h2><p>${world}</p><p>Ví dụ và hoạt động do LemonMath biên soạn. Tài liệu tham khảo bên dưới có thể dành cho nhiều độ tuổi.</p>${Object.entries(links).map(([key,text])=>'<a href="'+refs[key]+'">'+text+' ↗</a>').join('')}</section>

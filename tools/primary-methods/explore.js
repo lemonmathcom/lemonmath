@@ -26,7 +26,7 @@ function render(){
  const bins=[0,1,2].map(k=>s.balls.filter(v=>v===k).length);
  pic='<div class="bins">'+bins.map((n,k)=>btn(k,'Hộp '+(k+1)+'<span>'+series(n,()=>'<i></i>')+'</span>'+n+' viên',n>=3,s.balls.length===7?'disabled':'')).join('')+'</div>';
  ctrl=btn('undo','Lùi một bước',false,!s.balls.length?'disabled':'');
- info='Đã đặt '+s.balls.length+' / 7. '+(Math.max(...bins)>=3?(s.balls.length===7?'Không tránh được! Có hộp đạt ít nhất 3 viên.':'Đã có hộp đạt 3 viên. Thử chia đều hơn.'):'Chưa hộp nào có 3 viên.');
+ info='Đã đặt '+s.balls.length+' / 7. '+(Math.max(...bins)>=3?(s.balls.length===7?'Có hộp chứa ít nhất 3 viên. Em có tìm được cách nào tránh điều đó không?':'Đã có hộp đạt 3 viên. Thử chia đều hơn.'):'Chưa hộp nào có 3 viên.');
  }
  if(id===12){
  const ways=[];
@@ -81,7 +81,7 @@ $('#lab').onclick=e=>{
  }
  if(id===14){
  s.left-=k;s.history.push('Em −'+k+' → '+s.left);
- if(!s.left)s.msg='Em thắng! Thử giải thích vì sao máy luôn phải nhận một bội của 4.';
+ if(!s.left)s.msg='Em thắng! Em đã để lại cho máy những số nào? Chúng có cùng chia hết cho 4 không?';
  else{const m=s.left%4||1+Math.floor(Math.random()*3);s.left-=m;s.history.push('Máy −'+m+' → '+s.left);if(!s.left)s.msg='Máy thắng. Lần sau hãy để lại 12, 8 rồi 4 viên.'}
  }
  render();($('#lab [data-action="'+key+'"]:not(:disabled)')||$('#lab button:not(:disabled)'))?.focus({preventScroll:true});
