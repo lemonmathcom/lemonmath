@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 55836,
+  "questionCount": 55850,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -70872,6 +70872,27 @@
     "1fb845c195f0eb3baacc0f41": {"source":"[[LM0]]Góc tù là góc có số đo lớn hơn [[LM1]] và nhỏ hơn [[LM2]]. Trong các phương án, [[LM3]] là góc tù.[[LM4]]\n","en":"[[LM0]]An obtuse angle is an angle with a measure greater than [[LM1]] and less than [[LM2]]. Among the options, [[LM3]] is an obtuse angle.[[LM4]]\n"},
     "23797b2131cd354daca43db5": {"source":"Góc","en":"Angles"},
     "7938566b2d9262f79f3d13ff": {"source":"[[LM0]]Tính giá trị biểu thức: [[LM1]][[LM2]]\n","en":"[[LM0]]Calculate the value of the expression: [[LM1]][[LM2]]\n"},
-    "ab47da8f29ce02865c3b386c": {"source":"[[LM0]]Ta có:\n[[LM1]]\n[[LM2]]\n[[LM3]]\nVậy kết quả là [[LM4]].[[LM5]]\n","en":"[[LM0]]We have:\n[[LM1]]\n[[LM2]]\n[[LM3]]\nTherefore, the result is [[LM4]].[[LM5]]\n"}
+    "ab47da8f29ce02865c3b386c": {"source":"[[LM0]]Ta có:\n[[LM1]]\n[[LM2]]\n[[LM3]]\nVậy kết quả là [[LM4]].[[LM5]]\n","en":"[[LM0]]We have:\n[[LM1]]\n[[LM2]]\n[[LM3]]\nTherefore, the result is [[LM4]].[[LM5]]\n"},
+    "a29b235394e65a82460c8686": {"source":"UBND XÃ IA LE TRƯỜNG THCS HÀ HUY TẬP MA TRẬN ĐỀ KIỂM TRA GIỮA HỌC KỲ II NĂM HỌC: [[LM0]] – [[LM1]] MÔN: TOÁN","en":"Ia Le Commune, Hà Huy Tập Secondary School – Second Semester Mathematics Midterm Blueprint, [[LM0]]–[[LM1]]"},
+    "63f8f3589d217676ec2d80a3": {"source":"ĐỀ THI GIỮA HỌC KỲ II – KHỐI [[LM0]] NĂM HỌC [[LM1]] - [[LM2]] Môn: Toán – SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ NỘI TRƯỜNG THPT HOÀNG VĂN THỤ","en":"Second Semester Midterm, Grade [[LM0]], [[LM1]]–[[LM2]], Mathematics – Hanoi Department of Education and Training, Hoàng Văn Thụ High School"},
+    "d4e7d42fb36c43c5230be705": {"source":"[[LM0]]Tính [[LM1]] + [[LM2]][[LM3]]\n","en":"[[LM0]]Calculate [[LM1]] + [[LM2]][[LM3]]\n"},
+    "456b839f96e6e442ed67db2b": {"source":"Phép tính thập phân","en":"Decimal arithmetic"},
+    "0bfaeebf76dfc16ebd5b1591": {"source":"Giá trị phân số","en":"Finding a fraction of a quantity"},
+    "95bd384bdc5ff2670838808d": {"source":"[[LM0]]Kết quả của phép tính [[LM1]] : [[LM2]] = ?[[LM3]]\n","en":"[[LM0]]What is [[LM1]] : [[LM2]]?[[LM3]]\n"},
+    "e191b9bfacf5771e1da875b2": {"source":"[[LM0]]Kết quả của phép tính [[LM1]] + [[LM2]] bằng:[[LM3]]\n","en":"[[LM0]]The result of the calculation [[LM1]] + [[LM2]] is:[[LM3]]\n"},
+    "e0e0b16bd37ad688013c9875": {"source":"[[LM0]]Chữ số hàng phần trăm là [[LM1]] [[LM2]] [[LM3]] nên ta giữ nguyên chữ số hàng phần mười. Kết quả là [[LM4]].[[LM5]]\n","en":"[[LM0]]The hundredths digit satisfies [[LM1]] [[LM2]] [[LM3]], so the tenths digit stays the same. The result is [[LM4]].[[LM5]]\n"},
+    "cc98ac3718ab31efebc8fdb7": {"source":"[[LM0]]Tính [[LM1]] (Kết quả ghi dưới dạng số nguyên).[[LM2]]\n","en":"[[LM0]]Calculate [[LM1]] (Write the result as an integer).[[LM2]]\n"},
+    "ea9023345d6a51f87e607f2f": {"source":"[[LM0]]Trong các phân số sau, phân số nào là phân số tối giản?[[LM1]]\n","en":"[[LM0]]Among the following fractions, which one is an irreducible fraction?[[LM1]]\n"},
+    "1ac58fef2f311654dd8bc62c": {"source":"[[LM0]]Vì [[LM1]] nên phân số [[LM2]] tối giản.[[LM3]]\n","en":"[[LM0]]Since [[LM1]], the fraction [[LM2]] is in lowest terms.[[LM3]]\n"},
+    "964d7afb34a0678310cf7923": {"source":"[[LM0]]Trong các phương án sau, số nào thỏa mãn [[LM1]]?[[LM2]]\n","en":"[[LM0]]Which of the following numbers satisfies [[LM1]]?[[LM2]]\n"},
+    "799328e3cbad6b91c261c6fb": {"source":"[[LM0]]Trong các số âm, số nào có giá trị tuyệt đối nhỏ hơn thì số đó lớn hơn. Ta có |-[[LM1]]| [[LM2]] |-[[LM3]]| nên -[[LM4]] [[LM5]] -[[LM6]].[[LM7]]\n","en":"[[LM0]]Among negative numbers, the one with the smaller absolute value is larger. We have |-[[LM1]]| [[LM2]] |-[[LM3]]| so -[[LM4]] [[LM5]] -[[LM6]].[[LM7]]\n"},
+    "a242875d15ade1af7ee77051": {"source":"So sánh thập phân","en":"Comparing decimals"},
+    "f098c587205de76a4238d10b": {"source":"[[LM0]]Lớp [[LM1]]A có [[LM2]] học sinh trong đó [[LM3]] là học sinh Khá và Giỏi. Còn lại là số học sinh trung bình. Hỏi lớp đó có bao nhiêu học sinh trung bình?[[LM4]]\n","en":"[[LM0]]Class [[LM1]]A has [[LM2]] students. Of these, [[LM3]] are rated Good or Excellent. The rest are rated Average. How many students are rated Average?[[LM4]]\n"},
+    "bf6778d356b3f90c06ff58e5": {"source":"[[LM0]]Số học sinh Khá và Giỏi là: [[LM1]] (học sinh). Số học sinh trung bình là: [[LM2]] (học sinh).[[LM3]]\n","en":"[[LM0]]The number rated Good or Excellent is [[LM1]]. The number rated Average is [[LM2]].[[LM3]]\n"},
+    "c37d81d902f4f35fcb70a986": {"source":"[[LM0]]Gọi [[LM1]] là độ dài quãng đường [[LM2]] tính bằng kilômét. Hai xe đi hết quãng đường này lần lượt trong [[LM3]] giờ và [[LM4]] giờ. Thời gian đi của xe thứ nhất ngắn hơn của xe thứ hai [[LMONE5]] giờ [[LM6]] phút. Tính độ dài quãng đường [[LM7]].[[LM8]]\n","en":"[[LM0]]Let [[LM1]] be the length of route [[LM2]] in kilometers. Two vehicles cover the route in [[LM3]] hours and [[LM4]] hours, respectively. The first vehicle takes [[LMONE5]] hour [[LM6]] minutes less than the second. Find the length of route [[LM7]].[[LM8]]\n"},
+    "566faa9304ec06f321cbbc15": {"source":"[[LM0]]Đổi [[LMONE1]] giờ [[LM2]] phút = [[LM3]] giờ. Ta có phương trình: [[LM4]]. Giải phương trình: [[LM5]] (thỏa mãn). Vậy độ dài quãng đường AB là [[LM6]] km.[[LM7]]\n","en":"[[LM0]]Convert [[LMONE1]] hour [[LM2]] minutes to [[LM3]] hours. The equation is [[LM4]]. Solving gives [[LM5]], which satisfies the conditions. Thus the distance AB is [[LM6]] km.[[LM7]]\n"},
+    "b0f671eb97c43193b72664fe": {"source":"[[LM0]]Trong không gian với hệ tọa độ [[LM1]], cho hai điểm [[LM2]]. Tìm tọa độ điểm [[LM3]] thuộc mặt phẳng tọa độ [[LM4]] sao cho [[LM5]] đạt giá trị nhỏ nhất.[[LM6]]\n","en":"[[LM0]]In [[LM1]] space, consider the points [[LM2]]. Find the coordinates of the point [[LM3]] on the plane [[LM4]] that minimizes [[LM5]].[[LM6]]\n"},
+    "1fb73132b821fbdb113add4c": {"source":"[[LM0]]Gọi [[LM1]] là điểm đối xứng với [[LM2]] qua mặt phẳng [[LM3]], ta có [[LM4]]. Khi đó [[LM5]]. Do đó [[LM6]]. Dấu bằng xảy ra khi [[LM7]] là giao điểm của đoạn thẳng [[LM8]] và mặt phẳng [[LM9]]. Ta có [[LM10]]. Đường thẳng [[LM11]] đi qua [[LM12]] và nhận [[LM13]] làm VTCP có phương trình tham số: [[LM14]]. Vì [[LM15]] nên tung độ của [[LM16]] bằng [[LM17]], tức là [[LM18]]. Với [[LM19]], ta được tọa độ điểm [[LM20]].[[LM21]]\n","en":"[[LM0]]Let [[LM1]] be the reflection of [[LM2]] across the plane [[LM3]]. Then [[LM4]]. Then [[LM5]]. By the triangle inequality, [[LM6]]. Equality holds when [[LM7]] is the intersection of segment [[LM8]] with plane [[LM9]]. We have [[LM10]]. Line [[LM11]] passes through [[LM12]] with direction vector [[LM13]], so its parametric equations are [[LM14]]. Since [[LM15]], the y-coordinate of [[LM16]] is [[LM17]]. Thus [[LM18]]. Substituting [[LM19]] gives [[LM20]].[[LM21]]\n"},
+    "58803dd8331dfeecfa7de0c0": {"source":"Bài toán cực trị hình học không gian","en":"Optimization in solid geometry"}
   }
 }
