@@ -781,7 +781,7 @@ function lemonmathQuestions(grades) {
 // Pictures: only figures drawn for these questions, /assets/img/ngan-hang/<name>.svg with a width.
 const OUTLINE_IMG = /^<img src="\/assets\/img\/ngan-hang\/[a-z0-9-]+\.(?:svg|png|jpg)" alt="[^"<>]+" width="\d+">$/;
 
-function outlineQuestions(grades) {
+function outlineQuestions(grades, collection = outlineBank, math = tex) {
   const index = new Map();
   for (const grade of grades) {
     for (const chapter of grade.chapters) {
@@ -791,9 +791,9 @@ function outlineQuestions(grades) {
   }
   const used = new Set();
   const titles = {};
-  const questions = outlineBank.questions.map((entry) => {
+  const questions = collection.questions.map((entry) => {
     const { code, anchor, type, title, lesson, skill, levels, prompt, options = [], answer, solution, variant } = entry;
-    const doc = outlineBank.documents[code];
+    const doc = collection.documents[code];
     const where = index.get(lesson);
     const ref = code + '#' + anchor;
     const expectedOptions = type === 'mc' || type === 'tf' ? 4 : 0;
@@ -819,9 +819,9 @@ function outlineQuestions(grades) {
       : answer;
     return {
       code: owner, grade: where.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
-      prompt: markup(prompt, owner), options: options.map((option) => optionMarkup(option, owner)),
-      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, owner) : undefined,
-      explanation: markup(solution, owner),
+      prompt: markup(prompt, owner, math), options: options.map((option) => optionMarkup(option, owner, math)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, owner, math) : undefined,
+      explanation: markup(solution, owner, math),
       sourceHref: !variant && doc.href ? doc.href : where.href,
       sourceKind: variant ? 'lesson' : doc.href ? 'archive' : 'outline',
       originalSource: variant ? 'Lemonmath · biến thể theo ' + doc.title : undefined
@@ -1360,3 +1360,41 @@ function stackBank(bank) {
 module.exports = { lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
 
 module.exports.addBookQuestions = bank => require('./book-questions').merge(bank, markup, optionMarkup);
+
+// The Vietnamese papers have no English edition. Keep the original code and anchor
+// for questions that were already reviewed in the source collection.
+function vietnamesePapers(grades, print = false) {
+  const extra = require('../data/bo-sung-2612.json');
+  const reviewed = new Set(['tn26ab#sa2', 'tn26ae#sa6', 'tn26da#mc8', 'tn26da#sa4']);
+  const documents = { ...outlineBank.documents, ...extra.documents };
+  const rows = print ? extra.questions.filter(q => extra.documents[q.code]) :
+    [...extra.questions, ...outlineBank.questions.filter(q => reviewed.has(q.code + '#' + q.anchor))];
+  const { questions } = outlineQuestions(grades, { documents, questions: rows }, print ? require('katex') : tex);
+  return { questions, documents };
+}
+function addVietnamesePapers(base, grades) {
+  const { questions, documents } = vietnamesePapers(grades);
+  const papers = { ...base.papers }, lessons = { ...base.lessons };
+  const existing = new Set(base.questions.map(q => q.code + '#' + q.anchor));
+  const added = [];
+  for (const q of questions) {
+    const id = q.code + '#' + q.anchor;
+    if (existing.has(id)) continue;
+    const issue = figureProblem(q);
+    if (issue) throw Error(id + ': ' + issue);
+    papers[q.code] = documents[q.code].title;
+    for (const tag of q.tags) {
+      if (lessons[tag.lesson]) continue;
+      const grade = grades.find(g => g.n === q.grade);
+      const chapter = grade.chapters.find(ch => ch.lessons.some(l => 'g' + grade.n + '/' + l.id === tag.lesson));
+      const lesson = chapter.lessons.find(l => 'g' + grade.n + '/' + l.id === tag.lesson);
+      lessons[tag.lesson] = { title: { vi: lesson.vi, en: lesson.en }, links: { vi: '/vi/lop-' + grade.n + '/' + chapter.id + '/' + lesson.id + '/' } };
+    }
+    added.push(sheetReady(q, []));
+  }
+  const all = base.questions.concat(stackBank({ questions: added }).questions);
+  return { ...base, papers, lessons, questions: all, counts: { ...base.counts, questions: all.length,
+    lessons: Object.keys(lessons).length, papers: base.counts.papers + Object.keys(papers).length - Object.keys(base.papers).length } };
+}
+module.exports.vietnamesePapers = vietnamesePapers;
+module.exports.addVietnamesePapers = addVietnamesePapers;

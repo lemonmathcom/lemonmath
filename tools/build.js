@@ -923,10 +923,44 @@ function examsPage(lang, intro) {
   }), intro.modified);
 }
 
+function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
+function schoolPaperLinks() {
+  return '<details class="box"><summary>Đề Toán 5 Tây Ninh và 4 đề thi thử THPT theo mã đề năm 2025</summary><ul>' +
+    Object.values(schoolDocs()).map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
+}
+function schoolPapers() {
+  const { questions } = require('./question-bank').vietnamesePapers(grades, true);
+  for (const [code, doc] of Object.entries(schoolDocs())) {
+    const dir = doc.href.slice(1, -1), lang = 'vi', primary = code === 'tn5tnh';
+    const info = primary ? 'Sở GD&ĐT Tây Ninh · Ngày 24/12/2026 · 40 phút · 10 câu, mỗi câu 1 điểm.' :
+      'Đề luyện tập năm học 2025–2026 theo cấu trúc đề tốt nghiệp THPT 2025. Đây là đề thi thử, không phải đề thi chính thức của Bộ GDĐT. Thời gian gợi ý 90 phút.';
+    const rows = questions.filter(q => q.code === code);
+    if (rows.length !== (primary ? 10 : 22)) throw Error('Thiếu câu ' + code);
+    const parts = primary ? [['tl','Đề bài']] : [['mc','Phần I. Trắc nghiệm nhiều lựa chọn'],['tf','Phần II. Đúng hay sai'],['sa','Phần III. Trả lời ngắn']];
+    const renderParts = answers => parts.map(([type, label]) => '<h3>' + label + '</h3>' +
+      rows.filter(q => q.type === type).map((q,i) => {
+        const id = q.anchor, ref = answers ? 'giai-' : 'de-', other = answers ? 'de-' : 'giai-';
+        const list = q.options.length ? '<ol class="worksheet-choice-list" type="' + (type === 'tf' ? 'a' : 'A') + '">' +
+          q.options.map(x => '<li>' + x + '</li>').join('') + '</ol>' : '';
+        return '<section id="' + ref + id + '"><h4>Câu ' + (i + 1) + '</h4>' +
+          (answers ? '<p><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</p>' + q.explanation : q.prompt + list) +
+          '<a class="no-print" href="#' + other + id + '">' + (answers ? 'Về câu hỏi' : 'Xem lời giải') + '</a></section>';
+      }).join('')).join('');
+    const scans = primary ? '<details class="no-print"><summary>Xem hai trang đề gốc</summary>' + [1,2].map(i =>
+      '<img loading="lazy" width="1080" height="1440" style="max-width:100%;height:auto" src="/assets/img/ngan-hang/tay-ninh-lop-5-trang-' + i + '.jpg" alt="Đề gốc trang ' + i + '">').join('') + '</details>' : '';
+    const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
+      '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) +
+      '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a></p>' +
+      renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' + schoolPaperLinks();
+    put(lang,dir,null,shell({ lang,dir,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(doc.title + ' + đáp án'),
+      description:info,body,math:true,level:primary?'primary':'high' }), '2026-12-26');
+  }
+}
+
 function libraryPage(lang, bank) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
-    renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
+    (lang === 'vi' ? schoolPaperLinks() : '') + renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
       relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'), bank.papers);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
@@ -1111,6 +1145,7 @@ function newBox(lang, d, latestCount, totalCount) {
       const stamp = gitDate(file);
       return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
     }).sort().pop();
+    for (const doc of Object.values(schoolDocs())) add('2026-12-26', doc.title + ' + đáp án', doc.href);
     const root = '/vi/on-thi/2027/';
     const { docs } = require('../data/on-thi-2027.json');
     const exams = Object.keys(require('../data/de-vao-10-2027.json'));
@@ -3301,7 +3336,8 @@ async function main() {
   copyAssets();
   // read by the next build, so that it only asks the network about new images (tools/figure-rules.js, 23/12/2026)
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
-  const viPublicBank = require('./question-bank').addBookQuestions(questionBank);
+  const viSchoolBank = require('./question-bank').addVietnamesePapers(questionBank, grades);
+  const viPublicBank = require('./question-bank').addBookQuestions(viSchoolBank);
   await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
   let latestCount = 0;
   try {
@@ -3314,10 +3350,11 @@ async function main() {
 
   LANGS.forEach((lang) => {
     console.log(`Writing ${lang} pages and practice data…`);
-    const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
+    const localizedBank = lang === 'en' ? englishQuestionBank : viSchoolBank;
     spotPage(lang);
     whyMathsPage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
+    if (lang === 'vi') schoolPapers();
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
