@@ -45,9 +45,8 @@ module.exports=function({put,shell,examsDir}){
    const src='/assets/de-vao-10-2027/'+file;
    return '<figure style="margin:1.5em 0"><a href="'+src+'"><img loading="lazy" width="'+w+'" height="'+h+'" style="width:100%;height:auto" src="'+src+'" alt="'+esc(label)+' · Trang '+(j+1)+'"></a><figcaption>Trang '+(j+1)+' · <a href="'+src+'">Mở ảnh gốc</a></figcaption></figure>';
   }).join('');
-  const refs=paper.urls.map((u,i)=>'<a href="'+esc(u)+'">'+(i?'':'Bản xem · ')+esc(new URL(u).hostname)+'</a>').join(' · ');
   page(id,label,'Chạm vào từng trang để phóng to. Dấu khoanh hoặc ghi chú viết tay trên bản chụp không phải đáp án chính thức.',
-   link('de-cu','Chọn đề khác')+'<p>Nguồn đề · '+refs+'</p>'+(paper.note?'<p>'+esc(paper.note)+'</p>':'')+photos);
+   link('de-cu','Chọn đề khác')+(paper.note?'<p>'+esc(paper.note)+'</p>':'')+photos);
   sources.push(link(id,esc(label)));
  }
  page('de-cu','Đề Toán vào lớp 10 năm 2025 và 2026','57 đề tuyển sinh vào lớp 10, gồm 146 trang ảnh. Chọn địa phương và năm học để xem đề kèm hình.',list(sources));
