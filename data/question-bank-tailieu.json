@@ -1900,6 +1900,51 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 7 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "kox4r2": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KÌ I TOÁN 8"
+  },
+  "ror67h": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ II NĂM HỌC 2025-2026 MÔN TOÁN LỚP 6 – TRƯỜNG THCS VÂN SƠN"
+  },
+  "otqchz": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ II – BỘ SÁCH: KẾT NỐI TRI THỨC VỚI CUỘC SỐNG – TRƯỜNG THCS"
+  },
+  "s725lj": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kỳ II môn Toán lớp 7 - Trường THCS Hà Huy Tập – UBND xã Ia Le - Trường THCS Hà Huy Tập"
+  },
+  "vlgu4g": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KÌ I NĂM HỌC 2025-2026 MÔN TOÁN KHỐI 7 – TRƯỜNG THCS THỊ TRẤN CHỢ GẠO"
+  },
+  "qfudmv": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC: 2025 - 2026 MÔN : TOÁN 7 – UBND PHƯỜNG .... TRƯỜNG THCS ........."
+  },
+  "pv6l7a": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA KÌ II NĂM HỌC 2025 – 2026 MÔN: TOÁN – LỚP 8 – TRƯỜNG TH&THCS PHỔ CHÂU"
+  },
+  "3y4jyf": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KHẢO SÁT CHẤT LƯỢNG HỌC KÌ II MÔN TOÁN LỚP 7 – UBND XÃ NAM LÝ - TRƯỜNG THCS HÒA HẬU"
+  },
+  "qlueqb": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KHẢO SÁT GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN TOÁN LỚP 9 – UBND XÃ HẢI HẬU TRƯỜNG THCS HẢI TRUNG"
   }
  },
  "questions": [
@@ -97193,6 +97238,532 @@
    "options": [],
    "answer": "65",
    "solution": "Góc ở đáy = $(180^\\circ - 50^\\circ) / 2 = 65^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "kox4r2",
+   "anchor": "kox4r2-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đơn thức $-4x^2y$ hệ số và bậc là:",
+   "options": [
+    "Hệ số $4$, bậc $2$.",
+    "Hệ số $-4$, bậc $3$.",
+    "Hệ số $4$, bậc $3$.",
+    "Hệ số $-4$, bậc $2$."
+   ],
+   "answer": "B",
+   "solution": "Đơn thức $-4x^2y$ có hệ số là $-4$ và bậc là $2 + 1 = 3$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đa thức $A(x) = 2x^5 - 5x + x^3 - 6x^2$ là:",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": "A",
+   "solution": "Đa thức $A(x) = 2x^5 + x^3 - 6x^2 - 5x$. Số mũ cao nhất của biến là 5, nên bậc của đa thức là 5.",
+   "variant": false
+  },
+  {
+   "code": "ror67h",
+   "anchor": "ror67h-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu M là trung điểm của AB = 5cm thì độ dài MA, MB là",
+   "options": [
+    "2cm",
+    "2,5cm",
+    "5cm",
+    "2,2cm"
+   ],
+   "answer": "B",
+   "solution": "Vì M là trung điểm của AB nên $MA = MB = \\dfrac{AB}{2} = \\dfrac{5}{2} = 2,5$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "otqchz",
+   "anchor": "otqchz-011-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cặp tỉ số lập được tỉ lệ thức là:",
+   "options": [
+    "1 : 2 và 3 : 4",
+    "1 : 2 và 2 : 4",
+    "1 : 3 và 2 : 4",
+    "1 : 3 và -2 : 4"
+   ],
+   "answer": "B",
+   "solution": "Ta có 1 : 2 = 0,5 và 2 : 4 = 0,5. Do đó 1 : 2 = 2 : 4, lập thành tỉ lệ thức.",
+   "variant": false
+  },
+  {
+   "code": "yrqgmv",
+   "anchor": "yrqgmv-002-02",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g11/real-exponents",
+   "skill": "Luỹ thừa với số mũ thực",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với a là số thực dương tuỳ ý, $\\sqrt{a^5}$ bằng",
+   "options": [
+    "$a^{\\frac{5}{2}}$",
+    "$a^{\\frac{2}{5}}$",
+    "$a^{\\frac{1}{5}}$",
+    "$a^{10}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt{a^5} = a^{\\frac{5}{2}}$.",
+   "variant": false
+  },
+  {
+   "code": "raypos",
+   "anchor": "raypos-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức $4x^2-9$ thành nhân tử, ta được kết quả là:",
+   "options": [
+    "$(4x-9)(4x+9)$",
+    "$(2x-3)(2x+3)$",
+    "$(4x-3)(4x+3)$",
+    "$(2x-9)(2x+9)$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $4x^2-9 = (2x)^2 - 3^2 = (2x-3)(2x+3)$.",
+   "variant": false
+  },
+  {
+   "code": "zpqs4u",
+   "anchor": "zpqs4u-003-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức $4x^2 - 12xy$ thành nhân tử, ta được kết quả là:",
+   "options": [
+    "$4x(x - 3y)$",
+    "$4xy(x - 3y)$",
+    "$4x(x + y)$",
+    "$4x(xy - 3)$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $4x^2 - 12xy = 4x(x - 3y)$.",
+   "variant": false
+  },
+  {
+   "code": "ornquc",
+   "anchor": "ornquc-001-01",
+   "type": "tl",
+   "title": "1.1",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Tìm BCNN",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm BCNN(12; 15; 20).",
+   "options": [],
+   "answer": "60",
+   "solution": "Ta có:\n$12 = 2^2 \\cdot 3$\n$15 = 3 \\cdot 5$\n$20 = 2^2 \\cdot 5$\nSuy ra BCNN(12; 15; 20) = $2^2 \\cdot 3 \\cdot 5 = 60$.\nVậy BCNN(12; 15; 20) = 60.",
+   "variant": false
+  },
+  {
+   "code": "s725lj",
+   "anchor": "s725lj-014-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ số của hạng tử bậc cao nhất trong đa thức $\\dfrac{1}{3}x^3 + 2x^2 - \\dfrac{1}{3}x - 2$ là",
+   "options": [
+    "1/3",
+    "2",
+    "-1/3",
+    "-2"
+   ],
+   "answer": "A",
+   "solution": "Đa thức đã cho có bậc là 3, hệ số của hạng tử bậc cao nhất là 1/3.",
+   "variant": false
+  },
+  {
+   "code": "mubedj",
+   "anchor": "mubedj-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Đặc điểm hình chóp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình chóp tứ giác đều có mặt đáy là hình:",
+   "options": [
+    "Tam giác tù.",
+    "Tam giác đều.",
+    "Hình vuông.",
+    "Tam giác vuông cân."
+   ],
+   "answer": "C",
+   "solution": "Đáy của hình chóp tứ giác đều là hình vuông.",
+   "variant": false
+  },
+  {
+   "code": "vlgu4g",
+   "anchor": "vlgu4g-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Cộng số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{2}{5} + \\dfrac{-1}{5}$ là:",
+   "options": [
+    "3/5",
+    "-1/5",
+    "1/5",
+    "1/10"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{2}{5} + \\dfrac{-1}{5} = \\dfrac{2 + (-1)}{5} = \\dfrac{1}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "s725lj",
+   "anchor": "s725lj-007-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đa thức $7x^5 + 3x^5 + x^7 - 1$ là",
+   "options": [
+    "5.",
+    "7.",
+    "3.",
+    "2."
+   ],
+   "answer": "B",
+   "solution": "Ta có $7x^5 + 3x^5 + x^7 - 1 = x^7 + 10x^5 - 1$. Bậc của đa thức là số mũ cao nhất của biến, ở đây là 7.",
+   "variant": false
+  },
+  {
+   "code": "lnw7gf",
+   "anchor": "lnw7gf-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/trig-function-graphs",
+   "skill": "Chu kỳ hàm số lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chu kỳ dương nhỏ nhất của hàm số $y=\\tan x$ bằng bao nhiêu?",
+   "options": [
+    "$2\\pi$",
+    "$3\\pi$",
+    "$\\dfrac{\\pi}{2}$",
+    "$\\pi$"
+   ],
+   "answer": "D",
+   "solution": "Hàm số $y = \\tan x$ là hàm số tuần hoàn với chu kỳ $T = \\pi$.",
+   "variant": false
+  },
+  {
+   "code": "hyubwl",
+   "anchor": "hyubwl-005-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây là đa thức một biến:",
+   "options": [
+    "$x^2 + y$",
+    "$x^3 - 2x^2 + 3$",
+    "$xy^2$",
+    "$-7 + x + y^4$"
+   ],
+   "answer": "B",
+   "solution": "Chỉ có $x^3-2x^2+3$ là đa thức chỉ chứa biến $x$. Các phương án khác đều chứa cả $x$ và $y$.",
+   "variant": false
+  },
+  {
+   "code": "qfudmv",
+   "anchor": "qfudmv-013-11",
+   "type": "mc",
+   "title": "11",
+   "lesson": "g7/congruent-triangles-sss",
+   "skill": "Tam giác bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta DEF = \\Delta MNQ$ thì",
+   "options": [
+    "$DE = MQ$",
+    "$EF = MN$",
+    "$DF = MQ$",
+    "$DF=MN$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\Delta DEF = \\Delta MNQ$ nên các cạnh tương ứng bằng nhau, suy ra $DF = MQ$.",
+   "variant": false
+  },
+  {
+   "code": "roqmrb",
+   "anchor": "roqmrb-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính chất tích phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết $\\int_1^{2026} f(x)dx = 10$. Khi đó $\\int_1^{2026} 2f(x)dx$ bằng",
+   "options": [
+    "20",
+    "12",
+    "2/10",
+    "5"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\int_1^{2026} 2f(x)dx = 2\\int_1^{2026} f(x)dx = 2 \\cdot 10 = 20$.",
+   "variant": false
+  },
+  {
+   "code": "wu2xbj",
+   "anchor": "wu2xbj-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả rút gọn biểu thức $\\sqrt{(x-2)^2}$ với $x>2$ là",
+   "options": [
+    "$x+2$",
+    "$-(x+2)$",
+    "$x-2$",
+    "$2-x$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\sqrt{(x-2)^2}=|x-2|=x-2$ vì $x>2$.",
+   "variant": false
+  },
+  {
+   "code": "otqchz",
+   "anchor": "otqchz-011-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đa thức một biến $P(x) = 2x^3 + 3x^2 + 5x - 6$ có bậc là:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "solution": "Đa thức $P(x) = 2x^3 + 3x^2 + 5x - 6$ có số mũ cao nhất của biến là 3, nên bậc của đa thức là 3.",
+   "variant": false
+  },
+  {
+   "code": "vjsflh",
+   "anchor": "vjsflh-001-13",
+   "type": "tl",
+   "title": "Câu 13a",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\frac{-1}{5}+\\frac{-9}{5}$.",
+   "options": [],
+   "answer": "-2",
+   "solution": "Ta có:\n$$\\frac{-1}{5} + \\frac{-9}{5} = \\frac{-1 + (-9)}{5} = \\frac{-10}{5} = -2.$$",
+   "variant": false
+  },
+  {
+   "code": "l7yaj4",
+   "anchor": "l7yaj4-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số $3$ bằng bao nhiêu phần trăm của $5$?",
+   "options": [
+    "$35\\%$",
+    "$53\\%$",
+    "$166,6\\%$",
+    "$60\\%$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{3}{5}\\cdot100\\%=60\\%$.",
+   "variant": false
+  },
+  {
+   "code": "zpqs4u",
+   "anchor": "zpqs4u-003-16",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết: $x(x - 5) + 6x - 30 = 0$",
+   "options": [],
+   "answer": "$x\\in\\{-6;5\\}$",
+   "solution": "Ta có: $x(x - 5) + 6(x - 5) = 0 \\Rightarrow (x - 5)(x + 6) = 0$. Suy ra $x - 5 = 0$ hoặc $x + 6 = 0$. Vậy $x = 5$ hoặc $x = -6$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-16",
+   "type": "tl",
+   "title": "Bài 1d",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tính nhanh số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lí nếu có thể):\n$2,51 \\cdot 54,4 + 2,51 \\cdot 45,6 - 3,2$",
+   "options": [],
+   "answer": "247,8",
+   "solution": "$2,51 \\cdot (54,4 + 45,6) - 3,2 = 2,51 \\cdot 100 - 3,2 = 251 - 3,2 = 247,8$",
+   "variant": false
+  },
+  {
+   "code": "s4a45o",
+   "anchor": "s4a45o-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x trong tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $x$ thỏa mãn $\\dfrac{3}{4} = \\dfrac{15}{x}$ là:",
+   "options": [
+    "14",
+    "20",
+    "10",
+    "15"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{3}{4} = \\dfrac{15}{x} \\Rightarrow 3x = 15\\cdot4 \\Rightarrow 3x = 60 \\Rightarrow x = 20$.",
+   "variant": false
+  },
+  {
+   "code": "pv6l7a",
+   "anchor": "pv6l7a-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình $9-4x=0$ có nghiệm là:",
+   "options": [
+    "$x=\\dfrac{9}{4}$",
+    "$x=-5$",
+    "$x=\\dfrac{-9}{4}$",
+    "$x=5$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $9-4x=0 \\Leftrightarrow 4x=9 \\Leftrightarrow x=\\dfrac{9}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "3y4jyf",
+   "anchor": "3y4jyf-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Nhân đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính $(x-1)(x+1)$ là",
+   "options": [
+    "$x^2 - 1$",
+    "$x^2 + 1$",
+    "$x^2 - 2x + 1$",
+    "$x^2 - 2x - 1$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương: $(x-1)(x+1) = x^2 - 1^2 = x^2 - 1$.",
+   "variant": false
+  },
+  {
+   "code": "qlueqb",
+   "anchor": "qlueqb-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện để biểu thức $\\sqrt{9-x}$ có nghĩa là:",
+   "options": [
+    "$x \\ge 9$",
+    "$x < 9$",
+    "$x > 9$",
+    "$x \\le 9$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức $\\sqrt{9-x}$ có nghĩa khi và chỉ khi $9-x \\ge 0 \\iff x \\le 9$.",
    "variant": false
   }
  ]
