@@ -1414,7 +1414,7 @@ function renderTopic(html, katex) {
     return katex.renderToString(tex, { displayMode: !!block, throwOnError: true, strict: 'error', trust: false });
   });
 }
-const grade12Topics = [["tam-ti-cu","Tâm tỉ cự"],["to-hop-vecto","Tổ hợp vectơ"],["hop-khong-nap","Tối ưu thể tích"]];
+const grade12Topics = [["tam-ti-cu","Tâm tỉ cự"],["to-hop-vecto","Tổ hợp vectơ"],["hop-khong-nap","Tối ưu thể tích"],["cong-parabol","Cổng parabol"],["rao-vuon-ven-song","Rào vườn ven sông"],["lon-hinh-tru","Lon hình trụ"]];
 function gradePage(lang, g) {
   if (lang === 'vi' && !g.exam && g.n === 12) {
     for (const [slug] of grade12Topics) {
