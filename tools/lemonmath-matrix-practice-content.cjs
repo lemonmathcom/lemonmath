@@ -55,7 +55,7 @@ const skills = {
     return exercise(`Có ${groups} đĩa, mỗi đĩa ${each} bánh.`,
       choose('Phép tính nào lặp số bánh trên mỗi đĩa?', [`${each} × ${groups}`,`${each} + ${groups}`,`${each} − ${groups}`], `${each} × ${groups}`,'Số bánh mỗi đĩa được lấy lại theo số đĩa.'),
       number('Có tất cả bao nhiêu bánh?',total,`${each} được lấy ${groups} lần.`),
-      number('Nếu gom mỗi túi đúng số bánh của một đĩa thì cần mấy túi?',groups,`${total} : ${each} = ${groups}.`));
+      number('Nếu gom mỗi túi đúng số bánh của một đĩa thì cần bao nhiêu túi?',groups,`${total} : ${each} = ${groups}.`));
   },
   'L2-05': n => {
     const first=2+n%6, second=3+n%5;
@@ -165,7 +165,7 @@ const skills = {
     return exercise(`Xe rời bến lúc 7 giờ, đi với vận tốc ${v} km/h trong ${30*half} phút.`,
       number('Đổi thời gian sang giờ.',half/2,'Chia số phút cho 60.'),
       number('Xe đi được bao nhiêu km?',v*half/2,'Lấy vận tốc nhân thời gian tính theo giờ.'),
-      number('Khi dừng, đã qua mấy phút so với 8 giờ?',30*half-60,'Từ 7 giờ đến 8 giờ là 60 phút.'));
+      number('Khi dừng, đã qua bao nhiêu phút so với 8 giờ?',30*half-60,'Từ 7 giờ đến 8 giờ là 60 phút.'));
   },
   'L5-15': n => {
     const a=100+20*n,b=a+40,p=50,q=40;
@@ -179,7 +179,7 @@ const skills = {
     return exercise(`Hai xe về bến sau mỗi ${a} và ${b} phút. Hai xe cùng có mặt tại bến ban đầu. Xét thêm bài chia ${a} thẻ đỏ và ${b} thẻ xanh vào số túi giống nhau nhiều nhất.`,
       choose('Để tìm lần gặp lại đầu tiên, dùng công cụ nào?', ['ƯCLN','BCNN'], 'BCNN','Thời điểm là bội của cả hai chu kỳ.'),
       number('Sau bao nhiêu phút hai xe lại cùng đến?',a*b/g,'Chia tích hai số cho ƯCLN của chúng.'),
-      number('Bài chia túi có thể tạo tối đa mấy túi?',g,'Số túi phải là ước chung lớn nhất của hai số thẻ.'));
+      number('Bài chia túi có thể tạo tối đa bao nhiêu túi?',g,'Số túi phải là ước chung lớn nhất của hai số thẻ.'));
   },
   'L6-07': n => {
     const x=1+n%4,y=n%7-3;

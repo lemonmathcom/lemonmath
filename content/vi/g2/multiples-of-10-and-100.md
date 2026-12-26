@@ -43,7 +43,7 @@ point: (100, 0) "100" below
 
 ## Cùng làm 1
 
-:::example $20$ bằng mấy chục?
+:::example $20$ bằng bao nhiêu chục?
 $2$ chục là $20$. Đọc là hai mươi.
 :::
 
@@ -62,10 +62,10 @@ $4$ hộp là $4$ trăm, viết là $400$. Khoa có tất cả $400$ que.
 ## Em thử làm
 
 :::exercise
-$80$ bằng mấy chục?
+$80$ bằng bao nhiêu chục?
 
 ::hint
-Chữ số ngay bên trái hàng đơn vị cho em biết có mấy chục.
+Chữ số ngay bên trái hàng đơn vị cho em biết có bao nhiêu chục.
 
 ::solution
 $8$ chục là $80$. Đọc là tám mươi.
@@ -84,10 +84,10 @@ $1$ trăm là $100$. Đọc là một trăm.
 ## Em làm tiếp
 
 :::exercise
-$60$ bằng mấy chục?
+$60$ bằng bao nhiêu chục?
 
 ::hint
-Đếm thêm từng chục đến sáu mươi. Em đã đếm được mấy chục?
+Đếm thêm từng chục đến sáu mươi. Em đã đếm được bao nhiêu chục?
 
 ::solution
 $6$ chục là $60$. Đọc là sáu mươi.
@@ -97,7 +97,7 @@ $6$ chục là $60$. Đọc là sáu mươi.
 Viết số gồm $9$ trăm.
 
 ::hint
-Viết chín ở hàng trăm. Một số tròn trăm kết thúc bằng mấy chữ số không?
+Viết chín ở hàng trăm. Một số tròn trăm kết thúc bằng bao nhiêu chữ số không?
 
 ::solution
 $9$ trăm là $900$. Đọc là chín trăm.

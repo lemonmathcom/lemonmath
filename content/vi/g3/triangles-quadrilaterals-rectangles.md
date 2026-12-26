@@ -111,7 +111,7 @@ Vậy tổng độ dài bốn cạnh là $20$ cm.
 Còn một câu hỏi nữa: nếu kẻ thêm một đoạn thẳng vào hình chữ nhật, ta sẽ được những hình nào?
 
 :::example Chia hình chữ nhật
-Nối hai đỉnh đối diện $A$ và $C$ của hình chữ nhật $ABCD$. Hình chữ nhật được chia thành mấy hình tam giác?
+Nối hai đỉnh đối diện $A$ và $C$ của hình chữ nhật $ABCD$. Hình chữ nhật được chia thành bao nhiêu hình tam giác?
 
 ![Hình chữ nhật ABCD có đường nối từ A đến C](/assets/img/g3/g3-triangles-quadrilaterals-rectangles-01.svg)
 
@@ -167,7 +167,7 @@ Em đã biết đếm cạnh để gọi tên hình rồi. Lần tới nhìn qua
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em đi một vòng quanh hình tam giác. Có mấy đỉnh khác nhau?
+**Gợi ý cho bài đầu.** Em đi một vòng quanh hình tam giác. Có bao nhiêu đỉnh khác nhau?
 
 :::exercise
 Điền số vào chỗ trống: hình tam giác có $\ldots$ đỉnh và $\ldots$ cạnh; hình tứ giác có $\ldots$ đỉnh và $\ldots$ cạnh.
@@ -301,7 +301,7 @@ Vậy tổng độ dài bốn cạnh của hình vuông là $36$ cm.
 :::
 
 :::exercise
-Em hãy nhớ lại bài trước: hình chữ nhật $ABCD$ có mấy góc vuông? Hình tam giác $MNP$ có đúng một góc vuông thì có mấy góc không vuông?
+Em hãy nhớ lại bài trước: hình chữ nhật $ABCD$ có bao nhiêu góc vuông? Hình tam giác $MNP$ có đúng một góc vuông thì có bao nhiêu góc không vuông?
 
 ::hint
 **Kiến thức:** hình chữ nhật có $4$ góc vuông; hình tam giác có $3$ góc.
@@ -329,7 +329,7 @@ Ghép hai hình vuông cạnh $3$ cm, có một cạnh chung, thành một hình
 
 **Gợi ý các bước:**
 1. Vẽ hai hình vuông chung một cạnh.
-2. Em lần theo cạnh dài rồi cạnh ngắn. Mỗi cạnh gồm mấy cạnh hình vuông?
+2. Em lần theo cạnh dài rồi cạnh ngắn. Mỗi cạnh gồm bao nhiêu cạnh hình vuông?
 
 ::solution
 Bài giải

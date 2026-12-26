@@ -57,7 +57,7 @@ Vậy số trung bình cộng của $4$, $6$ và $8$ là $6$.
 
 :::
 
-Lần này có bốn số. Khi đã cộng xong, em cần chia tổng cho mấy? Vì sao?
+Lần này có bốn số. Khi đã cộng xong, em cần chia tổng cho bao nhiêu? Vì sao?
 
 :::example Tính số trung bình cộng của $12$, $15$, $9$ và $16$
 **Lời giải.** Có $4$ số, nên ta lấy tổng chia cho $4$:
@@ -172,7 +172,7 @@ Số trung bình cộng cho biết các số "chia đều" thì mỗi phần đ�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em đếm xem có mấy số hạng. Tổng cần chia thành mấy phần bằng nhau?
+**Gợi ý cho bài đầu.** Em đếm xem có bao nhiêu số hạng. Tổng cần chia thành bao nhiêu phần bằng nhau?
 
 :::exercise
 Tìm số trung bình cộng của $5$, $7$ và $9$.
@@ -246,7 +246,7 @@ Ba số có tổng bằng $45$. Tìm số trung bình cộng của ba số đó.
 **Kiến thức:** đề đã cho tổng, em chỉ cần chia cho số các số hạng.
 
 **Gợi ý các bước:**
-1. Có mấy số?
+1. Có bao nhiêu số?
 2. Chia $45$ cho số các số hạng.
 
 ::solution
@@ -264,10 +264,10 @@ Vậy số trung bình cộng của ba số đó là $15$.
 Hai bạn gộp $20$ viên bi và $36$ viên bi rồi chia đều cho nhau. Mỗi bạn được bao nhiêu viên bi? Vì sao phải chia cho $2$?
 
 ::hint
-**Kiến thức:** chia đều cho mấy bạn thì chia tổng cho số bạn đó.
+**Kiến thức:** chia đều cho bao nhiêu bạn thì chia tổng cho số bạn đó.
 
 **Gợi ý các bước:**
-1. Có mấy bạn cùng chia bi?
+1. Có bao nhiêu bạn cùng chia bi?
 2. Tính tổng số bi, rồi chia cho số bạn.
 
 ::solution

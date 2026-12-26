@@ -26,7 +26,7 @@ const topics = {
   extrema: ['Đếm điểm cực trị', 'Counting turning points', 4, 'Câu III.5', 'Question III.5']
 };
 const paperDir = g => '/vi/on-hk1/ha-noi-2026/'+g+'/'+(g===12?'1216/':'');
-module.exports = function publish(lang, {pressDir, other, shell, esc, put, abs}) {
+module.exports = function publish(lang, {pressDir, other, shell, esc, put, abs, worldFeature = ''}) {
   const vi = lang === 'vi';
   const pick = (a,b) => vi ? a : b;
   const root = pressDir(lang);
@@ -71,7 +71,7 @@ module.exports = function publish(lang, {pressDir, other, shell, esc, put, abs})
     '<p class="edition">Quảng Ninh · 19/12/2026</p><h1>'+esc(qn.title)+'</h1><p class="lead">'+esc(qn.lead)+'</p>'+qn.body,[],latest);
   const feature='<div><h3>'+link(qn)+'</h3><p>'+esc(qn.lead)+'</p></div>';
   page('', pick('News · Đề Toán cuối học kỳ I 2026–2027','News · Term 1 maths papers 2026–2027'),qn.lead+' '+intro,
-    '<h1>News</h1><div class="prose">'+feature+'</div><nav class="jump">'+groups.map(g=>'<a href="#g'+g+'">'+label(g)+'</a>').join('')+'</nav>'+
+    '<h1>News</h1><div class="prose">'+worldFeature+feature+'</div><nav class="jump">'+groups.map(g=>'<a href="#g'+g+'">'+label(g)+'</a>').join('')+'</nav>'+
     '<p class="edition">'+issue(0)+'</p><p class="lead">'+intro+'</p>'+papers(0)+
     groups.map(g=>'<section id="g'+g+'"><h2>'+label(g)+'</h2><div class="stories">'+(g===9?[qn,...items]:items).filter(x=>x===qn||x.g===g).map(x=>'<div><h3>'+link(x)+'</h3><p>'+esc(x.lead)+'</p></div>').join('')+'</div></section>').join('')+'<p>'+note+'</p>',[],latest);
   for (const x of items) {

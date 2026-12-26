@@ -10,7 +10,7 @@ minutes: 20
 - Giải các bài toán thực tế: bồn nước, sơn cột, nón lá, đống cát.
 :::
 
-Một chiếc bồn nước hình trụ trên mái nhà chứa được bao nhiêu lít nước? Từng ấy nước đủ dùng trong mấy ngày? Để làm một chiếc nón lá, người thợ cần bao nhiêu lá? Muốn chở hết một đống cát hình nón, xe phải đi mấy chuyến?
+Một chiếc bồn nước hình trụ trên mái nhà chứa được bao nhiêu lít nước? Từng ấy nước đủ dùng trong bao nhiêu ngày? Để làm một chiếc nón lá, người thợ cần bao nhiêu lá? Muốn chở hết một đống cát hình nón, xe phải đi bao nhiêu chuyến?
 
 Thử đoán bằng mắt rồi nghĩ xem bạn cần đo những gì. Với chiếc nón, ta cần biết diện tích mặt xung quanh. Với bồn nước và đống cát, ta cần tính thể tích.
 
@@ -104,8 +104,8 @@ $$S_{tp}=120\pi+2\pi\cdot5^2=170\pi\approx534{,}07\ \text{(cm}^2),\qquad V=\pi\c
 Vậy $S_{xq}\approx376{,}99$ cm², $S_{tp}\approx534{,}07$ cm² và $V\approx942{,}48$ cm³.
 :::
 
-:::example Vận dụng: bồn nước đủ dùng mấy ngày?
-Giả sử một gia đình $4$ người có bồn nước hình trụ đường kính đáy $1$ m, cao $1{,}4$ m, và mỗi người dùng trung bình $100$ lít nước mỗi ngày. Nếu bơm đầy bồn một lần, gia đình dùng được trọn mấy ngày?
+:::example Vận dụng: bồn nước đủ dùng bao nhiêu ngày?
+Giả sử một gia đình $4$ người có bồn nước hình trụ đường kính đáy $1$ m, cao $1{,}4$ m, và mỗi người dùng trung bình $100$ lít nước mỗi ngày. Nếu bơm đầy bồn một lần, gia đình dùng được trọn bao nhiêu ngày?
 
 **Lời giải.**
 
@@ -332,7 +332,7 @@ Vậy cần mua ít nhất $4$ lít sơn.
 :::
 
 :::exercise
-Giả sử ở công trường có một đống cát hình nón với đường kính đáy $4$ m và chiều cao $1{,}5$ m. Mỗi chuyến xe chở được $5$ m³ cát. Cần ít nhất mấy chuyến để chở hết đống cát?
+Giả sử ở công trường có một đống cát hình nón với đường kính đáy $4$ m và chiều cao $1{,}5$ m. Mỗi chuyến xe chở được $5$ m³ cát. Cần ít nhất bao nhiêu chuyến để chở hết đống cát?
 
 ::hint
 **Kiến thức:** $V=\dfrac13\pi r^2h$ với $r=2$ m.

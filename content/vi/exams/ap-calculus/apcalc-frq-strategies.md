@@ -24,7 +24,7 @@ Che lời giải của bạn, chỉ để lộ kết luận về cực đại. N
 - Đáp số **không cần rút gọn**: $\dfrac{3}{2}\left(2^4-1\right)$ cũng tốt như $22{,}5$, nên bạn đỡ mất công biến đổi thêm.
 - **Đáp số thập phân** phải chính xác đến **ba chữ số sau dấu phẩy**; làm tròn hay cắt bớt đều được. Trong một câu, lỗi làm tròn chỉ bị trừ tối đa một điểm. Vì vậy hãy giữ nguyên độ chính xác ở các bước giữa và chỉ làm tròn ở kết quả cuối.
 - Bài làm phải viết bằng **kí hiệu toán học chuẩn**, không dùng cú pháp máy tính. $\displaystyle\int_1^5x^2\,dx$ được chấp nhận, còn "fnInt(X², X, 1, 5)" thì không.
-Đọc kĩ mấy dòng này một lần, vì khá nhiều điểm bị mất oan ở đây.
+Đọc kĩ những dòng này một lần, vì khá nhiều điểm bị mất oan ở đây.
 
 :::tip Những việc máy tính được làm mà không cần ghi các bước
 Ở Part A, máy tính làm thay bạn được những việc sau: vẽ đồ thị, giải phương trình, tính đạo hàm tại một điểm và tính tích phân xác định. Với những việc này, bạn chỉ cần ghi phần thiết lập và kết quả. Còn mọi việc khác, người chấm muốn thấy phần toán dẫn tới đáp số, nên bạn hãy viết ra.

@@ -1,0 +1,1293 @@
+{
+  "posts": [
+    {
+      "id": "pho-diem-viet-nam",
+      "cat": "Việt Nam",
+      "title": "513 điểm 10 giữa một mùa thi hơn nửa số bài Toán dưới 5",
+      "lead": "Năm 2024, hơn một triệu bài thi Toán ở Việt Nam không có lấy một điểm 10. Một năm sau, 513 thí sinh đạt điểm tuyệt đối, còn tỷ lệ bài dưới 5 lên tới 56,395%. Điều gì xảy ra ở hai đầu phổ điểm?",
+      "body": [
+        {
+          "heading": "Ba mốc để đọc phần giữa"
+        },
+        "Theo Cổng Chính phủ, trung bình năm 2023 là 6,25 và trung vị là 6,6. Năm 2024, hai số cùng tăng 0,20 điểm, lên 6,45 và 6,8. Đến 2025, trung bình giảm 1,67 điểm, còn 4,78. Trung vị giảm mạnh hơn, tới 2,20 điểm, còn 4,6. Vị trí tương đối của hai đại lượng cũng đảo chiều. Chỉ từ đó ta chưa thể vẽ lại hình dạng phân phối.",
+        {
+          "table": [
+            [
+              "Năm",
+              "Trung bình",
+              "Trung vị",
+              "Điểm phổ biến nhất"
+            ],
+            [
+              "2023",
+              "6,25",
+              "6,6",
+              "7,6"
+            ],
+            [
+              "2024",
+              "6,45",
+              "6,8",
+              "7,6"
+            ],
+            [
+              "2025",
+              "4,78",
+              "4,6",
+              "4,75"
+            ]
+          ]
+        },
+        {
+          "heading": "Cái bẫy của ngưỡng 7"
+        },
+        "Trong bảng thống kê 2024–2025, tỷ lệ từ 7 trở lên giảm từ 45,238% xuống 12,231%. Chênh lệch là 33,007 điểm phần trăm. Nếu hình dung hai nhóm 1.000 bài theo đúng cơ cấu từng năm, số bài vượt hoặc chạm ngưỡng chuyển từ khoảng 452 xuống 122. Cùng một yêu cầu đầu vào sẽ lọc ra hai nhóm có quy mô rất khác.",
+        "513 điểm tuyệt đối chỉ chiếm khoảng 0,046% trong 1.126.172 bài. Thậm chí nếu hạ cả 513 bài ấy từ 10 xuống 9, trung bình toàn bộ chỉ giảm khoảng 0,00046 điểm. Ví dụ giả định này giải thích vì sao đếm điểm 10 gần như không cho biết điều gì về trải nghiệm của học sinh ở giữa phổ.",
+        {
+          "heading": "Nên đặt mục tiêu thế nào?"
+        },
+        "Một học sinh đạt 7 trong đề 2025 có thể ghi thêm tỷ lệ bài đạt ít nhất mức đó. Để tìm điểm tương đương năm 2024 cần bảng tần số tích lũy và một quy ước xử lý đồng điểm. Phép cộng cơ học 1,67 bỏ qua việc khoảng cách giữa hai phân phối thay đổi theo vị trí. Cấu trúc đề và nhóm dự thi cùng thay đổi nên số liệu trên cũng chưa tách được tác động riêng của từng yếu tố."
+      ],
+      "keys": [
+        "vp",
+        "vx",
+        "vs",
+        "V4",
+        "V5"
+      ]
+    },
+    {
+      "id": "cham-diem-dung-sai",
+      "cat": "Việt Nam",
+      "title": "Cùng đúng 12 ý, vì sao bạn hơn tôi một điểm?",
+      "lead": "Hai phiếu trả lời cùng đúng 12 trong 16 ý ở phần đúng sai môn Toán năm 2025. Một bạn nhận 2 điểm, bạn kia nhận 3. Thử đoán bốn cụm trên mỗi phiếu trông thế nào trước khi xem đáp án.",
+      "body": [
+        {
+          "heading": "Đếm cả câu và thao tác"
+        },
+        "Trong 90 phút của đề 2023 và 2024, 50 câu có trọng số bằng nhau. Sai một câu mất cơ hội lấy 0,2 điểm. Năm 2025, 12 câu chọn đáp án cho tối đa 3 điểm, bốn cụm đúng sai cho 4 điểm và sáu câu trả lời ngắn cho 3 điểm. Nếu tính từng phán đoán, thí sinh phải đưa ra 12 + 16 + 6 = 34 phản hồi. Bốn ý cùng cụm còn dùng chung dữ kiện nên chia 90 phút cho 34 cũng chỉ là một phép tính tham khảo.",
+        {
+          "table": [
+            [
+              "Số ý đúng trong một cụm",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            [
+              "Điểm",
+              "0",
+              "0,10",
+              "0,25",
+              "0,50",
+              "1,00"
+            ],
+            [
+              "Tăng so với mức trước",
+              "–",
+              "0,10",
+              "0,15",
+              "0,25",
+              "0,50"
+            ]
+          ]
+        },
+        {
+          "heading": "Một phép thử với hai phiếu trả lời"
+        },
+        "Phiếu A đúng 3, 3, 3, 3 ý theo thứ tự bốn cụm. Tổng là 2 điểm. Phiếu B đúng 4, 4, 4, 0 ý, tổng 3 điểm. Sự khác biệt bắt nguồn từ mức tăng dần ở hàng cuối bảng. Khi chấm đề luyện, gộp tất cả thành một tỷ lệ 75% sẽ xóa mất thông tin này.",
+        {
+          "heading": "Có nên luôn quay lại ý thứ tư?"
+        },
+        "Nếu chắc ba ý trước đã đúng, sửa thành công ý còn lại đem về 0,5 điểm, ngang một câu trả lời ngắn. Nhưng trong phòng thi không có đèn báo ba ý trước đã đúng. Nếu hai trong ba ý đúng, mức tăng chỉ còn 0,25. Nên đánh dấu cả mức chắc chắn lẫn thời gian cần kiểm tra. Một phép thế số mất 20 giây có thể đáng làm trước một chứng minh dài.",
+        "Khi tái sử dụng đề cũ, hãy che bốn phương án của vài câu có kết quả số. Ghi riêng số lần phải nhìn lại phương án mới giải được. Đó là chỉ báo cụ thể về mức phụ thuộc vào gợi ý mà tổng điểm cũ không cho thấy."
+      ],
+      "keys": [
+        "V3",
+        "D3",
+        "V4",
+        "D4",
+        "V5",
+        "D5",
+        "vt",
+        "vs"
+      ]
+    },
+    {
+      "id": "mat-cau-tin-nhan",
+      "cat": "Việt Nam",
+      "title": "Mặt cầu và bộ lọc tin nhắn có gì chung?",
+      "lead": "Một bài hình không gian và một bài lọc tin nhắn tưởng chừng chẳng liên quan. Thử đặt bút giải ba đề Toán Việt Nam từ 2023 đến 2025, bạn sẽ gặp cùng một câu hỏi trước khi bấm máy. Ta còn được phép xét những trường hợp nào?",
+      "body": [
+        {
+          "heading": "Năm 2023, bán kính nào nằm trong mặt phẳng?"
+        },
+        "Ở bài hai tiếp tuyến trong mặt phẳng Oyz, tâm mặt cầu có tọa độ (5, 6, 12). Chiếu tâm xuống mặt phẳng được H = (0, 6, 12). Hình tròn liên quan tới hai tiếp tuyến có bán kính r thỏa r² = R² − 25. Dùng ngay R trong tam giác vuông phẳng sẽ bỏ qua khoảng cách 5 từ tâm tới mặt phẳng.",
+        "Ta có OH² = 180. Để có đường tròn thực sự và hai tiếp tuyến phân biệt cần 0 < R² − 25 < 180. Đây mới là miền ứng viên. Điều kiện góc trong đề tiếp tục thu hẹp miền đó. Tách hai bước giúp loại trường hợp R = 5 ngay cả khi một bất đẳng thức về góc vô tình nhận nó.",
+        {
+          "heading": "Năm 2024, diện tích chưa chọn được một phía"
+        },
+        "Ở bài có tâm I và điểm A trên mặt cầu, IA = IM = 4. Với diện tích tam giác IAM bằng 2√7, ta có 8 sin góc AIM = 2√7. Suy ra cos góc AIM bằng 3/4 hoặc −3/4. Vì hai góc đáy của tam giác cân đều nhọn, điều kiện tam giác tù buộc góc tại I tù. Chỉ nhánh âm còn lại trước bước tối ưu khoảng cách.",
+        {
+          "heading": "Năm 2025, mẫu số cũng là một miền xét"
+        },
+        "Quy đổi dữ kiện bài tin nhắn thành 1.000 lượt. Trong 200 tin bị đánh dấu có 180 quảng cáo. Trong 800 tin còn lại có 80 quảng cáo. Nếu chọn ngẫu nhiên từ toàn bộ quảng cáo, xác suất tin đã bị đánh dấu là 180/260 = 9/13. Con số 180/200 trả lời câu hỏi theo chiều ngược lại.",
+        "Ba phép tính trên giải quyết những bước chọn lọc của từng đề. Để tự kiểm tra, hãy khoanh dòng đầu tiên mà một điều kiện làm đổi công thức, loại một nghiệm hoặc thay mẫu số. Nếu xóa điều kiện ấy mà lời giải vẫn y nguyên, nhiều khả năng ta đã bỏ sót nó."
+      ],
+      "keys": [
+        "V3",
+        "V4",
+        "V5",
+        "D5"
+      ]
+    },
+    {
+      "id": "diem-toan-nhat-ban",
+      "cat": "Nhật Bản",
+      "title": "Điểm Toán Nhật Bản từng giảm gần 20 điểm hay chưa đến 2 điểm?",
+      "lead": "Bảng thống kê của Trung tâm Khảo thí đại học Nhật Bản (DNC) có hai cột tháng 1 năm 2021. Chỉ cần nhìn sang cột bên cạnh, mức giảm điểm Toán I/A năm 2022 bỗng thu nhỏ hơn mười lần.",
+      "body": [
+        {
+          "heading": "Cùng đọc một hàng"
+        },
+        "Bảng dưới dùng đợt 16–17 tháng 1 cho năm 2021, các kỳ chính sau đó và dòng chương trình mới từ 2025. Tên viết tắt I/A chỉ môn kết hợp, tách khỏi dòng Toán I riêng.",
+        {
+          "table": [
+            [
+              "Năm",
+              "Số dự thi",
+              "Trung bình trên 100"
+            ],
+            [
+              "2021",
+              "356.493",
+              "57,68"
+            ],
+            [
+              "2022",
+              "357.357",
+              "37,96"
+            ],
+            [
+              "2023",
+              "346.628",
+              "55,65"
+            ],
+            [
+              "2024",
+              "339.152",
+              "51,38"
+            ],
+            [
+              "2025",
+              "308.344",
+              "53,51"
+            ],
+            [
+              "2026",
+              "343.000",
+              "47,20"
+            ]
+          ]
+        },
+        "Năm 2021, đợt cuối tháng có 1.354 thí sinh và trung bình 39,62. Nếu dùng nó làm gốc, mức giảm tới 2022 chỉ là 1,66 điểm. Với đợt đông hơn, mức giảm là 19,72 điểm. Hai phép trừ đều đúng số học, nhưng trả lời hai câu hỏi khác nhau.",
+        {
+          "heading": "Một cú bật chưa đủ thành xu hướng"
+        },
+        "Từ 2022 sang 2023, trung bình tăng 17,69 điểm, bù khoảng 90% mức giảm trước đó. Đến 2024 lại giảm 4,27. Người chỉ lấy hai mốc 2022 và 2025 sẽ kể một câu chuyện đi lên, trong khi người bắt đầu từ 2021 đi đến kết luận trái chiều.",
+        {
+          "heading": "Đọc thêm đề trước khi giải thích"
+        },
+        "Năm 2025, phần xác suất dùng kỳ vọng để đánh giá mức phí. Năm 2026, bài cùng vị trí hỏi về giải đấu. Chênh lệch 6,31 điểm thuộc toàn bài, nên không thể quy cho riêng bối cảnh thể thao. Muốn kiểm tra giả thuyết đó cần tỷ lệ đúng theo từng ý và thông tin về nhóm dự thi.",
+        "Trong lớp, có thể cho cùng nhóm học sinh làm hai đề theo thứ tự đảo nhau giữa hai nửa lớp. Ghi cả thời gian và số ý bỏ trống. Cách thử nhỏ này giúp xem thời lượng có phải vấn đề tại lớp mình, dù chưa đủ để giải thích biến động toàn quốc."
+      ],
+      "keys": [
+        "jm",
+        "j",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "id": "rut-the-giai-dau",
+      "cat": "Nhật Bản",
+      "title": "Từ rút thẻ đến giải đấu, ba lần đổi cách nghĩ về xác suất",
+      "lead": "Ghép bài 3 của đề Toán I/A Nhật Bản năm 2024 với bài 3 năm 2025, bạn sẽ đặt bài rút thẻ cạnh một bài hình học không gian. Muốn theo dấu xác suất, hãy lật sang bài 4.",
+      "body": [
+        {
+          "heading": "Cùng trọng số, khác việc phải làm"
+        },
+        "Năm 2024, thí sinh chọn hai trong ba bài cuối. Từ 2025, đề I/A mới có bốn bài bắt buộc. Bài xác suất 20 điểm chuyển từ một lựa chọn thành phần mọi thí sinh làm đề này phải đối diện. Kawai-juku ghi nhận ba bối cảnh liên tiếp là rút thẻ, đánh giá mức phí qua kỳ vọng và thi đấu vòng tròn.",
+        {
+          "table": [
+            [
+              "Đề",
+              "Câu hỏi mở đầu khi đọc",
+              "Cách lưu dữ kiện"
+            ],
+            [
+              "2024",
+              "Sau một lần rút còn những gì?",
+              "Danh sách kết quả"
+            ],
+            [
+              "2025",
+              "Mỗi kết quả được trả bao nhiêu?",
+              "Bảng giá trị và xác suất"
+            ],
+            [
+              "2026",
+              "Trận nào ảnh hưởng tới hai đội?",
+              "Bảng cặp đấu"
+            ]
+          ]
+        },
+        {
+          "heading": "Ba ví dụ tự luyện"
+        },
+        "Giả sử có ba thẻ ghi 0, 1, 2. Rút hai thẻ không hoàn lại. Ba cặp không xét thứ tự đồng khả năng cho tổng 1, 2, 3. Xác suất tổng ít nhất 2 là 2/3. Nếu được hoàn thẻ, danh sách ba cặp ấy không còn mô tả đúng thí nghiệm.",
+        "Bây giờ quy ước tổng 3 nhận 9 xu, còn lại nhận 0. Kỳ vọng tiền nhận là 3 xu. Phí 3 xu cân bằng về trung bình nhưng người chơi vẫn lỗ trong hai phần ba số lượt. Đây là chỗ dễ lẫn giữa mức trả trung bình và khả năng thắng.",
+        "Cuối cùng, ba đội đấu mỗi cặp một lần, các trận độc lập và mỗi bên có cơ hội thắng bằng nhau, không hòa. Có 8 kịch bản. Chỉ hai vòng thắng khép kín khiến mỗi đội thắng một trận, xác suất 1/4. Kết quả của hai đội trong cùng trận ràng buộc nhau dù các trận độc lập.",
+        "Khi luyện cả ba dạng, hãy yêu cầu học sinh ghi cạnh mỗi con số xem nó đang đếm kết quả, đo xác suất hay biểu diễn tiền. Chỉ đổi đơn vị đã đủ phát hiện nhiều phép cộng sai."
+      ],
+      "keys": [
+        "J4",
+        "J5",
+        "J6",
+        "A4",
+        "A5",
+        "A6",
+        "j"
+      ]
+    },
+    {
+      "id": "nhat-ban-hai-chuong-trinh",
+      "cat": "Nhật Bản",
+      "title": "Hai đề Toán Nhật Bản cùng năm, chênh 6,35 điểm có nghĩa gì?",
+      "lead": "Cùng kỳ thi chính năm 2025, nhóm làm đề Toán I/A mới đạt trung bình 53,51, nhóm làm đề cũ đạt 59,86. Nếu đổi đề cho nhau, liệu khoảng cách ấy có còn?",
+      "body": [
+        {
+          "heading": "Nếu gộp thì chuyện gì xảy ra?"
+        },
+        "Có 308.344 bài thuộc dòng mới và 36.274 bài thuộc dòng cũ. Trung bình đơn giản của hai mức là 56,685. Nếu muốn mô tả toàn bộ hai nhóm, phải nhân từng mức với số người tương ứng rồi chia cho 344.618. Kết quả xấp xỉ 54,18, gần nhóm đông hơn. Đây là phép tính minh họa từ số đã làm tròn của DNC.",
+        "Tuy nhiên, ngay cả phép gộp đúng trọng số cũng không đo tác động của đổi chương trình. Ta chưa biết mỗi nhóm sẽ đạt bao nhiêu nếu đổi đề cho nhau. Giữ hai dòng riêng hữu ích hơn khi chuẩn bị cho một chương trình cụ thể.",
+        {
+          "heading": "Đề mới thay đổi ở đâu?"
+        },
+        "Phần dữ liệu của bài 2 năm 2024 có biểu đồ tần số, biểu đồ hộp, biến đổi biến và biểu đồ phân tán. Năm 2025 xuất hiện nhận diện ngoại lệ và kiểm định giả thuyết. Năm 2026 bảng phân tích nêu hệ số tương quan, khoảng tứ phân vị, biểu đồ hộp và ngoại lệ. Vì vậy, chỉ ôn đúng danh sách của một năm có thể bỏ mất kỹ năng cần ở năm sau.",
+        {
+          "heading": "Một phép thử cho giờ học"
+        },
+        "Với dãy 1, 2, 3, 4, 5, 6, 7, 40, lấy trung vị của từng nửa làm tứ phân vị. Ta có Q1 = 2,5 và Q3 = 6,5. Ngưỡng trên theo quy ước 1,5 lần khoảng tứ phân vị là 12,5. Số 40 bị đánh dấu. Bỏ nó đi, trung bình giảm từ 8,5 còn 4, trung vị chỉ giảm từ 4,5 còn 4.",
+        "Hãy hỏi thêm liệu 40 là lỗi nhập liệu hay quan sát thật. Quy tắc phát hiện ngoại lệ chưa cung cấp câu trả lời. Cũng như hai nhóm thi năm 2025, một con số khác biệt là lý do để xem lại cách thu thập dữ liệu."
+      ],
+      "keys": [
+        "jm",
+        "J5",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "id": "suneung-cau-22",
+      "cat": "Hàn Quốc",
+      "title": "Ba mùa Suneung, ba cái bẫy ở câu 22",
+      "lead": "Một phép chia khiến ta tạm loại x = 1. Một bất đẳng thức buộc ta tách số chẵn và số lẻ. Đến năm 2025, chỉ hai chữ “nhỏ nhất” đã đủ loại cả loạt nghiệm ở câu cuối phần Toán chung của Hàn Quốc.",
+      "body": [
+        {
+          "heading": "Năm 2023, một điểm bị phép chia che khuất"
+        },
+        "Với hàm bậc ba f và hàm liên tục g trong đề, sau khi chia cho x − 1 ta gặp hệ số góc cát tuyến từ 1 đến x, bằng f′(g(x)). Phép chia tạm loại x = 1. Nhưng cho x tiến về 1, tính liên tục khôi phục điều kiện f′(g(1)) = f′(1).",
+        "Có thể kết luận g(1) = 1 ngay không? Đạo hàm của đa thức bậc ba là một tam thức bậc hai. Hai đối số đối xứng qua trục của parabol có thể cho cùng giá trị. Vì vậy cần dùng thêm dữ kiện về g để chọn nhánh.",
+        {
+          "heading": "Năm 2024, nhìn cách hai đơn vị"
+        },
+        "Đề loại khả năng tồn tại số nguyên k khiến f(k − 1) và f(k + 1) trái dấu. Hai đầu mút cùng tính chẵn lẻ. Hãy viết riêng dãy giá trị tại các số chẵn và dãy tại các số lẻ. Trên từng dãy, đổi từ âm sang dương phải đi qua một giá trị 0 vì hai phần tử liên tiếp trái dấu bị cấm.",
+        "Vì đa thức bậc ba hệ số đầu dương có hai đuôi trái dấu, mỗi dãy cần ít nhất một nghiệm nguyên. Đây là một kết luận mạnh thu được trước khi sử dụng số liệu đạo hàm.",
+        {
+          "heading": "Năm 2025, đẳng thức đi kèm hai điều cấm"
+        },
+        "Chỉ số nhỏ nhất m sao cho |aₘ| = |aₘ₊₂| bằng 3. Ngoài đẳng thức tại m = 3, cần loại đẳng thức tại 1 và 2. Một học sinh chỉ kiểm tra bước 3 có thể tính đúng mọi số hạng mà vẫn giữ thừa nghiệm.",
+        "Khi chữa đề, hãy thử giao riêng ba nhiệm vụ trên mà chưa yêu cầu đáp số. Chúng cho thấy học sinh có biết phục hồi điểm bị loại, tách hai lớp số nguyên và diễn đạt chính xác chữ “nhỏ nhất” hay không."
+      ],
+      "keys": [
+        "K3",
+        "K4",
+        "K5",
+        "Q3",
+        "Q4",
+        "Q5"
+      ]
+    },
+    {
+      "id": "suneung-day-so",
+      "cat": "Hàn Quốc",
+      "title": "Suneung 2025, đi ngược dãy số để tìm đủ sáu nghiệm",
+      "lead": "Từ 4 và 5, bạn đều đi tới 2. Nếu chỉ biết mình vừa tới 2, làm sao tìm đủ đường quay về? Câu 22 trong đề Toán Hàn Quốc năm 2025 còn thêm một điều kiện khiến nhiều đường tưởng đúng phải dừng lại.",
+      "body": [
+        {
+          "heading": "Vì sao có hai đường về?"
+        },
+        "Gọi T(x) là x/2 nếu x chẵn và x − 3 nếu x lẻ, trên các số nguyên. Muốn T(x) = y, luôn có x = 2y. Ứng viên x = y + 3 chỉ dùng được khi y chẵn. Chẳng hạn, cả 4 và 5 cùng đi tới 2, nhưng chỉ 2 đi tới 1.",
+        {
+          "heading": "Tìm điểm bắt đầu để đi ngược"
+        },
+        "Đặt z = a₃. Nếu z lẻ, sau hai bước ta được (z − 3)/2. Cho biểu thức này bằng z hoặc −z thu được −3 và 1. Nếu z chia hết cho 4, hai bước cho z/4, chỉ 0 phù hợp. Nếu z chẵn nhưng z/2 lẻ, hai bước cho z/2 − 3, suy ra z bằng −6 hoặc 2.",
+        {
+          "table": [
+            [
+              "Giá trị a₃",
+              "Các a₁ sau khi loại lặp sớm"
+            ],
+            [
+              "−3",
+              "Không có"
+            ],
+            [
+              "1",
+              "Không có"
+            ],
+            [
+              "0",
+              "6"
+            ],
+            [
+              "−6",
+              "−24, −9"
+            ],
+            [
+              "2",
+              "7, 8, 10"
+            ]
+          ]
+        },
+        "Ví dụ a₃ = 0 dẫn về a₂ bằng 0 hoặc 3. Nhánh a₂ = 0 lặp ngay ở chỉ số 2. Nhánh a₂ = 3 cho a₁ = 6 và dãy 6, 3, 0, 0, 0 thỏa mãn. Cộng các trị tuyệt đối trong bảng thu được 64.",
+        {
+          "heading": "Mối liên hệ với câu 22 năm trước"
+        },
+        "Năm 2024, hai đầu k − 1 và k + 1 nằm trên cùng một lớp chẵn lẻ. Năm 2025, chẵn lẻ quyết định có được thêm một tiền ảnh hay không. Cách ghi bên lề vì thế cũng khác. Với đa thức, vẽ hai hàng số. Với dãy số, vẽ cây và ghi điều kiện cạnh từng nhánh. Cả hai cách đều giúp kiểm tra xem đã xét hết trường hợp."
+      ],
+      "keys": [
+        "Q4",
+        "Q5",
+        "E5",
+        "K5"
+      ]
+    },
+    {
+      "id": "suneung-diem-chuan-hoa",
+      "cat": "Hàn Quốc",
+      "title": "Đề Toán 100 điểm, vì sao bảng Suneung lại ghi 148?",
+      "lead": "Bạn cộng điểm từng câu, được tối đa 100. Mở bảng tổng hợp của Yonhap, điểm cao nhất môn Toán Hàn Quốc trong ba mùa tuyển sinh lại lần lượt là 145, 148 và 140. Hai bảng đang đo gì?",
+      "body": [
+        {
+          "heading": "Hai lớp thông tin"
+        },
+        "Phần chung gồm 22 câu, tối đa 74 điểm. Tám câu còn lại thuộc một trong ba lựa chọn xác suất và thống kê, giải tích hoặc hình học, tối đa 26 điểm. Các bảng lời giải EBS cho thấy phần chung có cả chọn phương án lẫn điền số. Con số 74 mô tả trọng số trước bước xử lý điểm.",
+        {
+          "table": [
+            [
+              "Năm tuyển sinh",
+              "Ngày làm bài",
+              "Điểm chuẩn hóa cao nhất môn Toán"
+            ],
+            [
+              "2023",
+              "17.11.2022",
+              "145"
+            ],
+            [
+              "2024",
+              "16.11.2023",
+              "148"
+            ],
+            [
+              "2025",
+              "14.11.2024",
+              "140"
+            ]
+          ]
+        },
+        "Mức cao nhất tăng 3 rồi giảm 8. Chia 140 cho 148 và nói học sinh giỏi nhất giảm hơn 5% năng lực là một suy diễn. Ta chưa có thước đo năng lực có gốc 0 tuyệt đối, cũng chưa biết cùng một người sẽ làm hai đề ra sao.",
+        {
+          "heading": "Một mô hình thu nhỏ"
+        },
+        "Giả sử một lớp dùng chỉ số minh họa 100 + 20 × (điểm − trung bình)/độ lệch chuẩn. Người đạt 90 ở lớp trung bình 60, độ lệch chuẩn 15 sẽ có chỉ số 140. Giữ nguyên 90 và độ lệch chuẩn, nâng trung bình lên 66 thì chỉ số còn 132. Ví dụ chỉ giải thích cơ chế điểm tương đối, không dùng để quy đổi Suneung với các phần lựa chọn.",
+        {
+          "heading": "Khi dùng đề để ôn"
+        },
+        "Hãy giữ hai cột riêng cho phần chung và phần chọn. Nếu một học sinh tiến từ 55 lên 61 trên 74 trong khi phần chọn đứng ở 18 trên 26, ta biết thêm sáu điểm đến từ đâu. Muốn nói về thứ hạng tuyển sinh phải tra bảng phân bố đúng năm. Chỉ số cao nhất của cả nước không thay thế được bảng đó."
+      ],
+      "keys": [
+        "ki",
+        "kb",
+        "K3",
+        "K4",
+        "K5",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "id": "gaokao-tu-luan",
+      "cat": "Trung Quốc",
+      "title": "Gaokao bớt ba câu, bảy điểm chuyển đi đâu?",
+      "lead": "Từ năm 2023 sang 2024, đề I môn Toán của Trung Quốc rút từ 22 câu xuống 19. Tổng vẫn là 150 điểm. Riêng hai bài cuối đã chiếm 34 điểm, đủ để bạn cân nhắc lại thói quen bỏ qua câu dài.",
+      "body": [
+        {
+          "heading": "Bảy điểm dịch chuyển thế nào?"
+        },
+        "Bảng đối chiếu áp dụng cho đề I theo chương trình mới. Các địa phương dùng đề khác cần được xem riêng.",
+        {
+          "table": [
+            [
+              "Hình thức",
+              "2023 · câu",
+              "Điểm",
+              "2024 · câu",
+              "Điểm"
+            ],
+            [
+              "Chọn một",
+              "8",
+              "40",
+              "8",
+              "40"
+            ],
+            [
+              "Chọn nhiều",
+              "4",
+              "20",
+              "3",
+              "18"
+            ],
+            [
+              "Điền kết quả",
+              "4",
+              "20",
+              "3",
+              "15"
+            ],
+            [
+              "Tự luận",
+              "6",
+              "70",
+              "5",
+              "77"
+            ]
+          ]
+        },
+        "Một câu chọn nhiều bị rút đi nhưng mỗi câu còn lại tăng từ 5 lên 6 điểm, nên phần này chỉ giảm 2. Điền kết quả giảm thêm 5. Toàn bộ 7 điểm chuyển sang phần tự luận, đưa tỷ trọng từ 46,7% lên 51,3%. Lần đầu trong cặp đề đang xét, hơn nửa số điểm nằm ở phần yêu cầu trình bày.",
+        {
+          "heading": "Mỗi bài tự luận gánh bao nhiêu?"
+        },
+        "Trung bình tăng từ 70/6 ≈ 11,67 lên 77/5 = 15,4 điểm, tức tăng 32%. Riêng năm 2024, năm bài lần lượt có 13, 15, 15, 17 và 17 điểm. Bỏ hẳn hai bài cuối đồng nghĩa từ bỏ 34/150 điểm, dù ta chưa biết có bao nhiêu ý mở đầu vừa sức.",
+        "Đề 2025 tiếp tục có 19 câu. Theo bình luận của Viện Khảo thí Chiết Giang, bài 16 kết hợp dãy số với hàm và đạo hàm, còn bài 19 kết hợp lượng giác với đạo hàm. Chỉ nhìn nhãn chương của bài để quyết định bỏ qua rất dễ đánh mất các phần có thể làm được.",
+        "Một cách luyện là dành lượt đầu chỉ viết điều kiện và giải ý mở đầu của cả năm bài, sau đó mới quay lại các ý chứng minh. So sánh với cách làm tuần tự bằng số ý hoàn chỉnh trong cùng thời lượng. Trọng số là lý do để thử chiến thuật, chưa phải bằng chứng nó phù hợp với mọi người."
+      ],
+      "keys": [
+        "C3",
+        "C4",
+        "C5",
+        "cb",
+        "cq",
+        "cc"
+      ]
+    },
+    {
+      "id": "gaokao-quy-tich-cap-so-cong",
+      "cat": "Trung Quốc",
+      "title": "Gaokao từ tìm quỹ tích đến xóa hai số, giữ lại điều gì?",
+      "lead": "Một điểm chạy trên mặt phẳng, một dãy số bị xóa mất hai phần tử. Hai câu chốt đề I năm 2023 và 2024 cùng trở nên gọn hơn khi ta chọn đúng thứ cần ghi trên giấy.",
+      "body": [
+        {
+          "heading": "Năm 2023, đưa khoảng cách về một phương trình"
+        },
+        "Ở câu 22, điểm P cách đều trục hoành và điểm (0, 1/2). Viết P = (x, y), bình phương hai khoảng cách cho y² = x² + (y − 1/2)². Hai số hạng y² triệt tiêu và còn y = x² + 1/4. Vì hai khoảng cách không âm, phép bình phương bảo toàn tương đương.",
+        "Phương trình này còn cho một phép thử nhanh. Đỉnh ở độ cao 1/4, đúng trung điểm theo phương đứng giữa tiêu điểm và đường chuẩn. Nếu thu được y = x² − 1/4, chỉ cần thế đỉnh là thấy sai.",
+        {
+          "heading": "Năm 2024, bỏ giá trị và giữ chỉ số"
+        },
+        "Câu 19 yêu cầu xóa hai phần tử của cấp số cộng dài 4m + 2 để chia phần còn lại thành các nhóm bốn số, mỗi nhóm lập thành cấp số cộng. Hiệu giữa hai số hạng bằng hiệu chỉ số nhân công sai d khác 0. Bởi vậy bốn chỉ số cách đều là điều kiện cần và đủ, kể cả khi d âm.",
+        "Với m = 1, bốn chỉ số trong đoạn 1 đến 6 có ba bước nhảy. Mỗi bước dài ít nhất 2 sẽ cần khoảng trải 6, vượt quá 5. Vậy chỉ có thể giữ 1234, 2345 hoặc 3456. Ba cặp xóa là (5, 6), (1, 6), (1, 2).",
+        {
+          "heading": "Thử vượt khỏi trường hợp nhỏ"
+        },
+        "Với m = 2, xóa 2 và 9 khỏi 1 đến 10, ta còn hai nhóm 1, 3, 5, 7 và 4, 6, 8, 10. Ví dụ mở rộng này cho thấy quy tắc “bốn số liên tiếp” chỉ đúng ở trường hợp nhỏ. Điều được bảo toàn khi đổi cách biểu diễn là khoảng cách đều, còn độ dài bước nhảy phải xét lại."
+      ],
+      "keys": [
+        "C3",
+        "cy",
+        "C4",
+        "cz"
+      ]
+    },
+    {
+      "id": "gaokao-luong-giac",
+      "cat": "Trung Quốc",
+      "title": "Gaokao 2025, một góc quay đẹp đã đủ để thắng chưa?",
+      "lead": "Bạn vừa tìm được pha t = 0 cho chặn trên 3√3. Để lấy trọn lời giải câu cuối đề I, còn một thử thách nữa. Làm sao thuyết phục người chấm rằng chẳng có pha nào tốt hơn?",
+      "body": [
+        {
+          "heading": "Bước đầu của đề 2025"
+        },
+        "Xét f(x) = 5 cos x − cos 5x. Đạo hàm là 5(sin 5x − sin x) = 10 cos 3x sin 2x. Trên đoạn từ 0 đến π/4, dấu đổi từ dương sang âm ở π/6. Giá trị lớn nhất là 3√3. Nhưng ý cuối cho phép thêm pha t trong cos(5x + t) và yêu cầu khống chế mọi x thực.",
+        {
+          "heading": "Chứng minh có một pha đạt được"
+        },
+        "Chọn t = 0. Đặt u = cos x, ta có f(x) = 20u³ − 16u⁵ với −1 ≤ u ≤ 1. Đạo hàm theo u là 20u²(3 − 4u²). Tại hai đầu mút, giá trị là ±4. Tại 0 và ±√3/2, các giá trị là 0 và ±3√3. Vậy 3√3 đúng là một chặn trên toàn trục cho pha vừa chọn.",
+        {
+          "heading": "Vì sao không thể hạ thấp hơn?"
+        },
+        "Cho x chạy từ −π/6 đến π/6. Khi đó cos x ≥ √3/2 và góc 5x + t quét một đoạn đóng dài 5π/3. Những góc có cos lớn hơn −√3/2 nằm trong các khoảng mở rời nhau, mỗi khoảng dài đúng 5π/3. Một đoạn đóng dài bằng thế không thể nằm trọn trong bất kỳ khoảng mở nào đó.",
+        "Do vậy luôn có một x trong đoạn khiến cos(5x + t) ≤ −√3/2. Tại x ấy biểu thức ít nhất bằng 3√3. Ghép với pha đã dựng, chặn tối ưu là 3√3.",
+        "Điểm đáng học từ hai năm là cách kiểm tra một chứng minh đã đủ chưa. Một ví dụ giải quyết câu hỏi tồn tại. Một kết luận tối ưu còn cần lý lẽ áp dụng cho mọi ứng viên cạnh tranh."
+      ],
+      "keys": [
+        "cz",
+        "C4",
+        "C5",
+        "cn",
+        "cc"
+      ]
+    },
+    {
+      "id": "phap-xac-suat",
+      "cat": "Pháp",
+      "title": "Từ máy hỏng đến nhóm máu, đề tú tài Pháp giấu mẫu số ở đâu?",
+      "lead": "Năm 2023, bạn biết bao nhiêu máy vừa hỏng vừa còn bảo hành. Năm 2025, cây xác suất nhóm máu lại để trống một nhánh. Hai bài mở màn của đề Toán chuyên sâu Métropole ngày thứ nhất đều trị giá 5 điểm, nhưng phải lần theo dữ kiện theo hai hướng khác nhau.",
+      "body": [
+        {
+          "heading": "Ngày 20 tháng 3 năm 2023"
+        },
+        "Trong mô hình đề bài, 20% máy còn bảo hành và 0,2% toàn bộ máy vừa hỏng vừa còn bảo hành. Hãy tưởng tượng có 10.000 máy. Ta nhìn thấy 2.000 máy còn bảo hành, trong đó 20 máy hỏng. Tỷ lệ hỏng trong nhóm này là 20/2.000 = 1%.",
+        "Một phương án nhiễu rất tự nhiên là 0,002. Đó là xác suất đồng thời, đúng khi còn nhìn cả 10.000 máy. Sau khi biết máy còn bảo hành, mẫu số chỉ còn 2.000. Bước khó nằm ở việc xác định thời điểm thay mẫu số.",
+        {
+          "heading": "Ngày 17 tháng 6 năm 2025"
+        },
+        "Đề cho mô hình bốn nhóm A, B, AB, O. Gọi R là biến cố Rh dương trong mô hình. Ta cần tìm tỷ lệ R trong nhóm O từ tỷ lệ chung 83,97% và các nhánh đã biết.",
+        {
+          "table": [
+            [
+              "Nhóm",
+              "Tỷ trọng",
+              "Tỷ lệ R trong nhóm",
+              "Đóng góp vào toàn bộ"
+            ],
+            [
+              "A",
+              "45%",
+              "85%",
+              "38,25%"
+            ],
+            [
+              "B",
+              "10%",
+              "84%",
+              "8,40%"
+            ],
+            [
+              "AB",
+              "3%",
+              "82%",
+              "2,46%"
+            ],
+            [
+              "O",
+              "42%",
+              "Cần tìm",
+              "34,86%"
+            ]
+          ]
+        },
+        "Ba hàng đầu cộng lại thành 49,11%. Phần còn thiếu là 83,97% − 49,11% = 34,86%. Chia cho 42% ta được 83%. Lỗi hay gặp là dừng ở 34,86%, tức tính được diện tích một ô nhưng quên chuyển về tỷ lệ trong hàng.",
+        {
+          "heading": "Bài tập đổi chiều"
+        },
+        "Nếu đã biết R, xác suất thuộc nhóm O trong mô hình là 34,86/83,97 ≈ 41,51%. Vẫn tử số ấy nhưng ta chia cho một tổng khác. Khi chữa hai đề, hãy vẽ cùng một bảng rồi dùng hai màu đánh dấu tập đã biết và phần giao. Cách làm này giúp đọc đúng cả khi tên biến cố thay đổi."
+      ],
+      "keys": [
+        "F3",
+        "P3",
+        "F5",
+        "P5"
+      ]
+    },
+    {
+      "id": "phap-phan-vi-du",
+      "cat": "Pháp",
+      "title": "Đề tú tài Pháp, khi nào hai dòng đủ bác bỏ một khẳng định?",
+      "lead": "Một phản ví dụ ngắn có thể kết thúc ngay câu hỏi. Thế mà thử đúng cả chục lần vẫn chưa đủ chứng minh một mệnh đề tổng quát. Ba đề Métropole ngày đầu cho thấy lúc nào cần dừng thử và bắt đầu lập luận.",
+      "body": [
+        {
+          "heading": "Từ chọn đáp án sang kiểm tra khẳng định"
+        },
+        "Trong bài 1 năm 2023, phần trắc nghiệm xác suất cho các phương án gần với những đại lượng xuất hiện trên cây. Năm 2024, phần nhận định về hàm và dãy trong lời giải APMEP đòi người đọc phân biệt hai việc. Với khẳng định đúng phải chỉ ra lý do tổng quát. Với khẳng định sai chỉ cần một trường hợp hợp lệ làm nó thất bại.",
+        "Chẳng hạn, biết một dãy bị chặn cả trên và dưới có đủ để kết luận hội tụ? Lấy dãy tự dựng uₙ = (−1)ⁿ. Mọi số hạng nằm giữa −1 và 1, nhưng hai dãy con chẵn và lẻ có giới hạn khác nhau. Chỉ viết “đề thiếu giả thiết đơn điệu” chưa chứng minh được kết luận sai, bởi cũng có dãy hội tụ mà không đơn điệu.",
+        {
+          "heading": "Khi cần chứng minh một đẳng thức"
+        },
+        "Trong cùng đề 2024, xét f(x) = 5x exp(−x). Ta có f′(x) = 5(1 − x) exp(−x). Cộng f vào hai vế làm triệt tiêu các hạng chứa x ngoài hàm mũ, còn f′(x) + f(x) = 5 exp(−x). Phép tính đúng với mọi x. Thử riêng tại 0 sẽ không đủ.",
+        "Sang bài 1 năm 2025, một kiểu chứng minh khác xuất hiện khi phải khôi phục xác suất còn thiếu. Tổng các nhánh có thể dùng được vì bốn nhóm tạo thành một phân hoạch. Nếu các nhóm chồng lên nhau, phép cộng sẽ đếm trùng.",
+        {
+          "heading": "Một cách tự chấm"
+        },
+        "Che phần giải và ghi trước bằng chứng cần tìm. Đó có thể là một dãy cụ thể, một đồng nhất thức hoặc một phân hoạch. Sau khi tính xong, kiểm tra xem lời giải có cung cấp đúng loại bằng chứng ấy. Bài kiểm tra nhỏ này còn hữu ích ngay cả với đề chỉ yêu cầu tô đáp án."
+      ],
+      "keys": [
+        "F3",
+        "F4",
+        "F5",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "enem-doi-don-vi",
+      "cat": "Brazil",
+      "title": "Khối gỗ, kính hiển vi và bình khí trong cùng một vị trí đề ENEM",
+      "lead": "Mở ba đề Brazil từ 2023 đến 2025, cùng mã xanh số 7, ngày thứ hai của đợt chính, rồi tìm câu 136. Bạn sẽ lần lượt vào xưởng gỗ, phòng thí nghiệm và cửa hàng bình nhiên liệu.",
+      "body": [
+        {
+          "heading": "Năm 2023, phần nào của khối gỗ đã mất?"
+        },
+        "Hình nón ban đầu cao 36 cm, bán kính đáy 9 cm. Nón nhỏ bị cắt có bán kính 3 cm nên chiều cao theo đồng dạng là 12 cm. Lấy π = 3 theo đề, thể tích hai nón lần lượt bằng 2.916 và 108 cm³. Phần còn lại cao 24 cm.",
+        "Lỗ trụ bán kính 3 cm chỉ xuyên qua phần cao 24 cm ấy. Thể tích cần trừ thêm là 3 × 9 × 24 = 648 cm³. Khối gỗ còn 2.160 cm³, nhân khối lượng riêng 0,6 g/cm³ được 1.296 g. Dùng 36 thay 24 sẽ trừ hai lần một phần đã cắt.",
+        {
+          "heading": "Năm 2024, vì sao thị kính 10 lần chưa đủ?"
+        },
+        "Kích thước 0,007 mm bằng 7 micromét. Thị kính cho ảnh 70 micromét, dưới ngưỡng 100 của đề. Độ phóng đại bổ sung cần ít nhất 100/70 ≈ 1,43 lần. Vật kính I phóng đại 2 lần đã đủ, cho ảnh 140 micromét. Hai độ phóng đại nhân với nhau vì ảnh sau bước đầu là đầu vào bước sau.",
+        {
+          "heading": "Năm 2025, tính xong vẫn còn một quyết định"
+        },
+        "Xe đi 30 km mỗi ngày trong bảy ngày, mỗi mét khối khí cho 13 km. Nhu cầu là 210/13 ≈ 16,154 m³. Trong các bình 10, 14, 17, 21 và 25 m³, bình 17 là lựa chọn nhỏ nhất đủ dùng. Làm tròn số đo tới số nguyên gần nhất sẽ cho 16, vừa thiếu vừa không có trong danh mục.",
+        "Ba năm tương ứng với ba thao tác khác nhau sau bước đọc hiểu. Trừ đúng phần giao, nhân đúng hệ số và chọn đúng ngưỡng. Đây là ba tiêu chí cụ thể để tự ghi lỗi khi luyện bài toán thực tế."
+      ],
+      "keys": [
+        "B3",
+        "B4",
+        "B5",
+        "N3",
+        "N4",
+        "N5",
+        "b3x",
+        "b4x",
+        "b5x"
+      ]
+    },
+    {
+      "id": "enem-cau-bi-huy",
+      "cat": "Brazil",
+      "title": "Đáp án ENEM gạch ba câu, vì sao Toán chỉ bỏ một?",
+      "lead": "Bảng đáp án ENEM Brazil năm 2025, ngày 2, mã xanh số 7 có ba chữ “Anulado”. Nếu vừa thấy thế đã gạch ba câu khỏi phần Toán, bạn vừa trừ nhầm hai câu của môn khác.",
+      "body": [
+        {
+          "heading": "Ranh giới giữa hai phần thi"
+        },
+        "Đề ngày thứ hai đánh số liên tục. Phần Toán bắt đầu ở 136 và kết thúc ở 180, gồm 45 vị trí. Trên bảng đáp án chính thức đang xét, 123 và 132 nằm trước ranh giới ấy. Chỉ 174 thuộc phần Toán. Do thứ tự câu có thể thay đổi theo màu đề, con số 174 cần luôn đi kèm mã và đợt thi.",
+        "Khi đối chiếu các năm 2023, 2024 và 2025, hãy mở đúng trang năm của Inep, chọn đợt chính, ngày 2 và ghép cùng màu đề với đáp án. Tránh trộn với đợt thi lại hoặc bản có bố cục hỗ trợ tiếp cận.",
+        {
+          "heading": "Hai cách báo cáo cùng một bài luyện"
+        },
+        "Giả sử có 33 câu đúng trong 44 câu Toán còn hiệu lực của mã trên. Tỷ lệ luyện tập là 75%. Nếu chia cho 45 sẽ được 73,33%. Chênh lệch khoảng 1,67 điểm phần trăm hoàn toàn do mẫu số. Cả hai con số đều chưa phải điểm ENEM chính thức.",
+        "Theo hướng dẫn của Inep, cách tính dựa trên lý thuyết ứng đáp câu hỏi, viết tắt TRI, xét cả đặc trưng của các câu và mẫu phản hồi. Hai thí sinh có cùng số câu đúng có thể nhận điểm khác nhau. Từ bảng đáp án, ta không đủ căn cứ gán một số điểm cố định cho mỗi câu hoặc tự quy đổi 75% thành 750.",
+        {
+          "heading": "Một bảng theo dõi hữu ích hơn"
+        },
+        "Khi chữa đề, tách câu bị hủy khỏi câu bỏ trắng. Với mỗi lỗi còn lại, ghi xem vướng ở đọc dữ kiện, chọn mô hình, tính toán hay kiểm tra đơn vị. Nếu hai lần luyện đều đúng 33 câu nhưng lỗi đổi đơn vị giảm từ sáu xuống một, đó là tiến bộ xác định được ngay, dù chưa biết điểm chuẩn hóa sẽ thay đổi thế nào."
+      ],
+      "keys": [
+        "B3",
+        "B4",
+        "B5",
+        "gb",
+        "bi"
+      ]
+    },
+    {
+      "id": "viet-nam-phap",
+      "cat": "Đối chiếu",
+      "title": "Đề Việt Nam và Pháp, đổi mẫu số để thấy 90% thành 69%",
+      "lead": "Cứ 100 tin nhắn bị bộ lọc đánh dấu thì 90 tin đúng là quảng cáo. Vậy bộ lọc tìm được bao nhiêu trong mỗi 100 quảng cáo gửi đến? Thử đổi góc nhìn từ hàng sang cột rồi đối chiếu với đề tú tài Pháp năm 2025.",
+      "body": [
+        {
+          "heading": "Dựng lại bảng tin nhắn"
+        },
+        "Lấy 1.000 tin làm đơn vị minh họa từ các tỷ lệ trong đề Việt Nam. Có 20% bị đánh dấu. Trong nhóm này 10% không phải quảng cáo. Trong nhóm còn lại 10% là quảng cáo. Hai tỷ lệ 10% nhìn giống nhau nhưng áp dụng cho hai nhóm chênh nhau bốn lần.",
+        {
+          "table": [
+            [
+              "Tin nhắn",
+              "Quảng cáo",
+              "Tin khác",
+              "Tổng"
+            ],
+            [
+              "Bị đánh dấu",
+              "180",
+              "20",
+              "200"
+            ],
+            [
+              "Không bị đánh dấu",
+              "80",
+              "720",
+              "800"
+            ],
+            [
+              "Tổng",
+              "260",
+              "740",
+              "1.000"
+            ]
+          ]
+        },
+        "Nhìn theo hàng đầu, xác suất là 180/200 = 90%. Nhìn theo cột quảng cáo, bộ lọc phát hiện 180/260 ≈ 69,23%. Nếu bạn ngại mất tin bình thường, hãy nhìn vào cột khác nữa. Tỷ lệ bị đánh dấu nhầm trong số tin bình thường là 20/740 ≈ 2,70%.",
+        {
+          "heading": "Đổi bối cảnh, giữ phép toán"
+        },
+        "Bài 1 Métropole ngày 17 tháng 6 cho tỷ trọng nhóm B là 10% và tỷ lệ Rh dương trong B là 84%. Trong 10.000 người giả định theo mô hình đề có 840 người đồng thời thuộc B và Rh dương. Tổng số Rh dương theo đề là 8.397. Vì vậy, trong nhóm Rh dương, tỷ lệ thuộc B chỉ là 840/8.397 ≈ 10,00%.",
+        "Ở Việt Nam, hàng và cột được hoàn thiện từ hai tỷ lệ sai khác chiều. Ở Pháp, tỷ lệ chung giúp tìm ngược nhánh chưa biết của một cây bốn nhóm. Nếu chỉ nhớ công thức mà không ghi tên tập điều kiện, cả hai bài đều dễ cho một đáp số rất hợp lý nhưng trả lời nhầm câu hỏi.",
+        "Hãy tự thử đổi tỷ lệ tin bị đánh dấu từ 20% xuống 10%, giữ nguyên hai tỷ lệ trong từng nhóm. Lúc này có 90 quảng cáo bị phát hiện và 90 bị bỏ qua trên mỗi 1.000 tin. Tỷ lệ phát hiện giảm còn 50% dù độ chính xác trong nhóm bị đánh dấu vẫn là 90%."
+      ],
+      "keys": [
+        "V5",
+        "D5",
+        "F5",
+        "P5"
+      ]
+    },
+    {
+      "id": "nhat-ban-trung-quoc",
+      "cat": "Đối chiếu",
+      "title": "Ném bóng hay rút thẻ, khi nào phải nhớ kết quả lượt trước?",
+      "lead": "Một cú ném trượt có thể đổi người cầm bóng. Một thẻ vừa rút có thể đổi cơ hội ở lượt sau. Qua đề Nhật Bản và Trung Quốc, thử xem ta cần nhớ bao nhiêu chuyện đã xảy ra để tính xác suất bước tiếp theo.",
+      "body": [
+        {
+          "heading": "Khi người ném tiếp theo chưa cố định"
+        },
+        "Ở câu 21 đề I Trung Quốc, người ném trúng tiếp tục ném và người trượt phải nhường lượt. Lần đầu mỗi người có xác suất 1/2 được chọn. Vì vậy, coi các lượt như một chuỗi tung đồng xu để chọn người sẽ bỏ qua quy tắc quan trọng nhất.",
+        "Gọi a, b là xác suất ném trúng cố định tương ứng của A, B khi đến lượt họ. Đặt pₙ là xác suất A ném lần n. Lượt kế tiếp thuộc A khi A vừa trúng hoặc B vừa trượt. Hai biến cố rời nhau nên pₙ₊₁ = a pₙ + (1 − b)(1 − pₙ).",
+        {
+          "heading": "Một ví dụ tự dựng"
+        },
+        "Cho a = 0,8 và b = 0,6. Ta có p₂ = 0,6 và p₃ = 0,64. Từ pₙ₊₁ = 0,4pₙ + 0,4, trừ 2/3 ở hai vế cho thấy sai lệch so với 2/3 sau mỗi lượt chỉ còn 40% sai lệch trước. Xác suất được ném dần tiến tới 2/3. Đại lượng này khác với xác suất ném trúng khi đã có bóng.",
+        {
+          "heading": "Khi một con số không còn đủ"
+        },
+        "Với bài rút thẻ, hãy kiểm tra có hoàn lại hay không. Nếu rút không hoàn lại và quan tâm màu, phải biết còn bao nhiêu thẻ từng màu. Trong giải vòng tròn, chỉ biết một đội đã thắng hai trận có thể chưa đủ để biết cơ hội đứng đầu. Cần xem đối thủ nào đã gặp nhau và những cặp nào còn phải đấu.",
+        "Ba bối cảnh gợi một cách kiểm tra lời giải. Hãy tìm hai lịch sử có cùng thông tin mà mình định giữ. Nếu chúng cho xác suất lượt sau khác nhau, cách tóm tắt đang bỏ sót dữ kiện."
+      ],
+      "keys": [
+        "A4",
+        "A6",
+        "J6",
+        "C3",
+        "cy"
+      ]
+    },
+    {
+      "id": "ba-bai-toan-thuc-te",
+      "cat": "Đối chiếu",
+      "title": "Vòi phun ở Nhật, thuyền buồm ở Trung Quốc và bình khí ở Brazil",
+      "lead": "Thu hẹp đoạn đo, xoay hướng gió hoặc bỏ một mẫu bình khỏi cửa hàng. Trong ba bài Toán năm 2025, thay đổi nào buộc bạn viết lại công thức, thay đổi nào chỉ khiến bạn chọn đáp án khác?",
+      "body": [
+        {
+          "heading": "Nhật Bản, kiểm tra đỉnh có nằm trên cung nước"
+        },
+        "Kawai-juku mô tả phần đầu bài 2 Toán I/A là mô hình bậc hai của vòi phun. Với hàm tự dựng h(x) = −x² + 4x + 1, viết lại thành 5 − (x − 2)² cho đỉnh cao 5. Nếu chỉ đo trên đoạn 0 ≤ x ≤ 1, giá trị lớn nhất lại là 4. Đỉnh của parabol và điểm cao nhất của phần đường cong được phép xét có thể khác nhau.",
+        {
+          "heading": "Trung Quốc, dấu trừ trong câu 6"
+        },
+        "Đề I cho quan hệ giữa gió biểu kiến, gió thật và vận tốc thuyền. Theo quy ước của đề, vectơ gió biểu kiến bằng vectơ gió thật trừ vận tốc thuyền. Muốn tìm gió thật phải cộng vận tốc thuyền trở lại trước khi tính độ lớn.",
+        "Ví dụ tự dựng với hai vectơ vuông góc (3, 0) và (0, 4), tổng có độ dài 5. Cộng hai độ lớn cho 7. Nếu đổi vectơ thứ hai thành (4, 0), kết quả 7 mới đúng. Hình vẽ vì thế chứa dữ kiện mà bảng tốc độ đơn thuần không cung cấp.",
+        {
+          "heading": "Brazil, đáp án nằm trong danh mục"
+        },
+        "Ở câu 136 mã xanh, 210 km mỗi tuần và hiệu suất 13 km/m³ dẫn tới nhu cầu hơn 16 m³. Đáp án 17 m³ đến từ danh sách bình đang bán. Nếu cửa hàng bỏ mẫu 17, lựa chọn kế tiếp là 21 dù công thức và quãng đường giữ nguyên.",
+        {
+          "heading": "Cách luyện cả ba đề trong một buổi"
+        },
+        "Cho học sinh thay đúng một dữ kiện trước khi tính lại. Thu hẹp đoạn đo, xoay vectơ hoặc xóa một dòng trong danh mục. Yêu cầu dự đoán kết quả tăng, giảm hay giữ nguyên. Lời giải tốt sẽ chỉ ra được dữ kiện nào tác động tới công thức và dữ kiện nào chỉ thay đổi lựa chọn cuối."
+      ],
+      "keys": [
+        "A5",
+        "J5",
+        "cc",
+        "C5",
+        "B5",
+        "b5x",
+        "N5"
+      ]
+    },
+    {
+      "id": "so-sanh-diem",
+      "cat": "Đối chiếu",
+      "title": "Sáu kỳ thi Toán, có thể đặt những con số nào lên bàn cân?",
+      "lead": "Năm 2025, Việt Nam ghi nhận điểm trung bình 4,78, Nhật Bản công bố 53,51 cho Toán I/A mới, còn bảng Suneung của Hàn Quốc có con số 140 ở vị trí cao nhất môn Toán. Trước khi so sánh, thử tìm xem con số nào khác hẳn hai số kia.",
+      "body": [
+        {
+          "heading": "Chọn cùng đối tượng"
+        },
+        "Đề tốt nghiệp THPT Việt Nam là một nguồn kết quả cho xét tuyển. Common Test của Nhật và Suneung của Hàn Quốc phục vụ tuyển sinh trong các hệ thống có quy tắc riêng. Ở Trung Quốc, loạt bài chỉ khảo sát đề I. Với Pháp, đối tượng là bài Toán chuyên sâu của tú tài phổ thông. Với Brazil, ta tách phần Toán khỏi bài thi ngày thứ hai của ENEM. Không nhóm nào ở đây đại diện mặc nhiên cho toàn bộ học sinh cùng tuổi trong nước.",
+        {
+          "table": [
+            [
+              "Mẫu đề",
+              "Đơn vị đáng đối chiếu",
+              "Điều dễ đọc sai"
+            ],
+            [
+              "Việt Nam 2025",
+              "Cụm bốn ý",
+              "Đếm ý đúng thay cho điểm"
+            ],
+            [
+              "Nhật 2025",
+              "Toán I và A mới",
+              "Gộp dòng cũ"
+            ],
+            [
+              "Hàn 2025",
+              "22 câu chung",
+              "Dùng trần chuẩn hóa như điểm thô"
+            ],
+            [
+              "Trung Quốc 2024",
+              "5 bài tự luận đề I",
+              "Suy rộng ra mọi tỉnh"
+            ],
+            [
+              "Pháp 2024",
+              "Métropole ngày 1",
+              "Gộp các đề khác ngày"
+            ],
+            [
+              "Brazil 2025",
+              "Ngày 2 mã 7",
+              "Chia điểm đều cho từng câu"
+            ]
+          ]
+        },
+        {
+          "heading": "Chọn cùng đại lượng"
+        },
+        "Nhân 4,78 với 10 cho 47,8. Khoảng cách tới 53,51 là 5,71 trên thang 100. Phép đổi đơn vị không làm hai đề có cùng độ khó hoặc hai nhóm có cùng cách tuyển chọn. Còn 140 là cực đại của một thang chuẩn hóa, đưa nó vào phép trừ trung bình sẽ sai ngay từ định nghĩa.",
+        {
+          "heading": "Một phép so sánh có thể thực hiện trong lớp"
+        },
+        "Chọn hai bài xác suất đã dịch và rà lại thuật ngữ. Chia ngẫu nhiên lớp thành hai nhóm, một nhóm làm bài A trước, nhóm kia làm B trước. Dùng cùng thời gian, ghi riêng ba kết quả gồm xác định đúng tập điều kiện, lập đúng biểu thức và tính đúng số. Chấm 0 hoặc 1 cho từng bước theo cùng hướng dẫn.",
+        "Nếu nhiều học sinh lập đúng biểu thức ở cả hai bài nhưng chỉ tính sai một bên, hãy kiểm tra tải tính toán và quy ước làm tròn. Nếu khác biệt đã có từ bước chọn mẫu số, xem lại ngôn ngữ đề. Kết luận có giá trị trực tiếp cho lớp học ấy. Muốn xếp hạng quốc gia còn cần mẫu đại diện, câu hỏi chung đã kiểm định và một phương pháp liên kết thang đo."
+      ],
+      "keys": [
+        "vx",
+        "vt",
+        "jm",
+        "ki",
+        "kb",
+        "cq",
+        "P4",
+        "B5",
+        "bi"
+      ]
+    }
+  ],
+  "refs": {
+    "V3": [
+      "TOANMATH · Đề và lời giải 2023",
+      "https://toanmath.com/2023/06/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2023-mon-toan.html"
+    ],
+    "D3": [
+      "Cục Quản lý chất lượng · Đáp án 2023",
+      "https://vqa.moet.gov.vn/vi/thong-bao-quan-ly-khao-thi/thong-bao/thi-tot-nghiep-thpt-2023-dap-an-14-mon-thi-trac-nghiem-ky-thi-tot-nghiep-thpt-nam-2023-29.html"
+    ],
+    "K3": [
+      "EBS · Đề Suneung 2023",
+      "https://wdown.ebsi.co.kr/W61001/01exam/20221117/go3/mathB_mun_4AO46P13.pdf"
+    ],
+    "E3": [
+      "EBS · Hướng dẫn giải phần chung 2023",
+      "https://wdown.ebsi.co.kr/W61001/01exam/20221117/go3/math_main_hsj_P52NTAX1_1.pdf"
+    ],
+    "Q3": [
+      "ACE Math · Câu 22 năm 2023",
+      "https://acemath.kr/2023/suneung/22/"
+    ],
+    "C3": [
+      "GaokaoHub · Đề I và phân tích 2023",
+      "https://gaokaohub.com/paper/2023-xinkebiao-i-math-97713.html"
+    ],
+    "F3": [
+      "APMEP · Đề và lời giải 2023",
+      "https://www.apmep.fr/Annee-2023"
+    ],
+    "P3": [
+      "APMEP · Lời giải Métropole ngày 1 năm 2023",
+      "https://www.apmep.fr/IMG/pdf/Corrige_Metropole_spe_J1_20_mars_2023_FH_2.pdf"
+    ],
+    "B3": [
+      "Inep · Đề và đáp án chính thức 2023",
+      "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2023"
+    ],
+    "N3": [
+      "NCS · Câu 136 mã xanh 2023",
+      "https://ncs.org.br/enem/questoes/2023/matematica/136"
+    ],
+    "J4": [
+      "DNC · Đề chính 2024",
+      "https://www.dnc.ac.jp/kyotsu/kakomondai/r6/r6_honshiken_mondai.html"
+    ],
+    "A4": [
+      "Kawai-juku · Phân tích I/A năm 2024",
+      "https://www.kawai-juku.ac.jp/nyushi/kyotsutest/24/analysis/2260/"
+    ],
+    "V4": [
+      "TOANMATH · Đề và lời giải 2024",
+      "https://toanmath.com/2024/06/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2024-mon-toan.html"
+    ],
+    "D4": [
+      "Cục Quản lý chất lượng · Đáp án 2024",
+      "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/thi-tot-nghiep-thpt-2024-dap-an-thang-diem-bai-thi-ngu-van-va-dap-an-cac-mon-thi-trac-nghiem-128.html"
+    ],
+    "K4": [
+      "EBS · Đề Suneung 2024",
+      "https://wdown.ebsi.co.kr/W61001/01exam/20231116/go3/mathB_2_mun_7967SE82.pdf"
+    ],
+    "E4": [
+      "EBS · Hướng dẫn giải phần chung 2024",
+      "https://wdown.ebsi.co.kr/W61001/01exam/20231116/go3/math_main_hsj_CD3C3NY2_2.pdf"
+    ],
+    "Q4": [
+      "ACE Math · Câu 22 năm 2024",
+      "https://acemath.kr/2024/suneung/22/"
+    ],
+    "C4": [
+      "GaokaoHub · Đề I và phân tích 2024",
+      "https://gaokaohub.com/paper/2024-xinkebiao-i-math-32369.html"
+    ],
+    "F4": [
+      "APMEP · Đề và lời giải 2024",
+      "https://www.apmep.fr/Annee-2024"
+    ],
+    "P4": [
+      "APMEP · Lời giải Métropole ngày 1 năm 2024",
+      "https://www.apmep.fr/IMG/pdf/Corrige-spe_J1_Metropole_19_06_2024_DV.pdf"
+    ],
+    "B4": [
+      "Inep · Đề và đáp án chính thức 2024",
+      "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024"
+    ],
+    "N4": [
+      "NCS · Câu 136 mã xanh 2024",
+      "https://ncs.org.br/enem/questoes/2024/matematica/136"
+    ],
+    "J5": [
+      "DNC · Đề chính 2025",
+      "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_honshiken_mondai.html"
+    ],
+    "A5": [
+      "Kawai-juku · Phân tích I/A năm 2025",
+      "https://www.kawai-juku.ac.jp/nyushi/kyotsutest/25/analysis/2265/"
+    ],
+    "V5": [
+      "TOANMATH · Đề và lời giải 2025",
+      "https://toanmath.com/2025/06/de-chinh-thuc-ky-thi-tot-nghiep-thpt-nam-2025-mon-toan.html"
+    ],
+    "D5": [
+      "Cục Quản lý chất lượng · Đáp án 2025",
+      "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html"
+    ],
+    "K5": [
+      "EBS · Đề Suneung 2025",
+      "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/live_main_paper_1_math_2L9PZW2I.pdf"
+    ],
+    "E5": [
+      "EBS · Hướng dẫn giải phần chung 2025",
+      "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/math_main_hsj_M17Q9V46_2.pdf"
+    ],
+    "Q5": [
+      "ACE Math · Câu 22 năm 2025",
+      "https://acemath.kr/2025/suneung/22/"
+    ],
+    "C5": [
+      "GaokaoHub · Đề I và phân tích 2025",
+      "https://gaokaohub.com/paper/2025-xinkebiao-i-math.html"
+    ],
+    "F5": [
+      "APMEP · Đề và lời giải 2025",
+      "https://www.apmep.fr/Annee-2025"
+    ],
+    "P5": [
+      "APMEP · Lời giải Métropole ngày 1 năm 2025",
+      "https://www.apmep.fr/IMG/pdf/Corrige__Me_tropole_spe_J1_17_06_2025_VTFK.pdf"
+    ],
+    "B5": [
+      "Inep · Đề và đáp án chính thức 2025",
+      "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025"
+    ],
+    "N5": [
+      "NCS · Câu 136 mã xanh 2025",
+      "https://ncs.org.br/enem/questoes/2025/matematica/136"
+    ],
+    "J6": [
+      "DNC · Đề chính 2026",
+      "https://www.dnc.ac.jp/kyotsu/kakomondai/r8/r8_honshiken_mondai.html"
+    ],
+    "A6": [
+      "Kawai-juku · Phân tích I/A năm 2026",
+      "https://kaisoku.kawai-juku.ac.jp/nyushi/kyotsutest/26/analysis/2260/"
+    ],
+    "vs": [
+      "Cổng Chính phủ · Quy tắc chấm từ 2025",
+      "https://xaydungchinhsach.chinhphu.vn/cau-truc-de-thi-tot-nghiep-thpt-tu-nam-2025-119240308200554932.htm"
+    ],
+    "vp": [
+      "Cổng Chính phủ · Phổ điểm 2023",
+      "https://xaydungchinhsach.chinhphu.vn/pho-diem-cac-mon-toan-ngu-van-lich-su-thi-tot-nghiep-thpt-2023-119230718122214814.htm"
+    ],
+    "vx": [
+      "Báo cáo phổ điểm 2024 và 2025 · tr. 4",
+      "https://cdn.nhandan.vn/files/e46b8d8cf3c0377233b8f7536e99df5b3e5609c4bee932b81dc2cc0c2c8bcb74a093f5afd724de72fc617e6ec05981af337b54fc674a3d61f9e0d5505b1fcc96248652bfe466803bfb9455711b2e736c/bao-cao-15-7-2025-version3-1-1752569726486925110557-1.pdf#page=4"
+    ],
+    "j": [
+      "DNC · Kho đề và đáp án luân phiên",
+      "https://www.dnc.ac.jp/kyotsu/kakomondai/"
+    ],
+    "jm": [
+      "DNC · Điểm trung bình và số dự thi",
+      "https://www.dnc.ac.jp/kyotsu/suii/R3_.html"
+    ],
+    "ki": [
+      "Yonhap · Điểm chuẩn hóa cao nhất",
+      "https://www.yna.co.kr/view/AKR20251112131700530"
+    ],
+    "kb": [
+      "Naeil Education · Phân bổ điểm",
+      "https://file.naeiledu.co.kr/uploadfile/20230306/181723_046_049%E1%84%89%E1%85%AE%E1%84%82%E1%85%B3%E1%86%BC%E1%84%89%E1%85%AE%E1%84%92%E1%85%A1%E1%86%A8%E1%84%8F%E1%85%B5%E1%86%AF%E1%84%85%E1%85%A5_ok_m.pdf"
+    ],
+    "cy": [
+      "Toomates · Tuyển câu cuối năm 2023",
+      "https://www.toomates.net/biblioteca/Zhongkao.pdf#page=14"
+    ],
+    "cz": [
+      "Bản đề I năm 2024 · Câu 19",
+      "https://static-gkcx.gaokao.cn/upload/zhenti/20240611/1718078152_5550.pdf#page=4"
+    ],
+    "cn": [
+      "GaokaoHub · Câu 19 năm 2025",
+      "https://gaokaohub.com/q/item/966630984776376.html"
+    ],
+    "bi": [
+      "Inep · Hướng dẫn đọc điểm TRI",
+      "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/entenda_a_sua_nota_no_enem_guia_do_participante.pdf#page=10"
+    ],
+    "cb": [
+      "China Education Online · Đề I 2024",
+      "https://gaokao.eol.cn/shiti/sx/202406/t20240612_2616030.shtml"
+    ],
+    "cc": [
+      "Viện Khảo thí Chiết Giang · Bình luận đề I 2025",
+      "https://www.zjzs.net/art/2025/6/7/art_31_11264.html"
+    ],
+    "gb": [
+      "Inep · Đáp án mã 7 ngày 2 năm 2025",
+      "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D2_CD7.pdf"
+    ],
+    "vt": [
+      "Cục Quản lý chất lượng · Cấu trúc từ 2025",
+      "https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html"
+    ],
+    "cq": [
+      "Đối chiếu cấu trúc đề I 2023–2024",
+      "https://12926482.s21i.faiusr.com/61/6/ABUIABA9GAAg7PuVwgYosdHj1wU.pdf#page=8"
+    ],
+    "b3x": [
+      "Inep · Hình khối năm 2023, bản phóng to",
+      "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_PV_impresso_D2_CD8_superampliada.pdf#page=62"
+    ],
+    "b4x": [
+      "Inep · Kính hiển vi năm 2024, bản phóng to",
+      "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD12_ampliada.pdf#page=43"
+    ],
+    "b5x": [
+      "Objetivo · Lời giải ENEM 2025",
+      "https://www.curso-objetivo.br/vestibular/resolucao-comentada/enem/2025/2dia/enem2025_2dia.pdf?vs4=#page=68"
+    ]
+  },
+  "papers": [
+    [
+      "Việt Nam",
+      2023,
+      "Tốt nghiệp THPT · 2025 theo chương trình 2018",
+      [
+        "V3",
+        "D3"
+      ]
+    ],
+    [
+      "Việt Nam",
+      2024,
+      "Tốt nghiệp THPT · 2025 theo chương trình 2018",
+      [
+        "V4",
+        "D4"
+      ]
+    ],
+    [
+      "Việt Nam",
+      2025,
+      "Tốt nghiệp THPT · 2025 theo chương trình 2018",
+      [
+        "V5",
+        "D5"
+      ]
+    ],
+    [
+      "Nhật Bản",
+      2024,
+      "Common Test · Toán I/A · 本試験",
+      [
+        "J4",
+        "A4",
+        "j"
+      ]
+    ],
+    [
+      "Nhật Bản",
+      2025,
+      "Common Test · Toán I/A · 本試験",
+      [
+        "J5",
+        "A5",
+        "j"
+      ]
+    ],
+    [
+      "Nhật Bản",
+      2026,
+      "Common Test · Toán I/A · 本試験",
+      [
+        "J6",
+        "A6",
+        "j"
+      ]
+    ],
+    [
+      "Hàn Quốc",
+      2023,
+      "Suneung · năm tuyển sinh · 수학 영역",
+      [
+        "K3",
+        "E3",
+        "Q3"
+      ]
+    ],
+    [
+      "Hàn Quốc",
+      2024,
+      "Suneung · năm tuyển sinh · 수학 영역",
+      [
+        "K4",
+        "E4",
+        "Q4"
+      ]
+    ],
+    [
+      "Hàn Quốc",
+      2025,
+      "Suneung · năm tuyển sinh · 수학 영역",
+      [
+        "K5",
+        "E5",
+        "Q5"
+      ]
+    ],
+    [
+      "Trung Quốc",
+      2023,
+      "Gaokao · 新课标Ⅰ / 全国一卷",
+      [
+        "C3",
+        "cy"
+      ]
+    ],
+    [
+      "Trung Quốc",
+      2024,
+      "Gaokao · 新课标Ⅰ / 全国一卷",
+      [
+        "C4",
+        "cb"
+      ]
+    ],
+    [
+      "Trung Quốc",
+      2025,
+      "Gaokao · 新课标Ⅰ / 全国一卷",
+      [
+        "C5",
+        "cc"
+      ]
+    ],
+    [
+      "Pháp",
+      2023,
+      "Bac général · spécialité · Métropole ngày 1",
+      [
+        "F3",
+        "P3"
+      ]
+    ],
+    [
+      "Pháp",
+      2024,
+      "Bac général · spécialité · Métropole ngày 1",
+      [
+        "F4",
+        "P4"
+      ]
+    ],
+    [
+      "Pháp",
+      2025,
+      "Bac général · spécialité · Métropole ngày 1",
+      [
+        "F5",
+        "P5"
+      ]
+    ],
+    [
+      "Brazil",
+      2023,
+      "ENEM · aplicação regular · dia 2 · caderno 7 azul",
+      [
+        "B3",
+        "N3"
+      ]
+    ],
+    [
+      "Brazil",
+      2024,
+      "ENEM · aplicação regular · dia 2 · caderno 7 azul",
+      [
+        "B4",
+        "N4"
+      ]
+    ],
+    [
+      "Brazil",
+      2025,
+      "ENEM · aplicação regular · dia 2 · caderno 7 azul",
+      [
+        "B5",
+        "N5"
+      ]
+    ]
+  ]
+}

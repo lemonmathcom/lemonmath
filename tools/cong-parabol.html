@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xe thấp hơn đỉnh cổng 50 cm, vì sao vẫn có thể vướng? | Toán 12 | LemonMath</title><link rel="canonical" href="https://lemonmath.com/vi/cong-parabol/">
+<meta name="description" content="Cổng rộng 8 m ở chân và cao 4 m ở giữa. Mặt cắt xe là hình chữ nhật rộng 2,4 m, cao 3,5 m. Hãy dịch xe sang phải và quan sát hai góc trên của nó."><meta property="og:title" content="Xe thấp hơn đỉnh cổng 50 cm, vì sao vẫn có thể vướng?"><meta property="og:description" content="Cổng rộng 8 m ở chân và cao 4 m ở giữa. Mặt cắt xe là hình chữ nhật rộng 2,4 m, cao 3,5 m. Hãy dịch xe sang phải và quan sát hai góc trên của nó.">
+<link rel="stylesheet" href="/assets/katex/katex.min.css">
+<style>
+*{box-sizing:border-box}body{background:#f6f6ec;color:#143f36;font:18px/1.65 system-ui;margin:0}main{max-width:780px;margin:auto;padding:25px 4%}article{background:white;border:1px solid #d4e5dc;border-radius:20px;margin-top:20px;padding:6%}h1,h2{line-height:1.22;letter-spacing:-.03em}h1{font-size:clamp(29px,5vw,42px)}h2{font-size:1.38em;margin-top:1.45em}a,summary{color:#0a624c;font-weight:650;cursor:pointer}strong,aside{background:#fff1aa;border-radius:9px;padding:7px 12px}figure,details{margin:16px 0;padding:16px;background:#eff7ee;border-radius:14px}figure>svg{width:100%;max-height:254px;display:block;margin:0 auto 12px}input,output{display:block;width:100%;accent-color:#146049}input{height:28px;margin:6px 0}output{font-weight:700;color:#124a38}nav a{display:block;padding:6px 0}.katex-display{overflow:auto;padding:.5em 0;margin:.3em 0}.katex{font-size:1.08em}@media(max-width:540px){article,figure,aside{padding:13px}.katex{font-size:1em}body{font-size:17px}}
+</style></head>
+<body><main><header><a href="/vi/">🍋 LemonMath</a>　/　<a href="/vi/lop-12/">Toán 12</a></header>
+<article><strong>04　Cổng parabol</strong><h1>Xe thấp hơn đỉnh cổng 50 cm, vì sao vẫn có thể vướng?</h1><p>Cổng rộng 8 m ở chân và cao 4 m ở giữa. Mặt cắt xe là hình chữ nhật rộng 2,4 m, cao 3,5 m. Hãy dịch xe sang phải và quan sát hai góc trên của nó.</p>
+<figure><svg viewBox="0 0 360 220" role="img" aria-label="Cổng parabol"><path d="M20 190Q180 -130 340 190" stroke="#125c47" stroke-width="5" fill="none"/><path d="M180 25V190" stroke="#84958f" stroke-dasharray="4 4"/><path d="M8 190H352" stroke="#155849" stroke-width="2"/><g id="car"><rect x="-48" y="50" width="96" height="140" fill="#efbc45" fill-opacity=".6" stroke="#735012" stroke-width="2"/><rect x="-38" y="66" width="76" height="48" rx="5" fill="#fff"/><path d="M-28 154H28" stroke="#735012" stroke-width="6"/><circle cx="-48" cy="50" r="4"/><circle cx="48" cy="50" r="5" id="corner"/></g></svg>
+<label for="slider">Độ lệch tâm xe (m)</label><input type="range" id="slider" min="0" max="1" step="0.05" value="0"><output for="slider" id="result"></output></figure>
+<h2>Kiểm tra ở góc xa tâm nhất</h2><p>Đặt gốc tọa độ tại trung điểm hai chân cổng, trục tung hướng lên. Vì đỉnh là $(0;4)$ và vòm đi qua $(4;0)$, phương trình $y=ax^2+4$ có $16a+4=0$. Vậy</p><aside>$$y=4-\dfrac{x^2}{4}.$$</aside>
+<p>Khi xe ở giữa, mỗi góc cách trục đối xứng $1{,}2$ m. Vòm tại đó cao $3{,}64$ m. Khoảng hở chỉ còn <b>14 cm</b>. Nếu xe lệch sang phải $0{,}3$ m, góc phải cách trục $1{,}5$ m. Vòm ở đây cao $3{,}4375$ m, thấp hơn nóc xe $6{,}25$ cm.</p>
+<h2>Xe có thể lệch bao nhiêu?</h2><p>Gọi $d$ là độ lệch không âm tính bằng mét. Vòm thấp dần khi đi xa trục. Muốn cả nóc nằm dưới vòm, ta cần</p>
+$$4-\dfrac{(d+1{,}2)^2}{4}>3{,}5.$$
+<p>Suy ra $d<\sqrt{2}-1{,}2$, tức phải nhỏ hơn ngưỡng xấp xỉ $21{,}42$ cm. Tại ngưỡng, nóc vừa chạm vòm. Đây là mô hình hình học lý tưởng, chưa xét gương xe, dao động hay khoảng cách an toàn.</p>
+<h2>Thử sức</h2><p>Chọn từng câu để đối chiếu lời giải.</p>
+<details><summary>1. Lệch 20 cm thì còn hở bao nhiêu?</summary><p>Góc xa cách trục $1{,}4$ m. Vòm cao $4-1{,}4^2\cdot 0{,}25=3{,}51$ m. Khoảng hở là 1 cm.</p></details>
+<details><summary>2. Xe rộng 3 m đi chính giữa có lọt nếu vẫn cao 3,5 m?</summary><p>Không. Hai góc cách trục $1{,}5$ m nên vòm chỉ cao $3{,}4375$ m. Mỗi góc vượt vòm $6{,}25$ cm.</p></details>
+<nav><h2>Học tiếp</h2><a href="../rao-vuon-ven-song/">Rào vườn ven sông →</a><a href="../lon-hinh-tru/">Lon hình trụ →</a></nav></article></main>
+<script>
+const el=id=>document.getElementById(id),num=x=>x.toLocaleString('vi-VN',{maximumFractionDigits:2});
+function draw(x){let gap=50-25*(x+1.2)**2;el('car').setAttribute('transform','translate('+(180+40*x)+' 0)');el('corner').setAttribute('fill',gap>0?'#125c47':'#ae2e19');return 'Lệch '+num(x)+' m · '+(gap>0?'Còn hở ':'Vượt vòm ')+num(Math.abs(gap))+' cm'}
+function update(){el('result').textContent=draw(Number(el('slider').value))}
+el('slider').addEventListener('input',update);
+update();
+</script></body></html>

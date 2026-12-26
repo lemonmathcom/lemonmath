@@ -78,7 +78,7 @@ $$s^2=\frac{516}{8}-7{,}75^2=64{,}5-60{,}0625=4{,}4375.$$
 Vậy $s^2=4{,}4375$ và $s=\sqrt{4{,}4375}\approx2{,}11$.
 :::
 
-Nhiều khi số liệu không được liệt kê từng giá trị mà cho bằng bảng tần số. Cách làm vẫn vậy, chỉ cần nhớ: giá trị nào xuất hiện mấy lần thì bình phương của nó cũng được tính mấy lần, tức là nhân với tần số.
+Nhiều khi số liệu không được liệt kê từng giá trị mà cho bằng bảng tần số. Cách làm vẫn vậy, chỉ cần nhớ: giá trị nào xuất hiện bao nhiêu lần thì bình phương của nó cũng được tính bao nhiêu lần, tức là nhân với tần số.
 
 :::example Phương sai từ bảng tần số
 Số giờ tự học mỗi ngày của $20$ học sinh được cho trong bảng. Tìm $s^2$ và $s$.

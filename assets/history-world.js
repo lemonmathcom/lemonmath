@@ -57,7 +57,7 @@
     const n=6*(2**k),points=repeat(n,i=>(i?'L':'M')+(110+88*Math.cos(2*Math.PI*i/n))+' '+(105+88*Math.sin(2*Math.PI*i/n)));
     const art=bg(navy)+dot(110,105,88,sun)+pop(path(points+'Z',teal,'white',1.2))+dot(110,105,3,'white')+
       txt(279,91,n,37,sun)+txt(279,119,t('cạnh','sides'),17,'white')+txt(279,156,t('Khe vàng ↓','Gold gaps ↓'),14,mint);
-    return [art,[6,12,24,48].map(x=>x===48?t('Khe rất nhỏ rồi. Lần gấp đôi tiếp theo được mấy cạnh?','Tiny gaps now. How many sides after one more doubling?'):t('Có '+x+' cạnh. Thử tăng gấp đôi và nhìn viền vàng.','There are '+x+' sides. Double and watch the gold rim.')),
+    return [art,[6,12,24,48].map(x=>x===48?t('Khe rất nhỏ rồi. Lần gấp đôi tiếp theo được bao nhiêu cạnh?','Tiny gaps now. How many sides after one more doubling?'):t('Có '+x+' cạnh. Thử tăng gấp đôi và nhìn viền vàng.','There are '+x+' sides. Double and watch the gold rim.')),
       Array(3).fill(t('Gấp đôi','Double')),['50','72','96'],2,t('48 + 48 = 96. Khe nhỏ dần nhưng mỗi cạnh vẫn là một đoạn thẳng.','48 + 48 = 96. The gaps shrink but the sides stay straight.'),t('Gấp đôi là cộng 48 với chính nó nhé.','Add another 48 to 48.')];
   });
 
@@ -76,7 +76,7 @@
       (k?'':repeat(4,i=>dot(55+i*22,54,8,red)))+
       repeat(k?15:19,i=>pop(dot(213+i%5*28,105-Math.floor(i/5)*25,9,k===2?[red,teal,navy][Math.floor(i/5)]:red),Math.floor(i/5)))+
       txt(87,164,won?'3 × 5':k?'3 × ?':'3 × ? + 4')+txt(267,164,k===0?'19':k===1?'15':'5 + 5 + 5');
-    return [art,[t('Có 4 viên rời bên trái. Muốn bỏ chúng, bên phải cũng bỏ 4.','Four loose marbles on the left. Remove four from both sides.'),t('Còn 3 túi cân với 15 viên. Chia 15 thành ba hàng bằng nhau.','Three bags balance 15 marbles. Split 15 into three equal rows.'),t('Mỗi hàng ứng với một túi. Có mấy viên trong một túi?','One row per bag. How many in one bag?')],
+    return [art,[t('Có 4 viên rời bên trái. Muốn bỏ chúng, bên phải cũng bỏ 4.','Four loose marbles on the left. Remove four from both sides.'),t('Còn 3 túi cân với 15 viên. Chia 15 thành ba hàng bằng nhau.','Three bags balance 15 marbles. Split 15 into three equal rows.'),t('Mỗi hàng ứng với một túi. Có bao nhiêu viên trong một túi?','One row per bag. How many in one bag?')],
       [t('Mỗi bên bớt 4','Remove 4 each'),t('Tách ba nhóm','Make 3 groups')],['4','5','15'],1,t('5 viên! Kiểm tra bằng cách đặt lại 4 viên rời. 3 × 5 + 4 = 19.','Five! Put the loose marbles back to check. 3 × 5 + 4 = 19.'),t('15 là cả ba túi. Đếm riêng một hàng.','15 fills all three bags. Count one row.')];
   });
 
@@ -85,7 +85,7 @@
     const art=bg(ivory)+repeat(91,i=>rect(31+i%13*23,27+Math.floor(i/13)*20,21,18,i%13<a?teal:red,3))+
       pop(line(30+a*23,15,30+a*23,168,navy,4))+txt(180,192,a+' × 7  +  '+(13-a)+' × 7',20);
     return [art,[t('10 cột và 3 cột. Có 70 + 21 viên.','10 and 3 columns give 70 + 21 bricks.'),t('8 cột và 5 cột. Có 56 + 35 viên.','8 and 5 columns give 56 + 35 bricks.'),t('Bây giờ là 42 + 49. Cả tường có bao nhiêu viên?','Now 42 + 49. How many bricks in all?')],
-      [t('Tách 8 và 5','Split 8 and 5'),t('Tách 6 và 7','Split 6 and 7')],['81','91','98'],1,t('Cả ba cách đều cho 91. Chỉ màu thay đổi, số viên giữ nguyên.','All three give 91. Only the colours changed.'),t('Thử cách đầu. 70 cộng 21 được mấy?','Start with the first split. What is 70 plus 21?')];
+      [t('Tách 8 và 5','Split 8 and 5'),t('Tách 6 và 7','Split 6 and 7')],['81','91','98'],1,t('Cả ba cách đều cho 91. Chỉ màu thay đổi, số viên giữ nguyên.','All three give 91. Only the colours changed.'),t('Thử cách đầu. 70 cộng 21 được bao nhiêu?','Start with the first split. What is 70 plus 21?')];
   });
 
   story('fibonacci',4,(k,t)=>{
@@ -121,7 +121,7 @@
       (k?['#fa5252','#ff9e43','#ffdc54','#47dba7','#78adff','#c891fa'].map((c,i)=>line(123,64,screen,64+(6+i*4.8)*k,c,4)).join('')+rect(screen,36,6,127,'white')+
       repeat(k+1,i=>line(screen-5,64+6*k+24*i,screen+8,64+6*k+24*i,'white',2)):'')+
       repeat(3,i=>txt(195+i*72,181,(i+1)+'×',16,k===i+1?sun:'white'));
-    return [art,[t('Bắt đầu với chùm sáng trắng.','Start with white light.'),t('Vạch 1, dải màu rộng 1 ô.','Marker 1, one square wide.'),t('Vạch 2, rộng 2 ô. Thử xa thêm.','Marker 2, two squares wide. Go farther.'),t('Đã tới vạch 3. Hai tia ngoài cách nhau mấy ô?','Marker 3. How many squares between the outer rays?')],
+    return [art,[t('Bắt đầu với chùm sáng trắng.','Start with white light.'),t('Vạch 1, dải màu rộng 1 ô.','Marker 1, one square wide.'),t('Vạch 2, rộng 2 ô. Thử xa thêm.','Marker 2, two squares wide. Go farther.'),t('Đã tới vạch 3. Hai tia ngoài cách nhau bao nhiêu ô?','Marker 3. How many squares between the outer rays?')],
       [t('Bật tia sáng','Light on'),t('Ra xa 2×','Move to 2×'),t('Ra xa 3×','Move to 3×')],['2','3','6'],1,t('3 ô. Trong hình, khoảng cách tăng gấp ba thì bề rộng cũng tăng gấp ba.','Three squares. Triple the distance and the width triples in this diagram.'),t('Đếm khoảng trống giữa bốn vạch nhỏ trên màn.','Count the gaps between the four ticks on the screen.')];
   });
 
@@ -154,7 +154,7 @@
       return (i<k?pop(path(`M${x} 125Q180 ${21*i-75} ${y} 125`,'none',[teal,red,navy,'#8857b0','#aa6200'][i],4),i):'')+
         [x,y].map((p,j)=>dot(p,125,15,i<k?teal:navy)+txt(p,130,j?10-i:1+i,15,'white')).join('');
     })+txt(180,181,k?k+' × 11':'1 + 2 + … + 10',22);
-    return [art,Array.from({length:6},(_,i)=>i===5?t('Có 5 cặp, mỗi cặp là 11. Tổng bằng mấy?','Five pairs of 11. What is the sum?'):t('Đã ghép '+i+' đôi. Nối '+(i+1)+' với '+(10-i)+'.',i+' pairs made. Join '+(i+1)+' and '+(10-i)+'.')),
+    return [art,Array.from({length:6},(_,i)=>i===5?t('Có 5 cặp, mỗi cặp là 11. Tổng bằng bao nhiêu?','Five pairs of 11. What is the sum?'):t('Đã ghép '+i+' đôi. Nối '+(i+1)+' với '+(10-i)+'.',i+' pairs made. Join '+(i+1)+' and '+(10-i)+'.')),
       Array(5).fill(t('Nối một đôi','Pair cards')),['50','55','110'],1,t('5 × 11 = 55. Mỗi số chỉ được dùng đúng một lần.','5 × 11 = 55. Every number is used once.'),t('Mười thẻ chỉ tạo thành 5 đôi. Mỗi đôi có tổng 11.','Ten cards make five pairs, each worth 11.')];
   });
 
@@ -195,7 +195,7 @@
       '<g data-ball="'+k+'">'+dot([33,129,177,177][k],[199,103,55,151][k],7,k===2?red:'white')+'</g>'+
       txt(270,76,t('Bàn 6 × 4','Table 6 × 4'),18)+txt(270,117,t(['Bắt đầu','Chạm thành','Soi gương','Gập lại'],['Start','Hit rail','Mirror','Fold back'])[k],16,teal)+
       repeat(5,i=>txt(193,203-i*24,i,12));
-    return [art,[t('Bắt đầu ở độ cao 0. Đi lên theo đường chéo.','Start at height zero. Move diagonally up.'),t('Bước 4, bi chạm thành trên. Thêm một bàn trong gương.','Step 4 hits the top rail. Add a mirror table.'),t('Đi thẳng thêm 2 ô trong gương rồi gập hình xuống.','Continue two squares straight in the mirror. Fold down.'),t('Từ độ cao 4, bi đi xuống 2 ô. Bi đến cạnh phải ở độ cao mấy ô?','From height 4 the ball drops 2 squares. What is its height on the right?')],
+    return [art,[t('Bắt đầu ở độ cao 0. Đi lên theo đường chéo.','Start at height zero. Move diagonally up.'),t('Bước 4, bi chạm thành trên. Thêm một bàn trong gương.','Step 4 hits the top rail. Add a mirror table.'),t('Đi thẳng thêm 2 ô trong gương rồi gập hình xuống.','Continue two squares straight in the mirror. Fold down.'),t('Từ độ cao 4, bi đi xuống 2 ô. Bi đến cạnh phải ở độ cao bao nhiêu ô?','From height 4 the ball drops 2 squares. What is its height on the right?')],
       [t('Lăn tới thành','Roll to rail'),t('Mở gương','Unfold'),t('Gập xuống','Fold down')],['2','4','6'],0,t('4 − 2 = 2. Đường thẳng trong gương đã cho ta đúng đường nảy của bi.','4 − 2 = 2. The straight line in the mirror reveals the bounce.'),t('6 là độ cao trong gương. Khi gập lại, bi ở dưới thành 2 ô.','6 is the mirror height. Fold down to land two squares below the rail.')];
   });
 

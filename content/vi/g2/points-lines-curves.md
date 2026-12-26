@@ -85,7 +85,7 @@ Ví dụ, gọi là điểm $M$.
 :::
 
 :::exercise
-Đoạn thẳng $MN$ có mấy đầu?
+Đoạn thẳng $MN$ có bao nhiêu đầu?
 
 ::hint
 Em chỉ vào nơi đoạn thẳng bắt đầu và nơi nó kết thúc rồi đếm nhé.

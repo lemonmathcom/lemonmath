@@ -165,7 +165,7 @@
       "Join two equal strips and mark 0, 1, 2. Identify one unit before counting intervals. Use knotted string to make the marks tactile."
     ],
     "home": [
-      "Vẽ hai trục từ 0 đến 2, một trục có 8 khoảng đều và một trục có 16 khoảng đều. Số 1 nằm sau mấy bước trên mỗi trục?",
+      "Vẽ hai trục từ 0 đến 2, một trục có 8 khoảng đều và một trục có 16 khoảng đều. Số 1 nằm sau bao nhiêu bước trên mỗi trục?",
       "Draw two lines from 0 to 2, with 8 and 16 equal intervals respectively. How many steps reach 1 on each line?"
     ],
     "hint": [
@@ -175,7 +175,7 @@
     "items": [
       {
         "q": [
-          "Từ 0 đến 2 có 8 khoảng bằng nhau. Đi từ 0 mấy khoảng để tới số 3/4?",
+          "Từ 0 đến 2 có 8 khoảng bằng nhau. Đi từ 0 bao nhiêu khoảng để tới số 3/4?",
           "There are 8 equal intervals from 0 to 2. How many intervals from 0 reach the number 3/4?"
         ],
         "choices": [
@@ -191,7 +191,7 @@
       },
       {
         "q": [
-          "Từ 0 đến 3 có 12 khoảng bằng nhau. Số 5/4 cách 0 mấy khoảng?",
+          "Từ 0 đến 3 có 12 khoảng bằng nhau. Số 5/4 cách 0 bao nhiêu khoảng?",
           "There are 12 equal intervals from 0 to 3. How many intervals from 0 reach 5/4?"
         ],
         "choices": [
@@ -217,7 +217,7 @@
       },
       {
         "q": [
-          "Thước từ 0 đến 2 m chia thành 16 khoảng bằng nhau. Từ 0 tới mốc 3/4 m có mấy khoảng?",
+          "Thước từ 0 đến 2 m chia thành 16 khoảng bằng nhau. Từ 0 tới mốc 3/4 m có bao nhiêu khoảng?",
           "A ruler from 0 to 2 m has 16 equal intervals. How many intervals are there from 0 to 3/4 m?"
         ],
         "choices": [
@@ -270,7 +270,7 @@
       },
       {
         "q": [
-          "Có 15 thẻ, 2/3 số thẻ mang hình tròn. Có mấy thẻ hình tròn?",
+          "Có 15 thẻ, 2/3 số thẻ mang hình tròn. Có bao nhiêu thẻ hình tròn?",
           "Of 15 cards, 2/3 show a circle. How many show a circle?"
         ],
         "choices": [
@@ -284,7 +284,7 @@
         ],
         "feedback": [
           [
-            "Em vừa tìm số thẻ trong một nhóm. Tử số cho biết cần lấy mấy nhóm?",
+            "Em vừa tìm số thẻ trong một nhóm. Tử số cho biết cần lấy bao nhiêu nhóm?",
             "You found one group. How many groups does the numerator ask for?"
           ],
           [
@@ -361,7 +361,7 @@
         ],
         "feedback": [
           [
-            "Một nhóm có mấy ô? Ô trống hỏi số ô trong một nhóm hay số nhóm đã tô?",
+            "Một nhóm có bao nhiêu ô? Ô trống hỏi số ô trong một nhóm hay số nhóm đã tô?",
             "How many tiles make one group? Does the blank count tiles in one group or shaded groups?"
           ],
           [
@@ -372,7 +372,7 @@
       },
       {
         "q": [
-          "Một hình gồm 16 ô vuông bằng nhau, trong đó 12 ô đã tô. Diện tích đã tô bằng mấy phần tư diện tích cả hình?",
+          "Một hình gồm 16 ô vuông bằng nhau, trong đó 12 ô đã tô. Diện tích đã tô bằng bao nhiêu phần tư diện tích cả hình?",
           "A shape consists of 16 equal squares. Of these, 12 are shaded. How many quarters of the whole area are shaded?"
         ],
         "choices": [
@@ -791,7 +791,7 @@
       "Four bags each hold x counters. Removing 3 counters in total leaves 21. Put the 3 back and share equally among the 4 bags. Show each operation on both sides and check."
     ],
     "home": [
-      "Con đã làm cùng một phép tính gì ở hai vế? Khi thay lại, mỗi vế bằng mấy?",
+      "Con đã làm cùng một phép tính gì ở hai vế? Khi thay lại, mỗi vế bằng bao nhiêu?",
       "What did you do to both sides? After substitution, what does each side equal?"
     ],
     "hint": [

@@ -9,7 +9,7 @@ description: "Toán lớp 2 • Ki-lô-gam, lít, dm, m, km, tiền Việt Nam, 
 
 ## Mở đầu
 
-:::objects Đồ bà mua: một túi gạo và mấy củ khoai lang
+:::objects Đồ bà mua: một túi gạo và vài củ khoai lang
 🍚 1
 🍠 2
 :::
@@ -38,7 +38,7 @@ Vì $1$ m bằng $10$ dm và mỗi đề-xi-mét bằng $10$ cm, nên một mét
 :::
 
 :::note Tiền Việt Nam
-Đơn vị tiền Việt Nam là **đồng**. Muốn biết mấy tờ tiền có giá trị bao nhiêu, em cộng giá trị của chúng; muốn tìm tiền trả lại, em lấy số tiền đưa trừ đi giá tiền. Ví dụ, hai tờ $500$ đồng có giá trị $500+500=1000$ đồng.
+Đơn vị tiền Việt Nam là **đồng**. Muốn biết một số tờ tiền có giá trị bao nhiêu, em cộng giá trị của chúng; muốn tìm tiền trả lại, em lấy số tiền đưa trừ đi giá tiền. Ví dụ, hai tờ $500$ đồng có giá trị $500+500=1000$ đồng.
 :::
 
 :::definition Ngày, giờ, phút và tháng
@@ -179,7 +179,7 @@ Vậy a) Lan có $9000$ đồng; b) Lan còn lại $6000$ đồng.
 :::example
 a) Kim dài của đồng hồ chỉ số $6$, kim ngắn ở giữa số $8$ và số $9$. Đồng hồ chỉ mấy giờ?
 
-b) Hôm nay là ngày $26$ tháng $4$. Sinh nhật Mai vào ngày $3$ tháng $5$. Hỏi còn mấy ngày nữa là đến sinh nhật Mai?
+b) Hôm nay là ngày $26$ tháng $4$. Sinh nhật Mai vào ngày $3$ tháng $5$. Hỏi còn bao nhiêu ngày nữa là đến sinh nhật Mai?
 
 **Kiến thức:** với kim dài, mỗi số trên mặt đồng hồ ứng với $5$ phút. Tháng $4$ có $30$ ngày, nên sau ngày $30$ tháng $4$ là ngày $1$ tháng $5$.
 
@@ -244,7 +244,7 @@ Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nh
 
 Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
-**Tự kiểm tra.** Trước khi trả lời câu hỏi của bà, em cộng số gạo và số khoai trước. Trong giỏ còn có thể đựng thêm mấy ki-lô-gam nữa?
+**Tự kiểm tra.** Trước khi trả lời câu hỏi của bà, em cộng số gạo và số khoai trước. Trong giỏ còn có thể đựng thêm bao nhiêu ki-lô-gam nữa?
 
 ### Nhận biết
 
@@ -342,7 +342,7 @@ Một đường gấp khúc gồm ba đoạn thẳng dài $15$ cm, $20$ cm và $
 
 **Các bước gợi ý**
 1. Cộng ba độ dài.
-2. Đếm xem kết quả có mấy chục xăng-ti-mét.
+2. Đếm xem kết quả có bao nhiêu chục xăng-ti-mét.
 
 ::solution
 Bài giải
@@ -442,7 +442,7 @@ Nam bắt đầu đọc sách lúc $8$ giờ tối và đọc trong $30$ phút. 
 **Kiến thức:** kim dài đi từ số này sang số kế tiếp là $5$ phút.
 
 **Các bước gợi ý**
-1. Có mấy lần năm thì được $30$?
+1. Có bao nhiêu lần năm thì được $30$?
 2. Giờ vẫn chưa thay đổi.
 
 ::solution
@@ -461,10 +461,10 @@ Vậy khi Nam đọc xong, kim dài chỉ số $6$ và lúc đó là $8$ giờ r
 Một sợi ruy băng dài $1$ m. Mai cắt sợi ruy băng thành các đoạn bằng nhau, mỗi đoạn dài $2$ dm. Hỏi Mai cắt được bao nhiêu đoạn?
 
 ::hint
-**Kiến thức:** đổi mét ra đề-xi-mét trước, rồi tìm xem có mấy lần $2$ dm.
+**Kiến thức:** đổi mét ra đề-xi-mét trước, rồi tìm xem có bao nhiêu lần $2$ dm.
 
 **Các bước gợi ý**
-1. $1$ m bằng mấy đề-xi-mét?
+1. $1$ m bằng bao nhiêu đề-xi-mét?
 2. Chia cho $2$.
 
 ::solution

@@ -50,14 +50,14 @@ Vậy $7\times6=42$.
 
 ## Từ nhân sang chia
 
-Lan có $28$ ngôi sao. Mỗi tuần đi học, Lan được $7$ ngôi sao. Em tính xem Lan đã đi học mấy tuần nhé.
+Lan có $28$ ngôi sao. Mỗi tuần đi học, Lan được $7$ ngôi sao. Em tính xem Lan đã đi học bao nhiêu tuần nhé.
 
 :::objects 28 ngôi sao xếp thành 4 tuần
 ⭐ 7 4
 :::
 
 :::example Tính $28:7$
-**Lời giải.** Em tìm xem mấy nhóm $7$ thì được $28$. Trong bảng nhân $7$ có $7\times4=28$.
+**Lời giải.** Em tìm xem bao nhiêu nhóm $7$ thì được $28$. Trong bảng nhân $7$ có $7\times4=28$.
 
 Vậy $28:7=4$. Lan đã đi học $4$ tuần.
 :::
@@ -104,7 +104,7 @@ Số ngày là: $7\times5=35$ (ngày).
 Tính: $14:7$, $49:7$, $63:7$.
 
 ::hint
-Em dò từng số bị chia trong bảng nhân $7$. Lấy $7$ nhân với mấy thì được số đó?
+Em dò từng số bị chia trong bảng nhân $7$. Lấy $7$ nhân với bao nhiêu thì được số đó?
 
 ::solution
 $7\times2=14$ nên $14:7=2$.
@@ -115,7 +115,7 @@ $7\times9=63$ nên $63:7=9$.
 :::
 
 :::exercise
-Một chuyến đi chơi dài $56$ ngày. Hỏi chuyến đi dài mấy tuần?
+Một chuyến đi chơi dài $56$ ngày. Hỏi chuyến đi dài bao nhiêu tuần?
 
 ::hint
 Mỗi tuần có $7$ ngày. Em chia số ngày của chuyến đi cho số ngày trong một tuần nhé.
@@ -162,7 +162,7 @@ D. $72$
 $7\times10=70$, bớt đi $7$ được $63$. Phương án A là $7+9$.
 
 ::sa TH
-Có $35$ ngày. Hỏi có mấy tuần?
+Có $35$ ngày. Hỏi có bao nhiêu tuần?
 ::key 5
 $7\times5=35$ nên $35:7=5$ tuần.
 :::

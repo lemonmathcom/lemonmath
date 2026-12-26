@@ -60,12 +60,12 @@ Vậy số cần tìm là $4$.
 
 :::
 
-Lần này số nhân không còn dễ thấy ngay. Em tự hỏi: mẫu số cũ nhân với mấy thì ra mẫu số mới?
+Lần này số nhân không còn dễ thấy ngay. Em tự hỏi: mẫu số cũ nhân với bao nhiêu thì ra mẫu số mới?
 
 :::example Tìm số nhân
 Tìm số thích hợp: $\dfrac{3}{5}=\dfrac{?}{20}$.
 
-**Lời giải.** Ta tìm số nhân bằng cách hỏi: $5$ nhân mấy được $20$? Đó là $20:5=4$. Nhân cả tử số với $4$:
+**Lời giải.** Ta tìm số nhân bằng cách hỏi: $5$ nhân bao nhiêu được $20$? Đó là $20:5=4$. Nhân cả tử số với $4$:
 $$\frac{3}{5}=\frac{3\times4}{5\times4}=\frac{12}{20}.$$
 Vậy số cần tìm là $12$.
 
@@ -132,7 +132,7 @@ Tìm số thích hợp: $\dfrac{1}{3}=\dfrac{?}{6}$.
 **Kiến thức:** nhân cả tử số và mẫu số với cùng một số.
 
 **Gợi ý các bước:**
-1. $3$ nhân mấy được $6$?
+1. $3$ nhân bao nhiêu được $6$?
 2. Em cần nhân tử số với số nào để giữ nguyên giá trị phân số?
 
 ::solution
@@ -150,7 +150,7 @@ Vậy số thích hợp là $2$.
 Tìm số thích hợp: $\dfrac{4}{5}=\dfrac{12}{?}$.
 
 ::hint
-**Kiến thức:** tử số $4$ thành $12$ nên đã nhân với mấy?
+**Kiến thức:** tử số $4$ thành $12$ nên đã nhân với bao nhiêu?
 
 **Gợi ý các bước:**
 1. Tìm số nhân: $12:4$.
@@ -196,7 +196,7 @@ Tìm số thích hợp: $\dfrac{8}{12}=\dfrac{?}{3}$.
 **Kiến thức:** chia cả tử số và mẫu số cho cùng một số.
 
 **Gợi ý các bước:**
-1. $12$ chia mấy được $3$?
+1. $12$ chia bao nhiêu được $3$?
 2. Em sẽ chia tử số cho số nào?
 
 ::solution
@@ -374,7 +374,7 @@ Tìm số thích hợp: $\dfrac{15}{20}=\dfrac{?}{4}$.
 $20:5=4$ nên $15:5=3$.
 
 ::sa TH
-An và Bình có hai thanh sô-cô-la giống hệt nhau. An bẻ thanh của mình thành $6$ miếng bằng nhau và ăn $4$ miếng. Bình bẻ thanh của mình thành $12$ miếng bằng nhau. Hỏi Bình cần ăn mấy miếng để phần sô-cô-la hai bạn ăn bằng nhau?
+An và Bình có hai thanh sô-cô-la giống hệt nhau. An bẻ thanh của mình thành $6$ miếng bằng nhau và ăn $4$ miếng. Bình bẻ thanh của mình thành $12$ miếng bằng nhau. Hỏi Bình cần ăn bao nhiêu miếng để phần sô-cô-la hai bạn ăn bằng nhau?
 ::key 8
 An đã ăn $\dfrac{4}{6}$ thanh sô-cô-la. Ta có $\dfrac{4}{6}=\dfrac{4\times2}{6\times2}=\dfrac{8}{12}$. Vậy Bình cần ăn $8$ miếng.
 :::

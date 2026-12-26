@@ -3,7 +3,7 @@ title: Chính sách bảo mật
 description: Lemonmath thu những dữ liệu nào, để làm gì, lưu bao lâu, ai được tiếp cận, và bạn xem, sửa, xoá dữ liệu của mình như thế nào. Viết rõ ràng cho học sinh, phụ huynh và thầy cô.
 ---
 
-*Bản cập nhật ngày 19/12/2026.* (Bản trước có hiệu lực từ 13/12/2026.) Thầy cô dùng Lớp học của tôi xem thêm [Điều khoản dành cho thầy cô](../dieu-khoan-giao-vien/).
+*Bản cập nhật ngày 25/12/2026.* (Bản trước có hiệu lực từ 19/12/2026.) Thầy cô dùng Lớp học của tôi xem thêm [Điều khoản dành cho thầy cô](../dieu-khoan-giao-vien/).
 
 Khi chỉ đọc bài, làm bài test và đánh dấu bài đã học, mọi thứ nằm trên chính máy của bạn, Lemonmath không nhận được. Chỉ khi bạn dùng mã học tập, nhóm học tập, phòng đấu, tài khoản giáo viên, lớp học hay đăng ký nhận email tài liệu mới, Lemonmath mới lưu một ít dữ liệu, đúng phần cần cho việc đó, và tự xoá khi hết cần.
 
@@ -11,10 +11,9 @@ Trang này viết theo Luật Bảo vệ dữ liệu cá nhân năm 2025 và Ngh
 
 ## Ai chịu trách nhiệm về dữ liệu của bạn?
 
-Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và quản lý. Người này chịu trách nhiệm về việc xử lý dữ liệu cá nhân trên website.
+Lemonmath (lemonmath.com) là bên kiểm soát và xử lý dữ liệu cá nhân trên website này, và chịu trách nhiệm về mọi việc xử lý dữ liệu được nêu trong trang. Mọi câu hỏi và yêu cầu về dữ liệu, bạn gửi về địa chỉ dưới đây.
 
 - Email: **[support@lemonmath.com](mailto:support@lemonmath.com)**
-- Điện thoại: [+84 396 281 258](tel:+84396281258)
 - Các cách liên hệ khác: xem [trang Liên hệ](../lien-he/).
 
 ## Lemonmath lưu gì, ở đâu, để làm gì?

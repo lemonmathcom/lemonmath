@@ -27,7 +27,7 @@ const H = (...v) => ['cube',...v]
 
 module.exports = {
   "simultaneous-equations-intro": () => [
-    C("Ghép toa tàu", "Bạn lắp đoàn tàu đồ chơi 8 toa cho 40 hành khách. Toa nhỏ có 4 ghế, toa lớn có 6 ghế. Chọn mấy toa nhỏ để mỗi người có đúng một ghế, không thừa ghế nào?", "Toa nhỏ", [2,4,6], (x,i) => {
+    C("Ghép toa tàu", "Bạn lắp đoàn tàu đồ chơi 8 toa cho 40 hành khách. Toa nhỏ có 4 ghế, toa lớn có 6 ghế. Chọn bao nhiêu toa nhỏ để mỗi người có đúng một ghế, không thừa ghế nào?", "Toa nhỏ", [2,4,6], (x,i) => {
       return [`${f(x)} toa`, B([x,8-x],'Nhỏ','Lớn'),
         `Có ${f(x)} toa nhỏ và ${f(8-x)} toa lớn.`,
         `Gọi số toa nhỏ và lớn là a, b. Điều kiện là a + b = 8 và 4a + 6b = 40.`,
@@ -120,7 +120,7 @@ module.exports = {
     }),
   ],
   "linear-inequalities-one-unknown": () => [
-    C("Xếp thùng lên xe", "Xe chỉ được chở tối đa 500 kg hàng. Sau khi cân phần đã xếp lên xe, bạn cần tính xem có thể thêm nhiều nhất mấy thùng nguyên, mỗi thùng nặng 35 kg.", "Hàng có sẵn", [80,130,210], (x,i) => {
+    C("Xếp thùng lên xe", "Xe chỉ được chở tối đa 500 kg hàng. Sau khi cân phần đã xếp lên xe, bạn cần tính xem có thể thêm nhiều nhất bao nhiêu thùng nguyên, mỗi thùng nặng 35 kg.", "Hàng có sẵn", [80,130,210], (x,i) => {
       const y=floor((500-x)/35)
       return [`${f(x)} kg`, B([x,35*y,500],'Đã có','Thêm','Tối đa'),
         `Cột cuối là giới hạn 500 kg, hai cột trước là các phần tải trọng.`,
@@ -129,7 +129,7 @@ module.exports = {
         `Xếp ${f(y)} thùng, tổng ${f(x+35*y)} kg. Nếu thêm một thùng sẽ thành ${f(x+35*y+35)} kg, vượt giới hạn.`
       ]
     }),
-    C("Đọc cho hết truyện", "Bạn muốn đọc xong sách trước ngày trả. Mỗi tối bạn đọc được nhiều nhất 18 trang. Với số trang còn lại, cần dành ít nhất mấy buổi tối, kể cả tối đọc dở một phần?", "Trang còn lại", [72,89,112], (x,i) => {
+    C("Đọc cho hết truyện", "Bạn muốn đọc xong sách trước ngày trả. Mỗi tối bạn đọc được nhiều nhất 18 trang. Với số trang còn lại, cần dành ít nhất bao nhiêu buổi tối, kể cả tối đọc dở một phần?", "Trang còn lại", [72,89,112], (x,i) => {
       return [`${f(x)} trang`, F(x+' trang','18 mỗi tối',ceil(x/18)+' tối'),
         `Số trang cần đọc là ${f(x)}. Mỗi tối đọc tối đa 18 trang.`,
         `Gọi n là số tối, ta cần 18n ≥ ${f(x)} để đủ thời gian.`,
@@ -647,7 +647,7 @@ module.exports = {
         `Ghi quãng đường xấp xỉ ${f(fmt((x+2)*sqrt(2)))} m. Chỉ làm tròn sau khi đã cộng hai căn cùng loại.`
       ]
     }),
-    C("Tính số vòng dây", "Bạn có x − 4 mét dây để làm vòng trang trí, mỗi vòng cần √x + 2 mét. Với từng x đã cho, bạn làm trọn được mấy vòng vừa hết cuộn nếu không hao dây?", "Giá trị x", [9,16,36], (x,i) => {
+    C("Tính số vòng dây", "Bạn có x − 4 mét dây để làm vòng trang trí, mỗi vòng cần √x + 2 mét. Với từng x đã cho, bạn làm trọn được bao nhiêu vòng vừa hết cuộn nếu không hao dây?", "Giá trị x", [9,16,36], (x,i) => {
       return [`x = ${f(x)}`, F((x-4)+' m',(sqrt(x)+2)+' m/vòng',sqrt(x)-2+' vòng'),
         `Lấy ${f(x-4)} m dây chia cho chiều dài mỗi vòng.`,
         `Với x > 4, mẫu dương. Tách x − 4 = (√x − 2)(√x + 2).`,
@@ -703,7 +703,7 @@ module.exports = {
         `Cắt thanh ${f(2*n)} dm. Trung điểm ở ngay trên trục đối xứng x = 0.`
       ]
     }),
-    C("Đường thẳng sát vòm", "Bạn vẽ mép cong y = x² rồi đặt thước theo đường y = 2x + b. Khi đổi b để trượt thước song song, bạn phải đánh dấu mấy điểm chung với mép cong?", "Độ dịch b", [-2,-1,0], (x,i) => {
+    C("Đường thẳng sát vòm", "Bạn vẽ mép cong y = x² rồi đặt thước theo đường y = 2x + b. Khi đổi b để trượt thước song song, bạn phải đánh dấu bao nhiêu điểm chung với mép cong?", "Độ dịch b", [-2,-1,0], (x,i) => {
       return [`b = ${f(x)}`, S(...Array.from({length:8},(_,j)=>[j/2-1,(j/2-1)**2,j/2-.5,(j/2-.5)**2]),[-1,x-2,3,x+6]),
         `Đường thẳng nghiêng được dịch lên hoặc xuống theo b = ${f(x)}.`,
         `Đặt x² = 2x + b rồi chuyển vế, ta được (x − 1)² = 1 + b.`,

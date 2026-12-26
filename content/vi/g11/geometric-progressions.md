@@ -77,7 +77,7 @@ Vậy $u_1=3$, $q=2$ và $u_n=3\cdot2^{n-1}$.
 Bây giờ ta trả lời câu hỏi ở đầu bài.
 
 :::example Gửi tiết kiệm lãi kép
-Gửi $100$ triệu đồng với lãi suất $6\%$ một năm, lãi kép. Hỏi sau $10$ năm số tiền là bao nhiêu (làm tròn đến hàng phần trăm của triệu đồng)? Sau ít nhất mấy năm thì số tiền ít nhất gấp đôi?
+Gửi $100$ triệu đồng với lãi suất $6\%$ một năm, lãi kép. Hỏi sau $10$ năm số tiền là bao nhiêu (làm tròn đến hàng phần trăm của triệu đồng)? Sau ít nhất bao nhiêu năm thì số tiền ít nhất gấp đôi?
 
 **Hiểu đề.** Gọi $u_n$ là số tiền sau $n$ năm. Mỗi năm số tiền được nhân với $1{,}06$. Ta cần $u_{10}$ và số nguyên dương $n$ nhỏ nhất thoả mãn $u_n\ge200$.
 
@@ -130,7 +130,7 @@ Vậy $S_{10}=3069$ và $S_6=15{,}75$.
 Cuối cùng là một bài toán về sự lan truyền.
 
 :::example Chia sẻ một bài đăng
-Giả sử một bài đăng trên mạng xã hội được $1$ người chia sẻ ở vòng thứ nhất, và mỗi người chia sẻ ở một vòng lại khiến $3$ người mới chia sẻ ở vòng sau. Gọi $a_n$ là số người chia sẻ ở vòng thứ $n$. Tính tổng số người đã chia sẻ sau $6$ vòng, và cho biết sau mấy vòng thì tổng đó lần đầu tiên vượt $1000$.
+Giả sử một bài đăng trên mạng xã hội được $1$ người chia sẻ ở vòng thứ nhất, và mỗi người chia sẻ ở một vòng lại khiến $3$ người mới chia sẻ ở vòng sau. Gọi $a_n$ là số người chia sẻ ở vòng thứ $n$. Tính tổng số người đã chia sẻ sau $6$ vòng, và cho biết sau bao nhiêu vòng thì tổng đó lần đầu tiên vượt $1000$.
 
 **Lời giải.** Số người mỗi vòng là $1, 3, 9, 27, \dots$, tức cấp số nhân $a_n=3^{n-1}$ với $a_1=1$ và $q=3$. Tổng sau $n$ vòng là
 $$S_n=\dfrac{1\cdot\left(3^n-1\right)}{3-1}=\dfrac{3^n-1}{2}.$$

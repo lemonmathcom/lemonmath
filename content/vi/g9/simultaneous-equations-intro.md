@@ -430,7 +430,7 @@ Phương trình $x+2y=9$ có bao nhiêu nghiệm $(x; y)$ mà $x$ và $y$ đều
 $x=9-2y>0$ nên $y\in\{1; 2; 3; 4\}$, cho các nghiệm $(7; 1)$, $(5; 2)$, $(3; 3)$, $(1; 4)$.
 
 ::sa TH
-Trong sân nhà bà có $x$ con mèo và $y$ con gà, tất cả $9$ con với $26$ cái chân. Ta có hệ phương trình $\begin{cases} x+y=9\\ 4x+2y=26. \end{cases}$ Trong ba cặp số $(3; 6)$, $(4; 5)$, $(5; 4)$ có đúng một cặp là nghiệm của hệ. Nhà bà có mấy con mèo?
+Trong sân nhà bà có $x$ con mèo và $y$ con gà, tất cả $9$ con với $26$ cái chân. Ta có hệ phương trình $\begin{cases} x+y=9\\ 4x+2y=26. \end{cases}$ Trong ba cặp số $(3; 6)$, $(4; 5)$, $(5; 4)$ có đúng một cặp là nghiệm của hệ. Nhà bà có bao nhiêu con mèo?
 ::key 4
 Cả ba cặp đều thoả mãn $x+y=9$. Thay vào phương trình thứ hai: $4\cdot3+2\cdot6=24$, $4\cdot4+2\cdot5=26$, $4\cdot5+2\cdot4=28$. Vậy nghiệm là $(4; 5)$, nhà bà có $4$ con mèo.
 :::

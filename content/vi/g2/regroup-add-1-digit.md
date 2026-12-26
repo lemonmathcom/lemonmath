@@ -45,7 +45,7 @@ Gộp thêm thì cộng vào. Em tính $28+6$. Đơn vị · $8+6=14$, viết $4
 $69+7=\square$
 
 ::hint
-Gộp chín với bảy. Sau khi bó một chục, còn mấy chiếc rời?
+Gộp chín với bảy. Sau khi bó một chục, còn bao nhiêu chiếc rời?
 
 ::solution
 Đơn vị · $9+7=16$. Viết $6$, nhớ $1$. Chục · $6+0+1=7$. $69+7=76$.
@@ -67,7 +67,7 @@ Cộng bốn với tám trước. Bó mới sẽ được cộng vào hàng nào
 $37+5=\square$
 
 ::hint
-Bảy cộng năm giống ví dụ bút chì. Lần này em có sẵn mấy chục?
+Bảy cộng năm giống ví dụ bút chì. Lần này em có sẵn bao nhiêu chục?
 
 ::solution
 Đơn vị · $7+5=12$. Viết $2$, nhớ $1$. Chục · $3+0+1=4$. $37+5=42$.

@@ -145,7 +145,7 @@ Vậy kho có $6\,750$ cái bút.
 - Tích của một hàng có hai chữ số: viết hàng đơn vị, nhớ hàng chục sang hàng bên trái.
 - Ở mỗi hàng tiếp theo, em nhân trước rồi cộng số nhớ, kể cả khi gặp chữ số $0$.
 - Kiểm tra bằng cách làm tròn số rồi ước lượng, và nhớ ghi đơn vị trong đáp số.
-Quay lại câu hỏi đầu bài: nhân từng hàng, nhớ đúng chỗ là em tìm được số quyển vở của cả mấy thùng. Em nhớ làm vài bài luyện tập bên dưới để tay quen dần nhé.
+Quay lại câu hỏi đầu bài: nhân từng hàng, nhớ đúng chỗ là em tìm được số quyển vở của tất cả các thùng. Em nhớ làm vài bài luyện tập bên dưới để tay quen dần nhé.
 
 Số có bốn chữ số chỉ dài hơn một chút thôi, cách nhân vẫn y như cũ. Em nhớ cộng phần nhớ vào hàng bên trái nhé.
 
@@ -204,7 +204,7 @@ b) $1\,507\times4$.
 **Kiến thức:** tích của một hàng có hai chữ số thì viết hàng đơn vị và nhớ hàng chục sang hàng bên trái.
 
 **Gợi ý các bước:**
-1. Sau khi nhân ở hàng đơn vị, em viết chữ số nào và nhớ mấy chục?
+1. Sau khi nhân ở hàng đơn vị, em viết chữ số nào và nhớ bao nhiêu chục?
 2. Ở hàng sau, nhân xong rồi cộng số nhớ.
 
 ::solution
@@ -352,7 +352,7 @@ b) Một đơn hàng cần $5\,000$ cái bánh. Hỏi $3$ ngày làm xong thì c
 **Kiến thức:** nhiều ngày, mỗi ngày làm số bánh bằng nhau thì dùng phép nhân; "còn thiếu" thì dùng phép trừ.
 
 **Gợi ý các bước:**
-1. Mỗi ngày nhà máy làm được bao nhiêu cái bánh? Đề bài hỏi về mấy ngày?
+1. Mỗi ngày nhà máy làm được bao nhiêu cái bánh? Đề bài hỏi về bao nhiêu ngày?
 2. Câu a), em nhân để tìm số bánh đã làm. Câu b), lấy số bánh cần có trừ đi số đã làm.
 3. Thử lại bằng ước lượng.
 

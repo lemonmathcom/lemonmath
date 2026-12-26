@@ -61,7 +61,7 @@ Hai nhóm gộp lại được $7$.
 :::
 
 :::exercise
-Sau $7$ là mấy?
+Sau $7$ là số nào?
 
 ::hint
 Em tìm số bảy trên tia số. Số nào ở ngay bên phải?
@@ -73,7 +73,7 @@ Em tìm số bảy trên tia số. Số nào ở ngay bên phải?
 ## Em làm tiếp
 
 :::exercise
-Trước $10$ là mấy?
+Trước $10$ là số nào?
 
 ::hint
 Em đọc ngược từ mười. Em đọc số nào tiếp theo?
@@ -137,7 +137,7 @@ Số liền sau của $8$ là số nào?
 Sau $8$ là $7$, rồi đến $6$.
 
 ::sa NB
-Trên bánh sinh nhật của An có $7$ cây nến. Mẹ cắm thêm $1$ cây nến nữa. Hỏi có tất cả mấy cây nến?
+Trên bánh sinh nhật của An có $7$ cây nến. Mẹ cắm thêm $1$ cây nến nữa. Hỏi có tất cả bao nhiêu cây nến?
 ::key 8
 Đếm tiếp sau $7$ là $8$. Có $8$ cây nến.
 :::

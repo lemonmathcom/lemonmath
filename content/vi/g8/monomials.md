@@ -51,7 +51,7 @@ Trong đơn thức thu gọn $-5x^2y$:
 - **bậc** của đơn thức là tổng các số mũ của các biến: $2+1=3$.
 :::
 
-Đừng lo nếu mấy quy ước này lúc đầu thấy lạ. Số mũ của $y$ là $1$ dù ta không viết ra, vì $y=y^1$. Một số khác $0$ là đơn thức bậc $0$. Còn số $0$ cũng là đơn thức, gọi là đơn thức không, và riêng nó thì không có bậc.
+Đừng lo nếu những quy ước này lúc đầu thấy lạ. Số mũ của $y$ là $1$ dù ta không viết ra, vì $y=y^1$. Một số khác $0$ là đơn thức bậc $0$. Còn số $0$ cũng là đơn thức, gọi là đơn thức không, và riêng nó thì không có bậc.
 
 ## Các phép tính với đơn thức
 

@@ -35,7 +35,7 @@ const reviewDir = 'vi/on-hk1';
 const examples = {
   5: {
     heading: 'Còn nước, sao không rót đầy thêm một chai?',
-    question: 'Có 2,9 lít nước và nhiều chai rỗng, mỗi chai đựng được 0,5 lít. Em rót đầy được nhiều nhất mấy chai?',
+    question: 'Có 2,9 lít nước và nhiều chai rỗng, mỗi chai đựng được 0,5 lít. Em rót đầy được nhiều nhất bao nhiêu chai?',
     work: 'Năm chai cần 5 × 0,5 = 2,5 lít. Em còn 2,9 − 2,5 = 0,4 lít, ít hơn 0,5 lít. Vậy em chỉ rót đầy được <b>5 chai</b>. Dù 2,9 : 0,5 = 5,8, làm tròn lên sẽ tính cả một chai chưa đầy.',
     next: 'Nếu vẫn có 2,9 lít nước nhưng mỗi chai chỉ đựng 0,4 lít thì sao?',
     answer: 'Em rót đầy 7 chai vì 7 × 0,4 = 2,8 lít. Còn 0,1 lít, chưa đủ cho chai thứ tám.'

@@ -213,7 +213,7 @@ Lượng giác có nhiều công thức, và lúc đầu chẳng ai nhớ hết 
 :::
 
 :::tip Phác đồ thị rồi mới đếm nghiệm
-Trước khi giải $\cos(\theta-\alpha)=0{,}4$, hãy phác đường côsin trên khoảng mới của $\theta-\alpha$ và đếm xem đường thẳng $0{,}4$ cắt nó mấy lần. Khi đó bạn biết trước mình cần tìm bao nhiêu nghiệm. Với bài được dùng máy tính, hãy thay từng nghiệm vào phương trình ban đầu để kiểm tra.
+Trước khi giải $\cos(\theta-\alpha)=0{,}4$, hãy phác đường côsin trên khoảng mới của $\theta-\alpha$ và đếm xem đường thẳng $0{,}4$ cắt nó bao nhiêu lần. Khi đó bạn biết trước mình cần tìm bao nhiêu nghiệm. Với bài được dùng máy tính, hãy thay từng nghiệm vào phương trình ban đầu để kiểm tra.
 :::
 
 :::terms

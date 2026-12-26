@@ -377,7 +377,7 @@ module.exports = {
         `Ghi ${f((x-8)/3)} điểm mỗi vòng. Cộng 8 + 3 × ${f((x-8)/3)} được đúng ${f(x)}.`
       ]
     }),
-    C("Mức thưởng thành viên", "Thẻ thành viên bắt đầu từ 0 điểm. Mỗi lần mua hàng, bạn tích 4 điểm. Bạn đã dùng 12 điểm đổi quà. Nhìn số dư, bạn biết mình đã mua hàng mấy lần chưa?", "Điểm còn lại", [8,16,24], (x,i) => {
+    C("Mức thưởng thành viên", "Thẻ thành viên bắt đầu từ 0 điểm. Mỗi lần mua hàng, bạn tích 4 điểm. Bạn đã dùng 12 điểm đổi quà. Nhìn số dư, bạn biết mình đã mua hàng bao nhiêu lần chưa?", "Điểm còn lại", [8,16,24], (x,i) => {
       return [`${f(x)} điểm`, B([x,12],'Còn lại','Đã đổi'),
         `Điểm còn ${f(x)}, đã dùng 12 điểm. Mỗi lượt mua có mức thưởng cố định.`,
         `Gọi n là số lượt. Điểm ban đầu 4n bớt 12 còn ${f(x)}, nên 4n − 12 = ${f(x)}.`,
@@ -487,7 +487,7 @@ module.exports = {
         `Ghi lại cả số lần thử. Một đợt 40 lần có thể cho tỉ lệ khác lí thuyết dù rút ngẫu nhiên đúng cách.`
       ]
     }),
-    C("Vòng quay phần thưởng", "Vòng quay có 4 phần đều nhau và dễ trúng như nhau, chỉ một phần có quà. Bạn ghi kết quả 80 lượt đầu. Dùng tần suất vừa quan sát, bạn dự đoán 40 lượt tới có mấy lượt trúng quà?", "Lượt đã trúng", [16,20,24], (x,i) => {
+    C("Vòng quay phần thưởng", "Vòng quay có 4 phần đều nhau và dễ trúng như nhau, chỉ một phần có quà. Bạn ghi kết quả 80 lượt đầu. Dùng tần suất vừa quan sát, bạn dự đoán 40 lượt tới có bao nhiêu lượt trúng quà?", "Lượt đã trúng", [16,20,24], (x,i) => {
       return [`${f(x)} lượt`, B([x/80*40,10],'Ước tính','Lí thuyết'),
         `Hai cột so số lượt dự đoán trong 40 lần từ dữ liệu và từ mô hình vòng quay.`,
         `Dùng ${f(x)}/80 làm xác suất thực nghiệm. Lí thuyết là 1/4 nên trung bình 40 lượt có 10 lượt trúng.`,

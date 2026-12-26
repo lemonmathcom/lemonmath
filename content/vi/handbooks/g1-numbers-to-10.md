@@ -72,7 +72,7 @@ Một số có thể tách thành hai phần. Chẳng hạn, $5$ gồm $2$ và $
 :::example
 Em nhìn đàn cá trong ao ở trên.
 
-a) Có mấy con cá? Em viết số đó.
+a) Có bao nhiêu con cá? Em viết số đó.
 
 b) Số liền sau của số đó là số nào?
 
@@ -107,7 +107,7 @@ Trên bàn có $4$ cái cốc và $6$ cái thìa.
 
 a) Cốc nhiều hơn hay thìa nhiều hơn?
 
-b) Nhiều hơn mấy cái?
+b) Nhiều hơn bao nhiêu cái?
 
 **Kiến thức:** ghép mỗi cái cốc với một cái thìa. Nhóm còn thừa là nhóm nhiều hơn.
 
@@ -376,7 +376,7 @@ Trong lớp học có $5$ bạn và $7$ cái ghế. Mỗi bạn ngồi một gh�
 
 a) Số bạn nhiều hơn hay số ghế nhiều hơn?
 
-b) Có mấy cái ghế còn trống?
+b) Có bao nhiêu cái ghế còn trống?
 
 ::hint
 **Kiến thức:** ghép mỗi bạn với một cái ghế. Những ghế còn thừa là ghế trống.
@@ -414,14 +414,14 @@ Vậy Lan có nhiều nhãn dán hơn Minh.
 :::
 
 :::exercise Vận dụng
-Một hộp có $10$ chiếc bút màu, trong đó có $4$ chiếc màu đỏ, còn lại là màu xanh. Có mấy chiếc bút màu xanh?
+Một hộp có $10$ chiếc bút màu, trong đó có $4$ chiếc màu đỏ, còn lại là màu xanh. Có bao nhiêu chiếc bút màu xanh?
 
 ::hint
 **Kiến thức:** bút đỏ và bút xanh gộp lại được $10$ chiếc. Vậy $10$ gồm $4$ và một số nữa.
 
 **Các bước gợi ý**
 1. Em bắt đầu từ $4$.
-2. Em đếm tiếp đến $10$ và xem mình đã đếm thêm mấy số.
+2. Em đếm tiếp đến $10$ và xem mình đã đếm thêm bao nhiêu số.
 
 ::solution
 Từ $4$ em đếm tiếp: năm, sáu, bảy, tám, chín, mười. Em đã đếm thêm $6$ số.
@@ -483,7 +483,7 @@ Nếu còn bước nào em thấy chưa chắc, em cứ thong thả mở lại b
 
 :::game Gửi bố mẹ: cùng con luyện tập ở nhà
 1. Mỗi ngày, bố mẹ cùng con đếm những thứ thật quanh nhà: bậc cầu thang khi đi lên, thìa khi dọn bàn, cúc áo khi mặc quần áo. Bố mẹ nhắc con chạm vào mỗi vật một lần.
-2. Chơi trò "thêm một, bớt một": bày vài chiếc thìa, thêm một chiếc hoặc cất đi một chiếc, rồi hỏi con bây giờ có mấy chiếc.
+2. Chơi trò "thêm một, bớt một": bày vài chiếc thìa, thêm một chiếc hoặc cất đi một chiếc, rồi hỏi con bây giờ có bao nhiêu chiếc.
 3. Tập "mấy và mấy" bằng ngón tay: giơ $5$ ngón chia ở hai bàn tay rồi cùng nói "$5$ gồm $2$ và $3$".
 4. Mỗi lần chỉ nên khoảng mười phút và dừng lại khi con vẫn còn thấy vui. Bố mẹ hãy khen con vì đã cẩn thận kiểm tra lại, hơn là khen con làm nhanh.
 :::

@@ -37,7 +37,7 @@ label: (-0.5, -0.85) "+1/2"
 
 **Nhân.** Một nửa của $\dfrac34$ là bao nhiêu? Chia $\dfrac34$ thành hai phần bằng nhau thì mỗi phần là $\dfrac38$, tức là $\dfrac12\cdot\dfrac34=\dfrac38$: tử nhân tử, mẫu nhân mẫu.
 
-**Chia.** Tính $\dfrac34:\dfrac38$, tức là hỏi $\dfrac34$ chứa mấy lần $\dfrac38$. Vì $\dfrac34=\dfrac68$ và $\dfrac68$ gồm đúng hai phần $\dfrac38$ nên kết quả là $2$. Số $2$ ấy cũng bằng $\dfrac34\cdot\dfrac83$: chia cho $\dfrac38$ cho cùng kết quả với nhân cho $\dfrac83$.
+**Chia.** Tính $\dfrac34:\dfrac38$, tức là hỏi $\dfrac34$ chứa bao nhiêu lần $\dfrac38$. Vì $\dfrac34=\dfrac68$ và $\dfrac68$ gồm đúng hai phần $\dfrac38$ nên kết quả là $2$. Số $2$ ấy cũng bằng $\dfrac34\cdot\dfrac83$: chia cho $\dfrac38$ cho cùng kết quả với nhân cho $\dfrac83$.
 
 Nhìn lại ba phép tính, bạn có nhận ra những quy tắc quen thuộc không? Khi cộng hoặc trừ, ta đưa các phân số về cùng mẫu. Khi nhân, ta nhân tử với tử, mẫu với mẫu. Khi chia, ta chuyển về phép nhân. Bây giờ, hãy xem dấu của các số ảnh hưởng thế nào đến kết quả.
 

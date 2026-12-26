@@ -49,7 +49,7 @@ label -0.8,1.39 "11"
 
 ## Em xem hình 2
 
-Từ ngày được đánh dấu đầu tiên, em đếm xem còn mấy ngày nữa đến sinh nhật Mai. Hãy bắt đầu đếm từ ngày hôm sau nhé.
+Từ ngày được đánh dấu đầu tiên, em đếm xem còn bao nhiêu ngày nữa đến sinh nhật Mai. Hãy bắt đầu đếm từ ngày hôm sau nhé.
 
 ![Còn bao nhiêu ngày đến sinh nhật Mai? Tháng 11 năm 2026: từ ngày 11 đến ngày 24.](/assets/img/lemonmath80/vi/LM-009-g2-days-hours-minutes.svg)
 
@@ -68,7 +68,7 @@ Chọn một ngày ở hàng giữa. Ô ngay bên dưới là ngày nào? Hai ng
 
 ## Cùng làm 1
 
-:::example Kim dài chỉ $3$. Đã qua mấy phút?
+:::example Kim dài chỉ $3$. Đã qua bao nhiêu phút?
 Đếm $5,10,15$. Đã qua $15$ phút.
 :::
 
@@ -81,7 +81,7 @@ Tháng $1,3,5,7,8,10,12$. Tháng Hai có $28$ hoặc $29$ ngày. Các tháng cò
 ## Em thử làm
 
 :::exercise
-Kim dài chỉ $9$. Đã qua mấy phút?
+Kim dài chỉ $9$. Đã qua bao nhiêu phút?
 
 ::hint
 Từ đỉnh mặt đồng hồ, em đếm thêm năm phút mỗi lần kim dài đi từ một số đến số kế tiếp.
@@ -91,10 +91,10 @@ Mỗi số cách nhau $5$ phút. $5\times9=45$ phút.
 :::
 
 :::exercise
-Từ $7$ giờ đến $9$ giờ sáng mất mấy giờ?
+Từ $7$ giờ đến $9$ giờ sáng mất bao nhiêu giờ?
 
 ::hint
-Em đếm xem kim ngắn đi qua mấy khoảng giờ từ lúc bắt đầu đến lúc kết thúc.
+Em đếm xem kim ngắn đi qua bao nhiêu khoảng giờ từ lúc bắt đầu đến lúc kết thúc.
 
 ::solution
 $9-7=2$ giờ.
@@ -155,7 +155,7 @@ Từ 7 giờ đến 11 giờ là mấy giờ?
 $11-7=4$ (giờ).
 
 ::sa VD
-Hôm nay là ngày 5 tháng 3. Lan sinh ngày 17 tháng 3. Còn mấy ngày tới sinh nhật Lan?
+Hôm nay là ngày 5 tháng 3. Lan sinh ngày 17 tháng 3. Còn bao nhiêu ngày tới sinh nhật Lan?
 ::key 12
 $17-5=12$ (ngày).
 :::

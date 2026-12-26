@@ -43,7 +43,7 @@ $5$ cánh hoa được lấy $4$ lần. $5\times4=5+5+5+5=20$. Có tất cả $2
 $3+3+3+3$
 
 ::hint
-Số ba được cộng mấy lần? Em thử viết thành phép nhân nhé.
+Số ba được cộng bao nhiêu lần? Em thử viết thành phép nhân nhé.
 
 ::solution
 Bốn nhóm ba. $3\times4=12$.
@@ -72,10 +72,10 @@ Hai số đem nhân là $6$ và $2$.
 :::
 
 :::exercise
-Có $3$ đôi giày. Mấy chiếc giày?
+Có $3$ đôi giày. Có bao nhiêu chiếc giày?
 
 ::hint
-Mỗi đôi có mấy chiếc giày? Em đếm theo từng đôi nhé.
+Mỗi đôi có bao nhiêu chiếc giày? Em đếm theo từng đôi nhé.
 
 ::solution
 Mỗi đôi hai chiếc. $2\times3=6$.

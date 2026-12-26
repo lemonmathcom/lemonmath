@@ -186,7 +186,7 @@ Số thập phân có phần nguyên và phần thập phân, ngăn cách bởi 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mẫu số cho biết cần mấy chữ số sau dấu phẩy?
+**Gợi ý cho bài đầu.** Mẫu số cho biết cần bao nhiêu chữ số sau dấu phẩy?
 
 :::exercise
 Viết thành số thập phân:

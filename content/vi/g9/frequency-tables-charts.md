@@ -10,7 +10,7 @@ minutes: 20
 - Dùng bảng, biểu đồ tần số để nhận xét và ra quyết định trong thực tế.
 :::
 
-Bạn có biết thiếu niên từ 13 đến 18 tuổi cần ngủ từ 8 đến 10 giờ trong mỗi 24 giờ không? Đó là khuyến nghị của Viện Hàn lâm Y học Giấc ngủ Hoa Kỳ (dẫn theo trang của CDC Hoa Kỳ). Thử hình dung cô chủ nhiệm lớp 9A hỏi 30 bạn: "Đêm qua em ngủ mấy giờ?" rồi ghi lại các câu trả lời, làm tròn đến giờ:
+Bạn có biết thiếu niên từ 13 đến 18 tuổi cần ngủ từ 8 đến 10 giờ trong mỗi 24 giờ không? Đó là khuyến nghị của Viện Hàn lâm Y học Giấc ngủ Hoa Kỳ (dẫn theo trang của CDC Hoa Kỳ). Thử hình dung cô chủ nhiệm lớp 9A hỏi 30 bạn: "Đêm qua em ngủ bao nhiêu giờ?" rồi ghi lại các câu trả lời, làm tròn đến giờ:
 
 $$7,\ 8,\ 8,\ 8,\ 8,\ 7,\ 8,\ 6,\ 7,\ 9,\ 6,\ 7,\ 6,\ 9,\ 7,\ 7,\ 5,\ 8,\ 5,\ 9,\ 7,\ 7,\ 5,\ 8,\ 6,\ 6,\ 6,\ 7,\ 8,\ 7.$$
 
@@ -377,7 +377,7 @@ Vậy các giá trị $1, 2, 3$ có tần số lần lượt là $4, 3, 8$.
 ## Kiểm tra mini
 
 :::warmup
-? Số $2$ xuất hiện mấy lần trong dãy $2,1,2,3$?
+? Số $2$ xuất hiện bao nhiêu lần trong dãy $2,1,2,3$?
 = $2$
 ? Điền dấu hoặc số thích hợp. $1+2+2+3=?$
 = $8$

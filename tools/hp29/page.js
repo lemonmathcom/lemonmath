@@ -107,7 +107,7 @@ module.exports = function hp(out, analytics = '', siteUrl = 'https://lemonmath.c
 <div class="wide"><table><thead><tr><th>Lớp</th><th>Giờ làm bài</th><th>Cách làm bài</th></tr></thead><tbody>${grades.map(g => `<tr><td><b>${g}</b></td><td>${INFO[g].time}<br>(${INFO[g].mins})</td><td>${INFO[g].how[0].toUpperCase() + INFO[g].how.slice(1)}</td></tr>`).join('')}</tbody></table></div>
 <p><small>Theo <a href="${SO}" rel="noopener">hướng dẫn trên trang của Sở GD&amp;ĐT Hải Phòng</a>. Cùng buổi chiều, trước môn Toán, lớp 5 làm bài Tiếng Việt, lớp 9 và 12 làm bài Ngữ văn. Giờ có mặt và phòng kiểm tra, các em xem thông báo của trường.</small></p>
 <p class="note">Sở đã công bố ngày, giờ và cách làm bài, chưa công bố số câu của từng đề. Trang mỗi lớp ghi rõ Lemonmath dựa vào đâu để soạn. Đây là đề ôn tập, không phải đề của Sở.</p>
-<h2>Ôn thế nào trong mấy ngày còn lại?</h2>
+<h2>Ôn thế nào trong những ngày còn lại?</h2>
 <p>Làm một đề mỗi ngày và bấm giờ như lúc kiểm tra. Làm xong mới mở đáp án cùng số để tự chấm. Câu nào sai thì xem lại bài học ở cuối trang của lớp, hôm sau tự làm lại câu đó.</p>
 <p>Thầy cô có thể in thẳng tệp PDF khổ A4 cho cả lớp, hoặc gửi link trang này vào nhóm lớp.</p>
 <p>Bạn thấy chỗ nào chưa ổn, xin <a href="/vi/lien-he/">báo cho Lemonmath</a> kèm lớp, số đề và số câu.</p></main>`, analytics));

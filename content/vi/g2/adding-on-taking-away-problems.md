@@ -22,7 +22,7 @@ Em cần tìm số lớn hơn hay số bé hơn? Hãy cộng phần chênh lệc
 
 ## Cùng làm 1
 
-:::example Có $8$ cam, thêm $3$ quả. Có tất cả mấy quả?
+:::example Có $8$ cam, thêm $3$ quả. Có tất cả bao nhiêu quả?
 Thêm thì cộng. $8+3=11$ quả.
 :::
 
@@ -58,7 +58,7 @@ Em nhìn sơ đồ nhé: phần dài là $8$ quả cam có từ lúc đầu, cò
 
 ## Cùng làm 2
 
-:::example Có $12$ vở, tặng $4$ quyển. Còn mấy quyển?
+:::example Có $12$ vở, tặng $4$ quyển. Còn bao nhiêu quyển?
 Bớt thì trừ. $12-4=8$ quyển.
 :::
 
@@ -75,7 +75,7 @@ $9+5=14$ bút.
 :::
 
 :::exercise
-Có $16$ bóng, mất $7$ quả. Còn mấy quả?
+Có $16$ bóng, mất $7$ quả. Còn bao nhiêu quả?
 
 ::hint
 Mất bóng rồi thì số bóng còn lại sẽ thay đổi thế nào?
@@ -87,7 +87,7 @@ $16-7=9$ quả.
 ## Em làm tiếp
 
 :::exercise
-Lan có $6$ bi. Hà hơn Lan $4$ viên. Hà có mấy viên?
+Lan có $6$ bi. Hà hơn Lan $4$ viên. Hà có bao nhiêu viên?
 
 ::hint
 Hà có nhiều bi hơn Lan. Em cần cộng hay trừ phần hơn?
@@ -97,7 +97,7 @@ Tìm số lớn. $6+4=10$ viên.
 :::
 
 :::exercise
-An có $13$ nhãn. Tú ít hơn An $5$ nhãn. Tú có mấy nhãn?
+An có $13$ nhãn. Tú ít hơn An $5$ nhãn. Tú có bao nhiêu nhãn?
 
 ::hint
 Tú có ít nhãn hơn An. Em bớt phần chênh lệch từ số nhãn của ai?

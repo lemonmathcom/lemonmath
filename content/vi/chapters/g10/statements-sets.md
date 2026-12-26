@@ -6,7 +6,7 @@ chapter: statements-sets
 - Tìm thư của thầy có tệp đính kèm là lấy phần chung của hai tập thư.
 - Tìm thư của cô hoặc của lớp là gộp hai tập thư lại.
 
-*Nếu một thư thuộc cả hai tập, bạn đếm nó mấy lần?*
+*Nếu một thư thuộc cả hai tập, bạn đếm nó bao nhiêu lần?*
 
 <small>Nguồn · [Google Gmail](https://support.google.com/mail/answer/7190?hl=en)</small>
 :::

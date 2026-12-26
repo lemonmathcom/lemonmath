@@ -847,7 +847,7 @@
       [6.5, 'Khá', '{B} hiểu bài khá vững và làm đúng phần lớn các câu, giỏi lắm! Những câu còn sai chính là món quà của hôm nay: sửa xong là {b} tiến thêm một bậc.',
         ['Lemon vỗ tay cho {b} bằng cả hai chiếc lá! 🍃👏', 'Lemon tự hào về {b} lắm. Thêm một chút cẩn thận nữa là lên Giỏi ngay thôi! ✨', 'Ly nước chanh của {b} thơm rồi đấy, thêm chút đường nữa là tuyệt! 🍹']],
       [8, 'Giỏi', '{B} nắm bài rất chắc và làm cẩn thận, Lemon vui quá! Chỉ còn vài chi tiết nhỏ nữa thôi là trọn vẹn.',
-        ['Giỏi quá {b} ơi! Lemon phải đeo kính râm vì {b} toả sáng. 😎🍋', 'Lemon tự hào về {b} vô cùng. Công sức luyện tập của {b} đang nở hoa đấy! 🌼', 'Suýt tuyệt đối rồi! Lần sau mình "vắt" nốt mấy điểm còn lại nha {b}. 🍋💛']],
+        ['Giỏi quá {b} ơi! Lemon phải đeo kính râm vì {b} toả sáng. 😎🍋', 'Lemon tự hào về {b} vô cùng. Công sức luyện tập của {b} đang nở hoa đấy! 🌼', 'Suýt tuyệt đối rồi! Lần sau mình "vắt" nốt những điểm còn lại nha {b}. 🍋💛']],
       [9, 'Xuất sắc', 'Một bài làm xuất sắc! {B} hiểu sâu và gần như không mắc lỗi nào. Lemon biết {b} đã chăm chỉ thế nào để có ngày hôm nay.',
         ['Xuất sắc! Lemon xin ngả mũ trước {b}. 🎩🍋', 'Lemon hãnh diện về {b} lắm lắm! Ngọt như chanh ngâm mật ong. 🍯', 'Chỉ cách điểm 10 một cái chớp mắt thôi. {B} tuyệt lắm! 👀✨']],
       [10, 'Tuyệt đối', 'Điểm tuyệt đối! {B} làm đúng tất cả, không sót một câu nào. Lemon mừng muốn rơi nước mắt luôn rồi!',
@@ -1596,4 +1596,25 @@
 (function () {
   if (!window.matchMedia || !window.matchMedia('(max-width: 640px)').matches) return;
   Array.prototype.forEach.call(document.querySelectorAll('details.foot-col[open]'), function (x) { x.open = false; });
+})();
+
+/* A minus key beside every short-answer box in lessons and papers (25/12/2026, owner: the number keyboard of some phones has
+ * no "-" key). It puts a minus in front of the number or takes it away, as in the live test (assets/short-answer.js). */
+(function () {
+  var vi = document.documentElement.lang === 'vi';
+  Array.prototype.forEach.call(document.querySelectorAll('.qz-sa input[inputmode="decimal"]'), function (input) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'qz-minus'; b.textContent = '−';
+    b.setAttribute('aria-label', vi ? 'Thêm hoặc bỏ dấu trừ ở đầu số' : 'Toggle leading minus sign');
+    b.addEventListener('mousedown', function (e) { if (document.activeElement === input) e.preventDefault(); });   // keep the phone keyboard open
+    b.addEventListener('click', function () {
+      if (input.disabled || input.readOnly) return;
+      var v = input.value, lead = v.match(/^\s*/)[0].length, c = v.charAt(lead);
+      if (c === '-' || c === '−') input.value = v.slice(0, lead) + v.slice(lead + 1);
+      else if (v.length < (input.maxLength > 0 ? input.maxLength : 99)) input.value = v.slice(0, lead) + '-' + v.slice(lead);
+      input.focus();
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    input.insertAdjacentElement('afterend', b);
+  });
 })();

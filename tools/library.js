@@ -218,9 +218,19 @@ function libraryThumbnail(row, title, lang) {
   </div>`;
 }
 
+// A related practice sheet is not an answer key for the current document.
+function resourceTitle(row, lang, title = row.tieu_de) {
+  if (lang !== 'vi') return title;
+  const marked = /\s*(?:[,·–-]\s*)?(?:có|\+)\s+đáp án\s*$/i;
+  const answers = row.tep_loi_giai || row.pdf_dap_an || marked.test(title) ||
+    (row.questions?.length && row.questions.every(q => String(q.answer ?? '').trim() || q.solution?.trim()));
+  return answers ? title.replace(marked, '').trimEnd() + ' + đáp án' : title;
+}
+
 function renderLibraryCard(row, lang, { titleId, title = row.tieu_de, titleLang = 'vi',
   period, grade = libraryText[lang].gradeName(row.lop), href, preview = '', titlePreview = '', actions = '', details = '' }) {
   const T = libraryText[lang];
+  title = resourceTitle(row, lang, title);
   const published = /^\d{4}-\d{2}-\d{2}$/.test(row.ngay_dang) ? new Date(row.ngay_dang) : null;
   const date = published && !Number.isNaN(published.getTime()) && published.toISOString().slice(0, 10) === row.ngay_dang
     ? `<span class="library-date">${icon('clock', 16)}<time datetime="${esc(row.ngay_dang)}" aria-label="${lang === 'vi' ? 'Ngày đăng' : 'Published'} ${dateFormat.format(published)}">${dateFormat.format(published)}</time></span>`
@@ -379,14 +389,14 @@ function documentHref(row, lang) {
 function latestDocuments(lang, n) {
   return documents.filter((row) => /^\d{4}-\d{2}-\d{2}$/.test(row.ngay_dang || '') && row.tieu_de)
     .map((row, i) => ({ row, i })).sort((a, b) => b.row.ngay_dang.localeCompare(a.row.ngay_dang) || a.i - b.i).slice(0, n)
-    .map(({ row }) => ({ date: row.ngay_dang, title: row.tieu_de, titleLang: 'vi', href: documentHref(row, lang) }));
+    .map(({ row }) => ({ date: row.ngay_dang, title: resourceTitle(row, lang), titleLang: 'vi', href: documentHref(row, lang) }));
 }
 
 /* Ôn thêm (21/12/2026): a library document by its code, with the same link the library and the home page use. */
 const libraryByCode = new Map(documents.filter((row) => row.ma && row.tieu_de).map((row) => [row.ma, row]));
 function documentByCode(code, lang) {
   const row = libraryByCode.get(code);
-  return row ? { title: row.tieu_de, href: documentHref(row, lang) } : null;
+  return row ? { title: resourceTitle(row, lang), href: documentHref(row, lang) } : null;
 }
 
 const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);

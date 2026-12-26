@@ -321,7 +321,7 @@ Vậy $A=\tan2x$.
 :::
 
 :::exercise
-Một cầu thủ đá quả bóng với vận tốc đầu $15$ m/s, bóng chạm đất cách chỗ đá $20$ m. Dùng công thức tầm xa $R=\dfrac{v^2\sin2\alpha}{g}$ với $g\approx9{,}8$ m/s$^2$ (bỏ qua sức cản của không khí), tính góc đá $\alpha$ (đơn vị độ, làm tròn đến hàng phần mười). Có mấy góc như vậy với $0^\circ<\alpha<90^\circ$?
+Một cầu thủ đá quả bóng với vận tốc đầu $15$ m/s, bóng chạm đất cách chỗ đá $20$ m. Dùng công thức tầm xa $R=\dfrac{v^2\sin2\alpha}{g}$ với $g\approx9{,}8$ m/s$^2$ (bỏ qua sức cản của không khí), tính góc đá $\alpha$ (đơn vị độ, làm tròn đến hàng phần mười). Có bao nhiêu góc như vậy với $0^\circ<\alpha<90^\circ$?
 
 ::hint
 **Kiến thức:** $\sin x=\sin(180^\circ-x)$; từ $\sin2\alpha$ tìm $2\alpha$ trong khoảng $(0^\circ; 180^\circ)$.

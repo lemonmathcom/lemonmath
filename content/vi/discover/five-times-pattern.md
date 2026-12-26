@@ -13,7 +13,7 @@ Em đã thuộc bảng nhân 5 rồi phải không? Hôm nay mình không học 
 ## Câu hỏi lớn
 
 :::guess
-Em nhìn chữ số cuối của $5, 10, 15, 20, 25$. Em đoán xem $5\times7$ có chữ số cuối là mấy?
+Em nhìn chữ số cuối của $5, 10, 15, 20, 25$. Em đoán xem $5\times7$ có chữ số cuối là chữ số nào?
 ::reveal
 Là $5$, vì $5\times7=35$. Chữ số cuối cứ lần lượt là $5$, rồi $0$, rồi $5$, rồi $0$.
 :::
@@ -27,13 +27,13 @@ Mỗi bàn tay có $5$ ngón. Em đếm ngón tay theo từng bàn tay nhé.
 :::
 
 :::warmup
-? $1$ bàn tay có mấy ngón?
+? $1$ bàn tay có bao nhiêu ngón?
 = $5$ ngón.
-? $2$ bàn tay có mấy ngón?
+? $2$ bàn tay có bao nhiêu ngón?
 = $10$ ngón, vừa tròn một chục.
-? $3$ bàn tay có mấy ngón?
+? $3$ bàn tay có bao nhiêu ngón?
 = $15$ ngón: một chục và thêm $5$ ngón.
-? $4$ bàn tay có mấy ngón?
+? $4$ bàn tay có bao nhiêu ngón?
 = $20$ ngón, vừa tròn hai chục.
 :::
 
@@ -59,7 +59,7 @@ Mỗi lần thêm $5$, em đi được nửa đường tới chục tiếp theo.
 Em không đếm từng ngón. Em đoán xem $5\times9$ có chữ số cuối là $0$ hay $5$? Rồi tính kết quả.
 
 ::hint
-**Gợi ý:** $9$ bàn tay ghép được mấy đôi, còn lẻ mấy bàn tay?
+**Gợi ý:** $9$ bàn tay ghép được bao nhiêu đôi, còn lẻ bao nhiêu bàn tay?
 
 ::solution
 $9$ bàn tay là $4$ đôi bàn tay và lẻ $1$ bàn tay, nên chữ số cuối là $5$.
@@ -68,7 +68,7 @@ $5\times9=45$.
 :::
 
 :::exercise
-Cả nhóm bạn giơ tay lên, đếm được $35$ ngón tay. Có mấy bàn tay?
+Cả nhóm bạn giơ tay lên, đếm được $35$ ngón tay. Có bao nhiêu bàn tay?
 
 ::hint
 **Gợi ý:** đếm thêm $5$ cho tới $35$: $5, 10, 15, \ldots$
@@ -85,6 +85,6 @@ Em kể cho bố mẹ nghe: "Vì sao bảng nhân 5 chỉ có số tận cùng l
 
 **Dùng trên lớp:** cho cả lớp giơ tay lần lượt từng bạn, cả lớp đếm theo năm và đọc to chữ số cuối.
 
-**Cùng con 10 phút:** bố mẹ và con cùng giơ tay, đếm theo năm, rồi đố nhau "nhân với mấy thì tròn chục".
+**Cùng con 10 phút:** bố mẹ và con cùng giơ tay, đếm theo năm, rồi đố nhau "nhân với bao nhiêu thì tròn chục".
 
 Bài học liên quan: [Bảng nhân 2. Bảng nhân 5](lesson:two-times-table).

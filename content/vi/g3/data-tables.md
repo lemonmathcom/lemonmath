@@ -150,7 +150,7 @@ Quay lại câu hỏi đầu bài, em chỉ cần nhìn vào hàng nào để bi
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu nhiều bạn cùng thích mèo, em ghi các vạch đó vào mấy hàng?
+**Gợi ý cho bài đầu.** Nếu nhiều bạn cùng thích mèo, em ghi các vạch đó vào bao nhiêu hàng?
 
 :::exercise
 Em ghi lại các con vật các bạn thích: mèo, chó, mèo, cá, chó, mèo, mèo, cá. Hãy lập bảng số liệu (có cột vạch kiểm đếm).
@@ -161,7 +161,7 @@ Em ghi lại các con vật các bạn thích: mèo, chó, mèo, cá, chó, mèo
 **Kiến thức:** phân loại rồi đếm bằng vạch, mỗi số liệu một vạch.
 
 **Gợi ý các bước:**
-1. Có mấy loại con vật?
+1. Có bao nhiêu loại con vật?
 2. Đọc đến con vật nào, em kẻ một vạch vào hàng của loại đó.
 3. Cộng lại để kiểm tra.
 
@@ -402,7 +402,7 @@ Vậy có $11$ bạn chọn bơi.
 
 :::quiz
 ::mc NB
-Dãy: cam, táo, cam, cam, táo, chuối. Có mấy quả cam?
+Dãy: cam, táo, cam, cam, táo, chuối. Có bao nhiêu quả cam?
 A. $2$.
 B. $6$.
 C. $4$.

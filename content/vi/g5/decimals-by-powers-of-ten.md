@@ -163,7 +163,7 @@ Vậy a) $100$; b) $100$.
 - Chia cho $0{,}1$; $0{,}01$; ... là nhân với $10$; $100$; ...
 - Nếu thiếu chữ số, em viết thêm chữ số $0$. Khi đổi đơn vị đo, em có thể nhân hoặc chia cho $10$, $100$ hoặc $1000$.
 
-Nhân hay chia với 10, 100, 1 000 chỉ là dời dấu phẩy sang phải hoặc sang trái. Em đếm số chữ số 0 để biết dời mấy chữ số nhé.
+Nhân hay chia với 10, 100, 1 000 chỉ là dời dấu phẩy sang phải hoặc sang trái. Em đếm số chữ số 0 để biết dời bao nhiêu chữ số nhé.
 
 ## Luyện tập
 
@@ -296,7 +296,7 @@ Giả sử mỗi gói bánh nặng $0{,}12$ kg. Hỏi $1000$ gói bánh như th�
 **Kiến thức:** nhiều gói bằng nhau gộp lại: dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Có mấy gói? Mỗi gói nặng bao nhiêu?
+1. Có bao nhiêu gói? Mỗi gói nặng bao nhiêu?
 2. Nhân $0{,}12$ với $1000$ bằng cách chuyển dấu phẩy.
 
 ::solution
@@ -413,8 +413,8 @@ Một số thập phân, khi chuyển dấu phẩy sang phải một chữ số 
 **Kiến thức:** chuyển dấu phẩy sang phải một chữ số là nhân số đó với $10$.
 
 **Gợi ý các bước:**
-1. Nếu số cũ là một phần thì số mới là mấy phần?
-2. Số mới hơn số cũ mấy phần? Phần đó bằng $31{,}5$.
+1. Nếu số cũ là một phần thì số mới là bao nhiêu phần?
+2. Số mới hơn số cũ bao nhiêu phần? Phần đó bằng $31{,}5$.
 
 ::solution
 Bài giải

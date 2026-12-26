@@ -591,7 +591,7 @@ Bước 3 sai. Viết đúng là $-1<0$.
 :::
 
 :::story
-George Dantzig kể rằng hồi học ở Berkeley, có lần ông đến lớp muộn. Thấy hai bài toán trên bảng, ông chép lại, tưởng đó là bài tập về nhà. Mấy hôm sau ông còn xin lỗi thầy vì làm hơi lâu. Mãi sau ông mới biết mình đã giải được hai vấn đề thống kê còn để ngỏ.
+George Dantzig kể rằng hồi học ở Berkeley, có lần ông đến lớp muộn. Thấy hai bài toán trên bảng, ông chép lại, tưởng đó là bài tập về nhà. Vài hôm sau ông còn xin lỗi thầy vì làm hơi lâu. Mãi sau ông mới biết mình đã giải được hai vấn đề thống kê còn để ngỏ.
 
 Có một công trình khác của Dantzig mà bạn có thể chạm tới ngay trên giấy kẻ ô. Năm 1947, ông phát triển phương pháp đơn hình để giải những bài toán quy hoạch tuyến tính. Một thử nghiệm thời đầu là tìm khẩu phần đáp ứng các yêu cầu dinh dưỡng với chi phí thấp nhất.
 

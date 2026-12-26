@@ -339,7 +339,7 @@ Vậy chữ $L$ và chữ $T$ có góc vuông; hai kim đồng hồ lúc $3$ gi�
 :::
 
 :::exercise Thử thách
-Một tờ giấy hình chữ nhật có $4$ góc vuông. Em cắt bỏ một góc bằng một nhát cắt thẳng (nhát cắt không đi qua góc nào khác). Tờ giấy còn lại có mấy góc vuông?
+Một tờ giấy hình chữ nhật có $4$ góc vuông. Em cắt bỏ một góc bằng một nhát cắt thẳng (nhát cắt không đi qua góc nào khác). Tờ giấy còn lại có bao nhiêu góc vuông?
 
 ![Tờ giấy hình chữ nhật có đường cắt chéo qua một góc và biểu tượng kéo](/assets/img/g3/g3-right-angles-03.svg)
 
@@ -412,12 +412,12 @@ d) Độ dài hai cạnh của góc quyết định góc có vuông hay không.
 a) Đúng: khớp ê-ke là góc vuông. b) Đúng: hở ra là góc không vuông. c) Sai: mắt dễ nhầm. d) Sai: độ dài cạnh không quyết định.
 
 ::sa TH
-Chữ cái $L$ viết đẹp có mấy góc vuông?
+Chữ cái $L$ viết đẹp có bao nhiêu góc vuông?
 ::key 1
 Hai nét của chữ $L$ gặp nhau ở một góc vuông.
 
 ::sa VD
-Một tờ giấy hình chữ nhật có $4$ góc vuông. Cắt bỏ một góc bằng một nhát cắt thẳng. Tờ giấy còn lại mấy góc vuông?
+Một tờ giấy hình chữ nhật có $4$ góc vuông. Cắt bỏ một góc bằng một nhát cắt thẳng. Tờ giấy còn lại bao nhiêu góc vuông?
 ::key 3
 Cắt bỏ một góc vuông thì còn $4-1=3$ góc vuông.
 :::

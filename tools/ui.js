@@ -65,7 +65,7 @@ const UI = {
     navPractice: 'Practice', navResources: 'Resources', navFor: 'For grown-ups', navGradesAll: 'All grades on one page', navExamBank: 'Past papers to download',
     footCols: ['Learn', 'Practise', 'Parents and teachers', 'About Lemonmath'],
     strengthsH: 'What you get on Lemonmath',
-    strengths: (n) => [[n.lessons + ' lessons', 'grades 1–12, Vietnam’s 2018 curriculum'], [n.questions + ' practice questions in the lessons', 'in four levels, each with a worked solution'], [n.papers + ' past papers', 'to download and practise'], [n.packs + ' print packs', 'one per chapter, ready for A4'], [n.tools + ' maths tools', 'graphs, fractions, probability…'], ['Vietnamese and English', 'no sign-up, works offline too']],
+    strengths: (n) => [[n.lessons + ' lessons', 'grades 1–12, Vietnam’s 2018 curriculum'], [n.questions + ' questions in the bank', 'Browse by grade and lesson'], [n.papers + ' past papers', 'to download and practise'], [n.packs + ' print packs', 'one per chapter, ready for A4'], [n.tools + ' maths tools', 'graphs, fractions, probability…'], ['Vietnamese and English', 'no sign-up, works offline too']],
     navDesc: { journey: 'What to do today, reviews and your progress', practice: 'Choose a topic, practise and review solutions', worksheet: 'Make a worksheet to do or share', arena: 'Quick maths games, alone or with friends', groups: 'A weekly goal with friends or family', bank: 'Questions by grade and topic', library: 'Worksheets, tests and notes to download', formulas: 'Bilingual formula cards', paper: 'Print a lesson or workbook', offline: 'Study without an internet connection' },
     togetherH: 'Learn together', togetherAr: 'Play quick maths games with friends or your class.', togetherGr: 'Set a weekly goal and cheer each other on.',
     sub: {
@@ -109,7 +109,7 @@ const UI = {
     teachClassLead: 'If you teach the same class each week, a teacher account keeps the class list, assignments and results together.', teachClassSignup: 'Create a teacher account',
     studentResults: 'My class results', studentResultsDesc: 'View your classroom scores and submitted work with your student code and PIN.',
     hwTitle: 'Homework from your teacher', hwDesc: 'Open the homework your teacher set, choose your name and type your personal code.',
-    joinTitle: 'Join your class', joinDesc: 'Enter the class code your teacher shows on the screen to take the test together with your class.',
+    joinTitle: 'Join a test', joinDesc: 'Enter the test code your teacher shows on the screen to take the test together with your class.',
     teachPartsH: 'What the Maths Teaching Assistant offers',
     teachParts: {
       home: ['Maths Teaching Assistant', 'Everything for teachers in one place'],
@@ -269,7 +269,7 @@ const UI = {
     navPractice: 'Luyện tập', navResources: 'Tài liệu', navFor: 'Dành cho bố mẹ, thầy cô', navGradesAll: 'Xem tất cả các lớp', navExamBank: 'Đề thi các trường để tải về',
     footCols: ['Học', 'Luyện tập', 'Phụ huynh và thầy cô', 'Về Lemonmath'],
     strengthsH: 'Lemonmath có gì cho bạn',
-    strengths: (n) => [[n.lessons + ' bài học', 'lớp 1–12, theo chương trình GDPT 2018'], [n.questions + ' câu luyện tập trong bài học', 'chia bốn mức độ, câu nào cũng có lời giải'], [n.papers + ' đề thi', 'để tải về và luyện'], [n.packs + ' gói in theo chương', 'in sẵn khổ A4 cho cả lớp'], [n.tools + ' tiện ích toán', 'đồ thị, phân số, xác suất…'], ['Song ngữ Việt – Anh', 'không cần đăng ký, học được cả khi không có mạng']],
+    strengths: (n) => [[n.lessons + ' bài học', 'lớp 1–12, theo chương trình GDPT 2018'], [n.questions + ' câu trong ngân hàng', 'Tra cứu theo lớp và bài học'], [n.papers + ' đề thi', 'để tải về và luyện'], [n.packs + ' gói in theo chương', 'in sẵn khổ A4 cho cả lớp'], [n.tools + ' tiện ích toán', 'đồ thị, phân số, xác suất…'], ['Song ngữ Việt – Anh', 'không cần đăng ký, học được cả khi không có mạng']],
     navDesc: { journey: 'Hôm nay học gì, lịch ôn bài và tiến độ học tập', practice: 'Tự luyện theo chủ đề, xem điểm và lời giải', worksheet: 'Tạo phiếu để tự làm hoặc gửi bạn bè', arena: 'Trò chơi toán nhanh, một mình hay cùng bạn', groups: 'Cùng bạn bè, gia đình theo mục tiêu tuần', bank: 'Câu hỏi theo lớp và chủ đề', library: 'Phiếu, đề, tài liệu để tải về', formulas: 'Thẻ công thức song ngữ', paper: 'In bài học, phiếu tự học', offline: 'Học không cần kết nối internet' },
     togetherH: 'Học cùng nhau', togetherAr: 'Thi giải Toán nhanh với bạn bè hoặc cả lớp.', togetherGr: 'Đặt mục tiêu mỗi tuần và cổ vũ nhau.',
     sub: {
@@ -313,7 +313,7 @@ const UI = {
     teachClassLead: 'Nếu thường xuyên giao bài cho cùng một lớp, thầy cô có thể dùng tài khoản giáo viên để lưu danh sách lớp, bài đã giao và kết quả ở cùng một chỗ.', teachClassSignup: 'Tạo tài khoản giáo viên',
     studentResults: 'Kết quả của em', studentResultsDesc: 'Dùng mã học sinh và PIN để xem điểm và tiến độ nộp bài trong lớp.',
     hwTitle: 'Làm bài thầy cô giao', hwDesc: 'Mở bài thầy cô giao, chọn tên của bạn và nhập mã cá nhân.',
-    joinTitle: 'Vào lớp làm bài', joinDesc: 'Nhập mã lớp thầy cô chiếu trên màn hình để làm bài kiểm tra cùng cả lớp.',
+    joinTitle: 'Vào làm bài kiểm tra', joinDesc: 'Nhập mã bài kiểm tra thầy cô chiếu trên màn hình để làm bài cùng cả lớp.',
     teachPartsH: 'Trợ lý Giảng dạy Toán gồm những gì',
     teachParts: {
       home: ['Trợ lý Giảng dạy Toán', 'Mọi công cụ cho thầy cô ở một chỗ'],
@@ -381,7 +381,7 @@ const UI = {
       // the returning learner's card in plain sentences (18/12/2026, owner: a pupil could not tell what "Bạn 1 ⇄ Lớp 12" meant)
       hello: 'Chào bạn!', helloName: 'Chào {n}!', inGrade: 'Bạn đang học ', parentInGrade: 'Con bạn đang học ', goLesson: 'Bài: ',
       goStartG: 'Bắt đầu học {g}', goStartSub: 'Lemon gợi ý bài nên học hôm nay', todayLink: 'Hôm nay nên học gì? Xem gợi ý', mistakes: 'Ôn lại những câu đã làm sai', parentGo: 'Xem bài của con', parentCorner: 'Góc phụ huynh', parentJourney: 'Xem hành trình học của con',
-      teacherIntro: 'Mấy chỗ thầy cô hay dùng:', allGrades: 'Xem tất cả các lớp', soon: 'Lớp này đang soạn bài, xem trước lộ trình nhé.' },
+      teacherIntro: 'Những chỗ thầy cô hay dùng:', allGrades: 'Xem tất cả các lớp', soon: 'Lớp này đang soạn bài, xem trước lộ trình nhé.' },
     today: { h: 'Hôm nay học gì?', review: 'Ôn lại', next: 'Học tiếp', start: 'Bắt đầu', practise: 'Luyện thêm', all: 'Xem cả hành trình học',
       whyReview: (s) => 'Lần trước ' + s + ' điểm. Làm lại bài kiểm tra cuối bài nhé.', whyFresh: (n) => 'Em học bài này ' + n + ' ngày trước. Ôn lại lúc này là nhớ lâu nhất.', whyFresh1: 'Em học bài này hôm qua. Ôn lại lúc này là nhớ lâu nhất.',
       whyNext: (ch) => ch, whyStart: 'Bài đầu tiên của lớp. Học xong nhớ làm bài kiểm tra cuối bài.', whyPractise: () => 'Chọn mức độ rồi làm vài câu cả chương, có gợi ý từng bước.',

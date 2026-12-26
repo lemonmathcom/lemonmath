@@ -27,8 +27,8 @@ Mỗi bài học được soạn theo cùng một chuẩn trình bày, với ví
 
 Dù đã cẩn thận, đôi khi vẫn còn chỗ sai sót lọt qua. Khi thấy một chỗ chưa đúng, bạn hãy bấm **Báo lỗi nội dung** ở chân trang. Lemonmath sẽ sửa lại, và bài học đã sửa sẽ hiện ngày cập nhật mới ngay dưới tên bài.
 
-## Người xây dựng và liên hệ
+## Liên hệ
 
-Lemonmath do một giáo viên Toán xây dựng. Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.
+Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.
 
-Cảm ơn các em học sinh, thầy cô và các bậc phụ huynh đã chọn học cùng Lemonmath. Gửi góp ý hoặc báo lỗi đến [support@lemonmath.com](mailto:support@lemonmath.com) hoặc qua [GitHub](https://github.com/lemonmathcom/lemonmath/issues). Xem thêm tại [trang Liên hệ](/vi/lien-he/).
+Cảm ơn các em học sinh, thầy cô và các bậc phụ huynh đã chọn học cùng Lemonmath. Gửi góp ý hoặc báo lỗi đến [support@lemonmath.com](mailto:support@lemonmath.com). Xem thêm tại [trang Liên hệ](/vi/lien-he/).

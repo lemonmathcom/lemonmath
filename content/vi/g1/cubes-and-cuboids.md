@@ -87,7 +87,7 @@ Các mặt là hình chữ nhật. Đó là khối hộp chữ nhật.
 ## Em thử làm
 
 :::exercise
-Khối lập phương có mấy mặt?
+Khối lập phương có bao nhiêu mặt?
 
 ::hint
 Em đếm mặt trên, mặt dưới rồi lần lượt đếm các mặt xung quanh.
@@ -109,7 +109,7 @@ Bốn cạnh bằng nhau, bốn góc vuông. Đó là hình vuông.
 ## Em làm tiếp
 
 :::exercise
-Hộp giày có mấy mặt, kể cả nắp?
+Hộp giày có bao nhiêu mặt, kể cả nắp?
 
 ::hint
 Đếm nắp và đáy hộp trước, rồi đếm các mặt xung quanh.
@@ -155,7 +155,7 @@ D. vuông.
 Các mặt của khối lập phương là hình vuông.
 
 ::sa NB
-Khối lập phương có mấy mặt?
+Khối lập phương có bao nhiêu mặt?
 ::key 6
 Hai mặt trên dưới và bốn mặt bên. Có $6$ mặt.
 

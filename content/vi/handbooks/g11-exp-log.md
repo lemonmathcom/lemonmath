@@ -100,7 +100,7 @@ Vậy a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
 
 ### Dạng 2. Lôgarit
 
-Lôgarit trả lời câu hỏi cần nâng cơ số lên mũ mấy, và các tính chất của nó giúp biến tích thành tổng.
+Lôgarit trả lời câu hỏi cần nâng cơ số lên mũ bao nhiêu, và các tính chất của nó giúp biến tích thành tổng.
 
 :::example
 Độ pH của một dung dịch được tính bằng $\mathrm{pH}=-\lg[\mathrm{H}^+]$ ($[\mathrm{H}^+]$ tính bằng mol/lít).

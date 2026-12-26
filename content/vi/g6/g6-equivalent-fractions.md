@@ -393,8 +393,8 @@ Tìm các số nguyên $x$, $y$, biết $\dfrac{-2}{3}=\dfrac{x}{12}=\dfrac{10}{
 **Kiến thức:** tính chất cơ bản của phân số: nhân cả tử và mẫu với cùng một số nguyên khác $0$.
 
 **Gợi ý các bước:**
-1. Từ mẫu $3$ sang mẫu $12$: đã nhân với mấy?
-2. Từ tử $-2$ sang tử $10$: đã nhân với mấy?
+1. Từ mẫu $3$ sang mẫu $12$: đã nhân với bao nhiêu?
+2. Từ tử $-2$ sang tử $10$: đã nhân với bao nhiêu?
 
 ::solution
 Ta có $12=3\cdot4$, nên nhân cả tử và mẫu của $\dfrac{-2}{3}$ với $4$:

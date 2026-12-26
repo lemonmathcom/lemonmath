@@ -689,7 +689,7 @@ Khi đồng hồ báo hết giờ, bạn hãy đặt bút xuống rồi chấm t
 Ngưỡng điểm do từng hội đồng thi đặt sau mỗi kì thi và thay đổi theo từng năm, nên không một đề luyện nào đoán trước được điểm số của bạn. Chỉ để tham khảo khi quyết định bước tiếp theo:
 - **Dưới 30 điểm:** quay lại các bài chủ đề có link bên dưới và xây lại từng mảng một trước khi làm thêm một đề trọn vẹn.
 - **Từ 30 đến 55 điểm:** phần cơ bản đã vững; hãy tìm những câu bạn mất cả điểm phương pháp chứ không chỉ điểm chính xác, rồi luyện thêm các dạng đó.
-- **Trên 55 điểm:** bạn đang làm tốt ở cấp Higher; những điểm còn mất thường do làm tròn quá sớm, máy để sai chế độ góc hoặc mấy câu cuối, nên hãy luyện với thời gian thật nghiêm.
+- **Trên 55 điểm:** bạn đang làm tốt ở cấp Higher; những điểm còn mất thường do làm tròn quá sớm, máy để sai chế độ góc hoặc những câu cuối, nên hãy luyện với thời gian thật nghiêm.
 :::
 
 Bài có máy tính có những cái bẫy nhỏ của riêng nó, và gọi tên chúng một cách nhẹ nhàng sẽ giúp bạn nhận ra chúng ở lần sau: một dấu ngoặc bị thiếu, một lần làm tròn ngay giữa phép tính, một chiếc máy vẫn để ở chế độ radian, hay một đáp số ghi sai độ chính xác. Nếu bạn mất điểm vì những điều này thì đó không phải là mất điểm vì toán, và chỉ vài thói quen cẩn thận là đủ để lấy lại.

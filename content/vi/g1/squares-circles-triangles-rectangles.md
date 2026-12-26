@@ -63,7 +63,7 @@ Hình có $3$ cạnh. Đó là tam giác.
 ## Em thử làm
 
 :::exercise
-Hình vuông có mấy cạnh?
+Hình vuông có bao nhiêu cạnh?
 
 ::hint
 Em đưa ngón tay theo viền hình vuông, vừa đi vừa đếm các cạnh thẳng.
@@ -133,17 +133,17 @@ D. chữ nhật.
 Chỉ hình tam giác có $3$ cạnh.
 
 ::sa NB
-Hình tam giác có mấy góc?
+Hình tam giác có bao nhiêu góc?
 ::key 3
 Hình tam giác có $3$ cạnh và $3$ góc.
 
 ::sa NB
-Hình chữ nhật có mấy cạnh?
+Hình chữ nhật có bao nhiêu cạnh?
 ::key 4
 Đếm quanh hình chữ nhật được $4$ cạnh.
 
 ::sa NB
-Chú rô-bốt của Bình ghép từ các miếng bìa: $2$ bánh xe hình tròn, $1$ mắt hình tròn và $1$ thân hình chữ nhật. Hỏi chú rô-bốt có mấy hình tròn?
+Chú rô-bốt của Bình ghép từ các miếng bìa: $2$ bánh xe hình tròn, $1$ mắt hình tròn và $1$ thân hình chữ nhật. Hỏi chú rô-bốt có bao nhiêu hình tròn?
 ::key 3
 Đếm các miếng hình tròn: hai bánh xe và một mắt. Một, hai, ba. Có $3$ hình tròn.
 :::

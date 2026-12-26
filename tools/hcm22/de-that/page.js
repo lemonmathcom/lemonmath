@@ -45,7 +45,7 @@ function gradePage(p) {
 ${p.keys ? keyTable(p.keys) : ''}
 ${q.map((r, i) => `<article id="c${i + 1}"><h2>${esc(r.label)}${r.points ? ' <small>(' + esc(r.points) + ' điểm)</small>' : ''}</h2><div class="q">${esc(r.question)}</div>
 <details><summary>Xem đáp án và hướng dẫn giải</summary><strong>${esc(r.answer)}</strong><div class="q">${esc(r.solution)}</div></details></article>`).join('\n')}
-<footer><p>Nguồn đề: ${p.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener">nguồn ${i + 1}</a>`).join(' · ')}</p>
+<footer>
 <p>Cập nhật ${new Date(p.updated).toLocaleString('vi-VN', {timeZone: 'Asia/Ho_Chi_Minh'})} · <a href="/vi/lien-he/">Báo lỗi kèm lớp${p.code ? ', mã đề' : ''} và số câu</a></p>
 <p><a href="../../${g}/">Luyện thêm 10 đề ôn Toán ${g} theo cấu trúc TP.HCM</a></p></footer>`;
   return {title, body, short: `Đề kiểm tra học kì 1 Toán lớp ${g} TP.HCM 2026${p.code ? ' mã ' + p.code : ''} có lời giải`,

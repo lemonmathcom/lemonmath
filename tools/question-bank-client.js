@@ -8,6 +8,18 @@
   const parts = window.lmDocumentParts;
   const form = root.querySelector('.qb-filters');
   const grade = form.elements.lop;
+  const book = form.elements.sach;
+  const recent = form.elements.moi;
+  let latestKeys = new Set();
+  const acceptsSource = q => (!recent?.checked || latestKeys.has(questionKey(q))) &&
+    (!book?.value || (book.value === 'all' ? !!q.book : q.book === book.value));
+  function syncBooks() {
+    if (!book) return;
+    for (const option of book.options) {
+      option.hidden = !!(grade.value && option.dataset.grade && grade.value !== option.dataset.grade);
+      if (option.hidden && option.selected) book.value = '';
+    }
+  }
   const clear = root.querySelector('[data-qb-clear]');
   const status = root.querySelector('[data-qb-status]');
   const results = root.querySelector('#qb-results');
@@ -239,7 +251,7 @@
         <span lang="${lang}">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
     // 'outline': a school outline whose original file is not online; its link opens the lesson
-    const sourceLabel = (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
+    const sourceLabel = sourceKind === 'book' ? 'Xem cùng tập' : (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
       ? T.sourceLesson
       : sourceKind === 'worksheet' && T.sourceWorksheet
         ? T.sourceWorksheet
@@ -755,7 +767,7 @@
 
   function draftQuestions(draft) {
     const questionsById = new Map();
-    for (const question of bank.questions) {
+    for (const question of bank.questions.concat(bank.draftCopies || [])) {
       const key = questionKey(question);
       questionsById.set(key, questionsById.has(key) ? null : question);
     }
@@ -2068,7 +2080,7 @@
       run.signal.throwIfAborted();
       const names = {
         student: draftFilename(draft, 'phieu-hoc-sinh', 'pdf'),
-        teacher: draftFilename(draft, 'phieu-giao-vien', 'pdf')
+        teacher: draftFilename(draft, 'phieu-giao-vien', 'pdf').replace(/\.pdf$/, lang === 'vi' ? ' + đáp án.pdf' : '.pdf')
       };
       const options = {
         sheet: makeSheet(questions, { ...draft, solutions: mode !== 'student' }),
@@ -2107,7 +2119,7 @@
       solutions?.remove();
       const sections = [[...snapshot.children]];
       if (solutions) sections.push([solutions]);
-      await settings.downloadWord(sections, filename, { imageProxy: root.dataset.pdfImageProxy, teacher: true });
+      await settings.downloadWord(sections, filename + (solutions && lang === 'vi' ? ' + đáp án' : ''), { imageProxy: root.dataset.pdfImageProxy, teacher: true });
       draftFeedback(preview, '');
     } catch (error) {
       console.error(error);
@@ -2170,22 +2182,23 @@
     const levels = new Set(filterValues(level));
     matching = [];
     for (const question of bank.questions) {
-      if ((grade.value && String(question.grade) !== grade.value) || (types.size && !types.has(question.type))) continue;
+      if (!acceptsSource(question) || (grade.value && String(question.grade) !== grade.value) || (types.size && !types.has(question.type))) continue;
       const tags = question.tags.filter((tag) => (!lessons.size || lessons.has(tag.lesson)) &&
         (!levels.size || tag.levels.some((key) => levels.has(key))));
       if (tags.length) matching.push({ question, tags });
     }
     reviewing = false;
     status.textContent = matching.length ? countLabel(matching.length) : T.empty;
-    clear.disabled = !grade.value && !lessons.size && !types.size && !levels.size;
+    clear.disabled = !recent?.checked && !grade.value && !book?.value && !lessons.size && !types.size && !levels.size;
     multiFilters.forEach(summarize);
     renderResults();
   }
 
   function setLessonOptions(values) {
+    syncBooks();
     const keys = new Set();
     for (const question of bank.questions) {
-      if (!grade.value || String(question.grade) === grade.value) {
+      if (acceptsSource(question) && (!grade.value || String(question.grade) === grade.value)) {
         for (const tag of question.tags) keys.add(tag.lesson);
       }
     }
@@ -2199,6 +2212,8 @@
   function rememberFilters() {
     const query = new URLSearchParams();
     if (grade.value) query.set(grade.name, grade.value);
+    if (recent?.checked) query.set(recent.name, recent.value);
+    if (book?.value) query.set(book.name, book.value);
     for (const filter of multiFilters) {
       for (const value of filterValues(filter)) query.append(filter.name, value);
     }
@@ -2211,7 +2226,7 @@
 
   function readFilters() {
     let query = new URLSearchParams(location.search);
-    const explicit = [grade, ...multiFilters].some(({ name }) => query.has(name));
+    const explicit = (recent && query.has(recent.name)) || (book && query.has(book.name)) || [grade, ...multiFilters].some(({ name }) => query.has(name));
     if (!explicit && location.hash.startsWith(templateHash)) {
       try {
         query = new URLSearchParams(localStorage.getItem(filterKey) || '');
@@ -2219,8 +2234,13 @@
         // Start with an unfiltered bank.
       }
     }
+    if (recent) recent.checked = latestKeys.size > 0 && query.get(recent.name) === '1';
     grade.value = query.get(grade.name) || '';
     if (grade.selectedIndex < 0) grade.value = '';
+    if (book) {
+      book.value = query.get(book.name) || '';
+      if (book.selectedIndex < 0) book.value = '';
+    }
     for (const filter of [type, level]) selectChoices(filter, query.getAll(filter.name));
     setLessonOptions(query.getAll(lesson.name));
     if (explicit) rememberFilters();
@@ -2231,6 +2251,10 @@
     const url = new URL(location.href);
     if (grade.value) url.searchParams.set(grade.name, grade.value);
     else url.searchParams.delete(grade.name);
+    if (recent?.checked) url.searchParams.set(recent.name, recent.value);
+    else if (recent) url.searchParams.delete(recent.name);
+    if (book?.value) url.searchParams.set(book.name, book.value);
+    else if (book) url.searchParams.delete(book.name);
     for (const filter of multiFilters) {
       url.searchParams.delete(filter.name);
       for (const value of filterValues(filter)) url.searchParams.append(filter.name, value);
@@ -2291,6 +2315,8 @@
         data.questions = groups.flat();
       }
       bank = data;
+      latestKeys = new Set(data.latestKeys || []);
+      if (recent) recent.parentElement.hidden = !latestKeys.size;
     } catch {
       status.textContent = T.error;
       retry.hidden = false;
@@ -2304,7 +2330,7 @@
   }
 
   form.addEventListener('change', (event) => {
-    if (event.target === grade) setLessonOptions(filterValues(lesson));
+    if (event.target === grade || event.target === book || event.target === recent) setLessonOptions(filterValues(lesson));
     updateFilters();
   });
   clear.addEventListener('click', () => {

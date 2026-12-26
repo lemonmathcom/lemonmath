@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Có 80 m rào, chia đều ba cạnh có tốt nhất? | Toán 12 | LemonMath</title><link rel="canonical" href="https://lemonmath.com/vi/rao-vuon-ven-song/">
+<meta name="description" content="Một mảnh vườn hình chữ nhật tựa vào bờ sông thẳng. Cạnh ven sông không cần rào. Bạn sẽ chia 80 m hàng rào cho ba cạnh còn lại thế nào để diện tích lớn nhất?"><meta property="og:title" content="Có 80 m rào, chia đều ba cạnh có tốt nhất?"><meta property="og:description" content="Một mảnh vườn hình chữ nhật tựa vào bờ sông thẳng. Cạnh ven sông không cần rào. Bạn sẽ chia 80 m hàng rào cho ba cạnh còn lại thế nào để diện tích lớn nhất?">
+<link rel="stylesheet" href="/assets/katex/katex.min.css">
+<style>
+*{box-sizing:border-box}body{background:#f6f6ec;color:#143f36;font:18px/1.65 system-ui;margin:0}main{max-width:780px;margin:auto;padding:25px 4%}article{background:white;border:1px solid #d4e5dc;border-radius:20px;margin-top:20px;padding:6%}h1,h2{line-height:1.22;letter-spacing:-.03em}h1{font-size:clamp(29px,5vw,42px)}h2{font-size:1.38em;margin-top:1.45em}a,summary{color:#0a624c;font-weight:650;cursor:pointer}strong,aside{background:#fff1aa;border-radius:9px;padding:7px 12px}figure,details{margin:16px 0;padding:16px;background:#eff7ee;border-radius:14px}figure>svg{width:100%;max-height:254px;display:block;margin:0 auto 12px}input,output{display:block;width:100%;accent-color:#146049}input{height:28px;margin:6px 0}output{font-weight:700;color:#124a38}nav a{display:block;padding:6px 0}.katex-display{overflow:auto;padding:.5em 0;margin:.3em 0}.katex{font-size:1.08em}@media(max-width:540px){article,figure,aside{padding:13px}.katex{font-size:1em}body{font-size:17px}}
+</style></head>
+<body><main><header><a href="/vi/">🍋 LemonMath</a>　/　<a href="/vi/lop-12/">Toán 12</a></header>
+<article><strong>05　Rào vườn ven sông</strong><h1>Có 80 m rào, chia đều ba cạnh có tốt nhất?</h1><p>Một mảnh vườn hình chữ nhật tựa vào bờ sông thẳng. Cạnh ven sông không cần rào. Bạn sẽ chia 80 m hàng rào cho ba cạnh còn lại thế nào để diện tích lớn nhất?</p>
+<figure><svg viewBox="0 0 360 220" role="img" aria-label="Rào vườn ven sông"><rect x="0" y="3" width="360" height="34" fill="#b6dff0"/><text x="180" y="25" text-anchor="middle" fill="#164e65">Bờ sông</text><path id="fence" stroke="#116046" stroke-width="4" fill="#c4e7aa"/><text id="width" text-anchor="middle" x="180" fill="#164937"/></svg>
+<label for="slider">Chiều sâu vườn (m)</label><input type="range" id="slider" min="1" max="39" step="1" value="12"><output for="slider" id="result"></output></figure>
+<h2>Một mét ở hai bên tốn bao nhiêu rào?</h2><p>Gọi $x$ là chiều sâu vuông góc bờ sông, $y$ là chiều dài song song bờ sông. Tăng chiều sâu 1 m dùng thêm 2 m rào vì có hai cạnh bên. Ta có $2x+y=80$ với $0<x<40$.</p><aside>$$S(x)=x(80-2x).$$</aside>
+<p>Chọn $x=15$ thì $y=50$, được $750$ m². Chọn $x=25$ thì $y=30$, vẫn được $750$ m². Vì sao hai khu vườn khác nhau lại cho cùng diện tích?</p>
+<h2>Tìm đỉnh của parabol</h2>$$S(x)=800-2(x-20)^2.$$
+<p>Hai giá trị 15 và 25 cách 20 một khoảng bằng nhau. Bình phương nhỏ nhất bằng 0 khi $x=20$. Khi đó $y=40$, diện tích lớn nhất là <b>800 m²</b>.</p>
+<p>Kiểm tra bằng đạo hàm, $S'(x)=80-4x$ đổi dấu từ dương sang âm tại 20. Nếu chia đều ba đoạn, diện tích chỉ là $\dfrac{6400}{9}$ m², khoảng 711,11 m².</p>
+<h2>Thay 80 bằng độ dài bất kỳ</h2><p>Với $L>0$ mét rào, hoàn thành bình phương cho $S=Lx-2x^2$ ta được</p>
+$$x=\dfrac{L}{4},\quad y=\dfrac{L}{2},\quad S_{\max}=\dfrac{L^2}{8}.$$
+<h2>Thử sức</h2><p>Chọn từng câu để đối chiếu lời giải.</p>
+<details><summary>1. Nếu chỉ có 60 m rào thì diện tích lớn nhất là bao nhiêu?</summary><p>Hai cạnh bên dài 15 m mỗi cạnh. Cạnh còn lại dài 30 m. Diện tích lớn nhất là 450 m².</p></details>
+<details><summary>2. Nếu vẫn có 80 m rào nhưng chiều sâu không quá 16 m?</summary><p>Diện tích tăng trên khoảng từ 0 đến 20 m nên chọn chiều sâu 16 m. Chiều dài là 48 m và diện tích lớn nhất là 768 m².</p></details>
+<nav><h2>Học tiếp</h2><a href="../cong-parabol/">Cổng parabol →</a><a href="../lon-hinh-tru/">Lon hình trụ →</a></nav></article></main>
+<script>
+const el=id=>document.getElementById(id),num=x=>x.toLocaleString('vi-VN',{maximumFractionDigits:2});
+function draw(x){let y=80-2*x,a=180-2*y,h=37+4*x;el('fence').setAttribute('d','M'+a+' 37V'+h+'h'+4*y+'V37');el('width').setAttribute('y',h+18);el('width').textContent=num(y)+' m';return num(x)+' m × '+num(y)+' m · '+num(x*y)+' m²'}
+function update(){el('result').textContent=draw(Number(el('slider').value))}
+el('slider').addEventListener('input',update);
+update();
+</script></body></html>

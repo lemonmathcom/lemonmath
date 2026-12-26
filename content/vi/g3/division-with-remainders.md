@@ -11,7 +11,7 @@ minutes: 25
 - Giải bài toán có lời văn có số dư và hiểu số dư nói lên điều gì.
 :::
 
-Em giúp cửa hàng xếp $17$ chiếc bánh vào hộp nhé. Mỗi hộp đựng $5$ chiếc. Em xếp đầy được mấy hộp? Có chiếc bánh nào còn lại không?
+Em giúp cửa hàng xếp $17$ chiếc bánh vào hộp nhé. Mỗi hộp đựng $5$ chiếc. Em xếp đầy được bao nhiêu hộp? Có chiếc bánh nào còn lại không?
 
 Đôi khi bánh vừa đủ để xếp đầy các hộp. Có khi vẫn còn bánh mà chẳng đủ để xếp đầy thêm một hộp. Em thử tìm xem vì sao nhé.
 
@@ -52,14 +52,14 @@ Bây giờ là một phép chia có dư.
 $$23:5=4\ (\text{dư }3).$$
 Số dư $3$ bé hơn số chia $5$. Em thử lại: $5\times 4+3=23$.
 
-![23 : 5 — chia được mấy nhóm đầy? Mỗi nhóm có đúng 5 chấm; số dư phải bé hơn 5.](/assets/img/lemonmath80/vi/LM-012-g3-division-with-remainders.svg)
+![23 : 5 — chia được bao nhiêu nhóm đầy? Mỗi nhóm có đúng 5 chấm; số dư phải bé hơn 5.](/assets/img/lemonmath80/vi/LM-012-g3-division-with-remainders.svg)
 
 :::
 
 Số dư cho em biết còn thừa bao nhiêu.
 
 :::example Xếp vở vào túi
-Cô giáo có $34$ quyển vở, xếp vào các túi, mỗi túi $8$ quyển. Hỏi xếp được mấy túi đầy và còn thừa mấy quyển vở?
+Cô giáo có $34$ quyển vở, xếp vào các túi, mỗi túi $8$ quyển. Hỏi xếp được bao nhiêu túi đầy và còn thừa bao nhiêu quyển vở?
 
 **Lời giải.** Em chia số vở cho số vở trong mỗi túi. Ta có $8\times 4=32$ và $34-32=2$, nên
 $$34:8=4\ (\text{dư }2).$$
@@ -112,7 +112,7 @@ Số dư $3$ bé hơn số chia $4$. Thử lại: $14\times 4+3=59$.
 Bài toán sau khó hơn một chút, nên em làm theo bốn bước: hiểu đề, tìm cách giải, giải, nhìn lại.
 
 :::example Xếp hàng
-Lớp $3$A có $47$ bạn xếp thành các hàng, mỗi hàng $6$ bạn. Hỏi cần ít nhất mấy hàng để xếp hết các bạn?
+Lớp $3$A có $47$ bạn xếp thành các hàng, mỗi hàng $6$ bạn. Hỏi cần ít nhất bao nhiêu hàng để xếp hết các bạn?
 
 **Hiểu đề.** Lớp có $47$ bạn, mỗi hàng $6$ bạn. Đề hỏi số hàng ít nhất để không bạn nào đứng ngoài hàng.
 
@@ -153,7 +153,7 @@ Có $7$ hàng đầy và còn $5$ bạn chưa có chỗ. Em phải xếp thêm $
 - Phép chia hết có số dư bằng $0$; phép chia có dư có số dư lớn hơn $0$ và luôn bé hơn số chia.
 - Thử lại: thương $\times$ số chia $+$ số dư $=$ số bị chia.
 - Chia số có hai chữ số: chia hàng chục trước, hạ hàng đơn vị xuống rồi chia tiếp.
-- Em xem đề hỏi còn thừa bao nhiêu hay cần thêm mấy nhóm để xếp hết phần còn lại.
+- Em xem đề hỏi còn thừa bao nhiêu hay cần thêm bao nhiêu nhóm để xếp hết phần còn lại.
 
 Số dư bao giờ cũng phải bé hơn số chia, đó là cách em tự kiểm tra bài. Em thử nghĩ xem chia kẹo cho các bạn thì phần dư là bao nhiêu nhé.
 
@@ -204,7 +204,7 @@ Vậy $31:7=4$ (dư $3$).
 :::
 
 :::exercise
-Khi chia một số cho $8$, số dư lớn nhất có thể là mấy? Vì sao?
+Khi chia một số cho $8$, số dư lớn nhất có thể là bao nhiêu? Vì sao?
 
 ::hint
 **Kiến thức:** số dư luôn bé hơn số chia.
@@ -248,7 +248,7 @@ Tính $85:5$.
 **Kiến thức:** nếu hàng chục chưa chia hết, đổi số dư thành đơn vị rồi hạ chữ số xuống.
 
 **Gợi ý các bước:**
-1. Chia $8$ chục cho $5$. Em cần đổi mấy chục còn dư ra đơn vị?
+1. Chia $8$ chục cho $5$. Em cần đổi bao nhiêu chục còn dư ra đơn vị?
 
 ::solution
 $8$ chục chia $5$ được $1$ chục, dư $3$ chục. Đổi $3$ chục thành $30$ đơn vị, hạ $5$ xuống được $35$. $35$ chia $5$ được $7$. Vậy
@@ -276,14 +276,14 @@ Thử lại: $12\times 6+1=73$. Đúng.
 :::
 
 :::exercise
-Có $50$ quả cam xếp vào các túi, mỗi túi $6$ quả. a) Xếp được mấy túi đầy và còn thừa mấy quả cam? b) Cần ít nhất mấy túi để đựng hết số cam?
+Có $50$ quả cam xếp vào các túi, mỗi túi $6$ quả. a) Xếp được bao nhiêu túi đầy và còn thừa bao nhiêu quả cam? b) Cần ít nhất bao nhiêu túi để đựng hết số cam?
 
 ::hint
 **Kiến thức:** số dư cho biết còn thừa bao nhiêu quả; quả thừa vẫn cần một túi.
 
 **Gợi ý các bước:**
 1. Cam còn thừa có cần đựng vào túi không?
-2. Em chia $50$ cho $6$. Số dư cho em biết còn mấy quả cam chưa có túi?
+2. Em chia $50$ cho $6$. Số dư cho em biết còn bao nhiêu quả cam chưa có túi?
 
 ::solution
 Bài giải
@@ -383,7 +383,7 @@ Tìm số dư của phép chia $53:8$.
 $8\times 6=48$ và $53-48=5$, nên $53:8=6$ (dư $5$).
 
 ::sa VD
-Lớp 3A có $30$ bạn đi thuyền thiên nga trên hồ. Mỗi thuyền chở nhiều nhất $4$ bạn. Hỏi cần ít nhất mấy chiếc thuyền để bạn nào cũng được đi?
+Lớp 3A có $30$ bạn đi thuyền thiên nga trên hồ. Mỗi thuyền chở nhiều nhất $4$ bạn. Hỏi cần ít nhất bao nhiêu chiếc thuyền để bạn nào cũng được đi?
 ::key 8
 Ta có $30:4=7$ (dư $2$). Xếp đủ $7$ thuyền thì còn $2$ bạn chưa có chỗ. Vậy cần thêm $1$ thuyền nữa, tất cả là $8$ thuyền.
 :::

@@ -33,9 +33,9 @@ Em viết bảng nhân 9 ra giấy, rồi cộng hai chữ số của từng k�
 Em nhìn thêm cột kết quả: chữ số hàng chục tăng dần $1, 2, 3, \ldots$ Còn chữ số hàng đơn vị giảm dần $8, 7, 6, \ldots$
 
 :::warmup
-? Em đoán $9\times6$ mà chưa tính. Chữ số hàng chục là mấy?
+? Em đoán $9\times6$ mà chưa tính. Chữ số hàng chục là bao nhiêu?
 = $5$, vì nó ít hơn $6$ đúng $1$.
-? Vậy chữ số hàng đơn vị là mấy?
+? Vậy chữ số hàng đơn vị là chữ số nào?
 = $4$, vì $5+4=9$. Do đó $9\times6=54$.
 :::
 

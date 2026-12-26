@@ -13,7 +13,7 @@ minutes: 45
 
 Hãy hình dung một chiếc drone giao hàng nhỏ cất cánh từ một sân thượng và bay theo đường thẳng tới ban công của toà nhà bên kia đường. Trước khi rời mặt đất, nó cần được cho biết phải hướng về đâu và bay bao xa, mà lại là trong không gian ba chiều chứ không phải trên một tấm bản đồ phẳng, và đó chính là việc của vectơ. Về sau, khi các kĩ sư mô hình hoá cách pin cạn dần, họ gặp một phương trình như $e^{0{,}1t}=0{,}4t+1$, thứ mà chẳng công thức nào trong sách giải đúng được. Lúc ấy họ cần đến phương pháp số: một cách kiên nhẫn để "nhốt" nghiệm giữa hai con số rồi siết dần, từng bước một, cho tới khi đủ chính xác như mong muốn.
 
-Thoạt nhìn, hai chủ đề này chẳng mấy liên quan, nhưng chúng có chung một tinh thần. Cả hai đều biến một câu hỏi trông có vẻ khó thành một chuỗi những bước nhỏ, chắc chắn, mà bước nào bạn cũng đã biết cách đi.
+Thoạt nhìn, hai chủ đề này dường như không liên quan, nhưng chúng có chung một tinh thần. Cả hai đều biến một câu hỏi trông có vẻ khó thành một chuỗi những bước nhỏ, chắc chắn, mà bước nào bạn cũng đã biết cách đi.
 
 Vectơ và phương pháp số thuộc phần nội dung Pure. Ở AQA 7357, vectơ thuộc Paper 2 (Pure và Mechanics), còn phương pháp số thuộc nội dung của Paper 1, phần có thể được kiểm tra ở cả ba bài thi. Ở Edexcel 9MA0, cả hai chủ đề nằm trong nội dung Pure được thi ở Paper 1 và Paper 2, còn OCR A H240 có câu hỏi Pure trong cả ba bài thi. Ở Cambridge 9709, cả hai chủ đề thuộc Paper 3.
 

@@ -273,7 +273,7 @@ Ba lớp (số liệu giả định) thu gom được $125$ kg, $247$ kg và $17
 **Kiến thức:** "cả ba lớp" nghĩa là gộp lại: dùng phép cộng, nhóm các số cho thuận tiện.
 
 **Gợi ý các bước:**
-1. Em cần cộng số giấy của mấy lớp?
+1. Em cần cộng số giấy của bao nhiêu lớp?
 2. Hai số nào có tổng tròn trăm?
 3. Ghép hai số đó rồi cộng với số còn lại.
 

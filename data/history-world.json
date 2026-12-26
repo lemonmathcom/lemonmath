@@ -165,7 +165,7 @@
     "vi": {
       "date": "Thế kỉ IX",
       "title": "Ba túi bi bí mật",
-      "hook": "Có cách nào biết mỗi túi đựng mấy viên bi mà chẳng cần mở túi?",
+      "hook": "Có cách nào biết mỗi túi đựng bao nhiêu viên bi mà chẳng cần mở túi?",
       "first": "Trong một trung tâm học thuật ở Baghdad thường được gọi là Ngôi nhà Trí tuệ, Al-Khwarizmi nghiên cứu toán học và thiên văn. Khi viết về đại số, ông nghĩ đến những việc cụ thể như chia tài sản, mua bán và đo đất.",
       "second": "Ông diễn đạt những bài toán bằng lời. Trong câu đố mới này, ta dùng chiếc cân làm hình ảnh cho hai lượng bằng nhau. Nếu lấy đi cùng một lượng ở mỗi bên thì cân vẫn thăng bằng.",
       "game": "Cân bằng hai vế",
@@ -356,7 +356,7 @@
       "game": "Kéo màn hứng sáng",
       "goal": "Trong hình minh họa, hai tia ngoài cùng cách nhau 1 ô ở vạch đầu. Di chuyển màn xa gấp đôi rồi gấp ba tính từ điểm tách tia. Đây là mô hình hình học đã giản lược.",
       "paper": "Vẽ hai tia từ một điểm. Sau mỗi 3 ô sang phải, tia thứ nhất đi xuống 1 ô, tia kia đi xuống 2 ô. Đo khoảng cách dọc ở cột 3, 6 và 9.",
-      "question": "Nếu màn ở xa gấp bốn thì dải màu rộng mấy ô?",
+      "question": "Nếu màn ở xa gấp bốn thì dải màu rộng bao nhiêu ô?",
       "answer": "Bốn ô trong mô hình này. Hai tia thẳng tách xa thêm một ô sau mỗi khoảng như nhau."
     },
     "en": {
@@ -466,9 +466,9 @@
       "first": "Ada Lovelace dịch một bài viết về Máy Phân tích do Charles Babbage thiết kế. Bà bổ sung nhiều ghi chú để giải thích cách ra lệnh cho chiếc máy. Bà còn so sánh công việc của máy với khung dệt dùng thẻ đục lỗ để tạo hoa văn.",
       "second": "Em thử điều khiển một khung dệt tưởng tượng. Thay vì chỉ từng ô một, hãy tạo một mẫu nhỏ rồi bảo máy lặp lại. Hãy xem dải vải dài lên sau mỗi lần lặp.",
       "game": "Thẻ lệnh dệt khăn",
-      "goal": "Một mẫu gồm hai ô xanh rồi một ô vàng. Dệt 4 lần mẫu đó. Em cần mấy ô vàng?",
+      "goal": "Một mẫu gồm hai ô xanh rồi một ô vàng. Dệt 4 lần mẫu đó. Em cần bao nhiêu ô vàng?",
       "paper": "Vẽ ba ô xanh, xanh, vàng. Chép cả nhóm thêm ba lần. Đếm riêng từng màu.",
-      "question": "Muốn khăn có 18 ô thì phải lặp mấy lần?",
+      "question": "Muốn khăn có 18 ô thì phải lặp bao nhiêu lần?",
       "answer": "Mỗi mẫu dài 3 ô. Lặp 6 lần được 18 ô, trong đó có 6 ô vàng."
     },
     "en": {

@@ -169,7 +169,7 @@ Chia cho số có hai chữ số cần em ước lượng thương ở mỗi bư
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em đọc từ trái sang phải. Lấy mấy chữ số đầu thì được số lớn hơn hoặc bằng số chia?
+**Gợi ý cho bài đầu.** Em đọc từ trái sang phải. Lấy bao nhiêu chữ số đầu thì được số lớn hơn hoặc bằng số chia?
 
 :::exercise
 Đặt tính rồi tính: $884:13$.
@@ -178,7 +178,7 @@ Chia cho số có hai chữ số cần em ước lượng thương ở mỗi bư
 **Kiến thức:** ước lượng thương rồi nhân thử với $13$.
 
 **Gợi ý các bước:**
-1. $88:13$ được mấy? Thử $13\times6$ và $13\times7$.
+1. $88:13$ được bao nhiêu? Thử $13\times6$ và $13\times7$.
 2. Hạ $4$ bên cạnh số dư rồi chia tiếp.
 
 ::solution
@@ -201,7 +201,7 @@ Vậy $884:13=68$.
 **Kiến thức:** $17$ bé hơn $24$ nên lấy ba chữ số đầu.
 
 **Gợi ý các bước:**
-1. $172:24$ được mấy? Thử $24\times7$.
+1. $172:24$ được bao nhiêu? Thử $24\times7$.
 2. Hạ $8$. Số mới có chia hết cho số chia không?
 
 ::solution
@@ -247,7 +247,7 @@ Vậy $3\,570:42=85$.
 **Kiến thức:** số dư phải bé hơn $52$.
 
 **Gợi ý các bước:**
-1. $234:52$ được mấy? Thử $52\times4$.
+1. $234:52$ được bao nhiêu? Thử $52\times4$.
 2. Hạ $5$ rồi chia tiếp. Kiểm tra xem số dư có bé hơn số chia không.
 
 ::solution

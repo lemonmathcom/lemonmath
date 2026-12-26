@@ -15,7 +15,7 @@ young: true
 🍓 5
 :::
 
-Em lấy tay che $2$ quả dâu nhé. Em còn nhìn thấy mấy quả? Đếm lại xem có đúng $3$ quả không nào.
+Em lấy tay che $2$ quả dâu nhé. Em còn nhìn thấy bao nhiêu quả? Đếm lại xem có đúng $3$ quả không nào.
 
 Để biết còn lại bao nhiêu sau khi bớt đi, em dùng phép trừ. Em viết $5-2=3$.
 
@@ -53,7 +53,7 @@ Trong chín quả bóng bay, có bốn quả bị gió thổi đi. Em viết ph�
 
 ## Cùng làm 3
 
-:::example Dây phơi của Minh có $8$ chiếc tất. Gió thổi bay $3$ chiếc. Hỏi còn mấy chiếc tất trên dây?
+:::example Dây phơi của Minh có $8$ chiếc tất. Gió thổi bay $3$ chiếc. Hỏi còn bao nhiêu chiếc tất trên dây?
 Bị gió thổi bay thì bớt đi. Em tính $8-3=5$. Còn $5$ chiếc tất trên dây.
 :::
 
@@ -85,7 +85,7 @@ Em bắt đầu từ chín rồi đếm lùi hai bước, mỗi bước một s�
 $10-4=\square$
 
 ::hint
-Em giơ cả mười ngón tay lên rồi gập bốn ngón xuống. Còn mấy ngón đang giơ?
+Em giơ cả mười ngón tay lên rồi gập bốn ngón xuống. Còn bao nhiêu ngón đang giơ?
 
 ::solution
 Đổi một chục. Đơn vị · $10-4=6$. Chục · $1-0-1=0$. $10-4=6$.
@@ -141,7 +141,7 @@ Tính $10-10$.
 Bớt hết cả nhóm thì không còn gì.
 
 ::sa TH
-Chú khỉ có $9$ quả chuối. Chú ăn $4$ quả. Hỏi chú khỉ còn mấy quả chuối?
+Chú khỉ có $9$ quả chuối. Chú ăn $4$ quả. Hỏi chú khỉ còn bao nhiêu quả chuối?
 ::key 5
 Bớt đi thì dùng phép trừ. Ta có $9-4=5$. Chú khỉ còn $5$ quả chuối.
 :::

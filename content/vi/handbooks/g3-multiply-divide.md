@@ -386,7 +386,7 @@ $72$ nghìn đồng là $72\,000$ đồng.
 :::
 
 :::exercise Vận dụng
-Cô giáo chia đều $130$ cái nhãn dán cho $8$ bạn. Hỏi mỗi bạn được mấy cái nhãn dán và còn thừa mấy cái?
+Cô giáo chia đều $130$ cái nhãn dán cho $8$ bạn. Hỏi mỗi bạn được bao nhiêu cái nhãn dán và còn thừa bao nhiêu cái?
 
 ::hint
 **Kiến thức:** chia đều là phép chia; số dư là số còn thừa và phải bé hơn $8$.
@@ -492,7 +492,7 @@ Nếu có cách làm nào em còn thấy lạ, em hãy mở bài học đã gi�
 - [Nhân, chia số có năm chữ số với số có một chữ số](lesson:multiply-5-digit-by-1-digit)
 
 :::tip Đôi lời gửi bố mẹ
-Phép nhân, phép chia đặt tính trở nên vững vàng khi con nói to từng bước: "năm nhân tám bằng bốn mươi, viết không, nhớ bốn". Bố mẹ chỉ cần ngồi cạnh con vài bài và lắng nghe con tự kể như thế là thường nhận ra ngay chỗ con quên số nhớ hay bỏ sót chữ số $0$. Những lúc đời thường cũng giúp con rất nhiều: tính tiền mua mấy món cùng giá ở chợ, hay chia đều bánh kẹo rồi cùng con nói xem còn thừa mấy cái.
+Phép nhân, phép chia đặt tính trở nên vững vàng khi con nói to từng bước: "năm nhân tám bằng bốn mươi, viết không, nhớ bốn". Bố mẹ chỉ cần ngồi cạnh con vài bài và lắng nghe con tự kể như thế là thường nhận ra ngay chỗ con quên số nhớ hay bỏ sót chữ số $0$. Những lúc đời thường cũng giúp con rất nhiều: tính tiền mua vài món cùng giá ở chợ, hay chia đều bánh kẹo rồi cùng con nói xem còn thừa bao nhiêu cái.
 :::
 
 Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g3-multiply-divide-within-100) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

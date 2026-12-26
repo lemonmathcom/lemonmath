@@ -1,14 +1,14 @@
 ---
 title: Có bao nhiêu cách chia 10 quả cam vào hai đĩa?
 slug: chia-10-qua-cam
-description: Em chia 10 quả cam vào hai đĩa theo nhiều cách khác nhau, đếm xem có tất cả mấy cách và tìm ra quy luật của các cặp số.
+description: Em chia 10 quả cam vào hai đĩa theo nhiều cách khác nhau, đếm xem có tất cả bao nhiêu cách và tìm ra quy luật của các cặp số.
 grade: 1
 lesson: addition-subtraction-facts-to-10
 order: 1
 minutes: 10
 ---
 
-Mẹ có $10$ quả cam và hai cái đĩa. Mẹ nhờ em xếp hết cam vào hai đĩa. Có bao nhiêu cách xếp nhỉ?
+Mẹ có $10$ quả cam và hai cái đĩa. Mẹ nhờ em xếp hết cam vào hai đĩa. Có bao nhiêu cách xếp?
 
 ## Câu hỏi lớn
 
@@ -27,13 +27,13 @@ Trước hết, em thử với $4$ quả cam cho dễ đếm.
 :::
 
 :::warmup
-? Đĩa thứ nhất có $0$ quả. Đĩa thứ hai có mấy quả?
+? Đĩa thứ nhất có $0$ quả. Đĩa thứ hai có bao nhiêu quả?
 = $4$ quả, vì $0+4=4$.
-? Đĩa thứ nhất có $1$ quả. Đĩa thứ hai có mấy quả?
+? Đĩa thứ nhất có $1$ quả. Đĩa thứ hai có bao nhiêu quả?
 = $3$ quả, vì $1+3=4$.
-? Đĩa thứ nhất có $2$ quả. Đĩa thứ hai có mấy quả?
+? Đĩa thứ nhất có $2$ quả. Đĩa thứ hai có bao nhiêu quả?
 = $2$ quả, vì $2+2=4$.
-? Với $4$ quả cam, có tất cả mấy cách?
+? Với $4$ quả cam, có tất cả bao nhiêu cách?
 = $5$ cách: $0$ và $4$, $1$ và $3$, $2$ và $2$, $3$ và $1$, $4$ và $0$.
 :::
 
@@ -72,7 +72,7 @@ Số cam ở đĩa thứ nhất có thể là $0, 1, 2, \ldots, 10$. Đó là $1
 ## Thử thách thêm
 
 :::exercise
-Có $6$ cái kẹo chia vào hai túi. Mỗi túi phải có ít nhất $1$ cái kẹo. Có mấy cách chia?
+Có $6$ cái kẹo chia vào hai túi. Mỗi túi phải có ít nhất $1$ cái kẹo. Có bao nhiêu cách chia?
 
 ::hint
 **Gợi ý:** túi thứ nhất có thể có $1, 2, 3, 4$ hoặc $5$ cái kẹo.
@@ -84,7 +84,7 @@ Vậy có $5$ cách.
 :::
 
 :::exercise
-Đĩa thứ nhất có $7$ quả cam. Đĩa thứ hai có mấy quả, nếu cả hai đĩa có $10$ quả?
+Đĩa thứ nhất có $7$ quả cam. Đĩa thứ hai có bao nhiêu quả, nếu cả hai đĩa có $10$ quả?
 
 ::hint
 **Gợi ý:** em đếm thêm từ $7$ cho đến $10$.
@@ -95,7 +95,7 @@ $7+3=10$. Đĩa thứ hai có $3$ quả cam.
 
 ## Nhìn lại
 
-Em kể cho bố mẹ nghe: "Chia $10$ quả cam vào hai đĩa thì có mấy cách?". Rồi em giải thích vì sao lại có $11$ cách.
+Em kể cho bố mẹ nghe: "Chia $10$ quả cam vào hai đĩa thì có bao nhiêu cách?". Rồi em giải thích vì sao lại có $11$ cách.
 
 **Dùng trên lớp:** mỗi nhóm có $10$ que tính và hai cái cốc. Các nhóm ghi lại mọi cách chia, rồi so xem nhóm nào tìm đủ.
 

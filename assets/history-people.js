@@ -45,7 +45,7 @@
       text(55+2*w,164,(low?8:4)+' m')+text(257+w/2,164,(low?2:1)+' m')+
       text(180,191,t('Bóng cây  ·  Bóng gậy','Tree shadow  ·  Stick shadow'),14);
     const notes=[
-      t('Bóng cây 8 m, bóng gậy 2 m. Em đếm được mấy đoạn bằng bóng gậy?','The tree shadow is 8 m, the stick shadow 2 m. How many equal lengths fit?'),
+      t('Bóng cây 8 m, bóng gậy 2 m. Em đếm được bao nhiêu đoạn bằng bóng gậy?','The tree shadow is 8 m, the stick shadow 2 m. How many equal lengths fit?'),
       t('Nắng cao hơn! Bóng cây 4 m, bóng gậy 1 m. Cây cao bao nhiêu?','Higher sun! Shadows are now 4 m and 1 m. How tall is the tree?'),
       t('Cả 8 ÷ 2 và 4 ÷ 1 đều bằng 4. Cây cao gấp 4 lần gậy, tức 4 m.','Both 8 ÷ 2 and 4 ÷ 1 give 4. The tree is four times as tall as the stick, so it is 4 m tall.'),
       t('8 m là bóng lúc nắng thấp. Hãy so bóng cây với bóng gậy cùng lúc.','8 m was the first shadow. Compare the two shadows at the same moment.')];
@@ -108,7 +108,7 @@
       text(271,114,side+' × '+side,26,teal)+text(271,148,'= '+side**2,21);
     const note=n===4?t('Thêm 5 ô dưới và 4 ô bên phải. 1 + 3 + 5 + 7 + 9 = 25 = 5 × 5. Đếm theo màu hay theo hàng đều được 25!','Five at the bottom and four at the right. 1 + 3 + 5 + 7 + 9 = 25 = 5 × 5. Both counts agree!'):
       n===5?t('Nếu đếm 5 + 5, em đã đếm góc dưới phải hai lần.','Counting 5 + 5 counts the bottom right corner twice.'):
-      n===3?t('Có 16 ô. Cần thêm mấy ô để có hình vuông 5 × 5?','16 tiles. How many more to make a 5 × 5 square?'):
+      n===3?t('Có 16 ô. Cần thêm bao nhiêu ô để có hình vuông 5 × 5?','16 tiles. How many more to make a 5 × 5 square?'):
       t(`Hình vuông có ${side*side} ô. Hãy thêm một dải màu rồi đếm theo hàng.`,`The square has ${side*side} tiles. Add a border and count by rows.`);
     return frame(art,note,n<3?[['+ '+(2*side+1)+t(' ô',' tiles'),n+1]]:[['+ 9',4],['+ 10',5]],n===4);
   };
@@ -147,7 +147,7 @@
       (n?`<circle class="vp-chalk" cx="180" cy="102" r="${r}" fill="none" stroke="white" stroke-width="3" pathLength="100"/>`:'')+
       line(180,102,180+r,102,gold,4)+dot(180,102,5,cream)+text(180,125,'O',16,cream)+text(180+r/2,93,r/28,17,gold)+
       (n>=3?line(180-r,102,180,102,'#92efcf',4)+text(180-r/2,93,'3',17,cream):dot(180+r,102,6,red));
-    return quiz(art,n,t,[[t('Đầu bút cách O đúng 2 ô.','The pencil is 2 squares from O.'),t('Vẽ một vòng','Draw a circle')],[t('Nét phấn luôn cách O đúng 2 ô. Mở rộng thêm 1 ô.','Every point is 2 squares from O. Open one more square.'),t('Mở ra 3 ô','Open to 3')],[t('Bán kính là 3 ô. Kẻ thêm một bán kính đối diện.','The radius is 3 squares. Draw another on the opposite side.'),t('Kẻ qua tâm','Draw through O')],[t('Từ mép trái đến mép phải qua O dài mấy ô?','How many squares across through O?')]],['3','6','9'],1,t('3 + 3 = 6 ô. Đường kính dài gấp đôi bán kính.','3 + 3 = 6 squares. A diameter is twice a radius.'),t('Đếm cả đoạn xanh lẫn đoạn vàng nhé.','Count both the green and gold lengths.'));
+    return quiz(art,n,t,[[t('Đầu bút cách O đúng 2 ô.','The pencil is 2 squares from O.'),t('Vẽ một vòng','Draw a circle')],[t('Nét phấn luôn cách O đúng 2 ô. Mở rộng thêm 1 ô.','Every point is 2 squares from O. Open one more square.'),t('Mở ra 3 ô','Open to 3')],[t('Bán kính là 3 ô. Kẻ thêm một bán kính đối diện.','The radius is 3 squares. Draw another on the opposite side.'),t('Kẻ qua tâm','Draw through O')],[t('Từ mép trái đến mép phải qua O dài bao nhiêu ô?','How many squares across through O?')]],['3','6','9'],1,t('3 + 3 = 6 ô. Đường kính dài gấp đôi bán kính.','3 + 3 = 6 squares. A diameter is twice a radius.'),t('Đếm cả đoạn xanh lẫn đoạn vàng nhé.','Count both the green and gold lengths.'));
   };
 
   games['hoang-tuy']=(n,t)=>{
@@ -177,8 +177,8 @@
       (n?times(4,i=>move(121,102,`<g transform="rotate(${90*i})">${line(-73,-73,73,-73,teal,6)}</g>`)):'')+
       (n>=2?pop(line(48,29,194,175,red,4)+line(194,29,48,175,red,4)):'')+
       [[48,29],[194,29],[194,175],[48,175]].map(([x,y],i)=>dot(x,y,21,teal)+dot(x-4,y-4,15,'#329358')+text(x,y+5,'ABCD'[i],16,'white')).join('')+
-      text(278,78,t('Số dây','Strings'))+text(278,115,n===0?0:n===1?4:6,30)+text(278,147,t('Mấy cỡ?','Lengths?'));
-    return quiz(art,n,t,[[t('Mỗi cây ở một góc. Nối các cây cạnh nhau.','One tree at each corner. Join neighbours.'),t('Nối bốn cạnh','Join sides')],[t('4 cạnh dài bằng nhau. Còn hai cặp đối diện.','Four equal sides. Two opposite pairs remain.'),t('Nối đường chéo','Add diagonals')],[t('4 cạnh bằng nhau. 2 đường chéo dài hơn và bằng nhau. Mấy cỡ dây?','Four equal sides and two equal, longer diagonals. How many lengths?')]],['2','4','6'],0,t('6 sợi nhưng chỉ có 2 cỡ. Dây quanh sân ngắn, dây chéo dài.','Six strings but just two lengths. Short sides and long diagonals.'),t('Gom những sợi dài bằng nhau vào chung một nhóm.','Group strings of equal length together.'));
+      text(278,78,t('Số dây','Strings'))+text(278,115,n===0?0:n===1?4:6,30)+text(278,147,t('Bao nhiêu cỡ?','Lengths?'));
+    return quiz(art,n,t,[[t('Mỗi cây ở một góc. Nối các cây cạnh nhau.','One tree at each corner. Join neighbours.'),t('Nối bốn cạnh','Join sides')],[t('4 cạnh dài bằng nhau. Còn hai cặp đối diện.','Four equal sides. Two opposite pairs remain.'),t('Nối đường chéo','Add diagonals')],[t('4 cạnh bằng nhau. 2 đường chéo dài hơn và bằng nhau. Có bao nhiêu cỡ dây?','Four equal sides and two equal, longer diagonals. How many lengths?')]],['2','4','6'],0,t('6 sợi nhưng chỉ có 2 cỡ. Dây quanh sân ngắn, dây chéo dài.','Six strings but just two lengths. Short sides and long diagonals.'),t('Gom những sợi dài bằng nhau vào chung một nhóm.','Group strings of equal length together.'));
   };
 
   games['le-thi-thanh-nhan']=(n,t)=>{

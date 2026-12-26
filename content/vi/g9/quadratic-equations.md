@@ -71,7 +71,7 @@ c) Ta có $(x-2)^2=5\Leftrightarrow x-2=\sqrt5$ hoặc $x-2=-\sqrt5$, suy ra $x=
 Vậy a) $x=0$, $x=4$; b) $x=3$, $x=-3$; c) $x=2\pm\sqrt5$.
 :::
 
-Muốn biết phương trình $x^2=k$ có bao nhiêu nghiệm, bạn hãy đếm xem parabol $y=x^2$ (bài [hàm số $y=ax^2$](lesson:function-y-equals-ax2)) gặp đường thẳng nằm ngang $y=k$ ở mấy điểm. Khi $k>0$, hai đường có hai giao điểm. Khi $k=0$, chúng chỉ gặp nhau ở một điểm. Còn khi $k<0$, chúng không có điểm chung.
+Muốn biết phương trình $x^2=k$ có bao nhiêu nghiệm, bạn hãy đếm xem parabol $y=x^2$ (bài [hàm số $y=ax^2$](lesson:function-y-equals-ax2)) gặp đường thẳng nằm ngang $y=k$ ở bao nhiêu điểm. Khi $k>0$, hai đường có hai giao điểm. Khi $k=0$, chúng chỉ gặp nhau ở một điểm. Còn khi $k<0$, chúng không có điểm chung.
 
 :::graph Số nghiệm của $x^2=k$
 alt: Parabol y bằng x bình phương; đường thẳng y bằng 4 cắt parabol tại hai điểm (-2; 4) và (2; 4); đường thẳng nét đứt y bằng -1 không cắt parabol

@@ -163,7 +163,7 @@ b) Nhát cắt đi qua trung điểm của sáu cạnh $BC$, $CD$, $DD'$, $D'A'$
 
 **Lời giải.**
 
-*Hiểu đề.* Ta cần biết mỗi mặt cắt có mấy cạnh và các cạnh có bằng nhau không.
+*Hiểu đề.* Ta cần biết mỗi mặt cắt có bao nhiêu cạnh và các cạnh có bằng nhau không.
 
 *Tìm cách giải.* Mỗi cạnh của mặt cắt nằm trên một mặt của hình lập phương. Ta tìm cạnh nằm trên từng mặt mà nhát cắt đi qua rồi so sánh độ dài.
 

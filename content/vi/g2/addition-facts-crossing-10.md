@@ -59,7 +59,7 @@ Bay tới thêm thì em cộng. Tách $5$ thành $2$ và $3$ để gộp với $
 $7+6=\square$
 
 ::hint
-Số đầu thiếu mấy để đủ mười? Em tách số sau để bù nhé.
+Số đầu thiếu bao nhiêu để đủ mười? Em tách số sau để bù nhé.
 
 ::solution
 Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
@@ -69,7 +69,7 @@ Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 $6+5=\square$
 
 ::hint
-Sau khi bù cho đủ mười, em còn cộng thêm mấy?
+Sau khi bù cho đủ mười, em còn cộng thêm bao nhiêu?
 
 ::solution
 Tách $5=4+1$. $6+4=10$. $10+1=11$. $6+5=11$.

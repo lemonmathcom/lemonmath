@@ -268,7 +268,7 @@ b) Hà nói $9\,999>10\,000$ vì $9>1$.
 
 **Gợi ý các bước:**
 1. Ý a): số "ba mươi nghìn năm trăm hai mươi" viết thế nào?
-2. Ý b) Trước khi so từng hàng, em đếm xem mỗi số có mấy chữ số.
+2. Ý b) Trước khi so từng hàng, em đếm xem mỗi số có bao nhiêu chữ số.
 
 ::solution
 a) Số "ba mươi nghìn năm trăm hai mươi" là $30\,000+500+20=30\,520$. Số $30\,502$ có chữ số hàng chục là $0$ và chữ số hàng đơn vị là $2$, nên phải đọc là "ba mươi nghìn năm trăm linh hai". Hà sai vì đã đọc thành $30\,520$.

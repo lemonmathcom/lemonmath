@@ -207,7 +207,7 @@ a) Ngày nào mực nước thấp nhất?
 
 b) Sắp xếp bốn số trên theo thứ tự tăng dần.
 
-c) Có mấy ngày mực nước thấp hơn mức quy ước?
+c) Có bao nhiêu ngày mực nước thấp hơn mức quy ước?
 
 **Lời giải.**
 

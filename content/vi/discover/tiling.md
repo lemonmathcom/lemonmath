@@ -23,11 +23,11 @@ Không. Ba viên gạch ngũ giác đều đặt quanh một điểm luôn để
 Tại mỗi điểm mà các viên gạch gặp nhau, các góc ghép lại phải vừa khít một vòng quanh điểm đó. Hai góc bẹt ghép lại thành một vòng, nên một vòng là $180^\circ+180^\circ=360^\circ$.
 
 :::warmup
-? Mỗi góc của hình vuông là $90^\circ$. Cần mấy viên gạch vuông để ghép kín quanh một điểm?
+? Mỗi góc của hình vuông là $90^\circ$. Cần bao nhiêu viên gạch vuông để ghép kín quanh một điểm?
 = $4$ viên, vì $90^\circ+90^\circ+90^\circ+90^\circ=360^\circ$.
-? Mỗi góc của tam giác đều là $60^\circ$. Cần mấy viên?
+? Mỗi góc của tam giác đều là $60^\circ$. Cần bao nhiêu viên?
 = $6$ viên, vì $6$ góc $60^\circ$ cộng lại được $360^\circ$.
-? Mỗi góc của lục giác đều (như ô tổ ong) là $120^\circ$. Cần mấy viên?
+? Mỗi góc của lục giác đều (như ô tổ ong) là $120^\circ$. Cần bao nhiêu viên?
 = $3$ viên, vì $120^\circ+120^\circ+120^\circ=360^\circ$.
 :::
 
@@ -66,7 +66,7 @@ Quanh một điểm có hai góc $70^\circ$ và hai góc $110^\circ$: $70^\circ+
 :::
 
 :::exercise
-Ở nhà em, sàn hoặc tường được lát bằng gạch hình gì? Em đếm xem tại một điểm có mấy viên gạch gặp nhau.
+Ở nhà em, sàn hoặc tường được lát bằng gạch hình gì? Em đếm xem tại một điểm có bao nhiêu viên gạch gặp nhau.
 
 ::hint
 **Gợi ý:** tìm một điểm mà nhiều góc gạch chạm vào nhau.

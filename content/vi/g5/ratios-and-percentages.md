@@ -25,7 +25,7 @@ Lớp $5$A có $16$ bạn nam và $24$ bạn nữ. Để so sánh hai nhóm, ta 
 **Tỉ số** của hai số $a$ và $b$ ($b\ne0$) là $a:b$, còn viết là $\dfrac{a}{b}$. Hai đại lượng cùng loại phải được đo bằng cùng một đơn vị. Ta rút gọn tỉ số bằng cách chia cả hai số cho một ước chung.
 :::
 
-Tỉ số cho biết số này gấp mấy lần hoặc bằng mấy phần số kia. Ví dụ tỉ số $2:3$ nghĩa là số nam bằng $\dfrac{2}{3}$ số nữ.
+Tỉ số cho biết số này gấp mấy lần hoặc bằng bao nhiêu phần số kia. Ví dụ tỉ số $2:3$ nghĩa là số nam bằng $\dfrac{2}{3}$ số nữ.
 
 ### Ví dụ
 

@@ -10,12 +10,12 @@ const challenges = [
     id: 'boats', answer: 1, lesson: 'division-with-remainders',
     vi: {
       level: 'Tiểu học', heading: 'Ai còn đứng trên bến?',
-      question: '14 bạn cùng sang sông một lượt. Mỗi thuyền có chỗ cho tối đa 4 bạn. Em cần ít nhất mấy thuyền?',
+      question: '14 bạn cùng sang sông một lượt. Mỗi thuyền có chỗ cho tối đa 4 bạn. Em cần ít nhất bao nhiêu thuyền?',
       choices: ['3 thuyền', '4 thuyền', '5 thuyền'],
       feedback: ['Ba thuyền chỉ có 12 chỗ. Hai bạn vẫn ở trên bến.', 'Đủ chỗ rồi! Thuyền cuối có hai bạn.', 'Đủ chỗ, nhưng nếu bớt một thuyền thì cả nhóm vẫn đi được.'],
       hints: [
         'Vẽ 14 chấm, mỗi chấm là một bạn. Khoanh từng nhóm 4 chấm.',
-        'Đếm các nhóm đủ 4 bạn. Ngoài những nhóm đó, còn mấy bạn chưa có chỗ?',
+        'Đếm các nhóm đủ 4 bạn. Ngoài những nhóm đó, còn bao nhiêu bạn chưa có chỗ?',
         '14 : 4 = 3 dư 2. Nếu chỉ thuê 3 thuyền, hai bạn còn lại sẽ ngồi đâu?'
       ],
       steps: [
@@ -23,10 +23,10 @@ const challenges = [
         ['Xếp chỗ cho 2 bạn cuối', 'Hai bạn có thể ngồi chung một thuyền nữa. Em xếp lần lượt 4, 4, 4 và 2 bạn. Cả 14 bạn đều đi được.'],
         ['Kiểm tra từ “ít nhất”', '4 thuyền có 4 × 4 = 16 chỗ, thừa 2 chỗ. Bớt một thuyền thì thiếu chỗ. Vậy 4 là số thuyền ít nhất.']
       ],
-      why: 'Nếu hỏi “Có mấy thuyền đầy?”, em trả lời 3. Nếu hỏi “Làm sao để ai cũng được đi?”, em cần 4. Cùng một phép chia, câu hỏi giúp em quyết định cách dùng số dư.',
+      why: 'Nếu hỏi “Có bao nhiêu thuyền đầy?”, em trả lời 3. Nếu hỏi “Làm sao để ai cũng được đi?”, em cần 4. Cùng một phép chia, câu hỏi giúp em quyết định cách dùng số dư.',
       observe: '16 bạn ngồi vừa 4 thuyền. Chỉ thêm 1 bạn là em cần thuyền thứ 5, dù thuyền đó còn trống 3 chỗ.',
       check: {
-        question: 'Lần này có 17 bạn. Mỗi thuyền có 5 chỗ cho các bạn. Cần ít nhất mấy thuyền để đi cùng một lượt?',
+        question: 'Lần này có 17 bạn. Mỗi thuyền có 5 chỗ cho các bạn. Cần ít nhất bao nhiêu thuyền để đi cùng một lượt?',
         choices: ['3 thuyền', '4 thuyền', '5 thuyền'], answer: 1,
         feedback: [
           '3 × 5 = 15. Hai bạn vẫn chưa có chỗ.',

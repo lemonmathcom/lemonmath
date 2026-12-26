@@ -27,7 +27,7 @@ Em thấy quy luật nào? Nhân với $10$, em viết thêm $1$ chữ số 0 b�
 
 ![Bảng hàng giá trị cho thấy 35 nhân với 10, 100 và 1 000 lần lượt thành 350, 3 500 và 35 000.](/assets/img/lesson-figures/whole-number-powers-ten.svg)
 
-Em thử đọc ngược lại. Vì $35\times100=3\,500$ nên $3\,500:100=35$. Tương tự, $350:10=35$ và $35\,000:1\,000=35$. Mỗi lần chia, em đã bỏ mấy chữ số 0 ở cuối?
+Em thử đọc ngược lại. Vì $35\times100=3\,500$ nên $3\,500:100=35$. Tương tự, $350:10=35$ và $35\,000:1\,000=35$. Mỗi lần chia, em đã bỏ bao nhiêu chữ số 0 ở cuối?
 
 :::theorem Nhân, chia với 10, 100, 1 000, ...
 - **Nhân** một số với $10$, $100$, $1\,000$, ... ta viết thêm một, hai, ba, ... chữ số 0 vào bên phải số đó.
@@ -183,7 +183,7 @@ Tính nhẩm: $5\,000:10$; $5\,000:100$; $5\,000:1\,000$.
 **Kiến thức:** chia cho $10$, $100$, $1\,000$ thì bỏ bớt $1$, $2$, $3$ chữ số 0.
 
 **Gợi ý các bước:**
-1. Nhìn vào $5\,000$, em đếm được mấy chữ số 0 ở cuối?
+1. Nhìn vào $5\,000$, em đếm được bao nhiêu chữ số 0 ở cuối?
 2. Bỏ lần lượt $1$, $2$, $3$ chữ số 0.
 
 ::solution
@@ -209,8 +209,8 @@ b) $9\,000:\square=90$
 **Kiến thức:** nhân thêm chữ số 0, chia thì bỏ chữ số 0.
 
 **Gợi ý các bước:**
-1. So sánh $2\,400$ với $24$. Em thấy có thêm mấy chữ số 0 ở cuối?
-2. Câu b: $9\,000$ bỏ mấy chữ số 0 thì được $90$?
+1. So sánh $2\,400$ với $24$. Em thấy có thêm bao nhiêu chữ số 0 ở cuối?
+2. Câu b: $9\,000$ bỏ bao nhiêu chữ số 0 thì được $90$?
 
 ::solution
 a) Số $2\,400$ có thêm hai chữ số $0$ so với $24$, nên số cần điền là $100$. Kiểm tra: $24\times100=2\,400$.

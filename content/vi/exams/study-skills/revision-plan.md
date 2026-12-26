@@ -43,7 +43,7 @@ Hình dạng ba giai đoạn này dựa trên các nghiên cứu trong bài [Ôn
 Cách xếp ưu tiên là: chủ đề có tỉ trọng cao và mất nhiều điểm thì đứng trước. Chủ đề có tỉ trọng thấp và ít mất điểm thì để sau cũng được.
 
 :::tip Thành thật, nhưng đừng khắt khe
-Đề đầu tiên chỉ để bạn thấy lỗ hổng nằm ở đâu. Điểm thấp ở tuần 1 là thông tin, không phải bản án, nên đừng nặng lòng. Những bạn bỏ qua bước chẩn đoán thường dành cả mấy tuần cho những gì mình đã biết, vì học như vậy dễ chịu hơn. Chỗ này nhiều bạn hay vướng.
+Đề đầu tiên chỉ để bạn thấy lỗ hổng nằm ở đâu. Điểm thấp ở tuần 1 là thông tin, không phải bản án, nên đừng nặng lòng. Những bạn bỏ qua bước chẩn đoán thường dành cả vài tuần cho những gì mình đã biết, vì học như vậy dễ chịu hơn. Chỗ này nhiều bạn hay vướng.
 :::
 
 ## Tuần 2 đến tuần 7: học và vá lỗ hổng
@@ -89,7 +89,7 @@ Kế hoạch nào cũng có lúc vỡ: ốm, đi dã ngoại, một tuần khôn
 3. **Duy trì sổ lỗi sai.** Chỉ cần 20 phút mỗi ngày cho các lỗi cũ cũng giữ được tiến bộ.
 
 :::note Dành cho phụ huynh
-Kế hoạch của con hiệu quả nhất khi được viết ra và để ở chỗ dễ thấy, với các buổi học đủ ngắn để con hoàn thành. Phụ huynh nên hỏi con "Tuần này con sai ở đâu, và con đã làm gì với lỗi đó?" hơn là "Hôm nay con học mấy tiếng?", vì đó là câu hỏi có ích nhất.
+Kế hoạch của con hiệu quả nhất khi được viết ra và để ở chỗ dễ thấy, với các buổi học đủ ngắn để con hoàn thành. Phụ huynh nên hỏi con "Tuần này con sai ở đâu, và con đã làm gì với lỗi đó?" hơn là "Hôm nay con học bao nhiêu tiếng?", vì đó là câu hỏi có ích nhất.
 :::
 
 ## Nguồn tham khảo

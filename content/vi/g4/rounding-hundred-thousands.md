@@ -490,7 +490,7 @@ d) Làm tròn đến hàng nghìn được $3\,549\,000$.
 a) Đúng: chữ số hàng chục nghìn là $4<5$. b) Sai: chữ số hàng nghìn là $8\geq5$ nên được $3\,550\,000$. c) Sai: chữ số hàng trăm nghìn là $5\geq5$ nên được $4\,000\,000$. d) Sai: chữ số hàng trăm là $2<5$ nên được $3\,548\,000$.
 
 ::sa TH
-Làm tròn $749\,999$ đến hàng trăm nghìn được số có chữ số hàng trăm nghìn là mấy?
+Làm tròn $749\,999$ đến hàng trăm nghìn được số có chữ số hàng trăm nghìn là chữ số nào?
 ::key 7
 Chữ số hàng chục nghìn là $4<5$ nên giữ nguyên chữ số $7$, được $700\,000$.
 

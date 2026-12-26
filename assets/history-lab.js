@@ -61,7 +61,7 @@
         seq(5,j=>line(x+13+j*7,78,x+13+j*7,100,'#fff',1))+
         flabel(x+27,112,i<halves&&i<thirds?[[1,2],' + ',[1,3]]:i<halves?[[1,2]]:i<thirds?[[1,3]]:['–'],11);
     });
-    let note=t('Mũi tên chỉ ổ sắp cắt. Cắt đôi một ổ, em sẽ chia được cho mấy bạn?', 'The arrow points to the next loaf. If you halve it, how many friends get a piece?');
+    let note=t('Mũi tên chỉ ổ sắp cắt. Cắt đôi một ổ, em sẽ chia được cho bao nhiêu bạn?', 'The arrow points to the next loaf. If you halve it, how many friends get a piece?');
     if (cuts.length) note=t('Em đã cắt '+cuts.length+' ổ. Có '+halves+' miếng nửa ổ và '+thirds+' miếng một phần ba. Mỗi đĩa chỉ nhận một miếng mỗi cỡ.',
       'Loaves cut: '+cuts.length+'. You have '+halves+' halves and '+thirds+' thirds. Each plate gets at most one piece of each size.');
     if (halves>6||thirds>6) note=t('Còn thừa '+(halves>6?halves-6:thirds-6)+' miếng cùng cỡ ngoài đĩa. Mỗi bạn chỉ được một miếng cỡ này. Lùi một bước và thử cách cắt khác nhé.',
@@ -99,7 +99,7 @@
       t('Bỏ qua 1 vì nó chỉ có một ước. Giữ 2, rồi gạch những số lớn hơn 2 đếm được khi nhảy từng 2 ô.', 'Skip 1. It has just one factor. Keep 2, then cross out the larger numbers you reach by counting in twos.'),
       t('Nhìn các cột chẵn. Chỉ 2 còn lại. Tiếp theo, 3 có bị gạch khi ta đếm 6, 9, 12… không?', 'Look at the even columns. Only 2 survives. Will 3 itself go when we cross out 6, 9, 12…?'),
       t('Ta giữ 3. Số 6 đã bị gạch khi đếm theo 2. Giờ em đoán 25 có ở lại sau lượt 5 không?', 'We keep 3. The 2s already took care of 6. Do you think 25 will survive the 5s?'),
-      t('25 là 5 nhóm 5 nên bị gạch. Một số chưa bị gạch vẫn có thể là hợp số. Nhìn ô 49. Em xếp được 49 hạt thành một hình vuông mấy hàng?', '25 is five groups of five, so it goes. Look at 49. How many rows would a square of 49 beads have?'),
+      t('25 là 5 nhóm 5 nên bị gạch. Một số chưa bị gạch vẫn có thể là hợp số. Nhìn ô 49. Em xếp được 49 hạt thành một hình vuông bao nhiêu hàng?', '25 is five groups of five, so it goes. Look at 49. How many rows would a square of 49 beads have?'),
       t('7 hàng, mỗi hàng 7 hạt! Vì vậy 49 bị gạch. Có 15 số nguyên tố màu xanh. Chỉ cần thử tới 7 vì hai thừa số đều từ 8 trở lên đã cho ít nhất 64.', 'Seven rows of seven! So 49 goes. The 15 green numbers are prime. We can stop at 7 because two factors of 8 or more would give at least 64.')
     ][k],buttons:[[1,k===4?t('Đã sàng xong','Sieve complete'):t('Sàng theo ','Sieve by ')+p[k],k===4],[-1,t('Lùi','Back'),!k]]};
   }

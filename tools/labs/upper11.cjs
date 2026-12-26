@@ -41,7 +41,7 @@ const later11=[
    `Ta có k = ${x} mũ 1/2 = √${x} = ${Math.sqrt(x)}. Vậy cạnh mới là 10 × ${Math.sqrt(x)} = ${10*Math.sqrt(x)} cm.`,
    `Kiểm tra diện tích mới bằng ${100*x} cm², đúng gấp ${x} lần diện tích 100 cm² ban đầu.`],' lần')],
 ()=>[
- logLab('Tách nhóm tập múa','Từ một nhóm, mỗi lượt chia mọi nhóm làm đôi. Cần mấy lượt để đạt số nhóm trên hình nếu có đủ người?','Số nhóm muốn có',2,[2,3,4],' Mỗi đơn vị là một nhóm.'),
+ logLab('Tách nhóm tập múa','Từ một nhóm, mỗi lượt chia mọi nhóm làm đôi. Cần bao nhiêu lượt để đạt số nhóm trên hình nếu có đủ người?','Số nhóm muốn có',2,[2,3,4],' Mỗi đơn vị là một nhóm.'),
  L('Chọn thang đo','Máy hiển thị mức M = log₁₀ A khi tín hiệu mạnh gấp A lần mức chuẩn. Màn hình sẽ hiện số nào?','Hệ số A',[10,100,1000],x=>[
   flow('1',String(x),'M = ?'),`So tín hiệu mạnh gấp ${x} lần với mức chuẩn 1.`,'Lôgarit cơ số 10 hỏi cần nâng 10 lên số mũ nào để được A.',
   `Viết ${x} thành tích ${Array(Math.log10(x)).fill('10').join(' × ')}. Có ${Math.log10(x)} thừa số 10.`,
@@ -53,7 +53,7 @@ const later11=[
   `Nhân ${x} lần, ta có ${a} × (${N(r)})^${x} = ${a*r**x} ${u}.`,
   `Vì hệ số ${N(r)} ${r>1?'lớn hơn 1 nên đường đi lên':'nằm giữa 0 và 1 nên đường đi xuống'}. Bước tiếp theo sẽ có ${a*r**(x+1)} ${u}.`]))],
 ()=>[
- ...[['Tệp video thu nhỏ','Video nặng 128 MB. Sau mỗi lần nén thử, dung lượng bằng một nửa. Cần ít nhất mấy lần để tệp không vượt giới hạn?',[16,32,64],128,.5,'MB'],['Nhánh cây trong tranh','Thân cây có 1 ngọn. Mỗi vòng vẽ thay mỗi ngọn bằng 3 ngọn mới. Ít nhất mấy vòng thì có đủ số ngọn yêu cầu?',[5,15,30],1,3,'ngọn']].map(([t,q,vals,a,r,u])=>L(t,q,'Mức cần đạt',vals,x=>{
+ ...[['Tệp video thu nhỏ','Video nặng 128 MB. Sau mỗi lần nén thử, dung lượng bằng một nửa. Cần ít nhất bao nhiêu lần để tệp không vượt giới hạn?',[16,32,64],128,.5,'MB'],['Nhánh cây trong tranh','Thân cây có 1 ngọn. Mỗi vòng vẽ thay mỗi ngọn bằng 3 ngọn mới. Ít nhất bao nhiêu vòng thì có đủ số ngọn yêu cầu?',[5,15,30],1,3,'ngọn']].map(([t,q,vals,a,r,u])=>L(t,q,'Mức cần đạt',vals,x=>{
    const n=Math.ceil(Math.log(x/a)/Math.log(r));return [B([a*r**(n-1),x,a*r**n],'Trước','Mốc','Sau'),`Hai cột ngoài là lượng ngay trước và sau lần thay đổi quyết định, tính bằng ${u}.`,
    `Sau n lần, lượng còn có là ${a} × (${N(r)})ⁿ. Cần lượng này ${r<1?'không quá':'ít nhất'} ${x}.`,
    `Lấy lôgarit rồi chia cho ln(${N(r)}). ${r<1?'Vì số chia âm nên đảo chiều bất đẳng thức.':'Số chia dương nên giữ chiều.'} Ta được n ≥ ln(${x}/${a}) / ln(${N(r)}) ≈ ${N(Math.log(x/a)/Math.log(r))}.`,

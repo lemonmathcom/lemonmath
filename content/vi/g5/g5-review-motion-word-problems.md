@@ -47,7 +47,7 @@ Có hai cách làm phổ biến. **Rút về đơn vị:** tìm giá trị của
 
 :::example Rút về đơn vị
 a) Mua $6$ quyển vở giống nhau hết $72\,000$ đồng. Hỏi mua $10$ quyển vở như vậy hết bao nhiêu tiền?
-b) Cùng một công việc, $4$ người làm xong trong $6$ ngày. Hỏi $8$ người (làm cùng năng suất) làm xong trong mấy ngày?
+b) Cùng một công việc, $4$ người làm xong trong $6$ ngày. Hỏi $8$ người (làm cùng năng suất) làm xong trong bao nhiêu ngày?
 
 **Bài giải.** a) Giá một quyển vở là $72\,000:6=12\,000$ (đồng). Mua $10$ quyển hết $12\,000\times10=120\,000$ (đồng).
 
@@ -514,7 +514,7 @@ Một xe đi $90$ km với vận tốc $45$ km/giờ. Xe đi hết bao nhiêu ph
 $90:45=2$ giờ $=120$ phút.
 
 ::sa VD
-Cùng một công việc, $6$ công nhân làm xong trong $8$ ngày. Hỏi $12$ công nhân (làm việc như nhau) làm xong trong mấy ngày?
+Cùng một công việc, $6$ công nhân làm xong trong $8$ ngày. Hỏi $12$ công nhân (làm việc như nhau) làm xong trong bao nhiêu ngày?
 ::key 4
 $6\times8=48$ ngày công, $48:12=4$ (ngày).
 :::

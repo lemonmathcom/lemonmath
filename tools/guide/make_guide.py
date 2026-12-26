@@ -131,7 +131,7 @@ TEXT['vi'] = dict(
            '<b>Con tự làm (10 phút).</b> Làm phiếu in, không nhìn lời giải, xong tự chấm bằng đáp án.',
            '<b>Ôn lại sau 1, 3 và 7 ngày.</b> Làm lại câu sai. Ôn cách quãng giúp nhớ lâu hơn đọc lại nhiều lần.'],
     core_h='Ba điều cốt lõi',
-    core=[('Nói chuyện về số mỗi ngày', 'Đếm đũa, tính tiền chợ, xem còn mấy phút đến giờ đi ngủ. Trẻ được nghe bố mẹ nói về số nhiều hơn thì hiểu con số tốt hơn (Levine và cộng sự, 2010).'),
+    core=[('Nói chuyện về số mỗi ngày', 'Đếm đũa, tính tiền chợ, xem còn bao nhiêu phút đến giờ đi ngủ. Trẻ được nghe bố mẹ nói về số nhiều hơn thì hiểu con số tốt hơn (Levine và cộng sự, 2010).'),
           ('Hỏi thay vì giảng', 'Câu hỏi đúng lúc giúp con tự tìm ra cách giải. Lời giảng của người lớn chỉ giải quyết được bài hôm nay.'),
           ('Khen sự cố gắng', 'Khen “con rất kiên trì” thay vì “con thông minh quá”. Trẻ được khen cố gắng chịu thử bài khó hơn (Mueller và Dweck, 1998).')],
     calm_h='Giữ giờ học nhẹ nhàng',

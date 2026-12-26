@@ -122,7 +122,7 @@ Quay lại chiếc pizza: Lan ăn một phần tư, Nam ăn ba phần tư, và h
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hình chữ nhật được chia thành mấy phần bằng nhau?
+**Gợi ý cho bài đầu.** Hình chữ nhật được chia thành bao nhiêu phần bằng nhau?
 
 :::exercise
 Một hình chữ nhật được chia thành $5$ phần bằng nhau, tô màu $2$ phần. Viết phân số chỉ phần đã tô.
@@ -133,7 +133,7 @@ Một hình chữ nhật được chia thành $5$ phần bằng nhau, tô màu $
 **Kiến thức:** mẫu số là số phần bằng nhau, tử số là số phần được tô.
 
 **Gợi ý các bước:**
-1. Trong các phần bằng nhau, có mấy phần đã tô màu?
+1. Trong các phần bằng nhau, có bao nhiêu phần đã tô màu?
 2. Số nào là tử số? Số nào là mẫu số?
 
 ::solution
@@ -178,7 +178,7 @@ Em hãy nhớ lại bài trước (số lần xuất hiện): tung đồng xu $1
 
 **Gợi ý các bước:**
 1. Số lần tung là bao nhiêu?
-2. Trong các lần tung đó, mặt ngửa xuất hiện mấy lần?
+2. Trong các lần tung đó, mặt ngửa xuất hiện bao nhiêu lần?
 
 ::solution
 Tổng số lần tung đồng xu là $10$ lần, nên mẫu số là $10$.
@@ -377,7 +377,7 @@ Phân số $\dfrac{3}{8}$ có mẫu số là bao nhiêu?
 Mẫu số là số ở dưới, $8$.
 
 ::sa NB
-Tấm thảm được chia thành $12$ ô bằng nhau, trong đó có $5$ ô màu xanh. Viết phân số chỉ phần màu xanh của tấm thảm. Hỏi tử số của phân số đó là mấy?
+Tấm thảm được chia thành $12$ ô bằng nhau, trong đó có $5$ ô màu xanh. Viết phân số chỉ phần màu xanh của tấm thảm. Hỏi tử số của phân số đó là bao nhiêu?
 ::key 5
 Phần màu xanh là $\dfrac{5}{12}$ tấm thảm. Tử số là số ô màu xanh, tức là $5$.
 :::

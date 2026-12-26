@@ -150,7 +150,7 @@ Vậy sau $4$ năm Minh có $24\,310\,125$ đồng; ước lượng bằng ba s�
 :::
 
 :::warning Những sai lầm thường gặp
-Mấy chỗ dưới đây rất hay gặp trong bài kiểm tra. Đọc kĩ một lần, lúc làm bài bạn sẽ tự dừng lại kiểm tra đúng chỗ.
+Những chỗ dưới đây rất hay gặp trong bài kiểm tra. Đọc kĩ một lần, lúc làm bài bạn sẽ tự dừng lại kiểm tra đúng chỗ.
 
 - **Quên nâng hệ số lên luỹ thừa.** Viết số hạng $10(2x)^3(-1)^2$ thành $10\cdot2x^3$. Sai vì $(2x)^3=8x^3$. Đúng: $10\cdot8x^3=80x^3$.
 - **Mất dấu.** Trong $(2x-1)^5$ viết mọi số hạng đều dương. Sai vì $(-1)^k$ âm khi $k$ lẻ. Đúng: dấu đan xen $+,-,+,-,+,-$.

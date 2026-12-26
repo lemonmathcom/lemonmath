@@ -86,7 +86,7 @@ function fees(n) {
   return exercise(`Một lớp thuê thiết bị với phí cố định ${a} nghìn đồng và phí theo giờ ${b} nghìn đồng. Số giờ thuê x là số nguyên không âm.`,
     item('Viết công thức chi phí theo x.',`T(x) = ${a} + ${b}x, đơn vị nghìn đồng, với x nguyên không âm.`,
       'Có đủ chi phí cố định và chi phí theo giờ.', 'Viết đúng miền và đơn vị.'),
-    item(`Với ngân sách ${a+b*x+1} nghìn đồng, thuê tối đa mấy giờ?`,
+    item(`Với ngân sách ${a+b*x+1} nghìn đồng, thuê tối đa bao nhiêu giờ?`,
       `Giải ${a} + ${b}x ≤ ${a+b*x+1} suy ra x ≤ ${x} + 1/${b}. Do x nguyên, tối đa ${x} giờ.`,
       'Lập và giải đúng bất phương trình.', 'Chọn số nguyên lớn nhất thỏa điều kiện.'));
 }

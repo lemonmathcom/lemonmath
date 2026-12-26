@@ -162,7 +162,7 @@ Quay lại câu hỏi của Lan: tấm bìa là hình vuông cạnh $1\ \text{dm
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một hàng có bao nhiêu ô vuông? Có mấy hàng như thế?
+**Gợi ý cho bài đầu.** Một hàng có bao nhiêu ô vuông? Có bao nhiêu hàng như thế?
 
 :::exercise
 Điền số thích hợp vào chỗ trống:
@@ -377,7 +377,7 @@ Một tấm bìa hình vuông có diện tích $1\ \text{m}^2$. Bạn Hà cắt 
 **Kiến thức:** $1\ \text{m}^2=100\ \text{dm}^2$; $1\ \text{m}=10\ \text{dm}$.
 
 **Gợi ý các bước:**
-1. Em cắt được mấy hình vuông cạnh $1\ \text{dm}$?
+1. Em cắt được bao nhiêu hình vuông cạnh $1\ \text{dm}$?
 2. Mỗi mảnh dài bao nhiêu $\text{dm}$ khi xếp nối nhau? Tính độ dài hàng theo $\text{dm}$.
 3. Đổi ra mét.
 

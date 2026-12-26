@@ -55,7 +55,7 @@
         text=[
           t('Một nửa và một phần ba của hai dải dài bằng nhau.','One half and one third of equal strips.'),
           '1/2 = 3/6. 1/3 = 2/6.',
-          t('Đã đặt 3/6 ở dải cuối. Cần ghép thêm mấy ô?','The last strip starts with 3/6. How many cells should you add?'),
+          t('Đã đặt 3/6 ở dải cuối. Cần ghép thêm bao nhiêu ô?','The last strip starts with 3/6. How many cells should you add?'),
           '3/6 + 2/6 = 5/6.'
         ][n];
         break;

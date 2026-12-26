@@ -11,7 +11,7 @@ minutes: 25
 - Vận dụng vào gieo xúc xắc, rút bài, bắn bia và bài toán thực tế.
 :::
 
-Giả sử khi kiểm tra sản phẩm, một xưởng ghi nhận $12\%$ sản phẩm có lỗi $A$, $9\%$ có lỗi $B$ và $4\%$ có cả hai lỗi. Chọn ngẫu nhiên một sản phẩm, xác suất để nó có ít nhất một trong hai lỗi là bao nhiêu? Nếu cộng $12\%$ với $9\%$, bạn đã tính những sản phẩm có cả hai lỗi mấy lần?
+Giả sử khi kiểm tra sản phẩm, một xưởng ghi nhận $12\%$ sản phẩm có lỗi $A$, $9\%$ có lỗi $B$ và $4\%$ có cả hai lỗi. Chọn ngẫu nhiên một sản phẩm, xác suất để nó có ít nhất một trong hai lỗi là bao nhiêu? Nếu cộng $12\%$ với $9\%$, bạn đã tính những sản phẩm có cả hai lỗi bao nhiêu lần?
 
 ## Khám phá: vì sao không được cộng thẳng
 

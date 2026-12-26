@@ -11,7 +11,7 @@ minutes: 15
 - Dùng làm tròn để nói số lượng "khoảng bao nhiêu".
 :::
 
-Chiều nay có $4\,732$ khán giả đến sân vận động xem bóng đá. Cô phóng viên muốn viết một dòng tin ngắn cho biết có khoảng mấy nghìn người đến sân. Em giúp cô tìm số tròn nghìn gần $4\,732$ nhất nhé.
+Chiều nay có $4\,732$ khán giả đến sân vận động xem bóng đá. Cô phóng viên muốn viết một dòng tin ngắn cho biết có khoảng bao nhiêu nghìn người đến sân. Em giúp cô tìm số tròn nghìn gần $4\,732$ nhất nhé.
 
 Em đã biết so sánh các số đến $100\,000$ và làm tròn đến hàng chục, hàng trăm. Bây giờ em thử dùng cách đó để làm tròn đến hàng nghìn và hàng chục nghìn. Ta bắt đầu với số khán giả trên sân nhé.
 
@@ -333,7 +333,7 @@ b) Số nhỏ nhất và số lớn nhất như thế là những số nào?
 **Kiến thức:** để từ $4$ nghìn tăng lên $5$ nghìn, chữ số hàng trăm phải từ $5$ trở lên.
 
 **Gợi ý các bước:**
-1. Muốn làm tròn lên thêm một nghìn, chữ số hàng trăm nhỏ nhất có thể là mấy?
+1. Muốn làm tròn lên thêm một nghìn, chữ số hàng trăm nhỏ nhất có thể là chữ số nào?
 2. Em thử chọn các chữ số bé nhất thỏa điều kiện, rồi làm lại với các chữ số lớn nhất.
 
 ::solution

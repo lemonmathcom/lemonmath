@@ -34,7 +34,7 @@ Vì có đủ quả rời để lấy đi, em chỉ cần trừ ở hàng đơn 
 
 ## Cùng làm 3
 
-:::example Hộp bánh quy của Dũng có $19$ chiếc. Cả nhà ăn $7$ chiếc. Hỏi còn mấy chiếc bánh quy?
+:::example Hộp bánh quy của Dũng có $19$ chiếc. Cả nhà ăn $7$ chiếc. Hỏi còn bao nhiêu chiếc bánh quy?
 Ăn bớt đi thì em làm phép trừ $19-7$. Đơn vị · $9-7=2$. Chục · giữ nguyên $1$. Còn $12$ chiếc bánh quy.
 :::
 
@@ -44,7 +44,7 @@ Vì có đủ quả rời để lấy đi, em chỉ cần trừ ở hàng đơn 
 $45-5=\square$
 
 ::hint
-Nếu lấy hết năm quả rời thì còn mấy quả rời? Bốn túi chục có thay đổi không?
+Nếu lấy hết năm quả rời thì còn bao nhiêu quả rời? Bốn túi chục có thay đổi không?
 
 ::solution
 Đơn vị · $5-5=0$. Chục · $4-0=4$. $45-5=40$.
@@ -119,7 +119,7 @@ $26-5=\square$
 $26-5=21$.
 
 ::sa TH
-Đàn vịt nhà Chi có $28$ con đang bơi dưới ao. $6$ con lạch bạch lên bờ. Hỏi còn mấy con vịt dưới ao?
+Đàn vịt nhà Chi có $28$ con đang bơi dưới ao. $6$ con lạch bạch lên bờ. Hỏi còn bao nhiêu con vịt dưới ao?
 ::key 22
 Bớt ở hàng đơn vị: $8-6=2$, giữ nguyên $2$ chục. Vậy $28-6=22$. Còn $22$ con vịt.
 :::
@@ -129,5 +129,5 @@ Bớt ở hàng đơn vị: $8-6=2$, giữ nguyên $2$ chục. Vậy $28-6=22$. 
 :::game
 1. Bố mẹ và con đặt một bó mười que tính và sáu que rời lên bàn.
 2. Con nhắm mắt để bố mẹ cất đi vài que rời.
-3. Con mở mắt, đếm số que còn lại rồi tìm xem bố mẹ đã cất mấy que.
+3. Con mở mắt, đếm số que còn lại rồi tìm xem bố mẹ đã cất bao nhiêu que.
 :::

@@ -28,14 +28,14 @@ Muốn vẽ biểu đồ tranh, em phân loại, đếm rồi vẽ mỗi loại 
 
 ## Cùng làm 2
 
-:::example Mỗi ⭐ chỉ $2$ bạn. ⭐⭐⭐ chỉ mấy bạn?
+:::example Mỗi ⭐ chỉ $2$ bạn. ⭐⭐⭐ chỉ bao nhiêu bạn?
 Ba nhóm hai. $2\times3=6$ bạn.
 :::
 
 ## Em thử làm
 
 :::exercise
-🔵 🔴 🔵 🔵. Có mấy màu?
+🔵 🔴 🔵 🔵. Có bao nhiêu màu?
 
 ::hint
 Em gọi tên từng màu. Màu nào đã kể rồi thì chỉ tính một lần nhé.
@@ -67,7 +67,7 @@ Mèo 🐱🐱🐱. Có $3$ hình.
 :::
 
 :::exercise
-Táo 🍎🍎🍎. Lê 🍐🍐. Táo hơn lê mấy quả?
+Táo 🍎🍎🍎. Lê 🍐🍐. Táo hơn lê bao nhiêu quả?
 
 ::hint
 Ghép mỗi quả lê với một quả táo rồi đếm số táo chưa có đôi.
@@ -108,7 +108,7 @@ Biểu đồ tranh, mỗi ● là $2$ bạn. Hàng "Bơi" có $7$ hình ●. Có
 $7\times 2=14$ bạn.
 
 ::sa VD
-Ba tổ nhặt $16$, $9$ và $14$ túi rác. Có tất cả mấy túi?
+Ba tổ nhặt $16$, $9$ và $14$ túi rác. Có tất cả bao nhiêu túi?
 ::key 39
 $16+9+14=39$ (túi): $16+9=25$, rồi $25+14=39$.
 :::

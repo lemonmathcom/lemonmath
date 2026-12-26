@@ -14,7 +14,7 @@ Cô giáo hỏi từng bạn trong lớp 5A xem em thích ăn loại quả nào 
 
 Cam, Xoài, Ổi, Cam, Chuối, Xoài, Cam, Dưa hấu, Cam, Xoài, Chuối, Ổi, Cam, Xoài, Cam, Dưa hấu, Chuối, Xoài, Cam, Ổi, Xoài, Chuối, Cam, Dưa hấu.
 
-Đọc một lượt, em có nhớ mỗi loại quả được mấy bạn chọn không? Làm thế nào để tìm nhanh loại quả có nhiều bạn thích nhất?
+Đọc một lượt, em có nhớ mỗi loại quả được bao nhiêu bạn chọn không? Làm thế nào để tìm nhanh loại quả có nhiều bạn thích nhất?
 
 ## Cùng khám phá
 
@@ -46,7 +46,7 @@ Chỗ này nhiều bạn hay quên: kiểm tra tổng. Việc đó chỉ mất v
 Số liệu không chỉ là tên các loại quả. Nó cũng có thể là những con số, như số anh chị em ruột của mỗi bạn. Cách làm vẫn vậy: chia nhóm, kiểm đếm, rồi kiểm tra tổng.
 
 :::example Số anh chị em
-Cô hỏi $12$ bạn: "Em có mấy anh chị em ruột?" Kết quả: $1, 2, 1, 0, 2, 1, 3, 1, 2, 1, 0, 2$. Hãy lập bảng số liệu.
+Cô hỏi $12$ bạn: "Em có bao nhiêu anh chị em ruột?" Kết quả: $1, 2, 1, 0, 2, 1, 3, 1, 2, 1, 0, 2$. Hãy lập bảng số liệu.
 
 **Lời giải.** Ta chia các số vào từng nhóm $0$, $1$, $2$, $3$ rồi đếm:
 

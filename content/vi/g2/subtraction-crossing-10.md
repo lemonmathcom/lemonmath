@@ -22,7 +22,7 @@ Lấy hết trứng rời thì còn đúng $10$ quả trong hộp. Trừ tiếp,
 
 ## Em xem hình 1
 
-Từ điểm bên phải, em lùi đến điểm ở giữa rồi lùi tiếp đến điểm bên trái. Mỗi lần em lùi mấy bước?
+Từ điểm bên phải, em lùi đến điểm ở giữa rồi lùi tiếp đến điểm bên trái. Mỗi lần em lùi bao nhiêu bước?
 
 :::graph Trên tia số: từ 14 nhảy sang trái 4 đến 10, rồi nhảy tiếp 2 đến 8
 alt: Tia số từ 7 đến 15; đoạn từ 8 đến 14 được tô đậm, đánh dấu ba điểm 14, 10 và 8
@@ -63,7 +63,7 @@ Tách $7=5+2$. $15-5=10$. $10-2=8$. $15-7=8$.
 
 ## Cùng làm 3
 
-:::example Cây ổi trước sân có $13$ quả chín. Chim ăn mất $5$ quả. Còn mấy quả ổi?
+:::example Cây ổi trước sân có $13$ quả chín. Chim ăn mất $5$ quả. Còn bao nhiêu quả ổi?
 Ăn mất thì trừ đi. Em tính $13-5$. Tách $5$ thành $3$ và $2$. $13-3=10$. $10-2=8$. Còn $8$ quả ổi.
 :::
 
@@ -73,7 +73,7 @@ Tách $7=5+2$. $15-5=10$. $10-2=8$. $15-7=8$.
 $12-5=\square$
 
 ::hint
-Em bớt hai để còn mười. Trong năm đơn vị cần bớt, còn phải bớt mấy đơn vị nữa?
+Em bớt hai để còn mười. Trong năm đơn vị cần bớt, còn phải bớt bao nhiêu đơn vị nữa?
 
 ::solution
 Tách $5=2+3$. $12-2=10$. $10-3=7$. $12-5=7$.
@@ -148,7 +148,7 @@ $16-8=\square$
 $16-8=8$.
 
 ::sa TH
-Gà mẹ có $14$ chú gà con. $6$ chú chui vào dưới cánh mẹ. Hỏi còn mấy chú gà con ở bên ngoài?
+Gà mẹ có $14$ chú gà con. $6$ chú chui vào dưới cánh mẹ. Hỏi còn bao nhiêu chú gà con ở bên ngoài?
 ::key 8
 Tách $6$ thành $4$ và $2$. Ta có $14-4=10$, rồi $10-2=8$. Còn $8$ chú gà con ở bên ngoài.
 :::

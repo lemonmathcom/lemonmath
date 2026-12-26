@@ -12,7 +12,7 @@
     ],
     "vi": {
       "title": "Cho đi, còn lại",
-      "question": "Lan có 9 quả cam. Lan cho bạn 4 quả. Lan còn mấy quả cam?",
+      "question": "Lan có 9 quả cam. Lan cho bạn 4 quả. Lan còn bao nhiêu quả cam?",
       "steps": [
         "Lúc đầu Lan có 9 quả.",
         "Lan cho bạn 4 quả nên cộng thêm 4.",
@@ -24,7 +24,7 @@
         "Bạn nhận thêm 4 quả nên Lan cũng có thêm 4 quả."
       ],
       "fix": "Lan còn 9 − 4 = 5 quả. Đếm lại cả phần đã cho thì có 5 + 4 = 9 quả.",
-      "next": "Nam có 8 viên bi. Nam cho em 2 viên. Nam còn mấy viên bi?",
+      "next": "Nam có 8 viên bi. Nam cho em 2 viên. Nam còn bao nhiêu viên bi?",
       "solution": "Nam còn 8 − 2 = 6 viên bi. Thử lại, 6 + 2 = 8.",
       "home": "Con lấy 8 đồ vật, đưa bố mẹ 2 cái rồi đếm xem con còn bao nhiêu nhé?"
     },
@@ -74,7 +74,7 @@
       "fix": "8 + 5 = 10 + 3 = 13. Bớt lại 5 thì được 8.",
       "next": "Tính 9 + 6.",
       "solution": "Tách 6 = 1 + 5. Ta có 9 + 1 = 10, rồi 10 + 5 = 15.",
-      "home": "Con lấy mấy đơn vị từ 6 để ghép với 9 thành 10?"
+      "home": "Con lấy bao nhiêu đơn vị từ 6 để ghép với 9 thành 10?"
     },
     "en": {
       "title": "Making ten",
@@ -506,7 +506,7 @@
       "fix": "Trừ phần chung một lần. P(A ∪ B) = 1/2 + 1/2 − 2/6 = 2/3, ứng với các mặt 2, 4, 5, 6.",
       "next": "Vẫn gieo xúc xắc ấy một lần. Xác suất ra số chẵn hoặc số nguyên tố là bao nhiêu?",
       "solution": "Các số chẵn là 2, 4, 6. Các số nguyên tố là 2, 3, 5. Đếm 2 một lần, ta có 5 kết quả thuận lợi trên 6, nên xác suất là 5/6.",
-      "home": "Mặt nào thỏa cả hai điều kiện của bài mới? Con đã đếm mặt ấy mấy lần?"
+      "home": "Mặt nào thỏa cả hai điều kiện của bài mới? Con đã đếm mặt ấy bao nhiêu lần?"
     },
     "en": {
       "title": "Overlapping events",

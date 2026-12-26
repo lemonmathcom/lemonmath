@@ -97,7 +97,7 @@ $$1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}{6}.$$
 - **Số $1$ trừ một phân số:** viết $1=\dfrac{n}{n}$ với $n$ là mẫu số của phân số đó, rồi trừ.
 :::
 
-Vì sao ta viết $1=\dfrac{6}{6}$? Hãy hình dung cả cuộn ruy-băng được chia thành $6$ phần bằng nhau. Khi viết $1=\dfrac{6}{6}$, em có thể trừ $\dfrac{5}{6}$ bằng cách đếm xem còn lại mấy phần.
+Vì sao ta viết $1=\dfrac{6}{6}$? Hãy hình dung cả cuộn ruy-băng được chia thành $6$ phần bằng nhau. Khi viết $1=\dfrac{6}{6}$, em có thể trừ $\dfrac{5}{6}$ bằng cách đếm xem còn lại bao nhiêu phần.
 
 :::example Trừ hai phân số cùng mẫu số
 Tính $\dfrac{7}{9}-\dfrac{4}{9}$.

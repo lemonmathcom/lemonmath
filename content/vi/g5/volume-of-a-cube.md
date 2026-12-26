@@ -160,7 +160,7 @@ Thể tích hình lập phương bằng cạnh nhân cạnh nhân cạnh. Em nh�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong tích tính thể tích, em dùng độ dài cạnh làm thừa số mấy lần?
+**Gợi ý cho bài đầu.** Trong tích tính thể tích, em dùng độ dài cạnh làm thừa số bao nhiêu lần?
 
 :::exercise
 Tính thể tích hình lập phương có cạnh $7\ \text{cm}$.
@@ -281,7 +281,7 @@ Một thùng các-tông hình lập phương có cạnh $4\ \text{dm}$. Người
 **Kiến thức:** mỗi cạnh của thùng xếp được (cạnh thùng) : (cạnh hộp) hộp.
 
 **Gợi ý các bước:**
-1. Mỗi cạnh xếp được mấy hộp?
+1. Mỗi cạnh xếp được bao nhiêu hộp?
 2. Có bao nhiêu hộp theo cả ba hướng?
 3. Thử lại bằng cách chia thể tích.
 

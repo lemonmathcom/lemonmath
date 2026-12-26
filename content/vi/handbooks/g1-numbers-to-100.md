@@ -21,7 +21,7 @@ Vậy là có bao nhiêu chiếc bút? Nếu một bạn mang thêm đến $2$ b
 ## Kiến thức cần nhớ
 
 :::definition Chục và đơn vị
-Mười đơn vị là **một chục**. Số có hai chữ số cho biết số đó gồm mấy chục và mấy đơn vị. Trong số $34$, chữ số bên trái là $3$, đó là **chữ số hàng chục**; chữ số bên phải là $4$, đó là **chữ số hàng đơn vị**: $34$ gồm $3$ chục và $4$ đơn vị, nên $34=30+4$. Mười chục là một trăm, viết là $100$.
+Mười đơn vị là **một chục**. Số có hai chữ số cho biết số đó gồm bao nhiêu chục và bao nhiêu đơn vị. Trong số $34$, chữ số bên trái là $3$, đó là **chữ số hàng chục**; chữ số bên phải là $4$, đó là **chữ số hàng đơn vị**: $34$ gồm $3$ chục và $4$ đơn vị, nên $34=30+4$. Mười chục là một trăm, viết là $100$.
 :::
 
 :::note Đọc số có hai chữ số
@@ -52,7 +52,7 @@ Hàng đơn vị: $4+5=9$. Hàng chục: $3+2=5$. Vậy $34+25=59$. Phép trừ 
 :::
 
 :::example
-a) Số $47$ gồm mấy chục và mấy đơn vị? Em viết $47$ thành chục cộng đơn vị rồi đọc to số đó.
+a) Số $47$ gồm bao nhiêu chục và bao nhiêu đơn vị? Em viết $47$ thành chục cộng đơn vị rồi đọc to số đó.
 
 b) Viết số gồm $6$ chục và $0$ đơn vị.
 

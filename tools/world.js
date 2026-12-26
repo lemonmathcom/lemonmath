@@ -61,7 +61,7 @@ const TEXT = {
     levelNav: 'Tìm lớp phù hợp', levelDesc: 'Lớp ở các nước tương ứng lớp nào',
     levelTitle: 'Tìm lớp phù hợp: lớp của Lemonmath và lớp học ở các nước',
     levelLead: 'Lớp 1–12 của Lemonmath theo chương trình Việt Nam, còn bảng dưới giúp bạn học quốc tế hay ở nước ngoài tìm đúng lớp theo tuổi. Khi gặp bài lạ, bạn mở mục lục chủ đề để tìm nội dung tương ứng ở lớp khác.',
-    levelHow: 'Cách dùng: tìm năm học của bạn trong cột của nước mình, rồi mở lớp Lemonmath ở cột đầu. Còn băn khoăn thì bắt đầu thấp hơn một lớp: mấy bài đầu thấy dễ cũng là cách tốt để vững tin.',
+    levelHow: 'Cách dùng: tìm năm học của bạn trong cột của nước mình, rồi mở lớp Lemonmath ở cột đầu. Còn băn khoăn thì bắt đầu thấp hơn một lớp: những bài đầu thấy dễ cũng là cách tốt để vững tin.',
     grade: 'Lemonmath', age: 'Tuổi', open: 'Mở',
     pathsH: 'Khoá học và kì thi', pathsLead: 'Nếu bạn học theo một khoá học hay kì thi có tên, đây là các lớp và bài nên dùng.',
     grades: 'Lớp', track: 'Bài ôn thi',

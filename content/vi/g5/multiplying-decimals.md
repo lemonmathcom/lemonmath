@@ -231,7 +231,7 @@ Mỗi chai nước chứa $1{,}5$ lít. Hỏi $8$ chai nước như thế chứa
 **Kiến thức:** nhiều chai như nhau gộp lại: dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Mỗi chai chứa bao nhiêu? Có mấy chai?
+1. Mỗi chai chứa bao nhiêu? Có bao nhiêu chai?
 2. Nhân $1{,}5$ với $8$. Thử lại: kết quả phải lớn hơn $1{,}5$.
 
 ::solution
@@ -254,7 +254,7 @@ Giả sử mỗi mét dây điện giá $12\,500$ đồng. Hỏi mua $3{,}4$ m d
 **Kiến thức:** tiền mua $=$ giá một mét nhân số mét.
 
 **Gợi ý các bước:**
-1. Mỗi mét giá bao nhiêu? Mua mấy mét?
+1. Mỗi mét giá bao nhiêu? Mua bao nhiêu mét?
 2. Nhân $12\,500$ với $3{,}4$. Nhớ ghi đơn vị.
 
 ::solution

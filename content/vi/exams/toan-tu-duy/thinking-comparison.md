@@ -158,7 +158,7 @@ Thay mỗi gói kẹo bằng một gói bánh quy và 4 nghìn đồng: 3 gói k
 :::
 
 :::exercise
-Một chiếc cân đĩa đang thăng bằng. Đĩa bên trái có 3 quả bóng đỏ và 1 quả bóng xanh. Đĩa bên phải có 1 quả bóng đỏ và 5 quả bóng xanh. Các quả bóng đỏ nặng bằng nhau, các quả bóng xanh nặng bằng nhau. Hỏi một quả bóng đỏ nặng bằng mấy quả bóng xanh?
+Một chiếc cân đĩa đang thăng bằng. Đĩa bên trái có 3 quả bóng đỏ và 1 quả bóng xanh. Đĩa bên phải có 1 quả bóng đỏ và 5 quả bóng xanh. Các quả bóng đỏ nặng bằng nhau, các quả bóng xanh nặng bằng nhau. Hỏi một quả bóng đỏ nặng bằng bao nhiêu quả bóng xanh?
 A. 1
 B. 2
 C. 3

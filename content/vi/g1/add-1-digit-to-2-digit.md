@@ -45,7 +45,7 @@ Em cộng các đơn vị trước. Nếu số bút rời chưa đủ bó thành
 $40+5=\square$
 
 ::hint
-Bốn chục tròn có mấy đơn vị rời? Thêm năm đơn vị thì số chục có thay đổi không?
+Bốn chục tròn có bao nhiêu đơn vị rời? Thêm năm đơn vị thì số chục có thay đổi không?
 
 ::solution
 Đơn vị · $0+5=5$. Chục · $4+0=4$. $40+5=45$.

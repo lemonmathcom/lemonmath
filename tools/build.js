@@ -499,13 +499,11 @@ const GVERIFY = (function () {
   if (!/^[A-Za-z0-9_-]{20,100}$/.test(v)) { fail('data/curriculum.json: "verify.google" chỉ là đoạn mã trong content="…" của thẻ google-site-verification.'); return ''; }
   return '<meta name="google-site-verification" content="' + v + '">';
 })();
+const { beacon, checkPages } = require('./page-analytics');
+const CF_BEACON = beacon(site.analytics?.cloudflare);
 const ANALYTICS = (function () {
   const a = site.analytics || {};
-  let out = '';
-  if (a.cloudflare) {
-    if (!/^[a-f0-9]{32}$/.test(a.cloudflare)) fail('data/curriculum.json: "analytics.cloudflare" phải là mã token 32 kí tự (0-9, a-f) của Cloudflare Web Analytics.');
-    else out += '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "' + a.cloudflare + '"}\'></script>\n';
-  }
+  let out = CF_BEACON;
   if (a.ga4) {
     if (!/^G-[A-Z0-9]{6,14}$/.test(a.ga4)) fail('data/curriculum.json: "analytics.ga4" phải có dạng "G-XXXXXXXXXX".');
     else out += '<script async src="https://www.googletagmanager.com/gtag/js?id=' + a.ga4 + '"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","' + a.ga4 + '");</script>\n';
@@ -906,6 +904,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
+    (lang === 'vi' ? '<a class="btn" href="/vi/on-thi/2027/">Ôn thi 2027 theo mốc điểm và 34 Sở</a> ' : '') +
     (lang === 'vi' ? '<a class="btn" href="/assets/luyen-de-moi/index.html">Bộ 5 đề mới có lời giải</a> ' : '') +
     (lang === 'vi' ? '<a class="btn btn-ghost" href="' + relDir(d, 'vi/on-hk1') + '">Ôn học kì I · Lớp 5, 9, 12</a> ' : '') +
     '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
@@ -922,10 +921,53 @@ function examsPage(lang, intro) {
   }), intro.modified);
 }
 
+function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
+function schoolPaperLinks() {
+  return '<details class="box"><summary>Đề Toán lớp 5, lớp 8 và khảo sát tốt nghiệp THPT có lời giải</summary><ul>' +
+    Object.values(schoolDocs()).map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
+}
+function schoolPapers() {
+  const { questions } = require('./question-bank').vietnamesePapers(grades, true);
+  for (const [code, doc] of Object.entries(schoolDocs())) {
+    const dir = doc.href.slice(1, -1), lang = 'vi', primary = code === 'tn5tnh';
+    const info = doc.info || (primary ? 'Sở GD&ĐT Tây Ninh · Ngày 24/12/2026 · 40 phút · 10 câu, mỗi câu 1 điểm.' :
+      'Đề luyện tập năm học 2025–2026 theo cấu trúc đề tốt nghiệp THPT 2025. Đây là đề thi thử, không phải đề thi chính thức của Bộ GDĐT. Thời gian gợi ý 90 phút.');
+    const rows = questions.filter(q => q.code === code);
+    if (rows.length !== (doc.parts ? doc.parts.reduce((sum, part) => sum + part[1], 0) : primary ? 10 : 22)) throw Error('Thiếu câu ' + code);
+    const parts = primary ? [['tl','Đề bài']] : [['mc','Phần I. Trắc nghiệm nhiều lựa chọn'],['tf','Phần II. Đúng hay sai'],['sa','Phần III. Trả lời ngắn']];
+    const groups = doc.parts ? doc.parts.map(([label, count], i) => {
+      const start = doc.parts.slice(0, i).reduce((n, p) => n + p[1], 0);
+      return [label, rows.slice(start, start + count)];
+    }) : parts.map(([type, label]) => [label, rows.filter(q => q.type === type)]);
+    const renderParts = answers => groups.map(([label, group]) => '<h3>' + label + '</h3>' +
+      group.map((q,i) => {
+        const type = q.type;
+        const number = code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1;
+        const id = q.anchor, ref = answers ? 'giai-' : 'de-', other = answers ? 'de-' : 'giai-';
+        const list = q.options.length ? '<ol class="worksheet-choice-list" type="' + (type === 'tf' ? 'a' : 'A') + '">' +
+          q.options.map(x => '<li>' + x + '</li>').join('') + '</ol>' : '';
+        return '<section id="' + ref + id + '"><h4>Câu ' + number + '</h4>' +
+          (answers ? '<p><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</p>' + q.explanation : q.prompt + list) +
+          '<a class="no-print" href="#' + other + id + '">' + (answers ? 'Về câu hỏi' : 'Xem lời giải') + '</a></section>';
+      }).join('')).join('');
+    const scans = doc.scans ? '<details class="no-print"><summary>' +
+      (code === 'badinh' ? 'Xem đề gốc và bốn trang hướng dẫn chấm' : 'Xem bốn trang đề gốc') + '</summary>' +
+      doc.scans.map((file,i) => '<img loading="lazy" style="display:block;max-width:100%;height:auto;margin:1rem auto" src="/assets/img/ngan-hang/' + esc(file) +
+      '" alt="' + (code === 'badinh' && i ? 'Hướng dẫn chấm trang ' + i : 'Đề gốc trang ' + (i+1)) + '">').join('') + '</details>' : primary ? '<details class="no-print"><summary>Xem hai trang đề gốc</summary>' + [1,2].map(i =>
+      '<img loading="lazy" width="1080" height="1440" style="max-width:100%;height:auto" src="/assets/img/ngan-hang/tay-ninh-lop-5-trang-' + i + '.jpg" alt="Đề gốc trang ' + i + '">').join('') + '</details>' : '';
+    const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
+      '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) +
+      '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a></p>' +
+      renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' + schoolPaperLinks();
+    put(lang,dir,null,shell({ lang,dir,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(doc.title + ' + đáp án'),
+      description:info,body,math:true,level:primary?'primary':code==='badinh'?'middle':'high' }), '2026-12-26');
+  }
+}
+
 function libraryPage(lang, bank) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
-    renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
+    (lang === 'vi' ? schoolPaperLinks() : '') + renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
       relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'), bank.papers);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
@@ -1095,14 +1137,39 @@ const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me
  * (date + title), about six lines high; the rest scrolls inside the box. Sources: the library (ngay_dang), articles for
  * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12),
  * the Hai Phong papers (24/12). */
-function newBox(lang, d) {
+function newBox(lang, d, latestCount, totalCount) {
+  let bankNotice = '';
   const vi = lang === 'vi', items = [];
   const add = (date, title, href, titleLang) => { if (/^\d{4}-\d{2}-\d{2}$/.test(date || '') && title && href) items.push({ date, title, href, titleLang }); };
   const hn = require('./hn18/render');
   if (vi && hn.available) add('2026-12-18', 'Đề và lời giải Toán Hà Nội 18/12/2026 · Lớp 5, 9, 12', '/vi/on-hk1/ha-noi-2026/');
   add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
-  if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12', '/' + require('./hcm22/page').ROOT + '/');
-  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12', '/' + require('./hp29/page').ROOT + '/');
+  if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12 + đáp án', '/' + require('./hcm22/page').ROOT + '/');
+  if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12 + đáp án', '/' + require('./hp29/page').ROOT + '/');
+  if (vi) {
+    // These collections have their own pages outside the library. Use the publication day in Vietnam.
+    const updated = (...paths) => paths.map(file => {
+      const stamp = gitDate(file);
+      return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
+    }).sort().pop();
+    for (const doc of Object.values(schoolDocs())) add('2026-12-26', doc.title + ' + đáp án', doc.href);
+    const root = '/vi/on-thi/2027/';
+    const { docs } = require('../data/on-thi-2027.json');
+    const exams = Object.keys(require('../data/de-vao-10-2027.json'));
+    const practice = Object.keys(docs).filter(k => /-de-luyen-\d+$/.test(k));
+    const provinces = practice.filter(k => k.endsWith('-01')).length;
+    const count = latestCount.toLocaleString('vi-VN');
+    const day = updated('data/on-thi-2027.json', 'data/hinh-2027.json');
+    add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
+    const total = totalCount.toLocaleString('vi-VN');
+    const recent = latestCount ? '<span><a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong></a>.</span>' : '';
+    bankNotice = '<div class="hn-counts">' + recent +
+      '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
+    add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
+    add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
+    add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
+    add(updated('data/nbv12-cd01.md'), '147 câu về tính đơn điệu của hàm số · Toán 12 + đáp án', root + 'tinh-don-dieu/');
+  }
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
   latestDocuments(lang, 40).forEach((x) => add(x.date, x.title, x.href, lang === x.titleLang ? '' : x.titleLang));
@@ -1110,12 +1177,15 @@ function newBox(lang, d) {
   const seen = new Set();
   const list = items.map((x, i) => ({ x, i })).sort((a, b) => b.x.date.localeCompare(a.x.date) || a.i - b.i).map(({ x }) => x)
     .filter((x) => !seen.has(x.href) && seen.add(x.href)).slice(0, 40);
+  const itemTitle = title => title.endsWith(' + đáp án')
+    ? '<span class="hn-title">' + esc(title.slice(0, -' + đáp án'.length)) + '</span><span class="hn-answer"> + đáp án</span>'
+    : esc(title);
   const day = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
-  return '<section class="home-new" aria-labelledby="new-h"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
-    list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + esc(x.title) + '</a></li>').join('') +
+  return '<section class="home-new" aria-labelledby="new-h"><div class="hn-head"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2>' + bankNotice + '</div><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
+    list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + itemTitle(x.title) + '</a></li>').join('') +
     '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
 }
-function homePage(lang) {
+function homePage(lang, latestCount, totalCount) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
   const levelBlock = (lvl) => {
@@ -1140,6 +1210,7 @@ function homePage(lang) {
   const more = exams.filter((e) => e !== pastPaperTrack && !featured.has(e.id));
   const examSection = '<section id="exams" class="grades home-exams" aria-labelledby="exams-h">' +
     '<div class="home-heading"><h2 id="exams-h">' + esc(T.examsHome) + '</h2><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsAll) + ' →</a></div>' +
+    (lang === 'vi' ? '<p><a class="btn" href="/vi/on-thi/2027/">Ôn thi 2027 · Vào lớp 10 và tốt nghiệp THPT</a></p>' : '') +
     examCards(exams.filter((e) => featured.has(e.id))) +
     (more.length ? '<details class="home-more"><summary>' + esc(T.moreExams(more.length)) + '</summary>' + examCards(more) + '</details>' : '') +
     '</section>\n';
@@ -1154,9 +1225,9 @@ function homePage(lang) {
   const num = (n) => Number(n || 0).toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-GB');
   const practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const packs = tracks.reduce((a, g) => a + g.chapters.filter((c) => c.pack && c.pack[lang]).length, 0);
-  const qTotal = BANK_TOTALS[lang] ? BANK_TOTALS[lang].n : 0;
+  const qTotal = totalCount;
   const counts = { lessons: num(lessons.length), questions: num(qTotal), papers: num(pastPaperCount), packs: num(packs), tools: num(TOOLS ? TOOLS.live.length : 0) };
-  const targets = [[homeDir(lang), '#grades', lessons.length], [practice ? toolDir(lang, practice) : null, '', qTotal], [pastPaperTrack ? examTarget(lang, pastPaperTrack) : null, '', pastPaperCount],
+  const targets = [[homeDir(lang), '#grades', lessons.length], [questionBankDir(lang), '', qTotal], [pastPaperTrack ? examTarget(lang, pastPaperTrack) : null, '', pastPaperCount],
     [teachersDir(lang), lang === 'vi' ? '#goi-in' : '#print-packs', packs], [TOOLS ? toolsDir(lang) : null, '', TOOLS && TOOLS.live.length], [offlineDir(lang), '', 1]];
   const strengths = '<section class="home-strengths" aria-labelledby="st-h"><h2 id="st-h">' + esc(T.strengthsH) + '</h2><ul>' +
     T.strengths(counts).map(([big, small], i) => {
@@ -1208,11 +1279,16 @@ function homePage(lang) {
     '<a class="home-continue" href="#grades" hidden>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + ' <span class="hc-arrow" aria-hidden="true">➜</span></a>' +
     '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var a=document.currentScript.previousElementSibling;a.setAttribute("href",l.u);if(l.t)a.setAttribute("title",l.t);a.hidden=false;}catch(e){}})();</script>' +
     '</nav>' +
+    // a short way into a live test (25/12/2026, owner: "cần một lối vào ngắn gọn, tại đó cho nhập mã bài kiểm tra … có thể ở ngay
+    // trên trang chính"): type the 6-digit code here, the join page opens with it filled in and asks only for the name
+    (LIVE_DB ? '<form class="home-code" action="' + relDir(d, joinDir(lang)) + '" method="get"><label for="hc-m">' + esc(lang === 'vi' ? 'Có mã bài kiểm tra?' : 'Have a test code?') + '</label>' +
+      '<input id="hc-m" name="m" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="123 456" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*">' +
+      '<button class="btn" type="submit">' + esc(lang === 'vi' ? 'Vào bài' : 'Join') + '</button></form>' : '') +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
-    newBox(lang, d) +
+    newBox(lang, d, latestCount, totalCount) +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
@@ -1329,7 +1405,33 @@ function topicSetsLine(lang, d, g) {
   const sets = g.exam ? [] : examTracks.filter((e) => (e.forGrades || []).includes(g.n) && !otherOnly(lang, e) && isFull(e));
   return sets.map((e) => '<p class="pack-link"><a href="' + relDir(d, gradeDir(lang, e)) + '">🧩 ' + esc(e[lang]) + '</a> <small>' + esc(e.summary[lang]) + '</small></p>\n').join('');
 }
+function renderTopic(html, katex) {
+  if (/[\u20d0-\u20ff\ufffd\u25a1]/u.test(html)) throw Error('Use TeX for vector arrows');
+  if (!html.includes('/assets/katex/katex.min.css')) return html;
+  return html.replace(/\$\$([^$]+)\$\$|\$([^$]+)\$/g, (_, block, inline) => {
+    const tex = block || inline;
+    if (tex.includes('/')) throw Error('Use a stacked fraction in ' + tex);
+    return katex.renderToString(tex, { displayMode: !!block, throwOnError: true, strict: 'error', trust: false });
+  });
+}
+const grade12Topics = [["tam-ti-cu","Tâm tỉ cự"],["to-hop-vecto","Tổ hợp vectơ"],["hop-khong-nap","Tối ưu thể tích"],["cong-parabol","Cổng parabol"],["rao-vuon-ven-song","Rào vườn ven sông"],["lon-hinh-tru","Lon hình trụ"]];
 function gradePage(lang, g) {
+  if (lang === 'vi' && !g.exam && g.n === 12) {
+    for (const [slug] of grade12Topics) {
+      const dir = 'vi/' + slug;
+      fs.mkdirSync(path.join(OUT, dir), { recursive: true });
+      const source = fs.readFileSync(path.join(ROOT, 'tools', slug + '.html'), 'utf8');
+      fs.writeFileSync(path.join(OUT, dir, 'index.html'), renderTopic(source, katex));
+      urls.push({ lang, dir, altDir: null });
+    }
+  }
+  if (lang === 'vi' && !g.exam && g.n === 5) {
+    require('./primary-methods')(OUT, urls);
+    const topic = path.join(OUT, 'vi', 'so-phan-bang-nhau');
+    fs.mkdirSync(topic, { recursive: true });
+    fs.copyFileSync(path.join(ROOT, 'tools', 'so-phan-bang-nhau.html'), path.join(topic, 'index.html'));
+    urls.push({ lang: 'vi', dir: 'vi/so-phan-bang-nhau', altDir: null });
+  }
   if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
@@ -1359,6 +1461,10 @@ function gradePage(lang, g) {
     '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p>' + world.gradeLine(lang, ROOT, g, d, relDir, esc) + '</div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     (lang === 'vi' && !g.exam ? require('./hn18/render').gradeLink(g.n) : '') +
+    (lang === 'vi' && !g.exam && [2, 3, 4, 5].includes(g.n) ? '<p class="lead"><a href="../phuong-phap-tieu-hoc/"><strong>52 chuyên đề giải toán tiểu học</strong> · Tự thử, xem cách giải và luyện tập</a></p>' : '') +
+    (lang === 'vi' && !g.exam && g.n === 12 ? '<p class="pack-link">Chuyên đề tự luyện · ' +
+      grade12Topics.map(([slug, label]) => '<a href="../' + slug + '/">' + esc(label) + '</a>').join(' · ') + '</p>' : '') +
+    (lang === 'vi' && !g.exam && [4, 5].includes(g.n) ? '<p class="lead"><a href="../so-phan-bang-nhau/"><strong>Chuyên đề số phần bằng nhau</strong> · Tô sơ đồ, giải toán tổng – tỉ và hiệu – tỉ, khám phá 6 cách học trên thế giới</a></p>' : '') +
     jump + (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     topicSetsLine(lang, d, g) +
@@ -1523,22 +1629,18 @@ function chapterReviewPage(lang, ch) {
   return true;
 }
 
-/* Real exam paper (type: paper): where it comes from, how long it takes, and a timer to sit it like the real exam. */
+/* Real exam paper (type: paper): how long it takes, and a timer to sit it like the real exam. */
 const PAPER_UI = {
-  vi: { src: 'Nguồn đề', via: 'Đề gốc đăng trên', time: 'Thời gian làm bài', min: 'phút', start: 'Bắt đầu làm bài và bấm giờ', left: 'Còn lại', stop: 'Nộp bài', up: 'Hết giờ! Bài trắc nghiệm đã được tự động nộp. Hãy dừng bút và tự chấm phần tự luận theo lời giải.',
+  vi: { time: 'Thời gian làm bài', min: 'phút', start: 'Bắt đầu làm bài và bấm giờ', left: 'Còn lại', stop: 'Nộp bài', up: 'Hết giờ! Bài trắc nghiệm đã được tự động nộp. Hãy dừng bút và tự chấm phần tự luận theo lời giải.',
     how: 'Chuẩn bị giấy nháp rồi bấm “Bắt đầu làm bài và bấm giờ”. Viết bài tự luận trên giấy và chọn đáp án trắc nghiệm ngay trên trang. Khi hết giờ hoặc khi bạn bấm “Nộp bài”, trang sẽ hiện điểm trắc nghiệm, đáp án và lời giải. Đối chiếu từng bài tự luận với hướng dẫn chấm rồi nhập điểm vào ô dưới bài đó.',
     rights: 'Đề thi thuộc về đơn vị ra đề; Lemonmath trình bày lại để học sinh luyện tập, kèm lời giải và hướng dẫn chấm. Nếu bạn là tác giả và muốn gỡ đề, hãy liên hệ Lemonmath.', total: 'Tổng điểm tự chấm', of: 'trên' },
-  en: { src: 'Source', via: 'Original paper posted on', time: 'Time allowed', min: 'minutes', start: 'Start the paper and the timer', left: 'Time left', stop: 'Hand in', up: 'Time is up! The objective part has been handed in automatically. Put your pen down and mark the written part using the solutions.',
+  en: { time: 'Time allowed', min: 'minutes', start: 'Start the paper and the timer', left: 'Time left', stop: 'Hand in', up: 'Time is up! The objective part has been handed in automatically. Put your pen down and mark the written part using the solutions.',
     how: 'Have paper ready and press “Start the paper and the timer”. Write your solutions on paper and select your answers to the objective questions on this page. When time runs out or you press “Hand in”, you will see your objective score, the answers and worked solutions. Use the marking guide to score each written problem and enter the mark in the box below it.',
     rights: 'The paper belongs to the body that set it; Lemonmath presents it for practice, with worked solutions and a marking guide. If you are the author and want it removed, please contact Lemonmath.', total: 'Your total (self-marked)', of: 'out of' }
 };
 function paperHead(lang, meta) {
   const P = PAPER_UI[lang];
-  let host = '';
-  try { host = meta.link ? new URL(meta.link).hostname.replace(/^www\./, '') : ''; } catch (e) { warn('link nguồn không hợp lệ: ' + meta.link); }
   return '<aside class="paper-head" data-min="' + esc(meta.minutes || '') + '" data-up="' + esc(P.up) + '" data-left="' + esc(P.left) + '" data-total="' + esc(P.total) + '" data-of="' + esc(P.of) + '">' +
-    '<p class="paper-src"><b>' + P.src + ':</b> ' + esc(meta.source || '') + (meta.year ? ' (' + esc(meta.year) + ')' : '') +
-    (meta.link ? ' · ' + P.via + ' <a href="' + esc(meta.link) + '" rel="nofollow noopener" target="_blank">' + esc(host) + '</a>' : '') + '</p>' +
     '<p class="paper-time"><b>' + P.time + ':</b> ' + esc(meta.minutes || '') + ' ' + P.min + '</p>' +
     '<p class="paper-how">' + P.how + '</p>' +
     '<p class="paper-actions"><button type="button" class="btn paper-start" hidden>⏱ ' + P.start + '</button></p>' +
@@ -2225,14 +2327,20 @@ function levelPractice(lang, d, ch, cls) {
 }
 function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
-  const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers } : null, used = new Set();
+  const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers,
+    books: lang === 'vi' ? require('./book-questions').chapters(questionBank.questions) : [] } : null, used = new Set();
   const fake = { renderToString: (tex, o) => '<span class="tex"' + (o && o.displayMode ? ' data-d="1"' : '') + '>' + esc(tex) + '</span>' };
   const uid = { n: 9000 };
   const md = (t, where) => resolveLinks(render(t, { marked, katex: fake, lang, uid, warn: () => {} }).html, dir, lang, where + ' (ngân hàng câu hỏi)').trim();
   const one = (t, where) => { const h = md(t, where); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 3) === -1 ? h.slice(3, -4) : h; };
+  // A word such as "above" can describe height or refer to another exercise.
+  // Use published quiz IDs for English school lessons, keeping old live-test
+  // positions readable and appending newly eligible questions at the end.
+  const published = lang === 'en' && questionBank ? require('./question-bank').lessonQuizIds(questionBank) : null;
   const index = [];
   tracks.forEach((g) => {
     const out = { name: gName(lang, g), chapters: [], items: [] }, baseOf = new Map();
+    const added = [], align = published && !g.exam;
     let li = 0;
     g.chapters.forEach((ch) => {
       const rows = [];
@@ -2241,20 +2349,26 @@ function writeBank(lang, questionBank) {
         if (C.meta.type === 'paper' || C.meta.textlang) return;
         const n = { mc: 0, tf: 0, sa: 0 };
         const re = /^:::quiz[ \t]*[^\n]*\n([\s\S]*?)^:::[ \t]*$/gm;
-        let m;
+        let m, number = 0;
         while ((m = re.exec(C.body))) {
           // A/B rounds may rely on a table outside the quiz. Keep the pair in its lesson.
-          if (/^:::quiz[ \t]+retry[ \t]*$/m.test(m[0])) continue;
-          parseQuiz(m[1]).forEach((it) => {
+          const quiz = parseQuiz(m[1]);
+          if (/^:::quiz[ \t]+retry[ \t]*$/m.test(m[0])) { number += quiz.length; continue; }
+          quiz.forEach((it) => {
+            number++;
             if (!it.key || !it.q || (it.type !== 'sa' && it.opts.length !== 4)) return;
             if (it.type === 'sa' && /[|/]/.test(it.key)) return; // a fraction answer: only the lesson page can mark it
-            if (BANK_CONTEXT.test(it.q)) return; // the question leans on another question of its own test
+            const previouslyIncluded = !BANK_CONTEXT.test(it.q);
+            const selectable = align ? published.delete('g' + g.n + '/' + ls.id + '#cau-' + number) : previouslyIncluded;
+            if (!selectable && !previouslyIncluded) return;
             try {
               const row = { l: li, y: it.type, q: md(it.q, C.rel), k: it.key, e: it.expl ? md(it.expl, C.rel) : '' };
               if (it.type !== 'sa') row.o = it.opts.map((o) => one(it.type === 'mc' ? o.replace(/\.\s*$/, '') : o, C.rel));
               if (it.type === 'mc') { row.c = optCols(it.opts); if (it.opts.some((o) => BANK_FIXED.test(o))) row.x = 1; }
               if (it.lv.length) row.v = it.type === 'tf' ? it.lv : it.lv[0]; // cognitive level(s): NB, TH, VD, VDC
-              out.items.push(row); n[it.type]++;
+              if (!selectable) { row.legacy = true; row.l = -1; }
+              (previouslyIncluded ? out.items : added).push(row);
+              if (selectable) n[it.type]++;
             } catch (e) { warn(C.rel + ': bỏ qua một câu khi lập ngân hàng câu hỏi (' + e.message + ').'); }
           });
         }
@@ -2262,6 +2376,7 @@ function writeBank(lang, questionBank) {
       });
       if (rows.length) out.chapters.push({ id: ch.id, t: ch[lang], lessons: rows });
     });
+    out.items.push(...added);
     const key = g.exam ? g.id : 'g' + g.n;
     const extended = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : null;
     const nh = extended?.total || 0;
@@ -2298,7 +2413,7 @@ function writeBank(lang, questionBank) {
     }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
-    index.push(nh ? { id: key, name: out.name, n: out.items.length, nh } : { id: key, name: out.name, n: out.items.length });
+    index.push({ id: key, name: out.name, n: out.items.filter(it => !it.legacy).length, ...(nh ? { nh } : {}), ...(g.exam ? { exam: true } : {}) });
   });
   if (extra) {
     const left = [...extra.byLesson.keys()].filter((k) => !used.has(k));
@@ -2307,14 +2422,26 @@ function writeBank(lang, questionBank) {
   }
   fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
   fs.writeFileSync(path.join(OUT, dir, 'bank', 'index.json'), JSON.stringify(index));
-  return { n: index.reduce((a, b) => a + b.n, 0), nh: index.reduce((a, b) => a + (b.nh || 0), 0) };
+  if (published?.size) throw Error('Unmatched English lesson questions: ' + [...published].slice(0, 10).join(', '));
+  const school = index.filter(g => !g.exam);
+  if (questionBank) {
+    const byGrade = new Map();
+    for (const q of questionBank.questions) byGrade.set('g' + q.grade, (byGrade.get('g' + q.grade) || 0) + 1);
+    for (const g of school) {
+      const size = g.n + (g.nh || 0);
+      if (size !== byGrade.get(g.id)) throw Error('Số câu tạo đề ' + g.id + ' (' + size + ') khác ngân hàng (' + byGrade.get(g.id) + ')');
+      byGrade.delete(g.id);
+    }
+    if (byGrade.size) throw Error('Thiếu lớp trong công cụ tạo đề: ' + [...byGrade.keys()].join(', '));
+  }
+  return { n: school.reduce((a, b) => a + b.n, 0), nh: school.reduce((a, b) => a + (b.nh || 0), 0) };
 }
 
 /* bank/nh/ for one grade (see above); keep the index and rows for the practice index */
 function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const idx = { name, chapters: [], src: [] }, srcAt = new Map(), files = [];
   let ui = 0, total = 0;
-  g.chapters.forEach((ch) => {
+  g.chapters.concat(extra.books.filter(ch => ch.grade === g.n)).forEach((ch) => {
     const lessons = [], items = [];
     ch.lessons.forEach((ls) => {
       const C = ls.content[lang], id = 'g' + g.n + '/' + ls.id;
@@ -2434,7 +2561,7 @@ function teachersPage(lang, page, questionBank) {
     teacherTasks(lang, d, packs) +
     '<p class="core-invite">' + spotLink(lang,d,'Tìm bước sai · Gửi liên kết hoặc in phiếu đầu giờ','Spot the error · Share or print a lesson starter') + '</p>' +
     coreSkills.link(lang, null, relDir(d, coreSkills.dir(lang))) +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-public="' + questionBank.questions.length + '" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
@@ -2900,6 +3027,8 @@ function writePwa() {
     fs.writeFileSync(path.join(OUT, LANG[lang].prefix, 'manifest.webmanifest'), JSON.stringify(m, null, 1));
   });
   fs.writeFileSync(path.join(OUT, 'offline.html'), recovery(site.name, true));
+  // Hash the final HTML for cached worksheets, review packs and the offline fallback.
+  checkPages(OUT, htmlFiles(OUT), CF_BEACON);
 
   /*
    * Offline packs. For every language and every grade (or exam track) that has lessons:
@@ -2991,7 +3120,7 @@ function htmlFiles(dir) {
   (function walk(d) {
     fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
       const p = path.join(d, e.name);
-      if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html')) out.push(p);
+      if (e.isDirectory()) walk(p); else if (/\.html?$/i.test(e.name)) out.push(p);
     });
   })(dir);
   return out;
@@ -3248,30 +3377,41 @@ async function main() {
   if (errors.length) report();
 
   const typedBank = await prepareQuestionBank(grades);
-  const { stackBank } = require('./question-bank.js');
+  const { stackBank, distinctSchoolBank, addBookQuestions } = require('./question-bank.js');
   const englishSource = stackBank(require('./question-bank-english').localize(translationSource(typedBank)));
   const questionBank = stackBank(typedBank);
-  const englishQuestionBank = { ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) };
+  const englishQuestionBank = distinctSchoolBank({ ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) });
   console.log(`Validated ${questionBank.questions.length} questions in both languages.`);
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   copyAssets();
   // read by the next build, so that it only asks the network about new images (tools/figure-rules.js, 23/12/2026)
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
-  await writeQuestionBank(OUT, grades, 'vi', questionBank);
+  const viSchoolBank = require('./question-bank').addVietnamesePapers(questionBank, grades);
+  const viPublicBank = distinctSchoolBank(addBookQuestions(viSchoolBank));
+  await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
+  let latestCount = 0;
+  try {
+    latestCount = await require('./question-bank-updates').update(OUT, viPublicBank);
+  } catch (err) {
+    console.warn('Cannot verify the previous question bank. Omitting the notice:', err.message);
+  }
   await writeQuestionBank(OUT, grades, 'en', englishQuestionBank);
   figureReport(questionBank);
 
   LANGS.forEach((lang) => {
     console.log(`Writing ${lang} pages and practice data…`);
-    const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
+    const localizedBank = lang === 'en' ? englishQuestionBank : viSchoolBank;
     spotPage(lang);
     whyMathsPage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
+    if (lang === 'vi') schoolPapers();
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
-    questionBankPage(lang, localizedBank);
+    const publicBank = lang === 'vi' ? viPublicBank : localizedBank;
+    questionBankPage(lang, publicBank);
+    if (lang === 'vi') require('./on-thi-2027')({put,shell,examsDir});
     examsPage(lang, examsIntro[lang]);
     if (lang === 'vi') examCorner({ shell, put, relDir, esc, abs, crumbLD, homeDir, examsDir, journeyDir, toolsDir, lessons, lessonDir, chapterDir, seoTitle, pageActions, modified: isoDay(gitDate('tools/exam-corner.js')), ROOT });
     diagnosticPage(lang);
@@ -3286,7 +3426,7 @@ async function main() {
       fs.writeFileSync(path.join(OUT, dir, 'bai-luyen.json'), JSON.stringify(skillPractice.bank()));
     }
     // the practice data is written before the chapter pages, which link into it by level
-    if (teach[lang]) BANK_TOTALS[lang] = writeBank(lang, localizedBank);
+    if (teach[lang]) BANK_TOTALS[lang] = writeBank(lang, publicBank);
     ['primary', 'middle', 'high'].forEach((l) => levelPage(lang, l));
     tracks.forEach((g) => {
       gradePage(lang, g);
@@ -3307,7 +3447,7 @@ async function main() {
     if (puzzles) puzzles.build(lang);
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (discover) discover.build(lang);
-    if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
+    if (teach[lang]) teachersPage(lang, teach[lang], publicBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);
     if (API_URL) studentResultsPage(lang);
     if (teach[lang] && API_URL) { classroomPage(lang); homeworkPage(lang); }
@@ -3320,8 +3460,9 @@ async function main() {
     world.build(lang, { examBankDir, ROOT, UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, modified: isoDay(gitDate('data/world.json')) });
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
-    require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
-    homePage(lang);   // last: the home page counts lessons, practice questions and print packs made above
+    const worldFeature = lang === 'vi' ? require('./world-exams')({ shell, esc, put, abs }) : '';
+    require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs, worldFeature });
+    homePage(lang, latestCount, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 
@@ -3342,6 +3483,8 @@ async function main() {
   shareTagsForLatePages();
   writeSitemap();
   writeLlms();
+  // Recheck the entire output including pages written after the offline packs.
+  checkPages(OUT, htmlFiles(OUT), CF_BEACON);
   const size = sizeFuse();
   report();
   console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + size.stored + ' hình nằm ở kho R2 khi đăng)');

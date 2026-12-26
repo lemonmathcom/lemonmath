@@ -22,7 +22,7 @@ Ghép mỗi viên bi đỏ với một viên bi xanh. Em thấy còn $2$ viên b
 
 ## Em xem hình 1
 
-Nhìn các đoạn nối hai hàng chậu hoa. Hàng nào còn chậu chưa ghép đôi? Còn mấy chậu?
+Nhìn các đoạn nối hai hàng chậu hoa. Hàng nào còn chậu chưa ghép đôi? Còn bao nhiêu chậu?
 
 :::graph Ghép mỗi chậu hoa cúc với một chậu hoa hồng
 alt: Hai hàng chấm tròn, hàng trên có 7 chấm là hoa hồng, hàng dưới có 4 chấm là hoa cúc; bốn đoạn thẳng đứng nối bốn chấm của hàng dưới với bốn chấm đầu của hàng trên
@@ -49,7 +49,7 @@ label: (8.5, 0) "cúc"
 
 ## Cùng làm 1
 
-:::example An có $8$ bi. Hà có $5$ bi. An hơn mấy viên?
+:::example An có $8$ bi. Hà có $5$ bi. An hơn bao nhiêu viên?
 Ghép đôi rồi đếm phần thừa. $8-5=3$ viên.
 :::
 
@@ -86,7 +86,7 @@ Trong hình, hai đoạn bắt đầu từ cùng một chỗ, nên nét đứt c
 
 ## Cùng làm 2
 
-:::example Lan đọc $7$ trang, Nam đọc $12$ trang. Lan kém mấy trang?
+:::example Lan đọc $7$ trang, Nam đọc $12$ trang. Lan kém bao nhiêu trang?
 Lấy số lớn trừ số bé. $12-7=5$ trang.
 :::
 
@@ -125,7 +125,7 @@ $8-8=0$. Hai hàng bằng nhau.
 :::
 
 :::exercise
-Từ vạch $6$ đến $15$ là mấy bước đơn vị?
+Từ vạch $6$ đến $15$ là bao nhiêu bước đơn vị?
 
 ::hint
 Em đếm các bước nhảy giữa hai vạch, bắt đầu từ bước nhảy đầu tiên.
@@ -162,7 +162,7 @@ D. $6$ vạch.
 $14-6=8$.
 
 ::sa TH
-Trên tia số, hai vạch ghi 8 và 19 cách nhau mấy vạch?
+Trên tia số, hai vạch ghi 8 và 19 cách nhau bao nhiêu vạch?
 ::key 11
 $19-8=11$.
 
@@ -172,7 +172,7 @@ $12-8=\square$
 $12-8=4$.
 
 ::sa TH
-Đội Hoa Mai thổi được $14$ quả bong bóng xà phòng, đội Sao Sáng thổi được $9$ quả. Đội Hoa Mai nhiều hơn đội Sao Sáng mấy quả?
+Đội Hoa Mai thổi được $14$ quả bong bóng xà phòng, đội Sao Sáng thổi được $9$ quả. Đội Hoa Mai nhiều hơn đội Sao Sáng bao nhiêu quả?
 ::key 5
 Muốn tìm phần hơn, em lấy số lớn trừ số bé: $14-9=5$ (quả). Đội Hoa Mai nhiều hơn $5$ quả.
 :::
@@ -182,5 +182,5 @@ Muốn tìm phần hơn, em lấy số lớn trừ số bé: $14-9=5$ (quả). �
 :::game
 1. Mỗi người vẽ một hàng chấm, hàng này ngay dưới hàng kia.
 2. Hai người thay phiên nối từng cặp chấm trên và dưới.
-3. Đếm các chấm chưa nối. Ai vẽ nhiều hơn và nhiều hơn mấy chấm?
+3. Đếm các chấm chưa nối. Ai vẽ nhiều hơn và nhiều hơn bao nhiêu chấm?
 :::

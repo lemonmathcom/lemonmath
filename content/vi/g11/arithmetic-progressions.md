@@ -131,7 +131,7 @@ Vậy tổng cần tìm bằng $1683$.
 Cuối cùng, ta quay lại bài toán ống heo ở bài trước.
 
 :::example Tổng số tiền tiết kiệm
-Bạn bỏ ống heo tháng đầu $20\,000$ đồng, mỗi tháng sau nhiều hơn tháng trước $5\,000$ đồng, nên số tiền bỏ ở tháng thứ $n$ là $u_n=15\,000+5\,000n$ (đồng). Sau $12$ tháng bạn có tổng cộng bao nhiêu tiền? Sau ít nhất mấy tháng thì tổng số tiền trong ống heo vượt $1$ triệu đồng?
+Bạn bỏ ống heo tháng đầu $20\,000$ đồng, mỗi tháng sau nhiều hơn tháng trước $5\,000$ đồng, nên số tiền bỏ ở tháng thứ $n$ là $u_n=15\,000+5\,000n$ (đồng). Sau $12$ tháng bạn có tổng cộng bao nhiêu tiền? Sau ít nhất bao nhiêu tháng thì tổng số tiền trong ống heo vượt $1$ triệu đồng?
 
 **Lời giải.** Ta có $u_1=20\,000$ và $u_{12}=75\,000$. Do đó
 $$S_{12}=\dfrac{12\cdot(20\,000+75\,000)}{2}=570\,000\ \text{(đồng)}.$$

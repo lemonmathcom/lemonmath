@@ -73,7 +73,7 @@ Ghép vừa đủ hai đôi. Hai bên bằng nhau.
 :::
 
 :::exercise
-Có $4$ bút cho $3$ bạn. Dư mấy bút?
+Có $4$ bút cho $3$ bạn. Dư bao nhiêu bút?
 
 ::hint
 Em phát cho mỗi bạn một chiếc bút rồi đếm số bút còn lại trên tay.
@@ -117,12 +117,12 @@ D. Không biết.
 Lọ hết trước nên lọ ít hơn.
 
 ::sa TH
-Có $8$ quả cam và $5$ cái đĩa, mỗi đĩa một quả cam. Thừa mấy quả cam?
+Có $8$ quả cam và $5$ cái đĩa, mỗi đĩa một quả cam. Thừa bao nhiêu quả cam?
 ::key 3
 Ghép $5$ đĩa với $5$ quả cam thì còn $3$ quả cam.
 
 ::sa TH
-Có $7$ con chim và $6$ cái tổ, mỗi tổ một con chim. Thừa mấy con chim?
+Có $7$ con chim và $6$ cái tổ, mỗi tổ một con chim. Thừa bao nhiêu con chim?
 ::key 1
 Ghép $6$ tổ với $6$ con chim thì còn $1$ con chim.
 :::

@@ -11,7 +11,7 @@ minutes: 25
 - Đọc nhiệt độ, so sánh nóng lạnh và giải bài toán có lời văn.
 :::
 
-Một chai nước chứa $1$ l. Em rót nước vào các chiếc cốc, mỗi cốc $200$ ml. Hỏi rót được mấy cốc đầy? Ngoài sân nhiệt kế chỉ $30\ ^\circ\text{C}$, còn trong tủ lạnh nhiệt kế chỉ $5\ ^\circ\text{C}$. Nơi nào lạnh hơn?
+Một chai nước chứa $1$ l. Em rót nước vào các chiếc cốc, mỗi cốc $200$ ml. Hỏi rót được bao nhiêu cốc đầy? Ngoài sân nhiệt kế chỉ $30\ ^\circ\text{C}$, còn trong tủ lạnh nhiệt kế chỉ $5\ ^\circ\text{C}$. Nơi nào lạnh hơn?
 
 Em dùng mi-li-lít để đo lượng nước trong cốc. Để biết nơi nào lạnh hơn, em so sánh số độ C trên hai nhiệt kế.
 

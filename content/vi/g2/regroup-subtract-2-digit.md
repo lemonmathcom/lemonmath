@@ -34,7 +34,7 @@ Em đếm lại các gói nhé. Sau khi mở một gói, em còn $2$ chục. B�
 
 ## Cùng làm 3
 
-:::example Đàn vịt có $52$ con. $27$ con đã lên bờ. Còn mấy con dưới ao?
+:::example Đàn vịt có $52$ con. $27$ con đã lên bờ. Còn bao nhiêu con dưới ao?
 Lên bờ thì bớt đi. Em tính $52-27$. Đổi một chục. Đơn vị · $12-7=5$. Chục · $5-2-1=2$. Còn $25$ con vịt dưới ao.
 :::
 
@@ -44,7 +44,7 @@ Lên bờ thì bớt đi. Em tính $52-27$. Đổi một chục. Đơn vị · $
 $80-34=\square$
 
 ::hint
-Không có kẹp rời. Em mở một gói mười rồi bớt bốn chiếc. Còn mấy gói nguyên trước khi bớt ba gói?
+Không có kẹp rời. Em mở một gói mười rồi bớt bốn chiếc. Còn bao nhiêu gói nguyên trước khi bớt ba gói?
 
 ::solution
 Đổi một chục. Đơn vị · $10-4=6$. Chục · $8-3-1=4$. $80-34=46$.
@@ -76,7 +76,7 @@ Muốn bớt chín chiếc khi chỉ có bốn chiếc rời, em làm gì? Nhớ
 $93-45=\square$
 
 ::hint
-Gộp mười chiếc trong một gói với ba chiếc rời. Sau khi bớt năm chiếc, em còn phải bớt mấy gói?
+Gộp mười chiếc trong một gói với ba chiếc rời. Sau khi bớt năm chiếc, em còn phải bớt bao nhiêu gói?
 
 ::solution
 Đổi một chục. Đơn vị · $13-5=8$. Chục · $9-4-1=4$. $93-45=48$.
@@ -130,5 +130,5 @@ Công viên có $65$ vé tàu điện, đã bán được $38$ vé. Hỏi còn l
 :::game
 1. Cùng con vẽ ba nhóm, mỗi nhóm mười chấm, và hai chấm rời.
 2. Gạch đi mười lăm chấm. Khi thiếu chấm rời, con tách một nhóm mười.
-3. Sau mỗi bước, con nói xem còn mấy nhóm mười nguyên vẹn.
+3. Sau mỗi bước, con nói xem còn bao nhiêu nhóm mười nguyên vẹn.
 :::

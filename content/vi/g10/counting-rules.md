@@ -94,7 +94,7 @@ Trước khi viết phép tính, bạn tự hỏi một câu: "Ta làm việc n�
 
 ## Số, mã và lộ trình
 
-Bài toán thật thường kèm điều kiện: chữ số đầu không được là $0$, số phải chẵn, các chữ số phải khác nhau… Lời khuyên ở đây rất đơn giản: **điền vị trí khó tính nhất trước**, vì để nó về sau thì có khi nó chẳng còn mấy lựa chọn. Còn nếu số cách ở một bước lại tuỳ vào lựa chọn trước đó, thì ta chia trường hợp mà đếm.
+Bài toán thật thường kèm điều kiện: chữ số đầu không được là $0$, số phải chẵn, các chữ số phải khác nhau… Lời khuyên ở đây rất đơn giản: **điền vị trí khó tính nhất trước**, vì để nó về sau thì có khi nó chẳng còn bao nhiêu lựa chọn. Còn nếu số cách ở một bước lại tuỳ vào lựa chọn trước đó, thì ta chia trường hợp mà đếm.
 
 :::example Lập số từ các chữ số cho trước
 Từ các chữ số $0, 1, 2, 3, 4, 5$ lập được bao nhiêu số có ba chữ số khác nhau? Trong đó có bao nhiêu số chẵn?

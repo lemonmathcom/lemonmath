@@ -337,7 +337,7 @@ Giá ba chiếc xe máy (số liệu giả định) lần lượt là $45\,000\,
 **Kiến thức:** cả ba số đều có tám chữ số; so sánh từ hàng chục triệu.
 
 **Gợi ý các bước:**
-1. Em đếm xem giá của mỗi chiếc xe có mấy chữ số.
+1. Em đếm xem giá của mỗi chiếc xe có bao nhiêu chữ số.
 2. So sánh hàng chục triệu của ba số.
 3. Với hai số có hàng chục triệu bằng nhau, so sánh hàng triệu.
 
@@ -359,7 +359,7 @@ Vậy giá các xe xếp từ thấp đến cao là $45\,000\,000$ đồng; $49\
 :::
 
 :::exercise
-Em hãy nhớ lại bài cộng, trừ trong phạm vi $100\,000$. Tính $1\,000\,000-99\,999$. Kết quả là số có mấy chữ số? Chữ số $9$ của kết quả ở hàng nào, lớp nào?
+Em hãy nhớ lại bài cộng, trừ trong phạm vi $100\,000$. Tính $1\,000\,000-99\,999$. Kết quả là số có bao nhiêu chữ số? Chữ số $9$ của kết quả ở hàng nào, lớp nào?
 
 ::hint
 **Kiến thức:** đặt tính rồi trừ từ phải sang trái, nhớ khi cần.

@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-Mỗi thùng có $100$ chiếc bút. Hai thùng thêm một thùng là $300$ chiếc. Còn $8+5$ chiếc bút rời, em bó được mấy bó mười?
+Mỗi thùng có $100$ chiếc bút. Hai thùng thêm một thùng là $300$ chiếc. Còn $8+5$ chiếc bút rời, em bó được bao nhiêu bó mười?
 
 Em cộng từ phải sang trái. Cứ đủ mười đơn vị, em bó thành một chục rồi cộng chục ấy vào hàng chục. Vậy $208+105=313$.
 
 ## Em xem hình 1
 
-Em chỉ vào nhóm chấm vừa đủ một chục. Còn mấy chấm nằm ngoài nhóm?
+Em chỉ vào nhóm chấm vừa đủ một chục. Còn bao nhiêu chấm nằm ngoài nhóm?
 
 ![8 chấm xanh và 7 chấm vàng được gộp thành một nhóm 10 chấm và 5 chấm lẻ.](/assets/img/lesson-figures/regroup-addition.svg)
 

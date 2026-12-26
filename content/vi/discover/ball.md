@@ -60,7 +60,7 @@ Nghiệm dương là $t=\dfrac{5+\sqrt{30}}{5}=1+\dfrac{\sqrt{30}}{5}\approx2{,}
 :::
 
 :::exercise
-Tung mạnh hơn, độ cao là $h(t)=1+15t-5t^2$. Bóng lên cao nhất bao nhiêu mét, sau mấy giây?
+Tung mạnh hơn, độ cao là $h(t)=1+15t-5t^2$. Bóng lên cao nhất bao nhiêu mét, sau bao nhiêu giây?
 
 ::hint
 **Gợi ý:** đỉnh của parabol ở $t=-\dfrac{b}{2a}$.

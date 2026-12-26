@@ -10,7 +10,7 @@ minutes: 20
 - Nhận biết căn thức bậc ba, dùng $\sqrt[3]{A^3}=A$ để tính và rút gọn.
 :::
 
-Bạn hãy hình dung một khối Rubik ghép từ $27$ khối lập phương nhỏ giống nhau. Dọc theo mỗi cạnh của khối lớn có mấy khối nhỏ? Bây giờ, cũng với hình lập phương, thử xét một hộp quà có thể tích $2$ lít, tức $2000$ cm³. Mỗi cạnh của hộp dài bao nhiêu xăng-ti-mét?
+Bạn hãy hình dung một khối Rubik ghép từ $27$ khối lập phương nhỏ giống nhau. Dọc theo mỗi cạnh của khối lớn có bao nhiêu khối nhỏ? Bây giờ, cũng với hình lập phương, thử xét một hộp quà có thể tích $2$ lít, tức $2000$ cm³. Mỗi cạnh của hộp dài bao nhiêu xăng-ti-mét?
 
 Ở câu đầu, bạn có thể nhẩm ngay $3\cdot3\cdot3=27$, nên mỗi cạnh có $3$ khối nhỏ. Với hộp quà, ta cũng cần tìm một số mà khi **lập phương** lên thì bằng $2000$. Nếu chưa nhẩm ra, bạn sẽ tìm số ấy bằng cách nào? Đó là lúc ta cần đến căn bậc ba.
 

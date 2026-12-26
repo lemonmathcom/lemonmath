@@ -321,7 +321,7 @@ Một cửa hàng (số liệu giả định) có bốn tờ $200\,000$ đồng 
 **Kiến thức:** tính tiền từng loại tờ rồi cộng lại.
 
 **Gợi ý các bước:**
-1. Mỗi loại tiền có mấy tờ? Em thử đếm riêng từng loại nhé.
+1. Mỗi loại tiền có bao nhiêu tờ? Em thử đếm riêng từng loại nhé.
 2. Tính tiền ở các tờ $200\,000$ đồng và các tờ $100\,000$ đồng.
 3. So sánh tổng với $1\,000\,000$.
 
@@ -343,7 +343,7 @@ Vậy tổng số tiền vừa đủ $1\,000\,000$ đồng.
 :::
 
 :::exercise
-Em hãy nhớ lại bài nhân số có năm chữ số với số có một chữ số. Tính $25\,000\times4$. Kết quả có mấy chữ số? Chữ số $1$ của kết quả ở hàng nào, lớp nào?
+Em hãy nhớ lại bài nhân số có năm chữ số với số có một chữ số. Tính $25\,000\times4$. Kết quả có bao nhiêu chữ số? Chữ số $1$ của kết quả ở hàng nào, lớp nào?
 
 ::hint
 **Kiến thức:** nhân từ phải sang trái, thêm số nhớ vào mỗi lần nhân.

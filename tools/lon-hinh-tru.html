@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vì sao lon ít tốn vật liệu nhất có chiều cao bằng đường kính? | Toán 12 | LemonMath</title><link rel="canonical" href="https://lemonmath.com/vi/lon-hinh-tru/">
+<meta name="description" content="Một lon hình trụ kín có thể tích 128π cm³, khoảng 402 ml. Giữ nguyên dung tích và đổi bán kính. Bạn đoán lon cao, lon thấp hay lon cao vừa bằng đường kính sẽ dùng ít vật liệu nhất?"><meta property="og:title" content="Vì sao lon ít tốn vật liệu nhất có chiều cao bằng đường kính?"><meta property="og:description" content="Một lon hình trụ kín có thể tích 128π cm³, khoảng 402 ml. Giữ nguyên dung tích và đổi bán kính. Bạn đoán lon cao, lon thấp hay lon cao vừa bằng đường kính sẽ dùng ít vật liệu nhất?">
+<link rel="stylesheet" href="/assets/katex/katex.min.css">
+<style>
+*{box-sizing:border-box}body{background:#f6f6ec;color:#143f36;font:18px/1.65 system-ui;margin:0}main{max-width:780px;margin:auto;padding:25px 4%}article{background:white;border:1px solid #d4e5dc;border-radius:20px;margin-top:20px;padding:6%}h1,h2{line-height:1.22;letter-spacing:-.03em}h1{font-size:clamp(29px,5vw,42px)}h2{font-size:1.38em;margin-top:1.45em}a,summary{color:#0a624c;font-weight:650;cursor:pointer}strong,aside{background:#fff1aa;border-radius:9px;padding:7px 12px}figure,details{margin:16px 0;padding:16px;background:#eff7ee;border-radius:14px}figure>svg{width:100%;max-height:254px;display:block;margin:0 auto 12px}input,output{display:block;width:100%;accent-color:#146049}input{height:28px;margin:6px 0}output{font-weight:700;color:#124a38}nav a{display:block;padding:6px 0}.katex-display{overflow:auto;padding:.5em 0;margin:.3em 0}.katex{font-size:1.08em}@media(max-width:540px){article,figure,aside{padding:13px}.katex{font-size:1em}body{font-size:17px}}
+</style></head>
+<body><main><header><a href="/vi/">🍋 LemonMath</a>　/　<a href="/vi/lop-12/">Toán 12</a></header>
+<article><strong>06　Lon hình trụ</strong><h1>Vì sao lon ít tốn vật liệu nhất có chiều cao bằng đường kính?</h1><p>Một lon hình trụ kín có thể tích 128π cm³, khoảng 402 ml. Giữ nguyên dung tích và đổi bán kính. Bạn đoán lon cao, lon thấp hay lon cao vừa bằng đường kính sẽ dùng ít vật liệu nhất?</p>
+<figure><svg viewBox="0 0 360 220" role="img" aria-label="Lon hình trụ"><g id="can" stroke="#185a45" stroke-width="2"><path id="wall" fill="#a5dabe"/><ellipse id="lid" fill="#fff1ab"/><path id="diam" stroke-dasharray="4 4"/></g><text id="height" x="180" text-anchor="middle" fill="#134b3a"/></svg>
+<label for="slider">Bán kính đáy (cm)</label><input type="range" id="slider" min="3" max="7" step="0.1" value="3.5"><output for="slider" id="result"></output></figure>
+<h2>Đếm đủ nắp và đáy</h2><p>Giả sử thành lon mỏng, vật liệu đồng nhất, bỏ qua phần ghép mí. Gọi bán kính là $r>0$ và chiều cao là $h$, cùng đo bằng cm. Từ $\pi r^2h=128\pi$ suy ra $h=\dfrac{128}{r^2}$.</p>
+<p>Trải mặt bên thành hình chữ nhật dài $2\pi r$, rộng $h$. Cộng diện tích hai hình tròn, ta có</p>
+<aside>$$S(r)=2\pi r^2+\dfrac{256\pi}{r}.$$</aside>
+<h2>Đáy rộng hơn, thành lon thấp hơn</h2>
+$$S'(r)=\dfrac{4\pi(r^3-64)}{r^2}.$$
+<p>Vì mẫu dương, đạo hàm âm khi $0<r<4$ và dương khi $r>4$. Diện tích nhỏ nhất tại $r=4$ cm, khi ấy $h=8$ cm. Lon cần <b>$96\pi$ cm²</b> vật liệu, xấp xỉ 301,59 cm².</p>
+<h2>Tỉ lệ này có luôn đúng?</h2><p>Với thể tích cố định $V>0$, ta có $S=2\pi r^2+\dfrac{2V}{r}$. Đạo hàm đổi từ âm sang dương khi $2\pi r^3=V$. Thay $V=\pi r^2 h$ vào, suy ra $h=2r$. Kết luận phụ thuộc vào việc lon có đủ hai đáy.</p>
+<h2>Thử sức</h2><p>Chọn từng câu để đối chiếu lời giải.</p>
+<details><summary>1. Nếu bán kính 4 cm tăng lên 5 cm thì diện tích tăng bao nhiêu?</summary><p>Chiều cao mới là $\dfrac{128}{25}=5{,}12$ cm. Diện tích mới $101{,}2\pi$ cm², tăng $5{,}2\pi$ cm², xấp xỉ 16,34 cm².</p></details>
+<details><summary>2. Bỏ nắp thì tỉ lệ tối ưu thay đổi thế nào?</summary><p>Ta còn $S=\pi r^2+\dfrac{2V}{r}$. Đạo hàm $S'=\dfrac{2(\pi r^3-V)}{r^2}$ đổi từ âm sang dương khi $\pi r^3=V$. So sánh với $\pi r^2h=V$ được $h=r$.</p></details>
+<nav><h2>Học tiếp</h2><a href="../cong-parabol/">Cổng parabol →</a><a href="../rao-vuon-ven-song/">Rào vườn ven sông →</a></nav></article></main>
+<script>
+const el=id=>document.getElementById(id),num=x=>x.toLocaleString('vi-VN',{maximumFractionDigits:2});
+function draw(x){let h=128/(x*x),r=x*10,b=107+5*h,t=107-5*h;el('wall').setAttribute('d','M'+(180-r)+' '+t+'V'+b+'a'+r+' '+r*.24+' 0 0 0 '+2*r+' 0V'+t+'Z');for(let [n,v] of Object.entries({cx:180,cy:t,rx:r,ry:.24*r}))el('lid').setAttribute(n,v);el('diam').setAttribute('d','M'+(180-r)+' '+t+'h'+2*r);el('height').setAttribute('y',110);el('height').textContent=num(h)+' cm';return 'r = '+num(x)+' cm · Diện tích ≈ '+num(2*Math.PI*x*(x+h))+' cm²'}
+function update(){el('result').textContent=draw(Number(el('slider').value))}
+el('slider').addEventListener('input',update);
+update();
+</script></body></html>

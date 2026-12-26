@@ -156,7 +156,7 @@ Phương trình và hệ bậc nhất thuộc mảng Algebra, mảng có nhiều
 
 ## Bài tập tương tự
 
-**Gợi ý cho bài đầu.** Khi bỏ ngoặc, bạn nhân hệ số bên ngoài với mấy số hạng?
+**Gợi ý cho bài đầu.** Khi bỏ ngoặc, bạn nhân hệ số bên ngoài với bao nhiêu số hạng?
 
 :::exercise Trắc nghiệm
 Nếu $5(x-2)-3x=x+4$ thì giá trị của $x$ là

@@ -470,6 +470,8 @@
       if (action === 'print') { printPages(list, o.title || o.file); return; }
       busy = true; syncButtons();
       var f = { file: o.file + (split && testOnly ? (vi ? '-chi-de' : '-test-only') : split && keyOnly ? (vi ? '-dap-an' : '-answers') : ''), title: o.title };
+      if (vi && !testOnly && !keyOnly && list.some(p => p.hasAttribute('data-key')) &&
+          list.some(p => !p.hasAttribute('data-key')) && !/\+ đáp án$/i.test(f.file)) f.file += ' + đáp án';
       var pending;
       if (action === 'word') {
         say(documentTools.text.wordBusy);

@@ -169,7 +169,7 @@ Chu vi là độ dài đường bao quanh một hình. Em thử đo chu vi mặt
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em chọn một đỉnh rồi đi một vòng quanh tam giác. Em đi qua mấy cạnh?
+**Gợi ý cho bài đầu.** Em chọn một đỉnh rồi đi một vòng quanh tam giác. Em đi qua bao nhiêu cạnh?
 
 :::exercise
 Tính chu vi:

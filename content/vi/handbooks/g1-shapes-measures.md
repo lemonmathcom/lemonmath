@@ -54,7 +54,7 @@ Muốn so sánh hai độ dài, em đặt hai vật thẳng nhau ở một đầ
 :::
 
 :::example
-Gọi tên mỗi hình và cho biết hình đó có mấy góc:
+Gọi tên mỗi hình và cho biết hình đó có bao nhiêu góc:
 
 a) mặt trên của chiếc bánh quy tròn;
 
@@ -91,7 +91,7 @@ Một viên xúc xắc được đặt trên nóc một chiếc hộp giày.
 
 a) Viên xúc xắc có dạng khối gì? Hộp giày có dạng khối gì?
 
-b) Mỗi vật có mấy mặt?
+b) Mỗi vật có bao nhiêu mặt?
 
 c) Vật nào ở dưới vật nào?
 
@@ -215,7 +215,7 @@ Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chi�
 ### Nhận biết
 
 :::exercise Nhận biết
-Mỗi hình sau có mấy cạnh thẳng và mấy góc?
+Mỗi hình sau có bao nhiêu cạnh thẳng và bao nhiêu góc?
 
 a) hình tam giác;
 
@@ -275,7 +275,7 @@ a) Viên xúc xắc có dạng khối gì?
 
 b) Chiếc hộp giày đã đậy nắp có dạng khối gì?
 
-c) Khối hộp chữ nhật có mấy mặt?
+c) Khối hộp chữ nhật có bao nhiêu mặt?
 
 ::hint
 **Kiến thức:** khối lập phương có $6$ mặt vuông bằng nhau; khối hộp chữ nhật có $6$ mặt là hình chữ nhật.
@@ -389,7 +389,7 @@ $10-4=6$ (cm)
 :::
 
 :::exercise Vận dụng
-Thứ Bảy hằng tuần, Hà đi học bơi. Hôm nay là thứ Năm. Hỏi còn mấy ngày nữa thì đến buổi học bơi tiếp theo?
+Thứ Bảy hằng tuần, Hà đi học bơi. Hôm nay là thứ Năm. Hỏi còn bao nhiêu ngày nữa thì đến buổi học bơi tiếp theo?
 
 ::hint
 **Kiến thức:** em đếm tiếp từng ngày một, bắt đầu từ hôm nay cho đến khi gặp thứ Bảy.

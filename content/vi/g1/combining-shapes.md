@@ -120,7 +120,7 @@ Hình mới có $4$ góc vuông. Hình ấy dài hơn là cao. Đó là hình ch
 ## Em làm tiếp
 
 :::exercise
-Em nhìn tam giác lớn ở hình 2. Có mấy tam giác nhỏ ghép thành nó?
+Em nhìn tam giác lớn ở hình 2. Có bao nhiêu tam giác nhỏ ghép thành nó?
 
 ::hint
 Em chạm vào mỗi tam giác nhỏ một lần. Đừng quên tam giác ở giữa nhé.
@@ -130,7 +130,7 @@ Em chạm vào mỗi tam giác nhỏ một lần. Đừng quên tam giác ở gi
 :::
 
 :::exercise
-Em nhìn hình dài ở hình 2. Có mấy hình vuông nhỏ ghép thành nó?
+Em nhìn hình dài ở hình 2. Có bao nhiêu hình vuông nhỏ ghép thành nó?
 
 ::hint
 Em đếm các hình vuông từ trái sang phải.
@@ -142,20 +142,20 @@ Em đếm các hình vuông từ trái sang phải.
 ## Ghép và đếm
 
 :::exercise
-Lan có $4$ hình vuông nhỏ. Lan ghép thành $1$ hình vuông lớn. Mỗi hàng có mấy hình vuông nhỏ?
+Lan có $4$ hình vuông nhỏ. Lan ghép thành $1$ hình vuông lớn. Mỗi hàng có bao nhiêu hình vuông nhỏ?
 
 ::hint
-Em thử xếp $2$ hàng. Mỗi hàng đặt mấy hình vuông?
+Em thử xếp $2$ hàng. Mỗi hàng đặt bao nhiêu hình vuông?
 
 ::solution
 Xếp $2$ hình vuông thành một hàng. Đặt thêm $2$ hình lên trên. Mỗi hàng có $2$ hình vuông.
 :::
 
 :::exercise
-Bình ghép $2$ ngôi nhà. Mỗi ngôi nhà dùng $1$ hình vuông và $1$ hình tam giác. Bình dùng tất cả mấy hình?
+Bình ghép $2$ ngôi nhà. Mỗi ngôi nhà dùng $1$ hình vuông và $1$ hình tam giác. Bình dùng tất cả bao nhiêu hình?
 
 ::hint
-Một ngôi nhà cần mấy hình? Em cộng thêm cho ngôi nhà thứ hai.
+Một ngôi nhà cần bao nhiêu hình? Em cộng thêm cho ngôi nhà thứ hai.
 
 ::solution
 Mỗi ngôi nhà dùng $2$ hình. $2+2=4$. Bình dùng tất cả $4$ hình.
@@ -191,17 +191,17 @@ D. Hình tròn và hình vuông.
 Tường là hình vuông, mái là hình tam giác.
 
 ::sa TH
-Cắt hình chữ nhật thành $2$ tam giác. Mỗi tam giác lại cắt thành $2$ tam giác nhỏ hơn. Có tất cả mấy tam giác nhỏ?
+Cắt hình chữ nhật thành $2$ tam giác. Mỗi tam giác lại cắt thành $2$ tam giác nhỏ hơn. Có tất cả bao nhiêu tam giác nhỏ?
 ::key 4
 Mỗi tam giác cho $2$ tam giác nhỏ. $2+2=4$.
 
 ::sa TH
-Em nhìn ngôi nhà ở hình 1. Đường viền ngoài của nó có mấy góc?
+Em nhìn ngôi nhà ở hình 1. Đường viền ngoài của nó có bao nhiêu góc?
 ::key 5
 Hai góc ở dưới, hai góc chỗ mái bắt đầu, một góc trên đỉnh. $2+2+1=5$.
 
 ::sa NB
-Mai gấp một chiếc thuyền giấy. Mai dùng $1$ hình chữ nhật làm thân thuyền và $2$ hình tam giác làm cánh buồm. Mai dùng tất cả mấy hình?
+Mai gấp một chiếc thuyền giấy. Mai dùng $1$ hình chữ nhật làm thân thuyền và $2$ hình tam giác làm cánh buồm. Mai dùng tất cả bao nhiêu hình?
 ::key 3
 Một hình chữ nhật và hai hình tam giác. $1+2=3$. Mai dùng $3$ hình.
 :::

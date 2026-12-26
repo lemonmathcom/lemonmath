@@ -92,7 +92,7 @@ Nếu một biến cố có xác suất rất bé thì trong thực tế, khi th
 ### Dạng 1. Mô tả không gian mẫu, biến cố và biến cố đối
 
 **Phương pháp.**
-1. Đọc kĩ phép thử: có mấy bước, có kể thứ tự không, có hoàn lại không.
+1. Đọc kĩ phép thử: có bao nhiêu bước, có kể thứ tự không, có hoàn lại không.
 2. Chọn cách ghi một kết quả (một số, một dãy có thứ tự, một nhóm không thứ tự) rồi liệt kê $\Omega$.
 3. Với mỗi biến cố cho bằng lời, chọn ra các kết quả làm câu đó đúng; biến cố đối gồm các kết quả còn lại.
 

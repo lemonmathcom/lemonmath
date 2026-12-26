@@ -391,7 +391,7 @@ Vì $x+3$ là một nhân tử nên $p(-3)=0$: $-27+9a+27-18=0$, nên $a=2$. Khi
 
 ## Sau khi làm đề
 
-Đếm số câu đúng trên 22 ở từng module. Kết quả luyện tập này không quy đổi được sang điểm SAT, nhưng nó cho thấy khá rõ những điểm số của bạn đang rơi rớt ở đâu. Hai bảng dưới ghi mảng nội dung của từng câu và bài Lemonmath cần ôn. Nếu phần lớn lỗi nằm ở một mảng, hãy bắt đầu từ chính mảng đó; còn nếu lỗi rải đều, hãy xem chúng nằm ở đoạn nào của module. Khi bạn chỉ sai ở mấy câu cuối, đó thường là chuyện phân bổ thời gian, chứ không phải chuyện kiến thức.
+Đếm số câu đúng trên 22 ở từng module. Kết quả luyện tập này không quy đổi được sang điểm SAT, nhưng nó cho thấy khá rõ những điểm số của bạn đang rơi rớt ở đâu. Hai bảng dưới ghi mảng nội dung của từng câu và bài Lemonmath cần ôn. Nếu phần lớn lỗi nằm ở một mảng, hãy bắt đầu từ chính mảng đó; còn nếu lỗi rải đều, hãy xem chúng nằm ở đoạn nào của module. Khi bạn chỉ sai ở những câu cuối, đó thường là chuyện phân bổ thời gian, chứ không phải chuyện kiến thức.
 
 ### Module 1
 

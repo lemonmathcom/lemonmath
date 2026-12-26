@@ -119,7 +119,7 @@ Lũy thừa là cách viết gọn một phép nhân lặp lại nhiều lần. 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn thấy thừa số nào lặp lại? Hãy đếm xem nó xuất hiện mấy lần.
+**Gợi ý cho bài đầu.** Bạn thấy thừa số nào lặp lại? Hãy đếm xem nó xuất hiện bao nhiêu lần.
 
 :::exercise
 **Bài 1.** Viết gọn dưới dạng luỹ thừa: a) $7\times7\times7\times7\times7$; b) $10\times10\times10$; c) $4\times4$.

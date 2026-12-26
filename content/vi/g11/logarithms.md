@@ -247,11 +247,11 @@ vì $6^2=36$.
 - $\log_ab=\dfrac{\log_cb}{\log_ca}$; $\lg$ là cơ số $10$, $\ln$ là cơ số $e$.
 - Bài toán thực tế: giải $a^t=b$ bằng $t=\dfrac{\ln b}{\ln a}$; độ pH $=-\lg[\mathrm{H}^+]$.
 
-Đọc một lôgarit, hãy tự hỏi cần nâng cơ số lên mũ mấy để được số đã cho. Một tính chất hữu ích là lôgarit của một tích bằng tổng các lôgarit của từng thừa số dương. Nhờ đó, người ta từng dùng bảng lôgarit để thay phép nhân bằng phép cộng.
+Đọc một lôgarit, hãy tự hỏi cần nâng cơ số lên mũ bao nhiêu để được số đã cho. Một tính chất hữu ích là lôgarit của một tích bằng tổng các lôgarit của từng thừa số dương. Nhờ đó, người ta từng dùng bảng lôgarit để thay phép nhân bằng phép cộng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hãy xác định cơ số và số nằm trong dấu lôgarit. Bạn cần nâng cơ số lên mũ mấy để được số ấy?
+**Gợi ý cho bài đầu.** Hãy xác định cơ số và số nằm trong dấu lôgarit. Bạn cần nâng cơ số lên mũ bao nhiêu để được số ấy?
 
 :::exercise
 Tính:

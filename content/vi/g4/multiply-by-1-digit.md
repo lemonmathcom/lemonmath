@@ -268,7 +268,7 @@ Vậy $3\,658\times5=18\,290$.
 
 **Gợi ý các bước:**
 1. $6$ bé hơn $8$, lấy $64$: $64:8=?$
-2. Hạ $8$ rồi hạ $0$. Thương có mấy chữ số?
+2. Hạ $8$ rồi hạ $0$. Thương có bao nhiêu chữ số?
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -325,7 +325,7 @@ Mỗi ngày Lan bỏ vào ống heo $2\,500$ đồng. Hỏi sau $7$ ngày, Lan b
 **Kiến thức:** số tiền mỗi ngày nhân số ngày.
 
 **Gợi ý các bước:**
-1. Lan để dành $2\,500$ đồng mỗi ngày trong $7$ ngày. Em cần cộng mấy khoản tiền bằng nhau?
+1. Lan để dành $2\,500$ đồng mỗi ngày trong $7$ ngày. Em cần cộng bao nhiêu khoản tiền bằng nhau?
 2. Làm phép tính gì? Nhớ ghi đơn vị.
 
 ::solution
@@ -350,7 +350,7 @@ Một vườn cam thu hoạch được $4\,860$ kg cam. Người ta đóng đề
 **Kiến thức:** chia đều thì dùng phép chia.
 
 **Gợi ý các bước:**
-1. Số cam được chia đều vào mấy thùng?
+1. Số cam được chia đều vào bao nhiêu thùng?
 2. Đặt tính chia $4\,860:9$ rồi thử lại bằng phép nhân.
 
 ::solution

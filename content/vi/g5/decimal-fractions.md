@@ -184,7 +184,7 @@ Viết các phân số $\dfrac{4}{5}$ và $\dfrac{9}{25}$ thành phân số th�
 **Kiến thức:** nhân cả tử số và mẫu số với cùng một số để mẫu số thành $10$ hoặc $100$.
 
 **Gợi ý các bước:**
-1. $5$ nhân với mấy được $10$? $25$ nhân với mấy được $100$?
+1. $5$ nhân với bao nhiêu được $10$? $25$ nhân với bao nhiêu được $100$?
 2. Nhân cả tử số và mẫu số.
 
 ::solution

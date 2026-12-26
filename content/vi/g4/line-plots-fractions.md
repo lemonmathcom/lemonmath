@@ -471,7 +471,7 @@ D. tổng của tất cả các số đo.
 Mỗi số đo được chấm một chấm trên giá trị của nó. Phương án B nhầm chấm với vạch.
 
 ::mc TH
-Các độ dài $\dfrac{1}{4}$, $\dfrac{3}{4}$, $\dfrac{3}{4}$, $\dfrac{2}{4}$ (inch) được biểu diễn trên biểu đồ chấm. Trên vạch $\dfrac{3}{4}$ có mấy chấm?
+Các độ dài $\dfrac{1}{4}$, $\dfrac{3}{4}$, $\dfrac{3}{4}$, $\dfrac{2}{4}$ (inch) được biểu diễn trên biểu đồ chấm. Trên vạch $\dfrac{3}{4}$ có bao nhiêu chấm?
 A. $1$.
 B. $3$.
 C. $2$.

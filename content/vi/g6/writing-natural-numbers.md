@@ -64,7 +64,7 @@ Tìm các số tự nhiên có hai chữ số mà chữ số hàng chục gấp 
 
 *Giải.* Nếu $b=0$ thì $a=0$, loại vì $a\ne0$. Nếu $b=1$ thì $a=3$, được $31$. Nếu $b=2$ thì $a=6$, được $62$. Nếu $b=3$ thì $a=9$, được $93$. Nếu $b\ge4$ thì $a\ge12$, không phải chữ số. Vậy có ba số: $31$, $62$, $93$.
 
-*Nhìn lại.* Nếu thêm điều kiện "tổng hai chữ số bằng $4$" thì còn mấy số? Ta có $3+1=4$, $6+2=8$, $9+3=12$, nên chỉ còn số $31$.
+*Nhìn lại.* Nếu thêm điều kiện "tổng hai chữ số bằng $4$" thì còn bao nhiêu số? Ta có $3+1=4$, $6+2=8$, $9+3=12$, nên chỉ còn số $31$.
 :::
 
 :::example Viết số La Mã
@@ -294,7 +294,7 @@ $345$ có $3$ chữ số; $34\,500$ có $5$ chữ số. Ba số $3450$, $3045$, 
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Hỏi gì?
-2. $9999$ có mấy chữ số?
+2. $9999$ có bao nhiêu chữ số?
 3. So sánh ba số còn lại ở hàng trăm.
 
 ::solution

@@ -147,5 +147,5 @@ $2$ chiếc được lấy $7$ lần. Ta có $2\times7=14$. Có $14$ chiếc đ�
 
 :::game
 1. Cả nhà giơ tay lên. Con đếm ngón tay theo nhóm năm rồi đọc phép nhân.
-2. Xếp tất thành từng đôi rồi đếm xem có tất cả mấy chiếc.
+2. Xếp tất thành từng đôi rồi đếm xem có tất cả bao nhiêu chiếc.
 :::

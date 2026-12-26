@@ -10,7 +10,7 @@ My classes helps you set work, mark it and follow the classes you teach. To do t
 ## 1. Who does what with class data
 
 - **You** (or your school) decide which students are in a class, what work to set and what the results are used for.
-- **Lemonmath** (run by Nguyễn Văn Chanh as an individual) stores, marks and reports as you ask, only to provide My classes. Lemonmath is responsible for how the system keeps, protects and deletes the data, as set out in the Privacy policy.
+- **Lemonmath** stores, marks and reports as you ask, only to provide My classes. Lemonmath is responsible for how the system keeps, protects and deletes the data, as set out in the Privacy policy.
 
 ## 2. You agree to
 

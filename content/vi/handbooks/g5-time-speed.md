@@ -80,7 +80,7 @@ c) Tính $9$ giờ $15$ phút $-\ 4$ giờ $40$ phút.
 **Kiến thức:** một giờ có $60$ phút, nên ta đổi theo từng nhóm $60$, không theo chục hay trăm.
 
 **Các bước gợi ý**
-1. Câu a): $0{,}25$ giờ là một phần tư của $60$ phút; $135$ phút chứa được mấy lần $60$ phút?
+1. Câu a): $0{,}25$ giờ là một phần tư của $60$ phút; $135$ phút chứa được bao nhiêu lần $60$ phút?
 2. Câu b) và c): tính phần phút trước, đổi đơn vị khi cần.
 
 **Lời giải**

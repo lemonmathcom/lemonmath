@@ -173,7 +173,7 @@ Làm tròn đến hàng chục: a) $154$; b) $281$; c) $399$.
 **Kiến thức:** vẫn nhìn chữ số hàng đơn vị.
 
 **Gợi ý các bước:**
-1. Em vẫn nhìn hàng đơn vị. Với $399$, khi làm tròn lên, $39$ chục thành mấy chục?
+1. Em vẫn nhìn hàng đơn vị. Với $399$, khi làm tròn lên, $39$ chục thành bao nhiêu chục?
 
 ::solution
 Ta nhìn chữ số hàng đơn vị của mỗi số: bé hơn $5$ thì làm tròn xuống, từ $5$ trở lên thì làm tròn lên.
@@ -270,7 +270,7 @@ Em nhớ lại các số có bốn chữ số. Làm tròn $998$ đến hàng ch�
 **Kiến thức:** khi làm tròn lên, có thể phải đổi sang hàng cao hơn.
 
 **Gợi ý các bước:**
-1. Khi làm tròn đến hàng chục, $99$ chục thêm $1$ chục được mấy chục? Em đổi ra nghìn thử xem.
+1. Khi làm tròn đến hàng chục, $99$ chục thêm $1$ chục được bao nhiêu chục? Em đổi ra nghìn thử xem.
 
 ::solution
 Ta làm tròn $998$ lần lượt đến hàng chục và đến hàng trăm.

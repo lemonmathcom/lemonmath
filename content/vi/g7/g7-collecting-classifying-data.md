@@ -13,7 +13,7 @@ minutes: 40
 
 Lớp 7A có $40$ bạn. Cô chủ nhiệm muốn biết các bạn đến trường bằng cách nào để bàn chuyện chỗ để xe và giờ vào lớp. Cô phát phiếu, mỗi bạn ghi đúng một cách: đi bộ, xe đạp, xe buýt hoặc được bố mẹ đưa bằng xe máy. Thu phiếu về, cô đếm được: đi bộ $4$ bạn, xe đạp $12$ bạn, xe buýt $8$ bạn, xe máy $16$ bạn (số liệu giả định).
 
-Nếu chỉ nhìn vào bốn số vừa đếm được, bạn có biết ngay cứ $10$ bạn thì có mấy bạn được bố mẹ chở bằng xe máy không? Ta thử sắp xếp các câu trả lời, kiểm tra lại số liệu rồi vẽ biểu đồ hình quạt tròn để xem mỗi nhóm chiếm bao nhiêu phần của cả lớp.
+Nếu chỉ nhìn vào bốn số vừa đếm được, bạn có biết ngay cứ $10$ bạn thì có bao nhiêu bạn được bố mẹ chở bằng xe máy không? Ta thử sắp xếp các câu trả lời, kiểm tra lại số liệu rồi vẽ biểu đồ hình quạt tròn để xem mỗi nhóm chiếm bao nhiêu phần của cả lớp.
 
 ## Thu thập và phân loại dữ liệu
 
@@ -291,7 +291,7 @@ Vậy a) các tỉ lệ là $35\%$; $25\%$; $20\%$; $15\%$; $5\%$ và các góc 
 - **Lấy phần trăm làm số đo góc.** **Dòng sai** nhóm $25\%$ vẽ góc $25^\circ$. **Vì sao?** Cả hình tròn là $360^\circ$, không phải $100^\circ$. **Sửa lại** Góc $=25\cdot3{,}6^\circ=90^\circ$.
 - **Chia cho nhóm lớn nhất thay vì chia cho tổng.** **Dòng sai** tỉ lệ nhóm xe đạp là $12:16=75\%$. **Vì sao?** Cả hình tròn là cả $40$ bạn. **Sửa lại** $12:40=30\%$.
 - **Mỗi bạn chọn nhiều đáp án rồi vẫn chia cho số bạn.** **Dòng sai** tổng các tỉ lệ vượt $100\%$ (xem bài tập 9). **Vì sao?** Biểu đồ quạt chỉ dùng được khi mỗi đối tượng nằm đúng một nhóm. **Sửa lại** Chia cho tổng số lượt chọn.
-- **Quên hỏi đối tượng được khảo sát.** Biểu đồ đẹp đến mấy cũng không cứu được dữ liệu không đại diện.
+- **Quên hỏi đối tượng được khảo sát.** Biểu đồ đẹp đến đâu cũng không cứu được dữ liệu không đại diện.
 :::
 
 ## Thuật ngữ

@@ -12,36 +12,40 @@
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
   function el(tag, cls, html) { var e = d.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function fb(method, path, body) {
-    return fetch(DB + '/live/' + path + '.json', { method: method, body: body === undefined ? undefined : JSON.stringify(body) }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+  function fb(method, path, body, keepalive) {
+    return fetch(DB + '/live/' + path + '.json', { method: method, body: body === undefined ? undefined : JSON.stringify(body), keepalive: !!keepalive }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
   }
   function drawMath(root) {
     if (!window.katex) return;
     $$('.tex', root).forEach(function (s) { try { window.katex.render(s.textContent, s, { displayMode: s.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' }); s.classList.remove('tex'); } catch (e) {} });
   }
   var T = vi ? {
-    code: 'Mã lớp (6 chữ số trên màn chiếu)', name: 'Tên của bạn', go: 'Vào lớp', needCode: 'Bạn nhập đủ 6 chữ số của mã lớp nhé.', needName: 'Bạn nhập tên để thầy cô nhận ra bạn nhé.',
-    noRoom: 'Chưa tìm thấy lớp này. Bạn xem lại mã trên màn chiếu nhé.', over: 'Lớp này đã làm bài xong rồi.', err: 'Chưa kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.',
-    wait: 'Bạn đã vào lớp! Chờ thầy cô bấm bắt đầu nhé.', hi: 'Chào', q: 'Câu', answered: 'đã làm', parts: ['Phần I. Chọn một phương án', 'Phần II. Mỗi ý chọn Đúng hoặc Sai', 'Phần III. Viết đáp số'], stT: 'Đúng', stF: 'Sai', ph: 'Đáp số', submit: 'Nộp bài', edit: 'Xem lại và sửa bài',
+    code: 'Mã bài kiểm tra (6 chữ số trên màn chiếu)', name: 'Tên của bạn', go: 'Vào bài', needCode: 'Bạn nhập đủ 6 chữ số của mã bài kiểm tra nhé.', needName: 'Bạn nhập tên để thầy cô nhận ra bạn nhé.',
+    noRoom: 'Chưa tìm thấy bài kiểm tra này. Bạn xem lại mã trên màn chiếu nhé.', over: 'Bài kiểm tra này đã kết thúc rồi.', err: 'Chưa kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.',
+    wait: 'Bạn đã vào bài! Chờ thầy cô bấm bắt đầu nhé.', hi: 'Chào', q: 'Câu', answered: 'đã làm', parts: ['Phần I. Chọn một phương án', 'Phần II. Mỗi ý chọn Đúng hoặc Sai', 'Phần III. Viết đáp số'], stT: 'Đúng', stF: 'Sai', ph: 'Đáp số', submit: 'Nộp bài', edit: 'Xem lại và sửa bài',
     sure: function (k) { return 'Bạn còn ' + k + ' câu chưa làm. Vẫn nộp bài chứ?'; }, sent: 'Bạn đã nộp bài. Chờ thầy cô kết thúc để xem kết quả nhé.', timeUp: 'Hết giờ',
     lost: 'Mất kết nối, đang thử lại… Câu trả lời của bạn vẫn được giữ trên máy.', result: 'Kết quả của bạn', yours: 'Bạn chọn', none: 'chưa trả lời', key: 'Đáp án đúng', closed: 'Thầy cô đã đóng lớp.', review: 'Xem lại từng câu',
-    explOrder: function (letters) { return 'Các phương án A, B, C, D trong lời giải lần lượt là ' + letters + ' trong đề của bạn.'; }
+    explOrder: function (letters) { return 'Các phương án A, B, C, D trong lời giải lần lượt là ' + letters + ' trong đề của bạn.'; },
+    awayNote: 'Trong lúc làm bài, mỗi lần bạn rời trang (mở ứng dụng khác, chuyển thẻ, tải lại trang) đều được ghi lại cho thầy cô.',
+    awayNow: function (n) { return 'Bạn vừa rời trang (lần ' + n + '). Thầy cô sẽ thấy số lần này.'; }
   } : {
-    code: 'Class code (6 digits on the screen)', name: 'Your name', go: 'Join', needCode: 'Please enter all 6 digits of the class code.', needName: 'Please enter your name so your teacher knows who you are.',
-    noRoom: 'This class was not found. Check the code on the screen.', over: 'This class has already finished.', err: 'Could not connect. Check your connection and try again.',
+    code: 'Test code (6 digits on the screen)', name: 'Your name', go: 'Join', needCode: 'Please enter all 6 digits of the test code.', needName: 'Please enter your name so your teacher knows who you are.',
+    noRoom: 'This test was not found. Check the code on the screen.', over: 'This test has already finished.', err: 'Could not connect. Check your connection and try again.',
     wait: 'You are in! Wait for your teacher to press start.', hi: 'Hi', q: 'Question', answered: 'answered', parts: ['Part I. Choose one option', 'Part II. Mark each statement true or false', 'Part III. Write your answer'], stT: 'True', stF: 'False', ph: 'Answer', submit: 'Hand in', edit: 'Go back and change answers',
     sure: function (k) { return 'You still have ' + k + ' unanswered. Hand in anyway?'; }, sent: 'Handed in. Wait for your teacher to end the test to see your result.', timeUp: 'Time is up',
     lost: 'Connection lost, trying again… Your answers are kept on this device.', result: 'Your result', yours: 'You chose', none: 'no answer', key: 'Correct answer', closed: 'Your teacher has closed the class.', review: 'Go through each question',
-    explOrder: function (letters) { return 'Options A, B, C, D in the explanation correspond to ' + letters + ' in your version.'; }
+    explOrder: function (letters) { return 'Options A, B, C, D in the explanation correspond to ' + letters + ' in your version.'; },
+    awayNote: 'While you work, each time you leave the page (another app, another tab, reloading) is recorded for your teacher.',
+    awayNow: function (n) { return 'You left the page (time ' + n + '). Your teacher will see this count.'; }
   };
-  var pin = '', me = null, version = null, roomAt = null, registered = false, original = null, items = null, A = {}, done = false, dirty = false, saving = false, endAt = 0, state = '', timer = 0, pollT = 0;
+  var pin = '', away = 0, me = null, version = null, roomAt = null, registered = false, original = null, items = null, A = {}, done = false, dirty = false, saving = false, endAt = 0, state = '', timer = 0, pollT = 0;
   var LAST = 'lm-live-last', PREFIX = 'lm-live:', LETTERS = 'ABCD';
   function saved(p) {
     try { return JSON.parse(localStorage.getItem(PREFIX + p) || 'null'); } catch (e) { return null; }
   }
   function store() {
     try {
-      localStorage.setItem(PREFIX + pin, JSON.stringify({ id: me.id, n: me.n, a: A, d: done, v: version && version.code, roomAt: roomAt, registered: registered }));
+      localStorage.setItem(PREFIX + pin, JSON.stringify({ id: me.id, n: me.n, a: A, d: done, o: away, v: version && version.code, roomAt: roomAt, registered: registered }));
       localStorage.setItem(LAST, pin);
     } catch (e) {}
   }
@@ -52,7 +56,7 @@
   var form = $('#jn-form'), box = $('#jn-room'), msg = $('#jn-msg'), join = $('button', form);
   var shortAnswer = window.lmShortAnswer;
   if (shortAnswer) shortAnswer.bind(box);
-  var urlPin = new URLSearchParams(location.search).get('m'), lastPin;
+  var urlPin = (new URLSearchParams(location.search).get('m') || '').replace(/\D/g, ''), lastPin;   // "123 456" from the box on the home page
   try { lastPin = localStorage.getItem(LAST); } catch (e) {}
   var defaultPin = /^\d{6}$/.test(urlPin) ? urlPin : lastPin;
   var previous = /^\d{6}$/.test(defaultPin) ? saved(defaultPin) : null;
@@ -78,7 +82,7 @@
       return loadItems(m).then(function (questions) {
         original = questions;
         me = { id: old ? old.id : Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4), n: n };
-        A = old ? old.a || {} : {}; done = !!(old && old.d);
+        A = old ? old.a || {} : {}; done = !!(old && old.d); away = old && old.o > 0 ? old.o : 0;
         roomAt = m.t; registered = !!(old && old.registered !== false);
         var player = { n: n };
         if (!m.assigned && version) player.v = version.code;
@@ -136,7 +140,7 @@
   }
   function conn(ok) { var w = $('#jn-lost'); if (w) w.hidden = ok; }
   function push() { dirty = true; flush(); }
-  function flush() {
+  function flush(keepalive) {
     if (saving || !dirty || !items) return;
     dirty = false;
     saving = true;
@@ -145,7 +149,7 @@
       var a = A[i];
       if (a != null) answers[it.index] = it.optionOrder ? LETTERS[it.optionOrder[LETTERS.indexOf(a)]] : a;
     });
-    fb('PATCH', pin + '/p/' + me.id, { a: answers, d: done }).then(function () {
+    fb('PATCH', pin + '/p/' + me.id, { a: answers, d: done, o: away }, keepalive).then(function () {
       saving = false; conn(true); flush();
     }, function () { saving = false; dirty = true; conn(false); });
   }
@@ -179,7 +183,7 @@
   }
   function mascot() { var art = $('.foot-mark'), c = el('div', 'jn-art'); if (art) { var x = art.cloneNode(true); x.setAttribute('class', 'fb-mascot'); c.appendChild(x); } return c; }
   function lobby() {
-    box.innerHTML = head() + '<div class="jn-wait"><p><b>' + T.hi + ' ' + esc(me.n) + '!</b><br>' + T.wait + '</p></div>';
+    box.innerHTML = head() + '<div class="jn-wait"><p><b>' + T.hi + ' ' + esc(me.n) + '!</b><br>' + T.wait + '</p><p class="jn-away-note">' + T.awayNote + '</p></div>';
     $('.jn-wait', box).insertBefore(mascot(), $('.jn-wait', box).firstChild);
   }
   var MAXP = { mc: 0.25, tf: 1, sa: 0.5 };
@@ -200,7 +204,8 @@
   }
   function run() {
     if (done) { sent(); return; }
-    box.innerHTML = head('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span>') + items.map(function (it, i) {
+    box.innerHTML = head('<span id="jn-clock" class="jn-clock"></span><span id="jn-n" class="jn-n"></span>') +
+      '<p class="jn-away-note" id="jn-away" role="status">' + (away ? T.awayNow(away) : T.awayNote) + '</p>' + items.map(function (it, i) {
       var a = A[i] == null ? '' : String(A[i]), inner;
       if (it.y === 'mc') inner = '<div class="jn-opts c' + (it.c || 1) + '">' + it.o.map(function (o, k) { var L = 'ABCD'[k]; return '<button type="button" data-a="' + L + '" aria-pressed="' + (a === L) + '"><b>' + L + '.</b> <span>' + o + '</span></button>'; }).join('') + '</div>';
       else if (it.y === 'tf') inner = '<div class="jn-tf">' + it.o.map(function (o, k) {
@@ -242,6 +247,13 @@
       done = true; store(); push(); sent();
     });
   }
+  /* Leaving the page while the test runs (another app, another tab, reloading) is counted, as in a classroom test
+     (assets/hw.js), and the count goes to the teacher's board as p.o. Students are told so on the lobby and test screens. */
+  d.addEventListener('visibilitychange', function () {
+    if (!me || !items || state !== 'run' || done) return;
+    if (d.visibilityState === 'hidden') { away++; store(); dirty = true; flush(true); }
+    else { var w = $('#jn-away'); if (w) w.textContent = T.awayNow(away); flush(); }
+  });
   function sent() {
     box.onclick = null; box.oninput = null;
     box.innerHTML = head('<span id="jn-clock" class="jn-clock"></span>') + '<div class="jn-wait"><p><b>' + T.sent + '</b></p><p><button type="button" class="btn btn-outline" id="jn-edit">' + T.edit + '</button></p></div>';

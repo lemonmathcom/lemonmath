@@ -18,7 +18,7 @@
 
   scene('voi',
     ['Một con voi lên thuyền','Theo giai thoại về Lương Thế Vinh, ta có thể cân voi bằng thuyền. Hãy đánh dấu chỗ nước chạm mạn, đưa voi lên bờ rồi xếp đá cho nước chạm lại vạch đỏ. Các khối lượng đều do ta đặt ra.',
-     'Vẽ một vạch trên thuyền. Thay voi bằng những khối đá 100 kg và 250 kg. Có mấy cách ghép đủ 1 200 kg?'],
+     'Vẽ một vạch trên thuyền. Thay voi bằng những khối đá 100 kg và 250 kg. Có bao nhiêu cách ghép đủ 1 200 kg?'],
     ['An elephant steps aboard','A tale about Lương Thế Vinh describes weighing an elephant with a boat. Mark where the water touches the hull, take the elephant ashore, then add stones to reach the red mark. The weights are made up.',
      'Sketch a boat and its waterline. How many ways can you make 1,200 kg with 100 kg and 250 kg stones?'],
     (n,t)=>{
@@ -95,7 +95,7 @@
     });
 
   scene('dem',
-    ['Đưa đàn dê về chuồng','Sáng có 13 con dê. Mỗi con về, em xóa một vạch. Hãy dừng khi còn hai vạch.','Vẽ 13 vạch, mỗi nhóm 5 vạch có một nét chéo. Xóa 11 vạch. Còn mấy con chưa về?'],
+    ['Đưa đàn dê về chuồng','Sáng có 13 con dê. Mỗi con về, em xóa một vạch. Hãy dừng khi còn hai vạch.','Vẽ 13 vạch, mỗi nhóm 5 vạch có một nét chéo. Xóa 11 vạch. Còn bao nhiêu con chưa về?'],
     ['Bring the goats home','There were 13 goats this morning. Erase a mark for each returning goat. Stop when two marks remain.','Draw 13 tallies in groups of five, counting each diagonal as one. Cross off 11. How many goats are still out?'],
     (n,t)=>{
       const goat=rect(-12,-6,22,12,'#fff5dc',6)+rect(5,-14,10,12,'#ffe5ac')+dot(12,-10,1.6,ink)+
@@ -150,7 +150,7 @@
     });
 
   scene('tho',
-    ['Sau hàng rào có gì?','35 cái đầu, 94 cái chân. Bắt đầu với toàn gà rồi đổi dần thành thỏ. Mỗi lần đổi, số chân tăng mấy chiếc?','Vẽ 35 chấm. Cho mỗi chấm hai chân. Thêm từng đôi chân cho tới 94. Đếm xem mấy con có bốn chân.'],
+    ['Sau hàng rào có gì?','35 cái đầu, 94 cái chân. Bắt đầu với toàn gà rồi đổi dần thành thỏ. Mỗi lần đổi, số chân tăng bao nhiêu chiếc?','Vẽ 35 chấm. Cho mỗi chấm hai chân. Thêm từng đôi chân cho tới 94. Đếm xem bao nhiêu con có bốn chân.'],
     ['Behind the fence','35 heads and 94 legs. Start with chickens and trade some for rabbits. How many legs does each swap add?','Draw 35 dots with two legs each. Add pairs of legs until there are 94. Count the animals with four legs.'],
     (n,t)=>{
       const art=hills+repeat(35,i=>{

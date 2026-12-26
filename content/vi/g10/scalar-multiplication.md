@@ -238,7 +238,7 @@ Vậy phải kê điểm tựa cách chỗ mẹ ngồi $1$ m và cách chỗ bé
 :::
 
 :::warning Những sai lầm thường gặp
-Vectơ tính giống đại số, nhưng không giống hoàn toàn. Mấy chỗ dưới đây là nơi nhiều bạn quen tay mà viết sai.
+Vectơ tính giống đại số, nhưng không giống hoàn toàn. Những chỗ dưới đây là nơi nhiều bạn quen tay mà viết sai.
 - **Nhân hay chia hai vectơ cho nhau.** Sai: "$\overrightarrow{AC}=3\overrightarrow{AB}$ nên $\dfrac{\overrightarrow{AC}}{\overrightarrow{AB}}=3$". Phép chia hai vectơ không có nghĩa; chỉ viết $\overrightarrow{AC}=3\overrightarrow{AB}$ hoặc $AC=3AB$ (độ dài).
 - **Quên trị tuyệt đối.** Sai: "$|-2\vec{a}|=-2|\vec{a}|$". Độ dài không âm; đúng là $|-2\vec{a}|=2|\vec{a}|$.
 - **So sánh hệ số khi chưa đủ điều kiện.** Từ $x\vec{a} + y\vec{b} = x'\vec{a} + y'\vec{b}$ chỉ suy ra $x=x'$, $y=y'$ khi $\vec{a}$, $\vec{b}$ **không** cùng phương.

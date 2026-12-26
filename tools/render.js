@@ -50,7 +50,7 @@ const WARMUP = { en: { kind: 'Warm-up', sub: (n) => n + ' quick questions, about
 const GUESS = { en: { kind: 'Quick guess', sub: '30 seconds, no working out', reveal: 'Made your guess? See what happens' }, vi: { kind: 'Đoán nhanh', sub: '30 giây, chưa cần tính', reveal: 'Đoán xong rồi? Bấm xem' } };
 // ":::quiz kids" (N1/N7, Đợt 2, 16/12/2026): 3–5 picture or number questions for grades 1–5, in the order written, 1 point each.
 const KIDS_QZ = { en: { kind: 'Check yourself', note: (n) => n + ' short questions. Pick a picture or type a number, then press the button.', submit: 'Check my answers' },
-  vi: { kind: 'Em tự kiểm tra', note: (n) => 'Có ' + n + ' câu ngắn. Em chọn hình đúng hoặc điền số, rồi bấm nút bên dưới nhé.', submit: 'Xem em làm đúng mấy câu' } };
+  vi: { kind: 'Em tự kiểm tra', note: (n) => 'Có ' + n + ' câu ngắn. Em chọn hình đúng hoặc điền số, rồi bấm nút bên dưới nhé.', submit: 'Xem em làm đúng bao nhiêu câu' } };
 // ":::objects caption" + lines "<emoji> <per group> <groups>": real things drawn in groups (N1, Đợt 2), e.g. "🥚 6 3" = 3 boxes of 6 eggs.
 function objectsBox(title, body, esc) {
   const rows = body.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {

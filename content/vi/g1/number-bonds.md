@@ -34,24 +34,24 @@ Mỗi bên $2$. Vậy $4$ gồm $2$ và $2$.
 
 ## Cùng làm 2
 
-:::example Có $6$ hạt. Thấy $2$ hạt. Mấy hạt bị che?
+:::example Có $6$ hạt. Thấy $2$ hạt. Có bao nhiêu hạt bị che?
 Đếm từ ba đến sáu. Có $4$ hạt bị che.
 :::
 
 ## Em thử làm
 
 :::exercise
-$3$ gồm $1$ và mấy?
+$3$ gồm $1$ và bao nhiêu?
 
 ::hint
-Em giơ ba ngón tay rồi gập một ngón. Còn mấy ngón đang giơ?
+Em giơ ba ngón tay rồi gập một ngón. Còn bao nhiêu ngón đang giơ?
 
 ::solution
 Tách một ra, còn $2$.
 :::
 
 :::exercise
-Ghép $3$ và $4$ được mấy?
+Ghép $3$ và $4$ được bao nhiêu?
 
 ::hint
 Em giơ ba ngón ở tay này, bốn ngón ở tay kia rồi đếm tất cả.
@@ -63,7 +63,7 @@ Em giơ ba ngón ở tay này, bốn ngón ở tay kia rồi đếm tất cả.
 ## Em làm tiếp
 
 :::exercise
-$8$ gồm $5$ và mấy?
+$8$ gồm $5$ và bao nhiêu?
 
 ::hint
 Em đếm tiếp từ năm đến tám. Mỗi lần đếm thêm, em giơ một ngón tay.
@@ -117,17 +117,17 @@ D. $13$.
 Từ $5$ lên $8$ có $3$ số.
 
 ::sa TH
-$10$ gồm $7$ và mấy?
+$10$ gồm $7$ và bao nhiêu?
 ::key 3
 Từ $7$ lên $10$: "tám, chín, mười", có $3$ số.
 
 ::sa TH
-$9$ gồm $4$ và mấy?
+$9$ gồm $4$ và bao nhiêu?
 ::key 5
 Từ $4$ lên $9$: "năm, sáu, bảy, tám, chín", có $5$ số.
 
 ::sa TH
-Hà để $9$ viên kẹo vào hai túi áo. Túi phải có $5$ viên. Hỏi túi trái có mấy viên kẹo?
+Hà để $9$ viên kẹo vào hai túi áo. Túi phải có $5$ viên. Hỏi túi trái có bao nhiêu viên kẹo?
 ::key 4
 $9$ gồm $5$ và $4$. Túi trái có $4$ viên kẹo.
 :::
@@ -137,5 +137,5 @@ $9$ gồm $5$ và $4$. Túi trái có $4$ viên kẹo.
 :::game
 1. Bố mẹ cho con đếm năm chiếc bút rồi giấu sau lưng, mỗi tay cầm một số bút.
 2. Bố mẹ đưa một tay ra cho con đếm số bút.
-3. Con đoán tay kia có mấy chiếc bút rồi cùng bố mẹ kiểm tra.
+3. Con đoán tay kia có bao nhiêu chiếc bút rồi cùng bố mẹ kiểm tra.
 :::

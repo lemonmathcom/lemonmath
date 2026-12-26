@@ -249,7 +249,7 @@ Vậy bán kính đáy của hình trụ là $3$ cm.
 ### Vận dụng
 
 :::exercise Vận dụng
-Giả sử ở công trường có một đống cát hình nón với đường kính đáy $4$ m và chiều cao $1{,}5$ m. Mỗi chuyến xe chở được $5$ m³ cát. Cần ít nhất mấy chuyến để chở hết đống cát?
+Giả sử ở công trường có một đống cát hình nón với đường kính đáy $4$ m và chiều cao $1{,}5$ m. Mỗi chuyến xe chở được $5$ m³ cát. Cần ít nhất bao nhiêu chuyến để chở hết đống cát?
 
 ::hint
 **Kiến thức:** $V=\dfrac13\pi r^2h$ với $r=2$ m.

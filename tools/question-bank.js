@@ -13,6 +13,9 @@ const { figureProblem, imageSources, checkImages, uncheckedImages } = require('.
 const { asksForParameterM } = require('./parameter-m-filter.js');
 // Individually checked bilingual questions from the imported bank.
 const reviewedParameterM = new Set([
+  '7jmnk6#7jmnk6-010-17',
+  'jbzbth#jbzbth-001-22',
+  '47krso#47krso-004-02',
   '2hnp4h#2hnp4h-001-22',
   'v7k55b#v7k55b-004-10',
   'cc4gxb#cc4gxb-006-10',
@@ -66,7 +69,7 @@ const questionBankText = {
     // no counts in the lead (17/12/2026): "934 đề thi, tài liệu · 387 bài học" here read as a contradiction of the home page's
     // "903 đề thi · 489 bài học", which count other things; the number of questions shows under the filters
     lead: (count, lessons = 0) => lessons
-      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu các trường và bài học lớp 1–12, để bạn luyện đúng phần còn yếu.'
+      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu các trường, bài tập theo sách và bài học lớp 1–12, để bạn luyện đúng phần còn yếu.'
       : `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
     grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
     selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',
@@ -780,7 +783,7 @@ function lemonmathQuestions(grades) {
 // Pictures: only figures drawn for these questions, /assets/img/ngan-hang/<name>.svg with a width.
 const OUTLINE_IMG = /^<img src="\/assets\/img\/ngan-hang\/[a-z0-9-]+\.(?:svg|png|jpg)" alt="[^"<>]+" width="\d+">$/;
 
-function outlineQuestions(grades) {
+function outlineQuestions(grades, collection = outlineBank, math = tex) {
   const index = new Map();
   for (const grade of grades) {
     for (const chapter of grade.chapters) {
@@ -790,9 +793,9 @@ function outlineQuestions(grades) {
   }
   const used = new Set();
   const titles = {};
-  const questions = outlineBank.questions.map((entry) => {
+  const questions = collection.questions.map((entry) => {
     const { code, anchor, type, title, lesson, skill, levels, prompt, options = [], answer, solution, variant } = entry;
-    const doc = outlineBank.documents[code];
+    const doc = collection.documents[code];
     const where = index.get(lesson);
     const ref = code + '#' + anchor;
     const expectedOptions = type === 'mc' || type === 'tf' ? 4 : 0;
@@ -818,9 +821,9 @@ function outlineQuestions(grades) {
       : answer;
     return {
       code: owner, grade: where.grade, type, title, anchor, tags: [{ marker: title, lesson, skill, levels }],
-      prompt: markup(prompt, owner), options: options.map((option) => optionMarkup(option, owner)),
-      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, owner) : undefined,
-      explanation: markup(solution, owner),
+      prompt: markup(prompt, owner, math), options: options.map((option) => optionMarkup(option, owner, math)),
+      answers: [response], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(response, owner, math) : undefined,
+      explanation: markup(solution, owner, math),
       sourceHref: !variant && doc.href ? doc.href : where.href,
       sourceKind: variant ? 'lesson' : doc.href ? 'archive' : 'outline',
       originalSource: variant ? 'Lemonmath · biến thể theo ' + doc.title : undefined
@@ -967,7 +970,7 @@ function translationSource(bank) {
 async function prepareQuestionBank(grades) {
   const gathered = gatherQuestionBank(grades);
   const images = await checkImages(questionImages(gathered.gathered));
-  console.log(`Hình trong ngân hàng câu hỏi: hỏi mạng ${images.checked} hình, ${images.remembered} hình đã kiểm trong mấy ngày qua.`);
+  console.log(`Hình trong ngân hàng câu hỏi: hỏi mạng ${images.checked} hình, ${images.remembered} hình đã kiểm trong những ngày qua.`);
   return finishQuestionBank(gathered);
 }
 
@@ -1044,10 +1047,12 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
   <section class="qb">
     <form class="qb-filters tool" hidden>
       <label>${esc(T.grade)} <select name="lop" aria-controls="qb-results">${options(grades.map((n) => [n, `${T.grade} ${n}`]))}</select></label>
+      ${bank.books ? `<label>Sách <select name="sach" aria-controls="qb-results">${option('', T.all)}${option('all', 'Tất cả câu theo sách')}${bank.books.map(b => `<option value="${esc(b.id)}" data-grade="${b.grade}">${esc(b.name)}</option>`).join('')}</select></label>` : ''}
       <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
       <label>${esc(T.type)} <select name="dang" aria-controls="qb-results">${options(Object.entries(T.types))}</select></label>
       <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>
       <div class="qb-filter-actions">
+        ${lang === 'vi' ? '<label class="qb-latest" hidden><input type="checkbox" name="moi" value="1" aria-controls="qb-results"> Chỉ xem câu vừa bổ sung</label>' : ''}
         <button class="btn btn-ghost" type="button" data-qb-clear>${esc(T.clear)}</button>
         <button class="btn btn-ghost" type="button" data-qb-open-drafts aria-haspopup="dialog">${esc(T.draft.open)}</button>
       </div>
@@ -1249,6 +1254,35 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
 </div>`;
 }
 
+// Keep the first occurrence in publication order, just as the test builder does.
+// Preserve the other records for drafts saved with their original source IDs.
+function lessonQuiz(q) {
+  return q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor);
+}
+const lessonQuizIds = bank => new Set(bank.questions.filter(lessonQuiz).map(q => q.tags[0].lesson + '#' + q.anchor));
+function selectionKey(q) {
+  if (q.sourceKind === 'book') return 'book:' + q.anchor;
+  if (lessonQuiz(q)) return q.code + '#' + q.anchor;
+  return q.teacherKey || require('./question-bank-english').teacherKey(q);
+}
+function distinctSchoolBank(bank) {
+  const seen = new Set(), questions = [], draftCopies = [];
+  for (const q of bank.questions) {
+    const key = selectionKey(q);
+    if (seen.has(key)) {
+      draftCopies.push(q);
+      continue;
+    }
+    // Exam papers can cover earlier years. Use the same grade as the
+    // first lesson in the teacher tree, preserving the source and key.
+    const grade = Number(/^g(\d+)\//.exec(q.tags[0].lesson)?.[1]);
+    if (!grade) throw Error('Invalid lesson: ' + q.tags[0].lesson);
+    questions.push(grade === q.grade ? q : { ...q, grade, teacherKey: key });
+    seen.add(key);
+  }
+  return { ...bank, questions, draftCopies, counts: { ...bank.counts, questions: questions.length } };
+}
+
 /* The bank's questions for the teachers' test builder (Góc giáo viên, Vietnamese page; tools/build.js writeBank):
    one compact item per question, grouped by the lesson of its first label, in the same shape as the lessons'
    own questions (y type, q stem, o options, k key, e explanation, v level, c option columns, x keep A–D in place)
@@ -1271,14 +1305,15 @@ function teacherBankItems(bank, fixed) {
   const seen = new Set();
   const byLesson = new Map();
   let skipped = 0;
-  for (const q of bank.questions) {
+  for (const original of bank.questions) {
+    const q = original.sourceKind === 'book' ? require('./book-questions').forTest(original, markup, optionMarkup) : original;
     // a lesson's own :::quiz question (lessonQuestions, anchor cau-N): the builder already has it from bank/<grade>.json;
     // the questions Lemonmath writes for the bank (lemonmathQuestions, anchor nh-…) are not in the lessons, so they stay
-    if (q.sourceKind === 'lesson' && /^cau-\d+$/.test(q.anchor)) continue;
+    if (lessonQuiz(q)) continue;
     const opts = q.options.map((o) => plain(o));
     // Generated questions may differ by their diagram and be used in more than
     // one lesson. A question in one lesson must not hide it from another.
-    const twin = q.teacherKey || require('./question-bank-english').teacherKey(q);
+    const twin = selectionKey(q);
     if (seen.has(twin)) continue;
     const row = { y: q.type, q: q.prompt.trim(), e: (q.explanation || '').trim() };
     const levels = q.tags.flatMap((tag) => tag.levels);
@@ -1354,4 +1389,44 @@ function stackBank(bank) {
   }) };
 }
 
-module.exports = { lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+module.exports = { lessonQuizIds, distinctSchoolBank, lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+
+module.exports.addBookQuestions = bank => require('./book-questions').merge(bank, markup, optionMarkup);
+
+// The Vietnamese papers have no English edition. Keep the original code and anchor
+// for questions that were already reviewed in the source collection.
+function vietnamesePapers(grades, print = false) {
+  const extra = require('../data/bo-sung-2612.json');
+  const reviewed = new Set(['tn26ab#sa2', 'tn26ae#sa6', 'tn26da#mc8', 'tn26da#sa4']);
+  const documents = { ...outlineBank.documents, ...extra.documents };
+  const rows = print ? extra.questions.filter(q => extra.documents[q.code]) :
+    [...extra.questions, ...outlineBank.questions.filter(q => reviewed.has(q.code + '#' + q.anchor))];
+  const { questions } = outlineQuestions(grades, { documents, questions: rows }, print ? require('katex') : tex);
+  return { questions, documents };
+}
+function addVietnamesePapers(base, grades) {
+  const { questions, documents } = vietnamesePapers(grades);
+  const papers = { ...base.papers }, lessons = { ...base.lessons };
+  const existing = new Set(base.questions.map(q => q.code + '#' + q.anchor));
+  const added = [];
+  for (const q of questions) {
+    const id = q.code + '#' + q.anchor;
+    if (existing.has(id)) continue;
+    const issue = figureProblem(q);
+    if (issue) throw Error(id + ': ' + issue);
+    papers[q.code] = documents[q.code].title;
+    for (const tag of q.tags) {
+      if (lessons[tag.lesson]) continue;
+      const grade = grades.find(g => g.n === q.grade);
+      const chapter = grade.chapters.find(ch => ch.lessons.some(l => 'g' + grade.n + '/' + l.id === tag.lesson));
+      const lesson = chapter.lessons.find(l => 'g' + grade.n + '/' + l.id === tag.lesson);
+      lessons[tag.lesson] = { title: { vi: lesson.vi, en: lesson.en }, links: { vi: '/vi/lop-' + grade.n + '/' + chapter.id + '/' + lesson.id + '/' } };
+    }
+    added.push(sheetReady(q, []));
+  }
+  const all = base.questions.concat(stackBank({ questions: added }).questions);
+  return { ...base, papers, lessons, questions: all, counts: { ...base.counts, questions: all.length,
+    lessons: Object.keys(lessons).length, papers: base.counts.papers + Object.keys(papers).length - Object.keys(base.papers).length } };
+}
+module.exports.vietnamesePapers = vietnamesePapers;
+module.exports.addVietnamesePapers = addVietnamesePapers;

@@ -140,7 +140,7 @@ Số lớn nhất trong các số $3, 10, 7$ là số nào?
 Đếm: ..., bảy, ..., mười. Số $10$ đếm sau cùng.
 
 ::sa TH
-Trên bàn có ba đĩa bánh quy với $5$, $9$ và $7$ chiếc. Hỏi đĩa nhiều bánh nhất có mấy chiếc?
+Trên bàn có ba đĩa bánh quy với $5$, $9$ và $7$ chiếc. Hỏi đĩa nhiều bánh nhất có bao nhiêu chiếc?
 ::key 9
 So sánh các số: $9$ lớn nhất trong $5$, $9$, $7$. Đĩa nhiều bánh nhất có $9$ chiếc.
 :::

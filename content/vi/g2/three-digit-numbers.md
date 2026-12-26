@@ -23,7 +23,7 @@ Viết các chữ số theo thứ tự ấy, em được $234$. Nếu không có
 
 ## Em xem hình 1
 
-Hình dưới có mấy thùng, mấy chồng và mấy quyển rời? Em đọc số sách trong hình nhé.
+Hình dưới có bao nhiêu thùng, bao nhiêu chồng và bao nhiêu quyển rời? Em đọc số sách trong hình nhé.
 
 ![Ba thùng sách ghi 100, bốn chồng sách ghi 10 và năm quyển sách lẻ](/assets/img/g2/g2-three-digit-numbers-01.svg)
 

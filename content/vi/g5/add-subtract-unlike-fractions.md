@@ -84,7 +84,7 @@ Vậy kết quả là $\dfrac{11}{20}$.
 Cuối cùng là một bài toán thực tế, em làm theo bốn bước.
 
 :::example Mảnh vườn nhà bác Hoa
-Giả sử mảnh vườn nhà bác Hoa có $\dfrac{2}{5}$ diện tích trồng rau, $\dfrac{1}{3}$ diện tích trồng hoa, phần còn lại là lối đi. Hỏi lối đi chiếm mấy phần diện tích mảnh vườn?
+Giả sử mảnh vườn nhà bác Hoa có $\dfrac{2}{5}$ diện tích trồng rau, $\dfrac{1}{3}$ diện tích trồng hoa, phần còn lại là lối đi. Hỏi lối đi chiếm bao nhiêu phần diện tích mảnh vườn?
 
 **Hiểu đề.** Biết phần trồng rau và phần trồng hoa. Cần tìm phần lối đi, trong khi cả vườn là $1$.
 
@@ -234,7 +234,7 @@ Vậy số cần điền vào dấu $?$ là $\dfrac{1}{3}$.
 :::
 
 :::exercise
-Buổi sáng Lan uống $\dfrac{1}{4}$ chai nước, buổi trưa Lan uống $\dfrac{2}{5}$ chai nước. Hỏi Lan đã uống mấy phần chai nước? Còn lại mấy phần chai nước?
+Buổi sáng Lan uống $\dfrac{1}{4}$ chai nước, buổi trưa Lan uống $\dfrac{2}{5}$ chai nước. Hỏi Lan đã uống bao nhiêu phần chai nước? Còn lại bao nhiêu phần chai nước?
 
 ::hint
 **Kiến thức:** "đã uống cả hai buổi" là gộp lại, phần còn lại là $1$ trừ đi phần đã uống.
@@ -306,7 +306,7 @@ Vậy $\dfrac{5}{8}>\dfrac{7}{12}$ và phân số $\dfrac{5}{8}$ lớn hơn phâ
 :::
 
 :::exercise
-Một mảnh đất, giả sử, dùng $\dfrac{3}{10}$ diện tích để xây nhà và $\dfrac{1}{4}$ diện tích để đào ao. Phần đất còn lại trồng cây. Hỏi phần đất trồng cây chiếm mấy phần diện tích mảnh đất?
+Một mảnh đất, giả sử, dùng $\dfrac{3}{10}$ diện tích để xây nhà và $\dfrac{1}{4}$ diện tích để đào ao. Phần đất còn lại trồng cây. Hỏi phần đất trồng cây chiếm bao nhiêu phần diện tích mảnh đất?
 
 ::hint
 **Kiến thức:** cả mảnh đất là $1$; phần trồng cây là phần còn lại.

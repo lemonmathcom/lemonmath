@@ -33,7 +33,7 @@ Nhìn hai đĩa bánh, em nhớ lại $5\times2=10$. Từ phép nhân ấy, em v
 
 ## Em xem hình 2
 
-Mỗi lần thêm một nhóm năm chiếc bánh, em cần thêm mấy đĩa? Hãy đối chiếu với các thương trong từng cột.
+Mỗi lần thêm một nhóm năm chiếc bánh, em cần thêm bao nhiêu đĩa? Hãy đối chiếu với các thương trong từng cột.
 
 | Từ $5:5$ đến $25:5$ | Từ $30:5$ đến $50:5$ |
 |---|---|
@@ -57,7 +57,7 @@ Tìm phép nhân. $5\times 4=20$. $20:5=4$.
 
 ## Cùng làm 3
 
-:::example Minh chia đều $20$ quả dâu tây vào $5$ chiếc bát. Mỗi chiếc bát có mấy quả dâu tây?
+:::example Minh chia đều $20$ quả dâu tây vào $5$ chiếc bát. Mỗi chiếc bát có bao nhiêu quả dâu tây?
 Chia đều $20$ quả cho $5$ bát, em dùng bảng chia $5$. $20:5=4$. Mỗi chiếc bát có $4$ quả dâu tây.
 :::
 
@@ -67,7 +67,7 @@ Chia đều $20$ quả cho $5$ bát, em dùng bảng chia $5$. $20:5=4$. Mỗi c
 $18:2=\square$
 
 ::hint
-Nhớ lại bảng nhân hai. Hai nhân với mấy thì được mười tám?
+Nhớ lại bảng nhân hai. Hai nhân với bao nhiêu thì được mười tám?
 
 ::solution
 Tìm phép nhân. $2\times 9=18$. $18:2=9$.
@@ -77,7 +77,7 @@ Tìm phép nhân. $2\times 9=18$. $18:2=9$.
 $35:5=\square$
 
 ::hint
-Em đếm thêm năm cho đến ba mươi lăm. Em đã đếm được mấy nhóm?
+Em đếm thêm năm cho đến ba mươi lăm. Em đã đếm được bao nhiêu nhóm?
 
 ::solution
 Tìm phép nhân. $5\times 7=35$. $35:5=7$.
@@ -89,7 +89,7 @@ Tìm phép nhân. $5\times 7=35$. $35:5=7$.
 $14:2=\square$
 
 ::hint
-Nếu xếp mười bốn que thành từng đôi, em đếm được mấy đôi?
+Nếu xếp mười bốn que thành từng đôi, em đếm được bao nhiêu đôi?
 
 ::solution
 Tìm phép nhân. $2\times 7=14$. $14:2=7$.

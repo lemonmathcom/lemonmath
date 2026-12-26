@@ -256,7 +256,7 @@ b) Trường hợp nào có bạn bị thừa?
 
 **Gợi ý các bước:**
 1. Đặt tính chia cho $2$.
-2. Số dư cho biết mấy bạn chưa có người đứng cùng?
+2. Số dư cho biết bao nhiêu bạn chưa có người đứng cùng?
 
 ::solution
 a) Ta thực hiện hai phép chia:
@@ -375,7 +375,7 @@ Có bao nhiêu số lẻ có một chữ số?
 Các số lẻ có một chữ số: $1$, $3$, $5$, $7$, $9$.
 
 ::sa TH
-Đội bóng có $15$ bạn, mặc áo số từ $1$ đến $15$. Các bạn mặc áo số chẵn đứng thành một hàng để chụp ảnh. Hỏi hàng đó có mấy bạn?
+Đội bóng có $15$ bạn, mặc áo số từ $1$ đến $15$. Các bạn mặc áo số chẵn đứng thành một hàng để chụp ảnh. Hỏi hàng đó có bao nhiêu bạn?
 ::key 7
 Các số chẵn từ $1$ đến $15$ là $2$; $4$; $6$; $8$; $10$; $12$; $14$. Hàng đó có $7$ bạn.
 :::

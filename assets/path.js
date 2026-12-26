@@ -29,7 +29,7 @@
       });
       var pass = missed.length <= 1;
       result.textContent = pass ? (vi ? 'Bạn đã sẵn sàng! Bắt đầu bài 1 nhé.' : 'You’re ready! Let’s start lesson 1.') :
-        (vi ? 'Dành khoảng 15 phút ôn lại mấy bài này, bạn sẽ vào chương mới nhẹ nhàng hơn nhiều.' : 'Take about 15 minutes to revisit these lessons for an easier start.');
+        (vi ? 'Dành khoảng 15 phút ôn lại những bài này, bạn sẽ vào chương mới nhẹ nhàng hơn nhiều.' : 'Take about 15 minutes to revisit these lessons for an easier start.');
       var seen = new Set();
       (pass ? [links[0]] : missed.map(function (it) { return it.querySelector('.qz-expl a:last-of-type'); })).forEach(function (a) {
         if (!a || seen.has(a.href)) return;

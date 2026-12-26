@@ -29,7 +29,7 @@ grid
 polygon A B C D
 :::
 
-Em đếm xem $DC$ dài mấy ô. Cạnh này nằm ngang và dài $4$ ô như $AB$, nên $AB\parallel DC$ và $AB=DC$. Để đến đầu mút bên kia của mỗi đoạn $AD$ và $BC$, em đều đi sang phải $1$ ô rồi lên $2$ ô. Hai cạnh ấy song song và dài bằng nhau.
+Em đếm xem $DC$ dài bao nhiêu ô. Cạnh này nằm ngang và dài $4$ ô như $AB$, nên $AB\parallel DC$ và $AB=DC$. Để đến đầu mút bên kia của mỗi đoạn $AD$ và $BC$, em đều đi sang phải $1$ ô rồi lên $2$ ô. Hai cạnh ấy song song và dài bằng nhau.
 
 Em vừa tìm được hai cặp cạnh đối diện song song của tứ giác $ABCD$. Đó là một hình bình hành.
 

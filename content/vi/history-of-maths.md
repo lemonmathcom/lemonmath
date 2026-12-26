@@ -213,7 +213,7 @@ Khoảng năm 1400, ở vùng Kerala miền nam Ấn Độ, Madhava còn tìm ra
 
 **Bí mật của chiếc túi kín**
 
-Trong túi có vài viên bi. Bạn bỏ thêm 5 viên, đếm được tất cả 12 viên. Muốn biết lúc đầu có mấy viên, bạn chỉ việc lấy 5 viên vừa bỏ vào ra. Còn 7 viên!
+Trong túi có vài viên bi. Bạn bỏ thêm 5 viên, đếm được tất cả 12 viên. Muốn biết lúc đầu có bao nhiêu viên, bạn chỉ việc lấy 5 viên vừa bỏ vào ra. Còn 7 viên!
 
 Nếu gọi số bi chưa biết là $x$, câu chuyện trở thành $x+5=12$. Tìm lại thứ đang ẩn đi chính là một việc người học đại số thường làm. Với bài khó hơn, có lúc ta cần ghép thêm cả một mảnh hình vuông.
 

@@ -28,13 +28,13 @@ Trong hình, em thấy người ta dùng đơn vị nào để ghi lượng nư�
 
 ## Cùng làm 1
 
-:::example Túi gạo cân bằng hai quả cân $1$ kg. Túi nặng mấy kg?
+:::example Túi gạo cân bằng hai quả cân $1$ kg. Túi nặng bao nhiêu kg?
 Cộng hai quả cân. $1+1=2$ kg.
 :::
 
 ## Cùng làm 2
 
-:::example Rót $3$ lít vào can có $4$ lít. Được mấy lít?
+:::example Rót $3$ lít vào can có $4$ lít. Được bao nhiêu lít?
 Cộng cùng đơn vị. $4+3=7$ lít.
 :::
 
@@ -73,7 +73,7 @@ $5+3=8$ kg.
 :::
 
 :::exercise
-Bình có $10$ lít. Rót ra $2$ lít. Còn mấy lít?
+Bình có $10$ lít. Rót ra $2$ lít. Còn bao nhiêu lít?
 
 ::hint
 Rót nước ra thì lượng nước trong bình tăng hay giảm? Em chọn phép tính rồi ghi đơn vị lít nhé.

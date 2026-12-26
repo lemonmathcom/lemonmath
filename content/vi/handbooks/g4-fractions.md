@@ -9,7 +9,7 @@ description: "Toán lớp 4: hiểu, rút gọn, so sánh phân số; cộng, tr
 
 ## Mở đầu
 
-Hôm sinh nhật Lan, mẹ cắt chiếc bánh tròn thành $8$ phần bằng nhau. Lan vốn rất mê bánh nên vui vẻ ăn liền $3$ phần, tức là ăn $\dfrac38$ chiếc bánh. Bạn Nam thì bảo chỉ muốn ăn "một phần tư cái bánh thôi", nên Nam ăn $\dfrac14$ chiếc bánh. Vậy ai ăn nhiều bánh hơn, Lan hay Nam? Và trên đĩa còn lại mấy phần của chiếc bánh để dành cho bố?
+Hôm sinh nhật Lan, mẹ cắt chiếc bánh tròn thành $8$ phần bằng nhau. Lan vốn rất mê bánh nên vui vẻ ăn liền $3$ phần, tức là ăn $\dfrac38$ chiếc bánh. Bạn Nam thì bảo chỉ muốn ăn "một phần tư cái bánh thôi", nên Nam ăn $\dfrac14$ chiếc bánh. Vậy ai ăn nhiều bánh hơn, Lan hay Nam? Và trên đĩa còn lại bao nhiêu phần của chiếc bánh để dành cho bố?
 
 Phân số sinh ra chính là để trả lời những câu hỏi như thế: nhờ phân số, ta nói được thật chính xác về các phần của một cái toàn thể, dù đó là chiếc bánh, sợi dây, một lớp học hay một giờ đồng hồ. Trong cuốn cẩm nang này, ta sẽ đi từng bước nhẹ nhàng, từ ý nghĩa của phân số, qua rút gọn và so sánh, đến bốn phép tính, để khi đọc đến cuối, câu hỏi về chiếc bánh sẽ trở nên dễ dàng như trở bàn tay.
 
@@ -414,7 +414,7 @@ Một chiếc bánh được cắt thành $8$ phần bằng nhau. Lan ăn $\dfra
 
 a) Bạn nào ăn nhiều bánh hơn?
 
-b) Còn lại mấy phần của chiếc bánh?
+b) Còn lại bao nhiêu phần của chiếc bánh?
 
 ::hint
 **Kiến thức:** viết hai phân số về cùng mẫu số $8$ rồi so sánh; cả chiếc bánh là $1=\dfrac88$.
@@ -495,7 +495,7 @@ Vậy diện tích tấm bìa là $\dfrac25$ m², chu vi là $\dfrac{13}{5}$ m.
 :::exercise Vận dụng cao
 Một đội công nhân sửa một con đường. Ngày thứ nhất đội sửa được $\dfrac27$ con đường, ngày thứ hai sửa được $\dfrac{3}{14}$ con đường.
 
-a) Còn lại mấy phần con đường chưa sửa?
+a) Còn lại bao nhiêu phần con đường chưa sửa?
 
 b) Con đường dài $840$ m. Hỏi còn bao nhiêu mét đường chưa sửa?
 

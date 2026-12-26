@@ -54,7 +54,7 @@ label -0.8,1.39 "11"
 
 ## Cùng làm 1
 
-:::example 🕗 Kim ngắn chỉ $8$, kim dài chỉ $12$. Mấy giờ?
+:::example 🕗 Kim ngắn chỉ $8$, kim dài chỉ $12$. Đồng hồ chỉ mấy giờ?
 Kim ngắn cho biết $8$ giờ đúng.
 :::
 
@@ -67,7 +67,7 @@ Sau thứ Ba là thứ Tư.
 ## Em thử làm
 
 :::exercise
-🕒 Mấy giờ rồi?
+🕒 Bây giờ là mấy giờ?
 
 ::hint
 Kim dài đã chỉ thẳng lên trên. Em nhìn xem kim ngắn chỉ số nào nhé.

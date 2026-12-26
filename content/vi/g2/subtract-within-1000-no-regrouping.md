@@ -81,7 +81,7 @@ $621-358=\square$
 $804-237=\square$
 
 ::hint
-Hàng chục không có chục nào để đổi. Em có thể đổi một trăm lấy mấy chục trước?
+Hàng chục không có chục nào để đổi. Em có thể đổi một trăm lấy bao nhiêu chục trước?
 
 ::solution
 Đổi một chục. Đơn vị · $14-7=7$. Đổi một trăm. Chục · $10-3-1=6$. Trăm · $8-2-1=5$. $804-237=567$.

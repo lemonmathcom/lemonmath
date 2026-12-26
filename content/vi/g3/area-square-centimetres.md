@@ -11,7 +11,7 @@ minutes: 25
 - Phân biệt diện tích với chu vi và giải bài toán có lời văn về diện tích.
 :::
 
-Lan có một tấm bìa hình chữ nhật dài $6$ cm, rộng $4$ cm. Bạn muốn phủ kín tấm bìa bằng những mảnh giấy màu hình vuông cạnh $1$ cm. Nếu xếp các mảnh sát nhau, không chồng lên nhau, Lan cần mấy mảnh?
+Lan có một tấm bìa hình chữ nhật dài $6$ cm, rộng $4$ cm. Bạn muốn phủ kín tấm bìa bằng những mảnh giấy màu hình vuông cạnh $1$ cm. Nếu xếp các mảnh sát nhau, không chồng lên nhau, Lan cần bao nhiêu mảnh?
 
 Em thử hình dung Lan xếp từng hàng giấy màu. Khi tấm bìa đã được phủ kín, số ô vuông cho em biết diện tích tấm bìa.
 
@@ -199,7 +199,7 @@ Diện tích cho biết một hình rộng bao nhiêu ô vuông. Khi tính, em n
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em đếm thử một hàng có mấy ô vuông. Các hàng có bằng nhau không?
+**Gợi ý cho bài đầu.** Em đếm thử một hàng có bao nhiêu ô vuông. Các hàng có bằng nhau không?
 
 :::exercise
 Một hình gồm hai hàng ô vuông $1\ \text{cm}^2$, mỗi hàng có $5$ ô. Tính diện tích của hình.
@@ -208,7 +208,7 @@ Một hình gồm hai hàng ô vuông $1\ \text{cm}^2$, mỗi hàng có $5$ ô. 
 **Kiến thức:** diện tích bằng số ô vuông $1\ \text{cm}^2$.
 
 **Gợi ý các bước:**
-1. Mỗi ô ứng với một xăng-ti-mét vuông. Cả hai hàng có mấy ô?
+1. Mỗi ô ứng với một xăng-ti-mét vuông. Cả hai hàng có bao nhiêu ô?
 
 ::solution
 Hình gồm hai hàng ô vuông, mỗi hàng có $5$ ô, nên số ô vuông của hình là
@@ -364,7 +364,7 @@ Một hình vuông có chu vi $24$ cm. Tính diện tích hình vuông đó.
 **Kiến thức:** hình vuông có $4$ cạnh bằng nhau.
 
 **Gợi ý các bước:**
-1. Hình vuông có các cạnh bằng nhau. Em chia chu vi cho mấy để tìm độ dài một cạnh?
+1. Hình vuông có các cạnh bằng nhau. Em chia chu vi cho bao nhiêu để tìm độ dài một cạnh?
 2. Nhân độ dài cạnh vừa tìm được với chính nó.
 
 ::solution

@@ -13,7 +13,7 @@ minutes: 25
 
 Em có một tấm bìa hình chữ nhật dài $\dfrac{2}{3}$ m và rộng $\dfrac{1}{2}$ m. Bây giờ, hãy hình dung em còn có một can đựng $\dfrac{3}{4}$ lít nước và những chiếc cốc, mỗi cốc chứa được $\dfrac{1}{8}$ lít.
 
-Tấm bìa có diện tích bao nhiêu mét vuông? Nước trong can rót đầy được mấy cốc? Em thử đoán xem câu nào cần dùng phép nhân, câu nào cần dùng phép chia phân số nhé.
+Tấm bìa có diện tích bao nhiêu mét vuông? Nước trong can rót đầy được bao nhiêu cốc? Em thử đoán xem câu nào cần dùng phép nhân, câu nào cần dùng phép chia phân số nhé.
 
 ## Phép nhân phân số
 
@@ -366,7 +366,7 @@ Giả sử $\dfrac{5}{6}$ kg gạo được chia đều vào $5$ túi nhỏ. H�
 **Kiến thức:** chia cho $5$ là nhân với $\dfrac{1}{5}$.
 
 **Gợi ý các bước:**
-1. Em chia đều số gạo cho mấy túi?
+1. Em chia đều số gạo cho bao nhiêu túi?
 2. Tính $\dfrac{5}{6}:5$ rồi rút gọn.
 
 ::solution

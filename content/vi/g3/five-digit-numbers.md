@@ -183,7 +183,7 @@ Vậy số lớn nhất là $97\,530$ và số bé nhất là $30\,579$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em đọc chậm phần trước tiếng “nghìn”. Phần đó có mấy chục nghìn và mấy nghìn lẻ?
+**Gợi ý cho bài đầu.** Em đọc chậm phần trước tiếng “nghìn”. Phần đó có bao nhiêu chục nghìn và bao nhiêu nghìn lẻ?
 
 :::exercise
 Viết số: sáu mươi nghìn bảy trăm ba mươi hai.
@@ -279,7 +279,7 @@ Vậy số liền trước của $20\,000$ là $19\,999$ và số liền sau là
 **Kiến thức:** so sánh từng cặp chữ số từ trái sang phải.
 
 **Gợi ý các bước:**
-1. Em đếm xem mỗi số có mấy chữ số.
+1. Em đếm xem mỗi số có bao nhiêu chữ số.
 2. Dò từ trái sang phải. Cặp chữ số đầu tiên khác nhau nằm ở hàng nào?
 
 ::solution

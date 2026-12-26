@@ -31,7 +31,7 @@ Cả nhà muốn thử sức cùng nhau? Mời xem [Câu đố tuần](../cau-do
 
 ### Lớp 3 · Chia bi vào túi
 
-Có 6 hộp, mỗi hộp 8 viên bi. Em lấy ra 8 viên rồi chia đều số còn lại vào 5 túi. Mỗi túi có mấy viên bi? Em thử giải bằng cách vẽ các hộp trước khi tính.
+Có 6 hộp, mỗi hộp 8 viên bi. Em lấy ra 8 viên rồi chia đều số còn lại vào 5 túi. Mỗi túi có bao nhiêu viên bi? Em thử giải bằng cách vẽ các hộp trước khi tính.
 
 **Cùng kiểm tra.** Lấy ra 8 viên cũng như bớt một hộp. Còn đúng 5 hộp cho 5 túi, mỗi túi 8 viên. Thử lại bằng phép tính $8\times5+8=48=8\times6$.
 

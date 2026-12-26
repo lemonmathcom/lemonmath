@@ -146,7 +146,7 @@ Chữ số La Mã vẫn còn trên mặt đồng hồ và trong sách. Em thử 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em tìm chữ V trong số đầu tiên rồi đếm xem bên phải có mấy nét I.
+**Gợi ý cho bài đầu.** Em tìm chữ V trong số đầu tiên rồi đếm xem bên phải có bao nhiêu nét I.
 
 :::exercise
 Đọc các số La Mã: a) VIII; b) XIII; c) XVII.
@@ -178,7 +178,7 @@ Viết bằng số La Mã: a) $6$; b) $14$; c) $20$.
 **Kiến thức:** tách số thành $10$, $5$ và $1$.
 
 **Gợi ý các bước:**
-1. Em tách $14$ thành $10$ và mấy? Phần còn lại viết bằng kí hiệu nào?
+1. Em tách $14$ thành $10$ và bao nhiêu? Phần còn lại viết bằng kí hiệu nào?
 
 ::solution
 Ta tách mỗi số thành tổng của các số có chữ số La Mã quen thuộc ($1$, $5$, $10$), rồi viết từng phần.
@@ -314,7 +314,7 @@ Vậy các số La Mã xếp từ bé đến lớn là V, IX, XII, XV.
 **Kiến thức:** VIII là $8$ giờ, XII là $12$ giờ.
 
 **Gợi ý các bước:**
-1. Từ $8$ giờ đến $12$ giờ, kim ngắn đi qua mấy khoảng một giờ? Em viết số đó bằng số La Mã.
+1. Từ $8$ giờ đến $12$ giờ, kim ngắn đi qua bao nhiêu khoảng một giờ? Em viết số đó bằng số La Mã.
 
 ::solution
 Bài giải
@@ -390,7 +390,7 @@ Số La Mã XIV có giá trị bằng bao nhiêu?
 XIV gồm X là $10$ và IV là $4$, nên XIV có giá trị $10+4=14$.
 
 ::sa TH
-Cuốn truyện có XVIII chương. Lan đã đọc xong XII chương. Hỏi còn mấy chương nữa thì hết truyện?
+Cuốn truyện có XVIII chương. Lan đã đọc xong XII chương. Hỏi còn bao nhiêu chương nữa thì hết truyện?
 ::key 6
 Số XVIII là $18$, số XII là $12$. Số chương còn lại là $18-12=6$ (chương).
 :::

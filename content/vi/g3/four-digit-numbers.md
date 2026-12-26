@@ -342,7 +342,7 @@ b) Số lớn nhất có bốn chữ số là số nào? Số liền sau của n
 **Kiến thức:** thêm $1$ vào số lớn nhất của mỗi hàng, em được số nhỏ nhất của hàng kế tiếp.
 
 **Gợi ý các bước:**
-1. Số lớn nhất có ba chữ số có mấy chữ số $9$? Thêm một đơn vị thì được số nào?
+1. Số lớn nhất có ba chữ số có bao nhiêu chữ số $9$? Thêm một đơn vị thì được số nào?
 
 ::solution
 Bài giải
