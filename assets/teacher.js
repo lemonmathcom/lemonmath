@@ -819,7 +819,7 @@
           (st === 'lobby' ? '<div class="lv-lobby"><div class="lv-qr">' + (qr ? qr.innerHTML : '') + '</div><div><p class="lv-big">' + link + '</p><p class="lv-code">' + pinText() + '</p><p>' + L.scan + '</p>' +
             '<p class="lv-minrow"><label>' + L.min + ' <input type="number" id="lv-min" min="1" max="120" value="' + room.min + '" inputmode="numeric"></label> · ' + room.items.length + ' ' + L.q.toLowerCase() + '</p>' +
             '<p class="lv-mins" role="group" aria-label="' + esc(L.min) + '">' + [5, 10, 15, 20, 30, 45].map(function (m) { return '<button type="button" class="btn btn-outline" data-min="' + m + '" aria-pressed="' + (m === room.min) + '">' + m + ' ' + L.minShort + '</button>'; }).join('') + '</p>' + (room.mix ? '<p id="lv-mix">' + mixText() + '</p>' : '') + '</div></div><p class="lv-count" id="lv-count"></p><div class="lv-names" id="lv-names"></div>'
-            : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip">' + legend() + L.tap + (room.codes.length || (room.mix && (room.mix.q || room.mix.o)) ? ' ' + L.order : '') + '</p>') +
+            : '<p class="lv-count" id="lv-count"></p><div id="lv-stats"></div><div class="lv-scroll"><table class="lv-board" id="lv-board"></table></div><p class="lv-tip"' + (room.compact ? ' hidden' : '') + '>' + legend() + L.tap + (room.codes.length || (room.mix && (room.mix.q || room.mix.o)) ? ' ' + L.order : '') + '</p>') +
           '</main>';
         var on = function (id, fn) { var x = $('#' + id, ov); if (x) x.addEventListener('click', fn); };
         on('lv-start', begin); on('lv-end', function () { if (window.confirm(L.sureEnd)) finish(); });

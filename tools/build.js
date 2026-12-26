@@ -2655,7 +2655,7 @@ function codeBox(lang, d) {
   const vi = lang === 'vi', ph = vi ? 'Nhập mã bài kiểm tra của bạn' : 'Enter your test code';
   return '<form class="in-code" action="' + relDir(d, joinDir(lang)) + '" method="get" role="search" aria-label="' + esc(ph) + '">' +
     '<input name="m" inputmode="numeric" autocomplete="off" maxlength="7" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*" placeholder="' + esc(ph) + '" aria-label="' + esc(ph) + '">' +
-    '<button type="submit" aria-label="' + esc(vi ? 'Vào bài' : 'Join') + '">' + esc(vi ? 'Vào bài' : 'Join') + ' <span aria-hidden="true">→</span></button></form>';
+    '<button type="submit" aria-label="' + esc(vi ? 'Vào bài' : 'Join') + '" title="' + esc(vi ? 'Vào bài' : 'Join') + '"><span aria-hidden="true">→</span></button></form>';
 }
 function insightPage(lang) {
   const d = insightDir(lang), alt = insightDir(other(lang)), copy = INSIGHT[lang];
