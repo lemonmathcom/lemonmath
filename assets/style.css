@@ -2519,7 +2519,7 @@ body:has(.print-lesson) .foot-print { display: none; }
 @media (prefers-reduced-motion: reduce) { .hc-arrow { animation: none; } }
 /* "Mới bổ sung": a small box, one line per item, about six lines high; the rest scrolls inside the box */
 .home-new { max-width: 760px; margin: 18px auto 0; padding: 10px 14px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
-.hn-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 14px; margin-bottom: 5px; }
+.hn-head { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 3px; margin-bottom: 5px; }
 .hn-counts { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px .32em; min-width: 0; color: var(--muted); font-size: .84rem; line-height: 1.45; }
 .hn-head .hn-bank { color: inherit; font-size: inherit; text-decoration: none; }
 .hn-counts strong { color: var(--link); font-weight: 700; font-variant-numeric: tabular-nums; }
