@@ -2323,7 +2323,7 @@ function levelPractice(lang, d, ch, cls) {
 function writeBank(lang, questionBank) {
   const dir = teachersDir(lang);
   const extra = questionBank ? { ...teacherBankItems(questionBank, BANK_FIXED), titles: questionBank.papers,
-    books: lang === 'vi' ? require('./book-questions').chapters(questionBank.questions) : [] } : null, used = new Set();
+    books: require('./book-questions').chapters(questionBank.questions, lang, questionBank.books) } : null, used = new Set();
   const fake = { renderToString: (tex, o) => '<span class="tex"' + (o && o.displayMode ? ' data-d="1"' : '') + '>' + esc(tex) + '</span>' };
   const uid = { n: 9000 };
   const md = (t, where) => resolveLinks(render(t, { marked, katex: fake, lang, uid, warn: () => {} }).html, dir, lang, where + ' (ngân hàng câu hỏi)').trim();
@@ -3384,7 +3384,7 @@ async function main() {
   const { stackBank, distinctSchoolBank, addBookQuestions } = require('./question-bank.js');
   const englishSource = stackBank(require('./question-bank-english').localize(translationSource(typedBank)));
   const questionBank = stackBank(typedBank);
-  const englishQuestionBank = distinctSchoolBank({ ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) });
+  const englishCore = distinctSchoolBank({ ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) });
   console.log(`Validated ${questionBank.questions.length} questions in both languages.`);
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
@@ -3393,6 +3393,7 @@ async function main() {
   fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
   const viSchoolBank = require('./question-bank').addVietnamesePapers(questionBank, grades);
   const viPublicBank = distinctSchoolBank(addBookQuestions(viSchoolBank));
+  const englishQuestionBank = require('./english-supplement').complete(viPublicBank, englishCore);
   await writeQuestionBank(OUT, grades, 'vi', viPublicBank);
   let latestCount = 0;
   try {
@@ -3405,7 +3406,7 @@ async function main() {
 
   LANGS.forEach((lang) => {
     console.log(`Writing ${lang} pages and practice data…`);
-    const localizedBank = lang === 'en' ? englishQuestionBank : viSchoolBank;
+    const localizedBank = lang === 'en' ? englishCore : viSchoolBank;
     spotPage(lang);
     whyMathsPage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
@@ -3413,7 +3414,7 @@ async function main() {
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
-    const publicBank = lang === 'vi' ? viPublicBank : localizedBank;
+    const publicBank = lang === 'vi' ? viPublicBank : englishQuestionBank;
     questionBankPage(lang, publicBank);
     if (lang === 'vi') require('./on-thi-2027')({put,shell,examsDir});
     examsPage(lang, examsIntro[lang]);

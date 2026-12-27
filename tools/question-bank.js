@@ -1047,7 +1047,7 @@ function renderQuestionBank(lang, bank, dataUrl, libraryUrl, imageProxy = '') {
   <section class="qb">
     <form class="qb-filters tool" hidden>
       <label>${esc(T.grade)} <select name="lop" aria-controls="qb-results">${options(grades.map((n) => [n, `${T.grade} ${n}`]))}</select></label>
-      ${bank.books ? `<label>Sách <select name="sach" aria-controls="qb-results">${option('', T.all)}${option('all', 'Tất cả câu theo sách')}${bank.books.map(b => `<option value="${esc(b.id)}" data-grade="${b.grade}">${esc(b.name)}</option>`).join('')}</select></label>` : ''}
+      ${bank.books ? `<label>${lang === "en" ? "Book" : "Sách"} <select name="sach" aria-controls="qb-results">${option('', T.all)}${option('all', lang === 'en' ? 'All questions from books' : 'Tất cả câu theo sách')}${bank.books.map(b => `<option value="${esc(b.id)}" data-grade="${b.grade}">${esc(b.name)}</option>`).join('')}</select></label>` : ''}
       <label class="qb-lesson">${esc(T.lesson)} <select name="bai" aria-controls="qb-results">${option('', T.all)}</select></label>
       <label>${esc(T.type)} <select name="dang" aria-controls="qb-results">${options(Object.entries(T.types))}</select></label>
       <label>${esc(T.level)} <select name="muc" aria-controls="qb-results">${options(Object.entries(T.levels))}</select></label>

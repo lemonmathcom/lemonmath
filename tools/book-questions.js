@@ -51,6 +51,17 @@ function merge(base, markup, optionMarkup) {
 // can be graded automatically. Preserve other formats as written responses.
 function forTest(q, markup, optionMarkup) {
   if (q.type !== 'tf' || q.options.length) return q;
+  // Keep non-standard sets (including five statements) intact for written marking.
+  if (/\be\)/.test(q.answers[0])) return { ...q, type: 'tl' };
+  if (q.language === 'en') {
+    const parts = q.prompt.split(/<p>[a-d]\)\s*/);
+    const answers = [...q.answers[0].matchAll(/([a-d])\)\s*(True|False)/gi)];
+    if (parts.length !== 5 || answers.map(m => m[1]).join('') !== 'abcd') return { ...q, type: 'tl' };
+    const options = parts.slice(1).map(p => p.split('</p>')[0]);
+    const suffix = parts[4].slice(parts[4].indexOf('</p>') + 4);
+    return { ...q, prompt: parts[0] + suffix, options,
+      answers: [answers.map(m => /^T/i.test(m[2]) ? 'T' : 'F').join('')] };
+  }
   const source = statements.get(q.anchor);
   const parts = source?.split(/\n\s*[a-d]\)\s*/);
   const keys = [...q.answers[0].matchAll(/([a-d])\)\s*(Đúng|Sai|Đ|S)/gi)];
@@ -64,7 +75,7 @@ function forTest(q, markup, optionMarkup) {
 const statements = new Map(Object.values(bank).flat().filter(q => q.loai === 'dung_sai').map(q => [q.id.toLowerCase(), q.de]));
 
 // Append chapters so that existing test references retain their file numbers.
-function chapters(questions) {
+function chapters(questions, lang = 'vi', books = volumes) {
   const byChapter = new Map(), seen = new Set();
   for (const q of questions) {
     if (q.sourceKind !== 'book') continue;
@@ -72,12 +83,12 @@ function chapters(questions) {
     if (seen.has(lesson)) continue;
     seen.add(lesson);
     const key = JSON.stringify([q.book, skill]);
-    const volume = volumes.find(v => v.id === q.book);
+    const volume = books.find(v => v.id === q.book);
     if (!byChapter.has(key)) byChapter.set(key, {
-      grade: q.grade, id: 'sach-' + q.anchor, vi: volume.name + ' · ' + skill, lessons: []
+      grade: q.grade, id: 'sach-' + q.anchor, [lang]: volume.name + ' · ' + skill, lessons: []
     });
-    byChapter.get(key).lessons.push({ id: lesson.split('/')[1], content: { vi: { meta: {
-      title: q.title.replace(/^Câu \d+ · /, '')
+    byChapter.get(key).lessons.push({ id: lesson.split('/')[1], content: { [lang]: { meta: {
+      title: q.title.replace(/^(?:Câu|Question) \d+ · /, '')
     } } } });
   }
   return [...byChapter.values()];
