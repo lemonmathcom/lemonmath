@@ -108,6 +108,45 @@ Therefore $(a,b,c,d)=(1,5,3,4)$. Every chemical reaction can be balanced by solv
 - **Using Cramer's rule for a non-square system** or when $D=0$.
 :::
 
+## Common exam question types
+
+Linear systems appear on almost every Linear Algebra exam, usually as "solve and discuss". The key is the Kronecker–Capelli (Rouché–Capelli) theorem: compare the rank of the coefficient matrix $A$ with the rank of the augmented matrix $\overline{A}$.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Solving a numerical system | the coefficients are numbers | Gaussian elimination on $\overline{A}$ to echelon form, then back-substitute |
+| Infinitely many solutions | fewer non-zero rows than unknowns | choose free unknowns and write the general solution in vector form |
+| Discussing a square system | $n$ equations in $n$ unknowns with a parameter | compute $\det A$; when $\det A\neq0$ the solution is unique, and the values with $\det A=0$ are checked separately |
+| Discussing a non-square system | the number of equations differs from the number of unknowns | eliminate, then compare $r(A)$ and $r(\overline{A})$ |
+| Homogeneous systems | the right-hand side is $0$ | $0$ is always a solution; a non-zero solution exists if and only if $r(A)$ is less than the number of unknowns |
+| A real-world problem | mixing, balancing, flows, a curve through points | name the unknowns and turn each condition into an equation |
+
+:::example Discussing all three cases (exam style)
+Solve and discuss, in terms of $m$, the system $\begin{cases}mx+y+z=1\\x+my+z=1\\x+y+mz=1\end{cases}$
+
+**Solution.** The determinant of the coefficient matrix is
+$$\det A=\begin{vmatrix}m&1&1\\1&m&1\\1&1&m\end{vmatrix}=(m-1)^2(m+2).$$
+*Case $m\neq1$ and $m\neq-2$.* $\det A\neq0$, so the solution is unique. Adding the three equations gives $(m+2)(x+y+z)=3$; subtracting the second equation from the first gives $(m-1)(x-y)=0$, so $x=y$, and similarly $y=z$. Hence $x=y=z=\dfrac1{m+2}$.
+
+*Case $m=1$.* All three equations are $x+y+z=1$, so $r(A)=r(\overline{A})=1<3$: there are infinitely many solutions $(x,y,z)=(1-s-t,\,s,\,t)$ with $s$, $t$ arbitrary.
+
+*Case $m=-2$.* Adding the three equations gives $0=3$, which is impossible, so there is no solution.
+
+Summary: a unique solution when $m\notin\{1,-2\}$, infinitely many when $m=1$, none when $m=-2$. The trick of adding the three equations comes from noticing that every row of the matrix has the same sum.
+:::
+
+:::example The general solution in vector form (exam style)
+Solve $\begin{cases}x_1+2x_2-x_3+x_4=1\\2x_1+4x_2-x_3+3x_4=4\end{cases}$ and write the general solution in vector form.
+
+**Solution.** Apply $R_2-2R_1$:
+$$\left(\begin{array}{cccc|c}1&2&-1&1&1\\0&0&1&1&2\end{array}\right).$$
+The rank is $2$ with $4$ unknowns, so there are $2$ free unknowns. Let $x_2=s$ and $x_4=t$. Row two gives $x_3=2-t$. Row one gives $x_1=1-2s+x_3-t=3-2s-2t$.
+
+The general solution is
+$$\begin{pmatrix}x_1\\x_2\\x_3\\x_4\end{pmatrix}=\begin{pmatrix}3\\0\\2\\0\end{pmatrix}+s\begin{pmatrix}-2\\1\\0\\0\end{pmatrix}+t\begin{pmatrix}-2\\0\\-1\\1\end{pmatrix},\qquad s,t\in\mathbb R.$$
+This form shows an important structure: the general solution is one particular solution plus the general solution of the homogeneous system. The two vectors attached to $s$ and $t$ form a basis of the solution space, which you will study in chapter 3.
+:::
+
 ## Key terms
 
 :::terms
@@ -237,6 +276,38 @@ $$3a+b=1,\qquad5a+b=3.$$
 Subtracting these gives $2a=2$, so $a=1$, $b=-2$, and $c=2-a-b=3$.
 
 **Answer.** $y=x^2-2x+3$.
+:::
+
+:::exercise
+Find $a$ and $b$ such that the system $\begin{cases}x+2y=3\\2x+ay=b\end{cases}$ has infinitely many solutions.
+
+::hint
+**What you need:** a square system has a unique solution when $\det A\neq0$; when $\det A=0$, compare the two equations.
+
+**Steps:**
+1. Compute $\det A$ and find $a$ that makes it $0$.
+2. For that $a$, find $b$ that makes the two equations equivalent.
+
+::solution
+$\det A=a-4$. If $a\neq4$, the solution is unique. With $a=4$, the second equation is $2x+4y=b$, while twice the first is $2x+4y=6$. There are infinitely many solutions when $b=6$ (the two equations coincide) and none when $b\neq6$.
+
+**Answer.** $a=4$, $b=6$.
+:::
+
+:::exercise
+Find $m$ such that the system $\begin{cases}x+y=2\\x-y=0\\2x+y=m\end{cases}$ has a solution.
+
+::hint
+**What you need:** a system is consistent if and only if $r(A)=r(\overline{A})$; for a small system, solve two equations and substitute into the third.
+
+**Steps:**
+1. Solve the first two equations.
+2. Substitute the solution into the third.
+
+::solution
+The first two equations give $x=y=1$. The system is consistent if and only if this satisfies the third: $2+1=m$. For $m\neq3$, $r(A)=2$ but $r(\overline{A})=3$, so there is no solution.
+
+**Answer.** $m=3$.
 :::
 
 :::exercise Applied

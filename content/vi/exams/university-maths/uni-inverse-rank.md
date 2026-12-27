@@ -106,6 +106,39 @@ Vậy bản mã là $(25; 17)$, giải mã bằng $K^{-1}$. Ma trận mã hoá b
 - **Dùng phép biến đổi cột trong Gauss–Jordan** lẫn với biến đổi hàng. Chỉ dùng biến đổi hàng trên $\left(A\mid I\right)$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Ma trận nghịch đảo và hạng thường đi chung một câu với định thức và hệ phương trình. Điều cần nhớ nhất là sợi dây nối chúng: với ma trận vuông $A$ cấp $n$, các điều sau tương đương với nhau: $A$ khả nghịch, $\det A\neq0$, $r(A)=n$, và hệ $AX=0$ chỉ có nghiệm $0$.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Nghịch đảo cấp $2$ | ma trận $2\times2$ | đổi chỗ hai phần tử chéo chính, đổi dấu hai phần tử còn lại, chia cho $\det A$ |
+| Nghịch đảo cấp $3$ trở lên | ma trận số | Gauss–Jordan trên $(A\mid I)$; hoặc ma trận phụ hợp khi cấp $3$ |
+| Có tham số | "tìm $m$ để $A$ khả nghịch" | giải $\det A\neq0$; nếu đề hỏi thêm $A^{-1}$, dùng ma trận phụ hợp để giữ $m$ |
+| Phương trình ma trận | $AX=B$, $XA=B$, $AX=X+B$ | chuyển về dạng $MX=N$ rồi nhân $M^{-1}$ **đúng phía** |
+| Hạng theo tham số | "tìm hạng theo $m$" | biến đổi về bậc thang, hoặc dùng định thức con lớn nhất khác $0$ |
+| Đa thức triệt tiêu $A$ | biết $A^2+pA+qI=0$ với $q\neq0$ | viết $A(A+pI)=-qI$, suy ra $A^{-1}=-\frac1q(A+pI)$ |
+
+:::example Nghịch đảo của ma trận chứa tham số (đề thi)
+Cho $A=\begin{pmatrix}1&0&m\\0&1&0\\m&0&1\end{pmatrix}$. Tìm $m$ để $A$ khả nghịch và tìm $A^{-1}$ khi đó.
+
+**Lời giải.** Khai triển theo hàng hai: $\det A=1\cdot\begin{vmatrix}1&m\\m&1\end{vmatrix}=1-m^2$. Vậy $A$ khả nghịch khi và chỉ khi $m\neq\pm1$.
+
+Các phần bù đại số: $A_{11}=1$, $A_{13}=-m$, $A_{22}=1-m^2$, $A_{31}=-m$, $A_{33}=1$, còn lại bằng $0$. Ma trận đối xứng nên phụ hợp cũng đối xứng, và
+$$A^{-1}=\frac1{1-m^2}\begin{pmatrix}1&0&-m\\0&1-m^2&0\\-m&0&1\end{pmatrix},\qquad m\neq\pm1.$$
+Kiểm tra với $m=0$: $A=I$ và công thức cho $A^{-1}=I$, đúng. Ở dạng có tham số, ma trận phụ hợp thường gọn hơn Gauss–Jordan, vì bạn không phải chia cho biểu thức chứa $m$ giữa chừng.
+:::
+
+:::example Phương trình ma trận $AX=X+B$ (đề thi)
+Cho $A=\begin{pmatrix}2&1\\3&3\end{pmatrix}$ và $B=\begin{pmatrix}1&2\\1&3\end{pmatrix}$. Tìm ma trận $X$ thoả mãn $AX=X+B$.
+
+**Lời giải.** Chuyển vế: $AX-X=B$, tức $(A-I)X=B$. Chú ý phải viết $X=IX$ rồi mới đặt nhân tử chung; viết $(A-1)X$ là sai vì không có phép trừ ma trận cho một số.
+
+Ta có $A-I=\begin{pmatrix}1&1\\3&2\end{pmatrix}$, $\det(A-I)=-1\neq0$, và $(A-I)^{-1}=\begin{pmatrix}-2&1\\3&-1\end{pmatrix}$. Nhân bên trái:
+$$X=(A-I)^{-1}B=\begin{pmatrix}-2&1\\3&-1\end{pmatrix}\begin{pmatrix}1&2\\1&3\end{pmatrix}=\begin{pmatrix}-1&-1\\2&3\end{pmatrix}.$$
+Vậy $X=\begin{pmatrix}-1&-1\\2&3\end{pmatrix}$. Bạn có thể thử lại: $AX=\begin{pmatrix}0&1\\3&6\end{pmatrix}$ và $X+B=\begin{pmatrix}0&1\\3&6\end{pmatrix}$, khớp nhau.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -236,6 +269,44 @@ Chuyển vị hai vế của $AA^{-1}=I$: $\left(A^{-1}\right)^TA^T=I^T=I$. Chuy
 Vậy $\left(A^{-1}\right)^T$ là nghịch đảo của $A^T$.
 
 **Đáp số.** Đã chứng minh.
+:::
+
+:::exercise
+Tìm hạng của $A=\begin{pmatrix}1&m&1\\m&1&1\\1&1&m\end{pmatrix}$ theo $m$.
+
+::hint
+**Kiến thức:** ma trận vuông cấp $3$ có hạng $3$ khi và chỉ khi định thức khác $0$; khi định thức bằng $0$, xét riêng từng giá trị.
+
+**Các bước:**
+1. Tính $\det A$ và phân tích thành nhân tử.
+2. Với mỗi giá trị làm $\det A=0$, tìm một định thức con cấp $2$ khác $0$ (nếu có).
+
+::solution
+Ta có $\det A=-(m-1)^2(m+2)$. Nếu $m\neq1$ và $m\neq-2$ thì $r(A)=3$.
+
+Với $m=1$, cả ba hàng bằng $(1;1;1)$, nên $r(A)=1$.
+
+Với $m=-2$, $\det A=0$ nhưng định thức con $\begin{vmatrix}1&-2\\-2&1\end{vmatrix}=-3\neq0$, nên $r(A)=2$.
+
+**Đáp số.** $r(A)=3$ khi $m\notin\{1;-2\}$; $r(A)=1$ khi $m=1$; $r(A)=2$ khi $m=-2$.
+:::
+
+:::exercise
+Dùng phương pháp Gauss–Jordan, tìm nghịch đảo của $A=\begin{pmatrix}1&1&1\\0&1&1\\0&0&1\end{pmatrix}$.
+
+::hint
+**Kiến thức:** biến đổi $(A\mid I)$ về $(I\mid A^{-1})$ chỉ bằng phép biến đổi trên hàng.
+
+**Các bước:**
+1. Lấy $h_2-h_3$ để làm sạch cột ba ở hàng hai.
+2. Lấy $h_1-h_2$ (sau bước trên) để làm sạch hàng một.
+
+::solution
+Từ $\left(A\mid I\right)$, lấy $h_2\to h_2-h_3$, rồi $h_1\to h_1-h_2-h_3$ (dùng hàng hai và ba mới):
+$$\left(\begin{array}{ccc|ccc}1&0&0&1&-1&0\\0&1&0&0&1&-1\\0&0&1&0&0&1\end{array}\right).$$
+Thử lại: $A\cdot A^{-1}=I$.
+
+**Đáp số.** $A^{-1}=\begin{pmatrix}1&-1&0\\0&1&-1\\0&0&1\end{pmatrix}$.
 :::
 
 :::exercise Vận dụng

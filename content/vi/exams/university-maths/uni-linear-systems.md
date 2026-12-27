@@ -108,6 +108,45 @@ Vậy $(a;b;c;d)=(1;5;3;4)$. Mọi phản ứng hoá học đều cân bằng đ
 - **Dùng quy tắc Cramer cho hệ không vuông** hoặc khi $D=0$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Hệ phương trình tuyến tính có mặt trong hầu hết các đề Đại số tuyến tính, thường ở dạng "giải và biện luận". Chìa khoá là định lí Kronecker–Capelli: so sánh hạng của ma trận hệ số $A$ với hạng của ma trận mở rộng $\overline{A}$.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Giải hệ cụ thể | hệ số là số | khử Gauss trên $\overline{A}$ đến dạng bậc thang, rồi thế ngược |
+| Hệ vô số nghiệm | số hàng khác $0$ ít hơn số ẩn | chọn ẩn tự do, viết nghiệm tổng quát dạng vectơ |
+| Biện luận hệ vuông | hệ $n$ phương trình $n$ ẩn có tham số | tính $\det A$; khi $\det A\neq0$ có nghiệm duy nhất, các giá trị làm $\det A=0$ xét riêng |
+| Biện luận hệ không vuông | số phương trình khác số ẩn | khử Gauss, so sánh $r(A)$ và $r(\overline{A})$ |
+| Hệ thuần nhất | vế phải bằng $0$ | luôn có nghiệm $0$; có nghiệm khác $0$ khi và chỉ khi $r(A)<$ số ẩn |
+| Bài toán thực tế | trộn, cân bằng, dòng chảy, đường cong qua các điểm | đặt ẩn, viết mỗi điều kiện thành một phương trình |
+
+:::example Biện luận đủ ba trường hợp (đề thi)
+Giải và biện luận theo $m$ hệ $\begin{cases}mx+y+z=1\\x+my+z=1\\x+y+mz=1\end{cases}$
+
+**Lời giải.** Định thức của ma trận hệ số là
+$$\det A=\begin{vmatrix}m&1&1\\1&m&1\\1&1&m\end{vmatrix}=(m-1)^2(m+2).$$
+*Trường hợp $m\neq1$ và $m\neq-2$.* $\det A\neq0$, hệ có nghiệm duy nhất. Cộng ba phương trình được $(m+2)(x+y+z)=3$; lấy phương trình đầu trừ phương trình hai được $(m-1)(x-y)=0$, nên $x=y$, tương tự $y=z$. Vậy $x=y=z=\dfrac1{m+2}$.
+
+*Trường hợp $m=1$.* Cả ba phương trình đều là $x+y+z=1$, nên $r(A)=r(\overline{A})=1<3$: hệ có vô số nghiệm $(x;y;z)=(1-s-t;\,s;\,t)$ với $s$, $t$ tuỳ ý.
+
+*Trường hợp $m=-2$.* Cộng ba phương trình được $0=3$, vô lí, nên hệ vô nghiệm.
+
+Vậy: hệ có nghiệm duy nhất khi $m\notin\{1;-2\}$, vô số nghiệm khi $m=1$, vô nghiệm khi $m=-2$. Cách nhìn ra mẹo "cộng ba phương trình" là để ý ma trận có tổng mỗi hàng như nhau.
+:::
+
+:::example Nghiệm tổng quát viết dưới dạng vectơ (đề thi)
+Giải hệ $\begin{cases}x_1+2x_2-x_3+x_4=1\\2x_1+4x_2-x_3+3x_4=4\end{cases}$ và viết nghiệm tổng quát dưới dạng vectơ.
+
+**Lời giải.** Lấy $h_2-2h_1$:
+$$\left(\begin{array}{cccc|c}1&2&-1&1&1\\0&0&1&1&2\end{array}\right).$$
+Hạng bằng $2$, có $4$ ẩn, nên có $2$ ẩn tự do. Chọn $x_2=s$, $x_4=t$. Từ hàng hai: $x_3=2-t$. Từ hàng một: $x_1=1-2s+x_3-t=3-2s-2t$.
+
+Vậy nghiệm tổng quát là
+$$\begin{pmatrix}x_1\\x_2\\x_3\\x_4\end{pmatrix}=\begin{pmatrix}3\\0\\2\\0\end{pmatrix}+s\begin{pmatrix}-2\\1\\0\\0\end{pmatrix}+t\begin{pmatrix}-2\\0\\-1\\1\end{pmatrix},\qquad s,t\in\mathbb R.$$
+Cách viết này cho thấy một cấu trúc quan trọng: nghiệm tổng quát bằng một nghiệm riêng cộng với nghiệm tổng quát của hệ thuần nhất. Hai vectơ đi kèm $s$, $t$ là một cơ sở của không gian nghiệm, điều bạn sẽ học kĩ ở chương 3.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -237,6 +276,38 @@ $$3a+b=1,\qquad5a+b=3.$$
 Trừ hai phương trình này: $2a=2$, nên $a=1$, $b=-2$, và $c=2-a-b=3$.
 
 **Đáp số.** $y=x^2-2x+3$.
+:::
+
+:::exercise
+Tìm $a$, $b$ để hệ $\begin{cases}x+2y=3\\2x+ay=b\end{cases}$ có vô số nghiệm.
+
+::hint
+**Kiến thức:** hệ vuông có nghiệm duy nhất khi $\det A\neq0$; khi $\det A=0$ phải so sánh hai phương trình.
+
+**Các bước:**
+1. Tính $\det A$ và tìm $a$ để nó bằng $0$.
+2. Với $a$ đó, tìm $b$ để hai phương trình tương đương.
+
+::solution
+$\det A=a-4$. Nếu $a\neq4$, hệ có nghiệm duy nhất. Với $a=4$, phương trình hai là $2x+4y=b$, còn hai lần phương trình một là $2x+4y=6$. Hệ có vô số nghiệm khi $b=6$ (hai phương trình trùng nhau), và vô nghiệm khi $b\neq6$.
+
+**Đáp số.** $a=4$, $b=6$.
+:::
+
+:::exercise
+Tìm $m$ để hệ $\begin{cases}x+y=2\\x-y=0\\2x+y=m\end{cases}$ có nghiệm.
+
+::hint
+**Kiến thức:** hệ có nghiệm khi và chỉ khi $r(A)=r(\overline{A})$; với hệ nhỏ, có thể giải hai phương trình rồi thế vào phương trình còn lại.
+
+**Các bước:**
+1. Giải hai phương trình đầu.
+2. Thay nghiệm vào phương trình ba.
+
+::solution
+Hai phương trình đầu cho $x=y=1$. Hệ có nghiệm khi và chỉ khi nghiệm này thoả phương trình ba: $2+1=m$. Với $m\neq3$, $r(A)=2$ nhưng $r(\overline{A})=3$, nên hệ vô nghiệm.
+
+**Đáp số.** $m=3$.
 :::
 
 :::exercise Vận dụng

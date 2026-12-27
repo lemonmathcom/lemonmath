@@ -106,6 +106,39 @@ Therefore the coded message is $(25, 17)$, decoded with $K^{-1}$. The coding mat
 - **Mixing column operations with row operations in Gauss–Jordan.** Use only row operations on $\left(A\mid I\right)$.
 :::
 
+## Common exam question types
+
+Inverses and rank often share a question with determinants and linear systems. The thing to remember is the thread connecting them: for an $n\times n$ matrix $A$, the following are equivalent: $A$ is invertible, $\det A\neq0$, $r(A)=n$, and $AX=0$ has only the solution $0$.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| A $2\times2$ inverse | a $2\times2$ matrix | swap the two diagonal entries, change the sign of the other two, divide by $\det A$ |
+| A $3\times3$ or larger inverse | a numerical matrix | Gauss–Jordan on $(A\mid I)$; or the adjugate for $3\times3$ |
+| A parameter | "find $m$ for which $A$ is invertible" | solve $\det A\neq0$; if $A^{-1}$ is also asked, use the adjugate to keep $m$ |
+| Matrix equations | $AX=B$, $XA=B$, $AX=X+B$ | rewrite as $MX=N$, then multiply by $M^{-1}$ **on the correct side** |
+| Rank with a parameter | "find the rank in terms of $m$" | reduce to echelon form, or use the largest non-zero minor |
+| A polynomial that kills $A$ | you know $A^2+pA+qI=0$ with $q\neq0$ | write $A(A+pI)=-qI$, so $A^{-1}=-\frac1q(A+pI)$ |
+
+:::example The inverse of a matrix with a parameter (exam style)
+Let $A=\begin{pmatrix}1&0&m\\0&1&0\\m&0&1\end{pmatrix}$. Find $m$ for which $A$ is invertible, and find $A^{-1}$ in that case.
+
+**Solution.** Expanding along row two: $\det A=1\cdot\begin{vmatrix}1&m\\m&1\end{vmatrix}=1-m^2$. So $A$ is invertible if and only if $m\neq\pm1$.
+
+The cofactors are $A_{11}=1$, $A_{13}=-m$, $A_{22}=1-m^2$, $A_{31}=-m$, $A_{33}=1$, and the rest are $0$. The matrix is symmetric, so its adjugate is too, and
+$$A^{-1}=\frac1{1-m^2}\begin{pmatrix}1&0&-m\\0&1-m^2&0\\-m&0&1\end{pmatrix},\qquad m\neq\pm1.$$
+Check with $m=0$: $A=I$ and the formula gives $A^{-1}=I$, as it should. With a parameter, the adjugate is often tidier than Gauss–Jordan, because you never have to divide by an expression in $m$ halfway through.
+:::
+
+:::example The matrix equation $AX=X+B$ (exam style)
+Let $A=\begin{pmatrix}2&1\\3&3\end{pmatrix}$ and $B=\begin{pmatrix}1&2\\1&3\end{pmatrix}$. Find the matrix $X$ with $AX=X+B$.
+
+**Solution.** Rearrange: $AX-X=B$, that is $(A-I)X=B$. Note that you must write $X=IX$ before factorising; writing $(A-1)X$ is wrong, because you cannot subtract a number from a matrix.
+
+We have $A-I=\begin{pmatrix}1&1\\3&2\end{pmatrix}$, $\det(A-I)=-1\neq0$, and $(A-I)^{-1}=\begin{pmatrix}-2&1\\3&-1\end{pmatrix}$. Multiplying on the left:
+$$X=(A-I)^{-1}B=\begin{pmatrix}-2&1\\3&-1\end{pmatrix}\begin{pmatrix}1&2\\1&3\end{pmatrix}=\begin{pmatrix}-1&-1\\2&3\end{pmatrix}.$$
+So $X=\begin{pmatrix}-1&-1\\2&3\end{pmatrix}$. You can check: $AX=\begin{pmatrix}0&1\\3&6\end{pmatrix}$ and $X+B=\begin{pmatrix}0&1\\3&6\end{pmatrix}$, which match.
+:::
+
 ## Key terms
 
 :::terms
@@ -236,6 +269,44 @@ Transposing $AA^{-1}=I$ gives $\left(A^{-1}\right)^TA^T=I^T=I$. Transposing $A^{
 Therefore $\left(A^{-1}\right)^T$ is the inverse of $A^T$.
 
 **Answer.** Proved.
+:::
+
+:::exercise
+Find the rank of $A=\begin{pmatrix}1&m&1\\m&1&1\\1&1&m\end{pmatrix}$ in terms of $m$.
+
+::hint
+**What you need:** a $3\times3$ matrix has rank $3$ if and only if its determinant is non-zero; when the determinant is $0$, examine each value separately.
+
+**Steps:**
+1. Compute $\det A$ and factorise it.
+2. For each value with $\det A=0$, look for a non-zero $2\times2$ minor.
+
+::solution
+We have $\det A=-(m-1)^2(m+2)$. If $m\neq1$ and $m\neq-2$, then $r(A)=3$.
+
+For $m=1$, all three rows equal $(1,1,1)$, so $r(A)=1$.
+
+For $m=-2$, $\det A=0$ but the minor $\begin{vmatrix}1&-2\\-2&1\end{vmatrix}=-3\neq0$, so $r(A)=2$.
+
+**Answer.** $r(A)=3$ when $m\notin\{1,-2\}$; $r(A)=1$ when $m=1$; $r(A)=2$ when $m=-2$.
+:::
+
+:::exercise
+Use Gauss–Jordan elimination to find the inverse of $A=\begin{pmatrix}1&1&1\\0&1&1\\0&0&1\end{pmatrix}$.
+
+::hint
+**What you need:** transform $(A\mid I)$ into $(I\mid A^{-1})$ using row operations only.
+
+**Steps:**
+1. Apply $R_2-R_3$ to clear column three in row two.
+2. Apply $R_1-R_2$ (after the step above) to clear row one.
+
+::solution
+From $\left(A\mid I\right)$, apply $R_2\to R_2-R_3$, then $R_1\to R_1-R_2-R_3$ (using the new rows two and three):
+$$\left(\begin{array}{ccc|ccc}1&0&0&1&-1&0\\0&1&0&0&1&-1\\0&0&1&0&0&1\end{array}\right).$$
+Check: $A\cdot A^{-1}=I$.
+
+**Answer.** $A^{-1}=\begin{pmatrix}1&-1&0\\0&1&-1\\0&0&1\end{pmatrix}$.
 :::
 
 :::exercise Applied
