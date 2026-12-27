@@ -299,7 +299,7 @@ Dùng phương pháp Gauss–Jordan, tìm nghịch đảo của $A=\begin{pmatri
 
 **Các bước:**
 1. Lấy $h_2-h_3$ để làm sạch cột ba ở hàng hai.
-2. Lấy $h_1-h_2$ (sau bước trên) để làm sạch hàng một.
+2. Lấy $h_1-h_2-h_3$ (dùng hàng hai mới) để làm sạch hàng một.
 
 ::solution
 Từ $\left(A\mid I\right)$, lấy $h_2\to h_2-h_3$, rồi $h_1\to h_1-h_2-h_3$ (dùng hàng hai và ba mới):

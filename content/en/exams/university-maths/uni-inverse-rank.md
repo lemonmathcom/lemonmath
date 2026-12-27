@@ -299,7 +299,7 @@ Use Gauss–Jordan elimination to find the inverse of $A=\begin{pmatrix}1&1&1\\0
 
 **Steps:**
 1. Apply $R_2-R_3$ to clear column three in row two.
-2. Apply $R_1-R_2$ (after the step above) to clear row one.
+2. Apply $R_1-R_2-R_3$ (using the new row two) to clear row one.
 
 ::solution
 From $\left(A\mid I\right)$, apply $R_2\to R_2-R_3$, then $R_1\to R_1-R_2-R_3$ (using the new rows two and three):
