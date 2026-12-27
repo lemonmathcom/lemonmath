@@ -117,6 +117,54 @@ Therefore the first two converge and the third diverges. We reached these conclu
 - **Using comparison on a function that changes sign.** The tests apply only to non-negative functions; for one that changes sign, look at $|f|$.
 :::
 
+## Common exam question types
+
+Exam questions on improper integrals usually ask "does it converge?" rather than "evaluate". Then the first job is to find **every** problem point: infinite limits and points where the function is unbounded, including points inside the interval.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Direct evaluation | an antiderivative can be found | integrate over a finite interval, then take the limit |
+| A singular point inside the interval | the denominator vanishes at a point of $(a,b)$ | split into two integrals; both must converge |
+| Comparison with $x^{-p}$ | a positive function with no usable antiderivative | find $p$ with $f\sim\frac C{x^p}$ and use the limit comparison test |
+| A parameter | "find $\alpha$ for which the integral converges" | study each problem point separately and intersect the conditions |
+| A function that changes sign | $\sin x$ or $\cos x$ appears | check $\int|f|$ first (absolute convergence); if that fails, integrate by parts |
+| $\ln x$ appears | $\ln x$ in the numerator or denominator | $\ln x$ grows more slowly than every $x^\varepsilon$, so compare with $x^{-p\pm\varepsilon}$ |
+
+:::example Finding a parameter for convergence (exam style)
+Find $\alpha$ such that $\displaystyle\int_0^{+\infty}\frac{dx}{x^\alpha(1+x)}$ converges.
+
+**Solution.** The integrand is positive, with two points to study: $x=0$ (if $\alpha>0$) and $+\infty$. Split at $x=1$:
+$$\int_0^{+\infty}=\int_0^1+\int_1^{+\infty}.$$
+Near $0$: $\dfrac1{x^\alpha(1+x)}\sim\dfrac1{x^\alpha}$, so $\int_0^1$ converges if and only if $\alpha<1$.
+
+At infinity: $\dfrac1{x^\alpha(1+x)}\sim\dfrac1{x^{\alpha+1}}$, so $\int_1^{+\infty}$ converges if and only if $\alpha+1>1$, that is $\alpha>0$.
+
+The original integral converges when both parts do. Therefore $0<\alpha<1$. For $\alpha=\frac12$, the substitution $x=t^2$ shows that its value is $\pi$.
+:::
+
+:::example A singular point inside the interval (exam style)
+Evaluate $\displaystyle\int_0^2\frac{dx}{\sqrt[3]{(x-1)^2}}$.
+
+**Solution.** The function is unbounded at $x=1$, inside the interval, so we must split:
+$$\int_0^2=\int_0^1+\int_1^2.$$
+An antiderivative is $3\sqrt[3]{x-1}$ (its derivative is $(x-1)^{-2/3}$). Hence
+$$\int_0^1\frac{dx}{\sqrt[3]{(x-1)^2}}=\lim_{b\to1^-}\left[3\sqrt[3]{x-1}\right]_0^b=0-3\cdot(-1)=3,$$
+and similarly $\displaystyle\int_1^2=3\cdot1-0=3$.
+
+Both parts converge, so the integral equals $6$. Here both parts converge because the exponent $\frac23<1$; with $\frac1{(x-1)^2}$ both parts diverge, and without splitting you could compute a meaningless number by mistake.
+:::
+
+:::graph The graph of $y=\dfrac1{\sqrt[3]{(x-1)^2}}$ shoots up at $x=1$, yet the area under it is finite
+alt: The graph is symmetric about the vertical line x equals 1 and rises very steeply as x approaches 1 from either side; the shaded region under the graph from x equals 0 to 2 has area 6
+x: -0.5..2.5
+y: 0..6
+plot: 1/cbrt((x-1)^2) ; 0..0.99
+plot: 1/cbrt((x-1)^2) ; 1.01..2
+fill: 1/cbrt((x-1)^2) ; 0 ; 0..0.99
+fill: 1/cbrt((x-1)^2) ; 0 ; 1.01..2
+vline: 1 ; dashed
+:::
+
 ## Key terms
 
 :::terms
@@ -245,6 +293,42 @@ $$\int_1^b\frac{\ln x}{x^2}\,dx=\left[-\frac{\ln x}{x}\right]_1^b+\int_1^b\frac{
 As $b\to+\infty$, $\dfrac{\ln b}{b}\to0$ and $\dfrac1b\to0$, so the integral equals $1$.
 
 **Answer.** $1$.
+:::
+
+:::exercise
+Evaluate $\displaystyle\int_0^{+\infty}e^{-x}\sin x\,dx$.
+
+::hint
+**What you need:** integrate by parts twice for integrals of the form $e^{ax}\sin bx$; then take the limit.
+
+**Steps:**
+1. Find an antiderivative of $e^{-x}\sin x$.
+2. Integrate over $[0,b]$, then let $b\to+\infty$.
+
+::solution
+Integrating by parts twice (or checking by differentiation) gives
+$$\int e^{-x}\sin x\,dx=-\frac{e^{-x}(\sin x+\cos x)}2+C.$$
+Over $[0,b]$: $\displaystyle\int_0^be^{-x}\sin x\,dx=\frac12-\frac{e^{-b}(\sin b+\cos b)}2$. Since $|\sin b+\cos b|\le2$ and $e^{-b}\to0$, the second term tends to $0$.
+
+**Answer.** $\dfrac12$.
+:::
+
+:::exercise
+Decide whether $\displaystyle\int_2^{+\infty}\frac{dx}{x\ln x}$ converges.
+
+::hint
+**What you need:** substitute $t=\ln x$.
+
+**Steps:**
+1. Find an antiderivative of $\dfrac1{x\ln x}$.
+2. Take the limit as the upper limit tends to infinity.
+
+::solution
+With $t=\ln x$, $dt=\dfrac{dx}x$, so $\displaystyle\int\frac{dx}{x\ln x}=\int\frac{dt}t=\ln|\ln x|+C$. Hence
+$$\int_2^b\frac{dx}{x\ln x}=\ln(\ln b)-\ln(\ln2)\xrightarrow[b\to+\infty]{}+\infty.$$
+The integral diverges. Interestingly, $x\ln x$ is larger than $x$ but still "not large enough" for convergence, whereas $\displaystyle\int_2^{+\infty}\frac{dx}{x\ln^2x}$ converges.
+
+**Answer.** Diverges.
 :::
 
 :::exercise Applied

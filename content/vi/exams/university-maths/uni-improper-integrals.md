@@ -117,6 +117,54 @@ Vậy hai tích phân đầu hội tụ, tích phân thứ ba phân kì. Ta kế
 - **Dùng tiêu chuẩn so sánh cho hàm đổi dấu.** Tiêu chuẩn chỉ áp dụng cho hàm không âm; với hàm đổi dấu, xét $|f|$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Câu tích phân suy rộng trong đề thi thường không hỏi "tính", mà hỏi "xét sự hội tụ". Khi đó, việc đầu tiên là tìm **mọi** điểm có vấn đề: cận vô hạn và các điểm hàm số không bị chặn, kể cả điểm nằm giữa đoạn.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Tính trực tiếp | nguyên hàm tìm được | tích phân trên đoạn hữu hạn rồi lấy giới hạn |
+| Điểm kì dị ở giữa đoạn | mẫu bằng $0$ tại một điểm trong $(a;b)$ | tách thành hai tích phân, cả hai phải hội tụ |
+| So sánh với $x^{-p}$ | hàm dương, không tính được nguyên hàm | tìm $p$ sao cho $f\sim\frac C{x^p}$, dùng tiêu chuẩn tương đương |
+| Có tham số | "tìm $\alpha$ để tích phân hội tụ" | xét riêng từng điểm có vấn đề, lấy giao các điều kiện |
+| Hàm đổi dấu | có $\sin x$, $\cos x$ | xét $\int|f|$ trước (hội tụ tuyệt đối), nếu không được thì dùng từng phần |
+| Có $\ln x$ | $\ln x$ ở tử hoặc mẫu | $\ln x$ tăng chậm hơn mọi $x^\varepsilon$, nên so sánh với $x^{-p\pm\varepsilon}$ |
+
+:::example Tìm tham số để tích phân hội tụ (đề thi)
+Tìm $\alpha$ để $\displaystyle\int_0^{+\infty}\frac{dx}{x^\alpha(1+x)}$ hội tụ.
+
+**Lời giải.** Hàm dưới dấu tích phân dương, có hai điểm cần xét: $x=0$ (nếu $\alpha>0$) và $+\infty$. Tách tại $x=1$:
+$$\int_0^{+\infty}=\int_0^1+\int_1^{+\infty}.$$
+Gần $0$: $\dfrac1{x^\alpha(1+x)}\sim\dfrac1{x^\alpha}$, nên $\int_0^1$ hội tụ khi và chỉ khi $\alpha<1$.
+
+Ở vô cực: $\dfrac1{x^\alpha(1+x)}\sim\dfrac1{x^{\alpha+1}}$, nên $\int_1^{+\infty}$ hội tụ khi và chỉ khi $\alpha+1>1$, tức $\alpha>0$.
+
+Tích phân ban đầu hội tụ khi cả hai phần hội tụ. Vậy $0<\alpha<1$. Riêng với $\alpha=\frac12$, đặt $x=t^2$ ta tính được giá trị bằng $\pi$.
+:::
+
+:::example Điểm kì dị nằm giữa đoạn (đề thi)
+Tính $\displaystyle\int_0^2\frac{dx}{\sqrt[3]{(x-1)^2}}$.
+
+**Lời giải.** Hàm không bị chặn tại $x=1$, nằm giữa đoạn, nên phải tách:
+$$\int_0^2=\int_0^1+\int_1^2.$$
+Một nguyên hàm là $3\sqrt[3]{x-1}$ (đạo hàm của nó bằng $(x-1)^{-2/3}$). Do đó
+$$\int_0^1\frac{dx}{\sqrt[3]{(x-1)^2}}=\lim_{b\to1^-}\left[3\sqrt[3]{x-1}\right]_0^b=0-3\cdot(-1)=3,$$
+và tương tự $\displaystyle\int_1^2=3\cdot1-0=3$.
+
+Hai phần đều hội tụ, nên tích phân bằng $6$. Ở đây cả hai phần hội tụ vì số mũ $\frac23<1$; với $\frac1{(x-1)^2}$ thì cả hai phần phân kì, và nếu không tách ra, bạn có thể tính nhầm được một con số vô nghĩa.
+:::
+
+:::graph Đồ thị $y=\dfrac1{\sqrt[3]{(x-1)^2}}$ vọt lên tại $x=1$ nhưng diện tích bên dưới vẫn hữu hạn
+alt: Đồ thị đối xứng qua đường thẳng đứng x bằng 1, tăng rất nhanh khi x tiến tới 1 từ hai phía; miền tô dưới đồ thị từ x bằng 0 đến 2 có diện tích bằng 6
+x: -0.5..2.5
+y: 0..6
+plot: 1/cbrt((x-1)^2) ; 0..0.99
+plot: 1/cbrt((x-1)^2) ; 1.01..2
+fill: 1/cbrt((x-1)^2) ; 0 ; 0..0.99
+fill: 1/cbrt((x-1)^2) ; 0 ; 1.01..2
+vline: 1 ; dashed
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -245,6 +293,42 @@ $$\int_1^b\frac{\ln x}{x^2}\,dx=\left[-\frac{\ln x}{x}\right]_1^b+\int_1^b\frac{
 Khi $b\to+\infty$, $\dfrac{\ln b}{b}\to0$ và $\dfrac1b\to0$, nên tích phân bằng $1$.
 
 **Đáp số.** $1$.
+:::
+
+:::exercise
+Tính $\displaystyle\int_0^{+\infty}e^{-x}\sin x\,dx$.
+
+::hint
+**Kiến thức:** từng phần hai lần cho tích phân dạng $e^{ax}\sin bx$; rồi lấy giới hạn.
+
+**Các bước:**
+1. Tìm nguyên hàm của $e^{-x}\sin x$.
+2. Tính trên $[0;b]$ rồi cho $b\to+\infty$.
+
+::solution
+Từng phần hai lần (hoặc kiểm tra bằng đạo hàm) cho
+$$\int e^{-x}\sin x\,dx=-\frac{e^{-x}(\sin x+\cos x)}2+C.$$
+Trên $[0;b]$: $\displaystyle\int_0^be^{-x}\sin x\,dx=\frac12-\frac{e^{-b}(\sin b+\cos b)}2$. Vì $|\sin b+\cos b|\le2$ và $e^{-b}\to0$, số hạng sau dần về $0$.
+
+**Đáp số.** $\dfrac12$.
+:::
+
+:::exercise
+Xét sự hội tụ của $\displaystyle\int_2^{+\infty}\frac{dx}{x\ln x}$.
+
+::hint
+**Kiến thức:** đổi biến $t=\ln x$.
+
+**Các bước:**
+1. Tìm nguyên hàm của $\dfrac1{x\ln x}$.
+2. Lấy giới hạn khi cận trên dần tới vô cực.
+
+::solution
+Với $t=\ln x$, $dt=\dfrac{dx}x$, nên $\displaystyle\int\frac{dx}{x\ln x}=\int\frac{dt}t=\ln|\ln x|+C$. Do đó
+$$\int_2^b\frac{dx}{x\ln x}=\ln(\ln b)-\ln(\ln2)\xrightarrow[b\to+\infty]{}+\infty.$$
+Tích phân phân kì. Điều thú vị là $x\ln x$ lớn hơn $x$, nhưng vẫn "chưa đủ lớn" để tích phân hội tụ; trong khi $\displaystyle\int_2^{+\infty}\frac{dx}{x\ln^2x}$ thì hội tụ.
+
+**Đáp số.** Phân kì.
 :::
 
 :::exercise Vận dụng

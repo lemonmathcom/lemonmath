@@ -110,6 +110,47 @@ Therefore the tank holds about $654$ litres. The water is a quarter of the diame
 - **Differentiating an integral with a variable limit and forgetting to multiply by $u'(x)$.**
 :::
 
+## Common exam question types
+
+Definite integrals carry the most marks in a Calculus 1 exam, because they bring both computational and geometric questions. The table collects the common types and how to spot them.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| The limit of a sum | $\frac1n\sum f\left(\frac kn\right)$ | recognise the Riemann sum of $\int_0^1f(x)\,dx$ |
+| The derivative of an integral | a limit depends on $x$, or $x$ appears inside the integrand | Newton–Leibniz with a variable limit; move $x$ outside the integral first |
+| Even and odd functions on a symmetric interval | $\int_{-a}^a$ | an odd function gives $0$, an even one gives $2\int_0^a$ |
+| Area | "bounded by the curves" | find the intersections, decide which graph is on top, integrate the difference |
+| Volume of revolution | rotation about $Ox$ or $Oy$ | about $Ox$: $\pi\int f^2$; about $Oy$: shells $2\pi\int x|f|$ |
+| Bounding an integral | "prove $a\le\int\le b$" | bound the integrand on the interval, then integrate both sides |
+
+:::example Volume about the $y$-axis by shells (exam style)
+Find the volume of the solid formed by rotating the region bounded by $y=2x-x^2$ and $y=0$ about the $y$-axis.
+
+**Solution.** The parabola meets the $x$-axis at $x=0$ and $x=2$. Working in $y$ would mean solving for $x$ in terms of $y$, giving two branches, which is awkward. The shell method avoids this: each thin strip at $x$, of width $dx$, sweeps out a cylindrical shell of radius $x$ and height $2x-x^2$, with volume about $2\pi x(2x-x^2)\,dx$. Hence
+$$V=2\pi\int_0^2x(2x-x^2)\,dx=2\pi\left[\frac{2x^3}3-\frac{x^4}4\right]_0^2=2\pi\left(\frac{16}3-4\right)=\frac{8\pi}3.$$
+
+Therefore the volume is $\dfrac{8\pi}3$. The figure shades the region being rotated; the axis of rotation is the $y$-axis.
+:::
+
+:::graph The region under the parabola $y=2x-x^2$, rotated about the $y$-axis
+alt: The shaded region lies between the parabola y equals 2x minus x squared and the x-axis, from x equals 0 to x equals 2, with the vertex of the parabola at the point (1, 1)
+x: -2.5..2.5
+y: -0.5..1.5
+plot: 2*x-x^2 ; 0..2
+fill: 2*x-x^2 ; 0 ; 0..2
+point: (1, 1)
+:::
+
+:::example An odd function and a semicircle (exam style)
+Evaluate $\displaystyle\int_{-1}^1\left(x^3\cos x+\sqrt{1-x^2}\right)dx$.
+
+**Solution.** Split into two integrals. The function $x^3\cos x$ is odd (replacing $x$ by $-x$ changes its sign), so its integral over the symmetric interval $[-1,1]$ is $0$. There is no need to find an antiderivative, which would take three integrations by parts.
+
+The graph of $y=\sqrt{1-x^2}$ is the upper half of the unit circle, so $\displaystyle\int_{-1}^1\sqrt{1-x^2}\,dx$ is the area of a semicircle of radius $1$, that is $\dfrac\pi2$.
+
+Therefore the integral equals $0+\dfrac\pi2=\dfrac\pi2$. These two "look at the properties before computing" tricks often save several minutes in an exam.
+:::
+
 ## Key terms
 
 :::terms
@@ -241,6 +282,42 @@ We have $y'=\dfrac{-\sin x}{\cos x}=-\tan x$, so $\sqrt{1+y'^2}=\sqrt{1+\tan^2x}
 $$L=\int_0^{\frac\pi4}\frac{dx}{\cos x}=\left[\ln\left(\frac{1}{\cos x}+\tan x\right)\right]_0^{\frac\pi4}=\ln\left(\sqrt2+1\right)\approx0.881.$$
 
 **Answer.** $\ln\left(\sqrt2+1\right)\approx0.881$.
+:::
+
+:::exercise
+Find $\displaystyle\lim_{n\to\infty}\frac1n\left(\sin\frac\pi n+\sin\frac{2\pi}n+\dots+\sin\frac{n\pi}n\right)$.
+
+::hint
+**What you need:** $\displaystyle\lim_{n\to\infty}\frac1n\sum_{k=1}^nf\left(\frac kn\right)=\int_0^1f(x)\,dx$.
+
+**Steps:**
+1. Recognise $f(x)=\sin\pi x$.
+2. Integrate over $[0,1]$.
+
+::solution
+The given sum is the Riemann sum of $f(x)=\sin\pi x$ on $[0,1]$ with $n$ equal parts and right endpoints. Hence the limit is
+$$\int_0^1\sin\pi x\,dx=\left[-\frac{\cos\pi x}{\pi}\right]_0^1=\frac{1-(-1)}{\pi}=\frac2\pi.$$
+This is also the average value of $\sin$ over half a period.
+
+**Answer.** $\dfrac2\pi$.
+:::
+
+:::exercise
+Let $F(x)=\displaystyle\int_0^x(x-t)e^t\,dt$. Find $F'(x)$.
+
+::hint
+**What you need:** $x$ appears inside the integrand, so it must be moved outside before using the variable-limit rule.
+
+**Steps:**
+1. Write $F(x)=x\displaystyle\int_0^xe^t\,dt-\int_0^xte^t\,dt$.
+2. Differentiate each part, using the product rule.
+
+::solution
+We have $F(x)=x\displaystyle\int_0^xe^t\,dt-\int_0^xte^t\,dt$. Differentiating,
+$$F'(x)=\int_0^xe^t\,dt+x\cdot e^x-xe^x=e^x-1.$$
+A common slip is to substitute $t=x$ directly into $(x-t)e^t$ and get $F'(x)=0$; that is wrong, because $\left(\int_0^xf(t)\,dt\right)'=f(x)$ only holds when $f$ does not contain $x$.
+
+**Answer.** $F'(x)=e^x-1$.
 :::
 
 :::exercise Applied

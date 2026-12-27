@@ -110,6 +110,47 @@ Vậy bồn có khoảng $654$ lít nước. Mực nước bằng một phần t
 - **Đạo hàm tích phân cận biến thiên mà quên nhân $u'(x)$.**
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Tích phân xác định là phần chiếm nhiều điểm nhất trong đề Giải tích 1, vì nó vừa có câu tính toán, vừa có câu ứng dụng hình học. Bảng dưới gom các dạng thường gặp và mẹo nhận ra chúng.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Giới hạn của một tổng | $\frac1n\sum f\left(\frac kn\right)$ | nhận ra tổng Riemann của $\int_0^1f(x)\,dx$ |
+| Đạo hàm của tích phân | cận là hàm của $x$, hoặc $x$ nằm trong hàm dưới dấu tích phân | Newton–Leibniz cho cận biến thiên; đưa $x$ ra ngoài tích phân trước |
+| Hàm chẵn, lẻ trên đoạn đối xứng | $\int_{-a}^a$ | hàm lẻ cho $0$, hàm chẵn cho $2\int_0^a$ |
+| Diện tích | "giới hạn bởi các đường" | tìm giao điểm, xác định hàm nào trên, tích phân hiệu |
+| Thể tích tròn xoay | quay quanh $Ox$ hoặc $Oy$ | quanh $Ox$: $\pi\int f^2$; quanh $Oy$: vỏ trụ $2\pi\int x|f|$ |
+| Đánh giá tích phân | "chứng minh $a\le\int\le b$" | chặn hàm dưới dấu tích phân trên đoạn rồi tích phân hai vế |
+
+:::example Thể tích quay quanh trục tung bằng vỏ trụ (đề thi)
+Tính thể tích vật thể sinh ra khi quay miền giới hạn bởi $y=2x-x^2$ và $y=0$ quanh trục $Oy$.
+
+**Lời giải.** Parabol cắt trục hoành tại $x=0$ và $x=2$. Nếu tính theo $y$, ta phải giải $x$ theo $y$ và được hai nhánh, khá rắc rối. Phương pháp vỏ trụ tránh được điều đó: mỗi dải hẹp tại hoành độ $x$, rộng $dx$, khi quay tạo thành một vỏ trụ bán kính $x$, cao $2x-x^2$, có thể tích xấp xỉ $2\pi x(2x-x^2)\,dx$. Do đó
+$$V=2\pi\int_0^2x(2x-x^2)\,dx=2\pi\left[\frac{2x^3}3-\frac{x^4}4\right]_0^2=2\pi\left(\frac{16}3-4\right)=\frac{8\pi}3.$$
+
+Vậy thể tích bằng $\dfrac{8\pi}3$. Hình dưới tô miền được quay; trục quay là trục tung.
+:::
+
+:::graph Miền dưới parabol $y=2x-x^2$, quay quanh trục tung
+alt: Miền tô màu nằm giữa parabol y bằng 2x trừ x bình phương và trục hoành, từ x bằng 0 đến x bằng 2, đỉnh parabol tại điểm (1; 1)
+x: -2.5..2.5
+y: -0.5..1.5
+plot: 2*x-x^2 ; 0..2
+fill: 2*x-x^2 ; 0 ; 0..2
+point: (1, 1)
+:::
+
+:::example Hàm lẻ và một nửa hình tròn (đề thi)
+Tính $\displaystyle\int_{-1}^1\left(x^3\cos x+\sqrt{1-x^2}\right)dx$.
+
+**Lời giải.** Tách thành hai tích phân. Hàm $x^3\cos x$ là hàm lẻ (đổi $x$ thành $-x$ thì đổi dấu), nên tích phân của nó trên đoạn đối xứng $[-1;1]$ bằng $0$. Không cần tìm nguyên hàm, vốn phải từng phần ba lần.
+
+Đồ thị $y=\sqrt{1-x^2}$ là nửa trên của đường tròn đơn vị, nên $\displaystyle\int_{-1}^1\sqrt{1-x^2}\,dx$ bằng diện tích nửa hình tròn bán kính $1$, tức $\dfrac\pi2$.
+
+Vậy tích phân bằng $0+\dfrac\pi2=\dfrac\pi2$. Hai mẹo "nhìn tính chất trước khi tính" này thường giúp tiết kiệm nhiều phút trong phòng thi.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -241,6 +282,42 @@ Ta có $y'=\dfrac{-\sin x}{\cos x}=-\tan x$, nên $\sqrt{1+y'^2}=\sqrt{1+\tan^2x
 $$L=\int_0^{\frac\pi4}\frac{dx}{\cos x}=\left[\ln\left(\frac{1}{\cos x}+\tan x\right)\right]_0^{\frac\pi4}=\ln\left(\sqrt2+1\right)\approx0{,}881.$$
 
 **Đáp số.** $\ln\left(\sqrt2+1\right)\approx0{,}881$.
+:::
+
+:::exercise
+Tính $\displaystyle\lim_{n\to\infty}\frac1n\left(\sin\frac\pi n+\sin\frac{2\pi}n+\dots+\sin\frac{n\pi}n\right)$.
+
+::hint
+**Kiến thức:** $\displaystyle\lim_{n\to\infty}\frac1n\sum_{k=1}^nf\left(\frac kn\right)=\int_0^1f(x)\,dx$.
+
+**Các bước:**
+1. Nhận ra $f(x)=\sin\pi x$.
+2. Tính tích phân trên $[0;1]$.
+
+::solution
+Tổng đã cho là tổng Riemann của $f(x)=\sin\pi x$ trên $[0;1]$ với cách chia đều thành $n$ đoạn và điểm mút phải. Do đó giới hạn bằng
+$$\int_0^1\sin\pi x\,dx=\left[-\frac{\cos\pi x}{\pi}\right]_0^1=\frac{1-(-1)}{\pi}=\frac2\pi.$$
+Đây cũng chính là giá trị trung bình của hàm $\sin$ trên một nửa chu kì.
+
+**Đáp số.** $\dfrac2\pi$.
+:::
+
+:::exercise
+Cho $F(x)=\displaystyle\int_0^x(x-t)e^t\,dt$. Tính $F'(x)$.
+
+::hint
+**Kiến thức:** biến $x$ nằm trong hàm dưới dấu tích phân, nên phải đưa nó ra ngoài trước khi dùng công thức đạo hàm cận biến thiên.
+
+**Các bước:**
+1. Viết $F(x)=x\displaystyle\int_0^xe^t\,dt-\int_0^xte^t\,dt$.
+2. Đạo hàm từng phần, dùng quy tắc đạo hàm của tích.
+
+::solution
+Ta có $F(x)=x\displaystyle\int_0^xe^t\,dt-\int_0^xte^t\,dt$. Đạo hàm:
+$$F'(x)=\int_0^xe^t\,dt+x\cdot e^x-xe^x=e^x-1.$$
+Lỗi hay gặp là thay thẳng $t=x$ vào $(x-t)e^t$ và được $F'(x)=0$; cách làm đó sai vì công thức $\left(\int_0^xf(t)\,dt\right)'=f(x)$ chỉ đúng khi $f$ không chứa $x$.
+
+**Đáp số.** $F'(x)=e^x-1$.
 :::
 
 :::exercise Vận dụng
