@@ -112,6 +112,43 @@ Therefore $\displaystyle\int\sin^3x\,dx=-\cos x+\frac{\cos^3x}{3}+C$ and $\displ
 - **Missing terms when the denominator has a repeated root.** For $(x-a)^2$ you need both $\dfrac{A}{x-a}$ and $\dfrac{B}{(x-a)^2}$.
 :::
 
+## Common exam question types
+
+An indefinite integral on an exam almost always belongs to a type with its own "key". The hardest part is not the calculation but recognising the type at the start.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| The inner derivative is already there | $f(u(x))\,u'(x)$ | substitute $t=u(x)$ |
+| A polynomial times $e^x$, $\sin x$, $\ln x$, $\arctan x$ | two different kinds of function multiplied | by parts; choose as $u$ the function that gets simpler when differentiated |
+| $e^{ax}\sin bx$, $e^{ax}\cos bx$ | by parts returns the original integral | integrate by parts twice and solve the equation for $I$ |
+| A rational function | $\dfrac{P(x)}{Q(x)}$ | divide if necessary, then split into partial fractions |
+| Trigonometric | $\sin^mx\cos^nx$ or rational in $\sin x$, $\cos x$ | odd power: split off one factor; even powers: reduce the degree; in general: $t=\tan\frac x2$ |
+| The root of a quadratic | $\sqrt{a^2-x^2}$, $\sqrt{x^2+px+q}$ | complete the square, then use a trigonometric substitution or the table |
+
+:::example The universal substitution $t=\tan\frac x2$ (exam style)
+Find $\displaystyle\int\frac{dx}{1+\sin x+\cos x}$.
+
+**Solution.** Let $t=\tan\dfrac x2$. Then
+$$\sin x=\frac{2t}{1+t^2},\qquad\cos x=\frac{1-t^2}{1+t^2},\qquad dx=\frac{2\,dt}{1+t^2}.$$
+The denominator becomes $1+\dfrac{2t+1-t^2}{1+t^2}=\dfrac{2+2t}{1+t^2}$, so
+$$\int\frac{dx}{1+\sin x+\cos x}=\int\frac{1+t^2}{2(1+t)}\cdot\frac{2\,dt}{1+t^2}=\int\frac{dt}{1+t}=\ln|1+t|+C.$$
+
+Therefore $\displaystyle\int\frac{dx}{1+\sin x+\cos x}=\ln\left|1+\tan\frac x2\right|+C$. This substitution always turns a rational function of $\sin x$ and $\cos x$ into a rational function of $t$, so it is the "last resort" that is sure to work.
+:::
+
+:::example The root $\sqrt{a^2-x^2}$ and the area of a circle (exam style)
+Find $\displaystyle\int\sqrt{4-x^2}\,dx$, then deduce the area of a circle of radius $2$.
+
+**Solution.** Put $x=2\sin t$ with $t\in\left[-\frac\pi2,\frac\pi2\right]$; then $\sqrt{4-x^2}=2\cos t$ and $dx=2\cos t\,dt$:
+$$\int\sqrt{4-x^2}\,dx=\int4\cos^2t\,dt=\int2(1+\cos2t)\,dt=2t+\sin2t+C.$$
+Changing back: $t=\arcsin\dfrac x2$ and $\sin2t=2\sin t\cos t=2\cdot\dfrac x2\cdot\dfrac{\sqrt{4-x^2}}2=\dfrac{x\sqrt{4-x^2}}2$. Hence
+$$\int\sqrt{4-x^2}\,dx=\frac x2\sqrt{4-x^2}+2\arcsin\frac x2+C.$$
+
+The upper half of the circle $x^2+y^2=4$ is the graph $y=\sqrt{4-x^2}$, so the area of the disc is
+$$2\int_{-2}^2\sqrt{4-x^2}\,dx=2\left[2\cdot\frac\pi2-2\cdot\left(-\frac\pi2\right)\right]=4\pi,$$
+which agrees with the familiar formula $\pi r^2$.
+:::
+
 ## Key terms
 
 :::terms
@@ -245,6 +282,43 @@ $$\int\frac{du}{\sqrt{u^2+4}}=\ln\left(u+\sqrt{u^2+4}\right)+C=\ln\left(x+1+\sqr
 The expression inside the $\ln$ is always positive, so the absolute value can be dropped.
 
 **Answer.** $\ln\left(x+1+\sqrt{x^2+2x+5}\right)+C$.
+:::
+
+:::exercise
+Find $\displaystyle\int x^2e^x\,dx$.
+
+::hint
+**What you need:** by parts with $u$ the polynomial; each time, the degree of the polynomial drops by $1$.
+
+**Steps:**
+1. By parts with $u=x^2$, $dv=e^x\,dx$.
+2. By parts again for $\int xe^x\,dx$.
+
+::solution
+First integration by parts: $\displaystyle\int x^2e^x\,dx=x^2e^x-2\int xe^x\,dx$.
+
+Second: $\displaystyle\int xe^x\,dx=xe^x-\int e^x\,dx=xe^x-e^x+C$.
+
+Together: $\displaystyle\int x^2e^x\,dx=x^2e^x-2xe^x+2e^x+C=e^x\left(x^2-2x+2\right)+C$. Check by differentiating: $e^x(x^2-2x+2)+e^x(2x-2)=x^2e^x$.
+
+**Answer.** $e^x\left(x^2-2x+2\right)+C$.
+:::
+
+:::exercise
+Find $\displaystyle\int\frac{dx}{x(x^2+1)}$.
+
+::hint
+**What you need:** split $\dfrac1{x(x^2+1)}=\dfrac Ax+\dfrac{Bx+C}{x^2+1}$.
+
+**Steps:**
+1. Find $A$, $B$ and $C$.
+2. Integrate each fraction.
+
+::solution
+From $1=A(x^2+1)+(Bx+C)x$: putting $x=0$ gives $A=1$; comparing coefficients of $x^2$: $A+B=0$, so $B=-1$; comparing coefficients of $x$: $C=0$. Hence
+$$\int\frac{dx}{x(x^2+1)}=\int\frac{dx}x-\int\frac{x\,dx}{x^2+1}=\ln|x|-\frac12\ln(x^2+1)+C.$$
+
+**Answer.** $\ln|x|-\dfrac12\ln(x^2+1)+C$.
 :::
 
 :::exercise Applied

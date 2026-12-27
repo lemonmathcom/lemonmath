@@ -112,6 +112,43 @@ Vậy $\displaystyle\int\sin^3x\,dx=-\cos x+\frac{\cos^3x}{3}+C$ và $\displayst
 - **Thiếu số hạng khi mẫu có nghiệm bội.** Với $(x-a)^2$ phải có cả $\dfrac{A}{x-a}$ và $\dfrac{B}{(x-a)^2}$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Câu tích phân bất định trong đề thi gần như luôn thuộc một dạng có "chìa khoá" riêng. Việc khó nhất không phải là tính toán, mà là nhìn ra dạng ngay từ đầu.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Có sẵn đạo hàm của biểu thức trong | $f(u(x))\,u'(x)$ | đổi biến $t=u(x)$ |
+| Tích đa thức với $e^x$, $\sin x$, $\ln x$, $\arctan x$ | hai loại hàm khác nhau nhân với nhau | từng phần; chọn $u$ là hàm "đơn giản đi khi đạo hàm" |
+| $e^{ax}\sin bx$, $e^{ax}\cos bx$ | từng phần quay lại tích phân ban đầu | từng phần hai lần rồi giải phương trình theo $I$ |
+| Phân thức hữu tỉ | $\dfrac{P(x)}{Q(x)}$ | chia đa thức nếu cần, tách thành phân thức đơn giản |
+| Lượng giác | $\sin^mx\cos^nx$ hoặc hữu tỉ theo $\sin x$, $\cos x$ | mũ lẻ: tách một thừa số; mũ chẵn: hạ bậc; tổng quát: $t=\tan\frac x2$ |
+| Căn của tam thức | $\sqrt{a^2-x^2}$, $\sqrt{x^2+px+q}$ | đưa về bình phương đúng, rồi đổi biến lượng giác hoặc dùng bảng |
+
+:::example Đổi biến tổng quát $t=\tan\frac x2$ (đề thi)
+Tính $\displaystyle\int\frac{dx}{1+\sin x+\cos x}$.
+
+**Lời giải.** Đặt $t=\tan\dfrac x2$. Khi đó
+$$\sin x=\frac{2t}{1+t^2},\qquad\cos x=\frac{1-t^2}{1+t^2},\qquad dx=\frac{2\,dt}{1+t^2}.$$
+Mẫu số trở thành $1+\dfrac{2t+1-t^2}{1+t^2}=\dfrac{2+2t}{1+t^2}$, nên
+$$\int\frac{dx}{1+\sin x+\cos x}=\int\frac{1+t^2}{2(1+t)}\cdot\frac{2\,dt}{1+t^2}=\int\frac{dt}{1+t}=\ln|1+t|+C.$$
+
+Vậy $\displaystyle\int\frac{dx}{1+\sin x+\cos x}=\ln\left|1+\tan\frac x2\right|+C$. Phép đặt này luôn đưa một hàm hữu tỉ theo $\sin x$, $\cos x$ về một phân thức hữu tỉ theo $t$, nên nó là "phương án cuối cùng" chắc chắn dùng được.
+:::
+
+:::example Căn $\sqrt{a^2-x^2}$ và diện tích hình tròn (đề thi)
+Tính $\displaystyle\int\sqrt{4-x^2}\,dx$, rồi suy ra diện tích hình tròn bán kính $2$.
+
+**Lời giải.** Đặt $x=2\sin t$ với $t\in\left[-\frac\pi2;\frac\pi2\right]$, khi đó $\sqrt{4-x^2}=2\cos t$ và $dx=2\cos t\,dt$:
+$$\int\sqrt{4-x^2}\,dx=\int4\cos^2t\,dt=\int2(1+\cos2t)\,dt=2t+\sin2t+C.$$
+Đổi lại biến: $t=\arcsin\dfrac x2$ và $\sin2t=2\sin t\cos t=2\cdot\dfrac x2\cdot\dfrac{\sqrt{4-x^2}}2=\dfrac{x\sqrt{4-x^2}}2$. Do đó
+$$\int\sqrt{4-x^2}\,dx=\frac x2\sqrt{4-x^2}+2\arcsin\frac x2+C.$$
+
+Nửa trên của đường tròn $x^2+y^2=4$ là đồ thị $y=\sqrt{4-x^2}$, nên diện tích hình tròn là
+$$2\int_{-2}^2\sqrt{4-x^2}\,dx=2\left[2\cdot\frac\pi2-2\cdot\left(-\frac\pi2\right)\right]=4\pi,$$
+đúng với công thức $\pi r^2$ quen thuộc.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -245,6 +282,43 @@ $$\int\frac{du}{\sqrt{u^2+4}}=\ln\left(u+\sqrt{u^2+4}\right)+C=\ln\left(x+1+\sqr
 Biểu thức trong $\ln$ luôn dương nên bỏ được dấu giá trị tuyệt đối.
 
 **Đáp số.** $\ln\left(x+1+\sqrt{x^2+2x+5}\right)+C$.
+:::
+
+:::exercise
+Tính $\displaystyle\int x^2e^x\,dx$.
+
+::hint
+**Kiến thức:** từng phần với $u$ là đa thức; mỗi lần từng phần, bậc của đa thức giảm $1$.
+
+**Các bước:**
+1. Từng phần với $u=x^2$, $dv=e^x\,dx$.
+2. Từng phần lần nữa cho $\int xe^x\,dx$.
+
+::solution
+Từng phần lần thứ nhất: $\displaystyle\int x^2e^x\,dx=x^2e^x-2\int xe^x\,dx$.
+
+Từng phần lần thứ hai: $\displaystyle\int xe^x\,dx=xe^x-\int e^x\,dx=xe^x-e^x+C$.
+
+Gộp lại: $\displaystyle\int x^2e^x\,dx=x^2e^x-2xe^x+2e^x+C=e^x\left(x^2-2x+2\right)+C$. Kiểm tra bằng cách đạo hàm: $e^x(x^2-2x+2)+e^x(2x-2)=x^2e^x$.
+
+**Đáp số.** $e^x\left(x^2-2x+2\right)+C$.
+:::
+
+:::exercise
+Tính $\displaystyle\int\frac{dx}{x(x^2+1)}$.
+
+::hint
+**Kiến thức:** tách $\dfrac1{x(x^2+1)}=\dfrac Ax+\dfrac{Bx+C}{x^2+1}$.
+
+**Các bước:**
+1. Tìm $A$, $B$, $C$.
+2. Tích phân từng phân thức.
+
+::solution
+Từ $1=A(x^2+1)+(Bx+C)x$: thay $x=0$ được $A=1$; so hệ số $x^2$: $A+B=0$, nên $B=-1$; so hệ số $x$: $C=0$. Do đó
+$$\int\frac{dx}{x(x^2+1)}=\int\frac{dx}x-\int\frac{x\,dx}{x^2+1}=\ln|x|-\frac12\ln(x^2+1)+C.$$
+
+**Đáp số.** $\ln|x|-\dfrac12\ln(x^2+1)+C$.
 :::
 
 :::exercise Vận dụng
