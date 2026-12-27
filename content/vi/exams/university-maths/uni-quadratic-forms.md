@@ -114,6 +114,41 @@ Vậy đường cong là một elip có bán trục lớn $\sqrt6$ dọc theo h�
 - **Kết luận xác định âm khi mọi $D_k<0$.** Đúng phải là các $D_k$ đổi dấu: $D_1<0$, $D_2>0$, $D_3<0$, …
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Dạng toàn phương thường là câu cuối của đề Đại số tuyến tính. Có hai con đường đưa về dạng chính tắc: phép biến đổi trực giao (dùng trị riêng, giữ nguyên hình dạng hình học) và phương pháp Lagrange (tách bình phương, nhanh hơn nhưng làm méo hình). Đề thi thường chỉ rõ phải dùng cách nào, nên bạn hãy đọc kĩ yêu cầu.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Viết ma trận | "ma trận của $q$" | hệ số $x_i^2$ lên đường chéo; hệ số của $x_ix_j$ **chia đôi** cho hai vị trí đối xứng |
+| Chính tắc bằng phép biến đổi trực giao | "phép đổi biến trực giao" | tìm trị riêng, vectơ riêng trực chuẩn; $q=\sum\lambda_iy_i^2$ |
+| Chính tắc bằng Lagrange | "phương pháp Lagrange", "tách bình phương" | gom hết số hạng chứa $x_1$ vào một bình phương, lặp lại với biến tiếp theo |
+| Không có số hạng bình phương | chỉ có $xy$, $yz$, $zx$ | đổi biến $x=u+v$, $y=u-v$ để tạo bình phương, rồi Lagrange |
+| Xét dấu, tham số | "xác định dương", "tìm $m$" | tiêu chuẩn Sylvester: mọi định thức con chính góc trái trên đều dương |
+| Nhận dạng đường, mặt bậc hai | phương trình $q(x)=c$ | đưa $q$ về chính tắc trực giao, đọc ra elip, hypebol, ... |
+
+:::example Phương pháp Lagrange (đề thi)
+Dùng phương pháp Lagrange, đưa $q=x^2+2y^2+3z^2+2xy+4yz$ về dạng chính tắc và xét dấu của $q$.
+
+**Lời giải.** Gom các số hạng chứa $x$: $x^2+2xy=(x+y)^2-y^2$. Do đó
+$$q=(x+y)^2+y^2+4yz+3z^2.$$
+Gom tiếp các số hạng chứa $y$: $y^2+4yz=(y+2z)^2-4z^2$, nên
+$$q=(x+y)^2+(y+2z)^2-z^2.$$
+Đặt $u=x+y$, $v=y+2z$, $w=z$ (phép đổi biến khả nghịch, ma trận tam giác với đường chéo toàn $1$), ta được dạng chính tắc $q=u^2+v^2-w^2$.
+
+Có cả hệ số dương và âm, nên $q$ không xác định dấu. Chẳng hạn, chọn $u=v=0$, $w=1$, tức $z=1$, $y=-2$, $x=2$, ta có $q(2;-2;1)=-1<0$, trong khi $q(1;0;0)=1>0$.
+:::
+
+:::example Dạng toàn phương không có số hạng bình phương (đề thi)
+Đưa $q=2xy+2yz+2zx$ về dạng chính tắc.
+
+**Lời giải.** Không có số hạng bình phương để bắt đầu, nên ta tạo ra chúng bằng phép đổi biến $x=u+v$, $y=u-v$, $z=z$:
+$$q=2(u^2-v^2)+2(u-v)z+2(u+v)z=2u^2-2v^2+4uz.$$
+Tách bình phương theo $u$: $2u^2+4uz=2(u+z)^2-2z^2$. Do đó
+$$q=2(u+z)^2-2v^2-2z^2.$$
+Vậy dạng chính tắc có một hệ số dương và hai hệ số âm. Kiểm tra bằng trị riêng: ma trận $\begin{pmatrix}0&1&1\\1&0&1\\1&1&0\end{pmatrix}$ có các trị riêng $2$, $-1$, $-1$, cũng một dương và hai âm. Theo luật quán tính Sylvester, số hệ số dương và số hệ số âm không phụ thuộc vào cách đưa về chính tắc, dù bản thân các hệ số có thể khác nhau.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -241,6 +276,39 @@ Với $\lambda=8$: $-x+2y=0$, vectơ riêng đơn vị $\pm\frac1{\sqrt5}(2;1)$.
 Kiểm tra tại $\frac1{\sqrt5}(2;1)$: $q=\frac{28+8+4}5=8$.
 
 **Đáp số.** Lớn nhất $8$ tại $\pm\frac1{\sqrt5}(2;1)$; nhỏ nhất $3$ tại $\pm\frac1{\sqrt5}(1;-2)$.
+:::
+
+:::exercise
+Dùng phương pháp Lagrange, đưa $q=x^2+4xy+5y^2$ về dạng chính tắc và xét dấu.
+
+::hint
+**Kiến thức:** tách bình phương theo $x$.
+
+**Các bước:**
+1. Viết $x^2+4xy=(x+2y)^2-4y^2$.
+2. Gom phần còn lại theo $y$.
+
+::solution
+$$q=(x+2y)^2-4y^2+5y^2=(x+2y)^2+y^2.$$
+Với $u=x+2y$, $v=y$: $q=u^2+v^2$. Cả hai hệ số dương, nên $q$ xác định dương ($q=0$ chỉ khi $u=v=0$, tức $x=y=0$).
+
+**Đáp số.** $q=u^2+v^2$, xác định dương.
+:::
+
+:::exercise
+Tìm $m$ để $q=x^2+y^2+z^2+2mxy$ xác định dương.
+
+::hint
+**Kiến thức:** tiêu chuẩn Sylvester.
+
+**Các bước:**
+1. Viết ma trận của $q$ (hệ số $2m$ của $xy$ chia đôi).
+2. Đòi hỏi ba định thức con chính góc trái trên đều dương.
+
+::solution
+Ma trận $A=\begin{pmatrix}1&m&0\\m&1&0\\0&0&1\end{pmatrix}$. Các định thức con chính: $\Delta_1=1>0$, $\Delta_2=1-m^2$, $\Delta_3=\det A=1-m^2$. Cần $1-m^2>0$.
+
+**Đáp số.** $-1<m<1$.
 :::
 
 :::exercise Vận dụng

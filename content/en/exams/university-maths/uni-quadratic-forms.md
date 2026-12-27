@@ -114,6 +114,41 @@ Therefore the curve is an ellipse with semi-major axis $\sqrt6$ along the direct
 - **Concluding negative definite when every $D_k<0$.** The correct condition is alternating signs: $D_1<0$, $D_2>0$, $D_3<0$, …
 :::
 
+## Common exam question types
+
+Quadratic forms are often the last question on a Linear Algebra exam. There are two ways to reach a canonical form: an orthogonal change of variables (using eigenvalues, which preserves the geometric shape) and Lagrange's method (completing squares, faster but it distorts the shape). The question usually says which to use, so read it carefully.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Writing the matrix | "the matrix of $q$" | coefficients of $x_i^2$ on the diagonal; the coefficient of $x_ix_j$ is **halved** between the two symmetric positions |
+| Canonical form by an orthogonal change | "orthogonal change of variables" | find the eigenvalues and orthonormal eigenvectors; $q=\sum\lambda_iy_i^2$ |
+| Canonical form by Lagrange | "Lagrange's method", "complete the square" | gather every term containing $x_1$ into one square, then repeat with the next variable |
+| No square terms | only $xy$, $yz$, $zx$ | substitute $x=u+v$, $y=u-v$ to create squares, then use Lagrange |
+| Sign, parameters | "positive definite", "find $m$" | Sylvester's criterion: all leading principal minors are positive |
+| Identifying a conic or quadric | an equation $q(x)=c$ | reduce $q$ orthogonally and read off an ellipse, hyperbola, ... |
+
+:::example Lagrange's method (exam style)
+Use Lagrange's method to reduce $q=x^2+2y^2+3z^2+2xy+4yz$ to canonical form and determine the sign of $q$.
+
+**Solution.** Gather the terms containing $x$: $x^2+2xy=(x+y)^2-y^2$. Hence
+$$q=(x+y)^2+y^2+4yz+3z^2.$$
+Next gather the terms containing $y$: $y^2+4yz=(y+2z)^2-4z^2$, so
+$$q=(x+y)^2+(y+2z)^2-z^2.$$
+With $u=x+y$, $v=y+2z$, $w=z$ (an invertible change, triangular with $1$s on the diagonal), the canonical form is $q=u^2+v^2-w^2$.
+
+There are both positive and negative coefficients, so $q$ is indefinite. For example, taking $u=v=0$, $w=1$, that is $z=1$, $y=-2$, $x=2$, gives $q(2, -2, 1)=-1<0$, while $q(1, 0, 0)=1>0$.
+:::
+
+:::example A quadratic form with no square terms (exam style)
+Reduce $q=2xy+2yz+2zx$ to canonical form.
+
+**Solution.** There is no square term to start from, so we create some with $x=u+v$, $y=u-v$, $z=z$:
+$$q=2(u^2-v^2)+2(u-v)z+2(u+v)z=2u^2-2v^2+4uz.$$
+Complete the square in $u$: $2u^2+4uz=2(u+z)^2-2z^2$. Hence
+$$q=2(u+z)^2-2v^2-2z^2.$$
+The canonical form has one positive and two negative coefficients. Check with eigenvalues: the matrix $\begin{pmatrix}0&1&1\\1&0&1\\1&1&0\end{pmatrix}$ has eigenvalues $2$, $-1$, $-1$, again one positive and two negative. By Sylvester's law of inertia, the numbers of positive and negative coefficients do not depend on how you reach the canonical form, even though the coefficients themselves may differ.
+:::
+
 ## Key terms
 
 :::terms
@@ -241,6 +276,39 @@ For $\lambda=8$: $-x+2y=0$, unit eigenvectors $\pm\frac1{\sqrt5}(2, 1)$. For $\l
 Check at $\frac1{\sqrt5}(2, 1)$: $q=\frac{28+8+4}5=8$.
 
 **Answer.** Largest $8$ at $\pm\frac1{\sqrt5}(2, 1)$; smallest $3$ at $\pm\frac1{\sqrt5}(1, -2)$.
+:::
+
+:::exercise
+Use Lagrange's method to reduce $q=x^2+4xy+5y^2$ to canonical form and determine its sign.
+
+::hint
+**What you need:** complete the square in $x$.
+
+**Steps:**
+1. Write $x^2+4xy=(x+2y)^2-4y^2$.
+2. Collect what is left in $y$.
+
+::solution
+$$q=(x+2y)^2-4y^2+5y^2=(x+2y)^2+y^2.$$
+With $u=x+2y$ and $v=y$: $q=u^2+v^2$. Both coefficients are positive, so $q$ is positive definite ($q=0$ only when $u=v=0$, that is $x=y=0$).
+
+**Answer.** $q=u^2+v^2$, positive definite.
+:::
+
+:::exercise
+Find $m$ such that $q=x^2+y^2+z^2+2mxy$ is positive definite.
+
+::hint
+**What you need:** Sylvester's criterion.
+
+**Steps:**
+1. Write the matrix of $q$ (the coefficient $2m$ of $xy$ is halved).
+2. Require all three leading principal minors to be positive.
+
+::solution
+The matrix is $A=\begin{pmatrix}1&m&0\\m&1&0\\0&0&1\end{pmatrix}$. The leading principal minors are $\Delta_1=1>0$, $\Delta_2=1-m^2$, $\Delta_3=\det A=1-m^2$. We need $1-m^2>0$.
+
+**Answer.** $-1<m<1$.
 :::
 
 :::exercise Applied

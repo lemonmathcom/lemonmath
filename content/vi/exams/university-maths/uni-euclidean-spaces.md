@@ -127,6 +127,39 @@ Vậy đường xu hướng là $y=1{,}5+x$, và dự đoán tuần $4$ bán kho
 - **Giải $Ax=b$ trực tiếp** khi hệ vô nghiệm. Hãy chuyển sang hệ chuẩn $A^TA\hat x=A^Tb$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Không gian Euclid mang hình học quen thuộc của lớp 10, lớp 12 (độ dài, góc, vuông góc, hình chiếu) vào mọi không gian vectơ. Các câu hỏi trong đề thi phần lớn xoay quanh tích vô hướng và phép chiếu, nên hai công thức cần thuộc lòng là $\cos\varphi=\dfrac{\langle u,v\rangle}{\|u\|\|v\|}$ và hình chiếu lên $\operatorname{span}\{e\}$ bằng $\dfrac{\langle b,e\rangle}{\langle e,e\rangle}e$.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Kiểm tra tích vô hướng | "chứng minh $\langle\cdot,\cdot\rangle$ là tích vô hướng" | kiểm tra đối xứng, tuyến tính, và $\langle u,u\rangle>0$ với $u\neq0$ (thường bằng cách tách bình phương) |
+| Độ dài, góc, trực giao | tích vô hướng cho bằng tích phân hay công thức lạ | áp dụng đúng định nghĩa đã cho, không dùng tích vô hướng thông thường |
+| Gram–Schmidt | "trực chuẩn hoá" | trừ dần hình chiếu lên các vectơ đã có, rồi chia cho độ dài |
+| Phần bù trực giao | "tìm $W^\perp$" | giải hệ $\langle x,w_i\rangle=0$ với $w_i$ sinh ra $W$ |
+| Hình chiếu, khoảng cách | "hình chiếu của $b$ lên $W$", "khoảng cách từ $b$ đến $W$" | cần cơ sở **trực giao** của $W$; khoảng cách là $\|b-\operatorname{proj}_Wb\|$ |
+| Bình phương tối thiểu | "đường thẳng khớp nhất" | giải hệ chuẩn $A^TA\hat x=A^Tb$ |
+
+:::example Phần bù trực giao trong $\mathbb R^4$ (đề thi)
+Cho $W=\operatorname{span}\{(1;1;0;1),(1;0;1;1)\}\subset\mathbb R^4$. Tìm một cơ sở và số chiều của $W^\perp$.
+
+**Lời giải.** Vectơ $x=(x_1;x_2;x_3;x_4)$ thuộc $W^\perp$ khi và chỉ khi nó trực giao với cả hai vectơ sinh:
+$$\begin{cases}x_1+x_2+x_4=0\\x_1+x_3+x_4=0\end{cases}$$
+Chọn $x_1=a$, $x_4=b$ tự do, ta có $x_2=x_3=-a-b$. Vậy
+$$x=a(1;-1;-1;0)+b(0;-1;-1;1).$$
+Hai vectơ này độc lập, nên $\dim W^\perp=2$ với cơ sở $\{(1;-1;-1;0),(0;-1;-1;1)\}$. Kiểm tra: $\dim W+\dim W^\perp=2+2=4$, đúng bằng số chiều của $\mathbb R^4$.
+:::
+
+:::example Hình chiếu lên một mặt phẳng và khoảng cách (đề thi)
+Cho $u_1=(1;0;1)$, $u_2=(1;1;-1)$ và $b=(2;1;4)$. Tìm hình chiếu trực giao của $b$ lên $W=\operatorname{span}\{u_1,u_2\}$ và khoảng cách từ $b$ đến $W$.
+
+**Lời giải.** Trước hết, $\langle u_1,u_2\rangle=1+0-1=0$, nên $\{u_1,u_2\}$ là cơ sở trực giao của $W$ và ta được dùng công thức chiếu từng phần:
+$$\operatorname{proj}_Wb=\frac{\langle b,u_1\rangle}{\|u_1\|^2}u_1+\frac{\langle b,u_2\rangle}{\|u_2\|^2}u_2=\frac62u_1+\frac{-1}3u_2=\left(\frac83;-\frac13;\frac{10}3\right).$$
+Phần còn lại $b-\operatorname{proj}_Wb=\left(-\frac23;\frac43;\frac23\right)$ trực giao với cả $u_1$ và $u_2$ (bạn có thể kiểm tra), và độ dài của nó là khoảng cách:
+$$d(b,W)=\frac13\sqrt{4+16+4}=\frac{2\sqrt6}3.$$
+Lưu ý quan trọng: công thức cộng từng hình chiếu chỉ đúng khi cơ sở trực giao. Nếu đề cho hai vectơ không trực giao, hãy làm Gram–Schmidt trước.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -255,6 +288,41 @@ $$v_3=x^2-\frac{2/3}{2}\cdot1-0\cdot x=x^2-\frac13.$$
 Ba đa thức $1$, $x$, $x^2-\frac13$ đôi một trực giao. Chúng là các đa thức Legendre đầu tiên (sai khác hằng số), được dùng nhiều trong vật lí và trong tính gần đúng tích phân.
 
 **Đáp số.** $1$, $x$, $x^2-\frac13$.
+:::
+
+:::exercise
+Tìm các vectơ đơn vị trực giao với cả $u=(1;2;2)$ và $v=(2;1;-2)$.
+
+::hint
+**Kiến thức:** trong $\mathbb R^3$, tích có hướng $u\times v$ trực giao với cả $u$ và $v$.
+
+**Các bước:**
+1. Tính $u\times v$.
+2. Chia cho độ dài, nhớ lấy cả hai hướng.
+
+::solution
+$$u\times v=\left(2\cdot(-2)-2\cdot1;\ 2\cdot2-1\cdot(-2);\ 1\cdot1-2\cdot2\right)=(-6;6;-3)=-3(2;-2;1).$$
+Vectơ $(2;-2;1)$ có độ dài $3$. Không gian các vectơ trực giao với $u$, $v$ có số chiều $1$, nên có đúng hai vectơ đơn vị.
+
+**Đáp số.** $\pm\dfrac13(2;-2;1)$.
+:::
+
+:::exercise
+Chứng minh công thức $\langle u,v\rangle=2u_1v_1+u_1v_2+u_2v_1+u_2v_2$ xác định một tích vô hướng trên $\mathbb R^2$.
+
+::hint
+**Kiến thức:** ba tiên đề của tích vô hướng; tách bình phương để chứng minh tính xác định dương.
+
+**Các bước:**
+1. Kiểm tra đối xứng và tuyến tính theo $u$.
+2. Viết $\langle u,u\rangle$ thành tổng các bình phương.
+
+::solution
+Đổi vai trò $u$ và $v$ không làm thay đổi biểu thức, nên có tính đối xứng. Biểu thức là bậc nhất theo $u_1$, $u_2$, nên tuyến tính theo $u$. Cuối cùng,
+$$\langle u,u\rangle=2u_1^2+2u_1u_2+u_2^2=u_1^2+(u_1+u_2)^2\geq0,$$
+và bằng $0$ khi và chỉ khi $u_1=0$ và $u_1+u_2=0$, tức $u=0$.
+
+**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng

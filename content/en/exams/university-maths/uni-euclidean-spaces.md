@@ -127,6 +127,39 @@ Therefore the trend line is $y=1.5+x$, predicting about $5.5$ hundred cups in we
 - **Trying to solve $Ax=b$ directly** when it has no solution. Switch to the normal equations $A^TA\hat x=A^Tb$.
 :::
 
+## Common exam question types
+
+Euclidean spaces carry the familiar school geometry (length, angle, perpendicularity, projection) into every vector space. Most exam questions revolve around the inner product and projections, so learn two formulas by heart: $\cos\varphi=\dfrac{\langle u,v\rangle}{\|u\|\|v\|}$, and the projection onto $\operatorname{span}\{e\}$ is $\dfrac{\langle b,e\rangle}{\langle e,e\rangle}e$.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Checking an inner product | "prove $\langle\cdot,\cdot\rangle$ is an inner product" | check symmetry, linearity, and $\langle u,u\rangle>0$ for $u\neq0$ (often by completing the square) |
+| Length, angle, orthogonality | an inner product given by an integral or an unusual formula | apply the given definition exactly, not the usual dot product |
+| Gram–Schmidt | "orthonormalise" | subtract the projections onto the vectors found so far, then divide by the length |
+| Orthogonal complement | "find $W^\perp$" | solve $\langle x,w_i\rangle=0$ for vectors $w_i$ spanning $W$ |
+| Projection and distance | "the projection of $b$ onto $W$", "the distance from $b$ to $W$" | you need an **orthogonal** basis of $W$; the distance is $\|b-\operatorname{proj}_Wb\|$ |
+| Least squares | "the line of best fit" | solve the normal equations $A^TA\hat x=A^Tb$ |
+
+:::example An orthogonal complement in $\mathbb R^4$ (exam style)
+Let $W=\operatorname{span}\{(1, 1, 0, 1),(1, 0, 1, 1)\}\subset\mathbb R^4$. Find a basis and the dimension of $W^\perp$.
+
+**Solution.** A vector $x=(x_1,x_2,x_3,x_4)$ lies in $W^\perp$ if and only if it is orthogonal to both spanning vectors:
+$$\begin{cases}x_1+x_2+x_4=0\\x_1+x_3+x_4=0\end{cases}$$
+With $x_1=a$ and $x_4=b$ free, we get $x_2=x_3=-a-b$. So
+$$x=a(1, -1, -1, 0)+b(0, -1, -1, 1).$$
+These two vectors are independent, so $\dim W^\perp=2$ with basis $\{(1, -1, -1, 0),(0, -1, -1, 1)\}$. Check: $\dim W+\dim W^\perp=2+2=4$, exactly the dimension of $\mathbb R^4$.
+:::
+
+:::example Projection onto a plane and distance (exam style)
+Let $u_1=(1, 0, 1)$, $u_2=(1, 1, -1)$ and $b=(2, 1, 4)$. Find the orthogonal projection of $b$ onto $W=\operatorname{span}\{u_1,u_2\}$ and the distance from $b$ to $W$.
+
+**Solution.** First, $\langle u_1,u_2\rangle=1+0-1=0$, so $\{u_1,u_2\}$ is an orthogonal basis of $W$ and we may project piece by piece:
+$$\operatorname{proj}_Wb=\frac{\langle b,u_1\rangle}{\|u_1\|^2}u_1+\frac{\langle b,u_2\rangle}{\|u_2\|^2}u_2=\frac62u_1+\frac{-1}3u_2=\left(\frac83,-\frac13,\frac{10}3\right).$$
+What is left, $b-\operatorname{proj}_Wb=\left(-\frac23,\frac43,\frac23\right)$, is orthogonal to both $u_1$ and $u_2$ (you can check), and its length is the distance:
+$$d(b,W)=\frac13\sqrt{4+16+4}=\frac{2\sqrt6}3.$$
+An important caution: adding the separate projections works only for an orthogonal basis. If the question gives two non-orthogonal vectors, apply Gram–Schmidt first.
+:::
+
 ## Key terms
 
 :::terms
@@ -255,6 +288,41 @@ $$v_3=x^2-\frac{2/3}{2}\cdot1-0\cdot x=x^2-\frac13.$$
 The three polynomials $1$, $x$, $x^2-\frac13$ are pairwise orthogonal. Up to constant factors they are the first Legendre polynomials, widely used in physics and in numerical integration.
 
 **Answer.** $1$, $x$, $x^2-\frac13$.
+:::
+
+:::exercise
+Find the unit vectors orthogonal to both $u=(1, 2, 2)$ and $v=(2, 1, -2)$.
+
+::hint
+**What you need:** in $\mathbb R^3$ the cross product $u\times v$ is orthogonal to both $u$ and $v$.
+
+**Steps:**
+1. Compute $u\times v$.
+2. Divide by its length, remembering both directions.
+
+::solution
+$$u\times v=\left(2\cdot(-2)-2\cdot1,\ 2\cdot2-1\cdot(-2),\ 1\cdot1-2\cdot2\right)=(-6, 6, -3)=-3(2, -2, 1).$$
+The vector $(2, -2, 1)$ has length $3$. The space of vectors orthogonal to $u$ and $v$ has dimension $1$, so there are exactly two unit vectors.
+
+**Answer.** $\pm\dfrac13(2, -2, 1)$.
+:::
+
+:::exercise
+Prove that $\langle u,v\rangle=2u_1v_1+u_1v_2+u_2v_1+u_2v_2$ defines an inner product on $\mathbb R^2$.
+
+::hint
+**What you need:** the three inner product axioms; complete the square to prove positive definiteness.
+
+**Steps:**
+1. Check symmetry and linearity in $u$.
+2. Write $\langle u,u\rangle$ as a sum of squares.
+
+::solution
+Swapping $u$ and $v$ leaves the expression unchanged, so it is symmetric. It is of first degree in $u_1$, $u_2$, so it is linear in $u$. Finally,
+$$\langle u,u\rangle=2u_1^2+2u_1u_2+u_2^2=u_1^2+(u_1+u_2)^2\geq0,$$
+with equality if and only if $u_1=0$ and $u_1+u_2=0$, that is $u=0$.
+
+**Answer.** Proved.
 :::
 
 :::exercise Applied
