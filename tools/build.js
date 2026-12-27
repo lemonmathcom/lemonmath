@@ -1276,14 +1276,9 @@ function homePage(lang, latestCount, totalCount) {
     // mũi tên"), as a plain text link, not a button ("học tiếp chỉ nên là 1 đường link"); CSS puts it in column 1, row 2 of the grid.
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
     audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) +
-    '<a class="home-continue" href="#grades" hidden>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + ' <span class="hc-arrow" aria-hidden="true">➜</span></a>' +
+    '<a class="home-continue" href="#grades" hidden><span class="hc-leaf" aria-hidden="true">🍋</span>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + ' <span class="hc-arrow" aria-hidden="true">➜</span></a>' +
     '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var a=document.currentScript.previousElementSibling;a.setAttribute("href",l.u);if(l.t)a.setAttribute("title",l.t);a.hidden=false;}catch(e){}})();</script>' +
     '</nav>' +
-    // a short way into a live test (25/12/2026, owner: "cần một lối vào ngắn gọn, tại đó cho nhập mã bài kiểm tra … có thể ở ngay
-    // trên trang chính"): type the 6-digit code here, the join page opens with it filled in and asks only for the name
-    (LIVE_DB ? '<form class="home-code" action="' + relDir(d, joinDir(lang)) + '" method="get"><label for="hc-m">' + esc(lang === 'vi' ? 'Có mã bài kiểm tra?' : 'Have a test code?') + '</label>' +
-      '<input id="hc-m" name="m" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="123 456" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*">' +
-      '<button class="btn" type="submit">' + esc(lang === 'vi' ? 'Vào bài' : 'Join') + '</button></form>' : '') +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
@@ -2653,11 +2648,20 @@ function journeyPage(lang) {
     scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/mistakes.js', 'assets/plan.js', 'assets/week-note.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/mistakes.js', 'assets/plan.js', 'assets/week-note.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
 }
 
+/* A small box on the students' page for the 6-digit code of a live test (26/12/2026, owner: "ô nổi nhỏ, gọn, tinh tế 'Nhập mã bài
+   kiểm tra của bạn' ở trong mục học sinh"; it was on the home page for a day and made the first screen busier). The join page opens
+   with the code filled in and asks only for the name. */
+function codeBox(lang, d) {
+  const vi = lang === 'vi', ph = vi ? 'Nhập mã bài kiểm tra của bạn' : 'Enter your test code';
+  return '<form class="in-code" action="' + relDir(d, joinDir(lang)) + '" method="get" role="search" aria-label="' + esc(ph) + '">' +
+    '<input name="m" inputmode="numeric" autocomplete="off" maxlength="7" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*" placeholder="' + esc(ph) + '" aria-label="' + esc(ph) + '">' +
+    '<button type="submit" aria-label="' + esc(vi ? 'Vào bài' : 'Join') + '" title="' + esc(vi ? 'Vào bài' : 'Join') + '"><span aria-hidden="true">→</span></button></form>';
+}
 function insightPage(lang) {
   const d = insightDir(lang), alt = insightDir(other(lang)), copy = INSIGHT[lang];
   const body = `<article class="insight">
     <header class="in-hero">
-      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${lang === 'vi' ? 'Chọn lớp để nhận bài gợi ý hoặc tự chọn chủ đề.' : 'Choose a grade for suggested practice or pick a topic.'}</p></div>
+      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${lang === 'vi' ? 'Chọn lớp để nhận bài gợi ý hoặc tự chọn chủ đề.' : 'Choose a grade for suggested practice or pick a topic.'}</p>${LIVE_DB ? codeBox(lang, d) : ''}</div>
       <div class="in-art" aria-hidden="true"><div class="in-orbit"></div><span class="in-formula">y = x²</span><span class="in-pi">π</span><span class="in-sqrt">√</span><span class="in-spark">✧</span></div>
     </header>
     <noscript><p>${esc(UI[lang].noJs)} <a href="${relDir(d, homeDir(lang))}">${esc(UI[lang].home)}</a></p></noscript>
