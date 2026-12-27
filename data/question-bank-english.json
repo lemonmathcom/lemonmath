@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 56887,
+  "questionCount": 56897,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "e03e7e7136e4b9c6e3d684fe": {"source":"[[LM0]]Chỉ đếm các chấm trong hộp A. Có [[LMONE1]] cây bút.[[LM2]]\n[[LM3]]Vậy chọn [[LM4]]B[[LM5]].[[LM6]]\n","en":"[[LM0]]Only count the dots in box A. There is [[LMONE1]] pen.[[LM2]]\n[[LM3]]So choose [[LM4]]B[[LM5]].[[LM6]]"},
@@ -73033,6 +73033,18 @@
     "df52a6ccacd6e848d9202a39": {"source":"[[LM0]]Tích phân [[LM1]] có giá trị bằng[[LM2]]\n","en":"[[LM0]]What is the value of the integral [[LM1]]?[[LM2]]\n"},
     "7074554d2f84df3ed40c497a": {"source":"[[LM0]]Các số nguyên tố nhỏ hơn [[LM1]] là [[LM2]], [[LM3]], [[LM4]], [[LM5]], [[LM6]], [[LM7]], [[LM8]], [[LM9]], [[LM10]], [[LM11]], [[LM12]], [[LM13]]. Số lớn nhất trong các số này là [[LM14]].[[LM15]]\n","en":"[[LM0]]The prime numbers less than [[LM1]] are [[LM2]], [[LM3]], [[LM4]], [[LM5]], [[LM6]], [[LM7]], [[LM8]], [[LM9]], [[LM10]], [[LM11]], [[LM12]], [[LM13]]. The largest number among these is [[LM14]].[[LM15]]\n"},
     "443ceb6c91a545491b488abd": {"source":"[[LM0]]Số thập phân [[LM1]] có số đối là[[LM2]]\n","en":"[[LM0]]What is the additive inverse of [[LM1]]?[[LM2]]\n"},
-    "d07eab1152493b2f0d223528": {"source":"[[LM0]]Số đối của số thập phân [[LM1]] là [[LM2]]. Số đối của [[LM3]] là [[LM4]]. Vậy chọn đáp án D.[[LM5]]\n","en":"[[LM0]]The opposite of the decimal number [[LM1]] is [[LM2]]. The opposite of [[LM3]] is [[LM4]]. Therefore, choose answer D.[[LM5]]\n"}
+    "d07eab1152493b2f0d223528": {"source":"[[LM0]]Số đối của số thập phân [[LM1]] là [[LM2]]. Số đối của [[LM3]] là [[LM4]]. Vậy chọn đáp án D.[[LM5]]\n","en":"[[LM0]]The opposite of the decimal number [[LM1]] is [[LM2]]. The opposite of [[LM3]] is [[LM4]]. Therefore, choose answer D.[[LM5]]\n"},
+    "5179018a9d2fb86167584ec0": {"source":"Đề kiểm tra cuối kì II môn Toán lớp [[LM0]] - Kết nối tri thức với cuộc sống","en":"Second-semester final mathematics exam for Grade [[LM0]] – Connecting Knowledge with Life"},
+    "a878f1819e470fc2e655cf13": {"source":"[[LM0]]Số nào sau đây không thuộc tập hợp số tự nhiên?[[LM1]]\n","en":"[[LM0]]Which of the following numbers is not a natural number?[[LM1]]\n"},
+    "7bae41a6f1948c1cfd9fac28": {"source":"[[LM0]]Ta có [[LM1]] là phân số không phải là số tự nhiên nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The fraction [[LM1]] is not a natural number, so [[LM2]].[[LM3]]\n"},
+    "0bc559bd9babedcc04984464": {"source":"[[LM0]]Hình vuông [[LM1]] có [[LM2]], diện tích của hình vuông đó là[[LM3]]\n","en":"[[LM0]]In square [[LM1]], [[LM2]]. What is the area of the square?[[LM3]]\n"},
+    "3e3e29eee2cb64fac940729c": {"source":"[[LM0]][[LM1]]. Vậy tiệm cận ngang là [[LM2]].[[LM3]]\n","en":"[[LM0]][[LM1]]. Hence the horizontal asymptote is [[LM2]].[[LM3]]\n"},
+    "3d47fcf72c24ffa25ec50c74": {"source":"Tìm tiệm cận ngang","en":"Finding the horizontal asymptote"},
+    "dbf9b7ec978fb5efc9ba19bb": {"source":"[[LM0]]Chia đa thức [[LM1]] cho đơn thức [[LM2]]. Thương là đa thức nào?[[LM3]]\n","en":"[[LM0]]Divide the polynomial [[LM1]] by the monomial [[LM2]]. Which polynomial is the quotient?[[LM3]]\n"},
+    "290ade24048a953566306c96": {"source":"[[LM0]][[LM1]]. Vậy thương là [[LM2]].[[LM3]]\n","en":"[[LM0]][[LM1]]. Thus the quotient is [[LM2]].[[LM3]]\n"},
+    "663d0722093a6d862e760939": {"source":"[[LM0]]Bậc của đa thức là số mũ lớn nhất của biến trong đa thức. Trong [[LM1]], số mũ lớn nhất là [[LM2]].[[LM3]]\n","en":"[[LM0]]The degree of a nonzero polynomial in one variable is the highest exponent with a nonzero coefficient. In [[LM1]], this exponent is [[LM2]].[[LM3]]\n"},
+    "95f83a7ced94281a48ec912b": {"source":"[[LM0]]Giá trị nhỏ nhất của hàm số [[LM1]] trên đoạn [[LM2]] là:[[LM3]]\n","en":"[[LM0]]What is the minimum value of the function [[LM1]] on the interval [[LM2]]?[[LM3]]\n"},
+    "1d2d981d3c5ddcc26d743e64": {"source":"[[LM0]][[LM1]]. Trên đoạn [[LM2]], [[LM3]] nên hàm số đồng biến. Giá trị nhỏ nhất là [[LM4]].[[LM5]]\n","en":"[[LM0]][[LM1]]. On the interval [[LM2]], we have [[LM3]], so the function is increasing. Its minimum value is [[LM4]].[[LM5]]\n"},
+    "e22c545340ac2aae73dd15cd": {"source":"[[LM0]]Đa thức [[LM1]] có số mũ lớn nhất của biến là [[LM2]], nên bậc của đa thức là [[LM3]]. Chọn B.[[LM4]]\n","en":"[[LM0]]In the polynomial [[LM1]], the highest exponent of the variable is [[LM2]], so the degree is [[LM3]]. The answer is B.[[LM4]]\n"}
   }
 }

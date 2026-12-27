@@ -2540,6 +2540,16 @@
    "grade": 0,
    "href": "",
    "title": "TRƯỜNG THPT NGUYỄN TRÃI KIỂM TRA GIỮA HỌC KỲ II - NĂM HỌC 2025 - 2026"
+  },
+  "4bcjh6": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KỲ I NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 12 – TRƯỜNG THPT LÊ HỒNG PHONG TỔ TOÁN - KHTN"
+  },
+  "2f4wgm": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối kì II môn Toán lớp 7 - Kết nối tri thức với cuộc sống"
   }
  },
  "questions": [
@@ -117118,6 +117128,216 @@
    "options": [],
    "answer": "x = -21",
    "solution": "$\\dfrac{x}{6}=\\dfrac{-7}{2}\\Rightarrow 2x=-42\\Rightarrow x=-21$.",
+   "variant": false
+  },
+  {
+   "code": "32dbpx",
+   "anchor": "32dbpx-013-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Số đối của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{3}{5}$ là",
+   "options": [
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{3}{5}$",
+    "$-\\dfrac{3}{5}$",
+    "$0$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của phân số $\\dfrac{3}{5}$ là $-\\dfrac{3}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "4tinqd",
+   "anchor": "4tinqd-008-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây không thuộc tập hợp số tự nhiên?",
+   "options": [
+    "$\\dfrac{2}{5}$",
+    "0",
+    "2022",
+    "7"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{2}{5}$ là phân số không phải là số tự nhiên nên $\\dfrac{2}{5} \\notin \\mathbb{N}$.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của $\\dfrac{-7}{13}$ là:",
+   "options": [
+    "$\\dfrac{7}{13}$",
+    "$\\dfrac{13}{-7}$",
+    "$\\dfrac{13}{7}$",
+    "0"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $\\dfrac{-7}{13}$ là $-\\left(\\dfrac{-7}{13}\\right) = \\dfrac{7}{13}$.",
+   "variant": false
+  },
+  {
+   "code": "4tinqd",
+   "anchor": "4tinqd-008-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình vuông $ABCD$ có $AB = 3\\text{ cm}$, diện tích của hình vuông đó là",
+   "options": [
+    "$3\\,\\mathrm{cm}^2$",
+    "$9\\,\\mathrm{cm}^2$",
+    "$12\\,\\mathrm{cm}^2$",
+    "$81\\,\\mathrm{cm}^2$"
+   ],
+   "answer": "B",
+   "solution": "$S=AB^2=3^2=9\\,\\mathrm{cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "4bcjh6",
+   "anchor": "4bcjh6-001-r15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g12/asymptotes",
+   "skill": "Tìm tiệm cận ngang",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị hàm số $y=\\dfrac{1+2x}{x-1}$ có đường tiệm cận ngang là:",
+   "options": [
+    "$x=1$",
+    "$y=1$",
+    "$x=2$",
+    "$y=2$"
+   ],
+   "answer": "D",
+   "solution": "$\\lim_{x\\to\\pm\\infty}\\dfrac{1+2x}{x-1}=\\lim_{x\\to\\pm\\infty}\\left(2+\\dfrac{3}{x-1}\\right)=2$. Vậy tiệm cận ngang là $y=2$.",
+   "variant": false
+  },
+  {
+   "code": "s2uxxe",
+   "anchor": "s2uxxe-014-06",
+   "type": "mc",
+   "title": "6",
+   "lesson": "g9/cube-roots",
+   "skill": "Căn bậc ba",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị $\\sqrt[3]{\\frac{1}{8}}$ bằng",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{1}{4}$",
+    "$-\\frac{1}{4}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt[3]{\\frac{1}{8}} = \\frac{\\sqrt[3]{1}}{\\sqrt[3]{8}} = \\frac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "jpi2xa",
+   "anchor": "jpi2xa-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/dividing-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chia đa thức $6x^3-4x$ cho đơn thức $-2x$. Thương là đa thức nào?",
+   "options": [
+    "$-3x^2 - 2$",
+    "$x^2 - 2$",
+    "$-3x^2 + 2$",
+    "$x^2 + 2$"
+   ],
+   "answer": "C",
+   "solution": "$6x^3-4x=(-2x)(-3x^2+2)$. Vậy thương là $-3x^2+2$.",
+   "variant": false
+  },
+  {
+   "code": "2f4wgm",
+   "anchor": "2f4wgm-009-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đa thức một biến $A(x) = 100x - 5 + 2x^3$ có bậc là:",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "100"
+   ],
+   "answer": "B",
+   "solution": "Bậc của đa thức là số mũ lớn nhất của biến trong đa thức. Trong $A(x) = 100x - 5 + 2x^3$, số mũ lớn nhất là 3.",
+   "variant": false
+  },
+  {
+   "code": "4bcjh6",
+   "anchor": "4bcjh6-001-r14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g12/max-min-values",
+   "skill": "Tìm GTLN, GTNN",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị nhỏ nhất của hàm số $y=x^2-2x+3$ trên đoạn $[2;4]$ là:",
+   "options": [
+    "3",
+    "-1",
+    "0",
+    "1"
+   ],
+   "answer": "A",
+   "solution": "$y' = 2x - 2$. Trên đoạn $[2; 4]$, $y' \\ge 0$ nên hàm số đồng biến. Giá trị nhỏ nhất là $y(2) = 2^2 - 2(2) + 3 = 3$.",
+   "variant": false
+  },
+  {
+   "code": "lbl3tu",
+   "anchor": "lbl3tu-001-r10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đa thức $H(x) = \\dfrac{1}{4}x^5 - 3x^2 + 2x + 9$ là:",
+   "options": [
+    "9.",
+    "5.",
+    "2.",
+    "$\\dfrac{1}{4}$."
+   ],
+   "answer": "B",
+   "solution": "Đa thức $H(x) = \\frac{1}{4}x^5 - 3x^2 + 2x + 9$ có số mũ lớn nhất của biến là $5$, nên bậc của đa thức là $5$. Chọn B.",
    "variant": false
   }
  ]
