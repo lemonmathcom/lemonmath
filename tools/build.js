@@ -568,7 +568,9 @@ function spreadHtml(lang, url, title) {
   const T = UI[lang];
   const fb = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
   const mail = 'mailto:?subject=' + encodeURIComponent(T.spreadSubject) + '&body=' + encodeURIComponent(T.spreadBody + '\n' + title + '\n' + url);
-  return '<section class="spread" data-nosnippet aria-labelledby="spread-h">\n  <div class="spread-in">' + mascot({ cls: 'spread-mark', mood: 'wow' }) + '<div><h2 id="spread-h">' + esc(T.spreadH) + '</h2>\n  <p>' + esc(T.spreadP) + '</p>\n' +
+  // Gọn gàng (27/12/2026): the owner found the big yellow band too large on a phone ("nên nhỏ gọn tinh tế hơn"), so it is
+  // now one slim row: a small lemon and the question, then the share button and the small menu. No paragraph.
+  return '<section class="spread" data-nosnippet aria-labelledby="spread-h">\n  <div class="spread-in"><div class="spread-t">' + mascot({ cls: 'spread-mark' }) + '<h2 id="spread-h">' + esc(T.spreadH) + '</h2></div>\n' +
     // Gọn nút (18/12/2026): one share button (the phone's share sheet, or copy the link on a computer); Zalo, Facebook,
     // Email and "copy the link" wait in a small menu beside it instead of five buttons in a row.
     // Zalo (16/12/2026): Vietnamese parents and teachers mostly pass links on through Zalo, which has no simple
@@ -578,7 +580,7 @@ function spreadHtml(lang, url, title) {
     (T.spreadZalo ? '<button type="button" class="zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button>' : '') +
     '<a href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a>' +
     '<a href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a>' +
-    '<button type="button" class="copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></div></details></div></div></div>\n</section>\n';
+    '<button type="button" class="copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></div></details></div></div>\n</section>\n';
 }
 
 // "Report a mistake" in the footer: an email to Lemonmath with the page's title and address filled in, so a parent or
