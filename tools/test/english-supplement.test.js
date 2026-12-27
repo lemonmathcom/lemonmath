@@ -29,3 +29,16 @@ test('English book titles link to the same lesson IDs', () => {
   assert.equal(ch.lessons[0].id, 'sach-v-test');
   assert.equal(ch.lessons[0].content.en.meta.title, 'Integers');
 });
+
+test('Supplement preserves all protected values and Vietnamese letters used as mathematical data', () => {
+  const { validate } = require('../question-bank-english');
+  const entries = Object.values(require('../../data/english-supplement.json'));
+  assert.ok(entries.length);
+  for (const { source, en } of entries) {
+    validate(source, en);
+    assert.doesNotMatch(en, /◆/);
+    for (const phrase of ['SƠN LA', 'HOA HỒNG']) {
+      if (source.includes(phrase)) assert.ok(en.includes(phrase));
+    }
+  }
+});

@@ -251,7 +251,7 @@
         <span lang="${lang}">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
     // 'outline': a school outline whose original file is not online; its link opens the lesson
-    const sourceLabel = sourceKind === 'book' ? (lang === 'en' ? 'View this volume' : 'Xem cùng tập') : (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
+    const sourceLabel = lang === 'en' && sourceHref?.startsWith('/vi/tai-lieu/') ? 'Original document (Vietnamese)' : sourceKind === 'book' ? (lang === 'en' ? 'View this volume' : 'Xem cùng tập') : (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
       ? T.sourceLesson
       : sourceKind === 'worksheet' && T.sourceWorksheet
         ? T.sourceWorksheet
