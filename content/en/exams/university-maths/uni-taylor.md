@@ -117,6 +117,51 @@ Therefore the error is under $0.0009$, about $0.5\%$ of $\sin10^\circ\approx0.17
 - **Using a Maclaurin expansion when the variable does not tend to $0$.** For $x\to1$, set $t=x-1$ and expand in $t$.
 :::
 
+## Common exam question types
+
+Taylor's formula is the all-purpose tool of Calculus 1: it handles limits that the table of equivalents cannot, and gives high-order derivatives without differentiating. Exams usually ask it in the forms below.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Expanding a composite function | $f(u(x))$ with $u\to0$ | expand $f(u)$, substitute the expansion of $u(x)$, drop the extra orders |
+| Expanding a product or quotient | $e^x\sin x$, $\dfrac{\sin x}{1+x}$ | multiply two expansions, or write $\frac1{1+x}=1-x+x^2-\dots$ |
+| A "hard" $\frac00$ limit | the numerator cancels up to a high order | expand top and bottom to the lowest non-zero order |
+| The form $\infty-\infty$ | a difference of fractions such as $\frac1{\sin^2x}-\frac1{x^2}$ | combine over a common denominator, then expand |
+| A high-order derivative at $0$ | "find $f^{(n)}(0)$" for large $n$ | read off the coefficient $a_n$ of $x^n$, then $f^{(n)}(0)=n!\,a_n$ |
+| Approximation with an error bound | "with error at most…" | use the Lagrange remainder to choose the degree |
+
+:::example A tenth derivative without differentiating (exam style)
+Let $f(x)=x^2e^x$. Find $f^{(10)}(0)$.
+
+**Solution.** Expanding $e^x=\displaystyle\sum_{k\ge0}\frac{x^k}{k!}$ gives
+$$f(x)=x^2e^x=\sum_{k\ge0}\frac{x^{k+2}}{k!}.$$
+The coefficient of $x^{10}$ comes from $k=8$, so $a_{10}=\dfrac1{8!}$. Since Maclaurin coefficients are $a_n=\dfrac{f^{(n)}(0)}{n!}$,
+$$f^{(10)}(0)=10!\cdot\frac1{8!}=10\cdot9=90.$$
+
+Therefore $f^{(10)}(0)=90$. Compared with differentiating ten times (or using Leibniz's formula), reading off the coefficient is much faster and less error-prone.
+:::
+
+:::example The form $\infty-\infty$ solved with Taylor (exam style)
+Find $\displaystyle\lim_{x\to0}\left(\frac1{\sin^2x}-\frac1{x^2}\right)$.
+
+**Solution.** Combine over a common denominator:
+$$\frac1{\sin^2x}-\frac1{x^2}=\frac{x^2-\sin^2x}{x^2\sin^2x}.$$
+From $\sin x=x-\dfrac{x^3}6+o(x^3)$ we get $\sin^2x=x^2-\dfrac{x^4}3+o(x^4)$, so the numerator is $\dfrac{x^4}3+o(x^4)$. The denominator $x^2\sin^2x\sim x^4$. Hence
+$$\lim_{x\to0}\frac{\frac{x^4}3+o(x^4)}{x^4}=\frac13.$$
+
+Therefore the limit is $\dfrac13$. Replacing $\sin x\sim x$ at the start would give $0$, which is wrong; L'Hôpital would need four differentiations.
+:::
+
+:::graph Maclaurin polynomials of degree $1$, $3$, $5$ hug $y=\sin x$ over wider and wider ranges
+alt: The graph of y equals sin x with the three polynomials x, x minus x cubed over 6, and x minus x cubed over 6 plus x to the fifth over 120; near the origin all three match sin x, and the higher the degree, the wider the range over which the polynomial follows sin x closely
+x: -5..5
+y: -2..2
+plot: sin(x)
+plot: x ; dashed
+plot: x-x^3/6 ; dashed
+plot: x-x^3/6+x^5/120 ; dashed
+:::
+
 ## Key terms
 
 :::terms
@@ -251,6 +296,43 @@ $$|R_3(0.1)|=\frac{6}{(1+c)^4}\cdot\frac{0.1^4}{24}\leq\frac{0.1^4}{4}=0.000025.
 Therefore $\ln1.1\approx0.09533$ with an error of at most $0.000025$. The true value is $0.095310\ldots$
 
 **Answer.** $\ln1.1\approx0.09533$, error at most $0.000025$.
+:::
+
+:::exercise
+Let $f(x)=\arctan(x^2)$. Find $f^{(6)}(0)$.
+
+::hint
+**What you need:** $\arctan u=u-\dfrac{u^3}3+o(u^3)$; $f^{(n)}(0)=n!\,a_n$.
+
+**Steps:**
+1. Substitute $u=x^2$ to get the expansion up to $x^6$.
+2. Read off the coefficient of $x^6$.
+
+::solution
+Substituting $u=x^2$: $\arctan(x^2)=x^2-\dfrac{x^6}3+o(x^6)$. The coefficient of $x^6$ is $a_6=-\dfrac13$, so
+$$f^{(6)}(0)=6!\cdot\left(-\frac13\right)=-\frac{720}3=-240.$$
+
+**Answer.** $-240$.
+:::
+
+:::exercise
+Find $\displaystyle\lim_{x\to0}\frac{\cos x-e^{-x^2/2}}{x^4}$.
+
+::hint
+**What you need:** expand $\cos x$ and $e^u$ with $u=-\dfrac{x^2}2$ up to $x^4$.
+
+**Steps:**
+1. Write both expansions up to $x^4$.
+2. Subtract and divide by $x^4$.
+
+::solution
+We have $\cos x=1-\dfrac{x^2}2+\dfrac{x^4}{24}+o(x^4)$ and
+$$e^{-x^2/2}=1-\frac{x^2}2+\frac12\left(\frac{x^2}2\right)^2+o(x^4)=1-\frac{x^2}2+\frac{x^4}8+o(x^4).$$
+Subtracting: $\cos x-e^{-x^2/2}=\left(\dfrac1{24}-\dfrac18\right)x^4+o(x^4)=-\dfrac{x^4}{12}+o(x^4)$. Hence the limit is $-\dfrac1{12}$.
+
+The two functions agree up to order two, so expanding only to $x^2$ would not show the difference.
+
+**Answer.** $-\dfrac1{12}$.
 :::
 
 :::exercise Applied

@@ -117,6 +117,51 @@ Vậy sai số dưới $0{,}0009$, tức là khoảng $0{,}5\%$ của $\sin10^\c
 - **Dùng khai triển Maclaurin khi biến không tiến tới $0$.** Với $x\to1$, hãy đặt $t=x-1$ rồi mới khai triển theo $t$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Công thức Taylor là công cụ "vạn năng" của Giải tích 1: nó giải được những giới hạn mà bảng tương đương bó tay, và cho cả đạo hàm cấp cao mà không cần đạo hàm. Đề thi hay hỏi theo các dạng dưới đây.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Khai triển hàm hợp | $f(u(x))$ với $u\to0$ | khai triển $f(u)$, thay $u$ bằng khai triển của $u(x)$, bỏ các bậc thừa |
+| Khai triển tích, thương | $e^x\sin x$, $\dfrac{\sin x}{1+x}$ | nhân hai khai triển, hoặc viết $\frac1{1+x}=1-x+x^2-\dots$ |
+| Giới hạn $\frac00$ "khó" | tử là hiệu triệt tiêu đến bậc cao | khai triển tử và mẫu đến cùng bậc thấp nhất khác $0$ |
+| Dạng $\infty-\infty$ | hiệu hai phân thức như $\frac1{\sin^2x}-\frac1{x^2}$ | quy đồng, rồi khai triển |
+| Đạo hàm cấp cao tại $0$ | "tính $f^{(n)}(0)$" với $n$ lớn | đọc hệ số $a_n$ của $x^n$ rồi $f^{(n)}(0)=n!\,a_n$ |
+| Tính gần đúng có sai số | "với sai số không quá…" | dùng phần dư Lagrange để chọn bậc |
+
+:::example Đạo hàm cấp mười mà không cần đạo hàm (đề thi)
+Cho $f(x)=x^2e^x$. Tính $f^{(10)}(0)$.
+
+**Lời giải.** Khai triển $e^x=\displaystyle\sum_{k\ge0}\frac{x^k}{k!}$, nên
+$$f(x)=x^2e^x=\sum_{k\ge0}\frac{x^{k+2}}{k!}.$$
+Hệ số của $x^{10}$ ứng với $k=8$, tức $a_{10}=\dfrac1{8!}$. Vì hệ số Maclaurin là $a_n=\dfrac{f^{(n)}(0)}{n!}$, ta có
+$$f^{(10)}(0)=10!\cdot\frac1{8!}=10\cdot9=90.$$
+
+Vậy $f^{(10)}(0)=90$. So với việc đạo hàm mười lần (hoặc dùng công thức Leibniz), cách đọc hệ số nhanh hơn nhiều và ít nhầm hơn.
+:::
+
+:::example Dạng $\infty-\infty$ giải bằng Taylor (đề thi)
+Tính $\displaystyle\lim_{x\to0}\left(\frac1{\sin^2x}-\frac1{x^2}\right)$.
+
+**Lời giải.** Quy đồng:
+$$\frac1{\sin^2x}-\frac1{x^2}=\frac{x^2-\sin^2x}{x^2\sin^2x}.$$
+Từ $\sin x=x-\dfrac{x^3}6+o(x^3)$ ta có $\sin^2x=x^2-\dfrac{x^4}3+o(x^4)$, nên tử bằng $\dfrac{x^4}3+o(x^4)$. Mẫu $x^2\sin^2x\sim x^4$. Do đó
+$$\lim_{x\to0}\frac{\frac{x^4}3+o(x^4)}{x^4}=\frac13.$$
+
+Vậy giới hạn bằng $\dfrac13$. Thay $\sin x\sim x$ ngay từ đầu sẽ cho $0$, sai; dùng L'Hôpital thì phải đạo hàm bốn lần.
+:::
+
+:::graph Các đa thức Maclaurin bậc $1$, $3$, $5$ ôm sát $y=\sin x$ ngày càng rộng
+alt: Đồ thị y bằng sin x cùng ba đa thức x, x trừ x mũ 3 chia 6, và x trừ x mũ 3 chia 6 cộng x mũ 5 chia 120; gần gốc toạ độ cả ba trùng với sin x, và đa thức bậc càng cao thì bám sát sin x trên khoảng càng rộng
+x: -5..5
+y: -2..2
+plot: sin(x)
+plot: x ; dashed
+plot: x-x^3/6 ; dashed
+plot: x-x^3/6+x^5/120 ; dashed
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -251,6 +296,43 @@ $$|R_3(0{,}1)|=\frac{6}{(1+c)^4}\cdot\frac{0{,}1^4}{24}\leq\frac{0{,}1^4}{4}=0{,
 Vậy $\ln1{,}1\approx0{,}09533$ với sai số không quá $0{,}000025$. Giá trị đúng là $0{,}095310\ldots$
 
 **Đáp số.** $\ln1{,}1\approx0{,}09533$, sai số không quá $0{,}000025$.
+:::
+
+:::exercise
+Cho $f(x)=\arctan(x^2)$. Tính $f^{(6)}(0)$.
+
+::hint
+**Kiến thức:** $\arctan u=u-\dfrac{u^3}3+o(u^3)$; $f^{(n)}(0)=n!\,a_n$.
+
+**Các bước:**
+1. Thay $u=x^2$ để được khai triển đến $x^6$.
+2. Đọc hệ số của $x^6$.
+
+::solution
+Thay $u=x^2$: $\arctan(x^2)=x^2-\dfrac{x^6}3+o(x^6)$. Hệ số của $x^6$ là $a_6=-\dfrac13$, nên
+$$f^{(6)}(0)=6!\cdot\left(-\frac13\right)=-\frac{720}3=-240.$$
+
+**Đáp số.** $-240$.
+:::
+
+:::exercise
+Tính $\displaystyle\lim_{x\to0}\frac{\cos x-e^{-x^2/2}}{x^4}$.
+
+::hint
+**Kiến thức:** khai triển $\cos x$ và $e^u$ với $u=-\dfrac{x^2}2$ đến $x^4$.
+
+**Các bước:**
+1. Viết hai khai triển đến $x^4$.
+2. Trừ cho nhau và chia cho $x^4$.
+
+::solution
+Ta có $\cos x=1-\dfrac{x^2}2+\dfrac{x^4}{24}+o(x^4)$ và
+$$e^{-x^2/2}=1-\frac{x^2}2+\frac12\left(\frac{x^2}2\right)^2+o(x^4)=1-\frac{x^2}2+\frac{x^4}8+o(x^4).$$
+Trừ cho nhau: $\cos x-e^{-x^2/2}=\left(\dfrac1{24}-\dfrac18\right)x^4+o(x^4)=-\dfrac{x^4}{12}+o(x^4)$. Do đó giới hạn bằng $-\dfrac1{12}$.
+
+Hai hàm trùng nhau đến bậc hai, nên chỉ khai triển đến $x^2$ là chưa đủ để thấy sự khác biệt.
+
+**Đáp số.** $-\dfrac1{12}$.
 :::
 
 :::exercise Vận dụng

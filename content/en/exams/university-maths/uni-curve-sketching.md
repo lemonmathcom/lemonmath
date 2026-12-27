@@ -136,6 +136,53 @@ point: (2, 4) "min"
 - **Mixing up "convex" and "concave" between books.** Always state the sign of $f''$ as well.
 :::
 
+## Common exam question types
+
+Besides a full curve-sketching question, exams often ask shorter questions that require you to read information from the derivatives. These are the most common types.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Maximum and minimum on an interval | "on the interval $[a,b]$" | compare the values at critical points inside the interval and at both endpoints |
+| Number of roots depending on a parameter | "discuss the number of roots of $f(x)=m$" | make the variation table of $f$ and count intersections with the line $y=m$ |
+| Extrema when $f''(x_0)=0$ | the second derivative test is inconclusive | study the sign of $f'$ or use a higher derivative |
+| Oblique asymptotes with roots | $\sqrt{ax^2+bx+c}$ | treat $x\to+\infty$ and $x\to-\infty$ separately, remembering $\sqrt{x^2}=|x|$ |
+| An inequality | "prove $f(x)\ge g(x)$" | study $h=f-g$ and find its minimum, or use convexity |
+| Points of inflection | "convexity, concavity, inflection points" | study the sign of $f''$, including points where $f''$ is undefined |
+
+:::example Counting roots from the graph (exam style)
+Discuss, in terms of $m$, the number of roots of the equation $xe^{-x}=m$.
+
+**Solution.** Consider $f(x)=xe^{-x}$ on $\mathbb{R}$. We have $f'(x)=(1-x)e^{-x}$, which changes from positive to negative at $x=1$, so $f$ increases on $(-\infty,1)$, decreases on $(1,+\infty)$ and has a maximum $f(1)=\dfrac1e$.
+
+At the ends: as $x\to-\infty$, $f(x)\to-\infty$; as $x\to+\infty$, $f(x)=\dfrac x{e^x}\to0^+$. Count the intersections of the graph with the horizontal line $y=m$:
+- $m>\dfrac1e$: no roots;
+- $m=\dfrac1e$: one root, $x=1$;
+- $0<m<\dfrac1e$: two roots, one in $(0, 1)$ and one in $(1,+\infty)$;
+- $m\le0$: one root, in $(-\infty,0]$.
+
+Therefore the number of roots is $0$, $1$, $2$ or $1$ according to the four ranges of $m$ above. The dashed line in the figure is $y=\dfrac1e\approx0.37$.
+:::
+
+:::graph The graph of $y=xe^{-x}$ and the line $y=\dfrac1e$ touching its peak at $x=1$
+alt: The graph rises from very negative values on the left, passes through the origin, peaks at the point (1, 0.37) and then decreases towards the horizontal axis on the right; the dashed horizontal line y equals 1 over e touches the peak exactly
+x: -1.5..6
+y: -2..1
+plot: x*exp(-x)
+hline: 0.3679 ; dashed
+point: (1, 0.3679) "max"
+:::
+
+:::example Maximum and minimum on an interval (exam style)
+Find the largest and smallest values of $f(x)=x-2\sin x$ on the interval $[0,\pi]$.
+
+**Solution.** We have $f'(x)=1-2\cos x$; on $[0,\pi]$, $f'(x)=0\iff\cos x=\dfrac12\iff x=\dfrac\pi3$.
+
+Compare the values:
+$$f(0)=0,\qquad f\left(\frac\pi3\right)=\frac\pi3-\sqrt3\approx-0.685,\qquad f(\pi)=\pi.$$
+
+Therefore the largest value is $\pi$, at $x=\pi$, and the smallest is $\dfrac\pi3-\sqrt3$, at $x=\dfrac\pi3$. A common slip is to forget the endpoints: here the largest value is exactly at an endpoint.
+:::
+
 ## Key terms
 
 :::terms
@@ -273,6 +320,46 @@ For $f(x)=e^x$, $f''(x)=e^x>0$ for every $x$, so $f$ is convex on $\mathbb{R}$ a
 The tangent at $x_0=0$ is $y=f(0)+f'(0)x=1+x$. So $e^x\geq1+x$ for every $x$, with equality only at $x=0$.
 
 **Answer.** Proved.
+:::
+
+:::exercise
+Find the oblique asymptotes of the graph of $y=\sqrt{x^2+2x}$.
+
+::hint
+**What you need:** $\sqrt{x^2}=|x|$; treat the two sides separately.
+
+**Steps:**
+1. For $x\to+\infty$: find $a=\lim\frac yx$ and $b=\lim(y-ax)$.
+2. Do the same for $x\to-\infty$.
+
+::solution
+As $x\to+\infty$: $\dfrac yx=\sqrt{1+\frac2x}\to1$, and
+$$y-x=\frac{(x^2+2x)-x^2}{\sqrt{x^2+2x}+x}=\frac{2x}{\sqrt{x^2+2x}+x}\to1.$$
+Oblique asymptote on the right: $y=x+1$.
+
+As $x\to-\infty$: $\sqrt{x^2+2x}=|x|\sqrt{1+\frac2x}=-x\sqrt{1+\frac2x}$, so $\dfrac yx\to-1$, and
+$$y+x=\frac{(x^2+2x)-x^2}{\sqrt{x^2+2x}-x}=\frac{2x}{\sqrt{x^2+2x}-x}\to\frac{2x}{-2x}=-1.$$
+Oblique asymptote on the left: $y=-x-1$.
+
+**Answer.** $y=x+1$ as $x\to+\infty$ and $y=-x-1$ as $x\to-\infty$.
+:::
+
+:::exercise
+Prove that $\ln x\le x-1$ for every $x>0$, and say when equality holds.
+
+::hint
+**What you need:** study the difference function and find its maximum.
+
+**Steps:**
+1. Let $h(x)=\ln x-x+1$ and compute $h'(x)$.
+2. Make the variation table on $(0,+\infty)$.
+
+::solution
+Consider $h(x)=\ln x-x+1$ on $(0,+\infty)$. We have $h'(x)=\dfrac1x-1$, positive on $(0, 1)$ and negative on $(1,+\infty)$. So $h$ has its largest value at $x=1$, with $h(1)=0$.
+
+Hence $h(x)\le0$, that is $\ln x\le x-1$, with equality if and only if $x=1$. Geometrically, the line $y=x-1$ is the tangent to $y=\ln x$ at $(1, 0)$ and lies above the graph, because $\ln x$ is concave.
+
+**Answer.** Proved; equality when $x=1$.
 :::
 
 :::exercise Applied

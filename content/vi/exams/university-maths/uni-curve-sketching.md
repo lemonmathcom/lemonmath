@@ -136,6 +136,53 @@ point: (2, 4) "CT"
 - **Lẫn nghĩa "lồi" và "lõm" giữa các sách.** Luôn ghi kèm dấu của $f''$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Ngoài câu khảo sát trọn vẹn một hàm số, đề thi thường hỏi những câu ngắn hơn nhưng đòi hỏi bạn đọc được thông tin từ đạo hàm. Dưới đây là các dạng hay gặp nhất.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Giá trị lớn nhất, nhỏ nhất trên đoạn | "trên đoạn $[a;b]$" | so giá trị tại các điểm tới hạn trong đoạn và tại hai đầu mút |
+| Số nghiệm theo tham số | "biện luận số nghiệm của $f(x)=m$" | lập bảng biến thiên của $f$, đếm giao điểm với đường $y=m$ |
+| Cực trị khi $f''(x_0)=0$ | dấu hiệu cấp hai không kết luận được | xét dấu $f'$ hoặc dùng đạo hàm cấp cao hơn |
+| Tiệm cận xiên của hàm có căn | $\sqrt{ax^2+bx+c}$ | xét riêng $x\to+\infty$ và $x\to-\infty$, nhớ $\sqrt{x^2}=|x|$ |
+| Bất đẳng thức | "chứng minh $f(x)\ge g(x)$" | xét $h=f-g$, tìm giá trị nhỏ nhất, hoặc dùng tính lồi |
+| Điểm uốn | "khoảng lồi, lõm, điểm uốn" | xét dấu $f''$, chú ý điểm $f''$ không xác định |
+
+:::example Biện luận số nghiệm bằng đồ thị (đề thi)
+Biện luận theo $m$ số nghiệm của phương trình $xe^{-x}=m$.
+
+**Lời giải.** Xét $f(x)=xe^{-x}$ trên $\mathbb{R}$. Ta có $f'(x)=(1-x)e^{-x}$, đổi dấu từ dương sang âm tại $x=1$, nên $f$ tăng trên $(-\infty;1)$, giảm trên $(1;+\infty)$ và đạt cực đại $f(1)=\dfrac1e$.
+
+Hai đầu: khi $x\to-\infty$, $f(x)\to-\infty$; khi $x\to+\infty$, $f(x)=\dfrac x{e^x}\to0^+$. Đếm số giao điểm của đồ thị với đường nằm ngang $y=m$:
+- $m>\dfrac1e$: vô nghiệm;
+- $m=\dfrac1e$: một nghiệm $x=1$;
+- $0<m<\dfrac1e$: hai nghiệm, một trong $(0;1)$, một trong $(1;+\infty)$;
+- $m\le0$: một nghiệm, nằm trong $(-\infty;0]$.
+
+Vậy số nghiệm là $0$, $1$, $2$ hoặc $1$ tuỳ theo bốn khoảng giá trị của $m$ ở trên. Đường nét đứt trong hình là $y=\dfrac1e\approx0{,}37$.
+:::
+
+:::graph Đồ thị $y=xe^{-x}$ và đường $y=\dfrac1e$ chạm đỉnh tại $x=1$
+alt: Đồ thị đi lên từ rất âm ở bên trái, qua gốc toạ độ, đạt đỉnh tại điểm (1; 0,37) rồi giảm dần về sát trục hoành ở bên phải; đường nằm ngang nét đứt y bằng 1 chia e chạm đúng đỉnh
+x: -1.5..6
+y: -2..1
+plot: x*exp(-x)
+hline: 0.3679 ; dashed
+point: (1, 0.3679) "CĐ"
+:::
+
+:::example Giá trị lớn nhất, nhỏ nhất trên một đoạn (đề thi)
+Tìm giá trị lớn nhất và nhỏ nhất của $f(x)=x-2\sin x$ trên đoạn $[0;\pi]$.
+
+**Lời giải.** Ta có $f'(x)=1-2\cos x$; trên $[0;\pi]$, $f'(x)=0\iff\cos x=\dfrac12\iff x=\dfrac\pi3$.
+
+So sánh các giá trị:
+$$f(0)=0,\qquad f\left(\frac\pi3\right)=\frac\pi3-\sqrt3\approx-0{,}685,\qquad f(\pi)=\pi.$$
+
+Vậy giá trị lớn nhất là $\pi$, đạt tại $x=\pi$, và giá trị nhỏ nhất là $\dfrac\pi3-\sqrt3$, đạt tại $x=\dfrac\pi3$. Lỗi hay gặp là quên tính giá trị tại hai đầu mút: ở đây giá trị lớn nhất nằm đúng ở đầu mút.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -273,6 +320,46 @@ Với $f(x)=e^x$, ta có $f''(x)=e^x>0$ với mọi $x$, nên $f$ lồi trên $\
 Tiếp tuyến tại $x_0=0$ là $y=f(0)+f'(0)x=1+x$. Do đó $e^x\geq1+x$ với mọi $x$, dấu bằng chỉ khi $x=0$.
 
 **Đáp số.** Đã chứng minh.
+:::
+
+:::exercise
+Tìm các tiệm cận xiên của đồ thị $y=\sqrt{x^2+2x}$.
+
+::hint
+**Kiến thức:** $\sqrt{x^2}=|x|$; xét riêng hai phía.
+
+**Các bước:**
+1. Với $x\to+\infty$: tính $a=\lim\frac yx$, $b=\lim(y-ax)$.
+2. Làm tương tự với $x\to-\infty$.
+
+::solution
+Khi $x\to+\infty$: $\dfrac yx=\sqrt{1+\frac2x}\to1$, và
+$$y-x=\frac{(x^2+2x)-x^2}{\sqrt{x^2+2x}+x}=\frac{2x}{\sqrt{x^2+2x}+x}\to1.$$
+Tiệm cận xiên bên phải: $y=x+1$.
+
+Khi $x\to-\infty$: $\sqrt{x^2+2x}=|x|\sqrt{1+\frac2x}=-x\sqrt{1+\frac2x}$, nên $\dfrac yx\to-1$, và
+$$y+x=\frac{(x^2+2x)-x^2}{\sqrt{x^2+2x}-x}=\frac{2x}{\sqrt{x^2+2x}-x}\to\frac{2x}{-2x}=-1.$$
+Tiệm cận xiên bên trái: $y=-x-1$.
+
+**Đáp số.** $y=x+1$ khi $x\to+\infty$ và $y=-x-1$ khi $x\to-\infty$.
+:::
+
+:::exercise
+Chứng minh $\ln x\le x-1$ với mọi $x>0$, và chỉ ra khi nào xảy ra dấu bằng.
+
+::hint
+**Kiến thức:** xét hàm hiệu và tìm giá trị lớn nhất của nó.
+
+**Các bước:**
+1. Đặt $h(x)=\ln x-x+1$ và tính $h'(x)$.
+2. Lập bảng biến thiên trên $(0;+\infty)$.
+
+::solution
+Xét $h(x)=\ln x-x+1$ trên $(0;+\infty)$. Ta có $h'(x)=\dfrac1x-1$, dương trên $(0;1)$ và âm trên $(1;+\infty)$. Vậy $h$ đạt giá trị lớn nhất tại $x=1$, với $h(1)=0$.
+
+Do đó $h(x)\le0$, tức $\ln x\le x-1$, với dấu bằng khi và chỉ khi $x=1$. Về hình học, đường thẳng $y=x-1$ là tiếp tuyến của $y=\ln x$ tại $(1;0)$ và nằm phía trên đồ thị, vì $\ln x$ là hàm lõm.
+
+**Đáp số.** Đã chứng minh; dấu bằng khi $x=1$.
 :::
 
 :::exercise Vận dụng
