@@ -140,6 +140,52 @@ Vậy cần khoảng $181$ cm$^3$ sơn. Để ý $4\pi r^2$ chính là diện t�
 - **Với hàm tham số, đạo hàm cấp hai không phải $\dfrac{y''(t)}{x''(t)}$.** Đúng ra là $\dfrac{d}{dx}\left(\dfrac{dy}{dx}\right)=\dfrac{\left(\frac{dy}{dx}\right)'_t}{x'(t)}$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Câu đạo hàm trong đề thi hiếm khi chỉ yêu cầu áp dụng bảng công thức. Nó thường kiểm tra bạn có hiểu định nghĩa và biết chọn kĩ thuật cho từng loại hàm hay không.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Khả vi tại điểm nối | hàm cho từng khúc, hỏi "khả vi tại $x_0$" | kiểm tra liên tục trước, rồi so đạo hàm trái và phải bằng định nghĩa |
+| Hàm dạng $u^v$ | biến số ở cả cơ số lẫn số mũ | lấy logarit hai vế rồi đạo hàm |
+| Hàm ẩn | $F(x,y)=0$, không giải ra $y$ được | đạo hàm hai vế theo $x$, coi $y=y(x)$ |
+| Hàm tham số | $x=x(t)$, $y=y(t)$ | $y'_x=\dfrac{y'(t)}{x'(t)}$ |
+| Đạo hàm cấp $n$ | "tìm $y^{(n)}$" | tách phân thức đơn giản, hoặc dùng công thức Leibniz |
+| Tính gần đúng | "dùng vi phân tính gần đúng" | $f(x_0+\Delta x)\approx f(x_0)+f'(x_0)\Delta x$ với $x_0$ dễ tính |
+
+:::example Chọn tham số để hàm khả vi tại điểm nối (đề thi)
+Tìm $a$, $b$ để hàm số $f(x)=x^2$ khi $x\le1$ và $f(x)=ax+b$ khi $x>1$ khả vi tại $x=1$.
+
+**Lời giải.** Hàm khả vi thì phải liên tục. Giới hạn phải tại $1$ là $a+b$, còn $f(1)=1$, nên cần $a+b=1$.
+
+Đạo hàm trái tại $1$ là $(x^2)'\big|_{x=1}=2$. Với $a+b=1$, đạo hàm phải là
+$$\lim_{h\to0^+}\frac{a(1+h)+b-1}{h}=\lim_{h\to0^+}\frac{ah}{h}=a.$$
+Khả vi khi hai đạo hàm một phía bằng nhau: $a=2$, suy ra $b=-1$.
+
+Vậy $a=2$, $b=-1$. Về hình học, đường thẳng $y=2x-1$ chính là tiếp tuyến của parabol tại $(1;1)$, nên hai mảnh nối với nhau trơn tru, không tạo góc.
+:::
+
+:::graph Parabol $y=x^2$ nối trơn với tiếp tuyến $y=2x-1$ tại $(1;1)$
+alt: Phần bên trái là parabol y bằng x bình phương; từ điểm (1; 1) trở đi, đồ thị tiếp tục bằng đường thẳng y bằng 2x trừ 1, đúng là tiếp tuyến của parabol tại điểm đó nên chỗ nối không có góc gãy
+x: -2..3
+y: -1..5
+plot: x^2 ; -2..1
+plot: 2*x-1 ; 1..3
+plot: x^2 ; 1..2.2 ; dashed
+point: (1, 1)
+:::
+
+:::example Tính gần đúng bằng vi phân (đề thi)
+Dùng vi phân, tính gần đúng $\sqrt[3]{8{,}06}$.
+
+**Lời giải.** Xét $f(x)=\sqrt[3]x$ tại $x_0=8$, với $\Delta x=0{,}06$. Ta có $f(8)=2$ và
+$$f'(x)=\frac1{3\sqrt[3]{x^2}},\qquad f'(8)=\frac1{3\cdot4}=\frac1{12}.$$
+Do đó
+$$\sqrt[3]{8{,}06}\approx f(8)+f'(8)\cdot0{,}06=2+\frac{0{,}06}{12}=2{,}005.$$
+
+Vậy $\sqrt[3]{8{,}06}\approx2{,}005$. Máy tính cho $2{,}004988\ldots$, nên sai số chỉ khoảng một phần trăm nghìn. Mấu chốt là chọn $x_0$ gần $8{,}06$ mà tại đó $f$ và $f'$ tính nhẩm được.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -289,6 +335,43 @@ Tại $t=\dfrac\pi2$, ta có $\dfrac{dy}{dx}=\cot\dfrac\pi4=1$.
 Vậy $\dfrac{dy}{dx}=\cot\dfrac t2$, và bằng $1$ tại $t=\dfrac\pi2$.
 
 **Đáp số.** $\cot\dfrac t2$; tại $t=\dfrac\pi2$ bằng $1$.
+:::
+
+:::exercise
+Hàm $y=y(x)$ cho bởi phương trình $x^3+y^3=3xy$ (lá Descartes). Tính $y'$ tại điểm $\left(\frac32;\frac32\right)$.
+
+::hint
+**Kiến thức:** đạo hàm hai vế theo $x$, coi $y$ là hàm của $x$: $(y^3)'=3y^2y'$, $(xy)'=y+xy'$.
+
+**Các bước:**
+1. Đạo hàm hai vế và giải ra $y'$.
+2. Thay toạ độ điểm.
+
+::solution
+Đạo hàm hai vế theo $x$: $3x^2+3y^2y'=3y+3xy'$, suy ra
+$$y'=\frac{y-x^2}{y^2-x}.$$
+Điểm $\left(\frac32;\frac32\right)$ nằm trên đường cong vì $\frac{27}8+\frac{27}8=\frac{27}4=3\cdot\frac94$. Tại đó
+$$y'=\frac{\frac32-\frac94}{\frac94-\frac32}=\frac{-\frac34}{\frac34}=-1.$$
+
+**Đáp số.** $y'=-1$.
+:::
+
+:::exercise
+Tìm đạo hàm cấp $n$ của $y=xe^x$.
+
+::hint
+**Kiến thức:** công thức Leibniz $(uv)^{(n)}=\sum\binom nk u^{(k)}v^{(n-k)}$.
+
+**Các bước:**
+1. Chọn $u=x$, $v=e^x$; chú ý $u^{(k)}=0$ với $k\ge2$.
+2. Chỉ còn hai số hạng.
+
+::solution
+Với $u=x$, $v=e^x$: $u'=1$, $u^{(k)}=0$ khi $k\ge2$, và $v^{(m)}=e^x$. Công thức Leibniz chỉ còn hai số hạng $k=0$ và $k=1$:
+$$y^{(n)}=x\,e^x+\binom n1\cdot1\cdot e^x=(x+n)e^x.$$
+Kiểm tra với $n=1$: $y'=e^x+xe^x=(x+1)e^x$, đúng.
+
+**Đáp số.** $y^{(n)}=(x+n)e^x$.
 :::
 
 :::exercise Vận dụng

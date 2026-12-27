@@ -111,6 +111,51 @@ Hai kết quả nên nhớ: với mọi $n>0$, $\displaystyle\lim_{x\to+\infty}\
 - **Quên kiểm tra điều kiện "liên tục trên đoạn" khi dùng Rolle**, chẳng hạn với $f(x)=\dfrac1{x^2}$ trên $[-1; 1]$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Bài này cho đề thi hai loại câu: câu chứng minh dùng định lí giá trị trung bình, và câu tính giới hạn dùng L'Hôpital. Loại thứ nhất được chấm nặng phần kiểm tra giả thiết, loại thứ hai được chấm nặng phần nhận dạng dạng vô định.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Chứng minh phương trình có nghiệm | "tồn tại $c$ sao cho…", "$f'$ có nghiệm" | tìm hàm có hai giá trị bằng nhau, dùng Rolle |
+| Bất đẳng thức | hiệu $f(b)-f(a)$ so với $b-a$ | Lagrange, rồi chặn $f'(c)$ |
+| Nghiệm duy nhất | "có đúng một nghiệm" | giá trị trung gian cho tồn tại, đơn điệu (hoặc Rolle) cho duy nhất |
+| $\frac00$, $\frac\infty\infty$ | thay số ra hai dạng này | L'Hôpital, có thể nhiều lần, rút gọn sau mỗi lần |
+| $0\cdot\infty$, $\infty-\infty$ | tích hoặc hiệu | đưa về thương: $fg=\dfrac{f}{1/g}$, quy đồng |
+| $1^\infty$, $0^0$, $\infty^0$ | luỹ thừa có biến ở số mũ | lấy logarit: $\lim u^v=e^{\lim v\ln u}$ |
+
+:::example Dạng $\infty^0$ (đề thi)
+Tính $\displaystyle\lim_{x\to+\infty}\left(x+e^x\right)^{1/x}$.
+
+**Lời giải.** Cơ số dần tới $+\infty$, số mũ dần về $0$: dạng $\infty^0$. Đặt $y=(x+e^x)^{1/x}$, ta có
+$$\ln y=\frac{\ln(x+e^x)}{x},$$
+dạng $\frac\infty\infty$. Áp dụng L'Hôpital hai lần:
+$$\lim_{x\to+\infty}\frac{\ln(x+e^x)}{x}=\lim_{x\to+\infty}\frac{1+e^x}{x+e^x}=\lim_{x\to+\infty}\frac{e^x}{1+e^x}=1.$$
+Lần cuối có thể chia cả tử và mẫu cho $e^x$ thay vì dùng L'Hôpital.
+
+Vậy $\ln y\to1$, nên giới hạn cần tìm bằng $e$. Trực giác: khi $x$ lớn, $e^x$ lấn át $x$, nên biểu thức gần với $(e^x)^{1/x}=e$.
+:::
+
+:::example Khi L'Hôpital không dùng được (đề thi)
+Tính $\displaystyle\lim_{x\to+\infty}\frac{x+\sin x}{x-\sin x}$. Vì sao không dùng được quy tắc L'Hôpital?
+
+**Lời giải.** Đây là dạng $\frac\infty\infty$. Nếu đạo hàm tử và mẫu, ta được $\dfrac{1+\cos x}{1-\cos x}$, một biểu thức dao động mãi và không có giới hạn. Quy tắc L'Hôpital chỉ khẳng định điều gì đó **khi** giới hạn của thương các đạo hàm tồn tại, nên ở đây nó không cho kết luận.
+
+Chia tử và mẫu cho $x$:
+$$\frac{x+\sin x}{x-\sin x}=\frac{1+\frac{\sin x}x}{1-\frac{\sin x}x}\to\frac{1+0}{1-0}=1,$$
+vì $\left|\frac{\sin x}x\right|\le\frac1x\to0$.
+
+Vậy giới hạn bằng $1$. Bài học: khi L'Hôpital cho một biểu thức không có giới hạn, điều đó **không** có nghĩa là giới hạn ban đầu không tồn tại, mà chỉ là phải đổi cách làm.
+:::
+
+:::graph Đồ thị $y=\dfrac{x+\sin x}{x-\sin x}$ dao động nhỏ dần quanh đường $y=1$
+alt: Đồ thị dao động lên xuống quanh đường nằm ngang y bằng 1, biên độ dao động nhỏ dần khi x tăng từ 2 đến 40
+x: 0..40
+y: 0..3
+plot: (x+sin(x))/(x-sin(x)) ; 2..40
+hline: 1 ; dashed
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -259,6 +304,44 @@ $$\lim_{x\to0}\frac{e^x-1-x}{x^2}=\lim_{x\to0}\frac{e^x-1}{2x}=\lim_{x\to0}\frac
 Vậy giới hạn bằng $\dfrac12$.
 
 **Đáp số.** $\dfrac12$.
+:::
+
+:::exercise
+Tính $\displaystyle\lim_{x\to+\infty}x^{1/x}$.
+
+::hint
+**Kiến thức:** dạng $\infty^0$; lấy logarit rồi dùng L'Hôpital.
+
+**Các bước:**
+1. Đặt $y=x^{1/x}$, tính $\lim\ln y=\lim\dfrac{\ln x}x$.
+2. Suy ra $\lim y$.
+
+::solution
+Đặt $y=x^{1/x}$, ta có $\ln y=\dfrac{\ln x}x$, dạng $\frac\infty\infty$. Theo L'Hôpital,
+$$\lim_{x\to+\infty}\frac{\ln x}x=\lim_{x\to+\infty}\frac{1/x}{1}=0.$$
+Do đó $\lim y=e^0=1$.
+
+**Đáp số.** $1$.
+:::
+
+:::exercise
+Dùng định lí Lagrange, chứng minh rằng với mọi $x>0$:
+$$\frac{x}{1+x}<\ln(1+x)<x.$$
+
+::hint
+**Kiến thức:** Lagrange cho $f(t)=\ln t$ trên đoạn $[1; 1+x]$.
+
+**Các bước:**
+1. Viết $\ln(1+x)-\ln1=\dfrac1c\cdot x$ với $1<c<1+x$.
+2. Chặn $\dfrac1c$ giữa $\dfrac1{1+x}$ và $1$.
+
+::solution
+Hàm $f(t)=\ln t$ liên tục trên $[1; 1+x]$ và khả vi trên $(1; 1+x)$. Theo Lagrange, có $c\in(1; 1+x)$ với
+$$\ln(1+x)-\ln1=\frac1c\cdot x.$$
+Vì $1<c<1+x$ nên $\dfrac1{1+x}<\dfrac1c<1$. Nhân với $x>0$:
+$$\frac{x}{1+x}<\ln(1+x)<x.$$
+
+**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng

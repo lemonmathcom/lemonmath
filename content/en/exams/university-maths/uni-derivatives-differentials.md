@@ -140,6 +140,52 @@ Therefore about $181$ cm$^3$ of paint is needed. Notice that $4\pi r^2$ is the s
 - **For parametric functions, the second derivative is not $\dfrac{y''(t)}{x''(t)}$.** It is $\dfrac{d}{dx}\left(\dfrac{dy}{dx}\right)=\dfrac{\left(\frac{dy}{dx}\right)'_t}{x'(t)}$.
 :::
 
+## Common exam question types
+
+Exam questions on derivatives rarely just ask you to apply the table. They usually test whether you understand the definition and can choose the right technique for each kind of function.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Differentiability at a join | a piecewise function, "differentiable at $x_0$" | check continuity first, then compare the left and right derivatives from the definition |
+| Functions of the form $u^v$ | the variable is in both base and exponent | take logarithms of both sides, then differentiate |
+| Implicit functions | $F(x,y)=0$ that cannot be solved for $y$ | differentiate both sides with respect to $x$, treating $y=y(x)$ |
+| Parametric functions | $x=x(t)$, $y=y(t)$ | $\dfrac{dy}{dx}=\dfrac{y'(t)}{x'(t)}$ |
+| $n$-th derivatives | "find $y^{(n)}$" | split into partial fractions, or use Leibniz's formula |
+| Approximation | "use differentials to approximate" | $f(x_0+\Delta x)\approx f(x_0)+f'(x_0)\Delta x$ with an easy $x_0$ |
+
+:::example Choosing parameters for differentiability at a join (exam style)
+Find $a$ and $b$ such that $f(x)=x^2$ for $x\le1$ and $f(x)=ax+b$ for $x>1$ is differentiable at $x=1$.
+
+**Solution.** A differentiable function must be continuous. The right limit at $1$ is $a+b$ and $f(1)=1$, so we need $a+b=1$.
+
+The left derivative at $1$ is $(x^2)'\big|_{x=1}=2$. With $a+b=1$, the right derivative is
+$$\lim_{h\to0^+}\frac{a(1+h)+b-1}{h}=\lim_{h\to0^+}\frac{ah}{h}=a.$$
+The function is differentiable when the one-sided derivatives agree: $a=2$, hence $b=-1$.
+
+Therefore $a=2$ and $b=-1$. Geometrically, the line $y=2x-1$ is exactly the tangent to the parabola at $(1, 1)$, so the two pieces join smoothly, without a corner.
+:::
+
+:::graph The parabola $y=x^2$ joins smoothly with the tangent $y=2x-1$ at $(1, 1)$
+alt: On the left is the parabola y equals x squared; from the point (1, 1) on, the graph continues as the line y equals 2x minus 1, which is exactly the tangent to the parabola there, so the join has no corner
+x: -2..3
+y: -1..5
+plot: x^2 ; -2..1
+plot: 2*x-1 ; 1..3
+plot: x^2 ; 1..2.2 ; dashed
+point: (1, 1)
+:::
+
+:::example Approximating with differentials (exam style)
+Use differentials to approximate $\sqrt[3]{8.06}$.
+
+**Solution.** Take $f(x)=\sqrt[3]x$ at $x_0=8$, with $\Delta x=0.06$. We have $f(8)=2$ and
+$$f'(x)=\frac1{3\sqrt[3]{x^2}},\qquad f'(8)=\frac1{3\cdot4}=\frac1{12}.$$
+Hence
+$$\sqrt[3]{8.06}\approx f(8)+f'(8)\cdot0.06=2+\frac{0.06}{12}=2.005.$$
+
+Therefore $\sqrt[3]{8.06}\approx2.005$. A calculator gives $2.004988\ldots$, so the error is only about one hundred-thousandth. The key is to choose $x_0$ close to $8.06$ where $f$ and $f'$ can be worked out mentally.
+:::
+
 ## Key terms
 
 :::terms
@@ -289,6 +335,43 @@ At $t=\dfrac\pi2$, $\dfrac{dy}{dx}=\cot\dfrac\pi4=1$.
 Therefore $\dfrac{dy}{dx}=\cot\dfrac t2$, which equals $1$ at $t=\dfrac\pi2$.
 
 **Answer.** $\cot\dfrac t2$; at $t=\dfrac\pi2$ it equals $1$.
+:::
+
+:::exercise
+The function $y=y(x)$ is given by the equation $x^3+y^3=3xy$ (the folium of Descartes). Find $y'$ at the point $\left(\frac32,\frac32\right)$.
+
+::hint
+**What you need:** differentiate both sides with respect to $x$, treating $y$ as a function of $x$: $(y^3)'=3y^2y'$, $(xy)'=y+xy'$.
+
+**Steps:**
+1. Differentiate both sides and solve for $y'$.
+2. Substitute the coordinates of the point.
+
+::solution
+Differentiating both sides with respect to $x$: $3x^2+3y^2y'=3y+3xy'$, so
+$$y'=\frac{y-x^2}{y^2-x}.$$
+The point $\left(\frac32,\frac32\right)$ lies on the curve because $\frac{27}8+\frac{27}8=\frac{27}4=3\cdot\frac94$. There
+$$y'=\frac{\frac32-\frac94}{\frac94-\frac32}=\frac{-\frac34}{\frac34}=-1.$$
+
+**Answer.** $y'=-1$.
+:::
+
+:::exercise
+Find the $n$-th derivative of $y=xe^x$.
+
+::hint
+**What you need:** Leibniz's formula $(uv)^{(n)}=\sum\binom nk u^{(k)}v^{(n-k)}$.
+
+**Steps:**
+1. Take $u=x$, $v=e^x$; note that $u^{(k)}=0$ for $k\ge2$.
+2. Only two terms remain.
+
+::solution
+With $u=x$ and $v=e^x$: $u'=1$, $u^{(k)}=0$ for $k\ge2$, and $v^{(m)}=e^x$. Leibniz's formula keeps only the terms $k=0$ and $k=1$:
+$$y^{(n)}=x\,e^x+\binom n1\cdot1\cdot e^x=(x+n)e^x.$$
+Check with $n=1$: $y'=e^x+xe^x=(x+1)e^x$, which is correct.
+
+**Answer.** $y^{(n)}=(x+n)e^x$.
 :::
 
 :::exercise Applied

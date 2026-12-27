@@ -111,6 +111,51 @@ Two results worth remembering: for every $n>0$, $\displaystyle\lim_{x\to+\infty}
 - **Forgetting to check "continuous on the closed interval" before using Rolle**, for example with $f(x)=\dfrac1{x^2}$ on $[-1, 1]$.
 :::
 
+## Common exam question types
+
+This lesson gives exams two kinds of question: proofs using the mean value theorems, and limits using L'Hôpital's rule. The first kind is marked heavily on checking the hypotheses, the second on identifying the indeterminate form.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Proving an equation has a root | "there exists $c$ such that…", "$f'$ has a root" | find a function with two equal values and use Rolle |
+| An inequality | the difference $f(b)-f(a)$ compared with $b-a$ | Lagrange, then bound $f'(c)$ |
+| A unique root | "has exactly one root" | the intermediate value theorem for existence, monotonicity (or Rolle) for uniqueness |
+| $\frac00$, $\frac\infty\infty$ | substituting gives one of these forms | L'Hôpital, possibly several times, simplifying after each |
+| $0\cdot\infty$, $\infty-\infty$ | a product or a difference | turn it into a quotient: $fg=\dfrac{f}{1/g}$, or a common denominator |
+| $1^\infty$, $0^0$, $\infty^0$ | a power with the variable in the exponent | take logarithms: $\lim u^v=e^{\lim v\ln u}$ |
+
+:::example The form $\infty^0$ (exam style)
+Find $\displaystyle\lim_{x\to+\infty}\left(x+e^x\right)^{1/x}$.
+
+**Solution.** The base tends to $+\infty$ and the exponent to $0$: the form $\infty^0$. Let $y=(x+e^x)^{1/x}$; then
+$$\ln y=\frac{\ln(x+e^x)}{x},$$
+of the form $\frac\infty\infty$. Applying L'Hôpital twice,
+$$\lim_{x\to+\infty}\frac{\ln(x+e^x)}{x}=\lim_{x\to+\infty}\frac{1+e^x}{x+e^x}=\lim_{x\to+\infty}\frac{e^x}{1+e^x}=1.$$
+For the last step you can also divide top and bottom by $e^x$ instead of using L'Hôpital.
+
+So $\ln y\to1$, and the required limit is $e$. Intuition: for large $x$, $e^x$ dominates $x$, so the expression is close to $(e^x)^{1/x}=e$.
+:::
+
+:::example When L'Hôpital does not apply (exam style)
+Find $\displaystyle\lim_{x\to+\infty}\frac{x+\sin x}{x-\sin x}$. Why can L'Hôpital's rule not be used?
+
+**Solution.** This is the form $\frac\infty\infty$. Differentiating top and bottom gives $\dfrac{1+\cos x}{1-\cos x}$, which oscillates forever and has no limit. L'Hôpital's rule only says something **when** the limit of the quotient of derivatives exists, so here it gives no conclusion.
+
+Divide top and bottom by $x$:
+$$\frac{x+\sin x}{x-\sin x}=\frac{1+\frac{\sin x}x}{1-\frac{\sin x}x}\to\frac{1+0}{1-0}=1,$$
+because $\left|\frac{\sin x}x\right|\le\frac1x\to0$.
+
+Therefore the limit is $1$. The lesson: when L'Hôpital produces an expression with no limit, that does **not** mean the original limit fails to exist; it only means you need another method.
+:::
+
+:::graph The graph of $y=\dfrac{x+\sin x}{x-\sin x}$ oscillates less and less around the line $y=1$
+alt: The graph oscillates up and down around the horizontal line y equals 1, with the oscillations shrinking as x increases from 2 to 40
+x: 0..40
+y: 0..3
+plot: (x+sin(x))/(x-sin(x)) ; 2..40
+hline: 1 ; dashed
+:::
+
 ## Key terms
 
 :::terms
@@ -261,6 +306,44 @@ Therefore the limit is $\dfrac12$.
 **Answer.** $\dfrac12$.
 :::
 
+:::exercise
+Find $\displaystyle\lim_{x\to+\infty}x^{1/x}$.
+
+::hint
+**What you need:** the form $\infty^0$; take logarithms, then use L'Hôpital.
+
+**Steps:**
+1. Let $y=x^{1/x}$ and find $\lim\ln y=\lim\dfrac{\ln x}x$.
+2. Deduce $\lim y$.
+
+::solution
+Let $y=x^{1/x}$; then $\ln y=\dfrac{\ln x}x$, of the form $\frac\infty\infty$. By L'Hôpital,
+$$\lim_{x\to+\infty}\frac{\ln x}x=\lim_{x\to+\infty}\frac{1/x}{1}=0.$$
+Hence $\lim y=e^0=1$.
+
+**Answer.** $1$.
+:::
+
+:::exercise
+Use Lagrange's theorem to prove that for every $x>0$,
+$$\frac{x}{1+x}<\ln(1+x)<x.$$
+
+::hint
+**What you need:** Lagrange for $f(t)=\ln t$ on the interval $[1,1+x]$.
+
+**Steps:**
+1. Write $\ln(1+x)-\ln1=\dfrac1c\cdot x$ with $1<c<1+x$.
+2. Bound $\dfrac1c$ between $\dfrac1{1+x}$ and $1$.
+
+::solution
+The function $f(t)=\ln t$ is continuous on $[1,1+x]$ and differentiable on $(1,1+x)$. By Lagrange there is $c\in(1,1+x)$ with
+$$\ln(1+x)-\ln1=\frac1c\cdot x.$$
+Since $1<c<1+x$, we have $\dfrac1{1+x}<\dfrac1c<1$. Multiplying by $x>0$,
+$$\frac{x}{1+x}<\ln(1+x)<x.$$
+
+**Answer.** Proved.
+:::
+
 :::exercise Applied
 A cup of coffee cools from $90^\circ$C to $30^\circ$C in $20$ minutes. Treat the temperature as a differentiable function of time. Prove that at some moment the coffee was cooling at exactly $3^\circ$C per minute.
 
@@ -350,7 +433,7 @@ b) The point $c$ in Lagrange's theorem on $[0, 2]$ is $c=1$.
 c) $f$ satisfies the hypotheses of Rolle's theorem on $[0, 2]$.
 d) The point $c$ in Rolle's theorem on $[-1, 1]$ is $c=1$.
 ::key T T F F
-a) True: it is a polynomial. b) True: $2c=\frac{4-0}{2}=2$. c) False: $f(0)\neq f(2)$. d) False: $c=0$, and $c$ must lie in the open interval $(-1,1)$.
+a) True: it is a polynomial. b) True: $2c=\frac{4-0}{2}=2$. c) False: $f(0)\neq f(2)$. d) False: $c=0$, and $c$ must lie in the open interval $(-1, 1)$.
 
 ::sa TH
 Find $\displaystyle\lim_{x\to0}\frac{x-\sin x}{x^3}$ (give your answer to two decimal places).
