@@ -156,6 +156,52 @@ Vậy $|Z|=50\ \Omega$ và $I=4{,}4$ A. Phần thực của $Z$ cho biết đi�
 - **Chỉ tìm một căn bậc $n$.** Một số phức khác $0$ luôn có đủ $n$ căn bậc $n$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Số phức nằm trong chương 1 của Đại số tuyến tính ở nhiều trường, và các câu hỏi thường gọn, dễ lấy điểm nếu bạn chọn đúng dạng biểu diễn. Quy tắc chung: cộng, trừ thì dùng dạng đại số $a+bi$; nhân, chia, luỹ thừa và khai căn thì dùng dạng lượng giác.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Tính toán | phép chia, biểu thức có $\bar z$ | nhân cả tử và mẫu với số phức liên hợp của mẫu |
+| Tìm $z$ từ phương trình có $\bar z$ | $z$ và $\bar z$ cùng xuất hiện | đặt $z=a+bi$, so sánh phần thực và phần ảo |
+| Tập hợp điểm | điều kiện về $|z-z_0|$ | đổi sang $x$, $y$; $|z-z_1|=|z-z_2|$ là đường trung trực, $|z-z_0|=R$ là đường tròn |
+| Luỹ thừa lớn | $(1+i)^{n}$, $(1+i\sqrt3)^{n}$ | chuyển sang dạng lượng giác, dùng De Moivre, rút gọn góc theo chu kì $2\pi$ |
+| Căn bậc $n$ | "giải $z^n=w$" | có đúng $n$ căn, cách đều nhau trên đường tròn bán kính $\sqrt[n]{|w|}$ |
+| Phương trình bậc hai hệ số phức | $\Delta$ là số phức | tìm căn bậc hai của $\Delta$ bằng cách giải $(a+bi)^2=\Delta$ |
+
+:::example Tập hợp điểm cách đều hai số phức (đề thi)
+Tìm tập hợp các điểm biểu diễn số phức $z$ thoả mãn $|z-2|=|z+i|$.
+
+**Lời giải.** Đặt $z=x+yi$. Điều kiện trở thành
+$$(x-2)^2+y^2=x^2+(y+1)^2\iff-4x+4=2y+1\iff4x+2y-3=0.$$
+Về hình học, $|z-2|$ là khoảng cách từ điểm $M(z)$ đến $A(2;0)$, còn $|z+i|=|z-(-i)|$ là khoảng cách đến $B(0;-1)$. Tập hợp cần tìm là đường trung trực của đoạn $AB$.
+
+Vậy tập hợp điểm là đường thẳng $4x+2y-3=0$. Bạn có thể kiểm tra: trung điểm $\left(1;-\frac12\right)$ của $AB$ nằm trên đường thẳng này.
+:::
+
+:::graph Đường trung trực $4x+2y-3=0$ của đoạn nối hai điểm biểu diễn $2$ và $-i$
+alt: Hai điểm A(2; 0) và B(0; −1) trên mặt phẳng phức, đoạn nối chúng, và đường thẳng 4x + 2y − 3 = 0 đi qua trung điểm (1; −0,5), vuông góc với đoạn AB
+x: -1.5..3.5
+y: -2.5..2.5
+plot: (3-4*x)/2 ; -0.2..1.4
+segment: (2, 0) (0, -1)
+point: (2, 0) "A"
+point: (0, -1) "B"
+point: (1, -0.5) "trung điểm"
+:::
+
+:::example Phương trình bậc hai với hệ số phức (đề thi)
+Giải phương trình $z^2-(3+i)z+4+3i=0$ trên tập số phức.
+
+**Lời giải.** Biệt thức
+$$\Delta=(3+i)^2-4(4+3i)=8+6i-16-12i=-8-6i.$$
+Tìm căn bậc hai của $\Delta$: đặt $(a+bi)^2=-8-6i$, ta có $a^2-b^2=-8$ và $2ab=-6$. Thử $a=1$, $b=-3$: $1-9=-8$, đúng. Vậy một căn bậc hai là $1-3i$. Do đó
+$$z=\frac{3+i\pm(1-3i)}2,$$
+tức $z_1=2-i$ và $z_2=1+2i$.
+
+Kiểm tra bằng định lí Viète: $z_1+z_2=3+i$ và $z_1z_2=(2-i)(1+2i)=4+3i$, khớp với hệ số. Khác với số thực, khi $\Delta$ là số phức ta không xét dấu, mà luôn tìm được hai căn bậc hai đối nhau.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -327,6 +373,39 @@ Kiểm tra: $w_0^2=2\left(1+i\right)^2=4i$, nên $w_0^4=(4i)^2=-16$.
 Vậy $-16$ có bốn căn bậc bốn là $\pm\sqrt2\pm\sqrt2i$ (lấy đủ bốn tổ hợp dấu).
 
 **Đáp số.** $\sqrt2+\sqrt2i$, $-\sqrt2+\sqrt2i$, $-\sqrt2-\sqrt2i$, $\sqrt2-\sqrt2i$.
+:::
+
+:::exercise
+Tính $\left(1+i\sqrt3\right)^{2026}$.
+
+::hint
+**Kiến thức:** dạng lượng giác và công thức De Moivre; góc chỉ cần lấy theo chu kì $2\pi$.
+
+**Các bước:**
+1. Viết $1+i\sqrt3=2\left(\cos\frac\pi3+i\sin\frac\pi3\right)$.
+2. Nâng lên luỹ thừa, rút gọn $\frac{2026\pi}3$ theo bội của $2\pi$.
+
+::solution
+Theo De Moivre: $\left(1+i\sqrt3\right)^{2026}=2^{2026}\left(\cos\frac{2026\pi}3+i\sin\frac{2026\pi}3\right)$. Vì $2026=6\cdot337+4$, ta có $\frac{2026\pi}3=337\cdot2\pi+\frac{4\pi}3$. Do đó
+$$\left(1+i\sqrt3\right)^{2026}=2^{2026}\left(-\frac12-\frac{\sqrt3}2i\right)=-2^{2025}\left(1+i\sqrt3\right).$$
+
+**Đáp số.** $-2^{2025}\left(1+i\sqrt3\right)$.
+:::
+
+:::exercise
+Tìm số phức $z$ thoả mãn $z+2\bar z=3-i$.
+
+::hint
+**Kiến thức:** hai số phức bằng nhau khi phần thực bằng nhau và phần ảo bằng nhau.
+
+**Các bước:**
+1. Đặt $z=a+bi$, khi đó $\bar z=a-bi$.
+2. So sánh phần thực, phần ảo hai vế.
+
+::solution
+$z+2\bar z=a+bi+2a-2bi=3a-bi$. So với $3-i$: $3a=3$ và $-b=-1$, nên $a=1$, $b=1$.
+
+**Đáp số.** $z=1+i$.
 :::
 
 :::exercise Vận dụng

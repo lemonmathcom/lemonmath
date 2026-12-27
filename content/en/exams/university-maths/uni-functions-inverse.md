@@ -133,6 +133,54 @@ So the cable sags about $4.05$ m below its points of support.
 - **Inverting a function that is not monotonic.** Restrict it to an interval where it is monotonic first, as with $\sin$ and $\cos$.
 :::
 
+## Common exam question types
+
+This lesson is the foundation of Calculus 1: domains, inverse functions and inverse trigonometric functions turn up in almost every limit, derivative and integral afterwards. Questions about them directly are usually short, but they often hide a trap about ranges.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| The domain of a composite function | nested roots, $\ln$, $\arcsin$, fractions | write every condition: an even root needs $\geq0$, $\ln$ needs $>0$, $\arcsin$ and $\arccos$ need $[-1,1]$, denominators $\neq0$; then intersect |
+| Finding an inverse | "show it has an inverse and find it" | prove it is monotonic (or bijective), solve $y=f(x)$ for $x$, rename the variables; state the domain of $f^{-1}$ |
+| Evaluating inverse trig functions | $\arcsin(\sin a)$ with $a$ outside $\left[-\frac\pi2,\frac\pi2\right]$ | bring $a$ into the right range using periodicity and symmetry |
+| Composing with trig functions | $\cos(\arctan a)$, $\sin(\arccos a)$ | name the angle $t$, draw a right triangle or use the basic identity, and watch the sign |
+| Equations with inverse trig functions | $\arctan x+\arctan2x=\frac\pi4$ | take $\tan$ of both sides, solve, then **check**, since extraneous roots can appear |
+| Hyperbolic functions | $\sinh$, $\cosh$, $e^x\pm e^{-x}$ | rewrite in terms of $e^x$ and set $t=e^x>0$ |
+
+:::example The domain of a composite function (exam style)
+Find the domain of $y=\arcsin\dfrac{x-1}2+\ln\left(4-x^2\right)$.
+
+**Solution.** Two conditions must hold together.
+
+$\arcsin u$ is defined for $-1\leq u\leq1$: $-1\leq\dfrac{x-1}2\leq1\iff-1\leq x\leq3$.
+
+$\ln v$ is defined for $v>0$: $4-x^2>0\iff-2<x<2$.
+
+Intersecting: $-1\leq x<2$. So the domain is $D=[-1,2)$. Note that the endpoint $-1$ is included because $\arcsin(-1)$ makes sense, while $2$ is excluded because $\ln0$ does not.
+:::
+
+:::example An arctan equation with an extraneous root (exam style)
+Solve $\arctan x+\arctan2x=\dfrac\pi4$.
+
+**Solution.** Take $\tan$ of both sides and use the addition formula:
+$$\frac{x+2x}{1-2x^2}=1\iff2x^2+3x-1=0\iff x=\frac{-3\pm\sqrt{17}}4.$$
+We must check, because taking $\tan$ is not an equivalence: two angles with the same tangent can differ by a multiple of $\pi$.
+
+For $x=\frac{-3-\sqrt{17}}4\approx-1.78<0$, both $\arctan x$ and $\arctan2x$ are negative, so the sum is negative and cannot equal $\frac\pi4$: reject.
+
+For $x=\frac{-3+\sqrt{17}}4\approx0.28$, both angles are small and positive, the sum lies in $\left(0,\frac\pi2\right)$ and has tangent $1$, so it equals $\frac\pi4$: accept.
+
+So the equation has exactly one solution, $x=\dfrac{\sqrt{17}-3}4$. The graph below shows that the left side is increasing, so it crosses the line $y=\frac\pi4$ exactly once.
+:::
+
+:::graph The function $y=\arctan x+\arctan2x$ is increasing, so it crosses $y=\dfrac\pi4$ exactly once
+alt: The graph rises from near minus pi on the left to near pi on the right and crosses the horizontal line y equals pi over 4 at a single point with x about 0.28
+x: -4..4
+y: -3.2..3.2
+plot: arctan(x)+arctan(2*x) ; -4..4
+hline: 0.7854 ; dashed
+point: (0.2808, 0.7854) "solution"
+:::
+
 ## Key terms
 
 :::terms
@@ -292,6 +340,40 @@ b) Since $\dfrac\pi4\in\left(-\dfrac\pi2, \dfrac\pi2\right)$, the equation is eq
 So a) $x=\dfrac34$; b) $x=\sqrt2$ or $x=-\sqrt2$.
 
 **Answer.** a) $x=\dfrac34$; b) $x=\pm\sqrt2$.
+:::
+
+:::exercise
+Show that $f(x)=e^{2x}+1$ has an inverse, and find the inverse together with its domain.
+
+::hint
+**What you need:** a strictly increasing function has an inverse; the domain of $f^{-1}$ is the range of $f$.
+
+**Steps:**
+1. Study the monotonicity and the range of $f$.
+2. Solve $y=e^{2x}+1$ for $x$.
+
+::solution
+$f'(x)=2e^{2x}>0$, so $f$ is increasing on $\mathbb R$ and hence a bijection from $\mathbb R$ onto its range $(1,+\infty)$ (since $e^{2x}$ takes every positive value). Solving $y=e^{2x}+1$: $e^{2x}=y-1$, $x=\frac12\ln(y-1)$.
+
+**Answer.** $f^{-1}(x)=\dfrac12\ln(x-1)$, defined on $(1,+\infty)$.
+:::
+
+:::exercise
+Find $\arcsin(\sin10)$ (angles in radians).
+
+::hint
+**What you need:** $\arcsin(\sin a)=a$ only when $a\in\left[-\frac\pi2,\frac\pi2\right]$; otherwise find the angle in that interval with the same sine.
+
+**Steps:**
+1. Compare $10$ with multiples of $\pi\approx3.14$: $3\pi\approx9.42$.
+2. Use $\sin(3\pi+t)=-\sin t$.
+
+::solution
+Write $10=3\pi+t$ with $t=10-3\pi\approx0.58$. Then $\sin10=\sin(3\pi+t)=-\sin t=\sin(-t)$. The angle $-t=3\pi-10\approx-0.58$ lies in $\left[-\frac\pi2,\frac\pi2\right]$, so
+$$\arcsin(\sin10)=3\pi-10.$$
+A very common slip is to answer $10$; but $\arcsin$ only gives values in $\left[-\frac\pi2,\frac\pi2\right]$, and $10$ is outside that interval.
+
+**Answer.** $3\pi-10$.
 :::
 
 :::exercise Applied

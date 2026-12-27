@@ -154,7 +154,7 @@ $$\int\frac{x+3}{(x-1)(x^2+1)}\,dx=\int\frac{2}{x-1}\,dx-\int\frac{2x}{x^2+1}\,d
 :::
 
 :::exercise
-Let $D$ be the region bounded by the parabolas $y=x^2$ and $y=2-x^2$.
+Let $D$ be the region bounded by the parabola $y=x^2$ and the line $y=2x$.
 a) Find the area of $D$.
 b) Find the volume of the solid formed by rotating $D$ about the $x$-axis.
 
@@ -166,13 +166,15 @@ b) Find the volume of the solid formed by rotating $D$ about the $x$-axis.
 2. Decide which graph is on top, then set up the integrals.
 
 ::solution
-The curves meet where $x^2=2-x^2$, that is $x=\pm1$. On $[-1,1]$ we have $2-x^2\geq x^2\geq0$.
+The curves meet where $x^2=2x$, that is $x=0$ or $x=2$. On $[0,2]$ we have $2x\geq x^2\geq0$.
 
-a) $S=\displaystyle\int_{-1}^1(2-2x^2)\,dx=\left[2x-\frac{2x^3}3\right]_{-1}^1=\frac83$.
+a) $S=\displaystyle\int_0^2(2x-x^2)\,dx=\left[x^2-\frac{x^3}3\right]_0^2=4-\frac83=\frac43$.
 
-b) $V=\pi\displaystyle\int_{-1}^1\left[(2-x^2)^2-x^4\right]dx=\pi\int_{-1}^1(4-4x^2)\,dx=\pi\left(8-\frac83\right)=\frac{16\pi}3$.
+b) $V=\pi\displaystyle\int_0^2\left[(2x)^2-\left(x^2\right)^2\right]dx=\pi\left[\frac{4x^3}3-\frac{x^5}5\right]_0^2=\pi\left(\frac{32}3-\frac{32}5\right)=\frac{64\pi}{15}$.
 
-**Answer.** a) $\dfrac83$; b) $\dfrac{16\pi}3$. Review: [The definite integral and its applications](lesson:uni-definite-integral-applications).
+A common slip is to compute $\pi\int_0^2(2x-x^2)^2dx$: the square of a difference is not the difference of the squares, and the solid here has a hollow inside.
+
+**Answer.** a) $\dfrac43$; b) $\dfrac{64\pi}{15}$. Review: [The definite integral and its applications](lesson:uni-definite-integral-applications).
 :::
 
 :::exercise

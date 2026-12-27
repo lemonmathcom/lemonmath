@@ -142,6 +142,41 @@ Vậy mệnh đề sai, với phản ví dụ $n=40$. Biểu thức đúng là c
 - **Đặt sai giả thiết phản chứng.** Phản chứng cho $P\Rightarrow Q$ là giả sử "$P$ đúng và $Q$ sai", không phải "$P$ sai".
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Ở đại học, rất nhiều câu hỏi bắt đầu bằng "Chứng minh rằng". Việc đầu tiên khi gặp một câu như vậy là chọn phương pháp, vì cùng một mệnh đề có thể rất khó theo cách này nhưng chỉ ba dòng theo cách khác. Bảng sau gợi ý cách chọn.
+
+| Dạng mệnh đề | Dấu hiệu nhận ra | Phương pháp nên thử |
+|---|---|---|
+| "Nếu $P$ thì $Q$", $P$ cho nhiều thông tin | giả thiết cụ thể, dễ biến đổi | chứng minh trực tiếp |
+| "Nếu $P$ thì $Q$", $Q$ khó dùng | kết luận dạng "$n$ chẵn", "$n$ chia hết cho $3$" | phản đảo: chứng minh "không $Q$ thì không $P$" |
+| Khẳng định "không tồn tại", "vô tỉ", "vô số" | kết luận là một phủ định | phản chứng: giả sử ngược lại rồi tìm mâu thuẫn |
+| "Với mọi số nguyên $n\geq n_0$" | công thức, bất đẳng thức, chia hết theo $n$ | quy nạp; chú ý bước cơ sở là $n_0$, không nhất thiết là $1$ |
+| Phụ thuộc vào số dư | chia hết cho $2$, $3$, $6$, bình phương | chia trường hợp theo số dư |
+| "Đúng hay sai?" | mệnh đề có vẻ đúng với vài số đầu | thử thêm, nếu tìm được một phản ví dụ thì mệnh đề sai |
+
+:::example Quy nạp với bước cơ sở khác $1$ (đề thi)
+Chứng minh rằng $2^n>n^2$ với mọi số nguyên $n\geq5$.
+
+**Lời giải.** *Bước cơ sở.* Với $n=5$: $2^5=32>25=5^2$, đúng. (Mệnh đề sai với $n=2,3,4$, chẳng hạn $2^4=16=4^2$, nên không thể bắt đầu từ $1$.)
+
+*Bước quy nạp.* Giả sử $2^k>k^2$ với một số $k\geq5$. Khi đó
+$$2^{k+1}=2\cdot2^k>2k^2.$$
+Ta cần $2k^2\geq(k+1)^2$, tức $k^2\geq2k+1$, tức $(k-1)^2\geq2$, điều này đúng vì $k\geq5$. Vậy $2^{k+1}>(k+1)^2$.
+
+Theo nguyên lí quy nạp, $2^n>n^2$ với mọi $n\geq5$. Điểm mấu chốt là nhận ra bước quy nạp cần thêm một bất đẳng thức phụ $2k^2\geq(k+1)^2$, và kiểm tra rằng nó đúng trong phạm vi $k\geq5$.
+:::
+
+:::example Phản chứng: có vô số số nguyên tố (đề thi)
+Chứng minh rằng có vô số số nguyên tố.
+
+**Lời giải.** Giả sử ngược lại, chỉ có hữu hạn số nguyên tố $p_1,p_2,\dots,p_k$. Xét số
+$$N=p_1p_2\cdots p_k+1.$$
+$N>1$ nên $N$ có ít nhất một ước nguyên tố $p$, và $p$ phải là một trong các $p_i$. Nhưng khi chia $N$ cho bất kì $p_i$ nào cũng dư $1$, nên $p$ không thể là ước của $N$. Mâu thuẫn.
+
+Vậy có vô số số nguyên tố. Lập luận này của Euclid đã hơn hai nghìn năm tuổi. Chú ý một lỗi hiểu sai thường gặp: $N$ không nhất thiết là số nguyên tố (chẳng hạn $2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031=59\cdot509$), mà chỉ có ước nguyên tố nằm ngoài danh sách.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -324,6 +359,40 @@ b) Lấy $n=2$. Ta có $2^2=4$ và $2^2=4$, nên $2^n>n^2$ không xảy ra. Vậ
 Vậy cả hai mệnh đề đều sai, với các phản ví dụ $a=1$, $b=-1$ và $n=2$.
 
 **Đáp số.** a) $a=1$, $b=-1$; b) $n=2$.
+:::
+
+:::exercise
+Chứng minh rằng với mọi số nguyên $n$, $n^2$ chia cho $3$ dư $0$ hoặc $1$. Từ đó suy ra $n^2+1$ không bao giờ chia hết cho $3$.
+
+::hint
+**Kiến thức:** chia trường hợp theo số dư của $n$ khi chia cho $3$.
+
+**Các bước:**
+1. Xét $n=3k$, $n=3k+1$, $n=3k+2$.
+2. Tính $n^2$ trong mỗi trường hợp, rồi cộng thêm $1$.
+
+::solution
+Nếu $n=3k$ thì $n^2=9k^2$ chia hết cho $3$. Nếu $n=3k+1$ thì $n^2=3(3k^2+2k)+1$, dư $1$. Nếu $n=3k+2$ thì $n^2=9k^2+12k+4=3(3k^2+4k+1)+1$, dư $1$.
+
+Do đó $n^2+1$ chia cho $3$ dư $1$ hoặc $2$, không bao giờ dư $0$. Chú ý rằng $n^2+2$ thì lại có thể chia hết cho $3$, chẳng hạn $1^2+2=3$, nên bạn cần đọc kĩ đề trước khi kết luận.
+
+**Đáp số.** $n^2$ dư $0$ hoặc $1$; do đó $n^2+1$ không chia hết cho $3$.
+:::
+
+:::exercise
+Chứng minh rằng mọi số tiền từ $8$ nghìn đồng trở lên (số nguyên nghìn) đều trả được chỉ bằng các tờ $3$ nghìn và $5$ nghìn.
+
+::hint
+**Kiến thức:** quy nạp với nhiều bước cơ sở: nếu trả được $k$ nghìn thì thêm một tờ $3$ nghìn sẽ trả được $k+3$ nghìn.
+
+**Các bước:**
+1. Kiểm tra trực tiếp $8$, $9$, $10$.
+2. Với $n\geq11$, dùng $n-3$ (đã trả được) rồi thêm một tờ $3$ nghìn.
+
+::solution
+Bước cơ sở: $8=3+5$, $9=3+3+3$, $10=5+5$. Bước quy nạp: giả sử mọi số từ $8$ đến $n-1$ ($n\geq11$) đều trả được. Vì $8\leq n-3\leq n-1$, số $n-3$ trả được; thêm một tờ $3$ nghìn ta trả được $n$. Cần ba bước cơ sở vì mỗi bước quy nạp "nhảy" $3$ đơn vị. Chú ý $7$ nghìn thì không trả được, nên ngưỡng $8$ là tốt nhất.
+
+**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng

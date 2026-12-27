@@ -53,7 +53,7 @@ Lộ trình được xếp theo thứ tự các chương mà phần lớn trư�
 | Đại số, chương 3–4: không gian vectơ, ánh xạ tuyến tính | [Không gian vectơ và độc lập tuyến tính](lesson:uni-vector-spaces), [Cơ sở, số chiều và đổi toạ độ](lesson:uni-basis-dimension), [Ánh xạ tuyến tính](lesson:uni-linear-maps), [Trị riêng, vectơ riêng và chéo hoá](lesson:uni-eigen) | 18.06 |
 | Đại số, chương 5: không gian Euclid, dạng toàn phương | [Không gian Euclid, trực giao và bình phương tối thiểu](lesson:uni-euclidean-spaces), [Dạng toàn phương và ma trận đối xứng](lesson:uni-quadratic-forms) | 18.06 |
 
-Mỗi bài học có ví dụ giải đầy đủ, 8 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có hai tờ công thức một trang để in và hai đề ôn cuối kì tự luận có lời giải chi tiết.
+Mỗi bài học có ví dụ giải đầy đủ, một mục tổng hợp các dạng bài thường gặp trong đề thi, 10 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có hai tờ công thức một trang để in và hai đề ôn cuối kì tự luận có lời giải chi tiết.
 
 ## Một cách học mỗi bài cho hiệu quả
 

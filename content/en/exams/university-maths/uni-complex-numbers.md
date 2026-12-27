@@ -156,6 +156,52 @@ So $|Z|=50\ \Omega$ and $I=4.4$ A. The real part of $Z$ is the resistance, and t
 - **Finding only one $n$-th root.** A non-zero complex number always has $n$ different $n$-th roots.
 :::
 
+## Common exam question types
+
+Complex numbers sit in chapter 1 of Linear Algebra at many universities, and the questions are usually short and easy marks if you pick the right form. The general rule: use the algebraic form $a+bi$ for adding and subtracting, and the trigonometric form for multiplying, dividing, powers and roots.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Arithmetic | a division, an expression with $\bar z$ | multiply numerator and denominator by the conjugate of the denominator |
+| Finding $z$ from an equation with $\bar z$ | $z$ and $\bar z$ both appear | set $z=a+bi$ and compare real and imaginary parts |
+| A locus of points | a condition on $|z-z_0|$ | switch to $x$, $y$; $|z-z_1|=|z-z_2|$ is a perpendicular bisector, $|z-z_0|=R$ a circle |
+| A large power | $(1+i)^{n}$, $(1+i\sqrt3)^{n}$ | convert to trigonometric form, use De Moivre, reduce the angle modulo $2\pi$ |
+| $n$th roots | "solve $z^n=w$" | there are exactly $n$ roots, equally spaced on the circle of radius $\sqrt[n]{|w|}$ |
+| A quadratic with complex coefficients | $\Delta$ is complex | find a square root of $\Delta$ by solving $(a+bi)^2=\Delta$ |
+
+:::example Points equidistant from two complex numbers (exam style)
+Find the set of points representing the complex numbers $z$ with $|z-2|=|z+i|$.
+
+**Solution.** Let $z=x+yi$. The condition becomes
+$$(x-2)^2+y^2=x^2+(y+1)^2\iff-4x+4=2y+1\iff4x+2y-3=0.$$
+Geometrically, $|z-2|$ is the distance from the point $M(z)$ to $A(2, 0)$, and $|z+i|=|z-(-i)|$ is the distance to $B(0, -1)$. The set is the perpendicular bisector of $AB$.
+
+So the set of points is the line $4x+2y-3=0$. You can check that the midpoint $\left(1,-\frac12\right)$ of $AB$ lies on it.
+:::
+
+:::graph The perpendicular bisector $4x+2y-3=0$ of the segment joining the points for $2$ and $-i$
+alt: The points A(2, 0) and B(0, −1) in the complex plane, the segment joining them, and the line 4x + 2y − 3 = 0 passing through the midpoint (1, −0.5), perpendicular to AB
+x: -1.5..3.5
+y: -2.5..2.5
+plot: (3-4*x)/2 ; -0.2..1.4
+segment: (2, 0) (0, -1)
+point: (2, 0) "A"
+point: (0, -1) "B"
+point: (1, -0.5) "midpoint"
+:::
+
+:::example A quadratic with complex coefficients (exam style)
+Solve $z^2-(3+i)z+4+3i=0$ over the complex numbers.
+
+**Solution.** The discriminant is
+$$\Delta=(3+i)^2-4(4+3i)=8+6i-16-12i=-8-6i.$$
+Find a square root of $\Delta$: set $(a+bi)^2=-8-6i$, so $a^2-b^2=-8$ and $2ab=-6$. Try $a=1$, $b=-3$: $1-9=-8$, which works. So one square root is $1-3i$. Hence
+$$z=\frac{3+i\pm(1-3i)}2,$$
+that is $z_1=2-i$ and $z_2=1+2i$.
+
+Check with Viète's formulas: $z_1+z_2=3+i$ and $z_1z_2=(2-i)(1+2i)=4+3i$, matching the coefficients. Unlike the real case, when $\Delta$ is complex there is no sign to examine: you can always find two opposite square roots.
+:::
+
 ## Key terms
 
 :::terms
@@ -327,6 +373,39 @@ Check: $w_0^2=2\left(1+i\right)^2=4i$, so $w_0^4=(4i)^2=-16$.
 So $-16$ has four fourth roots, $\pm\sqrt2\pm\sqrt2i$ (all four combinations of signs).
 
 **Answer.** $\sqrt2+\sqrt2i$, $-\sqrt2+\sqrt2i$, $-\sqrt2-\sqrt2i$, $\sqrt2-\sqrt2i$.
+:::
+
+:::exercise
+Compute $\left(1+i\sqrt3\right)^{2026}$.
+
+::hint
+**What you need:** the trigonometric form and De Moivre's formula; the angle only matters modulo $2\pi$.
+
+**Steps:**
+1. Write $1+i\sqrt3=2\left(\cos\frac\pi3+i\sin\frac\pi3\right)$.
+2. Raise to the power and reduce $\frac{2026\pi}3$ by multiples of $2\pi$.
+
+::solution
+By De Moivre, $\left(1+i\sqrt3\right)^{2026}=2^{2026}\left(\cos\frac{2026\pi}3+i\sin\frac{2026\pi}3\right)$. Since $2026=6\cdot337+4$, we have $\frac{2026\pi}3=337\cdot2\pi+\frac{4\pi}3$. Hence
+$$\left(1+i\sqrt3\right)^{2026}=2^{2026}\left(-\frac12-\frac{\sqrt3}2i\right)=-2^{2025}\left(1+i\sqrt3\right).$$
+
+**Answer.** $-2^{2025}\left(1+i\sqrt3\right)$.
+:::
+
+:::exercise
+Find the complex number $z$ with $z+2\bar z=3-i$.
+
+::hint
+**What you need:** two complex numbers are equal when their real parts are equal and their imaginary parts are equal.
+
+**Steps:**
+1. Let $z=a+bi$, so $\bar z=a-bi$.
+2. Compare real and imaginary parts.
+
+::solution
+$z+2\bar z=a+bi+2a-2bi=3a-bi$. Comparing with $3-i$: $3a=3$ and $-b=-1$, so $a=1$ and $b=1$.
+
+**Answer.** $z=1+i$.
 :::
 
 :::exercise Applied

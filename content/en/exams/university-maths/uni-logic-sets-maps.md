@@ -170,6 +170,41 @@ So $98.6^\circ$F corresponds to $37^\circ$C. Because the conversion is a bijecti
 - **Thinking only bijections have $f^{-1}(B)$.** The preimage $f^{-1}(B)$ of a set makes sense for every map. Only the *inverse map* $f^{-1}$ needs $f$ to be a bijection.
 :::
 
+## Common exam question types
+
+Logic, sets and maps often make up the first question of a Linear Algebra exam (chapter 1). The questions are light on computation but demand careful writing: each step of reasoning needs a reason, and an "obvious" direction still has to be written out.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Negating a quantified statement | $\forall$, $\exists$, "for all", "there exists" | swap $\forall\leftrightarrow\exists$ and negate the last part; "$P\Rightarrow Q$" negates to "$P$ and not $Q$" |
+| Proving a set identity | $A\setminus(B\cup C)=\dots$ | take $x$ in the left side and show it is in the right side, then do the reverse |
+| Operations on intervals | subsets of $\mathbb R$ given by inequalities | solve each condition and draw them on a number line |
+| Injectivity | "is $f$ injective?" | assume $f(x_1)=f(x_2)$ and deduce $x_1=x_2$; to disprove, give two different points with the same image |
+| Surjectivity, finding the image | "surjective?", "find $f(X)$" | for an arbitrary $y$, solve $f(x)=y$ and see whether it has a solution in the domain |
+| Preimages | "$f^{-1}(B)$" | solve the inequality $f(x)\in B$ (no inverse map is needed) |
+
+:::example Proving a set identity (exam style)
+Prove that for all sets $A$, $B$, $C$: $A\setminus(B\cup C)=(A\setminus B)\cap(A\setminus C)$.
+
+**Solution.** *The inclusion $\subset$.* Take $x\in A\setminus(B\cup C)$. Then $x\in A$ and $x\notin B\cup C$, that is $x\notin B$ and $x\notin C$. Hence $x\in A\setminus B$ and $x\in A\setminus C$, so $x$ lies in the right side.
+
+*The inclusion $\supset$.* Take $x\in(A\setminus B)\cap(A\setminus C)$. Then $x\in A$, $x\notin B$ and $x\notin C$, so $x\notin B\cup C$, that is $x\in A\setminus(B\cup C)$.
+
+Each set contains the other, so they are equal. This is De Morgan's law "inside $A$": removing a union is the same as removing each part and intersecting. A Venn diagram helps you believe the result, but the exam needs the element-by-element argument above.
+:::
+
+:::example Injectivity, surjectivity and the image (exam style)
+Let $f:\mathbb R\to\mathbb R$, $f(x)=\dfrac{2x}{1+x^2}$. Is $f$ injective? Surjective? Find $f(\mathbb R)$.
+
+**Solution.** *Not injective.* We have $f(2)=\frac45$ and $f\left(\frac12\right)=\frac{1}{5/4}=\frac45$: two different points with the same image.
+
+*The image.* Since $1+x^2\geq2|x|$ (the AM–GM inequality, or $(|x|-1)^2\geq0$), we get $|f(x)|\leq1$. Conversely, for $y\in[-1,1]$ the equation $yx^2-2x+y=0$ has a solution: if $y=0$ then $x=0$; if $y\neq0$ the reduced discriminant $1-y^2\geq0$. So $f(\mathbb R)=[-1,1]$.
+
+*Not surjective.* The image is $[-1,1]\neq\mathbb R$; for instance no $x$ gives $f(x)=2$.
+
+So $f$ is neither injective nor surjective, and $f(\mathbb R)=[-1,1]$. Note that surjectivity depends on the target set: viewed as $f:\mathbb R\to[-1,1]$, the map is surjective.
+:::
+
 ## Key terms
 
 :::terms
@@ -338,6 +373,38 @@ Since $f(1)=f(3)=-3$ but $1\neq3$, $f$ is not injective.
 Hence $f([0, 3])=[-4, 0]$, $f^{-1}(\{-3\})=\{1, 3\}$ and $f$ is not injective.
 
 **Answer.** $[-4, 0]$; $\{1, 3\}$; not injective.
+:::
+
+:::exercise
+A function $f$ is continuous at $0$ if $\forall\varepsilon>0,\ \exists\delta>0,\ \forall x:\ |x|<\delta\Rightarrow|f(x)-f(0)|<\varepsilon$. Write the negation, that is, the condition for $f$ not to be continuous at $0$.
+
+::hint
+**What you need:** the negation of $\forall$ is $\exists$ and vice versa; the negation of "$P\Rightarrow Q$" is "$P$ and not $Q$".
+
+**Steps:**
+1. Swap the three quantifiers in turn.
+2. Negate the implication at the end.
+
+::solution
+Change $\forall\varepsilon$ to $\exists\varepsilon$, $\exists\delta$ to $\forall\delta$, $\forall x$ to $\exists x$, and "$|x|<\delta\Rightarrow|f(x)-f(0)|<\varepsilon$" to "$|x|<\delta$ and $|f(x)-f(0)|\geq\varepsilon$". In words: there is an error threshold $\varepsilon$ such that, however small an interval $\delta$ you choose, some point $x$ in it makes $f(x)$ differ from $f(0)$ by at least $\varepsilon$.
+
+**Answer.** $\exists\varepsilon>0,\ \forall\delta>0,\ \exists x:\ |x|<\delta$ and $|f(x)-f(0)|\geq\varepsilon$.
+:::
+
+:::exercise
+Let $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x$. Find the preimage $f^{-1}([0,1])$.
+
+::hint
+**What you need:** $f^{-1}(B)=\{x: f(x)\in B\}$; here that means solving two inequalities.
+
+**Steps:**
+1. Solve $x^2-2x\geq0$.
+2. Solve $x^2-2x\leq1$, then intersect.
+
+::solution
+$x^2-2x\geq0$ when $x\leq0$ or $x\geq2$. $x^2-2x-1\leq0$ when $1-\sqrt2\leq x\leq1+\sqrt2$. Intersecting the two conditions gives two intervals.
+
+**Answer.** $f^{-1}([0,1])=\left[1-\sqrt2,0\right]\cup\left[2,1+\sqrt2\right]$.
 :::
 
 :::exercise Applied

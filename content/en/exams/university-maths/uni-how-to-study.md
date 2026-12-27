@@ -53,7 +53,7 @@ The lessons follow the order of chapters taught in the first term by most engine
 | Algebra, chapters 3–4: vector spaces, linear maps | [Vector spaces and linear independence](lesson:uni-vector-spaces), [Basis, dimension and change of coordinates](lesson:uni-basis-dimension), [Linear maps](lesson:uni-linear-maps), [Eigenvalues, eigenvectors and diagonalisation](lesson:uni-eigen) | 18.06 |
 | Algebra, chapter 5: inner product spaces, quadratic forms | [Euclidean spaces, orthogonality and least squares](lesson:uni-euclidean-spaces), [Quadratic forms and symmetric matrices](lesson:uni-quadratic-forms) | 18.06 |
 
-Every lesson has fully worked examples, 8 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with two one-page formula sheets to print and two written end-of-term papers with full solutions.
+Every lesson has fully worked examples, a section on the common exam question types, 10 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with two one-page formula sheets to print and two written end-of-term papers with full solutions.
 
 ## A way to study each lesson that works
 

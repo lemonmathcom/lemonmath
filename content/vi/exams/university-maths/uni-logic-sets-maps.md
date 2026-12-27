@@ -170,6 +170,41 @@ Vậy $98{,}6^\circ$F ứng với $37^\circ$C. Nhờ là song ánh, mỗi số �
 - **Nghĩ rằng chỉ song ánh mới có $f^{-1}(B)$.** Nghịch ảnh $f^{-1}(B)$ của một tập luôn có nghĩa với mọi ánh xạ. Chỉ *ánh xạ ngược* $f^{-1}$ mới cần $f$ là song ánh.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Logic, tập hợp và ánh xạ thường xuất hiện ở câu đầu của đề Đại số tuyến tính (chương 1). Câu hỏi không khó về tính toán, nhưng đòi hỏi trình bày chặt chẽ: mỗi bước suy luận phải có lí do, và một chiều "dễ thấy" vẫn phải được viết ra.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Phủ định câu có lượng từ | $\forall$, $\exists$, "với mọi", "tồn tại" | đổi $\forall\leftrightarrow\exists$, phủ định phần cuối; "$P\Rightarrow Q$" phủ định thành "$P$ và không $Q$" |
+| Chứng minh đẳng thức tập hợp | $A\setminus(B\cup C)=\dots$ | lấy $x$ thuộc vế trái, chứng minh thuộc vế phải, rồi làm chiều ngược lại |
+| Phép toán trên khoảng | tập con của $\mathbb R$ cho bằng bất phương trình | giải từng điều kiện, biểu diễn trên trục số |
+| Đơn ánh | "$f$ có đơn ánh không?" | giả sử $f(x_1)=f(x_2)$, suy ra $x_1=x_2$; muốn bác bỏ, chỉ ra hai điểm khác nhau có cùng ảnh |
+| Toàn ánh, tìm ảnh | "toàn ánh?", "tìm $f(X)$" | với $y$ bất kì, giải $f(x)=y$ và xem có nghiệm trong miền xác định không |
+| Nghịch ảnh | "$f^{-1}(B)$" | giải bất phương trình $f(x)\in B$ (không cần $f$ có ánh xạ ngược) |
+
+:::example Chứng minh một đẳng thức tập hợp (đề thi)
+Chứng minh rằng với mọi tập $A$, $B$, $C$: $A\setminus(B\cup C)=(A\setminus B)\cap(A\setminus C)$.
+
+**Lời giải.** *Chiều $\subset$.* Lấy $x\in A\setminus(B\cup C)$. Khi đó $x\in A$ và $x\notin B\cup C$, tức $x\notin B$ và $x\notin C$. Do đó $x\in A\setminus B$ và $x\in A\setminus C$, nên $x$ thuộc vế phải.
+
+*Chiều $\supset$.* Lấy $x\in(A\setminus B)\cap(A\setminus C)$. Khi đó $x\in A$, $x\notin B$ và $x\notin C$, nên $x\notin B\cup C$, tức $x\in A\setminus(B\cup C)$.
+
+Hai tập chứa lẫn nhau nên bằng nhau. Đây chính là luật De Morgan "nằm trong $A$": bỏ đi phần hợp cũng là bỏ đi từng phần rồi lấy giao. Một sơ đồ Venn giúp bạn tin kết quả, nhưng bài thi cần lập luận theo phần tử như trên.
+:::
+
+:::example Xét đơn ánh, toàn ánh và tìm ảnh (đề thi)
+Cho $f:\mathbb R\to\mathbb R$, $f(x)=\dfrac{2x}{1+x^2}$. Ánh xạ $f$ có đơn ánh, toàn ánh không? Tìm $f(\mathbb R)$.
+
+**Lời giải.** *Không đơn ánh.* Ta có $f(2)=\frac45$ và $f\left(\frac12\right)=\frac{1}{5/4}=\frac45$, hai điểm khác nhau cho cùng một ảnh.
+
+*Tìm ảnh.* Vì $1+x^2\geq2|x|$ (bất đẳng thức Cauchy, hay $(|x|-1)^2\geq0$), ta có $|f(x)|\leq1$. Ngược lại, với $y\in[-1;1]$, phương trình $yx^2-2x+y=0$ có nghiệm: nếu $y=0$ thì $x=0$; nếu $y\neq0$ thì biệt thức thu gọn $1-y^2\geq0$. Vậy $f(\mathbb R)=[-1;1]$.
+
+*Không toàn ánh.* Ảnh là $[-1;1]\neq\mathbb R$; chẳng hạn không có $x$ nào để $f(x)=2$.
+
+Vậy $f$ không đơn ánh, không toàn ánh, và $f(\mathbb R)=[-1;1]$. Lưu ý: tính toàn ánh phụ thuộc vào tập đích; nếu coi $f:\mathbb R\to[-1;1]$ thì $f$ lại là toàn ánh.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -338,6 +373,38 @@ Vì $f(1)=f(3)=-3$ mà $1\neq3$, nên $f$ không phải đơn ánh.
 Vậy $f([0; 3])=[-4; 0]$, $f^{-1}(\{-3\})=\{1; 3\}$ và $f$ không phải đơn ánh.
 
 **Đáp số.** $[-4; 0]$; $\{1; 3\}$; không phải đơn ánh.
+:::
+
+:::exercise
+Hàm $f$ liên tục tại $0$ nếu $\forall\varepsilon>0,\ \exists\delta>0,\ \forall x:\ |x|<\delta\Rightarrow|f(x)-f(0)|<\varepsilon$. Viết mệnh đề phủ định, tức là điều kiện để $f$ không liên tục tại $0$.
+
+::hint
+**Kiến thức:** phủ định của $\forall$ là $\exists$ và ngược lại; phủ định của "$P\Rightarrow Q$" là "$P$ và không $Q$".
+
+**Các bước:**
+1. Đổi lần lượt ba lượng từ.
+2. Phủ định phép kéo theo ở cuối.
+
+::solution
+Đổi $\forall\varepsilon$ thành $\exists\varepsilon$, $\exists\delta$ thành $\forall\delta$, $\forall x$ thành $\exists x$, và "$|x|<\delta\Rightarrow|f(x)-f(0)|<\varepsilon$" thành "$|x|<\delta$ và $|f(x)-f(0)|\geq\varepsilon$". Nói bằng lời: có một ngưỡng sai số $\varepsilon$ mà dù chọn khoảng $\delta$ nhỏ đến đâu, vẫn có điểm $x$ trong khoảng ấy làm $f(x)$ lệch khỏi $f(0)$ ít nhất $\varepsilon$.
+
+**Đáp số.** $\exists\varepsilon>0,\ \forall\delta>0,\ \exists x:\ |x|<\delta$ và $|f(x)-f(0)|\geq\varepsilon$.
+:::
+
+:::exercise
+Cho $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x$. Tìm nghịch ảnh $f^{-1}([0;1])$.
+
+::hint
+**Kiến thức:** $f^{-1}(B)=\{x: f(x)\in B\}$; ở đây là giải hệ hai bất phương trình.
+
+**Các bước:**
+1. Giải $x^2-2x\geq0$.
+2. Giải $x^2-2x\leq1$, rồi lấy giao.
+
+::solution
+$x^2-2x\geq0$ khi $x\leq0$ hoặc $x\geq2$. $x^2-2x-1\leq0$ khi $1-\sqrt2\leq x\leq1+\sqrt2$. Lấy giao hai điều kiện được hai đoạn.
+
+**Đáp số.** $f^{-1}([0;1])=\left[1-\sqrt2;0\right]\cup\left[2;1+\sqrt2\right]$.
 :::
 
 :::exercise Vận dụng

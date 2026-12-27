@@ -133,6 +133,54 @@ Vậy dây cáp võng xuống khoảng $4{,}05$ m so với hai điểm treo.
 - **Tìm hàm ngược của hàm không đơn điệu.** Phải hạn chế trên một khoảng đơn điệu trước, như với $\sin$ và $\cos$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Bài này là nền móng cho Giải tích 1: tập xác định, hàm ngược và các hàm lượng giác ngược xuất hiện trong gần như mọi bài giới hạn, đạo hàm và tích phân sau đó. Câu hỏi riêng về chúng thường ngắn, nhưng hay có "bẫy" về miền giá trị.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Tập xác định của hàm hợp | căn, $\ln$, $\arcsin$, phân thức lồng nhau | viết đủ mọi điều kiện: căn bậc chẵn $\geq0$, $\ln$ cần $>0$, $\arcsin$, $\arccos$ cần $[-1;1]$, mẫu $\neq0$; rồi lấy giao |
+| Tìm hàm ngược | "chứng minh có hàm ngược và tìm nó" | chứng minh đơn điệu (hoặc song ánh), giải $y=f(x)$ theo $x$, đổi tên biến; nhớ ghi tập xác định của $f^{-1}$ |
+| Tính giá trị lượng giác ngược | $\arcsin(\sin a)$ với $a$ ngoài $\left[-\frac\pi2;\frac\pi2\right]$ | đưa $a$ về đúng miền giá trị bằng tính tuần hoàn và đối xứng |
+| Hợp với hàm lượng giác | $\cos(\arctan a)$, $\sin(\arccos a)$ | đặt góc $t$, vẽ tam giác vuông hoặc dùng hệ thức cơ bản, chú ý dấu |
+| Phương trình lượng giác ngược | $\arctan x+\arctan2x=\frac\pi4$ | lấy $\tan$ hai vế, giải, rồi **thử lại** vì có thể có nghiệm ngoại lai |
+| Hàm hyperbolic | $\sinh$, $\cosh$, $e^x\pm e^{-x}$ | viết lại theo $e^x$, đặt $t=e^x>0$ |
+
+:::example Tập xác định của một hàm hợp (đề thi)
+Tìm tập xác định của $y=\arcsin\dfrac{x-1}2+\ln\left(4-x^2\right)$.
+
+**Lời giải.** Cần đồng thời hai điều kiện.
+
+$\arcsin u$ xác định khi $-1\leq u\leq1$: $-1\leq\dfrac{x-1}2\leq1\iff-1\leq x\leq3$.
+
+$\ln v$ xác định khi $v>0$: $4-x^2>0\iff-2<x<2$.
+
+Lấy giao: $-1\leq x<2$. Vậy tập xác định là $D=[-1;2)$. Chú ý đầu mút $-1$ được lấy vì $\arcsin(-1)$ có nghĩa, còn đầu mút $2$ bị loại vì $\ln0$ không có nghĩa.
+:::
+
+:::example Phương trình chứa arctan và nghiệm ngoại lai (đề thi)
+Giải phương trình $\arctan x+\arctan2x=\dfrac\pi4$.
+
+**Lời giải.** Lấy $\tan$ hai vế, dùng công thức cộng:
+$$\frac{x+2x}{1-2x^2}=1\iff2x^2+3x-1=0\iff x=\frac{-3\pm\sqrt{17}}4.$$
+Phải thử lại, vì phép lấy $\tan$ không phải phép biến đổi tương đương: hai góc có cùng $\tan$ có thể khác nhau một bội của $\pi$.
+
+Với $x=\frac{-3-\sqrt{17}}4\approx-1{,}78<0$, cả $\arctan x$ và $\arctan2x$ đều âm, nên tổng âm, không thể bằng $\frac\pi4$: loại.
+
+Với $x=\frac{-3+\sqrt{17}}4\approx0{,}28$, cả hai góc dương và nhỏ, tổng nằm trong $\left(0;\frac\pi2\right)$ và có $\tan$ bằng $1$, nên bằng $\frac\pi4$: nhận.
+
+Vậy phương trình có đúng một nghiệm $x=\dfrac{\sqrt{17}-3}4$. Đồ thị dưới cho thấy vế trái là hàm đồng biến, nên chỉ cắt đường $y=\frac\pi4$ đúng một lần.
+:::
+
+:::graph Hàm $y=\arctan x+\arctan2x$ đồng biến nên cắt đường $y=\dfrac\pi4$ đúng một lần
+alt: Đồ thị tăng dần từ gần âm pi xuống bên trái đến gần pi bên phải, cắt đường nằm ngang y bằng pi phần tư tại một điểm duy nhất có hoành độ khoảng 0,28
+x: -4..4
+y: -3.2..3.2
+plot: arctan(x)+arctan(2*x) ; -4..4
+hline: 0.7854 ; dashed
+point: (0.2808, 0.7854) "nghiệm"
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -292,6 +340,40 @@ b) Vì $\dfrac\pi4\in\left(-\dfrac\pi2; \dfrac\pi2\right)$, phương trình tư�
 Vậy a) $x=\dfrac34$; b) $x=\sqrt2$ hoặc $x=-\sqrt2$.
 
 **Đáp số.** a) $x=\dfrac34$; b) $x=\pm\sqrt2$.
+:::
+
+:::exercise
+Chứng minh $f(x)=e^{2x}+1$ có hàm ngược và tìm hàm ngược đó, kèm tập xác định.
+
+::hint
+**Kiến thức:** hàm đồng biến thực sự thì có hàm ngược; tập xác định của $f^{-1}$ là tập giá trị của $f$.
+
+**Các bước:**
+1. Xét tính đơn điệu và tập giá trị của $f$.
+2. Giải $y=e^{2x}+1$ theo $x$.
+
+::solution
+$f'(x)=2e^{2x}>0$ nên $f$ đồng biến trên $\mathbb R$, do đó là song ánh từ $\mathbb R$ lên tập giá trị $(1;+\infty)$ (vì $e^{2x}$ nhận mọi giá trị dương). Giải $y=e^{2x}+1$: $e^{2x}=y-1$, $x=\frac12\ln(y-1)$.
+
+**Đáp số.** $f^{-1}(x)=\dfrac12\ln(x-1)$, xác định trên $(1;+\infty)$.
+:::
+
+:::exercise
+Tính $\arcsin(\sin10)$ (góc đo bằng radian).
+
+::hint
+**Kiến thức:** $\arcsin(\sin a)=a$ chỉ khi $a\in\left[-\frac\pi2;\frac\pi2\right]$; với góc khác, phải tìm góc trong khoảng ấy có cùng giá trị sin.
+
+**Các bước:**
+1. So sánh $10$ với các bội của $\pi\approx3{,}14$: $3\pi\approx9{,}42$.
+2. Dùng $\sin(3\pi+t)=-\sin t$.
+
+::solution
+Viết $10=3\pi+t$ với $t=10-3\pi\approx0{,}58$. Khi đó $\sin10=\sin(3\pi+t)=-\sin t=\sin(-t)$. Góc $-t=3\pi-10\approx-0{,}58$ nằm trong $\left[-\frac\pi2;\frac\pi2\right]$, nên
+$$\arcsin(\sin10)=3\pi-10.$$
+Một lỗi rất hay gặp là trả lời $10$; nhưng $\arcsin$ chỉ cho giá trị trong $\left[-\frac\pi2;\frac\pi2\right]$, mà $10$ nằm ngoài khoảng đó.
+
+**Đáp số.** $3\pi-10$.
 :::
 
 :::exercise Vận dụng

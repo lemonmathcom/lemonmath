@@ -154,7 +154,7 @@ $$\int\frac{x+3}{(x-1)(x^2+1)}\,dx=\int\frac{2}{x-1}\,dx-\int\frac{2x}{x^2+1}\,d
 :::
 
 :::exercise
-Cho miền $D$ giới hạn bởi hai parabol $y=x^2$ và $y=2-x^2$.
+Cho miền $D$ giới hạn bởi parabol $y=x^2$ và đường thẳng $y=2x$.
 a) Tính diện tích miền $D$.
 b) Tính thể tích khối tròn xoay tạo thành khi quay $D$ quanh trục $Ox$.
 
@@ -166,13 +166,15 @@ b) Tính thể tích khối tròn xoay tạo thành khi quay $D$ quanh trục $O
 2. Xác định đồ thị nào nằm trên, rồi lập tích phân.
 
 ::solution
-Hoành độ giao điểm: $x^2=2-x^2\iff x=\pm1$. Trên $[-1;1]$ ta có $2-x^2\geq x^2\geq0$.
+Hoành độ giao điểm: $x^2=2x\iff x=0$ hoặc $x=2$. Trên $[0;2]$ ta có $2x\geq x^2\geq0$.
 
-a) $S=\displaystyle\int_{-1}^1(2-2x^2)\,dx=\left[2x-\frac{2x^3}3\right]_{-1}^1=\frac83$.
+a) $S=\displaystyle\int_0^2(2x-x^2)\,dx=\left[x^2-\frac{x^3}3\right]_0^2=4-\frac83=\frac43$.
 
-b) $V=\pi\displaystyle\int_{-1}^1\left[(2-x^2)^2-x^4\right]dx=\pi\int_{-1}^1(4-4x^2)\,dx=\pi\left(8-\frac83\right)=\frac{16\pi}3$.
+b) $V=\pi\displaystyle\int_0^2\left[(2x)^2-\left(x^2\right)^2\right]dx=\pi\left[\frac{4x^3}3-\frac{x^5}5\right]_0^2=\pi\left(\frac{32}3-\frac{32}5\right)=\frac{64\pi}{15}$.
 
-**Đáp số.** a) $\dfrac83$; b) $\dfrac{16\pi}3$. Ôn lại: [Tích phân xác định và ứng dụng](lesson:uni-definite-integral-applications).
+Lỗi hay gặp là tính $\pi\int_0^2(2x-x^2)^2dx$: bình phương của hiệu không bằng hiệu các bình phương, và khối tròn xoay ở đây là một khối có lỗ rỗng bên trong.
+
+**Đáp số.** a) $\dfrac43$; b) $\dfrac{64\pi}{15}$. Ôn lại: [Tích phân xác định và ứng dụng](lesson:uni-definite-integral-applications).
 :::
 
 :::exercise

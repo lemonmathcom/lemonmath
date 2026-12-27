@@ -142,6 +142,41 @@ So the statement is false, with counterexample $n=40$. The expression does give 
 - **Setting up a contradiction wrongly.** A proof of $P\Rightarrow Q$ by contradiction assumes "$P$ true and $Q$ false", not "$P$ false".
 :::
 
+## Common exam question types
+
+At university, a great many questions begin "Prove that". The first thing to do with such a question is to choose a method, because the same statement can be very hard one way and three lines another. The table suggests how to choose.
+
+| Kind of statement | How to spot it | Method to try |
+|---|---|---|
+| "If $P$ then $Q$", $P$ is informative | a concrete hypothesis that is easy to manipulate | direct proof |
+| "If $P$ then $Q$", $Q$ is hard to use | a conclusion like "$n$ is even", "$3$ divides $n$" | contrapositive: prove "not $Q$ implies not $P$" |
+| "There is no", "irrational", "infinitely many" | the conclusion is a negative statement | contradiction: assume the opposite and find a contradiction |
+| "For every integer $n\geq n_0$" | a formula, inequality or divisibility in $n$ | induction; note that the base case is $n_0$, not necessarily $1$ |
+| Depends on remainders | divisibility by $2$, $3$, $6$, squares | split into cases by remainder |
+| "True or false?" | the statement seems true for the first few numbers | test more; one counterexample shows it is false |
+
+:::example Induction with a base case other than $1$ (exam style)
+Prove that $2^n>n^2$ for every integer $n\geq5$.
+
+**Solution.** *Base case.* For $n=5$: $2^5=32>25=5^2$, true. (The statement fails for $n=2,3,4$, for example $2^4=16=4^2$, so we cannot start at $1$.)
+
+*Inductive step.* Suppose $2^k>k^2$ for some $k\geq5$. Then
+$$2^{k+1}=2\cdot2^k>2k^2.$$
+We need $2k^2\geq(k+1)^2$, that is $k^2\geq2k+1$, that is $(k-1)^2\geq2$, which holds since $k\geq5$. Hence $2^{k+1}>(k+1)^2$.
+
+By induction, $2^n>n^2$ for all $n\geq5$. The key point is noticing that the inductive step needs the extra inequality $2k^2\geq(k+1)^2$, and checking that it holds for $k\geq5$.
+:::
+
+:::example Contradiction: there are infinitely many primes (exam style)
+Prove that there are infinitely many primes.
+
+**Solution.** Suppose, on the contrary, that there are only finitely many primes $p_1,p_2,\dots,p_k$. Consider
+$$N=p_1p_2\cdots p_k+1.$$
+Since $N>1$, it has at least one prime divisor $p$, and $p$ must be one of the $p_i$. But dividing $N$ by any $p_i$ leaves remainder $1$, so $p$ cannot divide $N$. Contradiction.
+
+Hence there are infinitely many primes. This argument of Euclid's is more than two thousand years old. Watch out for a common misreading: $N$ need not itself be prime (for instance $2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031=59\cdot509$); it only has a prime divisor outside the list.
+:::
+
 ## Key terms
 
 :::terms
@@ -324,6 +359,40 @@ b) Take $n=2$. Then $2^2=4$ and $2^2=4$, so $2^n>n^2$ fails. So the statement is
 So both statements are false, with counterexamples $a=1$, $b=-1$ and $n=2$.
 
 **Answer.** a) $a=1$, $b=-1$; b) $n=2$.
+:::
+
+:::exercise
+Prove that for every integer $n$, $n^2$ leaves remainder $0$ or $1$ when divided by $3$. Deduce that $n^2+1$ is never divisible by $3$.
+
+::hint
+**What you need:** split into cases by the remainder of $n$ on division by $3$.
+
+**Steps:**
+1. Consider $n=3k$, $n=3k+1$, $n=3k+2$.
+2. Compute $n^2$ in each case, then add $1$.
+
+::solution
+If $n=3k$ then $n^2=9k^2$ is divisible by $3$. If $n=3k+1$ then $n^2=3(3k^2+2k)+1$, remainder $1$. If $n=3k+2$ then $n^2=9k^2+12k+4=3(3k^2+4k+1)+1$, remainder $1$.
+
+Hence $n^2+1$ leaves remainder $1$ or $2$, never $0$. Note that $n^2+2$, on the other hand, can be divisible by $3$, for example $1^2+2=3$, so read the question carefully before concluding.
+
+**Answer.** $n^2$ leaves remainder $0$ or $1$; so $n^2+1$ is not divisible by $3$.
+:::
+
+:::exercise
+Prove that every amount of at least $8$ thousand dong (a whole number of thousands) can be paid using only $3$-thousand and $5$-thousand notes.
+
+::hint
+**What you need:** induction with several base cases: if $k$ thousand can be paid, one more $3$-thousand note pays $k+3$ thousand.
+
+**Steps:**
+1. Check $8$, $9$, $10$ directly.
+2. For $n\geq11$, use $n-3$ (already payable) and add one $3$-thousand note.
+
+::solution
+Base cases: $8=3+5$, $9=3+3+3$, $10=5+5$. Inductive step: suppose every amount from $8$ to $n-1$ ($n\geq11$) can be paid. Since $8\leq n-3\leq n-1$, the amount $n-3$ can be paid; adding one $3$-thousand note pays $n$. Three base cases are needed because each inductive step "jumps" by $3$. Note that $7$ thousand cannot be paid, so the threshold $8$ is the best possible.
+
+**Answer.** Proved.
 :::
 
 :::exercise Applied
