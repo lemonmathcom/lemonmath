@@ -42,6 +42,8 @@ jobs:
           if [ -f tools/test/paper-page-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/paper-page-shots.py http://localhost:8125 /tmp/anh; fi
           # the "(Đề … có NN trang)" line and the names of the exported files (25/12/2026)
           if [ -f tools/test/export-names-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/export-names-shots.py http://localhost:8125 /tmp/anh; fi
+          # the share row "Bạn thấy Lemonmath hữu ích?", before and after (27/12/2026)
+          if [ -f tools/test/spread-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/spread-shots.py http://localhost:8125 /tmp/anh; fi
       - name: Keep the screenshots on the branch anh-thu-giao-dien
         if: always()
         run: |
