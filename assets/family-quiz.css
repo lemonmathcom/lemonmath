@@ -1,0 +1,25 @@
+.fq{max-width:960px;margin:auto;color:var(--ink,inherit);padding-bottom:32px}
+.fq .fq-head{background:#08473f;color:#fffced;padding:clamp(20px,5vw,44px);border-radius:24px}
+.fq .fq-head h1,.fq .fq-head p{color:inherit;margin:6px 0}
+.fq .fq-head strong{color:#ffdf59;font-size:.8rem;letter-spacing:.12em}
+.fq nav,.fq-end,.fq-flips{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0}
+.fq nav a,.fq button,.fq-end a{cursor:pointer;border:1px solid #94c4b9;border-radius:15px;padding:11px 14px;text-decoration:none;font:inherit;font-weight:650;background:#e6f5ed;color:#073c36;text-align:center}
+.fq section{scroll-margin-top:100px}
+.fq .fq-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fq .fq-cards a{display:flex;flex-direction:column;gap:6px;border-radius:18px;border:1px solid #c5dcd1;text-decoration:none;color:#113f3a;background:#fffdf6;padding:12px}
+.fq .fq-cards a:hover,.fq button:hover,.fq nav a:hover{box-shadow:0 0 0 3px #2c9a80}
+.fq .fq-cards svg,.fq-art{background:#fff5d9;border-radius:12px;width:100%;color:#073c36}
+.fq svg{display:block;max-width:100%;font-family:Arial,sans-serif}
+.fq .fq-art svg{max-height:252px;width:100%}
+.fq .fq-play{margin:16px auto;max-width:640px}
+.fq .fq-play h1{margin:5px 0;font-size:clamp(24px,4vw,34px)}
+.fq .fq-play p{margin:10px 0 16px;line-height:1.55;font-size:1.06rem}
+.fq .fq-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px auto}
+.fq .fq-options button{padding:14px 3px}
+.fq button.fq-yes,.fq .fq-end a{color:white;background:#096456}
+.fq button.fq-no{background:#ffe1d2;color:#862f19}
+.fq .fq-answer{border-left:4px solid #17a785;padding:10px 14px;margin:14px 0}
+.fq [hidden]{display:none!important}
+.fq .fq-end{justify-content:space-between}
+.fq [data-copied]{overflow-wrap:anywhere}
+@media(max-width:630px){.fq .fq-cards{grid-template-columns:1fr;gap:10px}.fq .fq-cards a{display:grid;grid-template-columns:34% 1fr;align-items:center;column-gap:13px}.fq .fq-cards svg{grid-row:1/3}.fq small{align-self:end}.fq b{align-self:start}.fq .fq-options button{font-size:.94rem}.fq nav a,.fq-end a,.fq-end button{font-size:.87rem;padding:10px}}

@@ -1284,7 +1284,7 @@ function homePage(lang, latestCount, totalCount) {
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     newBox(lang, d, latestCount, totalCount) +
-    quickLinks + examSection + strengths + toolsHome(lang, d) +
+    quickLinks + '<p class="loop-teach"><a class="btn" href="' + relDir(d, lang === 'vi' ? 'vi/do-ca-nha' : 'family-quiz') + '">' + (lang === 'vi' ? 'Đố cả nhà · 12 câu đố trực quan' : 'Family puzzles · 12 visual challenges') + ' →</a></p>' + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
     // Gọn nút (18/12/2026): the formula sheets (Resources menu) and learning offline (footer and grade pages) left the home page
@@ -3450,6 +3450,7 @@ async function main() {
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
     if (puzzle[lang]) aboutPage(lang, puzzle[lang], puzzleDir);
     if (puzzles) puzzles.build(lang);
+    require('./family-quiz')({ lang, put, shell, relDir, esc });
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (discover) discover.build(lang);
     if (teach[lang]) teachersPage(lang, teach[lang], publicBank);
