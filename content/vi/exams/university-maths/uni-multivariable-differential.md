@@ -111,6 +111,51 @@ Nước chảy theo hướng xuống dốc nhất, là $-\nabla h$, tức là h�
 - **Quên dấu trừ** trong công thức hàm ẩn $y'=-\dfrac{F'_x}{F'_y}$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Phép tính vi phân hàm nhiều biến có nhiều dạng câu hỏi, nhưng phần lớn quy về việc hiểu rằng đạo hàm riêng là "đạo hàm theo một biến, giữ các biến kia cố định". Bảng sau giúp bạn nhận dạng nhanh.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Giới hạn kép không tồn tại | "chứng minh không tồn tại" | tìm hai đường dẫn về điểm cho hai giới hạn khác nhau, như $y=kx$, $x=y^2$ |
+| Giới hạn kép tồn tại | "tính", thường bằng $0$ | chặn trị tuyệt đối bằng một biểu thức dần về $0$, hoặc đổi sang toạ độ cực |
+| Đạo hàm riêng tại điểm đặc biệt | hàm cho từng khúc tại $(0;0)$ | dùng định nghĩa: $f'_x(0;0)=\lim\frac{f(h;0)-f(0;0)}h$ |
+| Tính gần đúng | "dùng vi phân toàn phần" | $f(x_0+\Delta x;y_0+\Delta y)\approx f+f'_x\Delta x+f'_y\Delta y$ |
+| Hàm hợp, hàm ẩn | $z=f(u,v)$ với $u,v$ phụ thuộc $x,y$; hoặc $F(x,y,z)=0$ | vẽ "cây phụ thuộc", hoặc $z'_x=-\dfrac{F'_x}{F'_z}$ |
+| Đạo hàm theo hướng | "theo hướng vectơ $\vec l$", "tăng nhanh nhất" | chuẩn hoá $\vec l$, tính $\nabla f\cdot u$; hướng tăng nhanh nhất là $\nabla f$ |
+
+:::example Giới hạn kép tồn tại, dùng đánh giá (đề thi)
+Tính $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^2y}{x^2+y^2}$.
+
+**Lời giải.** Thử dọc mọi đường thẳng $y=kx$ đều được $0$, nhưng điều đó chưa đủ để kết luận. Ta đánh giá trực tiếp: vì $x^2\le x^2+y^2$,
+$$\left|\frac{x^2y}{x^2+y^2}\right|=\frac{x^2}{x^2+y^2}\,|y|\le|y|\xrightarrow[(x,y)\to(0,0)]{}0.$$
+Theo nguyên lí kẹp, giới hạn bằng $0$.
+
+Vậy giới hạn tồn tại và bằng $0$. Mẹo: khi bậc của tử lớn hơn bậc của mẫu (ở đây $3>2$), giới hạn thường bằng $0$, và cách chứng minh là tách ra một thừa số bị chặn như $\frac{x^2}{x^2+y^2}\le1$.
+:::
+
+:::example Hướng tăng nhanh nhất của nhiệt độ (đề thi)
+Nhiệt độ trên một tấm kim loại là $T(x,y)=x^2+3xy$ (độ C, toạ độ tính bằng cm). Tại điểm $M(1;2)$, tính tốc độ thay đổi của nhiệt độ theo hướng vectơ $\vec l=(3;4)$, và cho biết theo hướng nào nhiệt độ tăng nhanh nhất.
+
+**Lời giải.** Ta có $T'_x=2x+3y$, $T'_y=3x$, nên $\nabla T(M)=(8;3)$. Vectơ đơn vị cùng hướng $\vec l$ là $u=\left(\frac35;\frac45\right)$. Do đó
+$$D_uT(M)=8\cdot\frac35+3\cdot\frac45=\frac{36}5=7{,}2\ (\text{độ mỗi cm}).$$
+Nhiệt độ tăng nhanh nhất theo hướng $\nabla T(M)=(8;3)$, với tốc độ $|\nabla T(M)|=\sqrt{73}\approx8{,}54$ độ mỗi cm.
+
+Vậy theo hướng $\vec l$, nhiệt độ tăng $7{,}2$ độ mỗi cm, và hướng tăng nhanh nhất là $(8;3)$. Hình dưới cho thấy gradient luôn vuông góc với đường đẳng nhiệt đi qua điểm đó.
+:::
+
+:::graph Các đường đẳng nhiệt $x^2+3xy=c$ và vectơ gradient tại $M(1;2)$ vuông góc với đường đi qua $M$
+alt: Ba đường cong đẳng nhiệt ứng với c bằng 3, 7 và 11 trong góc phần tư thứ nhất; từ điểm M(1; 2) trên đường c bằng 7 có một đoạn thẳng chỉ theo hướng gradient (8; 3), vuông góc với đường đẳng nhiệt tại M
+x: 0..3.5
+y: 0..3.5
+plot: (3-x^2)/(3*x) ; 0.3..1.7 ; dashed
+plot: (7-x^2)/(3*x) ; 0.6..2.6
+plot: (11-x^2)/(3*x) ; 1..3.3 ; dashed
+segment: (1, 2) (2.6, 2.6)
+point: (1, 2) "M"
+label: (2.75, 2.75) "∇T"
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -242,6 +287,42 @@ $$z'_x=-\frac{-yz}{e^z-xy}=\frac{yz}{e^z-xy}.$$
 Thay $e^z=xyz$: $z'_x=\dfrac{yz}{xyz-xy}=\dfrac{z}{x(z-1)}$.
 
 **Đáp số.** $z'_x=\dfrac{z}{x(z-1)}$.
+:::
+
+:::exercise
+Chứng tỏ giới hạn $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^2-y^2}{x^2+y^2}$ không tồn tại.
+
+::hint
+**Kiến thức:** nếu hai đường dẫn về cùng một điểm cho hai giới hạn khác nhau thì giới hạn kép không tồn tại.
+
+**Các bước:**
+1. Tiến về $(0;0)$ dọc đường thẳng $y=kx$.
+2. Nhận xét kết quả phụ thuộc $k$.
+
+::solution
+Dọc đường $y=kx$ ($x\neq0$):
+$$\frac{x^2-k^2x^2}{x^2+k^2x^2}=\frac{1-k^2}{1+k^2}.$$
+Với $k=0$ được $1$, với $k=1$ được $0$. Hai đường cho hai giới hạn khác nhau, nên giới hạn kép không tồn tại.
+
+**Đáp số.** Không tồn tại.
+:::
+
+:::exercise
+Cho $z=f(u,v)$ khả vi, với $u=x+y$, $v=x-y$. Chứng minh $z'_x\cdot z'_y=(f'_u)^2-(f'_v)^2$.
+
+::hint
+**Kiến thức:** công thức đạo hàm hàm hợp $z'_x=f'_u\,u'_x+f'_v\,v'_x$.
+
+**Các bước:**
+1. Tính $z'_x$ và $z'_y$ theo $f'_u$, $f'_v$.
+2. Nhân hai kết quả với nhau.
+
+::solution
+Ta có $u'_x=1$, $v'_x=1$, $u'_y=1$, $v'_y=-1$. Theo công thức hàm hợp:
+$$z'_x=f'_u+f'_v,\qquad z'_y=f'_u-f'_v.$$
+Nhân lại: $z'_x\cdot z'_y=(f'_u+f'_v)(f'_u-f'_v)=(f'_u)^2-(f'_v)^2$.
+
+**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng

@@ -105,6 +105,56 @@ Therefore on $D$, $\min f=-1$ and $\max f=8$. Writing $f=(x-1)^2+y^2-1$ shows th
 - **Confusing a local extremum with the greatest or least value.** A local minimum need not be the least value over the whole plane.
 :::
 
+## Common exam question types
+
+Extrema of functions of several variables is often the last Calculus question on the exam, and the easiest place to lose marks by missing a case. Check which type the question is before you start computing.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Free extrema | "find the extrema of $f(x,y)$" | solve the stationary-point system (find **all** solutions), check $\Delta=AC-B^2$ at each point |
+| The case $\Delta=0$ | the second-order test is inconclusive | study the sign of $f(M)-f(M_0)$ along a few paths through $M_0$ |
+| Constrained extrema | "subject to $g(x,y)=0$" | solve the constraint for one variable and substitute, or use Lagrange multipliers |
+| Largest and smallest value on a closed region | "on the region $D$" (triangle, disc, square) | compare the values at interior stationary points, on each edge of the boundary and at the corners |
+| A real optimisation problem | "least material", "largest", with a constraint | name the unknowns, write the objective and the constraint, then use Lagrange |
+| Least squares | "the line that best fits the data" | minimise the sum of squared errors in the two unknowns $a$, $b$ |
+
+:::example Largest and smallest values on a triangle (exam style)
+Find the largest and smallest values of $f(x,y)=x^2+y^2-x-y$ on the triangle $D$ with vertices $O(0, 0)$, $A(2, 0)$, $B(0, 2)$.
+
+**Solution.** *Interior.* The system $f_x=2x-1=0$, $f_y=2y-1=0$ gives the stationary point $\left(\frac12,\frac12\right)$, inside $D$, with $f=-\frac12$.
+
+*Edge $OA$* ($y=0$, $0\le x\le2$): $f=x^2-x$, smallest $-\frac14$ at $x=\frac12$, largest $2$ at $x=2$. *Edge $OB$* gives the symmetric result.
+
+*Edge $AB$* ($y=2-x$): $f=x^2+(2-x)^2-2=2(x-1)^2$, smallest $0$ at $(1, 1)$, largest $2$ at the two vertices $A$ and $B$.
+
+Compare all the candidate values: $-\frac12$, $-\frac14$, $0$, $2$ and $f(O)=0$.
+
+Therefore the largest value is $2$, at $A$ and $B$; the smallest is $-\frac12$, at $\left(\frac12,\frac12\right)$. A common slip is to check only the stationary points and forget the boundary, yet here the largest value lies exactly on the boundary.
+:::
+
+:::graph The triangular region $D$ with the interior stationary point and the two vertices where the maximum occurs
+alt: A triangle with vertices O(0, 0), A(2, 0) and B(0, 2); inside is the stationary point (0.5, 0.5) where f is smallest, and the vertices A and B are where f is largest
+x: -0.5..2.5
+y: -0.5..2.5
+segment: (0, 0) (2, 0)
+segment: (2, 0) (0, 2)
+segment: (0, 2) (0, 0)
+point: (0.5, 0.5) "min"
+point: (2, 0) "A"
+point: (0, 2) "B"
+point: (0, 0) "O"
+:::
+
+:::example The nearest point on a plane (exam style)
+A drone at the origin must fly straight to a roof lying in the plane $x+2y+2z=9$ (units in metres). Using Lagrange multipliers, find the point on the roof nearest to it and the shortest distance.
+
+**Solution.** We minimise the squared distance $f=x^2+y^2+z^2$ subject to $g=x+2y+2z-9=0$. The Lagrange system $\nabla f=\lambda\nabla g$ is
+$$2x=\lambda,\qquad2y=2\lambda,\qquad2z=2\lambda,$$
+so $y=z=2x$. Substituting into the constraint: $x+4x+4x=9$, so $x=1$ and $y=z=2$.
+
+The nearest point is $(1, 2, 2)$, at distance $\sqrt{1+4+4}=3$ m. This agrees with the school formula for the distance from a point to a plane: $\dfrac{|0+0+0-9|}{\sqrt{1+4+4}}=3$. The Lagrange method is more general: it still works when the roof is curved.
+:::
+
 ## Key terms
 
 :::terms
@@ -242,6 +292,46 @@ On the side $x=1$: $g(y)=y^2-y+1$, least value $\dfrac34$ at $y=\dfrac12$ and gr
 Comparing $0$, $\dfrac34$ and $3$: the least value is $0$ at $(0, 0)$, and the greatest is $3$ at $(1, -1)$ and $(-1, 1)$.
 
 **Answer.** $\min f=0$; $\max f=3$.
+:::
+
+:::exercise
+Find the extrema of $f(x,y)=x^2y+y^2-4y$.
+
+::hint
+**What you need:** stationary points satisfy $f_x=f_y=0$; check $\Delta=AC-B^2$.
+
+**Steps:**
+1. From $f_x=2xy=0$, consider the two cases $x=0$ and $y=0$.
+2. Compute $A$, $B$, $C$ at each stationary point.
+
+::solution
+We have $f_x=2xy$ and $f_y=x^2+2y-4$. If $x=0$ then $y=2$; if $y=0$ then $x=\pm2$. Three stationary points: $(0, 2)$, $(2, 0)$, $(-2, 0)$.
+
+Second derivatives: $A=2y$, $B=2x$, $C=2$.
+
+At $(0, 2)$: $A=4$, $B=0$, $\Delta=8>0$ and $A>0$, so it is a minimum, $f(0, 2)=4-8=-4$.
+
+At $(\pm2,0)$: $A=0$, $B=\pm4$, $\Delta=-16<0$, so they are saddle points.
+
+**Answer.** Minimum $f=-4$ at $(0, 2)$; $(\pm2,0)$ are saddle points.
+:::
+
+:::exercise
+Use Lagrange multipliers to find the largest and smallest values of $f=xy$ on the circle $x^2+y^2=8$.
+
+::hint
+**What you need:** solve $\nabla f=\lambda\nabla g$ together with $g=0$; on the circle (closed and bounded) $f$ is sure to attain its largest and smallest values.
+
+**Steps:**
+1. Set up the system $y=2\lambda x$, $x=2\lambda y$, $x^2+y^2=8$.
+2. Deduce $y=\pm x$ and compare the values.
+
+::solution
+From $y=2\lambda x$ and $x=2\lambda y$ we get $x^2=y^2$ (cross-multiplying, noting that $x$ and $y$ cannot both be $0$), so $y=\pm x$. Substituting into $x^2+y^2=8$: $x=\pm2$.
+
+Four points: $(2, 2)$ and $(-2, -2)$ give $f=4$; $(2, -2)$ and $(-2, 2)$ give $f=-4$.
+
+**Answer.** Largest $4$ at $(2, 2)$ and $(-2, -2)$; smallest $-4$ at $(2, -2)$ and $(-2, 2)$.
 :::
 
 :::exercise Applied

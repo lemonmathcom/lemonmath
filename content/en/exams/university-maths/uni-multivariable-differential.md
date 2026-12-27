@@ -111,6 +111,51 @@ Water flows in the direction of steepest descent, $-\nabla h$, which is the dire
 - **Losing the minus sign** in the implicit function formula $y'=-\dfrac{F_x}{F_y}$.
 :::
 
+## Common exam question types
+
+Differential calculus of several variables has many kinds of question, but most come down to understanding that a partial derivative is "the derivative in one variable, holding the others fixed". The table helps you recognise them quickly.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| A double limit that does not exist | "prove it does not exist" | find two paths to the point giving different limits, such as $y=kx$, $x=y^2$ |
+| A double limit that exists | "evaluate", usually equal to $0$ | bound the absolute value by an expression tending to $0$, or switch to polar coordinates |
+| Partial derivatives at a special point | a piecewise function at $(0, 0)$ | use the definition: $f_x(0, 0)=\lim\frac{f(h,0)-f(0, 0)}h$ |
+| Approximation | "use the total differential" | $f(x_0+\Delta x,y_0+\Delta y)\approx f+f_x\Delta x+f_y\Delta y$ |
+| Chain rule, implicit functions | $z=f(u,v)$ with $u,v$ depending on $x,y$; or $F(x,y,z)=0$ | draw a dependency tree, or use $z_x=-\dfrac{F_x}{F_z}$ |
+| Directional derivatives | "in the direction of $\vec l$", "increases fastest" | normalise $\vec l$ and compute $\nabla f\cdot u$; the direction of fastest increase is $\nabla f$ |
+
+:::example A double limit that exists, by bounding (exam style)
+Find $\displaystyle\lim_{(x,y)\to(0, 0)}\frac{x^2y}{x^2+y^2}$.
+
+**Solution.** Every straight line $y=kx$ gives $0$, but that alone is not enough. We bound directly: since $x^2\le x^2+y^2$,
+$$\left|\frac{x^2y}{x^2+y^2}\right|=\frac{x^2}{x^2+y^2}\,|y|\le|y|\xrightarrow[(x,y)\to(0, 0)]{}0.$$
+By the squeeze principle, the limit is $0$.
+
+Therefore the limit exists and equals $0$. Tip: when the degree of the numerator exceeds that of the denominator (here $3>2$), the limit is usually $0$, and the proof splits off a bounded factor such as $\frac{x^2}{x^2+y^2}\le1$.
+:::
+
+:::example The direction of fastest temperature increase (exam style)
+The temperature on a metal plate is $T(x,y)=x^2+3xy$ (degrees Celsius, coordinates in cm). At the point $M(1, 2)$, find the rate of change of temperature in the direction of $\vec l=(3, 4)$, and say in which direction the temperature increases fastest.
+
+**Solution.** We have $T_x=2x+3y$ and $T_y=3x$, so $\nabla T(M)=(8, 3)$. The unit vector in the direction of $\vec l$ is $u=\left(\frac35,\frac45\right)$. Hence
+$$D_uT(M)=8\cdot\frac35+3\cdot\frac45=\frac{36}5=7.2\ (\text{degrees per cm}).$$
+The temperature increases fastest in the direction of $\nabla T(M)=(8, 3)$, at the rate $|\nabla T(M)|=\sqrt{73}\approx8.54$ degrees per cm.
+
+Therefore, in the direction of $\vec l$ the temperature rises $7.2$ degrees per cm, and the fastest increase is in the direction $(8, 3)$. The figure shows that the gradient is always perpendicular to the isotherm through the point.
+:::
+
+:::graph Isotherms $x^2+3xy=c$ and the gradient at $M(1, 2)$, perpendicular to the curve through $M$
+alt: Three isotherm curves for c equal to 3, 7 and 11 in the first quadrant; from the point M(1, 2) on the curve c equals 7 a segment points in the gradient direction (8, 3), perpendicular to the isotherm at M
+x: 0..3.5
+y: 0..3.5
+plot: (3-x^2)/(3*x) ; 0.3..1.7 ; dashed
+plot: (7-x^2)/(3*x) ; 0.6..2.6
+plot: (11-x^2)/(3*x) ; 1..3.3 ; dashed
+segment: (1, 2) (2.6, 2.6)
+point: (1, 2) "M"
+label: (2.75, 2.75) "∇T"
+:::
+
 ## Key terms
 
 :::terms
@@ -242,6 +287,42 @@ $$z_x=-\frac{-yz}{e^z-xy}=\frac{yz}{e^z-xy}.$$
 Replacing $e^z$ by $xyz$: $z_x=\dfrac{yz}{xyz-xy}=\dfrac{z}{x(z-1)}$.
 
 **Answer.** $z_x=\dfrac{z}{x(z-1)}$.
+:::
+
+:::exercise
+Show that the limit $\displaystyle\lim_{(x,y)\to(0, 0)}\frac{x^2-y^2}{x^2+y^2}$ does not exist.
+
+::hint
+**What you need:** if two paths to the same point give different limits, the double limit does not exist.
+
+**Steps:**
+1. Approach $(0, 0)$ along the line $y=kx$.
+2. Notice that the result depends on $k$.
+
+::solution
+Along the line $y=kx$ ($x\neq0$):
+$$\frac{x^2-k^2x^2}{x^2+k^2x^2}=\frac{1-k^2}{1+k^2}.$$
+For $k=0$ this is $1$, for $k=1$ it is $0$. Two paths give two different limits, so the double limit does not exist.
+
+**Answer.** It does not exist.
+:::
+
+:::exercise
+Let $z=f(u,v)$ be differentiable, with $u=x+y$ and $v=x-y$. Prove that $z_x\cdot z_y=(f_u)^2-(f_v)^2$.
+
+::hint
+**What you need:** the chain rule $z_x=f_u\,u_x+f_v\,v_x$.
+
+**Steps:**
+1. Express $z_x$ and $z_y$ in terms of $f_u$ and $f_v$.
+2. Multiply the two results.
+
+::solution
+We have $u_x=1$, $v_x=1$, $u_y=1$, $v_y=-1$. By the chain rule,
+$$z_x=f_u+f_v,\qquad z_y=f_u-f_v.$$
+Multiplying: $z_x\cdot z_y=(f_u+f_v)(f_u-f_v)=(f_u)^2-(f_v)^2$.
+
+**Answer.** Proved.
 :::
 
 :::exercise Applied

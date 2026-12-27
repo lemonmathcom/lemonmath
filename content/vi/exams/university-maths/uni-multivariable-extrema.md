@@ -105,6 +105,56 @@ Vậy trên $D$, $\min f=-1$ và $\max f=8$. Viết $f=(x-1)^2+y^2-1$, ta thấy
 - **Nhầm cực trị địa phương với giá trị lớn nhất, nhỏ nhất.** Một cực tiểu địa phương có thể không phải giá trị nhỏ nhất trên toàn mặt phẳng.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Cực trị hàm nhiều biến thường là câu cuối của phần Giải tích trong đề thi, và cũng là câu dễ mất điểm nhất vì thiếu sót một trường hợp. Hãy kiểm tra xem câu hỏi thuộc dạng nào trước khi bắt tay vào tính.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Cực trị tự do | "tìm cực trị của $f(x,y)$" | giải hệ điểm dừng (tìm **đủ** nghiệm), xét $\Delta=AC-B^2$ tại từng điểm |
+| Trường hợp $\Delta=0$ | dấu hiệu cấp hai không kết luận | xét dấu $f(M)-f(M_0)$ dọc một vài đường đi qua $M_0$ |
+| Cực trị có điều kiện | "với điều kiện $g(x,y)=0$" | rút một biến từ điều kiện rồi thế, hoặc dùng nhân tử Lagrange |
+| Giá trị lớn nhất, nhỏ nhất trên miền đóng | "trên miền $D$" (tam giác, hình tròn, hình vuông) | so giá trị tại điểm dừng bên trong, trên từng cạnh của biên và tại các đỉnh |
+| Bài toán tối ưu thực tế | "ít tốn nhất", "lớn nhất", có ràng buộc | đặt ẩn, viết hàm mục tiêu và ràng buộc, rồi dùng Lagrange |
+| Bình phương tối thiểu | "đường thẳng khớp nhất với số liệu" | cực tiểu tổng bình phương sai lệch theo hai ẩn $a$, $b$ |
+
+:::example Giá trị lớn nhất, nhỏ nhất trên một tam giác (đề thi)
+Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^2+y^2-x-y$ trên tam giác $D$ có các đỉnh $O(0;0)$, $A(2;0)$, $B(0;2)$.
+
+**Lời giải.** *Bên trong.* Hệ $f'_x=2x-1=0$, $f'_y=2y-1=0$ cho điểm dừng $\left(\frac12;\frac12\right)$, nằm trong $D$, với $f=-\frac12$.
+
+*Cạnh $OA$* ($y=0$, $0\le x\le2$): $f=x^2-x$, nhỏ nhất $-\frac14$ tại $x=\frac12$, lớn nhất $2$ tại $x=2$. *Cạnh $OB$* cho kết quả đối xứng.
+
+*Cạnh $AB$* ($y=2-x$): $f=x^2+(2-x)^2-2=2(x-1)^2$, nhỏ nhất $0$ tại $(1;1)$, lớn nhất $2$ tại hai đỉnh $A$, $B$.
+
+So sánh mọi giá trị ứng viên: $-\frac12$, $-\frac14$, $0$, $2$ và $f(O)=0$.
+
+Vậy giá trị lớn nhất là $2$, đạt tại $A$ và $B$; giá trị nhỏ nhất là $-\frac12$, đạt tại $\left(\frac12;\frac12\right)$. Lỗi hay gặp là chỉ xét điểm dừng mà quên biên, trong khi giá trị lớn nhất ở đây nằm đúng trên biên.
+:::
+
+:::graph Miền tam giác $D$ cùng điểm dừng bên trong và hai đỉnh đạt giá trị lớn nhất
+alt: Tam giác với ba đỉnh O(0; 0), A(2; 0) và B(0; 2); bên trong có điểm dừng (0,5; 0,5) nơi f nhỏ nhất, còn hai đỉnh A và B là nơi f lớn nhất
+x: -0.5..2.5
+y: -0.5..2.5
+segment: (0, 0) (2, 0)
+segment: (2, 0) (0, 2)
+segment: (0, 2) (0, 0)
+point: (0.5, 0.5) "min"
+point: (2, 0) "A"
+point: (0, 2) "B"
+point: (0, 0) "O"
+:::
+
+:::example Điểm gần gốc nhất trên một mặt phẳng (đề thi)
+Một chiếc máy bay không người lái đang ở gốc toạ độ cần bay thẳng tới mái nhà nằm trên mặt phẳng $x+2y+2z=9$ (đơn vị mét). Dùng nhân tử Lagrange, tìm điểm trên mái gần nó nhất và khoảng cách ngắn nhất.
+
+**Lời giải.** Ta cực tiểu bình phương khoảng cách $f=x^2+y^2+z^2$ với điều kiện $g=x+2y+2z-9=0$. Hệ Lagrange $\nabla f=\lambda\nabla g$:
+$$2x=\lambda,\qquad2y=2\lambda,\qquad2z=2\lambda,$$
+nên $y=z=2x$. Thay vào điều kiện: $x+4x+4x=9$, tức $x=1$, $y=z=2$.
+
+Điểm gần nhất là $(1;2;2)$, khoảng cách $\sqrt{1+4+4}=3$ m. Đúng với công thức khoảng cách từ điểm đến mặt phẳng ở lớp 12: $\dfrac{|0+0+0-9|}{\sqrt{1+4+4}}=3$. Phương pháp Lagrange tổng quát hơn: nó vẫn dùng được khi mái nhà là mặt cong.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -242,6 +292,46 @@ Trên cạnh $x=1$: $g(y)=y^2-y+1$, đạt nhỏ nhất $\dfrac34$ tại $y=\dfr
 So sánh $0$, $\dfrac34$ và $3$: giá trị nhỏ nhất là $0$ tại $(0;0)$, giá trị lớn nhất là $3$ tại $(1;-1)$ và $(-1;1)$.
 
 **Đáp số.** $\min f=0$; $\max f=3$.
+:::
+
+:::exercise
+Tìm cực trị của $f(x,y)=x^2y+y^2-4y$.
+
+::hint
+**Kiến thức:** điểm dừng thoả $f'_x=f'_y=0$; xét $\Delta=AC-B^2$.
+
+**Các bước:**
+1. Từ $f'_x=2xy=0$, xét hai trường hợp $x=0$ và $y=0$.
+2. Tính $A$, $B$, $C$ tại từng điểm dừng.
+
+::solution
+Ta có $f'_x=2xy$, $f'_y=x^2+2y-4$. Nếu $x=0$ thì $y=2$; nếu $y=0$ thì $x=\pm2$. Ba điểm dừng: $(0;2)$, $(2;0)$, $(-2;0)$.
+
+Đạo hàm cấp hai: $A=2y$, $B=2x$, $C=2$.
+
+Tại $(0;2)$: $A=4$, $B=0$, $\Delta=8>0$, $A>0$, nên là cực tiểu, $f(0;2)=4-8=-4$.
+
+Tại $(\pm2;0)$: $A=0$, $B=\pm4$, $\Delta=-16<0$, nên là điểm yên ngựa.
+
+**Đáp số.** Cực tiểu $f=-4$ tại $(0;2)$; $(\pm2;0)$ là điểm yên ngựa.
+:::
+
+:::exercise
+Dùng nhân tử Lagrange, tìm giá trị lớn nhất và nhỏ nhất của $f=xy$ trên đường tròn $x^2+y^2=8$.
+
+::hint
+**Kiến thức:** giải $\nabla f=\lambda\nabla g$ cùng với $g=0$; trên đường tròn (tập đóng, bị chặn) $f$ chắc chắn đạt giá trị lớn nhất và nhỏ nhất.
+
+**Các bước:**
+1. Lập hệ $y=2\lambda x$, $x=2\lambda y$, $x^2+y^2=8$.
+2. Suy ra $y=\pm x$ và so sánh giá trị.
+
+::solution
+Từ $y=2\lambda x$ và $x=2\lambda y$ ta được $x^2=y^2$ (nhân chéo, chú ý $x$, $y$ không thể cùng bằng $0$), tức $y=\pm x$. Thay vào $x^2+y^2=8$: $x=\pm2$.
+
+Bốn điểm: $(2;2)$, $(-2;-2)$ cho $f=4$; $(2;-2)$, $(-2;2)$ cho $f=-4$.
+
+**Đáp số.** Lớn nhất $4$ tại $(2;2)$, $(-2;-2)$; nhỏ nhất $-4$ tại $(2;-2)$, $(-2;2)$.
 :::
 
 :::exercise Vận dụng
