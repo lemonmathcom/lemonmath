@@ -108,6 +108,7 @@ module.exports=function buildFamily({lang,put,shell,relDir,esc}){
   <div class="fq-options">${opts.map((o,j)=>'<button data-pick="'+j+'">'+esc(o)+'</button>').join('')}</div>
   <div class="fq-help" role="status" hidden><b>${say('Thử nghĩ thêm nhé!','Try one more idea.')}</b> ${hints[i][n]} <button data-show>${say('Xem lời giải','Show solution')}</button></div>
   <div class="fq-answer" hidden><strong role="status"></strong><p>${r[9+n]}</p>${count?'':'<div class="fq-art">'+figure(id,en,true)+'</div>'}<button data-retry>${say('Đố người tiếp theo','Let someone else try')}</button></div>
+  ${more.picture(id,en)}
   <div class="fq-end"><button data-share>${say('Sao chép link đố bạn','Copy challenge link')}</button><a href="${relDir(dir,base+'/'+next[0])}">${say('Câu tiếp','Next puzzle')} →</a></div><output data-copied aria-live="polite"></output>
   <noscript><details><summary>${say('Xem đáp án','Show answer')}</summary>${opts[+r[8]]} · ${r[9+n]}</details></noscript></div>`);
  });

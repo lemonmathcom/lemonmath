@@ -302,9 +302,9 @@ const rows = [
  ],
  [
   "race",
+  "2–5",
   "Vượt hai bạn, về thứ mấy?",
   "Passing two runners",
-  "2–5",
   "Trên đường chạy thẳng, Mai đang chạy ở vị trí thứ tư. Mai lần lượt vượt hai bạn ngay phía trước. Không ai khác đổi chỗ hoặc bỏ cuộc. Mai đang thứ mấy?",
   "Mai is running fourth on a straight track. She passes the two runners just ahead of her. Nobody else changes places or drops out. What is her new rank?",
   "Thứ nhất;Thứ hai;Thứ ba",
@@ -317,9 +317,9 @@ const rows = [
  ],
  [
   "ducks",
+  "1–4",
   "Đàn vịt trốn sau bụi cỏ",
   "Duck detectives",
-  "1–4",
   "Vịt xếp một hàng. Có đúng hai con đứng trước vịt đeo nơ và đúng ba con đứng sau nó. Có mấy con vịt tất cả?",
   "Ducks stand in one line. Exactly two are ahead of the duck in a bow and three are behind it. How many ducks are there?",
   "5;7;6",
@@ -332,9 +332,9 @@ const rows = [
  ],
  [
   "sundays",
+  "3–6",
   "Sáu Chủ nhật trong một tháng?",
   "Six Sundays in a month?",
-  "3–6",
   "Một tháng có 31 ngày. Nhiều nhất có thể có bao nhiêu ngày Chủ nhật trong tháng đó?",
   "In a 31-day month, what is the greatest possible number of Sundays?",
   "5;4;6",
@@ -347,9 +347,9 @@ const rows = [
  ],
  [
   "weekend",
+  "4–7",
   "Ba ngày được tặng thêm",
   "Three extra days",
-  "4–7",
   "Một tháng có 31 ngày và có 5 thứ Sáu, 5 thứ Bảy, 5 Chủ nhật. Mùng 1 là thứ mấy?",
   "A 31-day month has five Fridays, five Saturdays and five Sundays. What weekday is the first?",
   "Thứ năm;Thứ sáu;Thứ bảy",
@@ -1160,3 +1160,44 @@ function extraArt2(id,en,r,{text:T,rect:R,line:L,ball:B,times:N,k,g,y,red,blue},
 }
 
 module.exports={rows,topics,art(id,en,reveal,draw){const row=rows.find(x=>x[0]===id);return row.length===13?extraArt(id,en,reveal,draw):extraArt2(id,en,reveal,draw,row)}};
+
+// Optional second round. Keep its reveal independent of the first puzzle.
+const pictureRounds = {
+ zoo: [
+  ['🐨 + 🐨 − 🐪 = 🐥','3 × 🐥 = 33','🐥 − 🐒 = 7','🐨 − 3 = 🐒','🐪 = ?'],
+  ['Bắt đầu từ ba chú gà con.','Start with the three chicks.'],
+  ['Gà con được 33 ÷ 3 = 11 điểm. Khỉ được 11 − 7 = 4 điểm. Gấu túi được 4 + 3 = 7 điểm. Hai gấu túi được 14 điểm, nên lạc đà được 14 − 11 = 3 điểm.','Each chick scores 33 ÷ 3 = 11. The monkey scores 11 − 7 = 4 and the koala scores 4 + 3 = 7. Two koalas score 14, so the camel scores 14 − 11 = 3.']
+ ],
+ camera: [
+  ['📷 = 📱 + 📱','8 − 📺 = 📺','🔬 = 2 + 📱','📱 = 📺','📷 + 📺 − 🔬 = ?'],
+  ['Tách 8 điểm thành hai phần bằng nhau.','Split 8 points into two equal groups.'],
+  ['Ti vi và điện thoại mỗi thứ được 4 điểm. Máy ảnh được 4 + 4 = 8 điểm. Kính hiển vi được 2 + 4 = 6 điểm. Dòng cuối là 8 + 4 − 6 = 6.','The TV and the phone each score 4. The camera scores 4 + 4 = 8 and the microscope scores 2 + 4 = 6. The last line gives 8 + 4 − 6 = 6.']
+ ],
+ garage: [
+  ['🚙 − 2 = 🛴','🚙 + 🚙 + 🚙 = 27','🛴 = 🚁 − 1','🚁 = ✈️ + ✈️','✈️ = ?'],
+  ['Ba ô tô được 27 điểm. Một ô tô được bao nhiêu?','Three cars score 27. What does one car score?'],
+  ['Ô tô được 9 điểm, xe trượt được 9 − 2 = 7 điểm. Trực thăng hơn xe trượt 1 điểm nên được 8 điểm. Một máy bay được 8 ÷ 2 = 4 điểm.','The car scores 9 and the scooter scores 9 − 2 = 7. The helicopter scores one more than the scooter, so it scores 8. One plane scores 8 ÷ 2 = 4.']
+ ],
+ sport: [
+  ['🎳 = 🏀 + 🏀','🎯 × 5 = 🏀','🎾 + 3 = 8','🎯 = 🎾','🎳 = ?'],
+  ['Thử tìm điểm của quả bóng quần vợt trước.','Find the tennis ball first.'],
+  ['Bóng quần vợt được 8 − 3 = 5 điểm. Bia cũng được 5 điểm. Bóng rổ được 5 × 5 = 25 điểm. Thẻ bowling được 25 + 25 = 50 điểm.','The tennis ball scores 8 − 3 = 5. The target scores 5 too. A basketball scores 5 × 5 = 25, so the bowling card scores 25 + 25 = 50.']
+ ],
+ fruit: [
+  ['🍍 + 🍍 + 🍍 = 🍓','🍓 × 1 = 🍇','🍇 + 🍇 = 24','🍉 + 🍍 = 6','🍇 + 🍓 + 🍉 = ?'],
+  ['Thử đi từ dòng thứ ba. Nhân với 1 làm số điểm thay đổi thế nào?','Try the third row first. What changes when you multiply by 1?'],
+  ['Mỗi chùm nho được 12 điểm. Nhân với 1 vẫn giữ nguyên điểm nên dâu cũng được 12. Một quả dứa được 12 ÷ 3 = 4 điểm, miếng dưa được 6 − 4 = 2 điểm. Vậy tổng là 12 + 12 + 2 = 26.','Each bunch of grapes scores 12. Multiplying by 1 leaves the score unchanged, so the strawberry scores 12 too. The pineapple scores 12 ÷ 3 = 4, and the melon slice scores 6 − 4 = 2. The total is 12 + 12 + 2 = 26.']
+ ]
+};
+module.exports.picture = function(id,en){
+ const data = pictureRounds[id];
+ if(!data)return '';
+ const [eq,hint,answer]=data, n=en?1:0;
+ const row=(s,i)=>'<div style="padding:4px 0;'+(i===4?'background:#ffecab;color:#10483d;border-radius:12px':'')+'">'+s+'</div>';
+ return '<details class="fq-picture" id="pictures" style="margin:16px 0;padding:14px;background:#f3faf6;color:#123c34;border:1px solid #b3dbc8;border-radius:18px">'+
+ '<summary style="cursor:pointer;font-weight:bold">'+(en?'Bonus round • Picture puzzle':'Vòng thêm • Giải mã bằng hình')+'</summary>'+
+ '<p>'+(en?'Start fresh. Identical pictures have equal scores in this round. Find the missing number.':'Mình chơi lại từ đầu nhé. Trong vòng này, các hình giống nhau có cùng số điểm. Số nào thay cho dấu hỏi?')+'</p>'+
+ '<div style="text-align:center;font:bold clamp(18px,5.5vw,28px)/1.6 system-ui;background:#fff;padding:6px;border-radius:14px">'+eq.map(row).join('')+'</div>'+
+ '<details style="margin:16px 0"><summary style="cursor:pointer">'+(en?'One hint':'Cho con một gợi ý')+'</summary><p>'+hint[n]+'</p></details>'+
+ '<details><summary style="cursor:pointer;font-weight:bold">'+(en?'Check the answer':'Xem cách giải')+'</summary><p>'+answer[n]+'</p></details></details>';
+};
