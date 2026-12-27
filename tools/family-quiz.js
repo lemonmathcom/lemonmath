@@ -37,6 +37,13 @@ Viết 999 thành 1000 − 1 rồi tính nhẩm.|Write 999 as 1000 − 1 and mul
 Hai chiều dài bằng nhau. Thời gian đi mỗi chiều có bằng nhau không?|The distances match. Do the times match too?`.split('\n').map(x=>x.split('|'));
 const bonus = {sticks:'squares',cake:'four-cuts',coins:'four-coins',digit:'product',speed:'return',seats:'bell'};
 const groups = [['Đánh lừa đôi mắt','Trick your eyes'],['Thử ngay trên bàn','Tabletop puzzles'],['Giải mã quy luật','Crack the pattern'],['Bẫy trực giác','Think twice'],['Đố lại người thân','Challenge the family'],['Thử thêm một bước','One step further']];
+const more = require('./family-more');
+for(const row of more.rows){
+ puzzles.push(row.slice(0,11));
+ hints.push(row.slice(11,13));
+}
+groups.push(...more.topics);
+Object.assign(bonus,{corner:'diamond',flowers:'fold',fold:'corner',stack:'dice',marbles:'rice',rice:'marbles',table:'ages',reverse:'wrong',wrong:'reverse',race:'rank',rank:'race',cloth:'ribbon',boxes:'oranges',socks:'cards',garden:'odd-garden',paint:'corners',loop:'fold',tubes:'garden',labels:'boxes',tower:'gears',minutes:'mirror',gears:'tower',cards:'dice',diamond:'fraction',fraction:'diamond',mirror:'minutes',ribbon:'cloth',dice:'cards',corners:'paint'});
 const root = l => l === 'vi' ? 'vi/do-ca-nha' : 'family-quiz';
 function figure(id, en, reveal) {
  const k='#103f3d',g='#138778',y='#ffd352',red='#d94c37',blue='#2662a6';
@@ -49,6 +56,7 @@ function figure(id, en, reveal) {
  const coin=(x,t,face,c=y)=>ball(x,t,27,k)+ball(x,t-2,25,c)+text(x,t+5,face?(en?'H':'N'):(en?'T':'S'),20);
  let a='';
  switch(id){
+ default:a=more.art(id,en,reveal,{text,rect,line,ball,times,k,g,y,red,blue});break;
 case 'squares':{
   const n=reveal?5:3;
   a=times(n,j=>{const x=180-n*31+62*j;return line(x+4,74,x+58,74,g,7)+line(x+4,136,x+58,136,g,7)+line(x,79,x,131,j?red:g,7)+text(x+31,112,j+1,16)})+line(180+n*31,79,180+n*31,131,g,7)+text(180,181,reveal?'4 + 3 + 3 + 3 + 3':'10',22);break;
@@ -87,7 +95,7 @@ module.exports=function buildFamily({lang,put,shell,relDir,esc}){
   put(lang,dir,altDir,shell({lang,dir,altDir,title:title+' | LemonMath',description,styles:['assets/family-quiz.css'],scripts:['assets/family-quiz.js'],body:'<article class="fq">'+body+'</article>',math:false}));
  }
  const hub=say('Chọn một câu, đoán trước khi xem lời giải rồi gửi cho người thân thử sức.','Pick a puzzle, make a guess, then challenge your family.');
- page('',label,hub,'<div class="fq-head"><strong>LEMONMATH / 18 '+say('CÂU ĐỐ','PUZZLES')+'</strong><h1>'+label+'</h1><p>'+hub+'</p></div><nav>'+groups.map((g,i)=>'<a href="#t'+i+'">'+g[n]+'</a>').join('')+'</nav>'+groups.map((g,i)=>'<section id="t'+i+'"><h2>'+g[n]+'</h2><div class="fq-cards">'+puzzles.slice(3*i,3*i+3).map(r=>'<a href="'+relDir(base,base+'/'+r[0])+'">'+figure(r[0],en,false)+'<small>'+say('Lớp ','Grades ')+r[1]+'</small><b>'+r[2+n]+' →</b></a>').join('')+'</div></section>').join(''));
+ page('',label,hub,'<div class="fq-head"><strong>LEMONMATH / '+puzzles.length+' '+say('CÂU ĐỐ','PUZZLES')+'</strong><h1>'+label+'</h1><p>'+hub+'</p></div><nav>'+groups.map((g,i)=>'<a href="#t'+i+'">'+g[n]+'</a>').join('')+'</nav>'+groups.map((g,i)=>'<section id="t'+i+'"><h2>'+g[n]+'</h2><div class="fq-cards">'+puzzles.slice(3*i,3*i+3).map(r=>'<a href="'+relDir(base,base+'/'+r[0])+'">'+figure(r[0],en,false)+'<small>'+say('Lớp ','Grades ')+r[1]+'</small><b>'+r[2+n]+' →</b></a>').join('')+'</div></section>').join(''));
  puzzles.forEach((r,i)=>{
   const [id,grade]=r,dir=base+'/'+id,t=r[2+n],q=r[4+n],opts=r[6+n].split(';'),next=puzzles[(i+1)%puzzles.length];
   const count = id==='four-coins'?4:id==='coins'?3:0;

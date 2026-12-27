@@ -1285,7 +1285,7 @@ function homePage(lang, latestCount, totalCount) {
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     newBox(lang, d, latestCount, totalCount) +
-    quickLinks + '<p class="loop-teach"><a class="btn" href="' + relDir(d, lang === 'vi' ? 'vi/do-ca-nha' : 'family-quiz') + '">' + (lang === 'vi' ? 'Đố cả nhà · 18 câu đố trực quan' : 'Family puzzles · 18 visual challenges') + ' →</a></p>' + examSection + strengths + toolsHome(lang, d) +
+    quickLinks + '<p class="loop-teach"><a class="btn" href="' + relDir(d, lang === 'vi' ? 'vi/do-ca-nha' : 'family-quiz') + '">' + (lang === 'vi' ? 'Đố cả nhà · 78 câu đố trực quan' : 'Family puzzles · 78 visual challenges') + ' →</a></p>' + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
     // Gọn nút (18/12/2026): the formula sheets (Resources menu) and learning offline (footer and grade pages) left the home page
