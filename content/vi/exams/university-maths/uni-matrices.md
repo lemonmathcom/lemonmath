@@ -112,6 +112,41 @@ Vậy xác suất ngày mai nắng là $0{,}8$, ngày kia nắng là $0{,}72$. T
 - **Nhân hai ma trận không cùng cỡ phù hợp.** Luôn kiểm tra số cột của ma trận trước bằng số hàng của ma trận sau.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Câu về ma trận thường là câu "lấy điểm" đầu đề, nhưng cũng dễ sai vì một phép nhân nhầm. Nhận ra đúng dạng giúp bạn chọn cách tính ngắn nhất, nhờ đó ít bước hơn và ít chỗ sai hơn.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Tính $A^n$ | "tìm $A^n$", "tính $A^{2026}$" | tính vài luỹ thừa đầu, đoán rồi quy nạp; hoặc tách $A=I+N$ với $N^k=0$ |
+| Đa thức ma trận | "tính $f(A)$" với $f$ là đa thức | thay $x$ bằng $A$, hằng số $c$ thành $cI$ |
+| Rút gọn luỹ thừa bậc cao | biết $A^2=pA+qI$ | hạ bậc dần: $A^3=pA^2+qA=\dots$ |
+| Ma trận giao hoán | "tìm $X$ sao cho $AX=XA$" | đặt các phần tử của $X$ là ẩn, so sánh từng vị trí |
+| Bậc thang có tham số | ma trận chứa $m$ | biến đổi hàng, tránh chia cho biểu thức chứa $m$; xét riêng giá trị làm nó bằng $0$ |
+| Chứng minh tổng quát | "không tồn tại", "với mọi $A$" | dùng vết $\operatorname{tr}$, chuyển vị, hoặc so sánh kích thước |
+
+:::example Luỹ thừa của ma trận dạng $I+N$ (đề thi)
+Cho $A=\begin{pmatrix}1&1&0\\0&1&1\\0&0&1\end{pmatrix}$. Tìm $A^n$ với $n$ nguyên dương.
+
+**Lời giải.** Viết $A=I+N$ với $N=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}$. Ta có $N^2=\begin{pmatrix}0&0&1\\0&0&0\\0&0&0\end{pmatrix}$ và $N^3=0$.
+
+Vì $I$ giao hoán với mọi ma trận, ta được dùng công thức nhị thức Newton:
+$$A^n=(I+N)^n=I+nN+\frac{n(n-1)}2N^2,$$
+các số hạng từ $N^3$ trở đi đều bằng $0$. Do đó
+$$A^n=\begin{pmatrix}1&n&\frac{n(n-1)}2\\0&1&n\\0&0&1\end{pmatrix}.$$
+Với $n=5$, góc trên bên phải bằng $10$, và bạn có thể nhân trực tiếp để kiểm tra lại. Chú ý: công thức nhị thức chỉ đúng khi hai ma trận giao hoán, và ở đây điều đó đúng vì một trong hai là $I$.
+:::
+
+:::example Hạ bậc nhờ một đa thức triệt tiêu ma trận (đề thi)
+Cho $A=\begin{pmatrix}2&1\\0&3\end{pmatrix}$. Tính $A^2-5A+6I$, rồi dùng kết quả để biểu diễn $A^3$ qua $A$ và $I$.
+
+**Lời giải.** Ta có $A^2=\begin{pmatrix}4&5\\0&9\end{pmatrix}$, nên
+$$A^2-5A+6I=\begin{pmatrix}4-10+6&5-5\\0&9-15+6\end{pmatrix}=\begin{pmatrix}0&0\\0&0\end{pmatrix}.$$
+Vậy $A^2=5A-6I$. Nhân hai vế với $A$:
+$$A^3=5A^2-6A=5(5A-6I)-6A=19A-30I=\begin{pmatrix}8&19\\0&27\end{pmatrix}.$$
+Kết quả khớp với phép nhân trực tiếp $A^2\cdot A$. Đi xa hơn, ta có thể chứng minh $A^n=\begin{pmatrix}2^n&3^n-2^n\\0&3^n\end{pmatrix}$; các số $2$ và $3$ ở đây chính là nghiệm của $x^2-5x+6$, và bạn sẽ gặp lại chúng dưới tên "giá trị riêng" ở cuối chương 4.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -246,6 +281,42 @@ $$2A-3B=\begin{pmatrix}4&-2\\2&0\end{pmatrix}-\begin{pmatrix}3&9\\-6&3\end{pmatr
 $$AB=\begin{pmatrix}2\cdot1+(-1)(-2)&2\cdot3+(-1)\cdot1\\1\cdot1+0\cdot(-2)&1\cdot3+0\cdot1\end{pmatrix}=\begin{pmatrix}4&5\\1&3\end{pmatrix}.$$
 
 **Đáp số.** $2A-3B=\begin{pmatrix}1&-11\\8&-3\end{pmatrix}$, $AB=\begin{pmatrix}4&5\\1&3\end{pmatrix}$.
+:::
+
+:::exercise
+Cho $A=\begin{pmatrix}1&1\\1&1\end{pmatrix}$. Chứng minh $A^n=2^{n-1}A$ với mọi $n\geq1$, rồi tính $A^{10}$.
+
+::hint
+**Kiến thức:** quy nạp theo $n$; nhân một ma trận với một số.
+
+**Các bước:**
+1. Tính $A^2$ và so với $A$.
+2. Giả sử $A^k=2^{k-1}A$, tính $A^{k+1}=A^kA$.
+
+::solution
+Ta có $A^2=\begin{pmatrix}2&2\\2&2\end{pmatrix}=2A$. Công thức đúng với $n=1$. Nếu $A^k=2^{k-1}A$ thì
+$$A^{k+1}=A^kA=2^{k-1}A^2=2^{k-1}\cdot2A=2^kA,$$
+nên công thức đúng với $n=k+1$. Do đó $A^{10}=2^9A=512A$.
+
+**Đáp số.** $A^{10}=\begin{pmatrix}512&512\\512&512\end{pmatrix}$.
+:::
+
+:::exercise
+Đưa ma trận $A=\begin{pmatrix}1&2&1\\2&4&m\\3&6&3\end{pmatrix}$ về dạng bậc thang và cho biết số hàng khác $0$ theo $m$.
+
+::hint
+**Kiến thức:** phép biến đổi sơ cấp trên hàng; xét riêng giá trị của tham số làm một phần tử bằng $0$.
+
+**Các bước:**
+1. Khử cột đầu bằng $h_2-2h_1$ và $h_3-3h_1$.
+2. Xét hai trường hợp $m=2$ và $m\neq2$.
+
+::solution
+Sau $h_2\to h_2-2h_1$ và $h_3\to h_3-3h_1$:
+$$A\to\begin{pmatrix}1&2&1\\0&0&m-2\\0&0&0\end{pmatrix}.$$
+Đây đã là dạng bậc thang. Nếu $m\neq2$, hàng hai khác $0$, nên có $2$ hàng khác $0$. Nếu $m=2$, chỉ còn hàng đầu.
+
+**Đáp số.** Có $2$ hàng khác $0$ khi $m\neq2$, và $1$ hàng khi $m=2$.
 :::
 
 :::exercise Vận dụng

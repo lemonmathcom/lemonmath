@@ -106,6 +106,40 @@ Vậy mảnh đất rộng $1450$ m$^2$. Phần mềm đo đạc tính diện t�
 - **Dùng quy tắc Sarrus cho định thức cấp bốn.** Quy tắc chỉ đúng với cấp ba.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Câu định thức trong đề thi hiếm khi chỉ là "khai triển cho ra số". Người ra đề thường muốn bạn dùng tính chất để rút gọn, vì khai triển thẳng một định thức cấp $4$ có thể mất cả chục phút và rất dễ nhầm dấu.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Định thức bằng số | ma trận cấp $3$, $4$ với số cụ thể | tạo nhiều số $0$ trên một hàng hay cột bằng phép cộng hàng, rồi khai triển theo hàng hay cột đó |
+| Chứng minh bằng $0$ | chứa chữ $a$, $b$, $c$; "không khai triển" | cộng các cột để tạo hai cột tỉ lệ, hoặc tạo một cột toàn $0$ |
+| Đưa ra nhân tử | kết quả có dạng tích $(b-a)(c-a)\dots$ | trừ hàng để mỗi hàng có một nhân tử chung, rút ra ngoài |
+| Tính chất của $\det$ | "biết $\det A$, tính $\det(\dots)$" | $\det(kA)=k^n\det A$, $\det(AB)=\det A\det B$, $\det A^T=\det A$, $\det A^{-1}=\frac1{\det A}$ |
+| Phương trình, tham số | "giải $D(x)=0$", "tìm $m$ để $\det\neq0$" | rút gọn thành tích rồi cho từng nhân tử bằng $0$ |
+| Định thức cấp $n$ | ma trận có quy luật | đưa về tam giác, hoặc lập công thức truy hồi $D_n$ theo $D_{n-1}$ |
+
+:::example Chứng minh bằng $0$ mà không khai triển (đề thi)
+Chứng minh rằng với mọi $a$, $b$, $c$:
+$$\begin{vmatrix}b+c&a&1\\c+a&b&1\\a+b&c&1\end{vmatrix}=0.$$
+
+**Lời giải.** Cộng cột hai vào cột một (định thức không đổi):
+$$\begin{vmatrix}a+b+c&a&1\\a+b+c&b&1\\a+b+c&c&1\end{vmatrix}=(a+b+c)\begin{vmatrix}1&a&1\\1&b&1\\1&c&1\end{vmatrix}.$$
+Định thức sau có cột một và cột ba bằng nhau, nên bằng $0$.
+
+Vậy định thức ban đầu bằng $0$ với mọi $a$, $b$, $c$. Mẹo nhận ra: khi thấy tổng các phần tử trên mỗi hàng giống nhau ở nhiều cột, hãy thử cộng các cột lại.
+:::
+
+:::example Dùng các tính chất của định thức (đề thi)
+Cho $A$, $B$ là hai ma trận vuông cấp $3$ với $\det A=2$, $\det B=-3$. Tính $\det\left(2A^TB^2\right)$ và $\det\left(A^{-1}B\right)$.
+
+**Lời giải.** Với ma trận cấp $3$, $\det(kM)=k^3\det M$. Do đó
+$$\det\left(2A^TB^2\right)=2^3\det A^T\,(\det B)^2=8\cdot2\cdot9=144.$$
+Vì $\det A\neq0$, $A$ khả nghịch và $\det A^{-1}=\frac1{\det A}=\frac12$, nên
+$$\det\left(A^{-1}B\right)=\frac12\cdot(-3)=-\frac32.$$
+Vậy hai định thức lần lượt bằng $144$ và $-\frac32$. Lỗi hay gặp nhất ở dạng này là viết $\det(2A)=2\det A$; số $2$ phải lên luỹ thừa bằng cấp của ma trận, vì nó nhân vào cả ba hàng.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -238,6 +272,40 @@ $$-2\cdot(-1-2)-1\cdot(-3+1)+(-1)\cdot(6+1)=6+2-7=1.$$
 Do đó $D=-1$.
 
 **Đáp số.** $-1$.
+:::
+
+:::exercise
+Chứng minh $\begin{vmatrix}1&a&bc\\1&b&ca\\1&c&ab\end{vmatrix}=(b-a)(c-a)(c-b)$.
+
+::hint
+**Kiến thức:** trừ hàng để tạo số $0$; rút nhân tử chung của một hàng ra ngoài.
+
+**Các bước:**
+1. Làm $h_2-h_1$ và $h_3-h_1$.
+2. Rút $(b-a)$ từ hàng hai và $(c-a)$ từ hàng ba, rồi khai triển theo cột một.
+
+::solution
+Sau $h_2\to h_2-h_1$, $h_3\to h_3-h_1$, hàng hai thành $(0;\,b-a;\,c(a-b))=(b-a)(0;\,1;\,-c)$ và hàng ba thành $(0;\,c-a;\,b(a-c))=(c-a)(0;\,1;\,-b)$. Do đó
+$$D=(b-a)(c-a)\begin{vmatrix}1&a&bc\\0&1&-c\\0&1&-b\end{vmatrix}=(b-a)(c-a)\left(-b+c\right).$$
+
+**Đáp số.** $D=(b-a)(c-a)(c-b)$.
+:::
+
+:::exercise
+Cho $A$ là ma trận vuông cấp $4$ với $\det A=3$. Từ $A$, ta đổi chỗ hàng một và hàng hai, nhân hàng ba với $2$, rồi cộng $5$ lần hàng một vào hàng bốn, được ma trận $B$. Tính $\det B$.
+
+::hint
+**Kiến thức:** tác dụng của ba phép biến đổi sơ cấp lên định thức.
+
+**Các bước:**
+1. Đổi chỗ hai hàng: định thức đổi dấu.
+2. Nhân một hàng với $k$: định thức nhân với $k$.
+3. Cộng bội một hàng vào hàng khác: định thức không đổi.
+
+::solution
+Lần lượt: $3\to-3$ (đổi chỗ), $-3\to-6$ (nhân hàng ba với $2$), $-6\to-6$ (cộng bội hàng).
+
+**Đáp số.** $\det B=-6$.
 :::
 
 :::exercise Vận dụng

@@ -112,6 +112,41 @@ Therefore the probability of sun is $0.8$ tomorrow and $0.72$ the day after. In 
 - **Multiplying matrices whose sizes do not match.** Always check that the number of columns of the first equals the number of rows of the second.
 :::
 
+## Common exam question types
+
+Matrix questions are usually the "easy marks" at the start of the paper, but a single wrong product can cost them. Recognising the type lets you choose the shortest computation, which means fewer steps and fewer places to slip.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Computing $A^n$ | "find $A^n$", "compute $A^{2026}$" | compute the first few powers, guess, then use induction; or split $A=I+N$ with $N^k=0$ |
+| A matrix polynomial | "compute $f(A)$" for a polynomial $f$ | replace $x$ by $A$ and a constant $c$ by $cI$ |
+| Reducing high powers | you know $A^2=pA+qI$ | lower the degree step by step: $A^3=pA^2+qA=\dots$ |
+| Commuting matrices | "find $X$ with $AX=XA$" | treat the entries of $X$ as unknowns and compare position by position |
+| Echelon form with a parameter | the matrix contains $m$ | use row operations and avoid dividing by an expression in $m$; treat separately the values that make it $0$ |
+| A general proof | "there is no", "for every $A$" | use the trace $\operatorname{tr}$, the transpose, or compare sizes |
+
+:::example Powers of a matrix of the form $I+N$ (exam style)
+Let $A=\begin{pmatrix}1&1&0\\0&1&1\\0&0&1\end{pmatrix}$. Find $A^n$ for every positive integer $n$.
+
+**Solution.** Write $A=I+N$ with $N=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}$. Then $N^2=\begin{pmatrix}0&0&1\\0&0&0\\0&0&0\end{pmatrix}$ and $N^3=0$.
+
+Since $I$ commutes with every matrix, the binomial theorem applies:
+$$A^n=(I+N)^n=I+nN+\frac{n(n-1)}2N^2,$$
+and every term from $N^3$ on is $0$. Hence
+$$A^n=\begin{pmatrix}1&n&\frac{n(n-1)}2\\0&1&n\\0&0&1\end{pmatrix}.$$
+For $n=5$ the top right entry is $10$, which you can check by multiplying directly. Note that the binomial theorem holds only when the two matrices commute, and here they do because one of them is $I$.
+:::
+
+:::example Lowering the degree with a polynomial that kills the matrix (exam style)
+Let $A=\begin{pmatrix}2&1\\0&3\end{pmatrix}$. Compute $A^2-5A+6I$, then use the result to write $A^3$ in terms of $A$ and $I$.
+
+**Solution.** We have $A^2=\begin{pmatrix}4&5\\0&9\end{pmatrix}$, so
+$$A^2-5A+6I=\begin{pmatrix}4-10+6&5-5\\0&9-15+6\end{pmatrix}=\begin{pmatrix}0&0\\0&0\end{pmatrix}.$$
+Therefore $A^2=5A-6I$. Multiplying both sides by $A$:
+$$A^3=5A^2-6A=5(5A-6I)-6A=19A-30I=\begin{pmatrix}8&19\\0&27\end{pmatrix}.$$
+This agrees with the direct product $A^2\cdot A$. Going further, one can prove $A^n=\begin{pmatrix}2^n&3^n-2^n\\0&3^n\end{pmatrix}$; the numbers $2$ and $3$ are the roots of $x^2-5x+6$, and you will meet them again as "eigenvalues" at the end of chapter 4.
+:::
+
 ## Key terms
 
 :::terms
@@ -246,6 +281,42 @@ $$2A-3B=\begin{pmatrix}4&-2\\2&0\end{pmatrix}-\begin{pmatrix}3&9\\-6&3\end{pmatr
 $$AB=\begin{pmatrix}2\cdot1+(-1)(-2)&2\cdot3+(-1)\cdot1\\1\cdot1+0\cdot(-2)&1\cdot3+0\cdot1\end{pmatrix}=\begin{pmatrix}4&5\\1&3\end{pmatrix}.$$
 
 **Answer.** $2A-3B=\begin{pmatrix}1&-11\\8&-3\end{pmatrix}$, $AB=\begin{pmatrix}4&5\\1&3\end{pmatrix}$.
+:::
+
+:::exercise
+Let $A=\begin{pmatrix}1&1\\1&1\end{pmatrix}$. Prove that $A^n=2^{n-1}A$ for every $n\geq1$, then compute $A^{10}$.
+
+::hint
+**What you need:** induction on $n$; multiplying a matrix by a number.
+
+**Steps:**
+1. Compute $A^2$ and compare it with $A$.
+2. Assume $A^k=2^{k-1}A$ and compute $A^{k+1}=A^kA$.
+
+::solution
+We have $A^2=\begin{pmatrix}2&2\\2&2\end{pmatrix}=2A$. The formula holds for $n=1$. If $A^k=2^{k-1}A$, then
+$$A^{k+1}=A^kA=2^{k-1}A^2=2^{k-1}\cdot2A=2^kA,$$
+so it holds for $n=k+1$. Hence $A^{10}=2^9A=512A$.
+
+**Answer.** $A^{10}=\begin{pmatrix}512&512\\512&512\end{pmatrix}$.
+:::
+
+:::exercise
+Reduce $A=\begin{pmatrix}1&2&1\\2&4&m\\3&6&3\end{pmatrix}$ to echelon form and state the number of non-zero rows in terms of $m$.
+
+::hint
+**What you need:** elementary row operations; treat separately the parameter value that makes an entry $0$.
+
+**Steps:**
+1. Clear the first column with $R_2-2R_1$ and $R_3-3R_1$.
+2. Consider the two cases $m=2$ and $m\neq2$.
+
+::solution
+After $R_2\to R_2-2R_1$ and $R_3\to R_3-3R_1$:
+$$A\to\begin{pmatrix}1&2&1\\0&0&m-2\\0&0&0\end{pmatrix}.$$
+This is already in echelon form. If $m\neq2$ the second row is non-zero, so there are $2$ non-zero rows. If $m=2$, only the first row remains.
+
+**Answer.** $2$ non-zero rows when $m\neq2$, and $1$ row when $m=2$.
 :::
 
 :::exercise Applied

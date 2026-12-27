@@ -106,6 +106,40 @@ Therefore the plot has an area of $1450$ m$^2$. Surveying software computes the 
 - **Using the rule of Sarrus for a $4\times4$ determinant.** The rule is valid only for order three.
 :::
 
+## Common exam question types
+
+Determinant questions on exams are rarely just "expand and get a number". The examiner usually wants you to simplify with the properties, because expanding a $4\times4$ determinant directly can take ten minutes and invites sign errors.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| A numerical determinant | a $3\times3$ or $4\times4$ matrix of numbers | create zeros in one row or column by adding rows, then expand along it |
+| Proving it equals $0$ | letters $a$, $b$, $c$; "without expanding" | add columns to make two proportional columns, or a zero column |
+| Factorising | the answer looks like $(b-a)(c-a)\dots$ | subtract rows so each row has a common factor, and take it out |
+| Properties of $\det$ | "given $\det A$, find $\det(\dots)$" | $\det(kA)=k^n\det A$, $\det(AB)=\det A\det B$, $\det A^T=\det A$, $\det A^{-1}=\frac1{\det A}$ |
+| Equations and parameters | "solve $D(x)=0$", "find $m$ with $\det\neq0$" | reduce to a product and set each factor to $0$ |
+| An $n\times n$ determinant | a matrix with a pattern | reduce to triangular form, or find a recurrence for $D_n$ in terms of $D_{n-1}$ |
+
+:::example Proving it is $0$ without expanding (exam style)
+Prove that for all $a$, $b$, $c$,
+$$\begin{vmatrix}b+c&a&1\\c+a&b&1\\a+b&c&1\end{vmatrix}=0.$$
+
+**Solution.** Add column two to column one (the determinant does not change):
+$$\begin{vmatrix}a+b+c&a&1\\a+b+c&b&1\\a+b+c&c&1\end{vmatrix}=(a+b+c)\begin{vmatrix}1&a&1\\1&b&1\\1&c&1\end{vmatrix}.$$
+The last determinant has equal first and third columns, so it is $0$.
+
+Therefore the original determinant is $0$ for all $a$, $b$, $c$. How to spot it: when the entries of each row add up to the same thing across several columns, try adding the columns together.
+:::
+
+:::example Using the properties of determinants (exam style)
+Let $A$ and $B$ be $3\times3$ matrices with $\det A=2$ and $\det B=-3$. Find $\det\left(2A^TB^2\right)$ and $\det\left(A^{-1}B\right)$.
+
+**Solution.** For a $3\times3$ matrix, $\det(kM)=k^3\det M$. Hence
+$$\det\left(2A^TB^2\right)=2^3\det A^T\,(\det B)^2=8\cdot2\cdot9=144.$$
+Since $\det A\neq0$, $A$ is invertible with $\det A^{-1}=\frac1{\det A}=\frac12$, so
+$$\det\left(A^{-1}B\right)=\frac12\cdot(-3)=-\frac32.$$
+The two determinants are $144$ and $-\frac32$. The most common slip here is writing $\det(2A)=2\det A$; the $2$ must be raised to the size of the matrix, because it multiplies all three rows.
+:::
+
 ## Key terms
 
 :::terms
@@ -238,6 +272,40 @@ $$-2\cdot(-1-2)-1\cdot(-3+1)+(-1)\cdot(6+1)=6+2-7=1.$$
 So $D=-1$.
 
 **Answer.** $-1$.
+:::
+
+:::exercise
+Prove that $\begin{vmatrix}1&a&bc\\1&b&ca\\1&c&ab\end{vmatrix}=(b-a)(c-a)(c-b)$.
+
+::hint
+**What you need:** subtract rows to create zeros; take a common factor out of a row.
+
+**Steps:**
+1. Apply $R_2-R_1$ and $R_3-R_1$.
+2. Take $(b-a)$ out of row two and $(c-a)$ out of row three, then expand along column one.
+
+::solution
+After $R_2\to R_2-R_1$ and $R_3\to R_3-R_1$, row two becomes $(0,\,b-a,\,c(a-b))=(b-a)(0,\,1,\,-c)$ and row three becomes $(0,\,c-a,\,b(a-c))=(c-a)(0,\,1,\,-b)$. Hence
+$$D=(b-a)(c-a)\begin{vmatrix}1&a&bc\\0&1&-c\\0&1&-b\end{vmatrix}=(b-a)(c-a)\left(-b+c\right).$$
+
+**Answer.** $D=(b-a)(c-a)(c-b)$.
+:::
+
+:::exercise
+Let $A$ be a $4\times4$ matrix with $\det A=3$. Starting from $A$, swap rows one and two, multiply row three by $2$, then add $5$ times row one to row four, giving a matrix $B$. Find $\det B$.
+
+::hint
+**What you need:** the effect of the three elementary row operations on a determinant.
+
+**Steps:**
+1. Swapping two rows changes the sign.
+2. Multiplying a row by $k$ multiplies the determinant by $k$.
+3. Adding a multiple of one row to another leaves it unchanged.
+
+::solution
+In turn: $3\to-3$ (swap), $-3\to-6$ (row three times $2$), $-6\to-6$ (adding a multiple of a row).
+
+**Answer.** $\det B=-6$.
 :::
 
 :::exercise Applied
