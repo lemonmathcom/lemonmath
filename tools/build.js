@@ -1203,6 +1203,7 @@ function homePage(lang, latestCount, totalCount) {
     shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
     // the same names as the menu (17/12/2026, UX2 ĐH1): "Luyện theo chủ đề" opened Luyện toán and "Tài liệu có sẵn" opened Thư viện
     toolShortcut('math-practice', 'target') + toolShortcut('worksheet-generator', 'ruler') +
+    (lang === 'vi' ? shortcut('sai-lam-o-dau', 'Sai lầm ở đâu?', 'search') : '') +
     shortcut(libraryDir(lang), libraryText[lang].nav, 'shapes') + '</nav>';
   // The past papers bank already has a direct shortcut above the exam tracks.
   const featured = new Set(['vao-10', 'thpt', 'danh-gia-nang-luc']);
@@ -3483,6 +3484,9 @@ async function main() {
   for (const g of ['', '/5', '/9', '/12']) urls.push({lang: 'vi', dir: require('./hp29/page').ROOT + g, altDir: null});
   urls.push(...require('./hcm22/de-that/page')(OUT, ANALYTICS, site.url).map((dir) => ({lang: 'vi', dir, altDir: null})));
   require('./hn18/render')(OUT, ANALYTICS);
+  fs.mkdirSync(path.join(OUT, 'sai-lam-o-dau'), {recursive: true});
+  fs.copyFileSync(path.join(__dirname, 'sai-lam.html'), path.join(OUT, 'sai-lam-o-dau', 'index.html'));
+  urls.push({lang: 'vi', dir: 'sai-lam-o-dau', altDir: null});
   urls.push(...require('./hn18/render').sitemap(OUT));
   stackLatePages('vi/on-hk1');
   for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap

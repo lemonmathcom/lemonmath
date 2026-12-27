@@ -1,0 +1,49 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sai lầm ở đâu? • Thử tài tìm lỗi cùng LemonMath</title>
+<meta name="description" content="Tìm lỗi trong chứng minh bất đẳng thức, phương trình, tiếp tuyến và căn thức. Chọn bước sai, xem phản ví dụ rồi tự sửa lời giải.">
+<link rel="canonical" href="https://lemonmath.com/sai-lam-o-dau/">
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#fbf9ef;color:#113f39;font:17px/1.6 system-ui}main,nav{max-width:790px;margin:auto;padding:20px}nav{display:flex;justify-content:space-between;align-items:center}a,summary{color:#086351;font-weight:700;cursor:pointer}header{background:#103f38;color:#fffaea;border-radius:25px;padding:clamp(20px,5vw,45px);position:relative}h1{font: bold clamp(34px,7vw,63px) Georgia;margin:10px 0;color:#ffe36d}h2{line-height:1.25;margin:12px 0}article{background:white;border:1px solid #d9e1d8;margin:20px auto;border-radius:20px;padding:clamp(16px,4vw,32px);scroll-margin:15px}small{letter-spacing:.08em;font-weight:700}button{font:inherit;display:block;text-align:left;width:100%;border-radius:12px;background:#f5f7f3;color:inherit;padding:12px;border:1px solid #cad8d4;margin:8px 0;cursor:pointer}button:hover,button:focus-visible{border-color:#05795d}button.yes{background:#c5f2dc}button.no{background:#ffe5cf}details{border-top:1px solid #dce3de;margin-top:16px;padding-top:12px}output{display:block;font-weight:600}footer{font-size:15px}svg{display:block;margin:auto;width:100%;max-width:360px}b{color:#096557}.eq{font:21px/1.7 Cambria,serif;background:#fff8d8;padding:12px;border-radius:10px;overflow-wrap:anywhere}.frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle}.frac span:first-child{border-bottom:1px solid}
+</style>
+<nav><a href="/vi/">← LemonMath</a><strong id="score">0 / 6 lỗi đã tìm ra</strong></nav><main>
+<header><small>THỬ TÀI TÌM LỖI  /  TOÁN THCS & THPT</small><h1>Sai lầm ở đâu?</h1>Chọn dòng sai đầu tiên trong mỗi lập luận. Sau đó mở lời giải để kiểm tra cách sửa.</header>
+<div id="quiz"></div>
+<footer><h2>Nguồn bài học</h2>Ba bài đầu do LemonMath biên soạn lại từ mục <i>Sai lầm ở đâu?</i> trong <i>Tuyển tập các bài toán Đại số – Toán học và Tuổi trẻ</i>. Trang PDF 19 có “Đã chuẩn chưa?” (Ngọc Hiển, giải đáp đề số 343). Trang PDF 80 có “Đề ra có vấn đề” (Ngọc Hiển, giải đáp đề số 364) và “Một tiếp tuyến đi đâu?” (Triệu Văn Hưng).<p>Ba bài luyện thêm phát triển từ “Sự chính xác trong giải toán” của Vũ Hữu Bình, <i>Tuyển tập 5 năm THTT 1991–1995</i>, trang in 94–96 (PDF 90–92).</p><a href="#">Về đầu chuyên đề ↑</a></footer>
+</main><script>
+const M='M = <span class="frac"><span>x + 3 + 2√(x² − 9)</span><span>2x − 6 + √(x² − 9)</span></span>'
+const items=[
+['Bất đẳng thức','Đã chuẩn chưa?','Với x, y, z không âm, đặt F(x,y,z) = (1+x²)/(1+y+z²). Xét tổng S = F(x,y,z) + F(y,z,x) + F(z,x,y).',
+['Quay vòng (x,y,z) thành (y,z,x) giữ nguyên S.','Vì thế có thể giả sử x ≥ y ≥ z.','Chỉ cần chứng minh S ≥ 2 cho thứ tự này.'],1,
+'Quay vòng cho phép đưa số lớn nhất lên đầu. Hai số còn lại vẫn giữ thứ tự vòng ban đầu. Thử (2,0,1) rồi quay ba lần, bạn sẽ không gặp (2,1,0). Thật vậy, S(2,0,1) = 10/3 còn S(2,1,0) = 63/20.',
+'<b>Cách chứng minh không cần sắp thứ tự</b><p>Đặt a = 1+x², b = 1+y², c = 1+z². Vì 2y ≤ 1+y² nên F(x,y,z) ≥ 2a/(b+2c). Cộng theo vòng rồi dùng Cauchy–Schwarz cho ba phân số, ta được</p><div class="eq">S ≥ 2(a+b+c)² / [3(ab+bc+ca)] ≥ 2.</div><p>Bước cuối dùng a²+b²+c² ≥ ab+bc+ca. Dấu bằng xảy ra khi x = y = z = 1.</p>'],
+['Phương trình','Đề ra có vấn đề','Tìm lỗi khi giải phương trình <div class="eq">x⁵ − x² − 2x − 1 = 0.</div>',
+['Viết lại thành x⁵ = (x+1)².','Suy ra x ≥ 0.','Trừ thêm phương trình x⁵ − x² − 1 = 0 để kết luận −2x = 0.'],2,
+'Không có giả thiết nào cho biết x thỏa phương trình thứ hai. Phép trừ chỉ áp dụng cho nghiệm chung. Thử x = 0 vào đề, vế trái bằng −1.',
+'<b>Vậy có bao nhiêu nghiệm thực?</b> Với 0 ≤ x &lt; 1, x⁵ &lt; 1 ≤ (x+1)². Từ x = 1 trở đi, f(x) = x⁵ − x² − 2x − 1 có f′(x) = 5x⁴ − 2x − 2 ≥ 3x − 2 > 0. Do f(1) = −3 và f(2) = 23, tính liên tục và tính tăng nghiêm ngặt cho đúng một nghiệm trong (1,2).'],
+['Hình học tọa độ','Một tiếp tuyến đi đâu?','Hai đường tròn có tâm A(2,4), B(1,1) và bán kính lần lượt 3, 2. Tìm các tiếp tuyến chung.',
+['AB = √10 nằm giữa 1 và 5, nên hai đường tròn cắt nhau.','Mọi tiếp tuyến chung đều có dạng y = ax + b.','Giải theo a, b thu được y = (4x − 11)/3.'],1,
+'Dạng y = ax + b bỏ sót đường thẳng đứng. Hai điểm ngoài cùng bên trái có hoành độ 2 − 3 = 1 − 2 = −1. Vậy x = −1 là tiếp tuyến chung còn thiếu.',
+'<svg viewBox="0 0 320 260" role="img" aria-label="Đường x bằng âm một tiếp xúc hai đường tròn tại hai điểm ngoài cùng bên trái"><circle cx="146" cy="96" r="90" fill="#67cdac33" stroke="#126f5c" stroke-width="2"/><circle cx="116" cy="186" r="60" fill="#ffd43e44" stroke="#976111" stroke-width="2"/><path d="M56 96H146M56 186H116" stroke="#345" stroke-dasharray="4 3"/><path d="M56 4V250M151 256L310 44" stroke="#c0442c" stroke-width="3"/><text x="4" y="145">x=−1</text><text x="146" y="96">A</text><text x="116" y="186">B</text></svg>Kiểm tra đường còn lại bằng khoảng cách đến 4x − 3y − 11 = 0. Từ A được |8 − 12 − 11|/5 = 3, từ B được |4 − 3 − 11|/5 = 2. Hai đường tròn cắt nhau nên có đúng hai tiếp tuyến chung.'],
+['Căn thức','Tách căn có hợp lệ?','Tính √[(−2) × (−8)] trong tập số thực.',
+['Tích dưới căn bằng 16.','Cả hai thừa số đều âm.','Tách thành √(−2) × √(−8).'],2,'Tích dương nên căn ban đầu có nghĩa. Hai căn sau khi tách đều không xác định trong tập số thực.','Tính tích trước, ta có √16 = 4. Công thức √(ab) = √a × √b trong tập số thực đòi hỏi cả a và b không âm.'],
+['Giá trị tuyệt đối','Dấu âm đi đâu?','Cho x = −5. Tính √(x²).',['Vì căn và bình phương triệt tiêu nhau nên √(x²) = x với mọi x thực.','Thay x = −5 vào kết quả trên được −5.'],0,'Căn bậc hai số học luôn không âm. √(x²) = |x|, nên √25 = 5.','Thử tiếp với x = −7. Bình phương cho 49 và căn bậc hai số học của 49 là 7.'],
+['Biểu thức liên hợp','Có phải loại x = 5?','<div class="eq">'+M+'</div> Xét tại x = 5.',
+['Căn thức bằng 4 và mẫu ban đầu bằng 8.','Nhân cả tử và mẫu với 2x − 6 − √(x² − 9).','Mẫu mới bằng 0 nên loại x = 5.'],1,'Tại x = 5, biểu thức liên hợp bằng 4 − 4 = 0. Nhân cả tử và mẫu với 0 tạo ra 0/0.','Thế trực tiếp vào biểu thức gốc được M = (8+8)/(4+4) = 2. Khi nhân liên hợp, luôn kiểm tra riêng các giá trị làm thừa số mới bằng 0.']
+]
+const solved=new Set()
+items.forEach(([tag,title,q,steps,key,why,more],i)=>{
+const root=document.querySelector('#quiz')
+if(i===3)root.insertAdjacentHTML('beforeend','<h2>Luyện thêm về căn thức</h2>')
+const a=document.createElement('article')
+a.id='bai-'+(i+1)
+a.innerHTML='<small>0'+(i+1)+' / '+tag.toUpperCase()+'</small><h2>'+title+'</h2>'+q+'<p><b>Dòng nào sai đầu tiên?</b></p>'+steps.map((s,j)=>'<button>'+String.fromCharCode(65+j)+'. '+s+'</button>').join('')+'<output aria-live="polite"></output><details><summary>Xem cách sửa</summary><p>'+why+'</p>'+more+'</details>'
+a.querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{
+const ok=j===key
+b.className=ok?'yes':'no'
+a.querySelector('output').textContent=ok?'Đúng rồi! '+why:j<key?'Bước này vẫn đúng. Hãy kiểm tra dòng sau.':'Hãy kiểm tra lại một bước trước đó.'
+if(ok){solved.add(i);document.querySelector('#score').textContent=solved.size+' / 6 lỗi đã tìm ra'}
+})
+root.append(a)
+})
+if(/^#bai-[1-6]$/.test(location.hash))document.getElementById(location.hash.slice(1)).scrollIntoView()
+</script></html>
