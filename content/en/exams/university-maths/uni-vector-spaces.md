@@ -148,7 +148,7 @@ Conclusion: $U$ and $W$ are subspaces, $V$ is not. A general remark: a condition
 :::
 
 :::example Finding a parameter for membership of a span (exam style)
-Let $v_1=(1,2,1)$, $v_2=(2,1,-1)$ and $u=(1,m,2)$. Find $m$ such that $u\in\operatorname{span}\{v_1,v_2\}$.
+Let $v_1=(1, 2, 1)$, $v_2=(2, 1, -1)$ and $u=(1,m,2)$. Find $m$ such that $u\in\operatorname{span}\{v_1,v_2\}$.
 
 **Solution.** We need $a$, $b$ with $u=av_1+bv_2$, that is
 $$\begin{cases}a+2b=1\\2a+b=m\\a-b=2\end{cases}$$
@@ -299,7 +299,7 @@ Is $W=\{(x,y,z)\in\mathbb R^3: xy=0\}$ a subspace of $\mathbb R^3$?
 2. Check their sum.
 
 ::solution
-The vectors $(1,0,0)$ and $(0,1,0)$ are both in $W$, since $1\cdot0=0$ and $0\cdot1=0$. But their sum $(1,1,0)$ has $xy=1\neq0$, so it is not in $W$. Hence $W$ is not closed under addition. Geometrically, $W$ is the union of the planes $x=0$ and $y=0$, and a union of two subspaces is usually not a subspace.
+The vectors $(1, 0, 0)$ and $(0, 1, 0)$ are both in $W$, since $1\cdot0=0$ and $0\cdot1=0$. But their sum $(1, 1, 0)$ has $xy=1\neq0$, so it is not in $W$. Hence $W$ is not closed under addition. Geometrically, $W$ is the union of the planes $x=0$ and $y=0$, and a union of two subspaces is usually not a subspace.
 
 **Answer.** No.
 :::

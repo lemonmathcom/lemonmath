@@ -110,21 +110,21 @@ Bases and dimension are the heart of the vector space chapter. Exam questions us
 | Sum and intersection | $U+V$, $U\cap V$ | $U+V$ is spanned by the two bases together; use $\dim(U+V)=\dim U+\dim V-\dim(U\cap V)$ |
 
 :::example The sum and intersection of two subspaces (exam style)
-Let $U=\operatorname{span}\{(1,0,1),(0,1,1)\}$ and $V=\operatorname{span}\{(1,1,0),(1,2,1)\}$ in $\mathbb R^3$. Find the dimension of $U+V$ and a basis of $U\cap V$.
+Let $U=\operatorname{span}\{(1, 0, 1),(0, 1, 1)\}$ and $V=\operatorname{span}\{(1, 1, 0),(1, 2, 1)\}$ in $\mathbb R^3$. Find the dimension of $U+V$ and a basis of $U\cap V$.
 
 **Solution.** Each space is a plane through the origin. The cross product of its two spanning vectors gives a normal: $U$ has equation $x+y-z=0$ and $V$ has equation $x-y+z=0$.
 
 The two planes are different, so $U+V$ strictly contains $U$; hence $\dim(U+V)=3$, that is $U+V=\mathbb R^3$. By the dimension formula,
 $$\dim(U\cap V)=\dim U+\dim V-\dim(U+V)=2+2-3=1.$$
-Solve $x+y-z=0$ and $x-y+z=0$: adding gives $x=0$, then $y=z$. So $U\cap V=\operatorname{span}\{(0,1,1)\}$.
+Solve $x+y-z=0$ and $x-y+z=0$: adding gives $x=0$, then $y=z$. So $U\cap V=\operatorname{span}\{(0, 1, 1)\}$.
 
-Conclusion: $\dim(U+V)=3$, and $U\cap V$ has basis $\{(0,1,1)\}$, which is exactly the line where the two planes meet.
+Conclusion: $\dim(U+V)=3$, and $U\cap V$ has basis $\{(0, 1, 1)\}$, which is exactly the line where the two planes meet.
 :::
 
 :::example Extending to a basis (exam style)
-Extend $u_1=(1,2,0,1)$, $u_2=(0,1,1,0)$ to a basis of $\mathbb R^4$.
+Extend $u_1=(1, 2, 0, 1)$, $u_2=(0, 1, 1, 0)$ to a basis of $\mathbb R^4$.
 
-**Solution.** The two vectors are not proportional, so they are independent. Try adding $e_3=(0,0,1,0)$ and $e_4=(0,0,0,1)$, and look at the determinant of the matrix whose four rows are the four vectors:
+**Solution.** The two vectors are not proportional, so they are independent. Try adding $e_3=(0, 0, 1, 0)$ and $e_4=(0, 0, 0, 1)$, and look at the determinant of the matrix whose four rows are the four vectors:
 $$\begin{vmatrix}1&2&0&1\\0&1&1&0\\0&0&1&0\\0&0&0&1\end{vmatrix}=1\cdot1\cdot1\cdot1=1\neq0,$$
 since the matrix is upper triangular.
 
@@ -272,10 +272,10 @@ Find a basis and the dimension of the solution space of $\begin{cases}x+2y-z+t=0
 
 ::solution
 After $R_2-2R_1$: $3z-3t=0$, so $z=t$. From the first equation, $x=-2y+z-t=-2y$. With $y=s$ and $t=r$ free:
-$$(x,y,z,t)=s(-2,1,0,0)+r(0,0,1,1).$$
+$$(x,y,z,t)=s(-2, 1, 0, 0)+r(0, 0, 1, 1).$$
 The rank is $2$ with $4$ unknowns, so the dimension is $2$.
 
-**Answer.** Dimension $2$, with basis $\{(-2,1,0,0),(0,0,1,1)\}$.
+**Answer.** Dimension $2$, with basis $\{(-2, 1, 0, 0),(0, 0, 1, 1)\}$.
 :::
 
 :::exercise
