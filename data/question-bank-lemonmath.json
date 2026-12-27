@@ -1,1 +1,460 @@
-{"questions": []}
+{
+  "questions": [
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/sum-and-difference-problems",
+      "no": 1,
+      "dang": "Chuyển để chia đều",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "An và Bình có tất cả 50 viên bi. An cho Bình 7 viên thì hai bạn có số bi bằng nhau. Lúc đầu An hơn Bình bao nhiêu viên bi?",
+        "key": "14",
+        "hint": "Mỗi viên chuyển đi làm cả hai túi thay đổi thế nào?",
+        "opts": [],
+        "expl": "An bớt 7 viên, Bình thêm 7 viên. Khoảng cách thu hẹp 7 + 7 = 14 viên. Kiểm tra lại với 32 viên và 18 viên."
+      },
+      "topic": "tong-hieu",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 14, bài 9 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/sum-and-difference-problems",
+      "no": 2,
+      "dang": "Hiệu số tuổi",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Năm năm trước, tổng số tuổi hai mẹ con là 34. Mẹ hơn con 26 tuổi. Năm nay con bao nhiêu tuổi?",
+        "key": "9",
+        "hint": "Hiệu số tuổi có thay đổi không?",
+        "opts": [],
+        "expl": "Năm năm trước con có (34 − 26) : 2 = 4 tuổi. Năm nay con 4 + 5 = 9 tuổi."
+      },
+      "topic": "tong-hieu",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 14, bài 5 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/sum-and-difference-problems",
+      "no": 3,
+      "dang": "Đếm khoảng giữa hai số chẵn",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai số chẵn có tổng 1000. Giữa chúng có đúng hai số lẻ. Số lớn là bao nhiêu?",
+        "key": "502",
+        "hint": "Viết thử hai số chẵn có đúng hai số lẻ ở giữa.",
+        "opts": [],
+        "expl": "Từ số chẵn bé đến số chẵn lớn có bốn bước đơn vị. Số lớn là (1000 + 4) : 2 = 502."
+      },
+      "topic": "tong-hieu",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 14, bài 13 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/finding-the-mean",
+      "no": 4,
+      "dang": "Thêm một người vào nhóm",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "30 học sinh có tuổi trung bình là 10. Tính cả cô giáo thì tuổi trung bình là 11. Cô bao nhiêu tuổi?",
+        "key": "41",
+        "hint": "Sau khi thêm cô, có bao nhiêu người?",
+        "opts": [],
+        "expl": "Tổng tuổi cả nhóm là 31 × 11 = 341. Riêng học sinh có 30 × 10 = 300 tuổi. Cô 41 tuổi."
+      },
+      "topic": "san-deu",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 1, bài 5 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/finding-the-mean",
+      "no": 5,
+      "dang": "Trung bình từng cặp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trung bình số nhãn vở của An và Bình là 20, của Bình và Chi là 25, của An và Chi là 23. Bình có mấy nhãn vở?",
+        "key": "22",
+        "hint": "Cộng ba tổng đôi thì mỗi bạn được tính mấy lần?",
+        "opts": [],
+        "expl": "Cả ba có (40 + 50 + 46) : 2 = 68 nhãn. Bỏ phần của An và Chi, Bình có 68 − 46 = 22 nhãn."
+      },
+      "topic": "san-deu",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 2, bài 12 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/finding-the-mean",
+      "no": 6,
+      "dang": "Số ở chính giữa",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Không cần cộng cả dãy, hãy tìm trung bình cộng của các số 2, 6, 10, …, 38.",
+        "key": "20",
+        "hint": "Ghép số đầu với số cuối.",
+        "opts": [],
+        "expl": "Mỗi cặp ngoài cùng có tổng 40, nên trung bình là 20. Cả dãy cũng có trung bình 20."
+      },
+      "topic": "so-giua",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 1, bài 1 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/three-step-problems",
+      "no": 7,
+      "dang": "Bắt tay một lần",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có 13 cặp vợ chồng dự tiệc. Mỗi người bắt tay đúng một lần với từng người khác, trừ vợ hoặc chồng mình. Có tất cả mấy cái bắt tay?",
+        "key": "312",
+        "hint": "Một cái bắt tay thuộc về mấy người?",
+        "opts": [],
+        "expl": "Mỗi người bắt tay với 26 − 2 = 24 người. Đếm theo từng người bị lặp đôi, nên có 26 × 24 : 2 = 312 cái."
+      },
+      "topic": "bat-tay",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 5, bài 22 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/number-shape-patterns",
+      "no": 8,
+      "dang": "Đánh số trang",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cuốn truyện được đánh số trang từ 1 đến 238. Máy in phải in bao nhiêu chữ số chỉ số trang?",
+        "key": "606",
+        "hint": "Tách ở trang 10 và 100.",
+        "opts": [],
+        "expl": "Có 9 trang dùng một chữ số, 90 trang dùng hai và 139 trang dùng ba. Tổng là 9 + 180 + 417 = 606 chữ số."
+      },
+      "topic": "xau-hat",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 10, bài 10 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/number-shape-patterns",
+      "no": 9,
+      "dang": "Chữ số ở ranh giới",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết liền các số tự nhiên từ 1 trở đi thành 1234567891011… Chữ số thứ 192 là chữ số nào?",
+        "key": "0",
+        "hint": "Viết đến hết 99 đã dùng mấy chữ số?",
+        "opts": [],
+        "expl": "Đến hết 99 có 9 + 90 × 2 = 189 chữ số. Ba chữ số kế tiếp tạo thành 100, nên chữ số thứ 192 là 0."
+      },
+      "topic": "xau-hat",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 10, bài 12 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/number-shape-patterns",
+      "no": 10,
+      "dang": "Vị trí trong chu kỳ",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết lặp lại nhóm chữ LEMON thành LEMONLEMON… Chữ M xuất hiện lần thứ 41 ở vị trí thứ mấy, tính từ 1?",
+        "key": "203",
+        "hint": "Trước nhóm có chữ M thứ 41 có mấy nhóm trọn vẹn?",
+        "opts": [],
+        "expl": "Sau 40 nhóm có 200 chữ cái. M đứng thứ ba trong nhóm kế tiếp, tức vị trí 203."
+      },
+      "topic": "chu-ky",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 11, bài 23 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/six-digit-numbers",
+      "no": 11,
+      "dang": "Loại số bắt đầu bằng 0",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Dùng cả bốn thẻ 0, 2, 5, 7, mỗi thẻ đúng một lần, lập được bao nhiêu số có bốn chữ số?",
+        "key": "18",
+        "hint": "Thẻ nào không thể đứng đầu?",
+        "opts": [],
+        "expl": "Có 3 cách chọn hàng nghìn. Ba vị trí sau lần lượt có 3, 2, 1 cách. Có 3 × 3 × 2 × 1 = 18 số."
+      },
+      "topic": "liet-ke",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 4, bài 4 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc4",
+      "lesson": "g4/odd-and-even-numbers",
+      "no": 12,
+      "dang": "Tách trường hợp số chẵn",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Dùng ba thẻ khác nhau trong bốn thẻ 0, 2, 5, 7 để lập số chẵn có ba chữ số. Có bao nhiêu số như thế?",
+        "key": "10",
+        "hint": "Tách theo chữ số tận cùng là 0 hay 2.",
+        "opts": [],
+        "expl": "Tận cùng 0 có 3 × 2 = 6 số. Tận cùng 2 chỉ có 5 hoặc 7 đứng đầu, nên có 2 × 2 = 4 số. Tổng cộng 10 số."
+      },
+      "topic": "liet-ke",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 4, trang 5, bài 12 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/percentage-of-an-amount",
+      "no": 1,
+      "dang": "Thay đổi mốc phần trăm",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một bó hoa giá 100 nghìn đồng. Cửa hàng tăng giá 20% rồi giảm 20% trên giá vừa tăng. Giá cuối cùng là bao nhiêu nghìn đồng?",
+        "key": "96",
+        "hint": "Lần giảm giá lấy 20% của số nào?",
+        "opts": [],
+        "expl": "Giá mới là 120 nghìn đồng. Giảm 20% của 120 là giảm 24 nghìn đồng. Bó hoa còn 120 − 24 = 96 nghìn đồng."
+      },
+      "topic": "truc-so-kep",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 27, bài 23 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/one-number-as-percentage",
+      "no": 2,
+      "dang": "Pha loãng nước muối",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Bình có 15 kg nước muối chứa 12% muối theo khối lượng. Thêm 3 kg nước tinh khiết. Muối chiếm bao nhiêu phần trăm khối lượng dung dịch mới?",
+        "key": "10",
+        "hint": "Khối lượng muối có tăng theo nước không?",
+        "opts": [],
+        "expl": "Muối vẫn nặng 15 × 12% = 1,8 kg. Dung dịch nặng 18 kg. Muối chiếm 1,8 : 18 × 100% = 10%."
+      },
+      "topic": "truc-so-kep",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 25, bài 10 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/percentage-of-an-amount",
+      "no": 3,
+      "dang": "Phơi khô và giữ nguyên chất khô",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "100 kg gỗ tươi chứa 25% nước. Sấy đến khi nước chiếm 4% khối lượng gỗ sau sấy. Chỉ nước bay hơi. Khối lượng gỗ sau sấy bằng bao nhiêu gam?",
+        "key": "78125",
+        "hint": "75 kg chất khô chiếm bao nhiêu phần trăm sau khi sấy?",
+        "opts": [],
+        "expl": "Sau sấy, chất khô chiếm 96%. Gỗ còn 75 : 96 × 100 = 78,125 kg, tức 78 125 g."
+      },
+      "topic": "tinh-nguoc",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 25, bài 13 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/percentage-of-an-amount",
+      "no": 4,
+      "dang": "Nước bay hơi",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một xe chở 200 kg rơm chứa 55% nước. Phơi đến khi nước chỉ chiếm 10% khối lượng rơm. Nếu chỉ có nước bay hơi thì đã mất bao nhiêu ki-lô-gam nước?",
+        "key": "100",
+        "hint": "Theo dõi phần rơm khô.",
+        "opts": [],
+        "expl": "Chất khô nặng 200 × 45% = 90 kg. Sau phơi, 90 kg là 90% nên còn 100 kg rơm. Nước mất đi là 200 − 100 = 100 kg."
+      },
+      "topic": "tinh-nguoc",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 26, bài 14 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-number-operations",
+      "no": 5,
+      "dang": "Xóa chữ số cuối",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Xóa chữ số 3 ở tận cùng một số tự nhiên thì số đó giảm 1794 đơn vị. Số ban đầu là bao nhiêu?",
+        "key": "1993",
+        "hint": "Viết thêm 3 vào cuối nghĩa là nhân 10 rồi cộng 3.",
+        "opts": [],
+        "expl": "Phần giảm bằng 9 lần số còn lại cộng 3. Số còn lại là (1794 − 3) : 9 = 199. Viết lại chữ số 3 được 1993."
+      },
+      "topic": "tinh-nguoc",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 1, bài 1 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-numbers",
+      "no": 6,
+      "dang": "Viết thêm ở đầu",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết chữ số 2 vào bên trái một số có ba chữ số thì được số gấp 9 lần số cũ. Tìm số cũ.",
+        "key": "250",
+        "hint": "Chữ số 2 mới nằm ở hàng nào?",
+        "opts": [],
+        "expl": "Thêm 2 nghìn làm số tăng 2000. Phần tăng bằng 8 lần số cũ. Số cũ là 2000 : 8 = 250."
+      },
+      "topic": "tinh-nguoc",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 1, bài 2 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-number-operations",
+      "no": 7,
+      "dang": "Đếm thừa số 5",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tích của tất cả các số tự nhiên từ 1 đến 30 tận cùng bằng bao nhiêu chữ số 0?",
+        "key": "7",
+        "hint": "Số 25 góp mấy thừa số 5?",
+        "opts": [],
+        "expl": "Mỗi cặp 2 và 5 tạo một thừa số 10. Sáu bội của 5 góp sáu thừa số 5, riêng 25 góp thêm một. Có đủ thừa số 2 nên có 7 số 0."
+      },
+      "topic": "liet-ke",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 6, bài 4 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-number-operations",
+      "no": 8,
+      "dang": "Chữ số tận cùng",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nhân 2026 thừa số đều bằng 7. Chữ số tận cùng của tích là bao nhiêu?",
+        "key": "9",
+        "hint": "Thử tìm chữ số cuối của bốn tích đầu tiên.",
+        "opts": [],
+        "expl": "Chữ số cuối lặp theo nhóm 7, 9, 3, 1. Vì 2026 chia 4 dư 2 nên lấy số thứ hai là 9."
+      },
+      "topic": "chu-ky",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 7, bài 9 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-number-operations",
+      "no": 9,
+      "dang": "Tách thủ môn",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tuổi trung bình của 10 cầu thủ trên sân, chưa kể thủ môn, là 22. Tính cả thủ môn thì trung bình là 23. Thủ môn bao nhiêu tuổi?",
+        "key": "33",
+        "hint": "Tính tổng tuổi trước và sau khi thêm thủ môn.",
+        "opts": [],
+        "expl": "Cả đội có tổng số tuổi là 11 × 23 = 253. Thủ môn có 253 − 10 × 22 = 33 tuổi."
+      },
+      "topic": "san-deu",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 15, bài 6 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-number-operations",
+      "no": 10,
+      "dang": "Thay đổi cả người và thời gian",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "15 bạn trồng được 90 cây trong 2 giờ. Với cùng năng suất mỗi người, 10 bạn trồng trong 3 giờ được bao nhiêu cây?",
+        "key": "90",
+        "hint": "So sánh tổng số giờ công.",
+        "opts": [],
+        "expl": "15 × 2 = 10 × 3 = 30 giờ công. Hai nhóm làm cùng lượng công việc nên nhóm sau cũng trồng 90 cây."
+      },
+      "topic": "truc-so-kep",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 8, bài 1 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/review-natural-number-operations",
+      "no": 11,
+      "dang": "Giữ nguyên khối lượng công việc",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "12 bạn gấp xong số hạc giấy trong 6 giờ. Sau khi cả nhóm làm được 2 giờ thì 4 bạn về. Với năng suất mỗi bạn như nhau và không đổi, nhóm còn lại cần làm thêm mấy giờ?",
+        "key": "6",
+        "hint": "Đổi phần còn lại ra số giờ làm của một người.",
+        "opts": [],
+        "expl": "Còn 12 × (6 − 2) = 48 giờ công. Có 8 bạn làm tiếp nên cần thêm 48 : 8 = 6 giờ."
+      },
+      "topic": "truc-so-kep",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 9, bài 1 (phỏng theo)"
+    },
+    {
+      "pack": "chonloc5",
+      "lesson": "g5/area-of-a-triangle",
+      "no": 12,
+      "dang": "Hai tam giác cùng chiều cao",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tam giác ABC có diện tích 180 cm². Điểm M trên cạnh BC thỏa mãn BM gấp đôi MC. Diện tích tam giác AMC bằng bao nhiêu xăng-ti-mét vuông?",
+        "key": "60",
+        "hint": "So sánh hai đáy khi cùng hạ chiều cao từ A.",
+        "opts": [],
+        "expl": "MC bằng một phần ba BC. Hai tam giác AMC và ABC chung chiều cao từ A, nên diện tích AMC là 180 : 3 = 60 cm²."
+      },
+      "topic": "cat-ghep",
+      "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 29, bài 8 (phỏng theo)"
+    }
+  ]
+}

@@ -1,4 +1,12 @@
 const fs=require('fs'),path=require('path'),lessons=[...require('./lessons'),null,...require('./advanced'),...require('./discovery'),...require('./workshop'),...require('./field-notes'),...require('./reasoning'),...require('./insight-lessons'),...require('./patterns'),...require('./middle')];
+const selected = require('../../data/question-bank-lemonmath.json').questions;
+function challenges(slug) {
+ const items = selected.filter(q => q.topic === slug && /^chonloc[45]$/.test(q.pack));
+ if (!items.length) return '';
+ const safe = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+ return '<section id="chon-loc"><small>THỬ THÁCH CHỌN LỌC</small><h2>Em có đoán đúng không?</h2>' +
+  items.map(({pack,no,vi}) => `<article id="${pack}-${no}"><p><b>Lớp ${pack.slice(-1)} · Câu ${no}.</b> ${safe(vi.q)}</p><details><summary>Gợi ý</summary><p>${safe(vi.hint)}</p></details><details><summary>Xem lời giải</summary><p>${safe(vi.expl)}</p></details></article>`).join('') + '</section>';
+}
 const refs={
  nineLine:'https://nrich.maths.org/problems/nine-line',
  amsiCut:'https://www.amsi.org.au/teacher_modules/pdfs/special_expansions_algbrc_fracs.pdf#page=8',
@@ -66,6 +74,7 @@ module.exports=(out,urls)=>{
  <section><small>02 / VÌ SAO NHỈ?</small><h2>${tip}</h2><p>${why}</p><details><summary>Thử nghĩ thêm một chút</summary><p>${more}</p></details><div class="note"><b>Kể cho bạn nghe</b><p>${explain}</p><details><summary>Thử nghe một cách giải thích</summary>${example}</details></div></section>
  <section><b id="score" aria-live="polite">0 / 3 ★</b><small>03 / TỰ LUYỆN</small><h2>Ba thử thách</h2>
  ${quiz.map(([question,answer,hint,solution],j)=>`<form data-answer="${answer}" data-solution="${solution}" data-hint="${hint}"><p><b>Bài ${j+1}.</b> ${question}</p><div class="row"><input aria-label="Đáp số bài ${j+1}" type="number" min="0" required><button type="submit">Kiểm tra</button></div><output></output><details><summary>Gợi ý</summary>${hint}</details><details><summary>Xem lời giải</summary>${solution}</details></form>`).join('')}</section>
+ ${challenges(slug)}
  <section class="refs"><small>04 / VÒNG QUANH THẾ GIỚI</small><h2>Cùng tìm hiểu thêm</h2><p>${world}</p><p>Ví dụ và hoạt động do LemonMath biên soạn. Tài liệu tham khảo bên dưới có thể dành cho nhiều độ tuổi.</p>${Object.entries(links).map(([key,text])=>'<a href="'+refs[key]+'">'+text+' ↗</a>').join('')}</section>
  <footer class="nav"><a href="../">← Các chuyên đề</a><a href="${next?'../'+next[0]+'/':'../../so-phan-bang-nhau/'}">${next?next[1]:'Số phần bằng nhau'} →</a></footer><script>${js}</script>`,i)
  });
