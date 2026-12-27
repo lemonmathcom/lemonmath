@@ -23,3 +23,13 @@
 .fq .fq-end{justify-content:space-between}
 .fq [data-copied]{overflow-wrap:anywhere}
 @media(max-width:630px){.fq .fq-cards{grid-template-columns:1fr;gap:10px}.fq .fq-cards a{display:grid;grid-template-columns:34% 1fr;align-items:center;column-gap:13px}.fq .fq-cards svg{grid-row:1/3}.fq small{align-self:end}.fq b{align-self:start}.fq .fq-options button{font-size:.94rem}.fq nav a,.fq-end a,.fq-end button{font-size:.87rem;padding:10px}}
+.fq .fq-help{padding:14px 16px;background:#fff1c0;color:#173f39;border-radius:16px;line-height:1.55}
+.fq .fq-help button{display:block;margin-top:12px}
+.fq .fq-extra{display:block;font-weight:700;font-size:.94rem;margin:8px 0;padding:10px 12px;background:#dcf5e9;border-radius:12px;color:#085b4e}
+.fq .fq-options .fq-no{background:#fff1c0;color:#674513;border-color:#ce9725}
+.fq .fq-play{scroll-margin-top:92px}
+.fq .fq-flips{gap:6px;margin:12px 0}
+.fq .fq-flips button{font-size:.9rem;padding:10px}
+.fq .fq-flips output{width:100%;font-weight:700}
+.fq [data-retry]{margin-top:12px}
+.fq .fq-answer .fq-art svg{max-height:220px}
