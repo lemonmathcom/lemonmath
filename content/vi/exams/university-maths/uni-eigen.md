@@ -133,6 +133,43 @@ Vậy về lâu dài khoảng $\frac23$ số ngày là ngày nắng. Cách làm 
 - **Viết $A^n=P^nD^nP^{-n}$.** Đúng phải là $A^n=PD^nP^{-1}$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Trị riêng và chéo hoá gần như luôn có mặt trong đề cuối kì Đại số tuyến tính, thường là câu nhiều điểm nhất. Cần nhớ một nguyên tắc: $A$ cấp $n$ chéo hoá được khi và chỉ khi tổng số chiều các không gian riêng bằng $n$, tức là mỗi trị riêng bội $k$ phải có đủ $k$ vectơ riêng độc lập.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Tìm trị riêng, vectơ riêng | ma trận số | giải $\det(A-\lambda I)=0$, rồi với mỗi $\lambda$ giải $(A-\lambda I)x=0$ |
+| Chéo hoá | "chéo hoá $A$", "tìm $P$ để $P^{-1}AP$ chéo" | $P$ có các cột là vectơ riêng, $D$ có các trị riêng theo đúng thứ tự cột |
+| Có tham số | "tìm $m$ để $A$ chéo hoá được" | với trị riêng bội $k$, đòi hỏi $r(A-\lambda I)=n-k$ |
+| Tính $A^n$ | luỹ thừa bậc cao | $A^n=PD^nP^{-1}$ |
+| Trị riêng của biểu thức theo $A$ | "biết trị riêng của $A$, tính $\det(\dots)$" | trị riêng của $f(A)$ là $f(\lambda)$; $\det A$ bằng tích, $\operatorname{tr}A$ bằng tổng các trị riêng |
+| Chứng minh tính chất | "$A^2=A$", "$A$ khả nghịch" | lấy $Ax=\lambda x$, $x\neq0$, rồi tác động thêm $A$ vào hai vế |
+
+:::example Tìm tham số để ma trận chéo hoá được (đề thi)
+Cho $A=\begin{pmatrix}1&0&0\\m&1&0\\1&0&2\end{pmatrix}$. Tìm $m$ để $A$ chéo hoá được, và chéo hoá $A$ với $m$ đó.
+
+**Lời giải.** $A$ là ma trận tam giác dưới, nên các trị riêng là các phần tử chéo: $\lambda=1$ (bội $2$) và $\lambda=2$ (bội $1$).
+
+Với $\lambda=1$:
+$$A-I=\begin{pmatrix}0&0&0\\m&0&0\\1&0&1\end{pmatrix}.$$
+Nếu $m\neq0$, hai hàng cuối độc lập nên $r(A-I)=2$, không gian riêng có số chiều $3-2=1<2$: $A$ không chéo hoá được. Nếu $m=0$, $r(A-I)=1$, không gian riêng có số chiều $2$, đủ.
+
+Với $m=0$: không gian riêng của $\lambda=1$ sinh bởi $(0;1;0)$ và $(-1;0;1)$; của $\lambda=2$ sinh bởi $(0;0;1)$. Do đó
+$$P=\begin{pmatrix}0&-1&0\\1&0&0\\0&1&1\end{pmatrix},\qquad P^{-1}AP=\begin{pmatrix}1&0&0\\0&1&0\\0&0&2\end{pmatrix}.$$
+Vậy $A$ chéo hoá được khi và chỉ khi $m=0$. Bài học: khi có trị riêng bội, đừng vội kết luận; hãy đếm số chiều không gian riêng.
+:::
+
+:::example Trị riêng của một biểu thức theo $A$ (đề thi)
+Ma trận $A$ cấp $3$ có các trị riêng $1$, $2$, $-1$. Tính $\det\left(A^2+A+I\right)$ và $\operatorname{tr}\left(A^{-1}\right)$.
+
+**Lời giải.** Nếu $Ax=\lambda x$ thì $(A^2+A+I)x=(\lambda^2+\lambda+1)x$, nên trị riêng của $A^2+A+I$ là $\lambda^2+\lambda+1$, tức $3$, $7$, $1$. Định thức bằng tích các trị riêng:
+$$\det\left(A^2+A+I\right)=3\cdot7\cdot1=21.$$
+$A$ không có trị riêng $0$ nên khả nghịch, và trị riêng của $A^{-1}$ là $1$, $\frac12$, $-1$. Vết bằng tổng các trị riêng:
+$$\operatorname{tr}\left(A^{-1}\right)=1+\frac12-1=\frac12.$$
+Vậy hai đại lượng lần lượt bằng $21$ và $\frac12$, mà không cần biết các phần tử của $A$. Đây là sức mạnh của trị riêng: chúng tóm tắt những gì "không phụ thuộc cơ sở" của một ma trận.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -262,6 +299,42 @@ $A$ là ma trận tam giác nên có một trị riêng $\lambda=3$ (bội $2$).
 Cần $2$ vectơ riêng độc lập nhưng chỉ có một hướng riêng, nên $A$ không chéo hoá được. Về hình học, $A$ là một phép "trượt" kết hợp với vị tự, chỉ giữ nguyên hướng của trục hoành.
 
 **Đáp số.** $\lambda=3$; $E_3$ sinh bởi $(1;0)$; không chéo hoá được vì thiếu một vectơ riêng độc lập.
+:::
+
+:::exercise
+Tìm trị riêng và vectơ riêng của $A=\begin{pmatrix}0&1\\-2&3\end{pmatrix}$.
+
+::hint
+**Kiến thức:** phương trình đặc trưng của ma trận cấp $2$ là $\lambda^2-(\operatorname{tr}A)\lambda+\det A=0$.
+
+**Các bước:**
+1. Tính $\operatorname{tr}A$ và $\det A$, giải phương trình đặc trưng.
+2. Với mỗi trị riêng, giải $(A-\lambda I)x=0$.
+
+::solution
+$\operatorname{tr}A=3$, $\det A=2$, nên $\lambda^2-3\lambda+2=0$, cho $\lambda_1=1$, $\lambda_2=2$.
+
+Với $\lambda=1$: $A-I=\begin{pmatrix}-1&1\\-2&2\end{pmatrix}$, cho $x=y$, vectơ riêng $(1;1)$.
+
+Với $\lambda=2$: $A-2I=\begin{pmatrix}-2&1\\-2&1\end{pmatrix}$, cho $y=2x$, vectơ riêng $(1;2)$.
+
+**Đáp số.** $\lambda=1$ với vectơ riêng $t(1;1)$; $\lambda=2$ với vectơ riêng $t(1;2)$, $t\neq0$.
+:::
+
+:::exercise
+Ma trận vuông $A$ thoả mãn $A^2=A$ (gọi là ma trận luỹ đẳng). Chứng minh mọi trị riêng của $A$ bằng $0$ hoặc $1$.
+
+::hint
+**Kiến thức:** nếu $Ax=\lambda x$ thì $A^2x=\lambda^2x$; vectơ riêng khác $0$.
+
+**Các bước:**
+1. Lấy vectơ riêng $x\neq0$ ứng với $\lambda$, tính $A^2x$ theo hai cách.
+2. So sánh để được $(\lambda^2-\lambda)x=0$.
+
+::solution
+Giả sử $Ax=\lambda x$ với $x\neq0$. Một mặt $A^2x=A(\lambda x)=\lambda^2x$. Mặt khác $A^2x=Ax=\lambda x$. Do đó $(\lambda^2-\lambda)x=0$, và vì $x\neq0$ nên $\lambda^2-\lambda=0$, tức $\lambda\in\{0;1\}$. Ví dụ quen thuộc là phép chiếu vuông góc lên một mặt phẳng: vectơ trên mặt phẳng giữ nguyên ($\lambda=1$), vectơ pháp tuyến bị biến thành $0$ ($\lambda=0$).
+
+**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng

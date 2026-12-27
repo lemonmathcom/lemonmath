@@ -133,6 +133,43 @@ Therefore in the long run about $\frac23$ of the days are sunny. This method, fi
 - **Writing $A^n=P^nD^nP^{-n}$.** The correct formula is $A^n=PD^nP^{-1}$.
 :::
 
+## Common exam question types
+
+Eigenvalues and diagonalisation appear on almost every Linear Algebra final, usually as the question worth the most marks. Keep one principle in mind: an $n\times n$ matrix $A$ is diagonalisable if and only if the dimensions of its eigenspaces add up to $n$, that is, each eigenvalue of multiplicity $k$ must have $k$ independent eigenvectors.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Eigenvalues and eigenvectors | a numerical matrix | solve $\det(A-\lambda I)=0$, then for each $\lambda$ solve $(A-\lambda I)x=0$ |
+| Diagonalisation | "diagonalise $A$", "find $P$ with $P^{-1}AP$ diagonal" | $P$ has the eigenvectors as columns, $D$ the eigenvalues in the same column order |
+| A parameter | "find $m$ for which $A$ is diagonalisable" | for an eigenvalue of multiplicity $k$, require $r(A-\lambda I)=n-k$ |
+| Computing $A^n$ | a high power | $A^n=PD^nP^{-1}$ |
+| Eigenvalues of an expression in $A$ | "given the eigenvalues of $A$, find $\det(\dots)$" | the eigenvalues of $f(A)$ are $f(\lambda)$; $\det A$ is their product and $\operatorname{tr}A$ their sum |
+| Proving a property | "$A^2=A$", "$A$ invertible" | take $Ax=\lambda x$ with $x\neq0$, then apply $A$ to both sides again |
+
+:::example Finding a parameter for diagonalisability (exam style)
+Let $A=\begin{pmatrix}1&0&0\\m&1&0\\1&0&2\end{pmatrix}$. Find $m$ for which $A$ is diagonalisable, and diagonalise $A$ for that $m$.
+
+**Solution.** $A$ is lower triangular, so its eigenvalues are the diagonal entries: $\lambda=1$ (multiplicity $2$) and $\lambda=2$ (multiplicity $1$).
+
+For $\lambda=1$:
+$$A-I=\begin{pmatrix}0&0&0\\m&0&0\\1&0&1\end{pmatrix}.$$
+If $m\neq0$, the last two rows are independent, so $r(A-I)=2$ and the eigenspace has dimension $3-2=1<2$: $A$ is not diagonalisable. If $m=0$, $r(A-I)=1$ and the eigenspace has dimension $2$, which is enough.
+
+For $m=0$: the eigenspace for $\lambda=1$ is spanned by $(0, 1, 0)$ and $(-1, 0, 1)$; for $\lambda=2$ by $(0, 0, 1)$. Hence
+$$P=\begin{pmatrix}0&-1&0\\1&0&0\\0&1&1\end{pmatrix},\qquad P^{-1}AP=\begin{pmatrix}1&0&0\\0&1&0\\0&0&2\end{pmatrix}.$$
+So $A$ is diagonalisable if and only if $m=0$. The lesson: when an eigenvalue is repeated, do not jump to a conclusion; count the dimension of its eigenspace.
+:::
+
+:::example Eigenvalues of an expression in $A$ (exam style)
+A $3\times3$ matrix $A$ has eigenvalues $1$, $2$, $-1$. Find $\det\left(A^2+A+I\right)$ and $\operatorname{tr}\left(A^{-1}\right)$.
+
+**Solution.** If $Ax=\lambda x$, then $(A^2+A+I)x=(\lambda^2+\lambda+1)x$, so the eigenvalues of $A^2+A+I$ are $\lambda^2+\lambda+1$, namely $3$, $7$, $1$. The determinant is the product of the eigenvalues:
+$$\det\left(A^2+A+I\right)=3\cdot7\cdot1=21.$$
+$A$ has no eigenvalue $0$, so it is invertible, and the eigenvalues of $A^{-1}$ are $1$, $\frac12$, $-1$. The trace is their sum:
+$$\operatorname{tr}\left(A^{-1}\right)=1+\frac12-1=\frac12.$$
+The two quantities are $21$ and $\frac12$, found without knowing a single entry of $A$. This is the power of eigenvalues: they capture what does not depend on the choice of basis.
+:::
+
 ## Key terms
 
 :::terms
@@ -262,6 +299,42 @@ $A$ is triangular, so it has a single eigenvalue $\lambda=3$ (multiplicity $2$).
 We need $2$ independent eigenvectors but there is only one eigen-direction, so $A$ is not diagonalisable. Geometrically, $A$ is a shear combined with an enlargement, which keeps only the direction of the $x$-axis.
 
 **Answer.** $\lambda=3$; $E_3$ is spanned by $(1, 0)$; not diagonalisable because an independent eigenvector is missing.
+:::
+
+:::exercise
+Find the eigenvalues and eigenvectors of $A=\begin{pmatrix}0&1\\-2&3\end{pmatrix}$.
+
+::hint
+**What you need:** the characteristic equation of a $2\times2$ matrix is $\lambda^2-(\operatorname{tr}A)\lambda+\det A=0$.
+
+**Steps:**
+1. Compute $\operatorname{tr}A$ and $\det A$ and solve the characteristic equation.
+2. For each eigenvalue, solve $(A-\lambda I)x=0$.
+
+::solution
+$\operatorname{tr}A=3$ and $\det A=2$, so $\lambda^2-3\lambda+2=0$, giving $\lambda_1=1$, $\lambda_2=2$.
+
+For $\lambda=1$: $A-I=\begin{pmatrix}-1&1\\-2&2\end{pmatrix}$ gives $x=y$, eigenvector $(1, 1)$.
+
+For $\lambda=2$: $A-2I=\begin{pmatrix}-2&1\\-2&1\end{pmatrix}$ gives $y=2x$, eigenvector $(1, 2)$.
+
+**Answer.** $\lambda=1$ with eigenvectors $t(1, 1)$; $\lambda=2$ with eigenvectors $t(1, 2)$, $t\neq0$.
+:::
+
+:::exercise
+A square matrix $A$ satisfies $A^2=A$ (it is called idempotent). Prove that every eigenvalue of $A$ is $0$ or $1$.
+
+::hint
+**What you need:** if $Ax=\lambda x$ then $A^2x=\lambda^2x$; an eigenvector is non-zero.
+
+**Steps:**
+1. Take an eigenvector $x\neq0$ for $\lambda$ and compute $A^2x$ in two ways.
+2. Compare to get $(\lambda^2-\lambda)x=0$.
+
+::solution
+Suppose $Ax=\lambda x$ with $x\neq0$. On one hand $A^2x=A(\lambda x)=\lambda^2x$. On the other hand $A^2x=Ax=\lambda x$. So $(\lambda^2-\lambda)x=0$, and since $x\neq0$, $\lambda^2-\lambda=0$, that is $\lambda\in\{0,1\}$. A familiar example is orthogonal projection onto a plane: vectors in the plane stay put ($\lambda=1$), and the normal vector is sent to $0$ ($\lambda=0$).
+
+**Answer.** Proved.
 :::
 
 :::exercise Applied
