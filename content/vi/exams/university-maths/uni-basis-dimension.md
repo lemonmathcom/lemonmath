@@ -96,6 +96,41 @@ Vậy $\dim U=2$ với cơ sở $\{v_1,v_2\}$, và $\dim W=4-2=2$ với cơ sở
 - **Quên rằng thứ tự các vectơ trong cơ sở quan trọng** đối với toạ độ: đổi thứ tự cơ sở thì đổi thứ tự toạ độ.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Cơ sở và số chiều là trái tim của chương không gian vectơ. Câu hỏi trong đề thi thường xoay quanh việc "tìm một cơ sở và số chiều" của một không gian cho dưới nhiều hình thức khác nhau, nên bạn cần biết cách chuyển mỗi hình thức về một ma trận.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Không gian sinh bởi các vectơ | $\operatorname{span}\{v_1,\dots,v_k\}$ | xếp các vectơ thành hàng, đưa về bậc thang; các hàng khác $0$ là một cơ sở |
+| Không gian nghiệm | $\{x: Ax=0\}$ | giải hệ, mỗi ẩn tự do cho một vectơ cơ sở; số chiều bằng số ẩn trừ $r(A)$ |
+| Không gian cho bằng điều kiện | đa thức, ma trận có ràng buộc | viết phần tử tổng quát theo các tham số tự do, tách thành tổ hợp tuyến tính |
+| Toạ độ, ma trận chuyển | "toạ độ theo cơ sở $B$" | giải hệ, hoặc dùng $[x]_B=P^{-1}[x]_E$ |
+| Bổ sung thành cơ sở | "bổ sung để được cơ sở của $\mathbb R^n$" | thêm các vectơ chính tắc phù hợp, kiểm tra định thức khác $0$ |
+| Tổng và giao | $U+V$, $U\cap V$ | $U+V$ sinh bởi hợp hai cơ sở; dùng $\dim(U+V)=\dim U+\dim V-\dim(U\cap V)$ |
+
+:::example Tổng và giao của hai không gian con (đề thi)
+Cho $U=\operatorname{span}\{(1;0;1),(0;1;1)\}$ và $V=\operatorname{span}\{(1;1;0),(1;2;1)\}$ trong $\mathbb R^3$. Tìm số chiều của $U+V$ và một cơ sở của $U\cap V$.
+
+**Lời giải.** Mỗi không gian là một mặt phẳng qua gốc. Tích có hướng của hai vectơ sinh cho vectơ pháp tuyến: $U$ có phương trình $x+y-z=0$, $V$ có phương trình $x-y+z=0$.
+
+Hai mặt phẳng khác nhau, nên $U+V$ chứa thực sự $U$, do đó $\dim(U+V)=3$, tức $U+V=\mathbb R^3$. Theo công thức số chiều:
+$$\dim(U\cap V)=\dim U+\dim V-\dim(U+V)=2+2-3=1.$$
+Giải hệ $x+y-z=0$, $x-y+z=0$: cộng lại được $x=0$, rồi $y=z$. Vậy $U\cap V=\operatorname{span}\{(0;1;1)\}$.
+
+Kết luận: $\dim(U+V)=3$, và $U\cap V$ có cơ sở $\{(0;1;1)\}$, chính là giao tuyến của hai mặt phẳng.
+:::
+
+:::example Bổ sung thành một cơ sở (đề thi)
+Bổ sung hệ $u_1=(1;2;0;1)$, $u_2=(0;1;1;0)$ thành một cơ sở của $\mathbb R^4$.
+
+**Lời giải.** Hai vectơ không tỉ lệ nên độc lập. Ta thử thêm $e_3=(0;0;1;0)$ và $e_4=(0;0;0;1)$, rồi xét định thức của ma trận có bốn hàng là bốn vectơ:
+$$\begin{vmatrix}1&2&0&1\\0&1&1&0\\0&0&1&0\\0&0&0&1\end{vmatrix}=1\cdot1\cdot1\cdot1=1\neq0,$$
+vì đây là ma trận tam giác trên.
+
+Vậy $\{u_1,u_2,e_3,e_4\}$ là một cơ sở của $\mathbb R^4$. Mẹo chọn: nhìn vị trí phần tử đầu tiên khác $0$ (phần tử "trụ") của các vectơ đã có, ở đây là cột một và cột hai, rồi thêm các vectơ chính tắc ứng với các cột còn thiếu.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -223,6 +258,40 @@ Ma trận chuyển từ cơ sở chính tắc $E$ của $\mathbb{R}^2$ sang cơ 
 Ma trận chuyển là $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. Toạ độ $(a;b)$ của $(5;1)$ thoả mãn $P\begin{pmatrix}a\\b\end{pmatrix}=\begin{pmatrix}5\\1\end{pmatrix}$, tức là $a+b=5$, $a-b=1$, nên $a=3$, $b=2$.
 
 **Đáp số.** $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$; toạ độ $(3;2)$.
+:::
+
+:::exercise
+Tìm một cơ sở và số chiều của không gian nghiệm của hệ $\begin{cases}x+2y-z+t=0\\2x+4y+z-t=0\end{cases}$
+
+::hint
+**Kiến thức:** số chiều không gian nghiệm bằng số ẩn trừ hạng của ma trận hệ số; mỗi ẩn tự do cho một vectơ cơ sở.
+
+**Các bước:**
+1. Khử bằng $h_2-2h_1$.
+2. Chọn ẩn tự do, lần lượt cho mỗi ẩn bằng $1$, các ẩn tự do khác bằng $0$.
+
+::solution
+Sau $h_2-2h_1$: $3z-3t=0$, tức $z=t$. Từ phương trình đầu: $x=-2y+z-t=-2y$. Chọn $y=s$, $t=r$ tự do:
+$$(x;y;z;t)=s(-2;1;0;0)+r(0;0;1;1).$$
+Hạng bằng $2$, có $4$ ẩn, nên số chiều bằng $2$.
+
+**Đáp số.** Số chiều $2$, một cơ sở là $\{(-2;1;0;0),(0;0;1;1)\}$.
+:::
+
+:::exercise
+Tìm số chiều và một cơ sở của $W=\{p\in P_3: p(1)=p(-1)=0\}$.
+
+::hint
+**Kiến thức:** đa thức nhận $1$ và $-1$ làm nghiệm thì chia hết cho $x^2-1$.
+
+**Các bước:**
+1. Viết $p(x)=(x^2-1)(a+bx)$.
+2. Khai triển, tách theo $a$ và $b$.
+
+::solution
+Vì $p(1)=p(-1)=0$, $p$ chia hết cho $(x-1)(x+1)=x^2-1$, và $p$ có bậc không quá $3$, nên $p(x)=(x^2-1)(a+bx)=a(x^2-1)+b(x^3-x)$. Hai đa thức $x^2-1$ và $x^3-x$ có bậc khác nhau nên độc lập tuyến tính.
+
+**Đáp số.** $\dim W=2$, một cơ sở là $\{x^2-1,\ x^3-x\}$.
 :::
 
 :::exercise Vận dụng

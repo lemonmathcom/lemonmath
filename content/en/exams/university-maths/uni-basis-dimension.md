@@ -96,6 +96,41 @@ Therefore $\dim U=2$ with basis $\{v_1,v_2\}$, and $\dim W=4-2=2$ with basis $\{
 - **Forgetting that the order of the basis vectors matters** for coordinates: reordering the basis reorders the coordinates.
 :::
 
+## Common exam question types
+
+Bases and dimension are the heart of the vector space chapter. Exam questions usually ask you to "find a basis and the dimension" of a space given in one of several forms, so you need to know how to turn each form into a matrix.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| A span of vectors | $\operatorname{span}\{v_1,\dots,v_k\}$ | put the vectors in rows and reduce to echelon form; the non-zero rows form a basis |
+| A solution space | $\{x: Ax=0\}$ | solve the system; each free unknown gives one basis vector; the dimension is the number of unknowns minus $r(A)$ |
+| A space given by conditions | polynomials or matrices with constraints | write the general element in terms of the free parameters and split it into a linear combination |
+| Coordinates, change of basis | "coordinates with respect to $B$" | solve a system, or use $[x]_B=P^{-1}[x]_E$ |
+| Extending to a basis | "extend to a basis of $\mathbb R^n$" | add suitable standard vectors and check that the determinant is non-zero |
+| Sum and intersection | $U+V$, $U\cap V$ | $U+V$ is spanned by the two bases together; use $\dim(U+V)=\dim U+\dim V-\dim(U\cap V)$ |
+
+:::example The sum and intersection of two subspaces (exam style)
+Let $U=\operatorname{span}\{(1,0,1),(0,1,1)\}$ and $V=\operatorname{span}\{(1,1,0),(1,2,1)\}$ in $\mathbb R^3$. Find the dimension of $U+V$ and a basis of $U\cap V$.
+
+**Solution.** Each space is a plane through the origin. The cross product of its two spanning vectors gives a normal: $U$ has equation $x+y-z=0$ and $V$ has equation $x-y+z=0$.
+
+The two planes are different, so $U+V$ strictly contains $U$; hence $\dim(U+V)=3$, that is $U+V=\mathbb R^3$. By the dimension formula,
+$$\dim(U\cap V)=\dim U+\dim V-\dim(U+V)=2+2-3=1.$$
+Solve $x+y-z=0$ and $x-y+z=0$: adding gives $x=0$, then $y=z$. So $U\cap V=\operatorname{span}\{(0,1,1)\}$.
+
+Conclusion: $\dim(U+V)=3$, and $U\cap V$ has basis $\{(0,1,1)\}$, which is exactly the line where the two planes meet.
+:::
+
+:::example Extending to a basis (exam style)
+Extend $u_1=(1,2,0,1)$, $u_2=(0,1,1,0)$ to a basis of $\mathbb R^4$.
+
+**Solution.** The two vectors are not proportional, so they are independent. Try adding $e_3=(0,0,1,0)$ and $e_4=(0,0,0,1)$, and look at the determinant of the matrix whose four rows are the four vectors:
+$$\begin{vmatrix}1&2&0&1\\0&1&1&0\\0&0&1&0\\0&0&0&1\end{vmatrix}=1\cdot1\cdot1\cdot1=1\neq0,$$
+since the matrix is upper triangular.
+
+Therefore $\{u_1,u_2,e_3,e_4\}$ is a basis of $\mathbb R^4$. How to choose: look at where the first non-zero entry (the "pivot") of each given vector sits, here columns one and two, and add the standard vectors for the missing columns.
+:::
+
 ## Key terms
 
 :::terms
@@ -223,6 +258,40 @@ What is the change-of-basis matrix from the standard basis $E$ of $\mathbb{R}^2$
 The change-of-basis matrix is $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. The coordinates $(a,b)$ of $(5, 1)$ satisfy $P\begin{pmatrix}a\\b\end{pmatrix}=\begin{pmatrix}5\\1\end{pmatrix}$, that is $a+b=5$, $a-b=1$, so $a=3$, $b=2$.
 
 **Answer.** $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$; coordinates $(3, 2)$.
+:::
+
+:::exercise
+Find a basis and the dimension of the solution space of $\begin{cases}x+2y-z+t=0\\2x+4y+z-t=0\end{cases}$
+
+::hint
+**What you need:** the dimension of the solution space is the number of unknowns minus the rank of the coefficient matrix; each free unknown gives one basis vector.
+
+**Steps:**
+1. Eliminate with $R_2-2R_1$.
+2. Choose the free unknowns and set each in turn to $1$ and the others to $0$.
+
+::solution
+After $R_2-2R_1$: $3z-3t=0$, so $z=t$. From the first equation, $x=-2y+z-t=-2y$. With $y=s$ and $t=r$ free:
+$$(x,y,z,t)=s(-2,1,0,0)+r(0,0,1,1).$$
+The rank is $2$ with $4$ unknowns, so the dimension is $2$.
+
+**Answer.** Dimension $2$, with basis $\{(-2,1,0,0),(0,0,1,1)\}$.
+:::
+
+:::exercise
+Find the dimension and a basis of $W=\{p\in P_3: p(1)=p(-1)=0\}$.
+
+::hint
+**What you need:** a polynomial with roots $1$ and $-1$ is divisible by $x^2-1$.
+
+**Steps:**
+1. Write $p(x)=(x^2-1)(a+bx)$.
+2. Expand and split according to $a$ and $b$.
+
+::solution
+Since $p(1)=p(-1)=0$, $p$ is divisible by $(x-1)(x+1)=x^2-1$, and $p$ has degree at most $3$, so $p(x)=(x^2-1)(a+bx)=a(x^2-1)+b(x^3-x)$. The polynomials $x^2-1$ and $x^3-x$ have different degrees, so they are linearly independent.
+
+**Answer.** $\dim W=2$, with basis $\{x^2-1,\ x^3-x\}$.
 :::
 
 :::exercise Applied

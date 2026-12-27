@@ -122,6 +122,41 @@ Therefore the meal needs $1$ serving of $A$, $4$ of $B$ and $2$ of $C$. Because 
 - **Using a determinant for a non-square set**, such as two vectors in $\mathbb{R}^3$. Use rank instead.
 :::
 
+## Common exam question types
+
+Vector spaces are the first "abstract" chapter, yet the exam questions are quite familiar. Almost every one comes down to a linear system, and your job is to write that system correctly.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Checking a subspace | "is $W$ a subspace?" | check $0\in W$ and closure under addition and scalar multiplication; to disprove, one counterexample is enough |
+| Linear combinations | "express $u$ in terms of $v_1,\dots,v_k$" | set $u=\sum a_iv_i$ and solve for the $a_i$ |
+| Membership of a span | "find $m$ with $u\in\operatorname{span}\{\dots\}$" | the system above is consistent, that is $r(A)=r(\overline{A})$ |
+| Linear independence | $n$ vectors in $\mathbb R^n$ | compute the determinant of the matrix of the vectors: non-zero means independent |
+| Independence, $k\neq n$ vectors | $k$ vectors in $\mathbb R^n$ with $k\neq n$ | compute the rank; independent when it equals $k$; if $k>n$ they are certainly dependent |
+| A general proof | "given $u$, $v$, $w$ independent, prove..." | write a combination equal to $0$, collect coefficients of $u$, $v$, $w$, and set each to $0$ |
+
+:::example Subspaces of a polynomial space (exam style)
+In $P_2$ (polynomials of degree at most $2$), which of these are subspaces: $U=\{p: p(1)=0\}$, $V=\{p: p(0)=1\}$, $W=\{p: p(-x)=p(x)\}$?
+
+**Solution.** *The set $U$.* The zero polynomial satisfies $0(1)=0$. If $p(1)=q(1)=0$, then $(p+q)(1)=0$ and $(kp)(1)=k\cdot0=0$. So $U$ is a subspace.
+
+*The set $V$.* The zero polynomial takes the value $0\neq1$ at $0$, so $0\notin V$. Hence $V$ is not a subspace.
+
+*The set $W$.* These are the even polynomials, of the form $a+cx^2$. The sum of two even polynomials and a multiple of an even polynomial are even, and the zero polynomial is even. So $W$ is a subspace.
+
+Conclusion: $U$ and $W$ are subspaces, $V$ is not. A general remark: a condition "equals $0$" usually gives a subspace, while "equals a non-zero number" does not, because the set misses the zero vector.
+:::
+
+:::example Finding a parameter for membership of a span (exam style)
+Let $v_1=(1,2,1)$, $v_2=(2,1,-1)$ and $u=(1,m,2)$. Find $m$ such that $u\in\operatorname{span}\{v_1,v_2\}$.
+
+**Solution.** We need $a$, $b$ with $u=av_1+bv_2$, that is
+$$\begin{cases}a+2b=1\\2a+b=m\\a-b=2\end{cases}$$
+From the first and third equations, $3b=-1$, so $b=-\frac13$ and $a=\frac53$. Substituting into the second: $m=\frac{10}3-\frac13=3$.
+
+So $m=3$. Geometrically, $\operatorname{span}\{v_1,v_2\}$ is the plane through the origin with equation $x-y+z=0$ (its normal is $v_1\times v_2$), and requiring $u$ to lie on it also gives $1-m+2=0$, that is $m=3$. Two methods agreeing is a good sign that you can trust the answer.
+:::
+
 ## Key terms
 
 :::terms
@@ -251,6 +286,38 @@ Adding the three equations: $2(a+b+c)=0$, so $a+b+c=0$. Subtracting each equatio
 Therefore $u+v$, $v+w$, $w+u$ are linearly independent.
 
 **Answer.** Proved.
+:::
+
+:::exercise
+Is $W=\{(x,y,z)\in\mathbb R^3: xy=0\}$ a subspace of $\mathbb R^3$?
+
+::hint
+**What you need:** a subspace must be closed under addition; to disprove it, one counterexample is enough.
+
+**Steps:**
+1. Pick two vectors in $W$, one with $x=0$ and one with $y=0$.
+2. Check their sum.
+
+::solution
+The vectors $(1,0,0)$ and $(0,1,0)$ are both in $W$, since $1\cdot0=0$ and $0\cdot1=0$. But their sum $(1,1,0)$ has $xy=1\neq0$, so it is not in $W$. Hence $W$ is not closed under addition. Geometrically, $W$ is the union of the planes $x=0$ and $y=0$, and a union of two subspaces is usually not a subspace.
+
+**Answer.** No.
+:::
+
+:::exercise
+Let $u$ and $v$ be linearly independent. Find $m$ such that $u+mv$ and $mu+v$ are linearly independent.
+
+::hint
+**What you need:** write a linear combination equal to $0$, collect the coefficients of $u$ and $v$, and use the independence of $u$ and $v$.
+
+**Steps:**
+1. Suppose $a(u+mv)+b(mu+v)=0$ and collect terms in $u$ and $v$.
+2. The homogeneous system in $a$, $b$ has only the zero solution when its determinant is non-zero.
+
+::solution
+We get $(a+mb)u+(ma+b)v=0$. Since $u$ and $v$ are independent, $a+mb=0$ and $ma+b=0$. This system has only $a=b=0$ if and only if $\begin{vmatrix}1&m\\m&1\end{vmatrix}=1-m^2\neq0$. For $m=1$ the two vectors coincide; for $m=-1$ they are opposite.
+
+**Answer.** $m\neq\pm1$.
 :::
 
 :::exercise Applied

@@ -122,6 +122,41 @@ Vậy cần $1$ khẩu phần món $A$, $4$ khẩu phần món $B$ và $2$ khẩ
 - **Dùng định thức cho hệ không vuông**, chẳng hạn hai vectơ trong $\mathbb{R}^3$. Khi đó dùng hạng.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Chương không gian vectơ là chương "trừu tượng" đầu tiên, nhưng các câu hỏi trong đề thi lại khá quen thuộc. Gần như mọi câu đều quy về một hệ phương trình tuyến tính, và việc của bạn là viết đúng hệ đó.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Kiểm tra không gian con | "$W$ có là không gian con không?" | kiểm tra $0\in W$, đóng với phép cộng và nhân vô hướng; muốn bác bỏ, chỉ cần một phản ví dụ |
+| Tổ hợp tuyến tính | "biểu diễn $u$ qua $v_1,\dots,v_k$" | đặt $u=\sum a_iv_i$, giải hệ theo $a_i$ |
+| Thuộc bao tuyến tính | "tìm $m$ để $u\in\operatorname{span}\{\dots\}$" | hệ trên có nghiệm, tức $r(A)=r(\overline{A})$ |
+| Độc lập tuyến tính | $n$ vectơ trong $\mathbb R^n$ | tính định thức của ma trận các vectơ: khác $0$ là độc lập |
+| Độc lập, số vectơ khác $n$ | $k$ vectơ trong $\mathbb R^n$ với $k\neq n$ | tính hạng; độc lập khi hạng bằng $k$; nếu $k>n$ thì chắc chắn phụ thuộc |
+| Chứng minh tổng quát | "cho $u$, $v$, $w$ độc lập, chứng minh..." | viết tổ hợp bằng $0$, gom hệ số theo $u$, $v$, $w$, cho từng hệ số bằng $0$ |
+
+:::example Không gian con trong không gian đa thức (đề thi)
+Trong $P_2$ (các đa thức bậc không quá $2$), tập nào sau đây là không gian con: $U=\{p: p(1)=0\}$, $V=\{p: p(0)=1\}$, $W=\{p: p(-x)=p(x)\}$?
+
+**Lời giải.** *Tập $U$.* Đa thức $0$ thoả $0(1)=0$. Nếu $p(1)=q(1)=0$ thì $(p+q)(1)=0$ và $(kp)(1)=k\cdot0=0$. Vậy $U$ là không gian con.
+
+*Tập $V$.* Đa thức $0$ có giá trị tại $0$ bằng $0\neq1$, nên $0\notin V$. Vậy $V$ không là không gian con.
+
+*Tập $W$.* Đây là các đa thức chẵn, dạng $a+cx^2$. Tổng của hai đa thức chẵn và tích của một số với đa thức chẵn vẫn chẵn, và đa thức $0$ là chẵn. Vậy $W$ là không gian con.
+
+Kết luận: $U$ và $W$ là không gian con, $V$ thì không. Nhận xét chung: điều kiện "bằng $0$" thường cho không gian con, còn điều kiện "bằng một số khác $0$" thì không, vì tập ấy không chứa vectơ $0$.
+:::
+
+:::example Tìm tham số để một vectơ thuộc bao tuyến tính (đề thi)
+Cho $v_1=(1;2;1)$, $v_2=(2;1;-1)$ và $u=(1;m;2)$. Tìm $m$ để $u\in\operatorname{span}\{v_1,v_2\}$.
+
+**Lời giải.** Ta cần tìm $a$, $b$ để $u=av_1+bv_2$, tức
+$$\begin{cases}a+2b=1\\2a+b=m\\a-b=2\end{cases}$$
+Từ phương trình một và ba: $3b=-1$, nên $b=-\frac13$, $a=\frac53$. Thay vào phương trình hai: $m=\frac{10}3-\frac13=3$.
+
+Vậy $m=3$. Về hình học, $\operatorname{span}\{v_1,v_2\}$ là mặt phẳng qua gốc có phương trình $x-y+z=0$ (vectơ pháp tuyến là $v_1\times v_2$), và điều kiện $u$ nằm trên mặt phẳng ấy cũng cho $1-m+2=0$, tức $m=3$. Hai cách cho cùng một kết quả là dấu hiệu tốt để bạn yên tâm.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -251,6 +286,38 @@ Cộng ba phương trình: $2(a+b+c)=0$, nên $a+b+c=0$. Trừ lần lượt t�
 Vậy hệ $u+v$, $v+w$, $w+u$ độc lập tuyến tính.
 
 **Đáp số.** Đã chứng minh.
+:::
+
+:::exercise
+Tập $W=\{(x;y;z)\in\mathbb R^3: xy=0\}$ có là không gian con của $\mathbb R^3$ không?
+
+::hint
+**Kiến thức:** không gian con phải đóng với phép cộng; để bác bỏ, chỉ cần một phản ví dụ.
+
+**Các bước:**
+1. Chọn hai vectơ trong $W$, một có $x=0$, một có $y=0$.
+2. Kiểm tra tổng của chúng.
+
+::solution
+Hai vectơ $(1;0;0)$ và $(0;1;0)$ đều thuộc $W$ vì $1\cdot0=0$ và $0\cdot1=0$. Nhưng tổng $(1;1;0)$ có $xy=1\neq0$, nên không thuộc $W$. Vậy $W$ không đóng với phép cộng. Về hình học, $W$ là hợp của hai mặt phẳng $x=0$ và $y=0$, và hợp của hai không gian con thường không là không gian con.
+
+**Đáp số.** Không.
+:::
+
+:::exercise
+Cho $u$, $v$ độc lập tuyến tính. Tìm $m$ để hai vectơ $u+mv$ và $mu+v$ độc lập tuyến tính.
+
+::hint
+**Kiến thức:** viết tổ hợp tuyến tính bằng $0$, gom hệ số theo $u$, $v$, dùng tính độc lập của $u$, $v$.
+
+**Các bước:**
+1. Giả sử $a(u+mv)+b(mu+v)=0$, gom theo $u$ và $v$.
+2. Hệ thuần nhất theo $a$, $b$ chỉ có nghiệm $0$ khi định thức khác $0$.
+
+::solution
+Ta có $(a+mb)u+(ma+b)v=0$. Vì $u$, $v$ độc lập, $a+mb=0$ và $ma+b=0$. Hệ này chỉ có nghiệm $a=b=0$ khi và chỉ khi $\begin{vmatrix}1&m\\m&1\end{vmatrix}=1-m^2\neq0$. Với $m=1$, hai vectơ trùng nhau; với $m=-1$, chúng đối nhau.
+
+**Đáp số.** $m\neq\pm1$.
 :::
 
 :::exercise Vận dụng
