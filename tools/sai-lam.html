@@ -8,6 +8,13 @@
 <nav><a href="/vi/">← LemonMath</a><strong id="score">0 / 6 lỗi đã tìm ra</strong></nav><main>
 <header><small>THỬ TÀI TÌM LỖI  /  TOÁN THCS & THPT</small><h1>Sai lầm ở đâu?</h1>Chọn dòng sai đầu tiên trong mỗi lập luận. Sau đó mở lời giải để kiểm tra cách sửa.</header>
 <div id="quiz"></div>
+<article id="vo-ti"><small>ĐỌC THÊM • VECTƠ</small><h2>Cùng phương đã đủ chưa?</h2>
+<p>Thử kiểm tra lời giải cho rằng x = −1 là nghiệm của phương trình</p>
+<div class="eq">√(2x² − 2x + 1) + √(x² − 6x + 13) + √(x² − 2x + 2) = √(2x² + 18).</div>
+<p>Vế trái là tổng độ dài của ba vectơ u = (x−1, x), v = (3−x, 2) và w = (1−x, 1). Vế phải là độ dài tổng của chúng. Tại x = −1, cả ba cùng phương. Liệu có dấu bằng?</p>
+<details><summary>Kiểm tra bằng cách thế số</summary><p>Vế trái là √5 + 2√5 + √5 = 4√5, gấp đôi vế phải 2√5. Vectơ u = (−2,−1) ngược hướng với v = (4,2). Muốn có dấu bằng, các vectơ khác không phải cùng hướng.</p>
+<p>Muốn u và v cùng phương thì 2(x−1) = x(3−x), suy ra x = −1 hoặc 2. Muốn u+v và w cùng phương thì 2 = (x+2)(1−x), suy ra x = −1 hoặc 0. Ứng viên chung duy nhất là −1 đã bị loại, nên phương trình vô nghiệm.</p></details>
+<p><small>Phỏng theo “Lời giải một phương trình vô tỉ” của Bùi Tuấn Anh, tuyển tập Đại số THTT, PDF 19.</small></p></article>
 <footer><h2>Nguồn bài học</h2>Ba bài đầu do LemonMath biên soạn lại từ mục <i>Sai lầm ở đâu?</i> trong <i>Tuyển tập các bài toán Đại số – Toán học và Tuổi trẻ</i>. Trang PDF 19 có “Đã chuẩn chưa?” (Ngọc Hiển, giải đáp đề số 343). Trang PDF 80 có “Đề ra có vấn đề” (Ngọc Hiển, giải đáp đề số 364) và “Một tiếp tuyến đi đâu?” (Triệu Văn Hưng).<p>Ba bài luyện thêm phát triển từ “Sự chính xác trong giải toán” của Vũ Hữu Bình, <i>Tuyển tập 5 năm THTT 1991–1995</i>, trang in 94–96 (PDF 90–92).</p><a href="#">Về đầu chuyên đề ↑</a></footer>
 </main><script>
 const M='M = <span class="frac"><span>x + 3 + 2√(x² − 9)</span><span>2x − 6 + √(x² − 9)</span></span>'
@@ -47,3 +54,4 @@ root.append(a)
 })
 if(/^#bai-[1-6]$/.test(location.hash))document.getElementById(location.hash.slice(1)).scrollIntoView()
 </script></html>
+
