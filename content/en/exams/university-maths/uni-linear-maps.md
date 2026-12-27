@@ -111,6 +111,61 @@ Therefore $\operatorname{Ker}f$ is the line spanned by $(2, -1, 1)$ and $\operat
 - **Taking the rows of $A$ as a basis of $\operatorname{Im}f$.** The image is spanned by the **columns** of $A$.
 :::
 
+## Common exam question types
+
+Linear maps tie together everything you have learnt: matrices, systems, bases and dimension. Exam questions usually ask for a matrix, the kernel and image, or an application of the rank–nullity theorem $\dim\operatorname{Ker}f+\dim\operatorname{Im}f=\dim V$.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Checking linearity | "is $f$ linear?" | test $f(0)=0$ first; an added constant, a product or a power of the variables usually means not linear |
+| The matrix in the standard basis | $f$ given by a formula | column $j$ is $f(e_j)$ |
+| The matrix in another basis | "with respect to the basis $B$" | column $j$ is the coordinate vector of $f(u_j)$ in $B$; or $A_B=P^{-1}AP$ |
+| Kernel and image | "find $\operatorname{Ker}f$ and $\operatorname{Im}f$" | $\operatorname{Ker}f$ is the solution set of $Ax=0$; $\operatorname{Im}f$ is spanned by the columns of $A$ |
+| A parameter | "find $m$ for which $f$ is an isomorphism", "$\operatorname{Ker}f\neq\{0\}$" | look at $\det A$ when $f:V\to V$ |
+| Finding $f$ from a few images | $f(u_1)$, $f(u_2)$ given, with $u_1$, $u_2$ a basis | write $x$ in terms of $u_1$, $u_2$ and use linearity |
+
+:::example The matrix in a non-standard basis (exam style)
+Let $f:\mathbb R^2\to\mathbb R^2$, $f(x,y)=(x+y,\,x-y)$, and the basis $B=\{u_1=(1, 1),\,u_2=(1, 2)\}$. Find the matrix of $f$ with respect to $B$.
+
+**Solution.** We have $f(u_1)=(2, 0)$ and $f(u_2)=(3, -1)$. Find their coordinates in $B$:
+
+$(2, 0)=au_1+bu_2$ gives $a+b=2$, $a+2b=0$, so $b=-2$ and $a=4$.
+
+$(3, -1)=cu_1+du_2$ gives $c+d=3$, $c+2d=-1$, so $d=-4$ and $c=7$.
+
+Put the coordinates in columns:
+$$A_B=\begin{pmatrix}4&7\\-2&-4\end{pmatrix}.$$
+Checking with $A_B=P^{-1}AP$, where $A=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ and $P=\begin{pmatrix}1&1\\1&2\end{pmatrix}$, gives the same matrix. The matrices $A$ and $A_B$ look quite different, yet they have the same trace ($0$) and the same determinant ($-2$), because they represent the same map.
+:::
+
+:::example A parameter that makes the kernel non-zero (exam style)
+Let $f:\mathbb R^3\to\mathbb R^3$, $f(x,y,z)=(x+2y+z,\ 2x+y+3z,\ 3x+3y+mz)$. Find $m$ such that $\operatorname{Ker}f\neq\{0\}$, and for that $m$ find a basis of $\operatorname{Ker}f$ and the dimension of $\operatorname{Im}f$.
+
+**Solution.** The matrix of $f$ has determinant
+$$\det A=\begin{vmatrix}1&2&1\\2&1&3\\3&3&m\end{vmatrix}=-3(m-4).$$
+$\operatorname{Ker}f\neq\{0\}$ if and only if $\det A=0$, that is $m=4$.
+
+For $m=4$, row three is the sum of the first two rows. Solve $x+2y+z=0$, $2x+y+3z=0$: the second minus twice the first gives $-3y+z=0$, so $z=3y$, and then $x=-2y-z=-5y$. Hence $\operatorname{Ker}f=\operatorname{span}\{(-5, 1, 3)\}$.
+
+By rank–nullity, $\dim\operatorname{Im}f=3-1=2$. So $m=4$, $\operatorname{Ker}f$ has basis $\{(-5, 1, 3)\}$, and the image is a plane; since row three is the sum of the first two, every image vector $(u,v,w)$ satisfies $w=u+v$.
+:::
+
+:::graph The map $f(x,y)=(2x+y,\,y)$ sends the unit square to a parallelogram of area $|\det A|=2$
+alt: The unit square with vertices (0, 0), (1, 0), (1, 1), (0, 1), and its image, the parallelogram with vertices (0, 0), (2, 0), (3, 1), (1, 1), which has twice the area
+x: -0.5..3.5
+y: -0.5..1.8
+segment: (0, 0) (1, 0)
+segment: (1, 0) (1, 1)
+segment: (1, 1) (0, 1)
+segment: (0, 1) (0, 0)
+segment: (0, 0) (2, 0)
+segment: (2, 0) (3, 1)
+segment: (3, 1) (1, 1)
+segment: (1, 1) (0, 0)
+point: (2, 0) "f(e₁)"
+point: (1, 1) "f(e₂)"
+:::
+
 ## Key terms
 
 :::terms
@@ -244,6 +299,41 @@ $$A=\begin{pmatrix}1&1&0\\0&1&2\\0&0&1\end{pmatrix}.$$
 The matrix is triangular with all diagonal entries $1$, so $\det A=1\neq0$ and $f$ is invertible.
 
 **Answer.** $A=\begin{pmatrix}1&1&0\\0&1&2\\0&0&1\end{pmatrix}$; $f$ is invertible.
+:::
+
+:::exercise
+A linear map $f:\mathbb R^3\to\mathbb R^2$ satisfies $f(1, 0, 0)=(1, 2)$, $f(0, 1, 0)=(0, 1)$, $f(0, 0, 1)=(3, -1)$. Find $f(2, -1, 3)$ and write down the matrix of $f$.
+
+::hint
+**What you need:** $f(x,y,z)=x\,f(e_1)+y\,f(e_2)+z\,f(e_3)$; column $j$ of the matrix is $f(e_j)$.
+
+**Steps:**
+1. Write $(2, -1, 3)=2e_1-e_2+3e_3$.
+2. Use linearity.
+
+::solution
+$$f(2, -1, 3)=2(1, 2)-(0, 1)+3(3, -1)=(2+0+9,\ 4-1-3)=(11, 0).$$
+The matrix of $f$ has the three given images as its columns.
+
+**Answer.** $f(2, -1, 3)=(11, 0)$, with matrix $\begin{pmatrix}1&0&3\\2&1&-1\end{pmatrix}$.
+:::
+
+:::exercise
+Let $f:\mathbb R^4\to\mathbb R^3$ be linear and surjective. Find $\dim\operatorname{Ker}f$. Is there an injective linear map from $\mathbb R^3$ to $\mathbb R^2$?
+
+::hint
+**What you need:** rank–nullity $\dim\operatorname{Ker}f+\dim\operatorname{Im}f=\dim V$; a linear map is injective if and only if $\operatorname{Ker}f=\{0\}$.
+
+**Steps:**
+1. Surjective means $\operatorname{Im}f$ is the whole target space.
+2. For a map $\mathbb R^3\to\mathbb R^2$, the image has dimension at most $2$.
+
+::solution
+Surjectivity gives $\dim\operatorname{Im}f=3$, so $\dim\operatorname{Ker}f=4-3=1$.
+
+For $g:\mathbb R^3\to\mathbb R^2$, $\dim\operatorname{Im}g\leq2$, so $\dim\operatorname{Ker}g\geq3-2=1$. The kernel is never $\{0\}$, so $g$ cannot be injective. Put simply, you cannot squeeze three-dimensional space into a plane without sending two different points to the same place.
+
+**Answer.** $\dim\operatorname{Ker}f=1$; no such map exists.
 :::
 
 :::exercise Applied

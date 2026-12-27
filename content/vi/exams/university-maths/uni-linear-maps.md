@@ -111,6 +111,61 @@ Vậy $\operatorname{Ker}f$ là đường thẳng sinh bởi $(2;-1;1)$, còn $\
 - **Lấy các hàng của $A$ làm cơ sở cho $\operatorname{Im}f$.** Ảnh được sinh bởi các **cột** của $A$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Ánh xạ tuyến tính nối mọi thứ bạn đã học: ma trận, hệ phương trình, cơ sở và số chiều. Câu hỏi trong đề thi thường là tìm ma trận, tìm hạt nhân và ảnh, hoặc dùng định lí số chiều $\dim\operatorname{Ker}f+\dim\operatorname{Im}f=\dim V$.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Kiểm tra tính tuyến tính | "$f$ có tuyến tính không?" | thử $f(0)=0$ trước; có hằng số cộng thêm, tích hay luỹ thừa của biến thì thường không tuyến tính |
+| Ma trận theo cơ sở chính tắc | $f$ cho bằng công thức | cột thứ $j$ là $f(e_j)$ |
+| Ma trận theo cơ sở khác | "theo cơ sở $B$" | cột thứ $j$ là toạ độ của $f(u_j)$ theo $B$; hoặc $A_B=P^{-1}AP$ |
+| Hạt nhân và ảnh | "tìm $\operatorname{Ker}f$, $\operatorname{Im}f$" | $\operatorname{Ker}f$ là nghiệm của $Ax=0$; $\operatorname{Im}f$ sinh bởi các cột của $A$ |
+| Có tham số | "tìm $m$ để $f$ là đẳng cấu", "$\operatorname{Ker}f\neq\{0\}$" | xét $\det A$ với $f:V\to V$ |
+| Tìm $f$ từ ảnh của vài vectơ | biết $f(u_1)$, $f(u_2)$ với $u_1$, $u_2$ là cơ sở | biểu diễn $x$ qua $u_1$, $u_2$ rồi dùng tính tuyến tính |
+
+:::example Ma trận theo một cơ sở không chính tắc (đề thi)
+Cho $f:\mathbb R^2\to\mathbb R^2$, $f(x;y)=(x+y;\,x-y)$, và cơ sở $B=\{u_1=(1;1),\,u_2=(1;2)\}$. Tìm ma trận của $f$ theo cơ sở $B$.
+
+**Lời giải.** Ta có $f(u_1)=(2;0)$ và $f(u_2)=(3;-1)$. Tìm toạ độ theo $B$:
+
+$(2;0)=au_1+bu_2$ cho $a+b=2$, $a+2b=0$, nên $b=-2$, $a=4$.
+
+$(3;-1)=cu_1+du_2$ cho $c+d=3$, $c+2d=-1$, nên $d=-4$, $c=7$.
+
+Đặt các toạ độ thành cột:
+$$A_B=\begin{pmatrix}4&7\\-2&-4\end{pmatrix}.$$
+Kiểm tra bằng công thức $A_B=P^{-1}AP$, với $A=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ và $P=\begin{pmatrix}1&1\\1&2\end{pmatrix}$, cũng ra đúng ma trận này. Hai ma trận $A$ và $A_B$ khác hẳn nhau nhưng có cùng vết ($0$) và cùng định thức ($-2$), vì chúng biểu diễn cùng một ánh xạ.
+:::
+
+:::example Tham số làm hạt nhân khác không (đề thi)
+Cho $f:\mathbb R^3\to\mathbb R^3$, $f(x;y;z)=(x+2y+z;\ 2x+y+3z;\ 3x+3y+mz)$. Tìm $m$ để $\operatorname{Ker}f\neq\{0\}$, và với $m$ đó, tìm cơ sở của $\operatorname{Ker}f$ và số chiều của $\operatorname{Im}f$.
+
+**Lời giải.** Ma trận của $f$ có định thức
+$$\det A=\begin{vmatrix}1&2&1\\2&1&3\\3&3&m\end{vmatrix}=-3(m-4).$$
+$\operatorname{Ker}f\neq\{0\}$ khi và chỉ khi $\det A=0$, tức $m=4$.
+
+Với $m=4$, hàng ba bằng tổng hai hàng đầu. Giải $x+2y+z=0$, $2x+y+3z=0$: lấy phương trình hai trừ hai lần phương trình một được $-3y+z=0$, tức $z=3y$, rồi $x=-2y-z=-5y$. Vậy $\operatorname{Ker}f=\operatorname{span}\{(-5;1;3)\}$.
+
+Theo định lí số chiều, $\dim\operatorname{Im}f=3-1=2$. Vậy $m=4$, $\operatorname{Ker}f$ có cơ sở $\{(-5;1;3)\}$, và ảnh là một mặt phẳng; cụ thể vì hàng ba bằng tổng hai hàng đầu, mọi vectơ ảnh $(u;v;w)$ đều thoả $w=u+v$.
+:::
+
+:::graph Ánh xạ $f(x;y)=(2x+y;\,y)$ biến hình vuông đơn vị thành hình bình hành có diện tích $|\det A|=2$
+alt: Hình vuông đơn vị với các đỉnh (0; 0), (1; 0), (1; 1), (0; 1) được vẽ nét đứt, và ảnh của nó là hình bình hành với các đỉnh (0; 0), (2; 0), (3; 1), (1; 1), có diện tích gấp đôi
+x: -0.5..3.5
+y: -0.5..1.8
+segment: (0, 0) (1, 0)
+segment: (1, 0) (1, 1)
+segment: (1, 1) (0, 1)
+segment: (0, 1) (0, 0)
+segment: (0, 0) (2, 0)
+segment: (2, 0) (3, 1)
+segment: (3, 1) (1, 1)
+segment: (1, 1) (0, 0)
+point: (2, 0) "f(e₁)"
+point: (1, 1) "f(e₂)"
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -244,6 +299,41 @@ $$A=\begin{pmatrix}1&1&0\\0&1&2\\0&0&1\end{pmatrix}.$$
 Ma trận tam giác với đường chéo toàn số $1$, nên $\det A=1\neq0$ và $f$ khả nghịch.
 
 **Đáp số.** $A=\begin{pmatrix}1&1&0\\0&1&2\\0&0&1\end{pmatrix}$; $f$ khả nghịch.
+:::
+
+:::exercise
+Ánh xạ tuyến tính $f:\mathbb R^3\to\mathbb R^2$ thoả mãn $f(1;0;0)=(1;2)$, $f(0;1;0)=(0;1)$, $f(0;0;1)=(3;-1)$. Tính $f(2;-1;3)$ và viết ma trận của $f$.
+
+::hint
+**Kiến thức:** $f(x;y;z)=x\,f(e_1)+y\,f(e_2)+z\,f(e_3)$; cột thứ $j$ của ma trận là $f(e_j)$.
+
+**Các bước:**
+1. Viết $(2;-1;3)=2e_1-e_2+3e_3$.
+2. Dùng tính tuyến tính.
+
+::solution
+$$f(2;-1;3)=2(1;2)-(0;1)+3(3;-1)=(2+0+9;\ 4-1-3)=(11;0).$$
+Ma trận của $f$ có ba cột là ba ảnh đã cho.
+
+**Đáp số.** $f(2;-1;3)=(11;0)$, ma trận $\begin{pmatrix}1&0&3\\2&1&-1\end{pmatrix}$.
+:::
+
+:::exercise
+Cho $f:\mathbb R^4\to\mathbb R^3$ tuyến tính và toàn ánh. Tìm $\dim\operatorname{Ker}f$. Có tồn tại ánh xạ tuyến tính đơn ánh từ $\mathbb R^3$ vào $\mathbb R^2$ không?
+
+::hint
+**Kiến thức:** định lí số chiều $\dim\operatorname{Ker}f+\dim\operatorname{Im}f=\dim V$; đơn ánh khi và chỉ khi $\operatorname{Ker}f=\{0\}$.
+
+**Các bước:**
+1. Toàn ánh nghĩa là $\operatorname{Im}f$ là cả không gian đích.
+2. Với ánh xạ $\mathbb R^3\to\mathbb R^2$, ảnh có số chiều tối đa bằng $2$.
+
+::solution
+Toàn ánh cho $\dim\operatorname{Im}f=3$, nên $\dim\operatorname{Ker}f=4-3=1$.
+
+Với $g:\mathbb R^3\to\mathbb R^2$, $\dim\operatorname{Im}g\leq2$, nên $\dim\operatorname{Ker}g\geq3-2=1$. Hạt nhân luôn khác $\{0\}$, vì vậy $g$ không thể đơn ánh. Nói nôm na, không thể "nén" không gian ba chiều vào mặt phẳng mà không có hai điểm khác nhau bị đưa về cùng một chỗ.
+
+**Đáp số.** $\dim\operatorname{Ker}f=1$; không tồn tại.
 :::
 
 :::exercise Vận dụng
