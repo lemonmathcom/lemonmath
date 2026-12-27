@@ -151,6 +151,41 @@ Hai dòng giữa bảng nói lên một "thứ bậc tăng trưởng": luỹ th�
 - **Giải phương trình $L=f(L)$ khi chưa biết dãy hội tụ.** Với $u_{n+1}=2u_n$, $u_1=1$, phương trình $L=2L$ cho $L=0$, trong khi dãy tiến tới vô cực.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Đề thi Giải tích 1 thường có một câu giới hạn dãy, và câu ấy gần như luôn rơi vào một trong sáu dạng dưới đây. Nhận ra dạng ngay từ dòng đầu tiên giúp bạn chọn đúng công cụ, thay vì thử lần lượt từng cách.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| Phân thức theo $n$ | tử, mẫu là đa thức hoặc căn của đa thức | chia tử và mẫu cho luỹ thừa cao nhất của $n$ |
+| $\infty-\infty$ có căn | hiệu hai biểu thức chứa căn | nhân và chia với biểu thức liên hợp |
+| Có phần dao động | xuất hiện $\sin n$, $\cos n$, $(-1)^n$ | chặn phần dao động rồi dùng định lí kẹp |
+| Dạng $1^\infty$ | $(1+a_n)^{b_n}$ với $a_n\to0$, $b_n\to\infty$ | đưa về $e^{\lim a_nb_n}$ |
+| Dãy truy hồi | $u_{n+1}=f(u_n)$ | chứng minh đơn điệu, bị chặn, rồi giải $L=f(L)$ |
+| Tổng có $n$ số hạng | $\displaystyle\sum_{k=1}^n$ phụ thuộc $n$ | rút gọn tổng (tổng sai phân) hoặc kẹp giữa hai tổng dễ tính |
+
+Dạng cuối cùng khó hơn cả, vì không được chuyển giới hạn vào từng số hạng: mỗi số hạng dần về $0$, nhưng số số hạng lại tăng lên. Hai ví dụ sau cho thấy hai cách xử lí.
+
+:::example Tổng kẹp giữa hai tổng dễ tính (đề thi)
+Tính $\displaystyle\lim_{n\to\infty}\left(\frac1{\sqrt{n^2+1}}+\frac1{\sqrt{n^2+2}}+\dots+\frac1{\sqrt{n^2+n}}\right)$.
+
+**Lời giải.** Gọi $S_n$ là tổng đã cho; nó có $n$ số hạng. Số hạng nhỏ nhất là $\dfrac1{\sqrt{n^2+n}}$, số hạng lớn nhất là $\dfrac1{\sqrt{n^2+1}}$, nên
+$$\frac{n}{\sqrt{n^2+n}}\le S_n\le\frac{n}{\sqrt{n^2+1}}.$$
+Chia tử và mẫu cho $n$: $\dfrac{n}{\sqrt{n^2+n}}=\dfrac1{\sqrt{1+\frac1n}}\to1$ và $\dfrac{n}{\sqrt{n^2+1}}=\dfrac1{\sqrt{1+\frac1{n^2}}}\to1$.
+
+Theo định lí kẹp, $\lim S_n=1$. Lưu ý: nếu "chuyển giới hạn vào từng số hạng" ta sẽ được $0+0+\dots=0$, một kết quả sai, vì số số hạng không cố định.
+:::
+
+:::example Tổng sai phân rút gọn được (đề thi)
+Tính $\displaystyle\lim_{n\to\infty}\left(\frac1{1\cdot2}+\frac1{2\cdot3}+\dots+\frac1{n(n+1)}\right)$.
+
+**Lời giải.** Mỗi số hạng tách được thành hiệu: $\dfrac1{k(k+1)}=\dfrac1k-\dfrac1{k+1}$. Khi cộng lại, các số hạng ở giữa triệt tiêu nhau:
+$$S_n=\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\dots+\left(\frac1n-\frac1{n+1}\right)=1-\frac1{n+1}.$$
+Do đó $\lim S_n=1$.
+
+Vậy giới hạn bằng $1$. Kĩ thuật "tổng sai phân" này sẽ quay lại khi bạn học chuỗi số ở Giải tích 2: tổng vô hạn $\sum\frac1{k(k+1)}$ hội tụ và bằng đúng $1$.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -308,6 +343,43 @@ Dãy tăng và bị chặn trên nên hội tụ về một số $L$ với $1\le
 Vậy dãy hội tụ và $\lim u_n=3$.
 
 **Đáp số.** $\lim u_n=3$.
+:::
+
+:::exercise
+Tính $\displaystyle\lim_{n\to\infty}\left(\frac1{n^2+1}+\frac2{n^2+2}+\dots+\frac{n}{n^2+n}\right)$.
+
+::hint
+**Kiến thức:** định lí kẹp; $1+2+\dots+n=\dfrac{n(n+1)}2$.
+
+**Các bước:**
+1. Thay mẫu của mọi số hạng bằng $n^2+n$ (mẫu lớn nhất) để được cận dưới, bằng $n^2+1$ để được cận trên.
+2. Tính giới hạn của hai cận.
+
+::solution
+Với $1\le k\le n$ ta có $n^2+1\le n^2+k\le n^2+n$, nên
+$$\frac{1+2+\dots+n}{n^2+n}\le S_n\le\frac{1+2+\dots+n}{n^2+1},$$
+tức là
+$$\frac{n(n+1)}{2(n^2+n)}=\frac12\le S_n\le\frac{n(n+1)}{2(n^2+1)}.$$
+Cận trên dần về $\dfrac12$ khi $n\to\infty$. Theo định lí kẹp, $\lim S_n=\dfrac12$.
+
+**Đáp số.** $\dfrac12$.
+:::
+
+:::exercise
+Tính $\displaystyle\lim_{n\to\infty}\left(\frac{n+1}{n-1}\right)^n$.
+
+::hint
+**Kiến thức:** dạng $1^\infty$; $\left(1+\dfrac a{m}\right)^m\to e^a$.
+
+**Các bước:**
+1. Viết $\dfrac{n+1}{n-1}=1+\dfrac2{n-1}$.
+2. Đưa về dạng $e^{\lim a_nb_n}$.
+
+::solution
+Ta có $\dfrac{n+1}{n-1}=1+\dfrac2{n-1}$, với $a_n=\dfrac2{n-1}\to0$ và $b_n=n\to\infty$. Do đó
+$$\lim_{n\to\infty}\left(1+\frac2{n-1}\right)^n=e^{\lim\frac{2n}{n-1}}=e^2.$$
+
+**Đáp số.** $e^2$.
 :::
 
 :::exercise Vận dụng

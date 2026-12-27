@@ -149,6 +149,51 @@ So at $t_0$ o'clock the walker is at the same spot on both days. Picture two peo
 - **Using the table when the expression does not tend to $0$.** $\sin x\sim x$ holds only as $x\to0$, not as $x\to\pi$.
 :::
 
+## Common exam question types
+
+Exam questions on limits of functions and continuity usually fall into one of the types below. Before transforming anything, substitute the value to find out which indeterminate form you are facing.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| $\frac00$ as a product or quotient | numerator and denominator are products of familiar infinitesimals | replace each factor by an equivalent infinitesimal |
+| $\frac00$ with a cancelling difference | the numerator is a difference of two infinitesimals of the same order, such as $\tan x-\sin x$ | turn it into a product, multiply by a conjugate, or use Taylor in a later lesson |
+| The form $1^\infty$ | $u^v$ with $u\to1$, $v\to\infty$ | $\lim u^v=e^{\lim v(u-1)}$ |
+| A piecewise function | different formulas on the two sides of a point | find the left and right limits and compare with the value at the point |
+| Comparing infinitesimals | "find the order", "find the principal part" | reduce to the form $c\,x^k$ using equivalents |
+| Proving a root exists | "the equation has at least one root" | choose an interval, check the signs at its ends, use the intermediate value theorem |
+
+:::example Choosing parameters to make a function continuous (exam style)
+Find $a$ and $b$ such that the following function is continuous at $x=0$:
+$$f(x)=\begin{cases}\dfrac{1-\cos2x}{x^2}, & x<0,\\[2mm] a, & x=0,\\[1mm] \dfrac{\ln(1+bx)}{x}, & x>0.\end{cases}$$
+
+**Solution.** Left limit: $1-\cos2x\sim\dfrac{(2x)^2}2=2x^2$, so $\displaystyle\lim_{x\to0^-}f(x)=2$.
+
+Right limit: $\ln(1+bx)\sim bx$, so $\displaystyle\lim_{x\to0^+}f(x)=b$ (for $b\neq0$; if $b=0$ then $f(x)=0$ on the right).
+
+The function is continuous at $0$ if and only if the two one-sided limits are equal and equal to $f(0)$, that is $2=b=a$.
+
+Therefore $a=b=2$. The figure below shows the two branches of $f$ with $b=2$: they join at the point $(0, 2)$.
+:::
+
+:::graph The two branches of $f$ with $a=b=2$ meet at $(0, 2)$
+alt: The left branch is the graph of (1 minus cos 2x) over x squared, oscillating less and less and rising to 2 as x approaches 0; the right branch is ln(1 plus 2x) over x, decreasing from 2; the two branches meet at the point (0, 2)
+x: -6..4
+y: -0.5..2.5
+plot: (1-cos(2*x))/x^2 ; -6..-0.01
+plot: ln(1+2*x)/x ; 0.01..4
+point: (0, 2)
+:::
+
+:::example Finding the order and principal part of an infinitesimal (exam style)
+As $x\to0$, find the number $k$ and the constant $c\neq0$ such that $\alpha(x)=\sqrt{1+2x}-1-x\sim c\,x^k$.
+
+**Solution.** The two terms $\sqrt{1+2x}-1\sim x$ and $x$ have the same order, so we may not replace by equivalents inside the difference. Multiply by the conjugate:
+$$\sqrt{1+2x}-(1+x)=\frac{(1+2x)-(1+x)^2}{\sqrt{1+2x}+1+x}=\frac{-x^2}{\sqrt{1+2x}+1+x}.$$
+The denominator tends to $2$, so $\alpha(x)\sim-\dfrac{x^2}2$.
+
+Therefore $k=2$ and $c=-\dfrac12$: $\alpha$ is an infinitesimal of order two with principal part $-\dfrac{x^2}2$. Replacing $\sqrt{1+2x}-1$ by $x$ too early would give $\alpha\sim0$, which is meaningless.
+:::
+
 ## Key terms
 
 :::terms
@@ -297,6 +342,42 @@ At $x=0$: as $x\to0^+$, $g(x)\to+\infty$, so $x=0$ is a discontinuity of the sec
 So $g$ is continuous on $\mathbb{R}\setminus\{0, 1\}$; $x=1$ is a removable discontinuity and $x=0$ is a discontinuity of the second kind.
 
 **Answer.** Removable at $x=1$; second kind at $x=0$.
+:::
+
+:::exercise
+Find $m$ such that the function $f(x)=\dfrac{\sqrt{x+4}-2}{x}$ for $x\neq0$, $f(0)=m$, is continuous at $x=0$.
+
+::hint
+**What you need:** $f$ is continuous at $0$ when $\lim_{x\to0}f(x)=f(0)$.
+
+**Steps:**
+1. Multiply by the conjugate to remove the form $\frac00$.
+2. Set the limit equal to $m$.
+
+::solution
+We have
+$$\frac{\sqrt{x+4}-2}{x}=\frac{(x+4)-4}{x\left(\sqrt{x+4}+2\right)}=\frac1{\sqrt{x+4}+2}\xrightarrow[x\to0]{}\frac14.$$
+The function is continuous at $0$ if and only if $m=\dfrac14$.
+
+**Answer.** $m=\dfrac14$.
+:::
+
+:::exercise
+As $x\to0$, find $k$ and $c$ such that $\tan x-\sin x\sim c\,x^k$.
+
+::hint
+**What you need:** replace by equivalents only in products; $1-\cos x\sim\dfrac{x^2}2$.
+
+**Steps:**
+1. Write $\tan x-\sin x=\tan x\,(1-\cos x)$.
+2. Replace each factor by an equivalent infinitesimal.
+
+::solution
+We have $\tan x-\sin x=\sin x\left(\dfrac1{\cos x}-1\right)=\tan x\,(1-\cos x)$. As $x\to0$, $\tan x\sim x$ and $1-\cos x\sim\dfrac{x^2}2$, so
+$$\tan x-\sin x\sim x\cdot\frac{x^2}2=\frac{x^3}2.$$
+Note: replacing $\tan x\sim x$ and $\sin x\sim x$ directly inside the difference would give $0$, which is wrong.
+
+**Answer.** $k=3$, $c=\dfrac12$.
 :::
 
 :::exercise Applied

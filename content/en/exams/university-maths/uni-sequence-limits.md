@@ -151,6 +151,41 @@ The middle rows describe a "growth ladder": powers of $n$ lose to exponentials, 
 - **Solving $L=f(L)$ before knowing the sequence converges.** With $u_{n+1}=2u_n$, $u_1=1$, the equation $L=2L$ gives $L=0$, while the sequence actually tends to infinity.
 :::
 
+## Common exam question types
+
+A Calculus 1 exam usually has one question on limits of sequences, and it almost always falls into one of the six types below. Spotting the type from the first line lets you pick the right tool instead of trying each method in turn.
+
+| Type | How to spot it | What to do |
+|---|---|---|
+| Rational expression in $n$ | numerator and denominator are polynomials or roots of polynomials | divide top and bottom by the highest power of $n$ |
+| $\infty-\infty$ with roots | a difference of two expressions with roots | multiply and divide by the conjugate |
+| An oscillating part | $\sin n$, $\cos n$ or $(-1)^n$ appears | bound the oscillating part, then use the squeeze theorem |
+| The form $1^\infty$ | $(1+a_n)^{b_n}$ with $a_n\to0$, $b_n\to\infty$ | rewrite as $e^{\lim a_nb_n}$ |
+| Recursive sequence | $u_{n+1}=f(u_n)$ | prove it is monotonic and bounded, then solve $L=f(L)$ |
+| A sum of $n$ terms | $\displaystyle\sum_{k=1}^n$ depending on $n$ | simplify the sum (telescoping) or squeeze it between two easy sums |
+
+The last type is the hardest, because you may not take the limit term by term: each term tends to $0$, but the number of terms grows. The next two examples show the two ways to handle it.
+
+:::example A sum squeezed between two easy sums (exam style)
+Find $\displaystyle\lim_{n\to\infty}\left(\frac1{\sqrt{n^2+1}}+\frac1{\sqrt{n^2+2}}+\dots+\frac1{\sqrt{n^2+n}}\right)$.
+
+**Solution.** Let $S_n$ be the given sum; it has $n$ terms. The smallest term is $\dfrac1{\sqrt{n^2+n}}$ and the largest is $\dfrac1{\sqrt{n^2+1}}$, so
+$$\frac{n}{\sqrt{n^2+n}}\le S_n\le\frac{n}{\sqrt{n^2+1}}.$$
+Dividing top and bottom by $n$: $\dfrac{n}{\sqrt{n^2+n}}=\dfrac1{\sqrt{1+\frac1n}}\to1$ and $\dfrac{n}{\sqrt{n^2+1}}=\dfrac1{\sqrt{1+\frac1{n^2}}}\to1$.
+
+By the squeeze theorem, $\lim S_n=1$. Note: "taking the limit of each term" would give $0+0+\dots=0$, which is wrong, because the number of terms is not fixed.
+:::
+
+:::example A telescoping sum (exam style)
+Find $\displaystyle\lim_{n\to\infty}\left(\frac1{1\cdot2}+\frac1{2\cdot3}+\dots+\frac1{n(n+1)}\right)$.
+
+**Solution.** Each term splits into a difference: $\dfrac1{k(k+1)}=\dfrac1k-\dfrac1{k+1}$. When we add them up, the middle terms cancel:
+$$S_n=\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\dots+\left(\frac1n-\frac1{n+1}\right)=1-\frac1{n+1}.$$
+Hence $\lim S_n=1$.
+
+Therefore the limit is $1$. This telescoping technique returns when you study series in Calculus 2: the infinite sum $\sum\frac1{k(k+1)}$ converges to exactly $1$.
+:::
+
 ## Key terms
 
 :::terms
@@ -308,6 +343,43 @@ The sequence is increasing and bounded above, so it converges to some $L$ with $
 So the sequence converges and $\lim u_n=3$.
 
 **Answer.** $\lim u_n=3$.
+:::
+
+:::exercise
+Find $\displaystyle\lim_{n\to\infty}\left(\frac1{n^2+1}+\frac2{n^2+2}+\dots+\frac{n}{n^2+n}\right)$.
+
+::hint
+**What you need:** the squeeze theorem; $1+2+\dots+n=\dfrac{n(n+1)}2$.
+
+**Steps:**
+1. Replace every denominator by $n^2+n$ (the largest) for a lower bound, and by $n^2+1$ for an upper bound.
+2. Find the limits of the two bounds.
+
+::solution
+For $1\le k\le n$ we have $n^2+1\le n^2+k\le n^2+n$, so
+$$\frac{1+2+\dots+n}{n^2+n}\le S_n\le\frac{1+2+\dots+n}{n^2+1},$$
+that is
+$$\frac{n(n+1)}{2(n^2+n)}=\frac12\le S_n\le\frac{n(n+1)}{2(n^2+1)}.$$
+The upper bound tends to $\dfrac12$ as $n\to\infty$. By the squeeze theorem, $\lim S_n=\dfrac12$.
+
+**Answer.** $\dfrac12$.
+:::
+
+:::exercise
+Find $\displaystyle\lim_{n\to\infty}\left(\frac{n+1}{n-1}\right)^n$.
+
+::hint
+**What you need:** the form $1^\infty$; $\left(1+\dfrac a{m}\right)^m\to e^a$.
+
+**Steps:**
+1. Write $\dfrac{n+1}{n-1}=1+\dfrac2{n-1}$.
+2. Rewrite in the form $e^{\lim a_nb_n}$.
+
+::solution
+We have $\dfrac{n+1}{n-1}=1+\dfrac2{n-1}$, with $a_n=\dfrac2{n-1}\to0$ and $b_n=n\to\infty$. Hence
+$$\lim_{n\to\infty}\left(1+\frac2{n-1}\right)^n=e^{\lim\frac{2n}{n-1}}=e^2.$$
+
+**Answer.** $e^2$.
 :::
 
 :::exercise Applied

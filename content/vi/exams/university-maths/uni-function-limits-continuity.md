@@ -149,6 +149,51 @@ Vậy vào lúc $t_0$ giờ, người leo núi ở cùng một địa điểm tr
 - **Dùng bảng tương đương khi biểu thức không tiến tới $0$.** $\sin x\sim x$ chỉ đúng khi $x\to0$, không đúng khi $x\to\pi$.
 :::
 
+## Các dạng bài thường gặp trong đề thi
+
+Câu giới hạn hàm số và tính liên tục trong đề thi thường thuộc một trong các dạng sau. Trước khi biến đổi, bạn hãy thay thử giá trị để biết mình đang gặp dạng vô định nào.
+
+| Dạng | Dấu hiệu nhận ra | Cách làm |
+|---|---|---|
+| $\frac00$ dạng tích, thương | tử, mẫu là tích của các VCB quen thuộc | thay từng thừa số bằng VCB tương đương |
+| $\frac00$ có hiệu triệt tiêu | tử là hiệu hai VCB cùng cấp, như $\tan x-\sin x$ | biến đổi thành tích, nhân liên hợp, hoặc dùng Taylor ở bài sau |
+| Dạng $1^\infty$ | $u^v$ với $u\to1$, $v\to\infty$ | $\lim u^v=e^{\lim v(u-1)}$ |
+| Hàm cho từng khúc | công thức khác nhau hai bên một điểm | tính giới hạn trái, phải, so với giá trị tại điểm |
+| So sánh VCB | "tìm cấp", "tìm phần chính" | đưa về dạng $c\,x^k$ bằng tương đương |
+| Chứng minh có nghiệm | "phương trình có ít nhất một nghiệm" | chọn đoạn, xét dấu hai đầu, dùng định lí giá trị trung gian |
+
+:::example Tìm tham số để hàm số liên tục (đề thi)
+Tìm $a$, $b$ để hàm số sau liên tục tại $x=0$:
+$$f(x)=\begin{cases}\dfrac{1-\cos2x}{x^2}, & x<0,\\[2mm] a, & x=0,\\[1mm] \dfrac{\ln(1+bx)}{x}, & x>0.\end{cases}$$
+
+**Lời giải.** Giới hạn trái: $1-\cos2x\sim\dfrac{(2x)^2}2=2x^2$, nên $\displaystyle\lim_{x\to0^-}f(x)=2$.
+
+Giới hạn phải: $\ln(1+bx)\sim bx$, nên $\displaystyle\lim_{x\to0^+}f(x)=b$ (với $b\neq0$; nếu $b=0$ thì $f(x)=0$ ở bên phải).
+
+Hàm liên tục tại $0$ khi và chỉ khi hai giới hạn một phía bằng nhau và bằng $f(0)$, tức là $2=b=a$.
+
+Vậy $a=b=2$. Hình dưới vẽ hai nhánh của $f$ với $b=2$: chúng nối liền nhau tại điểm $(0;2)$.
+:::
+
+:::graph Hai nhánh của $f$ khi $a=b=2$ gặp nhau tại $(0;2)$
+alt: Nhánh trái là đồ thị của (1 trừ cos 2x) chia x bình phương, dao động nhỏ dần và tiến lên 2 khi x tiến về 0; nhánh phải là ln(1 cộng 2x) chia x, giảm dần từ 2; hai nhánh gặp nhau tại điểm (0; 2)
+x: -6..4
+y: -0.5..2.5
+plot: (1-cos(2*x))/x^2 ; -6..-0.01
+plot: ln(1+2*x)/x ; 0.01..4
+point: (0, 2)
+:::
+
+:::example Tìm cấp và phần chính của một VCB (đề thi)
+Khi $x\to0$, tìm số $k$ và hằng số $c\neq0$ sao cho $\alpha(x)=\sqrt{1+2x}-1-x\sim c\,x^k$.
+
+**Lời giải.** Hai số hạng $\sqrt{1+2x}-1\sim x$ và $x$ cùng cấp, nên không được thay tương đương trong hiệu. Ta nhân liên hợp:
+$$\sqrt{1+2x}-(1+x)=\frac{(1+2x)-(1+x)^2}{\sqrt{1+2x}+1+x}=\frac{-x^2}{\sqrt{1+2x}+1+x}.$$
+Mẫu dần về $2$, nên $\alpha(x)\sim-\dfrac{x^2}2$.
+
+Vậy $k=2$ và $c=-\dfrac12$: $\alpha$ là VCB cấp hai với phần chính $-\dfrac{x^2}2$. Nếu thay vội $\sqrt{1+2x}-1$ bằng $x$, ta sẽ được $\alpha\sim0$, một kết luận vô nghĩa.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -297,6 +342,42 @@ Tại $x=0$: khi $x\to0^+$ thì $g(x)\to+\infty$, nên $x=0$ là điểm gián �
 Vậy $g$ liên tục trên $\mathbb{R}\setminus\{0; 1\}$; $x=1$ là điểm gián đoạn khử được và $x=0$ là điểm gián đoạn loại hai.
 
 **Đáp số.** Khử được tại $x=1$; loại hai tại $x=0$.
+:::
+
+:::exercise
+Tìm $m$ để hàm số $f(x)=\dfrac{\sqrt{x+4}-2}{x}$ khi $x\neq0$, $f(0)=m$, liên tục tại $x=0$.
+
+::hint
+**Kiến thức:** $f$ liên tục tại $0$ khi $\lim_{x\to0}f(x)=f(0)$.
+
+**Các bước:**
+1. Nhân liên hợp để khử dạng $\frac00$.
+2. Cho giới hạn bằng $m$.
+
+::solution
+Ta có
+$$\frac{\sqrt{x+4}-2}{x}=\frac{(x+4)-4}{x\left(\sqrt{x+4}+2\right)}=\frac1{\sqrt{x+4}+2}\xrightarrow[x\to0]{}\frac14.$$
+Hàm liên tục tại $0$ khi và chỉ khi $m=\dfrac14$.
+
+**Đáp số.** $m=\dfrac14$.
+:::
+
+:::exercise
+Khi $x\to0$, tìm $k$ và $c$ sao cho $\tan x-\sin x\sim c\,x^k$.
+
+::hint
+**Kiến thức:** chỉ thay tương đương trong tích; $1-\cos x\sim\dfrac{x^2}2$.
+
+**Các bước:**
+1. Viết $\tan x-\sin x=\tan x\,(1-\cos x)$.
+2. Thay từng thừa số bằng VCB tương đương.
+
+::solution
+Ta có $\tan x-\sin x=\sin x\left(\dfrac1{\cos x}-1\right)=\tan x\,(1-\cos x)$. Khi $x\to0$, $\tan x\sim x$ và $1-\cos x\sim\dfrac{x^2}2$, nên
+$$\tan x-\sin x\sim x\cdot\frac{x^2}2=\frac{x^3}2.$$
+Lưu ý: nếu thay $\tan x\sim x$ và $\sin x\sim x$ ngay trong hiệu, ta sẽ được $0$, một kết quả sai.
+
+**Đáp số.** $k=3$, $c=\dfrac12$.
 :::
 
 :::exercise Vận dụng
