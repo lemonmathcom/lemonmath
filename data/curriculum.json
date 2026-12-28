@@ -7294,6 +7294,54 @@
           ]
         },
         {
+          "id": "uni-ode",
+          "icon": "function",
+          "vi": "Phương trình vi phân",
+          "en": "Differential Equations",
+          "summary": {
+            "vi": "Phương trình cấp một, phương trình tuyến tính cấp hai, hệ phương trình và phép biến đổi Laplace: ngôn ngữ của mọi mô hình thay đổi theo thời gian.",
+            "en": "First-order equations, second-order linear equations, systems and the Laplace transform: the language of every model that changes over time."
+          },
+          "lessons": [
+            {
+              "id": "uni-ode-separable",
+              "vi": "Phương trình vi phân cấp một tách biến và đẳng cấp",
+              "en": "First-order separable and homogeneous equations",
+              "minutes": 55
+            },
+            {
+              "id": "uni-ode-linear",
+              "vi": "Phương trình tuyến tính cấp một, Bernoulli và phương trình vi phân toàn phần",
+              "en": "First-order linear, Bernoulli and exact equations",
+              "minutes": 55
+            },
+            {
+              "id": "uni-ode-second-order",
+              "vi": "Phương trình tuyến tính cấp hai thuần nhất",
+              "en": "Second-order homogeneous linear equations",
+              "minutes": 60
+            },
+            {
+              "id": "uni-ode-nonhomogeneous",
+              "vi": "Phương trình tuyến tính cấp hai không thuần nhất",
+              "en": "Second-order non-homogeneous linear equations",
+              "minutes": 60
+            },
+            {
+              "id": "uni-ode-systems",
+              "vi": "Hệ phương trình vi phân tuyến tính",
+              "en": "Linear systems of differential equations",
+              "minutes": 60
+            },
+            {
+              "id": "uni-ode-laplace",
+              "vi": "Phép biến đổi Laplace và ứng dụng giải phương trình vi phân",
+              "en": "The Laplace transform and solving differential equations",
+              "minutes": 60
+            }
+          ]
+        },
+        {
           "id": "uni-review",
           "icon": "target",
           "vi": "Tờ công thức và đề ôn cuối kì",
