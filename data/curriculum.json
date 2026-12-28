@@ -6913,12 +6913,12 @@
       "vi": "Toán đại học năm nhất",
       "en": "First-year university maths",
       "facts": {
-        "vi": "Giải tích 1 và 2, Đại số tuyến tính và Xác suất thống kê của năm nhất, năm hai, xếp theo đề cương các trường kĩ thuật và kinh tế.",
-        "en": "Calculus 1 and 2, linear algebra and probability and statistics for your first two years, in the order engineering and economics courses teach them."
+        "vi": "Giải tích, Đại số tuyến tính, Xác suất thống kê, Phương trình vi phân và Toán rời rạc, xếp theo đề cương các trường kĩ thuật, kinh tế, công nghệ.",
+        "en": "Calculus, linear algebra, probability and statistics, differential equations and discrete maths, in the order engineering and computing courses teach them."
       },
       "summary": {
-        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Giải tích 2, 9 bài Xác suất thống kê, tờ công thức và đề ôn cuối kì có lời giải.",
-        "en": "A bridge from Grade 12, 11 Calculus 1 lessons, 10 linear algebra lessons, 9 Calculus 2 lessons, 9 probability and statistics lessons, formula sheets and end-of-term papers with solutions."
+        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Giải tích 2, 9 bài Xác suất thống kê, 6 bài Phương trình vi phân, 8 bài Toán rời rạc, tờ công thức và đề ôn cuối kì có lời giải.",
+        "en": "A bridge from Grade 12, 11 Calculus 1 lessons, 10 linear algebra lessons, 9 Calculus 2 lessons, 9 probability and statistics lessons, 6 differential equations lessons, 8 discrete maths lessons, formula sheets and end-of-term papers with solutions."
       },
       "chapters": [
         {
@@ -7407,8 +7407,8 @@
           "vi": "Tờ công thức và đề ôn cuối kì",
           "en": "Formula sheets and end-of-term papers",
           "summary": {
-            "vi": "Bốn tờ công thức một trang để in và bốn đề ôn cuối kì tự luận có lời giải từng câu, cho Giải tích 1, Đại số tuyến tính, Giải tích 2 và Xác suất thống kê.",
-            "en": "Four one-page formula sheets to print and four written end-of-term papers with full solutions, for Calculus 1, linear algebra, Calculus 2 and probability and statistics."
+            "vi": "Sáu tờ công thức một trang để in và sáu đề ôn cuối kì tự luận có lời giải từng câu, cho Giải tích 1, Đại số tuyến tính, Giải tích 2, Xác suất thống kê, Phương trình vi phân và Toán rời rạc.",
+            "en": "Six one-page formula sheets to print and six written end-of-term papers with full solutions, for Calculus 1, linear algebra, Calculus 2, probability and statistics, differential equations and discrete maths."
           },
           "lessons": [
             {
@@ -7436,6 +7436,18 @@
               "minutes": 10
             },
             {
+              "id": "uni-ode-formula-sheet",
+              "vi": "Tờ công thức Phương trình vi phân",
+              "en": "Differential equations formula sheet",
+              "minutes": 10
+            },
+            {
+              "id": "uni-discrete-formula-sheet",
+              "vi": "Tờ công thức Toán rời rạc",
+              "en": "Discrete maths formula sheet",
+              "minutes": 10
+            },
+            {
               "id": "uni-calculus-1-final",
               "vi": "Đề ôn cuối kì Giải tích 1",
               "en": "Calculus 1 end-of-term practice paper",
@@ -7457,6 +7469,18 @@
               "id": "uni-probability-statistics-final",
               "vi": "Đề ôn cuối kì Xác suất thống kê",
               "en": "Probability and statistics end-of-term practice paper",
+              "minutes": 120
+            },
+            {
+              "id": "uni-ode-final",
+              "vi": "Đề ôn cuối kì Phương trình vi phân",
+              "en": "Differential equations end-of-term practice paper",
+              "minutes": 120
+            },
+            {
+              "id": "uni-discrete-final",
+              "vi": "Đề ôn cuối kì Toán rời rạc",
+              "en": "Discrete maths end-of-term practice paper",
               "minutes": 120
             }
           ]
