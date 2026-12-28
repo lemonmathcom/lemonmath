@@ -1285,7 +1285,7 @@ function homePage(lang, latestCount, totalCount) {
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     newBox(lang, d, latestCount, totalCount) +
-    quickLinks + '<p class="loop-teach"><a class="btn" href="' + relDir(d, lang === 'vi' ? 'vi/do-ca-nha' : 'family-quiz') + '">' + (lang === 'vi' ? 'Đố cả nhà · 78 câu đố trực quan' : 'Family puzzles · 78 visual challenges') + ' →</a></p>' + examSection + strengths + toolsHome(lang, d) +
+    quickLinks + (lang === 'vi' ? '<p class="loop-teach"><a class="btn" href="' + relDir(d, 'ao-thuat-toan') + '">Ảo thuật toán học · 10 màn biểu diễn →</a></p>' : '') + '<p class="loop-teach"><a class="btn" href="' + relDir(d, lang === 'vi' ? 'vi/do-ca-nha' : 'family-quiz') + '">' + (lang === 'vi' ? 'Đố cả nhà · 78 câu đố trực quan' : 'Family puzzles · 78 visual challenges') + ' →</a></p>' + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
     // Gọn nút (18/12/2026): the formula sheets (Resources menu) and learning offline (footer and grade pages) left the home page
@@ -3487,6 +3487,9 @@ async function main() {
   fs.mkdirSync(path.join(OUT, 'sai-lam-o-dau'), {recursive: true});
   fs.copyFileSync(path.join(__dirname, 'sai-lam.html'), path.join(OUT, 'sai-lam-o-dau', 'index.html'));
   urls.push({lang: 'vi', dir: 'sai-lam-o-dau', altDir: null});
+  fs.mkdirSync(path.join(OUT, 'ao-thuat-toan'), {recursive: true});
+  fs.copyFileSync(path.join(__dirname, 'ao-thuat-toan.html'), path.join(OUT, 'ao-thuat-toan', 'index.html'));
+  urls.push({lang: 'vi', dir: 'ao-thuat-toan', altDir: null});
   urls.push(...require('./hn18/render').sitemap(OUT));
   stackLatePages('vi/on-hk1');
   for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap
