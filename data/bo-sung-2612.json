@@ -197,6 +197,26 @@
      3
     ]
    ]
+  },
+  "nbkhia": {
+   "grade": 12,
+   "title": "LemonMath · Luyện cuối kỳ I Toán 12 theo đề Nguyễn Bỉnh Khiêm – Cầu Giấy mã 1201",
+   "href": "/vi/tai-lieu/luyen-hk1-toan-12-nguyen-binh-khiem-cau-giay-1201-2026-2027/",
+   "info": "LemonMath biên soạn theo cấu trúc đề năm học 2026–2027. Bộ luyện tập gồm 22 câu, thời gian gợi ý 90 phút. Lời giải chi tiết ở cuối bài.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm nhiều lựa chọn",
+     12
+    ],
+    [
+     "Phần II. Trắc nghiệm đúng, sai",
+     4
+    ],
+    [
+     "Phần III. Trả lời ngắn",
+     6
+    ]
+   ]
   }
  },
  "questions": [
@@ -8375,6 +8395,450 @@
    "options": [],
    "answer": "$s^2=94{,}75,\\ s=\\sqrt{94{,}75}$",
    "solution": "Các giá trị đại diện là $25,35,45,55$. Trung bình là $\\bar x=\\dfrac{3\\cdot25+7\\cdot35+6\\cdot45+4\\cdot55}{20}=40{,}5$. Phương sai là $s^2=\\dfrac{3\\cdot25^2+7\\cdot35^2+6\\cdot45^2+4\\cdot55^2}{20}-40{,}5^2=94{,}75$. Độ lệch chuẩn $s=\\sqrt{94{,}75}\\approx9{,}73$ ki-lô-mét.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Chọn hàm theo bảng biến thiên",
+   "skill": "Chọn hàm theo bảng biến thiên",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bảng biến thiên dưới đây mô tả hàm phân thức nào?\n\n<img src=\"/assets/img/ngan-hang/nbkhia-mc1.svg\" alt=\"MC1\" width=\"340\">",
+   "options": [
+    "$y=\\dfrac{3x-8}{x-2}$",
+    "$y=\\dfrac{3x-4}{x-2}$",
+    "$y=\\dfrac{3x+8}{x+2}$",
+    "$y=\\dfrac{-3x+8}{x-2}$"
+   ],
+   "answer": "B",
+   "solution": "Tiệm cận đứng và ngang lần lượt là $x=2$ và $y=3$. Hai phương án đầu có các tiệm cận này. Chỉ phương án thứ hai có dạng $3+\\dfrac2{x-2}$ với đạo hàm $-\\dfrac2{(x-2)^2}<0$ trên mỗi khoảng xác định.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Đếm cực trị khi đạo hàm triệt tiêu",
+   "skill": "Đếm cực trị khi đạo hàm triệt tiêu",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số $f$ có đạo hàm $f'(x)=(x+4)(x+1)^2(x-2)(x-5)^2$ trên $\\mathbb R$. Hàm số có bao nhiêu điểm cực trị?",
+   "options": [
+    "$4$",
+    "$3$",
+    "$1$",
+    "$2$"
+   ],
+   "answer": "D",
+   "solution": "Đạo hàm chỉ đổi dấu khi qua hai nghiệm bội lẻ $-4$ và $2$. Tại $-1$ và $5$ đạo hàm bằng không nhưng không đổi dấu. Vậy có hai điểm cực trị.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Đếm các đường tiệm cận",
+   "skill": "Đếm các đường tiệm cận",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị hàm số $y=\\dfrac{5x^2+1}{x^2-9}$ có tổng cộng bao nhiêu đường tiệm cận đứng và ngang?",
+   "options": [
+    "$3$",
+    "$2$",
+    "$1$",
+    "$4$"
+   ],
+   "answer": "A",
+   "solution": "Tử số luôn dương. Hai nghiệm đơn của mẫu cho hai tiệm cận đứng $x=-3,x=3$. Giới hạn ở cả hai phía vô cực là $5$ nên chỉ có một tiệm cận ngang $y=5$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Vectơ đối trong lăng trụ",
+   "skill": "Vectơ đối trong lăng trụ",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong lăng trụ $KLM.K'L'M'$, vectơ nào là vectơ đối của $\\overrightarrow{LL'}$?",
+   "options": [
+    "$\\overrightarrow{KK'}$",
+    "$\\overrightarrow{LM}$",
+    "$\\overrightarrow{M'M}$",
+    "$\\overrightarrow{KL}$"
+   ],
+   "answer": "C",
+   "solution": "Các cạnh bên cùng hướng từ đáy dưới lên đáy trên cho $\\overrightarrow{LL'}=\\overrightarrow{MM'}$. Đảo hướng cạnh sau ta được $\\overrightarrow{M'M}$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Điều kiện thuộc mặt phẳng tọa độ",
+   "skill": "Điều kiện thuộc mặt phẳng tọa độ",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hệ $Oxyz$, với giá trị nào của $m$ thì $P(2m+1;3m-12;m+7)$ thuộc mặt phẳng $(Oxz)$?",
+   "options": [
+    "$-7$",
+    "$4$",
+    "$-\\dfrac12$",
+    "$12$"
+   ],
+   "answer": "B",
+   "solution": "Mặt phẳng $(Oxz)$ có tung độ bằng không. Giải $3m-12=0$ được $m=4$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Đọc khoảng giảm từ đường cong",
+   "skill": "Đọc khoảng giảm từ đường cong",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Quan sát đồ thị hàm bậc ba có hai điểm cực trị như hình. Hàm số nghịch biến trên khoảng nào?\n\n<img src=\"/assets/img/ngan-hang/nbkhia-mc6.svg\" alt=\"MC6\" width=\"340\">",
+   "options": [
+    "$(-1;3)$",
+    "$(-\\infty;-1)$",
+    "$(3;+\\infty)$",
+    "$(-2;3)$"
+   ],
+   "answer": "A",
+   "solution": "Đồ thị đi xuống từ cực đại có hoành độ $-1$ đến cực tiểu có hoành độ $3$. Hai nhánh ngoài đều đi lên nên chỉ khoảng $(-1;3)$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Kết hợp hai vectơ không gian",
+   "skill": "Kết hợp hai vectơ không gian",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\vec p=(2;-3;5)$ và $\\vec q=(-1;4;2)$ trong $Oxyz$. Tìm tọa độ $3\\vec q-2\\vec p$.",
+   "options": [
+    "$(7;-18;4)$",
+    "$(-7;6;-4)$",
+    "$(1;6;16)$",
+    "$(-7;18;-4)$"
+   ],
+   "answer": "D",
+   "solution": "Từ $3\\vec q=(-3;12;6)$ và $2\\vec p=(4;-6;10)$, trừ các tọa độ tương ứng được $(-7;18;-4)$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Phân biệt điểm dừng và cực đại",
+   "skill": "Phân biệt điểm dừng và cực đại",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $g'(x)=(x+5)(x-1)^2(x-3)(x-6)$. Giá trị cực đại của $g$ là giá trị nào?",
+   "options": [
+    "$g(-5)$",
+    "$g(1)$",
+    "$g(3)$",
+    "$g(6)$"
+   ],
+   "answer": "C",
+   "solution": "Bỏ qua nhân tử bình phương khi xét dấu hai phía. Đạo hàm đổi từ âm sang dương tại $-5$ và $6$, từ dương sang âm tại $3$, không đổi dấu tại $1$. Giá trị cực đại là $g(3)$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Khôi phục đỉnh từ trọng tâm",
+   "skill": "Khôi phục đỉnh từ trọng tâm",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ trong không gian có $A(1;5;-4)$, $B(-3;2;6)$ và trọng tâm $G(2;1;3)$. Tìm $C$.",
+   "options": [
+    "$(8;-4;7)$",
+    "$(4;-6;1)$",
+    "$(6;3;9)$",
+    "$(8;4;7)$"
+   ],
+   "answer": "A",
+   "solution": "Theo công thức trọng tâm, tọa độ $C$ được tính bằng $3G-A-B=(6-1+3;3-5-2;9+4-6)=(8;-4;7)$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Khoảng biến thiên của thời gian sạc",
+   "skill": "Khoảng biến thiên của thời gian sạc",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thời gian sạc pin tính theo phút được ghép thành các nhóm $[18;24),[24;30),[30;36),[36;42),[42;48)$ với tần số $2,7,11,6,4$. Khoảng biến thiên của mẫu ghép nhóm là bao nhiêu phút?",
+   "options": [
+    "$24$",
+    "$48$",
+    "$30$",
+    "$6$"
+   ],
+   "answer": "C",
+   "solution": "Nhóm đầu bắt đầu tại $18$, nhóm cuối kết thúc tại $48$. Khoảng biến thiên là $48-18=30$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Tham số trong bài toán giá trị nhỏ nhất",
+   "skill": "Tham số trong bài toán giá trị nhỏ nhất",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tất cả các giá trị thực của $m$ để giá trị nhỏ nhất của $f(x)=\\dfrac{2x+m^2}{x-2}$ trên đoạn $[3;5]$ bằng $13$.",
+   "options": [
+    "$m=5$",
+    "$m=\\pm5$",
+    "$m=\\sqrt{29}$",
+    "$m=\\pm\\sqrt{29}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $f'(x)=-\\dfrac{m^2+4}{(x-2)^2}<0$. Giá trị nhỏ nhất là $f(5)=\\dfrac{10+m^2}{3}$. Cho giá trị này bằng $13$ được $m^2=29$, nên có hai nghiệm $m=\\pm\\sqrt{29}$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Phương sai khối lượng gói trà",
+   "skill": "Phương sai khối lượng gói trà",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khối lượng gói trà tính bằng gam được ghép thành các nhóm $[94;96),[96;98),[98;100),[100;102)$ có tần số $2,6,6,2$. Phương sai mẫu ghép nhóm bằng bao nhiêu?",
+   "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$\\sqrt3$"
+   ],
+   "answer": "B",
+   "solution": "Các giá trị đại diện $95,97,99,101$ đối xứng quanh số trung bình $98$. Phương sai bằng $\\dfrac{4\\cdot3^2+12\\cdot1^2}{16}=3$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tam giác không gian và điểm tối ưu",
+   "skill": "Tam giác không gian và điểm tối ưu",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$, xét tam giác $ABC$ với $A(1;2;3)$, $B(4;2;3)$ và $C(1;6;6)$.",
+   "options": [
+    "$BC=\\sqrt{34}$.",
+    "Góc lớn nhất là góc $B$.",
+    "Diện tích tam giác bằng $15$.",
+    "Trên $(Oxy)$, tổng $MA^2+MB^2+MC^2$ nhỏ nhất tại $M(2;\\dfrac{10}{3};0)$."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Đúng vì $\\overrightarrow{BC}=(-3;4;3)$. b) Sai vì $\\overrightarrow{AB}=(3;0;0)$ vuông góc với $\\overrightarrow{AC}=(0;4;3)$, nên góc lớn nhất là góc $A$. c) Sai vì diện tích là $\\dfrac12\\cdot3\\cdot5=7{,}5$. d) Đúng vì tổng bằng $3MG^2+GA^2+GB^2+GC^2$ với trọng tâm $G(2;\\dfrac{10}{3};4)$. Hình chiếu của $G$ lên mặt phẳng là điểm cần tìm.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Đường nối hai cực trị",
+   "skill": "Đường nối hai cực trị",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Xét đồ thị của $f(x)=\\dfrac{x^2+4x+7}{x+1}$.",
+   "options": [
+    "$f'(x)=1+\\dfrac4{(x+1)^2}$.",
+    "Hàm số nghịch biến trên $(-1;1)$.",
+    "Tiệm cận xiên là $y=x+3$.",
+    "Đường thẳng qua hai điểm cực trị đi qua $(2;7)$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Sai vì $f(x)=x+3+\\dfrac4{x+1}$ nên $f'(x)=1-\\dfrac4{(x+1)^2}$. b) Đúng vì $0<(x+1)^2<4$ trên khoảng đã cho. c) Đúng vì phân thức dư tiến về không ở vô cực. d) Sai vì đạo hàm đổi dấu tại $-3,1$, cho hai điểm $(-3;-2),(1;6)$. Đường nối là $y=2x+4$, tại $x=2$ có tung độ $8$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Cân bằng của bốn dây treo",
+   "skill": "Cân bằng của bốn dây treo",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$ tính theo mét, bốn dây nối vật $M(0;0;2)$ tới $A(3;4;14)$, $B(-3;4;14)$, $C(-3;-4;14)$ và $D(3;-4;14)$. Vật đứng yên, chỉ chịu trọng lực $480$ niutơn hướng xuống theo trục đứng $Oz$ và lực căng các dây hướng từ vật tới điểm treo. Dây $MA$ căng $156$ niutơn.",
+   "options": [
+    "Dây $MA$ dài $13$ mét.",
+    "Lực căng dây $MA$ có tọa độ $(36;48;144)$ niutơn.",
+    "Hai dây $MA,MC$ có lực căng khác độ lớn.",
+    "Dây $MB$ căng $104$ niutơn."
+   ],
+   "answer": "TTFT",
+   "solution": "a) Đúng vì $\\sqrt{3^2+4^2+12^2}=13$. b) Đúng vì lực bằng $\\dfrac{156}{13}(3;4;12)$. c) Sai. Gọi độ lớn lực theo thứ tự là $a,b,c,d$. Cân bằng ngang cho $a-b-c+d=0$ và $a+b-c-d=0$, suy ra $a=c,b=d$. d) Đúng vì $\\dfrac{12}{13}(2\\cdot156+2b)=480$ nên $b=104$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Lưu lượng nước vào bể",
+   "skill": "Lưu lượng nước vào bể",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Sau $t$ giờ, lượng nước trong bể tính bằng mét khối là $V(t)=3t^2-\\dfrac{t^3}{3}$ với $0\\le t\\le6$. Lưu lượng là đạo hàm của thể tích.",
+   "options": [
+    "Sau hai giờ bể có $10$ mét khối nước.",
+    "Lưu lượng tăng trong ba giờ đầu.",
+    "Lưu lượng lớn nhất là $9$ mét khối mỗi giờ.",
+    "Khi lưu lượng lớn nhất, bể có $27$ mét khối nước."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Sai vì $V(2)=\\dfrac{28}{3}$. b) Đúng vì $V''(t)=6-2t>0$ khi $0<t<3$. c) Đúng vì $V'(t)=9-(t-3)^2$ đạt giá trị lớn nhất $9$. d) Sai vì tại $t=3$ ta có $V(3)=27-9=18$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Chuyển động của tàu khảo sát",
+   "skill": "Chuyển động của tàu khảo sát",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$ tính theo mét, một tàu xuất phát từ $A(-4;7;2)$ và đi thẳng đều theo hướng $\\vec u=(2;-3;6)$ với tốc độ $3{,}5$ mét mỗi giây. Sau $18$ giây tàu ở $B(x;y;z)$. Tính $x+y+z$.",
+   "options": [],
+   "answer": "50",
+   "solution": "Độ dài vectơ chỉ hướng bằng $7$ và quãng đường là $63$ mét. Vậy $\\overrightarrow{AB}=9\\vec u=(18;-27;54)$, nên $B(14;-20;56)$ và tổng bằng $50$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khoảng cách ngắn nhất đến tâm đối xứng",
+   "skill": "Khoảng cách ngắn nhất đến tâm đối xứng",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $I$ là tâm đối xứng của đồ thị $y=x+1+\\dfrac{2}{x-3}$. Với $M$ trên đồ thị, tìm giá trị nhỏ nhất của $IM$, làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "3,11",
+   "solution": "Giao hai tiệm cận là $I(3;4)$. Đặt $u=x-3\\ne0$, ta có $IM^2=u^2+(u+\\dfrac2u)^2=2u^2+4+\\dfrac4{u^2}\\ge4+4\\sqrt2$. Dấu bằng khi $u^4=2$. Suy ra khoảng cách nhỏ nhất là $\\sqrt{4+4\\sqrt2}\\approx3{,}11$.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đỉnh tốc độ tăng người dùng",
+   "skill": "Đỉnh tốc độ tăng người dùng",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số tài khoản của một ứng dụng được mô hình hóa bởi $N(t)=\\dfrac{2400}{1+15e^{-0{,}5t}}$, với $t\\ge0$ tính theo ngày. Sau bao nhiêu ngày tốc độ tăng tài khoản lớn nhất? Làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "5,42",
+   "solution": "Đặt $u=15e^{-0{,}5t}>0$. Khi đó $N'(t)=\\dfrac{1200u}{(1+u)^2}\\le300$ vì $(1+u)^2\\ge4u$. Đẳng thức khi $u=1$ cho $t=2\\ln15\\approx5{,}42$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Chiều dài tối thiểu của dây đèn",
+   "skill": "Chiều dài tối thiểu của dây đèn",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba dây giống nhau nối ba điểm cách đều trên vành đèn tròn bán kính $18$ xăng-ti-mét tới một móc ngay trên tâm. Đèn nằm ngang, cân bằng, nặng $36$ niutơn. Mỗi dây dài $L$ và chịu lực tối đa $15$ niutơn. Tìm chiều dài nhỏ nhất của mỗi dây theo xăng-ti-mét.",
+   "options": [],
+   "answer": "30",
+   "solution": "Theo đối xứng ba lực căng có cùng độ lớn $T$. Thành phần thẳng đứng của mỗi lực bằng $12$ niutơn. Vì $T\\le15$ nên $\\dfrac{\\sqrt{L^2-18^2}}{L}\\ge\\dfrac{12}{15}$. Bình phương và rút gọn được $L\\ge30$. Khi $L=30$, mỗi dây căng đúng $15$ niutơn.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Thanh ngang qua góc hành lang",
+   "skill": "Thanh ngang qua góc hành lang",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai hành lang vuông góc rộng $3$ mét và $4$ mét. Ở góc quay $0<\\theta<\\dfrac{\\pi}{2}$, chiều dài giới hạn của thanh mảnh nằm ngang là $L(\\theta)=\\dfrac3{\\sin\\theta}+\\dfrac4{\\cos\\theta}$ mét. Tìm giá trị nhỏ nhất của $L$ theo mét, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "9,9",
+   "solution": "Đạo hàm là $-\\dfrac{3\\cos\\theta}{\\sin^2\\theta}+\\dfrac{4\\sin\\theta}{\\cos^2\\theta}$. Dấu của đạo hàm là dấu của $4\\tan^3\\theta-3$, đổi từ âm sang dương khi $\\tan\\theta=\\sqrt[3]{\\dfrac34}$. Thay vào được $L_{\\min}=(3^{\\frac23}+4^{\\frac23})^{\\frac32}\\approx9{,}87$, làm tròn thành $9{,}9$ mét.",
+   "variant": false
+  },
+  {
+   "code": "nbkhia",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tìm tần số rồi tính độ lệch chuẩn",
+   "skill": "Tìm tần số rồi tính độ lệch chuẩn",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thời gian chờ của $40$ khách được chia thành các nhóm $[2;4),[4;6),[6;8),[8;10),[10;12)$ phút với tần số $4,a,12,b,4$. Trung bình của mẫu ghép nhóm là $7{,}2$ phút. Tính độ lệch chuẩn theo phút, làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "2,27",
+   "solution": "Tổng tần số cho $a+b=20$. Dùng trung điểm các nhóm, ta có $12+5a+84+9b+44=288$, nên $a=8,b=12$. Phương sai là $\\dfrac{4\\cdot9+8\\cdot25+12\\cdot49+12\\cdot81+4\\cdot121}{40}-7{,}2^2=5{,}16$. Vậy độ lệch chuẩn là $\\sqrt{5{,}16}\\approx2{,}27$.",
    "variant": false
   }
  ]
