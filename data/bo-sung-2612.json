@@ -217,6 +217,26 @@
      6
     ]
    ]
+  },
+  "vnblla": {
+   "grade": 11,
+   "title": "LemonMath · Luyện cuối kỳ I Toán 11 theo đề THPT Việt Nam – Ba Lan mã 0103",
+   "href": "/vi/tai-lieu/luyen-hk1-toan-11-viet-nam-ba-lan-ha-noi-0103-2026-2027/",
+   "info": "LemonMath biên soạn theo cấu trúc đề năm học 2026–2027. Bộ luyện tập gồm 22 câu, thời gian gợi ý 90 phút. Lời giải chi tiết ở cuối bài.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm nhiều lựa chọn",
+     12
+    ],
+    [
+     "Phần II. Trắc nghiệm đúng, sai",
+     4
+    ],
+    [
+     "Phần III. Tự luận",
+     6
+    ]
+   ]
   }
  },
  "questions": [
@@ -8839,6 +8859,450 @@
    "options": [],
    "answer": "2,27",
    "solution": "Tổng tần số cho $a+b=20$. Dùng trung điểm các nhóm, ta có $12+5a+84+9b+44=288$, nên $a=8,b=12$. Phương sai là $\\dfrac{4\\cdot9+8\\cdot25+12\\cdot49+12\\cdot81+4\\cdot121}{40}-7{,}2^2=5{,}16$. Vậy độ lệch chuẩn là $\\sqrt{5{,}16}\\approx2{,}27$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Đường song song và đường cắt nhau",
+   "skill": "Đường song song và đường cắt nhau",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian, hai đường thẳng phân biệt $a,b$ song song. Đường thẳng $c$ cắt $a$ tại đúng một điểm. Điều nào chắc chắn đúng?",
+   "options": [
+    "$c$ cắt $b$.",
+    "$c$ chéo với $b$.",
+    "$c$ không song song với $b$.",
+    "$c$ vuông góc với $b$."
+   ],
+   "answer": "C",
+   "solution": "Nếu $c$ song song với $b$ thì $c$ song song với $a$, trái giả thiết. Khi nằm trong mặt phẳng của $a,b$, đường $c$ cắt $b$. Khi ra ngoài mặt phẳng đó, nó chéo với $b$. Góc cắt không nhất thiết vuông.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Đoạn nối hai trọng tâm",
+   "skill": "Đoạn nối hai trọng tâm",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tứ diện $PQRS$ có $RS=15$. Gọi $G,H$ là trọng tâm của các tam giác $PQR,PQS$. Độ dài $GH$ bằng bao nhiêu?",
+   "options": [
+    "$5$",
+    "$10$",
+    "$\\dfrac{15}{2}$",
+    "$\\dfrac{15}{4}$"
+   ],
+   "answer": "A",
+   "solution": "Gọi $I$ là trung điểm $PQ$. Vì $IG=\\dfrac13 IR$ và $IH=\\dfrac13 IS$, tam giác $IGH$ đồng dạng với $IRS$ theo tỉ số $\\dfrac13$. Do đó $GH=5$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Thanh giằng và mặt sàn",
+   "skill": "Thanh giằng và mặt sàn",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một kệ có dạng hình hộp chữ nhật $ABCD.EFGH$, với $E,F,G,H$ lần lượt ở ngay trên $A,B,C,D$. Thanh giằng $EG$ song song với mặt phẳng nào?\n\n<img src=\"/assets/img/ngan-hang/vnblla-mc3.svg\" alt=\"MC3\" width=\"340\">",
+   "options": [
+    "$(AEHD)$",
+    "$(BCGF)$",
+    "$(EFGH)$",
+    "$(ABCD)$"
+   ],
+   "answer": "D",
+   "solution": "Đường chéo $EG$ nằm trên mặt trên, song song với $AC$ và không gặp mặt sàn $(ABCD)$. Hai mặt bên đã nêu chứa một đầu thanh, còn mặt trên chứa cả thanh.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "So sánh tốc độ tăng của hai số hạng",
+   "skill": "So sánh tốc độ tăng của hai số hạng",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính $\\displaystyle\\lim_{n\\to+\\infty}(\\sqrt{9n^2+5n}-4n)$.",
+   "options": [
+    "$+\\infty$",
+    "$-\\infty$",
+    "$-1$",
+    "$\\dfrac56$"
+   ],
+   "answer": "B",
+   "solution": "Viết biểu thức thành $n\\left(\\sqrt{9+\\dfrac5n}-4\\right)$. Thừa số trong ngoặc tiến tới $-1$ còn $n$ tăng vô hạn nên giới hạn bằng $-\\infty$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Giao tuyến qua một điểm trong đáy",
+   "skill": "Giao tuyến qua một điểm trong đáy",
+   "lesson": "g11/lines-planes-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $T.ABCD$ có đáy lồi. Điểm $K$ nằm trong đoạn $BC$, $AK$ cắt $BD$ tại $I$. Giao tuyến của $(TAK)$ và $(TBD)$ là đường nào?",
+   "options": [
+    "$TK$",
+    "$TI$",
+    "$TB$",
+    "$AI$"
+   ],
+   "answer": "B",
+   "solution": "Hai mặt phẳng phân biệt cùng chứa đỉnh $T$. Vì $I$ thuộc cả $AK$ và $BD$ nên chúng còn cùng chứa $I$. Giao tuyến là $TI$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Đếm hàm liên tục trên trục số",
+   "skill": "Đếm hàm liên tục trên trục số",
+   "lesson": "g11/continuity",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong bốn hàm $y=\\sqrt{x^2+2}$, $y=\\dfrac{x}{x^2-4}$, $y=\\cos(3x)$ và $y=\\tan x$, có bao nhiêu hàm liên tục trên $\\mathbb R$?",
+   "options": [
+    "$1$",
+    "$3$",
+    "$2$",
+    "$4$"
+   ],
+   "answer": "C",
+   "solution": "Hàm căn có biểu thức dưới căn luôn dương và hàm côsin liên tục khắp trục số. Phân thức không xác định tại $2$, còn hàm tang không xác định tại $\\dfrac\\pi2$. Vậy có hai hàm.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Giới hạn của đa thức bậc ba",
+   "skill": "Giới hạn của đa thức bậc ba",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm $\\displaystyle\\lim_{x\\to-3}(2x^3+5x^2-4x+8)$.",
+   "options": [
+    "$11$",
+    "$-13$",
+    "$3$",
+    "$19$"
+   ],
+   "answer": "A",
+   "solution": "Đa thức liên tục tại $-3$. Thay vào được $-54+45+12+8=11$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Phương của giao tuyến trong lăng trụ",
+   "skill": "Phương của giao tuyến trong lăng trụ",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong lăng trụ $ABC.A'B'C'$, hai mặt phẳng $(BA'C')$ và $(B'AC)$ có giao tuyến song song với đường nào?",
+   "options": [
+    "$AB$",
+    "$BB'$",
+    "$BC$",
+    "$AC$"
+   ],
+   "answer": "D",
+   "solution": "Hai mặt phẳng cùng chứa trung điểm của $BA'$ và $B'A$ vì đây là hai đường chéo của một hình bình hành. Chúng lần lượt chứa $A'C'$ và $AC$ song song nhau, nên giao tuyến đi qua trung điểm đó và song song với $AC$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Rút gọn giới hạn chứa căn",
+   "skill": "Rút gọn giới hạn chứa căn",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $\\displaystyle\\lim_{x\\to5}\\dfrac{\\sqrt{5x+11}-6}{x-5}=\\dfrac ab$ với $a,b$ nguyên dương nguyên tố cùng nhau. Tính $3a+b$.",
+   "options": [
+    "$17$",
+    "$27$",
+    "$24$",
+    "$41$"
+   ],
+   "answer": "B",
+   "solution": "Nhân với biểu thức liên hợp rồi khử $x-5$ được $\\dfrac5{\\sqrt{5x+11}+6}$. Giới hạn là $\\dfrac5{12}$ nên $3a+b=15+12=27$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Giới hạn từ bên trái",
+   "skill": "Giới hạn từ bên trái",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính $\\displaystyle\\lim_{x\\to2^-}\\dfrac{3}{2x-4}$.",
+   "options": [
+    "$0$",
+    "$+\\infty$",
+    "$-\\infty$",
+    "$-\\dfrac34$"
+   ],
+   "answer": "C",
+   "solution": "Khi $x$ tiến đến $2$ từ bên trái, mẫu $2x-4$ âm và tiến đến không. Tử dương cố định nên thương tiến tới $-\\infty$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Thiết diện song song với đáy",
+   "skill": "Thiết diện song song với đáy",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hình chóp $S.ABCD$ có đáy hình bình hành, các điểm $M,N,P$ trên $SA,SB,SC$ thỏa $\\dfrac{SM}{SA}=\\dfrac{SN}{SB}=\\dfrac{SP}{SC}=\\dfrac25$. Mặt phẳng $(MNP)$ cắt $SD$ tại $Q$. Tính $\\dfrac{SQ}{QD}$.",
+   "options": [
+    "$\\dfrac25$",
+    "$\\dfrac35$",
+    "$\\dfrac32$",
+    "$\\dfrac23$"
+   ],
+   "answer": "D",
+   "solution": "Theo định lý Thalès đảo, $MN\\parallel AB$ và $NP\\parallel BC$ nên mặt cắt song song với đáy. Do đó $\\dfrac{SQ}{SD}=\\dfrac25$, suy ra $SQ:QD=2:3$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Nhận diện quan hệ sai trong tứ diện",
+   "skill": "Nhận diện quan hệ sai trong tứ diện",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $S.ABC$, gọi $M,N,P$ lần lượt là trung điểm của $SA,SB,BC$. Khẳng định nào sai?",
+   "options": [
+    "$MP\\parallel(ABC)$",
+    "$MN\\parallel AB$",
+    "$NP\\parallel SC$",
+    "$MN\\parallel(ABC)$"
+   ],
+   "answer": "A",
+   "solution": "Đoạn $MP$ gặp mặt đáy tại $P$ còn $M$ ở ngoài đáy nên không song song với đáy. Hai đường trung bình cho $MN\\parallel AB$ và $NP\\parallel SC$. Vì $MN$ nằm ngoài đáy và song song với $AB$ nên $MN\\parallel(ABC)$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Thiết diện của hình chóp đáy hình thang",
+   "skill": "Thiết diện của hình chóp đáy hình thang",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Đáy hình chóp $S.ABCD$ là hình thang lồi có $AB\\parallel CD$, $AB=3CD$. Gọi $M,N$ là trung điểm $SA,SB$ và $O=AC\\cap BD$.",
+   "options": [
+    "Giao tuyến của $(SAB)$ và $(SCD)$ song song với $CD$.",
+    "$MN$ cắt mặt phẳng $(SCD)$.",
+    "$AO=3OC$.",
+    "$(OMN)$ song song với $(SCD)$."
+   ],
+   "answer": "TFTF",
+   "solution": "a) Đúng vì giao tuyến qua $S$ và song song với hai đáy hình thang. b) Sai vì $MN$ song song với giao tuyến và không đi qua $S$. c) Đúng vì hai tam giác $OAB,OCD$ đồng dạng theo tỉ số $3$. d) Sai vì nếu hai mặt phẳng song song thì trong $(SAC)$ phải có $OM\\parallel SC$. Khi đó $O$ là trung điểm $AC$, trái với $AO=3OC$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Hai dãy số và tổng riêng",
+   "skill": "Hai dãy số và tổng riêng",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $u_n=\\dfrac{6n^2-2n+1}{3n^2+2}$ và $v_n=8\\left(\\dfrac13\\right)^n$ với $n\\ge1$. Các giới hạn dưới đây đều xét khi $n\\to+\\infty$.",
+   "options": [
+    "$\\lim u_n=2$.",
+    "$\\lim v_n=8$.",
+    "$\\lim\\sqrt{2-u_n}=0$.",
+    "$\\lim(v_1+\\cdots+v_n-u_n)=2$."
+   ],
+   "answer": "TFTT",
+   "solution": "a) Đúng vì tỉ số hệ số bậc cao nhất là $2$. b) Sai vì công bội có trị tuyệt đối nhỏ hơn một nên $v_n\\to0$. c) Đúng vì $2-u_n=\\dfrac{2n+3}{3n^2+2}>0$ và tiến về không. d) Đúng vì tổng vô hạn bằng $\\dfrac{\\frac83}{1-\\frac13}=4$, nên hiệu tiến tới $4-2=2$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Hai mặt cắt trong hình hộp",
+   "skill": "Hai mặt cắt trong hình hộp",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Trong hình hộp $ABCD.A'B'C'D'$, gọi $O,O'$ là tâm hai đáy dưới và trên. Xét các nhận định sau.",
+   "options": [
+    "$OO'\\parallel AA'$.",
+    "Giao tuyến của $(AB'C)$ và $(ABCD)$ là $AC$.",
+    "Hai mặt phẳng $(AB'C)$ và $(A'CD')$ song song.",
+    "Đường $BD'$ cắt $(AB'C)$ tại $G$ thỏa $BG=\\dfrac13 BD'$."
+   ],
+   "answer": "TTFT",
+   "solution": "a) Đúng vì $OO'$ là đoạn nối các điểm tương ứng của hai đáy. b) Đúng vì hai mặt phẳng phân biệt cùng chứa $A,C$. c) Sai vì chúng cùng chứa $C$ và điểm $A$ không thuộc mặt phẳng thứ hai. d) Đúng. Trong tam giác $BB'D$, hai đường trung tuyến $B'O$ và $BJ$ với $J$ là trung điểm $B'D$ cắt nhau tại trọng tâm. Vì $J$ cũng là trung điểm $BD'$, trọng tâm nằm trên $BD'$ và thuộc $B'O\\subset(AB'C)$. Do đó $BG=\\dfrac23 BJ=\\dfrac13 BD'$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Biểu phí thuê xe đạp",
+   "skill": "Biểu phí thuê xe đạp",
+   "lesson": "g11/continuity",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Thuê xe trong $0<t\\le4$ giờ phải trả $25$ nghìn đồng cho giờ đầu và thêm $12$ nghìn đồng cho mỗi giờ tiếp theo, phần lẻ tính tròn lên một giờ. Gọi $f(t)$ là tiền thuê theo nghìn đồng.\n\n<img src=\"/assets/img/ngan-hang/vnblla-tf4.svg\" alt=\"TF4\" width=\"340\">",
+   "options": [
+    "$f(2)=49$.",
+    "$\\displaystyle\\lim_{t\\to2^+}f(t)=49$.",
+    "$\\displaystyle\\lim_{t\\to3}f(t)$ tồn tại.",
+    "Hàm số liên tục tại $t=2{,}5$."
+   ],
+   "answer": "FTFT",
+   "solution": "a) Sai vì đúng hai giờ chỉ phải trả $25+12=37$. b) Đúng vì ngay bên phải $2$ mức phí là $49$. c) Sai vì tại $3$ giới hạn trái là $49$ còn giới hạn phải là $61$. d) Đúng vì hàm không đổi trên khoảng $(2;3)$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Lượng chất màu tích lũy",
+   "skill": "Lượng chất màu tích lũy",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một bể ban đầu chỉ có nước trong. Đầu mỗi ngày người ta thêm $90$ gam chất màu. Ngay trước lần thêm kế tiếp, bể còn lại một phần tư lượng chất màu ngay sau lần thêm trước. Tìm giới hạn của lượng chất màu trong bể ngay sau mỗi lần thêm, tính bằng gam.",
+   "options": [],
+   "answer": "$120$",
+   "solution": "Gọi $u_n$ là lượng chất màu ngay sau lần thêm thứ $n$. Ta có $u_1=90$ và $u_{n+1}=90+\\dfrac14u_n$. Suy ra $u_n=90\\left(1+\\dfrac14+\\cdots+\\left(\\dfrac14\\right)^{n-1}\\right)=120(1-4^{-n})$. Vì $4^{-n}\\to0$ nên giới hạn là $120$ gam.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Tối ưu ba tỉ số cạnh trong tứ diện",
+   "skill": "Tối ưu ba tỉ số cạnh trong tứ diện",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, gọi $G$ là trọng tâm tam giác $BCD$. Điểm $I$ trên $AG$ thỏa $AI=3IG$. Một mặt phẳng qua $I$ cắt các đoạn $AB,AC,AD$ lần lượt tại $M,N,P$ khác $A$. Tìm giá trị nhỏ nhất của $T=\\dfrac{AM}{AB}+\\dfrac{AN}{AC}+\\dfrac{AP}{AD}$.",
+   "options": [],
+   "answer": "$\\dfrac94$",
+   "solution": "Đặt ba tỉ số lần lượt là $x,y,z$. Kí hiệu $V$ là thể tích $ABCD$. Vì $AG$ nối đỉnh với trọng tâm đáy và $AI=\\dfrac34AG$, ba khối $AICD,AIBD,AIBC$ đều có thể tích $\\dfrac V4$ (thay $I$ bằng $G$ thì mỗi khối có thể tích $\\dfrac V3$ theo diện tích đáy, còn chiều cao giảm theo tỉ số $\\dfrac34$). Điểm $I$ nằm trong tam giác cắt $MNP$. Chia khối $AMNP$ thành ba khối có cạnh chung $AI$, ta được $xyzV=\\dfrac V4(yz+xz+xy)$ theo tỉ số các cạnh trên từng mặt. Do đó $\\dfrac1x+\\dfrac1y+\\dfrac1z=4$. Bất đẳng thức Cauchy cho $4T\\ge9$. Mặt phẳng qua $I$ song song với đáy cho $x=y=z=\\dfrac34$ nên đạt giá trị nhỏ nhất $\\dfrac94$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Quãng đường của tàu điện",
+   "skill": "Quãng đường của tàu điện",
+   "lesson": "g11/continuity",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Quãng đường tàu đi được tính bằng mét là $s(t)=t^2$ khi $0\\le t\\le12$, $s(t)=24t+a$ khi $12<t\\le72$ và $s(t)=-t^2+168t+b$ khi $72<t\\le84$, với $t$ tính bằng giây. Biết $s$ liên tục trên toàn hành trình. Tìm $a,b$ và quãng đường khi tàu dừng ở giây thứ $84$.",
+   "options": [],
+   "answer": "$a=-144,\\ b=-5328,\\ s(84)=1728$",
+   "solution": "Liên tục tại $12$ cho $144=288+a$ nên $a=-144$. Tại $72$, quãng đường là $24\\cdot72-144=1584$. Vì $-72^2+168\\cdot72+b=1584$ nên $b=-5328$. Thay vào công thức cuối được $s(84)=-84^2+168\\cdot84-5328=1728$ mét.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tl4",
+   "type": "tl",
+   "title": "Ba tầng của giá trưng bày",
+   "skill": "Ba tầng của giá trưng bày",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba mặt kệ nằm trong ba mặt phẳng song song. Thanh nghiêng cắt chúng từ trên xuống tại $A,I,E$. Thanh đứng cắt chúng theo cùng thứ tự tại $B,J,F$. Biết $AE=125$ xăng-ti-mét, $AI=45$ xăng-ti-mét và $BF=100$ xăng-ti-mét. Tính $JF$.",
+   "options": [],
+   "answer": "$64$",
+   "solution": "Trên thanh nghiêng, $IE=125-45=80$ xăng-ti-mét. Theo định lý Thalès trong không gian, $\\dfrac{JF}{BF}=\\dfrac{IE}{AE}=\\dfrac{80}{125}$. Do đó $JF=100\\cdot\\dfrac{80}{125}=64$ xăng-ti-mét.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tl5",
+   "type": "tl",
+   "title": "Tham số của giới hạn tại vô cực",
+   "skill": "Tham số của giới hạn tại vô cực",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $a$ để $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{ax+\\sqrt{4x^2-3x+7}}{3x+1}=5$.",
+   "options": [],
+   "answer": "$a=13$",
+   "solution": "Khi $x$ dương, chia tử và mẫu cho $x$ được $\\dfrac{a+\\sqrt{4-\\frac3x+\\frac7{x^2}}}{3+\\frac1x}$. Giới hạn là $\\dfrac{a+2}{3}$. Giải $\\dfrac{a+2}{3}=5$ được $a=13$.",
+   "variant": false
+  },
+  {
+   "code": "vnblla",
+   "anchor": "tl6",
+   "type": "tl",
+   "title": "Tỉ số hai đoạn trên cạnh bên",
+   "skill": "Tỉ số hai đoạn trên cạnh bên",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $SABC$, lấy $M$ trên $SA$ sao cho $SM=5MA$. Điểm $N$ nằm trên $SB$ và $MN\\parallel(ABC)$. Tính $\\dfrac{NB}{SB}$.",
+   "options": [],
+   "answer": "$\\dfrac16$",
+   "solution": "Hai mặt phẳng $(SAB)$ và $(ABC)$ giao nhau theo $AB$. Do $MN$ thuộc $(SAB)$ và song song với $(ABC)$ nên $MN\\parallel AB$. Từ tam giác đồng dạng suy ra $\\dfrac{SN}{SB}=\\dfrac{SM}{SA}=\\dfrac56$. Phần còn lại là $\\dfrac{NB}{SB}=1-\\dfrac56=\\dfrac16$.",
    "variant": false
   }
  ]
