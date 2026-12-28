@@ -958,6 +958,57 @@ function schoolPaperLinks() {
   return '<p><a href="/vi/on-hk1/toan-5/">60 đề luyện cuối học kì I Toán lớp 5</a></p><details class="box"><summary>Đề Toán lớp 5, 8, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
     recentSchoolDocs().map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
 }
+/* "Tải đề về máy" on the papers of bo-sung-2612.json and the 60 grade 5 papers (28/12/2026, chủ dự án: "Có tính năng làm và
+ * xuất file pdf dàn trang giống đề gốc khi xuất hiện đề mới trên trang web"). Every paper added to those lists gets it at
+ * the next build: assets/paper-download.js lays the questions on the page out on A4 pages with the heading of an exam
+ * paper (authority and page count on the left, paper, subject, grade and time on the right, candidate name and number,
+ * test code), the answers and solutions on pages of their own, and makes the PDF or Word file in the browser. No file is
+ * added to the site. The authority (Sở, Trường) is written only on the papers of that Sở or school, never on the
+ * Lemonmath practice papers written "theo cấu trúc đề …". */
+const schoolPaperHeads = {
+  tn5tnh: { authority: 'Sở GD&ĐT Tây Ninh', exam: 'Đề kiểm tra cuối học kì I năm học 2026–2027', grade: '5' }
+};
+function schoolPaperHead(code, doc, info) {
+  const fixed = schoolPaperHeads[code] || {};
+  const own = /^LemonMath\b/i.test(doc.title) || /^(LemonMath|Đề luyện tập)\b/i.test(info);
+  const first = info.split(' · ')[0].trim();
+  const authority = fixed.authority || (!own && /^(Sở|Trường|Phòng)\s/.test(first) ? first : '');
+  let parts = doc.title.replace(/^LemonMath\s*·\s*/i, '').split(' · ').map(x => x.trim());
+  let head = parts.shift(), grade = doc.grade ? String(doc.grade) : '', year = '', paperCode = '';
+  head = head.replace(/\s*\bToán\s+(?:lớp\s+)?(\d+)\b/i, (_, g) => { grade = grade || g; return ''; });
+  const yearAt = /\s*(?:năm học\s+)?(\d{4}\s*[–-]\s*\d{4})\s*$/i;
+  head = head.replace(yearAt, (_, y) => { year = y; return ''; }).trim();
+  parts = parts.filter(part => {
+    let m;
+    if ((m = /^(?:năm học\s+)?(\d{4}\s*[–-]\s*\d{4})$/i.exec(part))) { year = year || m[1]; return false; }
+    if (!own && (m = /^Mã(?: đề)?\s+(\d{2,4})$/i.exec(part))) { paperCode = m[1]; return false; }
+    if (authority && authority.toLocaleLowerCase('vi').includes(part.toLocaleLowerCase('vi'))) return false;
+    return true;
+  });
+  year = year || (/Năm học (\d{4}\s*[–-]\s*\d{4})/i.exec(info) || [])[1] || '';
+  let basis = '';
+  const theo = head.search(/\stheo\s/i);
+  if (theo > 0) { basis = head.slice(theo + 1); head = head.slice(0, theo); basis = basis.charAt(0).toUpperCase() + basis.slice(1); }
+  if (!/^(Đề|Khảo sát|Bài)/i.test(head)) head = 'Đề ' + head.charAt(0).toLowerCase() + head.slice(1);
+  const exam = fixed.exam || head + (year ? ' năm học ' + year : '');
+  grade = fixed.grade || grade;
+  const minutes = (/(\d+)\s*phút/.exec(info) || [])[1] || '';
+  const sub = [grade ? 'Lớp ' + grade : '', basis, ...parts].filter(Boolean).join(' · ');
+  // the file keeps the page's own title, without the site name in front (25/12/2026: tên file có dấu, không tên trang web)
+  const file = doc.title.replace(/^LemonMath\s*·\s*/i, '').replace(/^Luyện\b/, 'Đề luyện');
+  return { authority, exam, sub, minutes, code: paperCode, file };
+}
+function schoolPaperDownload(dir, code, doc, info) {
+  const T = paperDownloadText.vi, h = schoolPaperHead(code, doc, info);
+  const bank = pastPaperTrack ? relDir(dir, examTarget('vi', pastPaperTrack)) : '';
+  const attr = (name, value) => value ? ' ' + name + '="' + esc(value) + '"' : '';
+  return '<section class="paper-dl no-print" id="tai-de" aria-labelledby="tai-de-h"' + attr('data-title', h.file) + attr('data-exam', h.exam) +
+    attr('data-sub', h.sub) + attr('data-authority', h.authority) + attr('data-code', h.code) + attr('data-minutes', h.minutes) + '>' +
+    '<h2 id="tai-de-h">' + esc(T.h) + '</h2><p>' + esc(T.p) + '</p>' +
+    '<p class="paper-dl-actions"><button type="button" class="btn" data-paper-open>' + esc(T.btn) + '</button>' +
+    (bank ? ' <a class="btn btn-ghost" href="' + bank + '">' + esc(T.more) + '</a>' : '') + '</p>' +
+    '<p class="paper-dl-free">' + esc(T.free) + '</p><p class="paper-dl-note" role="status" hidden></p><div class="paper-dl-out" hidden></div></section>';
+}
 function schoolPapers() {
   const hk5 = require('./hk5-papers').documents;
   const list = Object.values(hk5);
@@ -980,17 +1031,19 @@ function schoolPapers() {
       const start = doc.parts.slice(0, i).reduce((n, p) => n + p[1], 0);
       return [label, rows.slice(start, start + count)];
     }) : parts.map(([type, label]) => [label, rows.filter(q => q.type === type)]);
-    const renderParts = answers => groups.map(([label, group]) => '<h3>' + label + '</h3>' +
+    // Each part in the markup of the online practice papers (.library-paper-part, h3.lm-doc-part, section[data-question-type],
+    // the answer in its own <div>), so assets/paper-download.js can lay the paper out on A4 pages like an exam paper (28/12/2026).
+    const renderParts = answers => groups.map(([label, group]) => '<div class="library-paper-part"><h3 class="lm-doc-part">' + label + '</h3>' +
       group.map((q,i) => {
         const type = q.type;
         const number = code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1;
         const id = q.anchor, ref = answers ? 'giai-' : 'de-', other = answers ? 'de-' : 'giai-';
         const list = q.options.length ? '<ol class="worksheet-choice-list" type="' + (type === 'tf' ? 'a' : 'A') + '">' +
           q.options.map(x => '<li>' + x + '</li>').join('') + '</ol>' : '';
-        return '<section id="' + ref + id + '"><h4>Câu ' + number + '</h4>' +
-          (answers ? '<p><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</p>' + q.explanation : q.prompt + list) +
+        return '<section id="' + ref + id + '" data-question-type="' + esc(type) + '"' + (String(number) !== String(i + 1) ? ' data-label="' + number + '"' : '') + '><h4>Câu ' + number + '.</h4>' +
+          (answers ? '<div><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</div>' + q.explanation : q.prompt + list) +
           '<a class="no-print" href="#' + other + id + '">' + (answers ? 'Về câu hỏi' : 'Xem lời giải') + '</a></section>';
-      }).join('')).join('');
+      }).join('') + '</div>').join('');
     const scans = doc.scans ? '<details class="no-print"><summary>' +
       (code === 'badinh' ? 'Xem đề gốc và bốn trang hướng dẫn chấm' : 'Xem bốn trang đề gốc') + '</summary>' +
       doc.scans.map((file,i) => '<img loading="lazy" style="display:block;max-width:100%;height:auto;margin:1rem auto" src="/assets/img/ngan-hang/' + esc(file) +
@@ -999,10 +1052,13 @@ function schoolPapers() {
     const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
       (hk5[code] ? '<p><a href="/vi/on-hk1/toan-5/">← Xem cả 60 đề Toán lớp 5</a></p>' : '') +
       '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) +
-      '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a></p>' +
-      renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' + schoolPaperLinks();
+      '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a> · <a href="#tai-de">Tải đề về máy (PDF, Word)</a></p>' +
+      renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' +
+      schoolPaperDownload(dir, code, doc, info) + schoolPaperLinks();
+    const head = schoolPaperHead(code, doc, info);
     put(lang,dir,null,shell({ lang,dir,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(doc.title + ' + đáp án'),
-      description:info,body,math:true,level:primary||hk5[code]?'primary':code==='badinh'?'middle':'high' }), doc.added || '2026-12-26');
+      description:info,body,math:true,level:primary||hk5[code]?'primary':code==='badinh'?'middle':'high',
+      documentCredit: head.authority, scripts: ['assets/paper-download.js'] }), doc.added || '2026-12-26');
   }
 }
 
