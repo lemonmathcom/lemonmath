@@ -908,6 +908,7 @@ function examsPage(lang, intro) {
     '<p class="hero-actions">' +
     (lang === 'vi' ? '<a class="btn" href="/vi/on-thi/2027/">Ôn thi 2027 theo mốc điểm và 34 Sở</a> ' : '') +
     (lang === 'vi' ? '<a class="btn" href="/assets/luyen-de-moi/index.html">Bộ 5 đề mới có lời giải</a> ' : '') +
+    (lang === 'vi' ? '<a class="btn" href="/assets/on-toan-12-1226/index.html">Toán 12 · 14 chuyên đề và 3 đề học kỳ I</a> ' : '') +
     (lang === 'vi' ? '<a class="btn btn-ghost" href="' + relDir(d, 'vi/on-hk1') + '">Ôn học kì I · Lớp 5, 9, 12</a> ' : '') +
     '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
