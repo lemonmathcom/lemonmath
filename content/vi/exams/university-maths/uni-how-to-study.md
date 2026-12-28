@@ -1,6 +1,6 @@
 ---
 title: Học Toán năm nhất thế nào cho nhẹ nhàng
-description: Toán năm nhất khác lớp 12 ở đâu, một tuần học nên chia thế nào, và lộ trình 30 trang này khớp với đề cương Giải tích 1, Đại số tuyến tính ra sao.
+description: Toán đại học khác lớp 12 ở đâu, một tuần học nên chia thế nào, và lộ trình này khớp với đề cương Giải tích, Đại số tuyến tính, Xác suất thống kê ra sao.
 minutes: 20
 type: guide
 ---
@@ -41,7 +41,7 @@ Bảng này chỉ là điểm xuất phát. Tuần nào có chương khó, bạn
 
 ## Lộ trình trên Lemonmath khớp với đề cương thế nào
 
-Lộ trình được xếp theo thứ tự các chương mà phần lớn trường kĩ thuật và kinh tế ở Việt Nam dạy trong học kì đầu. Bảng dưới đối chiếu với đề cương Giải tích I (MI1114) và Đại số (MI1144) của Đại học Bách khoa Hà Nội, cùng ba học phần nổi tiếng của MIT. Trường bạn có thể xếp khác đôi chút, nhưng nội dung cốt lõi gần như giống nhau.
+Lộ trình được xếp theo thứ tự các chương mà phần lớn trường kĩ thuật và kinh tế ở Việt Nam dạy trong học kì đầu, tiếp theo là Giải tích 2 và Xác suất thống kê của các học kì sau. Bảng dưới đối chiếu với đề cương Giải tích I (MI1114), Đại số (MI1144), Giải tích II và Xác suất thống kê của Đại học Bách khoa Hà Nội, cùng bốn học phần nổi tiếng của MIT. Trường bạn có thể xếp khác đôi chút, nhưng nội dung cốt lõi gần như giống nhau.
 
 | Chương ở trường | Bài trên Lemonmath | Ở MIT |
 |---|---|---|
@@ -52,8 +52,11 @@ Lộ trình được xếp theo thứ tự các chương mà phần lớn trư�
 | Đại số, chương 2: ma trận, định thức, hệ phương trình | Bốn bài từ [Ma trận và các phép toán](lesson:uni-matrices) đến [Ma trận nghịch đảo và hạng của ma trận](lesson:uni-inverse-rank) | 18.06 |
 | Đại số, chương 3–4: không gian vectơ, ánh xạ tuyến tính | [Không gian vectơ và độc lập tuyến tính](lesson:uni-vector-spaces), [Cơ sở, số chiều và đổi toạ độ](lesson:uni-basis-dimension), [Ánh xạ tuyến tính](lesson:uni-linear-maps), [Trị riêng, vectơ riêng và chéo hoá](lesson:uni-eigen) | 18.06 |
 | Đại số, chương 5: không gian Euclid, dạng toàn phương | [Không gian Euclid, trực giao và bình phương tối thiểu](lesson:uni-euclidean-spaces), [Dạng toàn phương và ma trận đối xứng](lesson:uni-quadratic-forms) | 18.06 |
+| Giải tích II, chương 1–3: ứng dụng hình học, tích phân bội, tích phân phụ thuộc tham số | Năm bài từ [Ứng dụng hình học của phép tính vi phân](lesson:uni-calc2-geometry) đến [Tích phân phụ thuộc tham số](lesson:uni-calc2-parameter-integrals) | 18.02 |
+| Giải tích II, chương 4–6: tích phân đường, tích phân mặt, lí thuyết trường | Bốn bài từ [Tích phân đường loại một](lesson:uni-calc2-line-integral-1) đến [Lí thuyết trường](lesson:uni-calc2-field-theory) | 18.02 |
+| Xác suất thống kê | Bảy bài xác suất từ [Biến cố và xác suất](lesson:uni-prob-events), hai bài thống kê đến [Kiểm định giả thuyết thống kê](lesson:uni-stat-testing) | 18.05 |
 
-Mỗi bài học có ví dụ giải đầy đủ, một mục tổng hợp các dạng bài thường gặp trong đề thi, 10 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có hai tờ công thức một trang để in và hai đề ôn cuối kì tự luận có lời giải chi tiết.
+Mỗi bài học có ví dụ giải đầy đủ, một mục tổng hợp các dạng bài thường gặp trong đề thi, 10 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có bốn tờ công thức một trang để in và bốn đề ôn cuối kì tự luận có lời giải chi tiết, mỗi học phần một tờ, một đề.
 
 ## Một cách học mỗi bài cho hiệu quả
 

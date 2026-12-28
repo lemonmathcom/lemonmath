@@ -1,6 +1,6 @@
 ---
 title: How to study first-year university maths
-description: How first-year maths differs from school, how to plan a week of study, and how these 30 pages line up with typical Calculus 1 and linear algebra courses.
+description: How university maths differs from school, how to plan a week of study, and how these lessons line up with calculus, linear algebra and statistics courses.
 minutes: 20
 type: guide
 ---
@@ -41,7 +41,7 @@ Treat the table as a starting point. In a week with a hard chapter, give that co
 
 ## How this course lines up with a university syllabus
 
-The lessons follow the order of chapters taught in the first term by most engineering and economics programmes in Vietnam. The table below matches them with the Calculus I (MI1114) and Algebra (MI1144) syllabuses of Hanoi University of Science and Technology, and with three well-known MIT courses. Your university may order things a little differently, but the core content is almost the same.
+The lessons follow the order of chapters taught in the first term by most engineering and economics programmes in Vietnam, followed by Calculus 2 and Probability and Statistics from later terms. The table below matches them with the Calculus I (MI1114), Algebra (MI1144), Calculus II and Probability and Statistics syllabuses of Hanoi University of Science and Technology, and with four well-known MIT courses. Your university may order things a little differently, but the core content is almost the same.
 
 | University chapter | Lemonmath lessons | At MIT |
 |---|---|---|
@@ -52,8 +52,11 @@ The lessons follow the order of chapters taught in the first term by most engine
 | Algebra, chapter 2: matrices, determinants, linear systems | Four lessons from [Matrices and matrix operations](lesson:uni-matrices) to [Inverse matrices and the rank of a matrix](lesson:uni-inverse-rank) | 18.06 |
 | Algebra, chapters 3–4: vector spaces, linear maps | [Vector spaces and linear independence](lesson:uni-vector-spaces), [Basis, dimension and change of coordinates](lesson:uni-basis-dimension), [Linear maps](lesson:uni-linear-maps), [Eigenvalues, eigenvectors and diagonalisation](lesson:uni-eigen) | 18.06 |
 | Algebra, chapter 5: inner product spaces, quadratic forms | [Euclidean spaces, orthogonality and least squares](lesson:uni-euclidean-spaces), [Quadratic forms and symmetric matrices](lesson:uni-quadratic-forms) | 18.06 |
+| Calculus II, chapters 1–3: geometric applications, multiple integrals, integrals with a parameter | Five lessons from [Geometric applications of differential calculus](lesson:uni-calc2-geometry) to [Integrals depending on a parameter](lesson:uni-calc2-parameter-integrals) | 18.02 |
+| Calculus II, chapters 4–6: line integrals, surface integrals, field theory | Four lessons from [Line integrals with respect to arc length](lesson:uni-calc2-line-integral-1) to [Vector field theory](lesson:uni-calc2-field-theory) | 18.02 |
+| Probability and Statistics | Seven probability lessons from [Events and probability](lesson:uni-prob-events), two statistics lessons up to [Hypothesis testing](lesson:uni-stat-testing) | 18.05 |
 
-Every lesson has fully worked examples, a section on the common exam question types, 10 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with two one-page formula sheets to print and two written end-of-term papers with full solutions.
+Every lesson has fully worked examples, a section on the common exam question types, 10 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with four one-page formula sheets to print and four written end-of-term papers with full solutions, one sheet and one paper for each course.
 
 ## A way to study each lesson that works
 
