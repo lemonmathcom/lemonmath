@@ -953,12 +953,21 @@ function recentSchoolDocs() {
 }
 function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
 function schoolPaperLinks() {
-  return '<details class="box"><summary>Đề Toán lớp 5, 8, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
+  return '<p><a href="/vi/on-hk1/toan-5/">60 đề luyện cuối học kì I Toán lớp 5</a></p><details class="box"><summary>Đề Toán lớp 5, 8, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
     recentSchoolDocs().map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
 }
 function schoolPapers() {
+  const hk5 = require('./hk5-papers').documents;
+  const list = Object.values(hk5);
+  const hub = 'vi/on-hk1/toan-5';
+  const heading = '60 đề luyện cuối học kì I Toán lớp 5';
+  const intro = 'Mỗi bộ gồm 20 đề có đáp án và lời giải. Làm xong một đề, em có thể chọn đề có số thứ tự lớn hơn 20 đơn vị để luyện lại các dạng toán đó.';
+  const grid = [0,1,2].map(k => '<h2>Bộ ' + (k+1) + '</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.65rem">' +
+    list.slice(k*20,k*20+20).map((doc,i) => '<a class="btn btn-ghost" href="' + doc.href + '">Đề ' + String(20*k+i+1).padStart(2,'0') + ' · ' + (doc.parts[0][1]+doc.parts[1][1]) + ' câu</a>').join('') + '</div>').join('');
+  put('vi',hub,null,shell({lang:'vi',dir:hub,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(heading),description:intro,level:'primary',
+    body:'<nav class="crumbs"><a href="/vi/on-hk1/">Ôn học kì I</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav><h1>'+heading+'</h1><p class="lead">'+intro+'</p>'+grid}), '2026-12-28');
   const { questions } = require('./question-bank').vietnamesePapers(grades, true);
-  for (const [code, doc] of Object.entries(schoolDocs())) {
+  for (const [code, doc] of Object.entries({...schoolDocs(), ...hk5})) {
     const dir = doc.href.slice(1, -1), lang = 'vi', primary = code === 'tn5tnh';
     const info = doc.info || (primary ? 'Sở GD&ĐT Tây Ninh · Ngày 24/12/2026 · 40 phút · 10 câu, mỗi câu 1 điểm.' :
       'Đề luyện tập năm học 2025–2026 theo cấu trúc đề tốt nghiệp THPT 2025. Đây là đề thi thử, không phải đề thi chính thức của Bộ GDĐT. Thời gian gợi ý 90 phút.');
@@ -986,11 +995,12 @@ function schoolPapers() {
       '" alt="' + (code === 'badinh' && i ? 'Hướng dẫn chấm trang ' + i : 'Đề gốc trang ' + (i+1)) + '">').join('') + '</details>' : primary ? '<details class="no-print"><summary>Xem hai trang đề gốc</summary>' + [1,2].map(i =>
       '<img loading="lazy" width="1080" height="1440" style="max-width:100%;height:auto" src="/assets/img/ngan-hang/tay-ninh-lop-5-trang-' + i + '.jpg" alt="Đề gốc trang ' + i + '">').join('') + '</details>' : '';
     const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
+      (hk5[code] ? '<p><a href="/vi/on-hk1/toan-5/">← Xem cả 60 đề Toán lớp 5</a></p>' : '') +
       '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) +
       '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a></p>' +
       renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' + schoolPaperLinks();
     put(lang,dir,null,shell({ lang,dir,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(doc.title + ' + đáp án'),
-      description:info,body,math:true,level:primary?'primary':code==='badinh'?'middle':'high' }), '2026-12-26');
+      description:info,body,math:true,level:primary||hk5[code]?'primary':code==='badinh'?'middle':'high' }), doc.added || '2026-12-26');
   }
 }
 

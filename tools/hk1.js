@@ -102,7 +102,8 @@ ${grades.map(g=>`<a href="hai-phong-2026/${g}/">Toán ${g} · Đề và lời gi
 <p><strong>10 đề ôn mỗi lớp theo cấu trúc đề chung TP.HCM (kiểm tra ngày 22/12/2026)</strong><br>
 ${grades.map(g=>`<a href="tphcm-2026/${g}/">Toán ${g} · Đề và lời giải</a>`).join(' · ')}</p>
 <p><strong>Đề chính thức ngày 22/12/2026 và lời giải tham khảo:</strong> <a href="tphcm-2026/de-that/12/">Toán 12</a> · <a href="tphcm-2026/de-that/9/">Toán 9</a></p>
-<p><strong>10 đề luyện mỗi lớp theo mẫu Hà Nội ngày 18/12/2026</strong><br>
+<p><a href="toan-5/"><strong>60 đề luyện cuối học kì I Toán lớp 5 có lời giải</strong></a></p>
+  <p><strong>10 đề luyện mỗi lớp theo mẫu Hà Nội ngày 18/12/2026</strong><br>
 ${grades.map(g=>`<a href="luyen-2026/${g}/">Toán ${g} · Đề và lời giải</a>`).join(' · ')}</p>
 <p>Chọn lớp, thử trả lời câu hỏi rồi mở cách giải. Em có thể làm thêm 3 câu tự chấm trong khoảng 5 phút mà không cần đăng nhập.</p>
 <nav aria-label="Chọn lớp">${grades.map(g=>`<a href="#lop-${g}">Lớp ${g}</a>`).join('')}</nav>

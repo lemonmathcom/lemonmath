@@ -1396,7 +1396,9 @@ module.exports.addBookQuestions = bank => require('./book-questions').merge(bank
 // The Vietnamese papers have no English edition. Keep the original code and anchor
 // for questions that were already reviewed in the source collection.
 function vietnamesePapers(grades, print = false) {
-  const extra = require('../data/bo-sung-2612.json');
+  const prior = require('../data/bo-sung-2612.json');
+  const hk5 = require('./hk5-papers');
+  const extra = { documents: {...prior.documents, ...hk5.documents}, questions: prior.questions.concat(hk5.questions) };
   const reviewed = new Set(['tn26ab#sa2', 'tn26ae#sa6', 'tn26da#mc8', 'tn26da#sa4']);
   const documents = { ...outlineBank.documents, ...extra.documents };
   const rows = print ? extra.questions.filter(q => extra.documents[q.code]) :
