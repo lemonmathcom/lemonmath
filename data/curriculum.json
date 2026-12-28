@@ -6917,8 +6917,8 @@
         "en": "Calculus, linear algebra, probability and statistics, differential equations and discrete maths, in the order engineering and computing courses teach them."
       },
       "summary": {
-        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Giải tích 2, 9 bài Xác suất thống kê, 6 bài Phương trình vi phân, 8 bài Toán rời rạc, tờ công thức và đề ôn cuối kì có lời giải.",
-        "en": "A bridge from Grade 12, 11 Calculus 1 lessons, 10 linear algebra lessons, 9 Calculus 2 lessons, 9 probability and statistics lessons, 6 differential equations lessons, 8 discrete maths lessons, formula sheets and end-of-term papers with solutions."
+        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Giải tích 2, 9 bài Xác suất thống kê, 6 bài Phương trình vi phân, 8 bài Toán rời rạc, tờ công thức, đề ôn cuối kì và đề luyện theo kiểu thi của từng nhóm trường.",
+        "en": "A bridge from Grade 12, 11 Calculus 1 lessons, 10 linear algebra lessons, 9 Calculus 2 lessons, 9 probability and statistics lessons, 6 differential equations lessons, 8 discrete maths lessons, formula sheets, end-of-term papers and practice papers in each university exam style."
       },
       "chapters": [
         {
@@ -7482,6 +7482,48 @@
               "vi": "Đề ôn cuối kì Toán rời rạc",
               "en": "Discrete maths end-of-term practice paper",
               "minutes": 120
+            }
+          ]
+        },
+        {
+          "id": "uni-exam-styles",
+          "icon": "clock",
+          "vi": "Đề luyện theo kiểu thi của từng nhóm trường",
+          "en": "Practice papers in each university exam style",
+          "summary": {
+            "vi": "Năm đề luyện theo cách các trường thường ra đề: trắc nghiệm trên máy của khối kĩ thuật, trắc nghiệm và tự luận của khối kinh tế, câu nào cũng có lời giải và chỉ ra bài cần ôn lại.",
+            "en": "Five practice papers in the formats universities commonly use: computer-based multiple choice in engineering, multiple choice and written papers in economics, every question with a solution and a lesson to review."
+          },
+          "lessons": [
+            {
+              "id": "uni-style-tech-calculus-1",
+              "vi": "Trắc nghiệm trên máy: Giải tích 1",
+              "en": "Computer-based test: Calculus 1",
+              "minutes": 30
+            },
+            {
+              "id": "uni-style-tech-linear-algebra",
+              "vi": "Trắc nghiệm trên máy: Đại số",
+              "en": "Computer-based test: Linear algebra",
+              "minutes": 30
+            },
+            {
+              "id": "uni-style-probability-statistics",
+              "vi": "Trắc nghiệm: Xác suất thống kê",
+              "en": "Multiple choice: Probability and statistics",
+              "minutes": 30
+            },
+            {
+              "id": "uni-style-econ-maths",
+              "vi": "Trắc nghiệm: Toán cho các nhà kinh tế",
+              "en": "Multiple choice: Mathematics for economists",
+              "minutes": 30
+            },
+            {
+              "id": "uni-style-econ-advanced",
+              "vi": "Trắc nghiệm và tự luận: Toán cao cấp khối kinh tế",
+              "en": "Multiple choice and written: Advanced maths for economics",
+              "minutes": 90
             }
           ]
         }

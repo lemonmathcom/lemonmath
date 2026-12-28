@@ -58,7 +58,7 @@ The lessons follow the order of chapters taught in the first term by most engine
 | Calculus III, differential equations part | Six lessons from [First-order separable and homogeneous equations](lesson:uni-ode-separable) to [The Laplace transform and solving differential equations](lesson:uni-ode-laplace) | 18.03 |
 | Discrete Mathematics (computing programmes) | Eight lessons from [Counting principles and the pigeonhole principle](lesson:uni-discrete-counting) to [Graph algorithms: traversal, shortest paths and minimum spanning trees](lesson:uni-discrete-graph-algorithms) | 6.1200 |
 
-Every lesson has fully worked examples, a section on the common exam question types, 10 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with six one-page formula sheets to print and six written end-of-term papers with full solutions, one sheet and one paper for each course.
+Every lesson has fully worked examples, a section on the common exam question types, 10 exercises with hints and solutions written the way a full-marks exam answer would be, and a 7-question mini test at the end. The course finishes with six one-page formula sheets to print and six written end-of-term papers with full solutions, one sheet and one paper for each course. Last come five practice papers in each university exam style, so you get used to the pace of computer-based multiple choice in engineering and to the mixed multiple-choice and written papers of economics courses.
 
 ## A way to study each lesson that works
 

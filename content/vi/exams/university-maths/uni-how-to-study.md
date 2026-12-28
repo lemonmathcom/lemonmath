@@ -58,7 +58,7 @@ Lộ trình được xếp theo thứ tự các chương mà phần lớn trư�
 | Giải tích III, phần phương trình vi phân | Sáu bài từ [Phương trình vi phân cấp một tách biến và đẳng cấp](lesson:uni-ode-separable) đến [Phép biến đổi Laplace và ứng dụng giải phương trình vi phân](lesson:uni-ode-laplace) | 18.03 |
 | Toán rời rạc (ngành Công nghệ thông tin) | Tám bài từ [Các nguyên lí đếm và nguyên lí Dirichlet](lesson:uni-discrete-counting) đến [Thuật toán trên đồ thị: duyệt, đường đi ngắn nhất và cây khung nhỏ nhất](lesson:uni-discrete-graph-algorithms) | 6.1200 |
 
-Mỗi bài học có ví dụ giải đầy đủ, một mục tổng hợp các dạng bài thường gặp trong đề thi, 10 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có sáu tờ công thức một trang để in và sáu đề ôn cuối kì tự luận có lời giải chi tiết, mỗi học phần một tờ, một đề.
+Mỗi bài học có ví dụ giải đầy đủ, một mục tổng hợp các dạng bài thường gặp trong đề thi, 10 bài tập kèm gợi ý và lời giải trình bày như một bài thi được điểm tối đa, rồi một bài kiểm tra mini 7 câu ở cuối. Cuối lộ trình có sáu tờ công thức một trang để in và sáu đề ôn cuối kì tự luận có lời giải chi tiết, mỗi học phần một tờ, một đề. Sau cùng là năm đề luyện theo kiểu thi của từng nhóm trường, để bạn quen với nhịp làm bài trắc nghiệm trên máy của khối kĩ thuật và cách ra đề vừa trắc nghiệm vừa tự luận của khối kinh tế.
 
 ## Một cách học mỗi bài cho hiệu quả
 
