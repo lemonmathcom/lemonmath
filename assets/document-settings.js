@@ -207,8 +207,10 @@
       add(school, 'strong', institution.toLocaleUpperCase(language));
       if (institution) school.lastElementChild.className = 'lm-doc-authority';
       add(school, 'strong', details('school').toLocaleUpperCase(language));
-      if (showKind && kind !== 'test') add(school, 'strong', labels[kind]);
-      if (kind === 'test') {
+      // paper.js supplies noun for paginated exports. Static sheets keep their label.
+      const countWorksheet = isVi && showKind && kind === 'worksheet' && noun !== undefined;
+      if (showKind && kind !== 'test' && !countWorksheet) add(school, 'strong', labels[kind]);
+      if (kind === 'test' || countWorksheet) {
         add(school, 'em', '\u00a0');
         school.lastElementChild.className = 'lm-doc-page-count';
         const word = noun === undefined ? documentNoun(title, kind) : noun;
