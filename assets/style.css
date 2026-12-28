@@ -2525,13 +2525,14 @@ body:has(.print-lesson) .foot-print { display: none; }
 .hn-counts strong { color: var(--link); font-weight: 700; font-variant-numeric: tabular-nums; }
 .hn-head .hn-bank:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
 .home-new h2 { margin: 0; font-size: .9rem; color: var(--muted); letter-spacing: .02em; }
-.hn-list { list-style: none; margin: 0; padding: 0 4px 0 0; max-height: 9.6em; overflow-y: auto; font-size: .9rem; line-height: 1.6; overscroll-behavior: contain; }
-.hn-list li { display: flex; gap: 8px; min-width: 0; }
+/* "Mới bổ sung": the whole title shows, wrapping onto a second line when needed (28/12/2026, chủ dự án:
+   "làm sao hiển thị để người dùng sớm có đủ thông tin file"). "+ đáp án" never splits across lines. */
+.hn-list { list-style: none; margin: 0; padding: 0 4px 0 0; max-height: 13.2em; overflow-y: auto; font-size: .9rem; line-height: 1.4; overscroll-behavior: contain; }
+.hn-list li { display: flex; gap: 8px; min-width: 0; padding: 3px 0; }
+.hn-list li + li { border-top: 1px dashed var(--line); }
 .hn-list time { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
-.hn-list a { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
-.hn-list a:has(.hn-answer) { display: flex; }
-.hn-list .hn-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.hn-list .hn-answer { white-space: pre; flex: none; }
+.hn-list a { min-width: 0; overflow-wrap: anywhere; text-decoration: none; }
+.hn-list .hn-answer { white-space: nowrap; }
 .hn-list a:hover { text-decoration: underline; }
 .hn-all { margin: 4px 0 0; font-size: .85rem; text-align: right; }
 .home-new + .home-quick { margin-top: 18px; }
@@ -2542,7 +2543,6 @@ body:has(.print-lesson) .foot-print { display: none; }
   .home-simple .home-audiences a { min-height: 52px; padding: 8px 4px; font-size: 1.05rem; border-radius: 14px; }
   .home-simple .home-audiences a.home-continue { min-height: 36px; padding: 2px 4px; font-size: .95rem; }
   .home-new { margin-top: 14px; }
-  .hn-list a { white-space: nowrap; }
 }
 /* grade pages: "Ages 11–12 · about US Grade 6 …" (tools/world.js, 21/12/2026) */
 .world-line { margin: .25rem 0 0; font-size: .92rem; color: var(--muted); }
