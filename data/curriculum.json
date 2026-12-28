@@ -6722,6 +6722,51 @@
       ]
     },
     {
+      "id": "hinh-vao-10",
+      "group": "sets",
+      "only": "vi",
+      "forGrades": [
+        9
+      ],
+      "icon": "triangle",
+      "vi": "Chuyên đề hình ôn thi vào 10",
+      "en": "Grade 10 entrance exam: geometry",
+      "facts": {
+        "vi": "Các mô hình hình học hay gặp trong đề thi vào 10, mỗi ý có dòng nghĩ ngược và lời giải chi tiết.",
+        "en": "Common geometry models in the Vietnamese grade 10 entrance exam, in Vietnamese."
+      },
+      "summary": {
+        "vi": "Lời giải chỉ dùng góc nội tiếp, tam giác đồng dạng và định lí Pythagore, đọc được với mọi bộ sách.",
+        "en": "Vietnamese-only topic set."
+      },
+      "chapters": [
+        {
+          "id": "hv10-mo-hinh",
+          "icon": "triangle",
+          "vi": "Các mô hình hình học",
+          "en": "Geometry models",
+          "summary": {
+            "vi": "Hộp công cụ, cách nghĩ ngược và từng mô hình kèm ví dụ, bài luyện.",
+            "en": "Toolkit, working backwards and each model with examples and exercises."
+          },
+          "lessons": [
+            {
+              "id": "hv10-nen-tang",
+              "vi": "Hộp công cụ và cách nghĩ ngược",
+              "en": "Toolkit and working backwards",
+              "minutes": 30
+            },
+            {
+              "id": "hv10-tiep-tuyen",
+              "vi": "Mô hình hai tiếp tuyến và cát tuyến",
+              "en": "Two tangents and a secant",
+              "minutes": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "algebra-1",
       "group": "sets",
       "icon": "equation",
