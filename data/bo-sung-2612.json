@@ -105,6 +105,26 @@
      4
     ]
    ]
+  },
+  "cthkia": {
+   "grade": 12,
+   "title": "LemonMath · Luyện cuối kỳ I Toán 12 theo đề Cần Thơ mã 1004",
+   "href": "/vi/tai-lieu/luyen-hk1-toan-12-can-tho-1004-2026-2027/",
+   "info": "LemonMath biên soạn theo cấu trúc đề Cần Thơ mã 1004 năm học 2026–2027. Thời gian gợi ý 90 phút. Mỗi câu có lời giải ở cuối bài.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm nhiều lựa chọn",
+     12
+    ],
+    [
+     "Phần II. Trắc nghiệm đúng, sai",
+     4
+    ],
+    [
+     "Phần III. Trả lời ngắn",
+     6
+    ]
+   ]
   }
  },
  "questions": [
@@ -6587,6 +6607,450 @@
    "options": [],
    "answer": "100",
    "solution": "Gọi $x$ là số lần tăng. Doanh thu tính theo nghìn đồng là $(80+5x)(240-10x)=20000-50(x-4)^2$. Giá trị lớn nhất đạt khi $x=4$, nên giá vé là $80+5\\cdot4=100$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Góc giữa hai đường chéo có hướng",
+   "skill": "Góc giữa hai đường chéo có hướng",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hình lập phương $ABCD.A'B'C'D'$, góc giữa $\\overrightarrow{AC}$ và $\\overrightarrow{B'D'}$ bằng bao nhiêu?",
+   "options": [
+    "$45^\\circ$",
+    "$90^\\circ$",
+    "$135^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\overrightarrow{B'D'}=\\overrightarrow{BD}$ và hai đường chéo $AC,BD$ của hình vuông $ABCD$ vuông góc với nhau nên góc cần tìm là $90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Tích vô hướng khi đổi chiều một cạnh",
+   "skill": "Tích vô hướng khi đổi chiều một cạnh",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tứ diện đều $MNPQ$ có cạnh bằng $6$. Tính $\\overrightarrow{NM}\\cdot\\overrightarrow{MP}$.",
+   "options": [
+    "$18$",
+    "$-36$",
+    "$36$",
+    "$-18$"
+   ],
+   "answer": "D",
+   "solution": "Tam giác $MNP$ đều nên $\\widehat{NMP}=60^\\circ$. Đảo chiều vectơ thứ nhất, ta được $\\overrightarrow{NM}\\cdot\\overrightarrow{MP}=-6^2\\cos 60^\\circ=-18$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Đọc dấu đạo hàm trên một khoảng",
+   "skill": "Đọc dấu đạo hàm trên một khoảng",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $f$ có bảng xét dấu đạo hàm như sau. Trên khoảng nào hàm số nghịch biến? $\\begin{array}{c|ccccccccc}x&-\\infty&&-4&&-1&&3&&+\\infty\\\\\\hline f'(x)&&+&0&-&0&+&0&-&\\end{array}$",
+   "options": [
+    "$(-4;-1)$",
+    "$(-1;3)$",
+    "$(-\\infty;-4)$",
+    "$(-4;3)$"
+   ],
+   "answer": "A",
+   "solution": "Đạo hàm âm trên $(-4;-1)$ và $(3;+\\infty)$. Trong các khoảng đã cho, chỉ $(-4;-1)$ nằm trọn trong miền đạo hàm âm.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Ghép vectơ theo đường đi gấp khúc",
+   "skill": "Ghép vectơ theo đường đi gấp khúc",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình chóp $S.MNP$. Vectơ $\\overrightarrow{PN}-\\overrightarrow{MN}+\\overrightarrow{MS}$ bằng vectơ nào?",
+   "options": [
+    "$\\overrightarrow{SP}$",
+    "$\\overrightarrow{NS}$",
+    "$\\overrightarrow{PS}$",
+    "$\\overrightarrow{PM}$"
+   ],
+   "answer": "C",
+   "solution": "Thay $-\\overrightarrow{MN}$ bằng $\\overrightarrow{NM}$ rồi ghép theo đường đi từ $P$ qua $N,M$ đến $S$. Tổng bằng $\\overrightarrow{PS}$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Tìm giá trị lớn nhất của hàm bậc ba",
+   "skill": "Tìm giá trị lớn nhất của hàm bậc ba",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giá trị lớn nhất của $p(x)=x^3-3x^2-24x+9$ trên đoạn $[-3;5]$.",
+   "options": [
+    "$27$",
+    "$37$",
+    "$-71$",
+    "$45$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $p'(x)=3(x+2)(x-4)$. So sánh $p(-3)=27$, $p(-2)=37$, $p(4)=-71$ và $p(5)=-61$, ta được giá trị lớn nhất là $37$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Trung điểm của một thanh nối",
+   "skill": "Trung điểm của một thanh nối",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hệ $Oxyz$, hai đầu thanh nối là $U(-5;8;7)$ và $V(9;-4;3)$. Trung điểm của thanh có tọa độ nào?",
+   "options": [
+    "$(2;2;5)$",
+    "$(4;4;10)$",
+    "$(7;-6;-2)$",
+    "$(2;6;5)$"
+   ],
+   "answer": "A",
+   "solution": "Tọa độ trung điểm là trung bình cộng của từng cặp tọa độ tương ứng, tức $\\left(\\dfrac{-5+9}{2};\\dfrac{8-4}{2};\\dfrac{7+3}{2}\\right)=(2;2;5)$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Nhận biết khoảng đồng biến từ đồ thị",
+   "skill": "Nhận biết khoảng đồng biến từ đồ thị",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị hàm bậc ba $y=f(x)$ có hai điểm cực trị như hình. Hàm số đồng biến trên khoảng nào sau đây?\n\n<img src=\"/assets/img/ngan-hang/cthkia-mc7.svg\" alt=\"MC7\" width=\"320\">",
+   "options": [
+    "$(0;2)$",
+    "$(-1;1)$",
+    "$(0;+\\infty)$",
+    "$(2;+\\infty)$"
+   ],
+   "answer": "D",
+   "solution": "Từ trái sang phải, đồ thị đi lên đến $x=0$, đi xuống đến $x=2$ rồi lại đi lên. Hàm số đồng biến trên $(-\\infty;0)$ và $(2;+\\infty)$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Tọa độ của tổ hợp vectơ đơn vị",
+   "skill": "Tọa độ của tổ hợp vectơ đơn vị",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hệ trục $Oxyz$ với cơ sở chuẩn, cho $\\vec u=4\\vec j-3(\\vec k-2\\vec i)$. Tọa độ của $\\vec u$ là bộ nào?",
+   "options": [
+    "$(-6;4;-3)$",
+    "$(4;-3;6)$",
+    "$(6;4;-3)$",
+    "$(6;-3;4)$"
+   ],
+   "answer": "C",
+   "solution": "Khai triển và sắp xếp theo thứ tự các trục ta có $\\vec u=6\\vec i+4\\vec j-3\\vec k$, nên tọa độ là $(6;4;-3)$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Khoảng biến thiên của khối lượng bưu kiện",
+   "skill": "Khoảng biến thiên của khối lượng bưu kiện",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khối lượng bưu kiện tính theo gam được ghép thành các nhóm $[120;160),[160;200),[200;240),[240;280)$ với tần số lần lượt là $5,11,9,3$. Khoảng biến thiên của mẫu ghép nhóm bằng bao nhiêu gam?",
+   "options": [
+    "$160$",
+    "$120$",
+    "$40$",
+    "$280$"
+   ],
+   "answer": "A",
+   "solution": "Lấy đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu, được $R=280-120=160$ gam.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Chiếu vuông góc lên trục thẳng đứng",
+   "skill": "Chiếu vuông góc lên trục thẳng đứng",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hệ $Oxyz$, một cảm biến đặt tại $K(-8;7;-5)$. Hình chiếu vuông góc của $K$ lên trục $Oz$ có tọa độ nào?",
+   "options": [
+    "$(-8;7;0)$",
+    "$(0;0;5)$",
+    "$(0;7;0)$",
+    "$(0;0;-5)$"
+   ],
+   "answer": "D",
+   "solution": "Hình chiếu lên $Oz$ giữ nguyên cao độ của $K$ và có hai tọa độ đầu bằng không. Điểm cần tìm là $(0;0;-5)$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Phương sai của thời gian xử lý đơn hàng",
+   "skill": "Phương sai của thời gian xử lý đơn hàng",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian xử lý đơn hàng tính theo phút được chia thành các nhóm $[2;4),[4;6),[6;8),[8;10)$ với tần số tương ứng $2,5,8,5$. Phương sai của mẫu ghép nhóm bằng bao nhiêu?",
+   "options": [
+    "$1{,}85$",
+    "$3{,}44$",
+    "$3{,}62$",
+    "$6{,}6$"
+   ],
+   "answer": "B",
+   "solution": "Các giá trị đại diện là $3,5,7,9$. Tổng tần số là $20$ và trung bình là $\\bar x=\\dfrac{132}{20}=6{,}6$. Phương sai bằng $\\dfrac{2\\cdot 3^2+5\\cdot5^2+8\\cdot7^2+5\\cdot9^2}{20}-6{,}6^2=3{,}44$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Phân tích vectơ nối hai đỉnh của hình hộp",
+   "skill": "Phân tích vectơ nối hai đỉnh của hình hộp",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hình hộp $ABCD.A'B'C'D'$, đặt $\\vec u=\\overrightarrow{AB},\\vec v=\\overrightarrow{AD},\\vec w=\\overrightarrow{AA'}$. Biểu thức nào bằng $\\overrightarrow{D'B}$?",
+   "options": [
+    "$\\vec u+\\vec v-\\vec w$",
+    "$\\vec v-\\vec u+\\vec w$",
+    "$\\vec u-\\vec v-\\vec w$",
+    "$\\vec u-\\vec v+\\vec w$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\overrightarrow{AD'}=\\vec v+\\vec w$ nên $\\overrightarrow{D'B}=\\overrightarrow{AB}-\\overrightarrow{AD'}=\\vec u-\\vec v-\\vec w$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tiệm cận và biến thiên của hàm phân thức",
+   "skill": "Tiệm cận và biến thiên của hàm phân thức",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho hàm số $f(x)=\\dfrac{x^2+x+2}{x-1}$. Xét tính đúng sai của từng khẳng định.",
+   "options": [
+    "Tiệm cận đứng là $x=1$.",
+    "Tiệm cận xiên là $y=x+1$.",
+    "Tâm đối xứng của đồ thị là $I(1;3)$.",
+    "Hàm số nghịch biến trên $(-1;3)$."
+   ],
+   "answer": "TFTF",
+   "solution": "a) Đúng. Tại $x=1$, mẫu bằng không còn tử bằng $4$. b) Sai. Chia đa thức được $f(x)=x+2+\\dfrac4{x-1}$ nên tiệm cận xiên là $y=x+2$. c) Đúng. Hai tiệm cận cắt nhau tại $I(1;3)$ và $f(1+t)+f(1-t)=6$ với $t\\ne0$. d) Sai. Hàm số không xác định tại $1$, dù $f'(x)=1-\\dfrac4{(x-1)^2}$ âm trên từng khoảng $(-1;1)$ và $(1;3)$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Đọc cực trị và số giao điểm từ bảng biến thiên",
+   "skill": "Đọc cực trị và số giao điểm từ bảng biến thiên",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Hàm bậc ba $y=f(x)$ có bảng biến thiên dưới đây. Xét từng khẳng định.\n\n<img src=\"/assets/img/ngan-hang/cthkia-tf2.svg\" alt=\"TF2\" width=\"400\">",
+   "options": [
+    "Hàm số đạt cực tiểu tại $x=-2$.",
+    "Giá trị cực tiểu bằng $-3$.",
+    "Hàm số đồng biến trên $(-2;1)$.",
+    "Phương trình $f(x)=2$ có ba nghiệm phân biệt."
+   ],
+   "answer": "FTFT",
+   "solution": "a) Sai. Tại $-2$, đạo hàm đổi dấu từ dương sang âm nên hàm số đạt cực đại. b) Đúng. Giá trị tại điểm cực tiểu $x=1$ là $-3$. c) Sai. Đạo hàm âm trên $(-2;1)$. d) Đúng. Vì $-3<2<5$, đường thẳng $y=2$ cắt mỗi nhánh đơn điệu của đồ thị tại đúng một điểm.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Khảo sát hàm phân thức bậc nhất",
+   "skill": "Khảo sát hàm phân thức bậc nhất",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "NB",
+    "NB",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $g(x)=\\dfrac{3x+5}{x+1}$. Xét từng khẳng định về hàm số và đồ thị.",
+   "options": [
+    "Tập xác định là $\\mathbb R\\setminus\\{1\\}$.",
+    "Đồ thị có tiệm cận ngang $y=3$.",
+    "Hàm số không có điểm cực trị.",
+    "Đường thẳng $y=x+4$ cắt đồ thị tại hai điểm phân biệt."
+   ],
+   "answer": "FTTT",
+   "solution": "a) Sai. Mẫu bằng không tại $x=-1$. b) Đúng. Từ $g(x)=3+\\dfrac2{x+1}$ suy ra giới hạn ở hai phía vô cực đều bằng $3$. c) Đúng. Đạo hàm $g'(x)=-\\dfrac2{(x+1)^2}$ luôn âm trên tập xác định. d) Đúng. Phương trình giao điểm tương đương $(x+1)^2=2$ nên có hai nghiệm $-1\\pm\\sqrt2$ đều hợp lệ.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Vectơ trong hình chóp đáy vuông",
+   "skill": "Vectơ trong hình chóp đáy vuông",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$, hình chóp tứ giác đều $S.ABCD$ có tâm đáy $O$, $A(3;0;0)$, $B(0;3;0)$ và $S(0;0;4)$. Xét từng khẳng định.",
+   "options": [
+    "$C(-3;0;0)$.",
+    "Độ dài cạnh $SB$ bằng $5$.",
+    "$\\overrightarrow{SA}+\\overrightarrow{SC}=(0;0;8)$.",
+    "$\\overrightarrow{AB}\\cdot\\overrightarrow{SD}=9$."
+   ],
+   "answer": "TTFF",
+   "solution": "a) Đúng. Vì $O$ là trung điểm của $AC$ nên $C(-3;0;0)$. b) Đúng. Ta có $SB=\\sqrt{3^2+4^2}=5$. c) Sai. Tổng bằng $2\\overrightarrow{SO}=(0;0;-8)$. d) Sai. Do $D(0;-3;0)$ nên $\\overrightarrow{AB}=(-3;3;0)$ và $\\overrightarrow{SD}=(0;-3;-4)$. Tích vô hướng bằng $-9$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đường cáp ngắn nhất qua mặt phẳng",
+   "skill": "Đường cáp ngắn nhất qua mặt phẳng",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$, hai đầu cáp là $A(1;2;7)$ và $B(10;4;1)$. Cáp gồm hai đoạn thẳng nối qua khớp $M(a;0;c)$ trên mặt phẳng $(Oxz)$. Khi tổng chiều dài cáp nhỏ nhất, tính $3a+2c$.",
+   "options": [],
+   "answer": "22",
+   "solution": "Phản xạ $A$ qua $(Oxz)$ được $A'(1;-2;7)$. Ta có $AM+MB=A'M+MB\\ge A'B$. Dấu bằng xảy ra khi $M$ là giao điểm của đoạn $A'B$ với $(Oxz)$. Trên đoạn này, tọa độ có dạng $(1+9t;-2+6t;7-6t)$. Tung độ bằng không cho $t=\\dfrac13$, nên $M(4;0;5)$ và $3a+2c=22$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khoảng cách từ máy thu đến đèn treo",
+   "skill": "Khoảng cách từ máy thu đến đèn treo",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hệ $Oxyz$ tính theo mét với trục $Oz$ hướng lên, đèn $P$ treo thẳng đứng dưới móc $H(5;4;4)$ và cách móc $0{,}5$ mét. Máy thu đặt tại $R(2;0;2)$. Tính khoảng cách $RP$ theo mét, làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "5,22",
+   "solution": "Đèn thấp hơn móc nên $P(5;4;3{,}5)$. Vậy $RP=\\sqrt{(5-2)^2+(4-0)^2+(3{,}5-2)^2}=\\sqrt{27{,}25}\\approx5{,}22$ mét.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Độ lệch chuẩn của thời gian bơi",
+   "skill": "Độ lệch chuẩn của thời gian bơi",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian bơi một lượt tính theo giây của $30$ học sinh có các nhóm $[10;12),[12;14),[14;16),[16;18),[18;20)$ với tần số lần lượt là $3,6,12,6,3$. Tính độ lệch chuẩn của mẫu ghép nhóm theo giây, làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "2,19",
+   "solution": "Các trung điểm $11,13,15,17,19$ có tần số đối xứng nên trung bình bằng $15$. Phương sai là $\\dfrac{2\\cdot3\\cdot4^2+2\\cdot6\\cdot2^2}{30}=4{,}8$. Độ lệch chuẩn bằng $\\sqrt{4{,}8}\\approx2{,}19$ giây.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tối ưu chiều dài khung lăng trụ",
+   "skill": "Tối ưu chiều dài khung lăng trụ",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khung trưng bày dạng lăng trụ đứng đáy ngũ giác đều có diện tích xung quanh $1440$ xăng-ti-mét vuông. Dùng cùng một loại thanh làm tất cả các cạnh, bỏ qua hao hụt. Để tổng chiều dài các thanh nhỏ nhất, cạnh đáy phải dài bao nhiêu xăng-ti-mét?",
+   "options": [],
+   "answer": "12",
+   "solution": "Gọi cạnh đáy và chiều cao là $a,h>0$. Từ $5ah=1440$ suy ra $h=\\dfrac{288}{a}$. Tổng chiều dài là $10a+5h=10a+\\dfrac{1440}{a}\\ge 2\\sqrt{10\\cdot1440}=240$. Dấu bằng khi $10a=\\dfrac{1440}{a}$, tức $a=12$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tích hai giá trị cực trị",
+   "skill": "Tích hai giá trị cực trị",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tích giá trị cực đại và giá trị cực tiểu của hàm số $y=x^3-12x+7$.",
+   "options": [],
+   "answer": "-207",
+   "solution": "Đạo hàm $y'=3(x-2)(x+2)$ đổi dấu từ dương sang âm tại $-2$ và từ âm sang dương tại $2$. Giá trị cực đại là $23$, giá trị cực tiểu là $-9$. Tích bằng $23\\cdot(-9)=-207$.",
+   "variant": false
+  },
+  {
+   "code": "cthkia",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tối ưu sản lượng khi có chi phí cố định",
+   "skill": "Tối ưu sản lượng khi có chi phí cố định",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xưởng bán hết $x$ sản phẩm mỗi tháng với $x$ nguyên và $0\\le x\\le1200$. Doanh thu là $R(x)=-3x^2+4740x$ và tổng chi phí là $C(x)=420x+95000$, cùng tính bằng nghìn đồng. Xưởng nên sản xuất bao nhiêu sản phẩm mỗi tháng để lợi nhuận lớn nhất?",
+   "options": [],
+   "answer": "720",
+   "solution": "Lợi nhuận là $R(x)-C(x)=-3x^2+4320x-95000=-3(x-720)^2+1460200$. Bình phương nhỏ nhất bằng không tại $x=720$. Đây là số nguyên thuộc khoảng sản lượng cho phép.",
    "variant": false
   }
  ]
