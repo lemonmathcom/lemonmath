@@ -1,6 +1,8 @@
 """Hình của bộ Chuyên đề hình ôn thi vào 10 (content/vi/exams/hinh-vao-10/).
 Dùng chung bút vẽ của hinh_hoc.py. Mọi điểm tính bằng toạ độ từ đề; điều cần chứng minh được thử lại bằng số (ok) trước khi ghi hình.
-python3 tools/goi-luyen/hinh_vao10.py   -> vẽ lại assets/img/hinh-vao-10/*.svg"""
+python3 tools/goi-luyen/hinh_vao10.py   -> vẽ lại assets/img/hinh-vao-10/*.svg và chép bản tiếng Việt sang content/en (textlang: vi)
+Bộ chỉ có tiếng Việt (only: "vi" trong data/curriculum.json); bản tiếng Anh chỉ để bản dựng đủ hai thứ tiếng, không liệt kê, noindex.
+Chỉ sửa bản tiếng Việt rồi chạy lại script này."""
 import math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hinh_hoc as h
@@ -77,7 +79,32 @@ Fig('tt-6', 'Từ M kẻ hai tiếp tuyến MC, MD và cát tuyến MAB tới đ
     .pts(M=M, C=C, D=D, O=O, A=A, B=B, I=I, H=H, E=E, S=S, K=K).circ('O', R).seg('M-C M-D M-O').ln('M', 'B', 0, .25).seg('C-E O-E M-E', INK, 2).seg('E-H', GREY, 1.6)\
     .seg('O-K', BLUE, 2).right('O K M', 'O I M', 'M H C')
 
+EN = {
+    'hv10-nen-tang': ('Grade 10 entrance geometry: toolkit and working backwards', 'Opening page of a Vietnamese-language geometry set for the grade 10 entrance exam: the toolkit used in every solution and how to work backwards.'),
+    'hv10-tiep-tuyen': ('Grade 10 entrance geometry: two tangents and a secant', 'Vietnamese-language geometry set for the grade 10 entrance exam: two tangents and a secant from an outside point, with worked examples and exercises.'),
+}
+NOTE = """:::note In Vietnamese
+This topic set prepares students for Vietnam's grade 10 entrance exam, so it is written in Vietnamese only.
+:::
+
+"""
+def english():
+    import re
+    src = os.path.join(h.ROOT, 'content', 'vi', 'exams', 'hinh-vao-10'); dst = src.replace(os.sep + 'vi' + os.sep, os.sep + 'en' + os.sep)
+    os.makedirs(dst, exist_ok=True)
+    for name in sorted(os.listdir(src)):
+        if not name.endswith('.md'): continue
+        key = name[:-3]
+        if key not in EN: raise SystemExit('Thiếu tên tiếng Anh cho ' + key + ' (thêm vào EN trong hinh_vao10.py)')
+        text = open(os.path.join(src, name), encoding='utf-8').read()
+        m = re.match(r'^---\n(.*?)\n---\n\n?(.*)$', text, re.S); front, body = m.group(1), m.group(2)
+        front = re.sub(r'^title: .*$', 'title: "%s"' % EN[key][0], front, count=1, flags=re.M)
+        front = re.sub(r'^description: .*$', 'description: "%s"' % EN[key][1], front, count=1, flags=re.M)
+        out = '---\n' + front + '\ntextlang: vi\n---\n\n' + NOTE + '<div lang="vi">\n\n' + body.rstrip('\n') + '\n\n</div>\n'
+        open(os.path.join(dst, name), 'w', encoding='utf-8', newline='\n').write(out)
+
 if __name__ == '__main__':
+    english()
     os.makedirs(OUT, exist_ok=True)
     for f in ALL: open(os.path.join(OUT, f.name + '.svg'), 'w', encoding='utf-8', newline='\n').write(f.svg())
     print('Đã vẽ %d hình.' % len(ALL))
