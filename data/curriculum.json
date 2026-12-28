@@ -6913,12 +6913,12 @@
       "vi": "Toán đại học năm nhất",
       "en": "First-year university maths",
       "facts": {
-        "vi": "Giải tích 1 và Đại số tuyến tính của học kì đầu, xếp theo đề cương các trường kĩ thuật và kinh tế.",
-        "en": "Calculus 1 and linear algebra for your first term, in the order engineering and economics courses teach them."
+        "vi": "Giải tích 1, Đại số tuyến tính và Xác suất thống kê của năm nhất, xếp theo đề cương các trường kĩ thuật và kinh tế.",
+        "en": "Calculus 1, linear algebra and probability and statistics for your first year, in the order engineering and economics courses teach them."
       },
       "summary": {
-        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, tờ công thức và đề ôn cuối kì có lời giải.",
-        "en": "A bridge from Grade 12, 11 calculus lessons, 10 linear algebra lessons, formula sheets and end-of-term papers with solutions."
+        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Xác suất thống kê, tờ công thức và đề ôn cuối kì có lời giải.",
+        "en": "A bridge from Grade 12, 11 calculus lessons, 10 linear algebra lessons, 9 probability and statistics lessons, formula sheets and end-of-term papers with solutions."
       },
       "chapters": [
         {
@@ -7134,6 +7134,84 @@
               "vi": "Dạng toàn phương",
               "en": "Quadratic forms",
               "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "uni-probability",
+          "icon": "dice",
+          "vi": "Xác suất",
+          "en": "Probability",
+          "summary": {
+            "vi": "Biến cố, xác suất có điều kiện và Bayes, biến ngẫu nhiên rời rạc và liên tục, các phân phối thường gặp, biến ngẫu nhiên hai chiều và định lí giới hạn trung tâm.",
+            "en": "Events, conditional probability and Bayes, discrete and continuous random variables, the common distributions, two-dimensional random variables and the central limit theorem."
+          },
+          "lessons": [
+            {
+              "id": "uni-prob-events",
+              "vi": "Biến cố và xác suất",
+              "en": "Events and probability",
+              "minutes": 50
+            },
+            {
+              "id": "uni-prob-conditional-bayes",
+              "vi": "Xác suất có điều kiện và công thức Bayes",
+              "en": "Conditional probability and Bayes' formula",
+              "minutes": 55
+            },
+            {
+              "id": "uni-prob-discrete-rv",
+              "vi": "Biến ngẫu nhiên rời rạc",
+              "en": "Discrete random variables",
+              "minutes": 50
+            },
+            {
+              "id": "uni-prob-continuous-rv",
+              "vi": "Biến ngẫu nhiên liên tục",
+              "en": "Continuous random variables",
+              "minutes": 55
+            },
+            {
+              "id": "uni-prob-distributions",
+              "vi": "Các phân phối xác suất thường gặp",
+              "en": "Common probability distributions",
+              "minutes": 60
+            },
+            {
+              "id": "uni-prob-2d-rv",
+              "vi": "Biến ngẫu nhiên hai chiều",
+              "en": "Two-dimensional random variables",
+              "minutes": 55
+            },
+            {
+              "id": "uni-prob-clt",
+              "vi": "Luật số lớn và định lí giới hạn trung tâm",
+              "en": "The law of large numbers and the central limit theorem",
+              "minutes": 55
+            }
+          ]
+        },
+        {
+          "id": "uni-statistics",
+          "icon": "chart",
+          "vi": "Thống kê",
+          "en": "Statistics",
+          "summary": {
+            "vi": "Mẫu và ước lượng tham số bằng khoảng tin cậy, kiểm định giả thuyết cho trung bình và tỉ lệ: phần quyết định điểm cuối kì Xác suất thống kê.",
+            "en": "Samples and confidence intervals, hypothesis tests for means and proportions: the part that decides the end-of-term Probability and Statistics mark."
+          },
+          "lessons": [
+            {
+              "id": "uni-stat-estimation",
+              "vi": "Mẫu thống kê và ước lượng tham số",
+              "en": "Samples and parameter estimation",
+              "minutes": 60
+            },
+            {
+              "id": "uni-stat-testing",
+              "vi": "Kiểm định giả thuyết thống kê",
+              "en": "Hypothesis testing",
+              "minutes": 60
             }
           ]
         },
