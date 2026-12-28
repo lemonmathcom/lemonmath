@@ -89,6 +89,11 @@
    "title": "Đề thi thử tốt nghiệp THPT môn Toán theo mã 104 của Bộ GDĐT năm 2025",
    "grade": 0,
    "href": "/vi/tai-lieu/thi-thu-toan-theo-ma-104-2025/"
+  },
+  "ldhkia": {
+   "title": "LemonMath · Luyện cuối kỳ I Toán 12 theo cấu trúc đề Lâm Đồng 2026–2027",
+   "grade": 12,
+   "href": ""
   }
  },
  "questions": [
@@ -6255,6 +6260,322 @@
    "options": [],
    "answer": "$a=-b$ hoặc $b=-c$ hoặc $c=-a$.",
    "solution": "Khai triển theo tổng $(a+b)+c$, rồi trừ $a^3+b^3+c^3$, ta được\n\n$$\\begin{aligned}\n&(a+b+c)^3-a^3-b^3-c^3\\\\\n&=3ab(a+b)+3c(a+b)^2+3c^2(a+b)\\\\\n&=3(a+b)(ab+ac+bc+c^2)\\\\\n&=3(a+b)(a+c)(b+c).\n\\end{aligned}$$\n\nTheo giả thiết, vế trái bằng 0. Một trong ba thừa số $a+b,a+c,b+c$ phải bằng 0. Hai số trong tổng đó là hai số đối nhau.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "So sánh giá trị tại hai đầu mút và điểm dừng",
+   "skill": "So sánh giá trị tại hai đầu mút và điểm dừng",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị nhỏ nhất của $f(x)=x^3-3x+4$ trên đoạn $[-3;2]$ bằng bao nhiêu?",
+   "options": [
+    "$2$",
+    "$6$",
+    "$-14$",
+    "$-3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $f'(x)=3(x^2-1)$, bằng $0$ tại $x=\\pm1$. Các giá trị $f(-3),f(-1),f(1),f(2)$ lần lượt là $-14,6,2,6$. Vậy giá trị nhỏ nhất là $-14$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Tìm tiệm cận xiên bằng phép chia đa thức",
+   "skill": "Tìm tiệm cận xiên bằng phép chia đa thức",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị hàm số $y=\\dfrac{2x^2-7x+9}{x-2}$ có tiệm cận xiên nào?",
+   "options": [
+    "$y=2x-3$",
+    "$y=2x+3$",
+    "$y=2x-7$",
+    "$y=x-2$"
+   ],
+   "answer": "A",
+   "solution": "Chia tử cho mẫu được $y=2x-3+\\dfrac{3}{x-2}$. Khi $x\\to\\pm\\infty$, phân thức cuối tiến tới $0$, nên tiệm cận xiên là $y=2x-3$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Chiếu một điểm lên mặt phẳng tọa độ",
+   "skill": "Chiếu một điểm lên mặt phẳng tọa độ",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, hình chiếu vuông góc của $P(-6;5;-8)$ lên mặt phẳng $(Oyz)$ là điểm nào?",
+   "options": [
+    "$(0;0;-8)$",
+    "$(-6;0;-8)$",
+    "$(-6;5;0)$",
+    "$(0;5;-8)$"
+   ],
+   "answer": "D",
+   "solution": "Đường vuông góc với $(Oyz)$ song song với trục $Ox$. Giữ nguyên tung độ và cao độ, đặt hoành độ bằng $0$, ta được $(0;5;-8)$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Nhận dạng hàm bậc ba từ các giao điểm",
+   "skill": "Nhận dạng hàm bậc ba từ các giao điểm",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị một hàm bậc ba cắt trục hoành tại các điểm có hoành độ $-2,0,2$ và đi qua $M(1;6)$. Hàm số nào thỏa mãn?",
+   "options": [
+    "$y=x^3-4x$",
+    "$y=-2x^3+8x$",
+    "$y=-x^3+4x$",
+    "$y=2x^3-8x$"
+   ],
+   "answer": "B",
+   "solution": "Ba nghiệm cho dạng $y=ax(x-2)(x+2)$. Thay tọa độ $M$ được $-3a=6$, suy ra $a=-2$. Khai triển được $y=-2x^3+8x$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Xác định tâm mặt bên bằng vectơ",
+   "skill": "Xác định tâm mặt bên bằng vectơ",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Điểm $N$ thỏa mãn $\\overrightarrow{AN}=\\overrightarrow{AD}+\\dfrac12(\\overrightarrow{AB}+\\overrightarrow{AA'})$. Điểm $N$ là tâm của mặt nào?",
+   "options": [
+    "$ABB'A'$",
+    "$DCC'D'$",
+    "$BCC'B'$",
+    "$A'B'C'D'$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\overrightarrow{DN}=\\dfrac12(\\overrightarrow{DC}+\\overrightarrow{DD'})=\\dfrac12\\overrightarrow{DC'}$. Do đó $N$ là trung điểm đường chéo $DC'$ của mặt $DCC'D'$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Nhân vectơ với số âm",
+   "skill": "Nhân vectơ với số âm",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong $Oxyz$, cho $\\vec u=(-3;4;1)$. Tọa độ của $-3\\vec u$ là bộ nào?",
+   "options": [
+    "$(9;-12;-3)$",
+    "$(9;12;-3)$",
+    "$(-9;12;3)$",
+    "$(-6;1;-2)$"
+   ],
+   "answer": "A",
+   "solution": "Nhân từng tọa độ với $-3$ ta được $-3\\vec u=((-3)(-3);-3\\cdot4;-3\\cdot1)=(9;-12;-3)$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Khôi phục đầu mút khi biết trung điểm",
+   "skill": "Khôi phục đầu mút khi biết trung điểm",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $Oxyz$, đoạn $AB$ có trung điểm $I(3;-2;4)$ và $A(-1;6;2)$. Tìm tọa độ $B$.",
+   "options": [
+    "$(5;2;10)$",
+    "$(4;-8;2)$",
+    "$(1;2;3)$",
+    "$(7;-10;6)$"
+   ],
+   "answer": "D",
+   "solution": "Từ công thức trung điểm suy ra $x_B=2x_I-x_A=7$, $y_B=2y_I-y_A=-10$ và $z_B=2z_I-z_A=6$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Tính tích vô hướng từ tọa độ",
+   "skill": "Tính tích vô hướng từ tọa độ",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong $Oxyz$, cho $\\vec a=(3;-4;2)$ và $\\vec b=(-2;1;7)$. Tính $\\vec a\\cdot\\vec b$.",
+   "options": [
+    "$24$",
+    "$-4$",
+    "$4$",
+    "$12$"
+   ],
+   "answer": "C",
+   "solution": "Cộng các tích tọa độ tương ứng ta có $\\vec a\\cdot\\vec b=3(-2)+(-4)\\cdot1+2\\cdot7=-6-4+14=4$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Xác định tham số để hai vectơ vuông góc",
+   "skill": "Xác định tham số để hai vectơ vuông góc",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $Oxyz$, hai vectơ $\\vec u=(2;m;-3)$ và $\\vec v=(4;2;6)$ vuông góc với nhau. Tìm $m$.",
+   "options": [
+    "$-5$",
+    "$-13$",
+    "$13$",
+    "$5$"
+   ],
+   "answer": "D",
+   "solution": "Điều kiện vuông góc là $\\vec u\\cdot\\vec v=0$, tức $8+2m-18=0$. Giải phương trình được $m=5$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Đọc tọa độ theo cơ sở chuẩn",
+   "skill": "Đọc tọa độ theo cơ sở chuẩn",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hệ trục $Oxyz$ với các vectơ đơn vị $\\vec i,\\vec j,\\vec k$, vectơ $\\vec w=5\\vec k-7\\vec i$ có tọa độ nào?",
+   "options": [
+    "$(-7;0;5)$",
+    "$(-7;5;0)$",
+    "$(5;0;-7)$",
+    "$(0;-7;5)$"
+   ],
+   "answer": "A",
+   "solution": "Sắp xếp theo thứ tự ba trục được $\\vec w=-7\\vec i+0\\vec j+5\\vec k$. Vậy tọa độ là $(-7;0;5)$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Tìm tứ phân vị thứ ba từ khoảng tứ phân vị",
+   "skill": "Tìm tứ phân vị thứ ba từ khoảng tứ phân vị",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một mẫu số liệu ghép nhóm có $Q_1=18{,}7$ và khoảng tứ phân vị bằng $9{,}6$. Giá trị $Q_3$ là bao nhiêu?",
+   "options": [
+    "$14{,}15$",
+    "$9{,}1$",
+    "$28{,}3$",
+    "$37{,}9$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\Delta_Q=Q_3-Q_1$ nên $Q_3=18{,}7+9{,}6=28{,}3$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Đổi phương sai sang độ lệch chuẩn",
+   "skill": "Đổi phương sai sang độ lệch chuẩn",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương sai của thời gian hoàn thành một bài tập trong một mẫu ghép nhóm là $6{,}76$ phút bình phương. Độ lệch chuẩn bằng bao nhiêu phút?",
+   "options": [
+    "$3{,}38$",
+    "$2{,}6$",
+    "$6{,}76$",
+    "$45{,}6976$"
+   ],
+   "answer": "B",
+   "solution": "Độ lệch chuẩn là căn bậc hai không âm của phương sai, do đó $s=\\sqrt{6{,}76}=2{,}6$ phút.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "sa13",
+   "type": "sa",
+   "title": "Dự đoán vị trí khi chuyển động thẳng đều",
+   "skill": "Dự đoán vị trí khi chuyển động thẳng đều",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$ với đơn vị mét, một thiết bị bay thẳng đều từ $A(2;-5;7)$ tới $B(14;3;11)$ trong $4$ giây. Sau khi qua $B$ đúng $5$ giây, thiết bị ở $M(a;b;c)$. Tính $a-b+2c$.",
+   "options": [],
+   "answer": "48",
+   "solution": "Vectơ vận tốc bằng $\\dfrac14\\overrightarrow{AB}=(3;2;1)$ mét mỗi giây. Sau $5$ giây kể từ $B$, thiết bị ở $(29;13;16)$. Vậy $29-13+2\\cdot16=48$.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "sa14",
+   "type": "sa",
+   "title": "Nội suy hai tứ phân vị của thời gian chờ",
+   "skill": "Nội suy hai tứ phân vị của thời gian chờ",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thời gian chờ của $40$ khách được chia thành các nhóm $[0;5)$, $[5;10)$, $[10;15)$, $[15;20)$ phút với tần số lần lượt là $4,12,20,4$. Tính khoảng tứ phân vị của mẫu ghép nhóm theo phút.",
+   "options": [],
+   "answer": "6",
+   "solution": "Tần số tích lũy là $4,16,36,40$. Nội suy ở vị trí $10$ và $30$ được $Q_1=5+5\\cdot\\dfrac{10-4}{12}=7{,}5$ và $Q_3=10+5\\cdot\\dfrac{30-16}{20}=13{,}5$. Hiệu bằng $6$ phút.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "sa15",
+   "type": "sa",
+   "title": "Tìm khoảng cách ngắn nhất đến trạm đo",
+   "skill": "Tìm khoảng cách ngắn nhất đến trạm đo",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $Oxyz$ với đơn vị mét, tại giây thứ $t$ kể từ lúc xuất phát, một rô-bốt ở $M(2t;3t;4)$ với $0\\le t\\le 10$. Khoảng cách nhỏ nhất từ rô-bốt đến trạm $S(11;10;4)$ bằng bao nhiêu mét (làm tròn đến hàng phần mười)?",
+   "options": [],
+   "answer": "3,6",
+   "solution": "Ta có $SM^2=(2t-11)^2+(3t-10)^2=13(t-4)^2+13$. Giá trị nhỏ nhất đạt tại $t=4$. Vậy $SM_{\\min}=\\sqrt{13}\\approx 3{,}6$ mét.",
+   "variant": false
+  },
+  {
+   "code": "ldhkia",
+   "anchor": "sa16",
+   "type": "sa",
+   "title": "Tối ưu doanh thu bán vé",
+   "skill": "Tối ưu doanh thu bán vé",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một rạp có $300$ chỗ. Khi giá vé là $80$ nghìn đồng, rạp bán được $240$ vé. Mỗi lần tăng giá thêm $5$ nghìn đồng, số vé bán được giảm $10$. Rạp có thể tăng từ $0$ đến $24$ lần theo quy luật này. Giá vé nào cho doanh thu lớn nhất, tính bằng nghìn đồng?",
+   "options": [],
+   "answer": "100",
+   "solution": "Gọi $x$ là số lần tăng. Doanh thu tính theo nghìn đồng là $(80+5x)(240-10x)=20000-50(x-4)^2$. Giá trị lớn nhất đạt khi $x=4$, nên giá vé là $80+5\\cdot4=100$ nghìn đồng.",
    "variant": false
   }
  ]
