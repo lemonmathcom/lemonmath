@@ -921,10 +921,40 @@ function examsPage(lang, intro) {
   }), intro.modified);
 }
 
+
+// Record the first appearance of each paper, not the last change to the shared file.
+let schoolList;
+function recentSchoolDocs() {
+  if (schoolList) return schoolList;
+  const days = new Map();
+  const file = 'data/bo-sung-2612.json';
+  const vietnamDay = stamp => new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10);
+  try {
+    const log = execFileSync('git', ['log', '--format=@%cI', '-U0', '--no-color', '--', file],
+      { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore','pipe','ignore'] });
+    let day;
+    for (const line of log.split('\n')) {
+      if (/^@\d{4}-/.test(line)) day = vietnamDay(line.slice(1));
+      const match = /^\+\s*"href"\s*:\s*"([^"]+)"/.exec(line);
+      if (day && match) days.set(match[1], day);
+    }
+  } catch (err) { console.warn('Paper history unavailable:', err.message); }
+  const initial = new Set(['ptkhta','badinh','tn5tnh','tn26fc','tn26fd','tn26fe','tn26ff','ldhkia']);
+  const dec28 = new Set(['cthkia','ntkhia','tvqhia','tqhkia','nbkhia','vnblla']);
+  const stamp = gitDate(file);
+  const fallback = stamp ? vietnamDay(stamp) : '2026-12-28';
+  schoolList = Object.entries(schoolDocs()).reverse().map(([code, doc]) => {
+    const first = days.get(doc.href);
+    const date = doc.added || (dec28.has(code) ? '2026-12-28' :
+      initial.has(code) ? (first && first < '2026-12-28' ? first : '2026-12-26') : first || fallback);
+    return { ...doc, date };
+  }).sort((a,b) => b.date.localeCompare(a.date));
+  return schoolList;
+}
 function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
 function schoolPaperLinks() {
   return '<details class="box"><summary>Đề Toán lớp 5, lớp 8 và khảo sát tốt nghiệp THPT có lời giải</summary><ul>' +
-    Object.values(schoolDocs()).map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
+    recentSchoolDocs().map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
 }
 function schoolPapers() {
   const { questions } = require('./question-bank').vietnamesePapers(grades, true);
@@ -1152,7 +1182,7 @@ function newBox(lang, d, latestCount, totalCount) {
       const stamp = gitDate(file);
       return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
     }).sort().pop();
-    for (const doc of Object.values(schoolDocs())) add('2026-12-26', doc.title + ' + đáp án', doc.href);
+    for (const doc of recentSchoolDocs()) add(doc.date, doc.title + ' + đáp án', doc.href);
     const root = '/vi/on-thi/2027/';
     const { docs } = require('../data/on-thi-2027.json');
     const exams = Object.keys(require('../data/de-vao-10-2027.json'));
