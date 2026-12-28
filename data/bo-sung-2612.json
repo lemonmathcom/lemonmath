@@ -93,7 +93,18 @@
   "ldhkia": {
    "title": "LemonMath · Luyện cuối kỳ I Toán 12 theo cấu trúc đề Lâm Đồng 2026–2027",
    "grade": 12,
-   "href": ""
+   "href": "/vi/tai-lieu/luyen-hk1-toan-12-lam-dong-2026-2027/",
+   "info": "LemonMath biên soạn theo các dạng bài trong đề cuối học kỳ I lớp 12 của Lâm Đồng ngày 28/12/2026. Bộ luyện tập gồm 12 câu trắc nghiệm và 4 câu trả lời ngắn, kèm lời giải.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm nhiều lựa chọn",
+     12
+    ],
+    [
+     "Phần II. Trả lời ngắn",
+     4
+    ]
+   ]
   }
  },
  "questions": [
