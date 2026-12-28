@@ -13,13 +13,13 @@
   var vi = d.documentElement.lang === 'vi';
   var source = d.currentScript && d.currentScript.src;
   var T = vi ? {
-    q: 'Câu', name: 'Họ, tên thí sinh', number: 'Số báo danh', minutes: function (m) { return m + ' phút'; },
+    q: 'Câu', code: 'Mã đề', name: 'Họ, tên thí sinh', number: 'Số báo danh', minutes: function (m) { return m + ' phút'; },
     from: 'Nguồn', key: 'Đáp án và lời giải', answer: 'Đáp án', blank: 'Đáp số', tl: 'Bài làm',
     pupil: 'Họ và tên', form: 'Lớp', keyHead: 'ĐÁP ÁN VÀ LỜI GIẢI', scale: 'Thang điểm', end: 'HẾT',
     markHead: 'ĐÁP ÁN – THANG ĐIỂM', cols: ['Câu', 'Ý', 'Đáp án', 'Điểm'], pts: 'điểm', dec: ',',
     loading: 'Đang chuẩn bị bản tải về…', fail: 'Chưa mở được bản tải về (có thể do mất mạng). Bạn thử lại sau ít phút nhé.'
   } : {
-    q: 'Question', name: 'Candidate name', number: 'Candidate number', minutes: function (m) { return m + ' minutes'; },
+    q: 'Question', code: 'Test code', name: 'Candidate name', number: 'Candidate number', minutes: function (m) { return m + ' minutes'; },
     from: 'Source', key: 'Answers and solutions', answer: 'Answer', blank: 'Answer', tl: 'Working',
     pupil: 'Name', form: 'Class', keyHead: 'ANSWERS AND SOLUTIONS', scale: 'Marks', end: 'END',
     markHead: 'ANSWER KEY AND MARK SCHEME', cols: ['Question', 'Part', 'Answer', 'Marks'], pts: 'points', dec: '.',
@@ -193,7 +193,14 @@
     var sub = credit ? T.from + ': ' + credit : '';   // the time goes in the paper's own heading (duration)
     // a Lemonmath review paper (data-heading): a plain heading without an <h2>, so paper.js adds no exam-board table
     var heading = box.getAttribute('data-heading'), scale = box.getAttribute('data-scale');
-    var test = heading ? ['<header class="tq-head lm-practice-head"><p class="lm-ph-name">' + esc(heading) + '</p><p>' + esc(box.getAttribute('data-sub') || '') + '</p>' +
+    // a paper with an exam heading of its own (data-exam: the papers of schoolPapers in tools/build.js, 28/12/2026): the
+    // authority and the page count on the left, the paper, subject, grade and time on the right, candidate name and number,
+    // and the test code in a box, as on the paper the school or the Sở hands out
+    var exam = box.getAttribute('data-exam'), code = box.getAttribute('data-code') || '';
+    var test = exam ? ['<header class="tq-head"><h2>' + esc(exam) + '</h2>' + (box.getAttribute('data-sub') ? '<p>' + esc(box.getAttribute('data-sub')) + '</p>' : '') +
+      '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.number + ': <i></i></span>' +
+      (code ? '<b class="tq-code">' + T.code + ' ' + esc(code) + '</b>' : '') + '</p></header>']
+      : heading ? ['<header class="tq-head lm-practice-head"><p class="lm-ph-name">' + esc(heading) + '</p><p>' + esc(box.getAttribute('data-sub') || '') + '</p>' +
       '<p class="tq-fields"><span>' + T.pupil + ': <i></i></span><span>' + T.form + ': <i class="s"></i></span></p></header>']
       : ['<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
       '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.number + ': <i></i></span></p></header>'];
@@ -220,6 +227,7 @@
           var a = answer ? kids(answer, 'strong') : [];
           if (answer) answer.remove();
           var label = s.querySelector('h4'); if (label) label.remove();
+          var shownM = sec.getAttribute('data-label') || m;
           if (tableKey) {
             var found = parts(kids(s.cloneNode(true), 'script'));
             var sum = found && found.reduce(function (t, p) { return t + num(p.pts); }, 0);
@@ -228,16 +236,16 @@
           }
           a = inlineAnswer(a);
           var blocky = a.some(function (x) { return x.nodeType === 1 && x.matches('p, div, ol, ul, table, figure'); });
-          key.push('<div class="tq-q lp-dl-key"><div class="tq-stem"><b>' + T.q + ' ' + m + '.</b> <b>' + T.answer + ':</b>' +
+          key.push('<div class="tq-q lp-dl-key"><div class="tq-stem"><b>' + T.q + ' ' + shownM + '.</b> <b>' + T.answer + ':</b>' +
             (blocky ? '</div><div class="tq-ka-b">' + inner(a) + '</div>' : ' <span class="tq-ka">' + inner(a) + '</span></div>') +
-            inner(kids(s, 'script')) + '</div>');
+            inner(kids(s, 'script, .no-print')) + '</div>');
           return;
         }
         n++;
         if (tableKey) { var tp = PTS_START.exec(plain(s.querySelector('h4') ? (function () { var c = s.cloneNode(true); c.querySelector('h4').remove(); return c; })() : s)); totals.push(tp ? tp[1] : ''); }
         var options = s.querySelector('ol');
-        var stem = kids(s, 'h4, ol');
-        var body = '<div class="tq-stem"><b>' + T.q + ' ' + n + '.</b> ' + inner(stem) + '</div>';
+        var stem = kids(s, 'h4, ol, .no-print');
+        var body = '<div class="tq-stem"><b>' + T.q + ' ' + (sec.getAttribute('data-label') || n) + '.</b> ' + inner(stem) + '</div>';
         var items = options ? Array.prototype.slice.call(options.children) : [];
         if (type === 'mc' && items.length) {
           body += '<div class="tq-opts c' + (items.length === 4 ? 4 : 1) + '">' + items.map(function (li, i) {
@@ -254,11 +262,16 @@
       key = ['<header class="tq-head lm-practice-head"><p class="lm-ph-name">' + T.markHead + '</p><p>' + esc(heading) + '</p>' +
         '<p>' + esc(box.getAttribute('data-sub') || '') + '</p></header>'].concat(markTable(marked), ['<p class="lm-doc-ending">' + T.end + '</p>']);
     }
-    return [{ blocks: test, duration: minutes ? T.minutes(minutes) : '' }, { blocks: key, key: true, label: T.key }];
+    return [{ blocks: test, duration: minutes ? T.minutes(minutes) : '', authority: exam ? box.getAttribute('data-authority') || '' : '', code: exam ? code : '' },
+      { blocks: key, key: true, label: T.key }];
   }
 
   var button = box.querySelector('[data-paper-open]'), out = box.querySelector('.paper-dl-out'), note = box.querySelector('.paper-dl-note');
   var opened = false;
+  // the "Tải đề về máy" link above the questions opens the pages straight away (28/12/2026)
+  Array.prototype.slice.call(d.querySelectorAll('a[href="#tai-de"]')).forEach(function (link) {
+    link.addEventListener('click', function (e) { e.preventDefault(); button.click(); });
+  });
   button.addEventListener('click', function () {
     if (opened) { out.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
     button.disabled = true;

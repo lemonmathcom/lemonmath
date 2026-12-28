@@ -241,7 +241,7 @@
         if (doc.code) first.setAttribute('data-exam-code', doc.code);
         // the page-count line names the same kind of document as the file name (25/12/2026): both come from options.title
         window.lmDocument.applyHeader(first, settings, { language: language, kind: kind, title: title.textContent,
-          subtitle: subtitle && subtitle.textContent, duration: doc.duration,
+          subtitle: subtitle && subtitle.textContent, duration: doc.duration, authority: doc.authority || '',
           noun: window.lmDocument.documentNoun(options.title || title.textContent, kind) });
         title.hidden = true;
         if (subtitle) subtitle.hidden = true;
