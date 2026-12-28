@@ -251,7 +251,7 @@
         <span lang="${lang}">${esc(marker)} · ${esc(skill)}</span></li>`;
     }).join('');
     // 'outline': a school outline whose original file is not online; its link opens the lesson
-    const sourceLabel = sourceKind === 'book' ? 'Xem cùng tập' : (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
+    const sourceLabel = lang === 'en' && sourceHref?.startsWith('/vi/tai-lieu/') ? 'Original document (Vietnamese)' : sourceKind === 'book' ? (lang === 'en' ? 'View this volume' : 'Xem cùng tập') : (sourceKind === 'lesson' || sourceKind === 'generated' || sourceKind === 'outline') && T.sourceLesson
       ? T.sourceLesson
       : sourceKind === 'worksheet' && T.sourceWorksheet
         ? T.sourceWorksheet
@@ -799,8 +799,19 @@
     openWorksheetDraft(draft, questions, { id, revision: draft.revision }, T.draft.opened);
   }
 
+  // file names keep the worksheet's own title with its accents, then what the file is (25/12/2026, chủ dự án: tên tài liệu
+  // xuất ra đồng bộ với tên tài liệu): "Ôn tập chương 2 - Bản học sinh.pdf"
+  const FILE_LABELS = {
+    vi: { phieu: '', 'phieu-nhap': 'Bản nháp', 'qr-phieu-nhap': 'Mã QR bản nháp', 'mau-phieu': 'Mẫu phiếu',
+      'phieu-hoc-sinh': 'Bản học sinh', 'phieu-giao-vien': 'Bản giáo viên', 'phieu-hai-ban': 'Hai bản' },
+    en: { phieu: '', 'phieu-nhap': 'Draft', 'qr-phieu-nhap': 'Draft QR code', 'mau-phieu': 'Worksheet template',
+      'phieu-hoc-sinh': 'Student copy', 'phieu-giao-vien': 'Teacher copy', 'phieu-hai-ban': 'Both copies' }
+  };
   function draftFilename(draft, prefix, extension) {
-    const suffix = draft.title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd').toLowerCase()
+    const title = draft.title || (lang === 'vi' ? 'Phiếu' : 'Worksheet');
+    const label = FILE_LABELS[lang][prefix] ?? prefix;
+    if (window.lmDocument?.fileName) return `${window.lmDocument.fileName(title, label)}.${extension}`;
+    const suffix = title.normalize('NFD').replace(/\p{M}/gu, '').replace(/[đĐ]/g, 'd').toLowerCase()
       .replace(/[^a-z0-9]+/g, '-').slice(0, 72).replace(/^-+|-+$/g, '');
     return `${prefix}${suffix ? '-' + suffix : ''}.${extension}`;
   }

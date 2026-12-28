@@ -1009,6 +1009,10 @@ button.off-link { border: 0; padding: 4px 0; background: transparent; font-famil
 .off-guide { margin: 1em 0; border-block: 1px solid var(--line); }
 .off-guide > summary { padding: 10px 0; cursor: pointer; color: var(--link); font-weight: 700; }
 .off-guide > p:first-of-type { margin-top: 0; }
+.par-worry { margin: 0; border-bottom: 1px solid var(--line); }
+.par-worry > summary { padding: 12px 0; cursor: pointer; color: var(--link); font-weight: 700; }
+.par-worry[open] { padding-bottom: 6px; }
+.par-worry > p:first-of-type { margin-top: 0; }
 @media (max-width: 560px) { .off-list li { grid-template-columns: 1fr; } .off-acts { grid-column: 1; grid-row: auto; justify-content: flex-start; } }
 @media print { .off-box, .off-chip, .off-hub, .off-promo { display: none !important; } }
 
