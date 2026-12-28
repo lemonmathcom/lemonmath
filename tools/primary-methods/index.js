@@ -4,8 +4,12 @@ function challenges(slug) {
  const items = selected.filter(q => q.topic === slug && /^chonloc[45]$/.test(q.pack));
  if (!items.length) return '';
  const safe = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+ const card = ({pack,no,vi}) => `<article id="${pack}-${no}"><p><b>Lớp ${pack.slice(-1)} · Câu ${no}.</b> ${safe(vi.q)}</p><details><summary>Gợi ý</summary><p>${safe(vi.hint)}</p></details><details><summary>Đáp án</summary><p>${safe(vi.key)}</p></details><details><summary>Xem lời giải</summary><p>${safe(vi.expl)}</p></details></article>`;
  return '<section id="chon-loc"><small>THỬ THÁCH CHỌN LỌC</small><h2>Em có đoán đúng không?</h2>' +
-  items.map(({pack,no,vi}) => `<article id="${pack}-${no}"><p><b>Lớp ${pack.slice(-1)} · Câu ${no}.</b> ${safe(vi.q)}</p><details><summary>Gợi ý</summary><p>${safe(vi.hint)}</p></details><details><summary>Xem lời giải</summary><p>${safe(vi.expl)}</p></details></article>`).join('') + '</section>';
+  items.filter(q => !q.variantOf).map(q => {
+   const more = items.filter(other => other.pack === q.pack && other.variantOf === q.no);
+   return card(q) + (more.length ? `<details><summary>Luyện thêm ${more.length} câu cùng dạng với câu ${q.no} lớp ${q.pack.slice(-1)}</summary>${more.map(card).join('')}</details>` : '');
+  }).join('') + '</section>';
 }
 const refs={
  binaryCards:'https://classic.csunplugged.org/documents/activities/binary-numbers/unplugged-01-binary_numbers.pdf#page=5',
