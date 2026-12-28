@@ -3482,6 +3482,7 @@ async function main() {
     if (puzzle[lang]) aboutPage(lang, puzzle[lang], puzzleDir);
     if (puzzles) puzzles.build(lang);
     require('./family-quiz')({ lang, put, shell, relDir, esc });
+    require('./video-puzzles')({ lang, put, shell, esc });
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (discover) discover.build(lang);
     if (teach[lang]) teachersPage(lang, teach[lang], publicBank);
