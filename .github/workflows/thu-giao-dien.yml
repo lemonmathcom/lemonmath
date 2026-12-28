@@ -28,7 +28,10 @@ jobs:
           npm ci
           pip install --quiet playwright
       - name: Before (lemonmath.com)
-        run: CHROME=$(command -v google-chrome) python3 tools/test/home-shots.py https://lemonmath.com truoc /tmp/anh
+        run: |
+          CHROME=$(command -v google-chrome) python3 tools/test/home-shots.py https://lemonmath.com truoc /tmp/anh
+          # the student page /vi/insight/ (28/12/2026)
+          CHROME=$(command -v google-chrome) python3 tools/test/insight-shots.py https://lemonmath.com truoc /tmp/anh || true
       - name: Build the site
         run: OUT_DIR=/tmp/lm-dist npm run build
       - name: After (this branch)
@@ -42,6 +45,8 @@ jobs:
           if [ -f tools/test/paper-page-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/paper-page-shots.py http://localhost:8125 /tmp/anh; fi
           # the "(Đề … có NN trang)" line and the names of the exported files (25/12/2026)
           if [ -f tools/test/export-names-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/export-names-shots.py http://localhost:8125 /tmp/anh; fi
+          # the student page with the test-code row at the end (28/12/2026)
+          if [ -f tools/test/insight-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/insight-shots.py http://localhost:8125 sau /tmp/anh; fi
           # the share row "Bạn thấy Lemonmath hữu ích?", before and after (27/12/2026)
           if [ -f tools/test/spread-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/spread-shots.py http://localhost:8125 /tmp/anh; fi
       - name: Keep the screenshots on the branch anh-thu-giao-dien

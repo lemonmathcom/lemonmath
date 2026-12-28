@@ -2754,21 +2754,24 @@ function journeyPage(lang) {
 /* A small box on the students' page for the 6-digit code of a live test (26/12/2026, owner: "ô nổi nhỏ, gọn, tinh tế 'Nhập mã bài
    kiểm tra của bạn' ở trong mục học sinh"; it was on the home page for a day and made the first screen busier). The join page opens
    with the code filled in and asks only for the name. */
+/* The test-code box sits small at the end of the page: most learners practise on their own and never need it
+   (28/12/2026, chủ dự án: "nhỏ gọn và ở cuối mục học sinh"). */
 function codeBox(lang, d) {
-  const vi = lang === 'vi', ph = vi ? 'Nhập mã bài kiểm tra của bạn' : 'Enter your test code';
-  return '<form class="in-code" action="' + relDir(d, joinDir(lang)) + '" method="get" role="search" aria-label="' + esc(ph) + '">' +
-    '<input name="m" inputmode="numeric" autocomplete="off" maxlength="7" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*" placeholder="' + esc(ph) + '" aria-label="' + esc(ph) + '">' +
-    '<button type="submit" aria-label="' + esc(vi ? 'Vào bài' : 'Join') + '" title="' + esc(vi ? 'Vào bài' : 'Join') + '"><span aria-hidden="true">→</span></button></form>';
+  const vi = lang === 'vi', ph = vi ? 'Mã 6 số' : '6-digit code', label = vi ? 'Thầy cô cho mã bài kiểm tra?' : 'Got a test code from your teacher?';
+  return '<div class="in-code-row"><span id="in-code-l">' + esc(label) + '</span><form class="in-code" action="' + relDir(d, joinDir(lang)) + '" method="get" aria-labelledby="in-code-l">' +
+    '<input name="m" inputmode="numeric" autocomplete="off" maxlength="7" required pattern="\\s*[0-9]{3}\\s?[0-9]{3}\\s*" placeholder="' + esc(ph) + '" aria-label="' + esc(vi ? 'Nhập mã bài kiểm tra' : 'Enter your test code') + '">' +
+    '<button type="submit" aria-label="' + esc(vi ? 'Vào bài' : 'Join') + '" title="' + esc(vi ? 'Vào bài' : 'Join') + '"><span aria-hidden="true">→</span></button></form></div>';
 }
 function insightPage(lang) {
   const d = insightDir(lang), alt = insightDir(other(lang)), copy = INSIGHT[lang];
   const body = `<article class="insight">
     <header class="in-hero">
-      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${lang === 'vi' ? 'Chọn lớp để nhận bài gợi ý hoặc tự chọn chủ đề.' : 'Choose a grade for suggested practice or pick a topic.'}</p>${LIVE_DB ? codeBox(lang, d) : ''}</div>
+      <div class="in-intro"><h1>${esc(copy.headline)}</h1><p>${lang === 'vi' ? 'Chọn lớp để nhận bài gợi ý hoặc tự chọn chủ đề.' : 'Choose a grade for suggested practice or pick a topic.'}</p></div>
       <div class="in-art" aria-hidden="true"><div class="in-orbit"></div><span class="in-formula">y = x²</span><span class="in-pi">π</span><span class="in-sqrt">√</span><span class="in-spark">✧</span></div>
     </header>
     <noscript><p>${esc(UI[lang].noJs)} <a href="${relDir(d, homeDir(lang))}">${esc(UI[lang].home)}</a></p></noscript>
     <div id="insight-app" data-bank="${relDir(d, teachersDir(lang))}bank/" data-api="${esc(API_URL)}"></div>
+    ${LIVE_DB ? codeBox(lang, d) : ''}
   </article>`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: copy.name + ' | ' + site.name,
     description: copy.desc, body, wide: true, math: true, styles: ['assets/insight.css'],
