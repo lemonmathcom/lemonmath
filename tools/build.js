@@ -1014,6 +1014,8 @@ function schoolPaperDownload(dir, code, doc, info) {
     '<p class="paper-dl-free">' + esc(T.free) + '</p><p class="paper-dl-note" role="status" hidden></p><div class="paper-dl-out" hidden></div></section>';
 }
 function schoolPapers() {
+  const files5 = require('./hk5-downloads');
+  files5.prepare(OUT);
   const hk5 = require('./hk5-papers').documents;
   const list = Object.values(hk5);
   const hub = 'vi/on-hk1/toan-5';
@@ -1022,7 +1024,7 @@ function schoolPapers() {
   const grid = [0,1,2].map(k => '<h2>Bộ ' + (k+1) + '</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.65rem">' +
     list.slice(k*20,k*20+20).map((doc,i) => '<a class="btn btn-ghost" href="' + doc.href + '">Đề ' + String(20*k+i+1).padStart(2,'0') + ' · ' + (doc.parts[0][1]+doc.parts[1][1]) + ' câu</a>').join('') + '</div>').join('');
   put('vi',hub,null,shell({lang:'vi',dir:hub,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(heading),description:intro,level:'primary',
-    body:'<nav class="crumbs"><a href="/vi/on-hk1/">Ôn học kì I</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav><h1>'+heading+'</h1><p class="lead">'+intro+'</p>'+grid}), '2026-12-28');
+    body:'<nav class="crumbs"><a href="/vi/on-hk1/">Ôn học kì I</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav><h1>'+heading+'</h1><p class="lead">'+intro+'</p>'+files5.downloads()+grid}), '2026-12-28');
   const { questions } = require('./question-bank').vietnamesePapers(grades, true);
   for (const [code, doc] of Object.entries({...schoolDocs(), ...hk5})) {
     const dir = doc.href.slice(1, -1), lang = 'vi', primary = code === 'tn5tnh';
@@ -1054,7 +1056,7 @@ function schoolPapers() {
       '" alt="' + (code === 'badinh' && i ? 'Hướng dẫn chấm trang ' + i : 'Đề gốc trang ' + (i+1)) + '">').join('') + '</details>' : primary ? '<details class="no-print"><summary>Xem hai trang đề gốc</summary>' + [1,2].map(i =>
       '<img loading="lazy" width="1080" height="1440" style="max-width:100%;height:auto" src="/assets/img/ngan-hang/tay-ninh-lop-5-trang-' + i + '.jpg" alt="Đề gốc trang ' + i + '">').join('') + '</details>' : '';
     const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
-      (hk5[code] ? '<p><a href="/vi/on-hk1/toan-5/">← Xem cả 60 đề Toán lớp 5</a></p>' : '') +
+      (hk5[code] ? '<p><a href="/vi/on-hk1/toan-5/">← Xem cả 60 đề Toán lớp 5</a></p>' + files5.downloads(doc.href.slice(-3,-1)) : '') +
       '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) +
       '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a> · <a href="#tai-de">Tải đề về máy (PDF, Word)</a></p>' +
       renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' +
