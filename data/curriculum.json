@@ -7342,6 +7342,66 @@
           ]
         },
         {
+          "id": "uni-discrete",
+          "icon": "tree",
+          "vi": "Toán rời rạc",
+          "en": "Discrete Mathematics",
+          "summary": {
+            "vi": "Đếm, hệ thức truy hồi, số học đồng dư, quan hệ, đại số Boole và đồ thị: nền toán của ngành Công nghệ thông tin, từ mật mã đến bản đồ chỉ đường.",
+            "en": "Counting, recurrences, modular arithmetic, relations, Boolean algebra and graphs: the mathematics behind computing, from cryptography to route finding."
+          },
+          "lessons": [
+            {
+              "id": "uni-discrete-counting",
+              "vi": "Các nguyên lí đếm và nguyên lí Dirichlet",
+              "en": "Counting principles and the pigeonhole principle",
+              "minutes": 55
+            },
+            {
+              "id": "uni-discrete-inclusion-exclusion",
+              "vi": "Nguyên lí bù trừ, nhị thức Newton và các đẳng thức tổ hợp",
+              "en": "Inclusion–exclusion, the binomial theorem and combinatorial identities",
+              "minutes": 55
+            },
+            {
+              "id": "uni-discrete-recurrences",
+              "vi": "Hệ thức truy hồi và quy nạp mạnh",
+              "en": "Recurrence relations and strong induction",
+              "minutes": 60
+            },
+            {
+              "id": "uni-discrete-number-theory",
+              "vi": "Số học đồng dư và ứng dụng",
+              "en": "Modular arithmetic and its applications",
+              "minutes": 60
+            },
+            {
+              "id": "uni-discrete-relations",
+              "vi": "Quan hệ, quan hệ tương đương và quan hệ thứ tự",
+              "en": "Relations, equivalence relations and partial orders",
+              "minutes": 55
+            },
+            {
+              "id": "uni-discrete-boolean",
+              "vi": "Đại số Boole, hàm Boole và rút gọn bằng bìa Karnaugh",
+              "en": "Boolean algebra, Boolean functions and Karnaugh maps",
+              "minutes": 55
+            },
+            {
+              "id": "uni-discrete-graphs",
+              "vi": "Đồ thị, đường đi Euler, đường đi Hamilton và cây",
+              "en": "Graphs, Euler paths, Hamilton cycles and trees",
+              "minutes": 60
+            },
+            {
+              "id": "uni-discrete-graph-algorithms",
+              "vi": "Thuật toán trên đồ thị: duyệt, đường đi ngắn nhất và cây khung nhỏ nhất",
+              "en": "Graph algorithms: traversal, shortest paths and minimum spanning trees",
+              "minutes": 60
+            }
+          ]
+        },
+        {
           "id": "uni-review",
           "icon": "target",
           "vi": "Tờ công thức và đề ôn cuối kì",
