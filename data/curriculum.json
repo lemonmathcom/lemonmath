@@ -7299,8 +7299,8 @@
           "vi": "Tờ công thức và đề ôn cuối kì",
           "en": "Formula sheets and end-of-term papers",
           "summary": {
-            "vi": "Hai tờ công thức một trang để in, hai đề ôn cuối kì tự luận có lời giải từng câu.",
-            "en": "Two one-page formula sheets to print and two written end-of-term papers with full solutions."
+            "vi": "Bốn tờ công thức một trang để in và bốn đề ôn cuối kì tự luận có lời giải từng câu, cho Giải tích 1, Đại số tuyến tính, Giải tích 2 và Xác suất thống kê.",
+            "en": "Four one-page formula sheets to print and four written end-of-term papers with full solutions, for Calculus 1, linear algebra, Calculus 2 and probability and statistics."
           },
           "lessons": [
             {
@@ -7316,6 +7316,18 @@
               "minutes": 10
             },
             {
+              "id": "uni-calculus-2-formula-sheet",
+              "vi": "Tờ công thức Giải tích 2",
+              "en": "Calculus 2 formula sheet",
+              "minutes": 10
+            },
+            {
+              "id": "uni-probability-statistics-formula-sheet",
+              "vi": "Tờ công thức Xác suất thống kê",
+              "en": "Probability and statistics formula sheet",
+              "minutes": 10
+            },
+            {
               "id": "uni-calculus-1-final",
               "vi": "Đề ôn cuối kì Giải tích 1",
               "en": "Calculus 1 end-of-term practice paper",
@@ -7326,6 +7338,18 @@
               "vi": "Đề ôn cuối kì Đại số tuyến tính",
               "en": "Linear algebra end-of-term practice paper",
               "minutes": 90
+            },
+            {
+              "id": "uni-calculus-2-final",
+              "vi": "Đề ôn cuối kì Giải tích 2",
+              "en": "Calculus 2 end-of-term practice paper",
+              "minutes": 120
+            },
+            {
+              "id": "uni-probability-statistics-final",
+              "vi": "Đề ôn cuối kì Xác suất thống kê",
+              "en": "Probability and statistics end-of-term practice paper",
+              "minutes": 120
             }
           ]
         }
