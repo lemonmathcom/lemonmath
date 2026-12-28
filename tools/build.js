@@ -939,21 +939,21 @@ function recentSchoolDocs() {
       if (day && match) days.set(match[1], day);
     }
   } catch (err) { console.warn('Paper history unavailable:', err.message); }
-  const initial = new Set(['ptkhta','badinh','tn5tnh','tn26fc','tn26fd','tn26fe','tn26ff','ldhkia']);
-  const dec28 = new Set(['cthkia','ntkhia','tvqhia','tqhkia','nbkhia','vnblla']);
+  const initial = new Set(['ptkhta','badinh','tn5tnh','tn26fc','tn26fd','tn26fe','tn26ff']);
+  const dec28 = new Set(['ldhkia','cthkia','ntkhia','tvqhia','tqhkia','nbkhia','vnblla']);
   const stamp = gitDate(file);
   const fallback = stamp ? vietnamDay(stamp) : '2026-12-28';
   schoolList = Object.entries(schoolDocs()).reverse().map(([code, doc]) => {
     const first = days.get(doc.href);
-    const date = doc.added || (dec28.has(code) ? '2026-12-28' :
-      initial.has(code) ? (first && first < '2026-12-28' ? first : '2026-12-26') : first || fallback);
+    const date = doc.added || first || (dec28.has(code) ? '2026-12-28' :
+      initial.has(code) ? '2026-12-26' : fallback);
     return { ...doc, date };
   }).sort((a,b) => b.date.localeCompare(a.date));
   return schoolList;
 }
 function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
 function schoolPaperLinks() {
-  return '<details class="box"><summary>Đề Toán lớp 5, lớp 8 và khảo sát tốt nghiệp THPT có lời giải</summary><ul>' +
+  return '<details class="box"><summary>Đề Toán lớp 5, 8, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
     recentSchoolDocs().map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
 }
 function schoolPapers() {
