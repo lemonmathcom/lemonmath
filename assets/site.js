@@ -1241,9 +1241,11 @@
     b.addEventListener('click', function () {
       var url = location.href.split('#')[0];
       var done = function () { b.textContent = '✓ ' + b.getAttribute('data-copied'); };
+      var to = b.getAttribute('data-zalo');
       var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-      if (coarse && navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
-      var web = window.open('https://chat.zalo.me/', '_blank', 'noopener');
+      if (!to && coarse && navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
+      /* with data-zalo (Lemonmath's own Zalo, 29/12/2026): copy the link, then open that chat to paste it in */
+      var web = window.open(to || 'https://chat.zalo.me/', '_blank', 'noopener');
       if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {});
       return web;
     });

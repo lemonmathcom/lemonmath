@@ -564,6 +564,9 @@ function pageActions(lang, d, o) {
 }
 
 /* Closing block of every page: an invitation to pass the page on (works without JavaScript through the plain links). */
+// Zalo của Lemonmath (29/12/2026, chủ dự án: "Đổi zalo thành zalo của số điện thoại 0919814268", chọn "Cả hai"): the
+// "Gửi qua Zalo" button copies the page link and opens this Zalo chat; the Contact page shows it too (site.contact.social.zalo).
+const ZALO_TO = ((site.contact || {}).social || {}).zalo || '';
 function spreadHtml(lang, url, title) {
   const T = UI[lang];
   const fb = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
@@ -577,7 +580,7 @@ function spreadHtml(lang, url, title) {
     // share address; the button copies the link, then opens the phone's share sheet or Zalo on the web (site.js).
     '  <div class="spread-actions"><button type="button" class="btn share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.spreadShare) + '</button>' +
     '<details class="spread-more"><summary>' + esc(T.spreadMore) + '</summary><div class="spread-pop">' +
-    (T.spreadZalo ? '<button type="button" class="zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button>' : '') +
+    (T.spreadZalo ? '<button type="button" class="zalo-share" data-copied="' + esc(T.spreadZaloDone) + '"' + (ZALO_TO ? ' data-zalo="' + esc(ZALO_TO) + '"' : '') + '>' + esc(T.spreadZalo) + '</button>' : '') +
     '<a href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a>' +
     '<a href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a>' +
     '<button type="button" class="copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></div></details></div></div>\n</section>\n';
