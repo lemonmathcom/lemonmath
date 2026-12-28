@@ -21,7 +21,7 @@ function volumeName(name) {
 
 function complete(vi, core) {
   const source = supplement(vi, core);
-  const entries = { ...require('../data/question-bank-english.json').entries, ...require('../data/english-supplement.json') };
+  const entries = { ...require('../data/hk5-english.json'), ...require('../data/question-bank-english.json').entries, ...require('../data/english-supplement.json') };
   const translated = localize(source, { entries });
   const books = vi.books.map(b => ({ ...b, name: volumeName(b.name),
     url: b.url.replace('/vi/ngan-hang-cau-hoi/', '/question-bank/') }));

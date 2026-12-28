@@ -717,14 +717,15 @@ body.menu-open .install-bar { display: none; }
 @media print { .fb, .fb-hint { display: none !important; } }
 
 /* ---------- closing block of every page: pass it on ---------- */
-.spread { padding: 26px 16px 28px; border-top: 1px solid var(--line); background: var(--lemon); color: var(--lemon-ink); }
-.spread-in { display: flex; align-items: center; gap: 20px; max-width: 860px; margin: 0 auto; }
-.spread-mark { width: 92px; height: 92px; flex: none; }
-.spread h2 { margin: 0 0 .2em; font-size: 1.5rem; } .spread p { margin: 0 0 .7em; font-weight: 600; line-height: 1.5; }
-.spread-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 !important; }
-.spread .btn { padding: 9px 18px; font-size: 1rem; background: #fff; color: #2B2A33; } .spread .btn.share-lesson { background: #2B2A33; color: #fff; }
+/* Gọn gàng (27/12/2026): one slim, soft row instead of a big yellow band */
+.spread { padding: 12px 16px; border-top: 1px solid var(--line); background: var(--surface2); color: var(--ink); }
+.spread-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 18px; max-width: 860px; margin: 0 auto; }
+.spread-t { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.spread-mark { width: 30px; height: 30px; flex: none; }
+.spread h2 { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.35; }
+.spread-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 12px; margin: 0 !important; }
+.spread .btn { padding: 6px 14px; font-size: .92rem; background: var(--surface); color: var(--ink); } .spread .btn.share-lesson { background: var(--ink); color: var(--bg); }
 .has-side .spread, .has-side .footer { position: relative; z-index: 1; }
-@media (max-width: 760px) { .spread-in { flex-direction: column; text-align: center; gap: 8px; } .spread-mark { width: 70px; height: 70px; } .spread-actions { justify-content: center; } }
 @media print { .spread { display: none !important; } }
 
 /* ---------- home: the four steps of self-study ---------- */
@@ -2206,7 +2207,7 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
 /* G7: text on lemon yellow (#FFD43B) is always the dark ink (about 10:1), and lemon text only sits on the dark ink, in both themes */
 .langbar { background: #2B2A33; color: #FFFBEA; } .langbar a { color: #FFD43B; }
 .results mark, .lv-board td.on, .cr-legend i.on { color: #2B2A33; }
-.spread a:not(.btn), .paper-timer a, .lv-top a:not(.btn), .jn-bar a:not(.btn), .ar-bar a:not(.btn), .tp-card.tp-main a:not(.btn) { color: #2B2A33; text-decoration: underline; }
+.paper-timer a, .lv-top a:not(.btn), .jn-bar a:not(.btn), .ar-bar a:not(.btn), .tp-card.tp-main a:not(.btn) { color: #2B2A33; text-decoration: underline; }
 
 /* N1: real objects in groups, the parents' game */
 .objects { container-type: inline-size; margin: 1em 0; padding: 12px 14px; border: 2px dashed var(--line); border-radius: 16px; background: var(--surface); text-align: center; }
@@ -2436,15 +2437,14 @@ body:has(.print-lesson) .foot-print { display: none; }
 /* the closing share block: one button, other ways in a small menu */
 .spread-actions { align-items: center; }
 .spread-more { position: relative; }
-.spread-more > summary { list-style: none; cursor: pointer; padding: 9px 6px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.spread-more > summary { list-style: none; cursor: pointer; padding: 6px 2px; font-size: .92rem; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .spread-more > summary::-webkit-details-marker { display: none; }
 .spread-more > summary::after { content: " ▾"; }
 .spread-more[open] > summary::after { content: " ▴"; }
 .spread-pop { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; padding: 6px 0 2px; }
-.spread-pop a, .spread-pop button { border: 0; background: transparent; padding: 6px 2px; color: #2B2A33; font: 700 1rem var(--font); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.spread-pop a, .spread-pop button { border: 0; background: transparent; padding: 4px 2px; color: var(--ink); font: 600 .92rem var(--font); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .spread-pop button[hidden] { display: none; }
-@media (min-width: 761px) { .spread-more[open] { flex-basis: 100%; } .spread-pop { justify-content: flex-start; } }
-@media (max-width: 760px) { .spread-more { flex-basis: 100%; } }
+.spread-more[open] { flex-basis: 100%; text-align: center; }
 /* lessons with the parts bar: its "Mục lục" replaces the long contents list (learn.js adds toc-show when there is no bar) */
 .js .toc-nojs:not(.toc-show) { display: none; }
 
