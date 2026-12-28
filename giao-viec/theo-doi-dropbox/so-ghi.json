@@ -3,7 +3,9 @@
   "xem": [
     "outputs",
     "ap-calculus-ab-worksheets",
-    "Nguon-de-LemonMath"
+    "Nguon-de-LemonMath",
+    "Nguồn 1",
+    "ap-calculus-ab-bo-day-du"
   ],
   "khong_xem": [
     "lemonmath",
@@ -17,6 +19,7 @@
     "outputs/tim-buoc-sai-121"
   ],
   "tep": {
+    "Nguồn 1/TongOn_HinhHoc_Vao10.pdf": {"co": 2626134, "sua": "2026-12-28T13:47:49Z", "tt": "giu-lai", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "không rõ của ai, trang nào cũng in số Zalo 0345365338; chờ chủ dự án cho biết có được đăng không"},
     "ap-calculus-ab-worksheets/ap-calc-ab-formula-and-justification-sheet.md": {"co": 4592, "sua": "2026-12-23T14:56:37Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "ap-calculus-ab-worksheets/ap-calc-ab-mixed-frq.md": {"co": 26505, "sua": "2026-12-23T14:56:25Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "ap-calculus-ab-worksheets/ap-calc-ab-unit-1-worksheet.md": {"co": 23508, "sua": "2026-12-23T14:36:52Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
@@ -39,6 +42,7 @@
     "ap-calculus-ab-worksheets/dang-bai/ap-calc-ab-unit-6-practice-pack.md": {"co": 62329, "sua": "2026-12-23T16:18:44Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "ap-calculus-ab-worksheets/dang-bai/ap-calc-ab-unit-7-practice-pack.md": {"co": 60500, "sua": "2026-12-23T16:19:11Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "ap-calculus-ab-worksheets/dang-bai/ap-calc-ab-unit-8-practice-pack.md": {"co": 67517, "sua": "2026-12-23T16:19:40Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
+    "outputs/DANH-SACH-DANG-BAI.md": {"co": 11128, "sua": "2026-12-25T14:29:37Z", "tt": "bo-qua", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "danh sách việc nội bộ"},
     "outputs/Lemonmath-lop-2-VI-EN.zip": {"co": 78219, "sua": "2026-12-19T00:20:18Z", "tt": "bo-qua", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "có từ trước khi lập sổ"},
     "outputs/ap-de-thi-thu-moi-2312/apprecalc-practice-exam-2.md": {"co": 39466, "sua": "2026-12-23T14:52:14Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "outputs/ap-de-thi-thu-moi-2312/apprecalc-practice-exam-3.md": {"co": 38728, "sua": "2026-12-23T14:52:49Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
@@ -47,12 +51,21 @@
     "outputs/khai-thac-tai-lieu-2312/alevel-co-hoc-thong-ke.zip": {"co": 410586, "sua": "2026-12-24T04:16:18Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "outputs/khai-thac-tai-lieu-2312/algebra1-kieu-my.zip": {"co": 226569, "sua": "2026-12-24T04:20:02Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "outputs/khai-thac-tai-lieu-2312/chuyen-de-hsg-thcs.zip": {"co": 316659, "sua": "2026-12-24T04:16:48Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
-    "outputs/khai-thac-tai-lieu-2312/ngan-hang-ctst-canh-dieu.zip": {"co": 863456, "sua": "2026-12-24T21:41:46Z", "tt": "dang-lam", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "phiên lập sổ sáng 25/12/2026"},
-    "outputs/khai-thac-tai-lieu-2312/ngan-hang-kntt-sbt-toan-6-9.zip": {"co": 2163404, "sua": "2026-12-24T14:19:29Z", "tt": "dang-lam", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "phiên lập sổ sáng 25/12/2026"},
+    "outputs/khai-thac-tai-lieu-2312/ngan-hang-ctst-canh-dieu.zip": {"co": 863456, "sua": "2026-12-24T21:41:46Z", "tt": "da-dang", "luc": "2026-12-28T16:20:00Z", "ghi_chu": "đã đăng 25–26/12/2026 ở /vi/on-thi/2027/ và ngân hàng câu hỏi theo sách (commit 28b06832, ebb893c0, 29417ea8, 6c732a7f)"},
+    "outputs/khai-thac-tai-lieu-2312/ngan-hang-kntt-sbt-toan-6-9.zip": {"co": 2163404, "sua": "2026-12-24T14:19:29Z", "tt": "da-dang", "luc": "2026-12-28T16:20:00Z", "ghi_chu": "đã đăng 25–26/12/2026 ở /vi/on-thi/2027/ và ngân hàng câu hỏi theo sách (commit 28b06832, ebb893c0, 29417ea8, 6c732a7f)"},
     "outputs/khai-thac-tai-lieu-2312/toan-tu-duy-tieu-hoc.zip": {"co": 297196, "sua": "2026-12-23T23:22:35Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
-    "outputs/on-thi-vao-10-2512/de-cu-tat-ca-dot-1.docx": {"co": 209292, "sua": "2026-12-24T21:41:41Z", "tt": "dang-lam", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "phiên lập sổ sáng 25/12/2026"},
-    "outputs/on-thi-vao-10-2512/de-luyen-tat-ca-dot-1.docx": {"co": 233153, "sua": "2026-12-24T21:41:32Z", "tt": "dang-lam", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "phiên lập sổ sáng 25/12/2026"},
-    "outputs/on-thi-vao-10-2512/on-thi-vao-10-dot-1.zip": {"co": 988498, "sua": "2026-12-24T21:41:13Z", "tt": "dang-lam", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "phiên lập sổ sáng 25/12/2026"},
+    "outputs/ngan-hang-nbv-2512/nbv12-cd01-tinh-don-dieu.zip": {"co": 191923, "sua": "2026-12-26T21:24:32Z", "tt": "da-dang", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "trùng data/nbv12-cd01.md, trang /vi/on-thi/2027/tinh-don-dieu/"},
+    "outputs/nhan-doi-2512/on-thi-thpt-2027-theo-moc-bo-sung-tat-ca.docx": {"co": 158521, "sua": "2026-12-26T21:23:13Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/nhan-doi-2512/on-thi-thpt-2027-theo-moc-bo-sung.zip": {"co": 82651, "sua": "2026-12-26T21:23:33Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/nhan-doi-2512/on-thi-vao-10-theo-moc-bo-sung-tat-ca.docx": {"co": 167840, "sua": "2026-12-26T21:22:58Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/nhan-doi-2512/on-thi-vao-10-theo-moc-bo-sung.zip": {"co": 90472, "sua": "2026-12-26T21:23:25Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/on-thi-theo-moc-2612/on-thi-thpt-2027-theo-moc-tat-ca.docx": {"co": 408064, "sua": "2026-12-26T21:25:04Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/on-thi-theo-moc-2612/on-thi-thpt-2027-theo-moc.zip": {"co": 619773, "sua": "2026-12-26T21:25:19Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/on-thi-theo-moc-2612/on-thi-vao-10-theo-moc-tat-ca.docx": {"co": 318815, "sua": "2026-12-26T21:24:48Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/on-thi-theo-moc-2612/on-thi-vao-10-theo-moc.zip": {"co": 495389, "sua": "2026-12-26T21:25:11Z", "tt": "dang-lam", "luc": "2026-12-28T16:13:22Z", "ghi_chu": "phiên 28/12/2026 23h10: phần còn thiếu của bộ theo mốc điểm"},
+    "outputs/on-thi-vao-10-2512/de-cu-tat-ca-dot-1.docx": {"co": 209292, "sua": "2026-12-24T21:41:41Z", "tt": "da-dang", "luc": "2026-12-28T16:20:00Z", "ghi_chu": "đã đăng 25–26/12/2026 ở /vi/on-thi/2027/ và ngân hàng câu hỏi theo sách (commit 28b06832, ebb893c0, 29417ea8, 6c732a7f)"},
+    "outputs/on-thi-vao-10-2512/de-luyen-tat-ca-dot-1.docx": {"co": 233153, "sua": "2026-12-24T21:41:32Z", "tt": "da-dang", "luc": "2026-12-28T16:20:00Z", "ghi_chu": "đã đăng 25–26/12/2026 ở /vi/on-thi/2027/ và ngân hàng câu hỏi theo sách (commit 28b06832, ebb893c0, 29417ea8, 6c732a7f)"},
+    "outputs/on-thi-vao-10-2512/on-thi-vao-10-dot-1.zip": {"co": 988498, "sua": "2026-12-24T21:41:13Z", "tt": "da-dang", "luc": "2026-12-28T16:20:00Z", "ghi_chu": "đã đăng 25–26/12/2026 ở /vi/on-thi/2027/ và ngân hàng câu hỏi theo sách (commit 28b06832, ebb893c0, 29417ea8, 6c732a7f)"},
     "outputs/sat-ngan-hang-moi-2312/sat-math-question-bank.md": {"co": 126139, "sua": "2026-12-23T23:22:36Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "outputs/sat-ngan-hang-moi-2312/sat-rw-lessons.md": {"co": 59956, "sua": "2026-12-23T23:26:24Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"},
     "outputs/sat-ngan-hang-moi-2312/sat-rw-question-bank.md": {"co": 134360, "sua": "2026-12-23T23:26:06Z", "tt": "da-dang", "luc": "2026-12-24T22:04:02Z", "ghi_chu": "đăng 24/12/2026"}
