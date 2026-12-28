@@ -101,8 +101,8 @@ function fmtDate(d) { const s = saigon(d); return s.hm + ' ngày ' + s.day + '/'
 function buildMail(items, problems, hours, now) {
   const n = saigon(now), day = n.wd + ', ' + n.day + '/' + n.month + '/' + n.year;
   const papers = items.filter((x) => x.kind === 'de-truong').length;
-  const subject = 'Toanmath có ' + items.length + ' tài liệu mới (' + n.day + '/' + n.month + ')';
-  const lines = ['Chào bạn,', '', 'Đây là các bài mới đăng trên toanmath.com và thcs.toanmath.com trong ' + hours + ' giờ qua, tính đến sáng ' + day + ': ' + items.length + ' bài, trong đó ' + papers + ' đề của trường, Sở hay cụm trường.', ''];
+  const subject = 'ToanMath và Siêu Giỏi có ' + items.length + ' tài liệu mới (' + n.day + '/' + n.month + ')';
+  const lines = ['Chào bạn,', '', 'Đây là các bài mới đăng trên toanmath.com, thcs.toanmath.com và sieugioi.com trong ' + hours + ' giờ qua, tính đến sáng ' + day + ': ' + items.length + ' bài, trong đó ' + papers + ' đề của trường, Sở hay cụm trường.', ''];
   for (const g of GRADE_ORDER) {
     const inG = items.filter((x) => x.grade === g);
     if (!inG.length) continue;
@@ -116,7 +116,7 @@ function buildMail(items, problems, hours, now) {
     lines.push('');
   }
   if (problems.length) lines.push('Lưu ý: ' + problems.join(' '), '');
-  lines.push('Thư này do Lemonmath tự gửi mỗi sáng. Phần mềm chỉ đọc tên bài, không tải file nào từ toanmath.com.');
+  lines.push('Thư này do Lemonmath tự gửi mỗi sáng. Phần mềm chỉ đọc tên bài, không tải tệp đính kèm.');
   return { subject, text: lines.join('\n') };
 }
 
@@ -133,6 +133,54 @@ async function sendMail(mail) {
   if (!r.ok) throw new Error('Resend trả lỗi ' + r.status + ' ' + (await r.text()).slice(0, 200));
 }
 
+async function sieuGioi(since) {
+  const site = 'https://sieugioi.com', items = [], failures = [];
+  async function read(path) {
+    const r = await fetch(site + path, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw Error('HTTP ' + r.status);
+    return r;
+  }
+  try {
+    const robots = await (await read('/robots.txt')).text();
+    if (robotsAllows(robots, LIST_PATH + '/')) {
+      for (let page = 1; page <= 30; page++) {
+        const r = await read(LIST_PATH + '?categories=5&per_page=100&_fields=id,date_gmt,link,title&after=' + encodeURIComponent(since.toISOString().slice(0,19)) + '&page=' + page);
+        for (const p of await r.json()) {
+          if (!/^https:\/\/sieugioi\.com\/[\w-]+\/$/.test(p.link)) continue;
+          const when = new Date(p.date_gmt + 'Z');
+          if (!isNaN(when)) items.push({id:site+'#wp'+p.id, link:p.link, title:decode(p.title.rendered), when, grade:'Lớp 12', kind:'tai-lieu'});
+        }
+        if (page >= Number(r.headers.get('x-wp-totalpages') || 1)) break;
+      }
+    }
+    if (robotsAllows(robots, '/docs/')) {
+      const home = await (await read('/docs/')).text();
+      const forums = new Set(Array.from(home.matchAll(/href="(\/docs\/forums\/(?:de-thi-toan-lop-|toan-)\d+\.\d+\/)"/g), m => m[1]));
+      if (!forums.size) failures.push('Không thấy mục Toán');
+      for (const f of forums) {
+        if (!robotsAllows(robots, f)) continue;
+        try {
+          for (let n=1;n<=20;n++) {
+            const html = await (await read(f+(n===1?'':'page-'+n))).text();
+            let recent = false;
+            for (const block of html.split('class="structItem-cell structItem-cell--main"').slice(1)) {
+              const m = block.match(/href="(\/docs\/threads\/[\w-]+\.(\d+)\/)"[^>]*>([\s\S]*?)<\/a>[\s\S]*?structItem-startDate[\s\S]*?datetime="([^"]+)"/);
+              if (!m) continue;
+              const when = new Date(m[4]), title = decode(m[3]);
+              if (isNaN(when) || when < since) continue;
+              recent = true;
+              items.push({id:site+'#sg'+m[2],link:site+m[1],title,when,grade:'Lớp '+f.match(/(\d+)\./)[1],kind:f.includes('de-thi')?'de-truong':'tai-lieu'});
+            }
+            if (!recent || !html.includes(f+'page-'+(n+1)+'"')) break;
+          }
+        } catch(e) { failures.push(f+' '+e.message); }
+      }
+    }
+  } catch(e) { failures.push(e.message); }
+  return {site, items, error:failures.join(', ')};
+}
+
+
 async function main() {
   const a = args(process.argv.slice(2));
   const hours = Math.max(1, Number(a.gio) || 24);
@@ -145,6 +193,7 @@ async function main() {
   } else {
     results = [];
     for (const site of SITES) results.push(await fetchSite(site));
+    results.push(await sieuGioi(since));
   }
   const problems = results.filter((r) => r.error).map((r) => r.site.replace('https://', '') + ': ' + r.error);
   const seen = new Set();
