@@ -1,6 +1,6 @@
 ---
 title: Triple integrals
-description: Triple integrals and how to turn them into iterated integrals, cylindrical and spherical coordinates, and their use for the volume, mass and centre of mass of a solid.
+description: Triple integrals as iterated integrals, cylindrical and spherical coordinates, and their use for the volume, mass and centre of mass of a solid.
 minutes: 55
 ---
 
