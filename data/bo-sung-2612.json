@@ -237,6 +237,26 @@
      6
     ]
    ]
+  },
+  "htbhka": {
+   "grade": 10,
+   "title": "LemonMath · Luyện cuối kỳ I Toán 10 theo đề THPT Hồ Thị Bi – TP.HCM mã 2493",
+   "href": "/vi/tai-lieu/luyen-hk1-toan-10-ho-thi-bi-tp-hcm-2493-2026-2027/",
+   "info": "LemonMath biên soạn theo cấu trúc đề năm học 2026–2027. Bộ luyện tập gồm 21 câu, thời gian gợi ý 60 phút. Lời giải chi tiết ở cuối bài.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm nhiều lựa chọn",
+     16
+    ],
+    [
+     "Phần II. Trắc nghiệm đúng, sai",
+     2
+    ],
+    [
+     "Phần III. Tự luận",
+     3
+    ]
+   ]
   }
  },
  "questions": [
@@ -9303,6 +9323,438 @@
    "options": [],
    "answer": "$\\dfrac16$",
    "solution": "Hai mặt phẳng $(SAB)$ và $(ABC)$ giao nhau theo $AB$. Do $MN$ thuộc $(SAB)$ và song song với $(ABC)$ nên $MN\\parallel AB$. Từ tam giác đồng dạng suy ra $\\dfrac{SN}{SB}=\\dfrac{SM}{SA}=\\dfrac56$. Phần còn lại là $\\dfrac{NB}{SB}=1-\\dfrac56=\\dfrac16$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Trung vị thời gian chạy",
+   "skill": "Trung vị thời gian chạy",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tám lượt chạy tiếp sức có thời gian tính bằng giây là $18;14;21;16;15;20;17;23$. Tìm trung vị.",
+   "options": [
+    "$16$",
+    "$16{,}5$",
+    "$17{,}5$",
+    "$18$"
+   ],
+   "answer": "C",
+   "solution": "Xếp tăng dần được $14;15;16;17;18;20;21;23$. Trung vị là trung bình của hai số giữa, bằng $\\dfrac{17+18}{2}=17{,}5$ giây.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Hiệu hai vectơ cùng gốc",
+   "skill": "Hiệu hai vectơ cùng gốc",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác đều $PQR$ có chu vi $27$ cm. Tính độ dài của vectơ $\\overrightarrow{PR}-\\overrightarrow{PQ}$ theo cm.",
+   "options": [
+    "$9$",
+    "$18$",
+    "$9\\sqrt3$",
+    "$0$"
+   ],
+   "answer": "A",
+   "solution": "Theo quy tắc trừ, $\\overrightarrow{PR}-\\overrightarrow{PQ}=\\overrightarrow{QR}$. Mỗi cạnh dài $27:3=9$ cm.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Xác định hướng trên đường thẳng",
+   "skill": "Xác định hướng trên đường thẳng",
+   "lesson": "g10/vector-basics",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ba trạm $K,L,M$ nằm trên một đường thẳng theo thứ tự đó. Vectơ nào cùng hướng với $\\overrightarrow{ML}$?",
+   "options": [
+    "$\\overrightarrow{KL}$",
+    "$\\overrightarrow{KM}$",
+    "$\\overrightarrow{LM}$",
+    "$\\overrightarrow{LK}$"
+   ],
+   "answer": "D",
+   "solution": "Từ $M$ về $L$ rồi từ $L$ về $K$ ta đi theo cùng một hướng. Ba vectơ còn lại đều hướng về phía $M$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Tổng hai vectơ cạnh",
+   "skill": "Tổng hai vectơ cạnh",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên hình bình hành $EFGH$, một vật dịch chuyển liên tiếp theo hai vectơ $\\overrightarrow{GF}$ và $\\overrightarrow{GH}$. Vectơ dịch chuyển tổng hợp là vectơ nào?",
+   "options": [
+    "$\\overrightarrow{EG}$",
+    "$\\overrightarrow{GE}$",
+    "$\\overrightarrow{FH}$",
+    "$\\overrightarrow{HF}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\overrightarrow{GH}=\\overrightarrow{FE}$ nên tổng là $\\overrightarrow{GF}+\\overrightarrow{FE}=\\overrightarrow{GE}$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Tứ phân vị của mẫu lẻ",
+   "skill": "Tứ phân vị của mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điểm của bảy bài thực hành đã xếp tăng dần là $4;5;5;7;8;9;10$. Tứ phân vị thứ hai bằng bao nhiêu?",
+   "options": [
+    "$5$",
+    "$7$",
+    "$8$",
+    "$9$"
+   ],
+   "answer": "B",
+   "solution": "Tứ phân vị thứ hai là trung vị. Mẫu có bảy số nên chọn số ở vị trí thứ tư, bằng $7$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Độ dịch chuyển của rô-bốt",
+   "skill": "Độ dịch chuyển của rô-bốt",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trên mặt phẳng tọa độ, rô-bốt đi từ $U(-4;3)$ đến $V(2;-5)$. Tìm tọa độ vectơ $\\overrightarrow{UV}$.",
+   "options": [
+    "$(-2;-2)$",
+    "$(-6;8)$",
+    "$(6;-8)$",
+    "$(6;8)$"
+   ],
+   "answer": "C",
+   "solution": "Lấy tọa độ điểm cuối trừ tọa độ điểm đầu được $(2-(-4);-5-3)=(6;-8)$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Đổi từ độ lệch chuẩn sang phương sai",
+   "skill": "Đổi từ độ lệch chuẩn sang phương sai",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Độ lệch chuẩn của chiều cao cây giống là $2{,}5$ cm. Phương sai tính theo $\\mathrm{cm}^2$ bằng bao nhiêu?",
+   "options": [
+    "$6{,}25$",
+    "$5$",
+    "$1{,}25$",
+    "$2{,}5$"
+   ],
+   "answer": "A",
+   "solution": "Phương sai là bình phương độ lệch chuẩn nên $s^2=(2{,}5)^2=6{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Góc giữa các bội của một vectơ",
+   "skill": "Góc giữa các bội của một vectơ",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\vec u\\ne\\vec 0$. Góc giữa $-2\\vec u$ và $5\\vec u$ bằng bao nhiêu?",
+   "options": [
+    "$0^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$180^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Hai hệ số trái dấu và vectơ ban đầu khác vectơ không nên hai vectơ ngược hướng. Góc giữa chúng là $180^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Tham số để ba mốc thẳng hàng",
+   "skill": "Tham số để ba mốc thẳng hàng",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ba mốc $A(-2;1)$, $B(2;7)$ và $C(6;m)$ nằm trên cùng một đường thẳng. Tìm $m$.",
+   "options": [
+    "$10$",
+    "$12$",
+    "$13$",
+    "$15$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\overrightarrow{AB}=(4;6)$ và $\\overrightarrow{AC}=(8;m-1)$ cùng phương nên $\\overrightarrow{AC}=2\\overrightarrow{AB}$. Suy ra $m-1=12$, tức $m=13$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Làm tròn kết quả đo",
+   "skill": "Làm tròn kết quả đo",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một đường chạy dài xấp xỉ $386{,}76$ m với độ chính xác $0{,}04$ m. Làm tròn số đo đến hàng phần mười được bao nhiêu mét?",
+   "options": [
+    "$386{,}8$",
+    "$386{,}7$",
+    "$387$",
+    "$386{,}76$"
+   ],
+   "answer": "A",
+   "solution": "Chữ số hàng phần trăm là $6$ nên tăng chữ số hàng phần mười từ $7$ lên $8$. Kết quả là $386{,}8$ m.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Đọc hệ số theo vectơ đơn vị",
+   "skill": "Đọc hệ số theo vectơ đơn vị",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hệ trục $Oxy$, biết $\\vec w=6\\vec j-4\\vec i$. Cặp số nào là tọa độ của $\\vec w$?",
+   "options": [
+    "$(6;-4)$",
+    "$(-4;6)$",
+    "$(4;-6)$",
+    "$(-6;4)$"
+   ],
+   "answer": "B",
+   "solution": "Viết lại $\\vec w=-4\\vec i+6\\vec j$. Hệ số của $\\vec i$ đứng trước hệ số của $\\vec j$ nên tọa độ là $(-4;6)$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Khoảng giá trị của khối lượng",
+   "skill": "Khoảng giá trị của khối lượng",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hộp trà ghi khối lượng $320\\pm 6$ g. Theo sai số đã cho, khoảng đóng nhỏ nhất chứa mọi giá trị có thể của khối lượng thực tính bằng gam là đoạn nào?",
+   "options": [
+    "$[320;326]$",
+    "$[317;323]$",
+    "$[314;320]$",
+    "$[314;326]$"
+   ],
+   "answer": "D",
+   "solution": "Gọi $m$ là khối lượng thực tính bằng gam. Ta có $-6\\le m-320\\le6$, tương đương $314\\le m\\le326$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc13",
+   "type": "mc",
+   "title": "Tích vô hướng qua cạnh vuông",
+   "skill": "Tích vô hướng qua cạnh vuông",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ vuông tại $B$, có $AB=8$ và $BC=5$. Tính $\\overrightarrow{AB}\\cdot\\overrightarrow{CA}$.",
+   "options": [
+    "$-64$",
+    "$64$",
+    "$-40$",
+    "$0$"
+   ],
+   "answer": "A",
+   "solution": "Tách $\\overrightarrow{CA}=\\overrightarrow{CB}+\\overrightarrow{BA}$. Vectơ $\\overrightarrow{AB}$ vuông góc với $\\overrightarrow{CB}$ và là vectơ đối của $\\overrightarrow{BA}$ nên tích cần tìm bằng $0-8^2=-64$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc14",
+   "type": "mc",
+   "title": "Trung điểm tuyến cáp",
+   "skill": "Trung điểm tuyến cáp",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai đầu một đoạn cáp thẳng trên bản đồ là $P(-7;8)$ và $Q(5;-2)$. Tìm tọa độ điểm chính giữa đoạn cáp.",
+   "options": [
+    "$(-2;6)$",
+    "$(1;3)$",
+    "$(-1;3)$",
+    "$(-6;5)$"
+   ],
+   "answer": "C",
+   "solution": "Lấy trung bình từng cặp tọa độ tương ứng được $\\left(\\dfrac{-7+5}{2};\\dfrac{8-2}{2}\\right)=(-1;3)$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc15",
+   "type": "mc",
+   "title": "Độ trải của nửa giữa mẫu",
+   "skill": "Độ trải của nửa giữa mẫu",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một mẫu có $Q_1=18$, $Q_2=26$ và $Q_3=37$. Khoảng tứ phân vị bằng bao nhiêu?",
+   "options": [
+    "$8$",
+    "$19$",
+    "$11$",
+    "$55$"
+   ],
+   "answer": "B",
+   "solution": "Khoảng tứ phân vị là $Q_3-Q_1=37-18=19$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "mc16",
+   "type": "mc",
+   "title": "Vectơ trong hình vuông",
+   "skill": "Vectơ trong hình vuông",
+   "lesson": "g10/vector-basics",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình vuông $KLMN$ có hai đường chéo cắt nhau tại $O$. Đẳng thức nào sai?",
+   "options": [
+    "$\\overrightarrow{KO}=\\overrightarrow{OM}$",
+    "$\\overrightarrow{KL}=\\overrightarrow{NM}$",
+    "$\\overrightarrow{LO}=\\overrightarrow{ON}$",
+    "$\\overrightarrow{OK}=\\overrightarrow{OM}$"
+   ],
+   "answer": "D",
+   "solution": "Hai đường chéo cắt nhau tại trung điểm mỗi đường nên các đẳng thức thứ nhất và thứ ba đúng. Hai cạnh đối cho $\\overrightarrow{KL}=\\overrightarrow{NM}$. Hai vectơ $\\overrightarrow{OK}$ và $\\overrightarrow{OM}$ khác vectơ không và ngược hướng nên không bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Số lượt sửa xe trong mười ngày",
+   "skill": "Số lượt sửa xe trong mười ngày",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Số xe một cửa hàng sửa mỗi ngày trong mười ngày lần lượt là $16;10;22;16;14;40;12;20;16;18$. Xét các nhận định sau.",
+   "options": [
+    "Mốt là $16$.",
+    "Khoảng biến thiên bằng $28$.",
+    "Theo quy tắc $1{,}5$ lần khoảng tứ phân vị, $40$ là giá trị bất thường.",
+    "Bỏ ngày sửa $40$ xe thì khoảng tứ phân vị giảm."
+   ],
+   "answer": "TFTF",
+   "solution": "Xếp tăng dần được $10;12;14;16;16;16;18;20;22;40$. a) Đúng vì $16$ xuất hiện ba lần, nhiều nhất. b) Sai vì $40-10=30$. c) Đúng vì $Q_1=14$, $Q_3=20$ nên ngưỡng trên là $20+1{,}5\\cdot6=29<40$. d) Sai. Bỏ số lớn nhất và loại trung vị khi chia hai nửa, ta có $Q'_1=(12+14)/2=13$, $Q'_3=(18+20)/2=19$. Hiệu vẫn là $6$.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Vectơ trên khung chữ nhật",
+   "skill": "Vectơ trên khung chữ nhật",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Khung chữ nhật $ABCD$ có $AB=5a$, $AD=12a$ với $a>0$. Gọi $M$ là trung điểm $BC$ và $O$ là giao điểm hai đường chéo.\n\n<img src=\"/assets/img/ngan-hang/htbhka-tf2.svg\" alt=\"TF2\" width=\"340\">",
+   "options": [
+    "Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{CD}$ cùng hướng.",
+    "$\\overrightarrow{MB}+\\overrightarrow{MC}=\\vec 0$.",
+    "Độ dài của $\\overrightarrow{AB}+\\overrightarrow{AD}$ bằng $13a$.",
+    "$\\overrightarrow{OA}+2\\overrightarrow{OM}+\\overrightarrow{OD}=\\vec 0$."
+   ],
+   "answer": "FTTT",
+   "solution": "a) Sai vì hai vectơ ngược hướng. b) Đúng vì $M$ là trung điểm $BC$. c) Đúng vì tổng là $\\overrightarrow{AC}$ và $AC=\\sqrt{(5a)^2+(12a)^2}=13a$. d) Đúng vì $2\\overrightarrow{OM}=\\overrightarrow{OB}+\\overrightarrow{OC}$. Ghép các vectơ hướng đến hai đỉnh đối diện, mỗi cặp có tổng bằng vectơ không do $O$ là tâm hình chữ nhật.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Khối lượng tám quả lê",
+   "skill": "Khối lượng tám quả lê",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Khối lượng tám quả lê tính bằng gam là $155;148;162;150;158;152;164;155$. Tính số trung bình và khoảng tứ phân vị của mẫu.",
+   "options": [],
+   "answer": "$\\bar{x}=155{,}5\\,\\mathrm{g},\\quad \\Delta_Q=9\\,\\mathrm{g}$",
+   "solution": "Xếp tăng dần được $148;150;152;155;155;158;162;164$. Tổng bằng $1244$ g nên trung bình bằng $1244:8=155{,}5$ g. Trung vị hai nửa là $Q_1=(150+152)/2=151$ g và $Q_3=(158+162)/2=160$ g. Khoảng tứ phân vị là $160-151=9$ g.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Giao điểm của hai đoạn trong tam giác",
+   "skill": "Giao điểm của hai đoạn trong tam giác",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Trong tam giác $ABC$, điểm $M$ thỏa $2\\overrightarrow{MB}+3\\overrightarrow{MC}=\\vec0$. Gọi $I$ là trung điểm $AB$, lấy $J$ sao cho $\\overrightarrow{AJ}=\\dfrac34\\overrightarrow{AC}$. Biểu diễn $\\overrightarrow{AM}$ theo $\\overrightarrow{AB},\\overrightarrow{AC}$. Tìm $k$ để điểm $H$ xác định bởi $\\overrightarrow{IH}=k\\overrightarrow{IJ}$ nằm trên đường thẳng $AM$.\n\n<img src=\"/assets/img/ngan-hang/htbhka-tl2.svg\" alt=\"TL2\" width=\"340\">",
+   "options": [],
+   "answer": "$\\overrightarrow{AM}=\\dfrac25\\overrightarrow{AB}+\\dfrac35\\overrightarrow{AC},\\quad k=\\dfrac12$",
+   "solution": "Thay $\\overrightarrow{MB}=\\overrightarrow{AB}-\\overrightarrow{AM}$ và làm tương tự với $\\overrightarrow{MC}$ được $5\\overrightarrow{AM}=2\\overrightarrow{AB}+3\\overrightarrow{AC}$. Chia cho năm được biểu thức cần tìm. Mặt khác $\\overrightarrow{AH}=(1-k)\\overrightarrow{AI}+k\\overrightarrow{AJ}=\\dfrac{1-k}{2}\\overrightarrow{AB}+\\dfrac{3k}{4}\\overrightarrow{AC}$. Vì hai vectơ cạnh không cùng phương, điều kiện để hai cặp hệ số tỉ lệ là $3\\cdot\\dfrac{1-k}{2}=2\\cdot\\dfrac{3k}{4}$. Suy ra $k=\\dfrac12$. Khi đó $\\overrightarrow{AH}=\\dfrac58\\overrightarrow{AM}$ nên thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "htbhka",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Chân đường cao trong mặt phẳng",
+   "skill": "Chân đường cao trong mặt phẳng",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ, cho tam giác $ABC$ với $A(1;-2)$, $B(2;6)$ và $C(7;1)$. Tìm tọa độ hình chiếu vuông góc $H$ của $B$ lên đường thẳng $AC$.",
+   "options": [],
+   "answer": "$H(5;0)$",
+   "solution": "Ta có $\\overrightarrow{AC}=(6;3)$ nên lấy vectơ chỉ phương $\\vec u=(2;1)$. Viết $H(1+2t;-2+t)$, suy ra $\\overrightarrow{BH}=(2t-1;t-8)$. Điều kiện vuông góc là $\\overrightarrow{BH}\\cdot\\vec u=2(2t-1)+t-8=0$. Giải được $t=2$, do đó $H(5;0)$.",
    "variant": false
   }
  ]
