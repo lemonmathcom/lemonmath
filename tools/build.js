@@ -1002,6 +1002,32 @@ function schoolPaperHead(code, doc, info) {
   const file = doc.title.replace(/^LemonMath\s*·\s*/i, '').replace(/^Luyện\b/, 'Đề luyện');
   return { authority, exam, sub, minutes, code: paperCode, file };
 }
+/* "Làm bài ngay" at the top of the same papers (29/12/2026, chủ dự án: "Phải có lựa chọn vào làm bài luôn ở phía trên cùng,
+ * và học sinh có thể làm bài như là bài kiểm tra mini ở cuối mỗi bài học"): the multiple-choice, true/false and short-answer
+ * questions of the paper as one quiz box, marked on the page like the lesson mini tests (assets/site.js), inside a box
+ * that opens from the top of the page. Written questions cannot be marked by the page: the box says how many there are
+ * and points to the worked solutions. A paper with written questions only gets no box. */
+function schoolPaperQuiz(code, doc) {
+  const raw = require('../data/bo-sung-2612.json').questions.concat(require('./hk5-papers').questions);
+  const rows = raw.filter(q => q.code === code);
+  const tag = /^\[(?:NB|TH|VD|VDC)\]\s*/;
+  const live = rows.filter(q => q.answer && (q.type === 'sa' ? !q.options.length :
+    (q.type === 'mc' || q.type === 'tf') && q.options.length === 4));
+  if (!live.length) return '';
+  // grades 1–5: one mark a question, as in the primary papers (the THPT scale would read "0,75 / 1,5 điểm")
+  const primary = doc && doc.grade >= 1 && doc.grade <= 5;
+  const md = (primary ? ':::quiz test\n' : ':::quiz\n') + live.map(q => {
+    const levels = (q.levels || []).filter(l => ['NB', 'TH', 'VD', 'VDC'].includes(l));
+    const lv = levels.length === (q.type === 'tf' ? 4 : 1) ? levels : [];
+    const letters = q.type === 'tf' ? 'abcd' : 'ABCD';
+    const options = q.options.map((o, i) => letters[i] + (q.type === 'tf' ? ') ' : '. ') + String(o).replace(tag, '').replace(/\s*\n\s*/g, ' ').trim());
+    return ['::' + [q.type, ...lv].join(' '), q.prompt.trim(), ...options, '::key ' + q.answer, (q.solution || '').trim()].join('\n');
+  }).join('\n\n') + '\n:::\n';
+  const r = render(md, { marked, katex, lang: 'vi', quizPrefix: 'lam-bai-', extraQuiz: true, warn: m => warn(code + ' (làm bài ngay): ' + m) });
+  const written = rows.length - live.length;
+  return '<details class="box mini-test paper-live no-print" id="lam-bai"><summary>✍ Làm bài ngay · ' + live.length + ' câu, chấm điểm ngay trên trang</summary>' +
+    r.html + (written ? '<p class="paper-live-note">Đề còn ' + written + ' câu tự luận. Em làm ra giấy, rồi so với <a href="#loi-giai">lời giải tham khảo</a> ở cuối trang nhé.</p>' : '') + '</details>';
+}
 function schoolPaperDownload(dir, code, doc, info) {
   const revised = require('./hki-downloads').link(code);
   if (revised) return '<section class="box no-print" id="tai-de"><h2>Tải tài liệu</h2>' + revised + '</section>';
@@ -1063,7 +1089,7 @@ function schoolPapers() {
       '<img loading="lazy" width="1080" height="1440" style="max-width:100%;height:auto" src="/assets/img/ngan-hang/tay-ninh-lop-5-trang-' + i + '.jpg" alt="Đề gốc trang ' + i + '">').join('') + '</details>' : '';
     const body = '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav>' +
       (hk5[code] ? '<p><a href="/vi/on-hk1/toan-5/">← Xem cả 60 đề Toán lớp 5</a></p>' + files5.downloads(doc.href.slice(-3,-1)) : '') +
-      '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) + (ddDownloads[code] || '') +
+      '<h1>' + esc(doc.title) + ' + đáp án</h1><p class="lead">' + info + '</p>' + pageActions(lang,dir) + (ddDownloads[code] || '') + schoolPaperQuiz(code, doc) +
       '<div class="prose paper-prose online-worksheet">' + scans + '<p><a href="#loi-giai">Đến đáp án và lời giải</a> · <a href="#tai-de">Tải đề về máy (PDF, Word)</a></p>' +
       renderParts(false) + '<h2 id="loi-giai">Đáp án và lời giải tham khảo</h2>' + renderParts(true) + '</div>' +
       (ddDownloads[code] ? '' : schoolPaperDownload(dir, code, doc, info)) + schoolPaperLinks();

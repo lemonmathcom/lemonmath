@@ -316,6 +316,8 @@ a.card:hover { transform: translateY(-3px); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .box-quiz { --bs: #2E2158; } }
 .qz-note { font-size: .88rem; color: var(--muted); }
 .qz-part h3 { margin: 1.1em 0 .4em; font-size: 1rem; }
+/* the instruction under a part title ("Trả lời từ câu 1 đến câu 12…") on a line of its own, not run on after the title (29/12/2026) */
+.qz-part h3 > span { display: block; margin-top: .15em; font-weight: 400; font-size: .92em; }
 .qz-item { margin: .5em 0 .9em; padding: 8px 12px; border: 2px solid var(--line); border-radius: 12px; }
 .qz-item.qz-ok { border-color: #16A34A; } .qz-item.qz-no { border-color: #DC2626; }
 .qz-q p { margin: .2em 0; }
@@ -352,6 +354,7 @@ a.card:hover { transform: translateY(-3px); }
 .mini-test { scroll-margin-top: 5rem; }
 .mini-test > summary { padding: 12px 16px; cursor: pointer; font-weight: 700; }
 .mini-test .box-quiz { margin: 0; border: 0; }
+.paper-live { margin: 1em 0 1.4em; } .paper-live-note { margin: .4em 16px 1em; }
 @media print { .mini-tests { display: none !important; } }
 .qz-keys summary { cursor: pointer; font-weight: 700; }
 
