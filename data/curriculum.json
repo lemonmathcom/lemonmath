@@ -6913,12 +6913,12 @@
       "vi": "Toán đại học năm nhất",
       "en": "First-year university maths",
       "facts": {
-        "vi": "Giải tích 1, Đại số tuyến tính và Xác suất thống kê của năm nhất, xếp theo đề cương các trường kĩ thuật và kinh tế.",
-        "en": "Calculus 1, linear algebra and probability and statistics for your first year, in the order engineering and economics courses teach them."
+        "vi": "Giải tích 1 và 2, Đại số tuyến tính và Xác suất thống kê của năm nhất, năm hai, xếp theo đề cương các trường kĩ thuật và kinh tế.",
+        "en": "Calculus 1 and 2, linear algebra and probability and statistics for your first two years, in the order engineering and economics courses teach them."
       },
       "summary": {
-        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Xác suất thống kê, tờ công thức và đề ôn cuối kì có lời giải.",
-        "en": "A bridge from Grade 12, 11 calculus lessons, 10 linear algebra lessons, 9 probability and statistics lessons, formula sheets and end-of-term papers with solutions."
+        "vi": "Cầu nối từ lớp 12, 11 bài Giải tích 1, 10 bài Đại số tuyến tính, 9 bài Giải tích 2, 9 bài Xác suất thống kê, tờ công thức và đề ôn cuối kì có lời giải.",
+        "en": "A bridge from Grade 12, 11 Calculus 1 lessons, 10 linear algebra lessons, 9 Calculus 2 lessons, 9 probability and statistics lessons, formula sheets and end-of-term papers with solutions."
       },
       "chapters": [
         {
@@ -7134,6 +7134,84 @@
               "vi": "Dạng toàn phương",
               "en": "Quadratic forms",
               "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "uni-calculus2-multiple",
+          "icon": "integral",
+          "vi": "Giải tích 2: ứng dụng hình học và tích phân bội",
+          "en": "Calculus 2: geometry and multiple integrals",
+          "summary": {
+            "vi": "Tiếp tuyến, tiếp diện và độ cong, tích phân kép, toạ độ cực, tích phân bội ba trong toạ độ trụ và cầu, tích phân phụ thuộc tham số cùng hàm Gamma, Beta.",
+            "en": "Tangents, tangent planes and curvature, double integrals, polar coordinates, triple integrals in cylindrical and spherical coordinates, and integrals with a parameter, gamma and beta."
+          },
+          "lessons": [
+            {
+              "id": "uni-calc2-geometry",
+              "vi": "Ứng dụng hình học của phép tính vi phân",
+              "en": "Geometric applications of differential calculus",
+              "minutes": 55
+            },
+            {
+              "id": "uni-calc2-double-integrals",
+              "vi": "Tích phân kép",
+              "en": "Double integrals",
+              "minutes": 55
+            },
+            {
+              "id": "uni-calc2-polar",
+              "vi": "Đổi biến trong tích phân kép và toạ độ cực",
+              "en": "Change of variables in double integrals and polar coordinates",
+              "minutes": 55
+            },
+            {
+              "id": "uni-calc2-triple-integrals",
+              "vi": "Tích phân bội ba",
+              "en": "Triple integrals",
+              "minutes": 55
+            },
+            {
+              "id": "uni-calc2-parameter-integrals",
+              "vi": "Tích phân phụ thuộc tham số",
+              "en": "Integrals depending on a parameter",
+              "minutes": 50
+            }
+          ]
+        },
+        {
+          "id": "uni-calculus2-vector",
+          "icon": "vector",
+          "vi": "Giải tích 2: tích phân đường, tích phân mặt và lí thuyết trường",
+          "en": "Calculus 2: line integrals, surface integrals and field theory",
+          "summary": {
+            "vi": "Tích phân đường hai loại và công thức Green, tích phân mặt cùng hai công thức Gauss–Ostrogradsky, Stokes, và ba toán tử gradient, độ phân kì, vectơ xoáy.",
+            "en": "Both kinds of line integral and Green's theorem, surface integrals with the divergence theorem and Stokes' theorem, and the three operators gradient, divergence and curl."
+          },
+          "lessons": [
+            {
+              "id": "uni-calc2-line-integral-1",
+              "vi": "Tích phân đường loại một",
+              "en": "Line integrals with respect to arc length",
+              "minutes": 45
+            },
+            {
+              "id": "uni-calc2-line-integral-2",
+              "vi": "Tích phân đường loại hai và công thức Green",
+              "en": "Line integrals of vector fields and Green's theorem",
+              "minutes": 60
+            },
+            {
+              "id": "uni-calc2-surface-integrals",
+              "vi": "Tích phân mặt, công thức Gauss–Ostrogradsky và Stokes",
+              "en": "Surface integrals, the divergence theorem and Stokes' theorem",
+              "minutes": 60
+            },
+            {
+              "id": "uni-calc2-field-theory",
+              "vi": "Lí thuyết trường",
+              "en": "Vector field theory",
+              "minutes": 50
             }
           ]
         },
