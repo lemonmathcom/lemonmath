@@ -7,8 +7,20 @@ const root='vi/on-thi/2027';
 const keys=Object.keys(docs).sort((a,b)=>a.localeCompare(b,'vi',{numeric:true}));
 const title=k=>docs[k].split('\n')[0].replace(/^#\s*/,'').trim();
 const md=s=>render(s,{marked,katex,lang:'vi',warn:m=>console.warn(m)}).html;
-const hasAnswers=k=>k==='tinh-don-dieu'||/^## (?:Đáp án|Hướng dẫn chấm|Lời giải)|^\*{1,2}(?:Lời giải|Đáp án)[.*:]/mi.test(docs[k]||'');
+const hasAnswers=k=>k==='tinh-don-dieu'||/^## (?:\d+\. )?(?:Đáp án|Hướng dẫn chấm|Lời giải)|^\*{1,2}(?:Lời giải|Đáp án)[.*:]/mi.test(docs[k]||'');
 const link=(k,t)=>'<a href="/'+root+'/'+(k?k+'/':'')+'">'+t+(hasAnswers(k)?' + đáp án':'')+'</a>';
+// Tên tệp nhắc trong bài (`v10-08-duong-tron.md`, `v10-02-...`) thành liên kết tới trang đó, chữ hiện là tên ngắn của trang.
+const short=k=>{
+ const t=title(k), more=k.endsWith('-bo-sung')?' (bổ sung)':'';
+ const m=t.match(/^Chuyên đề \d+/)||t.match(/Mốc \d+ · Đề số \d+/);
+ if(m)return m[0]+more;
+ return k.includes('-ban-do-')?'Bản đồ chuyên đề':k.includes('-so-tay-')?'Sổ tay công thức':k.includes('-ky-nang-')?'Kĩ năng làm bài':
+  k.endsWith('-kiem-tra-dau-vao')?'Đề kiểm tra đầu vào':k.endsWith('-dang-ba-phan')?'Đề dạng ba phần kết hợp tự luận':k.endsWith('-trac-nghiem-tu-luan')?'Đề dạng trắc nghiệm kết hợp tự luận':t;
+};
+const linkFiles=html=>html.replace(/<code>((?:v10|thpt)-[a-z0-9-]+)(\.md|\.\.\.|…)<\/code>/g,(m,name,end)=>{
+ const k=end==='.md'?name:keys.find(x=>x.startsWith(name)&&!x.endsWith('-bo-sung'));
+ return docs[k]?'<a href="/'+root+'/'+k+'/">'+short(k)+'</a>':m;
+});
 const list=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
 const fold=(t,s)=>'<details><summary><strong>'+esc(t)+'</strong></summary>'+s+'</details>';
 module.exports=function({put,shell,examsDir}){
@@ -54,26 +66,33 @@ module.exports=function({put,shell,examsDir}){
  const region=p=>title(p+'-de-luyen-01').split('GD&ĐT ')[1].split(' – ')[0];
  const table=provinces.sort((a,b)=>region(a).localeCompare(region(b),'vi')).map(p=>'<tr><th scope="row">'+esc(region(p))+(docs[p]?'<br>'+link(p,'Cấu trúc'):'')+'</th>'+[1,2,3].map(i=>'<td>'+link(p+'-de-luyen-0'+i,'Đề 0'+i)+'</td>').join('')+'</tr>').join('');
  const note='Đề luyện do LemonMath biên soạn. Cấu trúc và điểm từng ý chỉ để tham khảo. Hình vẽ minh họa có thể không theo đúng tỉ lệ.';
- const track=(prefix,label)=>'<h2>'+label+'</h2>'+list(keys.filter(k=>k.startsWith(prefix+'-')&&!k.includes('-de-moc')).map(k=>link(k,md(title(k)).replace(/<\/?p>/g,''))))+list([7,8,9,10].map(n=>'Mốc '+n+' điểm · '+[1,2].map(i=>link(prefix+'-de-moc-'+n+'-so-'+i,'Đề '+i)).join(' · ')));
+ // bản đồ, đề kiểm tra đầu vào, các chuyên đề, sổ tay và kĩ năng, rồi các đề theo dạng
+ const order=k=>k.includes('-00-')?0:k.endsWith('-kiem-tra-dau-vao')?1:/-\d\d-/.test(k)?2:3;
+ const track=(prefix,label)=>'<h2>'+label+'</h2>'+list(keys.filter(k=>k.startsWith(prefix+'-')&&!k.includes('-de-moc')&&!k.endsWith('-bo-sung')).sort((a,b)=>order(a)-order(b)).map(k=>link(k,md(title(k)).replace(/<\/?p>/g,''))+
+  (docs[k+'-bo-sung']?' · '+link(k+'-bo-sung','Câu luyện thêm'):'')))+list([7,8,9,10].map(n=>'Mốc '+n+' điểm · '+keys.filter(k=>k.startsWith(prefix+'-de-moc-'+n+'-so-')).map(k=>link(k,'Đề '+k.split('-so-')[1])).join(' · ')));
  page('','Ôn thi Toán 2027','Chọn chuyên đề theo mục tiêu điểm hoặc luyện đề theo tỉnh, thành phố.',
  '<p class="hero-actions"><a class="btn" href="#vao10">Vào lớp 10</a> <a class="btn" href="#thpt">Tốt nghiệp THPT</a> <a class="btn" href="#so">34 Sở</a></p>'+
  '<section id="vao10">'+track('v10','Vào lớp 10 theo mốc điểm')+'</section><section id="thpt">'+track('thpt','Tốt nghiệp THPT theo mốc điểm')+extra+'</section><section id="so"><h2>Đề luyện vào lớp 10 theo 34 Sở</h2><p>'+note+'</p><p>'+link('lich-on','Lịch ôn')+' · '+link('de-cu','Đề 2025 và 2026')+' · '+link('de-2024-nguon','Nguồn đề 2024')+'</p><table><thead><tr><th>Địa phương</th><th>Tháng 2</th><th>Tháng 4</th><th>Tháng 5</th></tr></thead><tbody>'+table+'</tbody></table></section>');
  for(const k of keys){
-  let s=docs[k].replace(/^#[^\n]*\n/,'');
+  // bốn phương án viết chung một dòng: mỗi phương án một dòng để render.js xếp cột
+  let s=docs[k].replace(/^#[^\n]*\n/,'').replace(/^A\. (.+?)\s+B\. (.+?)\s+C\. (.+?)\s+D\. (.+)$/gm,(m,...o)=>'ABCD'.split('').map((c,i)=>c+'. '+o[i].trim()).join('\n'));
   const diagrams=figures[k]||[];
   diagrams.forEach(([source],index)=>{
    if(!s.includes(source))throw Error(k+' hình '+index);
    s=s.replace(source,()=> 'LMFIG'+index+'END');
   });
   let lead=k.startsWith('thpt-')?'Tài liệu tham khảo theo cấu trúc đề 2025–2026.':k.includes('de-luyen')?note:k.startsWith('v10-')?'Ôn thi vào lớp 10 theo mục tiêu 7, 8, 9 hoặc 10 điểm.':'Tài liệu tham khảo cho kỳ tuyển sinh vào lớp 10.';
-  const split=s.search(/^## (Đáp án|Hướng dẫn chấm|Lời giải)/mi);
-  let body=split<0?md(s):md(s.slice(0,split))+fold('Xem đáp án và lời giải',md(s.slice(split)));
+  const split=s.search(/^## (?:\d+\. )?(Đáp án|Hướng dẫn chấm|Lời giải)/mi);
+  // đề kiểm tra đầu vào: bảng quy đổi điểm và bảng "Sai câu nào" để ngoài phần đáp án gập lại
+  const guide=s.search(/^## Quy đổi điểm/m), end=guide>split?guide:s.length;
+  let body=split<0?md(s):md(s.slice(0,split))+fold('Xem đáp án và lời giải',md(s.slice(split,end)))+(end<s.length?md(s.slice(end)):'');
   diagrams.forEach(([source,svg],index)=>{
    const token='LMFIG'+index+'END';
    if(!body.includes(token))throw Error(k+' hình '+index);
    const alt=source.replace(/^\[|\]$/g,'').replace(/[*$]/g,'');
    body=body.replace(token,()=>'<span class="lm-diagram" role="img" aria-label="'+esc(alt)+'">'+svg+'</span>');
   });
+  body=linkFiles(body);
   page(k,title(k).replace('$y=ax^2\\ (a\\neq 0)$','y = ax² (a ≠ 0)'),lead,body);
  }
 };
