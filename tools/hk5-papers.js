@@ -121,7 +121,7 @@ for(let i=0;i<60;i++) {
   const code='hkft'+digits[Math.floor(i/26)]+digits[i%26];
   const [mc,tl]=plans[i%20].split('|').map(s=>s.split(' '));
   const n=pad(i+1);
-  documents[code]={grade:5,title:'Đề luyện cuối học kì I Toán lớp 5 · Đề '+n,
+  documents[code]={scoring:require('./hk5-scoring')(i,mc.length,tl),grade:5,title:'Đề luyện cuối học kì I Toán lớp 5 · Đề '+n,
     href:'/vi/on-hk1/toan-5/de-'+n+'/',added:'2026-12-28',
     info:'Đề luyện tập do LemonMath biên soạn. Thời gian gợi ý 40 phút. Hãy trình bày cách làm ở phần tự luận.',
     parts:[['Phần I. Chọn một đáp án đúng cho mỗi câu',mc.length],['Phần II. Tự luận',tl.length]]};

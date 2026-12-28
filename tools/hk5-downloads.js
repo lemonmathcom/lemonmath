@@ -4,7 +4,7 @@ const path = require('node:path');
 const { unzipSync } = require('fflate');
 
 const folder = 'toan5-hk1-60';
-const groups = [['de-bai','Đề bài học sinh'],['loi-giai','Đáp án và lời giải']];
+const groups = [['de-bai','Đề bài học sinh'],['loi-giai','Lời giải và hướng dẫn chấm']];
 const formats = [['docx','Word'],['pdf','PDF']];
 
 function prepare(out) {
@@ -26,6 +26,7 @@ function prepare(out) {
 function downloads(id) {
   const link = (file,txt,desc) => '<a download class="btn btn-ghost" href="/assets/' + folder + '/' + file + '" aria-label="' + desc + ' · ' + txt + '">' + txt + '</a>';
   return '<section class="box no-print"><h2>' + (id ? 'Tải trực tiếp đề ' + id : 'Tải trọn bộ cho giáo viên') + '</h2>' +
+    '<p>Thang điểm 10. Mỗi câu trắc nghiệm đúng được 0,5 điểm. Bản giáo viên ghi điểm từng bước tự luận. Chấp nhận cách giải đúng tương đương.</p>' +
     (id ? '' : '<p>Mỗi tệp tổng hợp gồm 60 trang A4. Chọn gói ZIP nếu cần từng đề riêng.</p>') +
     '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem">' +
     groups.map(([kind,title]) => {

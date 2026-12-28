@@ -1035,19 +1035,22 @@ function schoolPapers() {
     const parts = primary ? [['tl','Đề bài']] : [['mc','Phần I. Trắc nghiệm nhiều lựa chọn'],['tf','Phần II. Đúng hay sai'],['sa','Phần III. Trả lời ngắn']];
     const groups = doc.parts ? doc.parts.map(([label, count], i) => {
       const start = doc.parts.slice(0, i).reduce((n, p) => n + p[1], 0);
-      return [label, rows.slice(start, start + count)];
+      const title = hk5[code] ? label + ' · ' + doc.scoring.totals[i] + ' điểm' : label;
+      return [title, rows.slice(start, start + count)];
     }) : parts.map(([type, label]) => [label, rows.filter(q => q.type === type)]);
     // Each part in the markup of the online practice papers (.library-paper-part, h3.lm-doc-part, section[data-question-type],
     // the answer in its own <div>), so assets/paper-download.js can lay the paper out on A4 pages like an exam paper (28/12/2026).
     const renderParts = answers => groups.map(([label, group]) => '<div class="library-paper-part"><h3 class="lm-doc-part">' + label + '</h3>' +
       group.map((q,i) => {
         const type = q.type;
-        const number = code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1;
+        const mark = hk5[code] && doc.scoring.marks[q.anchor];
+        const number = mark ? (i + 1) + ' (' + mark.points + ' điểm)' : code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1;
         const id = q.anchor, ref = answers ? 'giai-' : 'de-', other = answers ? 'de-' : 'giai-';
         const list = q.options.length ? '<ol class="worksheet-choice-list" type="' + (type === 'tf' ? 'a' : 'A') + '">' +
           q.options.map(x => '<li>' + x + '</li>').join('') + '</ol>' : '';
         return '<section id="' + ref + id + '" data-question-type="' + esc(type) + '"' + (String(number) !== String(i + 1) ? ' data-label="' + number + '"' : '') + '><h4>Câu ' + number + '.</h4>' +
-          (answers ? '<div><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</div>' + q.explanation : q.prompt + list) +
+          (answers ? '<div><strong>Đáp án</strong> ' + (q.answerHtml || esc(q.answers[0])) + '</div>' + q.explanation +
+            (mark?.guide ? '<p class="hk5-guide"><strong>Hướng dẫn chấm</strong> · ' + esc(mark.guide) + '</p>' : '') : q.prompt + list) +
           '<a class="no-print" href="#' + other + id + '">' + (answers ? 'Về câu hỏi' : 'Xem lời giải') + '</a></section>';
       }).join('') + '</div>').join('');
     const scans = doc.scans ? '<details class="no-print"><summary>' +
