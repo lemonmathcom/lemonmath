@@ -1277,7 +1277,7 @@ function newBox(lang, d, latestCount, totalCount) {
   const list = items.map((x, i) => ({ x, i })).sort((a, b) => b.x.date.localeCompare(a.x.date) || a.i - b.i).map(({ x }) => x)
     .filter((x) => !seen.has(x.href) && seen.add(x.href)).slice(0, 40);
   const itemTitle = title => title.endsWith(' + đáp án')
-    ? '<span class="hn-title">' + esc(title.slice(0, -' + đáp án'.length)) + '</span><span class="hn-answer"> + đáp án</span>'
+    ? '<span class="hn-title">' + esc(title.slice(0, -' + đáp án'.length)) + '</span> <span class="hn-answer">+ đáp án</span>'
     : esc(title);
   const day = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
   return '<section class="home-new" aria-labelledby="new-h"><div class="hn-head"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2>' + bankNotice + '</div><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
