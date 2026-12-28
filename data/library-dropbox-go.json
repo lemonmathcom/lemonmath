@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ. Chủ dự án yêu cầu xoá 10/12/2026: không làm sạch được (PDF mất chữ khi làm sạch, PowerPoint) Chủ dự án yêu cầu 17/12/2026 (UX2 TV2): gỡ và xoá giáo án, kế hoạch dạy học, sách, ma trận và bản đặc tả đề kiểm tra Chủ dự án yêu cầu 22/12/2026 (\"Bạn xóa luôn 26 tệp .doc nhé\"): gỡ và xoá 26 tệp Word .doc cũ không gắn được chân trang mã QR.",
+ "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ. Chủ dự án yêu cầu xoá 10/12/2026: không làm sạch được (PDF mất chữ khi làm sạch, PowerPoint) Chủ dự án yêu cầu 17/12/2026 (UX2 TV2): gỡ và xoá giáo án, kế hoạch dạy học, sách, ma trận và bản đặc tả đề kiểm tra Chủ dự án yêu cầu 22/12/2026 (\"Bạn xóa luôn 26 tệp .doc nhé\"): gỡ và xoá 26 tệp Word .doc cũ không gắn được chân trang mã QR. 29/12/2026: chủ dự án yêu cầu bỏ bản học sinh khi đã có bản giáo viên và bỏ bản trùng, giữ bản cao nhất",
  "go": [
   {
    "path": "Dùng chung/Giới Thiệu Đề Thi Tuyển Sinh Vào Đại Học Năm Học 1997-1998 Đến 2004-2005 Môn Toán Tập 1 - Doãn Minh Cường.pdf",
@@ -2328,6 +2328,1738 @@
    "goc_bytes": 1013760,
    "sach_bytes": 1013248,
    "da_xoa": "2026-12-22"
+  },
+  {
+   "path": "Lớp 08/Bai-tap-co-ban-Toan-8-Chuong-3-TU-GIAC.docx",
+   "sach": "kho-phieu/lop-08/tu-giac/tu-giac-bai-tap-toan-8-72f8c02fbb.docx",
+   "goc_bytes": 3781342,
+   "sach_bytes": 3868874
+  },
+  {
+   "path": "Lớp 08/ĐỀ GIỮA KÌ 1 TOÁN 8.docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-08/de-kiem-tra-giua-hoc-ky-1-toan-8-de-so-1-co-loi-giai.docx",
+   "goc_bytes": 4178457,
+   "sach_bytes": 4245345
+  },
+  {
+   "path": "Lớp 10/3-He thong BT Toan khoi 10 nam hoc 2020_2021_HOC KI I.doc",
+   "sach": "kho-phieu/lop-10/he-thuc-luong-trong-tam-giac/he-thuc-luong-trong-tam-giac-bai-tap-toan-10-b1a8a49473.doc",
+   "goc_bytes": 985600,
+   "sach_bytes": 985600
+  },
+  {
+   "path": "Lớp 10/BAI1_10.doc",
+   "sach": "kho-phieu/lop-10/so-nguyen/so-nguyen-bai-tap-toan-10-co-dap-an-05d50b5dc9.docx",
+   "goc_bytes": 55296,
+   "sach_bytes": 27486
+  },
+  {
+   "path": "Lớp 10/BAI2_05.docx",
+   "sach": "kho-phieu/lop-10/he-phuong-trinh/he-phuong-trinh-bai-tap-toan-10-9189664d5e.docx",
+   "goc_bytes": 23745,
+   "sach_bytes": 24622
+  },
+  {
+   "path": "Lớp 10/BAI2_10.doc",
+   "sach": "kho-phieu/lop-10/he-phuong-trinh/he-phuong-trinh-bai-tap-toan-10-co-dap-an-5033e38da8.docx",
+   "goc_bytes": 80384,
+   "sach_bytes": 31871
+  },
+  {
+   "path": "Lớp 10/BAI4_04.docx",
+   "sach": "kho-phieu/lop-10/duong-tron/duong-tron-bai-tap-toan-10.docx",
+   "goc_bytes": 73556,
+   "sach_bytes": 74555
+  },
+  {
+   "path": "Lớp 10/Bai1_18.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai1-18.docx",
+   "goc_bytes": 42499,
+   "sach_bytes": 43393
+  },
+  {
+   "path": "Lớp 10/Bai2_19.docx",
+   "sach": "kho-phieu/lop-10/he-phuong-trinh/he-phuong-trinh-bai-tap-toan-10-co-dap-an-1aec4cd3a7.docx",
+   "goc_bytes": 23065,
+   "sach_bytes": 23947
+  },
+  {
+   "path": "Lớp 10/Bai4_04 (8dd0dfce2e-1).doc",
+   "sach": "kho-phieu/lop-10/duong-tron/duong-tron-bai-tap-toan-10-ff2eb64360.docx",
+   "goc_bytes": 76288,
+   "sach_bytes": 37017
+  },
+  {
+   "path": "Lớp 10/Bai4_04.doc",
+   "sach": "kho-phieu/lop-10/duong-tron/duong-tron-bai-tap-toan-10-9c8ac2a5fa.docx",
+   "goc_bytes": 76288,
+   "sach_bytes": 36995
+  },
+  {
+   "path": "Lớp 10/Bai4_08 (594ddfb507-1).doc",
+   "sach": "kho-phieu/lop-10/hinh-chop/hinh-chop-bai-tap-toan-10-4ff944d934.docx",
+   "goc_bytes": 84992,
+   "sach_bytes": 34555
+  },
+  {
+   "path": "Lớp 10/Bai5_04 (1ec0d304e1-1).doc",
+   "sach": "kho-tai-lieu/dung-chung/bai5-04-1ec0d304e1-1.docx",
+   "goc_bytes": 41984,
+   "sach_bytes": 23016
+  },
+  {
+   "path": "Lớp 10/Bai5_04.doc",
+   "sach": "kho-tai-lieu/dung-chung/bai5-04-2.docx",
+   "goc_bytes": 41984,
+   "sach_bytes": 23002
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Không gian mẫu và biến cố_HS.docx",
+   "sach": "kho-phieu/lop-10/xac-suat/xac-suat-bai-tap-toan-10-co-loi-giai-57d9c5db7f.docx",
+   "goc_bytes": 746088,
+   "sach_bytes": 660151
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Không gian mẫu và biến cố_HS.pdf",
+   "sach": "kho-phieu/lop-10/tinh-xac-suat-theo-dinh-nghia-co-dien/tinh-xac-suat-theo-dinh-nghia-co-dien-bai-tap-toan-10-co-loi-giai-8e7425804d.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Lý thuyết và tính các giá trị của biểu thức lượng giác_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-01-dang-01-ly-thuyet-va-tinh-cac-gia-tri-cua-bieu-thuc-luong-giac-hs.docx",
+   "goc_bytes": 1063258,
+   "sach_bytes": 921644
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Nhận diện và tìm nghiệm của bất phương trình bậc nhất hai ẩn_GV.docx",
+   "sach": "kho-phieu/lop-10/he-bat-phuong-trinh-bac-nhat-hai-an/he-bat-phuong-trinh-bac-nhat-hai-an-bai-tap-toan-10-co-loi-giai-54340637d9.docx",
+   "goc_bytes": 1034175,
+   "sach_bytes": 947955
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Nhận diện và tìm nghiệm của bất phương trình bậc nhất hai ẩn_HS (e9601c37ed-1).docx",
+   "sach": "kho-phieu/lop-10/he-bat-phuong-trinh-bac-nhat-hai-an/he-bat-phuong-trinh-bac-nhat-hai-an-bai-tap-toan-10-603f74fdef.docx",
+   "goc_bytes": 641467,
+   "sach_bytes": 557607
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Nhận diện và tìm nghiệm của bất phương trình bậc nhất hai ẩn_HS.docx",
+   "sach": "kho-phieu/lop-10/he-bat-phuong-trinh-bac-nhat-hai-an/he-bat-phuong-trinh-bac-nhat-hai-an-bai-tap-toan-10-346402b350.docx",
+   "goc_bytes": 651192,
+   "sach_bytes": 564972
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01. Nhận diện, xét tính đúng sai của mệnh đề, mệnh đề chứa biến_HS.docx",
+   "sach": "kho-phieu/lop-10/menh-de/menh-de-bai-tap-toan-10-55c59250ac.docx",
+   "goc_bytes": 472197,
+   "sach_bytes": 386520
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01_Tìm tập xác định của hàm số_HS.docx",
+   "sach": "kho-phieu/lop-10/ham-so/ham-so-bai-tap-toan-10-a37281f25b.docx",
+   "goc_bytes": 935818,
+   "sach_bytes": 850265
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01_Xác định các yếu tố của đường thẳng_GV.docx",
+   "sach": "kho-phieu/lop-10/phuong-trinh-duong-thang/phuong-trinh-duong-thang-bai-tap-toan-10-co-loi-giai.docx",
+   "goc_bytes": 1114059,
+   "sach_bytes": 1028338
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01_Xác định các yếu tố của đường thẳng_HS.docx",
+   "sach": "kho-phieu/lop-10/phuong-trinh-duong-thang/phuong-trinh-duong-thang-bai-tap-toan-10-258ac88ccc.docx",
+   "goc_bytes": 853537,
+   "sach_bytes": 767816
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 01_Xác định các yếu tố của đường thẳng_HS.pdf",
+   "sach": "kho-phieu/lop-10/ham-so-do-thi-va-ung-dung/ham-so-do-thi-va-ung-dung-bai-tap-toan-10-ca019bd4b5.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02. Biểu diễn mền nghiệm của bất phương trình bậc nhất hai ẩn_HS.docx",
+   "sach": "kho-tai-lieu/lop-10/bieu-dien-mien-nghiem-cua-bat-phuong-t/bieu-dien-mien-nghiem-cua-bat-phuong-trinh-bac-nhat-hai-an-chuyen-de-toan-10-1d5cfc04ab.docx",
+   "goc_bytes": 656519,
+   "sach_bytes": 570294
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02. Cho một giá trị lượng giác. Tính các giá trị còn lại_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-01-dang-02-cho-mot-gia-tri-luong-giac-tinh-cac-gia-tri-con-lai-hs.docx",
+   "goc_bytes": 475219,
+   "sach_bytes": 364039
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02. Hai vectơ bằng nhau_HS.docx",
+   "sach": "kho-phieu/lop-10/hai-vecto-bang-nhau/hai-vecto-bang-nhau-bai-tap-toan-10.docx",
+   "goc_bytes": 826576,
+   "sach_bytes": 741030
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02. Phủ định của một mệnh đề_GV.docx",
+   "sach": "kho-phieu/lop-10/phu-dinh-cua-mot-menh-de/phu-dinh-cua-mot-menh-de-bai-tap-toan-10-co-loi-giai.docx",
+   "goc_bytes": 447546,
+   "sach_bytes": 361867
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02. Phủ định của một mệnh đề_HS (ee47a87ba0-1).docx",
+   "sach": "kho-phieu/lop-10/phu-dinh-cua-mot-menh-de/phu-dinh-cua-mot-menh-de-bai-tap-toan-10-43dba61f6e.docx",
+   "goc_bytes": 348954,
+   "sach_bytes": 257914
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02. Phủ định của một mệnh đề_HS.docx",
+   "sach": "kho-phieu/lop-10/phu-dinh-cua-mot-menh-de/phu-dinh-cua-mot-menh-de-bai-tap-toan-10-e5d737b073.docx",
+   "goc_bytes": 360669,
+   "sach_bytes": 268012
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02_Quy tắc nhân_HS.pdf",
+   "sach": "kho-phieu/lop-10/dai-so-to-hop/dai-so-to-hop-bai-tap-toan-10-ff210c8c5e.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02_Sự đồng biến, nghịch biến của hàm số_HS.docx",
+   "sach": "kho-phieu/lop-10/su-dong-bien-nghich-bien-cua-ham-so/su-dong-bien-nghich-bien-cua-ham-so-bai-tap-toan-10.docx",
+   "goc_bytes": 839054,
+   "sach_bytes": 753503
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 02_Viết phương trình đường thẳng_HS.docx",
+   "sach": "kho-phieu/lop-10/viet-phuong-trinh-duong-thang/viet-phuong-trinh-duong-thang-bai-tap-toan-10.docx",
+   "goc_bytes": 1367190,
+   "sach_bytes": 1281469
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 03. Mệnh đề kéo theo, mệnh đề đảo, mệnh đề tương đương_HS.docx",
+   "sach": "kho-phieu/lop-10/menh-de-keo-theo-menh-de-dao-menh-de-t/menh-de-keo-theo-menh-de-dao-menh-de-tuong-duong-bai-tap-toan-10-129ccac5fb.docx",
+   "goc_bytes": 488348,
+   "sach_bytes": 402742
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 03. Rút gọn các biểu thức lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-10/rut-gon-cac-bieu-thuc-luong-giac/rut-gon-cac-bieu-thuc-luong-giac-bai-tap-toan-10.docx",
+   "goc_bytes": 383167,
+   "sach_bytes": 290164
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 03. Điểm thoả mãn đẳng thức vectơ_HS.docx",
+   "sach": "kho-phieu/lop-10/diem-thoa-man-dang-thuc-vecto/diem-thoa-man-dang-thuc-vecto-bai-tap-toan-10.docx",
+   "goc_bytes": 544133,
+   "sach_bytes": 458587
+  },
+  {
+   "path": "Lớp 10/Bài 01_Dạng 04. Mệnh đề với kí hiệu mọi, tồn tại_HS.docx",
+   "sach": "kho-phieu/lop-10/menh-de-voi-ki-hieu-va/menh-de-voi-ki-hieu-va-bai-tap-toan-10-d9a7aa9d2b.docx",
+   "goc_bytes": 394090,
+   "sach_bytes": 301529
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Lý thuyết và áp dụng định lý cosin trong tam giác_GV.docx",
+   "sach": "kho-phieu/lop-10/he-thuc-luong-trong-tam-giac/he-thuc-luong-trong-tam-giac-bai-tap-toan-10-co-loi-giai-80d126c6d9.docx",
+   "goc_bytes": 11785207,
+   "sach_bytes": 11699014
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Lý thuyết và áp dụng định lý cosin trong tam giác_HS.docx",
+   "sach": "kho-phieu/lop-10/he-thuc-luong-trong-tam-giac/he-thuc-luong-trong-tam-giac-bai-tap-toan-10-39e3546f66.docx",
+   "goc_bytes": 4602000,
+   "sach_bytes": 4515807
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Lý thuyết và áp dụng định lý cosin trong tam giác_HS.pdf",
+   "sach": "kho-phieu/lop-10/he-thuc-luong-trong-tam-giac/he-thuc-luong-trong-tam-giac-bai-tap-toan-10-47dc66db60.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Nhận diện và tìm nghiệm của hệ bất phương trình bậc nhất hai ẩn_HS.docx",
+   "sach": "kho-phieu/lop-10/he-bat-phuong-trinh-bac-nhat-hai-an/he-bat-phuong-trinh-bac-nhat-hai-an-bai-tap-toan-10-051bc9eae5.docx",
+   "goc_bytes": 2055900,
+   "sach_bytes": 1969681
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Tính tổng và hiệu của hai vectơ_HS.pdf",
+   "sach": "kho-phieu/lop-10/vecto/vecto-bai-tap-toan-10-af9d82067a.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Tập hợp và các phần tử của tập hợp_HS.docx",
+   "sach": "kho-phieu/lop-10/tap-hop-va-cac-phep-toan-tren-tap-hop/tap-hop-va-cac-phep-toan-tren-tap-hop-bai-tap-toan-10-1e33217f6d.docx",
+   "goc_bytes": 672851,
+   "sach_bytes": 587180
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01. Xác định số trung bình và trung vị của mẫu số liệu không ghép nhóm_HS.pdf",
+   "sach": "kho-tai-lieu/dung-chung/bai-02-dang-01-xac-dinh-so-trung-binh-va-trung-vi-cua-mau-so-lieu-khong-ghep-nhom-hs.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 01_Hoán vị, chỉnh hợp và tổ hợp_HS.pdf",
+   "sach": "kho-phieu/lop-10/dai-so-to-hop/dai-so-to-hop-bai-tap-toan-10-9ffe63162f.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Biểu diễn miền nghiệm của hệ bất phương trình bậc nhất hai ẩn_HS (1).docx",
+   "sach": "kho-phieu/lop-10/bieu-dien-mien-nghiem-cua-he-bat-phuon/bieu-dien-mien-nghiem-cua-he-bat-phuong-trinh-bac-nhat-hai-an-bai-tap-toan-10.docx",
+   "goc_bytes": 632639,
+   "sach_bytes": 546723
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Bài toán liên quan đến vectơ đối và hiệu của hai vectơ_HS.docx",
+   "sach": "kho-phieu/lop-10/bai-toan-lien-quan-den-vecto-doi-va-hi/bai-toan-lien-quan-den-vecto-doi-va-hieu-cua-hai-vecto-bai-tap-toan-10.docx",
+   "goc_bytes": 695401,
+   "sach_bytes": 609855
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Tính xác suất theo biến cố xung khắc, biến cố đối và sơ đồ hình cây_HS.docx",
+   "sach": "kho-phieu/lop-10/tinh-xac-suat-theo-bien-co-xung-khac-b/tinh-xac-suat-theo-bien-co-xung-khac-bien-co-doi-va-so-do-hinh-cay-bai-tap-toan-10.docx",
+   "goc_bytes": 658677,
+   "sach_bytes": 572737
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Tập hợp con và hai tập hợp bằng nhau_GV.docx",
+   "sach": "kho-phieu/lop-10/tap-hop-con-va-hai-tap-hop-bang-nhau/tap-hop-con-va-hai-tap-hop-bang-nhau-bai-tap-toan-10-co-loi-giai-229dc969a7.docx",
+   "goc_bytes": 3761665,
+   "sach_bytes": 3676354
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Tập hợp con và hai tập hợp bằng nhau_HS (06ebbcbf71-1).docx",
+   "sach": "kho-phieu/lop-10/tap-hop-con-va-hai-tap-hop-bang-nhau/tap-hop-con-va-hai-tap-hop-bang-nhau-bai-tap-toan-10-co-loi-giai-7224b9ab9c.docx",
+   "goc_bytes": 2545832,
+   "sach_bytes": 2462850
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Tập hợp con và hai tập hợp bằng nhau_HS.docx",
+   "sach": "kho-phieu/lop-10/tap-hop-con-va-hai-tap-hop-bang-nhau/tap-hop-con-va-hai-tap-hop-bang-nhau-bai-tap-toan-10-co-loi-giai-ad50bef40f.docx",
+   "goc_bytes": 2556661,
+   "sach_bytes": 2471350
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Tập hợp con và hai tập hợp bằng nhau_HS.pdf",
+   "sach": "kho-phieu/lop-10/tap-hop-con-va-hai-tap-hop-bang-nhau/tap-hop-con-va-hai-tap-hop-bang-nhau-bai-tap-toan-10-co-loi-giai-d8e7d8ad1f.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Xác định tứ phân vị và mốt của mẫu số liệu không ghép nhóm_HS.docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-tu-phan-vi-va-mot-cua-mau-so/xac-dinh-tu-phan-vi-va-mot-cua-mau-so-lieu-ghep-nhom-bai-tap-toan-10.docx",
+   "goc_bytes": 743144,
+   "sach_bytes": 657594
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Áp dụng định lý sin trong tam giác_HS.docx",
+   "sach": "kho-phieu/lop-10/duong-tron/duong-tron-bai-tap-toan-10-8c21c918cf.docx",
+   "goc_bytes": 11998041,
+   "sach_bytes": 11911836
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02. Áp dụng định lý sin trong tam giác_HS.pdf",
+   "sach": "kho-phieu/lop-10/he-thuc-luong-trong-tam-giac/he-thuc-luong-trong-tam-giac-bai-tap-toan-10-3343b43d21.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02_Góc và khoảng cách_HS.docx",
+   "sach": "kho-phieu/lop-10/goc-va-khoang-cach/goc-va-khoang-cach-bai-tap-toan-10.docx",
+   "goc_bytes": 1982220,
+   "sach_bytes": 1896616
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 02_Sự đồng biến, nghịch biến của hàm số bậc hai_HS.docx",
+   "sach": "kho-phieu/lop-10/su-dong-bien-nghich-bien-cua-ham-so-bac-hai/su-dong-bien-nghich-bien-cua-ham-so-bac-hai-bai-tap-toan-10.docx",
+   "goc_bytes": 1116448,
+   "sach_bytes": 1030897
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03. Tìm giá trị lớn nhất, giá trị nhỏ nhất và các bài toán thực tế_HS.docx",
+   "sach": "kho-phieu/lop-10/tim-gia-tri-lon-nhat-gia-tri-nho-nhat/tim-gia-tri-lon-nhat-gia-tri-nho-nhat-va-cac-bai-toan-thuc-te-bai-tap-toan-10.docx",
+   "goc_bytes": 1150635,
+   "sach_bytes": 1064716
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03. Tính diện tích và một số yêu tố khác của tam giác_GV.docx",
+   "sach": "kho-phieu/lop-10/duong-tron/duong-tron-bai-tap-toan-10-co-loi-giai-4c5ba73488.docx",
+   "goc_bytes": 2088423,
+   "sach_bytes": 2002218
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03. Tính diện tích và một số yêu tố khác của tam giác_HS.docx",
+   "sach": "kho-phieu/lop-10/duong-tron/duong-tron-bai-tap-toan-10-b1119d075b.docx",
+   "goc_bytes": 1397344,
+   "sach_bytes": 1311139
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03. Tính diện tích và một số yêu tố khác của tam giác_HS.pdf",
+   "sach": "kho-phieu/lop-10/he-thuc-luong-trong-tam-giac/he-thuc-luong-trong-tam-giac-bai-tap-toan-10-31af76c4ae.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03. Xác định giao-hợp của hai tập hợp_HS (1c8e5e5048-1).docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-giao-hop-cua-hai-tap-hop/xac-dinh-giao-hop-cua-hai-tap-hop-bai-tap-toan-10-b667492f1c.docx",
+   "goc_bytes": 575466,
+   "sach_bytes": 491920
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03. Xác định giao-hợp của hai tập hợp_HS.docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-giao-hop-cua-hai-tap-hop/xac-dinh-giao-hop-cua-hai-tap-hop-bai-tap-toan-10-70092181fa.docx",
+   "goc_bytes": 582897,
+   "sach_bytes": 497165
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 03_Đọc đồ thị và bảng biến thiên của hàm số bậc hai_HS.docx",
+   "sach": "kho-phieu/lop-10/doc-do-thi-va-bang-bien-thien-cua-ham-so-bac-hai/doc-do-thi-va-bang-bien-thien-cua-ham-so-bac-hai-bai-tap-toan-10.docx",
+   "goc_bytes": 7155496,
+   "sach_bytes": 7069945
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 04. Xác định hiệu và phần bù của hai tập hợp_GV.docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-hieu-va-phan-bu-cua-hai-tap-hop/xac-dinh-hieu-va-phan-bu-cua-hai-tap-hop-bai-tap-toan-10-co-loi-giai-1b3ccfb3ac.docx",
+   "goc_bytes": 901655,
+   "sach_bytes": 815923
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 04. Xác định hiệu và phần bù của hai tập hợp_HS (8b49e2c44a-1).docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-hieu-va-phan-bu-cua-hai-tap-hop/xac-dinh-hieu-va-phan-bu-cua-hai-tap-hop-bai-tap-toan-10-ddc5f32021.docx",
+   "goc_bytes": 573020,
+   "sach_bytes": 488408
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 04. Xác định hiệu và phần bù của hai tập hợp_HS.docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-hieu-va-phan-bu-cua-hai-tap-hop/xac-dinh-hieu-va-phan-bu-cua-hai-tap-hop-bai-tap-toan-10-e6a2d9413d.docx",
+   "goc_bytes": 581262,
+   "sach_bytes": 495530
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 04. Ứng dụng hệ thức lượng để giải bài toán thực tế_HS.docx",
+   "sach": "kho-phieu/lop-10/ung-dung-he-thuc-luong-de-giai-cac-bai-toan-thuc-te/ung-dung-he-thuc-luong-de-giai-cac-bai-toan-thuc-te-bai-tap-toan-10.docx",
+   "goc_bytes": 1749441,
+   "sach_bytes": 1663236
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 04_Giá trị lớn nhất, nhỏ nhất và các bài toán liên quan đến hàm số bậc hai_HS.docx",
+   "sach": "kho-phieu/lop-10/gia-tri-lon-nhat-nho-nhat-va-cac-bai-t/gia-tri-lon-nhat-nho-nhat-va-cac-bai-toan-lien-quan-den-ham-so-bac-hai-bai-tap-toan-10-59c93b09e2.docx",
+   "goc_bytes": 955642,
+   "sach_bytes": 870091
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 05. Dùng biểu đồ Ven và công thức tính số phần tử của tập hợp giải toán thực tế_GV.docx",
+   "sach": "kho-phieu/lop-10/dung-bieu-do-ven-va-cong-thuc-tinh-so/dung-bieu-do-ven-va-cong-thuc-tinh-so-phan-tu-cua-tap-hop-bai-tap-toan-10-co-loi-giai-a1598b6690.docx",
+   "goc_bytes": 19040905,
+   "sach_bytes": 18955173
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 05. Dùng biểu đồ Ven và công thức tính số phần tử của tập hợp giải toán thực tế_HS (0722a7c705-1).docx",
+   "sach": "kho-phieu/lop-10/dung-bieu-do-ven-va-cong-thuc-tinh-so/dung-bieu-do-ven-va-cong-thuc-tinh-so-phan-tu-cua-tap-hop-bai-tap-toan-10-8badf517e1.docx",
+   "goc_bytes": 451258,
+   "sach_bytes": 367713
+  },
+  {
+   "path": "Lớp 10/Bài 02_Dạng 05. Dùng biểu đồ Ven và công thức tính số phần tử của tập hợp giải toán thực tế_HS.docx",
+   "sach": "kho-phieu/lop-10/dung-bieu-do-ven-va-cong-thuc-tinh-so/dung-bieu-do-ven-va-cong-thuc-tinh-so-phan-tu-cua-tap-hop-bai-tap-toan-10-61cb34bc00.docx",
+   "goc_bytes": 456820,
+   "sach_bytes": 371088
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 01. Xác định khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-03-dang-01-xac-dinh-khoang-bien-thien-va-khoang-tu-phan-vi-cua-mau-so-lieu-hs.docx",
+   "goc_bytes": 473089,
+   "sach_bytes": 347619
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 01. Xác định khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu_HS.pdf",
+   "sach": "kho-tai-lieu/dung-chung/bai-03-dang-01-xac-dinh-khoang-bien-thien-va-khoang-tu-phan-vi-cua-mau-so-lieu-hs.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 01_Dấu của tam thức bậc hai_HS.docx",
+   "sach": "kho-phieu/lop-10/dau-cua-tam-thuc-bac-hai/dau-cua-tam-thuc-bac-hai-bai-tap-toan-10-a1abd4d0ba.docx",
+   "goc_bytes": 629978,
+   "sach_bytes": 544427
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 01_Dấu của tam thức bậc hai_HS.pdf",
+   "sach": "kho-phieu/lop-10/ham-so-do-thi-va-ung-dung/ham-so-do-thi-va-ung-dung-bai-tap-toan-10-e4f362b35a.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 01_Nhị thức Newton_HS.pdf",
+   "sach": "kho-phieu/lop-10/so-thuc/so-thuc-bai-tap-toan-10-a62c1f2776.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 02. Xác định phương sai và độ lệch chuẩn của mẫu số liệu_HS.docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-phuong-sai-va-do-lech-chuan-c/xac-dinh-phuong-sai-va-do-lech-chuan-cua-mau-so-lieu-bai-tap-toan-10.docx",
+   "goc_bytes": 875559,
+   "sach_bytes": 790009
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 02_Bất phương trình bậc hai một ẩn_HS.docx",
+   "sach": "kho-phieu/lop-10/bat-phuong-trinh-bac-hai-mot-an/bat-phuong-trinh-bac-hai-mot-an-bai-tap-toan-10-co-loi-giai-f24173be9b.docx",
+   "goc_bytes": 2254094,
+   "sach_bytes": 2168543
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 02_Bất phương trình bậc hai một ẩn_HS.pdf",
+   "sach": "kho-phieu/lop-10/bat-phuong-trinh-bac-hai-mot-an/bat-phuong-trinh-bac-hai-mot-an-bai-tap-toan-10-co-loi-giai-61dc33d3c4.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 02_Viết phương trình đường tròn_HS.docx",
+   "sach": "kho-phieu/lop-10/viet-phuong-trinh-duong-tron/viet-phuong-trinh-duong-tron-bai-tap-toan-10-co-loi-giai-b33e8790b3.docx",
+   "goc_bytes": 1372644,
+   "sach_bytes": 1286884
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 02_Viết phương trình đường tròn_HS.pdf",
+   "sach": "kho-phieu/lop-10/viet-phuong-trinh-duong-tron/viet-phuong-trinh-duong-tron-bai-tap-toan-10-co-loi-giai-a10c600ede.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 03_Dạng 03_Vị trí tương đối của đường tròn_HS.docx",
+   "sach": "kho-phieu/lop-10/vi-tri-tuong-doi-cua-duong-tron/vi-tri-tuong-doi-cua-duong-tron-bai-tap-toan-10.docx",
+   "goc_bytes": 1535976,
+   "sach_bytes": 1450216
+  },
+  {
+   "path": "Lớp 10/Bài 04_Dạng 01. Toạ độ điểm và toạ độ của vectơ_HS.pdf",
+   "sach": "kho-phieu/lop-10/vecto/vecto-bai-tap-toan-10-ecc6dde1dd.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 04_Dạng 01_Giải phương trình quy về phương trình bậc hai_HS.pdf",
+   "sach": "kho-phieu/lop-10/ham-so-do-thi-va-ung-dung/ham-so-do-thi-va-ung-dung-bai-tap-toan-10-45f39b10fa.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 04_Dạng 01_Xác định các yếu tố của elip_HS.pdf",
+   "sach": "kho-phieu/lop-10/so-thuc/so-thuc-bai-tap-toan-10-f9daf59ce0.pdf"
+  },
+  {
+   "path": "Lớp 10/Bài 04_Dạng 02_Phương trình elip_HS.docx",
+   "sach": "kho-phieu/lop-10/phuong-trinh-duong-elip/phuong-trinh-duong-elip-bai-tap-toan-10.docx",
+   "goc_bytes": 946376,
+   "sach_bytes": 860616
+  },
+  {
+   "path": "Lớp 10/Bài 04_Dạng 03_Phương trình hypebol_HS.docx",
+   "sach": "kho-phieu/lop-10/phuong-trinh-duong-hypebol/phuong-trinh-duong-hypebol-bai-tap-toan-10.docx",
+   "goc_bytes": 2185027,
+   "sach_bytes": 2099267
+  },
+  {
+   "path": "Lớp 10/Bài 04_Dạng 04_Phương trình parabol_HS.docx",
+   "sach": "kho-phieu/lop-10/phuong-trinh-duong-parabol/phuong-trinh-duong-parabol-bai-tap-toan-10.docx",
+   "goc_bytes": 1108664,
+   "sach_bytes": 1022904
+  },
+  {
+   "path": "Lớp 10/Bài 05_Dạng 01. Tích vô hướng của hai vectơ_HS.pdf",
+   "sach": "kho-phieu/lop-10/vecto/vecto-bai-tap-toan-10-962a80bfa3.pdf"
+  },
+  {
+   "path": "Lớp 10/Cac-dang-bai-tap-bai-Ham-so-bac-hai-Toan-10-giai-chi-tiet.hs.docx",
+   "sach": "kho-phieu/lop-10/xac-dinh-va-ve-do-thi-ham-so-bac-hai/xac-dinh-va-ve-do-thi-ham-so-bac-hai-bai-tap-toan-10-co-loi-giai-3712e45eb9.docx",
+   "goc_bytes": 6375706,
+   "sach_bytes": 6375489
+  },
+  {
+   "path": "Lớp 10/KSĐN TOÁN 10 _ ĐỀ 1.docx",
+   "sach": "kho-tai-lieu/dung-chung/ksdn-toan-10-de-1.docx",
+   "goc_bytes": 192162,
+   "sach_bytes": 191642
+  },
+  {
+   "path": "Lớp 10/KSĐN TOÁN 10 _ ĐỀ 3.docx",
+   "sach": "kho-tai-lieu/dung-chung/ksdn-toan-10-de-3.docx",
+   "goc_bytes": 145219,
+   "sach_bytes": 140308
+  },
+  {
+   "path": "Lớp 10/Ma_de_0111 (3b0e0c6875-1).docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-nguyen-hue-2025-2026-e13950afd8.docx",
+   "goc_bytes": 112041,
+   "sach_bytes": 112008
+  },
+  {
+   "path": "Lớp 10/Ma_de_0112.docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-nguyen-hue-2025-2026-37a4fb2bbe.docx",
+   "goc_bytes": 110765,
+   "sach_bytes": 110735
+  },
+  {
+   "path": "Lớp 10/Ma_de_0113.docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-nguyen-hue-2025-2026-2f190217a8.docx",
+   "goc_bytes": 110565,
+   "sach_bytes": 110534
+  },
+  {
+   "path": "Lớp 10/Ma_de_0121.docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-nguyen-hue-2025-2026-6490fc4147.docx",
+   "goc_bytes": 118459,
+   "sach_bytes": 118428
+  },
+  {
+   "path": "Lớp 10/Ma_de_0122.docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-nguyen-hue-2025-2026-d5767c64a4.docx",
+   "goc_bytes": 118389,
+   "sach_bytes": 118356
+  },
+  {
+   "path": "Lớp 10/Ma_de_0123.docx",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-nguyen-hue-2025-2026-48c7b959d9.docx",
+   "goc_bytes": 118182,
+   "sach_bytes": 118152
+  },
+  {
+   "path": "Lớp 10/P1-TRAC NGHIEM-HS.docx",
+   "sach": "kho-phieu/lop-10/dau-cua-tam-thuc-bac-hai/dau-cua-tam-thuc-bac-hai-bai-tap-toan-10-037986a24d.docx",
+   "goc_bytes": 829596,
+   "sach_bytes": 800087
+  },
+  {
+   "path": "Lớp 10/P2-DUNG SAI-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/p2-dung-sai-hs.docx",
+   "goc_bytes": 325493,
+   "sach_bytes": 311838
+  },
+  {
+   "path": "Lớp 10/P3-TL NGAN-HS.docx",
+   "sach": "kho-phieu/lop-10/bat-phuong-trinh/bat-phuong-trinh-bai-tap-toan-10-4ca2f6cfb1.docx",
+   "goc_bytes": 353511,
+   "sach_bytes": 339536
+  },
+  {
+   "path": "Lớp 10/P4-TU LUAN-HS.docx",
+   "sach": "kho-phieu/lop-10/bat-phuong-trinh/bat-phuong-trinh-bai-tap-toan-10-6825688e00.docx",
+   "goc_bytes": 593727,
+   "sach_bytes": 572502
+  },
+  {
+   "path": "Lớp 10/Phiếu số  5. PHÉP TOÁN VECTO TRONG MẶT PHẲNG.docx",
+   "sach": "kho-phieu/lop-10/toa-do-trong-mat-phang-oxy/toa-do-trong-mat-phang-oxy-bai-tap-toan-10.docx",
+   "goc_bytes": 1438384,
+   "sach_bytes": 1438263
+  },
+  {
+   "path": "Lớp 10/Trac-nghiem-Bai-2-Tap-hop-va-cac-phep-toan-tren-tap-hop-KNTT.docx",
+   "sach": "kho-phieu/lop-10/phan-tu-cua-tap-hop-cac-xac-dinh-tap-hop/phan-tu-cua-tap-hop-cac-xac-dinh-tap-hop-bai-tap-toan-10-co-loi-giai-8579327106.docx",
+   "goc_bytes": 3356125,
+   "sach_bytes": 3355994
+  },
+  {
+   "path": "Lớp 10/thuvienhoclieu.com-TOAN-9-TUYEN-SINH-10-CHU-DE-3.-CAC-BAI-TOAN-RUT-GON-BIEU-THUC.docx",
+   "sach": "kho-de/de-luyen/lop-09/de-luyen-toan-9-de-so-3-co-loi-giai-a5c8a10052.docx",
+   "goc_bytes": 2405669,
+   "sach_bytes": 2405452
+  },
+  {
+   "path": "Lớp 10/ĐÁP ÁN _ KSĐN_ TOÁN 10_ĐỀ 1.docx",
+   "sach": "kho-tai-lieu/dung-chung/dap-an-ksdn-toan-10-de-1.docx",
+   "goc_bytes": 252375,
+   "sach_bytes": 242797
+  },
+  {
+   "path": "Lớp 10/ĐÁP ÁN _ KSĐN_ TOÁN 10_ĐỀ 2.docx",
+   "sach": "kho-tai-lieu/dung-chung/dap-an-ksdn-toan-10-de-2.docx",
+   "goc_bytes": 127208,
+   "sach_bytes": 125986
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 01. Lý thuyết và bài tập về mẫu số liệu ghép nhóm_HS.docx",
+   "sach": "kho-phieu/lop-11/mau-so-lieu-ghep-nhom/mau-so-lieu-ghep-nhom-bai-tap-toan-11.docx",
+   "goc_bytes": 715820,
+   "sach_bytes": 628762
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 01. Lý thuyết và đổi đơn vị giữa độ và rađian. Độ dài cung tròn_GV.docx",
+   "sach": "kho-phieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-bai-tap-toan-11-co-loi-giai-760261e983.docx",
+   "goc_bytes": 1265667,
+   "sach_bytes": 1180096
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 01. Lý thuyết và đổi đơn vị giữa độ và rađian. Độ dài cung tròn_HS (0a3af0ec9d-1).docx",
+   "sach": "kho-phieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-bai-tap-toan-11.docx",
+   "goc_bytes": 1020360,
+   "sach_bytes": 932891
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 01. Lý thuyết và đổi đơn vị giữa độ và rađian. Độ dài cung tròn_HS.docx",
+   "sach": "kho-phieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-bai-tap-toan-11-01a88a420e.docx",
+   "goc_bytes": 1018360,
+   "sach_bytes": 932789
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 02. Biễu diễn cung lượng giác trên đường tròn lượng giác. Hệ thức Chasles_GV.docx",
+   "sach": "kho-phieu/lop-11/bieu-dien-cung-luong-giac-tren-duong-t/bieu-dien-cung-luong-giac-tren-duong-tron-luong-giac-he-thuc-chasles-bai-tap-toan-11-co-loi-giai-38037c2e10.docx",
+   "goc_bytes": 1417348,
+   "sach_bytes": 1331776
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 02. Biễu diễn cung lượng giác trên đường tròn lượng giác. Hệ thức Chasles_HS (6b7b986ada-1).docx",
+   "sach": "kho-phieu/lop-11/bieu-dien-cung-luong-giac-tren-duong-t/bieu-dien-cung-luong-giac-tren-duong-tron-luong-giac-he-thuc-chasles-bai-tap-toan-11-e36e222703.docx",
+   "goc_bytes": 713728,
+   "sach_bytes": 626262
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 02. Biễu diễn cung lượng giác trên đường tròn lượng giác. Hệ thức Chasles_HS.docx",
+   "sach": "kho-phieu/lop-11/bieu-dien-cung-luong-giac-tren-duong-t/bieu-dien-cung-luong-giac-tren-duong-tron-luong-giac-he-thuc-chasles-bai-tap-toan-11-f0dd2f64a9.docx",
+   "goc_bytes": 700552,
+   "sach_bytes": 614980
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 02. Xét tính tăng, giảm của dãy số_HS.docx",
+   "sach": "kho-phieu/lop-11/xet-tinh-tang-giam-cua-day-so/xet-tinh-tang-giam-cua-day-so-bai-tap-toan-11.docx",
+   "goc_bytes": 534316,
+   "sach_bytes": 448640
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 03. Dãy số bị chặn_HS.docx",
+   "sach": "kho-phieu/lop-11/day-so-bi-chan/day-so-bi-chan-bai-tap-toan-11.docx",
+   "goc_bytes": 493515,
+   "sach_bytes": 407839
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 03. Giá trị lượng giác của góc lượng giác_HS (bc7fd83d3b-1).docx",
+   "sach": "kho-phieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-bai-tap-toan-11-96548a9401.docx",
+   "goc_bytes": 678754,
+   "sach_bytes": 592672
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 03. Giá trị lượng giác của góc lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-bai-tap-toan-11-0e3177e5b1.docx",
+   "goc_bytes": 744740,
+   "sach_bytes": 659168
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 03. Xác định thiết diện_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-3252a74969.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 04. Ba điểm thẳng hàng và ba đường thẳng đồng quy_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-87de34be33.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 04. Áp dụng các tính chất của giá trị lượng giác_HS (6892ba8514-1).docx",
+   "sach": "kho-phieu/lop-11/ap-dung-tinh-chat-cua-cac-gia-tri-luong-giac/ap-dung-tinh-chat-cua-cac-gia-tri-luong-giac-bai-tap-toan-11-760f5fa580.docx",
+   "goc_bytes": 604721,
+   "sach_bytes": 518637
+  },
+  {
+   "path": "Lớp 11/Bài 01_Dạng 04. Áp dụng các tính chất của giá trị lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-11/ap-dung-tinh-chat-cua-cac-gia-tri-luong-giac/ap-dung-tinh-chat-cua-cac-gia-tri-luong-giac-bai-tap-toan-11-4b0a7c7ec3.docx",
+   "goc_bytes": 671217,
+   "sach_bytes": 585645
+  },
+  {
+   "path": "Lớp 11/Bài 01_Giới hạn của dãy số_GV.docx",
+   "sach": "kho-phieu/lop-11/day-so/day-so-bai-tap-toan-11-co-loi-giai.docx",
+   "goc_bytes": 2973652,
+   "sach_bytes": 2887729
+  },
+  {
+   "path": "Lớp 11/Bài 01_Giới hạn của dãy số_HS.docx",
+   "sach": "kho-phieu/lop-11/day-so/day-so-bai-tap-toan-11-cb9bde8a49.docx",
+   "goc_bytes": 1675435,
+   "sach_bytes": 1589590
+  },
+  {
+   "path": "Lớp 11/Bài 01_Giới hạn của dãy số_HS.pdf",
+   "sach": "kho-phieu/lop-11/day-so/day-so-bai-tap-toan-11-c3ba5c2e0c.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 01_Đạo hàm và ý nghĩa của đạo hàm_HS.docx",
+   "sach": "kho-phieu/lop-11/dao-ham/dao-ham-bai-tap-toan-11-co-loi-giai-a2ccbb390f.docx",
+   "goc_bytes": 1090034,
+   "sach_bytes": 1046331
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và chứng minh hai đường thẳng song song_GV.docx",
+   "sach": "kho-phieu/lop-11/hai-duong-thang-song-song/hai-duong-thang-song-song-bai-tap-toan-11-co-loi-giai-59356dd1da.docx",
+   "goc_bytes": 2578572,
+   "sach_bytes": 2492874
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và chứng minh hai đường thẳng song song_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-8210ef6500.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và tìm công thức của một cấp số cộng_HS.docx",
+   "sach": "kho-tai-lieu/lop-11/cap-so-cong/cap-so-cong-chuyen-de-toan-11-b86649b5d6.docx",
+   "goc_bytes": 655318,
+   "sach_bytes": 569532
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và tìm số trung bình cộng và mốt của MSLGN_HS.pdf",
+   "sach": "kho-phieu/lop-11/mau-so-lieu-ghep-nhom/mau-so-lieu-ghep-nhom-bai-tap-toan-11-2e0c7d613a.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và tính giá trị biểu thức chứa các giá trị lượng giác_GV.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-02-dang-01-ly-thuyet-va-tinh-gia-tri-bieu-thuc-chua-cac-gia-tri-luong-giac-gv.docx",
+   "goc_bytes": 1342421,
+   "sach_bytes": 1194507
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và tính giá trị biểu thức chứa các giá trị lượng giác_HS (75b1407143-1).docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-02-dang-01-ly-thuyet-va-tinh-gia-tri-bieu-thuc-chua-cac-gia-tri-luong-giac-hs-75b14071.docx",
+   "goc_bytes": 730275,
+   "sach_bytes": 601323
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và tính giá trị biểu thức chứa các giá trị lượng giác_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-02-dang-01-ly-thuyet-va-tinh-gia-tri-bieu-thuc-chua-cac-gia-tri-luong-giac-hs.docx",
+   "goc_bytes": 769854,
+   "sach_bytes": 638263
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 01. Lý thuyết và tính giá trị biểu thức chứa các giá trị lượng giác_HS.pdf",
+   "sach": "kho-phieu/lop-11/ham-so-luong-giac-va-phuong-trinh-luong-giac/ham-so-luong-giac-va-phuong-trinh-luong-giac-bai-tap-toan-11-0981ee96e4.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 02. Giá trị lượng giác của góc lượng giác_GV.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-02-dang-02-gia-tri-luong-giac-cua-goc-luong-giac-gv.docx",
+   "goc_bytes": 1538612,
+   "sach_bytes": 1380363
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 02. Giá trị lượng giác của góc lượng giác_HS.docx",
+   "sach": "kho-tai-lieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-chuyen-de-toan-11-c24e460bc2.docx",
+   "goc_bytes": 1059597,
+   "sach_bytes": 974025
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 02. Giá trị lượng giác của góc lượng giác_HS.pdf",
+   "sach": "kho-phieu/lop-11/gia-tri-luong-giac-cua-goc-luong-giac/gia-tri-luong-giac-cua-goc-luong-giac-bai-tap-toan-11-2f7620b4b0.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 02. Trung vị và tứ phân vị của mẫu số liệu ghép nhóm_HS.docx",
+   "sach": "kho-phieu/lop-11/trung-vi-va-tu-phan-vi-cua-mau-so-lieu/trung-vi-va-tu-phan-vi-cua-mau-so-lieu-ghep-nhom-bai-tap-toan-11.docx",
+   "goc_bytes": 744426,
+   "sach_bytes": 657360
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 02. Xác định giao tuyến và thiết diện của hình chóp_HS.docx",
+   "sach": "kho-phieu/lop-11/xac-dinh-giao-tuyen-va-thiet-dien-cua/xac-dinh-giao-tuyen-va-thiet-dien-cua-hinh-chop-bai-tap-toan-11.docx",
+   "goc_bytes": 972316,
+   "sach_bytes": 886606
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 02. Xác định số hạng và công sai của cấp số cộng_HS.docx",
+   "sach": "kho-phieu/lop-11/xac-dinh-so-hang-va-cong-sai-cua-cap-so-cong/xac-dinh-so-hang-va-cong-sai-cua-cap-so-cong-bai-tap-toan-11.docx",
+   "goc_bytes": 660444,
+   "sach_bytes": 574660
+  },
+  {
+   "path": "Lớp 11/Bài 02_Dạng 03. Tính tổng các số hạng trong một cấp số cộng_HS.docx",
+   "sach": "kho-phieu/lop-11/tinh-tong-cac-so-hang-trong-mot-cap-so/tinh-tong-cac-so-hang-trong-mot-cap-so-cong-bai-tap-toan-11.docx",
+   "goc_bytes": 2159609,
+   "sach_bytes": 2073825
+  },
+  {
+   "path": "Lớp 11/Bài 02_Đường thẳng vuông góc với mặt phẳng_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-vuong-goc-trong-khong-gian/quan-he-vuong-goc-trong-khong-gian-bai-tap-toan-11-fafe71de75.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 01. Lý thuyết và tìm tập xác định, tập giá trị của hàm số lượng giác_GV.docx",
+   "sach": "kho-phieu/lop-11/ham-so-luong-giac/ham-so-luong-giac-bai-tap-toan-11-co-loi-giai-c04ae0a907.docx",
+   "goc_bytes": 1956695,
+   "sach_bytes": 1871128
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 01. Lý thuyết và tìm tập xác định, tập giá trị của hàm số lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-11/ham-so-luong-giac/ham-so-luong-giac-bai-tap-toan-11-6984c26822.docx",
+   "goc_bytes": 1524088,
+   "sach_bytes": 1438521
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 01. Lý thuyết và tìm tập xác định, tập giá trị của hàm số lượng giác_HS.pdf",
+   "sach": "kho-phieu/lop-11/ham-so-luong-giac-va-phuong-trinh-luong-giac/ham-so-luong-giac-va-phuong-trinh-luong-giac-bai-tap-toan-11-e8c36857f3.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 01. Lý thuyết và đường thẳng và mặt phẳng song song_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-06523f1390.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Tính chẵn lẻ của hàm số lượng giác_GV.docx",
+   "sach": "kho-phieu/lop-11/xet-tinh-chan-le-va-tuan-hoan-cua-ham/xet-tinh-chan-le-va-tuan-hoan-cua-ham-so-luong-giac-bai-tap-toan-11-co-loi-giai-03bb6cbca9.docx",
+   "goc_bytes": 1125986,
+   "sach_bytes": 1040416
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Tính chẵn lẻ của hàm số lượng giác_HS (b5b0c0bd87-1).docx",
+   "sach": "kho-phieu/lop-11/xet-tinh-chan-le-va-tuan-hoan-cua-ham/xet-tinh-chan-le-va-tuan-hoan-cua-ham-so-luong-giac-bai-tap-toan-11-9fe73f7e0e.docx",
+   "goc_bytes": 561606,
+   "sach_bytes": 475520
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Tính chẵn lẻ của hàm số lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-11/xet-tinh-chan-le-va-tuan-hoan-cua-ham/xet-tinh-chan-le-va-tuan-hoan-cua-ham-so-luong-giac-bai-tap-toan-11-ddd8376f00.docx",
+   "goc_bytes": 607457,
+   "sach_bytes": 521887
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Xác định giao tuyến của hai mặt phẳng. Xác định giao điểm của đường thẳng và mặt phẳng_GV.docx",
+   "sach": "kho-phieu/lop-11/duong-thang-va-mat-phang-song-song/duong-thang-va-mat-phang-song-song-bai-tap-toan-11-co-loi-giai-5291183f01.docx",
+   "goc_bytes": 2302941,
+   "sach_bytes": 2217231
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Xác định giao tuyến của hai mặt phẳng. Xác định giao điểm của đường thẳng và mặt phẳng_HS.docx",
+   "sach": "kho-phieu/lop-11/duong-thang-va-mat-phang-song-song/duong-thang-va-mat-phang-song-song-bai-tap-toan-11-b6d397467f.docx",
+   "goc_bytes": 827819,
+   "sach_bytes": 742109
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Xác định giao tuyến của hai mặt phẳng. Xác định giao điểm của đường thẳng và mặt phẳng_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-3e01246f7d.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Xác định số hạng và công bội của cấp số nhân_HS.docx",
+   "sach": "kho-phieu/lop-11/xac-dinh-so-hang-va-cong-boi-cua-cap-s/xac-dinh-so-hang-va-cong-boi-cua-cap-so-nhan-bai-tap-toan-11-co-loi-giai-27b7113f08.docx",
+   "goc_bytes": 811459,
+   "sach_bytes": 725675
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 02. Xác định số hạng và công bội của cấp số nhân_HS.pdf",
+   "sach": "kho-phieu/lop-11/xac-dinh-so-hang-va-cong-boi-cua-cap-s/xac-dinh-so-hang-va-cong-boi-cua-cap-so-nhan-bai-tap-toan-11-co-loi-giai-a6ae6c863f.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 03. Max - min của hàm số lượng giác_GV.docx",
+   "sach": "kho-phieu/lop-11/max-min-cua-ham-so-luong-giac/max-min-cua-ham-so-luong-giac-bai-tap-toan-11-co-loi-giai-bc8196218a.docx",
+   "goc_bytes": 1294471,
+   "sach_bytes": 1208901
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 03. Max - min của hàm số lượng giác_HS (2637226397-1).docx",
+   "sach": "kho-phieu/lop-11/max-min-cua-ham-so-luong-giac/max-min-cua-ham-so-luong-giac-bai-tap-toan-11-2ff8a99673.docx",
+   "goc_bytes": 645761,
+   "sach_bytes": 559671
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 03. Max - min của hàm số lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-11/max-min-cua-ham-so-luong-giac/max-min-cua-ham-so-luong-giac-bai-tap-toan-11-177222324a.docx",
+   "goc_bytes": 692635,
+   "sach_bytes": 607065
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 03. Tính tổng các số hạng trong một cấp số cộng_HS.docx",
+   "sach": "kho-phieu/lop-11/tinh-tong-cac-so-hang-trong-mot-cap-so/tinh-tong-cac-so-hang-trong-mot-cap-so-nhan-bai-tap-toan-11.docx",
+   "goc_bytes": 1226879,
+   "sach_bytes": 1141095
+  },
+  {
+   "path": "Lớp 11/Bài 03_Dạng 03. Xác định thiết diện bằng cách kẻ song song_HS.docx",
+   "sach": "kho-phieu/lop-11/xac-dinh-thiet-dien-bang-cach-ke-song/xac-dinh-thiet-dien-bang-cach-ke-song-song-bai-tap-toan-11-29c84487dd.docx",
+   "goc_bytes": 743881,
+   "sach_bytes": 658171
+  },
+  {
+   "path": "Lớp 11/Bài 03_Hàm số liên tục_HS.pdf",
+   "sach": "kho-phieu/lop-11/gioi-han-ham-so-lien-tuc/gioi-han-ham-so-lien-tuc-bai-tap-toan-11-3e8ab3afb1.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Hàm số mũ và hàm số logarit_GV.docx",
+   "sach": "kho-phieu/lop-11/ham-so-mu-va-ham-so-logarit/ham-so-mu-va-ham-so-logarit-bai-tap-toan-11-co-loi-giai.docx",
+   "goc_bytes": 2885920,
+   "sach_bytes": 2800584
+  },
+  {
+   "path": "Lớp 11/Bài 03_Hàm số mũ và hàm số logarit_HS.docx",
+   "sach": "kho-phieu/lop-11/ham-so-mu-va-ham-so-logarit/ham-so-mu-va-ham-so-logarit-bai-tap-toan-11-a940d0baa3.docx",
+   "goc_bytes": 1647713,
+   "sach_bytes": 1562370
+  },
+  {
+   "path": "Lớp 11/Bài 03_Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-03-phep-chieu-vuong-goc-goc-giua-duong-thang-va-mat-phang-hs.docx",
+   "goc_bytes": 1798951,
+   "sach_bytes": 1677205
+  },
+  {
+   "path": "Lớp 11/Bài 03_Đúng sai và trả lời ngắn_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-vuong-goc-trong-khong-gian/quan-he-vuong-goc-trong-khong-gian-bai-tap-toan-11-326e022eab.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 03_Đạo hàm cấp hai_HS.pdf",
+   "sach": "kho-phieu/lop-11/dao-ham/dao-ham-bai-tap-toan-11-4ebbe2dac6.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 01. Lý thuyết và chứng minh hai mặt mặt phẳng song song_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-afe75ef455.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 01. Lý thuyết và phương trình lượng giác cơ bản_GV.docx",
+   "sach": "kho-phieu/lop-11/phuong-trinh-luong-giac-co-ban/phuong-trinh-luong-giac-co-ban-bai-tap-toan-11-co-loi-giai-36ecb0f217.docx",
+   "goc_bytes": 1469496,
+   "sach_bytes": 1383929
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 01. Lý thuyết và phương trình lượng giác cơ bản_HS (fd304f0b77-1).docx",
+   "sach": "kho-phieu/lop-11/phuong-trinh-luong-giac-co-ban/phuong-trinh-luong-giac-co-ban-bai-tap-toan-11-43494a86b6.docx",
+   "goc_bytes": 926300,
+   "sach_bytes": 840220
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 01. Lý thuyết và phương trình lượng giác cơ bản_HS.docx",
+   "sach": "kho-phieu/lop-11/phuong-trinh-luong-giac-co-ban/phuong-trinh-luong-giac-co-ban-bai-tap-toan-11-f96d8aa979.docx",
+   "goc_bytes": 967715,
+   "sach_bytes": 882148
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 01. Lý thuyết và phương trình lượng giác cơ bản_HS.pdf",
+   "sach": "kho-phieu/lop-11/ham-so-luong-giac-va-phuong-trinh-luong-giac/ham-so-luong-giac-va-phuong-trinh-luong-giac-bai-tap-toan-11-9c3ef7031f.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 02. Giải các phương trình lượng giác mở rộng_HS (eb1df203ca-1).docx",
+   "sach": "kho-phieu/lop-11/giai-cac-phuong-trinh-luong-giac-mo-rong/giai-cac-phuong-trinh-luong-giac-mo-rong-bai-tap-toan-11-1bdcc9ef43.docx",
+   "goc_bytes": 440582,
+   "sach_bytes": 350954
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 02. Giải các phương trình lượng giác mở rộng_HS.docx",
+   "sach": "kho-phieu/lop-11/giai-cac-phuong-trinh-luong-giac-mo-rong/giai-cac-phuong-trinh-luong-giac-mo-rong-bai-tap-toan-11-850fe3ad13.docx",
+   "goc_bytes": 482379,
+   "sach_bytes": 396809
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 02. Tìm giao tuyến của hai mặt phẳng. Xác định giao điểm của đường thẳng và mặt phẳng bằng cách kẻ song song_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-643be4dffc.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 03. Các dạng toán thực tế_GV.docx",
+   "sach": "kho-phieu/lop-11/cac-dang-toan-thuc-te/cac-dang-toan-thuc-te-bai-tap-toan-11-co-loi-giai-e38397c89c.docx",
+   "goc_bytes": 1572949,
+   "sach_bytes": 1487379
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 03. Các dạng toán thực tế_HS (0ee2e010f2-1).docx",
+   "sach": "kho-phieu/lop-11/cac-dang-toan-thuc-te/cac-dang-toan-thuc-te-bai-tap-toan-11-2c1e01f37b.docx",
+   "goc_bytes": 1056332,
+   "sach_bytes": 970244
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 03. Các dạng toán thực tế_HS.docx",
+   "sach": "kho-phieu/lop-11/cac-dang-toan-thuc-te/cac-dang-toan-thuc-te-bai-tap-toan-11-5c847a7e7a.docx",
+   "goc_bytes": 1103470,
+   "sach_bytes": 1017900
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 03. Xác định thiết diện bằng cách kẻ song song_GV.docx",
+   "sach": "kho-phieu/lop-11/xac-dinh-thiet-dien-bang-cach-ke-song/xac-dinh-thiet-dien-bang-cach-ke-song-song-bai-tap-toan-11-co-loi-giai-2e06525e6e.docx",
+   "goc_bytes": 2458006,
+   "sach_bytes": 2372296
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 03. Xác định thiết diện bằng cách kẻ song song_HS.docx",
+   "sach": "kho-phieu/lop-11/xac-dinh-thiet-dien-bang-cach-ke-song/xac-dinh-thiet-dien-bang-cach-ke-song-song-bai-tap-toan-11-06afacad8e.docx",
+   "goc_bytes": 747649,
+   "sach_bytes": 661939
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 03. Xác định thiết diện bằng cách kẻ song song_HS.pdf",
+   "sach": "kho-phieu/lop-11/xac-dinh-thiet-dien-bang-cach-ke-song/xac-dinh-thiet-dien-bang-cach-ke-song-song-bai-tap-toan-11-241ff553fa.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 04. Hình lăng trụ và hình hộp_HS.docx",
+   "sach": "kho-phieu/lop-11/hinh-lang-tru-va-hinh-hop/hinh-lang-tru-va-hinh-hop-bai-tap-toan-11-tu-luan-co-loi-giai-91dceb6799.docx",
+   "goc_bytes": 617662,
+   "sach_bytes": 531952
+  },
+  {
+   "path": "Lớp 11/Bài 04_Dạng 04. Hình lăng trụ và hình hộp_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-co-loi-giai-e239cefff9.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Hai mặt phẳng vuông góc_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-vuong-goc-trong-khong-gian/quan-he-vuong-goc-trong-khong-gian-bai-tap-toan-11-6925e5e152.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Đúng sai và trả lời ngắn_HS (60548db865-1).pdf",
+   "sach": "kho-phieu/lop-11/quan-he-vuong-goc-trong-khong-gian/quan-he-vuong-goc-trong-khong-gian-bai-tap-toan-11-4920cc05ca.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 04_Đúng sai và trả lời ngắn_HS (69d3444364-1).docx",
+   "sach": "kho-phieu/lop-11/hinh-chop/hinh-chop-bai-tap-toan-11-trac-nghiem-dung-sai-5423ed9f65.docx",
+   "goc_bytes": 1496052,
+   "sach_bytes": 1452316
+  },
+  {
+   "path": "Lớp 11/Bài 04_Đúng sai và trả lời ngắn_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-04-dung-sai-va-tra-loi-ngan-hs.docx",
+   "goc_bytes": 822100,
+   "sach_bytes": 697017
+  },
+  {
+   "path": "Lớp 11/Bài 05_Dạng 01. Lý thuyết và hình biểu diễn của một hình không gian_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-song-song-trong-khong-gian/quan-he-song-song-trong-khong-gian-bai-tap-toan-11-3f4ec69b9f.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 05_Khoảng cách trong không gian_HS.pdf",
+   "sach": "kho-phieu/lop-11/quan-he-vuong-goc-trong-khong-gian/quan-he-vuong-goc-trong-khong-gian-bai-tap-toan-11-b1f7c620fb.pdf"
+  },
+  {
+   "path": "Lớp 11/Bài 30. Công thức nhân xác suất_HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/bai-30-cong-thuc-nhan-xac-suat-hs.docx",
+   "goc_bytes": 726785,
+   "sach_bytes": 619417
+  },
+  {
+   "path": "Lớp 11/bo-de-on-tap-giua-hoc-ky-1-mon-toan-11-knttvcs-nam-hoc-2025-2026 (1).pdf",
+   "sach": "kho-tai-lieu/dung-chung/bo-de-on-tap-giua-hoc-ky-1-mon-toan-11-knttvcs-nam-hoc-2025-2026-1.pdf"
+  },
+  {
+   "path": "Lớp 12/32. THI-THỮ-LẦN-1-LỚP-12-THPT-THAN-UYÊN-LAI-CHÂU-2026-HS.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-bd735759af.docx",
+   "goc_bytes": 1775616,
+   "sach_bytes": 1744213
+  },
+  {
+   "path": "Lớp 12/34.THI-THỮ-LẦN 1-LỚP 12-THPT-BÃI CHÁY-QUẢNG NINH-2026-HS.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-9264cb07a3.docx",
+   "goc_bytes": 737451,
+   "sach_bytes": 720053
+  },
+  {
+   "path": "Lớp 12/40-De-kiem-tra-thuong-xuyen-Toan-12-KNTT-Chuong-1.docx",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-a720f43bce.docx",
+   "goc_bytes": 2334988,
+   "sach_bytes": 2334857
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 01. Nguyên hàm của hàm số luỹ thừa_HS.docx",
+   "sach": "kho-phieu/lop-12/nguyen-ham/nguyen-ham-bai-tap-toan-12-8156ddff3f.docx",
+   "goc_bytes": 1241092,
+   "sach_bytes": 1155600
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 01. Tính xác suất có điều kiện_HS.docx",
+   "sach": "kho-phieu/lop-12/xac-suat-co-dieu-kien/xac-suat-co-dieu-kien-bai-tap-toan-12-48d14634c1.docx",
+   "goc_bytes": 1029062,
+   "sach_bytes": 943228
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 02. Nguyên hàm của hàm số lượng giác_HS.docx",
+   "sach": "kho-phieu/lop-12/nguyen-ham-cua-ham-so-luong-giac/nguyen-ham-cua-ham-so-luong-giac-bai-tap-toan-12.docx",
+   "goc_bytes": 565094,
+   "sach_bytes": 479658
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 02. Tìm tứ phân vị của mẫu số liệu ghép nhóm_HS.docx",
+   "sach": "kho-phieu/lop-12/tim-tu-phan-vi-cua-mau-so-lieu-ghep-nh/tim-tu-phan-vi-cua-mau-so-lieu-ghep-nhom-bai-tap-toan-12.docx",
+   "goc_bytes": 1032600,
+   "sach_bytes": 945832
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 02. Tính khoảng cách trong không gian_HS.docx",
+   "sach": "kho-phieu/lop-12/tinh-khoang-cach-tu-mot-diem-den-mot-m/tinh-khoang-cach-tu-mot-diem-den-mot-mat-phang-bai-tap-toan-12.docx",
+   "goc_bytes": 1581306,
+   "sach_bytes": 1495456
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 02. Xác định góc và tính tích vô hướng của hai vectơ_HS.docx",
+   "sach": "kho-phieu/lop-12/xac-dinh-goc-va-tinh-tich-vo-huong-cua-hai-vecto/xac-dinh-goc-va-tinh-tich-vo-huong-cua-hai-vecto-bai-tap-toan-12.docx",
+   "goc_bytes": 1077703,
+   "sach_bytes": 992224
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 03. Nguyên hàm của hàm số mũ_HS.docx",
+   "sach": "kho-phieu/lop-12/nguyen-ham-cua-ham-so-mu/nguyen-ham-cua-ham-so-mu-bai-tap-toan-12.docx",
+   "goc_bytes": 525365,
+   "sach_bytes": 439929
+  },
+  {
+   "path": "Lớp 12/Bài 01_Dạng 04. Ứng dụng nguyên hàm giải bài toán thực tế_HS.docx",
+   "sach": "kho-phieu/lop-12/ung-dung-nguyen-ham-giai-bai-toan-thuc-te/ung-dung-nguyen-ham-giai-bai-toan-thuc-te-bai-tap-toan-12.docx",
+   "goc_bytes": 738225,
+   "sach_bytes": 652789
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 01. Công thức xác suất toàn phần_HS.docx",
+   "sach": "kho-phieu/lop-12/cong-thuc-bayes/cong-thuc-bayes-bai-tap-toan-12-93ef1a6f4e.docx",
+   "goc_bytes": 723789,
+   "sach_bytes": 637969
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 01. Lý thuyết và phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm_HS.pdf",
+   "sach": "kho-tai-lieu/dung-chung/bai-02-dang-01-ly-thuyet-va-phuong-sai-va-do-lech-chuan-cua-mau-so-lieu-ghep-nhom-hs.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 01. Lý thuyết và toạ độ điểm, toạ độ vectơ trong không gian_HS.pdf",
+   "sach": "kho-phieu/lop-12/vecto-va-he-truc-toa-do-trong-khong-gian/vecto-va-he-truc-toa-do-trong-khong-gian-bai-tap-toan-12-bb30b3bb5a.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 01. Tích phân của hàm số cơ bản. Tính chất của tích phân_HS.docx",
+   "sach": "kho-phieu/lop-12/tich-phan/tich-phan-bai-tap-toan-12-co-loi-giai-5d66e5c82b.docx",
+   "goc_bytes": 1313851,
+   "sach_bytes": 1228429
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 01. Xác định các yếu tố của đường thẳng trong không gian_HS.pdf",
+   "sach": "kho-phieu/lop-12/phuong-phap-toa-do-trong-khong-gian/phuong-phap-toa-do-trong-khong-gian-bai-tap-toan-12-0bb93b14ac.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 02. Công thức Bayes_HS.docx",
+   "sach": "kho-phieu/lop-12/cong-thuc-bayes/cong-thuc-bayes-bai-tap-toan-12-a652d7e3e2.docx",
+   "goc_bytes": 773070,
+   "sach_bytes": 687241
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 02. Phương trình đường thẳng_HS.docx",
+   "sach": "kho-phieu/lop-12/viet-phuong-trinh-duong-thang/viet-phuong-trinh-duong-thang-bai-tap-toan-12.docx",
+   "goc_bytes": 1707435,
+   "sach_bytes": 1621793
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 02. Toạ độ hoá một số hình học không gian_HS.docx",
+   "sach": "kho-phieu/lop-12/toa-do-hoa-mot-so-hinh-hoc-khong-gian/toa-do-hoa-mot-so-hinh-hoc-khong-gian-bai-tap-toan-12.docx",
+   "goc_bytes": 750631,
+   "sach_bytes": 665152
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 02. Tích phân của hàm số chứa dấu giá trị tuyệt đối_HS.docx",
+   "sach": "kho-phieu/lop-12/tich-phan-cua-ham-so-chua-dau-gia-tri-tuyet-doi/tich-phan-cua-ham-so-chua-dau-gia-tri-tuyet-doi-bai-tap-toan-12.docx",
+   "goc_bytes": 528573,
+   "sach_bytes": 443137
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 03. Tích phân của hàm số cho bởi nhiều công thức_GV.pdf",
+   "sach": "kho-phieu/lop-12/tich-phan-cua-ham-so-cho-boi-nhieu-cong-thuc/tich-phan-cua-ham-so-cho-boi-nhieu-cong-thuc-bai-tap-toan-12-co-loi-giai.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 03. Tích phân của hàm số cho bởi nhiều công thức_HS.pdf",
+   "sach": "kho-phieu/lop-12/tich-phan-cua-ham-so-cho-boi-nhieu-cong-thuc/tich-phan-cua-ham-so-cho-boi-nhieu-cong-thuc-bai-tap-toan-12.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 04. Ứng dụng tích phân giải bài toán thực tế_GV.pdf",
+   "sach": "kho-phieu/lop-12/ung-dung-tich-phan-giai-bai-toan-thuc-te/ung-dung-tich-phan-giai-bai-toan-thuc-te-bai-tap-toan-12-co-loi-giai.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 02_Dạng 04. Ứng dụng tích phân giải bài toán thực tế_HS.pdf",
+   "sach": "kho-phieu/lop-12/ung-dung-tich-phan-giai-bai-toan-thuc-te/ung-dung-tich-phan-giai-bai-toan-thuc-te-bai-tap-toan-12.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 01. Lý thuyết và toạ độ của các phép toán vectơ_HS.pdf",
+   "sach": "kho-phieu/lop-12/vecto-va-he-truc-toa-do-trong-khong-gian/vecto-va-he-truc-toa-do-trong-khong-gian-bai-tap-toan-12-c61614c854.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 01. Xác định các yếu tố của mặt cầu trong không gian_HS.pdf",
+   "sach": "kho-phieu/lop-12/phuong-phap-toa-do-trong-khong-gian/phuong-phap-toa-do-trong-khong-gian-bai-tap-toan-12-e73d848a39.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 02. Tích vô hướng, tích có hướng của hai vectơ và ứng dụng_HS.docx",
+   "sach": "kho-phieu/lop-12/tich-vo-huong-tich-co-huong-cua-hai-vecto-va-ung-dung/tich-vo-huong-tich-co-huong-cua-hai-vecto-va-ung-dung-bai-tap-toan-12.docx",
+   "goc_bytes": 1114868,
+   "sach_bytes": 1029389
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 02. Viết phương trình mặt cầu_GV.pdf",
+   "sach": "kho-phieu/lop-12/viet-phuong-trinh-mat-cau/viet-phuong-trinh-mat-cau-bai-tap-toan-12-co-loi-giai.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 02. Viết phương trình mặt cầu_HS.pdf",
+   "sach": "kho-phieu/lop-12/viet-phuong-trinh-mat-cau/viet-phuong-trinh-mat-cau-bai-tap-toan-12.pdf"
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 02. Ứng dụng tích phân tính thể tích khối tròn xoay_HS.docx",
+   "sach": "kho-phieu/lop-12/ung-dung-tich-phan-de-tinh-the-tich-khoi-tron-xoay/ung-dung-tich-phan-de-tinh-the-tich-khoi-tron-xoay-bai-tap-toan-12.docx",
+   "goc_bytes": 4352418,
+   "sach_bytes": 4266656
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 03. Góc và khoảng cách trong không gian_HS.docx",
+   "sach": "kho-phieu/lop-12/goc-va-khoang-cach-trong-khong-gian-ox/goc-va-khoang-cach-trong-khong-gian-oxyz-bai-tap-toan-12.docx",
+   "goc_bytes": 1747444,
+   "sach_bytes": 1661802
+  },
+  {
+   "path": "Lớp 12/Bài 03_Dạng 03. Vị trí tương đối liên quan đến mặt cầu và ứng dụng thực tế_HS.pdf",
+   "sach": "kho-phieu/lop-12/phuong-phap-toa-do-trong-khong-gian/phuong-phap-toa-do-trong-khong-gian-bai-tap-toan-12-c2a66b1bc6.pdf"
+  },
+  {
+   "path": "Lớp 12/C1-B1- BIEN THIEN VA CUC TRI-HS.docx",
+   "sach": "kho-phieu/lop-12/cuc-tri-cua-ham-so/cuc-tri-cua-ham-so-bai-tap-toan-12-495f39e0d4.docx",
+   "goc_bytes": 1242605,
+   "sach_bytes": 1202344
+  },
+  {
+   "path": "Lớp 12/C1-B2-GTLN- GTNN-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/c1-b2-gtln-gtnn-hs.docx",
+   "goc_bytes": 772863,
+   "sach_bytes": 691827
+  },
+  {
+   "path": "Lớp 12/C1-B3-DUONG TIEM CAN-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/c1-b3-duong-tiem-can-hs.docx",
+   "goc_bytes": 877084,
+   "sach_bytes": 794728
+  },
+  {
+   "path": "Lớp 12/Chuyên đề 27. Ứng dụng tích phân - câu hỏi.docx",
+   "sach": "kho-phieu/lop-12/ung-dung-tich-phan-de-tim-dien-tich/ung-dung-tich-phan-de-tim-dien-tich-bai-tap-toan-12-9dcbcb6cbb.docx",
+   "goc_bytes": 1698262,
+   "sach_bytes": 1697993
+  },
+  {
+   "path": "Lớp 12/De Toan Tham Khao YM.docx",
+   "sach": "kho-phieu/lop-12/cuc-tri-cua-ham-so/cuc-tri-cua-ham-so-bai-tap-toan-12-5f0b554120.docx",
+   "goc_bytes": 890420,
+   "sach_bytes": 844348
+  },
+  {
+   "path": "Lớp 12/De_goc.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-de-thi-co-trang-2025-2026-ma-de-000-23abfcbd49.docx",
+   "goc_bytes": 415418,
+   "sach_bytes": 415307
+  },
+  {
+   "path": "Lớp 12/GT12-C1-B2-GTLN VA GTNN CUA HAM SO - KNTT-HS.docx",
+   "sach": "kho-phieu/lop-12/gia-tri-lon-nhat-va-gia-tri-nho-nhat-c/gia-tri-lon-nhat-va-gia-tri-nho-nhat-cua-ham-so-bai-tap-toan-12-co-loi-giai.docx",
+   "goc_bytes": 2020117,
+   "sach_bytes": 1981553
+  },
+  {
+   "path": "Lớp 12/GT12-C1-B3-DUONG TIEM CAN CUA DO THI HAM SO - KNTT-HS.docx",
+   "sach": "kho-phieu/lop-12/duong-tiem-can-cua-do-thi-ham-so/duong-tiem-can-cua-do-thi-ham-so-bai-tap-toan-12-co-loi-giai-284fde06d3.docx",
+   "goc_bytes": 1899396,
+   "sach_bytes": 1860847
+  },
+  {
+   "path": "Lớp 12/GT12-C1-B4-KS SU BIEN THIEN VA VE DO THI HAM SO - KNTT-HS.docx",
+   "sach": "kho-phieu/lop-12/khao-sat-ham-so/khao-sat-ham-so-bai-tap-toan-12-co-loi-giai-646bcf22d2.docx",
+   "goc_bytes": 1779827,
+   "sach_bytes": 1741265
+  },
+  {
+   "path": "Lớp 12/HH12-C2-B1-VECTO TRONG KHONG GIAN - KNTT - HS.docx",
+   "sach": "kho-phieu/lop-12/vecto/vecto-bai-tap-toan-12-co-loi-giai-4598b1fbd4.docx",
+   "goc_bytes": 3576252,
+   "sach_bytes": 3541198
+  },
+  {
+   "path": "Lớp 12/HH12-C2-B2-HE TOA DO TRONG KHONG GIAN - KNTT - HS.docx",
+   "sach": "kho-phieu/lop-12/vecto/vecto-bai-tap-toan-12-co-loi-giai-ae0b04c679.docx",
+   "goc_bytes": 1832160,
+   "sach_bytes": 1797108
+  },
+  {
+   "path": "Lớp 12/HH12-C2-B3-BIEU THUC TOA DO CUA CAC PHEP TOAN VECTO - KNTT - HS.docx",
+   "sach": "kho-phieu/lop-12/vecto/vecto-bai-tap-toan-12-co-loi-giai-0ddc47d070.docx",
+   "goc_bytes": 2489049,
+   "sach_bytes": 2453996
+  },
+  {
+   "path": "Lớp 12/HH12-C2-BAI TAP ON TAP CUOI CHUONG 2 - KNTT- HS.docx",
+   "sach": "kho-phieu/lop-12/vecto/vecto-bai-tap-toan-12-e5ffebb25f.docx",
+   "goc_bytes": 1119981,
+   "sach_bytes": 1081440
+  },
+  {
+   "path": "Lớp 12/KHBD-Toan 12.1-Chg 1- Bai 1-3.docx",
+   "sach": "kho-tai-lieu/lop-12/tinh-don-dieu-va-cuc-tri-cua-ham-so/tinh-don-dieu-va-cuc-tri-cua-ham-so-giao-an-toan-12-efdf2ac910.docx",
+   "goc_bytes": 1318099,
+   "sach_bytes": 1317893
+  },
+  {
+   "path": "Lớp 12/KHBD-Toan 12_Chương 3.docx",
+   "sach": "kho-tai-lieu/lop-12/khoang-bien-thien-va-khoang-tu-phan-vi/khoang-bien-thien-va-khoang-tu-phan-vi-giao-an-toan-12-229c71f513.docx",
+   "goc_bytes": 288002,
+   "sach_bytes": 287795
+  },
+  {
+   "path": "Lớp 12/KHBD-Toan 12_Chương 4.docx",
+   "sach": "kho-tai-lieu/lop-12/nguyen-ham/nguyen-ham-giao-an-toan-12-72d92c093c.docx",
+   "goc_bytes": 1021812,
+   "sach_bytes": 1021606
+  },
+  {
+   "path": "Lớp 12/KHBD-Toan 12_Chương 5.docx",
+   "sach": "kho-tai-lieu/lop-12/phuong-trinh-mat-phang/phuong-trinh-mat-phang-giao-an-toan-12-co-dap-an-1f9868f152.docx",
+   "goc_bytes": 1280180,
+   "sach_bytes": 1279974
+  },
+  {
+   "path": "Lớp 12/KHBD-Toan 12_Chương 6.docx",
+   "sach": "kho-tai-lieu/lop-12/xac-suat-co-dieu-kien/xac-suat-co-dieu-kien-giao-an-toan-12-co-dap-an-e96e1497c7.docx",
+   "goc_bytes": 796993,
+   "sach_bytes": 796787
+  },
+  {
+   "path": "Lớp 12/KHBD-Toan 12_HĐTN+ôn cuối năm+matran.docx",
+   "sach": "kho-tai-lieu/lop-12/nguyen-ham/nguyen-ham-giao-an-toan-12-co-loi-giai-92d919ebe0.docx",
+   "goc_bytes": 1604425,
+   "sach_bytes": 1603871
+  },
+  {
+   "path": "Lớp 12/Ma_de_111.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-111.docx",
+   "goc_bytes": 429117,
+   "sach_bytes": 429041
+  },
+  {
+   "path": "Lớp 12/Ma_de_112.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-112.docx",
+   "goc_bytes": 429498,
+   "sach_bytes": 429422
+  },
+  {
+   "path": "Lớp 12/Ma_de_113.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-113.docx",
+   "goc_bytes": 429543,
+   "sach_bytes": 429467
+  },
+  {
+   "path": "Lớp 12/Ma_de_114.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-114.docx",
+   "goc_bytes": 429776,
+   "sach_bytes": 429700
+  },
+  {
+   "path": "Lớp 12/Ma_de_121.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-121.docx",
+   "goc_bytes": 433207,
+   "sach_bytes": 433131
+  },
+  {
+   "path": "Lớp 12/Ma_de_122.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-de-thi-co-trang-2025-2026-ma-de-122-1109a17815.docx",
+   "goc_bytes": 433356,
+   "sach_bytes": 433280
+  },
+  {
+   "path": "Lớp 12/Ma_de_123.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-123.docx",
+   "goc_bytes": 433516,
+   "sach_bytes": 433440
+  },
+  {
+   "path": "Lớp 12/Ma_de_124.docx",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-truong-thpt-nguyen-hue-2025-2026-ma-de-124.docx",
+   "goc_bytes": 433321,
+   "sach_bytes": 433245
+  },
+  {
+   "path": "Lớp 12/Phiếu số 20. ÔN TẬP VỀ CÔNG THỨC XÁC SUẤT.docx",
+   "sach": "kho-phieu/lop-12/xac-suat/xac-suat-bai-tap-toan-12-0dab27622b.docx",
+   "goc_bytes": 255979,
+   "sach_bytes": 255706
+  },
+  {
+   "path": "Lớp 12/Phiếu số 23. ÔN TẬP CHƯƠNG XÁC SUẤT.docx",
+   "sach": "kho-phieu/lop-12/xac-suat-co-dieu-kien/xac-suat-co-dieu-kien-bai-tap-toan-12-co-loi-giai-ad59cb6fd1.docx",
+   "goc_bytes": 948115,
+   "sach_bytes": 947914
+  },
+  {
+   "path": "Lớp 12/thuvienhoclieu.com-40-De-kiem-tra-thuong-xuyen-Toan-12-KNTT-Chuong-1.docx",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-b87722d8ce.docx",
+   "goc_bytes": 2335286,
+   "sach_bytes": 2335087
+  },
+  {
+   "path": "Lớp 12/Đề 01_Bài 01_Khoảng biến thiên và tứ phân vị của mẫu số liệu ghép nhóm_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-95b9fbabd7.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 01_Bài 01_Nguyên hàm_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-5902f5ca06.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 01_Bài 01_Phương trình mặt phẳng_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-aa3c0bf7c9.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 01_Bài 01_Tính đơn điệu và cực trị của hàm số_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-9e6a2d5669.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 01_Bài 01_Vectơ trong không gian_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-bf2f330ab4.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 01_Bài 01_Xác suất có điều kiện_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-2b47b1c5b9.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 02_Bài 02_Công thức xác suất toàn phần. Công thức Bayes_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-077f2f5d8f.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 02_Bài 02_Hệ trục toạ độ trong không gian_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-b2425dc5cf.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 02_Bài 02_Max-min của hàm số_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-cad5170de9.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 02_Bài 02_Phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-dd5dab579f.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 02_Bài 02_Phương trình đường thẳng_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-ede97018ae.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 02_Bài 02_Tích phân_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-bc8b868225.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 03_Bài 03_Biểu thức toạ độ của các phép toán vectơ_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-07c7e6eafe.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 03_Bài 03_Phương trình mặt cầu_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-060dc85e1c.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 03_Bài 03_Đường tiệm cận của đồ thị hàm số_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-9bb411531f.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 03_Bài 03_Ứng dụng hình học của tích phân_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-co-dap-an-7e3768c1f5.pdf"
+  },
+  {
+   "path": "Lớp 12/Đề 05_Bài 05_Ứng dụng đạo hàm để giải quyết một số bài toán thực tiễn_HS.pdf",
+   "sach": "kho-de/de-luyen/lop-12/bo-de-luyen-toan-12-93421c4b0f.pdf"
+  },
+  {
+   "path": "THPT/0. ĐỀ KSCL-THPT LÊ THÁNH TÔNG-HCM-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/0-de-kscl-thpt-le-thanh-tong-hcm-hs.docx",
+   "goc_bytes": 569239,
+   "sach_bytes": 548713
+  },
+  {
+   "path": "THPT/14. SỞ NINH BÌNH-L1-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/14-so-ninh-binh-l1-hs.docx",
+   "goc_bytes": 832597,
+   "sach_bytes": 786974
+  },
+  {
+   "path": "THPT/15. KSCL LÊ THÁNH TÔNG - HCM - HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/15-kscl-le-thanh-tong-hcm-hs.docx",
+   "goc_bytes": 6823109,
+   "sach_bytes": 6769328
+  },
+  {
+   "path": "THPT/16.  CHUYÊN HẠ LONG - QUẢNG NINH - HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/16-chuyen-ha-long-quang-ninh-hs.docx",
+   "goc_bytes": 1908007,
+   "sach_bytes": 1885089
+  },
+  {
+   "path": "THPT/19. LÊ THÁNH TÔNG - HCM - HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/19-le-thanh-tong-hcm-hs.docx",
+   "goc_bytes": 7317451,
+   "sach_bytes": 7262111
+  },
+  {
+   "path": "THPT/20. THPT THIỆU HOÁ -THANH HOÁ - HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/20-thpt-thieu-hoa-thanh-hoa-hs.docx",
+   "goc_bytes": 9509734,
+   "sach_bytes": 9449131
+  },
+  {
+   "path": "THPT/23.  TRIỆU-SƠN 3-THANH-HOÁ-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/23-trieu-son-3-thanh-hoa-hs.docx",
+   "goc_bytes": 8351531,
+   "sach_bytes": 8296684
+  },
+  {
+   "path": "THPT/27.  CỤM TRƯỜNG THPT HÀ TĨNH - L1 - HS.docx",
+   "sach": "kho-de/tot-nghiep-thpt/lop-12/de-thi-thu-tot-nghiep-thpt-mon-toan-2025-2026-14d406fd9a.docx",
+   "goc_bytes": 534996,
+   "sach_bytes": 534996
+  },
+  {
+   "path": "THPT/31. ĐỀ THI THỬ LẦN 1 TRƯỜNG THPT NGUYỄN KHUYẾN - LÊ THÁNH TÔNG-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/31-de-thi-thu-lan-1-truong-thpt-nguyen-khuyen-le-thanh-tong-hs.docx",
+   "goc_bytes": 730641,
+   "sach_bytes": 703867
+  },
+  {
+   "path": "THPT/38. PT THEO MADE 103 - BGD 2025-HS.docx",
+   "sach": "kho-de/tot-nghiep-thpt/lop-12/de-thi-thu-tot-nghiep-thpt-mon-toan-2025-2026-b72f96a95d.docx",
+   "goc_bytes": 496705,
+   "sach_bytes": 477728
+  },
+  {
+   "path": "THPT/39. PT THEO MADE 102 - BGD 2025-HS.docx",
+   "sach": "kho-de/tot-nghiep-thpt/lop-12/de-thi-thu-tot-nghiep-thpt-mon-toan-2025-2026-c1f40310c0.docx",
+   "goc_bytes": 463115,
+   "sach_bytes": 438129
+  },
+  {
+   "path": "THPT/40. PT THEO MADE 104 - BGD 2025-HS.docx",
+   "sach": "kho-de/tot-nghiep-thpt/lop-12/de-thi-thu-tot-nghiep-thpt-mon-toan-2025-2026-co-loi-giai-cad75ad73c.docx",
+   "goc_bytes": 1074439,
+   "sach_bytes": 1037670
+  },
+  {
+   "path": "THPT/CHỦ ĐỀ 1-PHƯƠNG TRÌNH VÀ BẤT PHƯƠNG TRÌNH-P4-ĐỀ ĐÁNH GIÁ-HS.docx",
+   "sach": "kho-phieu/lop-12/bat-phuong-trinh/bat-phuong-trinh-bai-tap-toan-12-28bc77c37f.docx",
+   "goc_bytes": 700655,
+   "sach_bytes": 673838
+  },
+  {
+   "path": "THPT/CHỦ ĐỀ 3-ĐẠO HÀM-ỨNG DỤNG ĐẠO HÀM-P4-ĐỀ ĐÁNH GIÁ-HS.docx",
+   "sach": "kho-phieu/lop-12/ung-dung-dao-ham/ung-dung-dao-ham-bai-tap-toan-12-eae05ecc2d.docx",
+   "goc_bytes": 1173232,
+   "sach_bytes": 1146435
+  },
+  {
+   "path": "THPT/CHỦ ĐỀ 4-NGUYÊN HÀM-TÍCH PHÂN-P4-ĐỀ ĐÁNH GIÁ-HS.docx",
+   "sach": "kho-phieu/lop-12/nguyen-ham/nguyen-ham-bai-tap-toan-12-f3b14df827.docx",
+   "goc_bytes": 904899,
+   "sach_bytes": 878103
+  },
+  {
+   "path": "THPT/CHỦ ĐỀ 5-THỐNG KÊ-P4-ĐỀ ĐÁNH GIÁ-HS.docx",
+   "sach": "kho-phieu/lop-11/mau-so-lieu-ghep-nhom/mau-so-lieu-ghep-nhom-bai-tap-toan-11-3694dd9888.docx",
+   "goc_bytes": 819835,
+   "sach_bytes": 793019
+  },
+  {
+   "path": "THPT/CHỦ ĐỀ 6-XÁC SUẤT-P4-ĐỀ ĐÁNH GIÁ-HS.docx",
+   "sach": "kho-phieu/lop-12/xac-suat/xac-suat-bai-tap-toan-12.docx",
+   "goc_bytes": 645456,
+   "sach_bytes": 618657
+  },
+  {
+   "path": "THPT/CHỦ ĐỀ 8-HỆ TỌA ĐỘ KHÔNG GIAN Oxyz-P4-ĐỀ ĐÁNH GIÁ-HS.docx",
+   "sach": "kho-phieu/lop-12/vecto/vecto-bai-tap-toan-12-7dcd06c9a8.docx",
+   "goc_bytes": 838879,
+   "sach_bytes": 812081
+  },
+  {
+   "path": "THPT/CĐỀ 10-MÔ HÌNH VECTƠ TRONG KHÔNG GIAN-HS.docx",
+   "sach": "kho-phieu/dung-chung/vecto/vecto-bai-tap-toan-thpt-co-loi-giai-8df590620f.docx",
+   "goc_bytes": 2896996,
+   "sach_bytes": 2832386
+  },
+  {
+   "path": "THPT/CĐỀ 11-MÔ HÌNH ĐƯỜNG THẲNG-MẶT PHẲNG-MẶT CẦU-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/cde-11-mo-hinh-duong-thang-mat-phang-mat-cau-hs.docx",
+   "goc_bytes": 4559266,
+   "sach_bytes": 4382917
+  },
+  {
+   "path": "THPT/CĐỀ 12-MÔ HÌNH HS BẬC HAI và BẬC BA-HS.docx",
+   "sach": "kho-phieu/dung-chung/do-thi-ham-so/do-thi-ham-so-bai-tap-toan-thpt-co-loi-giai-c2f239cfcf.docx",
+   "goc_bytes": 3864093,
+   "sach_bytes": 3799471
+  },
+  {
+   "path": "THPT/CĐỀ 13-MÔ HÌNH HS PHÂN THỨC và LƯỢNG GIÁC-HS.docx",
+   "sach": "kho-phieu/dung-chung/duong-tiem-can-cua-do-thi-ham-so/duong-tiem-can-cua-do-thi-ham-so-bai-tap-toan-thpt-co-loi-giai-1809c77664.docx",
+   "goc_bytes": 3980389,
+   "sach_bytes": 3915658
+  },
+  {
+   "path": "THPT/CĐỀ 15-ỨD TP TRONG CHUYỂN ĐỘNG-HS.docx",
+   "sach": "kho-phieu/dung-chung/tich-phan/tich-phan-bai-tap-toan-thpt-co-loi-giai-6261b20444.docx",
+   "goc_bytes": 2976337,
+   "sach_bytes": 2911654
+  },
+  {
+   "path": "THPT/CĐỀ 16-ỨD TÍNH DIỆN TÍCH-HS.docx",
+   "sach": "kho-phieu/dung-chung/do-thi-ham-so/do-thi-ham-so-bai-tap-toan-thpt-co-loi-giai-7bed26c6b9.docx",
+   "goc_bytes": 5128817,
+   "sach_bytes": 5064213
+  },
+  {
+   "path": "THPT/CĐỀ 17-ỨD TÍNH THỂ TÍCH-HS.docx",
+   "sach": "kho-phieu/lop-11/the-tich/the-tich-bai-tap-toan-11-co-loi-giai-2a4a615927.docx",
+   "goc_bytes": 5507317,
+   "sach_bytes": 5442541
+  },
+  {
+   "path": "THPT/CĐỀ 20-CÁC BÀI TOÁN KHÁC-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/cde-20-cac-bai-toan-khac-hs.docx",
+   "goc_bytes": 1988047,
+   "sach_bytes": 1851333
+  },
+  {
+   "path": "THPT/CĐỀ 3-BÀI TOÁN TIẾT KIỆM-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/cde-3-bai-toan-tiet-kiem-hs.docx",
+   "goc_bytes": 796920,
+   "sach_bytes": 667443
+  },
+  {
+   "path": "THPT/CĐỀ 4-QUY HOẠCH TUYẾN TÍNH-HS.docx",
+   "sach": "kho-phieu/dung-chung/bat-phuong-trinh/bat-phuong-trinh-bai-tap-toan-co-loi-giai-f6b6efcb64.docx",
+   "goc_bytes": 724664,
+   "sach_bytes": 660070
+  },
+  {
+   "path": "THPT/CĐỀ 8-GÓC NHỊ DIỆN-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/cde-8-goc-nhi-dien-hs.docx",
+   "goc_bytes": 1218786,
+   "sach_bytes": 1081897
+  },
+  {
+   "path": "THPT/CĐỀ 9-KHOẢNG CÁCH-HS.docx",
+   "sach": "kho-tai-lieu/dung-chung/cde-9-khoang-cach-hs.docx",
+   "goc_bytes": 2330699,
+   "sach_bytes": 2164748
+  },
+  {
+   "path": "THPT/HS-ĐỀ PHÁT TRIỂN MINH HỌA SỐ 01.docx",
+   "sach": "kho-phieu/lop-12/cap-so-nhan/cap-so-nhan-bai-tap-toan-12.docx",
+   "goc_bytes": 659810,
+   "sach_bytes": 633334
+  },
+  {
+   "path": "THPT/HS-ĐỀ PHÁT TRIỂN MINH HỌA SỐ 02.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-phat-trien-minh-hoa-so-02.docx",
+   "goc_bytes": 818184,
+   "sach_bytes": 733869
+  },
+  {
+   "path": "THPT/HS-ĐỀ PHÁT TRIỂN MINH HỌA SỐ 04.docx",
+   "sach": "kho-phieu/lop-12/cuc-tri-cua-ham-so/cuc-tri-cua-ham-so-bai-tap-toan-12-279332f079.docx",
+   "goc_bytes": 810398,
+   "sach_bytes": 783914
+  },
+  {
+   "path": "THPT/HS-ĐỀ PHÁT TRIỂN MINH HỌA SỐ 05.docx",
+   "sach": "kho-phieu/lop-12/do-thi-ham-so/do-thi-ham-so-bai-tap-toan-12-422b897cb0.docx",
+   "goc_bytes": 628190,
+   "sach_bytes": 601707
+  },
+  {
+   "path": "THPT/HS-ĐỀ PHÁT TRIỂN MINH HỌA SỐ 06.docx",
+   "sach": "kho-phieu/lop-12/cuc-tri-cua-ham-so/cuc-tri-cua-ham-so-bai-tap-toan-12-2994f3b873.docx",
+   "goc_bytes": 1561540,
+   "sach_bytes": 1535056
+  },
+  {
+   "path": "THPT/HS-ĐỀ PHÁT TRIỂN MINH HỌA SỐ 08.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-phat-trien-minh-hoa-so-08.docx",
+   "goc_bytes": 606337,
+   "sach_bytes": 526341
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 1.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-1.docx",
+   "goc_bytes": 886724,
+   "sach_bytes": 795122
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 10.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-10.docx",
+   "goc_bytes": 800379,
+   "sach_bytes": 706139
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 2.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-2.docx",
+   "goc_bytes": 926709,
+   "sach_bytes": 834173
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 3.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-3.docx",
+   "goc_bytes": 818431,
+   "sach_bytes": 725144
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 4.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-4.docx",
+   "goc_bytes": 979609,
+   "sach_bytes": 888056
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 5.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-5.docx",
+   "goc_bytes": 787850,
+   "sach_bytes": 695966
+  },
+  {
+   "path": "THPT/HS-ĐỀ ÔN TẬP TN12 SỐ 7.docx",
+   "sach": "kho-tai-lieu/dung-chung/hs-de-on-tap-tn12-so-7.docx",
+   "goc_bytes": 753773,
+   "sach_bytes": 663647
   }
  ]
 }
