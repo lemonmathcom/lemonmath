@@ -10208,6 +10208,3766 @@
         "key": "a) $[0{,}5;4{,}5)$, $[4{,}5;6{,}5)$, $[6{,}5;8{,}5)$, $[8{,}5;10{,}5)$. b) $2{,}5$; $5{,}5$; $7{,}5$; $9{,}5$. c) Không.",
         "expl": "a) Lùi mỗi đầu mút đi $0{,}5$ đơn vị: $[0{,}5;4{,}5)$, $[4{,}5;6{,}5)$, $[6{,}5;8{,}5)$, $[8{,}5;10{,}5)$.\n\nb) Giá trị đại diện là trung điểm mỗi nhóm: $2{,}5$; $5{,}5$; $7{,}5$; $9{,}5$.\n\nc) Không: nhóm đầu có độ dài $4$, ba nhóm sau có độ dài $2$."
       }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 1,
+      "dang": "Khái niệm góc giữa hai đường thẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc giữa hai đường thẳng trong không gian có số đo nằm trong đoạn nào sau đây?",
+        "opts": [
+          "$[90^\\circ;180^\\circ]$",
+          "$(0^\\circ;90^\\circ)$",
+          "$[0^\\circ;90^\\circ]$",
+          "$[0^\\circ;180^\\circ]$"
+        ],
+        "key": "C",
+        "expl": "Góc giữa hai đường thẳng là góc giữa hai đường thẳng cùng đi qua một điểm và lần lượt song song (hoặc trùng) với hai đường thẳng đã cho; góc này không vượt quá $90^\\circ$ và bằng $0^\\circ$ khi hai đường thẳng song song hoặc trùng nhau."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 2,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AB$ và $A'D'$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$0^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "D",
+        "expl": "Vì $A'D'\\parallel AD$ nên góc giữa $AB$ và $A'D'$ bằng góc giữa $AB$ và $AD$, tức là $\\widehat{BAD}=90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 3,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AB$ và $C'D'$ bằng",
+        "opts": [
+          "$0^\\circ$",
+          "$90^\\circ$",
+          "$180^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Ta có $C'D'\\parallel CD\\parallel AB$, nên hai đường thẳng $AB$ và $C'D'$ song song, góc giữa chúng bằng $0^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 4,
+      "dang": "Khái niệm góc giữa hai đường thẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian, cho ba đường thẳng $a$, $b$, $c$ với $a\\parallel b$ và $c\\perp a$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$c$ cắt $b$",
+          "$c\\perp b$",
+          "$c\\parallel b$",
+          "$c$ và $b$ chéo nhau"
+        ],
+        "key": "B",
+        "expl": "Nếu một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó vuông góc với đường thẳng còn lại. Vậy $c\\perp b$; còn $c$ cắt $b$ hay chéo $b$ thì tuỳ vị trí."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 5,
+      "dang": "Khái niệm góc giữa hai đường thẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hai đường thẳng $a$ và $b$ cắt nhau tại $O$ tạo thành bốn góc, trong đó góc nhỏ nhất bằng $50^\\circ$. Góc giữa hai đường thẳng $a$ và $b$ bằng",
+        "opts": [
+          "$50^\\circ$",
+          "$40^\\circ$",
+          "$100^\\circ$",
+          "$130^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Góc giữa hai đường thẳng cắt nhau là góc nhỏ nhất trong bốn góc chúng tạo thành, nên bằng $50^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 6,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AA'$ và $BC$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$0^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Vì $AA'\\parallel BB'$ nên góc cần tìm bằng góc giữa $BB'$ và $BC$. Mặt $BCC'B'$ là hình vuông nên $\\widehat{B'BC}=90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 7,
+      "dang": "Khái niệm góc giữa hai đường thẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian, khẳng định nào sau đây đúng?",
+        "opts": [
+          "Hai đường thẳng vuông góc với nhau thì luôn cắt nhau.",
+          "Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau.",
+          "Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thì vuông góc với nhau.",
+          "Nếu một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó vuông góc với đường thẳng còn lại."
+        ],
+        "key": "D",
+        "expl": "Trong không gian, hai đường thẳng vuông góc có thể chéo nhau; hai đường thẳng cùng vuông góc với đường thẳng thứ ba có thể song song, cắt nhau hoặc chéo nhau (ví dụ $AB$, $AD$, $A'B'$ cùng vuông góc với $AA'$ trong hình lập phương)."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 8,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AC$ và $A'D$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Tứ giác $A'B'CD$ là hình bình hành nên $A'D\\parallel B'C$. Tam giác $AB'C$ có ba cạnh là ba đường chéo của ba mặt hình vuông bằng nhau nên là tam giác đều. Vậy góc cần tìm bằng $\\widehat{ACB'}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 9,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Gọi $O$ là tâm hình vuông $ABCD$ và $I$ là trung điểm $DD'$. Góc giữa hai đường thẳng $AC$ và $BD'$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$OI$ là đường trung bình của tam giác $DBD'$ nên $OI\\parallel BD'$ và $OI=\\dfrac{a\\sqrt{3}}{2}$. Tam giác $AOI$ có $AO=\\dfrac{a\\sqrt{2}}{2}$, $AI=\\dfrac{a\\sqrt{5}}{2}$ nên $AO^{2}+OI^{2}=AI^{2}$, tức là $\\widehat{AOI}=90^\\circ$. Vậy $AC\\perp BD'$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 10,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$. Góc giữa hai đường thẳng $AB$ và $CD$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Gọi $P$, $Q$, $R$ lần lượt là trung điểm $BC$, $AD$, $AC$ và $a$ là độ dài cạnh. Khi đó $RP\\parallel AB$, $RQ\\parallel CD$, $RP=RQ=\\dfrac{a}{2}$. Tam giác $APD$ cân tại $P$ với $AP=DP=\\dfrac{a\\sqrt{3}}{2}$ nên $PQ^{2}=\\dfrac{3a^{2}}{4}-\\dfrac{a^{2}}{4}=\\dfrac{a^{2}}{2}=RP^{2}+RQ^{2}$. Vậy $\\widehat{PRQ}=90^\\circ$ và $AB\\perp CD$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 11,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{3}$. Góc giữa hai đường thẳng $SB$ và $CD$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Vì $CD\\parallel AB$ nên góc cần tìm bằng $\\widehat{SBA}$. Tam giác $SAB$ vuông tại $A$ có $\\tan\\widehat{SBA}=\\dfrac{SA}{AB}=\\sqrt{3}$, nên $\\widehat{SBA}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 12,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=a$, $AD=a\\sqrt{3}$. Góc giữa hai đường thẳng $BD$ và $A'B'$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Vì $A'B'\\parallel AB$ nên góc cần tìm bằng $\\widehat{ABD}$. Tam giác $ABD$ vuông tại $A$ có $\\tan\\widehat{ABD}=\\dfrac{AD}{AB}=\\sqrt{3}$, nên $\\widehat{ABD}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 13,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=CD=2a$. Gọi $M$, $N$ lần lượt là trung điểm của $BC$, $AD$, biết $MN=a\\sqrt{3}$. Góc giữa hai đường thẳng $AB$ và $CD$ bằng",
+        "opts": [
+          "$120^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "D",
+        "expl": "Gọi $P$ là trung điểm $AC$. Khi đó $PM\\parallel AB$, $PN\\parallel CD$ và $PM=PN=a$. Theo định lí côsin, $\\cos\\widehat{MPN}=\\dfrac{a^{2}+a^{2}-3a^{2}}{2a^{2}}=-\\dfrac{1}{2}$, nên $\\widehat{MPN}=120^\\circ$. Góc giữa hai đường thẳng không vượt quá $90^\\circ$, nên góc giữa $AB$ và $CD$ bằng $180^\\circ-120^\\circ=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 14,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Côsin của góc giữa hai đường thẳng $AC'$ và $AB$ bằng",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\dfrac{\\sqrt{6}}{3}$",
+          "$\\dfrac{\\sqrt{2}}{2}$"
+        ],
+        "key": "B",
+        "expl": "Tam giác $ABC'$ có $AB=a$, $BC'=a\\sqrt{2}$, $AC'=a\\sqrt{3}$ nên $AB^{2}+BC'^{2}=AC'^{2}$, tam giác vuông tại $B$. Do đó $\\cos\\widehat{BAC'}=\\dfrac{AB}{AC'}=\\dfrac{1}{\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 15,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{2}$. Góc giữa hai đường thẳng $SC$ và $AB$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Vì $AB\\parallel CD$ nên góc cần tìm bằng $\\widehat{SCD}$. Ta có $SD^{2}=SA^{2}+AD^{2}=3a^{2}$, $SC^{2}=SA^{2}+AC^{2}=4a^{2}$, $CD^{2}=a^{2}$, nên $SD^{2}+CD^{2}=SC^{2}$ và tam giác $SCD$ vuông tại $D$. Khi đó $\\cos\\widehat{SCD}=\\dfrac{CD}{SC}=\\dfrac{1}{2}$, nên $\\widehat{SCD}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 16,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc và $OA=OB=OC=a$. Gọi $M$ là trung điểm của $BC$. Góc giữa hai đường thẳng $OM$ và $AB$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Gọi $N$ là trung điểm $AC$. Khi đó $MN\\parallel AB$ và $MN=\\dfrac{a\\sqrt{2}}{2}$. Các tam giác $OBC$, $OAC$ vuông cân tại $O$ nên $OM=ON=\\dfrac{a\\sqrt{2}}{2}$. Tam giác $OMN$ đều, nên góc giữa $OM$ và $AB$ bằng $\\widehat{OMN}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 17,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$ và $AA'=a\\sqrt{2}$. Gọi $I$ là giao điểm của $AB'$ và $A'B$, $K$ là trung điểm $A'C'$. Góc giữa hai đường thẳng $AB'$ và $BC'$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "C",
+        "expl": "$IK$ là đường trung bình của tam giác $A'BC'$ nên $IK\\parallel BC'$, $IK=\\dfrac{BC'}{2}=\\dfrac{a\\sqrt{3}}{2}$. Ta có $AI=\\dfrac{AB'}{2}=\\dfrac{a\\sqrt{3}}{2}$ và $AK^{2}=AA'^{2}+A'K^{2}=\\dfrac{9a^{2}}{4}$. Tam giác $AIK$ có ba cạnh bằng $\\dfrac{a\\sqrt{3}}{2}$, $\\dfrac{a\\sqrt{3}}{2}$, $\\dfrac{3a}{2}$ nên $\\cos\\widehat{AIK}=\\dfrac{\\frac{3}{4}+\\frac{3}{4}-\\frac{9}{4}}{2\\cdot\\frac{3}{4}}=-\\dfrac{1}{2}$, tức $\\widehat{AIK}=120^\\circ$. Vậy góc giữa $AB'$ và $BC'$ bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 18,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $BC$. Góc giữa hai đường thẳng $MN$ và $C'D'$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$MN$ là đường trung bình của tam giác $ABC$ nên $MN\\parallel AC$; còn $C'D'\\parallel CD$. Góc cần tìm bằng góc giữa $AC$ và $CD$, tức $\\widehat{ACD}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 19,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$ cạnh $a$. Gọi $M$ là trung điểm của $BC$. Côsin của góc giữa hai đường thẳng $AB$ và $DM$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{3}}{6}$"
+        ],
+        "key": "D",
+        "expl": "Gọi $N$ là trung điểm $AC$: $MN\\parallel AB$, $MN=\\dfrac{a}{2}$, $DM=DN=\\dfrac{a\\sqrt{3}}{2}$. Trong tam giác $DMN$: $\\cos\\widehat{DMN}=\\dfrac{MN^{2}+DM^{2}-DN^{2}}{2\\cdot MN\\cdot DM}=\\dfrac{a^{2}/4}{2\\cdot\\frac{a}{2}\\cdot\\frac{a\\sqrt{3}}{2}}=\\dfrac{\\sqrt{3}}{6}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 20,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=a$, $AD=2a$, $AA'=2a$. Côsin của góc giữa hai đường thẳng $BD'$ và $A'C'$ bằng",
+        "opts": [
+          "$\\dfrac{2\\sqrt{5}}{5}$",
+          "$\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{\\sqrt{5}}{3}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $O$ là tâm của đáy $ABCD$, $I$ là trung điểm $DD'$. Ta có $A'C'\\parallel AC$, $OI\\parallel BD'$, $OI=\\dfrac{BD'}{2}=\\dfrac{3a}{2}$, $AO=\\dfrac{a\\sqrt{5}}{2}$, $AI=\\sqrt{AD^{2}+DI^{2}}=a\\sqrt{5}$. Theo định lí côsin, $\\cos\\widehat{AOI}=\\dfrac{\\frac{5}{4}+\\frac{9}{4}-5}{2\\cdot\\frac{\\sqrt{5}}{2}\\cdot\\frac{3}{2}}=-\\dfrac{1}{\\sqrt{5}}$. Vậy côsin góc giữa hai đường thẳng bằng $\\dfrac{\\sqrt{5}}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 21,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA=SB=SC=AB=AC=a$ và $BC=a\\sqrt{2}$. Góc giữa hai đường thẳng $SC$ và $AB$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$120^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Gọi $E$, $F$, $G$ lần lượt là trung điểm $SA$, $AC$, $BC$: $EF\\parallel SC$, $FG\\parallel AB$, $EF=FG=\\dfrac{a}{2}$. Các tam giác $SBC$, $ABC$ vuông tại $S$, $A$ nên $SG=AG=\\dfrac{a\\sqrt{2}}{2}$; tam giác $SAG$ vuông tại $G$, suy ra $EG=\\dfrac{SA}{2}=\\dfrac{a}{2}$. Tam giác $EFG$ đều nên góc cần tìm bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 22,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Gọi $M$ là trung điểm của $SB$. Góc giữa hai đường thẳng $AM$ và $SC$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Gọi $N$ là trung điểm $BC$: $MN\\parallel SC$, $MN=\\dfrac{SC}{2}=\\dfrac{a\\sqrt{3}}{2}$. Lại có $AM=\\dfrac{SB}{2}=\\dfrac{a\\sqrt{2}}{2}$, $AN=\\sqrt{AB^{2}+BN^{2}}=\\dfrac{a\\sqrt{5}}{2}$, nên $AM^{2}+MN^{2}=AN^{2}$. Vậy $\\widehat{AMN}=90^\\circ$ và $AM\\perp SC$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 23,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Gọi $M$, $N$ lần lượt là trung điểm của $A'B'$ và $BB'$. Côsin của góc giữa hai đường thẳng $AM$ và $CN$ bằng",
+        "opts": [
+          "$\\dfrac{1}{5}$",
+          "$\\dfrac{3}{5}$",
+          "$\\dfrac{4}{5}$",
+          "$\\dfrac{2}{5}$"
+        ],
+        "key": "D",
+        "expl": "Đặt cạnh bằng $2$. Gọi $P$ là trung điểm $AA'$, $K$ là trung điểm $C'D'$. Ta có $CDPN$ là hình bình hành nên $DP\\parallel CN$; $ADKM$ là hình bình hành nên $DK\\parallel AM$. Tam giác $DKP$ có $DK=DP=\\sqrt{5}$, $KP=\\sqrt{6}$, nên $\\cos\\widehat{KDP}=\\dfrac{5+5-6}{2\\cdot 5}=\\dfrac{2}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 24,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=a$, $AD=a\\sqrt{3}$, $SA$ vuông góc với mặt phẳng đáy và $SA=2a$. Côsin của góc giữa hai đường thẳng $SB$ và $AC$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{5}}{2}$",
+          "$\\dfrac{\\sqrt{5}}{10}$",
+          "$\\dfrac{1}{10}$",
+          "$\\dfrac{\\sqrt{5}}{5}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $O$ là tâm đáy, $I$ là trung điểm $SD$. Khi đó $OI\\parallel SB$, $OI=\\dfrac{SB}{2}=\\dfrac{a\\sqrt{5}}{2}$, $AO=\\dfrac{AC}{2}=a$ và $AI=\\dfrac{SD}{2}=\\dfrac{a\\sqrt{7}}{2}$ (trung tuyến ứng với cạnh huyền của tam giác $SAD$). Do đó $\\cos\\widehat{AOI}=\\dfrac{1+\\frac{5}{4}-\\frac{7}{4}}{2\\cdot 1\\cdot\\frac{\\sqrt{5}}{2}}=\\dfrac{1}{2\\sqrt{5}}=\\dfrac{\\sqrt{5}}{10}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 25,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy bằng $a$. Biết hai đường thẳng $AB'$ và $BC'$ vuông góc với nhau. Độ dài cạnh bên $AA'$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$\\dfrac{a\\sqrt{2}}{2}$",
+          "$a\\sqrt{2}$",
+          "$a$"
+        ],
+        "key": "B",
+        "expl": "Đặt $AA'=h$, $I=AB'\\cap A'B$, $K$ là trung điểm $A'C'$. Ta có $IK\\parallel BC'$, $AI=IK=\\dfrac{\\sqrt{a^{2}+h^{2}}}{2}$, $AK^{2}=h^{2}+\\dfrac{a^{2}}{4}$. $AB'\\perp BC'$ khi và chỉ khi $AI^{2}+IK^{2}=AK^{2}$, tức $\\dfrac{a^{2}+h^{2}}{2}=h^{2}+\\dfrac{a^{2}}{4}$, suy ra $h^{2}=\\dfrac{a^{2}}{2}$, $h=\\dfrac{a\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 26,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=AC=AD=a$, $\\widehat{BAC}=\\widehat{BAD}=60^\\circ$ và $\\widehat{CAD}=90^\\circ$. Góc giữa hai đường thẳng $AC$ và $BD$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$120^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "D",
+        "expl": "Ta có $BC=BD=a$, $CD=a\\sqrt{2}$ nên tam giác $BCD$ vuông tại $B$. Gọi $M$, $N$, $K$ lần lượt là trung điểm $AB$, $BC$, $AD$: $MN\\parallel AC$, $MK\\parallel BD$, $MN=MK=\\dfrac{a}{2}$. Tam giác $AND$ có $AN=\\dfrac{a\\sqrt{3}}{2}$, $DN=\\dfrac{a\\sqrt{5}}{2}$, $AD=a$, nên trung tuyến $NK^{2}=\\dfrac{2AN^{2}+2DN^{2}-AD^{2}}{4}=\\dfrac{3a^{2}}{4}$. Khi đó $\\cos\\widehat{NMK}=\\dfrac{\\frac{1}{4}+\\frac{1}{4}-\\frac{3}{4}}{2\\cdot\\frac{1}{4}}=-\\dfrac{1}{2}$, nên góc giữa $AC$ và $BD$ bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 27,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa hai đường thẳng $AB$ và $A'B'$ bằng $0^\\circ$.",
+          "Góc giữa hai đường thẳng $AC$ và $B'D'$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $AD'$ và $BC'$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $AB'$ và $CD'$ bằng $90^\\circ$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $AB\\parallel A'B'$. b) Đúng: $B'D'\\parallel BD$ và $AC\\perp BD$. c) Sai: $ABC'D'$ là hình bình hành nên $AD'\\parallel BC'$, góc bằng $0^\\circ$. d) Đúng: $CD'\\parallel BA'$, mà $AB'\\perp A'B$ (hai đường chéo của hình vuông $ABB'A'$)."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 28,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$ cạnh $a$, gọi $M$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa hai đường thẳng $AB$ và $AC$ bằng $60^\\circ$.",
+          "Góc giữa hai đường thẳng $AB$ và $CD$ bằng $60^\\circ$.",
+          "$AM=\\dfrac{a\\sqrt{3}}{2}$.",
+          "Côsin của góc giữa hai đường thẳng $AB$ và $DM$ bằng $\\dfrac{\\sqrt{3}}{6}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: tam giác $ABC$ đều. b) Sai: trong tứ diện đều, hai cạnh đối vuông góc nên góc bằng $90^\\circ$. c) Đúng: $AM$ là đường cao của tam giác đều cạnh $a$. d) Đúng: với $N$ là trung điểm $AC$, $MN\\parallel AB$ và $\\cos\\widehat{DMN}=\\dfrac{a^{2}/4}{2\\cdot\\frac{a}{2}\\cdot\\frac{a\\sqrt{3}}{2}}=\\dfrac{\\sqrt{3}}{6}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 29,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa hai đường thẳng $SB$ và $CD$ bằng $45^\\circ$.",
+          "Góc giữa hai đường thẳng $SD$ và $BC$ bằng $45^\\circ$.",
+          "$SC=a\\sqrt{3}$.",
+          "Góc giữa hai đường thẳng $SC$ và $AB$ bằng $60^\\circ$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $CD\\parallel AB$ và tam giác $SAB$ vuông cân tại $A$. b) Đúng: $BC\\parallel AD$ và tam giác $SAD$ vuông cân tại $A$. c) Đúng: $SC^{2}=SA^{2}+AC^{2}=3a^{2}$. d) Sai: $AB\\parallel CD$; tam giác $SCD$ có $SD^{2}+CD^{2}=3a^{2}=SC^{2}$ nên vuông tại $D$, $\\cos\\widehat{SCD}=\\dfrac{1}{\\sqrt{3}}\\neq\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 30,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=a$, $AD=a\\sqrt{3}$, $AA'=a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa hai đường thẳng $A'B'$ và $AD$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $BD$ và $A'B'$ bằng $60^\\circ$.",
+          "Góc giữa hai đường thẳng $AC$ và $A'D'$ bằng $60^\\circ$.",
+          "Góc giữa hai đường thẳng $A'D$ và $BC'$ bằng $60^\\circ$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $A'B'\\parallel AB\\perp AD$. b) Đúng: góc bằng $\\widehat{ABD}$ với $\\tan\\widehat{ABD}=\\sqrt{3}$. c) Sai: góc bằng $\\widehat{CAD}$ với $\\tan\\widehat{CAD}=\\dfrac{CD}{AD}=\\dfrac{1}{\\sqrt{3}}$, tức $30^\\circ$. d) Đúng: $A'D\\parallel B'C$; gọi $O$ là tâm hình chữ nhật $BCC'B'$ thì $OB=OC=a$, $BC=a\\sqrt{3}$, $\\cos\\widehat{BOC}=-\\dfrac{1}{2}$, nên góc giữa hai đường chéo $B'C$ và $BC'$ bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 31,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy bằng $a$ và cạnh bên $AA'=a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa hai đường thẳng $AA'$ và $BC$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $AB$ và $B'C'$ bằng $60^\\circ$.",
+          "$AB'=a\\sqrt{3}$.",
+          "Hai đường thẳng $AB'$ và $BC'$ vuông góc với nhau."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $AA'\\parallel BB'$ và $BCC'B'$ là hình vuông. b) Đúng: $B'C'\\parallel BC$, góc bằng $\\widehat{ABC}=60^\\circ$. c) Sai: $AB'=a\\sqrt{2}$. d) Sai: với $I=AB'\\cap A'B$, $K$ là trung điểm $A'C'$ thì $IK\\parallel BC'$, $AI=IK=\\dfrac{a\\sqrt{2}}{2}$, $AK^{2}=\\dfrac{5a^{2}}{4}\\neq AI^{2}+IK^{2}=a^{2}$; côsin góc giữa hai đường thẳng bằng $\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 32,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=CD=2a$. Gọi $M$, $N$, $P$ lần lượt là trung điểm của $BC$, $AD$, $AC$, biết $MN=a\\sqrt{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$PM\\parallel AB$ và $PM=a$.",
+          "$PN=2a$.",
+          "$\\widehat{MPN}=120^\\circ$.",
+          "Góc giữa hai đường thẳng $AB$ và $CD$ bằng $120^\\circ$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: $PM$ là đường trung bình của tam giác $ABC$. b) Sai: $PN=\\dfrac{CD}{2}=a$. c) Đúng: $\\cos\\widehat{MPN}=\\dfrac{a^{2}+a^{2}-3a^{2}}{2a^{2}}=-\\dfrac{1}{2}$. d) Sai: góc giữa hai đường thẳng không vượt quá $90^\\circ$; góc cần tìm bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 33,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA=SB=SC=AB=AC=a$ và $BC=a\\sqrt{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tam giác $ABC$ vuông tại $A$.",
+          "Tam giác $SBC$ là tam giác đều.",
+          "Góc giữa hai đường thẳng $SC$ và $AB$ bằng $60^\\circ$.",
+          "Hai đường thẳng $SA$ và $BC$ vuông góc với nhau."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $AB^{2}+AC^{2}=2a^{2}=BC^{2}$. b) Sai: $SB^{2}+SC^{2}=BC^{2}$ nên tam giác $SBC$ vuông cân tại $S$. c) Đúng: với $E$, $F$, $G$ là trung điểm $SA$, $AC$, $BC$, tam giác $EFG$ đều cạnh $\\dfrac{a}{2}$. d) Đúng: với $K$, $H$, $L$ là trung điểm $AB$, $SB$, $SC$ thì $KH\\parallel SA$, $HL\\parallel BC$, $KH=\\dfrac{a}{2}$, $HL=\\dfrac{a\\sqrt{2}}{2}$; trung tuyến $KL$ của tam giác $KSC$ có $KL^{2}=\\dfrac{3a^{2}}{4}=KH^{2}+HL^{2}$, nên $\\widehat{KHL}=90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 34,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $AD$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$MN\\parallel BD$.",
+          "Góc giữa hai đường thẳng $MN$ và $B'D'$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $MN$ và $A'C'$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $MN$ và $CD'$ bằng $60^\\circ$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $MN$ là đường trung bình của tam giác $ABD$. b) Sai: $MN\\parallel BD\\parallel B'D'$, góc bằng $0^\\circ$. c) Đúng: $A'C'\\parallel AC\\perp BD$. d) Đúng: $CD'\\parallel BA'$ và tam giác $A'BD$ đều, nên góc giữa $BD$ và $BA'$ bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 35,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác $S.ABCD$ có đáy là hình vuông và tất cả các cạnh đều bằng $a$. Gọi $O$ là tâm của đáy. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hai đường thẳng $SA$ và $SC$ vuông góc với nhau.",
+          "Góc giữa hai đường thẳng $SA$ và $CD$ bằng $60^\\circ$.",
+          "Góc giữa hai đường thẳng $SB$ và $AD$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $SA$ và $BD$ bằng $60^\\circ$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $SA^{2}+SC^{2}=2a^{2}=AC^{2}$. b) Đúng: $CD\\parallel AB$ và tam giác $SAB$ đều. c) Sai: $AD\\parallel BC$ và tam giác $SBC$ đều nên góc bằng $60^\\circ$. d) Sai: gọi $G$ là trung điểm $SC$ thì $OG\\parallel SA$, $OG=\\dfrac{a}{2}$, $OD=\\dfrac{a\\sqrt{2}}{2}$, $GD=\\dfrac{a\\sqrt{3}}{2}$, nên $OG^{2}+OD^{2}=GD^{2}$ và $SA\\perp BD$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 36,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=AC=AD=a$, $\\widehat{BAC}=\\widehat{BAD}=60^\\circ$, $\\widehat{CAD}=90^\\circ$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$BC=a$.",
+          "$CD=a$.",
+          "Tam giác $BCD$ vuông tại $B$.",
+          "Hai đường thẳng $AC$ và $BD$ vuông góc với nhau."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: tam giác $ABC$ đều. b) Sai: tam giác $ACD$ vuông cân tại $A$ nên $CD=a\\sqrt{2}$. c) Đúng: $BC^{2}+BD^{2}=2a^{2}=CD^{2}$. d) Sai: góc giữa $AC$ và $BD$ bằng $60^\\circ$ (dựng các đường trung bình qua trung điểm $AB$ và tính bằng định lí côsin)."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 37,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông cân tại $A$, $AB=AC=a$ và $AA'=a\\sqrt{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa hai đường thẳng $AA'$ và $BC$ bằng $90^\\circ$.",
+          "Góc giữa hai đường thẳng $B'C'$ và $AB$ bằng $45^\\circ$.",
+          "$A'B=a\\sqrt{2}$.",
+          "Hai đường thẳng $A'B$ và $AC$ vuông góc với nhau."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $AA'\\parallel BB'$ và $BCC'B'$ là hình chữ nhật. b) Đúng: $B'C'\\parallel BC$, góc bằng $\\widehat{ABC}=45^\\circ$. c) Sai: $A'B^{2}=AA'^{2}+AB^{2}=3a^{2}$. d) Đúng: $AC\\parallel A'C'$; tam giác $A'BC'$ có $A'B^{2}+A'C'^{2}=4a^{2}=BC'^{2}$ nên $\\widehat{BA'C'}=90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 38,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $2$, $SA$ vuông góc với mặt phẳng đáy và $SA=2\\sqrt{3}$. Góc giữa hai đường thẳng $SB$ và $CD$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "60",
+        "expl": "$CD\\parallel AB$ nên góc cần tìm bằng $\\widehat{SBA}$, với $\\tan\\widehat{SBA}=\\dfrac{2\\sqrt{3}}{2}=\\sqrt{3}$. Đáp số: $60$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 39,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $BD$ và $A'C'$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "90",
+        "expl": "$A'C'\\parallel AC$ và hai đường chéo $AC$, $BD$ của hình vuông vuông góc với nhau. Đáp số: $90$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 40,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=CD=6$. Gọi $M$, $N$ lần lượt là trung điểm của $BC$, $AD$, biết $MN=3\\sqrt{3}$. Góc giữa hai đường thẳng $AB$ và $CD$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "60",
+        "expl": "Với $P$ là trung điểm $AC$: $PM=PN=3$, $\\cos\\widehat{MPN}=\\dfrac{9+9-27}{18}=-\\dfrac{1}{2}$, nên $\\widehat{MPN}=120^\\circ$ và góc giữa hai đường thẳng là $60^\\circ$. Đáp số: $60$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 41,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=6$, $CD=8$. Gọi $M$, $N$ lần lượt là trung điểm của $AC$, $BD$, biết $MN=5$. Góc giữa hai đường thẳng $AB$ và $CD$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "90",
+        "expl": "Gọi $P$ là trung điểm $BC$: $PM\\parallel AB$, $PM=3$; $PN\\parallel CD$, $PN=4$. Vì $3^{2}+4^{2}=5^{2}$ nên $\\widehat{MPN}=90^\\circ$. Đáp số: $90$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 42,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có tất cả các cạnh bằng $2$. Tính côsin của góc giữa hai đường thẳng $AB'$ và $BC'$.",
+        "opts": [],
+        "key": "0,25",
+        "expl": "Với $I=AB'\\cap A'B$ và $K$ là trung điểm $A'C'$: $IK\\parallel BC'$, $AI=IK=\\sqrt{2}$, $AK^{2}=4+1=5$. $\\cos\\widehat{AIK}=\\dfrac{2+2-5}{2\\cdot 2}=-\\dfrac{1}{4}$, nên côsin góc giữa hai đường thẳng bằng $\\dfrac{1}{4}$. Đáp số: $0{,}25$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 43,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Gọi $M$, $N$ lần lượt là trung điểm của $A'B'$, $BB'$. Tính côsin của góc giữa hai đường thẳng $AM$ và $CN$.",
+        "opts": [],
+        "key": "0,4",
+        "expl": "Đặt cạnh bằng $2$; với $P$, $K$ là trung điểm $AA'$, $C'D'$ thì $DP\\parallel CN$, $DK\\parallel AM$, $DK=DP=\\sqrt{5}$, $KP=\\sqrt{6}$. $\\cos\\widehat{KDP}=\\dfrac{5+5-6}{10}=0{,}4$. Đáp số: $0{,}4$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 44,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=1$, $AD=\\sqrt{3}$, $SA$ vuông góc với mặt phẳng đáy và $SA=2$. Tính côsin của góc giữa hai đường thẳng $SB$ và $AC$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,22",
+        "expl": "Với $O$ là tâm đáy, $I$ là trung điểm $SD$: $OI\\parallel SB$, $OI=\\dfrac{\\sqrt{5}}{2}$, $AO=1$, $AI=\\dfrac{\\sqrt{7}}{2}$. $\\cos\\widehat{AOI}=\\dfrac{1+\\frac{5}{4}-\\frac{7}{4}}{\\sqrt{5}}=\\dfrac{1}{2\\sqrt{5}}\\approx 0{,}224$. Đáp số: $0{,}22$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 45,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$, gọi $M$ là trung điểm của $BC$. Tính côsin của góc giữa hai đường thẳng $AB$ và $DM$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,29",
+        "expl": "Với $N$ là trung điểm $AC$ và cạnh $a$: $MN=\\dfrac{a}{2}$, $DM=DN=\\dfrac{a\\sqrt{3}}{2}$, $\\cos\\widehat{DMN}=\\dfrac{\\sqrt{3}}{6}\\approx 0{,}289$. Đáp số: $0{,}29$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 46,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$. Chứng minh rằng $AB\\perp CD$.",
+        "opts": [],
+        "key": "$AB\\perp CD$ (chứng minh ở lời giải).",
+        "expl": "$RP$ là đường trung bình của tam giác $ABC$ nên $RP\\parallel AB$, $RP=\\dfrac{a}{2}$. Tương tự $RQ\\parallel CD$, $RQ=\\dfrac{a}{2}$. Do đó góc giữa $AB$ và $CD$ bằng góc giữa $RP$ và $RQ$.\n\n$AP$, $DP$ là đường cao của hai tam giác đều cạnh $a$ nên $AP=DP=\\dfrac{a\\sqrt{3}}{2}$. Tam giác $APD$ cân tại $P$, $PQ$ là trung tuyến nên cũng là đường cao: $PQ^{2}=AP^{2}-AQ^{2}=\\dfrac{3a^{2}}{4}-\\dfrac{a^{2}}{4}=\\dfrac{a^{2}}{2}$.\n\nTa có $RP^{2}+RQ^{2}=\\dfrac{a^{2}}{4}+\\dfrac{a^{2}}{4}=\\dfrac{a^{2}}{2}=PQ^{2}$, nên tam giác $PRQ$ vuông tại $R$. Vậy $AB\\perp CD$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 47,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Tính góc giữa các cặp đường thẳng: a) $AC$ và $A'D$; b) $AB'$ và $BC'$.",
+        "opts": [],
+        "key": "a) $60^\\circ$; b) $60^\\circ$.",
+        "expl": "a) $A'B'CD$ là hình bình hành nên $A'D\\parallel B'C$. Tam giác $AB'C$ có ba cạnh là đường chéo của ba hình vuông bằng nhau nên là tam giác đều; góc giữa $AC$ và $A'D$ bằng $\\widehat{ACB'}=60^\\circ$.\n\nb) $AB'C'D$ là hình bình hành (vì $AD$ và $B'C'$ song song và bằng nhau) nên $AB'\\parallel DC'$. Tam giác $BDC'$ đều (ba cạnh là đường chéo của ba mặt), nên góc giữa $AB'$ và $BC'$ bằng góc giữa $DC'$ và $BC'$, tức $\\widehat{DC'B}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 48,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=CD=a$. Gọi $M$, $N$ lần lượt là trung điểm của $BC$, $AD$, biết $MN=\\dfrac{a\\sqrt{2}}{2}$. Tính góc giữa hai đường thẳng $AB$ và $CD$.",
+        "opts": [],
+        "key": "$90^\\circ$",
+        "expl": "Gọi $P$ là trung điểm $AC$. Khi đó $PM$ là đường trung bình của tam giác $ABC$: $PM\\parallel AB$, $PM=\\dfrac{a}{2}$; $PN$ là đường trung bình của tam giác $ACD$: $PN\\parallel CD$, $PN=\\dfrac{a}{2}$.\n\nTa có $PM^{2}+PN^{2}=\\dfrac{a^{2}}{4}+\\dfrac{a^{2}}{4}=\\dfrac{a^{2}}{2}=MN^{2}$, nên tam giác $PMN$ vuông tại $P$.\n\nGóc giữa $AB$ và $CD$ bằng góc giữa $PM$ và $PN$, tức bằng $90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 49,
+      "dang": "Góc giữa hai đường thẳng trong hình chóp, tứ diện",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA=SB=SC=AB=AC=a$ và $BC=a\\sqrt{2}$. Tính góc giữa hai đường thẳng $SC$ và $AB$.",
+        "opts": [],
+        "key": "$60^\\circ$",
+        "expl": "Gọi $E$, $F$, $G$ lần lượt là trung điểm $SA$, $AC$, $BC$. Ta có $EF\\parallel SC$, $EF=\\dfrac{a}{2}$ và $FG\\parallel AB$, $FG=\\dfrac{a}{2}$.\n\nTam giác $SBC$ có $SB^{2}+SC^{2}=BC^{2}$ nên vuông tại $S$, suy ra $SG=\\dfrac{BC}{2}=\\dfrac{a\\sqrt{2}}{2}$. Tương tự tam giác $ABC$ vuông tại $A$, $AG=\\dfrac{a\\sqrt{2}}{2}$.\n\nTam giác $SAG$ có $SG^{2}+AG^{2}=a^{2}=SA^{2}$ nên vuông tại $G$, do đó $GE=\\dfrac{SA}{2}=\\dfrac{a}{2}$.\n\nTam giác $EFG$ đều, $\\widehat{EFG}=60^\\circ$. Vậy góc giữa $SC$ và $AB$ bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdt",
+      "lesson": "g11/perpendicular-lines-space",
+      "no": 50,
+      "dang": "Góc giữa hai đường thẳng trong hình lập phương, hình hộp, hình lăng trụ",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy bằng $a$. Tính độ dài cạnh bên để hai đường thẳng $AB'$ và $BC'$ vuông góc với nhau.",
+        "opts": [],
+        "key": "$AA'=\\dfrac{a\\sqrt{2}}{2}$",
+        "expl": "Đặt $AA'=h$. Gọi $I$ là giao điểm của $AB'$ và $A'B$ (trung điểm của mỗi đường), $K$ là trung điểm $A'C'$.\n\n$IK$ là đường trung bình của tam giác $A'BC'$ nên $IK\\parallel BC'$ và $IK=\\dfrac{BC'}{2}=\\dfrac{\\sqrt{a^{2}+h^{2}}}{2}$. Cũng có $AI=\\dfrac{AB'}{2}=\\dfrac{\\sqrt{a^{2}+h^{2}}}{2}$.\n\nTam giác $AA'K$ vuông tại $A'$ nên $AK^{2}=h^{2}+\\dfrac{a^{2}}{4}$.\n\n$AB'\\perp BC'$ khi và chỉ khi $\\widehat{AIK}=90^\\circ$, tức $AI^{2}+IK^{2}=AK^{2}$: $\\dfrac{a^{2}+h^{2}}{2}=h^{2}+\\dfrac{a^{2}}{4}\\Leftrightarrow h^{2}=\\dfrac{a^{2}}{2}\\Leftrightarrow h=\\dfrac{a\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 1,
+      "dang": "Định nghĩa và điều kiện đường thẳng vuông góc với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đường thẳng $d$ vuông góc với mặt phẳng $(P)$ nếu",
+        "opts": [
+          "$d$ vuông góc với hai đường thẳng cắt nhau nằm trong $(P)$",
+          "$d$ vuông góc với hai đường thẳng nằm trong $(P)$",
+          "$d$ vuông góc với hai đường thẳng song song nằm trong $(P)$",
+          "$d$ vuông góc với một đường thẳng nằm trong $(P)$"
+        ],
+        "key": "A",
+        "expl": "Điều kiện để đường thẳng vuông góc với mặt phẳng: đường thẳng vuông góc với hai đường thẳng cắt nhau cùng nằm trong mặt phẳng đó. Hai đường thẳng song song thì chưa đủ."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 2,
+      "dang": "Định nghĩa và điều kiện đường thẳng vuông góc với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho đường thẳng $d$ vuông góc với mặt phẳng $(P)$ và đường thẳng $a$ nằm trong $(P)$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$d$ và $a$ chéo nhau",
+          "$d\\parallel a$",
+          "$d$ và $a$ cắt nhau",
+          "$d\\perp a$"
+        ],
+        "key": "D",
+        "expl": "Theo định nghĩa, đường thẳng vuông góc với mặt phẳng thì vuông góc với mọi đường thẳng nằm trong mặt phẳng đó. $d$ và $a$ có thể cắt nhau hoặc chéo nhau, nhưng luôn vuông góc."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 3,
+      "dang": "Liên hệ giữa quan hệ song song và quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì",
+        "opts": [
+          "chéo nhau",
+          "song song với nhau",
+          "cắt nhau",
+          "vuông góc với nhau"
+        ],
+        "key": "B",
+        "expl": "Đây là một tính chất liên hệ giữa quan hệ song song và quan hệ vuông góc: hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 4,
+      "dang": "Định nghĩa và điều kiện đường thẳng vuông góc với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Qua một điểm $O$ cho trước, có bao nhiêu mặt phẳng vuông góc với một đường thẳng $\\Delta$ cho trước?",
+        "opts": [
+          "$2$",
+          "Vô số",
+          "$1$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "Có duy nhất một mặt phẳng đi qua một điểm cho trước và vuông góc với một đường thẳng cho trước."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 5,
+      "dang": "Định nghĩa và điều kiện đường thẳng vuông góc với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian, tập hợp các điểm cách đều hai điểm phân biệt $A$, $B$ là",
+        "opts": [
+          "mặt phẳng trung trực của đoạn thẳng $AB$",
+          "đường trung trực của đoạn thẳng $AB$",
+          "mặt phẳng chứa đường thẳng $AB$",
+          "trung điểm của đoạn thẳng $AB$"
+        ],
+        "key": "A",
+        "expl": "Mặt phẳng đi qua trung điểm của $AB$ và vuông góc với $AB$ là mặt phẳng trung trực của đoạn $AB$; đó là tập hợp các điểm cách đều $A$ và $B$. Trong không gian, đường trung trực chỉ là một phần của tập hợp này."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 6,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng $(ABCD)$. Đường thẳng nào sau đây vuông góc với mặt phẳng $(SAB)$?",
+        "opts": [
+          "$AC$",
+          "$BD$",
+          "$BC$",
+          "$SC$"
+        ],
+        "key": "C",
+        "expl": "$BC\\perp AB$ (hai cạnh của hình vuông) và $BC\\perp SA$ (vì $SA\\perp(ABCD)$). Hai đường $AB$, $SA$ cắt nhau trong $(SAB)$, nên $BC\\perp(SAB)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 7,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, $SA$ vuông góc với mặt phẳng $(ABCD)$. Đường thẳng $BD$ vuông góc với mặt phẳng nào sau đây?",
+        "opts": [
+          "$(SAB)$",
+          "$(SAC)$",
+          "$(SAD)$",
+          "$(SBC)$"
+        ],
+        "key": "B",
+        "expl": "$BD\\perp AC$ (hai đường chéo của hình vuông) và $BD\\perp SA$, mà $AC$, $SA$ cắt nhau trong $(SAC)$, nên $BD\\perp(SAC)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 8,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$OA\\perp BC$",
+          "$OB\\perp(OAC)$",
+          "$OC\\perp AB$",
+          "$OA\\perp AB$"
+        ],
+        "key": "D",
+        "expl": "$OA\\perp OB$, $OA\\perp OC$ nên $OA\\perp(OBC)$, suy ra $OA\\perp BC$. Tương tự $OB\\perp(OAC)$, $OC\\perp(OAB)$ nên $OC\\perp AB$. Tam giác $OAB$ vuông tại $O$ nên góc $\\widehat{OAB}$ nhọn, $OA$ không vuông góc với $AB$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 9,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$ và $SA$ vuông góc với mặt phẳng $(ABC)$. Tam giác $SBC$ là tam giác gì?",
+        "opts": [
+          "Tam giác đều",
+          "Tam giác vuông tại $B$",
+          "Tam giác cân tại $S$",
+          "Tam giác vuông tại $C$"
+        ],
+        "key": "B",
+        "expl": "$BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$, suy ra $BC\\perp SB$. Vậy tam giác $SBC$ vuông tại $B$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 10,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình thoi tâm $O$, biết $SA=SC$ và $SB=SD$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$SA\\perp(ABCD)$",
+          "$AB\\perp(SAC)$",
+          "$SO\\perp(ABCD)$",
+          "$SB\\perp(ABCD)$"
+        ],
+        "key": "C",
+        "expl": "Tam giác $SAC$ cân tại $S$ có trung tuyến $SO$ nên $SO\\perp AC$; tương tự $SO\\perp BD$. Hai đường chéo $AC$, $BD$ cắt nhau tại $O$, nên $SO\\perp(ABCD)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 11,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông tại $B$. Đường thẳng $BC$ vuông góc với mặt phẳng nào sau đây?",
+        "opts": [
+          "$(ABB'A')$",
+          "$(A'B'C')$",
+          "$(AB'C)$",
+          "$(ACC'A')$"
+        ],
+        "key": "A",
+        "expl": "$BC\\perp AB$ (tam giác vuông tại $B$) và $BC\\perp BB'$ (lăng trụ đứng nên cạnh bên vuông góc với đáy). Do đó $BC\\perp(ABB'A')$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 12,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{2}$. Diện tích tam giác $SBC$ bằng",
+        "opts": [
+          "$a^{2}\\sqrt{3}$",
+          "$\\dfrac{a^{2}}{2}$",
+          "$\\dfrac{a^{2}\\sqrt{2}}{2}$",
+          "$\\dfrac{a^{2}\\sqrt{3}}{2}$"
+        ],
+        "key": "D",
+        "expl": "$BC\\perp(SAB)$ nên tam giác $SBC$ vuông tại $B$. Ta có $SB=\\sqrt{2a^{2}+a^{2}}=a\\sqrt{3}$, nên diện tích bằng $\\dfrac{1}{2}\\cdot a\\sqrt{3}\\cdot a=\\dfrac{a^{2}\\sqrt{3}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 13,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=a$. Gọi $M$ là trung điểm của $BC$. Độ dài đoạn $SM$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$\\dfrac{a\\sqrt{7}}{2}$",
+          "$a\\sqrt{7}$",
+          "$\\dfrac{a\\sqrt{5}}{2}$"
+        ],
+        "key": "B",
+        "expl": "$SA\\perp AM$ nên tam giác $SAM$ vuông tại $A$, với $AM=\\dfrac{a\\sqrt{3}}{2}$. Do đó $SM=\\sqrt{a^{2}+\\dfrac{3a^{2}}{4}}=\\dfrac{a\\sqrt{7}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 14,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng đáy. Gọi $H$ là hình chiếu vuông góc của $A$ trên $SB$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$AH\\perp(SBC)$",
+          "$AH\\perp(ABCD)$",
+          "$AH\\perp(SAC)$",
+          "$AH\\perp(SCD)$"
+        ],
+        "key": "A",
+        "expl": "$BC\\perp(SAB)$ nên $BC\\perp AH$. Lại có $AH\\perp SB$, mà $SB$, $BC$ cắt nhau trong $(SBC)$, nên $AH\\perp(SBC)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 15,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng đáy. Gọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$ trên $SB$, $SD$. Đường thẳng $SC$ vuông góc với mặt phẳng nào sau đây?",
+        "opts": [
+          "$(SAB)$",
+          "$(SBD)$",
+          "$(ABCD)$",
+          "$(AHK)$"
+        ],
+        "key": "D",
+        "expl": "$AH\\perp(SBC)$ nên $AH\\perp SC$; tương tự $AK\\perp(SCD)$ nên $AK\\perp SC$. Vì $AH$, $AK$ cắt nhau trong $(AHK)$ nên $SC\\perp(AHK)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 16,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA=SB=SC$. Gọi $H$ là hình chiếu vuông góc của $S$ trên mặt phẳng $(ABC)$. Khi đó $H$ là",
+        "opts": [
+          "trực tâm tam giác $ABC$",
+          "tâm đường tròn nội tiếp tam giác $ABC$",
+          "tâm đường tròn ngoại tiếp tam giác $ABC$",
+          "trọng tâm tam giác $ABC$"
+        ],
+        "key": "C",
+        "expl": "Các tam giác $SHA$, $SHB$, $SHC$ vuông tại $H$ có chung cạnh $SH$ và $SA=SB=SC$, nên $HA=HB=HC$. Vậy $H$ là tâm đường tròn ngoại tiếp tam giác $ABC$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 17,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc. Gọi $H$ là hình chiếu vuông góc của $O$ trên mặt phẳng $(ABC)$. Khi đó $H$ là",
+        "opts": [
+          "tâm đường tròn nội tiếp tam giác $ABC$",
+          "trọng tâm tam giác $ABC$",
+          "tâm đường tròn ngoại tiếp tam giác $ABC$",
+          "trực tâm tam giác $ABC$"
+        ],
+        "key": "D",
+        "expl": "$OA\\perp(OBC)$ nên $OA\\perp BC$; lại có $OH\\perp BC$, nên $BC\\perp(OAH)$, suy ra $AH\\perp BC$. Tương tự $BH\\perp AC$. Vậy $H$ là trực tâm tam giác $ABC$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 18,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc, $OA=a$, $OB=OC=2a$. Gọi $H$ là hình chiếu vuông góc của $O$ trên mặt phẳng $(ABC)$. Độ dài $OH$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{6}}{3}$",
+          "$\\dfrac{3a}{2}$",
+          "$\\dfrac{a\\sqrt{3}}{3}$",
+          "$\\dfrac{2a}{3}$"
+        ],
+        "key": "A",
+        "expl": "Với tứ diện có ba cạnh tại $O$ đôi một vuông góc: $\\dfrac{1}{OH^{2}}=\\dfrac{1}{OA^{2}}+\\dfrac{1}{OB^{2}}+\\dfrac{1}{OC^{2}}=\\dfrac{1}{a^{2}}+\\dfrac{1}{4a^{2}}+\\dfrac{1}{4a^{2}}=\\dfrac{3}{2a^{2}}$, nên $OH=\\dfrac{a\\sqrt{6}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 19,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=a$, $AD=2a$, $SA$ vuông góc với mặt phẳng đáy và $SA=2a$. Diện tích tam giác $SCD$ bằng",
+        "opts": [
+          "$\\dfrac{3a^{2}}{2}$",
+          "$a^{2}\\sqrt{5}$",
+          "$a^{2}\\sqrt{2}$",
+          "$2a^{2}\\sqrt{2}$"
+        ],
+        "key": "C",
+        "expl": "$CD\\perp AD$, $CD\\perp SA$ nên $CD\\perp(SAD)$, tam giác $SCD$ vuông tại $D$. Với $SD=\\sqrt{4a^{2}+4a^{2}}=2a\\sqrt{2}$, diện tích bằng $\\dfrac{1}{2}\\cdot 2a\\sqrt{2}\\cdot a=a^{2}\\sqrt{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 20,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA$ vuông góc với mặt phẳng $(ABC)$, tam giác $ABC$ vuông tại $A$, $AB=a$, $AC=a\\sqrt{3}$ và $SA=2a$. Gọi $H$ là hình chiếu vuông góc của $A$ trên $SC$. Độ dài $AH$ bằng",
+        "opts": [
+          "$\\dfrac{2a\\sqrt{7}}{7}$",
+          "$\\dfrac{2a\\sqrt{21}}{7}$",
+          "$\\dfrac{a\\sqrt{21}}{7}$",
+          "$\\dfrac{a\\sqrt{3}}{2}$"
+        ],
+        "key": "B",
+        "expl": "Tam giác $SAC$ vuông tại $A$ có $SC=\\sqrt{4a^{2}+3a^{2}}=a\\sqrt{7}$ và $AH$ là đường cao, nên $AH=\\dfrac{SA\\cdot AC}{SC}=\\dfrac{2a\\cdot a\\sqrt{3}}{a\\sqrt{7}}=\\dfrac{2a\\sqrt{21}}{7}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 21,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$ và $AA'=a$. Diện tích tam giác $A'BC$ bằng",
+        "opts": [
+          "$\\dfrac{a^{2}\\sqrt{3}}{4}$",
+          "$\\dfrac{a^{2}\\sqrt{7}}{2}$",
+          "$\\dfrac{a^{2}\\sqrt{7}}{4}$",
+          "$\\dfrac{a^{2}\\sqrt{5}}{4}$"
+        ],
+        "key": "C",
+        "expl": "Gọi $M$ là trung điểm $BC$: $BC\\perp AM$, $BC\\perp AA'$ nên $BC\\perp(AA'M)$, suy ra $A'M\\perp BC$. $A'M=\\sqrt{a^{2}+\\dfrac{3a^{2}}{4}}=\\dfrac{a\\sqrt{7}}{2}$, nên diện tích bằng $\\dfrac{1}{2}\\cdot a\\cdot\\dfrac{a\\sqrt{7}}{2}=\\dfrac{a^{2}\\sqrt{7}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 22,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, cạnh bên bằng $a\\sqrt{2}$. Gọi $O$ là tâm của đáy. Độ dài $SO$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{6}}{2}$",
+          "$a\\sqrt{6}$",
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$\\dfrac{a\\sqrt{2}}{2}$"
+        ],
+        "key": "A",
+        "expl": "Trong hình chóp đều, $SO\\perp(ABCD)$ nên $SO\\perp OA$. Với $OA=\\dfrac{a\\sqrt{2}}{2}$: $SO=\\sqrt{2a^{2}-\\dfrac{a^{2}}{2}}=\\dfrac{a\\sqrt{6}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 23,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=AC$ và $DB=DC$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$AB\\perp CD$",
+          "$BC\\perp AD$",
+          "$AD\\perp(BCD)$",
+          "$AC\\perp BD$"
+        ],
+        "key": "B",
+        "expl": "Gọi $M$ là trung điểm $BC$. Hai tam giác $ABC$, $DBC$ cân nên $AM\\perp BC$, $DM\\perp BC$. Do đó $BC\\perp(ADM)$, suy ra $BC\\perp AD$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 24,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Mặt phẳng $(P)$ đi qua $A$ và vuông góc với $SC$ cắt $SB$, $SC$, $SD$ lần lượt tại $H$, $M$, $K$. Diện tích tứ giác $AHMK$ bằng",
+        "opts": [
+          "$\\dfrac{a^{2}\\sqrt{6}}{6}$",
+          "$\\dfrac{a^{2}\\sqrt{3}}{3}$",
+          "$\\dfrac{a^{2}\\sqrt{2}}{4}$",
+          "$\\dfrac{a^{2}\\sqrt{3}}{6}$"
+        ],
+        "key": "D",
+        "expl": "$H$, $K$ là hình chiếu của $A$ trên $SB$, $SD$; vì $SA=AB=AD$ nên $H$, $K$ là trung điểm $SB$, $SD$, $HK=\\dfrac{BD}{2}=\\dfrac{a\\sqrt{2}}{2}$. $AM$ là đường cao của tam giác vuông $SAC$: $AM=\\dfrac{a\\cdot a\\sqrt{2}}{a\\sqrt{3}}=\\dfrac{a\\sqrt{6}}{3}$. Vì $HK\\parallel BD$ và $BD\\perp(SAC)$ nên $HK\\perp AM$. Diện tích bằng $\\dfrac{1}{2}AM\\cdot HK=\\dfrac{a^{2}\\sqrt{3}}{6}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 25,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA$ vuông góc với mặt phẳng $(ABC)$, tam giác $ABC$ vuông tại $B$, $SA=AB=a$ và $BC=a\\sqrt{2}$. Gọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$ trên $SB$, $SC$. Độ dài $HK$ bằng",
+        "opts": [
+          "$\\dfrac{a}{3}$",
+          "$\\dfrac{a\\sqrt{2}}{2}$",
+          "$\\dfrac{a}{2}$",
+          "$\\dfrac{a\\sqrt{3}}{3}$"
+        ],
+        "key": "C",
+        "expl": "Ta có $SB=a\\sqrt{2}$, $AC=a\\sqrt{3}$, $SC=2a$. Hệ thức lượng cho $SH\\cdot SB=SK\\cdot SC=SA^{2}$, nên tam giác $SHK$ đồng dạng với tam giác $SCB$ theo tỉ số $\\dfrac{SK}{SB}=\\dfrac{a/2}{a\\sqrt{2}}=\\dfrac{1}{2\\sqrt{2}}$. Do đó $HK=\\dfrac{BC}{2\\sqrt{2}}=\\dfrac{a}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 26,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA$ vuông góc với mặt phẳng $(ABC)$. Gọi $H$, $K$ lần lượt là trực tâm của các tam giác $ABC$ và $SBC$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$SK\\perp(ABC)$",
+          "$HK\\perp(ABC)$",
+          "$HK\\perp(SAB)$",
+          "$HK\\perp(SBC)$"
+        ],
+        "key": "D",
+        "expl": "Gọi $M$ là giao điểm của $AH$ với $BC$: $BC\\perp AM$, $BC\\perp SA$ nên $BC\\perp(SAM)$, suy ra $SM\\perp BC$, tức $K$ nằm trên $SM$ và $BC\\perp HK$. Gọi $E$ là chân đường cao từ $B$ của tam giác $ABC$: $BE\\perp AC$, $BE\\perp SA$ nên $BE\\perp SC$; lại có $BK\\perp SC$, nên $SC\\perp(BEK)$, suy ra $SC\\perp HK$ (vì $H$ nằm trên $BE$). Vậy $HK\\perp(SBC)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 27,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA$ vuông góc với mặt phẳng $(ABC)$, tam giác $ABC$ vuông tại $B$, $SA=AB=a$ và $BC=a\\sqrt{2}$. Gọi $H$ là hình chiếu vuông góc của $A$ trên $SB$. Diện tích tam giác $AHC$ bằng",
+        "opts": [
+          "$\\dfrac{a^{2}\\sqrt{5}}{4}$",
+          "$\\dfrac{a^{2}\\sqrt{10}}{4}$",
+          "$\\dfrac{a^{2}\\sqrt{5}}{2}$",
+          "$\\dfrac{a^{2}\\sqrt{2}}{4}$"
+        ],
+        "key": "A",
+        "expl": "$AH\\perp(SBC)$ nên $AH\\perp HC$, tam giác $AHC$ vuông tại $H$. Ta có $AH=\\dfrac{a\\sqrt{2}}{2}$, $AC=a\\sqrt{3}$, $HC=\\sqrt{3a^{2}-\\dfrac{a^{2}}{2}}=\\dfrac{a\\sqrt{10}}{2}$. Diện tích bằng $\\dfrac{1}{2}\\cdot\\dfrac{a\\sqrt{2}}{2}\\cdot\\dfrac{a\\sqrt{10}}{2}=\\dfrac{a^{2}\\sqrt{5}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 28,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, $SA$ vuông góc với mặt phẳng $(ABCD)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SA\\perp BD$.",
+          "$BC\\perp(SAB)$.",
+          "$BD\\perp(SAC)$.",
+          "$CD\\perp(SBC)$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $SA$ vuông góc với mọi đường thẳng trong đáy. b) Đúng: $BC\\perp AB$, $BC\\perp SA$. c) Đúng: $BD\\perp AC$, $BD\\perp SA$. d) Sai: $CD\\perp AD$, $CD\\perp SA$ nên $CD\\perp(SAD)$, suy ra $CD\\perp SD$; tam giác $SCD$ vuông tại $D$ nên $CD$ không vuông góc với $SC$, do đó $CD$ không vuông góc với $(SBC)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 29,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$, $SA$ vuông góc với mặt phẳng $(ABC)$, $SA=AB=a$, $BC=a\\sqrt{3}$. Gọi $H$ là hình chiếu vuông góc của $A$ trên $SB$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$BC\\perp SB$.",
+          "Tam giác $SAC$ vuông tại $A$.",
+          "$SC=2a$.",
+          "$AH\\perp SC$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $BC\\perp(SAB)$. b) Đúng: $SA\\perp AC$. c) Sai: $AC^{2}=a^{2}+3a^{2}=4a^{2}$ nên $SC^{2}=a^{2}+4a^{2}=5a^{2}$, $SC=a\\sqrt{5}$. d) Đúng: $AH\\perp SB$, $AH\\perp BC$ nên $AH\\perp(SBC)$, suy ra $AH\\perp SC$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 30,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc và $OA=OB=OC=a$. Gọi $H$ là hình chiếu vuông góc của $O$ trên mặt phẳng $(ABC)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$OA\\perp(OBC)$.",
+          "$OA\\perp BC$.",
+          "$H$ là trọng tâm tam giác $ABC$.",
+          "$OH=\\dfrac{a\\sqrt{3}}{2}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $OA\\perp OB$, $OA\\perp OC$. b) Đúng: hệ quả của a). c) Đúng: $H$ là trực tâm tam giác $ABC$; tam giác này đều (ba cạnh bằng $a\\sqrt{2}$) nên trực tâm trùng trọng tâm. d) Sai: $\\dfrac{1}{OH^{2}}=\\dfrac{3}{a^{2}}$ nên $OH=\\dfrac{a\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 31,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=a$, $AD=a\\sqrt{3}$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$CD\\perp(SAD)$.",
+          "Tam giác $SBC$ vuông tại $C$.",
+          "$SC=a\\sqrt{5}$.",
+          "Diện tích tam giác $SCD$ bằng $a^{2}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $CD\\perp AD$, $CD\\perp SA$. b) Sai: $BC\\perp(SAB)$ nên tam giác $SBC$ vuông tại $B$. c) Đúng: $SC^{2}=SA^{2}+AC^{2}=a^{2}+4a^{2}$. d) Đúng: tam giác $SCD$ vuông tại $D$, $SD=\\sqrt{a^{2}+3a^{2}}=2a$, diện tích $\\dfrac{1}{2}\\cdot 2a\\cdot a=a^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 32,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$, $AA'=a\\sqrt{3}$. Gọi $M$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AA'\\perp(ABC)$.",
+          "$BC\\perp(AA'M)$.",
+          "$A'M\\perp BC$.",
+          "Diện tích tam giác $A'BC$ bằng $\\dfrac{a^{2}\\sqrt{15}}{2}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: lăng trụ đứng. b) Đúng: $BC\\perp AM$, $BC\\perp AA'$. c) Đúng: hệ quả của b). d) Sai: $A'M=\\sqrt{3a^{2}+\\dfrac{3a^{2}}{4}}=\\dfrac{a\\sqrt{15}}{2}$, diện tích bằng $\\dfrac{1}{2}\\cdot a\\cdot\\dfrac{a\\sqrt{15}}{2}=\\dfrac{a^{2}\\sqrt{15}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 33,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA=SB=SC$, đáy $ABC$ là tam giác vuông tại $A$. Gọi $O$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SO\\perp BC$.",
+          "$OA=BC$.",
+          "$SO\\perp(ABC)$.",
+          "Nếu $AB=AC=a$ và $SA=a$ thì $SO=\\dfrac{a\\sqrt{2}}{2}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: tam giác $SBC$ cân tại $S$. b) Sai: $OA=\\dfrac{BC}{2}$ (trung tuyến ứng với cạnh huyền). c) Đúng: $OA=OB$, $SA=SB$ nên tam giác $SOA$ bằng tam giác $SOB$, suy ra $SO\\perp OA$; cùng với $SO\\perp BC$ ta có $SO\\perp(ABC)$. d) Đúng: $OA=\\dfrac{a\\sqrt{2}}{2}$, $SO=\\sqrt{a^{2}-\\dfrac{a^{2}}{2}}=\\dfrac{a\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 34,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $AB=AC=DB=DC=BC=a$ và $AD=a\\sqrt{2}$. Gọi $M$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AM\\perp BC$.",
+          "$BC\\perp(ABD)$.",
+          "$AD\\perp BC$.",
+          "$AB\\perp CD$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: tam giác $ABC$ đều. b) Sai: $BC\\perp(ADM)$; mặt phẳng $(ABD)$ chứa $B$ và $BC$ không vuông góc với $AB$ (góc $\\widehat{ABC}=60^\\circ$). c) Đúng: $BC\\perp(ADM)$. d) Sai: với $P$, $N$ là trung điểm $AC$, $AD$ thì $PM\\parallel AB$, $PN\\parallel CD$, $PM=PN=\\dfrac{a}{2}$ và $MN^{2}=AM^{2}-\\dfrac{AD^{2}}{4}=\\dfrac{a^{2}}{4}$; tam giác $PMN$ đều nên góc giữa $AB$ và $CD$ bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 35,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "VD",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Gọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$ trên $SB$, $SD$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AH\\perp(SCD)$.",
+          "$SC\\perp(AHK)$.",
+          "$HK\\parallel BD$.",
+          "$HK=\\dfrac{a\\sqrt{2}}{2}$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $AH\\perp(SBC)$; còn $AK\\perp(SCD)$. b) Đúng: $AH\\perp SC$ và $AK\\perp SC$. c) Đúng: $\\dfrac{SH}{SB}=\\dfrac{SK}{SD}=\\dfrac{SA^{2}}{SB^{2}}$. d) Đúng: $SA=AB=AD$ nên $H$, $K$ là trung điểm $SB$, $SD$, $HK=\\dfrac{BD}{2}=\\dfrac{a\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 36,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có tất cả các cạnh bằng $a$. Gọi $O$ là tâm của đáy. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SO\\perp(ABCD)$.",
+          "$AC\\perp(SBD)$.",
+          "$SO=\\dfrac{a\\sqrt{3}}{2}$.",
+          "$SA\\perp SC$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: hình chóp đều. b) Đúng: $AC\\perp BD$, $AC\\perp SO$. c) Sai: $SO=\\sqrt{a^{2}-\\dfrac{a^{2}}{2}}=\\dfrac{a\\sqrt{2}}{2}$. d) Đúng: $SA^{2}+SC^{2}=2a^{2}=AC^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 37,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "VD",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=a$. Gọi $M$ là trung điểm của $BC$, $H$ là hình chiếu vuông góc của $A$ trên $SM$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$BC\\perp(SAM)$.",
+          "$AH\\perp(SBC)$.",
+          "$SM=\\dfrac{a\\sqrt{5}}{2}$.",
+          "$AH=\\dfrac{a\\sqrt{21}}{7}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $BC\\perp AM$, $BC\\perp SA$. b) Đúng: $AH\\perp SM$ và $AH\\perp BC$. c) Sai: $SM=\\sqrt{a^{2}+\\dfrac{3a^{2}}{4}}=\\dfrac{a\\sqrt{7}}{2}$. d) Đúng: $AH=\\dfrac{SA\\cdot AM}{SM}=\\dfrac{a\\cdot\\frac{a\\sqrt{3}}{2}}{\\frac{a\\sqrt{7}}{2}}=\\dfrac{a\\sqrt{21}}{7}$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 38,
+      "dang": "Liên hệ giữa quan hệ song song và quan hệ vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nếu $a\\parallel b$ và mặt phẳng $(P)$ vuông góc với $a$ thì $(P)$ vuông góc với $b$.",
+          "Nếu $(P)\\parallel(Q)$ và đường thẳng $d$ vuông góc với $(P)$ thì $d$ vuông góc với $(Q)$.",
+          "Nếu $a\\perp(P)$ và $b\\perp a$ thì $b\\parallel(P)$.",
+          "Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a), b), d) Đúng: đây là các tính chất liên hệ giữa quan hệ song song và quan hệ vuông góc. c) Sai: khi đó $b\\parallel(P)$ hoặc $b$ nằm trong $(P)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 39,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $2$, $SA$ vuông góc với mặt phẳng đáy và $SA=2$. Tính diện tích tam giác $SBC$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "2,83",
+        "expl": "Tam giác $SBC$ vuông tại $B$, $SB=2\\sqrt{2}$, diện tích bằng $\\dfrac{1}{2}\\cdot 2\\sqrt{2}\\cdot 2=2\\sqrt{2}\\approx 2{,}83$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 40,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $4$, cạnh bên bằng $6$. Gọi $O$ là tâm của đáy. Tính độ dài $SO$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "5,29",
+        "expl": "$OA=2\\sqrt{2}$, $SO\\perp OA$ nên $SO=\\sqrt{36-8}=\\sqrt{28}\\approx 5{,}29$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 41,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc, $OA=1$, $OB=OC=2$. Gọi $H$ là hình chiếu vuông góc của $O$ trên mặt phẳng $(ABC)$. Tính $OH$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,82",
+        "expl": "$\\dfrac{1}{OH^{2}}=1+\\dfrac{1}{4}+\\dfrac{1}{4}=\\dfrac{3}{2}$, nên $OH=\\sqrt{\\dfrac{2}{3}}\\approx 0{,}82$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 42,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $2$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=2$. Gọi $M$ là trung điểm của $BC$. Tính độ dài $SM$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "2,65",
+        "expl": "$AM=\\sqrt{3}$ và tam giác $SAM$ vuông tại $A$, nên $SM=\\sqrt{4+3}=\\sqrt{7}\\approx 2{,}65$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 43,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$, $AB=3$, $BC=4$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=5$. Tính diện tích tam giác $SBC$. (Làm tròn kết quả đến hàng phần mười.)",
+        "opts": [],
+        "key": "11,7",
+        "expl": "$BC\\perp(SAB)$ nên tam giác $SBC$ vuông tại $B$; $SB=\\sqrt{25+9}=\\sqrt{34}$. Diện tích bằng $\\dfrac{1}{2}\\cdot 4\\cdot\\sqrt{34}=2\\sqrt{34}\\approx 11{,}7$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 44,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $2$ và $AA'=3$. Tính diện tích tam giác $A'BC$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "3,46",
+        "expl": "Với $M$ là trung điểm $BC$: $A'M\\perp BC$, $A'M=\\sqrt{9+3}=2\\sqrt{3}$. Diện tích bằng $\\dfrac{1}{2}\\cdot 2\\cdot 2\\sqrt{3}=2\\sqrt{3}\\approx 3{,}46$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 45,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA$ vuông góc với mặt phẳng đáy và $SA=1$. Mặt phẳng đi qua $A$ và vuông góc với $SC$ cắt hình chóp theo một tứ giác. Tính diện tích tứ giác đó. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,29",
+        "expl": "Thiết diện là $AHMK$ với $H$, $K$ là trung điểm $SB$, $SD$ và $M$ là chân đường cao từ $A$ của tam giác $SAC$. $HK=\\dfrac{\\sqrt{2}}{2}$, $AM=\\dfrac{\\sqrt{6}}{3}$, $HK\\perp AM$, diện tích bằng $\\dfrac{\\sqrt{3}}{6}\\approx 0{,}29$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 46,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA$ vuông góc với mặt phẳng $(ABC)$, tam giác $ABC$ vuông tại $B$, $SA=AB=1$ và $BC=\\sqrt{2}$. Gọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$ trên $SB$, $SC$. Tính độ dài $HK$.",
+        "opts": [],
+        "key": "0,5",
+        "expl": "$SH\\cdot SB=SK\\cdot SC=SA^{2}=1$, nên $SK=\\dfrac{1}{2}$ và tam giác $SHK$ đồng dạng tam giác $SCB$ theo tỉ số $\\dfrac{SK}{SB}=\\dfrac{1}{2\\sqrt{2}}$. Do đó $HK=\\dfrac{\\sqrt{2}}{2\\sqrt{2}}=0{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 47,
+      "dang": "Tính độ dài, diện tích nhờ quan hệ vuông góc",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc và $OA=OB=OC=3$. Gọi $H$ là hình chiếu vuông góc của $O$ trên mặt phẳng $(ABC)$. Tính $OH$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "1,73",
+        "expl": "$\\dfrac{1}{OH^{2}}=\\dfrac{3}{9}$, nên $OH=\\sqrt{3}\\approx 1{,}73$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 48,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, $SA$ vuông góc với mặt phẳng $(ABCD)$. Chứng minh rằng $BC\\perp(SAB)$ và $BD\\perp(SAC)$.",
+        "opts": [],
+        "key": "Chứng minh ở lời giải.",
+        "expl": "Vì $SA\\perp(ABCD)$ nên $SA$ vuông góc với mọi đường thẳng nằm trong đáy, nói riêng $SA\\perp BC$ và $SA\\perp BD$.\n\nTa có $BC\\perp AB$ (hai cạnh kề của hình vuông) và $BC\\perp SA$; hai đường thẳng $AB$, $SA$ cắt nhau tại $A$ và cùng nằm trong $(SAB)$. Do đó $BC\\perp(SAB)$.\n\nTa có $BD\\perp AC$ (hai đường chéo của hình vuông) và $BD\\perp SA$; hai đường thẳng $AC$, $SA$ cắt nhau tại $A$ và cùng nằm trong $(SAC)$. Do đó $BD\\perp(SAC)$."
+      }
+    },
+    {
+      "pack": "lm11-vgdtmp",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 49,
+      "dang": "Chứng minh đường thẳng vuông góc với mặt phẳng, hai đường thẳng vuông góc",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng $(ABCD)$. Gọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$ trên $SB$, $SD$. Chứng minh rằng $AH\\perp SC$ và $SC\\perp(AHK)$.",
+        "opts": [],
+        "key": "Chứng minh ở lời giải.",
+        "expl": "Ta có $BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$. Vì $AH$ nằm trong $(SAB)$ nên $BC\\perp AH$.\n\nLại có $AH\\perp SB$, mà $SB$, $BC$ cắt nhau tại $B$ và cùng nằm trong $(SBC)$, nên $AH\\perp(SBC)$. Suy ra $AH\\perp SC$.\n\nChứng minh tương tự: $CD\\perp(SAD)$ nên $CD\\perp AK$; cùng với $AK\\perp SD$ ta được $AK\\perp(SCD)$, suy ra $AK\\perp SC$.\n\nĐường thẳng $SC$ vuông góc với hai đường thẳng cắt nhau $AH$, $AK$ của mặt phẳng $(AHK)$, nên $SC\\perp(AHK)$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 1,
+      "dang": "Phép chiếu vuông góc và định lí ba đường vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc giữa một đường thẳng và một mặt phẳng có số đo nằm trong đoạn nào sau đây?",
+        "opts": [
+          "$[90^\\circ;180^\\circ]$",
+          "$[0^\\circ;180^\\circ]$",
+          "$(0^\\circ;90^\\circ)$",
+          "$[0^\\circ;90^\\circ]$"
+        ],
+        "key": "D",
+        "expl": "Góc giữa đường thẳng và mặt phẳng bằng $90^\\circ$ khi đường thẳng vuông góc với mặt phẳng, bằng $0^\\circ$ khi đường thẳng song song hoặc nằm trong mặt phẳng, các trường hợp còn lại là góc giữa đường thẳng và hình chiếu của nó, luôn nhỏ hơn $90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 2,
+      "dang": "Phép chiếu vuông góc và định lí ba đường vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Nếu đường thẳng $d$ vuông góc với mặt phẳng $(P)$ thì góc giữa $d$ và $(P)$ bằng",
+        "opts": [
+          "$0^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$180^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Theo quy ước, khi $d\\perp(P)$ thì góc giữa $d$ và $(P)$ bằng $90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 3,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng $(ABCD)$. Hình chiếu vuông góc của đường thẳng $SC$ trên mặt phẳng $(ABCD)$ là đường thẳng",
+        "opts": [
+          "$AC$",
+          "$BD$",
+          "$BC$",
+          "$SA$"
+        ],
+        "key": "A",
+        "expl": "Hình chiếu của $S$ trên $(ABCD)$ là $A$ (vì $SA\\perp(ABCD)$), hình chiếu của $C$ là chính $C$. Vậy hình chiếu của $SC$ là $AC$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 4,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng $(ABCD)$. Góc giữa đường thẳng $SB$ và mặt phẳng $(ABCD)$ là góc nào sau đây?",
+        "opts": [
+          "$\\widehat{SBC}$",
+          "$\\widehat{SBA}$",
+          "$\\widehat{BSA}$",
+          "$\\widehat{SAB}$"
+        ],
+        "key": "B",
+        "expl": "$AB$ là hình chiếu của $SB$ trên $(ABCD)$, nên góc giữa $SB$ và $(ABCD)$ là góc giữa $SB$ và $AB$, tức $\\widehat{SBA}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 5,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{2}$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Góc cần tìm là $\\widehat{SCA}$. Ta có $AC=a\\sqrt{2}=SA$ nên tam giác $SAC$ vuông cân tại $A$, $\\widehat{SCA}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 6,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=a$. Góc giữa đường thẳng $SB$ và mặt phẳng $(ABC)$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Góc cần tìm là $\\widehat{SBA}$, với $\\tan\\widehat{SBA}=\\dfrac{SA}{AB}=1$, nên bằng $45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 7,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Tang của góc giữa đường thẳng $A'C$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\sqrt{2}$",
+          "$1$",
+          "$\\dfrac{\\sqrt{2}}{2}$"
+        ],
+        "key": "D",
+        "expl": "$AC$ là hình chiếu của $A'C$ trên $(ABCD)$, góc cần tìm là $\\widehat{A'CA}$. Với cạnh $a$: $\\tan\\widehat{A'CA}=\\dfrac{AA'}{AC}=\\dfrac{a}{a\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 8,
+      "dang": "Phép chiếu vuông góc và định lí ba đường vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho đường thẳng $a$ nằm trong mặt phẳng $(P)$ và đường thẳng $b$ không vuông góc với $(P)$, có hình chiếu vuông góc trên $(P)$ là $b'$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$a\\perp b$ khi và chỉ khi $b\\parallel b'$",
+          "$a\\perp b$ khi và chỉ khi $a\\perp b'$",
+          "$a\\perp b$ khi và chỉ khi $a\\parallel b'$",
+          "$a\\parallel b$ khi và chỉ khi $a\\perp b'$"
+        ],
+        "key": "B",
+        "expl": "Đây là định lí ba đường vuông góc: đường thẳng $a$ nằm trong $(P)$ vuông góc với $b$ khi và chỉ khi $a$ vuông góc với hình chiếu $b'$ của $b$ trên $(P)$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 9,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, cạnh bên bằng $a\\sqrt{2}$. Góc giữa đường thẳng $SA$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Gọi $O$ là tâm đáy, $SO\\perp(ABCD)$ nên góc cần tìm là $\\widehat{SAO}$. $\\cos\\widehat{SAO}=\\dfrac{OA}{SA}=\\dfrac{a\\sqrt{2}/2}{a\\sqrt{2}}=\\dfrac{1}{2}$, nên bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 10,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$ và $AA'=a$. Góc giữa đường thẳng $A'B$ và mặt phẳng $(ABC)$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$AA'\\perp(ABC)$ nên $AB$ là hình chiếu của $A'B$; góc cần tìm là $\\widehat{A'BA}$ với $\\tan\\widehat{A'BA}=\\dfrac{AA'}{AB}=1$, bằng $45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 11,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=a$, $AD=a\\sqrt{3}$, $AA'=2a$. Góc giữa đường thẳng $BD'$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$DD'\\perp(ABCD)$ nên góc cần tìm là $\\widehat{D'BD}$. $BD=\\sqrt{a^{2}+3a^{2}}=2a=DD'$, nên tam giác $BDD'$ vuông cân tại $D$, góc bằng $45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 12,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{6}$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Góc cần tìm là $\\widehat{SCA}$, với $\\tan\\widehat{SCA}=\\dfrac{SA}{AC}=\\dfrac{a\\sqrt{6}}{a\\sqrt{2}}=\\sqrt{3}$, nên bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 13,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$, $AB=a$, $BC=a\\sqrt{3}$, $SA$ vuông góc với mặt phẳng đáy và $SA=2a$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABC)$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$AC=\\sqrt{a^{2}+3a^{2}}=2a=SA$, nên tam giác $SAC$ vuông cân tại $A$ và góc $\\widehat{SCA}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 14,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Tang của góc giữa đường thẳng $SC$ và mặt phẳng $(SAB)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{2}}{2}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$1$",
+          "$\\sqrt{2}$"
+        ],
+        "key": "A",
+        "expl": "$BC\\perp(SAB)$ nên $SB$ là hình chiếu của $SC$ trên $(SAB)$, góc cần tìm là $\\widehat{CSB}$. Tam giác $SBC$ vuông tại $B$: $\\tan\\widehat{CSB}=\\dfrac{BC}{SB}=\\dfrac{a}{a\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 15,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{2}$. Góc giữa đường thẳng $SC$ và mặt phẳng $(SAD)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "C",
+        "expl": "$CD\\perp(SAD)$ nên góc cần tìm là $\\widehat{CSD}$. $SD=\\sqrt{2a^{2}+a^{2}}=a\\sqrt{3}$, $\\tan\\widehat{CSD}=\\dfrac{CD}{SD}=\\dfrac{1}{\\sqrt{3}}$, nên bằng $30^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 16,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy bằng $a$, cạnh bên bằng $2a$. Côsin của góc giữa cạnh bên $SA$ và mặt phẳng $(ABC)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\dfrac{\\sqrt{3}}{6}$",
+          "$\\dfrac{\\sqrt{33}}{6}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $O$ là tâm tam giác $ABC$, $SO\\perp(ABC)$, $OA=\\dfrac{a\\sqrt{3}}{3}$. $\\cos\\widehat{SAO}=\\dfrac{OA}{SA}=\\dfrac{a\\sqrt{3}/3}{2a}=\\dfrac{\\sqrt{3}}{6}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 17,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông cân tại $A$, $AB=AC=a$ và $AA'=a\\sqrt{2}$. Góc giữa đường thẳng $BC'$ và mặt phẳng $(ABB'A')$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "B",
+        "expl": "$A'C'\\perp A'B'$ và $A'C'\\perp AA'$ nên $A'C'\\perp(ABB'A')$; hình chiếu của $BC'$ là $BA'$ và góc cần tìm là $\\widehat{C'BA'}$. $BA'=\\sqrt{a^{2}+2a^{2}}=a\\sqrt{3}$, $\\tan\\widehat{C'BA'}=\\dfrac{A'C'}{BA'}=\\dfrac{1}{\\sqrt{3}}$, nên bằng $30^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 18,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Sin của góc giữa đường thẳng $AC'$ và mặt phẳng $(BCC'B')$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{2}}{2}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\dfrac{\\sqrt{6}}{3}$"
+        ],
+        "key": "C",
+        "expl": "$AB\\perp(BCC'B')$ nên hình chiếu của $AC'$ là $BC'$, góc cần tìm là $\\widehat{AC'B}$. Với cạnh $a$: $\\sin\\widehat{AC'B}=\\dfrac{AB}{AC'}=\\dfrac{a}{a\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 19,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=a$, $AD=a\\sqrt{3}$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Góc giữa đường thẳng $SD$ và mặt phẳng $(SAB)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$AD\\perp AB$, $AD\\perp SA$ nên $AD\\perp(SAB)$; góc cần tìm là $\\widehat{DSA}$ với $\\tan\\widehat{DSA}=\\dfrac{AD}{SA}=\\sqrt{3}$, bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 20,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Gọi $M$ là trung điểm của $CD$. Tang của góc giữa đường thẳng $SM$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{5}}{2}$",
+          "$2$",
+          "$\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{2\\sqrt{5}}{5}$"
+        ],
+        "key": "D",
+        "expl": "$AM$ là hình chiếu của $SM$, $AM=\\sqrt{a^{2}+\\dfrac{a^{2}}{4}}=\\dfrac{a\\sqrt{5}}{2}$. $\\tan\\widehat{SMA}=\\dfrac{SA}{AM}=\\dfrac{2}{\\sqrt{5}}=\\dfrac{2\\sqrt{5}}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 21,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$, hình chiếu vuông góc của $A'$ trên mặt phẳng $(ABC)$ là trọng tâm $G$ của tam giác $ABC$ và $AA'=\\dfrac{2a\\sqrt{3}}{3}$. Góc giữa cạnh bên $AA'$ và mặt phẳng $(ABC)$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$AG$ là hình chiếu của $AA'$, góc cần tìm là $\\widehat{A'AG}$. $AG=\\dfrac{2}{3}\\cdot\\dfrac{a\\sqrt{3}}{2}=\\dfrac{a\\sqrt{3}}{3}$, $\\cos\\widehat{A'AG}=\\dfrac{AG}{AA'}=\\dfrac{1}{2}$, nên bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 22,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{2}$. Sin của góc giữa đường thẳng $SC$ và mặt phẳng $(SBD)$ bằng",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{\\sqrt{10}}{10}$",
+          "$\\dfrac{3\\sqrt{10}}{10}$"
+        ],
+        "key": "C",
+        "expl": "$BD\\perp(SAC)$; kẻ $CH\\perp SO$ ($H$ thuộc đường thẳng $SO$) thì $CH\\perp BD$, nên $CH\\perp(SBD)$ và góc cần tìm là $\\widehat{CSO}$. Tam giác $SOC$ có $SO=\\dfrac{a\\sqrt{10}}{2}$, $OC=\\dfrac{a\\sqrt{2}}{2}$, $SC=2a$: $\\cos\\widehat{CSO}=\\dfrac{SO^{2}+SC^{2}-OC^{2}}{2\\cdot SO\\cdot SC}=\\dfrac{3}{\\sqrt{10}}$. Suy ra $\\sin\\widehat{CSO}=\\dfrac{1}{\\sqrt{10}}=\\dfrac{\\sqrt{10}}{10}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 23,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, hình chiếu vuông góc của $S$ trên mặt phẳng $(ABC)$ là trung điểm $H$ của $AB$ và $SH=a\\sqrt{3}$. Tang của góc giữa đường thẳng $SC$ và mặt phẳng $(SAB)$ bằng",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$2$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\sqrt{3}$"
+        ],
+        "key": "A",
+        "expl": "$CH\\perp AB$ và $CH\\perp SH$ nên $CH\\perp(SAB)$; góc cần tìm là $\\widehat{CSH}$. $CH=\\dfrac{a\\sqrt{3}}{2}$, $\\tan\\widehat{CSH}=\\dfrac{CH}{SH}=\\dfrac{1}{2}$. (Số $2$ là tang của góc giữa $SC$ và mặt đáy.)"
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 24,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa đường thẳng $AC'$ và mặt phẳng $(A'BD)$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "B",
+        "expl": "$BD\\perp AC$, $BD\\perp AA'$ nên $BD\\perp(ACC'A')$, suy ra $BD\\perp AC'$. Tương tự $A'B\\perp AB'$, $A'B\\perp B'C'$ nên $A'B\\perp(AB'C'D)$, suy ra $A'B\\perp AC'$. Vậy $AC'\\perp(A'BD)$, góc bằng $90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 25,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{3}$. Sin của góc giữa đường thẳng $SB$ và mặt phẳng $(SAC)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{2}}{4}$",
+          "$\\dfrac{\\sqrt{14}}{4}$",
+          "$\\dfrac{\\sqrt{2}}{2}$",
+          "$\\dfrac{1}{4}$"
+        ],
+        "key": "A",
+        "expl": "$BO\\perp AC$, $BO\\perp SA$ nên $BO\\perp(SAC)$; góc cần tìm là $\\widehat{BSO}$. $\\sin\\widehat{BSO}=\\dfrac{BO}{SB}=\\dfrac{a\\sqrt{2}/2}{2a}=\\dfrac{\\sqrt{2}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 26,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hình chiếu vuông góc của $SC$ trên mặt phẳng $(ABCD)$ là $AC$.",
+          "Góc giữa $SC$ và mặt phẳng $(ABCD)$ bằng $45^\\circ$.",
+          "Góc giữa $SB$ và mặt phẳng $(ABCD)$ bằng $45^\\circ$.",
+          "Góc giữa $SC$ và mặt phẳng $(SAD)$ bằng $30^\\circ$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $SA=AC=a\\sqrt{2}$. c) Sai: $\\tan\\widehat{SBA}=\\sqrt{2}$, góc khác $45^\\circ$. d) Đúng: $CD\\perp(SAD)$, $\\tan\\widehat{CSD}=\\dfrac{a}{a\\sqrt{3}}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 27,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=\\dfrac{a\\sqrt{3}}{2}$. Gọi $M$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa $SB$ và mặt phẳng $(ABC)$ là góc $\\widehat{SBA}$.",
+          "Góc giữa $SM$ và mặt phẳng $(ABC)$ bằng $60^\\circ$.",
+          "Tang của góc giữa $SB$ và mặt phẳng $(ABC)$ bằng $\\sqrt{3}$.",
+          "Góc giữa $SA$ và mặt phẳng $(SBC)$ bằng $45^\\circ$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "a) Đúng. b) Sai: $AM=\\dfrac{a\\sqrt{3}}{2}=SA$, góc bằng $45^\\circ$. c) Sai: $\\tan\\widehat{SBA}=\\dfrac{\\sqrt{3}}{2}$. d) Đúng: $BC\\perp(SAM)$; kẻ $AH\\perp SM$ thì $AH\\perp(SBC)$, góc cần tìm là $\\widehat{ASM}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 28,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hình chiếu vuông góc của $A'C$ trên mặt phẳng $(ABCD)$ là $AC$.",
+          "Tang của góc giữa $A'C$ và mặt phẳng $(ABCD)$ bằng $\\dfrac{\\sqrt{2}}{2}$.",
+          "Góc giữa $A'B$ và mặt phẳng $(ABCD)$ bằng $45^\\circ$.",
+          "Góc giữa $AC'$ và mặt phẳng $(A'BD)$ bằng $60^\\circ$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $AA'\\perp(ABCD)$. b) Đúng: $\\tan\\widehat{A'CA}=\\dfrac{a}{a\\sqrt{2}}$. c) Đúng: tam giác $A'AB$ vuông cân. d) Sai: $AC'\\perp BD$ và $AC'\\perp A'B$ nên $AC'\\perp(A'BD)$, góc bằng $90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 29,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có tất cả các cạnh bằng $a$. Gọi $O$ là tâm của đáy và $M$ là trung điểm của $CD$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SO\\perp(ABCD)$.",
+          "Góc giữa $SA$ và mặt phẳng $(ABCD)$ bằng $60^\\circ$.",
+          "Góc giữa $SA$ và mặt phẳng $(SBD)$ bằng $45^\\circ$.",
+          "Góc giữa $SM$ và mặt phẳng $(ABCD)$ bằng $60^\\circ$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng. b) Sai: $\\cos\\widehat{SAO}=\\dfrac{a\\sqrt{2}/2}{a}=\\dfrac{\\sqrt{2}}{2}$, góc bằng $45^\\circ$. c) Đúng: $AO\\perp(SBD)$, $SO=AO=\\dfrac{a\\sqrt{2}}{2}$ nên $\\widehat{ASO}=45^\\circ$. d) Sai: $SM=\\dfrac{a\\sqrt{3}}{2}$, $OM=\\dfrac{a}{2}$, $\\cos\\widehat{SMO}=\\dfrac{1}{\\sqrt{3}}\\neq\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 30,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông cân tại $A$, $AB=AC=a$ và $AA'=a\\sqrt{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AC\\perp(ABB'A')$.",
+          "Hình chiếu vuông góc của $A'C$ trên mặt phẳng $(ABB'A')$ là $A'B$.",
+          "Góc giữa $BC'$ và mặt phẳng $(ABB'A')$ bằng $30^\\circ$.",
+          "Tang của góc giữa $A'B$ và mặt phẳng $(ABC)$ bằng $\\sqrt{2}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $AC\\perp AB$, $AC\\perp AA'$. b) Sai: $C$ chiếu xuống $A$, nên hình chiếu của $A'C$ là $A'A$. c) Đúng: góc bằng $\\widehat{C'BA'}$ với $\\tan=\\dfrac{a}{a\\sqrt{3}}$. d) Đúng: $\\tan\\widehat{A'BA}=\\dfrac{a\\sqrt{2}}{a}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 31,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, hình chiếu vuông góc của $S$ trên mặt phẳng $(ABC)$ là trung điểm $H$ của $AB$ và $SH=a\\sqrt{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SH\\perp(ABC)$.",
+          "$CH\\perp(SAB)$.",
+          "Góc giữa $SC$ và mặt phẳng $(ABC)$ bằng $60^\\circ$.",
+          "Tang của góc giữa $SC$ và mặt phẳng $(SAB)$ bằng $2$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng. b) Đúng: $CH\\perp AB$, $CH\\perp SH$. c) Sai: $\\tan\\widehat{SCH}=\\dfrac{a\\sqrt{3}}{a\\sqrt{3}/2}=2\\neq\\sqrt{3}$. d) Sai: $\\tan\\widehat{CSH}=\\dfrac{CH}{SH}=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 32,
+      "dang": "Phép chiếu vuông góc và định lí ba đường vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho mặt phẳng $(P)$, đường thẳng $a$ nằm trong $(P)$ và đường thẳng $b$ không vuông góc với $(P)$, có hình chiếu vuông góc trên $(P)$ là $b'$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nếu $a\\perp b'$ thì $a\\perp b$.",
+          "Nếu $a\\perp b$ thì $a\\perp b'$.",
+          "Nếu $b\\parallel(P)$ thì góc giữa $b$ và $(P)$ bằng $90^\\circ$.",
+          "Hình chiếu vuông góc của một đường thẳng bất kì trên một mặt phẳng luôn là một đường thẳng."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a), b) Đúng: định lí ba đường vuông góc. c) Sai: khi $b\\parallel(P)$ thì góc bằng $0^\\circ$. d) Sai: đường thẳng vuông góc với mặt phẳng có hình chiếu là một điểm."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 33,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=a$, $AD=2a$, $AA'=2a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc giữa $BD'$ và mặt phẳng $(ABCD)$ là góc $\\widehat{D'BD}$.",
+          "$BD=a\\sqrt{3}$.",
+          "Tang của góc giữa $BD'$ và mặt phẳng $(ABCD)$ bằng $\\dfrac{2\\sqrt{5}}{5}$.",
+          "Sin của góc giữa $BD'$ và mặt phẳng $(ADD'A')$ bằng $\\dfrac{1}{3}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $DD'\\perp(ABCD)$. b) Sai: $BD=\\sqrt{a^{2}+4a^{2}}=a\\sqrt{5}$. c) Đúng: $\\tan\\widehat{D'BD}=\\dfrac{2a}{a\\sqrt{5}}$. d) Đúng: $AB\\perp(ADD'A')$, $BD'=3a$, $\\sin=\\dfrac{AB}{BD'}=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 34,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$BO\\perp(SAB)$.",
+          "Góc giữa $SB$ và mặt phẳng $(SAC)$ là góc $\\widehat{BSO}$.",
+          "Sin của góc giữa $SB$ và mặt phẳng $(SAC)$ bằng $\\dfrac{\\sqrt{2}}{4}$.",
+          "Góc giữa $SD$ và mặt phẳng $(ABCD)$ bằng $60^\\circ$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $BO\\perp(SAC)$ (vì $BO\\perp AC$, $BO\\perp SA$). b) Đúng: $SO$ là hình chiếu của $SB$ trên $(SAC)$. c) Đúng: $\\dfrac{BO}{SB}=\\dfrac{a\\sqrt{2}/2}{2a}$. d) Đúng: $\\tan\\widehat{SDA}=\\sqrt{3}$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 35,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA$ vuông góc với mặt phẳng đáy và $SA=\\sqrt{6}$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "60",
+        "expl": "$\\tan\\widehat{SCA}=\\dfrac{\\sqrt{6}}{\\sqrt{2}}=\\sqrt{3}$. Đáp số: $60$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 36,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $2$ và cạnh bên bằng $2\\sqrt{2}$. Góc giữa cạnh bên $SA$ và mặt phẳng đáy bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "60",
+        "expl": "$OA=\\sqrt{2}$, $\\cos\\widehat{SAO}=\\dfrac{\\sqrt{2}}{2\\sqrt{2}}=\\dfrac{1}{2}$. Đáp số: $60$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 37,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa đường thẳng $AC'$ và mặt phẳng $(A'BD)$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "90",
+        "expl": "$AC'\\perp BD$ và $AC'\\perp A'B$ nên $AC'\\perp(A'BD)$. Đáp số: $90$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 38,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA$ vuông góc với mặt phẳng đáy và $SA=1$. Gọi $M$ là trung điểm $CD$. Tính tang của góc giữa đường thẳng $SM$ và mặt phẳng $(ABCD)$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,89",
+        "expl": "$AM=\\dfrac{\\sqrt{5}}{2}$, $\\tan\\widehat{SMA}=\\dfrac{2}{\\sqrt{5}}\\approx 0{,}89$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 39,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA$ vuông góc với mặt phẳng đáy và $SA=\\sqrt{2}$. Tính sin của góc giữa đường thẳng $SC$ và mặt phẳng $(SBD)$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,32",
+        "expl": "Với $O$ là tâm đáy, góc cần tìm là $\\widehat{CSO}$; $\\cos\\widehat{CSO}=\\dfrac{3}{\\sqrt{10}}$, $\\sin\\widehat{CSO}=\\dfrac{1}{\\sqrt{10}}\\approx 0{,}32$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 40,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình lăng trụ, hình hộp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ $ABC.A'B'C'$ có đáy là tam giác đều cạnh $3$, hình chiếu vuông góc của $A'$ trên mặt phẳng $(ABC)$ là trọng tâm $G$ của tam giác $ABC$ và $AA'=2$. Góc giữa cạnh bên $AA'$ và mặt phẳng $(ABC)$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "30",
+        "expl": "$AG=\\dfrac{2}{3}\\cdot\\dfrac{3\\sqrt{3}}{2}=\\sqrt{3}$, $\\cos\\widehat{A'AG}=\\dfrac{\\sqrt{3}}{2}$. Đáp số: $30$."
+      }
+    },
+    {
+      "pack": "lm11-gocdtmp",
+      "lesson": "g11/orthogonal-projection-angle",
+      "no": 41,
+      "dang": "Góc giữa đường thẳng và mặt phẳng trong hình chóp",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{6}$. Tính góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$; tính sin của góc giữa đường thẳng $SC$ và mặt phẳng $(SAB)$.",
+        "opts": [],
+        "key": "$60^\\circ$; $\\dfrac{\\sqrt{2}}{4}$",
+        "expl": "Vì $SA\\perp(ABCD)$ nên $AC$ là hình chiếu của $SC$ trên $(ABCD)$; góc cần tìm là $\\widehat{SCA}$. Ta có $AC=a\\sqrt{2}$, $\\tan\\widehat{SCA}=\\dfrac{a\\sqrt{6}}{a\\sqrt{2}}=\\sqrt{3}$, nên góc bằng $60^\\circ$.\n\n$BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$; hình chiếu của $SC$ trên $(SAB)$ là $SB$, góc cần tìm là $\\widehat{CSB}$.\n\n$SC=\\sqrt{SA^{2}+AC^{2}}=\\sqrt{6a^{2}+2a^{2}}=2a\\sqrt{2}$. Tam giác $SBC$ vuông tại $B$ nên $\\sin\\widehat{CSB}=\\dfrac{BC}{SC}=\\dfrac{a}{2a\\sqrt{2}}=\\dfrac{\\sqrt{2}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 1,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hai mặt phẳng được gọi là vuông góc với nhau nếu",
+        "opts": [
+          "chúng cùng vuông góc với một mặt phẳng thứ ba",
+          "góc giữa hai mặt phẳng đó bằng $90^\\circ$",
+          "mỗi đường thẳng nằm trong mặt phẳng này vuông góc với mặt phẳng kia",
+          "chúng cắt nhau"
+        ],
+        "key": "B",
+        "expl": "Theo định nghĩa, hai mặt phẳng vuông góc khi góc giữa chúng bằng $90^\\circ$. Khi đó không phải mọi đường thẳng trong mặt phẳng này đều vuông góc với mặt phẳng kia."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 2,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Điều kiện cần và đủ để hai mặt phẳng vuông góc với nhau là",
+        "opts": [
+          "mặt phẳng này chứa hai đường thẳng cắt nhau",
+          "mặt phẳng này chứa một đường thẳng song song với mặt phẳng kia",
+          "hai mặt phẳng có một điểm chung",
+          "mặt phẳng này chứa một đường thẳng vuông góc với mặt phẳng kia"
+        ],
+        "key": "D",
+        "expl": "Hai mặt phẳng vuông góc với nhau khi và chỉ khi mặt phẳng này chứa một đường thẳng vuông góc với mặt phẳng kia."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 3,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Số đo của một góc nhị diện có thể nhận giá trị trong đoạn nào sau đây?",
+        "opts": [
+          "$(0^\\circ;90^\\circ)$",
+          "$[0^\\circ;360^\\circ)$",
+          "$[0^\\circ;180^\\circ]$",
+          "$[0^\\circ;90^\\circ]$"
+        ],
+        "key": "C",
+        "expl": "Số đo góc nhị diện là số đo của một góc phẳng nhị diện, nằm trong đoạn $[0^\\circ;180^\\circ]$. Góc giữa hai mặt phẳng thì chỉ nằm trong $[0^\\circ;90^\\circ]$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 4,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hình lăng trụ đứng là hình lăng trụ có",
+        "opts": [
+          "các cạnh bên vuông góc với mặt đáy",
+          "các cạnh bên bằng cạnh đáy",
+          "các mặt bên là hình vuông",
+          "đáy là đa giác đều"
+        ],
+        "key": "A",
+        "expl": "Hình lăng trụ đứng là hình lăng trụ có cạnh bên vuông góc với mặt đáy; khi đó các mặt bên là hình chữ nhật và vuông góc với mặt đáy."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 5,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hình chóp đều là hình chóp có",
+        "opts": [
+          "các mặt bên là tam giác đều",
+          "đáy là đa giác đều và chân đường cao trùng với tâm của đáy",
+          "đáy là đa giác đều",
+          "tất cả các cạnh bằng nhau"
+        ],
+        "key": "B",
+        "expl": "Hình chóp đều có đáy là đa giác đều và hình chiếu của đỉnh trên mặt đáy là tâm của đáy; các cạnh bên bằng nhau nhưng không nhất thiết bằng cạnh đáy."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 6,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hình lăng trụ đứng có đáy là hình chữ nhật được gọi là",
+        "opts": [
+          "hình lăng trụ đều",
+          "hình chóp cụt",
+          "hình hộp chữ nhật",
+          "hình lập phương"
+        ],
+        "key": "C",
+        "expl": "Hình lăng trụ đứng có đáy là hình chữ nhật là hình hộp chữ nhật; khi tất cả các cạnh bằng nhau thì là hình lập phương."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 7,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng $(ABCD)$. Mặt phẳng nào sau đây vuông góc với mặt phẳng $(ABCD)$?",
+        "opts": [
+          "$(SAB)$",
+          "$(SBD)$",
+          "$(SBC)$",
+          "$(SCD)$"
+        ],
+        "key": "A",
+        "expl": "Mặt phẳng $(SAB)$ chứa đường thẳng $SA$ vuông góc với $(ABCD)$, nên $(SAB)\\perp(ABCD)$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 8,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hai mặt phẳng $(P)$ và $(Q)$ vuông góc với nhau, cắt nhau theo giao tuyến $\\Delta$. Đường thẳng $a$ nằm trong $(P)$ và vuông góc với $\\Delta$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$a$ nằm trong $(Q)$",
+          "$a\\parallel\\Delta$",
+          "$a\\parallel(Q)$",
+          "$a\\perp(Q)$"
+        ],
+        "key": "D",
+        "expl": "Nếu hai mặt phẳng vuông góc thì đường thẳng nằm trong mặt phẳng này và vuông góc với giao tuyến sẽ vuông góc với mặt phẳng kia."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 9,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với mặt phẳng $(ABCD)$. Mặt phẳng $(SBC)$ vuông góc với mặt phẳng nào sau đây?",
+        "opts": [
+          "$(SAB)$",
+          "$(ABCD)$",
+          "$(SAC)$",
+          "$(SCD)$"
+        ],
+        "key": "A",
+        "expl": "$BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$. Mặt phẳng $(SBC)$ chứa $BC$ nên $(SBC)\\perp(SAB)$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 10,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Góc giữa hai mặt phẳng $(SBC)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Giao tuyến là $BC$; $AB\\perp BC$ và $SB\\perp BC$ (vì $BC\\perp(SAB)$). Góc cần tìm là $\\widehat{SBA}$ với $\\tan\\widehat{SBA}=\\dfrac{SA}{AB}=1$, bằng $45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 11,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Tang của góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$\\sqrt{3}$",
+          "$\\sqrt{2}$",
+          "$1$",
+          "$\\dfrac{\\sqrt{2}}{2}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $O$ là tâm đáy: $AO\\perp BD$ và $A'O\\perp BD$, nên góc cần tìm là $\\widehat{A'OA}$. Với cạnh $a$: $\\tan\\widehat{A'OA}=\\dfrac{AA'}{AO}=\\dfrac{a}{a\\sqrt{2}/2}=\\sqrt{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 12,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai mặt phẳng phân biệt $(P)$ và $(Q)$ cắt nhau theo giao tuyến $d$ và cùng vuông góc với mặt phẳng $(R)$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$(P)\\parallel(Q)$",
+          "$d\\parallel(R)$",
+          "$d$ nằm trong $(R)$",
+          "$d\\perp(R)$"
+        ],
+        "key": "D",
+        "expl": "Nếu hai mặt phẳng cắt nhau cùng vuông góc với mặt phẳng thứ ba thì giao tuyến của chúng vuông góc với mặt phẳng thứ ba."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 13,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{3}$. Tang của góc giữa hai mặt phẳng $(SBD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$\\sqrt{3}$",
+          "$\\sqrt{6}$",
+          "$\\dfrac{\\sqrt{6}}{2}$",
+          "$\\sqrt{2}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $O$ là tâm đáy: $AO\\perp BD$, $SO\\perp BD$ (vì $BD\\perp(SAC)$). Góc cần tìm là $\\widehat{SOA}$, $\\tan\\widehat{SOA}=\\dfrac{a\\sqrt{3}}{a\\sqrt{2}/2}=\\sqrt{6}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 14,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=\\dfrac{a}{2}$. Góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "D",
+        "expl": "Gọi $M$ là trung điểm $BC$: $AM\\perp BC$, $SM\\perp BC$. Góc cần tìm là $\\widehat{SMA}$, $\\tan\\widehat{SMA}=\\dfrac{a/2}{a\\sqrt{3}/2}=\\dfrac{1}{\\sqrt{3}}$, bằng $30^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 15,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có tất cả các cạnh bằng $a$. Côsin của góc giữa mặt bên và mặt đáy bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{2}}{2}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\dfrac{\\sqrt{6}}{3}$"
+        ],
+        "key": "C",
+        "expl": "Gọi $O$ là tâm đáy, $M$ là trung điểm $CD$: $OM\\perp CD$, $SM\\perp CD$. $SM=\\dfrac{a\\sqrt{3}}{2}$, $OM=\\dfrac{a}{2}$, nên $\\cos\\widehat{SMO}=\\dfrac{OM}{SM}=\\dfrac{1}{\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 16,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy bằng $a$ và chiều cao bằng $\\dfrac{a}{2}$. Góc giữa mặt bên và mặt đáy bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "A",
+        "expl": "Gọi $G$ là tâm đáy, $M$ là trung điểm $BC$: $GM=\\dfrac{1}{3}\\cdot\\dfrac{a\\sqrt{3}}{2}=\\dfrac{a\\sqrt{3}}{6}$. $\\tan\\widehat{SMG}=\\dfrac{a/2}{a\\sqrt{3}/6}=\\sqrt{3}$, góc bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 17,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$ và $AA'=\\dfrac{a\\sqrt{3}}{2}$. Góc giữa hai mặt phẳng $(A'BC)$ và $(ABC)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Gọi $M$ là trung điểm $BC$: $AM\\perp BC$, $A'M\\perp BC$. $AM=\\dfrac{a\\sqrt{3}}{2}=AA'$, nên tam giác $A'AM$ vuông cân, góc $\\widehat{A'MA}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 18,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=a$, $AD=a\\sqrt{3}$, $AA'=a$. Tang của góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{2\\sqrt{3}}{3}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\sqrt{3}$"
+        ],
+        "key": "B",
+        "expl": "Kẻ $AH\\perp BD$; khi đó $A'H\\perp BD$ và góc cần tìm là $\\widehat{A'HA}$. $AH=\\dfrac{AB\\cdot AD}{BD}=\\dfrac{a\\cdot a\\sqrt{3}}{2a}=\\dfrac{a\\sqrt{3}}{2}$, $\\tan\\widehat{A'HA}=\\dfrac{a}{a\\sqrt{3}/2}=\\dfrac{2\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 19,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, mặt bên $SAB$ là tam giác đều và nằm trong mặt phẳng vuông góc với mặt đáy. Tang của góc giữa hai mặt phẳng $(SCD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\sqrt{3}$",
+          "$\\dfrac{2\\sqrt{3}}{3}$",
+          "$\\dfrac{\\sqrt{3}}{2}$"
+        ],
+        "key": "D",
+        "expl": "Gọi $H$, $K$ là trung điểm $AB$, $CD$. $SH\\perp AB$ và $(SAB)\\perp(ABCD)$ nên $SH\\perp(ABCD)$, $SH=\\dfrac{a\\sqrt{3}}{2}$. $HK\\perp CD$, $SK\\perp CD$, góc cần tìm là $\\widehat{SKH}$ với $\\tan=\\dfrac{SH}{HK}=\\dfrac{\\sqrt{3}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 20,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$, $AB=a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a\\sqrt{3}$. Góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$BC\\perp AB$, $BC\\perp SA$ nên $BC\\perp SB$. Góc cần tìm là $\\widehat{SBA}$ với $\\tan\\widehat{SBA}=\\sqrt{3}$, bằng $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 21,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Góc giữa hai mặt phẳng $(SAB)$ và $(SCD)$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Vì $AB\\parallel CD$ nên giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng $d$ qua $S$, song song với $AB$. $AB\\perp(SAD)$ nên $d\\perp SA$ và $d\\perp SD$. Góc cần tìm là $\\widehat{ASD}=45^\\circ$ (tam giác $SAD$ vuông cân)."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 22,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABCD.A'B'C'D'$ có đáy là hình thoi cạnh $a$, $\\widehat{BAD}=60^\\circ$ và $AA'=\\dfrac{a\\sqrt{3}}{2}$. Góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Tam giác $ABD$ đều cạnh $a$; gọi $O$ là tâm hình thoi thì $AO\\perp BD$, $AO=\\dfrac{a\\sqrt{3}}{2}$, $A'O\\perp BD$. $\\tan\\widehat{A'OA}=\\dfrac{AA'}{AO}=1$, góc bằng $45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 23,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Số đo của góc nhị diện $[B,SC,D]$ bằng",
+        "opts": [
+          "$135^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$120^\\circ$"
+        ],
+        "key": "D",
+        "expl": "Kẻ $BH\\perp SC$. Hai tam giác $SBC$, $SDC$ bằng nhau nên $DH\\perp SC$, $DH=BH$; góc phẳng nhị diện là $\\widehat{BHD}$. Tam giác $SBC$ vuông tại $B$: $BH=\\dfrac{SB\\cdot BC}{SC}=\\dfrac{a\\sqrt{2}\\cdot a}{a\\sqrt{3}}=\\dfrac{a\\sqrt{6}}{3}$. $\\cos\\widehat{BHD}=\\dfrac{\\frac{2}{3}+\\frac{2}{3}-2}{2\\cdot\\frac{2}{3}}=-\\dfrac{1}{2}$, nên số đo bằng $120^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 24,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy. Biết góc giữa hai mặt phẳng $(SBD)$ và $(ABCD)$ bằng $60^\\circ$. Độ dài $SA$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{6}}{2}$",
+          "$a\\sqrt{2}$",
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$a\\sqrt{6}$"
+        ],
+        "key": "A",
+        "expl": "Với $O$ là tâm đáy, góc cần tìm là $\\widehat{SOA}=60^\\circ$. Do đó $SA=AO\\cdot\\tan 60^\\circ=\\dfrac{a\\sqrt{2}}{2}\\cdot\\sqrt{3}=\\dfrac{a\\sqrt{6}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 25,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, góc giữa mặt bên và mặt đáy bằng $60^\\circ$. Độ dài cạnh bên bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$\\dfrac{a\\sqrt{5}}{2}$",
+          "$\\dfrac{a\\sqrt{7}}{2}$",
+          "$a\\sqrt{2}$"
+        ],
+        "key": "B",
+        "expl": "Với $O$ là tâm, $M$ là trung điểm $CD$: $SO=OM\\cdot\\tan 60^\\circ=\\dfrac{a\\sqrt{3}}{2}$. Cạnh bên $SA=\\sqrt{SO^{2}+OA^{2}}=\\sqrt{\\dfrac{3a^{2}}{4}+\\dfrac{a^{2}}{2}}=\\dfrac{a\\sqrt{5}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 26,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Côsin của góc giữa hai mặt phẳng $(A'BD)$ và $(C'BD)$ bằng",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{3}}{3}$",
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "D",
+        "expl": "Gọi $O$ là tâm đáy: $A'O\\perp BD$, $C'O\\perp BD$. Với cạnh $a$: $A'O=C'O=\\dfrac{a\\sqrt{6}}{2}$, $A'C'=a\\sqrt{2}$. $\\cos\\widehat{A'OC'}=\\dfrac{\\frac{3}{2}+\\frac{3}{2}-2}{2\\cdot\\frac{3}{2}}=\\dfrac{1}{3}>0$, nên côsin góc giữa hai mặt phẳng bằng $\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 27,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(SBC)\\perp(ABCD)$.",
+          "$(SBC)\\perp(SAB)$.",
+          "Góc giữa hai mặt phẳng $(SBC)$ và $(ABCD)$ bằng $45^\\circ$.",
+          "Góc giữa hai mặt phẳng $(SBD)$ và $(ABCD)$ bằng $45^\\circ$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: góc giữa $(SBC)$ và đáy bằng $45^\\circ$. b) Đúng: $BC\\perp(SAB)$. c) Đúng: góc $\\widehat{SBA}$, $\\tan=1$. d) Sai: góc $\\widehat{SOA}$ với $\\tan=\\dfrac{a}{a\\sqrt{2}/2}=\\sqrt{2}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 28,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(ABB'A')\\perp(ABCD)$.",
+          "$(ACC'A')\\perp(A'BD)$.",
+          "Tang của góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng $\\dfrac{\\sqrt{2}}{2}$.",
+          "Côsin của góc giữa hai mặt phẳng $(A'BD)$ và $(C'BD)$ bằng $\\dfrac{1}{3}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $AA'\\perp(ABCD)$. b) Đúng: $BD\\perp(ACC'A')$ và $BD$ nằm trong $(A'BD)$. c) Sai: $\\tan\\widehat{A'OA}=\\sqrt{2}$. d) Đúng: $\\cos\\widehat{A'OC'}=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 29,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, chiều cao bằng $\\dfrac{a\\sqrt{3}}{2}$. Gọi $O$ là tâm đáy, $M$ là trung điểm $CD$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(SAC)\\perp(ABCD)$.",
+          "Góc giữa hai mặt phẳng $(SCD)$ và $(ABCD)$ là góc $\\widehat{SMO}$.",
+          "Góc giữa hai mặt phẳng $(SCD)$ và $(ABCD)$ bằng $30^\\circ$.",
+          "Cạnh bên của hình chóp bằng $\\dfrac{a\\sqrt{5}}{2}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $(SAC)$ chứa $SO\\perp(ABCD)$. b) Đúng: $OM\\perp CD$, $SM\\perp CD$. c) Sai: $\\tan\\widehat{SMO}=\\dfrac{a\\sqrt{3}/2}{a/2}=\\sqrt{3}$, góc bằng $60^\\circ$. d) Đúng: $SA^{2}=\\dfrac{3a^{2}}{4}+\\dfrac{a^{2}}{2}=\\dfrac{5a^{2}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 30,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=\\dfrac{a}{2}$. Gọi $M$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(SAM)\\perp(SBC)$.",
+          "Góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ là góc $\\widehat{SMA}$.",
+          "Góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ bằng $30^\\circ$.",
+          "$(SAB)\\perp(SAC)$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $BC\\perp(SAM)$. b) Đúng. c) Đúng: $\\tan\\widehat{SMA}=\\dfrac{1}{\\sqrt{3}}$. d) Sai: $AB\\perp SA$, $AC\\perp SA$ nên góc giữa hai mặt phẳng bằng $\\widehat{BAC}=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 31,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông tại $B$, $AB=BC=AA'=a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(ABB'A')\\perp(ABC)$.",
+          "$AC\\perp(ABB'A')$.",
+          "$(A'BC)\\perp(ABB'A')$.",
+          "Góc giữa hai mặt phẳng $(A'BC)$ và $(ABC)$ bằng $60^\\circ$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: lăng trụ đứng. b) Sai: $BC\\perp(ABB'A')$, còn $AC$ không vuông góc với $AB$. c) Đúng: $(A'BC)$ chứa $BC\\perp(ABB'A')$. d) Sai: góc bằng $\\widehat{A'BA}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 32,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, mặt bên $SAB$ là tam giác đều và nằm trong mặt phẳng vuông góc với đáy. Gọi $H$, $K$ lần lượt là trung điểm của $AB$, $CD$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SH\\perp(ABCD)$.",
+          "$(SHK)\\perp(SCD)$.",
+          "Tang của góc giữa hai mặt phẳng $(SCD)$ và $(ABCD)$ bằng $\\sqrt{3}$.",
+          "$(SAD)\\perp(SAB)$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $SH\\perp AB$ và $(SAB)\\perp(ABCD)$. b) Đúng: $CD\\perp HK$, $CD\\perp SH$ nên $CD\\perp(SHK)$. c) Sai: $\\tan\\widehat{SKH}=\\dfrac{a\\sqrt{3}/2}{a}=\\dfrac{\\sqrt{3}}{2}$. d) Đúng: $AD\\perp AB$, $AD\\perp SH$ nên $AD\\perp(SAB)$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 33,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy bằng $a$ và chiều cao bằng $\\dfrac{a}{2}$. Gọi $G$ là tâm của đáy, $M$ là trung điểm của $BC$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SG\\perp(ABC)$.",
+          "$(SAM)\\perp(SBC)$.",
+          "Góc giữa mặt bên $(SBC)$ và mặt đáy bằng $60^\\circ$.",
+          "$SM=\\dfrac{a\\sqrt{3}}{2}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: hình chóp đều. b) Đúng: $BC\\perp(SAM)$. c) Đúng: $\\tan\\widehat{SMG}=\\dfrac{a/2}{a\\sqrt{3}/6}=\\sqrt{3}$. d) Sai: $SM^{2}=\\dfrac{a^{2}}{4}+\\dfrac{a^{2}}{12}=\\dfrac{a^{2}}{3}$, $SM=\\dfrac{a\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 34,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hai mặt phẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau.",
+          "Nếu $(P)\\perp(Q)$ thì mọi đường thẳng nằm trong $(P)$ đều vuông góc với $(Q)$.",
+          "Nếu hai mặt phẳng cắt nhau và cùng vuông góc với mặt phẳng thứ ba thì giao tuyến của chúng vuông góc với mặt phẳng thứ ba.",
+          "Các mặt bên của hình lăng trụ đứng vuông góc với mặt đáy."
+        ],
+        "key": "SSĐĐ",
+        "expl": "a) Sai: hai mặt phẳng đó có thể cắt nhau (ví dụ hai mặt bên kề nhau của hình lập phương cùng vuông góc với mặt đáy). b) Sai: chỉ những đường thẳng nằm trong $(P)$ và vuông góc với giao tuyến mới vuông góc với $(Q)$. c), d) Đúng."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 35,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $2$, $SA$ vuông góc với mặt phẳng đáy và $SA=2$. Góc giữa hai mặt phẳng $(SBC)$ và $(ABCD)$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "45",
+        "expl": "Góc cần tìm là $\\widehat{SBA}$ với $\\tan\\widehat{SBA}=1$. Đáp số: $45$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 36,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều có cạnh đáy bằng $2$ và chiều cao bằng $\\sqrt{3}$. Góc giữa mặt bên và mặt đáy bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "60",
+        "expl": "Khoảng cách từ tâm đáy đến cạnh đáy bằng $1$, nên tang góc cần tìm bằng $\\sqrt{3}$. Đáp số: $60$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 37,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Tính côsin của góc giữa hai mặt phẳng $(A'BD)$ và $(C'BD)$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "0,33",
+        "expl": "$\\cos\\widehat{A'OC'}=\\dfrac{1}{3}\\approx 0{,}33$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 38,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA$ vuông góc với mặt phẳng đáy và $SA=1$. Số đo của góc nhị diện $[B,SC,D]$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "120",
+        "expl": "Với $H$ là chân đường cao kẻ từ $B$ của tam giác $SBC$: $BH=DH=\\dfrac{\\sqrt{6}}{3}$, $BD=\\sqrt{2}$, $\\cos\\widehat{BHD}=-\\dfrac{1}{2}$. Đáp số: $120$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 39,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=1$, $AD=\\sqrt{3}$, $AA'=1$. Tính tang của góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "1,15",
+        "expl": "Với $AH\\perp BD$: $AH=\\dfrac{\\sqrt{3}}{2}$, $\\tan\\widehat{A'HA}=\\dfrac{2}{\\sqrt{3}}\\approx 1{,}15$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 40,
+      "dang": "Góc giữa hai mặt phẳng, góc nhị diện",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $2$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=1$. Góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "30",
+        "expl": "Với $M$ là trung điểm $BC$: $AM=\\sqrt{3}$, $\\tan\\widehat{SMA}=\\dfrac{1}{\\sqrt{3}}$. Đáp số: $30$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 41,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABCD.A'B'C'D'$ có đáy là hình thoi cạnh $2$, $\\widehat{BAD}=60^\\circ$ và $AA'=\\sqrt{3}$. Góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "45",
+        "expl": "Với $O$ là tâm hình thoi: $AO=\\sqrt{3}=AA'$, nên $\\tan\\widehat{A'OA}=1$. Đáp số: $45$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 42,
+      "dang": "Điều kiện và tính chất hai mặt phẳng vuông góc",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông tâm $O$, $SA$ vuông góc với mặt phẳng $(ABCD)$. Chứng minh rằng $(SBC)\\perp(SAB)$ và $(SBD)\\perp(SAC)$.",
+        "opts": [],
+        "key": "Chứng minh ở lời giải.",
+        "expl": "Vì $SA\\perp(ABCD)$ nên $SA\\perp BC$ và $SA\\perp BD$.\n\n$BC\\perp AB$ và $BC\\perp SA$, hai đường này cắt nhau trong $(SAB)$, nên $BC\\perp(SAB)$. Mặt phẳng $(SBC)$ chứa $BC$ nên $(SBC)\\perp(SAB)$.\n\n$BD\\perp AC$ và $BD\\perp SA$ nên $BD\\perp(SAC)$. Mặt phẳng $(SBD)$ chứa $BD$ nên $(SBD)\\perp(SAC)$."
+      }
+    },
+    {
+      "pack": "lm11-vgmp",
+      "lesson": "g11/perpendicular-planes",
+      "no": 43,
+      "dang": "Hình lăng trụ đứng, hình hộp chữ nhật, hình chóp đều",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$ và cạnh bên bằng $a\\sqrt{2}$. Tính côsin của góc giữa mặt bên $(SCD)$ và mặt đáy.",
+        "opts": [],
+        "key": "$\\dfrac{\\sqrt{7}}{7}$",
+        "expl": "Gọi $O$ là tâm đáy, $M$ là trung điểm $CD$. Vì hình chóp đều nên $SO\\perp(ABCD)$.\n\n$OM\\perp CD$ (đường trung bình của tam giác $ACD$ song song với $AD$), và $SM\\perp CD$ (tam giác $SCD$ cân tại $S$). Vậy góc giữa $(SCD)$ và đáy là $\\widehat{SMO}$.\n\n$SM=\\sqrt{SC^{2}-MC^{2}}=\\sqrt{2a^{2}-\\dfrac{a^{2}}{4}}=\\dfrac{a\\sqrt{7}}{2}$ và $OM=\\dfrac{a}{2}$.\n\nTam giác $SOM$ vuông tại $O$: $\\cos\\widehat{SMO}=\\dfrac{OM}{SM}=\\dfrac{1}{\\sqrt{7}}=\\dfrac{\\sqrt{7}}{7}$."
+      }
     }
   ]
 }

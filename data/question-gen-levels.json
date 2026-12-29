@@ -49,6 +49,22 @@
     "g11/grouped-data|Gộp hai khoảng liền nhau và tính số liệu nằm ngoài khoảng gộp": "TH",
     "g11/grouped-data|Khôi phục tần số của nhóm từ hai số liệu tích lũy": "VD",
     "g11/grouped-data|Tính tần số ở hai khoảng sau khi chuyển các giá trị ghi sai nhóm": "TH",
-    "g11/grouped-data|Khôi phục tần số từ hai bản tổng hợp được gộp theo hai cách": "VD"
+    "g11/grouped-data|Khôi phục tần số từ hai bản tổng hợp được gộp theo hai cách": "VD",
+    "g11/perpendicular-lines-space|Dùng thiết diện chữ nhật để nhận ra hai đường chéo vuông góc": "VD",
+    "g11/perpendicular-lines-space|Nhận ra các đường nằm trong mặt phẳng vuông góc với một cạnh hộp": "TH",
+    "g11/perpendicular-lines-space|Cộng độ dài các đoạn có phương vuông góc với một cạnh hộp": "VD",
+    "g11/perpendicular-lines-space|Dựng đường vuông góc với hai phương qua trung điểm của một cạnh": "VD",
+    "g11/line-perpendicular-plane|Khôi phục cạnh huyền từ đoạn vuông góc với mặt bên": "VD",
+    "g11/line-perpendicular-plane|Nhận ra tam giác vuông từ đường thẳng vuông góc mặt phẳng": "TH",
+    "g11/line-perpendicular-plane|Tính độ dài đoạn xiên bằng hai lần dùng điều kiện vuông góc": "VD",
+    "g11/line-perpendicular-plane|Dùng đường trung bình để dựng đoạn vuông góc với mặt phẳng": "TH",
+    "g11/orthogonal-projection-angle|Tính chiều cao bằng góc giữa đường thẳng và mặt đáy": "TH",
+    "g11/orthogonal-projection-angle|Khôi phục kích thước hình hộp từ góc và diện tích đáy": "VD",
+    "g11/orthogonal-projection-angle|Suy độ dài hình chiếu từ góc giữa đường thẳng và mặt phẳng": "TH",
+    "g11/orthogonal-projection-angle|Tìm độ nghiêng của đoạn thẳng có hai đầu nằm ở hai độ cao khác nhau": "VD",
+    "g11/perpendicular-planes|Tìm góc giữa hai mặt phẳng từ thiết diện vuông góc giao tuyến": "TH",
+    "g11/perpendicular-planes|Dùng giao tuyến của hai mặt phẳng vuông góc để nhận ra tam giác vuông": "TH",
+    "g11/perpendicular-planes|Tìm một độ dài từ hai mặt vuông góc và hai hình chiếu khác chân": "VD",
+    "g11/perpendicular-planes|Dùng giao tuyến để tìm khoảng cách giữa hai chân đường vuông góc": "VD"
   }
 }
