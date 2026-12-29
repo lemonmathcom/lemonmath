@@ -24,19 +24,26 @@ function packs(){
  opt('pack',[['','Tất cả bộ đề'],...Object.entries(Object.fromEntries(data.filter(q=>!el('grade').value||q.g==el('grade').value).map(q=>[q.d,q.name])))]);
  papers()
 }
-function papers(){let max=Math.max(0,...data.filter(q=>!el('pack').value||q.d==el('pack').value).map(q=>q.i));opt('paper',[['','Tất cả đề'],...Array.from({length:max},(_,i)=>[i+1,'Đề '+pad(i+1)])])}
+function sources(q){return [[q.d,q.i,q.label,q.pg],...(q.also||[])]}
+function matches([pack,num]){return (!el('pack').value||pack===el('pack').value)&&(!el('paper').value||num==el('paper').value)}
+function papers(){let max=Math.max(0,...data.filter(q=>!el('grade').value||q.g==el('grade').value).flatMap(sources).filter(([pack])=>!el('pack').value||pack===el('pack').value).map(([,num])=>num));opt('paper',[['','Tất cả đề'],...Array.from({length:max},(_,i)=>[i+1,'Đề '+pad(i+1)])])}
 function imageFile(name){
  if(!cache.has(name))cache.set(name,fetch(name+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}));
  return cache.get(name)
 }
 async function show(){
  let ver=++rev;update();
- let key=norm(el('search').value.trim()),list=picked?[...selection]:data.filter(q=>[['g','grade'],['d','pack'],['i','paper'],['k','kind']].every(([x,id])=>!el(id).value||q[x]==el(id).value)&&norm(q.words).includes(key));
+ let key=norm(el('search').value.trim()),list=picked?[...selection]:data.filter(q=>[['g','grade'],['k','kind']].every(([x,id])=>!el(id).value||q[x]==el(id).value)&&sources(q).some(matches)&&norm(q.words).includes(key));
  let size=picked?Math.max(1,list.length):10,limit=Math.max(1,Math.ceil(list.length/size));
  page=Math.max(0,Math.min(page,limit-1));el('count').textContent=list.length+' câu · '+(picked?'Phiếu đã chọn':'Kết quả lọc');el('page').textContent=(page+1)+' / '+limit;el('back').disabled=!page;el('next').disabled=page+1>=limit;
  main.replaceChildren();let tasks=[];
  for(let [idx,q] of list.slice(page*size,(page+1)*size).entries()){
- let card=document.createElement('article'),name=q.d+'-'+pad(q.i),base='/vi/cuoi-hk2/tai-ve/'+q.d+'/'+q.d+'-';
+ const origin=q, name=q.d+'-'+pad(q.i);
+ if(!picked && q.also){
+   const [d,i,label,pg]=sources(q).find(matches);
+   q={...q,d,i,label,pg,name:data.find(row=>row.d===d)?.name||q.name,also:sources(q).filter(([x,y])=>x!==d||y!==i)};
+ }
+ let card=document.createElement('article'),base='/vi/cuoi-hk2/tai-ve/'+q.d+'/'+q.d+'-';
  card.innerHTML='<div><b></b><span></span><a target="_blank" rel="noopener">Đề gốc</a><a target="_blank" rel="noopener">Lời giải</a><button></button></div><img>';
  let label=q.name+' · Đề '+pad(q.i)+' · '+q.label;
  card.querySelector('b').textContent=(picked?'Câu '+(idx+1):label)+' · '+q.pt.toLocaleString('vi')+' đ';
@@ -45,7 +52,7 @@ async function show(){
  if(q.also){for(const [pack,num,question,pg] of q.also){
  let a=document.createElement('a');a.textContent=pack+' · Đề '+pad(num)+' · '+question;
  a.href='/vi/cuoi-hk2/tai-ve/#'+pack+'-'+num;a.target='_blank';a.rel='noopener';links[1].after(a)}}
- let b=card.querySelector('button'),paint=()=>{b.textContent=selection.has(q)?'Bỏ chọn':'Chọn';b.setAttribute('aria-pressed',String(selection.has(q)))};paint();b.onclick=()=>{if(selection.has(q))selection.delete(q);else selection.add(q);paint();update();if(picked)show()};
+ let b=card.querySelector('button'),paint=()=>{b.textContent=selection.has(origin)?'Bỏ chọn':'Chọn';b.setAttribute('aria-pressed',String(selection.has(origin)))};paint();b.onclick=()=>{if(selection.has(origin))selection.delete(origin);else selection.add(origin);paint();update();if(picked)show()};
  let img=card.querySelector('img');img.alt=label;main.append(card);
  tasks.push(imageFile(name).then(arr=>{img.src='data:image/webp;base64,'+arr[q.j];return img.decode()}).then(()=>{img.style.width=Math.min(img.naturalWidth,850)+'px'}).catch(()=>{img.alt='Không tải được câu hỏi. Mở đề gốc để xem.';return false}))
  }
