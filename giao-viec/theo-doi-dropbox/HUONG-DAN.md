@@ -48,6 +48,8 @@ Cập nhật 30/12/2026 (phiên 5h). Các tệp dưới đây CHƯA khoá trong 
 6. `ap-calculus-ab-bo-day-du/`: bản đầy đủ của 8 gói unit AP Calculus AB. Web đã có bản ngắn (apcalc-ab-unit-N-worksheet và -extra): so từng câu, chỉ đăng câu mới, thêm bài lỗi hay gặp và tóm tắt unit.
 7. `outputs/danh-gia-nang-luc-2712/`: trang kiểm tra năng lực vào 10 (một tệp html, 76 câu). Điền `skillLinks` tới /vi/on-thi/2027/v10-NN…/, để `reportUrl: null`.
 
+ĐÃ CÓ QUYẾT ĐỊNH (chủ dự án, sáng 30/12): "Phép thử nào chưa đạt, bạn phải chỉnh sửa trau chuốt rồi mới đăng chứ, để lại sau 23h làm tiếp nha". Phiên đã làm lô 4 tự chạy lại lúc 23h05 ngày 30/12 để sửa 11 phép thử, rồi gộp và đăng nhánh `on-thi-2027-lo3` (42 đề), sửa luôn dòng "a/b" ở ba đề Quảng Trị 01–03. Phiên khác KHÔNG làm các việc này, không đăng nhánh khi phép thử còn chưa đạt.
+
 Chờ chủ dự án:
 - `Nguồn 1/TongOn_HinhHoc_Vao10.pdf` (giữ lại, không rõ của ai).
 - (29/12 tối) Chủ dự án đồng ý đăng lô 2 dù 11 phép thử chưa đạt (giống hệt main); nhánh `on-thi-2027-lo2` đã gộp vào main. Các lô sau, nếu chỉ còn đúng 11 phép thử đó chưa đạt, vẫn nên hỏi lại chủ dự án.
