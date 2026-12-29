@@ -1793,6 +1793,118 @@
      }
     }
    }
+  },
+  "nhtsta": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Đếm và tổ hợp",
+   "href": "/vi/tai-lieu/phieu-toan-10-dem-to-hop-2912/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhtstb": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Nguyên hàm và ứng dụng tích phân",
+   "href": "/vi/tai-lieu/phieu-toan-12-ung-dung-tich-phan-2912/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -16843,6 +16955,326 @@
    "options": [],
    "answer": "37",
    "solution": "Viết $f(x)=2(x-3)^2+5$. Điểm xa $3$ nhất trong đoạn là $-1$, nên giá trị lớn nhất bằng $2\\cdot16+5=37$.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Quy tắc nhân",
+   "skill": "Quy tắc nhân",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Quầy có $5$ loại bánh, $4$ loại nước và $3$ loại trái cây. Chọn một bánh kèm một nước hoặc một trái cây, không lấy cả hai. Có bao nhiêu cách?",
+   "options": [],
+   "answer": "35",
+   "solution": "Mỗi loại bánh có $4+3=7$ cách chọn món kèm. Có $5\\cdot7=35$ cách.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Mã số",
+   "skill": "Mã số",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lập mã gồm ba chữ số khác nhau từ $0,1,2,3,4,5$. Có bao nhiêu mã kết thúc bằng chữ số chẵn nếu được phép bắt đầu bằng số không?",
+   "options": [],
+   "answer": "60",
+   "solution": "Chọn chữ số cuối trong $3$ số chẵn. Hai vị trí đầu có $5$ và $4$ lựa chọn. Tổng cộng $3\\cdot5\\cdot4=60$.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Chọn đội",
+   "skill": "Chọn đội",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $5$ bạn lớp A và $4$ bạn lớp B, chọn ba bạn có mặt cả hai lớp. Có bao nhiêu nhóm?",
+   "options": [],
+   "answer": "70",
+   "solution": "Có $84$ nhóm bất kỳ. Loại $10$ nhóm chỉ có lớp A và $4$ nhóm chỉ có lớp B, còn $70$ nhóm.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Xếp hàng",
+   "skill": "Xếp hàng",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sáu bạn gồm An và Bình đứng thành một hàng. Có bao nhiêu cách xếp để giữa An và Bình có đúng hai người?",
+   "options": [],
+   "answer": "144",
+   "solution": "Có $3$ cặp vị trí cách nhau ba đơn vị. Đổi chỗ hai bạn và xếp bốn bạn còn lại được $3\\cdot2\\cdot24=144$ cách.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Hệ số nhị thức",
+   "skill": "Hệ số nhị thức",
+   "lesson": "g10/binomial-theorem",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm hệ số của $x^2$ trong khai triển $(2x-3)^4$.",
+   "options": [],
+   "answer": "216",
+   "solution": "Chọn hai trong bốn thừa số để lấy $2x$, có $6$ cách. Hệ số là $6\\cdot4\\cdot9=216$.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Hai hàng điểm",
+   "skill": "Hai hàng điểm",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai hàng ngang song song khác nhau có lần lượt $5$ và $6$ điểm phân biệt. Từ các điểm đó lập được bao nhiêu tam giác?",
+   "options": [],
+   "answer": "135",
+   "solution": "Chọn hai điểm cùng hàng rồi một điểm ở hàng kia. Tổng là $10\\cdot6+15\\cdot5=135$.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Góc vuông trên lưới",
+   "skill": "Góc vuông trên lưới",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lưới có $4$ hàng và $5$ cột điểm. Có bao nhiêu tam giác đỉnh là điểm lưới với hai cạnh góc vuông lần lượt nằm ngang và thẳng đứng?",
+   "options": [],
+   "answer": "240",
+   "solution": "Chọn đỉnh vuông theo $20$ cách, chọn thêm một điểm cùng hàng và một điểm cùng cột. Có $20\\cdot4\\cdot3=240$ tam giác.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Tam giác vuông cân",
+   "skill": "Tam giác vuông cân",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên lưới vuông đơn vị gồm $5$ hàng và $5$ cột điểm, đếm tam giác vuông cân có hai cạnh góc vuông dài $2$ và song song các trục, đỉnh là điểm lưới.",
+   "options": [],
+   "answer": "36",
+   "solution": "Có $3\\cdot3=9$ hình vuông cạnh hai song song các trục. Mỗi hình cho bốn tam giác, tổng là $36$.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Bộ ba thẳng hàng",
+   "skill": "Bộ ba thẳng hàng",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Chọn ba trong chín điểm của lưới vuông đơn vị $3$ hàng, $3$ cột. Có bao nhiêu cách để ba điểm tạo thành tam giác?",
+   "options": [],
+   "answer": "76",
+   "solution": "Có $84$ bộ ba. Các bộ thẳng hàng gồm ba hàng, ba cột và hai đường chéo, còn $84-8=76$ tam giác.",
+   "variant": false
+  },
+  {
+   "code": "nhtsta",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Diện tích trên lưới",
+   "skill": "Diện tích trên lưới",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên lưới vuông đơn vị gồm $4$ hàng và $6$ cột điểm, đếm tam giác có hai đỉnh trên hàng dưới cùng cách nhau $4$ đơn vị, đỉnh còn lại là điểm lưới và diện tích bằng $6$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Chiều cao phải bằng $2\\cdot6/4=3$. Có hai cách đặt đáy và sáu cách chọn đỉnh trên hàng cao nhất, được $12$ tam giác.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Điều kiện ban đầu",
+   "skill": "Điều kiện ban đầu",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $F'(x)=6x-5$ và $F(2)=11$. Tìm $F(5)$.",
+   "options": [],
+   "answer": "59",
+   "solution": "Ta có $F(x)=3x^2-5x+C$. Thay $x=2$ được $C=9$, nên $F(5)=75-25+9=59$.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Lưu lượng",
+   "skill": "Lưu lượng",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bể có sẵn $17$ lít. Nước chảy vào với lưu lượng $3t^2+2$ lít mỗi phút từ phút thứ không đến hết phút thứ ba. Không có nước thoát. Hỏi cuối cùng có bao nhiêu lít?",
+   "options": [],
+   "answer": "50",
+   "solution": "Lượng tăng là hiệu các giá trị của $t^3+2t$ tại $3$ và $0$, bằng $33$ lít. Tổng là $50$ lít.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Quãng đường",
+   "skill": "Quãng đường",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vận tốc trên đường thẳng là $v(t)=4t-8$ mét mỗi giây trong $0\\le t\\le5$, thời gian tính bằng giây. Tính quãng đường theo mét.",
+   "options": [],
+   "answer": "26",
+   "solution": "Vật đổi chiều khi $t=2$. Diện tích hai tam giác giữa đồ thị vận tốc và trục thời gian cho $2\\cdot8/2+3\\cdot12/2=26$ mét.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Vận tốc và gia tốc",
+   "skill": "Vận tốc và gia tốc",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Xe có vận tốc ban đầu $7$ mét mỗi giây và gia tốc $a(t)=6-2t$ mét mỗi giây bình phương. Tính vận tốc sau $4$ giây theo mét mỗi giây.",
+   "options": [],
+   "answer": "15",
+   "solution": "Lấy nguyên hàm và dùng điều kiện đầu được $v(t)=7+6t-t^2$. Do đó $v(4)=7+24-16=15$.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Giá trị trung bình",
+   "skill": "Giá trị trung bình",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nhiệt độ theo độ C trong sáu giờ là $T(t)=18+6t-t^2$ với $0\\le t\\le6$. Tính nhiệt độ trung bình theo thời gian.",
+   "options": [],
+   "answer": "24",
+   "solution": "Một nguyên hàm là $18t+3t^2-t^3/3$. Hiệu tại hai đầu bằng $144$. Chia cho sáu giờ được $24$ độ C.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Miền parabol",
+   "skill": "Miền parabol",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính diện tích miền kín giới hạn bởi $y=12-3x^2$ và trục hoành.",
+   "options": [],
+   "answer": "32",
+   "solution": "Hai nghiệm là $-2$ và $2$. Lấy hiệu của $12x-x^3$ tại hai đầu được $16-(-16)=32$.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hai cung parabol",
+   "skill": "Hai cung parabol",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính diện tích miền kín giữa $y=18-x^2$ và $y=x^2$.",
+   "options": [],
+   "answer": "72",
+   "solution": "Hoành độ giao điểm là $-3,3$. Nguyên hàm của hiệu là $18x-2x^3/3$. Diện tích là $36-(-36)=72$.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Thiết diện vuông",
+   "skill": "Thiết diện vuông",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên đoạn $0\\le x\\le3$, thiết diện của một khối vuông góc với trục hoành là hình vuông cạnh $x+2$. Tính thể tích phần khối trên đoạn này.",
+   "options": [],
+   "answer": "39",
+   "solution": "Diện tích thiết diện là $(x+2)^2$. Lấy hiệu của $(x+2)^3/3$ tại hai đầu được $(125-8)/3=39$.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Vật tròn xoay",
+   "skill": "Vật tròn xoay",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Quay miền giữa $y=x^2$ và $y=4$ quanh trục hoành. Thể tích bằng $a\\pi/5$. Tìm $a$.",
+   "options": [],
+   "answer": "256",
+   "solution": "Trên $[-2;2]$, diện tích vành khăn là $\\pi(16-x^4)$. Thể tích bằng $\\pi(64-64/5)=256\\pi/5$, nên $a=256$.",
+   "variant": false
+  },
+  {
+   "code": "nhtstb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Bình chứa",
+   "skill": "Bình chứa",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bình cao $6$ dm, ở độ cao $h$ dm tính từ đáy, tiết diện ngang có diện tích $9+4h-h^2/2$ đề-xi-mét vuông. Bình chứa đầy bao nhiêu lít?",
+   "options": [],
+   "answer": "90",
+   "solution": "Một nguyên hàm của diện tích là $9h+2h^2-h^3/6$. Từ đáy tới miệng bình được $54+72-36=90$ đề-xi-mét khối, tức $90$ lít.",
    "variant": false
   }
  ]
