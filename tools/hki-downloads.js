@@ -53,6 +53,7 @@ const build = (out,analytics) => {
   const content=grades.map(g=>'<section id="lop-'+g+'"><h2>Toán lớp '+g+'</h2>'+
     (!midterm && g===10?'<p><a href="/vi/tai-lieu/toan-10-hk1-dong-da-2026-2027-de-1/#tai-de">5 đề Toán 10 Đống Đa kèm hướng dẫn chấm →</a></p>':'')+
     (!midterm && g===5?'<p><a href="/vi/on-hk1/toan-5/">60 đề Toán 5 kèm lời giải và hướng dẫn chấm →</a></p>':'')+
+    (second && g===9?'<p><a href="/vi/giua-hk2/toan-9-ha-noi/">15 đề giữa học kì II Toán 9 của các trường ở Hà Nội, có lời giải chi tiết →</a></p>':'')+
     packs.filter(p=>+p.grade===g).map(pack).join('')+'</section>').join('');
   write('index.html',`<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${final2 ? 'Tải đề cuối học kì II môn Toán và hướng dẫn chấm' : second ? 'Tải đề giữa học kì II môn Toán và hướng dẫn chấm' : midterm ? 'Tải đề giữa học kì I môn Toán và hướng dẫn chấm' : 'Tải đề cuối học kì I môn Toán lớp 1–12'} | LemonMath</title><link rel="canonical" href="https://lemonmath.com/${base}/">
