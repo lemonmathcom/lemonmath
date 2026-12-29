@@ -58,14 +58,14 @@ Trong các trang tiếp theo, mỗi ý của mỗi bài đều mở đầu bằn
 
 ## Các mô hình trong bộ chuyên đề
 
-- **Mô hình hai tiếp tuyến và cát tuyến:** bốn, năm điểm cùng thuộc một đường tròn, hệ thức $OH \cdot OA = R^2$, chứng minh tiếp tuyến.
-- **Bổ đề trung điểm trong tam giác:** đường thẳng đi qua trung điểm của một đường cao.
-- **Định lí Thalès đảo:** chứng minh hai đường thẳng song song từ các tỉ số bằng nhau.
-- **Chứng minh ba điểm thẳng hàng.**
-- **Tam giác nhọn với ba đường cao và các đường phân giác.**
-- **Chứng minh trung điểm bằng tam giác đồng dạng.**
-- **Chứng minh ba đường đồng quy.**
-- **Tiếp tuyến và cát tuyến** (không dùng góc tạo bởi tia tiếp tuyến và dây cung).
-- **Các bài tổng hợp.**
+- [Mô hình hai tiếp tuyến và cát tuyến](lesson:hv10-tiep-tuyen): bốn, năm điểm cùng thuộc một đường tròn, hệ thức $OH \cdot OA = R^2$, chứng minh tiếp tuyến.
+- [Bổ đề trung điểm](lesson:hv10-trung-diem): đường thẳng chia đôi một đoạn vuông góc với đường kính.
+- [Định lí Thalès đảo và hai đường song song](lesson:hv10-thales-dao).
+- [Chứng minh ba điểm thẳng hàng, phần 1](lesson:hv10-thang-hang-1) và [phần 2](lesson:hv10-thang-hang-2).
+- [Tam giác nhọn, ba đường cao và các đường phân giác](lesson:hv10-ba-duong-cao).
+- [Chứng minh trung điểm bằng song song và phân giác](lesson:hv10-trung-diem-dong-dang).
+- [Đường trung trực và tâm đường tròn ngoại tiếp](lesson:hv10-dong-quy).
+- [Tiếp tuyến và cát tuyến](lesson:hv10-cat-tuyen), giải không cần góc tạo bởi tia tiếp tuyến và dây cung.
+- Bài tổng hợp [phần 1](lesson:hv10-tong-hop-1) và [phần 2](lesson:hv10-tong-hop-2), để bạn luyện nhận ra mô hình trong một đề lạ.
 
 </div>
