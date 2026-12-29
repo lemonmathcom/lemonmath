@@ -308,6 +308,7 @@ function renderDropboxPage(lang, page) {
           'Lớp 10/10-de-kiem-tra-giua-hoc-ki-2-toan-10-ket-noi-tri-thuc-voi-cuoc-song.pdf':'kn-10'
         })[file.path.normalize('NFC')];
         const finalPack = vi && ({
+          "Lớp 05/24-de-on-tap-mon-toan-cuoi-nam-lop-5_45202515.docx": "nam-5",
           "Lớp 07/thuvienhoclieu.com-Bo-10-de-on-tap-cuoi-HK2-Toan-7-nam-25-26.docx": "on-7",
           "Lớp 09/thuvienhoclieu.com-Bo-15-De-kiem-tra-cuoi-HK2-Toan-9-CTM-2025-co-dap-an-ma-tran-dac-ta.docx": "on-9",
           "Lớp 10/10-de-on-tap-cuoi-hoc-ki-2-toan-10-ket-noi-tri-thuc-voi-cuoc-song-70-tn-30-tl.pdf": "kn-10",
