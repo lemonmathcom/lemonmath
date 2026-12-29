@@ -2643,8 +2643,7 @@ function writeBank(lang, questionBank) {
     }
     if (byGrade.size) throw Error('Thiếu lớp trong công cụ tạo đề: ' + [...byGrade.keys()].join(', '));
   }
-  return { n: school.reduce((a, b) => a + b.n, 0), nh: school.reduce((a, b) => a + (b.nh || 0), 0),
-    d: school.reduce((a, b) => a + b.n + (b.nd || 0), 0) };   // distinct: generated copies of one pattern count once
+  return { n: school.reduce((a, b) => a + b.n, 0), nh: school.reduce((a, b) => a + (b.nh || 0), 0) };
 }
 
 /* bank/nh/ for one grade (see above); keep the index and rows for the practice index */
@@ -2773,7 +2772,7 @@ function teachersPage(lang, page, questionBank) {
     teacherTasks(lang, d, packs) +
     '<p class="core-invite">' + spotLink(lang,d,'Tìm bước sai · Gửi liên kết hoặc in phiếu đầu giờ','Spot the error · Share or print a lesson starter') + '</p>' +
     coreSkills.link(lang, null, relDir(d, coreSkills.dir(lang))) +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-public="' + questionBank.questions.length + '" data-distinct="' + (total.d || 0) + '" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-public="' + questionBank.questions.length + '" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +

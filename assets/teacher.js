@@ -58,8 +58,8 @@
 
   /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
   var T2 = vi ? {
-    tqLead: function (n, nh, total, distinct) {
-      return 'Ngân hàng lớp 1–12 có <strong>' + fmtN(distinct || total) + ' câu hỏi khác nhau</strong> để tạo đề' + (distinct && distinct < total ? ' (' + fmtN(total) + ' câu nếu tính cả các câu tự sinh chỉ khác số)' : '') + '. ' +
+    tqLead: function (n, nh, total) {
+      return 'Ngân hàng hiện có <strong>' + fmtN(total) + ' câu hỏi</strong>. ' +
         'Chọn lớp hoặc chọn một kỳ thi riêng trong danh sách trên.';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
@@ -120,7 +120,7 @@
     var mxRow = function (k) { return '<tr' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; };
     app.innerHTML = '<h2>' + T.tqH + '</h2>' +
       '<div class="tool-row"><label class="grow">' + T.grade + ' <select id="tq-grade"><option value="">' + T.pick + '</option></select></label></div>' +
-      '<p class="tool-mini" id="tq-intro">' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0, +app.getAttribute('data-public') || (+app.getAttribute('data-total') + +app.getAttribute('data-nh')), +app.getAttribute('data-distinct') || 0) + '</p>' +
+      '<p class="tool-mini" id="tq-intro">' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0, +app.getAttribute('data-public') || (+app.getAttribute('data-total') + +app.getAttribute('data-nh'))) + '</p>' +
       '<nav id="tq-steps" hidden aria-label="' + (vi ? 'Các bước tạo đề' : 'Test settings') + '">' +
       ['lessons', 'opts', 'way', 'ver'].map(function (id, i) {
         var labels = vi ? ['Bài học', 'Số câu', 'Chọn câu', 'Tạo đề'] : ['Lessons', 'Counts', 'Pick questions', 'Build'];
