@@ -1194,7 +1194,7 @@ function worksheetQuiz(sheet, lang, questions) {
     ? { btn: '✍ Take the test', sum: '✍ Take the test · ' + live.length + ' question' + (live.length > 1 ? 's' : '') + ', marked right here',
       note: written + ' written question' + (written > 1 ? 's are' : ' is') + ' not marked here. Work ' + (written > 1 ? 'them' : 'it') + ' out on paper, then compare with the <a href="#loi-giai">worked solutions</a>.' }
     : { btn: '✍ Làm bài', sum: '✍ Làm bài · ' + live.length + ' câu, chấm điểm ngay trên trang',
-      note: 'Phiếu còn ' + written + ' câu tự luận. Bạn làm ra giấy, rồi so với <a href="#loi-giai">lời giải</a> ở cuối trang nhé.' };
+      note: (sheet.loai === 'de-luyen' ? 'Đề' : 'Phiếu') + ' còn ' + written + ' câu tự luận. ' + (Number(sheet.lop) <= 5 ? 'Em' : 'Bạn') + ' làm ra giấy, rồi so với <a href="#loi-giai">lời giải</a> ở cuối trang nhé.' };
   return {
     button: '<a class="btn btn-ghost paper-live-open no-print" href="#lam-bai">' + T.btn + '</a>',
     box: '<details class="box mini-test paper-live no-print" id="lam-bai"><summary>' + T.sum + '</summary>' + html +
