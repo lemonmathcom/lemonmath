@@ -3,14 +3,19 @@ const fs = require('fs'), path = require('path');
 const {unzipSync} = require('fflate');
 function downloads(midterm) {
 const second = midterm === 2;
-const base = second ? 'vi/giua-hk2/tai-ve' : midterm ? 'vi/giua-hk1/tai-ve' : 'vi/on-hk1/tai-ve';
-const title = second ? 'Đề giữa học kì II môn Toán' : midterm ? 'Đề giữa học kì I môn Toán' : 'Đề cuối học kì I môn Toán';
-const root = path.join(__dirname,second ? 'midterm2-files' : midterm ? 'midterm-files' : 'hki-files');
+const final2 = midterm === 'final2';
+const base = final2 ? 'vi/cuoi-hk2/tai-ve' : second ? 'vi/giua-hk2/tai-ve' : midterm ? 'vi/giua-hk1/tai-ve' : 'vi/on-hk1/tai-ve';
+const title = final2 ? 'Đề cuối học kì II môn Toán' : second ? 'Đề giữa học kì II môn Toán' : midterm ? 'Đề giữa học kì I môn Toán' : 'Đề cuối học kì I môn Toán';
+const root = path.join(__dirname,final2 ? 'final2-files' : second ? 'midterm2-files' : midterm ? 'midterm-files' : 'hki-files');
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const packs = fs.readdirSync(root).filter(id => fs.existsSync(path.join(root,id,'info.json'))).map(id => ({id,...JSON.parse(fs.readFileSync(path.join(root,id,'info.json'),'utf8'))}));
 const anchor = new Map();
 for (const p of packs) p.items.forEach((it,i)=>anchor.set(it.key,p.id+'-'+(i+1)));
 if(second) anchor.set('c64o2u','kn-8');
+if(final2) {
+  anchor.set('wijtsn','vd-10');
+  anchor.set('ijxynl','vd-11');
+}
 const link = code => anchor.has(code) ? '<a href="/'+base+'/#'+anchor.get(code)+'">Tải đề và hướng dẫn chấm · Word, PDF</a>' : '';
 const build = (out,analytics) => {
   const output = path.join(out,base);
@@ -50,7 +55,7 @@ const build = (out,analytics) => {
     (!midterm && g===5?'<p><a href="/vi/on-hk1/toan-5/">60 đề Toán 5 kèm lời giải và hướng dẫn chấm →</a></p>':'')+
     packs.filter(p=>+p.grade===g).map(pack).join('')+'</section>').join('');
   write('index.html',`<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${second ? 'Tải đề giữa học kì II môn Toán và hướng dẫn chấm' : midterm ? 'Tải đề giữa học kì I môn Toán và hướng dẫn chấm' : 'Tải đề cuối học kì I môn Toán lớp 1–12'} | LemonMath</title><link rel="canonical" href="https://lemonmath.com/${base}/">
+<title>${final2 ? 'Tải đề cuối học kì II môn Toán và hướng dẫn chấm' : second ? 'Tải đề giữa học kì II môn Toán và hướng dẫn chấm' : midterm ? 'Tải đề giữa học kì I môn Toán và hướng dẫn chấm' : 'Tải đề cuối học kì I môn Toán lớp 1–12'} | LemonMath</title><link rel="canonical" href="https://lemonmath.com/${base}/">
 <style>*{box-sizing:border-box}body{background:#f5f8f6;color:#15332e;font:16px/1.55 system-ui;margin:0}main{max-width:1060px;margin:auto;padding:24px 16px 90px}
 h1{font-size:clamp(26px,4vw,40px);line-height:1.2;margin-bottom:12px}h2{margin:36px 0 10px}h3{margin:0;padding:16px;background:#154e43;color:white;font-size:18px}
 a{color:#006351;font-weight:650}article{background:white;border-radius:14px;overflow:hidden;border:1px solid #cdded7;margin-bottom:20px}
@@ -60,6 +65,7 @@ nav{display:flex;gap:8px;flex-wrap:wrap}nav a,span a{display:inline-block;paddin
 <body><main><a href="/vi/tai-lieu/">← Thư viện LemonMath</a><h1>${title}</h1>
 <p><a href="${midterm ? '/vi/on-hk1/tai-ve/' : '/vi/giua-hk1/tai-ve/'}">${midterm ? 'Tải đề cuối học kì I' : 'Tải đề giữa học kì I'} →</a></p>
 ${second ? '<p><a href="/vi/giua-hk1/tai-ve/">Tải đề giữa học kì I →</a></p><p>Với các tuyển tập từ PDF, trang đầu mỗi đề ghi điểm từng câu. Một số đoạn văn, công thức và hình vẽ trong bản Word được giữ dưới dạng ảnh để bảo toàn bố cục gốc.</p>' : '<p><a href="/vi/giua-hk2/tai-ve/">Tải đề giữa học kì II →</a></p>'}
+${final2 ? '<p>Trong các tuyển tập, xem trang đầu mỗi đề để biết điểm từng câu. Với tài liệu chuyển từ PDF, một số đoạn văn, biểu thức và hình vẽ trong Word được giữ ở dạng ảnh. Ưu tiên dùng thang điểm hiệu chỉnh của LemonMath khi bản gốc ghi khác.</p>' : '<p><a href="/vi/cuoi-hk2/tai-ve/">Tải đề cuối học kì II →</a></p>'}
 <p>Chọn lớp để tải đề học sinh hoặc lời giải dành cho giáo viên. Mỗi đề có thang điểm 10. Bản Word có thể chỉnh sửa, bản PDF dùng để in khổ A4.</p>
 <p>Hướng dẫn chấm do LemonMath biên soạn để tham khảo. Một số hình và biểu thức toán trong Word được giữ dưới dạng ảnh theo bản gốc.</p>
 <nav>${grades.map(g=>'<a href="#lop-'+g+'">Lớp '+g+'</a>').join('')}</nav>${content}</main>${analytics}</body></html>`);
@@ -78,6 +84,8 @@ const end = downloads(false);
 const mid = downloads(true);
 const mid2 = downloads(2);
 exports.buildSecondMidterm = mid2.build;
-exports.link = code => end.link(code) || mid.link(code) || mid2.link(code);
+const final2 = downloads('final2');
+exports.buildFinal2 = final2.build;
+exports.link = code => end.link(code) || mid.link(code) || mid2.link(code) || final2.link(code);
 exports.build = end.build;
 exports.buildMidterm = mid.build;

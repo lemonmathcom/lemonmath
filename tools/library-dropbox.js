@@ -307,7 +307,18 @@ function renderDropboxPage(lang, page) {
           'Lớp 09/TUYỂN TẬP ĐỀ GIỮA KÌ 2 TOÁN 9.pdf':'hn-9',
           'Lớp 10/10-de-kiem-tra-giua-hoc-ki-2-toan-10-ket-noi-tri-thuc-voi-cuoc-song.pdf':'kn-10'
         })[file.path.normalize('NFC')];
-        const online = (secondPack ? ' <a href="/vi/giua-hk2/tai-ve/#'+secondPack+'">Tải đề và lời giải có thang điểm · Word, PDF</a>' : '') + updatedMidterm + digitized.map((sheet) => {
+        const finalPack = vi && ({
+          "Lớp 07/thuvienhoclieu.com-Bo-10-de-on-tap-cuoi-HK2-Toan-7-nam-25-26.docx": "on-7",
+          "Lớp 09/thuvienhoclieu.com-Bo-15-De-kiem-tra-cuoi-HK2-Toan-9-CTM-2025-co-dap-an-ma-tran-dac-ta.docx": "on-9",
+          "Lớp 10/10-de-on-tap-cuoi-hoc-ki-2-toan-10-ket-noi-tri-thuc-voi-cuoc-song-70-tn-30-tl.pdf": "kn-10",
+          "Lớp 10/bo-de-kiem-tra-cuoi-ky-2-toan-10-knttvcs-nam-hoc-2024-2025.pdf": "tt-10",
+          "Lớp 10/thuvienhoclieu.com-Bo-10-de-kiem-tra-HK2-Toan-10-nam-25-26.docx": "on-10",
+          "Lớp 11/thuvienhoclieu.com-Bo-10-de-kiem-tra-HK2-Toan-11-nam-25-26. Đăng.1.docx": "kt-11",
+          "Lớp 11/thuvienhoclieu.com-Bo-10-de-kiem-tra-HK2-Toan-11-nam-25-26. Đăng.docx": "kt-11",
+          "Lớp 11/thuvienhoclieu.com-Bo-10-de-on-tap-HK2-Toan-11-nam-25-26.docx": "on-11",
+          "Lớp 11/thuvienhoclieu.com-Bo-de-kiem-tra-cuoi-HK2-Toan-11-CTM-2025.docx": "ct-11"
+})[file.path.normalize('NFC')];
+        const online = (finalPack ? ' <a href="/vi/cuoi-hk2/tai-ve/#'+finalPack+'">Tải đề và lời giải có thang điểm · Word, PDF</a>' : '') + (secondPack ? ' <a href="/vi/giua-hk2/tai-ve/#'+secondPack+'">Tải đề và lời giải có thang điểm · Word, PDF</a>' : '') + updatedMidterm + digitized.map((sheet) => {
         const label = digitized.length === 1
           ? (vi ? 'Xem bản số hóa' : 'View digitized version')
           : sheet.tieu_de;
