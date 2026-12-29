@@ -1109,7 +1109,7 @@ function schoolPapers() {
 function libraryPage(lang, bank) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
-    (lang === 'vi' ? '<p><a class="btn" href="/vi/giua-hk2/tai-ve/">Tải đề giữa học kì II và hướng dẫn chấm · Word, PDF, ZIP</a> <a class="btn" href="/vi/giua-hk1/tai-ve/">Tải đề giữa học kì I và hướng dẫn chấm · Word, PDF, ZIP</a> <a class="btn" href="/vi/on-hk1/tai-ve/">Tải đề cuối học kì I lớp 1–12 và hướng dẫn chấm · Word, PDF, ZIP</a></p>' + schoolPaperLinks() : '') + renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
+    (lang === 'vi' ? '<p><a class="btn" href="/vi/cuoi-hk2/tai-ve/">Tải đề cuối học kì II và hướng dẫn chấm · Word, PDF, ZIP</a> <a class="btn" href="/vi/giua-hk2/tai-ve/">Tải đề giữa học kì II và hướng dẫn chấm · Word, PDF, ZIP</a> <a class="btn" href="/vi/giua-hk1/tai-ve/">Tải đề giữa học kì I và hướng dẫn chấm · Word, PDF, ZIP</a> <a class="btn" href="/vi/on-hk1/tai-ve/">Tải đề cuối học kì I lớp 1–12 và hướng dẫn chấm · Word, PDF, ZIP</a></p>' + schoolPaperLinks() : '') + renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
       relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'), bank.papers);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
@@ -1342,6 +1342,7 @@ function newBox(lang, d, latestCount, totalCount) {
   const viOnly = vi ? '' : 'vi';
   for (const doc of recentSchoolDocs()) add(doc.date, doc.title + ' + đáp án', doc.href, viOnly);
   const hki = hkiPaperCount();
+  add(updated('tools/hki-downloads.js'), 'Đề cuối học kì II môn Toán · Word, PDF và hướng dẫn chấm', '/vi/cuoi-hk2/tai-ve/', viOnly);
   add(updated('tools/hki-downloads.js'), 'Đề giữa học kì II môn Toán · Word, PDF và hướng dẫn chấm', '/vi/giua-hk2/tai-ve/', viOnly);
   add(updated('tools/hki-downloads.js'), 'Đề giữa học kì I môn Toán · Word, PDF và hướng dẫn chấm', '/vi/giua-hk1/tai-ve/', viOnly);
   if (hki) add(updated('tools/hki-downloads.js'), hki + ' đề cuối học kì I Toán lớp 1–12 · Word, PDF + đáp án', '/vi/on-hk1/tai-ve/', viOnly);
@@ -3708,6 +3709,7 @@ async function main() {
   urls.push(...require('./hn18/render').sitemap(OUT));
   stackLatePages('vi/on-hk1');
   urls.push({lang:'vi', dir:require('./hki-downloads').build(OUT, ANALYTICS), altDir:null});
+  urls.push({lang:'vi', dir:require('./hki-downloads').buildFinal2(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildSecondMidterm(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildMidterm(OUT, ANALYTICS), altDir:null});
   for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap
