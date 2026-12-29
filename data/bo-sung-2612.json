@@ -817,6 +817,814 @@
      }
     }
    }
+  },
+  "hhhtma": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Hướng Hóa · Đề 1",
+   "href": "/vi/tai-lieu/toan-10-hk1-huong-hoa-2026-2027-de-1/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     6
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl4": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl5": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl6": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "hhhtmb": {
+   "grade": 11,
+   "title": "Luyện cuối kỳ I Toán 11 · Hướng Hóa · Đề 2",
+   "href": "/vi/tai-lieu/toan-11-hk1-huong-hoa-2026-2027-de-2/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     6
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl4": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl5": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl6": {
+      "points": "0,5",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "hhhtmc": {
+   "grade": 12,
+   "title": "Luyện cuối kỳ I Toán 12 · Hướng Hóa · Đề 3",
+   "href": "/vi/tai-lieu/toan-12-hk1-huong-hoa-2026-2027-de-3/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (4 điểm)",
+     4
+    ],
+    [
+     "Phần III. Trả lời ngắn (3 điểm)",
+     6
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf3": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf4": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa5": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa6": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     }
+    }
+   }
+  },
+  "qvhtma": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Quế Võ 2 · Đề 4",
+   "href": "/vi/tai-lieu/toan-10-hk1-que-vo-2-2026-2027-de-4/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "qvhtmb": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Quế Võ 2 · Đề 5",
+   "href": "/vi/tai-lieu/toan-10-hk1-que-vo-2-2026-2027-de-5/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "qvhtmc": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Quế Võ 2 · Đề 6",
+   "href": "/vi/tai-lieu/toan-10-hk1-que-vo-2-2026-2027-de-6/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "qvhtmd": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Quế Võ 2 · Đề 7",
+   "href": "/vi/tai-lieu/toan-10-hk1-que-vo-2-2026-2027-de-7/",
+   "info": "LemonMath biên soạn theo cấu trúc đề tham khảo · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước theo hướng dẫn chấm được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -12375,6 +13183,3018 @@
    "options": [],
    "answer": "$M ∈ \\{A;H\\}, T = 392 \\,\\mathrm{cm}^2$",
    "solution": "Áp dụng công thức trung tuyến cho $MBC$ với trung điểm $H$ được $MB^2 + MC^2 = 2MH^2 + 2HB^2$. Tiếp tục dùng công thức trung điểm, $MA^2 + MH^2 = 2MI^2 + AH^2/2$. Có $HB = 7, AH^2 = 147$ nên $T = 4MI^2 + 245$. Trên đoạn đã cho, $MI ≤ AH/2$ nên $T ≤ 392 \\,\\mathrm{cm}^2$. Hai đầu mút $A$ và $H$ là toàn bộ vị trí đạt dấu bằng.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Điểm thuộc nửa mặt phẳng",
+   "skill": "Điểm thuộc nửa mặt phẳng",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào thỏa $3x + 4y > 6$?",
+   "options": [
+    "$(2;0)$",
+    "$(1;1)$",
+    "$(-1;1)$",
+    "$(0;1)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $(1;1)$ được $3+4=7$. Ba giá trị còn lại không vượt quá $6$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Côsin góc đặc biệt",
+   "skill": "Côsin góc đặc biệt",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\cos 120^\\circ $.",
+   "options": [
+    "$0$",
+    "$-1$",
+    "$-1/2$",
+    "$1$"
+   ],
+   "answer": "C",
+   "solution": "Dùng góc chuẩn và dấu của hoành độ trên đường tròn đơn vị, $\\cos 120^\\circ  = -1/2$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Cạnh đối diện góc vuông",
+   "skill": "Cạnh đối diện góc vuông",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $ABC$ có $AB = 9, AC = 12$ và $A = 90^\\circ $. Tính $BC$.",
+   "options": [
+    "$21$",
+    "$3$",
+    "$15$",
+    "$12$"
+   ],
+   "answer": "C",
+   "solution": "Theo Pythagore, $BC = \\sqrt{9^2 + 12^2} = 15$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Bán kính ngoại tiếp",
+   "skill": "Bán kính ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $PQR$, cạnh $QR$ dài $3$ cm và $P = 30^\\circ $. Bán kính đường tròn ngoại tiếp bằng bao nhiêu cm?",
+   "options": [
+    "$4$",
+    "$6$",
+    "$3$",
+    "$3/2$"
+   ],
+   "answer": "C",
+   "solution": "Định lý sin cho $R = QR/(2 \\sin P) = 3/(2 \\cdot  0{,}5) = 3$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Dịch chuyển liên tiếp",
+   "skill": "Dịch chuyển liên tiếp",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $P$ đi đến $Q$ rồi đến $R$. Với $P(-3;4)$ và $R(3;-3)$, tọa độ vectơ dịch chuyển tổng cộng là gì?",
+   "options": [
+    "$(6;7)$",
+    "$(6;-7)$",
+    "$(-6;7)$",
+    "$(0;1)$"
+   ],
+   "answer": "B",
+   "solution": "Điểm trung gian triệt tiêu. Lấy tọa độ cuối trừ tọa độ đầu được $(6;-7)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Độ dài bội vectơ",
+   "skill": "Độ dài bội vectơ",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ $u$ dài $4$. Vectơ $-3u$ dài bao nhiêu?",
+   "options": [
+    "$7$",
+    "$4$",
+    "$-12$",
+    "$12$"
+   ],
+   "answer": "D",
+   "solution": "Độ dài nhân với giá trị tuyệt đối của hệ số, được $3 \\cdot  4 = 12$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Trung vị mẫu lẻ",
+   "skill": "Trung vị mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm trung vị của mẫu $13; 15; 9; 12; 11; 9; 15$.",
+   "options": [
+    "$12$",
+    "$13$",
+    "$9$",
+    "$14$"
+   ],
+   "answer": "A",
+   "solution": "Dãy tăng là $9; 9; 11; 12; 13; 15; 15$ nên số thứ tư bằng $12$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Độ phân tán",
+   "skill": "Độ phân tán",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu $3; 4; 10; 13$ có khoảng biến thiên bằng bao nhiêu?",
+   "options": [
+    "$10$",
+    "$3$",
+    "$4$",
+    "$13$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $R = 13 - 3 = 10$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Phủ định lượng từ",
+   "skill": "Phủ định lượng từ",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phủ định của $\\forall x ∈ \\mathbb R, x^2 + x ≥ 0$ là gì?",
+   "options": [
+    "$\\forall x ∈ \\mathbb R, x^2 + x = 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + x < 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + x < 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + x ≥ 0$"
+   ],
+   "answer": "B",
+   "solution": "Đổi $\\forall $ thành $\\exists $ và đổi $≥$ thành $<$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Sai số tuyệt đối",
+   "skill": "Sai số tuyệt đối",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị thật là $8{,}41$, số gần đúng là $8{,}5$. Tìm sai số tuyệt đối.",
+   "options": [
+    "$0{,}01$",
+    "$0{,}09$",
+    "$0{,}05$",
+    "$0{,}9$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $8{,}50 - 8{,}41 = 0{,}09$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Tọa độ trung điểm",
+   "skill": "Tọa độ trung điểm",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm trung điểm của đoạn nối $A(-3;7)$ và $B(5;1)$.",
+   "options": [
+    "$(1;4)$",
+    "$(-1;4)$",
+    "$(4;-3)$",
+    "$(2;8)$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $M((-3+5)/2;(7+1)/2) = M(1;4)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Miền tam giác",
+   "skill": "Miền tam giác",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong miền $x ≥ 0, y ≥ 0, x + y ≤ 6$, giá trị lớn nhất của $2x + y$ là bao nhiêu?",
+   "options": [
+    "$9$",
+    "$6$",
+    "$12$",
+    "$18$"
+   ],
+   "answer": "C",
+   "solution": "Có $2x+y ≤ 2(x+y) ≤ 12$ và dấu bằng tại $(6;0)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Ba điểm trong mặt phẳng",
+   "skill": "Ba điểm trong mặt phẳng",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A(0;0)$, $B(9;0)$ và $C(0;12)$. Xét các nhận định.",
+   "options": [
+    "$AB = 10$",
+    "$AC = 12$",
+    "$BC = 15$",
+    "$AB^2 + AC^2 = 216$"
+   ],
+   "answer": "FTTF",
+   "solution": "a) Từ hoành độ có $AB = 9$. b) Từ tung độ có $AC = 12$. c) Pythagore cho $BC = 15$. d) Tổng bình phương bằng $225$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Tích vô hướng trong tam giác",
+   "skill": "Tích vô hướng trong tam giác",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho hai vectơ $u = (2;-1)$ và $v = (1;2)$. Đặt $w = u + v$.",
+   "options": [
+    "$u \\cdot  v = 0$",
+    "$w = (3;-3)$",
+    "$w \\cdot  w = 10$",
+    "$u \\cdot  w = 6$"
+   ],
+   "answer": "TFTF",
+   "solution": "Ta có $a) 2 - 2 = 0; b) w = (3;1); c) 3^2 + 1^2 = 10; d) 2 \\cdot  3 - 1 = 5$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm vectơ",
+   "skill": "Đếm vectơ",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có $6$ điểm phân biệt thẳng hàng. Có bao nhiêu cặp có thứ tự gồm hai điểm khác nhau dùng làm điểm đầu và cuối vectơ?",
+   "options": [],
+   "answer": "30",
+   "solution": "Chọn điểm đầu rồi điểm cuối khác nó, có $6 \\cdot  5 = 30$ cách.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Độ chính xác phép đo",
+   "skill": "Độ chính xác phép đo",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Chiều dài ghi là $240 ± 0{,}6$ cm. Tìm cận trên của sai số tương đối theo phần trăm, lấy mẫu số là số đo ghi được.",
+   "options": [],
+   "answer": "0,25",
+   "solution": "Ta có $0{,}6/240 \\cdot  100 = 0{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hợp lực",
+   "skill": "Hợp lực",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai lực vuông góc có độ lớn $16$ N và $30$ N. Tính độ lớn hợp lực theo N.",
+   "options": [],
+   "answer": "34",
+   "solution": "Ta có $\\sqrt{16^2 + 30^2} = 34$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Điểm trung bình",
+   "skill": "Điểm trung bình",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba nhóm có $4;8;4$ học sinh, lần lượt đạt $6;7;10$ điểm mỗi em. Tính điểm trung bình chung.",
+   "options": [],
+   "answer": "7,5",
+   "solution": "Ta có $(4 \\cdot  6 + 8 \\cdot  7 + 4 \\cdot  10)/16 = 7{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Giao hai tập",
+   "skill": "Giao hai tập",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $A ∩ B, A = [-4;6), B = (1;9]$.",
+   "options": [],
+   "answer": "$(1;6)$",
+   "solution": "Phải đồng thời có $-4 ≤ x < 6$ và $1 < x ≤ 9$. Hai đầu mút bị loại, vậy $A ∩ B = (1;6)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Tìm đỉnh thứ tư",
+   "skill": "Tìm đỉnh thứ tư",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình bình hành $ABCD$ có $A(1;2), B(4;3), C(6;8)$. Tìm $D$.",
+   "options": [],
+   "answer": "$D(3;7)$",
+   "solution": "Ta có $D = A + C - B$. Ta có $D(1+6-4;2+8-3) = D(3;7)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Góc giữa hai hướng",
+   "skill": "Góc giữa hai hướng",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm góc giữa các vectơ $(3;4)$ và $(4;-3)$.",
+   "options": [],
+   "answer": "$90^\\circ $",
+   "solution": "Ta có $3 \\cdot  4 + 4 \\cdot  (-3) = 0$. Hai vectơ khác không vuông góc nên góc bằng $90^\\circ $.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tl4",
+   "type": "tl",
+   "title": "Điểm gần nhất",
+   "skill": "Điểm gần nhất",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên trục hoành tìm điểm gần $P(5;-8)$ nhất và tính khoảng cách nhỏ nhất.",
+   "options": [],
+   "answer": "$M(5;0), PM = 8$",
+   "solution": "Ta có $M(x;0), PM^2 = (x - 5)^2 + 64$. Bình phương nhỏ nhất khi $x = 5$, suy ra $M(5;0), PM = 8$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tl5",
+   "type": "tl",
+   "title": "Tứ phân vị",
+   "skill": "Tứ phân vị",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính khoảng tứ phân vị của $2;4;6;7;9;10;12;15$.",
+   "options": [],
+   "answer": "$6$",
+   "solution": "Ta có $Q_1 = (4+6)/2 = 5, Q_3 = (10+12)/2 = 11$. Ta có $11 - 5 = 6$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtma",
+   "anchor": "tl6",
+   "type": "tl",
+   "title": "Độ ổn định",
+   "skill": "Độ ổn định",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "So sánh độ ổn định theo phương sai của hai dãy $A: 6;8;10$ và $B: 7;8;9$.",
+   "options": [],
+   "answer": "$8/3 > 2/3$",
+   "solution": "Cả hai cùng trung bình $8$. Tổng bình phương độ lệch là $8;2$. Chia cho ba được $8/3 > 2/3$. Dãy thứ hai ổn định hơn.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Chu kỳ cơ bản",
+   "skill": "Chu kỳ cơ bản",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chu kỳ dương nhỏ nhất của $y = sin(4x)$ là bao nhiêu?",
+   "options": [
+    "$\\pi /2$",
+    "$\\pi $",
+    "$2\\pi $",
+    "$\\pi /4$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $T = 2\\pi /4 = \\pi /2$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Nghiệm lượng giác",
+   "skill": "Nghiệm lượng giác",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên $(0;\\pi )$, nghiệm của $\\tan x = -1$ là gì?",
+   "options": [
+    "$\\pi /2$",
+    "$\\pi /4$",
+    "$\\pi /3$",
+    "$3\\pi /4$"
+   ],
+   "answer": "D",
+   "solution": "Tang âm ở góc phần tư thứ hai với góc chuẩn $\\pi /4$ nên $x = 3\\pi /4$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Số hạng của dãy",
+   "skill": "Số hạng của dãy",
+   "lesson": "g11/sequences-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $u(n) = n^2 - 3n$. Tính $u(7)$.",
+   "options": [
+    "$49$",
+    "$28$",
+    "$21$",
+    "$35$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $49 - 21 = 28$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Công bội",
+   "skill": "Công bội",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cấp số nhân có $u_2 = -6, u_3 = 18$. Tìm công bội.",
+   "options": [
+    "$12$",
+    "$-3$",
+    "$3$",
+    "$-12$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $q = 18/(-6) = -3$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Cạnh song song",
+   "skill": "Cạnh song song",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong lăng trụ $ABC.A'B'C'$, cạnh nào song song với $AB$?",
+   "options": [
+    "$BC$",
+    "$A'B'$",
+    "$AA'$",
+    "$CC'$"
+   ],
+   "answer": "B",
+   "solution": "Hai cạnh đối của hình bình hành $ABB'A'$ song song.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Đường thẳng song song mặt phẳng",
+   "skill": "Đường thẳng song song mặt phẳng",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $SABC$, $M,N$ là trung điểm của $SA,SB$. Đường nào song song với $(ABC)$?",
+   "options": [
+    "$BC$",
+    "$SA$",
+    "$MN$",
+    "$SC$"
+   ],
+   "answer": "C",
+   "solution": "Đường trung bình $MN$ song song với $AB$ và nằm ngoài mặt đáy.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Các mặt của hình hộp",
+   "skill": "Các mặt của hình hộp",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình hộp có bao nhiêu cặp mặt đối song song?",
+   "options": [
+    "$6$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
+   "answer": "C",
+   "solution": "Sáu mặt ghép từng đôi đối diện, được $3$ cặp.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Phép chiếu song song",
+   "skill": "Phép chiếu song song",
+   "lesson": "g11/parallel-projection",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đoạn $AB$ có trung điểm $M$. Hình chiếu song song của hai đầu cách nhau $18$ cm. Ảnh của trung điểm cách ảnh đầu thứ nhất bao nhiêu cm?",
+   "options": [
+    "$36$",
+    "$9$",
+    "$6$",
+    "$18$"
+   ],
+   "answer": "B",
+   "solution": "Phép chiếu bảo toàn trung điểm nên khoảng cách là $18/2 = 9$ cm.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Giới hạn của dãy hữu tỉ",
+   "skill": "Giới hạn của dãy hữu tỉ",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\lim (5n^2 + n)/(2n^2 + 1), n \\to  +\\infty $.",
+   "options": [
+    "$5$",
+    "$5/2$",
+    "$0$",
+    "$2/5$"
+   ],
+   "answer": "B",
+   "solution": "Chia cả tử và mẫu cho $n^2$ rồi lấy giới hạn được $5/2$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Điểm gián đoạn",
+   "skill": "Điểm gián đoạn",
+   "lesson": "g11/continuity",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm $y = (x + 3)/(2x - 8)$ gián đoạn tại hoành độ nào?",
+   "options": [
+    "$4$",
+    "$-3$",
+    "$8$",
+    "$-4$"
+   ],
+   "answer": "A",
+   "solution": "Mẫu triệt tiêu khi $x = 4$, tử khác không.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Công thức cộng",
+   "skill": "Công thức cộng",
+   "lesson": "g11/trig-formulas",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\sin 75^\\circ $.",
+   "options": [
+    "$(\\sqrt{6} - \\sqrt{2})/4$",
+    "$1/2$",
+    "$(\\sqrt{6} + \\sqrt{2})/4$",
+    "$\\sqrt{3}/2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $sin(45^\\circ  + 30^\\circ ) = \\sin 45^\\circ  \\cos 30^\\circ  + \\cos 45^\\circ  \\sin 30^\\circ  = (\\sqrt{6} + \\sqrt{2})/4$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Cấp số cộng",
+   "skill": "Cấp số cộng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cấp số cộng có $u_1 = 17$, công sai $d = -2$. Tìm $u₉$.",
+   "options": [
+    "$1$",
+    "$3$",
+    "$33$",
+    "$-1$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $17 - 8 \\cdot  2 = 1$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Quan hệ trong hình lập phương",
+   "skill": "Quan hệ trong hình lập phương",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Trong hình lập phương $ABCD.A'B'C'D'$, xét các quan hệ sau.",
+   "options": [
+    "$AB \\parallel  C'D'$",
+    "$AC \\parallel  BD$",
+    "$AA' \\perp  AB$",
+    "$AB \\parallel  (ABB'A')$"
+   ],
+   "answer": "TFTF",
+   "solution": "a) Hai cạnh cùng phương và phân biệt. b) Hai đường chéo đáy cắt nhau. c) Hai cạnh kề trên mặt vuông vuông góc. d) Cạnh đã cho nằm trong mặt phẳng.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Giới hạn và liên tục",
+   "skill": "Giới hạn và liên tục",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Với $f(x) = (x^2 - 9)/(x - 3)$ khi $x ≠ 3$ và $f(3) = 5$, xét các nhận định.",
+   "options": [
+    "$f(0) = 3$",
+    "$\\lim f(x) = 5 (x \\to  3)$",
+    "$f(3) = 6$",
+    "$f(4) = 7$"
+   ],
+   "answer": "TFFT",
+   "solution": "Ngoài $x = 3$, rút gọn được $f(x) = x + 3$. Do đó hai giá trị tại không và bốn là $3;7$. Giới hạn bằng $6$ còn giá trị tại ba là $5$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Trung vị ghép nhóm",
+   "skill": "Trung vị ghép nhóm",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba lớp $[0;10), [10;20), [20;30)$ có tần số $4;12;4$. Ước lượng trung vị bằng nội suy.",
+   "options": [],
+   "answer": "15",
+   "solution": "Ta có $10 + (10 - 4) \\cdot  10/12 = 15$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đếm cạnh hình chóp",
+   "skill": "Đếm cạnh hình chóp",
+   "lesson": "g11/lines-planes-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình chóp đáy lục giác có bao nhiêu cạnh?",
+   "options": [],
+   "answer": "12",
+   "solution": "Sáu cạnh đáy và sáu cạnh bên cho tổng $12$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Giới hạn căn thức",
+   "skill": "Giới hạn căn thức",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính $\\lim (\\sqrt{n^2 + 12n} - n), n \\to  +\\infty $.",
+   "options": [],
+   "answer": "6",
+   "solution": "Nhân liên hợp rồi chia cho $n$ được $12/(\\sqrt{1 + 12/n} + 1) \\to  6$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Ba mặt phẳng song song",
+   "skill": "Ba mặt phẳng song song",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba mặt phẳng song song cắt hai thanh theo thứ tự tại $A,B,C$ và $D,E,F$. Biết $AB = 12, BC = 20, DE = 9$ cm. Tính $EF$ theo cm.",
+   "options": [],
+   "answer": "15",
+   "solution": "Theo định lý Thalès, $EF = 9 \\cdot  20/12 = 15$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Đường trung bình trong không gian",
+   "skill": "Đường trung bình trong không gian",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, hai điểm $P,Q$ là trung điểm của $AC,AD$. Chứng minh $PQ \\parallel  (BCD)$.",
+   "options": [],
+   "answer": "$PQ \\parallel  (BCD)$",
+   "solution": "Trong tam giác $ACD$, đường trung bình cho $PQ \\parallel  CD$. Đường $CD$ nằm trong mặt phẳng đích còn $P$ không thuộc mặt phẳng đó. Suy ra điều phải chứng minh.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Khử nhân tử",
+   "skill": "Khử nhân tử",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính $\\lim (x^2 - 16)/(x - 4), x \\to  4$.",
+   "options": [],
+   "answer": "$8$",
+   "solution": "Ta có $x^2 - 16 = (x - 4)(x + 4)$. Khi $x ≠ 4$ rút gọn còn $x + 4$, giới hạn là $8$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Giao tuyến qua trung điểm",
+   "skill": "Giao tuyến qua trung điểm",
+   "lesson": "g11/lines-planes-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tứ diện $SABC$. Gọi $M,N$ là trung điểm của $SA,SB$ và $P$ là trung điểm của $SC$. Tìm giao tuyến của $(MNP)$ với $(SAC)$.",
+   "options": [],
+   "answer": "$MP$",
+   "solution": "Hai điểm phân biệt $M,P$ cùng nằm trong hai mặt phẳng. Vì $N$ không nằm trong $(SAC)$, hai mặt phẳng phân biệt. Giao tuyến là $MP$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tl4",
+   "type": "tl",
+   "title": "Tỉ số qua phép chiếu",
+   "skill": "Tỉ số qua phép chiếu",
+   "lesson": "g11/parallel-projection",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Điểm $I$ trong đoạn $MN$ thỏa $MI = 3IN$. Phép chiếu song song biến đoạn thành đoạn dài $28$ cm. Tính độ dài ảnh của $IN$.",
+   "options": [],
+   "answer": "$7 cm$",
+   "solution": "Ta có $IN/MN = 1/4$. Tỉ số được bảo toàn nên độ dài là $28/4 = 7$ cm.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tl5",
+   "type": "tl",
+   "title": "Tổng vô hạn",
+   "skill": "Tổng vô hạn",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính $18 + 6 + 2 + 2/3 + \\ldots $.",
+   "options": [],
+   "answer": "$27$",
+   "solution": "Đây là cấp số nhân với $q = 1/3$ có trị tuyệt đối nhỏ hơn một. Ta có $S = 18/(1 - 1/3) = 27$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmb",
+   "anchor": "tl6",
+   "type": "tl",
+   "title": "Dãy diện tích",
+   "skill": "Dãy diện tích",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình vuông đầu có cạnh $8$ cm. Mỗi lần nối các trung điểm để tạo hình vuông tiếp theo. Tính tổng diện tích vô hạn, kể cả hình đầu.",
+   "options": [],
+   "answer": "$128 \\,\\mathrm{cm}^2$",
+   "solution": "Hai đường chéo hình mới bằng cạnh hình cũ nên diện tích giảm một nửa. Ta có $S = 64/(1 - 1/2) = 128 \\,\\mathrm{cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Khoảng nghịch biến",
+   "skill": "Khoảng nghịch biến",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $f'(x) = (x + 3)(x - 2)$. Hàm số nghịch biến trên khoảng nào?",
+   "options": [
+    "$(-6;-3)$",
+    "$(-3;2)$",
+    "$(-4;4)$",
+    "$(2;5)$"
+   ],
+   "answer": "B",
+   "solution": "Đạo hàm âm giữa hai nghiệm $-3$ và $2$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Giá trị cực tiểu",
+   "skill": "Giá trị cực tiểu",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giá trị cực tiểu của $y = x³ - 12x + 1$.",
+   "options": [
+    "$17$",
+    "$2$",
+    "$-2$",
+    "$-15$"
+   ],
+   "answer": "D",
+   "solution": "Đạo hàm $3x^2 - 12$ đổi dấu âm sang dương tại $x = 2$. Thay vào được $8 - 24 + 1 = -15$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Tâm đối xứng",
+   "skill": "Tâm đối xứng",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị $y = 4 + 3/(x + 2)$ có tâm đối xứng nào?",
+   "options": [
+    "$(2;4)$",
+    "$(4;-2)$",
+    "$(-2;3)$",
+    "$(-2;4)$"
+   ],
+   "answer": "D",
+   "solution": "Hai tiệm cận $x = -2$ và $y = 4$ cắt nhau tại tâm $(-2;4)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Tiệm cận ngang",
+   "skill": "Tiệm cận ngang",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tiệm cận ngang của $y = (6x - 1)/(3x + 5)$.",
+   "options": [
+    "$y = 2$",
+    "$y = 6$",
+    "$y = -1/5$",
+    "$x = 2$"
+   ],
+   "answer": "A",
+   "solution": "Tỉ số hệ số bậc cao nhất bằng $6/3 = 2$ nên tiệm cận ngang là $y = 2$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Đường chéo khối lập phương",
+   "skill": "Đường chéo khối lập phương",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khối lập phương cạnh $7$ có đường chéo dài bao nhiêu?",
+   "options": [
+    "$14$",
+    "$7\\sqrt{2}$",
+    "$21$",
+    "$7\\sqrt{3}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\sqrt{7^2 + 7^2 + 7^2} = 7\\sqrt{3}$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Tổng ba vectơ",
+   "skill": "Tổng ba vectơ",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ba vectơ đôi một vuông góc dài $2;3;6$. Tính độ dài tổng của chúng.",
+   "options": [
+    "$49$",
+    "$7$",
+    "$5$",
+    "$11$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\sqrt{2^2 + 3^2 + 6^2} = 7$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Đường trung bình tứ diện",
+   "skill": "Đường trung bình tứ diện",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, hai trung điểm của $AB, AC$ cách nhau $11$ cm. Tính $BC$ theo cm.",
+   "options": [
+    "$33$",
+    "$11$",
+    "$44$",
+    "$22$"
+   ],
+   "answer": "D",
+   "solution": "Đường trung bình bằng nửa cạnh đối nên $BC = 2 \\cdot  11 = 22$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Góc giữa vectơ đối",
+   "skill": "Góc giữa vectơ đối",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $v$ khác vectơ không. Góc giữa $4v$ và $-7v$ là bao nhiêu?",
+   "options": [
+    "$0^\\circ $",
+    "$60^\\circ $",
+    "$180^\\circ $",
+    "$90^\\circ $"
+   ],
+   "answer": "C",
+   "solution": "Hai hệ số trái dấu nên hai hướng đối nhau, góc bằng $180^\\circ $.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Tích vô hướng không gian",
+   "skill": "Tích vô hướng không gian",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $u = (1;-2;3)$ và $v = (4;5;-1)$, tính $u \\cdot  v$.",
+   "options": [
+    "$-3$",
+    "$9$",
+    "$17$",
+    "$-9$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $4 - 10 - 3 = -9$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Trung điểm không gian",
+   "skill": "Trung điểm không gian",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đoạn nối $(2;5;-4)$ và $(6;-1;8)$ có trung điểm nào?",
+   "options": [
+    "$(2;-3;6)$",
+    "$(4;2;2)$",
+    "$(4;3;2)$",
+    "$(8;4;4)$"
+   ],
+   "answer": "B",
+   "solution": "Trung bình từng tọa độ cho $(8/2;4/2;4/2) = (4;2;2)$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Khoảng biến thiên ghép nhóm",
+   "skill": "Khoảng biến thiên ghép nhóm",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các lớp có số liệu là $[12;17), [17;22), [22;27)$. Tìm khoảng biến thiên ghép nhóm.",
+   "options": [
+    "$15$",
+    "$5$",
+    "$27$",
+    "$10$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $27 - 12 = 15$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Phương sai ghép nhóm",
+   "skill": "Phương sai ghép nhóm",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai lớp $[0;6), [6;12)$ có tần số bằng nhau. Tính phương sai theo giá trị đại diện.",
+   "options": [
+    "$9$",
+    "$3$",
+    "$18$",
+    "$6$"
+   ],
+   "answer": "A",
+   "solution": "Trung điểm $3;9$ có trung bình $6$. Hai bình phương độ lệch cùng bằng $9$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Khảo sát đa thức",
+   "skill": "Khảo sát đa thức",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Xét $f(x) = x³ - 3x^2 + 4$ trên $[-1;3]$.",
+   "options": [
+    "$f'(x) = 3x(x - 2)$",
+    "$f(-1) = 2$",
+    "$min f = 0$",
+    "$max f = 5$"
+   ],
+   "answer": "TFTF",
+   "solution": "Đạo hàm là $3x(x - 2)$. Tại hai đầu mút và hai điểm dừng theo thứ tự $-1;0;2;3$, giá trị là $0;4;0;4$. Vậy cực trị toàn cục là $0;4$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Hình chiếu lên mặt tọa độ",
+   "skill": "Hình chiếu lên mặt tọa độ",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A(3;-4;12)$. Gọi $H$ là hình chiếu vuông góc lên $(Oxy)$ và $O$ là gốc tọa độ.",
+   "options": [
+    "$H(3;-4;0)$",
+    "$OH = 7$",
+    "$AH = 12$",
+    "$OA = 13$"
+   ],
+   "answer": "TFTT",
+   "solution": "Giữ hai tọa độ đầu và đặt tọa độ cuối bằng không. Từ đó $OH = \\sqrt{9 + 16} = 5$, $AH = 12$ và $OA = \\sqrt{25 + 144} = 13$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "tf3",
+   "type": "tf",
+   "title": "Tổ hợp vectơ",
+   "skill": "Tổ hợp vectơ",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $u = (1;2;0)$ và $v = (2;-1;3)$. Xét từng hệ thức.",
+   "options": [
+    "$u + v = (3;1;0)$",
+    "$u \\cdot  v = 0$",
+    "$2u - v = (0;5;-3)$",
+    "$v \\cdot  v = 12$"
+   ],
+   "answer": "FTTF",
+   "solution": "Cộng và trừ theo từng tọa độ cho $u + v = (3;1;3)$ và $2u - v = (0;5;-3)$. Hai tích vô hướng là $2 - 2 = 0$ và $4 + 1 + 9 = 14$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "tf4",
+   "type": "tf",
+   "title": "Thống kê thời gian chờ",
+   "skill": "Thống kê thời gian chờ",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Các khoảng phút $[0;4), [4;8), [8;12)$ có tần số $3;6;3$. Gọi $n$ là cỡ mẫu, $R$ là khoảng biến thiên, $m$ là trung bình và $V$ là phương sai ghép nhóm.",
+   "options": [
+    "$n = 12$",
+    "$R = 8$",
+    "$m = 6$",
+    "$V = 8$"
+   ],
+   "answer": "TFTT",
+   "solution": "Tổng tần số $12$ và khoảng biến thiên $12$. Các trung điểm $2;6;10$ đối xứng quanh $6$. Phương sai bằng $(3 \\cdot  16 + 3 \\cdot  16)/12 = 8$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tốc độ tăng lớn nhất",
+   "skill": "Tốc độ tăng lớn nhất",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $s(t) = 12t^2 - t³$ trên $[0;8]$, tìm giá trị lớn nhất của $s'(t)$.",
+   "options": [],
+   "answer": "48",
+   "solution": "Ta có $s'(t) = 24t - 3t^2 = 48 - 3(t - 4)^2 ≤ 48, t = 4$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Thời điểm báo trước",
+   "skill": "Thời điểm báo trước",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ sáu giờ sáng, mực nước sau $t$ giờ là $h(t) = 10 + 12t - t^2$ trên $[0;10]$. Phải báo trước đỉnh nước hai giờ. Cần báo lúc mấy giờ trên đồng hồ?",
+   "options": [],
+   "answer": "10",
+   "solution": "Đỉnh tại $t = 6$. Giờ báo là $6 + 6 - 2 = 10$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Khoảng cách hai thiết bị",
+   "skill": "Khoảng cách hai thiết bị",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai thiết bị ở $(1;3;5)$ và $(5;11;13)$ trong hệ tọa độ mét. Tính khoảng cách theo mét.",
+   "options": [],
+   "answer": "12",
+   "solution": "Ta có $\\sqrt{4^2 + 8^2 + 8^2} = 12$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Độ lệch chuẩn ghép nhóm",
+   "skill": "Độ lệch chuẩn ghép nhóm",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Các lớp $[0;10), [10;20), [20;30)$ có tần số $5;10;5$. Tính độ lệch chuẩn ghép nhóm, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "7,1",
+   "solution": "Trung bình bằng $15$. Phương sai $(5 \\cdot  100 + 5 \\cdot  100)/20 = 50$ nên độ lệch chuẩn bằng $\\sqrt{50} ≈ 7{,}1$.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Giới hạn vùng bay",
+   "skill": "Giới hạn vùng bay",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Vị trí $(m;4;3)$ cách gốc tọa độ không quá $13$. Có bao nhiêu giá trị nguyên của $m$?",
+   "options": [],
+   "answer": "25",
+   "solution": "Có $m^2 + 25 ≤ 169$ nên $-12 ≤ m ≤ 12$. Đếm cả hai đầu được $25$ số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "hhhtmc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Hai lực cân bằng một tải",
+   "skill": "Hai lực cân bằng một tải",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai lực cùng độ lớn $40$ N hợp với nhau góc $120^\\circ $. Độ lớn hợp lực bằng bao nhiêu N?",
+   "options": [],
+   "answer": "40",
+   "solution": "Bình phương độ lớn bằng $2 \\cdot  40^2(1 + \\cos 120^\\circ ) = 1600$ nên độ lớn là $40$ N.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Điểm thuộc nửa mặt phẳng",
+   "skill": "Điểm thuộc nửa mặt phẳng",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào thỏa $6x + 7y > 12$?",
+   "options": [
+    "$(-1;1)$",
+    "$(1;1)$",
+    "$(2;0)$",
+    "$(0;1)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $(1;1)$ được $6+7=13$. Ba giá trị còn lại không vượt quá $12$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Côsin góc đặc biệt",
+   "skill": "Côsin góc đặc biệt",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\cos 150^\\circ $.",
+   "options": [
+    "$0$",
+    "$-\\sqrt{3}/2$",
+    "$-1$",
+    "$1$"
+   ],
+   "answer": "B",
+   "solution": "Dùng góc chuẩn và dấu của hoành độ trên đường tròn đơn vị, $\\cos 150^\\circ  = -\\sqrt{3}/2$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Cạnh đối diện góc vuông",
+   "skill": "Cạnh đối diện góc vuông",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $ABC$ có $AB = 18, AC = 24$ và $A = 90^\\circ $. Tính $BC$.",
+   "options": [
+    "$42$",
+    "$30$",
+    "$6$",
+    "$24$"
+   ],
+   "answer": "B",
+   "solution": "Theo Pythagore, $BC = \\sqrt{18^2 + 24^2} = 30$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Bán kính ngoại tiếp",
+   "skill": "Bán kính ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $PQR$, cạnh $QR$ dài $9$ cm và $P = 150^\\circ $. Bán kính đường tròn ngoại tiếp bằng bao nhiêu cm?",
+   "options": [
+    "$9$",
+    "$10$",
+    "$18$",
+    "$9/2$"
+   ],
+   "answer": "A",
+   "solution": "Định lý sin cho $R = QR/(2 \\sin P) = 9/(2 \\cdot  0{,}5) = 9$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Dịch chuyển liên tiếp",
+   "skill": "Dịch chuyển liên tiếp",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $P$ đi đến $Q$ rồi đến $R$. Với $P(-6;7)$ và $R(9;-6)$, tọa độ vectơ dịch chuyển tổng cộng là gì?",
+   "options": [
+    "$(15;-13)$",
+    "$(15;13)$",
+    "$(3;1)$",
+    "$(-15;13)$"
+   ],
+   "answer": "A",
+   "solution": "Điểm trung gian triệt tiêu. Lấy tọa độ cuối trừ tọa độ đầu được $(15;-13)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Độ dài bội vectơ",
+   "skill": "Độ dài bội vectơ",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ $u$ dài $7$. Vectơ $-6u$ dài bao nhiêu?",
+   "options": [
+    "$7$",
+    "$13$",
+    "$-42$",
+    "$42$"
+   ],
+   "answer": "D",
+   "solution": "Độ dài nhân với giá trị tuyệt đối của hệ số, được $6 \\cdot  7 = 42$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Trung vị mẫu lẻ",
+   "skill": "Trung vị mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm trung vị của mẫu $21; 18; 15; 17; 12; 24; 19$.",
+   "options": [
+    "$19$",
+    "$20$",
+    "$18$",
+    "$15$"
+   ],
+   "answer": "C",
+   "solution": "Dãy tăng là $12; 15; 17; 18; 19; 21; 24$ nên số thứ tư bằng $18$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Độ phân tán",
+   "skill": "Độ phân tán",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu $6; 7; 13; 19$ có khoảng biến thiên bằng bao nhiêu?",
+   "options": [
+    "$13$",
+    "$19$",
+    "$7$",
+    "$6$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $R = 19 - 6 = 13$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Miền xác định của căn",
+   "skill": "Miền xác định của căn",
+   "lesson": "g10/functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập xác định của $y = \\sqrt{6x - 54}$.",
+   "options": [
+    "$[9;+\\infty )$",
+    "$(-\\infty ;9]$",
+    "$\\mathbb R$",
+    "$(9;+\\infty )$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức dưới căn không âm khi và chỉ khi $x ≥ 9$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Đỉnh của parabol",
+   "skill": "Đỉnh của parabol",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm đỉnh của đồ thị $y = x^2 - 12x + 29$.",
+   "options": [
+    "$(6;7)$",
+    "$(-6;7)$",
+    "$(6;-7)$",
+    "$(-6;-7)$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $y = (x - 6)^2 - 7$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Dấu tam thức",
+   "skill": "Dấu tam thức",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải $(x + 6)(x - 7) < 0$.",
+   "options": [
+    "$\\mathbb R$",
+    "$(-6;7)$",
+    "$[-6;7]$",
+    "$(6;7)$"
+   ],
+   "answer": "B",
+   "solution": "Hệ số bậc hai dương nên tam thức âm giữa hai nghiệm $-6$ và $7$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Trục đối xứng",
+   "skill": "Trục đối xứng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Parabol $y = -2x^2 + 36x + 6$ có trục đối xứng nào?",
+   "options": [
+    "$x = 9$",
+    "$x = 18$",
+    "$x = -9$",
+    "$y = 9$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x = -36/(-4) = 9$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Ba điểm trong mặt phẳng",
+   "skill": "Ba điểm trong mặt phẳng",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A(0;0)$, $B(18;0)$ và $C(0;24)$. Xét các nhận định.",
+   "options": [
+    "$AB = 18$",
+    "$AC = 25$",
+    "$BC = 30$",
+    "$AB^2 + AC^2 = 864$"
+   ],
+   "answer": "TFTF",
+   "solution": "a) Từ hoành độ có $AB = 18$. b) Từ tung độ có $AC = 24$. c) Pythagore cho $BC = 30$. d) Tổng bình phương bằng $900$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Giá trị của hàm bậc hai",
+   "skill": "Giá trị của hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $f(x) = 7 - (x - 9)^2$. Xét các mệnh đề.",
+   "options": [
+    "$f(9) = 7$",
+    "$f(0) = -74$",
+    "$f(7) = 3$",
+    "$f(10) = 7$"
+   ],
+   "answer": "TTTF",
+   "solution": "Thay lần lượt các đối số. Các bình phương bị trừ là $0; 81; 4; 1$ nên các giá trị theo thứ tự là $7; -74; 3; 6$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm số nguyên trong giao",
+   "skill": "Đếm số nguyên trong giao",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên thuộc $[-6;9] ∩ (-4;13)$?",
+   "options": [],
+   "answer": "13",
+   "solution": "Các số từ $-3$ đến $9$ có tất cả $13$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điểm chia đoạn",
+   "skill": "Điểm chia đoạn",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(4;2)$ và $B(22;8)$. Điểm $M$ thuộc đoạn $AB$ sao cho $AM = 2MB$. Tính hoành độ của $M$.",
+   "options": [],
+   "answer": "16",
+   "solution": "Ta có $x = 4 + 2 \\cdot  18/3 = 16$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Nghiệm nguyên của bất phương trình",
+   "skill": "Nghiệm nguyên của bất phương trình",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính tổng nghiệm nguyên của $(x - 4)(x - 10) ≤ 0$.",
+   "options": [],
+   "answer": "49",
+   "solution": "Bảy số nguyên liên tiếp từ $4$ đến $10$ có trung bình $7$, tổng bằng $49$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tối ưu phân bổ",
+   "skill": "Tối ưu phân bổ",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe chở tối đa $8$ kiện với tổng khối lượng không quá $19$ kg. Kiện nhẹ nặng hai kg, phí ba nghìn đồng. Kiện nặng nặng ba kg, phí bốn nghìn đồng. Doanh thu lớn nhất là bao nhiêu nghìn đồng?",
+   "options": [],
+   "answer": "27",
+   "solution": "Gọi $x,y$ là số kiện nhẹ và nặng. Cộng hai ràng buộc $x+y ≤ 8, 2x+3y ≤ 19$ được $3x+4y ≤ 27$. Chọn $(5;3)$ đạt dấu bằng.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Xác định hàm bậc hai",
+   "skill": "Xác định hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Parabol có đỉnh $(4;-36)$ và đi qua $(5;-35)$. Tìm hàm bậc hai và hai giao điểm với trục hoành.",
+   "options": [],
+   "answer": "$y = (x - 4)^2 - 36, x = -2; 10$",
+   "solution": "Viết dạng đỉnh $y = k(x - 4)^2 - 36$. Thế điểm còn lại được $-35 = k - 36$ nên $k = 1$. Cho tung độ bằng không được $(x - 4)^2 = 36$. Hai giao điểm là $(-2;0)$ và $(10;0)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Trung tuyến và diện tích",
+   "skill": "Trung tuyến và diện tích",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB = 24$ và $AC = 32$. Gọi $M$ là trung điểm cạnh huyền. Tính cạnh huyền, trung tuyến từ đỉnh góc vuông và diện tích tam giác $ABM$.",
+   "options": [],
+   "answer": "$BC = 40, AM = 20, S = 192$",
+   "solution": "Theo Pythagore, $BC^2 = 24^2 + 32^2 = 1600$. Suy ra $BC = 40$. Trung tuyến ứng với cạnh huyền bằng nửa cạnh ấy nên $AM = 20$. Diện tích tam giác ban đầu là $24 \\cdot  32/2 = 384$. Hai tam giác chung chiều cao, đáy bằng nhau nên diện tích cần tìm là $192$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtma",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Giá bán tối ưu",
+   "skill": "Giá bán tối ưu",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng nhập túi với giá $30$ nghìn đồng, bán $70$ nghìn đồng thì tiêu thụ $200$ túi. Mỗi lần giảm một nghìn đồng bán thêm mười túi. Tìm giá bán và lợi nhuận lớn nhất nếu chỉ giảm giá tới mức hòa vốn.",
+   "options": [],
+   "answer": "$60; 9000$",
+   "solution": "Gọi mức giảm theo nghìn đồng là $x$, với $0 ≤ x ≤ 40$. Ta có $P = (40 - x)(200 + 10x)$. Ta có $P = 9000 - 10(x - 10)^2 ≤ 9000$. Dấu bằng khi $x = 10$, giá bán $60$ nghìn đồng và lãi $9$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Điểm thuộc nửa mặt phẳng",
+   "skill": "Điểm thuộc nửa mặt phẳng",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào thỏa $7x + 8y > 14$?",
+   "options": [
+    "$(-1;1)$",
+    "$(1;1)$",
+    "$(0;1)$",
+    "$(2;0)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $(1;1)$ được $7+8=15$. Ba giá trị còn lại không vượt quá $14$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Côsin góc đặc biệt",
+   "skill": "Côsin góc đặc biệt",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\cos 135^\\circ $.",
+   "options": [
+    "$0$",
+    "$-\\sqrt{2}/2$",
+    "$1$",
+    "$-1$"
+   ],
+   "answer": "B",
+   "solution": "Dùng góc chuẩn và dấu của hoành độ trên đường tròn đơn vị, $\\cos 135^\\circ  = -\\sqrt{2}/2$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Cạnh đối diện góc vuông",
+   "skill": "Cạnh đối diện góc vuông",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $ABC$ có $AB = 21, AC = 28$ và $A = 90^\\circ $. Tính $BC$.",
+   "options": [
+    "$49$",
+    "$28$",
+    "$7$",
+    "$35$"
+   ],
+   "answer": "D",
+   "solution": "Theo Pythagore, $BC = \\sqrt{21^2 + 28^2} = 35$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Bán kính ngoại tiếp",
+   "skill": "Bán kính ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $PQR$, cạnh $QR$ dài $11$ cm và $P = 30^\\circ $. Bán kính đường tròn ngoại tiếp bằng bao nhiêu cm?",
+   "options": [
+    "$12$",
+    "$22$",
+    "$11$",
+    "$11/2$"
+   ],
+   "answer": "C",
+   "solution": "Định lý sin cho $R = QR/(2 \\sin P) = 11/(2 \\cdot  0{,}5) = 11$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Dịch chuyển liên tiếp",
+   "skill": "Dịch chuyển liên tiếp",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $P$ đi đến $Q$ rồi đến $R$. Với $P(-7;8)$ và $R(11;-7)$, tọa độ vectơ dịch chuyển tổng cộng là gì?",
+   "options": [
+    "$(-18;15)$",
+    "$(18;-15)$",
+    "$(4;1)$",
+    "$(18;15)$"
+   ],
+   "answer": "B",
+   "solution": "Điểm trung gian triệt tiêu. Lấy tọa độ cuối trừ tọa độ đầu được $(18;-15)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Độ dài bội vectơ",
+   "skill": "Độ dài bội vectơ",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ $u$ dài $8$. Vectơ $-7u$ dài bao nhiêu?",
+   "options": [
+    "$56$",
+    "$8$",
+    "$15$",
+    "$-56$"
+   ],
+   "answer": "A",
+   "solution": "Độ dài nhân với giá trị tuyệt đối của hệ số, được $7 \\cdot  8 = 56$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Trung vị mẫu lẻ",
+   "skill": "Trung vị mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm trung vị của mẫu $17; 21; 19; 27; 13; 20; 23$.",
+   "options": [
+    "$17$",
+    "$20$",
+    "$22$",
+    "$21$"
+   ],
+   "answer": "B",
+   "solution": "Dãy tăng là $13; 17; 19; 20; 21; 23; 27$ nên số thứ tư bằng $20$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Độ phân tán",
+   "skill": "Độ phân tán",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu $7; 8; 14; 21$ có khoảng biến thiên bằng bao nhiêu?",
+   "options": [
+    "$21$",
+    "$14$",
+    "$7$",
+    "$8$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $R = 21 - 7 = 14$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Miền xác định của căn",
+   "skill": "Miền xác định của căn",
+   "lesson": "g10/functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập xác định của $y = \\sqrt{7x - 77}$.",
+   "options": [
+    "$(-\\infty ;11]$",
+    "$\\mathbb R$",
+    "$(11;+\\infty )$",
+    "$[11;+\\infty )$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức dưới căn không âm khi và chỉ khi $x ≥ 11$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Đỉnh của parabol",
+   "skill": "Đỉnh của parabol",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm đỉnh của đồ thị $y = x^2 - 14x + 41$.",
+   "options": [
+    "$(-7;-8)$",
+    "$(-7;8)$",
+    "$(7;8)$",
+    "$(7;-8)$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $y = (x - 7)^2 - 8$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Dấu tam thức",
+   "skill": "Dấu tam thức",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải $(x + 7)(x - 8) < 0$.",
+   "options": [
+    "$\\mathbb R$",
+    "$(-7;8)$",
+    "$[-7;8]$",
+    "$(7;8)$"
+   ],
+   "answer": "B",
+   "solution": "Hệ số bậc hai dương nên tam thức âm giữa hai nghiệm $-7$ và $8$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Trục đối xứng",
+   "skill": "Trục đối xứng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Parabol $y = -2x^2 + 44x + 7$ có trục đối xứng nào?",
+   "options": [
+    "$x = -11$",
+    "$x = 11$",
+    "$x = 22$",
+    "$y = 11$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x = -44/(-4) = 11$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Ba điểm trong mặt phẳng",
+   "skill": "Ba điểm trong mặt phẳng",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A(0;0)$, $B(21;0)$ và $C(0;28)$. Xét các nhận định.",
+   "options": [
+    "$AB = 22$",
+    "$AC = 28$",
+    "$BC = 35$",
+    "$AB^2 + AC^2 = 1176$"
+   ],
+   "answer": "FTTF",
+   "solution": "a) Từ hoành độ có $AB = 21$. b) Từ tung độ có $AC = 28$. c) Pythagore cho $BC = 35$. d) Tổng bình phương bằng $1225$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Giá trị của hàm bậc hai",
+   "skill": "Giá trị của hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $f(x) = 8 - (x - 11)^2$. Xét các mệnh đề.",
+   "options": [
+    "$f(11) = 9$",
+    "$f(0) = -113$",
+    "$f(9) = 5$",
+    "$f(12) = 8$"
+   ],
+   "answer": "FTFF",
+   "solution": "Thay lần lượt các đối số. Các bình phương bị trừ là $0; 121; 4; 1$ nên các giá trị theo thứ tự là $8; -113; 4; 7$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm số nguyên trong giao",
+   "skill": "Đếm số nguyên trong giao",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên thuộc $[-7;11] ∩ (-5;15)$?",
+   "options": [],
+   "answer": "16",
+   "solution": "Các số từ $-4$ đến $11$ có tất cả $16$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điểm chia đoạn",
+   "skill": "Điểm chia đoạn",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(5;2)$ và $B(26;8)$. Điểm $M$ thuộc đoạn $AB$ sao cho $AM = 2MB$. Tính hoành độ của $M$.",
+   "options": [],
+   "answer": "19",
+   "solution": "Ta có $x = 5 + 2 \\cdot  21/3 = 19$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Nghiệm nguyên của bất phương trình",
+   "skill": "Nghiệm nguyên của bất phương trình",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính tổng nghiệm nguyên của $(x - 5)(x - 11) ≤ 0$.",
+   "options": [],
+   "answer": "56",
+   "solution": "Bảy số nguyên liên tiếp từ $5$ đến $11$ có trung bình $8$, tổng bằng $56$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tối ưu phân bổ",
+   "skill": "Tối ưu phân bổ",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe chở tối đa $9$ kiện với tổng khối lượng không quá $22$ kg. Kiện nhẹ nặng hai kg, phí ba nghìn đồng. Kiện nặng nặng ba kg, phí bốn nghìn đồng. Doanh thu lớn nhất là bao nhiêu nghìn đồng?",
+   "options": [],
+   "answer": "31",
+   "solution": "Gọi $x,y$ là số kiện nhẹ và nặng. Cộng hai ràng buộc $x+y ≤ 9, 2x+3y ≤ 22$ được $3x+4y ≤ 31$. Chọn $(5;4)$ đạt dấu bằng.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Xác định hàm bậc hai",
+   "skill": "Xác định hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Parabol có đỉnh $(5;-49)$ và đi qua $(6;-48)$. Tìm hàm bậc hai và hai giao điểm với trục hoành.",
+   "options": [],
+   "answer": "$y = (x - 5)^2 - 49, x = -2; 12$",
+   "solution": "Viết dạng đỉnh $y = k(x - 5)^2 - 49$. Thế điểm còn lại được $-48 = k - 49$ nên $k = 1$. Cho tung độ bằng không được $(x - 5)^2 = 49$. Hai giao điểm là $(-2;0)$ và $(12;0)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Trung tuyến và diện tích",
+   "skill": "Trung tuyến và diện tích",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB = 30$ và $AC = 40$. Gọi $M$ là trung điểm cạnh huyền. Tính cạnh huyền, trung tuyến từ đỉnh góc vuông và diện tích tam giác $ABM$.",
+   "options": [],
+   "answer": "$BC = 50, AM = 25, S = 300$",
+   "solution": "Theo Pythagore, $BC^2 = 30^2 + 40^2 = 2500$. Suy ra $BC = 50$. Trung tuyến ứng với cạnh huyền bằng nửa cạnh ấy nên $AM = 25$. Diện tích tam giác ban đầu là $30 \\cdot  40/2 = 600$. Hai tam giác chung chiều cao, đáy bằng nhau nên diện tích cần tìm là $300$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmb",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Cổng vòm",
+   "skill": "Cổng vòm",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cổng parabol đối xứng qua trục tung, đỉnh $(0;8)$ và chân phải $(4;0)$, đơn vị mét. Tìm phương trình và chiều rộng thông thủy ở độ cao $6$ m.",
+   "options": [],
+   "answer": "$y = 8 - x^2/2; 4 m$",
+   "solution": "Theo đối xứng, $y = ax^2 + 8$. Ta có $16a + 8 = 0, a = -1/2$. Ta có $8 - x^2/2 = 6, x^2 = 4$. Hai hoành độ là $-2;2$ nên chiều rộng bằng $4$ m.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Điểm thuộc nửa mặt phẳng",
+   "skill": "Điểm thuộc nửa mặt phẳng",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào thỏa $8x + 9y > 16$?",
+   "options": [
+    "$(2;0)$",
+    "$(1;1)$",
+    "$(-1;1)$",
+    "$(0;1)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $(1;1)$ được $8+9=17$. Ba giá trị còn lại không vượt quá $16$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Côsin góc đặc biệt",
+   "skill": "Côsin góc đặc biệt",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\cos 60^\\circ $.",
+   "options": [
+    "$-1$",
+    "$1/2$",
+    "$1$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Dùng góc chuẩn và dấu của hoành độ trên đường tròn đơn vị, $\\cos 60^\\circ  = 1/2$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Cạnh đối diện góc vuông",
+   "skill": "Cạnh đối diện góc vuông",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $ABC$ có $AB = 24, AC = 32$ và $A = 90^\\circ $. Tính $BC$.",
+   "options": [
+    "$8$",
+    "$56$",
+    "$40$",
+    "$32$"
+   ],
+   "answer": "C",
+   "solution": "Theo Pythagore, $BC = \\sqrt{24^2 + 32^2} = 40$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Bán kính ngoại tiếp",
+   "skill": "Bán kính ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $PQR$, cạnh $QR$ dài $13$ cm và $P = 150^\\circ $. Bán kính đường tròn ngoại tiếp bằng bao nhiêu cm?",
+   "options": [
+    "$14$",
+    "$26$",
+    "$13$",
+    "$13/2$"
+   ],
+   "answer": "C",
+   "solution": "Định lý sin cho $R = QR/(2 \\sin P) = 13/(2 \\cdot  0{,}5) = 13$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Dịch chuyển liên tiếp",
+   "skill": "Dịch chuyển liên tiếp",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $P$ đi đến $Q$ rồi đến $R$. Với $P(-8;9)$ và $R(13;-8)$, tọa độ vectơ dịch chuyển tổng cộng là gì?",
+   "options": [
+    "$(5;1)$",
+    "$(21;17)$",
+    "$(-21;17)$",
+    "$(21;-17)$"
+   ],
+   "answer": "D",
+   "solution": "Điểm trung gian triệt tiêu. Lấy tọa độ cuối trừ tọa độ đầu được $(21;-17)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Độ dài bội vectơ",
+   "skill": "Độ dài bội vectơ",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ $u$ dài $9$. Vectơ $-8u$ dài bao nhiêu?",
+   "options": [
+    "$-72$",
+    "$9$",
+    "$17$",
+    "$72$"
+   ],
+   "answer": "D",
+   "solution": "Độ dài nhân với giá trị tuyệt đối của hệ số, được $8 \\cdot  9 = 72$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Trung vị mẫu lẻ",
+   "skill": "Trung vị mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm trung vị của mẫu $30; 19; 21; 14; 22; 25; 23$.",
+   "options": [
+    "$23$",
+    "$24$",
+    "$22$",
+    "$19$"
+   ],
+   "answer": "C",
+   "solution": "Dãy tăng là $14; 19; 21; 22; 23; 25; 30$ nên số thứ tư bằng $22$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Độ phân tán",
+   "skill": "Độ phân tán",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu $8; 9; 15; 23$ có khoảng biến thiên bằng bao nhiêu?",
+   "options": [
+    "$9$",
+    "$15$",
+    "$23$",
+    "$8$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $R = 23 - 8 = 15$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Miền xác định của căn",
+   "skill": "Miền xác định của căn",
+   "lesson": "g10/functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập xác định của $y = \\sqrt{8x - 104}$.",
+   "options": [
+    "$(-\\infty ;13]$",
+    "$(13;+\\infty )$",
+    "$\\mathbb R$",
+    "$[13;+\\infty )$"
+   ],
+   "answer": "D",
+   "solution": "Biểu thức dưới căn không âm khi và chỉ khi $x ≥ 13$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Đỉnh của parabol",
+   "skill": "Đỉnh của parabol",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm đỉnh của đồ thị $y = x^2 - 16x + 55$.",
+   "options": [
+    "$(8;9)$",
+    "$(8;-9)$",
+    "$(-8;9)$",
+    "$(-8;-9)$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $y = (x - 8)^2 - 9$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Dấu tam thức",
+   "skill": "Dấu tam thức",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải $(x + 8)(x - 9) < 0$.",
+   "options": [
+    "$[-8;9]$",
+    "$(8;9)$",
+    "$(-8;9)$",
+    "$\\mathbb R$"
+   ],
+   "answer": "C",
+   "solution": "Hệ số bậc hai dương nên tam thức âm giữa hai nghiệm $-8$ và $9$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Trục đối xứng",
+   "skill": "Trục đối xứng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Parabol $y = -2x^2 + 52x + 8$ có trục đối xứng nào?",
+   "options": [
+    "$x = 13$",
+    "$x = 26$",
+    "$x = -13$",
+    "$y = 13$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x = -52/(-4) = 13$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Ba điểm trong mặt phẳng",
+   "skill": "Ba điểm trong mặt phẳng",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A(0;0)$, $B(24;0)$ và $C(0;32)$. Xét các nhận định.",
+   "options": [
+    "$AB = 24$",
+    "$AC = 33$",
+    "$BC = 40$",
+    "$AB^2 + AC^2 = 1536$"
+   ],
+   "answer": "TFTF",
+   "solution": "a) Từ hoành độ có $AB = 24$. b) Từ tung độ có $AC = 32$. c) Pythagore cho $BC = 40$. d) Tổng bình phương bằng $1600$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Giá trị của hàm bậc hai",
+   "skill": "Giá trị của hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $f(x) = 9 - (x - 13)^2$. Xét các mệnh đề.",
+   "options": [
+    "$f(13) = 9$",
+    "$f(0) = -160$",
+    "$f(11) = 5$",
+    "$f(14) = 9$"
+   ],
+   "answer": "TTTF",
+   "solution": "Thay lần lượt các đối số. Các bình phương bị trừ là $0; 169; 4; 1$ nên các giá trị theo thứ tự là $9; -160; 5; 8$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm số nguyên trong giao",
+   "skill": "Đếm số nguyên trong giao",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên thuộc $[-8;13] ∩ (-6;17)$?",
+   "options": [],
+   "answer": "19",
+   "solution": "Các số từ $-5$ đến $13$ có tất cả $19$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điểm chia đoạn",
+   "skill": "Điểm chia đoạn",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(6;2)$ và $B(30;8)$. Điểm $M$ thuộc đoạn $AB$ sao cho $AM = 2MB$. Tính hoành độ của $M$.",
+   "options": [],
+   "answer": "22",
+   "solution": "Ta có $x = 6 + 2 \\cdot  24/3 = 22$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Nghiệm nguyên của bất phương trình",
+   "skill": "Nghiệm nguyên của bất phương trình",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính tổng nghiệm nguyên của $(x - 6)(x - 12) ≤ 0$.",
+   "options": [],
+   "answer": "63",
+   "solution": "Bảy số nguyên liên tiếp từ $6$ đến $12$ có trung bình $9$, tổng bằng $63$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tối ưu phân bổ",
+   "skill": "Tối ưu phân bổ",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe chở tối đa $10$ kiện với tổng khối lượng không quá $25$ kg. Kiện nhẹ nặng hai kg, phí ba nghìn đồng. Kiện nặng nặng ba kg, phí bốn nghìn đồng. Doanh thu lớn nhất là bao nhiêu nghìn đồng?",
+   "options": [],
+   "answer": "35",
+   "solution": "Gọi $x,y$ là số kiện nhẹ và nặng. Cộng hai ràng buộc $x+y ≤ 10, 2x+3y ≤ 25$ được $3x+4y ≤ 35$. Chọn $(5;5)$ đạt dấu bằng.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Xác định hàm bậc hai",
+   "skill": "Xác định hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Parabol có đỉnh $(6;-64)$ và đi qua $(7;-63)$. Tìm hàm bậc hai và hai giao điểm với trục hoành.",
+   "options": [],
+   "answer": "$y = (x - 6)^2 - 64, x = -2; 14$",
+   "solution": "Viết dạng đỉnh $y = k(x - 6)^2 - 64$. Thế điểm còn lại được $-63 = k - 64$ nên $k = 1$. Cho tung độ bằng không được $(x - 6)^2 = 64$. Hai giao điểm là $(-2;0)$ và $(14;0)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Trung tuyến và diện tích",
+   "skill": "Trung tuyến và diện tích",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB = 36$ và $AC = 48$. Gọi $M$ là trung điểm cạnh huyền. Tính cạnh huyền, trung tuyến từ đỉnh góc vuông và diện tích tam giác $ABM$.",
+   "options": [],
+   "answer": "$BC = 60, AM = 30, S = 432$",
+   "solution": "Theo Pythagore, $BC^2 = 36^2 + 48^2 = 3600$. Suy ra $BC = 60$. Trung tuyến ứng với cạnh huyền bằng nửa cạnh ấy nên $AM = 30$. Diện tích tam giác ban đầu là $36 \\cdot  48/2 = 864$. Hai tam giác chung chiều cao, đáy bằng nhau nên diện tích cần tìm là $432$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmc",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Vườn sát tường",
+   "skill": "Vườn sát tường",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Dùng $150$ m lưới rào ba cạnh của vườn chữ nhật sát tường và một vách ngăn song song với hai cạnh vuông góc tường. Tính kích thước cho diện tích lớn nhất và diện tích đó.",
+   "options": [],
+   "answer": "$25 m; 75 m; 1875 m^2$",
+   "solution": "Gọi chiều vuông góc tường là $x$ m. Chiều còn lại là $150 - 3x$ m. Ta có $0 < x < 50, S = 150x - 3x^2$. Ta có $S = 1875 - 3(x - 25)^2 ≤ 1875$. Dấu bằng tại $x = 25$. Kích thước là $25 × 75$ m và diện tích lớn nhất là $1875$ mét vuông.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Điểm thuộc nửa mặt phẳng",
+   "skill": "Điểm thuộc nửa mặt phẳng",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào thỏa $9x + 10y > 18$?",
+   "options": [
+    "$(2;0)$",
+    "$(1;1)$",
+    "$(0;1)$",
+    "$(-1;1)$"
+   ],
+   "answer": "B",
+   "solution": "Thay $(1;1)$ được $9+10=19$. Ba giá trị còn lại không vượt quá $18$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Côsin góc đặc biệt",
+   "skill": "Côsin góc đặc biệt",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\cos 30^\\circ $.",
+   "options": [
+    "$0$",
+    "$\\sqrt{3}/2$",
+    "$-1$",
+    "$1$"
+   ],
+   "answer": "B",
+   "solution": "Dùng góc chuẩn và dấu của hoành độ trên đường tròn đơn vị, $\\cos 30^\\circ  = \\sqrt{3}/2$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Cạnh đối diện góc vuông",
+   "skill": "Cạnh đối diện góc vuông",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $ABC$ có $AB = 27, AC = 36$ và $A = 90^\\circ $. Tính $BC$.",
+   "options": [
+    "$63$",
+    "$45$",
+    "$9$",
+    "$36$"
+   ],
+   "answer": "B",
+   "solution": "Theo Pythagore, $BC = \\sqrt{27^2 + 36^2} = 45$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Bán kính ngoại tiếp",
+   "skill": "Bán kính ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $PQR$, cạnh $QR$ dài $15$ cm và $P = 30^\\circ $. Bán kính đường tròn ngoại tiếp bằng bao nhiêu cm?",
+   "options": [
+    "$15/2$",
+    "$15$",
+    "$16$",
+    "$30$"
+   ],
+   "answer": "B",
+   "solution": "Định lý sin cho $R = QR/(2 \\sin P) = 15/(2 \\cdot  0{,}5) = 15$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Dịch chuyển liên tiếp",
+   "skill": "Dịch chuyển liên tiếp",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $P$ đi đến $Q$ rồi đến $R$. Với $P(-9;10)$ và $R(15;-9)$, tọa độ vectơ dịch chuyển tổng cộng là gì?",
+   "options": [
+    "$(24;19)$",
+    "$(6;1)$",
+    "$(-24;19)$",
+    "$(24;-19)$"
+   ],
+   "answer": "D",
+   "solution": "Điểm trung gian triệt tiêu. Lấy tọa độ cuối trừ tọa độ đầu được $(24;-19)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Độ dài bội vectơ",
+   "skill": "Độ dài bội vectơ",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ $u$ dài $10$. Vectơ $-9u$ dài bao nhiêu?",
+   "options": [
+    "$90$",
+    "$19$",
+    "$-90$",
+    "$10$"
+   ],
+   "answer": "A",
+   "solution": "Độ dài nhân với giá trị tuyệt đối của hệ số, được $9 \\cdot  10 = 90$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Trung vị mẫu lẻ",
+   "skill": "Trung vị mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm trung vị của mẫu $24; 15; 21; 25; 23; 27; 33$.",
+   "options": [
+    "$26$",
+    "$21$",
+    "$25$",
+    "$24$"
+   ],
+   "answer": "D",
+   "solution": "Dãy tăng là $15; 21; 23; 24; 25; 27; 33$ nên số thứ tư bằng $24$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Độ phân tán",
+   "skill": "Độ phân tán",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu $9; 10; 16; 25$ có khoảng biến thiên bằng bao nhiêu?",
+   "options": [
+    "$10$",
+    "$16$",
+    "$25$",
+    "$9$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $R = 25 - 9 = 16$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Miền xác định của căn",
+   "skill": "Miền xác định của căn",
+   "lesson": "g10/functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập xác định của $y = \\sqrt{9x - 135}$.",
+   "options": [
+    "$(-\\infty ;15]$",
+    "$(15;+\\infty )$",
+    "$[15;+\\infty )$",
+    "$\\mathbb R$"
+   ],
+   "answer": "C",
+   "solution": "Biểu thức dưới căn không âm khi và chỉ khi $x ≥ 15$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Đỉnh của parabol",
+   "skill": "Đỉnh của parabol",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm đỉnh của đồ thị $y = x^2 - 18x + 71$.",
+   "options": [
+    "$(-9;-10)$",
+    "$(9;10)$",
+    "$(9;-10)$",
+    "$(-9;10)$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $y = (x - 9)^2 - 10$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Dấu tam thức",
+   "skill": "Dấu tam thức",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải $(x + 9)(x - 10) < 0$.",
+   "options": [
+    "$(9;10)$",
+    "$(-9;10)$",
+    "$\\mathbb R$",
+    "$[-9;10]$"
+   ],
+   "answer": "B",
+   "solution": "Hệ số bậc hai dương nên tam thức âm giữa hai nghiệm $-9$ và $10$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Trục đối xứng",
+   "skill": "Trục đối xứng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Parabol $y = -2x^2 + 60x + 9$ có trục đối xứng nào?",
+   "options": [
+    "$x = -15$",
+    "$y = 15$",
+    "$x = 30$",
+    "$x = 15$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $x = -60/(-4) = 15$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Ba điểm trong mặt phẳng",
+   "skill": "Ba điểm trong mặt phẳng",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A(0;0)$, $B(27;0)$ và $C(0;36)$. Xét các nhận định.",
+   "options": [
+    "$AB = 28$",
+    "$AC = 36$",
+    "$BC = 45$",
+    "$AB^2 + AC^2 = 1944$"
+   ],
+   "answer": "FTTF",
+   "solution": "a) Từ hoành độ có $AB = 27$. b) Từ tung độ có $AC = 36$. c) Pythagore cho $BC = 45$. d) Tổng bình phương bằng $2025$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Giá trị của hàm bậc hai",
+   "skill": "Giá trị của hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $f(x) = 10 - (x - 15)^2$. Xét các mệnh đề.",
+   "options": [
+    "$f(15) = 11$",
+    "$f(0) = -215$",
+    "$f(13) = 7$",
+    "$f(16) = 10$"
+   ],
+   "answer": "FTFF",
+   "solution": "Thay lần lượt các đối số. Các bình phương bị trừ là $0; 225; 4; 1$ nên các giá trị theo thứ tự là $10; -215; 6; 9$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm số nguyên trong giao",
+   "skill": "Đếm số nguyên trong giao",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên thuộc $[-9;15] ∩ (-7;19)$?",
+   "options": [],
+   "answer": "22",
+   "solution": "Các số từ $-6$ đến $15$ có tất cả $22$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điểm chia đoạn",
+   "skill": "Điểm chia đoạn",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(7;2)$ và $B(34;8)$. Điểm $M$ thuộc đoạn $AB$ sao cho $AM = 2MB$. Tính hoành độ của $M$.",
+   "options": [],
+   "answer": "25",
+   "solution": "Ta có $x = 7 + 2 \\cdot  27/3 = 25$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Nghiệm nguyên của bất phương trình",
+   "skill": "Nghiệm nguyên của bất phương trình",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính tổng nghiệm nguyên của $(x - 7)(x - 13) ≤ 0$.",
+   "options": [],
+   "answer": "70",
+   "solution": "Bảy số nguyên liên tiếp từ $7$ đến $13$ có trung bình $10$, tổng bằng $70$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tối ưu phân bổ",
+   "skill": "Tối ưu phân bổ",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe chở tối đa $11$ kiện với tổng khối lượng không quá $28$ kg. Kiện nhẹ nặng hai kg, phí ba nghìn đồng. Kiện nặng nặng ba kg, phí bốn nghìn đồng. Doanh thu lớn nhất là bao nhiêu nghìn đồng?",
+   "options": [],
+   "answer": "39",
+   "solution": "Gọi $x,y$ là số kiện nhẹ và nặng. Cộng hai ràng buộc $x+y ≤ 11, 2x+3y ≤ 28$ được $3x+4y ≤ 39$. Chọn $(5;6)$ đạt dấu bằng.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Xác định hàm bậc hai",
+   "skill": "Xác định hàm bậc hai",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Parabol có đỉnh $(7;-81)$ và đi qua $(8;-80)$. Tìm hàm bậc hai và hai giao điểm với trục hoành.",
+   "options": [],
+   "answer": "$y = (x - 7)^2 - 81, x = -2; 16$",
+   "solution": "Viết dạng đỉnh $y = k(x - 7)^2 - 81$. Thế điểm còn lại được $-80 = k - 81$ nên $k = 1$. Cho tung độ bằng không được $(x - 7)^2 = 81$. Hai giao điểm là $(-2;0)$ và $(16;0)$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Trung tuyến và diện tích",
+   "skill": "Trung tuyến và diện tích",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác $ABC$ vuông tại $A$ có $AB = 42$ và $AC = 56$. Gọi $M$ là trung điểm cạnh huyền. Tính cạnh huyền, trung tuyến từ đỉnh góc vuông và diện tích tam giác $ABM$.",
+   "options": [],
+   "answer": "$BC = 70, AM = 35, S = 588$",
+   "solution": "Theo Pythagore, $BC^2 = 42^2 + 56^2 = 4900$. Suy ra $BC = 70$. Trung tuyến ứng với cạnh huyền bằng nửa cạnh ấy nên $AM = 35$. Diện tích tam giác ban đầu là $42 \\cdot  56/2 = 1176$. Hai tam giác chung chiều cao, đáy bằng nhau nên diện tích cần tìm là $588$.",
+   "variant": false
+  },
+  {
+   "code": "qvhtmd",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Dây cầu treo",
+   "skill": "Dây cầu treo",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Dây cầu có dạng parabol với điểm thấp nhất $(0;9)$ và qua điểm $(40;25)$, đơn vị mét. Tìm phương trình và khoảng cách giữa hai điểm trên dây ở độ cao $18$ m.",
+   "options": [],
+   "answer": "$y = x^2/100 + 9; 60 m$",
+   "solution": "Ta có $y = ax^2 + 9$. Ta có $25 = 1600a + 9, a = 1/100$. Ta có $x^2/100 + 9 = 18, x^2 = 900$. Hai hoành độ là $-30;30$. Khoảng cách là $60$ m.",
    "variant": false
   }
  ]
