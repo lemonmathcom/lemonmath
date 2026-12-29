@@ -48,12 +48,6 @@
     "grade": 5,
     "title": "Số thập phân – Bài tập Toán 5"
   },
-  "Lớp 05/doc/Ôn tập về phân số.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 5 chủ đề phân số.",
-    "grade": 5,
-    "title": "Phân số – Bài tập Toán 5"
-  },
   "Lớp 06/001_HSG môn Toán 6_Tứ Kỳ_23-24.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi, Tứ Kỳ, 2023–2024. Tệp có mục đáp án.",
@@ -1270,108 +1264,6 @@
     "grade": 10,
     "title": "Đề thi vào lớp 10 môn Toán chuyên Quảng Ninh 2024–2025 có lời giải"
   },
-  "Lớp 10/BAI1_10 (44f3e3997a-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề số nguyên. Có mục đáp án.",
-    "grade": 10,
-    "title": "Số nguyên – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/BAI2_04.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về đồ thị hàm số cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Đồ thị hàm số – Bài tập Toán 10"
-  },
-  "Lớp 10/BAI2_10 (16b2f31f5d-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề hệ phương trình. Có mục đáp án.",
-    "grade": 10,
-    "title": "Hệ phương trình – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/BAI5_10 (3b6b369f98-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề số thực. Có mục đáp án.",
-    "grade": 10,
-    "title": "Số thực – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai 13.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề bất đẳng thức.",
-    "grade": 10,
-    "title": "Bất đẳng thức – Bài tập Toán 10"
-  },
-  "Lớp 10/Bai 2_05.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về đồ thị hàm số cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Đồ thị hàm số – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai 2_15 (e656af0e8e-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về tọa độ điểm cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Tọa độ điểm – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai 4_ 01 (60f578f90d-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hình nón cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Hình nón – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai09.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về rút gọn các biểu thức sau cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Rút gọn các biểu thức sau – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai12 (55032b31ac-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề phương trình đường thẳng. Có mục đáp án.",
-    "grade": 10,
-    "title": "Phương trình đường thẳng – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai16.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề phương trình đường thẳng.",
-    "grade": 10,
-    "title": "Phương trình đường thẳng – Bài tập Toán 10"
-  },
-  "Lớp 10/Bai2_Toa_do_Oxy_de_va_loi_giai.docx": {
-    "category": "kho-phieu",
-    "description": "Luyện tìm trọng tâm tam giác, tọa độ đỉnh hình bình hành và tính góc qua một bài gốc và một bài tương tự có hướng dẫn giải.",
-    "grade": 10,
-    "title": "Bài tập tọa độ Oxy Toán 10 có lời giải chi tiết"
-  },
-  "Lớp 10/Bai3_14.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề tọa độ trong mặt phẳng Oxy. Có mục đáp án.",
-    "grade": 10,
-    "title": "Tọa độ trong mặt phẳng Oxy – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai4.05.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề đường tròn. Có mục đáp án.",
-    "grade": 10,
-    "title": "Đường tròn – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai4_08 (1898c6cd67-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hình chóp cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Hình chóp – Bài tập Toán 10"
-  },
-  "Lớp 10/Bai4_09 (4879fba6a5-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề tứ giác. Có mục đáp án.",
-    "grade": 10,
-    "title": "Tứ giác – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Bai4_18.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về số thập phân cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Số thập phân – Bài tập Toán 10 có đáp án"
-  },
   "Lớp 10/Bai5_10 (a6e72debb1-1).doc": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề bất đẳng thức. Có mục đáp án.",
@@ -1419,12 +1311,6 @@
     "description": "Bài tập về hình bình hành cho Toán lớp 10.",
     "grade": 10,
     "title": "Hình bình hành – Bài tập Toán 10 trả lời ngắn"
-  },
-  "Lớp 10/Bài  3-17.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về bài toán thực tế cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Bài toán thực tế – Bài tập Toán 10"
   },
   "Lớp 10/Bài 01_Dạng 01. Không gian mẫu và biến cố_GV.pdf": {
     "category": "kho-phieu",
@@ -2309,12 +2195,6 @@
     "grade": 10,
     "title": "Nhận dạng phương trình đường tròn – Bài tập Toán 10 có lời giải"
   },
-  "Lớp 10/Bài3_02.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề ( 1 điểm ) Giải bài toán sau bằng cách lập phương trình.",
-    "grade": 10,
-    "title": "( 1 điểm ) Giải bài toán sau bằng cách lập phương trình – Bài tập Toán 10"
-  },
   "Lớp 10/C1 B1 Menh de.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề mệnh đề và tập hợp. Có mục đáp án.",
@@ -2426,24 +2306,6 @@
     "grade": 10,
     "title": "Xác định và vẽ đồ thị hàm số bậc hai – Bài tập Toán 10 có lời giải"
   },
-  "Lớp 10/Cau12 (2dc4253a34-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề tứ giác.",
-    "grade": 10,
-    "title": "Tứ giác – Bài tập Toán 10"
-  },
-  "Lớp 10/Cau14 (ebd3a1d577-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hình nón cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Hình nón – Bài tập Toán 10"
-  },
-  "Lớp 10/Cau19.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề bài toán thực tế. Có mục đáp án.",
-    "grade": 10,
-    "title": "Bài toán thực tế – Bài tập Toán 10 có đáp án"
-  },
   "Lớp 10/Chuyên đề 4.  Giải bài toán bằng cách lập pt.docx": {
     "category": "kho-tai-lieu",
     "description": "Chuyên đề Toán 10 chủ đề giải bài toán bằng cách lập phương trình, lập hệ phương trình. Có phần lời giải.",
@@ -2468,12 +2330,6 @@
     "grade": 10,
     "title": "Hàm số – Chuyên đề Toán 10 có lời giải"
   },
-  "Lớp 10/D00 - Các câu hỏi chưa phân dạng - Muc do 3 (d831b7cd20-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề bất đẳng thức. Có phần lời giải.",
-    "grade": 10,
-    "title": "Bất đẳng thức – Bài tập Toán 10 có lời giải"
-  },
   "Lớp 10/D01 - Câu hỏi lý thuyết - Muc do 1 (91f4302cd3-1).doc": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề bất phương trình. Có phần lời giải.",
@@ -2491,12 +2347,6 @@
     "description": "Bài tập Toán 10 chủ đề phương trình đường thẳng. Có phần lời giải.",
     "grade": 10,
     "title": "Phương trình đường thẳng – Bài tập Toán 10 có lời giải"
-  },
-  "Lớp 10/D18 - Toán tổng hợp liên quan đến đường đường cao tam giác - Muc do 2.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về tọa độ điểm cho Toán lớp 10. Có phần lời giải.",
-    "grade": 10,
-    "title": "Tọa độ điểm – Bài tập Toán 10 có lời giải"
   },
   "Lớp 10/DA TOÁN 10_NG .THUẬN.docx": {
     "category": "kho-de",
@@ -3600,12 +3450,6 @@
     "grade": 11,
     "title": "Giá trị lượng giác của góc lượng giác – Bài tập Toán 11 có đáp án"
   },
-  "Lớp 11/6. PHEP CHIEU SONG SONG.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề phép chiếu song song. hình biểu diễn của một hình không gian. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phép chiếu song song. hình biểu diễn của một hình không gian – Bài tập Toán 11 có lời giải"
-  },
   "Lớp 11/B22_HAI ĐƯỜNG THẲNG VUÔNG GÓC-2 tiet.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề hai đường thẳng vuông góc.",
@@ -3641,12 +3485,6 @@
     "description": "Bài tập về hàm số liên tục cho Toán lớp 11. Có phần lời giải.",
     "grade": 11,
     "title": "Hàm số liên tục – Bài tập Toán 11 trả lời ngắn có lời giải"
-  },
-  "Lớp 11/BÀI 14. DUONG THANG SONG SONG VOI MAT PHANG - TRALOINGAN.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hình chóp cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Hình chóp – Bài tập Toán 11 trả lời ngắn có lời giải"
   },
   "Lớp 11/BÀI 2 PHÉP ĐỒNG DẠNG.docx": {
     "category": "kho-phieu",
@@ -4435,18 +4273,6 @@
     "grade": 11,
     "title": "Hình chóp – Bài tập Toán 11 có lời giải"
   },
-  "Lớp 11/D00 - Các câu hỏi chưa phân dạng - Muc do 2 (7fa14cd9ad-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về phép vị tự cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phép vị tự – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/D01 - Câu hỏi lý thuyết về đường, mặt vuông nhau - Muc do 3.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề đường tròn. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đường tròn – Bài tập Toán 11 có lời giải"
-  },
   "Lớp 11/D01 - Mô tả không gian mẫu, biến cố - Muc do 2.doc": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề xác suất. Có phần lời giải.",
@@ -4471,30 +4297,6 @@
     "grade": 11,
     "title": "Hàm số liên tục – Bài tập Toán 11 có lời giải"
   },
-  "Lớp 11/D02 - Vẽ ảnh, tạo ảnh của hình qua P.TT - Muc do 1.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về phép tịnh tiến cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phép tịnh tiến – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/D02 - Đọc hình vẽ (quy tắc vẽ hình) - Muc do 1.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về vectơ trong không gian cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Vectơ trong không gian – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/D03 - Câu hỏi về góc (cho trước hình vẽ) - Muc do 3.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 11 chủ đề tứ giác. Có phần lời giải.",
-    "grade": 11,
-    "title": "Tứ giác – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/D03 - Xác đinh P.DH, hai hình bằng nhau - Muc do 1.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về phép biến hình cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phép biến hình – Bài tập Toán 11 có lời giải"
-  },
   "Lớp 11/D04 - Phân tích véctơ theo các véctơ cho trước - Muc do 2.doc": {
     "category": "kho-phieu",
     "description": "Bài tập về hình hộp cho Toán lớp 11. Có phần lời giải.",
@@ -4506,12 +4308,6 @@
     "description": "Bài tập Toán 3 chủ đề xác suất. Có phần lời giải.",
     "grade": 3,
     "title": "Xác suất – Bài tập Toán 3 có lời giải"
-  },
-  "Lớp 11/D05 - Tập giá trị và Max-Min của hàm số lượng giác - Muc do 4.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về bất đẳng thức cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Bất đẳng thức – Bài tập Toán 11 có lời giải"
   },
   "Lớp 11/DE và đap an-GK1-T11.docx": {
     "category": "kho-de",
@@ -6423,12 +6219,6 @@
     "grade": 12,
     "title": "Đề học sinh giỏi Toán 12 THPT Tân Yên Số 1, Bắc Giang 2024–2025"
   },
-  "Lớp 12/  G99-HSG12-24-25-THPT TÂN YÊN SỐ 1, BẮC GIANG_3-TL,_HDG.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hình chóp cho Toán lớp 12. Có phần lời giải.",
-    "grade": 12,
-    "title": "Hình chóp – Bài tập Toán 12 có lời giải"
-  },
   "Lớp 12/05-de-on-tap-cuoi-ky-1-toan-12-nam-hoc-2025-2026-cau-truc-3-2-2-3 (1).pdf": {
     "category": "kho-de",
     "description": "Tài liệu đề thi.",
@@ -7497,12 +7287,6 @@
     "grade": 6,
     "title": "Đề khảo sát Toán 6 – Đạo hàm có lời giải"
   },
-  "Lớp 12/D00 - Các câu hỏi chưa phân dạng - Muc do 3 (0fef54f8d8-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 12 chủ đề đường tròn. Có phần lời giải.",
-    "grade": 12,
-    "title": "Đường tròn – Bài tập Toán 12 có lời giải"
-  },
   "Lớp 12/D00 - Các câu hỏi chưa phân dạng - Muc do 3 (b6bc3a90f8-1).doc": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 12 chủ đề đạo hàm. Có phần lời giải.",
@@ -7563,12 +7347,6 @@
     "grade": 12,
     "title": "Hình hộp – Bài tập Toán 12 có lời giải"
   },
-  "Lớp 12/D02 - Các bài toán tiếp tuyến (có tham số) - Muc do 2.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hệ phương trình cho Toán lớp 12. Có phần lời giải.",
-    "grade": 12,
-    "title": "Hệ phương trình – Bài tập Toán 12 có lời giải"
-  },
   "Lớp 12/D02 - PTMC biết tâm, dễ tính bán kính (Chưa học PTMP) - Muc do 1.doc": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 12 chủ đề phương trình mặt cầu. Có phần lời giải.",
@@ -7599,12 +7377,6 @@
     "grade": 12,
     "title": "Lôgarit – Bài tập Toán 12 có lời giải"
   },
-  "Lớp 12/D04 - Đổi biến t sau khu biến đổi (dt bị ẩn) - Muc do 4.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 12 chủ đề số nguyên. Có phần lời giải.",
-    "grade": 12,
-    "title": "Số nguyên – Bài tập Toán 12 có lời giải"
-  },
   "Lớp 12/D05 - Mặt cầu nội tiếp-ngoại tiếp đa diện - Muc do 4.doc": {
     "category": "kho-phieu",
     "description": "Bài tập về tam giác đồng dạng cho Toán lớp 12. Có phần lời giải.",
@@ -7616,12 +7388,6 @@
     "description": "Bài tập về cấp số nhân cho Toán lớp 12. Có phần lời giải.",
     "grade": 12,
     "title": "Cấp số nhân – Bài tập Toán 12 có lời giải"
-  },
-  "Lớp 12/D11 - Kỹ thuật riêng của hàm lượng giác (có đặt) - Muc do 3.doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 12 chủ đề phân số. Có phần lời giải.",
-    "grade": 12,
-    "title": "Phân số – Bài tập Toán 12 có lời giải"
   },
   "Lớp 12/D12 - PTMP qua 3 điểm không thẳng hàng - Muc do 2.doc": {
     "category": "kho-phieu",
@@ -8226,12 +7992,6 @@
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
     "title": "Đề tốt nghiệp THPT môn Toán Trường THPT Thiệu Hóa 2025–2026"
-  },
-  "Lớp 12/PHAN A. LY THUYET (2048aaecca-1).docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 12 chủ đề quan hệ vuông góc trong không gian.",
-    "grade": 12,
-    "title": "Quan hệ vuông góc trong không gian – Bài tập Toán 12"
   },
   "Lớp 12/PHAN A. LY THUYET (2a3a43ebb7-1).docx": {
     "category": "kho-tai-lieu",
@@ -10691,12 +10451,6 @@
     "description": "Bài tập về hình chóp môn Toán.",
     "grade": null,
     "title": "Hình chóp – Bài tập Toán THPT"
-  },
-  "THPT/D00 - Các câu hỏi chưa phân dạng - Muc do 1 (5a669ad7e4-1).doc": {
-    "category": "kho-phieu",
-    "description": "Bài tập về hình nón môn Toán. Có phần lời giải.",
-    "grade": null,
-    "title": "Hình nón – Bài tập Toán THPT có lời giải"
   },
   "THPT/DE 14-MINH HOA TOAN 2024.docx": {
     "category": "kho-phieu",
