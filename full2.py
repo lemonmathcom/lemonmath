@@ -32,7 +32,7 @@ def one(a):
         mm={}
         if bins:
             r=subprocess.run(['ruby','mt.rb',*bins.values()],capture_output=True,text=True,timeout=300)
-            try: mm=json.loads(r.stdout)
+            try: mm={a:re.sub(r'^<\?xml[^>]*\?>\s*','',b) for a,b in json.loads(r.stdout).items()}
             except Exception: mm={}
         else: r=None
         out=[]
