@@ -300,7 +300,9 @@ function renderDropboxPage(lang, page) {
     <ul class="dropbox-archive-files">${page.files.map((file) => {
       const download = dropboxDownloadUrl(file.path);
       const digitized = digitizedBySource.get(file.path) || [];
-      const online = digitized.map((sheet) => {
+      const updatedMidterm = vi && file.path.startsWith('Lớp 12/Bộ đề minh họa đề giữa kì 1 Toán 12.')
+          ? ' <a href="/vi/giua-hk1/tai-ve/#minh-hoa-12">Bản hiệu chỉnh · 5 đề và lời giải có thang điểm</a>' : '';
+        const online = updatedMidterm + digitized.map((sheet) => {
         const label = digitized.length === 1
           ? (vi ? 'Xem bản số hóa' : 'View digitized version')
           : sheet.tieu_de;
