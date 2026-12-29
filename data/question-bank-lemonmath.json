@@ -2713,6 +2713,2879 @@
       "topic": "cat-ghep",
       "reference": "Tuyển tập 250 bài toán chọn lọc lớp 5, trang 29, bài 8 (phỏng theo)",
       "variantOf": 12
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 1,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\log_{2}8$ là",
+        "opts": [
+          "$3$",
+          "$\\dfrac{1}{3}$",
+          "$4$",
+          "$16$"
+        ],
+        "key": "A",
+        "expl": "$\\log_{2}8=3$ vì $2^{3}=8$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 2,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a>0$ và $a\\ne 1$, giá trị của $\\log_{a}1$ là",
+        "opts": [
+          "$a$",
+          "không xác định",
+          "$0$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "$a^{0}=1$ với mọi $a>0$, nên $\\log_{a}1=0$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 3,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a>0$, $a\\ne 1$ và $b>0$, biểu thức $a^{\\log_{a}b}$ bằng",
+        "opts": [
+          "$a$",
+          "$b$",
+          "$ab$",
+          "$\\log_{a}b$"
+        ],
+        "key": "B",
+        "expl": "Theo định nghĩa, $\\log_{a}b$ là số mũ mà $a$ phải nâng lên để được $b$, nên $a^{\\log_{a}b}=b$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 4,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\log 1000$ là",
+        "opts": [
+          "$100$",
+          "$2$",
+          "$30$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "$\\log 1000=\\log_{10}10^{3}=3$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 5,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu thức $\\log_{3}(x-2)$ xác định khi và chỉ khi",
+        "opts": [
+          "$x>2$",
+          "$x\\ne 2$",
+          "$x\\ge 2$",
+          "$x<2$"
+        ],
+        "key": "A",
+        "expl": "Lôgarit chỉ xác định khi biểu thức bên trong dương: $x-2>0$, tức là $x>2$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 6,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\log_{2}3=a$. Biểu diễn $\\log_{6}9$ theo $a$, ta được",
+        "opts": [
+          "$\\dfrac{2}{1+a}$",
+          "$\\dfrac{a}{1+a}$",
+          "$\\dfrac{2a}{2+a}$",
+          "$\\dfrac{2a}{1+a}$"
+        ],
+        "key": "D",
+        "expl": "Đổi về cơ số $2$: $\\log_{6}9=\\dfrac{\\log_{2}9}{\\log_{2}6}=\\dfrac{2\\log_{2}3}{\\log_{2}2+\\log_{2}3}=\\dfrac{2a}{1+a}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 7,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\log_{2}5=a$ và $\\log_{3}5=b$. Biểu diễn $\\log_{6}5$ theo $a$ và $b$, ta được",
+        "opts": [
+          "$\\dfrac{1}{a+b}$",
+          "$a+b$",
+          "$\\dfrac{ab}{a+b}$",
+          "$\\dfrac{a+b}{ab}$"
+        ],
+        "key": "C",
+        "expl": "Ta có $\\log_{5}6=\\log_{5}2+\\log_{5}3=\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{a+b}{ab}$. Do đó $\\log_{6}5=\\dfrac{1}{\\log_{5}6}=\\dfrac{ab}{a+b}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 8,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của tích $P=\\log_{2}3\\cdot\\log_{3}4\\cdot\\log_{4}5\\cdots\\log_{31}32$ là",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$31$",
+          "$32$"
+        ],
+        "key": "B",
+        "expl": "Dùng $\\log_{a}b\\cdot\\log_{b}c=\\log_{a}c$ liên tiếp, các cơ số ở giữa triệt tiêu và còn $P=\\log_{2}32=5$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 9,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hai số thực dương $a,\\ b$ thoả mãn $a^{2}+b^{2}=7ab$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$\\log\\dfrac{a+b}{3}=\\dfrac{1}{2}\\left(\\log a+\\log b\\right)$",
+          "$2\\log(a+b)=\\log a+\\log b$",
+          "$\\log\\dfrac{a+b}{3}=\\log a+\\log b$",
+          "$\\log(a+b)=\\dfrac{3}{2}\\left(\\log a+\\log b\\right)$"
+        ],
+        "key": "A",
+        "expl": "Từ giả thiết, $(a+b)^{2}=a^{2}+b^{2}+2ab=9ab$, nên $\\left(\\dfrac{a+b}{3}\\right)^{2}=ab$. Lấy lôgarit thập phân hai vế: $2\\log\\dfrac{a+b}{3}=\\log a+\\log b$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 10,
+      "dang": "Lôgarit trong thực tế: pH, độ Richter, mức cường độ âm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ pH của một dung dịch được tính bởi $\\mathrm{pH}=-\\log\\left[\\mathrm{H^{+}}\\right]$, trong đó $\\left[\\mathrm{H^{+}}\\right]$ là nồng độ ion hiđrô (mol/L). Một dung dịch có $\\left[\\mathrm{H^{+}}\\right]=2{,}5\\cdot 10^{-4}$ mol/L. Độ pH của dung dịch gần nhất với số nào?",
+        "opts": [
+          "$2{,}50$",
+          "$3{,}60$",
+          "$3{,}40$",
+          "$4{,}40$"
+        ],
+        "key": "B",
+        "expl": "$\\mathrm{pH}=-\\log\\left(2{,}5\\cdot 10^{-4}\\right)=4-\\log 2{,}5\\approx 4-0{,}40=3{,}60$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 11,
+      "dang": "Lôgarit trong thực tế: pH, độ Richter, mức cường độ âm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ lớn của một trận động đất theo thang Richter là $M=\\log\\dfrac{A}{A_{0}}$, với $A$ là biên độ rung chấn đo được và $A_{0}$ là biên độ chuẩn. Trận động đất thứ nhất có độ lớn $7$, trận thứ hai có độ lớn $5$. Biên độ rung chấn của trận thứ nhất gấp bao nhiêu lần trận thứ hai?",
+        "opts": [
+          "$20$",
+          "$2$",
+          "$100$",
+          "$1{,}4$"
+        ],
+        "key": "C",
+        "expl": "Hiệu độ lớn: $7-5=\\log\\dfrac{A_{1}}{A_{0}}-\\log\\dfrac{A_{2}}{A_{0}}=\\log\\dfrac{A_{1}}{A_{2}}$. Vậy $\\dfrac{A_{1}}{A_{2}}=10^{2}=100$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 12,
+      "dang": "Tìm số năm, số chữ số bằng lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người gửi $100$ triệu đồng với lãi suất $7\\%$ một năm, lãi hằng năm nhập vào gốc. Sau ít nhất bao nhiêu năm người đó có từ $200$ triệu đồng trở lên?",
+        "opts": [
+          "$15$ năm",
+          "$10$ năm",
+          "$14$ năm",
+          "$11$ năm"
+        ],
+        "key": "D",
+        "expl": "Cần $100\\cdot 1{,}07^{n}\\ge 200$, tức là $1{,}07^{n}\\ge 2$, hay $n\\ge\\log_{1{,}07}2\\approx 10{,}24$. Số năm là số nguyên nên ít nhất $11$ năm. Số $14$ năm là kết quả nếu lãi không nhập vào gốc."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 13,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a>0$, $a\\ne 1$, $b>0$ và $\\log_{a}b=3$. Giá trị của $\\log_{a^{2}}\\left(ab^{3}\\right)$ là",
+        "opts": [
+          "$\\dfrac{9}{2}$",
+          "$3$",
+          "$5$",
+          "$10$"
+        ],
+        "key": "C",
+        "expl": "$\\log_{a^{2}}\\left(ab^{3}\\right)=\\dfrac{1}{2}\\log_{a}\\left(ab^{3}\\right)=\\dfrac{1}{2}\\left(1+3\\log_{a}b\\right)=\\dfrac{1}{2}(1+9)=5$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 14,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $x=\\log_{2}3$. Giá trị của $4^{x}+2^{-x}$ là",
+        "opts": [
+          "$\\dfrac{28}{3}$",
+          "$\\dfrac{26}{3}$",
+          "$9$",
+          "$10$"
+        ],
+        "key": "A",
+        "expl": "$4^{x}=\\left(2^{x}\\right)^{2}=3^{2}=9$ và $2^{-x}=\\dfrac{1}{3}$. Tổng bằng $9+\\dfrac{1}{3}=\\dfrac{28}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 15,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai số thực dương $a,\\ b$ thoả mãn $\\log_{9}a=\\log_{12}b=\\log_{16}(a+b)$. Giá trị của $\\dfrac{a}{b}$ là",
+        "opts": [
+          "$\\dfrac{4}{3}$",
+          "$\\dfrac{1+\\sqrt{5}}{2}$",
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{\\sqrt{5}-1}{2}$"
+        ],
+        "key": "D",
+        "expl": "Đặt giá trị chung là $t$: $a=9^{t}$, $b=12^{t}$, $a+b=16^{t}$. Chia cho $16^{t}$: $\\left(\\dfrac{3}{4}\\right)^{2t}+\\left(\\dfrac{3}{4}\\right)^{t}=1$. Với $u=\\left(\\dfrac{3}{4}\\right)^{t}>0$ thì $u^{2}+u-1=0$, nên $u=\\dfrac{\\sqrt{5}-1}{2}$. Mà $\\dfrac{a}{b}=\\left(\\dfrac{9}{12}\\right)^{t}=u$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 16,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $\\log_{12}27=a$. Biểu diễn $\\log_{6}16$ theo $a$, ta được",
+        "opts": [
+          "$\\dfrac{2(3-a)}{3+a}$",
+          "$\\dfrac{4(3-a)}{3+a}$",
+          "$\\dfrac{4(3+a)}{3-a}$",
+          "$\\dfrac{3-a}{3+a}$"
+        ],
+        "key": "B",
+        "expl": "Đặt $t=\\log_{2}3$. Khi đó $a=\\log_{12}27=\\dfrac{3t}{2+t}$, suy ra $t=\\dfrac{2a}{3-a}$. Do đó $\\log_{6}16=\\dfrac{4}{1+t}=\\dfrac{4}{1+\\frac{2a}{3-a}}=\\dfrac{4(3-a)}{3+a}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 17,
+      "dang": "Tìm số năm, số chữ số bằng lôgarit",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Khi viết trong hệ thập phân, số $2^{2026}$ có bao nhiêu chữ số? (Cho biết $\\log 2\\approx 0{,}30103$.)",
+        "opts": [
+          "$610$",
+          "$611$",
+          "$2026$",
+          "$609$"
+        ],
+        "key": "A",
+        "expl": "Số nguyên dương $N$ có $\\lfloor\\log N\\rfloor+1$ chữ số. Ta có $\\log 2^{2026}=2026\\log 2\\approx 609{,}89$, nên $2^{2026}$ có $609+1=610$ chữ số."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 18,
+      "dang": "Lôgarit trong thực tế: pH, độ Richter, mức cường độ âm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Mức cường độ âm được tính bởi $L=10\\log\\dfrac{I}{I_{0}}$ (dB). Một chiếc loa phát âm có mức cường độ $70$ dB tại một điểm. Cần ít nhất bao nhiêu chiếc loa như vậy, đặt cùng chỗ và phát cùng lúc, để mức cường độ âm tại điểm đó đạt ít nhất $85$ dB? (Cường độ âm của các loa cộng lại.)",
+        "opts": [
+          "$15$ chiếc",
+          "$31$ chiếc",
+          "$32$ chiếc",
+          "$2$ chiếc"
+        ],
+        "key": "C",
+        "expl": "Với $n$ loa, cường độ âm gấp $n$ lần nên $L=70+10\\log n$. Cần $70+10\\log n\\ge 85$, tức là $\\log n\\ge 1{,}5$, hay $n\\ge 10^{1{,}5}\\approx 31{,}6$. Vậy cần ít nhất $32$ chiếc loa."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 19,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $a>0$ và $a\\ne 1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\log_{a}a=1$.",
+          "$\\log_{a}a^{3}=3$.",
+          "$\\log_{a}(2a)=2\\log_{a}a$.",
+          "$\\log_{\\sqrt{a}}a=2$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng vì $a^{1}=a$. b) Đúng vì $a^{3}=a^{3}$. c) Sai: $\\log_{a}(2a)=\\log_{a}2+1$, không bằng $2$. d) Đúng vì $\\left(\\sqrt{a}\\right)^{2}=a$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 20,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\log_{2}3=a$ và $\\log_{2}5=b$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\log_{2}15=a+b$.",
+          "$\\log_{2}\\dfrac{5}{3}=\\dfrac{b}{a}$.",
+          "$\\log_{2}45=2a+b$.",
+          "$\\log_{3}5=\\dfrac{b}{a}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $\\log_{2}(3\\cdot 5)=\\log_{2}3+\\log_{2}5$. b) Sai: $\\log_{2}\\dfrac{5}{3}=\\log_{2}5-\\log_{2}3=b-a$. c) Đúng: $45=3^{2}\\cdot 5$. d) Đúng: $\\log_{3}5=\\dfrac{\\log_{2}5}{\\log_{2}3}=\\dfrac{b}{a}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 21,
+      "dang": "Lôgarit trong thực tế: pH, độ Richter, mức cường độ âm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ pH của dung dịch được tính bởi $\\mathrm{pH}=-\\log\\left[\\mathrm{H^{+}}\\right]$. Nước cam có độ pH bằng $3{,}5$, sữa tươi có độ pH bằng $6{,}5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nồng độ ion hiđrô của nước cam là $10^{-3{,}5}$ mol/L.",
+          "Sữa tươi có tính axit mạnh hơn nước cam.",
+          "Nồng độ ion hiđrô của nước cam gấp $1000$ lần của sữa tươi.",
+          "Pha loãng nước cam để nồng độ ion hiđrô giảm $10$ lần thì độ pH tăng thêm $10$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: $\\left[\\mathrm{H^{+}}\\right]=10^{-\\mathrm{pH}}$. b) Sai: pH càng lớn thì nồng độ ion hiđrô càng nhỏ, tính axit càng yếu. c) Đúng: tỉ số là $\\dfrac{10^{-3{,}5}}{10^{-6{,}5}}=10^{3}$. d) Sai: nồng độ giảm $10$ lần thì pH chỉ tăng thêm $1$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 22,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho các số thực dương $a,\\ b$ khác $1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\log(ab)=\\log a+\\log b$.",
+          "$\\log(a+b)=\\log a\\cdot\\log b$.",
+          "$\\log\\left(a^{2}\\right)=\\left(\\log a\\right)^{2}$.",
+          "$\\log_{a}b\\cdot\\log_{b}a=1$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "a) Đúng: lôgarit của một tích bằng tổng các lôgarit. b) Sai: không có quy tắc nào cho lôgarit của một tổng; chẳng hạn $a=b=10$ thì vế trái bằng $\\log 20$, vế phải bằng $1$. c) Sai: $\\log a^{2}=2\\log a$. d) Đúng: $\\log_{b}a=\\dfrac{1}{\\log_{a}b}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 23,
+      "dang": "Tìm số năm, số chữ số bằng lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người gửi $100$ triệu đồng với lãi suất $8\\%$ một năm, lãi hằng năm nhập vào gốc. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau $n$ năm, người đó có $100\\cdot 1{,}08^{n}$ triệu đồng.",
+          "Cần ít nhất $6$ năm để số tiền đạt từ $150$ triệu đồng trở lên.",
+          "Sau $9$ năm, số tiền đã gấp đôi số tiền ban đầu.",
+          "Nếu lãi suất là $10\\%$ một năm thì sau $8$ năm số tiền lần đầu tiên vượt gấp đôi số tiền ban đầu."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $n\\ge\\log_{1{,}08}1{,}5\\approx 5{,}27$, nên ít nhất $6$ năm. c) Sai: $1{,}08^{9}\\approx 1{,}999<2$, phải sang năm thứ $10$ mới gấp đôi. d) Đúng: $1{,}1^{7}\\approx 1{,}95<2$ còn $1{,}1^{8}\\approx 2{,}14>2$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 24,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $x=\\log_{3}5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$3^{x}=5$.",
+          "$x>1$.",
+          "$x<2$.",
+          "$9^{x}=10$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng theo định nghĩa. b) Đúng vì $5>3=3^{1}$. c) Đúng vì $5<9=3^{2}$. d) Sai: $9^{x}=\\left(3^{x}\\right)^{2}=25$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 25,
+      "dang": "Lôgarit trong thực tế: pH, độ Richter, mức cường độ âm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ lớn của trận động đất theo thang Richter là $M=\\log A-\\log A_{0}$, với $A$ là biên độ rung chấn và $A_{0}$ là biên độ chuẩn. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Biên độ rung chấn tăng $10$ lần thì độ lớn Richter tăng thêm $1$.",
+          "Trận động đất độ lớn $8$ có biên độ gấp đôi trận động đất độ lớn $4$.",
+          "Trận động đất độ lớn $6{,}5$ có biên độ gấp khoảng $31{,}6$ lần trận động đất độ lớn $5$.",
+          "Biên độ gấp $5$ lần thì độ lớn Richter cũng gấp $5$ lần."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: $\\log(10A)=1+\\log A$. b) Sai: biên độ gấp $10^{8-4}=10\\,000$ lần. c) Đúng: $10^{1{,}5}\\approx 31{,}6$. d) Sai: độ lớn chỉ tăng thêm $\\log 5\\approx 0{,}7$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 26,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a>0$, $a\\ne 1$, $b>0$, $b\\ne 1$ và $\\log_{a}b=2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$b=a^{2}$.",
+          "$\\log_{b}a=\\dfrac{1}{2}$.",
+          "$\\log_{a}\\left(a^{3}b\\right)=6$.",
+          "$\\log_{ab}b=\\dfrac{2}{3}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng theo định nghĩa. b) Đúng: $\\log_{b}a=\\dfrac{1}{\\log_{a}b}$. c) Sai: $\\log_{a}\\left(a^{3}b\\right)=3+2=5$. d) Đúng: $\\log_{ab}b=\\dfrac{\\log_{a}b}{\\log_{a}(ab)}=\\dfrac{2}{1+2}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 27,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của biểu thức $\\log_{2}64+\\log_{3}\\dfrac{1}{9}$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$\\log_{2}64=6$ và $\\log_{3}\\dfrac{1}{9}=-2$. Tổng bằng $4$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 28,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của $\\log_{6}4+\\log_{6}9$.",
+        "opts": [],
+        "key": "2",
+        "expl": "$\\log_{6}4+\\log_{6}9=\\log_{6}36=2$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 29,
+      "dang": "Tính lôgarit từ định nghĩa",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của $9^{\\log_{3}5}$.",
+        "opts": [],
+        "key": "25",
+        "expl": "$9^{\\log_{3}5}=\\left(3^{\\log_{3}5}\\right)^{2}=5^{2}=25$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 30,
+      "dang": "Tìm số năm, số chữ số bằng lôgarit",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Khi viết trong hệ thập phân, số $3^{100}$ có bao nhiêu chữ số? (Cho biết $\\log 3\\approx 0{,}4771$.)",
+        "opts": [],
+        "key": "48",
+        "expl": "$\\log 3^{100}=100\\log 3\\approx 47{,}71$. Số có $\\lfloor 47{,}71\\rfloor+1=48$ chữ số."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 31,
+      "dang": "Tìm số năm, số chữ số bằng lôgarit",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Dân số một thành phố tăng đều $1{,}2\\%$ mỗi năm. Sau ít nhất bao nhiêu năm thì dân số thành phố đó gấp đôi hiện nay?",
+        "opts": [],
+        "key": "59",
+        "expl": "Cần $1{,}012^{n}\\ge 2$, tức là $n\\ge\\log_{1{,}012}2=\\dfrac{\\ln 2}{\\ln 1{,}012}\\approx 58{,}1$. Vậy ít nhất $59$ năm."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 32,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai số thực dương $a,\\ b$ thoả mãn $\\log_{4}a=\\log_{6}b=\\log_{9}(a+b)$. Tính $\\dfrac{b}{a}$. (Làm tròn kết quả đến hàng phần trăm.)",
+        "opts": [],
+        "key": "1,62",
+        "expl": "Đặt giá trị chung là $t$: $a=4^{t}$, $b=6^{t}$, $a+b=9^{t}$. Chia cho $9^{t}$ và đặt $u=\\left(\\dfrac{2}{3}\\right)^{t}>0$: $u^{2}+u=1$, nên $u=\\dfrac{\\sqrt{5}-1}{2}$. Ta có $\\dfrac{b}{a}=\\left(\\dfrac{3}{2}\\right)^{t}=\\dfrac{1}{u}=\\dfrac{1+\\sqrt{5}}{2}\\approx 1{,}62$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 33,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của biểu thức $A=2\\log_{5}10-\\log_{5}4$.",
+        "opts": [],
+        "key": "$A=2$",
+        "expl": "$2\\log_{5}10=\\log_{5}100$. Do đó $A=\\log_{5}100-\\log_{5}4=\\log_{5}\\dfrac{100}{4}=\\log_{5}25=2$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 34,
+      "dang": "Đổi cơ số và biểu diễn lôgarit theo số cho trước",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\log_{2}3=a$ và $\\log_{3}5=b$. Biểu diễn $\\log_{15}20$ theo $a$ và $b$.",
+        "opts": [],
+        "key": "$\\log_{15}20=\\dfrac{2+ab}{a+ab}$",
+        "expl": "Ta có $\\log_{2}5=\\log_{2}3\\cdot\\log_{3}5=ab$. Đổi về cơ số $2$: $\\log_{15}20=\\dfrac{\\log_{2}20}{\\log_{2}15}=\\dfrac{\\log_{2}4+\\log_{2}5}{\\log_{2}3+\\log_{2}5}=\\dfrac{2+ab}{a+ab}$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 35,
+      "dang": "Lôgarit trong thực tế: pH, độ Richter, mức cường độ âm",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một dung dịch có độ pH bằng $2{,}3$ (biết $\\mathrm{pH}=-\\log\\left[\\mathrm{H^{+}}\\right]$).\n\na) Tính nồng độ ion hiđrô $\\left[\\mathrm{H^{+}}\\right]$ của dung dịch (làm tròn đến hàng phần nghìn mol/L).\n\nb) Pha loãng dung dịch để nồng độ ion hiđrô giảm đi $100$ lần. Tính độ pH của dung dịch mới.",
+        "opts": [],
+        "key": "a) Khoảng $0{,}005$ mol/L. b) $\\mathrm{pH}=4{,}3$.",
+        "expl": "a) $\\left[\\mathrm{H^{+}}\\right]=10^{-2{,}3}\\approx 0{,}005$ mol/L.\n\nb) Nồng độ mới là $\\dfrac{10^{-2{,}3}}{100}=10^{-4{,}3}$, nên $\\mathrm{pH}=4{,}3$. Mỗi lần nồng độ giảm $10$ lần, pH tăng thêm $1$."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 36,
+      "dang": "Tìm số năm, số chữ số bằng lôgarit",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người gửi $150$ triệu đồng vào ngân hàng với lãi suất $6{,}8\\%$ một năm, lãi hằng năm nhập vào gốc. Hỏi sau ít nhất bao nhiêu năm, số tiền của người đó vượt quá $250$ triệu đồng? Khi đó người đó có khoảng bao nhiêu tiền?",
+        "opts": [],
+        "key": "Ít nhất $8$ năm; khi đó có khoảng $253{,}9$ triệu đồng.",
+        "expl": "Cần $150\\cdot 1{,}068^{n}>250$, tức là $1{,}068^{n}>\\dfrac{5}{3}$, hay $n>\\log_{1{,}068}\\dfrac{5}{3}=\\dfrac{\\ln\\frac{5}{3}}{\\ln 1{,}068}\\approx 7{,}76$. Vậy ít nhất $8$ năm. Kiểm tra: sau $7$ năm có $150\\cdot 1{,}068^{7}\\approx 237{,}7$ triệu đồng, còn sau $8$ năm có $150\\cdot 1{,}068^{8}\\approx 253{,}9$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm11-logarit",
+      "lesson": "g11/logarithms",
+      "no": 37,
+      "dang": "Dùng quy tắc tính lôgarit",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai số thực dương $a,\\ b$ thoả mãn $a^{2}+4b^{2}=12ab$. Chứng minh rằng $\\log(a+2b)-2\\log 2=\\dfrac{1}{2}\\left(\\log a+\\log b\\right)$.",
+        "opts": [],
+        "key": "Xem lời giải.",
+        "expl": "Từ giả thiết: $(a+2b)^{2}=a^{2}+4b^{2}+4ab=12ab+4ab=16ab$. Vì $a+2b>0$ nên $a+2b=4\\sqrt{ab}$.\n\nLấy lôgarit thập phân hai vế: $\\log(a+2b)=\\log 4+\\dfrac{1}{2}\\log(ab)=2\\log 2+\\dfrac{1}{2}\\left(\\log a+\\log b\\right)$. Chuyển $2\\log 2$ sang vế trái được điều phải chứng minh."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 1,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hàm số nào sau đây đồng biến trên $\\mathbb{R}$?",
+        "opts": [
+          "$y=\\left(\\dfrac{1}{e}\\right)^{x}$",
+          "$y=0{,}9^{x}$",
+          "$y=\\left(\\dfrac{3}{2}\\right)^{x}$",
+          "$y=\\left(\\dfrac{2}{3}\\right)^{x}$"
+        ],
+        "key": "C",
+        "expl": "Hàm số $y=a^{x}$ đồng biến trên $\\mathbb{R}$ khi $a>1$. Trong bốn cơ số, chỉ có $\\dfrac{3}{2}>1$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 2,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tập xác định của hàm số $y=\\log_{2}x$ là",
+        "opts": [
+          "$(0;+\\infty)$",
+          "$\\mathbb{R}$",
+          "$\\mathbb{R}\\setminus\\{0\\}$",
+          "$[0;+\\infty)$"
+        ],
+        "key": "A",
+        "expl": "Hàm số lôgarit $y=\\log_{a}x$ chỉ xác định khi $x>0$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 3,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a>0$ và $a\\ne 1$, đồ thị hàm số $y=a^{x}$ luôn đi qua điểm nào sau đây?",
+        "opts": [
+          "$(0;0)$",
+          "$(0;1)$",
+          "$(1;1)$",
+          "$(1;0)$"
+        ],
+        "key": "B",
+        "expl": "Với $x=0$ thì $y=a^{0}=1$, nên đồ thị luôn đi qua điểm $(0;1)$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 4,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập xác định của hàm số $y=\\log_{3}\\left(x^{2}-4x+3\\right)$ là",
+        "opts": [
+          "$\\mathbb{R}\\setminus\\{1;3\\}$",
+          "$(1;3)$",
+          "$[1;3]$",
+          "$(-\\infty;1)\\cup(3;+\\infty)$"
+        ],
+        "key": "D",
+        "expl": "Cần $x^{2}-4x+3>0$, tức là $(x-1)(x-3)>0$. Tam thức dương ngoài khoảng hai nghiệm, nên $x<1$ hoặc $x>3$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 5,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập xác định của hàm số $y=\\log_{x}(5-x)$ là",
+        "opts": [
+          "$(1;5)$",
+          "$(0;5)$",
+          "$(0;5)\\setminus\\{1\\}$",
+          "$(-\\infty;5)$"
+        ],
+        "key": "C",
+        "expl": "Cơ số phải dương và khác $1$: $x>0$, $x\\ne 1$. Biểu thức trong lôgarit phải dương: $5-x>0$. Kết hợp lại được $(0;5)\\setminus\\{1\\}$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 6,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $m$ để hàm số $y=(m-1)^{x}$ nghịch biến trên $\\mathbb{R}$.",
+        "opts": [
+          "$m<2$",
+          "$1<m<2$",
+          "$0<m<1$",
+          "$m>2$"
+        ],
+        "key": "B",
+        "expl": "Hàm số $y=a^{x}$ nghịch biến trên $\\mathbb{R}$ khi $0<a<1$. Do đó $0<m-1<1$, tức là $1<m<2$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 7,
+      "dang": "Giá trị lớn nhất, nhỏ nhất và tập giá trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=\\left(\\dfrac{1}{2}\\right)^{x^{2}-2x}$ trên $\\mathbb{R}$ là",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$4$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "Cơ số $\\dfrac{1}{2}<1$ nên $y$ lớn nhất khi số mũ nhỏ nhất. Ta có $x^{2}-2x=(x-1)^{2}-1\\ge -1$, dấu bằng khi $x=1$. Vậy giá trị lớn nhất là $\\left(\\dfrac{1}{2}\\right)^{-1}=2$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 8,
+      "dang": "So sánh dựa vào tính đơn điệu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a=\\log_{2}5$, $b=\\log_{3}5$ và $c=\\log_{0{,}5}3$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$b<c<a$",
+          "$a<b<c$",
+          "$c<a<b$",
+          "$c<b<a$"
+        ],
+        "key": "D",
+        "expl": "Cơ số $0{,}5<1$ và $3>1$ nên $c<0$. Hai số $a,\\ b$ đều dương; vì $\\log_{5}2<\\log_{5}3$ nên $a=\\dfrac{1}{\\log_{5}2}>\\dfrac{1}{\\log_{5}3}=b$. Vậy $c<b<a$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 9,
+      "dang": "Mô hình hàm số mũ trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chất phóng xạ có chu kì bán rã $5$ năm, khối lượng ban đầu là $80$ g. Khối lượng còn lại sau $t$ năm là $m(t)=80\\cdot\\left(\\dfrac{1}{2}\\right)^{\\frac{t}{5}}$ (g). Sau $15$ năm, khối lượng chất phóng xạ còn lại là",
+        "opts": [
+          "$20$ g",
+          "$5$ g",
+          "$10$ g",
+          "$40$ g"
+        ],
+        "key": "C",
+        "expl": "$m(15)=80\\cdot\\left(\\dfrac{1}{2}\\right)^{3}=10$ g. Cứ $5$ năm khối lượng giảm một nửa: $80\\to 40\\to 20\\to 10$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 10,
+      "dang": "Giá trị lớn nhất, nhỏ nhất và tập giá trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập giá trị của hàm số $y=\\log_{2}\\left(x^{2}+4\\right)$ là",
+        "opts": [
+          "$[2;+\\infty)$",
+          "$\\mathbb{R}$",
+          "$[4;+\\infty)$",
+          "$(0;+\\infty)$"
+        ],
+        "key": "A",
+        "expl": "Ta có $x^{2}+4\\ge 4$ và hàm số $y=\\log_{2}t$ đồng biến, nên $y\\ge\\log_{2}4=2$. Mọi giá trị $y\\ge 2$ đều đạt được, nên tập giá trị là $[2;+\\infty)$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 11,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $m$ để hàm số $y=\\log\\left(x^{2}-2x+m\\right)$ có tập xác định là $\\mathbb{R}$.",
+        "opts": [
+          "$m>0$",
+          "$m\\ge 1$",
+          "$m<1$",
+          "$m>1$"
+        ],
+        "key": "D",
+        "expl": "Cần $x^{2}-2x+m>0$ với mọi $x$, tức là tam thức luôn dương: $\\Delta^{\\prime}=1-m<0$, hay $m>1$. Với $m=1$ thì biểu thức bằng $0$ tại $x=1$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 12,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\ln\\left(x+\\sqrt{x^{2}+1}\\right)$. Với mọi số thực $a$, giá trị của $f(a)+f(-a)$ là",
+        "opts": [
+          "$\\ln 2$",
+          "$0$",
+          "$1$",
+          "$2\\ln a$"
+        ],
+        "key": "B",
+        "expl": "$f(a)+f(-a)=\\ln\\left[\\left(a+\\sqrt{a^{2}+1}\\right)\\left(-a+\\sqrt{a^{2}+1}\\right)\\right]=\\ln\\left(a^{2}+1-a^{2}\\right)=\\ln 1=0$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 13,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y=\\log_{2}\\left(9-x^{2}\\right)$?",
+        "opts": [
+          "$6$",
+          "$5$",
+          "$4$",
+          "$7$"
+        ],
+        "key": "B",
+        "expl": "Cần $9-x^{2}>0$, tức là $-3<x<3$. Các số nguyên là $-2,\\ -1,\\ 0,\\ 1,\\ 2$, gồm $5$ số. Hai số $\\pm 3$ làm biểu thức bằng $0$ nên không thuộc tập xác định."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 14,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu giá trị nguyên của $m$ thuộc khoảng $(-10;10)$ để hàm số $y=\\log\\left(x^{2}-2mx+4\\right)$ có tập xác định là $\\mathbb{R}$?",
+        "opts": [
+          "$5$",
+          "$19$",
+          "$4$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "Cần $x^{2}-2mx+4>0$ với mọi $x$, tức là $\\Delta^{\\prime}=m^{2}-4<0$, hay $-2<m<2$. Các giá trị nguyên là $-1,\\ 0,\\ 1$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 15,
+      "dang": "Mô hình hàm số mũ trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Khi xuống nước, cứ sâu thêm $1$ m thì cường độ ánh sáng giảm còn $80\\%$ so với độ sâu trước đó. Ở độ sâu nguyên nhỏ nhất bao nhiêu mét thì cường độ ánh sáng còn dưới $10\\%$ so với trên mặt nước?",
+        "opts": [
+          "$10$ m",
+          "$12$ m",
+          "$11$ m",
+          "$8$ m"
+        ],
+        "key": "C",
+        "expl": "Ở độ sâu $x$ mét, cường độ còn $0{,}8^{x}$ lần ban đầu. Cần $0{,}8^{x}<0{,}1$; hàm số $y=0{,}8^{x}$ nghịch biến nên $x>\\log_{0{,}8}0{,}1=\\dfrac{\\ln 0{,}1}{\\ln 0{,}8}\\approx 10{,}3$. Vậy độ sâu nguyên nhỏ nhất là $11$ m."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 16,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{3^{x}}{3^{x}+\\sqrt{3}}$. Với mọi số thực $x$, giá trị của $f\\left(\\sin^{2}x\\right)+f\\left(\\cos^{2}x\\right)$ là",
+        "opts": [
+          "$1$",
+          "$\\sqrt{3}$",
+          "$\\dfrac{1}{2}$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "$f(1-t)=\\dfrac{3}{3+\\sqrt{3}\\cdot 3^{t}}=\\dfrac{\\sqrt{3}}{\\sqrt{3}+3^{t}}$, nên $f(t)+f(1-t)=1$. Vì $\\cos^{2}x=1-\\sin^{2}x$ nên tổng cần tìm bằng $1$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 17,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Đường thẳng $x=k$ cắt đồ thị các hàm số $y=\\log_{5}x$ và $y=\\log_{5}(x+4)$ tại hai điểm cách nhau $\\dfrac{1}{2}$. Giá trị của $k$ là",
+        "opts": [
+          "$1+\\sqrt{5}$",
+          "$\\sqrt{5}$",
+          "$5$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "Hai giao điểm có cùng hoành độ $k>0$, khoảng cách là $\\log_{5}(k+4)-\\log_{5}k=\\log_{5}\\dfrac{k+4}{k}=\\dfrac{1}{2}$. Do đó $\\dfrac{k+4}{k}=\\sqrt{5}$, suy ra $k=\\dfrac{4}{\\sqrt{5}-1}=1+\\sqrt{5}$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 18,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=0{,}7^{x}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tập xác định của hàm số là $\\mathbb{R}$.",
+          "Hàm số đồng biến trên $\\mathbb{R}$.",
+          "Tập giá trị của hàm số là $(0;+\\infty)$.",
+          "$0{,}7^{-2}>1$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai: cơ số $0{,}7<1$ nên hàm số nghịch biến. c) Đúng: $a^{x}>0$ và nhận mọi giá trị dương. d) Đúng: hàm số nghịch biến và $-2<0$ nên $0{,}7^{-2}>0{,}7^{0}=1$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 19,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=\\log_{\\frac{1}{2}}(x-1)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tập xác định của hàm số là $(1;+\\infty)$.",
+          "Hàm số nghịch biến trên tập xác định.",
+          "Đồ thị hàm số đi qua điểm $(3;-1)$.",
+          "$y>0$ khi $x>2$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: cần $x-1>0$. b) Đúng: cơ số $\\frac{1}{2}<1$. c) Đúng: $\\log_{\\frac{1}{2}}2=-1$. d) Sai: $y>0$ khi $0<x-1<1$, tức là $1<x<2$; còn khi $x>2$ thì $y<0$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 20,
+      "dang": "Mô hình hàm số mũ trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Khối lượng còn lại của một chất phóng xạ sau $t$ ngày là $m(t)=100\\cdot\\left(\\dfrac{1}{2}\\right)^{\\frac{t}{8}}$ (g). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khối lượng ban đầu là $100$ g.",
+          "Sau $8$ ngày còn lại $50$ g.",
+          "Sau $24$ ngày còn lại $25$ g.",
+          "Sau $27$ ngày, khối lượng còn lại dưới $10$ g."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $m(0)=100$. b) Đúng: $m(8)=50$. c) Sai: $m(24)=100\\cdot\\left(\\frac{1}{2}\\right)^{3}=12{,}5$ g. d) Đúng: $m(27)=100\\cdot\\left(\\frac{1}{2}\\right)^{\\frac{27}{8}}\\approx 9{,}6$ g."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 21,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hai hàm số $f(x)=2^{x}$ và $g(x)=\\log_{2}x$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f(3)=8$.",
+          "$f\\left(g(x)\\right)=x$ với mọi số thực $x$.",
+          "Đồ thị của $f$ và $g$ đối xứng nhau qua đường thẳng $y=x$.",
+          "Phương trình $f(x)=g(x)$ có nghiệm."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng. b) Sai: $g(x)$ chỉ xác định khi $x>0$, nên đẳng thức chỉ đúng với $x>0$. c) Đúng: hai hàm số là hàm ngược của nhau. d) Sai: với $x>0$ luôn có $2^{x}>x>\\log_{2}x$, còn với $x\\le 0$ thì $g$ không xác định."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 22,
+      "dang": "So sánh dựa vào tính đơn điệu",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $a=\\log_{0{,}3}0{,}2$ và $b=\\log_{2}0{,}3$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a>0$.",
+          "$b<0$.",
+          "$a<1$.",
+          "$a+b>0$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: cơ số và số đều nằm trong $(0;1)$. b) Đúng: cơ số $2>1$ và $0{,}3<1$. c) Sai: hàm số $y=\\log_{0{,}3}x$ nghịch biến và $0{,}2<0{,}3$, nên $a>\\log_{0{,}3}0{,}3=1$. d) Sai: $a\\approx 1{,}34$ còn $b\\approx -1{,}74$, nên $a+b<0$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 23,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=\\ln\\left(4-x^{2}\\right)+\\sqrt{x+1}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=0$ thuộc tập xác định của hàm số.",
+          "$x=-2$ thuộc tập xác định của hàm số.",
+          "Tập xác định của hàm số là $[-1;2)$.",
+          "Tập xác định của hàm số chứa đúng $3$ số nguyên."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "Cần $4-x^{2}>0$ và $x+1\\ge 0$, tức là $-2<x<2$ và $x\\ge -1$. a) Đúng. b) Sai: tại $x=-2$ thì $4-x^{2}=0$. c) Đúng. d) Đúng: các số nguyên là $-1,\\ 0,\\ 1$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 24,
+      "dang": "Giá trị lớn nhất, nhỏ nhất và tập giá trị",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của hàm số $y=\\log_{3}x$ tại $x=81$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$\\log_{3}81=4$ vì $3^{4}=81$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 25,
+      "dang": "Tính đồng biến, nghịch biến của hàm số mũ và lôgarit",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=a^{x}$ (với $a>0$, $a\\ne 1$) đi qua điểm $(2;16)$. Tìm $a$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$a^{2}=16$ và $a>0$ nên $a=4$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 26,
+      "dang": "Giá trị lớn nhất, nhỏ nhất và tập giá trị",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm giá trị lớn nhất của hàm số $y=\\log_{2}x$ trên đoạn $[1;32]$.",
+        "opts": [],
+        "key": "5",
+        "expl": "Hàm số đồng biến nên đạt giá trị lớn nhất tại $x=32$: $\\log_{2}32=5$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 27,
+      "dang": "Giá trị lớn nhất, nhỏ nhất và tập giá trị",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm giá trị lớn nhất của hàm số $y=\\left(\\dfrac{1}{3}\\right)^{x}$ trên đoạn $[-2;1]$.",
+        "opts": [],
+        "key": "9",
+        "expl": "Hàm số nghịch biến nên đạt giá trị lớn nhất tại $x=-2$: $\\left(\\dfrac{1}{3}\\right)^{-2}=9$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 28,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y=\\log\\left(-x^{2}+6x\\right)$?",
+        "opts": [],
+        "key": "5",
+        "expl": "Cần $-x^{2}+6x>0$, tức là $x(6-x)>0$, hay $0<x<6$. Các số nguyên là $1,\\ 2,\\ 3,\\ 4,\\ 5$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 29,
+      "dang": "Mô hình hàm số mũ trong thực tế",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số vi khuẩn trong một mẻ nuôi cấy sau $t$ giờ là $N(t)=500\\cdot e^{0{,}4t}$. Sau ít nhất bao nhiêu giờ (số nguyên) thì số vi khuẩn vượt quá $10\\,000$ con?",
+        "opts": [],
+        "key": "8",
+        "expl": "Cần $500e^{0{,}4t}>10\\,000$, tức là $e^{0{,}4t}>20$, hay $t>\\dfrac{\\ln 20}{0{,}4}\\approx 7{,}49$. Vậy ít nhất $8$ giờ."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 30,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm tập xác định của hàm số $y=\\log_{2}\\left(x^{2}-5x+6\\right)$.",
+        "opts": [],
+        "key": "$D=(-\\infty;2)\\cup(3;+\\infty)$",
+        "expl": "Hàm số xác định khi $x^{2}-5x+6>0$, tức là $(x-2)(x-3)>0$. Tam thức dương ngoài khoảng hai nghiệm, nên $x<2$ hoặc $x>3$. Vậy $D=(-\\infty;2)\\cup(3;+\\infty)$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 31,
+      "dang": "So sánh dựa vào tính đơn điệu",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Không dùng máy tính, hãy so sánh $\\log_{2}10$ và $\\log_{5}30$.",
+        "opts": [],
+        "key": "$\\log_{2}10>\\log_{5}30$",
+        "expl": "Hàm số $y=\\log_{2}x$ đồng biến và $10>8$, nên $\\log_{2}10>\\log_{2}8=3$. Hàm số $y=\\log_{5}x$ đồng biến và $30<125$, nên $\\log_{5}30<\\log_{5}125=3$. Vậy $\\log_{2}10>3>\\log_{5}30$."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 32,
+      "dang": "Mô hình hàm số mũ trong thực tế",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Sau khi uống thuốc, nồng độ thuốc trong máu của một người sau $t$ giờ là $C(t)=20\\cdot 0{,}8^{t}$ (mg/L).\n\na) Tính nồng độ thuốc sau $3$ giờ.\n\nb) Sau ít nhất bao nhiêu giờ (số nguyên) thì nồng độ thuốc giảm xuống dưới $2$ mg/L?",
+        "opts": [],
+        "key": "a) $10{,}24$ mg/L. b) Ít nhất $11$ giờ.",
+        "expl": "a) $C(3)=20\\cdot 0{,}8^{3}=20\\cdot 0{,}512=10{,}24$ mg/L.\n\nb) Cần $20\\cdot 0{,}8^{t}<2$, tức là $0{,}8^{t}<0{,}1$. Hàm số $y=0{,}8^{t}$ nghịch biến nên $t>\\log_{0{,}8}0{,}1\\approx 10{,}3$. Vậy ít nhất $11$ giờ."
+      }
+    },
+    {
+      "pack": "lm11-hammulog",
+      "lesson": "g11/exp-log-functions",
+      "no": 33,
+      "dang": "Tập xác định của hàm số lôgarit",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $m$ để hàm số $y=\\log_{2}\\left(x^{2}-2mx+m+2\\right)$ có tập xác định là $\\mathbb{R}$. Có bao nhiêu giá trị nguyên của $m$ thoả mãn?",
+        "opts": [],
+        "key": "$-1<m<2$; có $2$ giá trị nguyên là $0$ và $1$.",
+        "expl": "Hàm số có tập xác định $\\mathbb{R}$ khi $x^{2}-2mx+m+2>0$ với mọi $x$. Hệ số của $x^{2}$ dương nên cần $\\Delta^{\\prime}=m^{2}-m-2<0$, tức là $(m+1)(m-2)<0$, hay $-1<m<2$. Các giá trị nguyên là $m=0$ và $m=1$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 1,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tổng các nghiệm của phương trình $4^{x}-5\\cdot 2^{x}+4=0$ là",
+        "opts": [
+          "$4$",
+          "$0$",
+          "$2$",
+          "$5$"
+        ],
+        "key": "C",
+        "expl": "Đặt $t=2^{x}>0$, phương trình thành $t^{2}-5t+4=0$, nên $t=1$ hoặc $t=4$. Từ đó $x=0$ hoặc $x=2$, tổng các nghiệm bằng $2$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 2,
+      "dang": "Giải phương trình lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của phương trình $\\log_{2}(x+1)+\\log_{2}(x-1)=3$ là",
+        "opts": [
+          "$\\{3\\}$",
+          "$\\{-3\\}$",
+          "$\\{-3;3\\}$",
+          "$\\varnothing$"
+        ],
+        "key": "A",
+        "expl": "Điều kiện $x>1$. Phương trình tương đương $\\log_{2}\\left(x^{2}-1\\right)=3$, tức là $x^{2}-1=8$, nên $x=\\pm 3$. Đối chiếu điều kiện, chỉ nhận $x=3$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 3,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $\\log_{\\frac{1}{2}}(x-1)\\ge -2$ là",
+        "opts": [
+          "$(1;5)$",
+          "$[5;+\\infty)$",
+          "$(-\\infty;5]$",
+          "$(1;5]$"
+        ],
+        "key": "D",
+        "expl": "Điều kiện $x>1$. Cơ số $\\frac{1}{2}<1$ nên bất phương trình đổi chiều: $x-1\\le\\left(\\frac{1}{2}\\right)^{-2}=4$, tức là $x\\le 5$. Kết hợp điều kiện được $(1;5]$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 4,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số nghiệm nguyên của bất phương trình $3^{x^{2}-2x}<27$ là",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$2$",
+          "$5$"
+        ],
+        "key": "B",
+        "expl": "Bất phương trình tương đương $x^{2}-2x<3$, tức là $x^{2}-2x-3<0$, hay $-1<x<3$. Các nghiệm nguyên là $0,\\ 1,\\ 2$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 5,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $9^{x}-4\\cdot 3^{x}+3\\le 0$ là",
+        "opts": [
+          "$(0;1)$",
+          "$[0;1]$",
+          "$(-\\infty;0]\\cup[1;+\\infty)$",
+          "$[1;3]$"
+        ],
+        "key": "B",
+        "expl": "Đặt $t=3^{x}>0$: $t^{2}-4t+3\\le 0$, tức là $1\\le t\\le 3$. Do đó $3^{0}\\le 3^{x}\\le 3^{1}$, hay $0\\le x\\le 1$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 6,
+      "dang": "Giải phương trình lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gọi $x_{1},\\ x_{2}$ là hai nghiệm của phương trình $\\log_{3}^{2}x-4\\log_{3}x+3=0$. Giá trị của $x_{1}x_{2}$ là",
+        "opts": [
+          "$3$",
+          "$30$",
+          "$4$",
+          "$81$"
+        ],
+        "key": "D",
+        "expl": "Đặt $t=\\log_{3}x$: $t^{2}-4t+3=0$, nên $t=1$ hoặc $t=3$. Hai nghiệm là $x=3$ và $x=27$, tích bằng $81$. Có thể kiểm tra nhanh: $\\log_{3}\\left(x_{1}x_{2}\\right)=t_{1}+t_{2}=4$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 7,
+      "dang": "Bài toán thực tế dẫn đến phương trình, bất phương trình mũ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá một căn hộ tăng đều $6\\%$ mỗi năm. Sau ít nhất bao nhiêu năm thì giá căn hộ đạt ít nhất $1{,}5$ lần giá hiện nay?",
+        "opts": [
+          "$7$ năm",
+          "$9$ năm",
+          "$8$ năm",
+          "$6$ năm"
+        ],
+        "key": "A",
+        "expl": "Cần $1{,}06^{n}\\ge 1{,}5$, tức là $n\\ge\\log_{1{,}06}1{,}5\\approx 6{,}96$. Vậy ít nhất $7$ năm."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 8,
+      "dang": "Giải phương trình lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của phương trình $\\log\\left(x^{2}-6x+7\\right)=\\log(x-3)$ là",
+        "opts": [
+          "$\\{2\\}$",
+          "$\\varnothing$",
+          "$\\{5\\}$",
+          "$\\{2;5\\}$"
+        ],
+        "key": "C",
+        "expl": "Phương trình tương đương $x^{2}-6x+7=x-3>0$. Từ $x^{2}-7x+10=0$ được $x=2$ hoặc $x=5$. Với $x=2$ thì $x-3<0$, loại; chỉ nhận $x=5$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 9,
+      "dang": "Tìm tham số để phương trình có nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $m$ để phương trình $4^{x}-2^{x+1}+m=0$ có hai nghiệm thực phân biệt.",
+        "opts": [
+          "$0<m<1$",
+          "$m<1$",
+          "$0\\le m\\le 1$",
+          "$m>0$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=2^{x}>0$: $t^{2}-2t+m=0$. Mỗi $t>0$ cho đúng một $x$, nên cần phương trình ẩn $t$ có hai nghiệm dương phân biệt: $\\Delta^{\\prime}=1-m>0$, tổng $2>0$, tích $m>0$. Vậy $0<m<1$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 10,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên $x$ thoả mãn $\\left(2^{x}-4\\right)\\left(\\log_{2}x-3\\right)\\le 0$?",
+        "opts": [
+          "$8$",
+          "$5$",
+          "$7$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "Điều kiện $x>0$. Tích không dương khi hai thừa số trái dấu hoặc có một thừa số bằng $0$. Trường hợp $2^{x}\\ge 4$ và $\\log_{2}x\\le 3$ cho $2\\le x\\le 8$. Trường hợp $2^{x}\\le 4$ và $\\log_{2}x\\ge 3$ cho $x\\le 2$ và $x\\ge 8$, vô nghiệm. Các số nguyên là $2,\\ 3,\\ \\dots,\\ 8$, gồm $7$ số."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 11,
+      "dang": "Tìm tham số để phương trình có nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biết phương trình $\\log_{2}^{2}x-(m+2)\\log_{2}x+2m=0$ có hai nghiệm $x_{1},\\ x_{2}$ thoả mãn $x_{1}+x_{2}=6$. Giá trị của $m$ là",
+        "opts": [
+          "$2$",
+          "$0$",
+          "$4$",
+          "$1$"
+        ],
+        "key": "D",
+        "expl": "Đặt $t=\\log_{2}x$: $t^{2}-(m+2)t+2m=0$, tức là $(t-2)(t-m)=0$, nên $t=2$ hoặc $t=m$. Hai nghiệm là $x=4$ và $x=2^{m}$. Từ $4+2^{m}=6$ suy ra $m=1$ (khi đó hai nghiệm $4$ và $2$ phân biệt)."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 12,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng các nghiệm của phương trình $2^{x^{2}}\\cdot 3^{x}=1$ là",
+        "opts": [
+          "$-\\log_{3}2$",
+          "$-\\log_{2}3$",
+          "$\\log_{2}3$",
+          "$0$"
+        ],
+        "key": "B",
+        "expl": "Lấy lôgarit cơ số $2$ hai vế: $x^{2}+x\\log_{2}3=0$, tức là $x\\left(x+\\log_{2}3\\right)=0$. Hai nghiệm là $x=0$ và $x=-\\log_{2}3$, tổng bằng $-\\log_{2}3$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 13,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho phương trình $4^{x}-6\\cdot 2^{x}+8=0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Đặt $t=2^{x}>0$, phương trình trở thành $t^{2}-6t+8=0$.",
+          "Phương trình có hai nghiệm phân biệt.",
+          "Tổng các nghiệm của phương trình bằng $6$.",
+          "Nghiệm lớn gấp đôi nghiệm nhỏ."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng vì $4^{x}=\\left(2^{x}\\right)^{2}$. b) Đúng: $t=2$ hoặc $t=4$, cho $x=1$ hoặc $x=2$. c) Sai: tổng các nghiệm $x$ bằng $3$; số $6$ là tổng các giá trị của $t$. d) Đúng: $2=2\\cdot 1$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 14,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho bất phương trình $\\log_{3}(2x-1)<2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Điều kiện của bất phương trình là $x>\\dfrac{1}{2}$.",
+          "Với điều kiện trên, bất phương trình tương đương $2x-1<9$.",
+          "Tập nghiệm của bất phương trình là $\\left(\\dfrac{1}{2};5\\right)$.",
+          "Bất phương trình có $5$ nghiệm nguyên."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: cần $2x-1>0$. b) Đúng: cơ số $3>1$ và $3^{2}=9$. c) Đúng: $x<5$ kết hợp điều kiện. d) Sai: các nghiệm nguyên là $1,\\ 2,\\ 3,\\ 4$, chỉ có $4$ số."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 15,
+      "dang": "Giải phương trình lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho phương trình $\\log_{2}x+\\log_{2}(x-2)=3$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Điều kiện của phương trình là $x>0$.",
+          "Với điều kiện thích hợp, phương trình tương đương $x(x-2)=8$.",
+          "Phương trình có nghiệm duy nhất $x=4$.",
+          "Phương trình có nghiệm thuộc khoảng $(5;8)$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: cần cả $x>0$ và $x-2>0$, tức là $x>2$. b) Đúng: $\\log_{2}\\left[x(x-2)\\right]=3$. c) Đúng: $x^{2}-2x-8=0$ cho $x=4$ hoặc $x=-2$, loại $x=-2$. d) Sai: nghiệm duy nhất là $4$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 16,
+      "dang": "Bài toán thực tế dẫn đến phương trình, bất phương trình mũ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Số vi khuẩn trong một mẻ nuôi cấy sau $t$ giờ là $N(t)=200\\cdot 3^{\\frac{t}{2}}$ (con). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$N(2)=600$.",
+          "Số vi khuẩn đạt ít nhất $5400$ con khi và chỉ khi $t\\ge 6$.",
+          "Sau $5$ giờ, số vi khuẩn nhiều hơn $3500$ con.",
+          "Số vi khuẩn bằng $1000$ con tại thời điểm $t=\\log_{3}5$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $200\\cdot 3=600$. b) Đúng: $3^{\\frac{t}{2}}\\ge 27=3^{3}$ khi $t\\ge 6$. c) Sai: $N(5)=200\\cdot 3^{2{,}5}\\approx 3118$ con. d) Sai: $3^{\\frac{t}{2}}=5$ cho $t=2\\log_{3}5$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 17,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho bất phương trình $\\left(\\dfrac{1}{2}\\right)^{x^{2}-4}\\ge\\left(\\dfrac{1}{2}\\right)^{3x}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Bất phương trình tương đương $x^{2}-4\\ge 3x$.",
+          "Tập nghiệm của bất phương trình là $[-1;4]$.",
+          "Bất phương trình có $6$ nghiệm nguyên.",
+          "Tổng các nghiệm nguyên của bất phương trình bằng $10$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: cơ số $\\frac{1}{2}<1$ nên phải đổi chiều: $x^{2}-4\\le 3x$. b) Đúng: $x^{2}-3x-4\\le 0$ cho $-1\\le x\\le 4$. c) Đúng: $-1,\\ 0,\\ 1,\\ 2,\\ 3,\\ 4$. d) Sai: tổng bằng $9$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 18,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho phương trình $3^{x+1}+3^{1-x}=10$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Đặt $t=3^{x}>0$, phương trình trở thành $3t^{2}-10t+3=0$.",
+          "Phương trình có hai nghiệm là hai số đối nhau.",
+          "Tích hai nghiệm của phương trình bằng $1$.",
+          "Tổng bình phương hai nghiệm của phương trình bằng $2$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $3t+\\dfrac{3}{t}=10$, nhân hai vế với $t$. b) Đúng: $t=3$ hoặc $t=\\frac{1}{3}$, cho $x=1$ hoặc $x=-1$. c) Sai: tích bằng $-1$. d) Đúng: $1^{2}+(-1)^{2}=2$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 19,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm nghiệm của phương trình $2^{x-1}=16$.",
+        "opts": [],
+        "key": "5",
+        "expl": "$2^{x-1}=2^{4}$ nên $x-1=4$, tức là $x=5$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 20,
+      "dang": "Giải phương trình lôgarit",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm nghiệm của phương trình $\\log_{3}(x+2)=2$.",
+        "opts": [],
+        "key": "7",
+        "expl": "Điều kiện $x>-2$. Phương trình tương đương $x+2=9$, nên $x=7$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 21,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm nghiệm của phương trình $5^{2x-3}=\\dfrac{1}{25}$.",
+        "opts": [],
+        "key": "0,5",
+        "expl": "$\\dfrac{1}{25}=5^{-2}$ nên $2x-3=-2$, tức là $x=0{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 22,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Bất phương trình $\\log_{2}x\\le 3$ có bao nhiêu nghiệm nguyên?",
+        "opts": [],
+        "key": "8",
+        "expl": "Điều kiện $x>0$. Bất phương trình tương đương $x\\le 2^{3}=8$. Tập nghiệm là $(0;8]$, chứa các số nguyên $1,\\ 2,\\ \\dots,\\ 8$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 23,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên $x$ thuộc đoạn $[-10;10]$ thoả mãn $\\left(3^{x}-9\\right)\\left(x^{2}-16\\right)\\le 0$?",
+        "opts": [],
+        "key": "10",
+        "expl": "Thừa số $3^{x}-9$ đổi dấu tại $x=2$; thừa số $x^{2}-16$ đổi dấu tại $x=\\pm 4$. Xét dấu: với $x\\le -4$ tích không dương; với $-4<x<2$ hai thừa số cùng âm nên tích dương; với $2\\le x\\le 4$ tích không dương; với $x>4$ tích dương. Các số nguyên thoả mãn là $-10,\\ \\dots,\\ -4$ ($7$ số) và $2,\\ 3,\\ 4$ ($3$ số), tổng cộng $10$ số."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 24,
+      "dang": "Tìm tham số để phương trình có nghiệm",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu giá trị nguyên của $m$ để phương trình $9^{x}-2\\cdot 3^{x+1}+m=0$ có hai nghiệm thực phân biệt?",
+        "opts": [],
+        "key": "8",
+        "expl": "Đặt $t=3^{x}>0$: $t^{2}-6t+m=0$. Cần hai nghiệm dương phân biệt: $\\Delta^{\\prime}=9-m>0$, tổng $6>0$, tích $m>0$. Vậy $0<m<9$, có $8$ giá trị nguyên."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 25,
+      "dang": "Bài toán thực tế dẫn đến phương trình, bất phương trình mũ",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của một chiếc ô tô giảm $12\\%$ mỗi năm so với năm trước. Sau ít nhất bao nhiêu năm thì giá trị chiếc ô tô còn dưới một nửa giá ban đầu?",
+        "opts": [],
+        "key": "6",
+        "expl": "Cần $0{,}88^{n}<0{,}5$, tức là $n>\\log_{0{,}88}0{,}5=\\dfrac{\\ln 0{,}5}{\\ln 0{,}88}\\approx 5{,}42$. Vậy ít nhất $6$ năm."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 26,
+      "dang": "Giải phương trình mũ bằng cách đặt ẩn phụ",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giải phương trình $25^{x}-6\\cdot 5^{x}+5=0$.",
+        "opts": [],
+        "key": "$x=0$ hoặc $x=1$",
+        "expl": "Đặt $t=5^{x}>0$, phương trình trở thành $t^{2}-6t+5=0$, nên $t=1$ hoặc $t=5$ (cả hai đều dương). Với $t=1$ thì $x=0$; với $t=5$ thì $x=1$. Vậy phương trình có hai nghiệm $x=0$ và $x=1$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 27,
+      "dang": "Giải bất phương trình mũ và lôgarit",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giải bất phương trình $\\log_{0{,}5}\\left(x^{2}-3x+2\\right)\\ge -1$.",
+        "opts": [],
+        "key": "$S=[0;1)\\cup(2;3]$",
+        "expl": "Điều kiện: $x^{2}-3x+2>0$, tức là $x<1$ hoặc $x>2$.\n\nCơ số $0{,}5<1$ nên bất phương trình đổi chiều: $x^{2}-3x+2\\le 0{,}5^{-1}=2$, tức là $x^{2}-3x\\le 0$, hay $0\\le x\\le 3$.\n\nKết hợp với điều kiện được tập nghiệm $S=[0;1)\\cup(2;3]$."
+      }
+    },
+    {
+      "pack": "lm11-ptmulog",
+      "lesson": "g11/exp-log-equations",
+      "no": 28,
+      "dang": "Tìm tham số để phương trình có nghiệm",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $m$ để phương trình $\\log_{2}^{2}x-2\\log_{2}x+m=0$ có nghiệm thuộc đoạn $[1;8]$.",
+        "opts": [],
+        "key": "$-3\\le m\\le 1$",
+        "expl": "Đặt $t=\\log_{2}x$. Khi $x$ chạy trên $[1;8]$ thì $t$ chạy trên $[0;3]$. Phương trình trở thành $m=-t^{2}+2t$.\n\nHàm số $g(t)=-t^{2}+2t=1-(t-1)^{2}$ trên $[0;3]$ đạt giá trị lớn nhất $g(1)=1$ và giá trị nhỏ nhất $g(3)=-3$, và nhận mọi giá trị ở giữa.\n\nVậy phương trình có nghiệm trên $[1;8]$ khi và chỉ khi $-3\\le m\\le 1$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 1,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a>0$, luỹ thừa $a^{\\frac{3}{5}}$ bằng",
+        "opts": [
+          "$\\sqrt[3]{a^{5}}$",
+          "$\\sqrt[5]{a^{3}}$",
+          "$\\dfrac{3}{5}a$",
+          "$\\sqrt{a^{15}}$"
+        ],
+        "key": "B",
+        "expl": "Theo định nghĩa luỹ thừa với số mũ hữu tỉ, $a^{\\frac{m}{n}}=\\sqrt[n]{a^{m}}$ nên $a^{\\frac{3}{5}}=\\sqrt[5]{a^{3}}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 2,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Giá trị của $8^{\\frac{1}{3}}$ là",
+        "opts": [
+          "$4$",
+          "$\\dfrac{8}{3}$",
+          "$2$",
+          "$24$"
+        ],
+        "key": "C",
+        "expl": "$8^{\\frac{1}{3}}=\\sqrt[3]{8}=2$ vì $2^{3}=8$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 3,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $a>0$ và $m,\\ n$ là các số thực. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$a^{m}\\cdot a^{n}=a^{m+n}$",
+          "$a^{m}\\cdot a^{n}=a^{mn}$",
+          "$a^{m}+a^{n}=a^{m+n}$",
+          "$\\left(a^{m}\\right)^{n}=a^{m+n}$"
+        ],
+        "key": "A",
+        "expl": "Nhân hai luỹ thừa cùng cơ số thì giữ cơ số và cộng số mũ: $a^{m}\\cdot a^{n}=a^{m+n}$. Còn $\\left(a^{m}\\right)^{n}=a^{mn}$, và tổng $a^{m}+a^{n}$ không rút gọn được như vậy."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 4,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Số thực dương $b$ thoả mãn $b^{4}=81$ là",
+        "opts": [
+          "$20{,}25$",
+          "$9$",
+          "$27$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "Ta có $3^{4}=81$, nên căn bậc bốn dương của $81$ là $\\sqrt[4]{81}=3$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 5,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Căn bậc ba của $-8$ là",
+        "opts": [
+          "$-2$",
+          "$2$",
+          "không tồn tại",
+          "$\\pm 2$"
+        ],
+        "key": "A",
+        "expl": "Mọi số thực đều có đúng một căn bậc ba. Vì $(-2)^{3}=-8$ nên $\\sqrt[3]{-8}=-2$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 6,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Rút gọn biểu thức $P=\\dfrac{a^{\\frac{4}{3}}\\left(a^{-\\frac{1}{3}}+a^{\\frac{2}{3}}\\right)}{a^{\\frac{1}{4}}\\left(a^{\\frac{3}{4}}+a^{-\\frac{1}{4}}\\right)}$ với $a>0$, ta được",
+        "opts": [
+          "$a^{2}$",
+          "$a+1$",
+          "$1$",
+          "$a$"
+        ],
+        "key": "D",
+        "expl": "Nhân phân phối ở tử: $a^{\\frac{4}{3}}\\cdot a^{-\\frac{1}{3}}+a^{\\frac{4}{3}}\\cdot a^{\\frac{2}{3}}=a+a^{2}=a(1+a)$. Ở mẫu: $a^{\\frac{1}{4}}\\cdot a^{\\frac{3}{4}}+a^{\\frac{1}{4}}\\cdot a^{-\\frac{1}{4}}=a+1$. Vậy $P=\\dfrac{a(a+1)}{a+1}=a$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 7,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $a>0$, biểu thức $\\sqrt[3]{a\\sqrt{a\\sqrt{a}}}$ viết dưới dạng luỹ thừa là",
+        "opts": [
+          "$a^{\\frac{7}{4}}$",
+          "$a^{\\frac{3}{4}}$",
+          "$a^{\\frac{7}{12}}$",
+          "$a^{\\frac{1}{4}}$"
+        ],
+        "key": "C",
+        "expl": "Đi từ trong ra ngoài: $a\\sqrt{a}=a^{\\frac{3}{2}}$, nên $\\sqrt{a\\sqrt{a}}=a^{\\frac{3}{4}}$. Khi đó $a\\sqrt{a\\sqrt{a}}=a^{1+\\frac{3}{4}}=a^{\\frac{7}{4}}$ và $\\sqrt[3]{a^{\\frac{7}{4}}}=a^{\\frac{7}{12}}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 8,
+      "dang": "So sánh các luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $m$ để $\\left(\\sqrt{3}-\\sqrt{2}\\right)^{2m-1}<\\left(\\sqrt{3}+\\sqrt{2}\\right)^{m+2}$.",
+        "opts": [
+          "$m<1$",
+          "$m>-\\dfrac{1}{3}$",
+          "$m<-\\dfrac{1}{3}$",
+          "$m>1$"
+        ],
+        "key": "B",
+        "expl": "Vì $\\left(\\sqrt{3}-\\sqrt{2}\\right)\\left(\\sqrt{3}+\\sqrt{2}\\right)=1$ nên $\\sqrt{3}+\\sqrt{2}=\\left(\\sqrt{3}-\\sqrt{2}\\right)^{-1}$. Bất đẳng thức trở thành $\\left(\\sqrt{3}-\\sqrt{2}\\right)^{2m-1}<\\left(\\sqrt{3}-\\sqrt{2}\\right)^{-m-2}$. Cơ số $0<\\sqrt{3}-\\sqrt{2}<1$ nên luỹ thừa nghịch biến theo số mũ, do đó $2m-1>-m-2$, tức là $m>-\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 9,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Bạn Minh gửi $100$ triệu đồng vào ngân hàng với lãi suất $6\\%$ một năm, lãi hằng năm được nhập vào gốc. Sau $5$ năm, nếu không rút tiền, số tiền Minh có gần nhất với số nào?",
+        "opts": [
+          "$130{,}00$ triệu đồng",
+          "$133{,}10$ triệu đồng",
+          "$126{,}25$ triệu đồng",
+          "$133{,}82$ triệu đồng"
+        ],
+        "key": "D",
+        "expl": "Mỗi năm số tiền được nhân với $1{,}06$. Sau $5$ năm có $100\\cdot 1{,}06^{5}\\approx 133{,}82$ triệu đồng. Con số $130$ triệu là kết quả nếu lãi không được nhập vào gốc."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 10,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Năm $2020$, dân số một tỉnh là $1{,}2$ triệu người. Giả sử mỗi năm dân số tăng $1{,}5\\%$ so với năm trước. Dân số tỉnh đó năm $2030$ gần nhất với số nào?",
+        "opts": [
+          "$1{,}35$ triệu người",
+          "$1{,}39$ triệu người",
+          "$1{,}38$ triệu người",
+          "$1{,}42$ triệu người"
+        ],
+        "key": "B",
+        "expl": "Từ năm $2020$ đến năm $2030$ là $10$ năm, mỗi năm dân số nhân với $1{,}015$. Dân số năm $2030$ là $1{,}2\\cdot 1{,}015^{10}\\approx 1{,}39$ triệu người. Số $1{,}38$ triệu là kết quả khi cộng thẳng $10\\cdot 1{,}5\\%$, chưa tính phần tăng trên phần đã tăng."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 11,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho số thực $x$ thoả mãn $4^{x}+4^{-x}=7$. Giá trị của $2^{x}+2^{-x}$ là",
+        "opts": [
+          "$\\sqrt{7}$",
+          "$9$",
+          "$3$",
+          "$\\sqrt{5}$"
+        ],
+        "key": "C",
+        "expl": "Ta có $\\left(2^{x}+2^{-x}\\right)^{2}=4^{x}+2+4^{-x}=7+2=9$. Vì $2^{x}+2^{-x}>0$ nên $2^{x}+2^{-x}=3$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 12,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $9^{x}+9^{-x}=23$. Giá trị của biểu thức $K=\\dfrac{5+3^{x}+3^{-x}}{1-3^{x}-3^{-x}}$ là",
+        "opts": [
+          "$-\\dfrac{5}{2}$",
+          "$-\\dfrac{3}{2}$",
+          "$\\dfrac{5}{2}$",
+          "$\\dfrac{3}{2}$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=3^{x}+3^{-x}>0$. Khi đó $t^{2}=9^{x}+9^{-x}+2=25$ nên $t=5$. Vậy $K=\\dfrac{5+5}{1-5}=-\\dfrac{5}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 13,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $a>0$, biểu thức $\\dfrac{a^{\\sqrt{3}+1}\\cdot a^{2-\\sqrt{3}}}{\\left(a^{\\sqrt{2}-2}\\right)^{\\sqrt{2}+2}}$ bằng",
+        "opts": [
+          "$a^{5}$",
+          "$a^{-1}$",
+          "$a$",
+          "$a^{3}$"
+        ],
+        "key": "A",
+        "expl": "Tử số: $a^{(\\sqrt{3}+1)+(2-\\sqrt{3})}=a^{3}$. Mẫu số: $a^{(\\sqrt{2}-2)(\\sqrt{2}+2)}=a^{2-4}=a^{-2}$. Vậy biểu thức bằng $a^{3-(-2)}=a^{5}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 14,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a,\\ b$ là các số thực dương. Rút gọn $P=\\dfrac{a^{\\frac{1}{3}}\\sqrt{b}+b^{\\frac{1}{3}}\\sqrt{a}}{\\sqrt[6]{a}+\\sqrt[6]{b}}$, ta được",
+        "opts": [
+          "$\\sqrt[6]{ab}$",
+          "$\\sqrt{ab}$",
+          "$\\sqrt[3]{ab}$",
+          "$ab$"
+        ],
+        "key": "C",
+        "expl": "Viết $\\sqrt{b}=b^{\\frac{1}{3}}\\cdot b^{\\frac{1}{6}}$ và $\\sqrt{a}=a^{\\frac{1}{3}}\\cdot a^{\\frac{1}{6}}$. Tử số bằng $a^{\\frac{1}{3}}b^{\\frac{1}{3}}\\left(b^{\\frac{1}{6}}+a^{\\frac{1}{6}}\\right)$, rút gọn với mẫu còn $a^{\\frac{1}{3}}b^{\\frac{1}{3}}=\\sqrt[3]{ab}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 15,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mẻ vi khuẩn ban đầu có $500$ con, cứ sau $20$ phút số vi khuẩn lại tăng gấp đôi. Sau $3$ giờ, số vi khuẩn là",
+        "opts": [
+          "$128\\,000$ con",
+          "$256\\,000$ con",
+          "$512\\,000$ con",
+          "$4\\,500$ con"
+        ],
+        "key": "B",
+        "expl": "$3$ giờ gồm $180:20=9$ lần nhân đôi. Số vi khuẩn là $500\\cdot 2^{9}=500\\cdot 512=256\\,000$ con."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 16,
+      "dang": "So sánh các luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm tất cả các giá trị thực của $a$ để $(a-1)^{-\\frac{2}{3}}<(a-1)^{-\\frac{1}{3}}$.",
+        "opts": [
+          "$1<a<2$",
+          "$0<a<1$",
+          "$a>1$",
+          "$a>2$"
+        ],
+        "key": "D",
+        "expl": "Luỹ thừa với số mũ không nguyên cần cơ số dương, nên $a-1>0$. Ta có $-\\dfrac{2}{3}<-\\dfrac{1}{3}$; bất đẳng thức giữ nguyên chiều khi và chỉ khi cơ số lớn hơn $1$, tức là $a-1>1$ hay $a>2$. Với $0<a-1<1$ thì bất đẳng thức đổi chiều, còn $a=2$ cho hai vế bằng nhau."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 17,
+      "dang": "So sánh các luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "So sánh hai số $A=2^{300}$ và $B=3^{200}$.",
+        "opts": [
+          "$A<B$",
+          "Không so sánh được",
+          "$A>B$",
+          "$A=B$"
+        ],
+        "key": "A",
+        "expl": "Đưa về cùng số mũ $100$: $A=\\left(2^{3}\\right)^{100}=8^{100}$ và $B=\\left(3^{2}\\right)^{100}=9^{100}$. Vì $8<9$ nên $A<B$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 18,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $x>0$ thoả mãn $x^{\\frac{1}{2}}+x^{-\\frac{1}{2}}=3$. Giá trị của $x^{\\frac{3}{2}}+x^{-\\frac{3}{2}}$ là",
+        "opts": [
+          "$21$",
+          "$24$",
+          "$27$",
+          "$18$"
+        ],
+        "key": "D",
+        "expl": "Đặt $t=x^{\\frac{1}{2}}+x^{-\\frac{1}{2}}=3$. Lập phương hai vế: $t^{3}=x^{\\frac{3}{2}}+x^{-\\frac{3}{2}}+3\\left(x^{\\frac{1}{2}}+x^{-\\frac{1}{2}}\\right)$. Vậy $x^{\\frac{3}{2}}+x^{-\\frac{3}{2}}=t^{3}-3t=27-9=18$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 19,
+      "dang": "Tính tổng nhờ tính chất f(x) + f(1 − x)",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{4^{x}}{4^{x}+2}$. Giá trị của $S=f\\left(\\dfrac{1}{2025}\\right)+f\\left(\\dfrac{2}{2025}\\right)+\\dots+f\\left(\\dfrac{2024}{2025}\\right)$ là",
+        "opts": [
+          "$2024$",
+          "$1012{,}5$",
+          "$1012$",
+          "$1011$"
+        ],
+        "key": "C",
+        "expl": "Ta có $f(1-x)=\\dfrac{4^{1-x}}{4^{1-x}+2}=\\dfrac{4}{4+2\\cdot 4^{x}}=\\dfrac{2}{4^{x}+2}$, nên $f(x)+f(1-x)=1$. Ghép $f\\left(\\dfrac{k}{2025}\\right)$ với $f\\left(\\dfrac{2025-k}{2025}\\right)$ được $1012$ cặp, mỗi cặp có tổng bằng $1$. Vậy $S=1012$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 20,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Đầu mỗi tháng, chị Hà gửi vào ngân hàng $2$ triệu đồng với lãi suất $0{,}5\\%$ một tháng, lãi hằng tháng nhập vào gốc. Hỏi cuối tháng thứ $12$, chị Hà có tổng cộng bao nhiêu tiền (làm tròn đến hàng phần trăm triệu đồng)?",
+        "opts": [
+          "$24{,}16$ triệu đồng",
+          "$24{,}79$ triệu đồng",
+          "$24{,}67$ triệu đồng",
+          "$24{,}00$ triệu đồng"
+        ],
+        "key": "B",
+        "expl": "Khoản gửi đầu tháng thứ $k$ được tính lãi trong $13-k$ tháng. Tổng số tiền là $2\\left(1{,}005+1{,}005^{2}+\\dots+1{,}005^{12}\\right)=2\\cdot 1{,}005\\cdot\\dfrac{1{,}005^{12}-1}{0{,}005}\\approx 24{,}79$ triệu đồng. Số $24{,}67$ là kết quả nếu gửi vào cuối mỗi tháng."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 21,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $a=\\sqrt[3]{7+5\\sqrt{2}}+\\sqrt[3]{7-5\\sqrt{2}}$ là",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$14$",
+          "$2\\sqrt{2}$"
+        ],
+        "key": "A",
+        "expl": "Ta có $\\left(1+\\sqrt{2}\\right)^{3}=1+3\\sqrt{2}+6+2\\sqrt{2}=7+5\\sqrt{2}$ và tương tự $\\left(1-\\sqrt{2}\\right)^{3}=7-5\\sqrt{2}$. Do đó $a=\\left(1+\\sqrt{2}\\right)+\\left(1-\\sqrt{2}\\right)=2$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 22,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị nhỏ nhất của biểu thức $P=4^{x}+4^{1-x}$ với $x\\in\\mathbb{R}$ là",
+        "opts": [
+          "$8$",
+          "$2$",
+          "$5$",
+          "$4$"
+        ],
+        "key": "D",
+        "expl": "Hai số $4^{x}$ và $4^{1-x}$ dương, có tích bằng $4$. Theo bất đẳng thức Cô-si, $P\\ge 2\\sqrt{4^{x}\\cdot 4^{1-x}}=2\\sqrt{4}=4$. Dấu bằng xảy ra khi $4^{x}=4^{1-x}$, tức là $x=\\dfrac{1}{2}$. Vậy giá trị nhỏ nhất của $P$ là $4$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 23,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $a>0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a^{\\frac{2}{3}}=\\sqrt[3]{a^{2}}$.",
+          "$\\left(a^{\\sqrt{2}}\\right)^{\\sqrt{2}}=a^{2}$.",
+          "$a^{\\frac{1}{2}}\\cdot a^{\\frac{1}{3}}=a^{\\frac{1}{6}}$.",
+          "Nếu $a=16$ thì $a^{0{,}75}=8$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng theo định nghĩa $a^{\\frac{m}{n}}=\\sqrt[n]{a^{m}}$. b) Đúng vì $\\sqrt{2}\\cdot\\sqrt{2}=2$. c) Sai: $a^{\\frac{1}{2}}\\cdot a^{\\frac{1}{3}}=a^{\\frac{1}{2}+\\frac{1}{3}}=a^{\\frac{5}{6}}$. d) Đúng: $16^{0{,}75}=\\left(2^{4}\\right)^{\\frac{3}{4}}=2^{3}=8$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 24,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho biểu thức $P=\\dfrac{a^{\\frac{5}{3}}-a^{\\frac{2}{3}}}{a^{\\frac{2}{3}}}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$P$ có nghĩa với mọi số thực $a\\ne 0$.",
+          "Với $a>0$ thì $P=a-1$.",
+          "Khi $a=4$ thì $P=3$.",
+          "Với $0<a<1$ thì $P<0$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: luỹ thừa với số mũ không nguyên $\\frac{5}{3}$, $\\frac{2}{3}$ chỉ xét khi cơ số dương, nên $P$ chỉ có nghĩa khi $a>0$. b) Đúng: chia từng hạng tử cho $a^{\\frac{2}{3}}$ được $a^{1}-1$. c) Đúng: $P=4-1=3$. d) Đúng: $P=a-1<0$ khi $a<1$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 25,
+      "dang": "So sánh các luỹ thừa",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\left(\\dfrac{3}{4}\\right)^{\\sqrt{5}}>\\left(\\dfrac{3}{4}\\right)^{2}$.",
+          "$2^{\\sqrt{3}}<2^{1{,}7}$.",
+          "$3^{-\\frac{1}{2}}<3^{-\\frac{1}{3}}$.",
+          "$\\sqrt[3]{5}<\\sqrt[4]{7}$."
+        ],
+        "key": "SSĐS",
+        "expl": "a) Sai: cơ số $\\frac{3}{4}<1$ và $\\sqrt{5}>2$ nên vế trái nhỏ hơn. b) Sai: $\\sqrt{3}\\approx 1{,}732>1{,}7$ và cơ số $2>1$ nên $2^{\\sqrt{3}}>2^{1{,}7}$. c) Đúng: cơ số $3>1$ và $-\\frac{1}{2}<-\\frac{1}{3}$. d) Sai: nâng hai vế lên luỹ thừa $12$, ta so sánh $5^{4}=625$ với $7^{3}=343$; vì $625>343$ nên $\\sqrt[3]{5}>\\sqrt[4]{7}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 26,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người gửi $50$ triệu đồng vào ngân hàng với lãi suất $6\\%$ một năm, lãi hằng năm nhập vào gốc và người đó không rút tiền. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau $1$ năm, người đó có $53$ triệu đồng.",
+          "Sau $n$ năm, số tiền của người đó là $50\\cdot 1{,}06^{n}$ triệu đồng.",
+          "Sau $3$ năm, người đó có hơn $60$ triệu đồng.",
+          "Sau $10$ năm, số tiền gấp hơn $1{,}8$ lần số tiền ban đầu."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $50\\cdot 1{,}06=53$. b) Đúng: mỗi năm số tiền nhân thêm $1{,}06$. c) Sai: $50\\cdot 1{,}06^{3}\\approx 59{,}55$ triệu đồng. d) Sai: $1{,}06^{10}\\approx 1{,}79<1{,}8$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 27,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "tf",
+      "levels": [
+        "VD",
+        "TH",
+        "VD",
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho số thực $x>0$ thoả mãn $x+x^{-1}=7$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x^{\\frac{1}{2}}+x^{-\\frac{1}{2}}=3$.",
+          "$x^{2}+x^{-2}=49$.",
+          "$x^{\\frac{1}{2}}-x^{-\\frac{1}{2}}$ có thể bằng $\\sqrt{5}$.",
+          "$x^{\\frac{3}{2}}+x^{-\\frac{3}{2}}=18$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $\\left(x^{\\frac{1}{2}}+x^{-\\frac{1}{2}}\\right)^{2}=x+x^{-1}+2=9$ và biểu thức dương. b) Sai: $x^{2}+x^{-2}=\\left(x+x^{-1}\\right)^{2}-2=47$. c) Đúng: $\\left(x^{\\frac{1}{2}}-x^{-\\frac{1}{2}}\\right)^{2}=x+x^{-1}-2=5$, nên hiệu bằng $\\sqrt{5}$ khi $x>1$ (phương trình $x+x^{-1}=7$ có một nghiệm lớn hơn $1$). d) Đúng: với $t=3$, $x^{\\frac{3}{2}}+x^{-\\frac{3}{2}}=t^{3}-3t=18$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 28,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $a=\\sqrt[3]{4}$ và $b=\\sqrt{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a=2^{\\frac{2}{3}}$.",
+          "$a\\cdot b=2^{\\frac{7}{6}}$.",
+          "$a>b$.",
+          "$\\dfrac{a^{6}}{b^{8}}=2$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $\\sqrt[3]{4}=\\left(2^{2}\\right)^{\\frac{1}{3}}=2^{\\frac{2}{3}}$. b) Đúng: $2^{\\frac{2}{3}}\\cdot 2^{\\frac{1}{2}}=2^{\\frac{7}{6}}$. c) Đúng: $\\frac{2}{3}>\\frac{1}{2}$ và cơ số $2>1$. d) Sai: $a^{6}=2^{4}=16$ và $b^{8}=2^{4}=16$, nên tỉ số bằng $1$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 29,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Số vi khuẩn trong một mẻ nuôi cấy sau $t$ giờ là $N(t)=1000\\cdot 2^{\\frac{t}{3}}$ (con). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Ban đầu mẻ nuôi cấy có $1000$ con vi khuẩn.",
+          "Sau $3$ giờ có $2000$ con vi khuẩn.",
+          "Sau $12$ giờ, số vi khuẩn gấp $16$ lần ban đầu.",
+          "Trong giờ đầu tiên, số vi khuẩn tăng hơn $30\\%$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $N(0)=1000$. b) Đúng: $N(3)=1000\\cdot 2=2000$. c) Đúng: $N(12)=1000\\cdot 2^{4}$. d) Sai: $N(1)=1000\\cdot 2^{\\frac{1}{3}}\\approx 1260$, tức là chỉ tăng khoảng $26\\%$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 30,
+      "dang": "So sánh các luỹ thừa",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho số thực $a>1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a^{\\sqrt{3}}>a^{\\sqrt{2}}$.",
+          "$a^{-2}<a^{-3}$.",
+          "$\\left(\\dfrac{1}{a}\\right)^{\\pi}>\\left(\\dfrac{1}{a}\\right)^{3}$.",
+          "$\\sqrt[5]{a^{3}}<\\sqrt[3]{a^{2}}$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "Với cơ số lớn hơn $1$, luỹ thừa có số mũ lớn hơn thì lớn hơn. a) Đúng vì $\\sqrt{3}>\\sqrt{2}$. b) Sai vì $-2>-3$ nên $a^{-2}>a^{-3}$. c) Sai: cơ số $\\frac{1}{a}<1$ và $\\pi>3$ nên vế trái nhỏ hơn. d) Đúng: $\\sqrt[5]{a^{3}}=a^{\\frac{3}{5}}$, $\\sqrt[3]{a^{2}}=a^{\\frac{2}{3}}$ và $\\frac{3}{5}<\\frac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 31,
+      "dang": "Tính tổng nhờ tính chất f(x) + f(1 − x)",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{25^{x}}{25^{x}+5}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f(0)=\\dfrac{1}{6}$.",
+          "$f\\left(\\dfrac{1}{2}\\right)=\\dfrac{1}{2}$.",
+          "$f(x)+f(1-x)=1$ với mọi số thực $x$.",
+          "$f\\left(\\dfrac{1}{10}\\right)+f\\left(\\dfrac{2}{10}\\right)+\\dots+f\\left(\\dfrac{9}{10}\\right)=4$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $f(0)=\\frac{1}{1+5}$. b) Đúng: $f\\left(\\frac{1}{2}\\right)=\\frac{5}{5+5}$. c) Đúng: $f(1-x)=\\dfrac{25}{25+5\\cdot 25^{x}}=\\dfrac{5}{25^{x}+5}$, cộng với $f(x)$ được $1$. d) Sai: ghép được $4$ cặp có tổng $1$, còn lại $f\\left(\\frac{5}{10}\\right)=\\frac{1}{2}$, nên tổng bằng $4{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 32,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chiếc xe máy được mua với giá $40$ triệu đồng. Mỗi năm, giá trị của xe giảm $10\\%$ so với năm trước. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau $1$ năm, xe còn giá trị $36$ triệu đồng.",
+          "Sau $n$ năm, giá trị của xe là $40\\cdot 0{,}9^{n}$ triệu đồng.",
+          "Sau $2$ năm, giá trị của xe giảm đúng $8$ triệu đồng.",
+          "Sau $6$ năm, giá trị của xe còn chưa tới một nửa giá mua."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $40\\cdot 0{,}9=36$. b) Đúng: mỗi năm giá trị nhân với $0{,}9$. c) Sai: sau $2$ năm xe còn $40\\cdot 0{,}81=32{,}4$ triệu đồng, tức là giảm $7{,}6$ triệu đồng. d) Sai: $0{,}9^{6}\\approx 0{,}53>0{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 33,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của biểu thức $27^{\\frac{2}{3}}+16^{\\frac{3}{4}}$.",
+        "opts": [],
+        "key": "17",
+        "expl": "$27^{\\frac{2}{3}}=\\left(\\sqrt[3]{27}\\right)^{2}=9$ và $16^{\\frac{3}{4}}=\\left(\\sqrt[4]{16}\\right)^{3}=8$. Tổng bằng $17$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 34,
+      "dang": "Đổi giữa luỹ thừa và căn thức",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính giá trị của $\\left(\\dfrac{1}{32}\\right)^{-0{,}4}$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$\\left(\\dfrac{1}{32}\\right)^{-0{,}4}=32^{0{,}4}=\\left(2^{5}\\right)^{\\frac{2}{5}}=2^{2}=4$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 35,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Với $a>0$, biểu thức $\\sqrt[3]{a^{2}\\sqrt{a}}$ viết được dưới dạng $a^{k}$. Tính $6k$.",
+        "opts": [],
+        "key": "5",
+        "expl": "$a^{2}\\sqrt{a}=a^{\\frac{5}{2}}$, nên $\\sqrt[3]{a^{\\frac{5}{2}}}=a^{\\frac{5}{6}}$. Vậy $k=\\frac{5}{6}$ và $6k=5$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 36,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho số thực $x$ thoả mãn $4^{x}+4^{-x}=14$. Tính $2^{x}+2^{-x}$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$\\left(2^{x}+2^{-x}\\right)^{2}=4^{x}+4^{-x}+2=16$, mà $2^{x}+2^{-x}>0$ nên $2^{x}+2^{-x}=4$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 37,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người gửi $100$ triệu đồng vào ngân hàng với lãi suất $6{,}5\\%$ một năm, lãi hằng năm nhập vào gốc. Sau $4$ năm, người đó có bao nhiêu triệu đồng? (Làm tròn kết quả đến hàng đơn vị.)",
+        "opts": [],
+        "key": "129",
+        "expl": "Số tiền sau $4$ năm là $100\\cdot 1{,}065^{4}\\approx 128{,}65$ triệu đồng, làm tròn được $129$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 38,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một quần thể sinh vật có $2000$ cá thể. Mỗi năm số cá thể tăng $8\\%$ so với năm trước. Sau $5$ năm, quần thể có khoảng bao nhiêu nghìn cá thể? (Làm tròn kết quả đến hàng phần mười.)",
+        "opts": [],
+        "key": "2,9",
+        "expl": "Số cá thể sau $5$ năm là $2000\\cdot 1{,}08^{5}\\approx 2938{,}7$, tức là khoảng $2{,}9$ nghìn cá thể."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 39,
+      "dang": "Tính tổng nhờ tính chất f(x) + f(1 − x)",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{9^{x}}{9^{x}+3}$. Tính $S=f\\left(\\dfrac{1}{10}\\right)+f\\left(\\dfrac{2}{10}\\right)+\\dots+f\\left(\\dfrac{9}{10}\\right)$.",
+        "opts": [],
+        "key": "4,5",
+        "expl": "$f(1-x)=\\dfrac{9}{9+3\\cdot 9^{x}}=\\dfrac{3}{9^{x}+3}$ nên $f(x)+f(1-x)=1$. Ghép thành $4$ cặp có tổng $1$, còn lại $f\\left(\\frac{1}{2}\\right)=\\frac{3}{3+3}=\\frac{1}{2}$. Vậy $S=4{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 40,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Đầu mỗi tháng, anh Nam gửi vào ngân hàng $3$ triệu đồng với lãi suất $0{,}6\\%$ một tháng, lãi hằng tháng nhập vào gốc. Cuối tháng thứ $24$, anh Nam có tổng cộng bao nhiêu triệu đồng? (Làm tròn kết quả đến hàng đơn vị.)",
+        "opts": [],
+        "key": "78",
+        "expl": "Khoản gửi đầu tháng thứ $k$ được tính lãi $25-k$ tháng. Tổng số tiền là $3\\left(1{,}006+1{,}006^{2}+\\dots+1{,}006^{24}\\right)=3\\cdot 1{,}006\\cdot\\dfrac{1{,}006^{24}-1}{0{,}006}\\approx 77{,}66$ triệu đồng, làm tròn được $78$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 41,
+      "dang": "Rút gọn biểu thức luỹ thừa",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $a,\\ b$ là các số thực dương. Rút gọn biểu thức $B=\\left(a^{\\frac{1}{4}}-b^{\\frac{1}{4}}\\right)\\left(a^{\\frac{1}{4}}+b^{\\frac{1}{4}}\\right)\\left(a^{\\frac{1}{2}}+b^{\\frac{1}{2}}\\right)$.",
+        "opts": [],
+        "key": "$B=a-b$",
+        "expl": "Dùng hằng đẳng thức hiệu hai bình phương hai lần: $\\left(a^{\\frac{1}{4}}-b^{\\frac{1}{4}}\\right)\\left(a^{\\frac{1}{4}}+b^{\\frac{1}{4}}\\right)=a^{\\frac{1}{2}}-b^{\\frac{1}{2}}$. Sau đó $\\left(a^{\\frac{1}{2}}-b^{\\frac{1}{2}}\\right)\\left(a^{\\frac{1}{2}}+b^{\\frac{1}{2}}\\right)=a-b$. Vậy $B=a-b$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 42,
+      "dang": "So sánh các luỹ thừa",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "So sánh hai số $5^{300}$ và $3^{500}$. Giải thích cách làm.",
+        "opts": [],
+        "key": "$5^{300}<3^{500}$",
+        "expl": "Đưa hai số về cùng số mũ $100$: $5^{300}=\\left(5^{3}\\right)^{100}=125^{100}$ và $3^{500}=\\left(3^{5}\\right)^{100}=243^{100}$. Hàm số $y=x^{100}$ đồng biến trên $(0;+\\infty)$ và $125<243$, nên $5^{300}<3^{500}$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 43,
+      "dang": "Tính giá trị biểu thức từ một hệ thức",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho số thực $x$ thoả mãn $9^{x}+9^{-x}=47$. Tính $3^{x}+3^{-x}$ và $27^{x}+27^{-x}$.",
+        "opts": [],
+        "key": "$3^{x}+3^{-x}=7$ và $27^{x}+27^{-x}=322$",
+        "expl": "Đặt $t=3^{x}+3^{-x}>0$. Ta có $t^{2}=9^{x}+9^{-x}+2=49$ nên $t=7$. Lập phương: $t^{3}=27^{x}+27^{-x}+3\\left(3^{x}+3^{-x}\\right)$, do đó $27^{x}+27^{-x}=t^{3}-3t=343-21=322$."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 44,
+      "dang": "Lãi kép và tăng trưởng theo luỹ thừa",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Bà Lan gửi $200$ triệu đồng vào ngân hàng với lãi suất $6\\%$ một năm, lãi hằng năm nhập vào gốc.\n\na) Tính số tiền bà Lan có sau $5$ năm nếu không rút tiền (làm tròn đến hàng nghìn đồng).\n\nb) Nếu đúng sau $2$ năm bà Lan rút ra $50$ triệu đồng, phần còn lại vẫn gửi với lãi suất cũ, thì sau $5$ năm kể từ lúc gửi bà có bao nhiêu tiền?",
+        "opts": [],
+        "key": "a) Khoảng $267\\,645\\,000$ đồng. b) Khoảng $208\\,094\\,000$ đồng.",
+        "expl": "a) Sau $5$ năm: $200\\cdot 1{,}06^{5}\\approx 267{,}645$ triệu đồng, tức là khoảng $267\\,645\\,000$ đồng.\n\nb) Sau $2$ năm bà có $200\\cdot 1{,}06^{2}=224{,}72$ triệu đồng. Rút $50$ triệu còn $174{,}72$ triệu đồng. Số tiền này gửi thêm $3$ năm: $174{,}72\\cdot 1{,}06^{3}\\approx 208{,}094$ triệu đồng, tức là khoảng $208\\,094\\,000$ đồng."
+      }
+    },
+    {
+      "pack": "lm11-luythua",
+      "lesson": "g11/real-exponents",
+      "no": 45,
+      "dang": "Tính tổng nhờ tính chất f(x) + f(1 − x)",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{16^{x}}{16^{x}+4}$.\n\na) Chứng minh rằng $f(x)+f(1-x)=1$ với mọi số thực $x$.\n\nb) Tính $S=f\\left(\\dfrac{1}{101}\\right)+f\\left(\\dfrac{2}{101}\\right)+\\dots+f\\left(\\dfrac{100}{101}\\right)$.",
+        "opts": [],
+        "key": "b) $S=50$",
+        "expl": "a) $f(1-x)=\\dfrac{16^{1-x}}{16^{1-x}+4}$. Nhân cả tử và mẫu với $16^{x}$: $f(1-x)=\\dfrac{16}{16+4\\cdot 16^{x}}=\\dfrac{4}{16^{x}+4}$. Do đó $f(x)+f(1-x)=\\dfrac{16^{x}+4}{16^{x}+4}=1$.\n\nb) Ghép $f\\left(\\dfrac{k}{101}\\right)$ với $f\\left(\\dfrac{101-k}{101}\\right)$ cho $k=1,\\ 2,\\ \\dots,\\ 50$. Mỗi cặp có tổng $1$ theo câu a, nên $S=50$."
+      }
     }
   ]
 }

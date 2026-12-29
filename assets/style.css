@@ -803,6 +803,7 @@ body.menu-open .install-bar { display: none; }
 .tq-rq p, .tq-rq div, .tq-rq ul, .tq-rq ol, .tq-rq li, .tq-rq blockquote, .tq-rq h3, .tq-rq h4 { display: inline; margin: 0; padding: 0; font: inherit; }
 .tq-rq p + p::before, .tq-rq li + li::before { content: ' '; } .tq-rq img, .tq-rq table, .tq-rq figure, .tq-rq .fsvg, .tq-rq br { display: none; }
 .tq-rt { font-weight: 800; } .tq-ic { margin-right: 4px; }
+.tq-fam { display: block; margin-top: 2px; font-size: .8rem; color: var(--muted); }
 .tq-ro { margin-top: 2px; font-size: .84rem; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .tq-ro .tq-o { margin-right: 14px; } .tq-ro p { display: inline; margin: 0; } .tq-ro .tq-o.ok, .tq-ro .tq-ok { color: var(--tq-hi); font-weight: 700; font-style: normal; }
 .tq-rx { width: 24px; height: 24px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--muted); font-size: .95rem; cursor: pointer; } .tq-rx:hover { background: var(--surface2); color: var(--ink); }

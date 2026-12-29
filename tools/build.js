@@ -2485,7 +2485,7 @@ function writeBank(lang, questionBank) {
     out.items.push(...added);
     const key = g.exam ? g.id : 'g' + g.n;
     const extended = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : null;
-    const nh = extended?.total || 0;
+    const nh = extended?.total || 0, nhDistinct = extended?.distinct || 0;
     if (!out.items.length && !nh) return;
     fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
     const json = JSON.stringify(out);
@@ -2519,7 +2519,7 @@ function writeBank(lang, questionBank) {
     }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
-    index.push({ id: key, name: out.name, n: out.items.filter(it => !it.legacy).length, ...(nh ? { nh } : {}), ...(g.exam ? { exam: true } : {}) });
+    index.push({ id: key, name: out.name, n: out.items.filter(it => !it.legacy).length, ...(nh ? { nh, nd: nhDistinct } : {}), ...(g.exam ? { exam: true } : {}) });
   });
   if (extra) {
     const left = [...extra.byLesson.keys()].filter((k) => !used.has(k));
@@ -2540,13 +2540,15 @@ function writeBank(lang, questionBank) {
     }
     if (byGrade.size) throw Error('Thiếu lớp trong công cụ tạo đề: ' + [...byGrade.keys()].join(', '));
   }
-  return { n: school.reduce((a, b) => a + b.n, 0), nh: school.reduce((a, b) => a + (b.nh || 0), 0) };
+  return { n: school.reduce((a, b) => a + b.n, 0), nh: school.reduce((a, b) => a + (b.nh || 0), 0),
+    d: school.reduce((a, b) => a + b.n + (b.nd || 0), 0) };   // distinct: generated copies of one pattern count once
 }
 
 /* bank/nh/ for one grade (see above); keep the index and rows for the practice index */
 function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const idx = { name, chapters: [], src: [] }, srcAt = new Map(), files = [];
   let ui = 0, total = 0;
+  const families = new Set();   // generated copies of one pattern (same lesson, same skill, numbers changed) count once (29/12/2026)
   g.chapters.concat(extra.books.filter(ch => ch.grade === g.n)).forEach((ch) => {
     const lessons = [], items = [];
     ch.lessons.forEach((ls) => {
@@ -2564,6 +2566,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
         if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
         const item = key === 'g10' ? require('./practice-steps')(it, ls.id, lang) : it;
         items.push({ ...item, l: ui, s: srcAt.get(it.s) });
+        families.add(it.g && it.sk ? 'f' + ui + '|' + it.sk : 'q' + total + '.' + items.length);
       });
       lessons.push({ i: ui, id: ls.id, t: C.meta.title, b });
       ui++;
@@ -2585,7 +2588,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const practiceFiles = require('./practice-parts')(files, (part, json) => {
     fs.writeFileSync(path.join(nhDir, key + '-' + part + '.json'), json);
   });
-  return { idx, files: practiceFiles, total };
+  return { idx, files: practiceFiles, total, distinct: families.size };
 }
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
@@ -2667,7 +2670,7 @@ function teachersPage(lang, page, questionBank) {
     teacherTasks(lang, d, packs) +
     '<p class="core-invite">' + spotLink(lang,d,'Tìm bước sai · Gửi liên kết hoặc in phiếu đầu giờ','Spot the error · Share or print a lesson starter') + '</p>' +
     coreSkills.link(lang, null, relDir(d, coreSkills.dir(lang))) +
-    '<section id="tq-app" class="tool" data-bank="bank/" data-public="' + questionBank.questions.length + '" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
+    '<section id="tq-app" class="tool" data-bank="bank/" data-public="' + questionBank.questions.length + '" data-distinct="' + (total.d || 0) + '" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
     (LIVE_DB ? '<template id="lv-qr">' + qrSvg(abs(joinDir(lang))) + '</template>\n' : '') +
     '<section id="sc-app" class="tool" hidden></section>\n' +
