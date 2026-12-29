@@ -32,9 +32,9 @@ def one(a):
         mm={}
         if bins:
             r=subprocess.run(['ruby','mt.rb',*bins.values()],capture_output=True,text=True,timeout=300)
-        else: r=None
             try: mm=json.loads(r.stdout)
             except Exception: mm={}
+        else: r=None
         out=[]
         for para in re.split(r'</w:p>',doc):
             s=[]
