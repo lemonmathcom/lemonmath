@@ -7,8 +7,8 @@ permissions:
 jobs:
   doc:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq poppler-utils catdoc >/dev/null
-      - run: python3 doc.py
+      - run: sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq poppler-utils libreoffice-writer pandoc >/dev/null
+      - run: python3 full.py
