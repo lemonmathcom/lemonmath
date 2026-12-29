@@ -244,7 +244,7 @@ module.exports = function examCorner(ctx) {
       row('Bài I', 'thống kê và xác suất.', Ls(d, 'review-statistics-probability-g9', 'Ôn chuyên đề')) +
       row('Bài II', 'rút gọn biểu thức chứa căn.', Ls(d, 'review-radical-expressions', 'Ôn chuyên đề')) +
       row('Bài III', 'hai bài thực tế giải bằng phương trình, hệ phương trình, và một ý dùng định lí Viète.', Ls(d, 'review-word-problems-equations', 'Lập phương trình') + ', ' + Ls(d, 'review-quadratic-vieta', 'Viète')) +
-      row('Bài IV', 'hình học đường tròn, kèm một ý về hình khối.', Ls(d, 'review-circle-geometry', 'Đường tròn') + ', ' + Ls(d, 'cylinders-and-cones', 'hình trụ, hình nón') + ', ' + Ls(d, 'spheres', 'hình cầu')) +
+      row('Bài IV', 'hình học đường tròn, kèm một ý về hình khối.', Ls(d, 'review-circle-geometry', 'Đường tròn') + ', ' + Ls(d, 'hv10-nen-tang', 'Chuyên đề hình ôn thi vào 10') + ', ' + Ls(d, 'cylinders-and-cones', 'hình trụ, hình nón') + ', ' + Ls(d, 'spheres', 'hình cầu')) +
       row('Bài V', 'bài tối ưu, tìm giá trị lớn nhất hoặc nhỏ nhất trong một tình huống thực tế.', Ls(d, 'inequalities-and-properties', 'Bất đẳng thức') + ', ' + Ls(d, 'practice-paper-grade10-2', 'Bài 5 của Đề luyện số 2')) +
       '</ul>';
   }

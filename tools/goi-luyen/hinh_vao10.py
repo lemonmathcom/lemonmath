@@ -3,31 +3,10 @@ Dùng chung bút vẽ của hinh_hoc.py. Mọi điểm tính bằng toạ độ 
 python3 tools/goi-luyen/hinh_vao10.py   -> vẽ lại assets/img/hinh-vao-10/*.svg và chép bản tiếng Việt sang content/en (textlang: vi)
 Bộ chỉ có tiếng Việt (only: "vi" trong data/curriculum.json); bản tiếng Anh chỉ để bản dựng đủ hai thứ tiếng, không liệt kê, noindex.
 Chỉ sửa bản tiếng Việt rồi chạy lại script này."""
-import math, os, sys
+import importlib, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import hinh_hoc as h
-from hinh_hoc import add, sub, mul, dot, at, mid, dist, pol, foot, meet, angle, tangents, cut, ok, INK, GREY, GREEN, RED, BLUE, FILL
-h.ALL.clear()
-ALL = h.ALL
-OUT = os.path.join(h.ROOT, 'assets', 'img', 'hinh-vao-10')
-O = (0, 0)
-class F2(h.Fig):
-    def ln(s, *a, **k): s.line(*a, **k); return s
-def Fig(name, alt, **k): return F2(name, alt, alt, **k)
-def perp(p, a, b):
-    """điểm thứ hai trên đường thẳng qua p, vuông góc với ab"""
-    u = sub(b, a); return add(p, (-u[1], u[0]))
-def tan_pt(c, r, t):
-    """điểm t trên đường tròn và một điểm thứ hai trên tiếp tuyến tại t"""
-    return perp(t, c, t)
-def concyc(*p):
-    a, b, c = p[:3]
-    ax, ay, bx, by, cx, cy = *a, *b, *c
-    d = 2 * (ax * (by - cy) + bx * (cy - ay) + cx * (ay - by))
-    ux = ((ax*ax+ay*ay)*(by-cy)+(bx*bx+by*by)*(cy-ay)+(cx*cx+cy*cy)*(ay-by))/d
-    uy = ((ax*ax+ay*ay)*(cx-bx)+(bx*bx+by*by)*(ax-cx)+(cx*cx+cy*cy)*(bx-ax))/d
-    r = dist((ux, uy), a); return [(dist((ux, uy), q), r) for q in p[3:]]
-def col(a, b, c): return (((b[0]-a[0])*(c[1]-a[1]) - (b[1]-a[1])*(c[0]-a[0])) / (dist(a, b) * dist(a, c)), 0)
+from hv10_base import *
+import hv10_base as b
 
 # ============ Dạng 1: mô hình hai tiếp tuyến =============
 # VD1 (tt-1)
@@ -82,6 +61,16 @@ Fig('tt-6', 'Từ M kẻ hai tiếp tuyến MC, MD và cát tuyến MAB tới đ
 EN = {
     'hv10-nen-tang': ('Grade 10 entrance geometry: toolkit and working backwards', 'Opening page of a Vietnamese-language geometry set for the grade 10 entrance exam: the toolkit used in every solution and how to work backwards.'),
     'hv10-tiep-tuyen': ('Grade 10 entrance geometry: two tangents and a secant', 'Vietnamese-language geometry set for the grade 10 entrance exam: two tangents and a secant from an outside point, with worked examples and exercises.'),
+    'hv10-trung-diem': ('Grade 10 entrance geometry: the midpoint lemma', 'Vietnamese-language geometry set for the grade 10 entrance exam: the midpoint lemma with a diameter and two tangents, worked examples and exercises.'),
+    'hv10-thales-dao': ('Grade 10 entrance geometry: the converse of Thales and parallel lines', 'Vietnamese-language geometry set for the grade 10 entrance exam: proving lines parallel with the converse of Thales.'),
+    'hv10-thang-hang-1': ('Grade 10 entrance geometry: collinear points (part 1)', 'Vietnamese-language geometry set for the grade 10 entrance exam: ways to prove three points are collinear, with worked examples and exercises.'),
+    'hv10-thang-hang-2': ('Grade 10 entrance geometry: collinear points (part 2)', 'Vietnamese-language geometry set for the grade 10 entrance exam: more problems on proving three points are collinear.'),
+    'hv10-ba-duong-cao': ('Grade 10 entrance geometry: altitudes and angle bisectors', 'Vietnamese-language geometry set for the grade 10 entrance exam: the three altitudes of an acute triangle, the orthic triangle and its angle bisectors.'),
+    'hv10-trung-diem-dong-dang': ('Grade 10 entrance geometry: midpoints from parallels and bisectors', 'Vietnamese-language geometry set for the grade 10 entrance exam: proving midpoints with similar triangles, parallels and angle bisectors.'),
+    'hv10-dong-quy': ('Grade 10 entrance geometry: perpendicular bisectors and circumcentres', 'Vietnamese-language geometry set for the grade 10 entrance exam: perpendicular bisectors, circle centres and fixed points.'),
+    'hv10-cat-tuyen': ('Grade 10 entrance geometry: tangents and secants', 'Vietnamese-language geometry set for the grade 10 entrance exam: tangents and secants solved without the tangent-chord angle theorem.'),
+    'hv10-tong-hop-1': ('Grade 10 entrance geometry: mixed problems (part 1)', 'Vietnamese-language geometry set for the grade 10 entrance exam: mixed problems to practise spotting the right model.'),
+    'hv10-tong-hop-2': ('Grade 10 entrance geometry: mixed problems (part 2)', 'Vietnamese-language geometry set for the grade 10 entrance exam: more mixed problems with full solutions.'),
 }
 NOTE = """:::note In Vietnamese
 This topic set prepares students for Vietnam's grade 10 entrance exam, so it is written in Vietnamese only.
@@ -103,8 +92,18 @@ def english():
         out = '---\n' + front + '\ntextlang: vi\n---\n\n' + NOTE + '<div lang="vi">\n\n' + body.rstrip('\n') + '\n\n</div>\n'
         open(os.path.join(dst, name), 'w', encoding='utf-8', newline='\n').write(out)
 
+def load_parts(only=None):
+    d = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hv10_hinh')
+    for f in sorted(os.listdir(d)):
+        if f.endswith('.py') and f != '__init__.py' and (only is None or f[:-3] == only): importlib.import_module('hv10_hinh.' + f[:-3])
+
 if __name__ == '__main__':
-    english()
+    # python3 tools/goi-luyen/hinh_vao10.py <tệp>  -> chỉ vẽ hình của hv10_hinh/<tệp>.py (không chép bản tiếng Anh)
+    only = sys.argv[1] if len(sys.argv) > 1 else None
+    if only:
+        del ALL[:]; load_parts(only)
+    else:
+        load_parts(); english()
     os.makedirs(OUT, exist_ok=True)
     for f in ALL: open(os.path.join(OUT, f.name + '.svg'), 'w', encoding='utf-8', newline='\n').write(f.svg())
     print('Đã vẽ %d hình.' % len(ALL))
