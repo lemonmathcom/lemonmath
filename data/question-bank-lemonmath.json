@@ -8017,6 +8017,2197 @@
         "key": "Đã chứng minh: $y''=-\\dfrac{1}{y^{3}}$.",
         "expl": "Ta có $y^{2}=2x-x^{2}$. Đạo hàm hai vế: $2yy'=2-2x$, nên $y'=\\dfrac{1-x}{y}$.\n\nĐạo hàm tiếp: $y''=\\dfrac{-y-(1-x)y'}{y^{2}}=\\dfrac{-y^{2}-(1-x)^{2}}{y^{3}}$. Vì $y^{2}+(1-x)^{2}=2x-x^{2}+1-2x+x^{2}=1$ nên $y''=-\\dfrac{1}{y^{3}}$, tức là $y^{3}\\cdot y''+1=0$."
       }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 1,
+      "dang": "Xác định biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối một lần. Gọi $A$ là biến cố “Số chấm là số lẻ” và $B$ là biến cố “Số chấm lớn hơn $3$”. Biến cố $A\\cap B$ là",
+        "opts": [
+          "$\\{4;6\\}$",
+          "$\\{5\\}$",
+          "$\\{1;3;4;5;6\\}$",
+          "$\\{1;3\\}$"
+        ],
+        "key": "B",
+        "expl": "$A=\\{1;3;5\\}$ và $B=\\{4;5;6\\}$. Kết quả thuộc cả hai biến cố chỉ có $5$, nên $A\\cap B=\\{5\\}$. Tập $\\{1;3;4;5;6\\}$ là $A\\cup B$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 2,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên một số nguyên dương không vượt quá $20$. Gọi $A$ là biến cố “Số được chọn chia hết cho $4$” và $B$ là biến cố “Số được chọn chia hết cho $6$”. Số kết quả thuận lợi cho biến cố $A\\cup B$ là",
+        "opts": [
+          "$7$",
+          "$8$",
+          "$6$",
+          "$1$"
+        ],
+        "key": "A",
+        "expl": "$A=\\{4;8;12;16;20\\}$ có $5$ phần tử, $B=\\{6;12;18\\}$ có $3$ phần tử, $A\\cap B=\\{12\\}$. Vậy $A\\cup B$ có $5+3-1=7$ phần tử."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 3,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối một lần. Gọi $A$ là biến cố “Số chấm là số chẵn” và $B$ là biến cố “Số chấm là $1$ hoặc $3$”. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$A$ và $B$ không xung khắc.",
+          "$A$ và $B$ là hai biến cố đối nhau.",
+          "$A$ và $B$ xung khắc nhưng không phải hai biến cố đối nhau.",
+          "$A\\cup B$ là biến cố chắc chắn."
+        ],
+        "key": "C",
+        "expl": "$A=\\{2;4;6\\}$ và $B=\\{1;3\\}$ không có kết quả chung nên xung khắc. Nhưng $A\\cup B=\\{1;2;3;4;6\\}$ thiếu kết quả $5$, nên $A$ và $B$ không phải hai biến cố đối nhau."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 4,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố độc lập $A$, $B$ với $P(A)=0{,}3$ và $P(B)=0{,}4$. Giá trị $P\\left(\\overline{A}\\cap\\overline{B}\\right)$ bằng",
+        "opts": [
+          "$0{,}88$",
+          "$0{,}12$",
+          "$0{,}58$",
+          "$0{,}42$"
+        ],
+        "key": "D",
+        "expl": "$A$, $B$ độc lập thì $\\overline{A}$, $\\overline{B}$ cũng độc lập. Do đó $P\\left(\\overline{A}\\cap\\overline{B}\\right)=0{,}7\\cdot 0{,}6=0{,}42$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 5,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một hộp có $3$ viên bi đỏ và $2$ viên bi xanh. Lấy ngẫu nhiên một viên, ghi màu rồi trả lại hộp, sau đó lấy tiếp một viên. Gọi $A$ là biến cố “Lần thứ nhất lấy được bi đỏ” và $B$ là biến cố “Lần thứ hai lấy được bi đỏ”. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$A$ và $B$ xung khắc.",
+          "$A$ và $B$ độc lập, $P(A\\cap B)=\\dfrac{9}{25}$.",
+          "$A$ và $B$ không độc lập.",
+          "$A$ và $B$ độc lập, $P(A\\cap B)=\\dfrac{3}{10}$."
+        ],
+        "key": "B",
+        "expl": "Vì viên bi thứ nhất được trả lại, kết quả lần thứ nhất không ảnh hưởng đến lần thứ hai, nên $A$, $B$ độc lập và $P(A\\cap B)=\\dfrac{3}{5}\\cdot\\dfrac{3}{5}=\\dfrac{9}{25}$. Số $\\dfrac{3}{10}$ là đáp số khi lấy không trả lại."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 6,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lớp $11A$ có $40$ học sinh, trong đó $25$ em thích bóng đá, $18$ em thích cầu lông và $10$ em thích cả hai môn. Chọn ngẫu nhiên một học sinh. Xác suất để em đó không thích môn nào trong hai môn này là",
+        "opts": [
+          "$\\dfrac{17}{40}$",
+          "$\\dfrac{3}{40}$",
+          "$\\dfrac{7}{40}$",
+          "$\\dfrac{33}{40}$"
+        ],
+        "key": "C",
+        "expl": "Số em thích ít nhất một môn là $25+18-10=33$, nên số em không thích môn nào là $40-33=7$. Xác suất bằng $\\dfrac{7}{40}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 7,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Xác suất bạn An đỗ đại học là $0{,}8$, của bạn Bình là $0{,}7$, kết quả của hai bạn độc lập với nhau. Xác suất chỉ có An đỗ là",
+        "opts": [
+          "$0{,}24$",
+          "$0{,}56$",
+          "$0{,}8$",
+          "$0{,}38$"
+        ],
+        "key": "A",
+        "expl": "“Chỉ An đỗ” là “An đỗ và Bình trượt”, có xác suất $0{,}8\\cdot 0{,}3=0{,}24$. Số $0{,}38$ là xác suất có đúng một bạn đỗ."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 8,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai máy bơm hoạt động độc lập; trong một ngày, xác suất máy thứ nhất bị hỏng là $0{,}05$, máy thứ hai là $0{,}1$. Xác suất trong ngày đó cả hai máy đều không hỏng là",
+        "opts": [
+          "$0{,}85$",
+          "$0{,}005$",
+          "$0{,}145$",
+          "$0{,}855$"
+        ],
+        "key": "D",
+        "expl": "Hai biến cố “máy không hỏng” độc lập, nên xác suất cần tìm là $0{,}95\\cdot 0{,}9=0{,}855$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 9,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên một số nguyên từ $1$ đến $100$. Xác suất để số được chọn chia hết cho $2$ hoặc chia hết cho $5$ là",
+        "opts": [
+          "$0{,}7$",
+          "$0{,}4$",
+          "$0{,}5$",
+          "$0{,}6$"
+        ],
+        "key": "D",
+        "expl": "Có $50$ số chia hết cho $2$, $20$ số chia hết cho $5$ và $10$ số chia hết cho cả hai (chia hết cho $10$). Số kết quả thuận lợi là $50+20-10=60$, xác suất $0{,}6$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 10,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tung hai đồng xu cân đối. Gọi $A$ là biến cố “Đồng xu thứ nhất ra mặt ngửa” và $B$ là biến cố “Hai đồng xu ra hai mặt khác nhau”. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$A$ và $B$ độc lập.",
+          "$A$ và $B$ là hai biến cố đối nhau.",
+          "$A$ và $B$ xung khắc.",
+          "$A$ và $B$ không độc lập vì $B$ phụ thuộc vào đồng xu thứ nhất."
+        ],
+        "key": "A",
+        "expl": "$P(A)=\\dfrac{1}{2}$, $P(B)=\\dfrac{2}{4}=\\dfrac{1}{2}$ và $A\\cap B$ chỉ gồm kết quả (ngửa; sấp), nên $P(A\\cap B)=\\dfrac{1}{4}=P(A)\\cdot P(B)$. Vậy $A$ và $B$ độc lập, dù thoạt nhìn $B$ có liên quan đến đồng xu thứ nhất."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 11,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một xạ thủ bắn ba viên đạn một cách độc lập, xác suất trúng của mỗi viên là $0{,}6$. Xác suất cả ba viên đều trúng là",
+        "opts": [
+          "$0{,}064$",
+          "$0{,}216$",
+          "$0{,}6$",
+          "$0{,}784$"
+        ],
+        "key": "B",
+        "expl": "Ba biến cố trúng độc lập nên xác suất cả ba cùng xảy ra là $0{,}6^{3}=0{,}216$. Số $0{,}064$ là xác suất cả ba viên đều trượt."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 12,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong một nhóm $30$ người, có $12$ người biết tiếng Anh, $8$ người biết tiếng Nhật và $15$ người không biết thứ tiếng nào trong hai thứ tiếng này. Chọn ngẫu nhiên một người. Xác suất người đó biết cả hai thứ tiếng là",
+        "opts": [
+          "$\\dfrac{2}{15}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "C",
+        "expl": "Số người biết ít nhất một thứ tiếng là $30-15=15$. Từ $12+8-x=15$ được $x=5$ người biết cả hai. Xác suất bằng $\\dfrac{5}{30}=\\dfrac{1}{6}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 13,
+      "dang": "Xác định biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối hai lần. Gọi $A$ là biến cố “Lần thứ nhất ra mặt $6$ chấm” và $B$ là biến cố “Tổng số chấm hai lần bằng $7$”. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$P(A\\cap B)=\\dfrac{1}{6}$.",
+          "$A$ và $B$ xung khắc.",
+          "$P(A\\cap B)=\\dfrac{1}{36}$ và $A$, $B$ độc lập.",
+          "$P(A\\cup B)=\\dfrac{1}{3}$."
+        ],
+        "key": "C",
+        "expl": "$A\\cap B$ chỉ gồm kết quả $(6;1)$, nên $P(A\\cap B)=\\dfrac{1}{36}$. Mặt khác $P(A)=P(B)=\\dfrac{1}{6}$, tích bằng $\\dfrac{1}{36}$, nên $A$, $B$ độc lập. Còn $P(A\\cup B)=\\dfrac{1}{6}+\\dfrac{1}{6}-\\dfrac{1}{36}=\\dfrac{11}{36}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 14,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ba bạn An, Bình, Chi giải cùng một bài toán một cách độc lập, xác suất giải được lần lượt là $0{,}5$; $0{,}6$ và $0{,}8$. Xác suất cả ba bạn đều không giải được là",
+        "opts": [
+          "$0{,}04$",
+          "$0{,}96$",
+          "$0{,}1$",
+          "$0{,}24$"
+        ],
+        "key": "A",
+        "expl": "Xác suất không giải được lần lượt là $0{,}5$; $0{,}4$; $0{,}2$. Các biến cố này độc lập nên xác suất cả ba cùng xảy ra là $0{,}5\\cdot 0{,}4\\cdot 0{,}2=0{,}04$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 15,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên một số nguyên dương không vượt quá $n$. Gọi $A$ là biến cố “Số được chọn chia hết cho $2$” và $B$ là biến cố “Số được chọn chia hết cho $3$”. Với giá trị nào của $n$ sau đây thì $A$ và $B$ độc lập?",
+        "opts": [
+          "$n=16$",
+          "$n=30$",
+          "$n=10$",
+          "$n=25$"
+        ],
+        "key": "B",
+        "expl": "Cần $P(A\\cap B)=P(A)\\cdot P(B)$. Với $n=30$: $P(A)=\\dfrac{1}{2}$, $P(B)=\\dfrac{1}{3}$, $P(A\\cap B)=\\dfrac{5}{30}=\\dfrac{1}{6}$, thoả mãn. Với $n=10$: $\\dfrac{1}{10}\\ne\\dfrac{5}{10}\\cdot\\dfrac{3}{10}$; với $n=16$: $\\dfrac{2}{16}\\ne\\dfrac{8}{16}\\cdot\\dfrac{5}{16}$; với $n=25$: $\\dfrac{4}{25}\\ne\\dfrac{12}{25}\\cdot\\dfrac{8}{25}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 16,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Lớp $11B$ có $35$ học sinh, trong đó $20$ em thích Toán, $18$ em thích Văn và $5$ em không thích môn nào trong hai môn này. Chọn ngẫu nhiên hai học sinh. Xác suất để cả hai em đều thích cả Toán và Văn là",
+        "opts": [
+          "$\\dfrac{64}{1225}$",
+          "$\\dfrac{8}{35}$",
+          "$\\dfrac{1}{85}$",
+          "$\\dfrac{4}{85}$"
+        ],
+        "key": "D",
+        "expl": "Số em thích ít nhất một môn là $35-5=30$, nên số em thích cả hai là $20+18-30=8$. Xác suất là $\\dfrac{C_{8}^{2}}{C_{35}^{2}}=\\dfrac{28}{595}=\\dfrac{4}{85}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 17,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một dây chuyền có ba máy hoạt động độc lập, xác suất trong ca làm việc mỗi máy bị hỏng lần lượt là $0{,}1$; $0{,}2$ và $0{,}3$. Dây chuyền phải dừng nếu có ít nhất hai máy bị hỏng. Xác suất dây chuyền phải dừng là",
+        "opts": [
+          "$0{,}496$",
+          "$0{,}006$",
+          "$0{,}092$",
+          "$0{,}098$"
+        ],
+        "key": "D",
+        "expl": "Đúng hai máy hỏng: $0{,}1\\cdot 0{,}2\\cdot 0{,}7+0{,}1\\cdot 0{,}3\\cdot 0{,}8+0{,}2\\cdot 0{,}3\\cdot 0{,}9=0{,}092$. Cả ba máy hỏng: $0{,}006$. Cộng lại được $0{,}098$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 18,
+      "dang": "Xác định biến cố hợp, biến cố giao",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối một lần. Gọi $A$ là biến cố “Số chấm chia hết cho $3$” và $B$ là biến cố “Số chấm lớn hơn $4$”. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A\\cap B=\\{6\\}$.",
+          "$A\\cup B=\\{3;5;6\\}$.",
+          "$A$ và $B$ xung khắc.",
+          "$A$ và $B$ không độc lập."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$A=\\{3;6\\}$, $B=\\{5;6\\}$. a) Đúng. b) Đúng. c) Sai: hai biến cố có chung kết quả $6$. d) Đúng: $P(A\\cap B)=\\dfrac{1}{6}$ còn $P(A)\\cdot P(B)=\\dfrac{1}{3}\\cdot\\dfrac{1}{3}=\\dfrac{1}{9}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 19,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai bạn Hà và Lan cùng thi đấu một môn thể thao. Khả năng đạt huy chương của hai bạn độc lập với nhau, với xác suất lần lượt là $0{,}6$ và $0{,}5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất cả hai bạn đều đạt huy chương là $0{,}3$.",
+          "Xác suất cả hai bạn đều không đạt huy chương là $0{,}2$.",
+          "Xác suất chỉ có Hà đạt huy chương là $0{,}3$.",
+          "Xác suất có ít nhất một bạn đạt huy chương là $0{,}7$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $0{,}6\\cdot 0{,}5$. b) Đúng: $0{,}4\\cdot 0{,}5$. c) Đúng: $0{,}6\\cdot 0{,}5$. d) Sai: $1-0{,}2=0{,}8$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 20,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Khảo sát $200$ khách hàng của một siêu thị: $120$ người dùng ví điện tử X, $90$ người dùng ví điện tử Y và $50$ người dùng cả hai. Chọn ngẫu nhiên một khách hàng trong số đó. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất khách hàng dùng ví X là $0{,}6$.",
+          "Xác suất khách hàng dùng ít nhất một trong hai ví là $0{,}8$.",
+          "Xác suất khách hàng không dùng ví nào trong hai ví là $0{,}25$.",
+          "Hai biến cố “dùng ví X” và “dùng ví Y” không độc lập."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $\\dfrac{120}{200}$. b) Đúng: $\\dfrac{120+90-50}{200}=0{,}8$. c) Sai: xác suất là $1-0{,}8=0{,}2$. d) Đúng: $0{,}6\\cdot 0{,}45=0{,}27\\ne 0{,}25$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 21,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố $A$, $B$ với $P(A)=0{,}5$, $P(B)=0{,}4$ và $P(A\\cap B)=0{,}2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A$ và $B$ độc lập.",
+          "$A$ và $B$ xung khắc.",
+          "$P\\left(\\overline{A}\\cap B\\right)=0{,}2$.",
+          "$P\\left(\\overline{A}\\cap\\overline{B}\\right)=0{,}3$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $0{,}5\\cdot 0{,}4=0{,}2$. b) Sai: $P(A\\cap B)\\ne 0$. c) Đúng: $P(B)-P(A\\cap B)=0{,}2$. d) Đúng: $\\overline{A}$, $\\overline{B}$ cũng độc lập, $0{,}5\\cdot 0{,}6=0{,}3$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 22,
+      "dang": "Xác định biến cố hợp, biến cố giao",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một hộp có $10$ tấm thẻ đánh số từ $1$ đến $10$. Rút ngẫu nhiên một thẻ. Gọi $A$ là biến cố “Số trên thẻ là số lẻ” và $B$ là biến cố “Số trên thẻ là số nguyên tố”. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A\\cap B=\\{1;3;5;7\\}$.",
+          "Biến cố $A\\cup B$ có $6$ kết quả thuận lợi.",
+          "$P(A\\cap B)=0{,}3$.",
+          "$P(A\\cup B)=P(A)+P(B)$."
+        ],
+        "key": "SĐĐS",
+        "expl": "$A=\\{1;3;5;7;9\\}$, $B=\\{2;3;5;7\\}$. a) Sai: $1$ không phải số nguyên tố, $A\\cap B=\\{3;5;7\\}$. b) Đúng: $A\\cup B=\\{1;2;3;5;7;9\\}$. c) Đúng. d) Sai: $A$, $B$ không xung khắc nên $P(A\\cup B)=0{,}6\\ne 0{,}5+0{,}4$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 23,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một máy bay có hai động cơ hoạt động độc lập. Trong một chuyến bay, xác suất động cơ thứ nhất và động cơ thứ hai gặp sự cố lần lượt là $0{,}01$ và $0{,}02$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất cả hai động cơ cùng gặp sự cố là $0{,}0002$.",
+          "Xác suất cả hai động cơ đều không gặp sự cố là $0{,}9702$.",
+          "Xác suất có đúng một động cơ gặp sự cố là $0{,}03$.",
+          "Xác suất có ít nhất một động cơ gặp sự cố là $0{,}0298$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $0{,}01\\cdot 0{,}02$. b) Đúng: $0{,}99\\cdot 0{,}98$. c) Sai: $0{,}01\\cdot 0{,}98+0{,}99\\cdot 0{,}02=0{,}0296$. d) Đúng: $1-0{,}9702=0{,}0298$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 24,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Tung một đồng xu cân đối ba lần. Gọi $A$ là biến cố “Lần đầu ra mặt ngửa”, $B$ là biến cố “Có đúng hai lần ra mặt ngửa” và $C$ là biến cố “Cả ba lần đều ra mặt sấp”. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A$ và $C$ xung khắc.",
+          "$B$ và $C$ xung khắc.",
+          "$P(A\\cap B)=\\dfrac{3}{8}$.",
+          "$A$ và $B$ độc lập."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng. b) Đúng. c) Sai: $A\\cap B=\\{NNS;NSN\\}$ nên $P(A\\cap B)=\\dfrac{2}{8}=\\dfrac{1}{4}$. d) Sai: $P(A)\\cdot P(B)=\\dfrac{1}{2}\\cdot\\dfrac{3}{8}=\\dfrac{3}{16}\\ne\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 25,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Lớp $11C$ có $50$ học sinh: $30$ em đăng kí câu lạc bộ Tiếng Anh, $25$ em đăng kí câu lạc bộ Tin học và $12$ em đăng kí cả hai. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $43$ em đăng kí ít nhất một câu lạc bộ.",
+          "Có $5$ em không đăng kí câu lạc bộ nào.",
+          "Chọn ngẫu nhiên một em, xác suất em đó chỉ đăng kí câu lạc bộ Tiếng Anh là $0{,}36$.",
+          "Chọn ngẫu nhiên hai em, xác suất cả hai em đều đăng kí cả hai câu lạc bộ lớn hơn $0{,}1$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: $30+25-12=43$. b) Sai: có $50-43=7$ em. c) Đúng: $\\dfrac{30-12}{50}=0{,}36$. d) Sai: $\\dfrac{C_{12}^{2}}{C_{50}^{2}}=\\dfrac{66}{1225}\\approx 0{,}054$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 26,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố độc lập $A$, $B$ với $P(A)=0{,}7$ và $P(B)=0{,}2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$P(A\\cap B)=0{,}14$.",
+          "$P\\left(A\\cap\\overline{B}\\right)=0{,}56$.",
+          "$P\\left(\\overline{A}\\cap\\overline{B}\\right)=0{,}06$.",
+          "$P(A\\cup B)=0{,}9$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $0{,}7\\cdot 0{,}2$. b) Đúng: $0{,}7\\cdot 0{,}8$. c) Sai: $0{,}3\\cdot 0{,}8=0{,}24$. d) Sai: $0{,}7+0{,}2-0{,}14=0{,}76$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 27,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Rút ngẫu nhiên một thẻ trong $30$ thẻ đánh số từ $1$ đến $30$. Tính xác suất rút được thẻ ghi số chia hết cho $3$ hoặc chia hết cho $5$. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "0,47",
+        "expl": "Có $10$ số chia hết cho $3$, $6$ số chia hết cho $5$ và $2$ số chia hết cho $15$. Số kết quả thuận lợi là $10+6-2=14$, xác suất $\\dfrac{14}{30}\\approx 0{,}47$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 28,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố độc lập $A$, $B$ với $P(A)=0{,}25$ và $P(B)=0{,}8$. Tính $P\\left(A\\cap\\overline{B}\\right)$.",
+        "opts": [],
+        "key": "0,05",
+        "expl": "$A$ và $\\overline{B}$ độc lập nên $P\\left(A\\cap\\overline{B}\\right)=0{,}25\\cdot 0{,}2=0{,}05$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 29,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ba cầu thủ sút phạt đền một cách độc lập, xác suất ghi bàn lần lượt là $0{,}8$; $0{,}7$ và $0{,}9$. Tính xác suất cả ba cầu thủ đều ghi bàn. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "0,50",
+        "expl": "$0{,}8\\cdot 0{,}7\\cdot 0{,}9=0{,}504\\approx 0{,}50$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 30,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Khảo sát $120$ học sinh: $70$ em có đi học bằng xe đạp, $50$ em có đi học bằng xe buýt (trong tuần) và $15$ em không dùng phương tiện nào trong hai loại này. Có bao nhiêu em dùng cả hai loại phương tiện?",
+        "opts": [],
+        "key": "15",
+        "expl": "Số em dùng ít nhất một loại là $120-15=105$. Từ $70+50-x=105$ được $x=15$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 31,
+      "dang": "Biến cố xung khắc và biến cố độc lập",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố độc lập $A$, $B$ với $P(A\\cap B)=0{,}12$ và $P(A)=0{,}3$. Tính $P(A\\cup B)$.",
+        "opts": [],
+        "key": "0,58",
+        "expl": "Từ $P(A)\\cdot P(B)=0{,}12$ được $P(B)=0{,}4$. Khi đó $P(A\\cup B)=0{,}3+0{,}4-0{,}12=0{,}58$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 32,
+      "dang": "Xác định biến cố hợp, biến cố giao",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối hai lần. Gọi $A$ là biến cố “Tổng số chấm bằng $8$” và $B$ là biến cố “Hai lần gieo ra số chấm như nhau”. Biến cố $A\\cup B$ có bao nhiêu kết quả thuận lợi?",
+        "opts": [],
+        "key": "10",
+        "expl": "$A=\\{(2;6),(3;5),(4;4),(5;3),(6;2)\\}$ có $5$ kết quả, $B$ có $6$ kết quả, $A\\cap B=\\{(4;4)\\}$. Vậy $A\\cup B$ có $5+6-1=10$ kết quả."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 33,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một mạch điện có ba công tắc $K_1$, $K_2$, $K_3$: hai công tắc $K_1$, $K_2$ mắc song song với nhau, rồi cả cụm mắc nối tiếp với $K_3$. Dòng điện đi qua mạch khi $K_3$ đóng và ít nhất một trong hai công tắc $K_1$, $K_2$ đóng. Mỗi công tắc đóng với xác suất $0{,}8$, độc lập với nhau. Tính xác suất có dòng điện đi qua mạch. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "0,77",
+        "expl": "Cụm song song thông khi không phải cả hai công tắc cùng mở: $1-0{,}2\\cdot 0{,}2=0{,}96$. Mạch thông khi cụm này thông và $K_3$ đóng: $0{,}96\\cdot 0{,}8=0{,}768\\approx 0{,}77$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 34,
+      "dang": "Đếm phần tử của biến cố hợp, biến cố giao",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo đồng thời hai con xúc xắc cân đối. Tính xác suất để tích số chấm là số chẵn hoặc tổng số chấm bằng $7$. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "0,75",
+        "expl": "Tích là số lẻ khi cả hai số chấm đều lẻ: $9$ kết quả, nên tích chẵn có $27$ kết quả. Mọi kết quả có tổng bằng $7$ đều gồm một số chẵn và một số lẻ, nên đã nằm trong biến cố tích chẵn. Xác suất là $\\dfrac{27}{36}=0{,}75$."
+      }
+    },
+    {
+      "pack": "lm11-bienco",
+      "lesson": "g11/union-intersection-events",
+      "no": 35,
+      "dang": "Tính xác suất của biến cố giao",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai xạ thủ An và Bình mỗi người bắn một viên vào bia một cách độc lập, xác suất bắn trúng lần lượt là $0{,}8$ và $0{,}6$.\n\na) Tính xác suất cả hai người cùng bắn trúng.\n\nb) Tính xác suất có đúng một người bắn trúng.\n\nc) Tính xác suất có ít nhất một người bắn trúng.",
+        "opts": [],
+        "key": "a) $0{,}48$. b) $0{,}44$. c) $0{,}92$.",
+        "expl": "Gọi $A$, $B$ lần lượt là biến cố An, Bình bắn trúng; $A$, $B$ độc lập.\n\na) $P(A\\cap B)=0{,}8\\cdot 0{,}6=0{,}48$.\n\nb) $P\\left(A\\cap\\overline{B}\\right)+P\\left(\\overline{A}\\cap B\\right)=0{,}8\\cdot 0{,}4+0{,}2\\cdot 0{,}6=0{,}32+0{,}12=0{,}44$.\n\nc) Biến cố đối là cả hai cùng trượt, có xác suất $0{,}2\\cdot 0{,}4=0{,}08$. Vậy xác suất cần tìm là $1-0{,}08=0{,}92$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 1,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố $A$, $B$ với $P(A)=0{,}6$, $P(B)=0{,}5$ và $P(A\\cap B)=0{,}3$. Giá trị $P(A\\cup B)$ bằng",
+        "opts": [
+          "$0{,}3$",
+          "$1{,}1$",
+          "$0{,}5$",
+          "$0{,}8$"
+        ],
+        "key": "D",
+        "expl": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=0{,}6+0{,}5-0{,}3=0{,}8$. Cộng thẳng hai xác suất được $1{,}1>1$, không thể là một xác suất."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 2,
+      "dang": "Công thức cộng cho hai biến cố xung khắc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một hộp có $5$ viên bi đỏ, $4$ viên bi xanh và $3$ viên bi vàng. Lấy ngẫu nhiên một viên bi. Xác suất lấy được viên bi đỏ hoặc viên bi vàng là",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{5}{12}$",
+          "$\\dfrac{1}{4}$"
+        ],
+        "key": "B",
+        "expl": "“Lấy được bi đỏ” và “lấy được bi vàng” xung khắc, nên xác suất là $\\dfrac{5}{12}+\\dfrac{3}{12}=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 3,
+      "dang": "Công thức cộng cho hai biến cố xung khắc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một hộp có $4$ viên bi đỏ và $6$ viên bi xanh. Lấy ngẫu nhiên đồng thời $2$ viên bi. Xác suất để hai viên bi cùng màu là",
+        "opts": [
+          "$\\dfrac{7}{15}$",
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{8}{15}$",
+          "$\\dfrac{2}{15}$"
+        ],
+        "key": "A",
+        "expl": "Hai biến cố “hai bi cùng đỏ” và “hai bi cùng xanh” xung khắc. Xác suất là $\\dfrac{C_{4}^{2}+C_{6}^{2}}{C_{10}^{2}}=\\dfrac{6+15}{45}=\\dfrac{7}{15}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 4,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên một ngày trong tháng $4$ (có $30$ ngày). Xác suất để ngày được chọn là ngày chẵn hoặc ngày chia hết cho $5$ là",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{10}$",
+          "$\\dfrac{3}{5}$",
+          "$\\dfrac{7}{10}$"
+        ],
+        "key": "C",
+        "expl": "Có $15$ ngày chẵn, $6$ ngày chia hết cho $5$, trong đó $3$ ngày ($10$, $20$, $30$) thuộc cả hai. Xác suất là $\\dfrac{15+6-3}{30}=\\dfrac{3}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 5,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tung ba đồng xu cân đối. Xác suất có ít nhất một đồng xu ra mặt ngửa là",
+        "opts": [
+          "$\\dfrac{1}{8}$",
+          "$\\dfrac{3}{8}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{7}{8}$"
+        ],
+        "key": "D",
+        "expl": "Biến cố đối là “cả ba đồng xu đều sấp”, có xác suất $\\dfrac{1}{8}$. Vậy xác suất cần tìm là $1-\\dfrac{1}{8}=\\dfrac{7}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 6,
+      "dang": "Công thức cộng cho hai biến cố xung khắc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một nhóm có $6$ bạn nam và $4$ bạn nữ. Chọn ngẫu nhiên $3$ bạn. Xác suất để ba bạn được chọn cùng giới tính là",
+        "opts": [
+          "$\\dfrac{1}{30}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{1}{5}$",
+          "$\\dfrac{4}{5}$"
+        ],
+        "key": "C",
+        "expl": "“Ba bạn nam” và “ba bạn nữ” xung khắc. Xác suất là $\\dfrac{C_{6}^{3}+C_{4}^{3}}{C_{10}^{3}}=\\dfrac{20+4}{120}=\\dfrac{1}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 7,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên $3$ người từ một nhóm gồm $5$ nam và $4$ nữ. Xác suất để trong ba người được chọn có ít nhất một nữ là",
+        "opts": [
+          "$\\dfrac{37}{42}$",
+          "$\\dfrac{17}{21}$",
+          "$\\dfrac{5}{42}$",
+          "$\\dfrac{10}{21}$"
+        ],
+        "key": "A",
+        "expl": "Biến cố đối là “ba người đều là nam”, có xác suất $\\dfrac{C_{5}^{3}}{C_{9}^{3}}=\\dfrac{10}{84}=\\dfrac{5}{42}$. Vậy xác suất cần tìm là $1-\\dfrac{5}{42}=\\dfrac{37}{42}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 8,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hộp có $20$ tấm thẻ đánh số từ $1$ đến $20$. Rút ngẫu nhiên một thẻ. Xác suất để số trên thẻ là số nguyên tố hoặc số chia hết cho $4$ là",
+        "opts": [
+          "$\\dfrac{3}{5}$",
+          "$\\dfrac{13}{20}$",
+          "$\\dfrac{2}{5}$",
+          "$\\dfrac{7}{20}$"
+        ],
+        "key": "B",
+        "expl": "Có $8$ số nguyên tố ($2,3,5,7,11,13,17,19$) và $5$ số chia hết cho $4$; không số nào thuộc cả hai loại. Xác suất là $\\dfrac{8+5}{20}=\\dfrac{13}{20}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 9,
+      "dang": "Công thức cộng cho hai biến cố xung khắc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo hai con xúc xắc cân đối. Xác suất để tổng số chấm bằng $6$ hoặc bằng $9$ là",
+        "opts": [
+          "$\\dfrac{1}{9}$",
+          "$\\dfrac{5}{36}$",
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{1}{4}$"
+        ],
+        "key": "D",
+        "expl": "Tổng bằng $6$ có $5$ kết quả, tổng bằng $9$ có $4$ kết quả; hai biến cố xung khắc. Xác suất là $\\dfrac{5+4}{36}=\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 10,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối ba lần. Xác suất có ít nhất một lần ra mặt $1$ chấm là",
+        "opts": [
+          "$\\dfrac{1}{216}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{91}{216}$",
+          "$\\dfrac{125}{216}$"
+        ],
+        "key": "C",
+        "expl": "Biến cố đối là “không lần nào ra mặt $1$ chấm”, có xác suất $\\left(\\dfrac{5}{6}\\right)^{3}=\\dfrac{125}{216}$. Vậy xác suất cần tìm là $\\dfrac{91}{216}$; cộng ba lần $\\dfrac{1}{6}$ thành $\\dfrac{1}{2}$ là sai vì các biến cố không xung khắc."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 11,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố $A$, $B$ với $P(A)=0{,}7$ và $P(B)=0{,}6$. Giá trị nhỏ nhất có thể có của $P(A\\cap B)$ là",
+        "opts": [
+          "$0{,}3$",
+          "$0{,}6$",
+          "$0{,}42$",
+          "$0$"
+        ],
+        "key": "A",
+        "expl": "Vì $P(A\\cup B)=0{,}7+0{,}6-P(A\\cap B)\\le 1$ nên $P(A\\cap B)\\ge 0{,}3$. Giá trị $0$ không thể xảy ra, và $0{,}42$ chỉ đúng khi $A$, $B$ độc lập."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 12,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hộp có $4$ viên bi đỏ, $5$ viên bi xanh và $6$ viên bi vàng. Lấy ngẫu nhiên đồng thời $3$ viên bi. Xác suất để ba viên bi lấy được không đủ cả ba màu là",
+        "opts": [
+          "$\\dfrac{34}{91}$",
+          "$\\dfrac{67}{91}$",
+          "$\\dfrac{24}{91}$",
+          "$\\dfrac{1}{91}$"
+        ],
+        "key": "B",
+        "expl": "Biến cố đối là “có đủ ba màu”: $\\dfrac{4\\cdot 5\\cdot 6}{C_{15}^{3}}=\\dfrac{120}{455}=\\dfrac{24}{91}$. Vậy xác suất cần tìm là $1-\\dfrac{24}{91}=\\dfrac{67}{91}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 13,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong một kì thi, $60\\%$ thí sinh đạt môn Toán, $70\\%$ đạt môn Văn và $50\\%$ đạt cả hai môn. Chọn ngẫu nhiên một thí sinh. Xác suất thí sinh đó không đạt cả hai môn là",
+        "opts": [
+          "$0{,}5$",
+          "$0{,}12$",
+          "$0{,}2$",
+          "$0{,}3$"
+        ],
+        "key": "C",
+        "expl": "Xác suất đạt ít nhất một môn là $0{,}6+0{,}7-0{,}5=0{,}8$. Vậy xác suất không đạt môn nào là $0{,}2$. Số $0{,}12$ là kết quả nếu coi hai môn độc lập, trái với số liệu đã cho."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 14,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên hai số khác nhau từ các số nguyên $1, 2, \\ldots, 15$. Xác suất để tích hai số là số chẵn là",
+        "opts": [
+          "$\\dfrac{7}{15}$",
+          "$\\dfrac{8}{15}$",
+          "$\\dfrac{4}{15}$",
+          "$\\dfrac{11}{15}$"
+        ],
+        "key": "D",
+        "expl": "Tích là số lẻ khi cả hai số đều lẻ; có $8$ số lẻ nên xác suất này là $\\dfrac{C_{8}^{2}}{C_{15}^{2}}=\\dfrac{28}{105}=\\dfrac{4}{15}$. Vậy xác suất tích chẵn là $\\dfrac{11}{15}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 15,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên một số nguyên từ $1$ đến $100$. Xác suất để số được chọn chia hết cho ít nhất một trong các số $2$, $3$, $5$ là",
+        "opts": [
+          "$0{,}74$",
+          "$0{,}26$",
+          "$0{,}7$",
+          "$1{,}03$"
+        ],
+        "key": "A",
+        "expl": "Số chia hết cho $2$, $3$, $5$ lần lượt có $50$, $33$, $20$ số; chia hết cho $6$, $10$, $15$ có $16$, $10$, $6$ số; chia hết cho $30$ có $3$ số. Theo công thức cộng mở rộng: $50+33+20-16-10-6+3=74$. Xác suất là $0{,}74$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 16,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Xếp ngẫu nhiên năm bạn An, Bình, Chi, Dũng, Hà thành một hàng ngang. Xác suất để An không đứng đầu hàng và Bình không đứng cuối hàng là",
+        "opts": [
+          "$\\dfrac{3}{5}$",
+          "$\\dfrac{13}{20}$",
+          "$\\dfrac{7}{20}$",
+          "$\\dfrac{16}{25}$"
+        ],
+        "key": "B",
+        "expl": "Biến cố đối là “An đứng đầu hoặc Bình đứng cuối”. Ta có $P(\\text{An đầu})=P(\\text{Bình cuối})=\\dfrac{1}{5}$ và $P(\\text{cả hai})=\\dfrac{3!}{5!}=\\dfrac{1}{20}$, nên biến cố đối có xác suất $\\dfrac{1}{5}+\\dfrac{1}{5}-\\dfrac{1}{20}=\\dfrac{7}{20}$. Vậy xác suất cần tìm là $\\dfrac{13}{20}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 17,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo hai con xúc xắc cân đối. Gọi $A$ là biến cố “Có ít nhất một con ra mặt $6$ chấm” và $B$ là biến cố “Tổng số chấm là số chẵn”. Giá trị $P(A\\cup B)$ bằng",
+        "opts": [
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{29}{36}$",
+          "$\\dfrac{11}{36}$"
+        ],
+        "key": "A",
+        "expl": "$P(A)=\\dfrac{11}{36}$, $P(B)=\\dfrac{18}{36}$. Biến cố $A\\cap B$ gồm $(6;2),(6;4),(6;6),(2;6),(4;6)$, nên $P(A\\cap B)=\\dfrac{5}{36}$. Vậy $P(A\\cup B)=\\dfrac{11+18-5}{36}=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 18,
+      "dang": "Công thức cộng xác suất tổng quát",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lớp $11D$ có $45$ học sinh, trong đó $25$ em học giỏi Toán, $20$ em học giỏi Tiếng Anh và $10$ em học giỏi cả hai môn. Chọn ngẫu nhiên một học sinh của lớp.\n\na) Tính xác suất để em đó học giỏi ít nhất một trong hai môn.\n\nb) Tính xác suất để em đó không học giỏi môn nào trong hai môn.",
+        "opts": [],
+        "key": "a) $\\dfrac{7}{9}$. b) $\\dfrac{2}{9}$.",
+        "expl": "Gọi $A$, $B$ lần lượt là biến cố em đó giỏi Toán, giỏi Tiếng Anh.\n\na) $P(A\\cup B)=\\dfrac{25}{45}+\\dfrac{20}{45}-\\dfrac{10}{45}=\\dfrac{35}{45}=\\dfrac{7}{9}$.\n\nb) Đây là biến cố đối của biến cố ở câu a), nên có xác suất $1-\\dfrac{7}{9}=\\dfrac{2}{9}$."
+      }
+    },
+    {
+      "pack": "lm11-congxs",
+      "lesson": "g11/addition-rule",
+      "no": 19,
+      "dang": "Dùng biến cố đối và công thức cộng",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hộp có $6$ viên bi đỏ và $4$ viên bi trắng. Lấy ngẫu nhiên đồng thời $4$ viên bi.\n\na) Tính xác suất để trong bốn viên lấy ra có ít nhất một viên bi trắng.\n\nb) Tính xác suất để trong bốn viên lấy ra có cả bi đỏ và bi trắng.",
+        "opts": [],
+        "key": "a) $\\dfrac{13}{14}$. b) $\\dfrac{97}{105}$.",
+        "expl": "Số cách lấy $4$ viên từ $10$ viên là $C_{10}^{4}=210$.\n\na) Biến cố đối là “bốn viên đều đỏ”, có $C_{6}^{4}=15$ cách. Xác suất cần tìm là $1-\\dfrac{15}{210}=\\dfrac{13}{14}$.\n\nb) Biến cố đối là “bốn viên cùng một màu”. Hai trường hợp “đều đỏ” ($15$ cách) và “đều trắng” ($C_{4}^{4}=1$ cách) xung khắc, nên biến cố đối có xác suất $\\dfrac{16}{210}$. Xác suất cần tìm là $1-\\dfrac{16}{210}=\\dfrac{97}{105}$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 1,
+      "dang": "Công thức nhân cho các biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Xác suất nảy mầm của một hạt giống là $0{,}9$. Gieo hai hạt, sự nảy mầm của hai hạt độc lập với nhau. Xác suất cả hai hạt đều nảy mầm là",
+        "opts": [
+          "$0{,}99$",
+          "$0{,}18$",
+          "$0{,}9$",
+          "$0{,}81$"
+        ],
+        "key": "D",
+        "expl": "Theo công thức nhân cho hai biến cố độc lập: $0{,}9\\cdot 0{,}9=0{,}81$. Số $0{,}99$ là xác suất có ít nhất một hạt nảy mầm."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 2,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai xạ thủ bắn độc lập vào một bia, xác suất bắn trúng lần lượt là $0{,}7$ và $0{,}8$. Xác suất cả hai xạ thủ đều bắn trượt là",
+        "opts": [
+          "$0{,}5$",
+          "$0{,}56$",
+          "$0{,}06$",
+          "$0{,}94$"
+        ],
+        "key": "C",
+        "expl": "Xác suất trượt lần lượt là $0{,}3$ và $0{,}2$, nên xác suất cả hai cùng trượt là $0{,}3\\cdot 0{,}2=0{,}06$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 3,
+      "dang": "Công thức nhân cho các biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tung một đồng xu cân đối bốn lần. Xác suất cả bốn lần đều ra mặt sấp là",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{16}$",
+          "$\\dfrac{1}{8}$",
+          "$\\dfrac{1}{4}$"
+        ],
+        "key": "B",
+        "expl": "Các lần tung độc lập, mỗi lần ra mặt sấp với xác suất $\\dfrac{1}{2}$, nên xác suất là $\\left(\\dfrac{1}{2}\\right)^{4}=\\dfrac{1}{16}$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 4,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố độc lập $A$, $B$ với $P(A)=0{,}4$ và $P(B)=0{,}5$. Xác suất có đúng một trong hai biến cố $A$, $B$ xảy ra là",
+        "opts": [
+          "$0{,}5$",
+          "$0{,}9$",
+          "$0{,}2$",
+          "$0{,}7$"
+        ],
+        "key": "A",
+        "expl": "$P\\left(A\\cap\\overline{B}\\right)+P\\left(\\overline{A}\\cap B\\right)=0{,}4\\cdot 0{,}5+0{,}6\\cdot 0{,}5=0{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 5,
+      "dang": "Công thức nhân cho các biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Ở mỗi ngã tư trên đường đi học của Minh, đèn giao thông bật xanh trong $40\\%$ thời gian. Minh đi qua hai ngã tư có đèn hoạt động độc lập với nhau. Xác suất Minh gặp đèn xanh ở cả hai ngã tư là",
+        "opts": [
+          "$0{,}8$",
+          "$0{,}16$",
+          "$0{,}36$",
+          "$0{,}4$"
+        ],
+        "key": "B",
+        "expl": "$0{,}4\\cdot 0{,}4=0{,}16$. Số $0{,}36$ là xác suất gặp đèn không xanh ở cả hai ngã tư."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 6,
+      "dang": "Kết hợp công thức cộng và công thức nhân",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hộp I có $3$ viên bi đỏ và $2$ viên bi trắng; hộp II có $4$ viên bi đỏ và $1$ viên bi trắng. Lấy ngẫu nhiên từ mỗi hộp một viên bi. Xác suất để cả hai viên bi đều màu đỏ là",
+        "opts": [
+          "$\\dfrac{2}{25}$",
+          "$\\dfrac{14}{25}$",
+          "$\\dfrac{7}{10}$",
+          "$\\dfrac{12}{25}$"
+        ],
+        "key": "D",
+        "expl": "Hai lần lấy ở hai hộp độc lập, nên xác suất là $\\dfrac{3}{5}\\cdot\\dfrac{4}{5}=\\dfrac{12}{25}$. Số $\\dfrac{14}{25}$ là xác suất hai viên cùng màu (đỏ hoặc trắng)."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 7,
+      "dang": "Kết hợp công thức cộng và công thức nhân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "An và Bình đấu cờ, mỗi ván đều có người thắng; xác suất An thắng mỗi ván là $0{,}4$ và các ván độc lập với nhau. Hai bạn đấu tối đa ba ván, ai thắng hai ván trước thì thắng chung cuộc. Xác suất An thắng chung cuộc là",
+        "opts": [
+          "$0{,}352$",
+          "$0{,}4$",
+          "$0{,}16$",
+          "$0{,}288$"
+        ],
+        "key": "A",
+        "expl": "An thắng chung cuộc khi thắng hai ván đầu ($0{,}4^{2}=0{,}16$), hoặc thắng một trong hai ván đầu rồi thắng ván ba ($2\\cdot 0{,}4\\cdot 0{,}6\\cdot 0{,}4=0{,}192$). Hai trường hợp xung khắc nên xác suất là $0{,}352$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 8,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ba bạn giải độc lập cùng một bài toán, xác suất giải được lần lượt là $\\dfrac{1}{2}$, $\\dfrac{1}{3}$ và $\\dfrac{1}{4}$. Xác suất để bài toán được giải (có ít nhất một bạn giải được) là",
+        "opts": [
+          "$\\dfrac{1}{24}$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{13}{12}$"
+        ],
+        "key": "C",
+        "expl": "Xác suất cả ba bạn đều không giải được là $\\dfrac{1}{2}\\cdot\\dfrac{2}{3}\\cdot\\dfrac{3}{4}=\\dfrac{1}{4}$. Vậy xác suất bài toán được giải là $1-\\dfrac{1}{4}=\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 9,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người bắn súng có xác suất trúng đích mỗi lần là $0{,}3$, các lần bắn độc lập. Người đó cần bắn ít nhất bao nhiêu lần để xác suất có ít nhất một lần trúng đích lớn hơn $0{,}9$?",
+        "opts": [
+          "$3$",
+          "$10$",
+          "$6$",
+          "$7$"
+        ],
+        "key": "D",
+        "expl": "Bắn $n$ lần thì xác suất có ít nhất một lần trúng là $1-0{,}7^{n}$. Cần $0{,}7^{n}<0{,}1$. Ta có $0{,}7^{6}\\approx 0{,}118$ và $0{,}7^{7}\\approx 0{,}082$, nên $n$ nhỏ nhất là $7$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 10,
+      "dang": "Kết hợp công thức cộng và công thức nhân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối và tung một đồng xu cân đối. Xác suất để xúc xắc ra số chấm chẵn hoặc đồng xu ra mặt ngửa là",
+        "opts": [
+          "$1$",
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "B",
+        "expl": "Hai biến cố độc lập, mỗi biến cố có xác suất $\\dfrac{1}{2}$. Biến cố đối là “xúc xắc ra số lẻ và đồng xu ra mặt sấp”, có xác suất $\\dfrac{1}{4}$. Vậy xác suất cần tìm là $\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 11,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một xưởng có ba máy hoạt động độc lập, xác suất mỗi máy chạy tốt trong ngày lần lượt là $0{,}9$; $0{,}8$ và $0{,}7$. Xác suất có đúng một máy chạy tốt trong ngày là",
+        "opts": [
+          "$0{,}006$",
+          "$0{,}504$",
+          "$0{,}092$",
+          "$0{,}398$"
+        ],
+        "key": "C",
+        "expl": "$0{,}9\\cdot 0{,}2\\cdot 0{,}3+0{,}1\\cdot 0{,}8\\cdot 0{,}3+0{,}1\\cdot 0{,}2\\cdot 0{,}7=0{,}054+0{,}024+0{,}014=0{,}092$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 12,
+      "dang": "Kết hợp công thức cộng và công thức nhân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một bài kiểm tra có $3$ câu trắc nghiệm, mỗi câu có $4$ phương án và chỉ $1$ phương án đúng. Một học sinh chọn ngẫu nhiên một phương án ở mỗi câu. Xác suất học sinh đó trả lời đúng ít nhất $2$ câu là",
+        "opts": [
+          "$\\dfrac{5}{32}$",
+          "$\\dfrac{27}{64}$",
+          "$\\dfrac{1}{64}$",
+          "$\\dfrac{9}{64}$"
+        ],
+        "key": "A",
+        "expl": "Đúng $2$ câu: $3\\cdot\\left(\\dfrac{1}{4}\\right)^{2}\\cdot\\dfrac{3}{4}=\\dfrac{9}{64}$. Đúng cả $3$ câu: $\\dfrac{1}{64}$. Cộng lại được $\\dfrac{10}{64}=\\dfrac{5}{32}$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 13,
+      "dang": "Kết hợp công thức cộng và công thức nhân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hai bạn A và B lần lượt ném bóng vào rổ, A ném trước, mỗi lượt một quả; ai ném trúng trước thì thắng và trò chơi dừng lại. Mỗi bạn ném tối đa hai quả. Xác suất ném trúng mỗi quả của A là $0{,}4$, của B là $0{,}5$, các lần ném độc lập. Xác suất A thắng là",
+        "opts": [
+          "$0{,}4$",
+          "$0{,}48$",
+          "$0{,}52$",
+          "$0{,}39$"
+        ],
+        "key": "C",
+        "expl": "A thắng khi trúng ngay quả đầu ($0{,}4$), hoặc A trượt, B trượt rồi A trúng ($0{,}6\\cdot 0{,}5\\cdot 0{,}4=0{,}12$). Xác suất A thắng là $0{,}52$; còn $0{,}39$ là xác suất B thắng."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 14,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một hệ thống báo cháy gồm $3$ đầu dò hoạt động độc lập, mỗi đầu dò phát hiện đám cháy với xác suất $0{,}6$. Hệ thống phát cảnh báo khi có ít nhất $2$ đầu dò phát hiện. Xác suất hệ thống phát cảnh báo khi có cháy là",
+        "opts": [
+          "$0{,}216$",
+          "$0{,}648$",
+          "$0{,}432$",
+          "$0{,}936$"
+        ],
+        "key": "B",
+        "expl": "Đúng hai đầu dò phát hiện: $3\\cdot 0{,}6^{2}\\cdot 0{,}4=0{,}432$. Cả ba phát hiện: $0{,}6^{3}=0{,}216$. Cộng lại được $0{,}648$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 15,
+      "dang": "Kết hợp công thức cộng và công thức nhân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối liên tiếp, dừng lại khi ra mặt $6$ chấm và gieo tối đa $3$ lần. Xác suất phải gieo đúng $3$ lần là",
+        "opts": [
+          "$\\dfrac{25}{36}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{11}{36}$",
+          "$\\dfrac{25}{216}$"
+        ],
+        "key": "A",
+        "expl": "Phải gieo lần thứ ba khi và chỉ khi hai lần đầu đều không ra mặt $6$; lần thứ ba ra mặt gì cũng được. Xác suất là $\\left(\\dfrac{5}{6}\\right)^{2}=\\dfrac{25}{36}$. Số $\\dfrac{25}{216}$ chỉ tính trường hợp lần thứ ba ra mặt $6$."
+      }
+    },
+    {
+      "pack": "lm11-nhanxs",
+      "lesson": "g11/multiplication-rule",
+      "no": 16,
+      "dang": "Xác suất có ít nhất một hoặc đúng một biến cố xảy ra",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai cửa hàng kinh doanh độc lập với nhau. Trong một ngày, xác suất cửa hàng thứ nhất và cửa hàng thứ hai bán hết hàng lần lượt là $0{,}8$ và $0{,}6$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất cả hai cửa hàng đều bán hết hàng là $0{,}48$.",
+          "Xác suất không cửa hàng nào bán hết hàng là $0{,}08$.",
+          "Xác suất có đúng một cửa hàng bán hết hàng là $0{,}44$.",
+          "Xác suất có ít nhất một cửa hàng bán hết hàng là $0{,}88$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $0{,}8\\cdot 0{,}6$. b) Đúng: $0{,}2\\cdot 0{,}4$. c) Đúng: $0{,}8\\cdot 0{,}4+0{,}2\\cdot 0{,}6=0{,}44$. d) Sai: $1-0{,}08=0{,}92$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 1,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong một mẫu số liệu ghép nhóm, nhóm $[a;b)$ có độ dài bằng",
+        "opts": [
+          "$\\dfrac{a+b}{2}$",
+          "$\\dfrac{b-a}{2}$",
+          "$a+b$",
+          "$b-a$"
+        ],
+        "key": "D",
+        "expl": "Độ dài của nhóm $[a;b)$ là $b-a$. Còn $\\dfrac{a+b}{2}$ là giá trị đại diện của nhóm."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 2,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Giá trị đại diện của nhóm $[20;25)$ là",
+        "opts": [
+          "$5$",
+          "$22{,}5$",
+          "$25$",
+          "$20$"
+        ],
+        "key": "B",
+        "expl": "Giá trị đại diện là trung điểm của nhóm: $\\dfrac{20+25}{2}=22{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 3,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tần số tích luỹ của một nhóm trong mẫu số liệu ghép nhóm là",
+        "opts": [
+          "tần số của nhóm đứng ngay trước nhóm đó",
+          "tổng tần số của tất cả các nhóm",
+          "tổng tần số của nhóm đó và các nhóm đứng trước nó",
+          "tần số của nhóm đó chia cho cỡ mẫu"
+        ],
+        "key": "C",
+        "expl": "Tần số tích luỹ của một nhóm bằng tổng các tần số từ nhóm đầu tiên đến nhóm đó. Tần số chia cho cỡ mẫu là tần số tương đối."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 4,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu được ghép thành các nhóm $[40;45)$, $[45;50)$, $[50;55)$, $[55;60)$. Giá trị $45$ thuộc nhóm nào?",
+        "opts": [
+          "$[45;50)$",
+          "không thuộc nhóm nào",
+          "cả hai nhóm $[40;45)$ và $[45;50)$",
+          "$[40;45)$"
+        ],
+        "key": "A",
+        "expl": "Nhóm $[40;45)$ không chứa đầu mút phải $45$, còn nhóm $[45;50)$ chứa đầu mút trái $45$. Vậy $45$ thuộc nhóm $[45;50)$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 5,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Chiều cao của $30$ học sinh lớp $11A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ |\n|---|---|---|---|---|\n| Số học sinh | $4$ | $9$ | $12$ | $5$ |\n\nTần số tương đối của nhóm $[160;165)$ là",
+        "opts": [
+          "$12\\%$",
+          "$24\\%$",
+          "$40\\%$",
+          "$30\\%$"
+        ],
+        "key": "C",
+        "expl": "Cỡ mẫu là $30$, nên tần số tương đối của nhóm $[160;165)$ là $\\dfrac{12}{30}=40\\%$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 6,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Chiều cao của $30$ học sinh lớp $11A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ |\n|---|---|---|---|---|\n| Số học sinh | $4$ | $9$ | $12$ | $5$ |\n\nSố học sinh có chiều cao dưới $160$ cm là",
+        "opts": [
+          "$13$",
+          "$4$",
+          "$25$",
+          "$9$"
+        ],
+        "key": "A",
+        "expl": "Các học sinh cao dưới $160$ cm thuộc hai nhóm $[150;155)$ và $[155;160)$: $4+9=13$ em."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 7,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) là các số nguyên từ $10$ đến $39$ được ghép thành các nhóm có độ dài $5$, nhóm đầu tiên là $[10;15)$. Số nhóm cần dùng là",
+        "opts": [
+          "$7$",
+          "$6$",
+          "$5$",
+          "$30$"
+        ],
+        "key": "B",
+        "expl": "Các nhóm là $[10;15)$, $[15;20)$, $[20;25)$, $[25;30)$, $[30;35)$, $[35;40)$; nhóm cuối chứa các giá trị từ $35$ đến $39$. Vậy cần $6$ nhóm."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 8,
+      "dang": "Hiệu chỉnh nhóm khi số liệu là số nguyên",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số liệu là các số nguyên. Nhóm gồm các số nguyên từ $20$ đến $24$ được hiệu chỉnh thành nửa khoảng nào để các nhóm liên tiếp nối liền nhau?",
+        "opts": [
+          "$[20;24)$",
+          "$[19;24)$",
+          "$[20;25)$",
+          "$[19{,}5;24{,}5)$"
+        ],
+        "key": "D",
+        "expl": "Ta lùi đầu trái và đầu phải đi $0{,}5$ đơn vị: nhóm “$20$–$24$” thành $[19{,}5;24{,}5)$. Khi đó nhóm tiếp theo “$25$–$29$” là $[24{,}5;29{,}5)$, nối liền nhóm trước."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 9,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu ghép nhóm có bốn nhóm với tần số tích luỹ lần lượt là $6$, $15$, $27$, $32$. Tần số của nhóm thứ ba là",
+        "opts": [
+          "$5$",
+          "$9$",
+          "$27$",
+          "$12$"
+        ],
+        "key": "D",
+        "expl": "Tần số nhóm thứ ba bằng hiệu hai tần số tích luỹ liên tiếp: $27-15=12$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 10,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian chạy $100$ m (giây) của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (giây) | $[12;13)$ | $[13;14)$ | $[14;15)$ | $[15;16)$ |\n|---|---|---|---|---|\n| Số học sinh | $6$ | $14$ | $12$ | $8$ |\n\nHọc sinh đạt yêu cầu nếu chạy hết dưới $14$ giây. Tỉ lệ học sinh đạt yêu cầu là",
+        "opts": [
+          "$35\\%$",
+          "$50\\%$",
+          "$80\\%$",
+          "$20\\%$"
+        ],
+        "key": "B",
+        "expl": "Học sinh chạy dưới $14$ giây thuộc hai nhóm đầu: $6+14=20$ em, chiếm $\\dfrac{20}{40}=50\\%$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 11,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu có giá trị nhỏ nhất là $42$ và lớn nhất là $87$. Người ta muốn ghép thành $5$ nhóm có cùng độ dài là một số nguyên, nhóm đầu tiên bắt đầu từ $40$. Độ dài nhóm nhỏ nhất có thể là",
+        "opts": [
+          "$10$",
+          "$9$",
+          "$\\dfrac{47}{5}$",
+          "$5$"
+        ],
+        "key": "A",
+        "expl": "Năm nhóm độ dài $d$ phủ nửa khoảng $[40;40+5d)$, cần chứa $87$, tức là $40+5d>87$ hay $d>9{,}4$. Số nguyên nhỏ nhất thoả mãn là $10$; với $d=9$ thì nhóm cuối là $[76;85)$, chưa chứa $87$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 12,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu cỡ $60$ được ghép thành bốn nhóm $[0;10)$, $[10;20)$, $[20;30)$, $[30;40)$ với tần số tương đối lần lượt là $15\\%$, $35\\%$, $x\\%$ và $20\\%$. Số giá trị thuộc nhóm $[20;30)$ là",
+        "opts": [
+          "$21$",
+          "$12$",
+          "$18$",
+          "$30$"
+        ],
+        "key": "C",
+        "expl": "Tổng các tần số tương đối bằng $100\\%$ nên $x=30$. Số giá trị trong nhóm $[20;30)$ là $30\\%\\cdot 60=18$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 13,
+      "dang": "Hiệu chỉnh nhóm khi số liệu là số nguyên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cân nặng của một nhóm học sinh được làm tròn đến kilôgam và ghép thành các nhóm “$45$–$49$”, “$50$–$54$”, “$55$–$59$”. Sau khi hiệu chỉnh thành các nửa khoảng liên tiếp, giá trị đại diện của nhóm “$50$–$54$” là",
+        "opts": [
+          "$52$",
+          "$54$",
+          "$52{,}5$",
+          "$50$"
+        ],
+        "key": "A",
+        "expl": "Nhóm “$50$–$54$” được hiệu chỉnh thành $[49{,}5;54{,}5)$, có giá trị đại diện $\\dfrac{49{,}5+54{,}5}{2}=52$. Số $52{,}5$ là trung điểm của $[50;55)$ nếu không hiệu chỉnh đúng."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 14,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu được ghép thành các nhóm $[0;5)$, $[5;10)$, $[10;15)$, $[15;20)$ với tần số tích luỹ lần lượt là $4$, $11$, $23$, $30$. Số giá trị không nhỏ hơn $10$ là",
+        "opts": [
+          "$7$",
+          "$19$",
+          "$12$",
+          "$23$"
+        ],
+        "key": "B",
+        "expl": "Các giá trị không nhỏ hơn $10$ thuộc hai nhóm cuối. Số giá trị nhỏ hơn $10$ bằng tần số tích luỹ của nhóm $[5;10)$ là $11$, nên số giá trị cần tìm là $30-11=19$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 15,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng ghi lại số tiền (nghìn đồng) mỗi khách thanh toán trong một buổi sáng.\n\n| Số tiền (nghìn đồng) | $[0;100)$ | $[100;200)$ | $[200;300)$ | $[300;400)$ |\n|---|---|---|---|---|\n| Số khách | $12$ | $20$ | $15$ | $3$ |\n\nDùng giá trị đại diện của các nhóm, tổng số tiền cửa hàng thu được trong buổi sáng đó ước lượng khoảng",
+        "opts": [
+          "$7{,}5$ triệu đồng",
+          "$6{,}9$ triệu đồng",
+          "$8{,}4$ triệu đồng",
+          "$9{,}9$ triệu đồng"
+        ],
+        "key": "C",
+        "expl": "Giá trị đại diện các nhóm là $50$, $150$, $250$, $350$. Tổng ước lượng: $50\\cdot 12+150\\cdot 20+250\\cdot 15+350\\cdot 3=8400$ nghìn đồng, tức là khoảng $8{,}4$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 16,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong một mẫu số liệu ghép nhóm, một nhóm có tần số tương đối $25\\%$; tần số tích luỹ của nhóm đứng ngay trước nó là $18$ và của chính nhóm đó là $28$. Cỡ mẫu là",
+        "opts": [
+          "$72$",
+          "$112$",
+          "$28$",
+          "$40$"
+        ],
+        "key": "D",
+        "expl": "Tần số của nhóm là $28-18=10$. Vì $10$ chiếm $25\\%$ cỡ mẫu nên cỡ mẫu bằng $10:0{,}25=40$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 17,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu cỡ $50$ được ghép thành $5$ nhóm. Tần số của năm nhóm, theo thứ tự, lập thành một cấp số cộng và nhóm cuối cùng có tần số $16$. Tần số của nhóm đầu tiên là",
+        "opts": [
+          "$6$",
+          "$10$",
+          "$4$",
+          "$2$"
+        ],
+        "key": "C",
+        "expl": "Tổng năm số hạng của cấp số cộng là $\\dfrac{5(u_1+u_5)}{2}=50$, nên $u_1+u_5=20$ và $u_1=20-16=4$. Các tần số là $4$, $7$, $10$, $13$, $16$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 18,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian dùng điện thoại trong một ngày (phút, là số nguyên) của $40$ học sinh được ghép nhóm như sau.\n\n| Thời gian (phút) | $[0;30)$ | $[30;60)$ | $[60;90)$ | $[90;120)$ |\n|---|---|---|---|---|\n| Số học sinh | $8$ | $15$ | $11$ | $6$ |\n\nChỉ dựa vào bảng trên, khẳng định nào sau đây chắc chắn đúng?",
+        "opts": [
+          "Có $23$ học sinh dùng điện thoại ít hơn $30$ phút.",
+          "Có $26$ học sinh dùng điện thoại từ $30$ phút đến $90$ phút.",
+          "Có $6$ học sinh dùng điện thoại hơn $90$ phút.",
+          "Có $17$ học sinh dùng điện thoại ít nhất $60$ phút."
+        ],
+        "key": "D",
+        "expl": "“Ít nhất $60$ phút” gồm đúng hai nhóm $[60;90)$ và $[90;120)$: $11+6=17$ em. Nhóm $[90;120)$ có thể có em dùng đúng $90$ phút, nên không chắc có $6$ em dùng hơn $90$ phút; tương tự “từ $30$ đến $90$ phút” có thể gồm cả em dùng đúng $90$ phút. Số em dùng dưới $30$ phút là $8$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 19,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Thời gian tự học mỗi ngày của $50$ học sinh được cho trong bảng sau.\n\n| Thời gian (giờ) | $[0;1)$ | $[1;2)$ | $[2;3)$ | $[3;4)$ | $[4;5)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $6$ | $15$ | $18$ | $8$ | $3$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mẫu có $5$ nhóm, mỗi nhóm có độ dài $1$.",
+          "Giá trị đại diện của nhóm $[2;3)$ là $2{,}5$.",
+          "Tần số tương đối của nhóm $[1;2)$ là $30\\%$.",
+          "Có $29$ học sinh tự học dưới $2$ giờ mỗi ngày."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng. c) Đúng: $\\dfrac{15}{50}=30\\%$. d) Sai: số em tự học dưới $2$ giờ là $6+15=21$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 20,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Số cuốn sách mỗi học sinh đọc trong một năm được ghép thành các nhóm $[0;5)$, $[5;10)$, $[10;15)$, $[15;20)$ với tần số tích luỹ lần lượt là $7$, $19$, $33$, $40$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Cỡ mẫu là $40$.",
+          "Tần số của nhóm $[10;15)$ là $33$.",
+          "Có $19$ học sinh đọc từ $10$ cuốn trở lên.",
+          "Nhóm $[10;15)$ có tần số lớn nhất."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "Tần số các nhóm là $7$, $12$, $14$, $7$. a) Đúng. b) Sai: $33$ là tần số tích luỹ, tần số là $14$. c) Sai: số em đọc từ $10$ cuốn trở lên là $40-19=21$. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 21,
+      "dang": "Hiệu chỉnh nhóm khi số liệu là số nguyên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra (số nguyên từ $0$ đến $10$) của $45$ học sinh được ghép nhóm như sau.\n\n| Điểm | $0$–$2$ | $3$–$4$ | $5$–$6$ | $7$–$8$ | $9$–$10$ |\n|---|---|---|---|---|---|\n| Số học sinh | $3$ | $7$ | $15$ | $14$ | $6$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nhóm “$5$–$6$” được hiệu chỉnh thành nửa khoảng $[4{,}5;6{,}5)$.",
+          "Giá trị đại diện của nhóm “$7$–$8$” là $7{,}5$.",
+          "Sau khi hiệu chỉnh, các nhóm có độ dài bằng nhau.",
+          "Tỉ lệ học sinh đạt từ $7$ điểm trở lên lớn hơn $45\\%$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng. b) Đúng: nhóm “$7$–$8$” là $[6{,}5;8{,}5)$. c) Sai: nhóm “$0$–$2$” thành $[-0{,}5;2{,}5)$ có độ dài $3$, các nhóm khác có độ dài $2$. d) Sai: $\\dfrac{14+6}{45}\\approx 44{,}4\\%$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 22,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Tuổi thọ của $200$ bóng đèn được ghép nhóm với tần số tương đối như sau: nhóm $[800;900)$ giờ chiếm $10\\%$, $[900;1000)$ chiếm $25\\%$, $[1000;1100)$ chiếm $40\\%$ và $[1100;1200)$ chiếm $25\\%$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $80$ bóng đèn có tuổi thọ từ $1000$ giờ đến dưới $1100$ giờ.",
+          "Có $35\\%$ số bóng đèn có tuổi thọ dưới $1000$ giờ.",
+          "Có $120$ bóng đèn có tuổi thọ từ $1000$ giờ trở lên.",
+          "Giá trị đại diện của nhóm $[1100;1200)$ là $1150$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $40\\%\\cdot 200=80$. b) Đúng: $10\\%+25\\%$. c) Sai: $65\\%\\cdot 200=130$ bóng. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 23,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu có giá trị nhỏ nhất là $2{,}3$ và giá trị lớn nhất là $9{,}6$ được ghép thành các nhóm $[2;3)$, $[3;4)$, $\\ldots$, $[9;10)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mẫu được ghép thành $8$ nhóm.",
+          "Giá trị $3$ thuộc nhóm $[2;3)$.",
+          "Giá trị $9{,}6$ thuộc nhóm cuối cùng.",
+          "Mỗi nhóm có độ dài bằng $1$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: các nhóm bắt đầu từ $2,3,\\ldots,9$. b) Sai: $3$ thuộc nhóm $[3;4)$. c) Đúng. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 24,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Doanh thu mỗi ngày của một quán ăn trong $30$ ngày được cho trong bảng sau.\n\n| Doanh thu (triệu đồng) | $[5;7)$ | $[7;9)$ | $[9;11)$ | $[11;13)$ | $[13;15)$ |\n|---|---|---|---|---|---|\n| Số ngày | $4$ | $10$ | $9$ | $5$ | $2$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $14$ ngày doanh thu dưới $9$ triệu đồng.",
+          "Tần số tích luỹ của nhóm $[9;11)$ là $23$.",
+          "Chắc chắn có đúng $2$ ngày doanh thu lớn hơn $13$ triệu đồng.",
+          "Dùng giá trị đại diện, tổng doanh thu $30$ ngày ước lượng khoảng $282$ triệu đồng."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $4+10$. b) Đúng: $4+10+9$. c) Sai: nhóm $[13;15)$ có thể có ngày doanh thu đúng $13$ triệu đồng. d) Đúng: $6\\cdot 4+8\\cdot 10+10\\cdot 9+12\\cdot 5+14\\cdot 2=282$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 25,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cân nặng của $36$ học sinh được ghép thành các nhóm $[40;45)$, $[45;50)$, $[50;55)$, $[55;60)$, $[60;65)$ (kg) với tần số lần lượt là $a$, $10$, $12$, $6$, $3$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a=6$.",
+          "Tần số tương đối của nhóm $[50;55)$ là $\\dfrac{1}{3}$.",
+          "Số học sinh nặng từ $50$ kg trở lên ít hơn số học sinh nặng dưới $50$ kg.",
+          "Giá trị đại diện của nhóm $[45;50)$ là $47{,}5$."
+        ],
+        "key": "SĐSĐ",
+        "expl": "a) Sai: $a=36-31=5$. b) Đúng: $\\dfrac{12}{36}$. c) Sai: có $21$ em từ $50$ kg trở lên và $15$ em dưới $50$ kg. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 26,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Tốc độ của $60$ xe ô tô đi qua một trạm đo được cho trong bảng sau.\n\n| Tốc độ (km/h) | $[40;50)$ | $[50;60)$ | $[60;70)$ | $[70;80)$ | $[80;90)$ |\n|---|---|---|---|---|---|\n| Số xe | $8$ | $20$ | $22$ | $7$ | $3$ |\n\nXe chạy từ $70$ km/h trở lên được coi là vượt quá tốc độ cho phép. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $3$ xe vượt quá tốc độ cho phép.",
+          "Tỉ lệ xe vượt quá tốc độ cho phép xấp xỉ $16{,}7\\%$.",
+          "Tần số tích luỹ của nhóm $[60;70)$ là $50$.",
+          "Nếu ghép lại thành các nhóm $[40;60)$, $[60;80)$, $[80;100)$ thì nhóm $[60;80)$ có tần số $29$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: có $7+3=10$ xe. b) Đúng: $\\dfrac{10}{60}\\approx 16{,}7\\%$. c) Đúng: $8+20+22$. d) Đúng: $22+7$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 27,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một nhóm $[a;b)$ của mẫu số liệu ghép nhóm có giá trị đại diện là $35$ và độ dài là $10$. Tìm $a$.",
+        "opts": [],
+        "key": "30",
+        "expl": "Từ $\\dfrac{a+b}{2}=35$ và $b-a=10$ được $a=30$, $b=40$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 28,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu ghép nhóm có năm nhóm với tần số tích luỹ lần lượt là $3$, $10$, $22$, $31$, $35$. Tần số lớn nhất của các nhóm là bao nhiêu?",
+        "opts": [],
+        "key": "12",
+        "expl": "Tần số các nhóm là $3$, $7$, $12$, $9$, $4$. Tần số lớn nhất là $12$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 29,
+      "dang": "Nhóm, độ dài nhóm và giá trị đại diện",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Các số liệu là số nguyên từ $15$ đến $64$ được ghép thành các nhóm có độ dài $10$, nhóm đầu tiên là $[15;25)$. Cần dùng bao nhiêu nhóm?",
+        "opts": [],
+        "key": "5",
+        "expl": "Các nhóm là $[15;25)$, $[25;35)$, $[35;45)$, $[45;55)$, $[55;65)$, nên cần $5$ nhóm."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 30,
+      "dang": "Hiệu chỉnh nhóm khi số liệu là số nguyên",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm thi là các số nguyên. Nhóm gồm các điểm từ $60$ đến $69$ được hiệu chỉnh thành nửa khoảng $[a;b)$ để các nhóm liên tiếp nối liền nhau. Tính $a+b$.",
+        "opts": [],
+        "key": "129",
+        "expl": "Nhóm “$60$–$69$” thành $[59{,}5;69{,}5)$, nên $a+b=129$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 31,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu cỡ $80$ được ghép thành bốn nhóm với tần số tương đối lần lượt là $12{,}5\\%$; $37{,}5\\%$; $30\\%$ và $x\\%$. Tần số của nhóm cuối là bao nhiêu?",
+        "opts": [],
+        "key": "16",
+        "expl": "$x=100-12{,}5-37{,}5-30=20$, nên tần số nhóm cuối là $20\\%\\cdot 80=16$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 32,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian chờ (phút) của $50$ khách tại một quầy giao dịch: nhóm $[0;5)$ có $12$ khách, $[5;10)$ có $18$ khách, $[10;15)$ có $13$ khách, $[15;20)$ có $7$ khách. Có bao nhiêu phần trăm số khách phải chờ từ $10$ phút trở lên?",
+        "opts": [],
+        "key": "40",
+        "expl": "Số khách chờ từ $10$ phút trở lên là $13+7=20$, chiếm $\\dfrac{20}{50}=40\\%$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 33,
+      "dang": "Đọc và suy luận từ bảng ghép nhóm",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lượng nước $40$ hộ gia đình dùng trong một ngày (lít): nhóm $[100;150)$ có $5$ hộ, $[150;200)$ có $14$ hộ, $[200;250)$ có $15$ hộ, $[250;300)$ có $6$ hộ. Dùng giá trị đại diện của các nhóm, ước lượng tổng lượng nước $40$ hộ dùng trong ngày đó (đơn vị nghìn lít).",
+        "opts": [],
+        "key": "8,1",
+        "expl": "$125\\cdot 5+175\\cdot 14+225\\cdot 15+275\\cdot 6=8100$ lít, tức là $8{,}1$ nghìn lít."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 34,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một mẫu số liệu cỡ $45$ được ghép thành bốn nhóm. Tần số của bốn nhóm, theo thứ tự, lập thành một cấp số nhân có công bội $2$. Tính tần số tích luỹ của nhóm thứ ba.",
+        "opts": [],
+        "key": "21",
+        "expl": "Gọi tần số nhóm đầu là $f$. Khi đó $f+2f+4f+8f=15f=45$, nên $f=3$ và các tần số là $3$, $6$, $12$, $24$. Tần số tích luỹ của nhóm thứ ba là $3+6+12=21$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 35,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) đi từ nhà đến trường của $20$ học sinh như sau:\n\n$5$; $12$; $8$; $15$; $22$; $18$; $9$; $14$; $25$; $11$; $7$; $16$; $20$; $13$; $6$; $19$; $10$; $24$; $17$; $12$.\n\nHãy lập bảng tần số ghép nhóm với các nhóm $[5;10)$, $[10;15)$, $[15;20)$, $[20;25)$, $[25;30)$ và tìm tần số tương đối của mỗi nhóm.",
+        "opts": [],
+        "key": "Tần số: $5$, $6$, $5$, $3$, $1$; tần số tương đối: $25\\%$, $30\\%$, $25\\%$, $15\\%$, $5\\%$.",
+        "expl": "Đếm số giá trị trong từng nhóm: $[5;10)$ gồm $5$, $8$, $9$, $7$, $6$ nên có $5$ giá trị; $[10;15)$ gồm $12$, $14$, $11$, $13$, $10$, $12$ nên có $6$ giá trị; $[15;20)$ gồm $15$, $18$, $16$, $19$, $17$ nên có $5$ giá trị; $[20;25)$ gồm $22$, $20$, $24$ nên có $3$ giá trị; $[25;30)$ chỉ có $25$.\n\nChia mỗi tần số cho $20$ được tần số tương đối $25\\%$, $30\\%$, $25\\%$, $15\\%$, $5\\%$."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 36,
+      "dang": "Tần số, tần số tương đối, tần số tích luỹ",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian tập thể dục mỗi tuần của $40$ người được ghép thành các nhóm $[0;2)$, $[2;4)$, $[4;6)$, $[6;8)$ (giờ) với tần số tích luỹ lần lượt là $9$, $21$, $33$, $40$.\n\na) Tìm tần số và tần số tương đối của mỗi nhóm.\n\nb) Có bao nhiêu người tập từ $4$ giờ mỗi tuần trở lên?",
+        "opts": [],
+        "key": "a) Tần số $9$, $12$, $12$, $7$; tần số tương đối $22{,}5\\%$, $30\\%$, $30\\%$, $17{,}5\\%$. b) $19$ người.",
+        "expl": "a) Tần số của mỗi nhóm bằng hiệu hai tần số tích luỹ liên tiếp: $9$, $21-9=12$, $33-21=12$, $40-33=7$. Chia cho $40$ được $22{,}5\\%$, $30\\%$, $30\\%$, $17{,}5\\%$.\n\nb) Người tập từ $4$ giờ trở lên thuộc hai nhóm cuối: $12+7=19$ người (cũng bằng $40-21$)."
+      }
+    },
+    {
+      "pack": "lm11-ghepnhom",
+      "lesson": "g11/grouped-data",
+      "no": 37,
+      "dang": "Hiệu chỉnh nhóm khi số liệu là số nguyên",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm thi (số nguyên, thang điểm $10$) của $40$ học sinh được ghép nhóm như sau: nhóm “$1$–$4$” có $3$ em, “$5$–$6$” có $10$ em, “$7$–$8$” có $18$ em, “$9$–$10$” có $9$ em.\n\na) Viết lại các nhóm dưới dạng các nửa khoảng nối liền nhau.\n\nb) Tìm giá trị đại diện của mỗi nhóm.\n\nc) Các nhóm có cùng độ dài không?",
+        "opts": [],
+        "key": "a) $[0{,}5;4{,}5)$, $[4{,}5;6{,}5)$, $[6{,}5;8{,}5)$, $[8{,}5;10{,}5)$. b) $2{,}5$; $5{,}5$; $7{,}5$; $9{,}5$. c) Không.",
+        "expl": "a) Lùi mỗi đầu mút đi $0{,}5$ đơn vị: $[0{,}5;4{,}5)$, $[4{,}5;6{,}5)$, $[6{,}5;8{,}5)$, $[8{,}5;10{,}5)$.\n\nb) Giá trị đại diện là trung điểm mỗi nhóm: $2{,}5$; $5{,}5$; $7{,}5$; $9{,}5$.\n\nc) Không: nhóm đầu có độ dài $4$, ba nhóm sau có độ dài $2$."
+      }
     }
   ]
 }

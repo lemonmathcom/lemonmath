@@ -28,6 +28,27 @@
     "g11/second-derivative|Khôi phục hệ số tọa độ từ vận tốc và gia tốc tại một thời điểm": "VD",
     "g11/second-derivative|Tính độ chênh gia tốc tại hai thời điểm từ phương trình tọa độ": "TH",
     "g11/second-derivative|Tìm độ dài khoảng thời gian gia tốc âm bằng đạo hàm cấp hai": "VD",
-    "g11/second-derivative|Tính đạo hàm cấp hai của tổng một hàm lượng giác và một đa thức": "TH"
+    "g11/second-derivative|Tính đạo hàm cấp hai của tổng một hàm lượng giác và một đa thức": "TH",
+    "g11/union-intersection-events|Phối hợp biến cố hợp và giao để tính xác suất đúng một biến cố": "TH",
+    "g11/union-intersection-events|Khôi phục xác suất của hai biến cố độc lập từ biến cố hợp": "VD",
+    "g11/union-intersection-events|Tìm số người tham gia đồng thời từ tổng và phần bù của hợp": "TH",
+    "g11/union-intersection-events|Tính xác suất phần bù sau khi hợp hai nhóm chồng lấn": "VD",
+    "g11/union-intersection-events|Tính xác suất đúng một biến cố từ số phần tử của hợp và giao": "TH",
+    "g11/union-intersection-events|Khôi phục xác suất chỉ thuộc một nhóm từ hai biến cố và hiệu cỡ nhóm": "VD",
+    "g11/addition-rule|Tìm xác suất của nhóm chỉ thuộc một biến cố từ hai số liệu tổng hợp": "VD",
+    "g11/addition-rule|Tính xác suất xảy ra đúng một trong hai biến cố": "TH",
+    "g11/addition-rule|Tách phần giao từ xác suất của hợp và hai biến cố thành phần": "VD",
+    "g11/addition-rule|Tính xác suất của hợp hai biến cố chồng lấn": "TH",
+    "g11/multiplication-rule|Xác suất hai biến cố độc lập cùng xảy ra": "NB",
+    "g11/multiplication-rule|Dùng biến cố đối để tính xác suất có ít nhất một lần thành công": "TH",
+    "g11/multiplication-rule|Tính xác suất đúng hai trong ba biến cố độc lập": "VD",
+    "g11/multiplication-rule|Cộng hai trường hợp loại trừ để tính xác suất đúng một thành công": "TH",
+    "g11/multiplication-rule|Suy xác suất của một biến cố độc lập từ xác suất phần bù của hệ": "VD",
+    "g11/grouped-data|Đọc các mốc thời gian từ tần số tích lũy": "TH",
+    "g11/grouped-data|Khôi phục cỡ mẫu từ tần số tương đối và tần số tích lũy": "VD",
+    "g11/grouped-data|Gộp hai khoảng liền nhau và tính số liệu nằm ngoài khoảng gộp": "TH",
+    "g11/grouped-data|Khôi phục tần số của nhóm từ hai số liệu tích lũy": "VD",
+    "g11/grouped-data|Tính tần số ở hai khoảng sau khi chuyển các giá trị ghi sai nhóm": "TH",
+    "g11/grouped-data|Khôi phục tần số từ hai bản tổng hợp được gộp theo hai cách": "VD"
   }
 }
