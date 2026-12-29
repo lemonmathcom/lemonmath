@@ -755,9 +755,11 @@ function lemonmathQuestions(grades) {
     const anchor = `nh-${String(pack).toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${String(no).padStart(2, '0')}`;
     let key = vi?.key || '';
     if (type === 'tf') key = key.replace(/Đ/g, 'T').replace(/S/g, 'F').replace(/[^TF]/g, '');
-    if (!where || used.has(code + '#' + anchor) || !['mc', 'tf', 'sa'].includes(type) || !vi?.q?.trim() || !vi.expl?.trim() ||
+    // 'tl' (tự luận, 29/12/2026): an essay question; key is the expected answer, shown as the answer, with the full solution in expl
+    if (!where || used.has(code + '#' + anchor) || !['mc', 'tf', 'sa', 'tl'].includes(type) || !vi?.q?.trim() || !vi.expl?.trim() ||
         !dang?.trim() || !Array.isArray(levels) || levels.length !== (type === 'tf' ? 4 : 1) || levels.some((l) => !LEVELS.includes(l)) ||
-        (type !== 'sa' && vi.opts.length !== 4) || (type === 'mc' && !/^[A-D]$/.test(key)) || (type === 'tf' && !/^[TF]{4}$/.test(key))) {
+        (type !== 'sa' && type !== 'tl' && vi.opts.length !== 4) || (type === 'tl' && (vi.opts.length || !key.trim())) ||
+        (type === 'mc' && !/^[A-D]$/.test(key)) || (type === 'tf' && !/^[TF]{4}$/.test(key))) {
       throw new Error('Câu Lemonmath chưa hợp lệ ' + pack + ' ' + rel + ' câu ' + no);
     }
     used.add(code + '#' + anchor);
@@ -769,7 +771,7 @@ function lemonmathQuestions(grades) {
       tags: [{ marker: `Câu ${no}`, lesson: rel, skill: dang, levels }],
       prompt: markup(vi.q, code),
       options: vi.opts.map((option) => optionMarkup(type === 'mc' ? option.replace(/\.\s*$/, '') : option, code)),
-      answers: [answer], answerHtml: type === 'sa' ? optionMarkup(answer, code) : undefined,
+      answers: [answer], answerHtml: type === 'sa' || type === 'tl' ? optionMarkup(answer, code) : undefined,
       explanation: markup(vi.expl, code), sourceHref: where.href, sourceKind: 'lesson'
     });
     titles[code] = `${where.lesson.vi} · Toán ${where.grade}`;
@@ -837,6 +839,8 @@ function outlineQuestions(grades, collection = outlineBank, math = tex) {
 // Mỗi nhóm có tiền tố riêng để liên kết đến những câu đã xuất bản luôn giữ nguyên.
 function generatedQuestions(grades) {
   const { publicationBatches } = require('./question-gen-publication.js');
+  // levels checked by hand for each pattern (lesson|skill), 29/12/2026: the generator's level follows its batch, not the question
+  const fixedLevels = require('../data/question-gen-levels.json').levels;
   const byLesson = publicationBatches(grades);
   const questions = [];
   const titles = {};
@@ -851,7 +855,7 @@ function generatedQuestions(grades) {
             const n = String(i + 1).padStart(2, '0');
             questions.push({
               code, grade: grade.n, type: item.type, title: `Câu ${i + 1} · Lemonmath`, anchor: `${prefix}-${n}`,
-              tags: [{ marker: `Câu ${i + 1}`, lesson: rel, skill: item.dang, levels: [item.level] }],
+              tags: [{ marker: `Câu ${i + 1}`, lesson: rel, skill: item.dang, levels: [fixedLevels[rel + '|' + item.dang] || item.level] }],
               prompt: markup(item.q, code), options: item.opts.map((option) => optionMarkup(option, code)),
               answers: [item.type === 'tf' ? [...item.key].map((flag, at) =>
                 'abcd'[at] + ') ' + (flag === 'T' ? 'Đúng' : 'Sai')).join(' · ') : item.key],
