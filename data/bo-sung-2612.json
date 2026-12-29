@@ -2017,6 +2017,118 @@
      }
     }
    }
+  },
+  "nhdpma": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Ôn thi tốt nghiệp · Hàm số và hình học",
+   "href": "/vi/tai-lieu/phieu-toan-12-on-thi-ham-so-hinh-hoc-2912/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdpmb": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Nguyên hàm, tích phân và ứng dụng",
+   "href": "/vi/tai-lieu/phieu-toan-12-tich-phan-va-ung-dung-2912/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -17707,6 +17819,326 @@
    "options": [],
    "answer": "1060",
    "solution": "Lợi nhuận là $68x-x^2-96=1060-(x-34)^2$. Sản xuất $34$ lô đạt mức $1060$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hệ số góc",
+   "skill": "Hệ số góc",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị $y=(mx^2+9)/(3x-1)$ có tiệm cận xiên song song với $y=4x+7$. Tìm $m$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Hệ số góc là $m/3=4$, suy ra $m=12$. Khi đó tiệm cận có tung độ gốc $4/3$, khác đường đã cho.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Nghiệm bội",
+   "skill": "Nghiệm bội",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $f'(x)=(x+3)^2(x-2)(x-6)^3$. Tính tích các hoành độ cực trị của hàm số.",
+   "options": [],
+   "answer": "12",
+   "solution": "Đạo hàm chỉ đổi dấu tại hai nghiệm bội lẻ $2$ và $6$. Tích là $12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Biên độ giá trị",
+   "skill": "Biên độ giá trị",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên đoạn $[-2;3]$, tìm hiệu giá trị lớn nhất và nhỏ nhất của $y=x^3-3x+4$.",
+   "options": [],
+   "answer": "20",
+   "solution": "Tại $-2,-1,1,3$ gồm hai đầu mút và hai nghiệm đạo hàm, các giá trị là $2,6,2,22$. Hiệu là $20$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tham số",
+   "skill": "Tham số",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số nguyên $m$ để $y=x^3-6x^2+mx$ có hai điểm cực trị và $f'(1)<0$, biết $m$ dương và $f(x)=y$?",
+   "options": [],
+   "answer": "8",
+   "solution": "Đạo hàm $3x^2-12x+m$ âm tại một khi $m<9$. Khi đó nó cắt trục hoành hai lần. Có tám số nguyên dương phù hợp.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Giá bán",
+   "skill": "Giá bán",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một rạp có đủ chỗ. Giá vé $80$ nghìn đồng thu hút $240$ khách. Mỗi lần tăng $5$ nghìn đồng giảm $10$ khách. Hỏi cần tăng bao nhiêu lần để doanh thu lớn nhất?",
+   "options": [],
+   "answer": "4",
+   "solution": "Với $n$ lần tăng, doanh thu tính bằng nghìn đồng là $(80+5n)(240-10n)=20000-50(n-4)^2$. Đỉnh đạt tại $n=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Trung điểm trong không gian",
+   "skill": "Trung điểm trong không gian",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trung điểm của $AB$ là $M(1;-2;4)$. Biết $A(6;1;2)$. Tìm bình phương độ dài vectơ từ gốc tọa độ đến $B$.",
+   "options": [],
+   "answer": "77",
+   "solution": "Nhân đôi tọa độ trung điểm rồi trừ tọa độ đầu mút đã biết được $B(-4;-5;6)$. Tổng bình phương là $16+25+36=77$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Khoảng cách đến mặt phẳng",
+   "skill": "Khoảng cách đến mặt phẳng",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính khoảng cách từ $P(5;4;-2)$ đến mặt phẳng $2x-2y+z+15=0$.",
+   "options": [],
+   "answer": "5",
+   "solution": "Thay tọa độ được $10-8-2+15=15$. Chia cho độ dài pháp tuyến $3$ được $5$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Bán kính mặt cầu",
+   "skill": "Bán kính mặt cầu",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mặt cầu $x^2+y^2+z^2-4x+6y-12z+m=0$ có bán kính $8$. Tìm $m$.",
+   "options": [],
+   "answer": "-15",
+   "solution": "Hoàn thành bình phương cho tâm $(2;-3;6)$ và $49-m=64$. Suy ra $m=-15$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Mặt phẳng qua ba điểm",
+   "skill": "Mặt phẳng qua ba điểm",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mặt phẳng qua $(6;0;0),(0;4;0),(0;0;12)$ chứa điểm $(1;2;t)$. Tìm $t$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Dạng đoạn chắn cho $2x+3y+z=12$. Thay điểm vào được $t=12-2-6=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpma",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Thiết diện của mặt cầu",
+   "skill": "Thiết diện của mặt cầu",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mặt cầu tâm $(1;2;3)$ bán kính $13$ cắt mặt phẳng $z=8$ theo đường tròn. Tìm đường kính đường tròn đó.",
+   "options": [],
+   "answer": "24",
+   "solution": "Khoảng cách từ tâm đến mặt phẳng bằng $5$. Bán kính thiết diện là $\\sqrt{169-25}=12$, đường kính bằng $24$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hệ số của nguyên hàm",
+   "skill": "Hệ số của nguyên hàm",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $F(x)=ax^3+bx^2+5$ là nguyên hàm của $12x^2-14x$. Tính $a-b$.",
+   "options": [],
+   "answer": "11",
+   "solution": "So hệ số trong đạo hàm cho $3a=12$ và $2b=-14$. Vậy $a-b=4+7=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Nguyên hàm lượng giác",
+   "skill": "Nguyên hàm lượng giác",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $F'(x)=3\\sin x+2\\cos x$ và $F(0)=4$. Tính $F(\\pi)$.",
+   "options": [],
+   "answer": "10",
+   "solution": "Ta có $F(x)=-3\\cos x+2\\sin x+C$. Điều kiện đầu cho $C=7$. Tại điểm cần tính được $3+7=10$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Cộng đoạn",
+   "skill": "Cộng đoạn",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tích phân của hàm liên tục $f$ từ $-2$ đến $7$ là $19$, từ $7$ về $1$ là $-11$. Tìm tích phân từ $-2$ đến $1$.",
+   "options": [],
+   "answer": "8",
+   "solution": "Cộng hai tích phân có mốc chung theo đúng chiều được $19+(-11)=8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Đổi biến",
+   "skill": "Đổi biến",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tích phân của $f(x)$ trên $[0;8]$ bằng $30$ với hàm liên tục $f$. Tính tích phân của $f(2x+2)$ trên $[-1;3]$.",
+   "options": [],
+   "answer": "15",
+   "solution": "Đặt $u=2x+2$. Hai cận mới là $0$ và $8$. Hệ số đổi biến bằng một nửa nên kết quả là $15$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Hàm lẻ",
+   "skill": "Hàm lẻ",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $g$ liên tục và lẻ trên $[-4;4]$. Tìm tích phân của $3g(x)+x^2+2$ trên đoạn đó rồi nhân kết quả với $3$.",
+   "options": [],
+   "answer": "176",
+   "solution": "Phần lẻ có tích phân bằng không. Phần còn lại cho $128/3+16$. Nhân ba được $176$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Diện tích hai miền",
+   "skill": "Diện tích hai miền",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính ba lần diện tích giữa đồ thị $y=x^2-4$, trục hoành và hai đường thẳng $x=0$, $x=3$.",
+   "options": [],
+   "answer": "23",
+   "solution": "Tách tại $x=2$. Với nguyên hàm $x^3/3-4x$, hai phần diện tích bằng $16/3$ và $7/3$, tổng bằng $23/3$. Nhân ba được $23$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hai đồ thị",
+   "skill": "Hai đồ thị",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính diện tích hình phẳng kín giữa $y=x^2+2$ và $y=6x+2$.",
+   "options": [],
+   "answer": "36",
+   "solution": "Hai đồ thị gặp nhau khi $x=0$ hoặc $x=6$. Hiệu đường trên trừ đường dưới là $6x-x^2$, tích phân bằng $108-72=36$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Thiết diện chữ nhật",
+   "skill": "Thiết diện chữ nhật",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $1\\le x\\le4$, thiết diện vuông góc trục hoành là hình chữ nhật cạnh $2x$ và $x+3$. Tính thể tích khối trên đoạn đó.",
+   "options": [],
+   "answer": "87",
+   "solution": "Diện tích thiết diện là $2x^2+6x$. Lấy hiệu của $2x^3/3+3x^2$ tại hai đầu được $42+45=87$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Đĩa tròn",
+   "skill": "Đĩa tròn",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Quay miền dưới đồ thị $y=\\sqrt{3x+1}$ và trên trục hoành từ $x=1$ đến $x=5$ quanh trục hoành. Thể tích bằng $k\\pi$. Tìm $k$.",
+   "options": [],
+   "answer": "40",
+   "solution": "Bình phương bán kính bằng $3x+1$. Tích phân của biểu thức này từ một đến năm bằng $3(25-1)/2+4=40$.",
+   "variant": false
+  },
+  {
+   "code": "nhdpmb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Vành khăn",
+   "skill": "Vành khăn",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Quay miền giữa $y=5$, $y=x+1$ và trục tung quanh trục hoành. Thể tích bằng $a\\pi/3$. Tìm $a$.",
+   "options": [],
+   "answer": "176",
+   "solution": "Hai đường gặp nhau tại $x=4$. Tích phân của $25-(x+1)^2$ từ không đến bốn là $100-124/3=176/3$. Do đó $a=176$.",
    "variant": false
   }
  ]
