@@ -2551,3 +2551,8 @@ body:has(.print-lesson) .foot-print { display: none; }
 .world-line { margin: .25rem 0 0; font-size: .92rem; color: var(--muted); }
 .world-line a { white-space: nowrap; }
 .local-note { margin: .6em 0 1em; padding: 8px 12px; border-left: 3px solid var(--line); font-size: .93em; color: var(--muted); }
+/* "Làm bài" beside the "Đề bài" heading of Thư viện worksheets (29/12/2026); the box opens just below it */
+.ow-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5em 1em; }
+.ow-head > h2 { margin-bottom: .4em; }
+.paper-live-open { padding: .35em 1em; font-size: .95rem; }
+@media print { .paper-live, .paper-live-open { display: none !important; } }

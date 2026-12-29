@@ -1157,6 +1157,51 @@ function paperDownloadFooter(lang, d, sheet, title) {
   </section>`;
 }
 
+/* "Làm bài" on the Thư viện worksheets and practice papers (29/12/2026, chủ dự án: "ở các phiếu, đề, chuyên đề như thế này nên
+ * có nút làm bài cạnh chữ đề bài để người học bấm vào đó và thực hiện làm bài với giao diện tương tự như ở mục Kiểm tra mini
+ * và có thể check xem kết quả luôn được"): a button beside the "Đề bài" heading opens a box just under it with the
+ * multiple-choice, true/false and short-answer questions as one quiz, marked on the page like the lesson mini tests
+ * (assets/site.js). The quiz is built by render.js from placeholders, then each placeholder takes the question's own HTML
+ * from the worksheet (so the English page shows the English question); keys come from data/library-online.json.
+ * Written questions are not marked: the box says how many there are. A sheet with written questions only gets no button. */
+function worksheetQuiz(sheet, lang, questions) {
+  const en = lang === 'en';
+  const tag = (i, part) => 'LMQZ' + i + part + 'X';
+  const strip = (h) => { const t = String(h || '').trim(); return /^<p>[\s\S]*<\/p>$/.test(t) && t.indexOf('<p>', 1) === -1 ? t.slice(3, -4) : t; };
+  const fill = new Map();
+  const live = questions.filter((q) => {
+    const raw = sheet.questions[Number(q.anchor.replace('cau-', '')) - 1];
+    if (!raw || raw.type !== q.type || !raw.answer) return false;
+    if (q.type === 'sa') return !raw.options.length && /^-?\d+(?:[.,]\d+)?$/.test(String(raw.answer).trim()) && String(raw.answer).trim().length <= 8;
+    return (q.type === 'mc' || q.type === 'tf') && raw.options.length === 4 && q.options.length === 4;
+  });
+  if (!live.length) return {};
+  const md = (Number(sheet.lop) <= 5 ? ':::quiz test\n' : ':::quiz\n') + live.map((q, i) => {
+    const raw = sheet.questions[Number(q.anchor.replace('cau-', '')) - 1];
+    const levels = (raw.levels || []).filter((l) => ['NB', 'TH', 'VD', 'VDC'].includes(l));
+    const lv = levels.length === (q.type === 'tf' ? 4 : 1) ? levels : [];
+    fill.set(tag(i, 'Q'), strip(q.prompt));
+    fill.set(tag(i, 'E'), q.explanation || '');
+    q.options.forEach((o, j) => fill.set(tag(i, 'O' + j), strip(o)));
+    const letters = q.type === 'tf' ? 'abcd' : 'ABCD';
+    const options = q.options.map((o, j) => letters[j] + (q.type === 'tf' ? ') ' : '. ') + tag(i, 'O' + j));
+    return ['::' + [q.type, ...lv].join(' '), tag(i, 'Q'), ...options, '::key ' + String(raw.answer).trim(), tag(i, 'E')].join('\n');
+  }).join('\n\n') + '\n:::\n';
+  const r = render(md, { marked, katex, lang, quizPrefix: 'lam-bai-', extraQuiz: true, warn: (m) => warn(sheet.ma + ' (làm bài): ' + m) });
+  const html = r.html.replace(/<p>(LMQZ\d+EX)<\/p>/g, (all, t) => fill.get(t) ?? all).replace(/LMQZ\d+[A-Z]\d?X/g, (t) => fill.get(t) ?? t);
+  const written = questions.length - live.length;
+  const T = en
+    ? { btn: '✍ Take the test', sum: '✍ Take the test · ' + live.length + ' question' + (live.length > 1 ? 's' : '') + ', marked right here',
+      note: written + ' written question' + (written > 1 ? 's are' : ' is') + ' not marked here. Work ' + (written > 1 ? 'them' : 'it') + ' out on paper, then compare with the <a href="#loi-giai">worked solutions</a>.' }
+    : { btn: '✍ Làm bài', sum: '✍ Làm bài · ' + live.length + ' câu, chấm điểm ngay trên trang',
+      note: 'Phiếu còn ' + written + ' câu tự luận. Bạn làm ra giấy, rồi so với <a href="#loi-giai">lời giải</a> ở cuối trang nhé.' };
+  return {
+    button: '<a class="btn btn-ghost paper-live-open no-print" href="#lam-bai">' + T.btn + '</a>',
+    box: '<details class="box mini-test paper-live no-print" id="lam-bai"><summary>' + T.sum + '</summary>' + html +
+      (written ? '<p class="paper-live-note">' + T.note + '</p>' : '') + '</details>'
+  };
+}
+
 function onlineWorksheetPage(lang, sheet, bank) {
   const d = onlineWorksheetDir(lang, sheet), alt = onlineWorksheetDir(other(lang), sheet);
   const library = relDir(d, libraryDir(lang));
@@ -1175,7 +1220,7 @@ function onlineWorksheetPage(lang, sheet, bank) {
     `<a class="btn btn-ghost" href="${esc(worksheetDownload(file))}" download>${esc(label)}</a>`);
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
     <header class="gradehead"><div><h1 class="paper-title" lang="${lang}">${esc(title)}</h1><p class="lead">${esc(lead)}</p></div></header>
-    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}${paperDownloadFooter(lang, d, sheet, title)}`;
+    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank, (questions) => worksheetQuiz(sheet, lang, questions))}${paperDownloadFooter(lang, d, sheet, title)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
     documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan, scripts: sheet.loai === 'de-luyen' ? ['assets/paper-download.js'] : [] }),
     isoDay(gitDate('data/library-online.json')));

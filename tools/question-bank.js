@@ -622,7 +622,7 @@ function onlineWorksheetBank(sheet) {
   };
 }
 
-function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
+function renderOnlineWorksheet(sheet, lang = 'vi', bank, live) {
   const en = lang === 'en';
   if (en && bank?.language !== 'en') throw new Error('English worksheet needs the English question bank');
   // a question whose figure is missing is left out of the page too (numbers close up: Câu 1, 2, … by position)
@@ -633,6 +633,8 @@ function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
   const sourceUrl = sheet.sourcePath ? dropboxDownloadUrl(sheet.sourcePath) : undefined;
   const groups = documentParts.group(questions);
   const questionLabel = en ? 'Question' : 'Câu';
+  // "Làm bài" beside the Questions heading (build.js worksheetQuiz): the markable questions as a mini test on the page
+  const liveBox = live ? live(questions) || {} : {};
   const solutions = `<h2 id="loi-giai">${en ? 'Answers and solutions' : 'Đáp án và lời giải'}</h2>
     ${groups.map(({ type, items }, at) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part(lang, type, items.length, undefined, at).title}</h3>
       ${items.map((q, i) => `<section data-question-type="${q.type}"><h4>${questionLabel} ${i + 1}.</h4><div><strong>${en ? 'Answer' : 'Đáp án'}</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}</div>`).join('')}`;
@@ -640,7 +642,7 @@ function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
     <p class="library-source-details">${en ? (sheet.sourcePath ? 'Digitised and edited by Lemonmath. ' : 'Questions and solutions by Lemonmath. ') : (sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. ')}${esc(en ? credit : sheet.nguon)}</p>
     ${credit ? `<p class="library-source-print">${en ? 'Source' : 'Nguồn'}: ${esc(credit)}</p>` : ''}
     ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">${en ? 'Download the original document (Vietnamese)' : 'Tải tài liệu gốc'}</a></p>` : ''}
-    <h2>${en ? 'Questions' : 'Đề bài'}</h2>
+    ${liveBox.button ? `<div class="ow-head"><h2>${en ? 'Questions' : 'Đề bài'}</h2>${liveBox.button}</div>${liveBox.box}` : `<h2>${en ? 'Questions' : 'Đề bài'}</h2>`}
     ${groups.map(({ type, items }, at) => `<div class="library-paper-part">${documentParts.heading(lang, type, items.length, type === 'sa' && sheet.lop >= 6 ? documentParts.cellNote(lang) : undefined, at)}
       ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">${questionLabel} ${i + 1}.</h4>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}" class="worksheet-choice-list${q.type === 'mc' ? ' columns-' + optionColumns.get(q.anchor) : ''}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
