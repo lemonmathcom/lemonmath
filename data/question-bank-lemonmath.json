@@ -12077,6 +12077,1896 @@
         "key": "D",
         "expl": "Với $x=-4$: $\\dfrac{y^2}{9}=1-\\dfrac{16}{25}=\\dfrac{9}{25}$, nên $y=\\pm\\dfrac{9}{5}$. Vậy $MN=\\dfrac{18}{5}$."
       }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/trig-function-graphs",
+      "no": 1,
+      "dang": "Tính chất của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Khẳng định nào sau đây sai?",
+        "opts": [
+          "Hàm số $y=\\cos 2x$ tuần hoàn với chu kì $T=\\pi$.",
+          "Hàm số $y=\\cot x$ có tập xác định $\\mathbb{R}\\setminus\\{k\\pi\\mid k\\in\\mathbb{Z}\\}$.",
+          "Hàm số $y=x^2\\sin x$ là hàm số lẻ trên $\\mathbb{R}$.",
+          "Hàm số $y=\\sin x$ đồng biến trên khoảng $(0;\\pi)$."
+        ],
+        "key": "D",
+        "expl": "Trên $(0;\\pi)$, hàm $\\sin x$ tăng trên $\\left(0;\\dfrac{\\pi}{2}\\right)$ rồi giảm trên $\\left(\\dfrac{\\pi}{2};\\pi\\right)$, nên không đồng biến trên cả khoảng. Ba khẳng định còn lại đúng: $(-x)^2\\sin(-x)=-x^2\\sin x$; $\\cos 2x$ có chu kì $\\dfrac{2\\pi}{2}=\\pi$; $\\cot x$ xác định khi $\\sin x\\ne 0$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/trig-function-graphs",
+      "no": 2,
+      "dang": "Tính chất của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Mệnh đề nào sau đây đúng?",
+        "opts": [
+          "Hàm số $y=\\sin x$ đồng biến trên $\\left(0;\\dfrac{\\pi}{2}\\right)$.",
+          "Hàm số $y=\\sin x$ tuần hoàn với chu kì $T=\\pi$.",
+          "Hàm số $y=\\sin x$ là hàm số chẵn.",
+          "Đồ thị hàm số $y=\\sin x$ có tiệm cận ngang."
+        ],
+        "key": "A",
+        "expl": "$\\sin x$ đồng biến trên mỗi khoảng $\\left(-\\dfrac{\\pi}{2}+k2\\pi;\\dfrac{\\pi}{2}+k2\\pi\\right)$, trong đó có $\\left(0;\\dfrac{\\pi}{2}\\right)$. Hàm $\\sin x$ có chu kì $2\\pi$, là hàm lẻ, và đồ thị không có tiệm cận ngang."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/trig-function-graphs",
+      "no": 3,
+      "dang": "Tính chẵn lẻ của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số nào sau đây có đồ thị đối xứng qua trục tung?",
+        "opts": [
+          "$y=\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$",
+          "$y=\\sqrt{2}\\cos\\left(x-\\dfrac{\\pi}{4}\\right)$",
+          "$y=\\dfrac{1}{\\sin^2 x}$",
+          "$y=\\sqrt{\\sin 2x}$"
+        ],
+        "key": "C",
+        "expl": "Đồ thị đối xứng qua trục tung khi hàm số chẵn. $y=\\dfrac{1}{\\sin^2 x}$ có tập xác định đối xứng và $\\sin^2(-x)=\\sin^2 x$, nên là hàm chẵn. Hai hàm $\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$ và $\\sqrt{2}\\cos\\left(x-\\dfrac{\\pi}{4}\\right)=\\cos x+\\sin x$ không chẵn, không lẻ. Hàm $\\sqrt{\\sin 2x}$ có tập xác định không đối xứng qua $0$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/trig-function-graphs",
+      "no": 4,
+      "dang": "Bài toán thực tế với hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số giờ có ánh sáng mặt trời của một thành phố trong ngày thứ $t$ của năm $2017$ được ước tính bởi $y=4\\sin\\left[\\dfrac{\\pi}{178}(t-60)\\right]+10$, với $t\\in\\mathbb{Z}$, $0<t\\le 365$. Ngày có nhiều giờ ánh sáng nhất trong năm là",
+        "opts": [
+          "$28$ tháng $5$",
+          "$29$ tháng $5$",
+          "$30$ tháng $5$",
+          "$31$ tháng $5$"
+        ],
+        "key": "B",
+        "expl": "$y$ lớn nhất bằng $14$ khi $\\sin\\left[\\dfrac{\\pi}{178}(t-60)\\right]=1$, tức $\\dfrac{\\pi}{178}(t-60)=\\dfrac{\\pi}{2}+k2\\pi$, hay $t=149+356k$. Với $0<t\\le 365$ chỉ có $t=149$. Năm $2017$ không nhuận: hết tháng $4$ là ngày thứ $120$, nên ngày thứ $149$ là ngày $29$ tháng $5$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/trig-function-graphs",
+      "no": 5,
+      "dang": "Bài toán thực tế với hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ sâu $h$ (mét) của mực nước trong một con kênh tại thời điểm $t$ (giờ) trong ngày được tính bởi $h=3\\cos\\left(\\dfrac{\\pi t}{8}+\\dfrac{\\pi}{4}\\right)+12$, với $0<t\\le 24$. Mực nước cao nhất vào lúc",
+        "opts": [
+          "$t=15$ giờ",
+          "$t=13$ giờ",
+          "$t=14$ giờ",
+          "$t=16$ giờ"
+        ],
+        "key": "C",
+        "expl": "$h$ lớn nhất bằng $15$ khi $\\cos\\left(\\dfrac{\\pi t}{8}+\\dfrac{\\pi}{4}\\right)=1$, tức $\\dfrac{\\pi t}{8}+\\dfrac{\\pi}{4}=k2\\pi$, hay $t=16k-2$. Trong $(0;24]$ chỉ có $t=14$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/basic-trig-equations",
+      "no": 6,
+      "dang": "Phương trình đưa về phương trình cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tất cả các nghiệm của phương trình $\\cos 5x\\cos x=\\cos 4x$ là",
+        "opts": [
+          "$x=\\dfrac{k\\pi}{5}$ $(k\\in\\mathbb{Z})$",
+          "$x=\\dfrac{k\\pi}{7}$ $(k\\in\\mathbb{Z})$",
+          "$x=\\dfrac{k\\pi}{3}$ $(k\\in\\mathbb{Z})$",
+          "$x=k\\pi$ $(k\\in\\mathbb{Z})$"
+        ],
+        "key": "A",
+        "expl": "Biến đổi tích thành tổng: $\\cos 5x\\cos x=\\dfrac{1}{2}(\\cos 6x+\\cos 4x)$. Phương trình thành $\\cos 6x=\\cos 4x$, nên $6x=\\pm 4x+k2\\pi$, tức $x=k\\pi$ hoặc $x=\\dfrac{k\\pi}{5}$. Họ $x=k\\pi$ đã nằm trong họ $x=\\dfrac{k\\pi}{5}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/basic-trig-equations",
+      "no": 7,
+      "dang": "Nghiệm trên một đoạn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tổng tất cả các nghiệm của phương trình $\\cos(\\sin x)=1$ trên đoạn $[0;2\\pi]$ bằng",
+        "opts": [
+          "$0$",
+          "$3\\pi$",
+          "$2\\pi$",
+          "$\\pi$"
+        ],
+        "key": "B",
+        "expl": "$\\cos(\\sin x)=1$ khi $\\sin x=k2\\pi$. Vì $-1\\le\\sin x\\le 1$ nên chỉ có $\\sin x=0$, tức $x=m\\pi$. Trên $[0;2\\pi]$ có ba nghiệm $0$, $\\pi$, $2\\pi$, tổng bằng $3\\pi$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/basic-trig-equations",
+      "no": 8,
+      "dang": "Nghiệm trên một khoảng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tổng tất cả các nghiệm thuộc khoảng $(0;2\\pi)$ của phương trình $\\sin^4\\dfrac{x}{2}+\\cos^4\\dfrac{x}{2}=\\dfrac{5}{8}$ là",
+        "opts": [
+          "$2\\pi$",
+          "$\\dfrac{9\\pi}{8}$",
+          "$\\dfrac{9\\pi}{4}$",
+          "$4\\pi$"
+        ],
+        "key": "D",
+        "expl": "$\\sin^4\\dfrac{x}{2}+\\cos^4\\dfrac{x}{2}=1-2\\sin^2\\dfrac{x}{2}\\cos^2\\dfrac{x}{2}=1-\\dfrac{1}{2}\\sin^2 x$. Phương trình thành $\\sin^2 x=\\dfrac{3}{4}$, tức $\\sin x=\\pm\\dfrac{\\sqrt{3}}{2}$. Trong $(0;2\\pi)$ có bốn nghiệm $\\dfrac{\\pi}{3}$, $\\dfrac{2\\pi}{3}$, $\\dfrac{4\\pi}{3}$, $\\dfrac{5\\pi}{3}$, tổng bằng $4\\pi$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/basic-trig-equations",
+      "no": 9,
+      "dang": "Phương trình đưa về phương trình cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nghiệm của phương trình $\\sin^6 x+\\cos^6 x=\\dfrac{7}{16}$ là",
+        "opts": [
+          "$x=\\pm\\dfrac{\\pi}{4}+k\\dfrac{\\pi}{2}$",
+          "$x=\\pm\\dfrac{\\pi}{3}+k\\dfrac{\\pi}{2}$",
+          "$x=\\pm\\dfrac{\\pi}{6}+k\\dfrac{\\pi}{2}$",
+          "$x=\\pm\\dfrac{\\pi}{12}+k\\dfrac{\\pi}{2}$"
+        ],
+        "key": "C",
+        "expl": "$\\sin^6 x+\\cos^6 x=1-3\\sin^2 x\\cos^2 x=1-\\dfrac{3}{4}\\sin^2 2x$. Phương trình thành $\\sin^2 2x=\\dfrac{3}{4}$, tức $\\cos 4x=1-2\\sin^2 2x=-\\dfrac{1}{2}$. Vậy $4x=\\pm\\dfrac{2\\pi}{3}+k2\\pi$, hay $x=\\pm\\dfrac{\\pi}{6}+k\\dfrac{\\pi}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/basic-trig-equations",
+      "no": 10,
+      "dang": "Biểu diễn nghiệm trên đường tròn lượng giác",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu diễn các nghiệm của phương trình $\\sin 2x=1$ trên đường tròn lượng giác ta được bao nhiêu điểm?",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$4$",
+          "$8$"
+        ],
+        "key": "A",
+        "expl": "$\\sin 2x=1\\Leftrightarrow 2x=\\dfrac{\\pi}{2}+k2\\pi\\Leftrightarrow x=\\dfrac{\\pi}{4}+k\\pi$. Họ nghiệm có chu kì $\\pi$, nên trên đường tròn được $2$ điểm đối xứng qua tâm."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/basic-trig-equations",
+      "no": 11,
+      "dang": "Điều kiện có nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Xét ba phương trình: (I) $\\sin x+\\cos x=3$; (II) $2\\sin x+3\\cos x=\\sqrt{12}$; (III) $\\cos^2 x+\\cos^2 2x=2$. Phương trình nào vô nghiệm?",
+        "opts": [
+          "Chỉ (II)",
+          "Chỉ (III)",
+          "(I) và (III)",
+          "Chỉ (I)"
+        ],
+        "key": "D",
+        "expl": "(I): $|\\sin x+\\cos x|\\le\\sqrt{2}<3$, vô nghiệm. (II): $2\\sin x+3\\cos x$ nhận mọi giá trị trong $[-\\sqrt{13};\\sqrt{13}]$, mà $\\sqrt{12}<\\sqrt{13}$, nên có nghiệm. (III): cần $\\cos^2 x=1$ và $\\cos^2 2x=1$, xảy ra khi $x=k\\pi$, nên có nghiệm."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 12,
+      "dang": "Nhận biết cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Dãy số nào sau đây là cấp số cộng?",
+        "opts": [
+          "$1;\\ 3;\\ 6;\\ 10;\\ 15;\\ \\ldots$",
+          "$u_1=1$, $u_{n+1}=u_n+2$ với mọi $n\\ge 1$",
+          "$-1;\\ 1;\\ -1;\\ 1;\\ -1;\\ \\ldots$",
+          "$u_1=3$, $u_{n+1}=2u_n+1$ với mọi $n\\ge 1$"
+        ],
+        "key": "B",
+        "expl": "Dãy đầu có $u_{n+1}-u_n=2$ không đổi, nên là cấp số cộng công sai $2$. Dãy $1;3;6;10;15$ có hiệu $2;3;4;5$ thay đổi; dãy đan dấu có hiệu $2;-2;\\ldots$; dãy $u_{n+1}=2u_n+1$ cho $3;7;15$, hiệu $4;8$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 13,
+      "dang": "Viết các số hạng của cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cấp số cộng có $u_1=-\\dfrac{1}{2}$ và công sai $d=\\dfrac{1}{2}$ có năm số hạng đầu là",
+        "opts": [
+          "$-\\dfrac{1}{2};\\ 0;\\ \\dfrac{1}{2};\\ 0;\\ \\dfrac{1}{2}$",
+          "$-\\dfrac{1}{2};\\ 0;\\ \\dfrac{1}{2};\\ 1;\\ \\dfrac{3}{2}$",
+          "$\\dfrac{1}{2};\\ 1;\\ \\dfrac{3}{2};\\ 2;\\ \\dfrac{5}{2}$",
+          "$-\\dfrac{1}{2};\\ 0;\\ 1;\\ \\dfrac{3}{2};\\ 2$"
+        ],
+        "key": "B",
+        "expl": "Mỗi số hạng bằng số hạng đứng trước cộng thêm $\\dfrac{1}{2}$, bắt đầu từ $-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 14,
+      "dang": "Số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cấp số cộng có số hạng đầu $u_1$ và công sai $d$. Với $n\\ge 2$, công thức nào đúng?",
+        "opts": [
+          "$u_n=u_1+(n-1)d$",
+          "$u_n=u_1+(n+1)d$",
+          "$u_n=u_1+d$",
+          "$u_n=u_1-(n-1)d$"
+        ],
+        "key": "A",
+        "expl": "Từ $u_1$ đến $u_n$ phải cộng thêm công sai $n-1$ lần, nên $u_n=u_1+(n-1)d$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 15,
+      "dang": "Số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cấp số cộng $(u_n)$ có $u_2=3$ và $u_4=7$. Giá trị của $u_{15}$ là",
+        "opts": [
+          "$35$",
+          "$31$",
+          "$27$",
+          "$29$"
+        ],
+        "key": "D",
+        "expl": "$u_4-u_2=2d=4$ nên $d=2$, $u_1=1$. Vậy $u_{15}=u_1+14d=29$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 16,
+      "dang": "Số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cấp số cộng có $u_1=3$ và công sai $d=5$. Số hạng thứ tư là",
+        "opts": [
+          "$23$",
+          "$8$",
+          "$18$",
+          "$14$"
+        ],
+        "key": "C",
+        "expl": "$u_4=u_1+3d=3+15=18$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 17,
+      "dang": "Số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cấp số cộng có $u_1=3$ và công sai $d=2$. Giá trị $u_5$ là",
+        "opts": [
+          "$14$",
+          "$11$",
+          "$15$",
+          "$12$"
+        ],
+        "key": "B",
+        "expl": "$u_5=u_1+4d=3+8=11$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 18,
+      "dang": "Số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cấp số cộng có $u_1=-3$ và $d=\\dfrac{1}{2}$. Số hạng tổng quát là",
+        "opts": [
+          "$u_n=-3+\\dfrac{1}{2}(n+1)$",
+          "$u_n=-3+\\dfrac{1}{2}n-1$",
+          "$u_n=n\\left(-3+\\dfrac{1}{4}(n-1)\\right)$",
+          "$u_n=-3+\\dfrac{1}{2}(n-1)$"
+        ],
+        "key": "D",
+        "expl": "Áp dụng $u_n=u_1+(n-1)d$ được $u_n=-3+\\dfrac{1}{2}(n-1)$. Biểu thức cuối là tổng $n$ số hạng đầu $S_n$, không phải $u_n$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 19,
+      "dang": "Nhận biết cấp số cộng qua công thức",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho dãy số $u_n=7-2n$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "Đây là cấp số cộng có $d=-2$",
+          "$u_4=-1$",
+          "$u_{n+1}=8-2n$",
+          "Ba số hạng đầu là $5;\\ 3;\\ 1$"
+        ],
+        "key": "C",
+        "expl": "$u_{n+1}=7-2(n+1)=5-2n$, không phải $8-2n$. Vì $u_{n+1}-u_n=-2$ nên dãy là cấp số cộng công sai $-2$, và $u_1=5$, $u_2=3$, $u_3=1$, $u_4=-1$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 20,
+      "dang": "Nhận biết cấp số cộng qua công thức",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho dãy số $u_n=\\dfrac{1}{2}n+1$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$u_{n+1}-u_n=\\dfrac{1}{2}$",
+          "$u_{n+1}=\\dfrac{1}{2}n$",
+          "Dãy số này không phải là cấp số cộng.",
+          "Tổng năm số hạng đầu bằng $12$."
+        ],
+        "key": "A",
+        "expl": "$u_{n+1}=\\dfrac{1}{2}n+\\dfrac{3}{2}$, nên $u_{n+1}-u_n=\\dfrac{1}{2}$: dãy là cấp số cộng. Năm số hạng đầu $\\dfrac{3}{2};2;\\dfrac{5}{2};3;\\dfrac{7}{2}$ có tổng $12{,}5$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 21,
+      "dang": "Nhận biết cấp số cộng qua công thức",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho dãy số $u_n=2n+5$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "Là cấp số cộng có $d=-2$",
+          "Tổng bốn số hạng đầu là $40$",
+          "$u_{n+1}=2n+7$",
+          "Là cấp số cộng có $d=2$"
+        ],
+        "key": "A",
+        "expl": "$u_{n+1}-u_n=2$, nên dãy là cấp số cộng công sai $2$, không phải $-2$. Bốn số hạng đầu $7;9;11;13$ có tổng $40$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 22,
+      "dang": "Điều kiện để ba số lập thành cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Bốn số $5;\\ x;\\ 15;\\ y$ theo thứ tự lập thành một cấp số cộng. Giá trị của $3x+2y$ là",
+        "opts": [
+          "$80$",
+          "$70$",
+          "$50$",
+          "$30$"
+        ],
+        "key": "B",
+        "expl": "$x$ là trung bình cộng của $5$ và $15$, nên $x=10$; công sai bằng $5$, nên $y=20$. Vậy $3x+2y=30+40=70$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 23,
+      "dang": "Điều kiện để ba số lập thành cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Ba số $1-x;\\ x^2;\\ 1+x$ theo thứ tự lập thành cấp số cộng khi",
+        "opts": [
+          "$x=\\pm 2$",
+          "không có giá trị nào của $x$",
+          "$x=0$",
+          "$x=\\pm 1$"
+        ],
+        "key": "D",
+        "expl": "Ba số lập thành cấp số cộng khi số giữa bằng trung bình cộng hai số bên: $2x^2=(1-x)+(1+x)=2$, nên $x=\\pm 1$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 24,
+      "dang": "Điều kiện để ba số lập thành cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Ba số $1+2x;\\ 2x^2-1;\\ -2x$ theo thứ tự lập thành cấp số cộng khi",
+        "opts": [
+          "không có giá trị nào của $x$",
+          "$x=\\pm 3$",
+          "$x=\\pm\\dfrac{\\sqrt{3}}{2}$",
+          "$x=\\pm\\dfrac{\\sqrt{3}}{4}$"
+        ],
+        "key": "C",
+        "expl": "Điều kiện $2(2x^2-1)=(1+2x)+(-2x)=1$, tức $4x^2=3$, nên $x=\\pm\\dfrac{\\sqrt{3}}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 25,
+      "dang": "Điều kiện để ba số lập thành cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Ba số $1+3a;\\ a^2+5;\\ 1-a$ theo thứ tự lập thành cấp số cộng khi",
+        "opts": [
+          "$a=\\pm 1$",
+          "không có giá trị nào của $a$",
+          "$a=\\pm\\sqrt{2}$",
+          "$a=0$"
+        ],
+        "key": "B",
+        "expl": "Điều kiện $2(a^2+5)=(1+3a)+(1-a)=2+2a$, tức $a^2-a+4=0$. Phương trình này có biệt thức $1-16<0$, vô nghiệm."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 26,
+      "dang": "Số hạng của cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cấp số cộng có $u_1=-0{,}1$ và $d=1$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "Số hạng thứ $4$ là $3{,}9$.",
+          "Số hạng thứ $6$ là $0{,}5$.",
+          "Số hạng thứ $7$ là $0{,}6$.",
+          "Cấp số cộng này không có số hạng nào bằng $0{,}5$ hay $0{,}6$."
+        ],
+        "key": "D",
+        "expl": "$u_n=-0{,}1+(n-1)=n-1{,}1$. Để $u_n=0{,}5$ hay $0{,}6$ thì $n=1{,}6$ hay $1{,}7$, không phải số nguyên. Ngoài ra $u_4=2{,}9$, $u_6=4{,}9$, $u_7=5{,}9$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 27,
+      "dang": "Chèn số để được cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Người ta viết thêm $999$ số thực vào giữa hai số $1$ và $2018$ để được một cấp số cộng có $1001$ số hạng. Số hạng thứ $501$ là",
+        "opts": [
+          "$\\dfrac{2021}{2}$",
+          "$1010$",
+          "$\\dfrac{2019}{2}$",
+          "$1009$"
+        ],
+        "key": "C",
+        "expl": "$u_1=1$, $u_{1001}=2018$, nên $1000d=2017$. Số hạng thứ $501$ đứng chính giữa: $u_{501}=u_1+500d=1+1008{,}5=\\dfrac{2019}{2}$, cũng bằng trung bình cộng của $1$ và $2018$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 28,
+      "dang": "Tổng các số hạng của cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một sân vận động có $30$ dãy ghế. Dãy đầu có $15$ ghế, mỗi dãy sau nhiều hơn dãy liền trước $4$ ghế. Sân vận động có tất cả bao nhiêu ghế?",
+        "opts": [
+          "$2190$",
+          "$2250$",
+          "$4380$",
+          "$1740$"
+        ],
+        "key": "A",
+        "expl": "Số ghế các dãy là cấp số cộng $u_1=15$, $d=4$. Tổng $S_{30}=\\dfrac{30}{2}(2\\cdot 15+29\\cdot 4)=15\\cdot 146=2190$. Số $4380$ là kết quả khi quên chia cho $2$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 29,
+      "dang": "Tổng các số hạng của cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Dãy số $(x_n)$ thoả mãn $x_1+x_2+\\ldots+x_n=\\dfrac{3n(n+3)}{2}$ với mọi $n\\ge 1$. Khẳng định nào đúng và đầy đủ nhất?",
+        "opts": [
+          "$(x_n)$ là cấp số cộng có công sai âm",
+          "$(x_n)$ là cấp số cộng có công sai dương",
+          "$(x_n)$ là cấp số nhân có công bội âm",
+          "$(x_n)$ là cấp số nhân có công bội dương"
+        ],
+        "key": "B",
+        "expl": "Với $n\\ge 2$: $x_n=S_n-S_{n-1}=\\dfrac{3n(n+3)-3(n-1)(n+2)}{2}=3n+3$; với $n=1$: $x_1=S_1=6$ cũng khớp. Vậy $x_{n+1}-x_n=3>0$: cấp số cộng công sai $3$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 30,
+      "dang": "Tổng các số hạng của cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Bốn số $a, b, c, d$ là bốn số hạng liên tiếp của một cấp số cộng, có tổng bằng $4$ và tổng các bình phương bằng $24$. Giá trị của $a^3+b^3+c^3+d^3$ là",
+        "opts": [
+          "$80$",
+          "$16$",
+          "$79$",
+          "$64$"
+        ],
+        "key": "D",
+        "expl": "Viết bốn số là $m-3t$, $m-t$, $m+t$, $m+3t$. Tổng $4m=4$ nên $m=1$. Tổng bình phương $4m^2+20t^2=24$ nên $t^2=1$. Tổng lập phương bằng $4m^3+3m t^2(9+1+1+9)=4+60=64$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 31,
+      "dang": "Tổng các số hạng của cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cấp số cộng $(u_n)$ có $u_1=1$ và tổng $100$ số hạng đầu bằng $24850$. Giá trị của $S=\\dfrac{1}{u_1u_2}+\\dfrac{1}{u_2u_3}+\\ldots+\\dfrac{1}{u_{49}u_{50}}$ là",
+        "opts": [
+          "$\\dfrac{49}{246}$",
+          "$\\dfrac{1}{5}$",
+          "$\\dfrac{9}{246}$",
+          "$\\dfrac{4}{23}$"
+        ],
+        "key": "A",
+        "expl": "$S_{100}=50(2+99d)=24850$ cho $d=5$, nên $u_{50}=1+49\\cdot 5=246$. Mỗi phân số tách được: $\\dfrac{1}{u_ku_{k+1}}=\\dfrac{1}{d}\\left(\\dfrac{1}{u_k}-\\dfrac{1}{u_{k+1}}\\right)$. Cộng lại: $S=\\dfrac{1}{5}\\left(1-\\dfrac{1}{246}\\right)=\\dfrac{49}{246}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 32,
+      "dang": "Số hạng chung của hai cấp số cộng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai cấp số cộng $4;\\ 7;\\ 10;\\ \\ldots$ (gồm $100$ số hạng) và $1;\\ 6;\\ 11;\\ \\ldots$ (gồm $100$ số hạng). Có bao nhiêu số có mặt trong cả hai dãy?",
+        "opts": [
+          "$33$",
+          "$53$",
+          "$20$",
+          "$32$"
+        ],
+        "key": "C",
+        "expl": "Dãy đầu gồm các số $3n+1$ từ $4$ đến $301$; dãy sau gồm các số $5m-4$ từ $1$ đến $496$. Một số thuộc cả hai khi chia $3$ dư $1$ và chia $5$ dư $1$, tức có dạng $15k+1$. Điều kiện $4\\le 15k+1\\le 301$ cho $1\\le k\\le 20$. Vậy có $20$ số."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequences-intro",
+      "no": 33,
+      "dang": "Dãy số tăng, dãy số giảm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Dãy số $u_n=2n-1$ là dãy số",
+        "opts": [
+          "tăng",
+          "giảm",
+          "bị chặn dưới bởi $2$",
+          "bị chặn trên bởi $1$"
+        ],
+        "key": "A",
+        "expl": "$u_{n+1}-u_n=2>0$ với mọi $n$, nên dãy tăng. Dãy bị chặn dưới bởi $u_1=1$ nhưng không bị chặn dưới bởi $2$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequences-intro",
+      "no": 34,
+      "dang": "Dãy số tăng, dãy số giảm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho dãy số $u_n=\\dfrac{an^2}{n+1}$ với $a$ là hằng số. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$u_{n+1}-u_n=\\dfrac{a(n^2+3n+1)}{(n+1)(n+2)}$.",
+          "$u_{n+1}=\\dfrac{a(n+1)^2}{n+2}$.",
+          "Dãy số tăng khi $a>0$.",
+          "Dãy số luôn tăng với mọi $a$."
+        ],
+        "key": "D",
+        "expl": "Hiệu $u_{n+1}-u_n=\\dfrac{a(n^2+3n+1)}{(n+1)(n+2)}$ cùng dấu với $a$. Khi $a=0$ dãy là dãy hằng, khi $a<0$ dãy giảm, nên câu “luôn tăng với mọi $a$” sai."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 35,
+      "dang": "Giới hạn đặc biệt",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Phát biểu nào sau đây sai?",
+        "opts": [
+          "$\\lim c=c$ với $c$ là hằng số",
+          "$\\lim\\dfrac{1}{n^k}=0$ với $k$ nguyên dương",
+          "$\\lim q^n=0$ khi $|q|>1$",
+          "$\\lim\\dfrac{1}{n}=0$"
+        ],
+        "key": "C",
+        "expl": "$\\lim q^n=0$ khi $|q|<1$. Khi $|q|>1$, $|q^n|$ tăng không giới hạn."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 36,
+      "dang": "Giới hạn đặc biệt",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Mệnh đề nào sau đây đúng?",
+        "opts": [
+          "Nếu $\\lim u_n=-a$ thì $\\lim|u_n|=a$.",
+          "Nếu $\\lim u_n=0$ thì $\\lim|u_n|=0$.",
+          "Nếu $\\lim|u_n|=+\\infty$ thì $\\lim u_n=-\\infty$.",
+          "Nếu $\\lim|u_n|=+\\infty$ thì $\\lim u_n=+\\infty$."
+        ],
+        "key": "B",
+        "expl": "$|u_n|$ và $u_n$ cách $0$ một khoảng như nhau, nên $\\lim u_n=0\\Leftrightarrow\\lim|u_n|=0$. Dãy $(-1)^n n$ có $|u_n|\\to+\\infty$ nhưng không dần tới $+\\infty$ hay $-\\infty$. Câu cuối sai khi $a<0$, vì $|u_n|\\to|a|$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 37,
+      "dang": "Giới hạn dạng hiệu hai căn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\left(\\sqrt{4n^2+1}-\\sqrt[3]{8n^3+n}\\right)$ là",
+        "opts": [
+          "$1$",
+          "$+\\infty$",
+          "$0$",
+          "$-\\infty$"
+        ],
+        "key": "C",
+        "expl": "Tách thành $\\left(\\sqrt{4n^2+1}-2n\\right)-\\left(\\sqrt[3]{8n^3+n}-2n\\right)$. Nhân liên hợp: $\\sqrt{4n^2+1}-2n=\\dfrac{1}{\\sqrt{4n^2+1}+2n}\\to 0$, và $\\sqrt[3]{8n^3+n}-2n=\\dfrac{n}{(\\ldots)}$ với mẫu cỡ $12n^2$, cũng dần tới $0$. Vậy giới hạn bằng $0$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 38,
+      "dang": "Giới hạn dạng hiệu hai căn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\left(\\sqrt[3]{n^3+n^2-1}-3\\sqrt{4n^2+n+1}+5n\\right)$ là",
+        "opts": [
+          "$-\\dfrac{5}{12}$",
+          "$+\\infty$",
+          "$\\dfrac{1}{12}$",
+          "$-\\infty$"
+        ],
+        "key": "A",
+        "expl": "Viết lại thành $\\left(\\sqrt[3]{n^3+n^2-1}-n\\right)-3\\left(\\sqrt{4n^2+n+1}-2n\\right)$. Nhân liên hợp: số hạng đầu dần tới $\\dfrac{1}{3}$, ngoặc thứ hai dần tới $\\dfrac{1}{4}$. Kết quả $\\dfrac{1}{3}-\\dfrac{3}{4}=-\\dfrac{5}{12}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 39,
+      "dang": "Giới hạn dạng hiệu hai căn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\left(\\sqrt{n^2+n+1}-2\\sqrt[3]{n^3+n^2-1}+n\\right)$ là",
+        "opts": [
+          "$\\dfrac{1}{6}$",
+          "$+\\infty$",
+          "$-\\infty$",
+          "$-\\dfrac{1}{6}$"
+        ],
+        "key": "D",
+        "expl": "Viết lại thành $\\left(\\sqrt{n^2+n+1}-n\\right)-2\\left(\\sqrt[3]{n^3+n^2-1}-n\\right)$. Hai ngoặc lần lượt dần tới $\\dfrac{1}{2}$ và $\\dfrac{1}{3}$, nên giới hạn bằng $\\dfrac{1}{2}-\\dfrac{2}{3}=-\\dfrac{1}{6}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 40,
+      "dang": "Giới hạn chứa luỹ thừa bậc n",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\sqrt[4]{\\dfrac{4^n+2^{n+1}}{3^n+4^{n+2}}}$ là",
+        "opts": [
+          "$+\\infty$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{4}$",
+          "$0$"
+        ],
+        "key": "B",
+        "expl": "Chia tử và mẫu cho $4^n$: $\\dfrac{1+2\\left(\\frac{1}{2}\\right)^n}{\\left(\\frac{3}{4}\\right)^n+16}\\to\\dfrac{1}{16}$. Căn bậc bốn của $\\dfrac{1}{16}$ là $\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 41,
+      "dang": "Giới hạn chứa luỹ thừa bậc n",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên $a$ thuộc khoảng $(0;2018)$ để $\\lim\\sqrt{\\dfrac{9^n+3^{n+1}}{5^n+9^{n+a}}}\\le\\dfrac{1}{2187}$?",
+        "opts": [
+          "$2009$",
+          "$2011$",
+          "$2016$",
+          "$2010$"
+        ],
+        "key": "B",
+        "expl": "Chia tử và mẫu cho $9^n$: phân thức dần tới $\\dfrac{1}{9^a}$, nên giới hạn bằng $\\dfrac{1}{3^a}$. Điều kiện $\\dfrac{1}{3^a}\\le\\dfrac{1}{3^7}$ cho $a\\ge 7$. Các số nguyên từ $7$ đến $2017$ có $2011$ số."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 42,
+      "dang": "Giới hạn và cấp số nhân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $|a|<1$, $|b|<1$. Giá trị của $\\lim\\dfrac{1+a+a^2+\\ldots+a^n}{1+b+b^2+\\ldots+b^n}$ là",
+        "opts": [
+          "$\\dfrac{1-b}{1-a}$",
+          "$1$",
+          "$+\\infty$",
+          "$\\dfrac{1-a}{1-b}$"
+        ],
+        "key": "A",
+        "expl": "Tổng cấp số nhân: $1+a+\\ldots+a^n=\\dfrac{1-a^{n+1}}{1-a}\\to\\dfrac{1}{1-a}$ vì $a^{n+1}\\to 0$; tương tự mẫu dần tới $\\dfrac{1}{1-b}$. Thương bằng $\\dfrac{1-b}{1-a}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/sequence-limits",
+      "no": 43,
+      "dang": "Giới hạn của dãy số chứa căn",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\sqrt{3+\\dfrac{n^2-1}{3+n^2}-\\dfrac{1}{2^n}}$ là",
+        "opts": [
+          "$4$",
+          "$\\dfrac{1}{2}$",
+          "$2$",
+          "$\\sqrt{3}$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{n^2-1}{n^2+3}\\to 1$ và $\\dfrac{1}{2^n}\\to 0$, nên biểu thức dưới căn dần tới $4$, giới hạn bằng $2$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 44,
+      "dang": "Giới hạn dạng 0/0",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\limits_{x\\to -2}\\dfrac{x^4+8x}{x^3+2x^2+x+2}$ là",
+        "opts": [
+          "$-\\dfrac{21}{5}$",
+          "$\\dfrac{21}{5}$",
+          "$\\dfrac{24}{5}$",
+          "$-\\dfrac{24}{5}$"
+        ],
+        "key": "D",
+        "expl": "Phân tích $x^4+8x=x(x+2)(x^2-2x+4)$ và $x^3+2x^2+x+2=(x+2)(x^2+1)$. Rút gọn $x+2$ rồi thay $x=-2$: $\\dfrac{-2\\cdot 12}{5}=-\\dfrac{24}{5}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 45,
+      "dang": "Giới hạn dạng 0/0",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\limits_{x\\to 1}\\dfrac{x^3-3x^2+2}{x^2-4x+3}$ là",
+        "opts": [
+          "$-\\dfrac{3}{2}$",
+          "$+\\infty$",
+          "$\\dfrac{3}{2}$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "$x^3-3x^2+2=(x-1)(x^2-2x-2)$ và $x^2-4x+3=(x-1)(x-3)$. Sau khi rút gọn, thay $x=1$: $\\dfrac{-3}{-2}=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 46,
+      "dang": "Giới hạn dạng 0/0",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\limits_{x\\to 2}\\dfrac{x^4-5x^2+4}{x^3-8}$ là",
+        "opts": [
+          "$0$",
+          "$+\\infty$",
+          "$-\\dfrac{1}{6}$",
+          "$1$"
+        ],
+        "key": "D",
+        "expl": "$x^4-5x^2+4=(x^2-1)(x-2)(x+2)$ và $x^3-8=(x-2)(x^2+2x+4)$. Rút gọn $x-2$, thay $x=2$: $\\dfrac{3\\cdot 4}{12}=1$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 47,
+      "dang": "Giới hạn một bên",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giới hạn $\\lim\\limits_{x\\to 3}\\dfrac{|x-3|}{x-3}$",
+        "opts": [
+          "bằng $0$",
+          "không tồn tại",
+          "bằng $1$",
+          "bằng $+\\infty$"
+        ],
+        "key": "B",
+        "expl": "Khi $x\\to 3^+$ biểu thức bằng $1$; khi $x\\to 3^-$ biểu thức bằng $-1$. Hai giới hạn một bên khác nhau nên giới hạn không tồn tại."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 48,
+      "dang": "Giới hạn vô cực",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\limits_{x\\to 2}\\dfrac{x+1}{(2-x)^4}$ là",
+        "opts": [
+          "$+\\infty$",
+          "$-\\infty$",
+          "$1$",
+          "$0$"
+        ],
+        "key": "A",
+        "expl": "Tử dần tới $3>0$, mẫu dần tới $0$ và luôn dương (luỹ thừa bậc chẵn), nên giới hạn bằng $+\\infty$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 49,
+      "dang": "Tìm tham số để giới hạn hữu hạn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cặp số $(a;b)$ thoả mãn $\\lim\\limits_{x\\to 3}\\dfrac{x^2+ax+b}{x-3}=3$ là",
+        "opts": [
+          "$a=3$, $b=0$",
+          "$a=-3$, $b=0$",
+          "không có cặp $(a;b)$ nào",
+          "$a=0$, $b=-9$"
+        ],
+        "key": "B",
+        "expl": "Để giới hạn hữu hạn, tử phải có nghiệm $x=3$: $x^2+ax+b=(x-3)(x-m)$. Khi đó giới hạn bằng $3-m=3$, nên $m=0$ và tử là $x^2-3x$. Vậy $a=-3$, $b=0$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 50,
+      "dang": "Giới hạn lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\limits_{x\\to 0}\\dfrac{1-\\cos 3x\\cos 5x\\cos 7x}{\\sin^2 7x}$ là",
+        "opts": [
+          "$\\dfrac{83}{98}$",
+          "$\\dfrac{83}{49}$",
+          "$\\dfrac{105}{49}$",
+          "$\\dfrac{15}{49}$"
+        ],
+        "key": "A",
+        "expl": "Khi $x\\to 0$: $1-\\cos kx\\approx\\dfrac{k^2x^2}{2}$, nên $1-\\cos 3x\\cos 5x\\cos 7x\\approx\\dfrac{(9+25+49)x^2}{2}=\\dfrac{83x^2}{2}$; còn $\\sin^2 7x\\approx 49x^2$. Thương dần tới $\\dfrac{83}{98}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/function-limits",
+      "no": 51,
+      "dang": "Giới hạn khi biết một giới hạn khác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\lim\\limits_{x\\to 1}\\dfrac{f(x)-10}{x-1}=5$. Giá trị của $\\lim\\limits_{x\\to 1}\\dfrac{f(x)-10}{(\\sqrt{x}-1)\\left(\\sqrt{4f(x)+9}+3\\right)}$ là",
+        "opts": [
+          "$\\dfrac{5}{3}$",
+          "$2$",
+          "$1$",
+          "$10$"
+        ],
+        "key": "C",
+        "expl": "Từ giả thiết $f(x)\\to 10$. Viết $\\dfrac{f(x)-10}{\\sqrt{x}-1}=\\dfrac{f(x)-10}{x-1}\\cdot(\\sqrt{x}+1)\\to 5\\cdot 2=10$, còn $\\sqrt{4f(x)+9}+3\\to 7+3=10$. Vậy giới hạn bằng $1$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/continuity",
+      "no": 52,
+      "dang": "Xét tính liên tục của hàm nhiều công thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\begin{cases}x^2 & \\text{khi } x\\ge 1\\\\ \\dfrac{2x^3}{1+x} & \\text{khi } 0\\le x<1\\\\ x\\sin x & \\text{khi } x<0\\end{cases}$. Khẳng định nào đúng?",
+        "opts": [
+          "$f$ liên tục trên $\\mathbb{R}\\setminus\\{0;1\\}$",
+          "$f$ liên tục trên $\\mathbb{R}\\setminus\\{0\\}$",
+          "$f$ liên tục trên $\\mathbb{R}\\setminus\\{1\\}$",
+          "$f$ liên tục trên $\\mathbb{R}$"
+        ],
+        "key": "D",
+        "expl": "Mỗi công thức liên tục trên khoảng của nó, nên chỉ cần xét $x=0$ và $x=1$. Tại $x=1$: hai bên dần tới $1$ và $f(1)=1$. Tại $x=0$: $x\\sin x\\to 0$, $\\dfrac{2x^3}{1+x}\\to 0$ và $f(0)=0$. Vậy $f$ liên tục trên $\\mathbb{R}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/continuity",
+      "no": 53,
+      "dang": "Xét tính liên tục trên khoảng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{\\tan x}{x}$ khi $x\\ne 0$, $x\\ne\\dfrac{\\pi}{2}+k\\pi$, và $f(0)=0$. Hàm số liên tục trên khoảng nào sau đây?",
+        "opts": [
+          "$\\left(-\\dfrac{\\pi}{4};\\dfrac{\\pi}{4}\\right)$",
+          "$\\left(0;\\dfrac{\\pi}{2}\\right)$",
+          "$(-\\infty;+\\infty)$",
+          "$\\left(-\\infty;\\dfrac{\\pi}{4}\\right)$"
+        ],
+        "key": "B",
+        "expl": "$\\lim\\limits_{x\\to 0}\\dfrac{\\tan x}{x}=1\\ne f(0)=0$, nên $f$ gián đoạn tại $0$; mọi khoảng chứa $0$ đều bị loại. Trên $\\left(0;\\dfrac{\\pi}{2}\\right)$ hàm $\\dfrac{\\tan x}{x}$ xác định và liên tục."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/lines-planes-space",
+      "no": 54,
+      "dang": "Giao tuyến của hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$ ($AB\\parallel CD$). Khẳng định nào sau đây sai?",
+        "opts": [
+          "Giao tuyến của $(SAB)$ và $(SAD)$ là đường trung bình của $ABCD$.",
+          "Giao tuyến của $(SAD)$ và $(SBC)$ là $SI$, với $I=AD\\cap BC$.",
+          "Hình chóp $S.ABCD$ có $4$ mặt bên.",
+          "Giao tuyến của $(SAC)$ và $(SBD)$ là $SO$, với $O=AC\\cap BD$."
+        ],
+        "key": "A",
+        "expl": "Hai mặt phẳng $(SAB)$ và $(SAD)$ có chung hai điểm $S$ và $A$, nên giao tuyến là $SA$. Ba khẳng định còn lại đều đúng, mỗi giao tuyến đi qua $S$ và một điểm chung thứ hai."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/lines-planes-space",
+      "no": 55,
+      "dang": "Giao tuyến của hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ và $G$ là trọng tâm tam giác $BCD$. Giao tuyến của hai mặt phẳng $(ACD)$ và $(GAB)$ là",
+        "opts": [
+          "$AH$, với $H$ là hình chiếu của $B$ trên $CD$",
+          "$AK$, với $K$ là hình chiếu của $C$ trên $BD$",
+          "$AN$, với $N$ là trung điểm $CD$",
+          "$AM$, với $M$ là trung điểm $AB$"
+        ],
+        "key": "C",
+        "expl": "$A$ là một điểm chung. Đường thẳng $BG$ đi qua trung điểm $N$ của $CD$, nên $N$ thuộc cả $(GAB)$ và $(ACD)$. Giao tuyến là $AN$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/lines-planes-space",
+      "no": 56,
+      "dang": "Giao tuyến của hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$, $M$ và $N$ lần lượt là trung điểm của $AC$ và $CD$. Giao tuyến của hai mặt phẳng $(MBD)$ và $(ABN)$ là",
+        "opts": [
+          "$AH$, với $H$ là trực tâm tam giác $ACD$",
+          "$MN$",
+          "$AM$",
+          "$BG$, với $G$ là trọng tâm tam giác $ACD$"
+        ],
+        "key": "D",
+        "expl": "$B$ là một điểm chung. Hai trung tuyến $AN$ và $DM$ của tam giác $ACD$ cắt nhau tại trọng tâm $G$, nên $G$ thuộc cả hai mặt phẳng. Giao tuyến là $BG$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/lines-planes-space",
+      "no": 57,
+      "dang": "Giao tuyến của hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$; $M$, $N$ lần lượt là trung điểm của $AD$ và $BC$. Giao tuyến của $(SMN)$ và $(SAC)$ là",
+        "opts": [
+          "$SO$",
+          "$SG$, với $G$ là trung điểm $AB$",
+          "$SF$, với $F$ là trung điểm $CD$",
+          "$SD$"
+        ],
+        "key": "A",
+        "expl": "$S$ là một điểm chung. Đường $MN$ nối trung điểm hai cạnh đối của hình bình hành nên đi qua tâm $O$, mà $O$ cũng thuộc $AC$. Giao tuyến là $SO$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/lines-planes-space",
+      "no": 58,
+      "dang": "Giao tuyến của hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$; $I$, $J$ lần lượt là trung điểm của $SA$ và $SB$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$(SBD)\\cap(JCD)=JD$",
+          "$(IAC)\\cap(JBD)=AO$",
+          "$IJCD$ là hình thang",
+          "$(SAB)\\cap(IBC)=IB$"
+        ],
+        "key": "B",
+        "expl": "$(IAC)$ trùng với $(SAC)$ và $(JBD)$ trùng với $(SBD)$, nên giao tuyến của chúng là $SO$, không phải $AO$. Đoạn $IJ$ song song và bằng nửa $AB$, nên song song với $CD$: $IJCD$ là hình thang."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/lines-planes-space",
+      "no": 59,
+      "dang": "Giao tuyến của hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$; $I$ là trung điểm $SD$, $J$ là một điểm trên $SC$ khác trung điểm của $SC$. Giao tuyến của $(ABCD)$ và $(AIJ)$ là",
+        "opts": [
+          "$AK$, với $K$ là giao điểm của $IJ$ và $BC$",
+          "$AG$, với $G$ là giao điểm của $IJ$ và $AD$",
+          "$AF$, với $F$ là giao điểm của $IJ$ và $CD$",
+          "$AH$, với $H$ là giao điểm của $IJ$ và $AB$"
+        ],
+        "key": "C",
+        "expl": "$IJ$ và $CD$ cùng nằm trong $(SCD)$ và không song song (vì $J$ không là trung điểm $SC$), nên cắt nhau tại $F$. Điểm $F$ thuộc $(AIJ)$ và thuộc $(ABCD)$; cùng với $A$ cho giao tuyến $AF$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-plane-parallel",
+      "no": 60,
+      "dang": "Mặt phẳng chứa đường này, song song đường kia",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai đường thẳng $a$ và $b$ chéo nhau. Có bao nhiêu mặt phẳng chứa $a$ và song song với $b$?",
+        "opts": [
+          "Vô số",
+          "$0$",
+          "$2$",
+          "$1$"
+        ],
+        "key": "D",
+        "expl": "Qua một điểm của $a$ kẻ đường $b'$ song song với $b$. Mặt phẳng chứa $a$ và $b'$ là mặt phẳng duy nhất chứa $a$ và song song với $b$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-plane-parallel",
+      "no": 61,
+      "dang": "Thiết diện song song với đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ và điểm $M$ trên cạnh $AC$ (khác $A$, $C$). Mặt phẳng $(\\alpha)$ qua $M$ và song song với $AB$, $CD$ cắt tứ diện theo thiết diện là",
+        "opts": [
+          "hình bình hành",
+          "tam giác",
+          "hình chữ nhật",
+          "hình thang không là hình bình hành"
+        ],
+        "key": "A",
+        "expl": "$(\\alpha)$ cắt $(ABC)$ theo $MN\\parallel AB$, cắt $(BCD)$ theo $NP\\parallel CD$, cắt $(ABD)$ theo $PQ\\parallel AB$ và cắt $(ACD)$ theo $QM\\parallel CD$. Tứ giác $MNPQ$ có hai cặp cạnh đối song song, nên là hình bình hành."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-plane-parallel",
+      "no": 62,
+      "dang": "Đường thẳng song song với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$; $G_1$, $G_2$ lần lượt là trọng tâm các tam giác $BCD$ và $ACD$. Mệnh đề nào sai?",
+        "opts": [
+          "$BG_1$, $AG_2$, $CD$ đồng quy",
+          "$G_1G_2=\\dfrac{2}{3}AB$",
+          "$G_1G_2\\parallel(ABD)$",
+          "$G_1G_2\\parallel(ABC)$"
+        ],
+        "key": "B",
+        "expl": "Gọi $M$ là trung điểm $CD$: $BG_1$ và $AG_2$ đều đi qua $M$. Vì $\\dfrac{MG_1}{MB}=\\dfrac{MG_2}{MA}=\\dfrac{1}{3}$ nên $G_1G_2\\parallel AB$ và $G_1G_2=\\dfrac{1}{3}AB$. Do đó $G_1G_2$ song song với $(ABD)$ và $(ABC)$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-plane-parallel",
+      "no": 63,
+      "dang": "Giao điểm của đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Mặt phẳng $(\\alpha)$ qua $BD$ và song song với $SA$ cắt $SC$ tại $K$. Khẳng định nào đúng?",
+        "opts": [
+          "$SK=3KC$",
+          "$SK=\\dfrac{1}{2}KC$",
+          "$SK=KC$",
+          "$SK=2KC$"
+        ],
+        "key": "C",
+        "expl": "Gọi $O$ là tâm đáy, $O\\in BD\\subset(\\alpha)$. Giao tuyến của $(\\alpha)$ với $(SAC)$ đi qua $O$ và song song với $SA$, cắt $SC$ tại $K$. Trong tam giác $SAC$, $O$ là trung điểm $AC$ nên $K$ là trung điểm $SC$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 64,
+      "dang": "Thiết diện song song với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$ và tam giác $SBD$ đều. Mặt phẳng $(P)$ song song với $(SBD)$ đi qua điểm $I$ trên đoạn $AC$ (khác $A$, $C$). Thiết diện của hình chóp cắt bởi $(P)$ là",
+        "opts": [
+          "tam giác vuông",
+          "tam giác cân không đều",
+          "hình bình hành",
+          "tam giác đều"
+        ],
+        "key": "D",
+        "expl": "$(P)$ song song với $(SBD)$ nên cắt các mặt của hình chóp theo các đoạn song song với $BD$, $SB$, $SD$. Thiết diện là tam giác có ba cạnh lần lượt song song với ba cạnh của tam giác $SBD$, nên đồng dạng với tam giác đều $SBD$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 65,
+      "dang": "Thiết diện song song với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $SABC$, $I$ là trung điểm $AB$, $M$ là điểm di động trên đoạn $AI$. Mặt phẳng $(\\alpha)$ qua $M$ song song với $(SIC)$ cắt tứ diện theo thiết diện là",
+        "opts": [
+          "tam giác đều",
+          "tam giác cân tại $M$",
+          "hình thoi",
+          "hình bình hành"
+        ],
+        "key": "B",
+        "expl": "Thiết diện là tam giác $MNP$ với $MN\\parallel SI$, $MP\\parallel IC$ ($N\\in SA$, $P\\in AC$). Tam giác $MNP$ đồng dạng với tam giác $ISC$, mà $IS=IC$ (hai đường cao của hai tam giác đều bằng nhau), nên $MN=MP$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 66,
+      "dang": "Thiết diện song song với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ và điểm $M$ trên đoạn $AC$. Mặt phẳng $(\\alpha)$ qua $M$ song song với $AB$ và $AD$ cắt tứ diện theo thiết diện là",
+        "opts": [
+          "hình bình hành",
+          "hình vuông",
+          "hình chữ nhật",
+          "tam giác"
+        ],
+        "key": "D",
+        "expl": "$(\\alpha)$ song song với $(ABD)$. Nó cắt $(ABC)$ theo $MN\\parallel AB$, cắt $(ACD)$ theo $MP\\parallel AD$ và cắt $(BCD)$ theo $NP$. Thiết diện là tam giác $MNP$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 67,
+      "dang": "Thiết diện của hình hộp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$ và $I$ là trung điểm $AB$. Mặt phẳng $(IB'D')$ cắt hình hộp theo thiết diện là",
+        "opts": [
+          "hình thang",
+          "hình chữ nhật",
+          "tam giác",
+          "hình bình hành"
+        ],
+        "key": "A",
+        "expl": "Hai đáy song song nên giao tuyến với đáy $(ABCD)$ đi qua $I$ và song song với $B'D'$, tức song song với $BD$, cắt $AD$ tại trung điểm $J$. Thiết diện là tứ giác $IJD'B'$ có $IJ\\parallel B'D'$ và $IJ=\\dfrac{1}{2}B'D'$, nên là hình thang."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 68,
+      "dang": "Thiết diện của hình hộp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$ và $M$ là trung điểm $AB$. Mặt phẳng $(MA'C')$ cắt hình hộp theo thiết diện là",
+        "opts": [
+          "ngũ giác",
+          "tam giác",
+          "hình thang",
+          "lục giác"
+        ],
+        "key": "C",
+        "expl": "Giao tuyến với đáy $(ABCD)$ đi qua $M$ và song song với $A'C'$, tức song song với $AC$, cắt $BC$ tại trung điểm $N$. Thiết diện là tứ giác $MNC'A'$ có $MN\\parallel A'C'$ và $MN=\\dfrac{1}{2}A'C'$: một hình thang."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 69,
+      "dang": "Hai mặt phẳng song song",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình bình hành $ABCD$. Qua $A$, $B$, $C$, $D$ vẽ các nửa đường thẳng song song, cùng phía với mặt phẳng $(ABCD)$. Một mặt phẳng cắt chúng lần lượt tại $A'$, $B'$, $C'$, $D'$ với $AA'=3$, $BB'=5$, $CC'=4$. Độ dài $DD'$ là",
+        "opts": [
+          "$6$",
+          "$2$",
+          "$4$",
+          "$12$"
+        ],
+        "key": "B",
+        "expl": "Hai mặt phẳng song song $(AA',BB')$ và $(CC',DD')$ cắt mặt phẳng thứ ba theo hai giao tuyến song song, nên $A'B'C'D'$ là hình bình hành. Tâm của hai hình bình hành cho $AA'+CC'=BB'+DD'$, tức $3+4=5+DD'$, nên $DD'=2$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-planes",
+      "no": 70,
+      "dang": "Hai mặt phẳng song song",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình bình hành $ABCD$ và các tia $Ax$, $By$, $Cz$, $Dt$ song song, cùng hướng, không nằm trong $(ABCD)$. Một mặt phẳng cắt bốn tia tại $A'$, $B'$, $C'$, $D'$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$(AA'B'B)\\parallel(DD'C'C)$",
+          "$AA'+CC'=BB'+DD'$",
+          "$A'B'C'D'$ là hình bình hành",
+          "$AA'=CC'$ và $BB'=DD'$"
+        ],
+        "key": "D",
+        "expl": "Hai mặt phẳng $(AA'B'B)$ và $(DD'C'C)$ song song, nên $A'B'\\parallel D'C'$; tương tự $A'D'\\parallel B'C'$: $A'B'C'D'$ là hình bình hành. Đường nối hai tâm cho $AA'+CC'=BB'+DD'$, nhưng nói chung $AA'\\ne CC'$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-projection",
+      "no": 71,
+      "dang": "Tính chất của phép chiếu song song",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hình chiếu song song của một hình chữ nhật không thể là hình nào sau đây?",
+        "opts": [
+          "hình thang (có đúng một cặp cạnh song song)",
+          "hình bình hành",
+          "hình thoi",
+          "hình chữ nhật"
+        ],
+        "key": "A",
+        "expl": "Phép chiếu song song biến hai đường thẳng song song thành hai đường thẳng song song hoặc trùng nhau. Hình chữ nhật có hai cặp cạnh song song, nên hình chiếu (nếu là tứ giác) cũng có hai cặp cạnh song song."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-projection",
+      "no": 72,
+      "dang": "Tính chất của phép chiếu song song",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hình chiếu song song của hai đường thẳng chéo nhau không thể có vị trí tương đối nào sau đây?",
+        "opts": [
+          "song song",
+          "trùng nhau",
+          "chéo nhau",
+          "cắt nhau"
+        ],
+        "key": "C",
+        "expl": "Hai hình chiếu cùng nằm trong mặt phẳng chiếu, nên chúng không thể chéo nhau."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/parallel-projection",
+      "no": 73,
+      "dang": "Tính chất của phép chiếu song song",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tam giác $ABC$ nằm trong mặt phẳng $(\\alpha)$. Hình chiếu song song của tam giác theo phương $l$ lên mặt phẳng $(P)$ là một đoạn thẳng. Khẳng định nào đúng?",
+        "opts": [
+          "Không có khẳng định nào đúng",
+          "$(\\alpha)\\parallel l$ hoặc $(\\alpha)$ chứa $l$",
+          "$(\\alpha)$ trùng $(P)$",
+          "$(\\alpha)\\parallel(P)$"
+        ],
+        "key": "B",
+        "expl": "Hình chiếu suy biến thành đoạn thẳng khi phương chiếu song song với mặt phẳng chứa tam giác (hoặc nằm trong nó): khi đó cả tam giác được chiếu xuống giao tuyến của $(\\alpha)$ với $(P)$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 74,
+      "dang": "Nhận biết quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều và $SA\\perp(ABC)$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$ và $SB$. Mệnh đề nào sai?",
+        "opts": [
+          "$AN\\perp BC$",
+          "$CM\\perp AN$",
+          "$MN\\perp MC$",
+          "$CM\\perp SB$"
+        ],
+        "key": "A",
+        "expl": "$CM\\perp AB$ (tam giác đều) và $CM\\perp SA$, nên $CM\\perp(SAB)$; vì vậy $CM\\perp SB$ và $CM\\perp AN$. $MN\\parallel SA$ nên $MN\\perp(ABC)$, suy ra $MN\\perp MC$. Còn $AN\\perp BC$ sẽ kéo theo $BC\\perp(SAB)$, tức $BC\\perp AB$, vô lí."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 75,
+      "dang": "Nhận biết quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, hai mặt bên $(SAB)$ và $(SAD)$ cùng vuông góc với đáy; $AH$, $AK$ lần lượt là đường cao của tam giác $SAB$, $SAD$. Mệnh đề nào sai?",
+        "opts": [
+          "$SA\\perp AC$",
+          "$HK\\perp SC$",
+          "$AK\\perp BD$",
+          "$BC\\perp AH$"
+        ],
+        "key": "C",
+        "expl": "Hai mặt bên cùng vuông góc với đáy nên $SA\\perp(ABCD)$. $BC\\perp(SAB)$ nên $BC\\perp AH$, kéo theo $AH\\perp(SBC)$; tương tự $AK\\perp(SCD)$. Do đó $SC\\perp AH$, $SC\\perp AK$, nên $SC\\perp HK$. Còn $AK$ vuông góc với $(SCD)$, không vuông góc với $BD$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 76,
+      "dang": "Nhận biết quan hệ vuông góc",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình thoi tâm $O$, $SA=SC$ và $SB=SD$. Mệnh đề nào sai?",
+        "opts": [
+          "$AC\\perp BD$",
+          "$SA\\perp BD$",
+          "$SD\\perp AC$",
+          "$AC\\perp SA$"
+        ],
+        "key": "D",
+        "expl": "$SA=SC$ và $SB=SD$ nên $SO\\perp AC$, $SO\\perp BD$, tức $SO\\perp(ABCD)$. Khi đó $AC\\perp(SBD)$ cho $AC\\perp SD$, và $BD\\perp(SAC)$ cho $BD\\perp SA$. Còn $AC\\perp SA$ không đúng vì trong tam giác $SAC$ cân tại $S$, góc $A$ là góc nhọn."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/perpendicular-planes",
+      "no": 77,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy bằng $a$, góc giữa một mặt bên và mặt đáy bằng $60^\\circ$. Độ dài đường cao $SH$ là",
+        "opts": [
+          "$\\dfrac{a\\sqrt{3}}{3}$",
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$\\dfrac{a}{2}$",
+          "$\\dfrac{a\\sqrt{2}}{3}$"
+        ],
+        "key": "C",
+        "expl": "Gọi $M$ là trung điểm $BC$: góc giữa $(SBC)$ và đáy là $\\widehat{SMH}=60^\\circ$. $H$ là trọng tâm tam giác đều nên $HM=\\dfrac{1}{3}\\cdot\\dfrac{a\\sqrt{3}}{2}=\\dfrac{a\\sqrt{3}}{6}$. Vậy $SH=HM\\tan 60^\\circ=\\dfrac{a}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/perpendicular-planes",
+      "no": 78,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hình lăng trụ tứ giác đều $ABCD.A'B'C'D'$ có cạnh đáy $a$, góc giữa hai mặt phẳng $(ABCD)$ và $(ABC')$ bằng $60^\\circ$. Cạnh bên của lăng trụ là",
+        "opts": [
+          "$a\\sqrt{3}$",
+          "$a\\sqrt{2}$",
+          "$2a$",
+          "$3a$"
+        ],
+        "key": "A",
+        "expl": "$AB\\perp(BCC'B')$ nên $AB\\perp BC$ và $AB\\perp BC'$: góc giữa hai mặt phẳng là $\\widehat{CBC'}=60^\\circ$. Tam giác $BCC'$ vuông tại $C$, nên $CC'=BC\\tan 60^\\circ=a\\sqrt{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g11/volumes",
+      "no": 79,
+      "dang": "Diện tích xung quanh và toàn phần",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy $a$ và cạnh bên $a\\sqrt{3}$. Diện tích toàn phần của lăng trụ là",
+        "opts": [
+          "$\\dfrac{13a^2\\sqrt{3}}{4}$",
+          "$\\dfrac{7a^2\\sqrt{3}}{2}$",
+          "$3a^2\\sqrt{3}$",
+          "$\\dfrac{3a^2\\sqrt{3}}{2}$"
+        ],
+        "key": "B",
+        "expl": "Mỗi đáy có diện tích $\\dfrac{a^2\\sqrt{3}}{4}$, mỗi mặt bên là hình chữ nhật $a\\times a\\sqrt{3}$. Tổng: $2\\cdot\\dfrac{a^2\\sqrt{3}}{4}+3a^2\\sqrt{3}=\\dfrac{7a^2\\sqrt{3}}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g10/permutations-combinations",
+      "no": 80,
+      "dang": "Tổng các số lập được",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Từ năm chữ số $1, 2, 3, 4, 6$ lập các số tự nhiên có ba chữ số đôi một khác nhau. Tổng của tất cả các số lập được là",
+        "opts": [
+          "$12321$",
+          "$21321$",
+          "$12312$",
+          "$21312$"
+        ],
+        "key": "D",
+        "expl": "Có $A_5^3=60$ số. Ở mỗi hàng (trăm, chục, đơn vị), mỗi chữ số xuất hiện $A_4^2=12$ lần. Tổng các chữ số là $16$, nên tổng các số bằng $12\\cdot 16\\cdot(100+10+1)=21312$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 81,
+      "dang": "Đẳng thức vectơ trong tứ diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$; $I$, $J$ lần lượt là trung điểm của $AB$, $CD$ và $G$ là trung điểm của $IJ$. Đẳng thức nào đúng?",
+        "opts": [
+          "$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=-2\\overrightarrow{JI}$",
+          "$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\overrightarrow{JI}$",
+          "$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec{0}$",
+          "$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=2\\overrightarrow{IJ}$"
+        ],
+        "key": "C",
+        "expl": "$\\overrightarrow{GA}+\\overrightarrow{GB}=2\\overrightarrow{GI}$ và $\\overrightarrow{GC}+\\overrightarrow{GD}=2\\overrightarrow{GJ}$. Vì $G$ là trung điểm $IJ$ nên tổng bằng $2(\\overrightarrow{GI}+\\overrightarrow{GJ})=\\vec{0}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 82,
+      "dang": "Đẳng thức vectơ trong tứ diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ và $G$ là trọng tâm tam giác $ABC$. Đẳng thức nào đúng?",
+        "opts": [
+          "$\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}=4\\overrightarrow{SG}$",
+          "$\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}=3\\overrightarrow{SG}$",
+          "$\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}=\\overrightarrow{SG}$",
+          "$\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}=2\\overrightarrow{SG}$"
+        ],
+        "key": "B",
+        "expl": "Chèn $G$: tổng bằng $3\\overrightarrow{SG}+(\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC})=3\\overrightarrow{SG}$, vì $G$ là trọng tâm."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 83,
+      "dang": "Đẳng thức vectơ trong tứ diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$; $M$, $N$ lần lượt là trung điểm của $AD$ và $BC$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$\\overrightarrow{AD}+2\\overrightarrow{MN}=\\overrightarrow{AB}+\\overrightarrow{AC}$",
+          "$2\\overrightarrow{MN}=\\overrightarrow{AB}+\\overrightarrow{DC}$",
+          "$\\overrightarrow{AB}+\\overrightarrow{CD}=\\overrightarrow{CB}+\\overrightarrow{AD}$",
+          "$2\\overrightarrow{MN}=\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}$"
+        ],
+        "key": "D",
+        "expl": "$2\\overrightarrow{MN}=\\overrightarrow{MB}+\\overrightarrow{MC}=2\\overrightarrow{MA}+\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AC}-\\overrightarrow{AD}$. Vậy đẳng thức có $+\\overrightarrow{AD}$ sai, còn đẳng thức $\\overrightarrow{AD}+2\\overrightarrow{MN}=\\overrightarrow{AB}+\\overrightarrow{AC}$ đúng."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 84,
+      "dang": "Phân tích vectơ theo ba vectơ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho lăng trụ $ABC.A'B'C'$, $M$ là trung điểm $BB'$. Đặt $\\overrightarrow{CA}=\\vec{a}$, $\\overrightarrow{CB}=\\vec{b}$, $\\overrightarrow{AA'}=\\vec{c}$. Khẳng định nào đúng?",
+        "opts": [
+          "$\\overrightarrow{AM}=\\vec{b}-\\vec{a}+\\dfrac{1}{2}\\vec{c}$",
+          "$\\overrightarrow{AM}=\\vec{a}+\\vec{c}-\\dfrac{1}{2}\\vec{b}$",
+          "$\\overrightarrow{AM}=\\vec{b}+\\vec{c}-\\dfrac{1}{2}\\vec{a}$",
+          "$\\overrightarrow{AM}=\\vec{a}-\\vec{c}+\\dfrac{1}{2}\\vec{b}$"
+        ],
+        "key": "A",
+        "expl": "$\\overrightarrow{AM}=\\overrightarrow{AB}+\\overrightarrow{BM}=(\\overrightarrow{CB}-\\overrightarrow{CA})+\\dfrac{1}{2}\\overrightarrow{BB'}=\\vec{b}-\\vec{a}+\\dfrac{1}{2}\\vec{c}$, vì $\\overrightarrow{BB'}=\\overrightarrow{AA'}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 85,
+      "dang": "Ba vectơ đồng phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$; $M$, $N$ lần lượt là trung điểm của $AB$ và $CD$. Bộ ba vectơ nào đồng phẳng?",
+        "opts": [
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AC}$, $\\overrightarrow{BD}$",
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AC}$, $\\overrightarrow{BC}$",
+          "$\\overrightarrow{MN}$, $\\overrightarrow{BC}$, $\\overrightarrow{BD}$",
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AC}$, $\\overrightarrow{AD}$"
+        ],
+        "key": "A",
+        "expl": "$\\overrightarrow{MN}=\\overrightarrow{MA}+\\overrightarrow{AC}+\\overrightarrow{CN}$ và $\\overrightarrow{MN}=\\overrightarrow{MB}+\\overrightarrow{BD}+\\overrightarrow{DN}$. Cộng lại: $2\\overrightarrow{MN}=\\overrightarrow{AC}+\\overrightarrow{BD}$, nên ba vectơ đồng phẳng."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 86,
+      "dang": "Ba vectơ đồng phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$; $M$, $N$ là các điểm trên $AD$, $BC$ sao cho $\\overrightarrow{AM}=2\\overrightarrow{MD}$ và $\\overrightarrow{BN}=2\\overrightarrow{NC}$. Bộ ba vectơ nào đồng phẳng?",
+        "opts": [
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AD}$, $\\overrightarrow{BC}$",
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AC}$, $\\overrightarrow{BD}$",
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AB}$, $\\overrightarrow{BD}$",
+          "$\\overrightarrow{MN}$, $\\overrightarrow{AB}$, $\\overrightarrow{CD}$"
+        ],
+        "key": "D",
+        "expl": "$\\overrightarrow{MN}=\\overrightarrow{MA}+\\overrightarrow{AB}+\\overrightarrow{BN}$ và $2\\overrightarrow{MN}=2\\overrightarrow{MD}+2\\overrightarrow{DC}+2\\overrightarrow{CN}$. Cộng lại, các vectơ $\\overrightarrow{MA}+2\\overrightarrow{MD}$ và $\\overrightarrow{BN}+2\\overrightarrow{CN}$ đều bằng $\\vec{0}$, nên $3\\overrightarrow{MN}=\\overrightarrow{AB}+2\\overrightarrow{DC}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 87,
+      "dang": "Ba vectơ đồng phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Mệnh đề nào sau đây đúng?",
+        "opts": [
+          "Nếu $\\overrightarrow{AB}=3\\overrightarrow{AC}$ thì $\\overrightarrow{BA}=-3\\overrightarrow{CA}$.",
+          "Nếu $\\overrightarrow{AB}=-2\\overrightarrow{AC}+5\\overrightarrow{AD}$ thì bốn điểm $A, B, C, D$ đồng phẳng.",
+          "Nếu $\\overrightarrow{AB}=-3\\overrightarrow{AC}$ thì $\\overrightarrow{CB}=2\\overrightarrow{AC}$.",
+          "Nếu $\\overrightarrow{AB}=-\\dfrac{1}{2}\\overrightarrow{BC}$ thì $B$ là trung điểm $AC$."
+        ],
+        "key": "B",
+        "expl": "$\\overrightarrow{AB}$ biểu diễn được qua $\\overrightarrow{AC}$, $\\overrightarrow{AD}$ nên ba vectơ đồng phẳng, tức bốn điểm đồng phẳng. Các câu khác sai: từ $\\overrightarrow{AB}=3\\overrightarrow{AC}$ có $\\overrightarrow{BA}=3\\overrightarrow{CA}$; từ $\\overrightarrow{AB}=-3\\overrightarrow{AC}$ có $\\overrightarrow{CB}=-4\\overrightarrow{AC}$; và $\\overrightarrow{AB}=-\\dfrac{1}{2}\\overrightarrow{BC}$ không cho $B$ là trung điểm."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 88,
+      "dang": "Ba vectơ đồng phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$. Bộ ba vectơ nào sau đây đồng phẳng?",
+        "opts": [
+          "$\\overrightarrow{B'D}$, $\\overrightarrow{AC}$, $\\overrightarrow{A'D'}$",
+          "$\\overrightarrow{AC'}$, $\\overrightarrow{C'D}$, $\\overrightarrow{A'B'}$",
+          "$\\overrightarrow{AB'}$, $\\overrightarrow{CD'}$, $\\overrightarrow{A'B}$",
+          "$\\overrightarrow{AC'}$, $\\overrightarrow{AD}$, $\\overrightarrow{AB}$"
+        ],
+        "key": "C",
+        "expl": "$\\overrightarrow{CD'}=\\overrightarrow{BA'}$ (vì $BCD'A'$ là hình bình hành), nên $\\overrightarrow{CD'}$ cùng phương với $\\overrightarrow{A'B}$. Ba vectơ trong đó có hai vectơ cùng phương thì đồng phẳng."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 89,
+      "dang": "Ba vectơ đồng phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$; $M$, $N$ lần lượt là trung điểm của $DA$ và $BC$. Bộ ba vectơ nào sau đây không đồng phẳng?",
+        "opts": [
+          "$\\overrightarrow{BA}$, $\\overrightarrow{MN}$, $\\overrightarrow{CD}$",
+          "$\\overrightarrow{AM}$, $\\overrightarrow{AC}$, $\\overrightarrow{DC}$",
+          "$\\overrightarrow{AC}$, $\\overrightarrow{AD}$, $\\overrightarrow{AN}$",
+          "$\\overrightarrow{AC}$, $\\overrightarrow{CD}$, $\\overrightarrow{AD}$"
+        ],
+        "key": "C",
+        "expl": "$N$ không thuộc mặt phẳng $(ACD)$, nên ba đường $AC$, $AD$, $AN$ không cùng nằm trong một mặt phẳng: ba vectơ không đồng phẳng. Hai bộ có $\\overrightarrow{AM}$, $\\overrightarrow{AC}$, $\\overrightarrow{DC}$ và $\\overrightarrow{AC}$, $\\overrightarrow{CD}$, $\\overrightarrow{AD}$ đều nằm trong $(ACD)$; bộ có $\\overrightarrow{MN}$ đồng phẳng vì $2\\overrightarrow{MN}=\\overrightarrow{AB}+\\overrightarrow{DC}$."
+      }
+    },
+    {
+      "pack": "pdl-g11-1",
+      "lesson": "g12/vectors-in-space",
+      "no": 90,
+      "dang": "Vectơ chỉ phương của đường thẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho lăng trụ tam giác $ABC.A'B'C'$. Vectơ nào sau đây là một vectơ chỉ phương của đường thẳng $AB$?",
+        "opts": [
+          "$\\overrightarrow{A'C'}$",
+          "$\\overrightarrow{A'B'}$",
+          "$\\overrightarrow{A'C}$",
+          "$\\overrightarrow{A'B}$"
+        ],
+        "key": "B",
+        "expl": "$A'B'\\parallel AB$ nên $\\overrightarrow{A'B'}$ cùng phương với $\\overrightarrow{AB}$."
+      }
     }
   ]
 }
