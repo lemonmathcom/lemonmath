@@ -1905,6 +1905,118 @@
      }
     }
    }
+  },
+  "nhdeca": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Học kỳ I theo dạng đề Nguyễn Thị Minh Khai",
+   "href": "/vi/tai-lieu/phieu-toan-10-minh-khai-hk1-2912/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdecb": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Học kỳ I theo dạng đề Cà Mau",
+   "href": "/vi/tai-lieu/phieu-toan-12-ca-mau-hk1-2912/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -17275,6 +17387,326 @@
    "options": [],
    "answer": "90",
    "solution": "Một nguyên hàm của diện tích là $9h+2h^2-h^3/6$. Từ đáy tới miệng bình được $54+72-36=90$ đề-xi-mét khối, tức $90$ lít.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Mốt duy nhất",
+   "skill": "Mốt duy nhất",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số sách đọc mỗi tháng là $1;2;2;3;4;4;5$. Thêm một tháng để mốt duy nhất là $4$. Tháng đó đọc bao nhiêu cuốn?",
+   "options": [],
+   "answer": "4",
+   "solution": "Hai số $2$ và $4$ cùng xuất hiện hai lần. Chỉ thêm $4$ mới khiến nó đứng đầu về tần số.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khoảng biến thiên",
+   "skill": "Khoảng biến thiên",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Năm vận động viên có thời gian chạy theo giây là $12;15;16;18;21$. Thêm một kết quả lớn hơn trung bình cũ để khoảng biến thiên tăng thêm $4$ giây. Tìm kết quả đó.",
+   "options": [],
+   "answer": "25",
+   "solution": "Giá trị nhỏ nhất vẫn là $12$. Giá trị lớn nhất phải tăng từ $21$ lên $21+4=25$.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Phần bù",
+   "skill": "Phần bù",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tập số nguyên từ $-8$ đến $12$ kể cả hai đầu, loại mọi số thuộc $(-5;3]$ hoặc $[2;8)$. Còn bao nhiêu số?",
+   "options": [],
+   "answer": "9",
+   "solution": "Hợp hai khoảng là $(-5;8)$. Còn bốn số từ $-8$ đến $-5$ và năm số từ $8$ đến $12$, tổng cộng chín số.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Điểm chia đoạn",
+   "skill": "Điểm chia đoạn",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $M(3;-5),N(15;7)$. Điểm $P$ trên đoạn $MN$ thỏa $MP=3PN$. Tìm tích hai tọa độ của $P$.",
+   "options": [],
+   "answer": "48",
+   "solution": "Đi từ đầu đoạn theo ba phần tư vectơ chỉ phương được $P(3+9;-5+9)=(12;4)$. Tích là $48$.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Điều kiện vuông góc",
+   "skill": "Điều kiện vuông góc",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai vectơ $(m-2;5)$ và $(3;6)$ vuông góc. Tìm $m^2$.",
+   "options": [],
+   "answer": "64",
+   "solution": "Tích vô hướng bằng không cho $3(m-2)+30=0$, nên $m=-8$ và $m^2=64$.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đường tròn ngoại tiếp",
+   "skill": "Đường tròn ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cạnh đối diện góc $150^\\circ$ trong một tam giác dài $13$ cm. Tính đường kính đường tròn ngoại tiếp theo cm.",
+   "options": [],
+   "answer": "26",
+   "solution": "Theo định lý sin, đường kính là $13/\\sin150^\\circ=13/(1/2)=26$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Phương sai",
+   "skill": "Phương sai",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số bài làm đúng của năm bạn là $4;6;8;10;12$. Tính phương sai với mẫu số là số bạn.",
+   "options": [],
+   "answer": "8",
+   "solution": "Trung bình bằng $8$. Bình phương các độ lệch có tổng $16+4+0+4+16=40$. Chia cho năm được $8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Điểm nguyên",
+   "skill": "Điểm nguyên",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đếm các cặp số nguyên không âm $(x;y)$ thỏa đồng thời $x+y\\le6$ và $2x+y\\le8$.",
+   "options": [],
+   "answer": "22",
+   "solution": "Với $x=0,1,2,3,4$, số giá trị của tung độ lần lượt là $7,6,5,3,1$. Tổng là $22$.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Góc giữa hai vectơ",
+   "skill": "Góc giữa hai vectơ",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính góc theo độ giữa hai vectơ $(2;5)$ và $(-7;-3)$.",
+   "options": [],
+   "answer": "135",
+   "solution": "Tích vô hướng là $-29$. Tích độ dài là $29\\sqrt{2}$. Cosin bằng $-1/\\sqrt{2}$ nên góc bằng $135^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhdeca",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Đóng gói",
+   "skill": "Đóng gói",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mỗi hộp nhỏ nặng $3$ kg có $5$ suất, mỗi hộp lớn nặng $5$ kg có $7$ suất. Chở tối đa $13$ hộp với tổng khối lượng không quá $53$ kg. Chở được nhiều nhất bao nhiêu suất?",
+   "options": [],
+   "answer": "79",
+   "solution": "Cộng khối lượng tính theo kg với hai lần số hộp được số suất, tối đa $53+26=79$. Chọn sáu hộp nhỏ và bảy hộp lớn đạt giới hạn.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hình chiếu",
+   "skill": "Hình chiếu",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm $P(-8;6;15)$ có hình chiếu vuông góc $H$ trên trục tung. Tính $PH$.",
+   "options": [],
+   "answer": "17",
+   "solution": "Hình chiếu là $H(0;6;0)$. Khoảng cách là $\\sqrt{64+225}=17$.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Hiệu tọa độ",
+   "skill": "Hiệu tọa độ",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $A(4;-2;7)$ và $B(-3;1;5)$, tìm tổng tọa độ vectơ từ $B$ đến $A$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Lấy tọa độ cuối trừ tọa độ đầu được $(7;-3;2)$. Tổng là $6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tâm đối xứng",
+   "skill": "Tâm đối xứng",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tâm đối xứng của đồ thị $y=(7x-1)/(x+5)$ có tọa độ $(a;b)$. Tính $2a-b$.",
+   "options": [],
+   "answer": "-17",
+   "solution": "Hai tiệm cận là $x=-5$ và $y=7$. Giao điểm là tâm nên $2a-b=-10-7=-17$.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng biến thiên ghép nhóm",
+   "skill": "Khoảng biến thiên ghép nhóm",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Độ dài theo cm thuộc bốn nhóm $[32;39),[39;46),[46;53),[53;60)$ với tần số $5,0,13,4$. Tìm khoảng biến thiên của mẫu ghép nhóm theo cm.",
+   "options": [],
+   "answer": "28",
+   "solution": "Nhóm trống ở giữa không ảnh hưởng hai đầu. Khoảng biến thiên là $60-32=28$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Giao với tiệm cận",
+   "skill": "Giao với tiệm cận",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tiệm cận xiên của đồ thị $y=(2x^2-11x+21)/(x-3)$ cắt đường thẳng $x=8$ tại tung độ bao nhiêu?",
+   "options": [],
+   "answer": "11",
+   "solution": "Chia được $y=2x-5+6/(x-3)$. Thay $8$ vào tiệm cận được $16-5=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Khoảng giảm",
+   "skill": "Khoảng giảm",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $f'(x)=(x+6)(x-4)$. Có bao nhiêu số nguyên thuộc khoảng nghịch biến mở cực đại của hàm số?",
+   "options": [],
+   "answer": "9",
+   "solution": "Đạo hàm âm trên $(-6;4)$. Từ $-5$ đến $3$ có chín số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Độ lệch chuẩn",
+   "skill": "Độ lệch chuẩn",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai nhóm $[10;20),[20;30)$ có tần số lần lượt là $3$ và $12$. Tính độ lệch chuẩn ghép nhóm bằng điểm giữa, chia cho tổng tần số khi tính phương sai.",
+   "options": [],
+   "answer": "4",
+   "solution": "Trung bình bằng $23$. Phương sai là $(3\\cdot64+12\\cdot4)/15=16$. Lấy căn được $4$.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Chênh lệch cực trị",
+   "skill": "Chênh lệch cực trị",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm hiệu giá trị cực đại trừ giá trị cực tiểu của $f(x)=x^3-12x+7$.",
+   "options": [],
+   "answer": "32",
+   "solution": "Đạo hàm $3(x^2-4)$ đổi dấu từ dương sang âm tại $-2$ và ngược lại tại $2$. Hiệu bằng $23-(-9)=32$.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Độ cao thiết bị",
+   "skill": "Độ cao thiết bị",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Độ cao của thiết bị bay tính theo mét là $h(t)=12+28t-2t^2$ trong $0\\le t\\le12$ giây. Tính độ cao lớn nhất theo mét.",
+   "options": [],
+   "answer": "110",
+   "solution": "Viết $h(t)=110-2(t-7)^2$. Tại giây thứ bảy đạt độ cao $110$ mét.",
+   "variant": false
+  },
+  {
+   "code": "nhdecb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Lợi nhuận",
+   "skill": "Lợi nhuận",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xưởng bán mỗi lô hàng với giá $85$ triệu đồng. Chi phí cho $x$ lô là $x^2+17x+96$ triệu đồng. Với tối đa $50$ lô, lợi nhuận lớn nhất là bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "1060",
+   "solution": "Lợi nhuận là $68x-x^2-96=1060-(x-34)^2$. Sản xuất $34$ lô đạt mức $1060$ triệu đồng.",
    "variant": false
   }
  ]
