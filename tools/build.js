@@ -1003,6 +1003,8 @@ function schoolPaperHead(code, doc, info) {
   return { authority, exam, sub, minutes, code: paperCode, file };
 }
 function schoolPaperDownload(dir, code, doc, info) {
+  const revised = require('./hki-downloads').link(code);
+  if (revised) return '<section class="box no-print" id="tai-de"><h2>Tải tài liệu</h2>' + revised + '</section>';
   const T = paperDownloadText.vi, h = schoolPaperHead(code, doc, info);
   const bank = pastPaperTrack ? relDir(dir, examTarget('vi', pastPaperTrack)) : '';
   const attr = (name, value) => value ? ' ' + name + '="' + esc(value) + '"' : '';
@@ -1075,7 +1077,7 @@ function schoolPapers() {
 function libraryPage(lang, bank) {
   const T = UI[lang], L = libraryText[lang], d = libraryDir(lang), alt = libraryDir(other(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
-    (lang === 'vi' ? schoolPaperLinks() : '') + renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
+    (lang === 'vi' ? '<p><a class="btn" href="/vi/on-hk1/tai-ve/">Tải đề cuối học kì I lớp 1–12 và hướng dẫn chấm · Word, PDF, ZIP</a></p>' + schoolPaperLinks() : '') + renderLibrary(lang, relDir(d, questionBankDir(lang)), questionBankText[lang].title,
       relDir(d, examTarget(lang, pastPaperTrack)), pastPaperTrack[lang], renderDropboxCollections(lang, d, 'library'), bank.papers);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(L.title), description: L.lead, body, wide: true, level: 'middle',
@@ -3604,6 +3606,7 @@ async function main() {
   urls.push({lang: 'vi', dir: 'ao-thuat-toan', altDir: null});
   urls.push(...require('./hn18/render').sitemap(OUT));
   stackLatePages('vi/on-hk1');
+  urls.push({lang:'vi', dir:require('./hki-downloads').build(OUT, ANALYTICS), altDir:null});
   for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap
   shareTagsForLatePages();
   writeSitemap();

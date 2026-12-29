@@ -306,7 +306,7 @@ function libraryCard(row, lang, period, titles) {
   return renderLibraryCard(row, lang, {
     titleId, title, titleLang, period, href: lookup, preview: primaryPreview,
     titlePreview: row.tep_pdf ? ' data-preview-hover' : '',
-    actions: onlineWorksheet ? '' : primary + (row.pdfOnly ? '' : solutionsAction),
+    actions: (lang === 'vi' ? require('./hki-downloads').link(row.ma) : '') + (onlineWorksheet ? '' : primary + (row.pdfOnly ? '' : solutionsAction)),
   });
 }
 
