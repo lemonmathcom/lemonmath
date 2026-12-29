@@ -32,6 +32,7 @@ def one(a):
         mm={}
         if bins:
             r=subprocess.run(['ruby','mt.rb',*bins.values()],capture_output=True,text=True,timeout=300)
+        else: r=None
             try: mm=json.loads(r.stdout)
             except Exception: mm={}
         out=[]
@@ -48,7 +49,7 @@ def one(a):
             if s: out.append('<p>'+''.join(s)+'</p>')
         h='<html><body>'+'\n'.join(out)+'</body></html>'
         md=subprocess.run(['pandoc','-f','html','-t','markdown-raw_html-native_divs-native_spans','--wrap=none'],input=h,capture_output=True,text=True,timeout=120).stdout
-        return p,{'md':md[:50000],'src':src,'ole':len(bins),'ok':sum(1 for v in mm.values() if v.startswith('<math'))}
+        return p,{'md':md[:50000],'src':src,'ole':len(bins),'ok':sum(1 for v in mm.values() if v.startswith('<math')),'e1':(list(mm.values())[:1] or [r.stderr[-300:] if bins else ''])[0][:300]}
     except Exception as e: return p,{'err':str(e)[:150]}
 with ThreadPoolExecutor(4) as ex:
     it=sorted(U.items(),key=lambda x:x[0].startswith('Lớp 10/B')) if N<len(U) else list(U.items())
