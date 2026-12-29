@@ -16,6 +16,18 @@
     "g11/exp-log-equations|Tìm tổng hai nghiệm bằng cách đưa phương trình mũ về bậc hai": "VD",
     "g11/exp-log-equations|Dùng phép đặt ẩn phụ khi số mũ có cả thuận và nghịch": "VD",
     "g11/exp-log-equations|Quy hai cơ số nghịch đảo về chung một cơ số rồi lọc nghiệm theo điều kiện": "VD",
-    "g11/exp-log-equations|Đổi cơ số để đưa phương trình lôgarit về bậc hai rồi lọc nghiệm": "VD"
+    "g11/exp-log-equations|Đổi cơ số để đưa phương trình lôgarit về bậc hai rồi lọc nghiệm": "VD",
+    "g11/derivative-definition|Hệ số góc tiếp tuyến song song với một cát tuyến": "TH",
+    "g11/derivative-definition|Tính độ thay đổi qua định nghĩa đạo hàm của một hàm phân thức": "TH",
+    "g11/derivative-definition|Tính thương sai phân bằng cách tách hiệu hai bình phương": "TH",
+    "g11/differentiation-rules|Tính hệ số góc tiếp tuyến bằng quy tắc đạo hàm thương": "TH",
+    "g11/differentiation-rules|Tìm hai tham số để tiếp tuyến tại một hoành độ nằm ngang": "VD",
+    "g11/differentiation-rules|Tính hệ số góc của tiếp tuyến bằng đạo hàm hàm hợp": "TH",
+    "g11/differentiation-rules|Dựng đạo hàm từ hai tiếp tuyến nằm ngang rồi tính hệ số góc khác": "VD",
+    "g11/second-derivative|Tính gia tốc từ tọa độ theo thời gian": "TH",
+    "g11/second-derivative|Khôi phục hệ số tọa độ từ vận tốc và gia tốc tại một thời điểm": "VD",
+    "g11/second-derivative|Tính độ chênh gia tốc tại hai thời điểm từ phương trình tọa độ": "TH",
+    "g11/second-derivative|Tìm độ dài khoảng thời gian gia tốc âm bằng đạo hàm cấp hai": "VD",
+    "g11/second-derivative|Tính đạo hàm cấp hai của tổng một hàm lượng giác và một đa thức": "TH"
   }
 }

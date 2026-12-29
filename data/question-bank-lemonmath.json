@@ -5586,6 +5586,2437 @@
         "key": "$S=\\left(0;\\dfrac{1}{4}\\right]\\cup[8;+\\infty)$",
         "expl": "Điều kiện $x>0$. Đặt $t=\\log_{2}x$, ta có $\\log_{2}(4x)=2+t$. Bất phương trình trở thành $t^{2}-t-6\\ge 0$, tức là $(t+2)(t-3)\\ge 0$, hay $t\\le -2$ hoặc $t\\ge 3$.\n\nVới $t\\le -2$: $\\log_{2}x\\le -2$, tức là $0<x\\le\\dfrac{1}{4}$. Với $t\\ge 3$: $x\\ge 8$.\n\nVậy tập nghiệm là $S=\\left(0;\\dfrac{1}{4}\\right]\\cup[8;+\\infty)$."
       }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 1,
+      "dang": "Định nghĩa đạo hàm tại một điểm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=f(x)$ xác định trên khoảng $(a;b)$ chứa $x_0$. Đạo hàm của $f$ tại $x_0$, nếu có, là giới hạn nào sau đây?",
+        "opts": [
+          "$\\displaystyle\\lim_{x\\to 0}\\dfrac{f(x)-f(x_0)}{x-x_0}$",
+          "$\\displaystyle\\lim_{x\\to x_0}\\dfrac{f(x)-f(x_0)}{x}$",
+          "$\\displaystyle\\lim_{x\\to x_0}\\dfrac{f(x)-f(x_0)}{x-x_0}$",
+          "$\\displaystyle\\lim_{x\\to x_0}\\dfrac{f(x)+f(x_0)}{x-x_0}$"
+        ],
+        "key": "C",
+        "expl": "Theo định nghĩa, $f'(x_0)=\\displaystyle\\lim_{x\\to x_0}\\dfrac{f(x)-f(x_0)}{x-x_0}$ nếu giới hạn này tồn tại và hữu hạn. Tử là độ thay đổi của hàm số, mẫu là độ thay đổi của biến, và $x$ dần tới $x_0$ chứ không dần tới $0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 2,
+      "dang": "Định nghĩa đạo hàm tại một điểm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\lim_{h\\to 0}\\dfrac{f(2+h)-f(2)}{h}=5$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$f'(2)=5$",
+          "$f'(h)=5$",
+          "$f(2)=5$",
+          "$f'(5)=2$"
+        ],
+        "key": "A",
+        "expl": "Đặt $x=2+h$ thì $x\\to 2$ khi $h\\to 0$, nên giới hạn đã cho chính là $\\displaystyle\\lim_{x\\to 2}\\dfrac{f(x)-f(2)}{x-2}=f'(2)$. Vậy $f'(2)=5$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 3,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=f(x)$ có đạo hàm tại $x_0$ và $y_0=f(x_0)$. Phương trình tiếp tuyến của đồ thị hàm số tại điểm $M(x_0;y_0)$ là",
+        "opts": [
+          "$y=f'(x_0)(x-x_0)-y_0$",
+          "$y=f'(x_0)(x-x_0)+y_0$",
+          "$y=f'(x_0)(x+x_0)+y_0$",
+          "$y=f'(x)(x-x_0)+y_0$"
+        ],
+        "key": "B",
+        "expl": "Tiếp tuyến đi qua $M(x_0;y_0)$ và có hệ số góc $f'(x_0)$, nên có phương trình $y-y_0=f'(x_0)(x-x_0)$, tức là $y=f'(x_0)(x-x_0)+y_0$. Hệ số góc là một số $f'(x_0)$, không phải biểu thức $f'(x)$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 4,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động thẳng có phương trình $s=s(t)$. Vận tốc tức thời của vật tại thời điểm $t_0$ là",
+        "opts": [
+          "$\\dfrac{s(t_0)}{t_0}$",
+          "$s(t_0)$",
+          "$s''(t_0)$",
+          "$s'(t_0)$"
+        ],
+        "key": "D",
+        "expl": "Vận tốc tức thời là giới hạn của vận tốc trung bình $\\dfrac{s(t)-s(t_0)}{t-t_0}$ khi $t\\to t_0$, tức là $v(t_0)=s'(t_0)$. Còn $s''(t_0)$ là gia tốc tức thời."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 5,
+      "dang": "Đạo hàm và tính liên tục",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Khẳng định nào sau đây đúng?",
+        "opts": [
+          "Hàm số liên tục tại $x_0$ khi và chỉ khi hàm số có đạo hàm tại $x_0$.",
+          "Nếu hàm số liên tục tại $x_0$ thì hàm số có đạo hàm tại $x_0$.",
+          "Nếu hàm số không có đạo hàm tại $x_0$ thì hàm số không liên tục tại $x_0$.",
+          "Nếu hàm số có đạo hàm tại $x_0$ thì hàm số liên tục tại $x_0$."
+        ],
+        "key": "D",
+        "expl": "Có đạo hàm tại $x_0$ thì liên tục tại $x_0$. Chiều ngược lại sai: $f(x)=|x|$ liên tục tại $0$ nhưng không có đạo hàm tại $0$, nên ba khẳng định còn lại đều sai."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 6,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=f(x)$ có $f'(1)=3$. Hệ số góc của tiếp tuyến của đồ thị hàm số tại điểm có hoành độ $1$ là",
+        "opts": [
+          "$-3$",
+          "$1$",
+          "$3$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "C",
+        "expl": "Hệ số góc của tiếp tuyến tại điểm có hoành độ $x_0$ bằng $f'(x_0)$, ở đây là $f'(1)=3$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 7,
+      "dang": "Tính đạo hàm bằng định nghĩa",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Dùng định nghĩa, đạo hàm của hàm số $f(x)=x^{2}$ tại $x_0=3$ bằng",
+        "opts": [
+          "$6$",
+          "$0$",
+          "$9$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "Ta có $\\dfrac{f(x)-f(3)}{x-3}=\\dfrac{x^{2}-9}{x-3}=x+3$ với $x\\ne 3$. Khi $x\\to 3$, biểu thức dần tới $6$. Vậy $f'(3)=6$; số $9$ là $f(3)$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 8,
+      "dang": "Tính đạo hàm bằng định nghĩa",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $f(x)=\\sqrt{x}$. Giá trị của $\\displaystyle\\lim_{x\\to 4}\\dfrac{f(x)-2}{x-4}$ bằng",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{4}$",
+          "$2$",
+          "$4$"
+        ],
+        "key": "B",
+        "expl": "Nhân cả tử và mẫu với $\\sqrt{x}+2$: $\\dfrac{\\sqrt{x}-2}{x-4}=\\dfrac{1}{\\sqrt{x}+2}$. Khi $x\\to 4$, giá trị dần tới $\\dfrac{1}{2+2}=\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 9,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một vật rơi tự do có quãng đường rơi được sau $t$ giây là $s(t)=4{,}9t^{2}$ (mét). Vận tốc tức thời của vật tại thời điểm $t=3$ giây là",
+        "opts": [
+          "$44{,}1$ m/s",
+          "$9{,}8$ m/s",
+          "$29{,}4$ m/s",
+          "$14{,}7$ m/s"
+        ],
+        "key": "C",
+        "expl": "$v(t)=s'(t)=9{,}8t$, nên $v(3)=29{,}4$ m/s. Số $44{,}1$ là quãng đường $s(3)$, còn $14{,}7$ là vận tốc trung bình trong $3$ giây đầu."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 10,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị hàm số $y=\\dfrac{1}{x}$ tại điểm có hoành độ $2$ có phương trình là",
+        "opts": [
+          "$y=-\\dfrac{1}{2}x+\\dfrac{3}{2}$",
+          "$y=-\\dfrac{1}{4}x+1$",
+          "$y=-\\dfrac{1}{4}x$",
+          "$y=\\dfrac{1}{4}x$"
+        ],
+        "key": "B",
+        "expl": "Ta có $y(2)=\\dfrac{1}{2}$ và $y'=-\\dfrac{1}{x^{2}}$ nên $y'(2)=-\\dfrac{1}{4}$. Tiếp tuyến: $y=-\\dfrac{1}{4}(x-2)+\\dfrac{1}{2}=-\\dfrac{1}{4}x+1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 11,
+      "dang": "Định nghĩa đạo hàm tại một điểm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ có $f'(1)=2$. Giá trị của $\\displaystyle\\lim_{x\\to 1}\\dfrac{f(x)-f(1)}{x^{2}-1}$ bằng",
+        "opts": [
+          "$4$",
+          "$\\dfrac{1}{2}$",
+          "$2$",
+          "$1$"
+        ],
+        "key": "D",
+        "expl": "Viết $\\dfrac{f(x)-f(1)}{x^{2}-1}=\\dfrac{f(x)-f(1)}{x-1}\\cdot\\dfrac{1}{x+1}$. Khi $x\\to 1$, thừa số thứ nhất dần tới $f'(1)=2$, thừa số thứ hai dần tới $\\dfrac{1}{2}$, nên giới hạn bằng $1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 12,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Các tiếp tuyến của đồ thị hàm số $y=x^{3}-3x+2$ song song với đường thẳng $y=9x+1$ là",
+        "opts": [
+          "$y=9x-14$ và $y=9x+18$",
+          "chỉ có $y=9x+18$",
+          "$y=9x+14$ và $y=9x-18$",
+          "chỉ có $y=9x-14$"
+        ],
+        "key": "A",
+        "expl": "Ta cần $y'=3x^{2}-3=9$, tức là $x=\\pm 2$. Tại $x=2$: $y=4$, tiếp tuyến $y=9(x-2)+4=9x-14$. Tại $x=-2$: $y=0$, tiếp tuyến $y=9(x+2)=9x+18$. Cả hai đều khác đường thẳng $y=9x+1$ nên đều thoả mãn."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 13,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của parabol $y=x^{2}$ vuông góc với đường thẳng $y=-\\dfrac{1}{4}x+3$ tại điểm nào sau đây?",
+        "opts": [
+          "$(2;4)$",
+          "$(4;16)$",
+          "$(-2;4)$",
+          "$\\left(-\\dfrac{1}{8};\\dfrac{1}{64}\\right)$"
+        ],
+        "key": "A",
+        "expl": "Hai đường thẳng vuông góc khi tích hệ số góc bằng $-1$, nên tiếp tuyến có hệ số góc $4$. Từ $y'=2x=4$ được $x=2$, $y=4$. Điểm $\\left(-\\frac{1}{8};\\frac{1}{64}\\right)$ cho tiếp tuyến song song chứ không vuông góc."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 14,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Các tiếp tuyến của parabol $y=x^{2}$ đi qua điểm $A(0;-1)$ có tiếp điểm với hoành độ là",
+        "opts": [
+          "chỉ $x=1$",
+          "$x=1$ và $x=-1$",
+          "$x=0$",
+          "$x=2$ và $x=-2$"
+        ],
+        "key": "B",
+        "expl": "Tiếp tuyến tại điểm có hoành độ $a$ là $y=2a(x-a)+a^{2}=2ax-a^{2}$. Đường này đi qua $A(0;-1)$ khi $-a^{2}=-1$, tức là $a=\\pm 1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 15,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một quả bóng được ném thẳng đứng lên cao, độ cao sau $t$ giây là $h(t)=2+15t-5t^{2}$ (mét). Chọn chiều dương hướng lên. Vận tốc của quả bóng ngay lúc chạm đất gần nhất với số nào?",
+        "opts": [
+          "$-15{,}00$ m/s",
+          "$0$ m/s",
+          "$-16{,}28$ m/s",
+          "$-31{,}28$ m/s"
+        ],
+        "key": "C",
+        "expl": "Bóng chạm đất khi $2+15t-5t^{2}=0$, nghiệm dương là $t=\\dfrac{15+\\sqrt{265}}{10}\\approx 3{,}128$ giây. Vận tốc $v(t)=h'(t)=15-10t\\approx -16{,}28$ m/s; dấu âm cho biết bóng đang rơi xuống."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 16,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một quả bóng được ném lên có độ cao sau $t$ giây là $h(t)=1+20t-5t^{2}$ (mét). Khi vận tốc của quả bóng bằng $0$ thì quả bóng ở độ cao",
+        "opts": [
+          "$41$ m",
+          "$20$ m",
+          "$1$ m",
+          "$21$ m"
+        ],
+        "key": "D",
+        "expl": "$v(t)=h'(t)=20-10t=0$ khi $t=2$. Khi đó $h(2)=1+40-20=21$ m, đây cũng là độ cao lớn nhất của quả bóng."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 17,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị hàm số $y=x^{3}$ tại điểm $M(1;1)$ cắt đồ thị tại một điểm thứ hai $N$. Hoành độ của $N$ là",
+        "opts": [
+          "$2$",
+          "$-2$",
+          "$0$",
+          "$-1$"
+        ],
+        "key": "B",
+        "expl": "Tiếp tuyến tại $M$ là $y=3(x-1)+1=3x-2$. Hoành độ giao điểm thoả mãn $x^{3}-3x+2=0$, tức là $(x-1)^{2}(x+2)=0$. Nghiệm kép $x=1$ ứng với tiếp điểm $M$, nên $N$ có hoành độ $-2$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 18,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của parabol $y=x^{2}-2x$ tại điểm có hoành độ $3$ cắt trục $Ox$, $Oy$ lần lượt tại $A$, $B$. Diện tích tam giác $OAB$ bằng",
+        "opts": [
+          "$\\dfrac{81}{4}$",
+          "$\\dfrac{27}{8}$",
+          "$\\dfrac{9}{8}$",
+          "$\\dfrac{81}{8}$"
+        ],
+        "key": "D",
+        "expl": "$y(3)=3$ và $y'=2x-2$ nên $y'(3)=4$. Tiếp tuyến là $y=4(x-3)+3=4x-9$, cắt $Ox$ tại $A\\left(\\frac{9}{4};0\\right)$ và cắt $Oy$ tại $B(0;-9)$. Diện tích tam giác $OAB$ là $\\dfrac{1}{2}\\cdot\\dfrac{9}{4}\\cdot 9=\\dfrac{81}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 19,
+      "dang": "Định nghĩa đạo hàm tại một điểm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ có $f'(2)=3$. Giá trị của $\\displaystyle\\lim_{h\\to 0}\\dfrac{f(2+3h)-f(2)}{h}$ bằng",
+        "opts": [
+          "$3$",
+          "$1$",
+          "$9$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "Viết $\\dfrac{f(2+3h)-f(2)}{h}=3\\cdot\\dfrac{f(2+3h)-f(2)}{3h}$. Đặt $k=3h$ thì $k\\to 0$ khi $h\\to 0$, nên phân số thứ hai dần tới $f'(2)=3$. Giới hạn bằng $3\\cdot 3=9$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 20,
+      "dang": "Đạo hàm và tính liên tục",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\begin{cases}x^{2}&\\text{khi }x\\le 1\\\\2x-1&\\text{khi }x>1.\\end{cases}$ Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$f$ có đạo hàm tại $x=1$ và $f'(1)=2$.",
+          "$f$ có đạo hàm tại $x=1$ và $f'(1)=1$.",
+          "$f$ liên tục nhưng không có đạo hàm tại $x=1$.",
+          "$f$ không liên tục tại $x=1$."
+        ],
+        "key": "A",
+        "expl": "Hai vế đều cho giá trị $1$ tại $x=1$ nên $f$ liên tục tại $1$. Bên trái: $\\dfrac{x^{2}-1}{x-1}=x+1\\to 2$. Bên phải: $\\dfrac{2x-1-1}{x-1}=2$. Hai giới hạn một bên bằng nhau nên $f'(1)=2$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 21,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị hàm số $y=\\dfrac{1}{x}$ tại một điểm có hoành độ $a>0$ cắt trục $Ox$, $Oy$ lần lượt tại $A$, $B$. Diện tích tam giác $OAB$ bằng",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$\\dfrac{2}{a}$",
+          "$2a$"
+        ],
+        "key": "B",
+        "expl": "Ta có $y'(a)=-\\dfrac{1}{a^{2}}$, tiếp tuyến là $y=-\\dfrac{1}{a^{2}}(x-a)+\\dfrac{1}{a}=-\\dfrac{x}{a^{2}}+\\dfrac{2}{a}$. Nó cắt $Ox$ tại $A(2a;0)$ và cắt $Oy$ tại $B\\left(0;\\frac{2}{a}\\right)$. Diện tích là $\\dfrac{1}{2}\\cdot 2a\\cdot\\dfrac{2}{a}=2$, không phụ thuộc vào $a$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 22,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu tiếp tuyến của đồ thị hàm số $y=x^{3}-3x^{2}+2$ đi qua điểm $A(0;2)$?",
+        "opts": [
+          "$3$",
+          "$0$",
+          "$2$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "Tiếp tuyến tại điểm có hoành độ $a$: $y=(3a^{2}-6a)(x-a)+a^{3}-3a^{2}+2$. Thay $x=0$, $y=2$: $0=-3a^{3}+6a^{2}+a^{3}-3a^{2}=a^{2}(3-2a)$, nên $a=0$ hoặc $a=\\dfrac{3}{2}$. Hai giá trị cho hai hệ số góc khác nhau ($0$ và $-\\frac{9}{4}$), vậy có $2$ tiếp tuyến."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 23,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động thẳng có toạ độ $s(t)=t^{3}-9t^{2}+15t$ (mét), $t$ tính bằng giây. Tổng quãng đường chất điểm đi được trong $6$ giây đầu là",
+        "opts": [
+          "$39$ m",
+          "$32$ m",
+          "$18$ m",
+          "$46$ m"
+        ],
+        "key": "D",
+        "expl": "$v(t)=3t^{2}-18t+15=3(t-1)(t-5)$, chất điểm đổi chiều tại $t=1$ và $t=5$. Ta có $s(0)=0$, $s(1)=7$, $s(5)=-25$, $s(6)=-18$. Quãng đường là $7+|{-25}-7|+|{-18}-(-25)|=7+32+7=46$ m. Số $18$ chỉ là độ dời $|s(6)-s(0)|$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 24,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của parabol $y=x^{2}$ tại hai điểm $A(a;a^{2})$ và $B(b;b^{2})$ vuông góc với nhau. Giao điểm của hai tiếp tuyến đó luôn nằm trên đường thẳng",
+        "opts": [
+          "$y=-\\dfrac{1}{4}$",
+          "$y=\\dfrac{1}{4}$",
+          "$y=-1$",
+          "$x=0$"
+        ],
+        "key": "A",
+        "expl": "Hai tiếp tuyến là $y=2ax-a^{2}$ và $y=2bx-b^{2}$, cắt nhau tại điểm có $x=\\dfrac{a+b}{2}$, $y=ab$. Vuông góc nên $2a\\cdot 2b=-1$, tức là $ab=-\\dfrac{1}{4}$. Vậy giao điểm luôn nằm trên đường thẳng $y=-\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 25,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{2}-4x+3$ có đồ thị $(P)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=2x-4$.",
+          "Tiếp tuyến của $(P)$ tại điểm có hoành độ $3$ có hệ số góc bằng $2$.",
+          "Tiếp tuyến của $(P)$ tại đỉnh song song với trục hoành.",
+          "Có đúng một tiếp tuyến của $(P)$ đi qua điểm $A(2;-2)$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng: $f'(3)=2$. c) Đúng: đỉnh có hoành độ $2$ và $f'(2)=0$. d) Sai: tiếp tuyến tại điểm có hoành độ $a$ đi qua $A$ khi $-2=(2a-4)(2-a)+a^{2}-4a+3$, tức là $a^{2}-4a+3=0$, nên $a=1$ hoặc $a=3$; có hai tiếp tuyến."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 26,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chiếc xe chạy thử trên đường thẳng, quãng đường đi được sau $t$ giây là $s(t)=t^{2}+2t$ (mét). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau $3$ giây xe đi được $15$ m.",
+          "Vận tốc trung bình của xe trong khoảng thời gian từ $t=1$ đến $t=3$ là $6$ m/s.",
+          "Vận tốc tức thời của xe tại $t=2$ là $8$ m/s.",
+          "Xe đạt vận tốc $20$ m/s sau đúng $10$ giây."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $s(3)=9+6=15$. b) Đúng: $\\dfrac{s(3)-s(1)}{3-1}=\\dfrac{15-3}{2}=6$. c) Sai: $v(t)=s'(t)=2t+2$ nên $v(2)=6$ m/s. d) Sai: $2t+2=20$ khi $t=9$ giây."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 27,
+      "dang": "Tính đạo hàm bằng định nghĩa",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\sqrt{x}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(4)=\\dfrac{1}{2}$.",
+          "Hàm số $f$ xác định trên $[0;+\\infty)$.",
+          "Với $x_0>0$ và $x\\ne x_0$, $x\\ge 0$ ta có $\\dfrac{f(x)-f(x_0)}{x-x_0}=\\dfrac{1}{\\sqrt{x}+\\sqrt{x_0}}$.",
+          "Hàm số $f$ không có đạo hàm tại $x=0$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $f'(x)=\\dfrac{1}{2\\sqrt{x}}$ nên $f'(4)=\\dfrac{1}{4}$. b) Đúng. c) Đúng: nhân tử và mẫu với $\\sqrt{x}+\\sqrt{x_0}$. d) Đúng: $\\dfrac{f(x)-f(0)}{x-0}=\\dfrac{1}{\\sqrt{x}}$ tăng không giới hạn khi $x\\to 0^{+}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 28,
+      "dang": "Đạo hàm và tính liên tục",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=|x-2|$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f$ liên tục tại $x=2$.",
+          "$\\displaystyle\\lim_{x\\to 2^{+}}\\dfrac{f(x)-f(2)}{x-2}=1$.",
+          "$f$ có đạo hàm tại $x=2$.",
+          "$f'(0)=1$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $\\displaystyle\\lim_{x\\to 2}|x-2|=0=f(2)$. b) Đúng: với $x>2$ thì $\\dfrac{|x-2|}{x-2}=1$. c) Sai: giới hạn bên trái bằng $-1$, khác giới hạn bên phải. d) Sai: gần $x=0$ ta có $f(x)=2-x$ nên $f'(0)=-1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 29,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho đồ thị $(C):y=x^{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hệ số góc của tiếp tuyến của $(C)$ tại điểm có hoành độ $x_0$ là $3x_0^{2}$.",
+          "Tiếp tuyến của $(C)$ tại gốc toạ độ là trục hoành.",
+          "Có hai tiếp tuyến của $(C)$ có hệ số góc bằng $3$.",
+          "Mọi tiếp tuyến của $(C)$ đều có hệ số góc dương."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $y'=3x^{2}$. b) Đúng: tại $O$ hệ số góc bằng $0$, tiếp tuyến là $y=0$. c) Đúng: $3x_0^{2}=3$ khi $x_0=\\pm 1$, cho hai tiếp tuyến khác nhau $y=3x-2$ và $y=3x+2$. d) Sai: tiếp tuyến tại $O$ có hệ số góc $0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 30,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Nhiệt độ của một cốc trà để trong phòng sau $t$ phút được ước tính bởi $T(t)=90-4t+0{,}05t^{2}$ (độ C), với $0\\le t\\le 20$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lúc mới rót, trà có nhiệt độ $90$ độ C.",
+          "$T'(10)=-3$.",
+          "Tại phút thứ $10$, nhiệt độ trà đang tăng $3$ độ C mỗi phút.",
+          "Trong khoảng $0\\le t\\le 20$, nhiệt độ trà giảm và giảm chậm dần."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $T(0)=90$. b) Đúng: $T'(t)=-4+0{,}1t$ nên $T'(10)=-3$. c) Sai: đạo hàm âm nên nhiệt độ đang giảm $3$ độ C mỗi phút. d) Đúng: $T'(t)$ luôn âm trên đoạn này (từ $-4$ đến $-2$) và tăng dần về phía $0$, nên trà nguội chậm dần."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 31,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho parabol $(P):y=x^{2}+1$ và điểm $A(1;-2)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tiếp tuyến của $(P)$ tại điểm có hoành độ $a$ có phương trình $y=2ax-a^{2}+1$.",
+          "Chỉ có một tiếp tuyến của $(P)$ đi qua $A$.",
+          "Có một tiếp tuyến của $(P)$ đi qua $A$ với hệ số góc bằng $6$.",
+          "Các tiếp tuyến của $(P)$ đi qua $A$ vuông góc với nhau."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng: $y=2a(x-a)+a^{2}+1=2ax-a^{2}+1$. b) Sai: thay toạ độ $A$ được $-2=2a-a^{2}+1$, tức là $a^{2}-2a-3=0$, nên $a=3$ hoặc $a=-1$; có hai tiếp tuyến. c) Đúng: với $a=3$ hệ số góc là $6$. d) Sai: hai hệ số góc là $6$ và $-2$, tích bằng $-12\\ne -1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 32,
+      "dang": "Định nghĩa đạo hàm tại một điểm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f$ có đạo hàm tại $x=1$, với $f(1)=2$ và $f'(1)=4$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\displaystyle\\lim_{x\\to 1}\\dfrac{f(x)-2}{x-1}=4$.",
+          "$\\displaystyle\\lim_{x\\to 1}f(x)=2$.",
+          "$\\displaystyle\\lim_{h\\to 0}\\dfrac{f(1+2h)-f(1)}{h}=2$.",
+          "Tiếp tuyến của đồ thị tại điểm có hoành độ $1$ là $y=4x-2$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng theo định nghĩa đạo hàm. b) Đúng: có đạo hàm tại $1$ thì liên tục tại $1$. c) Sai: giới hạn bằng $2f'(1)=8$. d) Đúng: $y=4(x-1)+2=4x-2$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 33,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động thẳng có phương trình $s(t)=t^{3}+2t$ (mét), $t$ tính bằng giây. Tính vận tốc tức thời của vật tại thời điểm $t=3$ (đơn vị m/s).",
+        "opts": [],
+        "key": "29",
+        "expl": "$v(t)=s'(t)=3t^{2}+2$, nên $v(3)=27+2=29$ m/s."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 34,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính hệ số góc của tiếp tuyến của đồ thị hàm số $y=\\sqrt{x}$ tại điểm có hoành độ $9$. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "0,17",
+        "expl": "$y'=\\dfrac{1}{2\\sqrt{x}}$ nên $y'(9)=\\dfrac{1}{6}\\approx 0{,}17$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 35,
+      "dang": "Định nghĩa đạo hàm tại một điểm",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $f(x)=x^{2}+x$. Tính $\\displaystyle\\lim_{x\\to 2}\\dfrac{f(x)-f(2)}{x-2}$.",
+        "opts": [],
+        "key": "5",
+        "expl": "Giới hạn này là $f'(2)$. Cũng có thể tính trực tiếp: $\\dfrac{x^{2}+x-6}{x-2}=x+3\\to 5$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 36,
+      "dang": "Tiếp tuyến thoả mãn điều kiện cho trước",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của parabol $y=x^{2}-3x+4$ song song với đường thẳng $y=x+5$ có phương trình $y=ax+b$. Tính $a+b$.",
+        "opts": [],
+        "key": "1",
+        "expl": "Cần $y'=2x-3=1$, nên $x=2$ và $y=2$. Tiếp tuyến là $y=(x-2)+2=x$, khác đường thẳng $y=x+5$. Vậy $a=1$, $b=0$ và $a+b=1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 37,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị hàm số $y=x^{3}-2x$ tại điểm có hoành độ $2$ cắt trục hoành tại điểm có hoành độ bằng bao nhiêu?",
+        "opts": [],
+        "key": "1,6",
+        "expl": "$y(2)=4$ và $y'=3x^{2}-2$ nên $y'(2)=10$. Tiếp tuyến $y=10(x-2)+4$ cắt trục hoành khi $10(x-2)=-4$, tức là $x=1{,}6$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 38,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một quả bóng được ném thẳng đứng lên cao, độ cao sau $t$ giây là $h(t)=1{,}5+12t-4{,}9t^{2}$ (mét). Chọn chiều dương hướng lên. Tính vận tốc của quả bóng tại thời điểm $t=2$ giây (đơn vị m/s).",
+        "opts": [],
+        "key": "-7,6",
+        "expl": "$v(t)=h'(t)=12-9{,}8t$, nên $v(2)=12-19{,}6=-7{,}6$ m/s. Dấu âm cho biết lúc đó bóng đang rơi xuống."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 39,
+      "dang": "Hệ số góc và phương trình tiếp tuyến",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hai tiếp tuyến của parabol $y=x^{2}$ tại $A(-1;1)$ và $B(3;9)$ cắt nhau tại $M$. Tính diện tích tam giác $MAB$.",
+        "opts": [],
+        "key": "16",
+        "expl": "Tiếp tuyến tại $A$: $y=-2x-1$; tại $B$: $y=6x-9$. Chúng cắt nhau tại $M(1;-3)$. Với $\\overrightarrow{AB}=(4;8)$ và $\\overrightarrow{AM}=(2;-4)$, diện tích là $\\dfrac{1}{2}\\left|4\\cdot(-4)-8\\cdot 2\\right|=16$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 40,
+      "dang": "Tính đạo hàm bằng định nghĩa",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Dùng định nghĩa, tính đạo hàm của hàm số $f(x)=x^{2}-3x$ tại $x_0=2$. Từ đó viết phương trình tiếp tuyến của đồ thị hàm số tại điểm có hoành độ $2$.",
+        "opts": [],
+        "key": "$f'(2)=1$; tiếp tuyến $y=x-4$",
+        "expl": "Ta có $f(2)=-2$. Với $x\\ne 2$: $\\dfrac{f(x)-f(2)}{x-2}=\\dfrac{x^{2}-3x+2}{x-2}=\\dfrac{(x-1)(x-2)}{x-2}=x-1$. Khi $x\\to 2$, biểu thức dần tới $1$, nên $f'(2)=1$.\n\nTiếp tuyến tại $M(2;-2)$ có hệ số góc $1$: $y=1\\cdot(x-2)-2=x-4$."
+      }
+    },
+    {
+      "pack": "lm11-daohamdn",
+      "lesson": "g11/derivative-definition",
+      "no": 41,
+      "dang": "Vận tốc tức thời và tốc độ thay đổi",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một quả bóng được ném thẳng đứng từ độ cao $2$ m, độ cao sau $t$ giây là $h(t)=2+14t-4{,}9t^{2}$ (mét).\n\na) Tính vận tốc tức thời của quả bóng tại thời điểm $t=1$ giây.\n\nb) Sau bao lâu thì quả bóng lên đến điểm cao nhất? Tính độ cao lớn nhất đó.",
+        "opts": [],
+        "key": "a) $4{,}2$ m/s. b) Sau $\\dfrac{10}{7}\\approx 1{,}43$ giây, độ cao lớn nhất là $12$ m.",
+        "expl": "a) $v(t)=h'(t)=14-9{,}8t$, nên $v(1)=4{,}2$ m/s.\n\nb) Bóng lên cao nhất khi vận tốc bằng $0$: $14-9{,}8t=0$, tức là $t=\\dfrac{14}{9{,}8}=\\dfrac{10}{7}\\approx 1{,}43$ giây. Khi đó $h\\left(\\frac{10}{7}\\right)=2+14\\cdot\\dfrac{10}{7}-4{,}9\\cdot\\dfrac{100}{49}=2+20-10=12$ m."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 1,
+      "dang": "Đạo hàm của hàm hợp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=(2x+1)^{5}$ là",
+        "opts": [
+          "$y'=5(2x+1)^{4}$",
+          "$y'=2(2x+1)^{4}$",
+          "$y'=10(2x+1)^{5}$",
+          "$y'=10(2x+1)^{4}$"
+        ],
+        "key": "D",
+        "expl": "Theo quy tắc hàm hợp, $\\left(u^{5}\\right)'=5u^{4}\\cdot u'$ với $u=2x+1$, $u'=2$. Vậy $y'=5(2x+1)^{4}\\cdot 2=10(2x+1)^{4}$. Đáp án $5(2x+1)^{4}$ quên nhân với $u'$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 2,
+      "dang": "Đạo hàm của hàm hợp",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=\\sqrt{x^{2}+1}$ là",
+        "opts": [
+          "$y'=\\dfrac{x}{\\sqrt{x^{2}+1}}$",
+          "$y'=\\dfrac{x}{2\\sqrt{x^{2}+1}}$",
+          "$y'=\\dfrac{2x}{\\sqrt{x^{2}+1}}$",
+          "$y'=\\dfrac{1}{2\\sqrt{x^{2}+1}}$"
+        ],
+        "key": "A",
+        "expl": "$\\left(\\sqrt{u}\\right)'=\\dfrac{u'}{2\\sqrt{u}}$ với $u=x^{2}+1$, $u'=2x$. Vậy $y'=\\dfrac{2x}{2\\sqrt{x^{2}+1}}=\\dfrac{x}{\\sqrt{x^{2}+1}}$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 3,
+      "dang": "Đạo hàm của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=\\sin 3x$ là",
+        "opts": [
+          "$y'=-3\\cos 3x$",
+          "$y'=\\cos 3x$",
+          "$y'=3\\cos 3x$",
+          "$y'=-3\\sin 3x$"
+        ],
+        "key": "C",
+        "expl": "$(\\sin u)'=u'\\cos u$ với $u=3x$, nên $y'=3\\cos 3x$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 4,
+      "dang": "Đạo hàm của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=\\cos^{2}x$ là",
+        "opts": [
+          "$y'=-2\\sin x$",
+          "$y'=-\\sin 2x$",
+          "$y'=\\sin 2x$",
+          "$y'=2\\cos x$"
+        ],
+        "key": "B",
+        "expl": "$y'=2\\cos x\\cdot(\\cos x)'=2\\cos x\\cdot(-\\sin x)=-2\\sin x\\cos x=-\\sin 2x$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 5,
+      "dang": "Đạo hàm của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=e^{2x+1}$ là",
+        "opts": [
+          "$y'=(2x+1)e^{2x}$",
+          "$y'=2xe^{2x+1}$",
+          "$y'=2e^{2x+1}$",
+          "$y'=e^{2x+1}$"
+        ],
+        "key": "C",
+        "expl": "$\\left(e^{u}\\right)'=u'e^{u}$ với $u=2x+1$, $u'=2$, nên $y'=2e^{2x+1}$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 6,
+      "dang": "Đạo hàm của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trên khoảng $\\left(\\dfrac{2}{3};+\\infty\\right)$, đạo hàm của hàm số $y=\\ln(3x-2)$ là",
+        "opts": [
+          "$y'=\\dfrac{3}{3x-2}$",
+          "$y'=3\\ln(3x-2)$",
+          "$y'=\\dfrac{3x}{3x-2}$",
+          "$y'=\\dfrac{1}{3x-2}$"
+        ],
+        "key": "A",
+        "expl": "$(\\ln u)'=\\dfrac{u'}{u}$ với $u=3x-2$, $u'=3$, nên $y'=\\dfrac{3}{3x-2}$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 7,
+      "dang": "Đạo hàm của tổng, hiệu, tích, thương",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{2}\\sqrt{x}$ với $x>0$. Giá trị $f'(4)$ bằng",
+        "opts": [
+          "$40$",
+          "$16$",
+          "$10$",
+          "$20$"
+        ],
+        "key": "D",
+        "expl": "Viết $f(x)=x^{\\frac{5}{2}}$, nên $f'(x)=\\dfrac{5}{2}x^{\\frac{3}{2}}$ và $f'(4)=\\dfrac{5}{2}\\cdot 8=20$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 8,
+      "dang": "Đạo hàm của hàm hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\left(x^{2}-x+1\\right)^{3}$. Giá trị $f'(2)$ bằng",
+        "opts": [
+          "$9$",
+          "$81$",
+          "$243$",
+          "$27$"
+        ],
+        "key": "B",
+        "expl": "$f'(x)=3\\left(x^{2}-x+1\\right)^{2}(2x-1)$. Tại $x=2$: $3\\cdot 3^{2}\\cdot 3=81$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 9,
+      "dang": "Đạo hàm của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=\\sin^{2}x+\\cos 2x$ là",
+        "opts": [
+          "$y'=-\\sin 2x$",
+          "$y'=\\sin 2x$",
+          "$y'=3\\sin 2x$",
+          "$y'=-3\\sin 2x$"
+        ],
+        "key": "A",
+        "expl": "$\\left(\\sin^{2}x\\right)'=2\\sin x\\cos x=\\sin 2x$ và $(\\cos 2x)'=-2\\sin 2x$. Cộng lại được $y'=\\sin 2x-2\\sin 2x=-\\sin 2x$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 10,
+      "dang": "Đạo hàm của hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\tan 2x$. Giá trị $f'\\left(\\dfrac{\\pi}{8}\\right)$ bằng",
+        "opts": [
+          "$1$",
+          "$4$",
+          "$2$",
+          "$8$"
+        ],
+        "key": "B",
+        "expl": "$f'(x)=\\dfrac{2}{\\cos^{2}2x}$. Tại $x=\\dfrac{\\pi}{8}$: $\\cos^{2}\\dfrac{\\pi}{4}=\\dfrac{1}{2}$, nên $f'\\left(\\dfrac{\\pi}{8}\\right)=4$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 11,
+      "dang": "Đạo hàm của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x\\ln x$ với $x>0$. Giá trị $f'(e)$ bằng",
+        "opts": [
+          "$e+1$",
+          "$e$",
+          "$2$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "Theo quy tắc đạo hàm của tích: $f'(x)=\\ln x+x\\cdot\\dfrac{1}{x}=\\ln x+1$. Vậy $f'(e)=1+1=2$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 12,
+      "dang": "Đạo hàm của hàm số mũ và lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đạo hàm của hàm số $y=\\log_{2}\\left(x^{2}+1\\right)$ là",
+        "opts": [
+          "$y'=\\dfrac{1}{\\left(x^{2}+1\\right)\\ln 2}$",
+          "$y'=\\dfrac{2x\\ln 2}{x^{2}+1}$",
+          "$y'=\\dfrac{2x}{x^{2}+1}$",
+          "$y'=\\dfrac{2x}{\\left(x^{2}+1\\right)\\ln 2}$"
+        ],
+        "key": "D",
+        "expl": "$\\left(\\log_{a}u\\right)'=\\dfrac{u'}{u\\ln a}$ với $u=x^{2}+1$, $u'=2x$, $a=2$. Vậy $y'=\\dfrac{2x}{\\left(x^{2}+1\\right)\\ln 2}$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 13,
+      "dang": "Tiếp tuyến dùng quy tắc tính đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị hàm số $y=\\dfrac{x+2}{x-1}$ tại giao điểm của đồ thị với trục tung có phương trình là",
+        "opts": [
+          "$y=-3x+2$",
+          "$y=3x-2$",
+          "$y=-3x-2$",
+          "$y=-x-2$"
+        ],
+        "key": "C",
+        "expl": "Giao điểm với trục tung là $(0;-2)$. Ta có $y'=\\dfrac{(x-1)-(x+2)}{(x-1)^{2}}=\\dfrac{-3}{(x-1)^{2}}$ nên $y'(0)=-3$. Tiếp tuyến: $y=-3x-2$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 14,
+      "dang": "Tốc độ thay đổi trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nồng độ một loại thuốc trong máu sau $t$ giờ được ước tính bởi $C(t)=5te^{-0{,}5t}$ (mg/l). Tại thời điểm $t=1$ giờ, nồng độ thuốc đang thay đổi với tốc độ gần nhất với số nào?",
+        "opts": [
+          "tăng $3{,}03$ mg/l mỗi giờ",
+          "tăng $0{,}76$ mg/l mỗi giờ",
+          "giảm $1{,}52$ mg/l mỗi giờ",
+          "tăng $1{,}52$ mg/l mỗi giờ"
+        ],
+        "key": "D",
+        "expl": "$C'(t)=5e^{-0{,}5t}+5t\\cdot(-0{,}5)e^{-0{,}5t}=5e^{-0{,}5t}(1-0{,}5t)$. Tại $t=1$: $C'(1)=2{,}5e^{-0{,}5}\\approx 1{,}52>0$, nên nồng độ đang tăng khoảng $1{,}52$ mg/l mỗi giờ. Số $3{,}03$ là nồng độ $C(1)$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 15,
+      "dang": "Tiếp tuyến dùng quy tắc tính đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu tiếp tuyến của đồ thị hàm số $y=\\dfrac{2x+1}{x-1}$ song song với đường thẳng $y=-3x+11$?",
+        "opts": [
+          "$3$",
+          "$1$",
+          "$2$",
+          "$0$"
+        ],
+        "key": "B",
+        "expl": "$y'=\\dfrac{-3}{(x-1)^{2}}=-3$ khi $x=0$ hoặc $x=2$. Tại $x=0$: tiếp tuyến $y=-3x-1$. Tại $x=2$: $y=5$, tiếp tuyến $y=-3(x-2)+5=-3x+11$, trùng với đường thẳng đã cho nên không gọi là song song. Vậy chỉ có $1$ tiếp tuyến."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 16,
+      "dang": "Đạo hàm của tổng, hiệu, tích, thương",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x(x-1)(x-2)(x-3)(x-4)(x-5)$. Giá trị $f'(0)$ bằng",
+        "opts": [
+          "$-120$",
+          "$120$",
+          "$-720$",
+          "$0$"
+        ],
+        "key": "A",
+        "expl": "Viết $f(x)=x\\cdot g(x)$ với $g(x)=(x-1)(x-2)(x-3)(x-4)(x-5)$. Khi đó $f'(x)=g(x)+x\\,g'(x)$, nên $f'(0)=g(0)=(-1)(-2)(-3)(-4)(-5)=-120$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 17,
+      "dang": "Tiếp tuyến dùng quy tắc tính đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ có đạo hàm trên $\\mathbb{R}$, $f(1)=2$ và $f'(1)=3$. Đặt $g(x)=f\\left(x^{2}\\right)$. Tiếp tuyến của đồ thị hàm số $y=g(x)$ tại điểm có hoành độ $1$ có phương trình là",
+        "opts": [
+          "$y=6x+4$",
+          "$y=3x-1$",
+          "$y=6x-4$",
+          "$y=12x-10$"
+        ],
+        "key": "C",
+        "expl": "$g(1)=f(1)=2$ và $g'(x)=2x\\,f'\\left(x^{2}\\right)$, nên $g'(1)=2\\cdot 3=6$. Tiếp tuyến: $y=6(x-1)+2=6x-4$. Đáp án $y=3x-1$ quên nhân với đạo hàm của $x^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 18,
+      "dang": "Đạo hàm của hàm hợp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\sqrt{x+\\sqrt{x+1}}$. Giá trị $f'(3)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{5}}{8}$",
+          "$\\dfrac{1}{2\\sqrt{5}}$",
+          "$\\dfrac{5}{8}$",
+          "$\\dfrac{\\sqrt{5}}{4}$"
+        ],
+        "key": "A",
+        "expl": "Với $u=x+\\sqrt{x+1}$ thì $u'=1+\\dfrac{1}{2\\sqrt{x+1}}$. Tại $x=3$: $u=5$, $u'=\\dfrac{5}{4}$. Vậy $f'(3)=\\dfrac{u'}{2\\sqrt{u}}=\\dfrac{5}{4\\cdot 2\\sqrt{5}}=\\dfrac{\\sqrt{5}}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 19,
+      "dang": "Đạo hàm của tổng, hiệu, tích, thương",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{x^{2}+1}{x-1}$ với $x\\ne 1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=\\dfrac{x^{2}-2x-1}{(x-1)^{2}}$.",
+          "$f'(0)=-1$.",
+          "Phương trình $f'(x)=0$ có hai nghiệm phân biệt.",
+          "Tiếp tuyến của đồ thị tại điểm có hoành độ $2$ là $y=-x+5$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $f'(x)=\\dfrac{2x(x-1)-\\left(x^{2}+1\\right)}{(x-1)^{2}}=\\dfrac{x^{2}-2x-1}{(x-1)^{2}}$. b) Đúng. c) Đúng: $x^{2}-2x-1=0$ có hai nghiệm $1\\pm\\sqrt{2}$, đều khác $1$. d) Sai: $f(2)=5$, $f'(2)=-1$, tiếp tuyến là $y=-(x-2)+5=-x+7$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 20,
+      "dang": "Đạo hàm của hàm số lượng giác",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\sin x+\\cos x$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=\\cos x-\\sin x$.",
+          "$f'\\left(\\dfrac{\\pi}{4}\\right)=0$.",
+          "$f'(\\pi)=1$.",
+          "$f'(x)=\\sqrt{2}\\cos\\left(x+\\dfrac{\\pi}{4}\\right)$ với mọi $x$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $\\cos\\dfrac{\\pi}{4}-\\sin\\dfrac{\\pi}{4}=0$. c) Sai: $f'(\\pi)=\\cos\\pi-\\sin\\pi=-1$. d) Đúng: $\\sqrt{2}\\cos\\left(x+\\dfrac{\\pi}{4}\\right)=\\sqrt{2}\\left(\\dfrac{\\sqrt{2}}{2}\\cos x-\\dfrac{\\sqrt{2}}{2}\\sin x\\right)=\\cos x-\\sin x$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 21,
+      "dang": "Đạo hàm của hàm số mũ và lôgarit",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=e^{x}(x-2)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=e^{x}(x-1)$.",
+          "$f'(1)=e$.",
+          "$f'(0)=-2$.",
+          "Tiếp tuyến của đồ thị tại điểm có hoành độ $0$ là $y=-x-2$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "a) Đúng: $f'(x)=e^{x}(x-2)+e^{x}=e^{x}(x-1)$. b) Sai: $f'(1)=0$. c) Sai: $f'(0)=-1$. d) Đúng: $f(0)=-2$ và $f'(0)=-1$ nên tiếp tuyến là $y=-x-2$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 22,
+      "dang": "Đạo hàm của hàm hợp",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=\\sqrt{4-x^{2}}$ với $-2<x<2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$y'=\\dfrac{-x}{\\sqrt{4-x^{2}}}$.",
+          "$y'(0)=0$.",
+          "$y'(1)=-\\dfrac{1}{\\sqrt{3}}$.",
+          "$y\\cdot y'=x$ với mọi $x\\in(-2;2)$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $y'=\\dfrac{-2x}{2\\sqrt{4-x^{2}}}$. b) Đúng. c) Đúng: $y'(1)=\\dfrac{-1}{\\sqrt{3}}$. d) Sai: $y\\cdot y'=-x$, nên $y\\cdot y'+x=0$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 23,
+      "dang": "Tốc độ thay đổi trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Lượng nước trong một bể sau $t$ phút là $V(t)=200+30t-t^{2}$ (lít), với $0\\le t\\le 20$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$V'(t)=30-t$.",
+          "Tại $t=10$, lượng nước trong bể đang tăng $10$ lít mỗi phút.",
+          "Tại $t=18$, lượng nước trong bể đang tăng.",
+          "Lượng nước trong bể lớn nhất tại thời điểm $t=15$, khi tốc độ thay đổi bằng $0$."
+        ],
+        "key": "SĐSĐ",
+        "expl": "a) Sai: $V'(t)=30-2t$. b) Đúng: $V'(10)=10$. c) Sai: $V'(18)=-6<0$, lượng nước đang giảm. d) Đúng: $V'(t)>0$ khi $t<15$ và $V'(t)<0$ khi $t>15$, nên lượng nước lớn nhất tại $t=15$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 24,
+      "dang": "Tiếp tuyến dùng quy tắc tính đạo hàm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=x^{3}-3x^{2}+2$ có đồ thị $(C)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$y'=3x^{2}-6x$.",
+          "Tiếp tuyến của $(C)$ tại điểm có hoành độ $1$ có hệ số góc bằng $3$.",
+          "Trong các tiếp tuyến của $(C)$, tiếp tuyến tại điểm có hoành độ $1$ có hệ số góc nhỏ nhất.",
+          "Có đúng một tiếp tuyến của $(C)$ song song với đường thẳng $y=-3x$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai: $y'(1)=-3$. c) Đúng: $y'=3(x-1)^{2}-3\\ge -3$, dấu bằng khi $x=1$. d) Đúng: $y'=-3$ chỉ tại $x=1$, tiếp tuyến là $y=-3x+3$, khác đường thẳng $y=-3x$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 25,
+      "dang": "Đạo hàm của tổng, hiệu, tích, thương",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x\\sin x$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=\\sin x+x\\cos x$.",
+          "$f'(0)=1$.",
+          "$f'(\\pi)=-\\pi$.",
+          "$f'\\left(\\dfrac{\\pi}{2}\\right)=\\dfrac{\\pi}{2}$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng theo quy tắc đạo hàm của tích. b) Sai: $f'(0)=0$. c) Đúng: $\\sin\\pi+\\pi\\cos\\pi=-\\pi$. d) Sai: $f'\\left(\\dfrac{\\pi}{2}\\right)=1+\\dfrac{\\pi}{2}\\cdot 0=1$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 26,
+      "dang": "Đạo hàm của tổng, hiệu, tích, thương",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=(x+1)\\left(x^{2}-2\\right)$. Tính $f'(2)$.",
+        "opts": [],
+        "key": "14",
+        "expl": "$f'(x)=\\left(x^{2}-2\\right)+(x+1)\\cdot 2x$. Tại $x=2$: $2+3\\cdot 4=14$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 27,
+      "dang": "Đạo hàm của hàm hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=(3x-5)^{4}$. Tính $f'(2)$.",
+        "opts": [],
+        "key": "12",
+        "expl": "$f'(x)=4(3x-5)^{3}\\cdot 3=12(3x-5)^{3}$, nên $f'(2)=12\\cdot 1=12$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 28,
+      "dang": "Đạo hàm của hàm số lượng giác",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=2\\sin x-\\cos 2x$. Tính $f'\\left(\\dfrac{\\pi}{6}\\right)$. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "3,46",
+        "expl": "$f'(x)=2\\cos x+2\\sin 2x$. Tại $x=\\dfrac{\\pi}{6}$: $2\\cdot\\dfrac{\\sqrt{3}}{2}+2\\cdot\\dfrac{\\sqrt{3}}{2}=2\\sqrt{3}\\approx 3{,}46$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 29,
+      "dang": "Đạo hàm của hàm số mũ và lôgarit",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\ln\\left(x^{2}+3\\right)$. Tính $f'(1)$.",
+        "opts": [],
+        "key": "0,5",
+        "expl": "$f'(x)=\\dfrac{2x}{x^{2}+3}$, nên $f'(1)=\\dfrac{2}{4}=0{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 30,
+      "dang": "Tiếp tuyến dùng quy tắc tính đạo hàm",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị hàm số $y=\\dfrac{x+3}{x+1}$ tại điểm có hoành độ $1$ cắt trục hoành tại điểm có hoành độ bằng bao nhiêu?",
+        "opts": [],
+        "key": "5",
+        "expl": "$y(1)=2$ và $y'=\\dfrac{-2}{(x+1)^{2}}$ nên $y'(1)=-\\dfrac{1}{2}$. Tiếp tuyến $y=-\\dfrac{1}{2}(x-1)+2$ cắt trục hoành khi $x-1=4$, tức là $x=5$."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 31,
+      "dang": "Tốc độ thay đổi trong thực tế",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nhiệt độ của một vật đang nguội dần sau $t$ phút là $T(t)=25+60e^{-0{,}1t}$ (độ C). Tại $t=10$, nhiệt độ của vật đang giảm bao nhiêu độ C mỗi phút? (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "2,21",
+        "expl": "$T'(t)=-6e^{-0{,}1t}$, nên $T'(10)=-6e^{-1}\\approx -2{,}21$. Vậy nhiệt độ đang giảm khoảng $2{,}21$ độ C mỗi phút."
+      }
+    },
+    {
+      "pack": "lm11-quytacdh",
+      "lesson": "g11/differentiation-rules",
+      "no": 32,
+      "dang": "Đạo hàm của tổng, hiệu, tích, thương",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=(x-1)(x-2)(x-3)(x-4)$. Tính $f'(4)-f'(1)$.",
+        "opts": [],
+        "key": "12",
+        "expl": "Tại một nghiệm của $f$, đạo hàm bằng tích các thừa số còn lại. Vì vậy $f'(4)=3\\cdot 2\\cdot 1=6$ và $f'(1)=(-1)(-2)(-3)=-6$. Hiệu bằng $6-(-6)=12$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 1,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đạo hàm cấp hai của hàm số $y=x^{4}$ là",
+        "opts": [
+          "$y''=4x^{3}$",
+          "$y''=24x$",
+          "$y''=12x^{2}$",
+          "$y''=12x^{3}$"
+        ],
+        "key": "C",
+        "expl": "$y'=4x^{3}$, đạo hàm thêm một lần nữa được $y''=12x^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 2,
+      "dang": "Gia tốc tức thời",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động thẳng có phương trình $s=s(t)$. Gia tốc tức thời của vật tại thời điểm $t_0$ là",
+        "opts": [
+          "$\\dfrac{s'(t_0)}{t_0}$",
+          "$s'(t_0)$",
+          "$s(t_0)$",
+          "$s''(t_0)$"
+        ],
+        "key": "D",
+        "expl": "Gia tốc là đạo hàm của vận tốc, mà vận tốc là $s'(t)$, nên gia tốc tức thời tại $t_0$ là $s''(t_0)$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 3,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=3x^{2}-5x+1$. Đạo hàm cấp hai $y''$ bằng",
+        "opts": [
+          "$6$",
+          "$0$",
+          "$6x-5$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$y'=6x-5$ và $y''=6$. Biểu thức $6x-5$ mới chỉ là đạo hàm cấp một."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 4,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đạo hàm cấp hai của hàm số $y=\\sin x$ là",
+        "opts": [
+          "$y''=\\sin x$",
+          "$y''=-\\sin x$",
+          "$y''=\\cos x$",
+          "$y''=-\\cos x$"
+        ],
+        "key": "B",
+        "expl": "$y'=\\cos x$ và $y''=-\\sin x$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 5,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{3}-2x^{2}+x$. Giá trị $f''(2)$ bằng",
+        "opts": [
+          "$8$",
+          "$4$",
+          "$5$",
+          "$12$"
+        ],
+        "key": "A",
+        "expl": "$f'(x)=3x^{2}-4x+1$, $f''(x)=6x-4$, nên $f''(2)=8$. Số $5$ là $f'(2)$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 6,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm cấp hai của hàm số $f(x)=\\dfrac{1}{x+1}$ là",
+        "opts": [
+          "$f''(x)=-\\dfrac{2}{(x+1)^{3}}$",
+          "$f''(x)=\\dfrac{1}{(x+1)^{3}}$",
+          "$f''(x)=-\\dfrac{1}{(x+1)^{2}}$",
+          "$f''(x)=\\dfrac{2}{(x+1)^{3}}$"
+        ],
+        "key": "D",
+        "expl": "$f'(x)=-(x+1)^{-2}$, nên $f''(x)=2(x+1)^{-3}=\\dfrac{2}{(x+1)^{3}}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 7,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm cấp hai của hàm số $f(x)=\\cos 2x$ là",
+        "opts": [
+          "$f''(x)=4\\cos 2x$",
+          "$f''(x)=-4\\cos 2x$",
+          "$f''(x)=-4\\sin 2x$",
+          "$f''(x)=-2\\cos 2x$"
+        ],
+        "key": "B",
+        "expl": "$f'(x)=-2\\sin 2x$ và $f''(x)=-2\\cdot 2\\cos 2x=-4\\cos 2x$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 8,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trên khoảng $(0;+\\infty)$, đạo hàm cấp hai của hàm số $f(x)=\\ln x$ là",
+        "opts": [
+          "$f''(x)=\\dfrac{1}{x^{2}}$",
+          "$f''(x)=\\dfrac{1}{x}$",
+          "$f''(x)=-\\dfrac{1}{x^{2}}$",
+          "$f''(x)=-\\dfrac{1}{x}$"
+        ],
+        "key": "C",
+        "expl": "$f'(x)=\\dfrac{1}{x}=x^{-1}$, nên $f''(x)=-x^{-2}=-\\dfrac{1}{x^{2}}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 9,
+      "dang": "Gia tốc tức thời",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động có phương trình $s(t)=t^{3}-3t^{2}+5t$ (mét), $t$ tính bằng giây. Gia tốc của chất điểm tại thời điểm $t=2$ là",
+        "opts": [
+          "$6$ m/s$^{2}$",
+          "$0$ m/s$^{2}$",
+          "$5$ m/s$^{2}$",
+          "$12$ m/s$^{2}$"
+        ],
+        "key": "A",
+        "expl": "$v(t)=3t^{2}-6t+5$ và $a(t)=6t-6$, nên $a(2)=6$ m/s$^{2}$. Số $5$ là vận tốc $v(2)$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 10,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động có vận tốc $v(t)=3t^{2}+2t$ (m/s), $t$ tính bằng giây. Gia tốc của chất điểm tại thời điểm $t=1$ là",
+        "opts": [
+          "$2$ m/s$^{2}$",
+          "$8$ m/s$^{2}$",
+          "$5$ m/s$^{2}$",
+          "$6$ m/s$^{2}$"
+        ],
+        "key": "B",
+        "expl": "Gia tốc là đạo hàm của vận tốc: $a(t)=v'(t)=6t+2$, nên $a(1)=8$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 11,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\sqrt{x}$. Giá trị $f''(4)$ bằng",
+        "opts": [
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{32}$",
+          "$-\\dfrac{1}{32}$",
+          "$-\\dfrac{1}{16}$"
+        ],
+        "key": "C",
+        "expl": "$f'(x)=\\dfrac{1}{2}x^{-\\frac{1}{2}}$, $f''(x)=-\\dfrac{1}{4}x^{-\\frac{3}{2}}$. Tại $x=4$: $-\\dfrac{1}{4}\\cdot\\dfrac{1}{8}=-\\dfrac{1}{32}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 12,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đạo hàm cấp hai của hàm số $f(x)=xe^{x}$ là",
+        "opts": [
+          "$f''(x)=xe^{x}$",
+          "$f''(x)=(2x+1)e^{x}$",
+          "$f''(x)=(x+1)e^{x}$",
+          "$f''(x)=(x+2)e^{x}$"
+        ],
+        "key": "D",
+        "expl": "$f'(x)=e^{x}+xe^{x}=(x+1)e^{x}$, rồi $f''(x)=e^{x}+(x+1)e^{x}=(x+2)e^{x}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 13,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $y=\\sin x$ thoả mãn hệ thức nào sau đây?",
+        "opts": [
+          "$y''+y=0$",
+          "$y''+y'=0$",
+          "$y''-y=0$",
+          "$y'+y=0$"
+        ],
+        "key": "A",
+        "expl": "$y'=\\cos x$, $y''=-\\sin x=-y$, nên $y''+y=0$ với mọi $x$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 14,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $y=e^{2x}$ thoả mãn hệ thức nào sau đây?",
+        "opts": [
+          "$y''-2y=0$",
+          "$y''-4y=0$",
+          "$y''-y'=0$",
+          "$y''+4y=0$"
+        ],
+        "key": "B",
+        "expl": "$y'=2e^{2x}$ và $y''=4e^{2x}=4y$, nên $y''-4y=0$. Còn $y''-y'=2e^{2x}\\ne 0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 15,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động có phương trình $s(t)=t^{3}-3t^{2}+4t$ (mét), $t\\ge 0$ tính bằng giây. Vận tốc nhỏ nhất của chất điểm là",
+        "opts": [
+          "$2$ m/s",
+          "$0$ m/s",
+          "$1$ m/s",
+          "$4$ m/s"
+        ],
+        "key": "C",
+        "expl": "$v(t)=3t^{2}-6t+4=3(t-1)^{2}+1\\ge 1$, dấu bằng khi $t=1$; đó cũng là lúc gia tốc $a(t)=6t-6$ bằng $0$. Vận tốc nhỏ nhất là $1$ m/s."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 16,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động có phương trình $s(t)=t^{3}-9t^{2}+24t$ (mét), $t\\ge 0$ tính bằng giây. Gia tốc của chất điểm tại thời điểm nó dừng lại lần đầu tiên là",
+        "opts": [
+          "$0$ m/s$^{2}$",
+          "$12$ m/s$^{2}$",
+          "$6$ m/s$^{2}$",
+          "$-6$ m/s$^{2}$"
+        ],
+        "key": "D",
+        "expl": "$v(t)=3t^{2}-18t+24=3(t-2)(t-4)$, chất điểm dừng lại lần đầu tại $t=2$. Gia tốc $a(t)=6t-18$, nên $a(2)=-6$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 17,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=(2x-1)^{5}$. Giá trị $f''(1)$ bằng",
+        "opts": [
+          "$160$",
+          "$80$",
+          "$20$",
+          "$40$"
+        ],
+        "key": "B",
+        "expl": "$f'(x)=10(2x-1)^{4}$, $f''(x)=80(2x-1)^{3}$, nên $f''(1)=80$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 18,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\sin^{2}x$. Giá trị $f''\\left(\\dfrac{\\pi}{4}\\right)$ bằng",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$0$",
+          "$-2$"
+        ],
+        "key": "C",
+        "expl": "$f'(x)=2\\sin x\\cos x=\\sin 2x$ và $f''(x)=2\\cos 2x$. Tại $x=\\dfrac{\\pi}{4}$: $2\\cos\\dfrac{\\pi}{2}=0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 19,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=x\\sin x$. Biểu thức $y''+y$ bằng",
+        "opts": [
+          "$-2\\sin x$",
+          "$2\\sin x$",
+          "$0$",
+          "$2\\cos x$"
+        ],
+        "key": "D",
+        "expl": "$y'=\\sin x+x\\cos x$, $y''=2\\cos x-x\\sin x$. Do đó $y''+y=2\\cos x$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 20,
+      "dang": "Gia tốc tức thời",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một vật dao động có li độ $x(t)=4\\cos(\\pi t)$ (cm), $t$ tính bằng giây. Gia tốc của vật tại thời điểm $t=\\dfrac{1}{3}$ giây là",
+        "opts": [
+          "$-2\\pi^{2}$ cm/s$^{2}$",
+          "$2\\pi^{2}$ cm/s$^{2}$",
+          "$-4\\pi^{2}$ cm/s$^{2}$",
+          "$-2\\pi$ cm/s$^{2}$"
+        ],
+        "key": "A",
+        "expl": "$x'(t)=-4\\pi\\sin(\\pi t)$, $x''(t)=-4\\pi^{2}\\cos(\\pi t)$. Tại $t=\\dfrac{1}{3}$: $-4\\pi^{2}\\cdot\\dfrac{1}{2}=-2\\pi^{2}$ cm/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 21,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{4}-4x^{3}+6x^{2}$. Tập nghiệm của bất phương trình $f''(x)>0$ là",
+        "opts": [
+          "$\\mathbb{R}\\setminus\\{1\\}$",
+          "$\\varnothing$",
+          "$(1;+\\infty)$",
+          "$\\mathbb{R}$"
+        ],
+        "key": "A",
+        "expl": "$f'(x)=4x^{3}-12x^{2}+12x$, $f''(x)=12x^{2}-24x+12=12(x-1)^{2}$. Biểu thức này dương với mọi $x\\ne 1$ và bằng $0$ tại $x=1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 22,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hai chất điểm chuyển động trên cùng một trục với toạ độ $s_1(t)=t^{3}-3t^{2}+t$ và $s_2(t)=t^{2}+5t$ (mét), $t\\ge 0$ tính bằng giây. Tại thời điểm hai chất điểm có cùng gia tốc, hiệu $v_2-v_1$ của vận tốc chất điểm thứ hai và chất điểm thứ nhất bằng",
+        "opts": [
+          "$6$ m/s",
+          "$\\dfrac{4}{3}$ m/s",
+          "$\\dfrac{23}{3}$ m/s",
+          "$\\dfrac{28}{3}$ m/s"
+        ],
+        "key": "D",
+        "expl": "$a_1(t)=6t-6$, $a_2(t)=2$. Cùng gia tốc khi $6t-6=2$, tức là $t=\\dfrac{4}{3}$. Khi đó $v_1=3t^{2}-6t+1=-\\dfrac{5}{3}$ và $v_2=2t+5=\\dfrac{23}{3}$, nên $v_2-v_1=\\dfrac{28}{3}$ m/s."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 23,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động thẳng có toạ độ $s(t)=t^{3}-9t^{2}+15t$ (mét), $t\\ge 0$ tính bằng giây. Chất điểm chuyển động chậm dần khi vận tốc và gia tốc trái dấu. Trong $6$ giây đầu, tổng thời gian chất điểm chuyển động chậm dần là",
+        "opts": [
+          "$2$ giây",
+          "$3$ giây",
+          "$4$ giây",
+          "$1$ giây"
+        ],
+        "key": "B",
+        "expl": "$v(t)=3(t-1)(t-5)$, $a(t)=6t-18$. Trên $[0;1)$: $v>0$, $a<0$, chậm dần. Trên $(1;3)$: $v<0$, $a<0$, nhanh dần. Trên $(3;5)$: $v<0$, $a>0$, chậm dần. Trên $(5;6]$: $v>0$, $a>0$, nhanh dần. Tổng thời gian chậm dần là $1+2=3$ giây."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 24,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=ax^{3}+bx^{2}$ thoả mãn $f''(1)=0$ và $f'(1)=-3$. Giá trị $f(2)$ bằng",
+        "opts": [
+          "$-2$",
+          "$4$",
+          "$-4$",
+          "$8$"
+        ],
+        "key": "C",
+        "expl": "$f'(x)=3ax^{2}+2bx$, $f''(x)=6ax+2b$. Từ $6a+2b=0$ và $3a+2b=-3$ suy ra $a=1$, $b=-3$. Vậy $f(2)=8-12=-4$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 25,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $y=e^{x}\\sin x$ thoả mãn hệ thức nào sau đây?",
+        "opts": [
+          "$y''-2y'-2y=0$",
+          "$y''-y=0$",
+          "$y''-2y'+2y=0$",
+          "$y''+2y'+2y=0$"
+        ],
+        "key": "C",
+        "expl": "$y'=e^{x}(\\sin x+\\cos x)$ và $y''=e^{x}(\\sin x+\\cos x)+e^{x}(\\cos x-\\sin x)=2e^{x}\\cos x$. Khi đó $y''-2y'+2y=2e^{x}\\cos x-2e^{x}(\\sin x+\\cos x)+2e^{x}\\sin x=0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 26,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{3}-3x^{2}+4$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=3x^{2}-6x$.",
+          "$f''(x)=6x-6$.",
+          "$f''(1)=0$.",
+          "$f''(x)>0$ với mọi $x>0$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng. c) Đúng. d) Sai: với $0<x<1$ thì $f''(x)=6x-6<0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 27,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động thẳng có phương trình $s(t)=2t^{3}-12t^{2}+18t$ (mét), $t\\ge 0$ tính bằng giây. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Vận tốc ban đầu của vật là $18$ m/s.",
+          "Vật dừng lại tại các thời điểm $t=1$ và $t=3$.",
+          "Gia tốc của vật tại $t=3$ bằng $0$.",
+          "Trong khoảng thời gian $1<t<3$, vật chuyển động theo chiều dương."
+        ],
+        "key": "ĐĐSS",
+        "expl": "$v(t)=6t^{2}-24t+18=6(t-1)(t-3)$ và $a(t)=12t-24$. a) Đúng: $v(0)=18$. b) Đúng. c) Sai: $a(3)=12$ m/s$^{2}$. d) Sai: trên $(1;3)$ ta có $v(t)<0$, vật đi theo chiều âm."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 28,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\sin 2x$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=2\\cos 2x$.",
+          "$f''(x)=-4\\sin 2x$.",
+          "$f''\\left(\\dfrac{\\pi}{4}\\right)=4$.",
+          "$f''(x)+4f(x)=0$ với mọi $x$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng. c) Sai: $f''\\left(\\dfrac{\\pi}{4}\\right)=-4\\sin\\dfrac{\\pi}{2}=-4$. d) Đúng: $-4\\sin 2x+4\\sin 2x=0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 29,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\ln(x+1)$ với $x>-1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=\\dfrac{1}{x+1}$.",
+          "$f''(x)=\\dfrac{1}{(x+1)^{2}}$.",
+          "$f''(0)=-1$.",
+          "$f''(x)<0$ với mọi $x>-1$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai: $f''(x)=-\\dfrac{1}{(x+1)^{2}}$. c) Đúng. d) Đúng: $-\\dfrac{1}{(x+1)^{2}}<0$ với mọi $x>-1$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 30,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một khinh khí cầu bay thẳng lên, độ cao (so với chỗ xuất phát) sau $t$ phút là $h(t)=-\\dfrac{t^{3}}{3}+3t^{2}$ (mét), với $0\\le t\\le 6$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Vận tốc của khinh khí cầu tại $t=2$ là $8$ m/phút.",
+          "Gia tốc của khinh khí cầu tại $t=1$ là $5$ m/phút$^{2}$.",
+          "Khinh khí cầu bay lên nhanh nhất tại thời điểm $t=3$.",
+          "Tại $t=6$, khinh khí cầu vẫn đang bay lên với vận tốc $6$ m/phút."
+        ],
+        "key": "ĐSĐS",
+        "expl": "$v(t)=-t^{2}+6t$, $a(t)=-2t+6$. a) Đúng: $v(2)=8$. b) Sai: $a(1)=4$. c) Đúng: $v(t)=9-(t-3)^{2}$ lớn nhất tại $t=3$, cũng là lúc $a(t)=0$. d) Sai: $v(6)=0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 31,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=e^{-x}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$y'=e^{-x}$.",
+          "$y''=e^{-x}$.",
+          "$y''+y'=0$ với mọi $x$.",
+          "$y''+y=0$ với mọi $x$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: $y'=-e^{-x}$. b) Đúng. c) Đúng: $e^{-x}-e^{-x}=0$. d) Sai: $y''+y=2e^{-x}\\ne 0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 32,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{x}{x-1}$ với $x\\ne 1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f'(x)=-\\dfrac{1}{(x-1)^{2}}$.",
+          "$f''(2)=2$.",
+          "$f''(0)=2$.",
+          "$f''(x)>0$ với mọi $x>1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Viết $f(x)=1+\\dfrac{1}{x-1}$. a) Đúng. b) Đúng: $f''(x)=\\dfrac{2}{(x-1)^{3}}$ nên $f''(2)=2$. c) Sai: $f''(0)=-2$. d) Đúng: khi $x>1$ thì $(x-1)^{3}>0$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 33,
+      "dang": "Gia tốc tức thời",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một vật dao động có li độ $x(t)=5\\sin 2t$ (cm), $t$ tính bằng giây. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Vận tốc của vật là $v(t)=10\\cos 2t$ (cm/s).",
+          "Gia tốc của vật là $a(t)=-10\\sin 2t$ (cm/s$^{2}$).",
+          "$a(t)=-4x(t)$ với mọi $t$.",
+          "Tại $t=0$, vận tốc của vật có độ lớn lớn nhất."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai: $a(t)=v'(t)=-20\\sin 2t$. c) Đúng: $-20\\sin 2t=-4\\cdot 5\\sin 2t$. d) Đúng: $|v(t)|=10|\\cos 2t|\\le 10$ và $|v(0)|=10$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 34,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{4}-6x^{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$f''(x)=12x^{2}-12$.",
+          "$f''(x)=0$ khi và chỉ khi $x=\\pm 1$.",
+          "$f''(x)<0$ khi $|x|>1$.",
+          "$f''(2)=48$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $f'(x)=4x^{3}-12x$. b) Đúng. c) Sai: khi $|x|>1$ thì $12x^{2}-12>0$. d) Sai: $f''(2)=48-12=36$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 35,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một ô tô đang chạy thì phanh, quãng đường đi được sau khi phanh $t$ giây là $s(t)=20t-2t^{2}$ (mét), với $0\\le t\\le 5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Vận tốc của ô tô lúc bắt đầu phanh là $20$ m/s.",
+          "Gia tốc của ô tô không đổi và bằng $-4$ m/s$^{2}$.",
+          "Ô tô dừng hẳn sau $4$ giây.",
+          "Từ lúc phanh đến lúc dừng, ô tô đi được $50$ m."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$v(t)=20-4t$, $a(t)=-4$. a) Đúng. b) Đúng. c) Sai: $v(t)=0$ khi $t=5$ giây. d) Đúng: $s(5)=100-50=50$ m."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 36,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=\\cos x+\\sin x$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$y'=-\\sin x+\\cos x$.",
+          "$y''=-y$ với mọi $x$.",
+          "$y''(0)=1$.",
+          "$(y')^{2}+y^{2}=2$ với mọi $x$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $y''=-\\cos x-\\sin x$. c) Sai: $y''(0)=-1$. d) Đúng: $(\\cos x-\\sin x)^{2}+(\\cos x+\\sin x)^{2}=2\\left(\\cos^{2}x+\\sin^{2}x\\right)=2$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 37,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{4}-2x^{3}+x$. Tính $f''(2)$.",
+        "opts": [],
+        "key": "24",
+        "expl": "$f'(x)=4x^{3}-6x^{2}+1$, $f''(x)=12x^{2}-12x$, nên $f''(2)=48-24=24$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 38,
+      "dang": "Gia tốc tức thời",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động có phương trình $s(t)=t^{3}+3t^{2}-2t$ (mét), $t$ tính bằng giây. Tính gia tốc của chất điểm tại thời điểm $t=2$ (đơn vị m/s$^{2}$).",
+        "opts": [],
+        "key": "18",
+        "expl": "$a(t)=s''(t)=6t+6$, nên $a(2)=18$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 39,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=e^{2x}+\\ln x$ với $x>0$. Tính $f''(1)$. (Làm tròn kết quả đến hàng phần mười)",
+        "opts": [],
+        "key": "28,6",
+        "expl": "$f'(x)=2e^{2x}+\\dfrac{1}{x}$, $f''(x)=4e^{2x}-\\dfrac{1}{x^{2}}$. Tại $x=1$: $4e^{2}-1\\approx 28{,}6$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 40,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động có phương trình $s(t)=t^{3}-6t^{2}+15t+2$ (mét), $t\\ge 0$ tính bằng giây. Tại thời điểm vận tốc của chất điểm bằng $51$ m/s, gia tốc của nó bằng bao nhiêu m/s$^{2}$?",
+        "opts": [],
+        "key": "24",
+        "expl": "$v(t)=3t^{2}-12t+15=51$ khi $t^{2}-4t-12=0$, nghiệm $t\\ge 0$ là $t=6$. Gia tốc $a(t)=6t-12$, nên $a(6)=24$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 41,
+      "dang": "Đạo hàm cấp hai của hàm lượng giác, mũ, lôgarit",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x\\cos x$. Tính $f''(\\pi)$. (Làm tròn kết quả đến hàng phần trăm)",
+        "opts": [],
+        "key": "3,14",
+        "expl": "$f'(x)=\\cos x-x\\sin x$, $f''(x)=-2\\sin x-x\\cos x$. Tại $x=\\pi$: $0+\\pi\\approx 3{,}14$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 42,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "sa",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biết hàm số $y=e^{kx}$, với $k$ là một hằng số âm, thoả mãn $y''-y'-6y=0$ với mọi $x$. Tìm $k$.",
+        "opts": [],
+        "key": "-2",
+        "expl": "$y'=ke^{kx}$, $y''=k^{2}e^{kx}$. Hệ thức trở thành $\\left(k^{2}-k-6\\right)e^{kx}=0$, nên $k^{2}-k-6=0$, tức là $k=3$ hoặc $k=-2$. Vì $k<0$ nên $k=-2$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 43,
+      "dang": "Tính đạo hàm cấp hai",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính đạo hàm cấp hai của các hàm số sau:\n\na) $y=x^{3}-4x+1$;\n\nb) $y=\\sin^{2}x$.",
+        "opts": [],
+        "key": "a) $y''=6x$. b) $y''=2\\cos 2x$.",
+        "expl": "a) $y'=3x^{2}-4$, nên $y''=6x$.\n\nb) $y'=2\\sin x\\cos x=\\sin 2x$, nên $y''=2\\cos 2x$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 44,
+      "dang": "Vận tốc và gia tốc trong chuyển động",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chất điểm chuyển động thẳng có phương trình $s(t)=t^{3}-3t^{2}-9t+5$ (mét), $t\\ge 0$ tính bằng giây.\n\na) Tính vận tốc và gia tốc của chất điểm tại thời điểm $t=2$.\n\nb) Chất điểm dừng lại tại thời điểm nào? Tính gia tốc của nó khi đó.",
+        "opts": [],
+        "key": "a) $v(2)=-9$ m/s, $a(2)=6$ m/s$^{2}$. b) Tại $t=3$ giây, gia tốc $12$ m/s$^{2}$.",
+        "expl": "a) $v(t)=s'(t)=3t^{2}-6t-9$ và $a(t)=v'(t)=6t-6$. Do đó $v(2)=-9$ m/s và $a(2)=6$ m/s$^{2}$.\n\nb) $v(t)=3(t+1)(t-3)=0$ với $t\\ge 0$ cho $t=3$. Khi đó $a(3)=12$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm11-daohamcap2",
+      "lesson": "g11/second-derivative",
+      "no": 45,
+      "dang": "Hệ thức giữa hàm số và các đạo hàm",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=\\sqrt{2x-x^{2}}$ với $0<x<2$. Chứng minh rằng $y^{3}\\cdot y''+1=0$.",
+        "opts": [],
+        "key": "Đã chứng minh: $y''=-\\dfrac{1}{y^{3}}$.",
+        "expl": "Ta có $y^{2}=2x-x^{2}$. Đạo hàm hai vế: $2yy'=2-2x$, nên $y'=\\dfrac{1-x}{y}$.\n\nĐạo hàm tiếp: $y''=\\dfrac{-y-(1-x)y'}{y^{2}}=\\dfrac{-y^{2}-(1-x)^{2}}{y^{3}}$. Vì $y^{2}+(1-x)^{2}=2x-x^{2}+1-2x+x^{2}=1$ nên $y''=-\\dfrac{1}{y^{3}}$, tức là $y^{3}\\cdot y''+1=0$."
+      }
     }
   ]
 }
