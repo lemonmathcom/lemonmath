@@ -257,6 +257,566 @@
      3
     ]
    ]
+  },
+  "ddhkia": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Đề 1 · Theo cấu trúc THPT Đống Đa",
+   "href": "/vi/tai-lieu/toan-10-hk1-dong-da-2026-2027-de-1/",
+   "info": "LemonMath biên soạn · Năm học 2026–2027 · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "ddhkib": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Đề 2 · Theo cấu trúc THPT Đống Đa",
+   "href": "/vi/tai-lieu/toan-10-hk1-dong-da-2026-2027-de-2/",
+   "info": "LemonMath biên soạn · Năm học 2026–2027 · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "ddhkic": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Đề 3 · Theo cấu trúc THPT Đống Đa",
+   "href": "/vi/tai-lieu/toan-10-hk1-dong-da-2026-2027-de-3/",
+   "info": "LemonMath biên soạn · Năm học 2026–2027 · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "ddhkid": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Đề 4 · Theo cấu trúc THPT Đống Đa",
+   "href": "/vi/tai-lieu/toan-10-hk1-dong-da-2026-2027-de-4/",
+   "info": "LemonMath biên soạn · Năm học 2026–2027 · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
+  },
+  "ddhkie": {
+   "grade": 10,
+   "title": "Luyện cuối kỳ I Toán 10 · Đề 5 · Theo cấu trúc THPT Đống Đa",
+   "href": "/vi/tai-lieu/toan-10-hk1-dong-da-2026-2027-de-5/",
+   "info": "LemonMath biên soạn · Năm học 2026–2027 · 90 phút · 10 điểm.",
+   "parts": [
+    [
+     "Phần I. Trắc nghiệm (3 điểm)",
+     12
+    ],
+    [
+     "Phần II. Đúng hoặc sai (2 điểm)",
+     2
+    ],
+    [
+     "Phần III. Trả lời ngắn (2 điểm)",
+     4
+    ],
+    [
+     "Phần IV. Tự luận (3 điểm)",
+     3
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc2": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc3": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc4": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc5": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc6": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc7": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc8": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc9": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc10": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc11": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "mc12": {
+      "points": "0,25",
+      "guide": "Chọn đúng được 0,25 điểm."
+     },
+     "tf1": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "tf2": {
+      "points": "1",
+      "guide": "Mỗi ý đúng được 0,25 điểm."
+     },
+     "sa1": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa2": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa3": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "sa4": {
+      "points": "0,5",
+      "guide": "Đáp số đúng được 0,5 điểm."
+     },
+     "tl1": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl2": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     },
+     "tl3": {
+      "points": "1",
+      "guide": "Mỗi bước trong bốn bước của lời giải được 0,25 điểm. Xem bản giáo viên để đối chiếu từng bước."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -9755,6 +10315,2066 @@
    "options": [],
    "answer": "$H(5;0)$",
    "solution": "Ta có $\\overrightarrow{AC}=(6;3)$ nên lấy vectơ chỉ phương $\\vec u=(2;1)$. Viết $H(1+2t;-2+t)$, suy ra $\\overrightarrow{BH}=(2t-1;t-8)$. Điều kiện vuông góc là $\\overrightarrow{BH}\\cdot\\vec u=2(2t-1)+t-8=0$. Giải được $t=2$, do đó $H(5;0)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Phần chung của hai khoảng",
+   "skill": "Phần chung của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giao của $[-5;2]$ và $(-1;4]$.",
+   "options": [
+    "$(-1;2]$",
+    "$[-5;4]$",
+    "$[2;4]$",
+    "$(-5;-1)$"
+   ],
+   "answer": "A",
+   "solution": "Chọn cận trái lớn hơn là $-1$ và cận phải nhỏ hơn là $2$. Giữ đầu mút nếu cả hai tập cùng chứa nó, được $(-1;2]$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Thành phần của vectơ",
+   "skill": "Thành phần của vectơ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với cơ sở đơn vị chuẩn, vectơ $u = 3j - 2i$ có tọa độ nào?",
+   "options": [
+    "$(-3;2)$",
+    "$(-2;3)$",
+    "$(2;-3)$",
+    "$(3;-2)$"
+   ],
+   "answer": "B",
+   "solution": "Hệ số theo trục hoành là $-2$, theo trục tung là $3$ nên được $(-2;3)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Hai vectơ ngược hướng",
+   "skill": "Hai vectơ ngược hướng",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ nào ngược hướng với vectơ có tọa độ $(2;-3)$?",
+   "options": [
+    "$(3;2)$",
+    "$(-3;-2)$",
+    "$(-2;3)$",
+    "$(4;-6)$"
+   ],
+   "answer": "C",
+   "solution": "Nhân cả hai tọa độ với số âm $-1$ được $(-2;3)$. Các phương án khác là bội dương hoặc không cùng phương.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Trung bình số đơn hàng",
+   "skill": "Trung bình số đơn hàng",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đơn hàng trong bảy ngày là $14; 16; 18; 12; 10; 17; 11$. Trung bình mỗi ngày có bao nhiêu đơn?",
+   "options": [
+    "$16$",
+    "$13$",
+    "$18$",
+    "$14$"
+   ],
+   "answer": "D",
+   "solution": "Tổng số đơn là $98$. Chia cho số ngày được $98 : 7 = 14$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Phủ định mệnh đề phổ quát",
+   "skill": "Phủ định mệnh đề phổ quát",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề nào là phủ định của $\\forall x ∈ \\mathbb R, x^2 + 2x + 4 > 0$?",
+   "options": [
+    "$\\exists x ∈ \\mathbb R, x^2 + 2x + 4 < 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 2x + 4 ≤ 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 2x + 4 ≤ 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 2x + 4 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Đổi $\\forall $ thành $\\exists $ và phủ định $> 0$ thành $≤ 0$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Phần bù trong tập số thực",
+   "skill": "Phần bù trong tập số thực",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $\\mathbb R$, tìm phần bù của tập nghiệm $2x - 5 ≤ 5$.",
+   "options": [
+    "$(-∞;5)$",
+    "$[5;+∞)$",
+    "$(5;+∞)$",
+    "$(-∞;5]$"
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình tương đương $x ≤ 5$. Phần bù gồm các số thỏa $x > 5$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm bất phương trình",
+   "skill": "Kiểm tra nghiệm bất phương trình",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào không thuộc miền nghiệm của $3x + 2y < 8$?",
+   "options": [
+    "$(1;1)$",
+    "$(-1;2)$",
+    "$(2;1)$",
+    "$(0;2)$"
+   ],
+   "answer": "C",
+   "solution": "Tại $(2;1)$ vế trái bằng $8$ nên không thỏa dấu nhỏ hơn nghiêm ngặt. Ba điểm khác đều cho giá trị nhỏ hơn $8$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Hoành độ trên nửa đường tròn",
+   "skill": "Hoành độ trên nửa đường tròn",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên nửa đường tròn đơn vị phía trên, bán kính $OM$ tạo góc $120^\\circ $ với tia dương của trục hoành. Hoành độ của $M$ bằng bao nhiêu?",
+   "options": [
+    "$0$",
+    "$1$",
+    "$-1/2$",
+    "$-1$"
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa côsin, hoành độ cần tìm là $\\cos 120^\\circ  = -1/2$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Diện tích từ hai cạnh và góc xen giữa",
+   "skill": "Diện tích từ hai cạnh và góc xen giữa",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ có $AB = 6$, $AC = 6$ và góc $A = 30^\\circ $. Tính diện tích.",
+   "options": [
+    "$9/2$",
+    "$18$",
+    "$9$",
+    "$36$"
+   ],
+   "answer": "C",
+   "solution": "Dùng $S = AB \\cdot  AC \\cdot  \\sin A / 2$ và $\\sin A = 1/2$ nên $S = 6 \\cdot  6 / 4 = 9$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "skill": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác kín có các đỉnh $(0;0)$, $(3;0)$ và $(0;5)$. Ngoài hai điều kiện $x ≥ 0, y ≥ 0$, cần thêm điều kiện nào để mô tả đúng miền tam giác?",
+   "options": [
+    "$5x + 3y ≤ 15$",
+    "$3x + 5y ≤ 15$",
+    "$5x + 3y ≥ 15$",
+    "$5x - 3y ≤ 15$"
+   ],
+   "answer": "A",
+   "solution": "Đường qua hai đỉnh khác gốc có phương trình $5x + 3y = 15$. Thay gốc tọa độ và lấy cả biên nên chọn dấu $≤$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Nhận dạng hệ tuyến tính",
+   "skill": "Nhận dạng hệ tuyến tính",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ghép $2x - y ≥ 4$ với bất phương trình nào để có hệ hai bất phương trình bậc nhất hai ẩn $x, y$?",
+   "options": [
+    "$x + y + z ≤ 4$",
+    "$x^2 + y ≤ 1$",
+    "$x + 2y ≤ 1$",
+    "$xy ≥ 2$"
+   ],
+   "answer": "C",
+   "solution": "Chỉ $x + 2y ≤ 1$ có hai ẩn đã cho với bậc nhất. Hai lựa chọn có số hạng bậc hai và một lựa chọn chứa ẩn thứ ba.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Khoảng biến thiên của nhiệt độ",
+   "skill": "Khoảng biến thiên của nhiệt độ",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nhiệt độ buổi sáng trong năm ngày tính bằng độ C là $9; 15; 5; 17; 11$. Tìm khoảng biến thiên.",
+   "options": [
+    "$11$",
+    "$12$",
+    "$14$",
+    "$17$"
+   ],
+   "answer": "B",
+   "solution": "Lấy giá trị lớn nhất trừ giá trị nhỏ nhất được $17 - 5 = 12$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tam giác vuông trên lưới tọa độ",
+   "skill": "Tam giác vuông trên lưới tọa độ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho ba điểm $A(2;5)$, $B(7;5)$ và $C(2;11)$. Xét từng khẳng định.",
+   "options": [
+    "Vectơ từ $A$ đến $B$ có tọa độ $(5;0)$.",
+    "Trung điểm của $AC$ là $(2;9)$.",
+    "Diện tích tam giác bằng $15$.",
+    "Trực tâm tam giác là $B$."
+   ],
+   "answer": "TFTF",
+   "solution": "a) Lấy điểm cuối trừ điểm đầu được $(5;0)$. b) Trung bình từng tọa độ cho $(2;8)$. c) Hai cạnh góc vuông dài $5$ và $6$ nên diện tích là $15$. d) Tam giác vuông tại $A$ nên trực tâm trùng đỉnh này.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Phân tích số lượt khách",
+   "skill": "Phân tích số lượt khách",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một quầy ghi số khách trong tám giờ liên tiếp là $13; 12; 7; 10; 15; 9; 11; 11$. Xét từng kết luận.",
+   "options": [
+    "Trung bình là $12$.",
+    "Mốt là $11$.",
+    "Tứ phân vị thứ ba bằng $13{,}5$.",
+    "Phương sai bằng $5{,}25$."
+   ],
+   "answer": "FTFT",
+   "solution": "a) Tổng chia cho tám được $11$. b) Chỉ $11$ xuất hiện hai lần. c) Nửa trên là $11; 12; 13; 15$ nên trung vị nửa trên là $12{,}5$. d) Tổng bình phương độ lệch bằng $2(16 + 4 + 1) = 42$ nên phương sai là $42/8 = 5{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm người ngoài hai nhóm",
+   "skill": "Đếm người ngoài hai nhóm",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $39$ học sinh có $17$ em chơi cờ, $14$ em chơi cầu lông, $4$ em chơi cả hai. Bao nhiêu em không chơi môn nào trong hai môn này?",
+   "options": [],
+   "answer": "12",
+   "solution": "Số em chơi ít nhất một môn là $17 + 14 - 4 = 27$ vì phải trừ phần giao bị đếm hai lần. Còn lại $39 - 27 = 12$ em.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đếm tham số nguyên",
+   "skill": "Đếm tham số nguyên",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $(x;y)$ là nghiệm hệ $x + y = 5$ và $x - y = 1$. Có bao nhiêu số nguyên $m$ thuộc $[-9;9]$ để điểm này không thỏa $x + my ≥ 3$?",
+   "options": [],
+   "answer": "9",
+   "solution": "Cộng hai phương trình rồi thế lại được $(3;2)$. Điều kiện cần là $3 + 2m < 3$ nên $m < 0/2$. Các số nguyên từ $-9$ đến $-1$ có tất cả $9$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Dây cáp qua hồ",
+   "skill": "Dây cáp qua hồ",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bờ hồ có $AB$ dài $35$ m. Nhìn tới đảo $C$, ta đo được góc $BAC = 50^\\circ $ và $ABC = 40^\\circ $. Cần dây dài hơn khoảng cách $AC$ ít nhất $8\\%$. Phải mua tối thiểu bao nhiêu mét dây nếu chỉ bán theo mét nguyên?",
+   "options": [],
+   "answer": "25",
+   "solution": "Góc còn lại là $C = 90^\\circ $. Định lý sin cho $AC = 35 \\sin 40^\\circ  / \\sin 90^\\circ  ≈ 22{,}498$ m. Độ dài tối thiểu xấp xỉ $24{,}297$ m. Làm tròn lên được $25$ m.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách đến điểm trên trục",
+   "skill": "Khoảng cách đến điểm trên trục",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(4;9)$ và $B(25;9)$. Điểm $M$ nằm trên trục hoành, $AM = 9\\sqrt{2}$ và góc $BAM = 45^\\circ $. Tính $BM$.",
+   "options": [],
+   "answer": "15",
+   "solution": "Hình chiếu của vectơ từ $A$ đến $M$ lên chiều dương trục hoành bằng $9\\sqrt{2} \\cdot  \\cos 45^\\circ  = 9$. Do đó $M(13;0)$. Áp dụng định lý Pythagore được $BM = \\sqrt{12^2 + 9^2} = 15$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Phép toán trên các tập số",
+   "skill": "Phép toán trên các tập số",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A = \\{x ∈ \\mathbb R : 3 < 2x - 1 ≤ 21\\}$ và $B = \\{x ∈ \\mathbb R : 3/(x - 5) > 0\\}$. a) Viết hai tập dưới dạng khoảng hoặc nửa khoảng. b) Tìm hợp và phần bù trong $\\mathbb R$ của giao hai tập.",
+   "options": [],
+   "answer": "$A = (2;11], B = (5;+∞), A ∪ B = (2;+∞), \\mathbb R \\setminus  (A ∩ B) = (-∞;5] ∪ (11;+∞)$",
+   "solution": "a) Cộng một rồi chia hai được $2 < x ≤ 11$, vậy $A = (2;11]$. Tử số dương nên mẫu phải dương, tức $x > 5$. Vậy $B = (5;+∞)$. b) Vì $2 < 5 < 11$ nên hai tập chồng lên nhau và $A ∪ B = (2;+∞)$. Phần chung là $(5;11]$. Lấy các điểm còn lại được $(-∞;5] ∪ (11;+∞)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Lập kế hoạch sản xuất",
+   "skill": "Lập kế hoạch sản xuất",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng đóng tối đa $6$ bộ kệ trong $14$ giờ công. Kệ nhỏ cần hai giờ, lãi bốn trăm nghìn đồng. Kệ lớn cần ba giờ, lãi năm trăm nghìn đồng. Lập hệ ràng buộc và tìm số kệ mỗi loại để lãi cao nhất. Tính tiền lãi theo trăm nghìn đồng.",
+   "options": [],
+   "answer": "$x = 4, y = 2, P = 26$",
+   "solution": "Gọi $x, y$ lần lượt là số kệ nhỏ và lớn, đều nguyên không âm. Giới hạn số kệ cho $x + y ≤ 6$. Điều kiện giờ công là $2x + 3y ≤ 14$. Lợi nhuận theo trăm nghìn đồng là $P = 4x + 5y$. Nhân bất đẳng thức đầu với hai rồi cộng bất đẳng thức sau được $P ≤ 2 \\cdot  6 + 14 = 26$. Dấu bằng cần cả hai ràng buộc đạt bằng. Giải hệ được $(4;2)$, hợp lệ. Vậy làm $4$ kệ nhỏ, $2$ kệ lớn, lãi $2600000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ddhkia",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Tối ưu tổng bình phương khoảng cách",
+   "skill": "Tối ưu tổng bình phương khoảng cách",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác đều $ABC$ cạnh $6$ cm. Gọi $H$ là trung điểm $BC$ và $I$ là trung điểm $AH$. a) Chứng minh $IB^2 + IC^2 = 2IH^2 + 2HB^2$. b) Tìm vị trí điểm $M$ trong mặt phẳng để $T = 2MA^2 + MB^2 + MC^2$ nhỏ nhất và tính giá trị đó.",
+   "options": [],
+   "answer": "$M = I, T = 45 \\,\\mathrm{cm}^2$",
+   "solution": "a) Trong hai tam giác vuông tại $H$, ta có $IB^2 = IC^2 = IH^2 + HB^2$. Cộng lại được điều phải chứng minh. b) Theo công thức trung tuyến cho cặp điểm đối xứng qua $H$, ta có $MB^2 + MC^2 = 2MH^2 + 2HB^2$. Dùng tiếp công thức trung điểm tại $I$ được $MA^2 + MH^2 = 2MI^2 + AH^2/2$. Do đó $T = 4MI^2 + AH^2 + 2HB^2$. Vì $HB = 3, AH^2 = 6^2 - 3^2 = 27$ nên $T = 4MI^2 + 45 ≥ 45 (\\,\\mathrm{cm}^2)$. Dấu bằng xảy ra duy nhất khi $M = I$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Phần chung của hai khoảng",
+   "skill": "Phần chung của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giao của $[-6;3)$ và $[-2;6]$.",
+   "options": [
+    "$[-2;3)$",
+    "$[-6;6]$",
+    "$[3;6]$",
+    "$(-6;-2)$"
+   ],
+   "answer": "A",
+   "solution": "Chọn cận trái lớn hơn là $-2$ và cận phải nhỏ hơn là $3$. Giữ đầu mút nếu cả hai tập cùng chứa nó, được $[-2;3)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Thành phần của vectơ",
+   "skill": "Thành phần của vectơ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với cơ sở đơn vị chuẩn, vectơ $u = 5j - 3i$ có tọa độ nào?",
+   "options": [
+    "$(5;-3)$",
+    "$(-5;3)$",
+    "$(3;-5)$",
+    "$(-3;5)$"
+   ],
+   "answer": "D",
+   "solution": "Hệ số theo trục hoành là $-3$, theo trục tung là $5$ nên được $(-3;5)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Hai vectơ ngược hướng",
+   "skill": "Hai vectơ ngược hướng",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ nào ngược hướng với vectơ có tọa độ $(3;-4)$?",
+   "options": [
+    "$(4;3)$",
+    "$(-4;-3)$",
+    "$(6;-8)$",
+    "$(-6;8)$"
+   ],
+   "answer": "D",
+   "solution": "Nhân cả hai tọa độ với số âm $-2$ được $(-6;8)$. Các phương án khác là bội dương hoặc không cùng phương.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Trung bình số đơn hàng",
+   "skill": "Trung bình số đơn hàng",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đơn hàng trong bảy ngày là $19; 15; 14; 21; 17; 13; 20$. Trung bình mỗi ngày có bao nhiêu đơn?",
+   "options": [
+    "$16$",
+    "$21$",
+    "$17$",
+    "$19$"
+   ],
+   "answer": "C",
+   "solution": "Tổng số đơn là $119$. Chia cho số ngày được $119 : 7 = 17$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Phủ định mệnh đề phổ quát",
+   "skill": "Phủ định mệnh đề phổ quát",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề nào là phủ định của $\\forall x ∈ \\mathbb R, x^2 + 3x + 5 > 0$?",
+   "options": [
+    "$\\exists x ∈ \\mathbb R, x^2 + 3x + 5 < 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 3x + 5 ≤ 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 3x + 5 ≤ 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 3x + 5 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Đổi $\\forall $ thành $\\exists $ và phủ định $> 0$ thành $≤ 0$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Phần bù trong tập số thực",
+   "skill": "Phần bù trong tập số thực",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $\\mathbb R$, tìm phần bù của tập nghiệm $2x - 7 ≤ 7$.",
+   "options": [
+    "$(-∞;7]$",
+    "$[7;+∞)$",
+    "$(7;+∞)$",
+    "$(-∞;7)$"
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình tương đương $x ≤ 7$. Phần bù gồm các số thỏa $x > 7$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm bất phương trình",
+   "skill": "Kiểm tra nghiệm bất phương trình",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào không thuộc miền nghiệm của $4x + 3y < 15$?",
+   "options": [
+    "$(1;1)$",
+    "$(-1;2)$",
+    "$(3;1)$",
+    "$(0;2)$"
+   ],
+   "answer": "C",
+   "solution": "Tại $(3;1)$ vế trái bằng $15$ nên không thỏa dấu nhỏ hơn nghiêm ngặt. Ba điểm khác đều cho giá trị nhỏ hơn $15$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Hoành độ trên nửa đường tròn",
+   "skill": "Hoành độ trên nửa đường tròn",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên nửa đường tròn đơn vị phía trên, bán kính $OM$ tạo góc $135^\\circ $ với tia dương của trục hoành. Hoành độ của $M$ bằng bao nhiêu?",
+   "options": [
+    "$0$",
+    "$-\\sqrt{2}/2$",
+    "$-1$",
+    "$1$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa côsin, hoành độ cần tìm là $\\cos 135^\\circ  = -\\sqrt{2}/2$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Diện tích từ hai cạnh và góc xen giữa",
+   "skill": "Diện tích từ hai cạnh và góc xen giữa",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ có $AB = 8$, $AC = 7$ và góc $A = 150^\\circ $. Tính diện tích.",
+   "options": [
+    "$28$",
+    "$14$",
+    "$7$",
+    "$56$"
+   ],
+   "answer": "B",
+   "solution": "Dùng $S = AB \\cdot  AC \\cdot  \\sin A / 2$ và $\\sin A = 1/2$ nên $S = 8 \\cdot  7 / 4 = 14$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "skill": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác kín có các đỉnh $(0;0)$, $(4;0)$ và $(0;6)$. Ngoài hai điều kiện $x ≥ 0, y ≥ 0$, cần thêm điều kiện nào để mô tả đúng miền tam giác?",
+   "options": [
+    "$6x + 4y ≤ 24$",
+    "$4x + 6y ≤ 24$",
+    "$6x + 4y ≥ 24$",
+    "$6x - 4y ≤ 24$"
+   ],
+   "answer": "A",
+   "solution": "Đường qua hai đỉnh khác gốc có phương trình $6x + 4y = 24$. Thay gốc tọa độ và lấy cả biên nên chọn dấu $≤$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Nhận dạng hệ tuyến tính",
+   "skill": "Nhận dạng hệ tuyến tính",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ghép $3x - y ≥ 7$ với bất phương trình nào để có hệ hai bất phương trình bậc nhất hai ẩn $x, y$?",
+   "options": [
+    "$x + y + z ≤ 7$",
+    "$xy ≥ 3$",
+    "$x^2 + y ≤ 2$",
+    "$x + 3y ≤ 2$"
+   ],
+   "answer": "D",
+   "solution": "Chỉ $x + 3y ≤ 2$ có hai ẩn đã cho với bậc nhất. Hai lựa chọn có số hạng bậc hai và một lựa chọn chứa ẩn thứ ba.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Khoảng biến thiên của nhiệt độ",
+   "skill": "Khoảng biến thiên của nhiệt độ",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nhiệt độ buổi sáng trong năm ngày tính bằng độ C là $10; 18; 6; 20; 12$. Tìm khoảng biến thiên.",
+   "options": [
+    "$13$",
+    "$14$",
+    "$20$",
+    "$16$"
+   ],
+   "answer": "B",
+   "solution": "Lấy giá trị lớn nhất trừ giá trị nhỏ nhất được $20 - 6 = 14$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tam giác vuông trên lưới tọa độ",
+   "skill": "Tam giác vuông trên lưới tọa độ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho ba điểm $A(3;7)$, $B(11;7)$ và $C(3;13)$. Xét từng khẳng định.",
+   "options": [
+    "Vectơ từ $A$ đến $B$ có tọa độ $(-8;0)$.",
+    "Trung điểm của $AC$ là $(3;10)$.",
+    "Diện tích tam giác bằng $25$.",
+    "Trực tâm tam giác là $A$."
+   ],
+   "answer": "FTFT",
+   "solution": "a) Lấy điểm cuối trừ điểm đầu được $(8;0)$. b) Trung bình từng tọa độ cho $(3;10)$. c) Hai cạnh góc vuông dài $8$ và $6$ nên diện tích là $24$. d) Tam giác vuông tại $A$ nên trực tâm trùng đỉnh này.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Phân tích số lượt khách",
+   "skill": "Phân tích số lượt khách",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một quầy ghi số khách trong tám giờ liên tiếp là $14; 10; 12; 18; 16; 13; 14; 15$. Xét từng kết luận.",
+   "options": [
+    "Trung bình là $14$.",
+    "Mốt là $13$.",
+    "Tứ phân vị thứ ba bằng $16{,}5$.",
+    "Phương sai bằng $5{,}25$."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Tổng chia cho tám được $14$. b) Chỉ $14$ xuất hiện hai lần. c) Nửa trên là $14; 15; 16; 18$ nên trung vị nửa trên là $15{,}5$. d) Tổng bình phương độ lệch bằng $2(16 + 4 + 1) = 42$ nên phương sai là $42/8 = 5{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm người ngoài hai nhóm",
+   "skill": "Đếm người ngoài hai nhóm",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $42$ học sinh có $18$ em chơi cờ, $16$ em chơi cầu lông, $5$ em chơi cả hai. Bao nhiêu em không chơi môn nào trong hai môn này?",
+   "options": [],
+   "answer": "13",
+   "solution": "Số em chơi ít nhất một môn là $18 + 16 - 5 = 29$ vì phải trừ phần giao bị đếm hai lần. Còn lại $42 - 29 = 13$ em.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đếm tham số nguyên",
+   "skill": "Đếm tham số nguyên",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $(x;y)$ là nghiệm hệ $x + y = 6$ và $x - y = 2$. Có bao nhiêu số nguyên $m$ thuộc $[-12;12]$ để điểm này không thỏa $x + my ≥ 5$?",
+   "options": [],
+   "answer": "13",
+   "solution": "Cộng hai phương trình rồi thế lại được $(4;2)$. Điều kiện cần là $4 + 2m < 5$ nên $m < 1/2$. Các số nguyên từ $-12$ đến $0$ có tất cả $13$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Dây cáp qua hồ",
+   "skill": "Dây cáp qua hồ",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bờ hồ có $AB$ dài $38$ m. Nhìn tới đảo $C$, ta đo được góc $BAC = 50^\\circ $ và $ABC = 45^\\circ $. Cần dây dài hơn khoảng cách $AC$ ít nhất $8\\%$. Phải mua tối thiểu bao nhiêu mét dây nếu chỉ bán theo mét nguyên?",
+   "options": [],
+   "answer": "30",
+   "solution": "Góc còn lại là $C = 85^\\circ $. Định lý sin cho $AC = 38 \\sin 45^\\circ  / \\sin 85^\\circ  ≈ 26{,}973$ m. Độ dài tối thiểu xấp xỉ $29{,}131$ m. Làm tròn lên được $30$ m.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách đến điểm trên trục",
+   "skill": "Khoảng cách đến điểm trên trục",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(7;12)$ và $B(35;12)$. Điểm $M$ nằm trên trục hoành, $AM = 12\\sqrt{2}$ và góc $BAM = 45^\\circ $. Tính $BM$.",
+   "options": [],
+   "answer": "20",
+   "solution": "Hình chiếu của vectơ từ $A$ đến $M$ lên chiều dương trục hoành bằng $12\\sqrt{2} \\cdot  \\cos 45^\\circ  = 12$. Do đó $M(19;0)$. Áp dụng định lý Pythagore được $BM = \\sqrt{16^2 + 12^2} = 20$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Phép toán trên các tập số",
+   "skill": "Phép toán trên các tập số",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A = \\{x ∈ \\mathbb R : 5 < 2x - 1 ≤ 27\\}$ và $B = \\{x ∈ \\mathbb R : 4/(x - 7) > 0\\}$. a) Viết hai tập dưới dạng khoảng hoặc nửa khoảng. b) Tìm hợp và phần bù trong $\\mathbb R$ của giao hai tập.",
+   "options": [],
+   "answer": "$A = (3;14], B = (7;+∞), A ∪ B = (3;+∞), \\mathbb R \\setminus  (A ∩ B) = (-∞;7] ∪ (14;+∞)$",
+   "solution": "a) Cộng một rồi chia hai được $3 < x ≤ 14$, vậy $A = (3;14]$. Tử số dương nên mẫu phải dương, tức $x > 7$. Vậy $B = (7;+∞)$. b) Vì $3 < 7 < 14$ nên hai tập chồng lên nhau và $A ∪ B = (3;+∞)$. Phần chung là $(7;14]$. Lấy các điểm còn lại được $(-∞;7] ∪ (14;+∞)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Lập kế hoạch sản xuất",
+   "skill": "Lập kế hoạch sản xuất",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng đóng tối đa $7$ bàn gỗ trong $17$ giờ công. Bàn gỗ nhỏ cần hai giờ, lãi bốn trăm nghìn đồng. Bàn gỗ lớn cần ba giờ, lãi năm trăm nghìn đồng. Lập hệ ràng buộc và tìm số bàn gỗ mỗi loại để lãi cao nhất. Tính tiền lãi theo trăm nghìn đồng.",
+   "options": [],
+   "answer": "$x = 4, y = 3, P = 31$",
+   "solution": "Gọi $x, y$ lần lượt là số bàn gỗ nhỏ và lớn, đều nguyên không âm. Giới hạn số bàn gỗ cho $x + y ≤ 7$. Điều kiện giờ công là $2x + 3y ≤ 17$. Lợi nhuận theo trăm nghìn đồng là $P = 4x + 5y$. Nhân bất đẳng thức đầu với hai rồi cộng bất đẳng thức sau được $P ≤ 2 \\cdot  7 + 17 = 31$. Dấu bằng cần cả hai ràng buộc đạt bằng. Giải hệ được $(4;3)$, hợp lệ. Vậy làm $4$ bàn gỗ nhỏ, $3$ bàn gỗ lớn, lãi $3100000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ddhkib",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Tối ưu tổng bình phương khoảng cách",
+   "skill": "Tối ưu tổng bình phương khoảng cách",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tam giác đều $ABC$ cạnh $8$ cm, $H$ là trung điểm $BC$, $I$ là trung điểm $AH$. Đặt $T = 2MA^2 + MB^2 + MC^2$. Điểm $M$ chạy trên đường tròn tâm $I$ bán kính $2$ cm. Chứng minh tổng trên không đổi và tính giá trị đó.",
+   "options": [],
+   "answer": "$T = 96 \\,\\mathrm{cm}^2$",
+   "solution": "Áp dụng công thức trung tuyến cho $MBC$ với trung điểm $H$ được $MB^2 + MC^2 = 2MH^2 + 2HB^2$. Tiếp tục dùng công thức trung điểm, $MA^2 + MH^2 = 2MI^2 + AH^2/2$. Có $HB = 4, AH^2 = 48$ nên $T = 4MI^2 + 80$. Trên đường tròn, $MI = 2$ cm không đổi. Thay vào ta có $T = 96 \\,\\mathrm{cm}^2$ với mọi vị trí của điểm đang xét.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Phần chung của hai khoảng",
+   "skill": "Phần chung của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giao của $[-7;4)$ và $(-3;8]$.",
+   "options": [
+    "$(-3;4)$",
+    "$[4;8]$",
+    "$(-7;-3)$",
+    "$[-7;8]$"
+   ],
+   "answer": "A",
+   "solution": "Chọn cận trái lớn hơn là $-3$ và cận phải nhỏ hơn là $4$. Giữ đầu mút nếu cả hai tập cùng chứa nó, được $(-3;4)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Thành phần của vectơ",
+   "skill": "Thành phần của vectơ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với cơ sở đơn vị chuẩn, vectơ $u = 7j - 4i$ có tọa độ nào?",
+   "options": [
+    "$(4;-7)$",
+    "$(-7;4)$",
+    "$(-4;7)$",
+    "$(7;-4)$"
+   ],
+   "answer": "C",
+   "solution": "Hệ số theo trục hoành là $-4$, theo trục tung là $7$ nên được $(-4;7)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Hai vectơ ngược hướng",
+   "skill": "Hai vectơ ngược hướng",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ nào ngược hướng với vectơ có tọa độ $(4;-5)$?",
+   "options": [
+    "$(8;-10)$",
+    "$(-5;-4)$",
+    "$(-12;15)$",
+    "$(5;4)$"
+   ],
+   "answer": "C",
+   "solution": "Nhân cả hai tọa độ với số âm $-3$ được $(-12;15)$. Các phương án khác là bội dương hoặc không cùng phương.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Trung bình số đơn hàng",
+   "skill": "Trung bình số đơn hàng",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đơn hàng trong bảy ngày là $20; 23; 22; 16; 17; 24; 18$. Trung bình mỗi ngày có bao nhiêu đơn?",
+   "options": [
+    "$20$",
+    "$19$",
+    "$22$",
+    "$24$"
+   ],
+   "answer": "A",
+   "solution": "Tổng số đơn là $140$. Chia cho số ngày được $140 : 7 = 20$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Phủ định mệnh đề phổ quát",
+   "skill": "Phủ định mệnh đề phổ quát",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề nào là phủ định của $\\forall x ∈ \\mathbb R, x^2 + 4x + 6 > 0$?",
+   "options": [
+    "$\\forall x ∈ \\mathbb R, x^2 + 4x + 6 = 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 4x + 6 ≤ 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 4x + 6 ≤ 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 4x + 6 < 0$"
+   ],
+   "answer": "B",
+   "solution": "Đổi $\\forall $ thành $\\exists $ và phủ định $> 0$ thành $≤ 0$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Phần bù trong tập số thực",
+   "skill": "Phần bù trong tập số thực",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $\\mathbb R$, tìm phần bù của tập nghiệm $2x - 9 ≤ 9$.",
+   "options": [
+    "$(-∞;9]$",
+    "$(-∞;9)$",
+    "$[9;+∞)$",
+    "$(9;+∞)$"
+   ],
+   "answer": "D",
+   "solution": "Bất phương trình tương đương $x ≤ 9$. Phần bù gồm các số thỏa $x > 9$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm bất phương trình",
+   "skill": "Kiểm tra nghiệm bất phương trình",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào không thuộc miền nghiệm của $5x + 4y < 24$?",
+   "options": [
+    "$(1;1)$",
+    "$(-1;2)$",
+    "$(4;1)$",
+    "$(0;2)$"
+   ],
+   "answer": "C",
+   "solution": "Tại $(4;1)$ vế trái bằng $24$ nên không thỏa dấu nhỏ hơn nghiêm ngặt. Ba điểm khác đều cho giá trị nhỏ hơn $24$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Hoành độ trên nửa đường tròn",
+   "skill": "Hoành độ trên nửa đường tròn",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên nửa đường tròn đơn vị phía trên, bán kính $OM$ tạo góc $150^\\circ $ với tia dương của trục hoành. Hoành độ của $M$ bằng bao nhiêu?",
+   "options": [
+    "$0$",
+    "$-1$",
+    "$1$",
+    "$-\\sqrt{3}/2$"
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa côsin, hoành độ cần tìm là $\\cos 150^\\circ  = -\\sqrt{3}/2$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Diện tích từ hai cạnh và góc xen giữa",
+   "skill": "Diện tích từ hai cạnh và góc xen giữa",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ có $AB = 10$, $AC = 8$ và góc $A = 30^\\circ $. Tính diện tích.",
+   "options": [
+    "$80$",
+    "$10$",
+    "$20$",
+    "$40$"
+   ],
+   "answer": "C",
+   "solution": "Dùng $S = AB \\cdot  AC \\cdot  \\sin A / 2$ và $\\sin A = 1/2$ nên $S = 10 \\cdot  8 / 4 = 20$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "skill": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác kín có các đỉnh $(0;0)$, $(5;0)$ và $(0;7)$. Ngoài hai điều kiện $x ≥ 0, y ≥ 0$, cần thêm điều kiện nào để mô tả đúng miền tam giác?",
+   "options": [
+    "$7x + 5y ≤ 35$",
+    "$7x + 5y ≥ 35$",
+    "$7x - 5y ≤ 35$",
+    "$5x + 7y ≤ 35$"
+   ],
+   "answer": "A",
+   "solution": "Đường qua hai đỉnh khác gốc có phương trình $7x + 5y = 35$. Thay gốc tọa độ và lấy cả biên nên chọn dấu $≤$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Nhận dạng hệ tuyến tính",
+   "skill": "Nhận dạng hệ tuyến tính",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ghép $4x - y ≥ 10$ với bất phương trình nào để có hệ hai bất phương trình bậc nhất hai ẩn $x, y$?",
+   "options": [
+    "$x + y + z ≤ 10$",
+    "$x^2 + y ≤ 3$",
+    "$xy ≥ 4$",
+    "$x + 4y ≤ 3$"
+   ],
+   "answer": "D",
+   "solution": "Chỉ $x + 4y ≤ 3$ có hai ẩn đã cho với bậc nhất. Hai lựa chọn có số hạng bậc hai và một lựa chọn chứa ẩn thứ ba.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Khoảng biến thiên của nhiệt độ",
+   "skill": "Khoảng biến thiên của nhiệt độ",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nhiệt độ buổi sáng trong năm ngày tính bằng độ C là $11; 21; 7; 23; 13$. Tìm khoảng biến thiên.",
+   "options": [
+    "$15$",
+    "$23$",
+    "$18$",
+    "$16$"
+   ],
+   "answer": "D",
+   "solution": "Lấy giá trị lớn nhất trừ giá trị nhỏ nhất được $23 - 7 = 16$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tam giác vuông trên lưới tọa độ",
+   "skill": "Tam giác vuông trên lưới tọa độ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho ba điểm $A(4;9)$, $B(15;9)$ và $C(4;15)$. Xét từng khẳng định.",
+   "options": [
+    "Vectơ từ $A$ đến $B$ có tọa độ $(11;0)$.",
+    "Trung điểm của $AC$ là $(4;12)$.",
+    "Diện tích tam giác bằng $34$.",
+    "Trực tâm tam giác là $B$."
+   ],
+   "answer": "TTFF",
+   "solution": "a) Lấy điểm cuối trừ điểm đầu được $(11;0)$. b) Trung bình từng tọa độ cho $(4;12)$. c) Hai cạnh góc vuông dài $11$ và $6$ nên diện tích là $33$. d) Tam giác vuông tại $A$ nên trực tâm trùng đỉnh này.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Phân tích số lượt khách",
+   "skill": "Phân tích số lượt khách",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một quầy ghi số khách trong tám giờ liên tiếp là $15; 21; 18; 19; 17; 16; 13; 17$. Xét từng kết luận.",
+   "options": [
+    "Trung bình là $18$.",
+    "Mốt là $17$.",
+    "Tứ phân vị thứ ba bằng $18{,}5$.",
+    "Phương sai bằng $6{,}25$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Tổng chia cho tám được $17$. b) Chỉ $17$ xuất hiện hai lần. c) Nửa trên là $17; 18; 19; 21$ nên trung vị nửa trên là $18{,}5$. d) Tổng bình phương độ lệch bằng $2(16 + 4 + 1) = 42$ nên phương sai là $42/8 = 5{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm người ngoài hai nhóm",
+   "skill": "Đếm người ngoài hai nhóm",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $45$ học sinh có $19$ em chơi cờ, $18$ em chơi cầu lông, $6$ em chơi cả hai. Bao nhiêu em không chơi môn nào trong hai môn này?",
+   "options": [],
+   "answer": "14",
+   "solution": "Số em chơi ít nhất một môn là $19 + 18 - 6 = 31$ vì phải trừ phần giao bị đếm hai lần. Còn lại $45 - 31 = 14$ em.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đếm tham số nguyên",
+   "skill": "Đếm tham số nguyên",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $(x;y)$ là nghiệm hệ $x + y = 7$ và $x - y = 3$. Có bao nhiêu số nguyên $m$ thuộc $[-15;15]$ để điểm này không thỏa $x + my ≥ 7$?",
+   "options": [],
+   "answer": "16",
+   "solution": "Cộng hai phương trình rồi thế lại được $(5;2)$. Điều kiện cần là $5 + 2m < 7$ nên $m < 2/2$. Các số nguyên từ $-15$ đến $0$ có tất cả $16$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Dây cáp qua hồ",
+   "skill": "Dây cáp qua hồ",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bờ hồ có $AB$ dài $41$ m. Nhìn tới đảo $C$, ta đo được góc $BAC = 50^\\circ $ và $ABC = 50^\\circ $. Cần dây dài hơn khoảng cách $AC$ ít nhất $8\\%$. Phải mua tối thiểu bao nhiêu mét dây nếu chỉ bán theo mét nguyên?",
+   "options": [],
+   "answer": "35",
+   "solution": "Góc còn lại là $C = 80^\\circ $. Định lý sin cho $AC = 41 \\sin 50^\\circ  / \\sin 80^\\circ  ≈ 31{,}892$ m. Độ dài tối thiểu xấp xỉ $34{,}444$ m. Làm tròn lên được $35$ m.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách đến điểm trên trục",
+   "skill": "Khoảng cách đến điểm trên trục",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(10;15)$ và $B(45;15)$. Điểm $M$ nằm trên trục hoành, $AM = 15\\sqrt{2}$ và góc $BAM = 45^\\circ $. Tính $BM$.",
+   "options": [],
+   "answer": "25",
+   "solution": "Hình chiếu của vectơ từ $A$ đến $M$ lên chiều dương trục hoành bằng $15\\sqrt{2} \\cdot  \\cos 45^\\circ  = 15$. Do đó $M(25;0)$. Áp dụng định lý Pythagore được $BM = \\sqrt{20^2 + 15^2} = 25$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Phép toán trên các tập số",
+   "skill": "Phép toán trên các tập số",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A = \\{x ∈ \\mathbb R : 7 < 2x - 1 ≤ 33\\}$ và $B = \\{x ∈ \\mathbb R : 5/(x - 9) > 0\\}$. a) Viết hai tập dưới dạng khoảng hoặc nửa khoảng. b) Tìm hợp và phần bù trong $\\mathbb R$ của giao hai tập.",
+   "options": [],
+   "answer": "$A = (4;17], B = (9;+∞), A ∪ B = (4;+∞), \\mathbb R \\setminus  (A ∩ B) = (-∞;9] ∪ (17;+∞)$",
+   "solution": "a) Cộng một rồi chia hai được $4 < x ≤ 17$, vậy $A = (4;17]$. Tử số dương nên mẫu phải dương, tức $x > 9$. Vậy $B = (9;+∞)$. b) Vì $4 < 9 < 17$ nên hai tập chồng lên nhau và $A ∪ B = (4;+∞)$. Phần chung là $(9;17]$. Lấy các điểm còn lại được $(-∞;9] ∪ (17;+∞)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Lập kế hoạch sản xuất",
+   "skill": "Lập kế hoạch sản xuất",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng đóng tối đa $8$ tủ sách trong $20$ giờ công. Tủ sách nhỏ cần hai giờ, lãi bốn trăm nghìn đồng. Tủ sách lớn cần ba giờ, lãi năm trăm nghìn đồng. Lập hệ ràng buộc và tìm số tủ sách mỗi loại để lãi cao nhất. Tính tiền lãi theo trăm nghìn đồng.",
+   "options": [],
+   "answer": "$x = 4, y = 4, P = 36$",
+   "solution": "Gọi $x, y$ lần lượt là số tủ sách nhỏ và lớn, đều nguyên không âm. Giới hạn số tủ sách cho $x + y ≤ 8$. Điều kiện giờ công là $2x + 3y ≤ 20$. Lợi nhuận theo trăm nghìn đồng là $P = 4x + 5y$. Nhân bất đẳng thức đầu với hai rồi cộng bất đẳng thức sau được $P ≤ 2 \\cdot  8 + 20 = 36$. Dấu bằng cần cả hai ràng buộc đạt bằng. Giải hệ được $(4;4)$, hợp lệ. Vậy làm $4$ tủ sách nhỏ, $4$ tủ sách lớn, lãi $3600000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ddhkic",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Tối ưu tổng bình phương khoảng cách",
+   "skill": "Tối ưu tổng bình phương khoảng cách",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tam giác đều $ABC$ cạnh $10$ cm, $H$ là trung điểm $BC$, $I$ là trung điểm $AH$. Đặt $T = 2MA^2 + MB^2 + MC^2$. Tìm tập hợp điểm $M$ trong mặt phẳng sao cho $T = 161 \\,\\mathrm{cm}^2$.",
+   "options": [],
+   "answer": "$MI = 3 cm$",
+   "solution": "Áp dụng công thức trung tuyến cho $MBC$ với trung điểm $H$ được $MB^2 + MC^2 = 2MH^2 + 2HB^2$. Tiếp tục dùng công thức trung điểm, $MA^2 + MH^2 = 2MI^2 + AH^2/2$. Có $HB = 5, AH^2 = 75$ nên $T = 4MI^2 + 125$. Điều kiện tương đương $MI^2 = 9$, tức $MI = 3 cm$. Tập hợp là đường tròn tâm $I$ có bán kính vừa tìm.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Phần chung của hai khoảng",
+   "skill": "Phần chung của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giao của $[-8;5]$ và $[-4;10]$.",
+   "options": [
+    "$[-8;10]$",
+    "$[5;10]$",
+    "$(-8;-4)$",
+    "$[-4;5]$"
+   ],
+   "answer": "D",
+   "solution": "Chọn cận trái lớn hơn là $-4$ và cận phải nhỏ hơn là $5$. Giữ đầu mút nếu cả hai tập cùng chứa nó, được $[-4;5]$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Thành phần của vectơ",
+   "skill": "Thành phần của vectơ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với cơ sở đơn vị chuẩn, vectơ $u = 9j - 5i$ có tọa độ nào?",
+   "options": [
+    "$(-9;5)$",
+    "$(9;-5)$",
+    "$(-5;9)$",
+    "$(5;-9)$"
+   ],
+   "answer": "C",
+   "solution": "Hệ số theo trục hoành là $-5$, theo trục tung là $9$ nên được $(-5;9)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Hai vectơ ngược hướng",
+   "skill": "Hai vectơ ngược hướng",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ nào ngược hướng với vectơ có tọa độ $(5;-6)$?",
+   "options": [
+    "$(-20;24)$",
+    "$(6;5)$",
+    "$(10;-12)$",
+    "$(-6;-5)$"
+   ],
+   "answer": "A",
+   "solution": "Nhân cả hai tọa độ với số âm $-4$ được $(-20;24)$. Các phương án khác là bội dương hoặc không cùng phương.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Trung bình số đơn hàng",
+   "skill": "Trung bình số đơn hàng",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đơn hàng trong bảy ngày là $21; 25; 20; 27; 26; 19; 23$. Trung bình mỗi ngày có bao nhiêu đơn?",
+   "options": [
+    "$22$",
+    "$27$",
+    "$25$",
+    "$23$"
+   ],
+   "answer": "D",
+   "solution": "Tổng số đơn là $161$. Chia cho số ngày được $161 : 7 = 23$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Phủ định mệnh đề phổ quát",
+   "skill": "Phủ định mệnh đề phổ quát",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề nào là phủ định của $\\forall x ∈ \\mathbb R, x^2 + 5x + 7 > 0$?",
+   "options": [
+    "$\\exists x ∈ \\mathbb R, x^2 + 5x + 7 ≤ 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 5x + 7 ≤ 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 5x + 7 < 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 5x + 7 = 0$"
+   ],
+   "answer": "A",
+   "solution": "Đổi $\\forall $ thành $\\exists $ và phủ định $> 0$ thành $≤ 0$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Phần bù trong tập số thực",
+   "skill": "Phần bù trong tập số thực",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $\\mathbb R$, tìm phần bù của tập nghiệm $2x - 11 ≤ 11$.",
+   "options": [
+    "$[11;+∞)$",
+    "$(-∞;11)$",
+    "$(11;+∞)$",
+    "$(-∞;11]$"
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình tương đương $x ≤ 11$. Phần bù gồm các số thỏa $x > 11$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm bất phương trình",
+   "skill": "Kiểm tra nghiệm bất phương trình",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào không thuộc miền nghiệm của $6x + 5y < 35$?",
+   "options": [
+    "$(1;1)$",
+    "$(0;2)$",
+    "$(-1;2)$",
+    "$(5;1)$"
+   ],
+   "answer": "D",
+   "solution": "Tại $(5;1)$ vế trái bằng $35$ nên không thỏa dấu nhỏ hơn nghiêm ngặt. Ba điểm khác đều cho giá trị nhỏ hơn $35$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Hoành độ trên nửa đường tròn",
+   "skill": "Hoành độ trên nửa đường tròn",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên nửa đường tròn đơn vị phía trên, bán kính $OM$ tạo góc $60^\\circ $ với tia dương của trục hoành. Hoành độ của $M$ bằng bao nhiêu?",
+   "options": [
+    "$1/2$",
+    "$0$",
+    "$-1$",
+    "$1$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa côsin, hoành độ cần tìm là $\\cos 60^\\circ  = 1/2$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Diện tích từ hai cạnh và góc xen giữa",
+   "skill": "Diện tích từ hai cạnh và góc xen giữa",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ có $AB = 12$, $AC = 9$ và góc $A = 150^\\circ $. Tính diện tích.",
+   "options": [
+    "$27/2$",
+    "$27$",
+    "$108$",
+    "$54$"
+   ],
+   "answer": "B",
+   "solution": "Dùng $S = AB \\cdot  AC \\cdot  \\sin A / 2$ và $\\sin A = 1/2$ nên $S = 12 \\cdot  9 / 4 = 27$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "skill": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác kín có các đỉnh $(0;0)$, $(6;0)$ và $(0;8)$. Ngoài hai điều kiện $x ≥ 0, y ≥ 0$, cần thêm điều kiện nào để mô tả đúng miền tam giác?",
+   "options": [
+    "$8x + 6y ≤ 48$",
+    "$8x - 6y ≤ 48$",
+    "$6x + 8y ≤ 48$",
+    "$8x + 6y ≥ 48$"
+   ],
+   "answer": "A",
+   "solution": "Đường qua hai đỉnh khác gốc có phương trình $8x + 6y = 48$. Thay gốc tọa độ và lấy cả biên nên chọn dấu $≤$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Nhận dạng hệ tuyến tính",
+   "skill": "Nhận dạng hệ tuyến tính",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ghép $5x - y ≥ 13$ với bất phương trình nào để có hệ hai bất phương trình bậc nhất hai ẩn $x, y$?",
+   "options": [
+    "$x + 5y ≤ 4$",
+    "$x^2 + y ≤ 4$",
+    "$x + y + z ≤ 13$",
+    "$xy ≥ 5$"
+   ],
+   "answer": "A",
+   "solution": "Chỉ $x + 5y ≤ 4$ có hai ẩn đã cho với bậc nhất. Hai lựa chọn có số hạng bậc hai và một lựa chọn chứa ẩn thứ ba.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Khoảng biến thiên của nhiệt độ",
+   "skill": "Khoảng biến thiên của nhiệt độ",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nhiệt độ buổi sáng trong năm ngày tính bằng độ C là $12; 24; 8; 26; 14$. Tìm khoảng biến thiên.",
+   "options": [
+    "$17$",
+    "$26$",
+    "$20$",
+    "$18$"
+   ],
+   "answer": "D",
+   "solution": "Lấy giá trị lớn nhất trừ giá trị nhỏ nhất được $26 - 8 = 18$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tam giác vuông trên lưới tọa độ",
+   "skill": "Tam giác vuông trên lưới tọa độ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho ba điểm $A(5;11)$, $B(19;11)$ và $C(5;17)$. Xét từng khẳng định.",
+   "options": [
+    "Vectơ từ $A$ đến $B$ có tọa độ $(-14;0)$.",
+    "Trung điểm của $AC$ là $(5;15)$.",
+    "Diện tích tam giác bằng $42$.",
+    "Trực tâm tam giác là $A$."
+   ],
+   "answer": "FFTT",
+   "solution": "a) Lấy điểm cuối trừ điểm đầu được $(14;0)$. b) Trung bình từng tọa độ cho $(5;14)$. c) Hai cạnh góc vuông dài $14$ và $6$ nên diện tích là $42$. d) Tam giác vuông tại $A$ nên trực tâm trùng đỉnh này.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Phân tích số lượt khách",
+   "skill": "Phân tích số lượt khách",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một quầy ghi số khách trong tám giờ liên tiếp là $22; 16; 20; 21; 18; 20; 19; 24$. Xét từng kết luận.",
+   "options": [
+    "Trung bình là $20$.",
+    "Mốt là $19$.",
+    "Tứ phân vị thứ ba bằng $21{,}5$.",
+    "Phương sai bằng $6{,}25$."
+   ],
+   "answer": "TFTF",
+   "solution": "a) Tổng chia cho tám được $20$. b) Chỉ $20$ xuất hiện hai lần. c) Nửa trên là $20; 21; 22; 24$ nên trung vị nửa trên là $21{,}5$. d) Tổng bình phương độ lệch bằng $2(16 + 4 + 1) = 42$ nên phương sai là $42/8 = 5{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm người ngoài hai nhóm",
+   "skill": "Đếm người ngoài hai nhóm",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $48$ học sinh có $20$ em chơi cờ, $20$ em chơi cầu lông, $7$ em chơi cả hai. Bao nhiêu em không chơi môn nào trong hai môn này?",
+   "options": [],
+   "answer": "15",
+   "solution": "Số em chơi ít nhất một môn là $20 + 20 - 7 = 33$ vì phải trừ phần giao bị đếm hai lần. Còn lại $48 - 33 = 15$ em.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đếm tham số nguyên",
+   "skill": "Đếm tham số nguyên",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $(x;y)$ là nghiệm hệ $x + y = 8$ và $x - y = 4$. Có bao nhiêu số nguyên $m$ thuộc $[-18;18]$ để điểm này không thỏa $x + my ≥ 9$?",
+   "options": [],
+   "answer": "20",
+   "solution": "Cộng hai phương trình rồi thế lại được $(6;2)$. Điều kiện cần là $6 + 2m < 9$ nên $m < 3/2$. Các số nguyên từ $-18$ đến $1$ có tất cả $20$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Dây cáp qua hồ",
+   "skill": "Dây cáp qua hồ",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bờ hồ có $AB$ dài $44$ m. Nhìn tới đảo $C$, ta đo được góc $BAC = 50^\\circ $ và $ABC = 55^\\circ $. Cần dây dài hơn khoảng cách $AC$ ít nhất $8\\%$. Phải mua tối thiểu bao nhiêu mét dây nếu chỉ bán theo mét nguyên?",
+   "options": [],
+   "answer": "41",
+   "solution": "Góc còn lại là $C = 75^\\circ $. Định lý sin cho $AC = 44 \\sin 55^\\circ  / \\sin 75^\\circ  ≈ 37{,}314$ m. Độ dài tối thiểu xấp xỉ $40{,}299$ m. Làm tròn lên được $41$ m.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách đến điểm trên trục",
+   "skill": "Khoảng cách đến điểm trên trục",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(13;18)$ và $B(55;18)$. Điểm $M$ nằm trên trục hoành, $AM = 18\\sqrt{2}$ và góc $BAM = 45^\\circ $. Tính $BM$.",
+   "options": [],
+   "answer": "30",
+   "solution": "Hình chiếu của vectơ từ $A$ đến $M$ lên chiều dương trục hoành bằng $18\\sqrt{2} \\cdot  \\cos 45^\\circ  = 18$. Do đó $M(31;0)$. Áp dụng định lý Pythagore được $BM = \\sqrt{24^2 + 18^2} = 30$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Phép toán trên các tập số",
+   "skill": "Phép toán trên các tập số",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A = \\{x ∈ \\mathbb R : 9 < 2x - 1 ≤ 39\\}$ và $B = \\{x ∈ \\mathbb R : 6/(x - 11) > 0\\}$. a) Viết hai tập dưới dạng khoảng hoặc nửa khoảng. b) Tìm hợp và phần bù trong $\\mathbb R$ của giao hai tập.",
+   "options": [],
+   "answer": "$A = (5;20], B = (11;+∞), A ∪ B = (5;+∞), \\mathbb R \\setminus  (A ∩ B) = (-∞;11] ∪ (20;+∞)$",
+   "solution": "a) Cộng một rồi chia hai được $5 < x ≤ 20$, vậy $A = (5;20]$. Tử số dương nên mẫu phải dương, tức $x > 11$. Vậy $B = (11;+∞)$. b) Vì $5 < 11 < 20$ nên hai tập chồng lên nhau và $A ∪ B = (5;+∞)$. Phần chung là $(11;20]$. Lấy các điểm còn lại được $(-∞;11] ∪ (20;+∞)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Lập kế hoạch sản xuất",
+   "skill": "Lập kế hoạch sản xuất",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng đóng tối đa $9$ ghế dài trong $23$ giờ công. Ghế dài nhỏ cần hai giờ, lãi bốn trăm nghìn đồng. Ghế dài lớn cần ba giờ, lãi năm trăm nghìn đồng. Lập hệ ràng buộc và tìm số ghế dài mỗi loại để lãi cao nhất. Tính tiền lãi theo trăm nghìn đồng.",
+   "options": [],
+   "answer": "$x = 4, y = 5, P = 41$",
+   "solution": "Gọi $x, y$ lần lượt là số ghế dài nhỏ và lớn, đều nguyên không âm. Giới hạn số ghế dài cho $x + y ≤ 9$. Điều kiện giờ công là $2x + 3y ≤ 23$. Lợi nhuận theo trăm nghìn đồng là $P = 4x + 5y$. Nhân bất đẳng thức đầu với hai rồi cộng bất đẳng thức sau được $P ≤ 2 \\cdot  9 + 23 = 41$. Dấu bằng cần cả hai ràng buộc đạt bằng. Giải hệ được $(4;5)$, hợp lệ. Vậy làm $4$ ghế dài nhỏ, $5$ ghế dài lớn, lãi $4100000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ddhkid",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Tối ưu tổng bình phương khoảng cách",
+   "skill": "Tối ưu tổng bình phương khoảng cách",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tam giác đều $ABC$ cạnh $12$ cm, $H$ là trung điểm $BC$, $I$ là trung điểm $AH$. Đặt $T = 2MA^2 + MB^2 + MC^2$. Điểm $M$ thuộc đường thẳng $BC$. Tìm giá trị nhỏ nhất của tổng trên và vị trí đạt được.",
+   "options": [],
+   "answer": "$M = H, T = 288 \\,\\mathrm{cm}^2$",
+   "solution": "Áp dụng công thức trung tuyến cho $MBC$ với trung điểm $H$ được $MB^2 + MC^2 = 2MH^2 + 2HB^2$. Tiếp tục dùng công thức trung điểm, $MA^2 + MH^2 = 2MI^2 + AH^2/2$. Có $HB = 6, AH^2 = 108$ nên $T = 4MI^2 + 180$. Vì $IH \\perp  BC$ nên $MI^2 = MH^2 + 27$. Suy ra $T ≥ 288 \\,\\mathrm{cm}^2$ và dấu bằng xảy ra khi $M = H$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Phần chung của hai khoảng",
+   "skill": "Phần chung của hai khoảng",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giao của $[-9;6]$ và $(-5;12]$.",
+   "options": [
+    "$(-5;6]$",
+    "$[6;12]$",
+    "$[-9;12]$",
+    "$(-9;-5)$"
+   ],
+   "answer": "A",
+   "solution": "Chọn cận trái lớn hơn là $-5$ và cận phải nhỏ hơn là $6$. Giữ đầu mút nếu cả hai tập cùng chứa nó, được $(-5;6]$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Thành phần của vectơ",
+   "skill": "Thành phần của vectơ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với cơ sở đơn vị chuẩn, vectơ $u = 11j - 6i$ có tọa độ nào?",
+   "options": [
+    "$(-11;6)$",
+    "$(11;-6)$",
+    "$(-6;11)$",
+    "$(6;-11)$"
+   ],
+   "answer": "C",
+   "solution": "Hệ số theo trục hoành là $-6$, theo trục tung là $11$ nên được $(-6;11)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Hai vectơ ngược hướng",
+   "skill": "Hai vectơ ngược hướng",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vectơ nào ngược hướng với vectơ có tọa độ $(6;-7)$?",
+   "options": [
+    "$(-30;35)$",
+    "$(-7;-6)$",
+    "$(12;-14)$",
+    "$(7;6)$"
+   ],
+   "answer": "A",
+   "solution": "Nhân cả hai tọa độ với số âm $-5$ được $(-30;35)$. Các phương án khác là bội dương hoặc không cùng phương.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Trung bình số đơn hàng",
+   "skill": "Trung bình số đơn hàng",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đơn hàng trong bảy ngày là $30; 26; 24; 23; 29; 22; 28$. Trung bình mỗi ngày có bao nhiêu đơn?",
+   "options": [
+    "$30$",
+    "$28$",
+    "$25$",
+    "$26$"
+   ],
+   "answer": "D",
+   "solution": "Tổng số đơn là $182$. Chia cho số ngày được $182 : 7 = 26$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc5",
+   "type": "mc",
+   "title": "Phủ định mệnh đề phổ quát",
+   "skill": "Phủ định mệnh đề phổ quát",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mệnh đề nào là phủ định của $\\forall x ∈ \\mathbb R, x^2 + 6x + 8 > 0$?",
+   "options": [
+    "$\\forall x ∈ \\mathbb R, x^2 + 6x + 8 ≤ 0$",
+    "$\\forall x ∈ \\mathbb R, x^2 + 6x + 8 = 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 6x + 8 < 0$",
+    "$\\exists x ∈ \\mathbb R, x^2 + 6x + 8 ≤ 0$"
+   ],
+   "answer": "D",
+   "solution": "Đổi $\\forall $ thành $\\exists $ và phủ định $> 0$ thành $≤ 0$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc6",
+   "type": "mc",
+   "title": "Phần bù trong tập số thực",
+   "skill": "Phần bù trong tập số thực",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $\\mathbb R$, tìm phần bù của tập nghiệm $2x - 13 ≤ 13$.",
+   "options": [
+    "$(13;+∞)$",
+    "$(-∞;13]$",
+    "$(-∞;13)$",
+    "$[13;+∞)$"
+   ],
+   "answer": "A",
+   "solution": "Bất phương trình tương đương $x ≤ 13$. Phần bù gồm các số thỏa $x > 13$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc7",
+   "type": "mc",
+   "title": "Kiểm tra nghiệm bất phương trình",
+   "skill": "Kiểm tra nghiệm bất phương trình",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm nào không thuộc miền nghiệm của $7x + 6y < 48$?",
+   "options": [
+    "$(6;1)$",
+    "$(-1;2)$",
+    "$(0;2)$",
+    "$(1;1)$"
+   ],
+   "answer": "A",
+   "solution": "Tại $(6;1)$ vế trái bằng $48$ nên không thỏa dấu nhỏ hơn nghiêm ngặt. Ba điểm khác đều cho giá trị nhỏ hơn $48$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc8",
+   "type": "mc",
+   "title": "Hoành độ trên nửa đường tròn",
+   "skill": "Hoành độ trên nửa đường tròn",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên nửa đường tròn đơn vị phía trên, bán kính $OM$ tạo góc $45^\\circ $ với tia dương của trục hoành. Hoành độ của $M$ bằng bao nhiêu?",
+   "options": [
+    "$-1$",
+    "$\\sqrt{2}/2$",
+    "$1$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa côsin, hoành độ cần tìm là $\\cos 45^\\circ  = \\sqrt{2}/2$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc9",
+   "type": "mc",
+   "title": "Diện tích từ hai cạnh và góc xen giữa",
+   "skill": "Diện tích từ hai cạnh và góc xen giữa",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác $ABC$ có $AB = 14$, $AC = 10$ và góc $A = 30^\\circ $. Tính diện tích.",
+   "options": [
+    "$35$",
+    "$70$",
+    "$140$",
+    "$35/2$"
+   ],
+   "answer": "A",
+   "solution": "Dùng $S = AB \\cdot  AC \\cdot  \\sin A / 2$ và $\\sin A = 1/2$ nên $S = 14 \\cdot  10 / 4 = 35$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc10",
+   "type": "mc",
+   "title": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "skill": "Miền nghiệm giới hạn bởi ba đường thẳng",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác kín có các đỉnh $(0;0)$, $(7;0)$ và $(0;9)$. Ngoài hai điều kiện $x ≥ 0, y ≥ 0$, cần thêm điều kiện nào để mô tả đúng miền tam giác?",
+   "options": [
+    "$7x + 9y ≤ 63$",
+    "$9x - 7y ≤ 63$",
+    "$9x + 7y ≥ 63$",
+    "$9x + 7y ≤ 63$"
+   ],
+   "answer": "D",
+   "solution": "Đường qua hai đỉnh khác gốc có phương trình $9x + 7y = 63$. Thay gốc tọa độ và lấy cả biên nên chọn dấu $≤$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc11",
+   "type": "mc",
+   "title": "Nhận dạng hệ tuyến tính",
+   "skill": "Nhận dạng hệ tuyến tính",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ghép $6x - y ≥ 16$ với bất phương trình nào để có hệ hai bất phương trình bậc nhất hai ẩn $x, y$?",
+   "options": [
+    "$x + y + z ≤ 16$",
+    "$x^2 + y ≤ 5$",
+    "$xy ≥ 6$",
+    "$x + 6y ≤ 5$"
+   ],
+   "answer": "D",
+   "solution": "Chỉ $x + 6y ≤ 5$ có hai ẩn đã cho với bậc nhất. Hai lựa chọn có số hạng bậc hai và một lựa chọn chứa ẩn thứ ba.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "mc12",
+   "type": "mc",
+   "title": "Khoảng biến thiên của nhiệt độ",
+   "skill": "Khoảng biến thiên của nhiệt độ",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nhiệt độ buổi sáng trong năm ngày tính bằng độ C là $13; 27; 9; 29; 15$. Tìm khoảng biến thiên.",
+   "options": [
+    "$22$",
+    "$20$",
+    "$29$",
+    "$19$"
+   ],
+   "answer": "B",
+   "solution": "Lấy giá trị lớn nhất trừ giá trị nhỏ nhất được $29 - 9 = 20$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "tf1",
+   "type": "tf",
+   "title": "Tam giác vuông trên lưới tọa độ",
+   "skill": "Tam giác vuông trên lưới tọa độ",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho ba điểm $A(6;13)$, $B(23;13)$ và $C(6;19)$. Xét từng khẳng định.",
+   "options": [
+    "Vectơ từ $A$ đến $B$ có tọa độ $(17;0)$.",
+    "Trung điểm của $AC$ là $(6;16)$.",
+    "Diện tích tam giác bằng $52$.",
+    "Trực tâm tam giác là $A$."
+   ],
+   "answer": "TTFT",
+   "solution": "a) Lấy điểm cuối trừ điểm đầu được $(17;0)$. b) Trung bình từng tọa độ cho $(6;16)$. c) Hai cạnh góc vuông dài $17$ và $6$ nên diện tích là $51$. d) Tam giác vuông tại $A$ nên trực tâm trùng đỉnh này.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "tf2",
+   "type": "tf",
+   "title": "Phân tích số lượt khách",
+   "skill": "Phân tích số lượt khách",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Một quầy ghi số khách trong tám giờ liên tiếp là $23; 22; 19; 24; 27; 23; 25; 21$. Xét từng kết luận.",
+   "options": [
+    "Trung bình là $24$.",
+    "Mốt là $23$.",
+    "Tứ phân vị thứ ba bằng $24{,}5$.",
+    "Phương sai bằng $6{,}25$."
+   ],
+   "answer": "FTTF",
+   "solution": "a) Tổng chia cho tám được $23$. b) Chỉ $23$ xuất hiện hai lần. c) Nửa trên là $23; 24; 25; 27$ nên trung vị nửa trên là $24{,}5$. d) Tổng bình phương độ lệch bằng $2(16 + 4 + 1) = 42$ nên phương sai là $42/8 = 5{,}25$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm người ngoài hai nhóm",
+   "skill": "Đếm người ngoài hai nhóm",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $51$ học sinh có $21$ em chơi cờ, $22$ em chơi cầu lông, $8$ em chơi cả hai. Bao nhiêu em không chơi môn nào trong hai môn này?",
+   "options": [],
+   "answer": "16",
+   "solution": "Số em chơi ít nhất một môn là $21 + 22 - 8 = 35$ vì phải trừ phần giao bị đếm hai lần. Còn lại $51 - 35 = 16$ em.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đếm tham số nguyên",
+   "skill": "Đếm tham số nguyên",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gọi $(x;y)$ là nghiệm hệ $x + y = 9$ và $x - y = 5$. Có bao nhiêu số nguyên $m$ thuộc $[-21;21]$ để điểm này không thỏa $x + my ≥ 11$?",
+   "options": [],
+   "answer": "23",
+   "solution": "Cộng hai phương trình rồi thế lại được $(7;2)$. Điều kiện cần là $7 + 2m < 11$ nên $m < 4/2$. Các số nguyên từ $-21$ đến $1$ có tất cả $23$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Dây cáp qua hồ",
+   "skill": "Dây cáp qua hồ",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bờ hồ có $AB$ dài $47$ m. Nhìn tới đảo $C$, ta đo được góc $BAC = 50^\\circ $ và $ABC = 60^\\circ $. Cần dây dài hơn khoảng cách $AC$ ít nhất $8\\%$. Phải mua tối thiểu bao nhiêu mét dây nếu chỉ bán theo mét nguyên?",
+   "options": [],
+   "answer": "47",
+   "solution": "Góc còn lại là $C = 70^\\circ $. Định lý sin cho $AC = 47 \\sin 60^\\circ  / \\sin 70^\\circ  ≈ 43{,}315$ m. Độ dài tối thiểu xấp xỉ $46{,}781$ m. Làm tròn lên được $47$ m.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách đến điểm trên trục",
+   "skill": "Khoảng cách đến điểm trên trục",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(16;21)$ và $B(65;21)$. Điểm $M$ nằm trên trục hoành, $AM = 21\\sqrt{2}$ và góc $BAM = 45^\\circ $. Tính $BM$.",
+   "options": [],
+   "answer": "35",
+   "solution": "Hình chiếu của vectơ từ $A$ đến $M$ lên chiều dương trục hoành bằng $21\\sqrt{2} \\cdot  \\cos 45^\\circ  = 21$. Do đó $M(37;0)$. Áp dụng định lý Pythagore được $BM = \\sqrt{28^2 + 21^2} = 35$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Phép toán trên các tập số",
+   "skill": "Phép toán trên các tập số",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A = \\{x ∈ \\mathbb R : 11 < 2x - 1 ≤ 45\\}$ và $B = \\{x ∈ \\mathbb R : 7/(x - 13) > 0\\}$. a) Viết hai tập dưới dạng khoảng hoặc nửa khoảng. b) Tìm hợp và phần bù trong $\\mathbb R$ của giao hai tập.",
+   "options": [],
+   "answer": "$A = (6;23], B = (13;+∞), A ∪ B = (6;+∞), \\mathbb R \\setminus  (A ∩ B) = (-∞;13] ∪ (23;+∞)$",
+   "solution": "a) Cộng một rồi chia hai được $6 < x ≤ 23$, vậy $A = (6;23]$. Tử số dương nên mẫu phải dương, tức $x > 13$. Vậy $B = (13;+∞)$. b) Vì $6 < 13 < 23$ nên hai tập chồng lên nhau và $A ∪ B = (6;+∞)$. Phần chung là $(13;23]$. Lấy các điểm còn lại được $(-∞;13] ∪ (23;+∞)$.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Lập kế hoạch sản xuất",
+   "skill": "Lập kế hoạch sản xuất",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng đóng tối đa $10$ khung tranh trong $26$ giờ công. Khung tranh nhỏ cần hai giờ, lãi bốn trăm nghìn đồng. Khung tranh lớn cần ba giờ, lãi năm trăm nghìn đồng. Lập hệ ràng buộc và tìm số khung tranh mỗi loại để lãi cao nhất. Tính tiền lãi theo trăm nghìn đồng.",
+   "options": [],
+   "answer": "$x = 4, y = 6, P = 46$",
+   "solution": "Gọi $x, y$ lần lượt là số khung tranh nhỏ và lớn, đều nguyên không âm. Giới hạn số khung tranh cho $x + y ≤ 10$. Điều kiện giờ công là $2x + 3y ≤ 26$. Lợi nhuận theo trăm nghìn đồng là $P = 4x + 5y$. Nhân bất đẳng thức đầu với hai rồi cộng bất đẳng thức sau được $P ≤ 2 \\cdot  10 + 26 = 46$. Dấu bằng cần cả hai ràng buộc đạt bằng. Giải hệ được $(4;6)$, hợp lệ. Vậy làm $4$ khung tranh nhỏ, $6$ khung tranh lớn, lãi $4600000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ddhkie",
+   "anchor": "tl3",
+   "type": "tl",
+   "title": "Tối ưu tổng bình phương khoảng cách",
+   "skill": "Tối ưu tổng bình phương khoảng cách",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tam giác đều $ABC$ cạnh $14$ cm, $H$ là trung điểm $BC$, $I$ là trung điểm $AH$. Đặt $T = 2MA^2 + MB^2 + MC^2$. Điểm $M$ thuộc đoạn $AH$. Tìm giá trị lớn nhất của tổng trên và tất cả vị trí đạt được.",
+   "options": [],
+   "answer": "$M ∈ \\{A;H\\}, T = 392 \\,\\mathrm{cm}^2$",
+   "solution": "Áp dụng công thức trung tuyến cho $MBC$ với trung điểm $H$ được $MB^2 + MC^2 = 2MH^2 + 2HB^2$. Tiếp tục dùng công thức trung điểm, $MA^2 + MH^2 = 2MI^2 + AH^2/2$. Có $HB = 7, AH^2 = 147$ nên $T = 4MI^2 + 245$. Trên đoạn đã cho, $MI ≤ AH/2$ nên $T ≤ 392 \\,\\mathrm{cm}^2$. Hai đầu mút $A$ và $H$ là toàn bộ vị trí đạt dấu bằng.",
    "variant": false
   }
  ]
