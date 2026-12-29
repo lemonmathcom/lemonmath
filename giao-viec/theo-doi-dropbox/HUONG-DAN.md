@@ -36,10 +36,10 @@ Gói quá lớn cho một lượt: đăng phần đã kiểm xong, ghi phần c�
 3. Báo chủ dự án bằng tiếng Việt, ngắn: đã đăng gì, ở đâu, sửa lỗi nào, giữ lại gì và vì sao.
 
 ## Đang dở
-Cập nhật 29/12/2026 (phiên 15h10). Các tệp dưới đây CHƯA khoá trong sổ, lượt sau lấy một lô, khoá đúng lô đó rồi làm. Thứ tự đề nghị:
-1. `outputs/nhan-doi-2512/de-luyen-34-so-bo-sung-day-du.zip`: 102 đề, đề 04–06 của 34 Sở. ĐÃ ĐĂNG 30 đề của Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Huế, Nghệ An, Thanh Hoá, Đồng Nai, Gia Lai, Khánh Hoà (29/12). CÒN 72 đề của 24 tỉnh: An Giang, Bắc Ninh, Cà Mau, Cần Thơ, Cao Bằng, Đắk Lắk, Điện Biên, Đồng Tháp, Hà Tĩnh, Hưng Yên, Lai Châu, Lâm Đồng, Lạng Sơn, Lào Cai, Ninh Bình, Phú Thọ, Quảng Ngãi, Quảng Ninh, Quảng Trị, Sơn La, Tây Ninh, Thái Nguyên, Tuyên Quang, Vĩnh Long. Mỗi lượt 24–30 đề:
+Cập nhật 29/12/2026 (phiên 21h10). Các tệp dưới đây CHƯA khoá trong sổ, lượt sau lấy một lô, khoá đúng lô đó rồi làm. Thứ tự đề nghị:
+1. `outputs/nhan-doi-2512/de-luyen-34-so-bo-sung-day-du.zip`: 102 đề, đề 04–06 của 34 Sở. ĐÃ ĐĂNG 30 đề của Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Huế, Nghệ An, Thanh Hoá, Đồng Nai, Gia Lai, Khánh Hoà (29/12). ĐÃ SOÁT, ĐỦ HÌNH, CHƯA ĐĂNG 30 đề ở nhánh `on-thi-2027-lo2` (An Giang, Bắc Ninh, Cà Mau, Cần Thơ, Cao Bằng, Đắk Lắk, Điện Biên, Đồng Tháp, Hà Tĩnh, Hưng Yên), xem "Chờ chủ dự án" ở cuối trang: KHÔNG làm lại. CÒN 42 đề của 14 tỉnh, làm tiếp trên chính nhánh đó nếu chưa được đăng: Lai Châu, Lâm Đồng, Lạng Sơn, Lào Cai, Ninh Bình, Phú Thọ, Quảng Ngãi, Quảng Ninh, Quảng Trị, Sơn La, Tây Ninh, Thái Nguyên, Tuyên Quang, Vĩnh Long. Mỗi lượt 21–30 đề:
    - Tách đề vào một thư mục, soát theo SOAT.md, ghi tệp sửa .json. Lỗi hay gặp: `3,14` trong công thức phải là `3{,}14`; `h² = b'.c'` viết "theo hệ thức lượng" thì thêm cặp tam giác đồng dạng; "9/1" là tên lớp thì viết "lớp 9/1"; chữ Việt trong công thức; dấu cách sát dấu $.
-   - Vẽ hình: bút ở tools/on-thi-2027/but_ve.py (hình phẳng, khối tròn xoay, biểu đồ), mẫu tools/on-thi-2027/hinh_34_so_lo1.py (tiếp tuyến Ax, By; dây CD vuông góc AB…). Danh sách hình theo đúng thứ tự `[Hình …]` trong tệp. Hình nằm trong ô bảng thì đưa ra ngoài bảng (xem ba đề Huế).
+   - Vẽ hình: bút ở tools/on-thi-2027/but_ve.py (hình phẳng, khối tròn xoay, biểu đồ), mẫu tools/on-thi-2027/hinh_34_so_lo1.py, hinh_34_so_lo2.py (nhánh trên) (tiếp tuyến Ax, By; dây CD vuông góc AB…). Danh sách hình theo đúng thứ tự `[Hình …]` trong tệp. Hình nằm trong ô bảng thì đưa ra ngoài bảng (xem ba đề Huế).
    - `python3 tools/on-thi-2027/them.py <đề> --sua … --hinh … --ghi`. Bảng 34 Sở tự hiện đề 04–06 khi có trong dữ liệu.
 2. `outputs/de-muc-tieu-2512/`: 12 đề vào 10 (Hà Nội, TP.HCM, Thanh Hoá, Khánh Hoà × mục tiêu 6, 8, 10) và 9 đề THPT. Hai đề Hà Nội, Khánh Hoà mục tiêu 10 lấy bản trong `ban-sua-2812.zip`. Thêm mục "Theo mục tiêu 6, 8, 10" vào trang /vi/on-thi/2027/. NGHIEN-CUU.md là ghi chú nội bộ, có nhận xét về sách và trang khác, không đăng.
 3. `outputs/ngan-hang-nbv-2512/` chuyên đề 02–05 (185 + 165 + 123 + 125 câu Toán 12) và chuyên đề 06 hàm phân thức, 07 toán thực tế đạo hàm (thêm 29/12), trình bày như /vi/on-thi/2027/tinh-don-dieu/ (data/nbv12-cd01.md). Câu `can_hinh` phải có hình.
@@ -48,4 +48,6 @@ Cập nhật 29/12/2026 (phiên 15h10). Các tệp dưới đây CHƯA khoá tro
 6. `ap-calculus-ab-bo-day-du/`: bản đầy đủ của 8 gói unit AP Calculus AB. Web đã có bản ngắn (apcalc-ab-unit-N-worksheet và -extra): so từng câu, chỉ đăng câu mới, thêm bài lỗi hay gặp và tóm tắt unit.
 7. `outputs/danh-gia-nang-luc-2712/`: trang kiểm tra năng lực vào 10 (một tệp html, 76 câu). Điền `skillLinks` tới /vi/on-thi/2027/v10-NN…/, để `reportUrl: null`.
 
-Chờ chủ dự án: `Nguồn 1/TongOn_HinhHoc_Vao10.pdf` (giữ lại, không rõ của ai).
+Chờ chủ dự án:
+- `Nguồn 1/TongOn_HinhHoc_Vao10.pdf` (giữ lại, không rõ của ai).
+- Nhánh `on-thi-2027-lo2` có được đăng không: `node --test tools/test/*.test.js` có 11 phép thử chưa đạt, giống hệt trên main và không liên quan các đề này (9 bài mới lớp 1, 4, 7, 8 như combining-shapes, line-plots-fractions, random-samples, scatter-plots-two-way-tables chưa có thí nghiệm nên số đếm lệch 387 và 396; number-shape-patterns thiếu số 1 ở một bản; câu hdh2hq-008-16 đáp số 99,99 dài hơn 4 ô). Lô 1 chiều 29/12 đã đăng khi các lỗi này đang có. Được đồng ý, hoặc khi 11 phép thử đã đạt: gộp nhánh vào main, kiểm lại, đẩy, mở trang thật để kiểm, sửa mục 1 ở trên.
