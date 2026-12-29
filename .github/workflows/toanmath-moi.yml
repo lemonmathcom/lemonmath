@@ -1,15 +1,14 @@
 name: Danh sách tài liệu mới toanmath
 
-# 21/12/2026: every morning at 5:30 (Saigon) lists the posts of the last 24 hours on toanmath.com and
+# 21/12/2026: lists the posts of the last 24 hours on toanmath.com and
 # thcs.toanmath.com, sorted by grade and kind, and mails the list to the owner. Reads only the list of posts
 # (title, date, link); never downloads a file (robots.txt of toanmath.com forbids /toanmath-pdf/ and
 # /toanmath-word/). Script: tools/toanmath-moi.js.
-# Needs two secrets: RESEND_API_KEY (same one the API uses) and DANH_SACH_EMAIL (the address that gets the list).
-# Without them the list only shows in the run summary. By hand: Actions → this workflow → Run workflow.
+# Needs RESEND_API_KEY (secret, same one the API uses) and DANH_SACH_EMAIL (the address that gets the list; a secret, or a repository variable).
+# Without them the list only shows in the run summary. By hand only: Actions → this workflow → Run workflow.
+# 29/12/2026: the owner chose to get the morning list inside Claude (a scheduled task), so the daily run is off.
 
 on:
-  schedule:
-    - cron: '30 22 * * *'
   workflow_dispatch:
     inputs:
       gio:
@@ -45,7 +44,7 @@ jobs:
       - name: Mail settings
         env:
           RESEND_RAW: ${{ secrets.RESEND_API_KEY }}
-          TO_RAW: ${{ secrets.DANH_SACH_EMAIL }}
+          TO_RAW: ${{ secrets.DANH_SACH_EMAIL || vars.DANH_SACH_EMAIL }}
         run: |
           K=$(printf %s "$RESEND_RAW" | tr -d "[:space:]\"'")
           T=$(printf %s "$TO_RAW" | tr -d "[:space:]\"'")
@@ -56,7 +55,7 @@ jobs:
       - name: List (and mail)
         env:
           GIO: ${{ inputs.gio || '24' }}
-          GUI: ${{ github.event_name == 'schedule' || inputs.gui == true }}
+          GUI: ${{ inputs.gui == true }}
         run: |
           set -o pipefail
           FLAG=""
