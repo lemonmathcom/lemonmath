@@ -10208,6 +10208,1875 @@
         "key": "a) $[0{,}5;4{,}5)$, $[4{,}5;6{,}5)$, $[6{,}5;8{,}5)$, $[8{,}5;10{,}5)$. b) $2{,}5$; $5{,}5$; $7{,}5$; $9{,}5$. c) Không.",
         "expl": "a) Lùi mỗi đầu mút đi $0{,}5$ đơn vị: $[0{,}5;4{,}5)$, $[4{,}5;6{,}5)$, $[6{,}5;8{,}5)$, $[8{,}5;10{,}5)$.\n\nb) Giá trị đại diện là trung điểm mỗi nhóm: $2{,}5$; $5{,}5$; $7{,}5$; $9{,}5$.\n\nc) Không: nhóm đầu có độ dài $4$, ba nhóm sau có độ dài $2$."
       }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/systems-linear-inequalities",
+      "no": 1,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $x, y$ thoả mãn hệ $\\begin{cases} y-2x\\le 2\\\\ 2y-x\\ge 4\\\\ x+y\\le 5\\end{cases}$, biểu thức $F=y-x$ đạt giá trị nhỏ nhất bằng",
+        "opts": [
+          "$0$",
+          "$2$",
+          "$1$",
+          "$3$"
+        ],
+        "key": "C",
+        "expl": "Miền nghiệm là tam giác có ba đỉnh $(0;2)$, $(1;4)$, $(2;3)$ (giao từng cặp đường biên). Giá trị của $F$ tại ba đỉnh lần lượt là $2$, $3$, $1$. Vậy giá trị nhỏ nhất là $1$, đạt tại $x=2$, $y=3$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/systems-linear-inequalities",
+      "no": 2,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $x, y$ thoả mãn hệ $\\begin{cases} 2x+y\\le 2\\\\ x-y\\le 2\\\\ 5x+y\\ge -4\\end{cases}$, giá trị nhỏ nhất của $F=y-x$ là",
+        "opts": [
+          "$8$",
+          "$0$",
+          "$-3$",
+          "$-2$"
+        ],
+        "key": "D",
+        "expl": "Ba đỉnh của miền nghiệm là $\\left(\\dfrac{4}{3};-\\dfrac{2}{3}\\right)$, $(-2;6)$ và $\\left(-\\dfrac{1}{3};-\\dfrac{7}{3}\\right)$. Tại đó $F$ bằng $-2$, $8$, $-2$. Vậy giá trị nhỏ nhất là $-2$. Điểm $(1;-2)$ cho $F=-3$ nhưng không thuộc miền nghiệm vì $x-y=3>2$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/systems-linear-inequalities",
+      "no": 3,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $x, y$ thoả mãn $0\\le y\\le 4$, $x\\ge 0$, $x-y-1\\le 0$ và $x+2y-10\\le 0$, giá trị lớn nhất của $F=x+2y$ là",
+        "opts": [
+          "$12$",
+          "$10$",
+          "$6$",
+          "$8$"
+        ],
+        "key": "B",
+        "expl": "Miền nghiệm là ngũ giác có các đỉnh $(0;0)$, $(1;0)$, $(4;3)$, $(2;4)$, $(0;4)$. Giá trị của $F$ tại các đỉnh là $0$, $1$, $10$, $10$, $8$. Vậy giá trị lớn nhất là $10$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/systems-linear-inequalities",
+      "no": 4,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $x, y$ thoả mãn $0\\le y\\le 5$, $x\\ge 0$, $x+y-2\\ge 0$ và $x-y-2\\le 0$, giá trị nhỏ nhất của $F=x-2y$ là",
+        "opts": [
+          "$-10$",
+          "$-3$",
+          "$-6$",
+          "$-8$"
+        ],
+        "key": "A",
+        "expl": "Các đỉnh của miền nghiệm là $(0;2)$, $(0;5)$, $(7;5)$, $(2;0)$. Tại đó $F$ bằng $-4$, $-10$, $-3$, $2$. Vậy giá trị nhỏ nhất là $-10$, đạt tại $(0;5)$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/systems-linear-inequalities",
+      "no": 5,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $x, y$ thoả mãn $-2x+y\\le -2$, $x-2y\\le 2$, $x+y\\le 5$ và $x\\ge 0$, biểu thức $F=y-x$ nhỏ nhất tại điểm",
+        "opts": [
+          "$(2;1)$",
+          "$(3;1)$",
+          "$(4;1)$",
+          "$\\left(\\dfrac{7}{3};\\dfrac{8}{3}\\right)$"
+        ],
+        "key": "C",
+        "expl": "Miền nghiệm là tam giác có các đỉnh $\\left(\\dfrac{2}{3};-\\dfrac{2}{3}\\right)$, $\\left(\\dfrac{7}{3};\\dfrac{8}{3}\\right)$, $(4;1)$. Giá trị của $F$ tại đó là $-\\dfrac{4}{3}$, $\\dfrac{1}{3}$, $-3$. Vậy $F$ nhỏ nhất bằng $-3$ tại $(4;1)$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/systems-linear-inequalities",
+      "no": 6,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với $x, y$ thoả mãn $2x+3y-6\\le 0$, $x\\ge 0$ và $2x-3y-1\\le 0$, biểu thức $L=y-x$ có giá trị lớn nhất là $a$ và giá trị nhỏ nhất là $b$. Khi đó",
+        "opts": [
+          "$a=2$, $b=-\\dfrac{11}{12}$",
+          "$a=\\dfrac{25}{8}$, $b=-2$",
+          "$a=3$, $b=0$",
+          "$a=2$, $b=-\\dfrac{1}{3}$"
+        ],
+        "key": "A",
+        "expl": "Miền nghiệm là tam giác có các đỉnh $(0;2)$, $\\left(0;-\\dfrac{1}{3}\\right)$ và $\\left(\\dfrac{7}{4};\\dfrac{5}{6}\\right)$. Giá trị của $L$ tại đó là $2$, $-\\dfrac{1}{3}$, $-\\dfrac{11}{12}$. Vậy $a=2$, $b=-\\dfrac{11}{12}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/linear-inequality-two-variables",
+      "no": 7,
+      "dang": "Kiểm tra một cặp số có là nghiệm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cặp số $(1;-1)$ là nghiệm của bất phương trình nào sau đây?",
+        "opts": [
+          "$x+y-3>0$",
+          "$x+3y+1<0$",
+          "$-x-3y-1<0$",
+          "$-x-y<0$"
+        ],
+        "key": "B",
+        "expl": "Thay $x=1$, $y=-1$: $x+3y+1=-1<0$ đúng. Ba bất phương trình còn lại cho $-3>0$, $0<0$, $1<0$, đều sai."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/linear-inequality-two-variables",
+      "no": 8,
+      "dang": "Kiểm tra một cặp số có là nghiệm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cặp số $(2;3)$ là nghiệm của bất phương trình nào sau đây?",
+        "opts": [
+          "$2x-3y-1>0$",
+          "$4x>3y$",
+          "$x-3y+7<0$",
+          "$x-y<0$"
+        ],
+        "key": "D",
+        "expl": "Với $x=2$, $y=3$: $x-y=-1<0$ đúng. Các bất phương trình khác cho $-6>0$, $8>9$, $0<0$, đều sai."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/linear-inequality-two-variables",
+      "no": 9,
+      "dang": "Kiểm tra một cặp số có là nghiệm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cặp số nào sau đây là nghiệm của bất phương trình $-2(x-y)+y>3$?",
+        "opts": [
+          "$(4;-4)$",
+          "$(2;1)$",
+          "$(-1;-2)$",
+          "$(-4;4)$"
+        ],
+        "key": "D",
+        "expl": "Rút gọn: $-2x+3y>3$. Với $(-4;4)$: $8+12=20>3$, thoả mãn. Các cặp còn lại cho $-20$, $-1$, $-4$, đều không lớn hơn $3$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/linear-inequality-two-variables",
+      "no": 10,
+      "dang": "Kiểm tra một cặp số có là nghiệm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cặp số nào sau đây không là nghiệm của bất phương trình $5x-2(y-1)\\le 0$?",
+        "opts": [
+          "$(-1;0)$",
+          "$(1;3)$",
+          "$(0;1)$",
+          "$(-1;1)$"
+        ],
+        "key": "B",
+        "expl": "Rút gọn: $5x-2y+2\\le 0$. Với $(1;3)$: $5-6+2=1>0$, nên không thoả mãn. Ba cặp còn lại cho $0$, $-5$, $-3$, đều thoả mãn."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/linear-inequality-two-variables",
+      "no": 11,
+      "dang": "Điểm thuộc miền nghiệm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Gốc toạ độ $O(0;0)$ thuộc miền nghiệm của bất phương trình nào sau đây?",
+        "opts": [
+          "$2x+y+2\\ge 0$",
+          "$x+3y+2\\le 0$",
+          "$x+y+2\\le 0$",
+          "$2x+5y-2\\ge 0$"
+        ],
+        "key": "A",
+        "expl": "Thay $x=y=0$: chỉ có $2x+y+2=2\\ge 0$ đúng. Các bất phương trình còn lại cho $2\\le 0$, $2\\le 0$, $-2\\ge 0$, đều sai."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/lines-angles-distances",
+      "no": 12,
+      "dang": "Đường phân giác của góc tạo bởi hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai đường thẳng $d: x+3y-6=0$ và $d': 3x+y+3=0$. Đường phân giác của góc tạo bởi $d$, $d'$ mà góc đó chứa gốc toạ độ $O$ có phương trình là",
+        "opts": [
+          "$4x+4y+3=0$",
+          "$2x+2y+9=0$",
+          "$4x+4y-3=0$",
+          "$2x-2y+9=0$"
+        ],
+        "key": "C",
+        "expl": "Hai vectơ pháp tuyến có cùng độ dài $\\sqrt{10}$, nên hai đường phân giác là $x+3y-6=\\pm(3x+y+3)$, tức $2x-2y+9=0$ và $4x+4y-3=0$. Tại $O$, biểu thức $x+3y-6$ âm còn $3x+y+3$ dương. Các điểm trong góc chứa $O$ có hai biểu thức trái dấu, nên phân giác của góc đó ứng với $x+3y-6=-(3x+y+3)$, tức $4x+4y-3=0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/lines-angles-distances",
+      "no": 13,
+      "dang": "Đường phân giác của góc tạo bởi hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tam giác $ABC$ có cạnh $AB$ nằm trên đường thẳng $2x-y+4=0$, cạnh $AC$ nằm trên đường thẳng $x-2y-6=0$, còn $B$, $C$ nằm trên trục $Ox$. Đường phân giác ngoài của góc $A$ có phương trình là",
+        "opts": [
+          "$x-y+10=0$",
+          "$3x+3y+10=0$",
+          "$x+y+10=0$",
+          "$3x-3y-2=0$"
+        ],
+        "key": "C",
+        "expl": "Ta có $B(-2;0)$, $C(6;0)$. Hai đường phân giác của góc $A$ là $2x-y+4=\\pm(x-2y-6)$, tức $x+y+10=0$ và $3x-3y-2=0$. Với $x+y+10$: tại $B$ bằng $8$, tại $C$ bằng $16$, cùng dấu, nên $B$, $C$ cùng phía với đường này. Phân giác trong phải chia $B$, $C$ về hai phía, nên $x+y+10=0$ là phân giác ngoài. Đường $3x-3y-2=0$ là phân giác trong."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/equation-of-a-line",
+      "no": 14,
+      "dang": "Đường thẳng qua giao điểm của hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho ba đường thẳng $d_1: 3x-2y+5=0$, $d_2: 2x+4y-7=0$ và $d_3: 3x+4y-1=0$. Đường thẳng đi qua giao điểm của $d_1$, $d_2$ và song song với $d_3$ có phương trình là",
+        "opts": [
+          "$3x+4y-1=0$",
+          "$24x+32y-53=0$",
+          "$24x-32y+71=0$",
+          "$24x+32y+53=0$"
+        ],
+        "key": "B",
+        "expl": "Giải hệ $\\begin{cases}3x-2y=-5\\\\ 2x+4y=7\\end{cases}$ được $x=-\\dfrac{3}{8}$, $y=\\dfrac{31}{16}$. Đường thẳng cần tìm có dạng $3x+4y+c=0$ với $c\\ne -1$. Thay toạ độ giao điểm: $-\\dfrac{9}{8}+\\dfrac{31}{4}+c=0$, nên $c=-\\dfrac{53}{8}$. Nhân với $8$: $24x+32y-53=0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/equation-of-a-line",
+      "no": 15,
+      "dang": "Đường thẳng qua giao điểm của hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho ba đường thẳng $d_1: 2x-5y+3=0$, $d_2: x-3y-7=0$ và $\\Delta: 4x+y-1=0$. Đường thẳng đi qua giao điểm của $d_1$, $d_2$ và vuông góc với $\\Delta$ có phương trình là",
+        "opts": [
+          "$x+4y+24=0$",
+          "$x+4y-24=0$",
+          "$x-4y+24=0$",
+          "$x-4y-24=0$"
+        ],
+        "key": "D",
+        "expl": "Từ $d_2$: $x=3y+7$. Thay vào $d_1$: $6y+14-5y+3=0$, nên $y=-17$, $x=-44$. Đường thẳng vuông góc với $\\Delta$ nhận $(4;1)$ làm vectơ chỉ phương, tức $(1;-4)$ làm vectơ pháp tuyến: $x-4y+c=0$. Thay $(-44;-17)$: $-44+68+c=0$, nên $c=-24$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/lines-angles-distances",
+      "no": 16,
+      "dang": "Đường thẳng song song và cách một đường thẳng cho trước",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Các đường thẳng song song với $d: x-2y+2=0$ và cách $d$ một khoảng bằng $\\sqrt{5}$ là",
+        "opts": [
+          "$x-2y-3=0$ và $x-2y+7=0$",
+          "$x-2y-3=0$ và $x-2y-7=0$",
+          "$x-2y+3=0$ và $x-2y-7=0$",
+          "$x-2y+3=0$ và $x-2y+7=0$"
+        ],
+        "key": "A",
+        "expl": "Đường thẳng song song với $d$ có dạng $x-2y+c=0$ ($c\\ne 2$). Khoảng cách giữa hai đường song song là $\\dfrac{|c-2|}{\\sqrt{5}}=\\sqrt{5}$, nên $|c-2|=5$, tức $c=7$ hoặc $c=-3$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/lines-angles-distances",
+      "no": 17,
+      "dang": "Khoảng cách từ một điểm đến đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai điểm $A(0;1)$ và $B(12;5)$. Đường thẳng nào sau đây cách đều $A$ và $B$?",
+        "opts": [
+          "$x-3y+4=0$",
+          "$5x-y+1=0$",
+          "$x+y=0$",
+          "$-x+y+10=0$"
+        ],
+        "key": "A",
+        "expl": "Với $x-3y+4$: tại $A$ bằng $1$, tại $B$ bằng $12-15+4=1$, nên hai khoảng cách bằng nhau. Các đường còn lại cho cặp giá trị $(0;56)$, $(11;3)$, $(1;17)$, khoảng cách khác nhau."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/lines-angles-distances",
+      "no": 18,
+      "dang": "Vị trí của hai điểm đối với một đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $A(1;2)$, $B(-3;4)$ và đường thẳng $d: 4x-7y+m=0$. Đường thẳng $d$ có điểm chung với đoạn thẳng $AB$ khi và chỉ khi",
+        "opts": [
+          "$m>40$",
+          "$m<10$ hoặc $m>40$",
+          "$10\\le m\\le 40$",
+          "$m<10$"
+        ],
+        "key": "C",
+        "expl": "$d$ có điểm chung với đoạn $AB$ khi $A$, $B$ không nằm cùng một phía (ngặt) của $d$, tức $(4-14+m)(-12-28+m)\\le 0$, hay $(m-10)(m-40)\\le 0$. Vậy $10\\le m\\le 40$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/circles",
+      "no": 19,
+      "dang": "Bán kính đường tròn tiếp xúc với đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đường tròn tâm $I(3;2)$ tiếp xúc với đường thẳng $\\Delta: x+5y+1=0$ có bán kính bằng",
+        "opts": [
+          "$\\dfrac{7}{13}$",
+          "$\\sqrt{26}$",
+          "$6$",
+          "$\\dfrac{14}{\\sqrt{26}}$"
+        ],
+        "key": "D",
+        "expl": "Bán kính bằng khoảng cách từ tâm đến tiếp tuyến: $R=\\dfrac{|3+10+1|}{\\sqrt{1+25}}=\\dfrac{14}{\\sqrt{26}}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/circles",
+      "no": 20,
+      "dang": "Tâm và bán kính từ phương trình đường tròn",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đường tròn $(C): (x-a)^2+(y-b)^2=R^2$ (với $R>0$) có",
+        "opts": [
+          "tâm $I(a;-b)$, bán kính $R$",
+          "tâm $I(a;b)$, bán kính $R$",
+          "tâm $I(a;b)$, bán kính $R^2$",
+          "tâm $I(-a;-b)$, bán kính $R$"
+        ],
+        "key": "B",
+        "expl": "Phương trình $(x-a)^2+(y-b)^2=R^2$ là đường tròn tâm $I(a;b)$, bán kính $R$. Chú ý dấu: số đứng sau dấu trừ trong ngoặc chính là toạ độ tâm."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/circles",
+      "no": 21,
+      "dang": "Tâm và bán kính từ phương trình đường tròn",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tâm của đường tròn $(x-3)^2+(y+4)^2=12$ là",
+        "opts": [
+          "$(-3;4)$",
+          "$(3;4)$",
+          "$(3;-4)$",
+          "$(4;3)$"
+        ],
+        "key": "C",
+        "expl": "Viết $(y+4)^2=(y-(-4))^2$, nên tâm là $(3;-4)$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 22,
+      "dang": "Hệ thức giữa các giá trị lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hệ thức nào sau đây không đúng với mọi góc $\\alpha$?",
+        "opts": [
+          "$(\\sin\\alpha+\\cos\\alpha)^2=1+2\\sin\\alpha\\cos\\alpha$",
+          "$\\cos^4\\alpha+\\sin^4\\alpha=1$",
+          "$(\\sin\\alpha-\\cos\\alpha)^2=1-2\\sin\\alpha\\cos\\alpha$",
+          "$\\cos^4\\alpha-\\sin^4\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$"
+        ],
+        "key": "B",
+        "expl": "Ba hệ thức kia đúng nhờ $\\sin^2\\alpha+\\cos^2\\alpha=1$. Với $\\alpha=30^\\circ$: $\\cos^4\\alpha+\\sin^4\\alpha=\\dfrac{9}{16}+\\dfrac{1}{16}=\\dfrac{5}{8}\\ne 1$, nên hệ thức này sai."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 23,
+      "dang": "Giá trị lượng giác của hai góc bù nhau",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $\\sin 30^\\circ\\cos 15^\\circ+\\sin 150^\\circ\\cos 165^\\circ$ là",
+        "opts": [
+          "$1$",
+          "$-\\dfrac{3}{4}$",
+          "$\\dfrac{1}{2}$",
+          "$0$"
+        ],
+        "key": "D",
+        "expl": "Vì $150^\\circ$ bù với $30^\\circ$, $165^\\circ$ bù với $15^\\circ$ nên $\\sin 150^\\circ=\\sin 30^\\circ$ và $\\cos 165^\\circ=-\\cos 15^\\circ$. Biểu thức bằng $\\sin 30^\\circ\\cos 15^\\circ-\\sin 30^\\circ\\cos 15^\\circ=0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 24,
+      "dang": "Giá trị lượng giác của hai góc phụ nhau",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai góc $\\alpha$, $\\beta$ với $\\alpha+\\beta=90^\\circ$. Giá trị của $\\sin\\alpha\\cos\\beta+\\sin\\beta\\cos\\alpha$ là",
+        "opts": [
+          "$1$",
+          "$0$",
+          "$2$",
+          "$-1$"
+        ],
+        "key": "A",
+        "expl": "Hai góc phụ nhau nên $\\cos\\beta=\\sin\\alpha$ và $\\sin\\beta=\\cos\\alpha$. Biểu thức bằng $\\sin^2\\alpha+\\cos^2\\alpha=1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 25,
+      "dang": "Giá trị lượng giác của hai góc phụ nhau",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai góc $\\alpha$, $\\beta$ với $\\alpha+\\beta=90^\\circ$. Giá trị của $\\cos\\alpha\\cos\\beta-\\sin\\beta\\sin\\alpha$ là",
+        "opts": [
+          "$0$",
+          "$2$",
+          "$1$",
+          "$-1$"
+        ],
+        "key": "A",
+        "expl": "Vì $\\cos\\beta=\\sin\\alpha$ và $\\sin\\beta=\\cos\\alpha$ nên biểu thức bằng $\\cos\\alpha\\sin\\alpha-\\cos\\alpha\\sin\\alpha=0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 26,
+      "dang": "Giá trị lượng giác của góc đặc biệt",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đẳng thức nào sau đây đúng?",
+        "opts": [
+          "$\\cos 150^\\circ=\\dfrac{\\sqrt{3}}{2}$",
+          "$\\sin 150^\\circ=-\\dfrac{\\sqrt{3}}{2}$",
+          "$\\cot 150^\\circ=\\sqrt{3}$",
+          "$\\tan 150^\\circ=-\\dfrac{1}{\\sqrt{3}}$"
+        ],
+        "key": "D",
+        "expl": "$150^\\circ$ bù với $30^\\circ$: $\\sin 150^\\circ=\\dfrac{1}{2}$, $\\cos 150^\\circ=-\\dfrac{\\sqrt{3}}{2}$, $\\tan 150^\\circ=-\\dfrac{1}{\\sqrt{3}}$, $\\cot 150^\\circ=-\\sqrt{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 27,
+      "dang": "Giá trị lượng giác của góc đặc biệt",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Khẳng định nào sau đây sai?",
+        "opts": [
+          "$\\cos 30^\\circ=\\sin 120^\\circ$",
+          "$\\sin 60^\\circ=\\cos 120^\\circ$",
+          "$\\cos 45^\\circ=\\sin 135^\\circ$",
+          "$\\cos 45^\\circ=\\sin 45^\\circ$"
+        ],
+        "key": "B",
+        "expl": "$\\sin 60^\\circ=\\dfrac{\\sqrt{3}}{2}$ còn $\\cos 120^\\circ=-\\dfrac{1}{2}$, nên khẳng định đó sai. Ba khẳng định còn lại đúng vì $\\sin 135^\\circ=\\sin 45^\\circ$ và $\\sin 120^\\circ=\\sin 60^\\circ=\\cos 30^\\circ$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 28,
+      "dang": "Dấu và sự biến thiên của giá trị lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai góc nhọn $\\alpha<\\beta$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$\\tan\\alpha+\\tan\\beta>0$",
+          "$\\sin\\alpha<\\sin\\beta$",
+          "$\\cos\\alpha<\\cos\\beta$",
+          "Nếu $\\alpha+\\beta=90^\\circ$ thì $\\cos\\alpha=\\sin\\beta$"
+        ],
+        "key": "C",
+        "expl": "Khi góc nhọn tăng thì sin tăng, còn cos giảm. Vì $\\alpha<\\beta$ nên $\\cos\\alpha>\\cos\\beta$, khẳng định $\\cos\\alpha<\\cos\\beta$ sai. Hai góc phụ nhau thì cos góc này bằng sin góc kia, và tan của góc nhọn luôn dương."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 29,
+      "dang": "Giá trị lượng giác của góc đặc biệt",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tam giác $ABC$ vuông tại $A$ có $\\widehat{B}=30^\\circ$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$\\cos C=\\dfrac{1}{2}$",
+          "$\\cos B=\\dfrac{1}{\\sqrt{3}}$",
+          "$\\sin C=\\dfrac{\\sqrt{3}}{2}$",
+          "$\\sin B=\\dfrac{1}{2}$"
+        ],
+        "key": "B",
+        "expl": "$\\widehat{C}=60^\\circ$. Ta có $\\cos B=\\cos 30^\\circ=\\dfrac{\\sqrt{3}}{2}$, không bằng $\\dfrac{1}{\\sqrt{3}}$. Các giá trị còn lại đều đúng."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/trig-ratios-0-180",
+      "no": 30,
+      "dang": "Giá trị lượng giác của góc đặc biệt",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tam giác đều $ABC$ có đường cao $AH$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$\\sin\\widehat{ABC}=\\dfrac{\\sqrt{3}}{2}$",
+          "$\\sin\\widehat{AHC}=\\dfrac{1}{2}$",
+          "$\\sin\\widehat{BAH}=\\dfrac{\\sqrt{3}}{2}$",
+          "$\\cos\\widehat{BAH}=\\dfrac{1}{\\sqrt{3}}$"
+        ],
+        "key": "A",
+        "expl": "$\\widehat{ABC}=60^\\circ$ nên $\\sin\\widehat{ABC}=\\dfrac{\\sqrt{3}}{2}$. Còn $\\widehat{BAH}=30^\\circ$ (sin bằng $\\dfrac{1}{2}$, cos bằng $\\dfrac{\\sqrt{3}}{2}$) và $\\widehat{AHC}=90^\\circ$ (sin bằng $1$)."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/triangle-relations",
+      "no": 31,
+      "dang": "Diện tích tam giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tam giác $ABC$ vuông cân tại $A$ có $AB=AC=30$ cm. Hai đường trung tuyến $BF$ và $CE$ cắt nhau tại $G$. Diện tích tam giác $GFC$ bằng",
+        "opts": [
+          "$50\\text{ cm}^2$",
+          "$150\\text{ cm}^2$",
+          "$50\\sqrt{2}\\text{ cm}^2$",
+          "$75\\text{ cm}^2$"
+        ],
+        "key": "D",
+        "expl": "$S_{ABC}=\\dfrac{1}{2}\\cdot 30\\cdot 30=450$ cm². Ba trung tuyến chia tam giác thành sáu tam giác nhỏ có diện tích bằng nhau, và $GFC$ là một trong sáu tam giác đó. Vậy $S_{GFC}=\\dfrac{450}{6}=75$ cm²."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/triangle-relations",
+      "no": 32,
+      "dang": "So sánh góc qua cạnh đối diện",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tam giác $ABC$ vuông tại $A$ có $AB=5$ cm, $BC=13$ cm. Đặt $\\alpha=\\widehat{ABC}$, $\\beta=\\widehat{ACB}$. Khẳng định nào đúng?",
+        "opts": [
+          "$\\alpha\\le\\beta$",
+          "$\\beta>\\alpha$",
+          "$\\beta<\\alpha$",
+          "$\\beta=\\alpha$"
+        ],
+        "key": "C",
+        "expl": "$AC=\\sqrt{13^2-5^2}=12$. Góc $\\alpha$ đối diện cạnh $AC=12$, góc $\\beta$ đối diện cạnh $AB=5$. Cạnh lớn hơn đối diện góc lớn hơn, nên $\\beta<\\alpha$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-basics",
+      "no": 33,
+      "dang": "Đếm vectơ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho tam giác $ABC$. Có bao nhiêu vectơ khác vectơ-không có điểm đầu và điểm cuối là các đỉnh $A$, $B$, $C$?",
+        "opts": [
+          "$9$",
+          "$6$",
+          "$3$",
+          "$4$"
+        ],
+        "key": "B",
+        "expl": "Mỗi cặp hai đỉnh có thứ tự cho một vectơ: $\\overrightarrow{AB}$, $\\overrightarrow{BA}$, $\\overrightarrow{BC}$, $\\overrightarrow{CB}$, $\\overrightarrow{CA}$, $\\overrightarrow{AC}$. Có $3\\cdot 2=6$ vectơ."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-basics",
+      "no": 34,
+      "dang": "Đếm vectơ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tứ giác $ABCD$. Có bao nhiêu vectơ khác vectơ-không có điểm đầu và điểm cuối là các đỉnh của tứ giác?",
+        "opts": [
+          "$12$",
+          "$8$",
+          "$6$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "Chọn điểm đầu có $4$ cách, điểm cuối là một trong $3$ đỉnh còn lại có $3$ cách. Có $4\\cdot 3=12$ vectơ. Số $6$ là số đoạn thẳng, chưa tính hai chiều."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-basics",
+      "no": 35,
+      "dang": "Vectơ cùng phương",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai vectơ khác vectơ-không và không cùng phương. Có bao nhiêu vectơ khác vectơ-không cùng phương với cả hai vectơ đó?",
+        "opts": [
+          "Vô số",
+          "$1$",
+          "Không có vectơ nào",
+          "$2$"
+        ],
+        "key": "C",
+        "expl": "Nếu $\\vec{c}\\ne\\vec{0}$ cùng phương với $\\vec{a}$ và với $\\vec{b}$ thì $\\vec{a}$, $\\vec{b}$ cùng phương với nhau, trái giả thiết. Vậy không có vectơ khác vectơ-không nào như thế."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-basics",
+      "no": 36,
+      "dang": "Vectơ cùng phương",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình bình hành $ABCD$. Số vectơ khác $\\overrightarrow{AB}$, khác vectơ-không, cùng phương với $\\overrightarrow{AB}$ và có điểm đầu, điểm cuối là đỉnh của hình bình hành là",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$4$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "Các vectơ nằm trên hai đường thẳng $AB$ và $CD$: $\\overrightarrow{BA}$, $\\overrightarrow{CD}$, $\\overrightarrow{DC}$ (bỏ $\\overrightarrow{AB}$). Có $3$ vectơ."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-basics",
+      "no": 37,
+      "dang": "Vectơ cùng phương",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho lục giác đều $ABCDEF$ tâm $O$. Số vectơ khác vectơ-không, cùng phương với $\\overrightarrow{OC}$ và có điểm đầu, điểm cuối là đỉnh của lục giác là",
+        "opts": [
+          "$9$",
+          "$7$",
+          "$4$",
+          "$6$"
+        ],
+        "key": "D",
+        "expl": "Trong lục giác đều, $AB$, $FC$, $ED$ song song với nhau và $OC$ nằm trên $FC$. Các vectơ nối hai đỉnh trên ba đường đó là $\\overrightarrow{AB}$, $\\overrightarrow{BA}$, $\\overrightarrow{FC}$, $\\overrightarrow{CF}$, $\\overrightarrow{ED}$, $\\overrightarrow{DE}$: có $6$ vectơ. Nếu cho dùng cả tâm $O$ thì có thêm $\\overrightarrow{OC}$, $\\overrightarrow{CO}$, $\\overrightarrow{OF}$, $\\overrightarrow{FO}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 38,
+      "dang": "Quy tắc ba điểm, hình bình hành",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho ba điểm $A$, $B$, $C$ bất kì. Mệnh đề nào sau đây luôn đúng?",
+        "opts": [
+          "$AB+BC=AC$",
+          "$\\overrightarrow{AB}=\\overrightarrow{BC}\\Leftrightarrow |\\overrightarrow{CA}|=|\\overrightarrow{BC}|$",
+          "$\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}=\\vec{0}$",
+          "$\\overrightarrow{AB}-\\overrightarrow{CA}=\\overrightarrow{BC}$"
+        ],
+        "key": "C",
+        "expl": "Theo quy tắc ba điểm, $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$, cộng thêm $\\overrightarrow{CA}$ được $\\vec{0}$. Đẳng thức độ dài $AB+BC=AC$ chỉ đúng khi $B$ nằm giữa $A$ và $C$. Còn $\\overrightarrow{AB}-\\overrightarrow{CA}=\\overrightarrow{AB}+\\overrightarrow{AC}$, nói chung khác $\\overrightarrow{BC}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 39,
+      "dang": "Đẳng thức vectơ trong hình đa giác đều",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho lục giác đều $ABCDEF$ tâm $O$. Đẳng thức nào sau đây sai?",
+        "opts": [
+          "$\\overrightarrow{AB}+\\overrightarrow{CD}+\\overrightarrow{FE}=\\vec{0}$",
+          "$\\overrightarrow{OA}+\\overrightarrow{OC}+\\overrightarrow{OE}=\\vec{0}$",
+          "$\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}=\\overrightarrow{EB}$",
+          "$\\overrightarrow{BC}+\\overrightarrow{FE}=\\overrightarrow{AD}$"
+        ],
+        "key": "A",
+        "expl": "Trong lục giác đều: $\\overrightarrow{AB}=\\overrightarrow{OC}$, $\\overrightarrow{CD}=\\overrightarrow{OE}$, $\\overrightarrow{FE}=\\overrightarrow{OD}$. Tổng bằng $\\overrightarrow{OC}+\\overrightarrow{OE}+\\overrightarrow{OD}=2\\overrightarrow{OD}\\ne\\vec{0}$ (vì $\\overrightarrow{OC}+\\overrightarrow{OE}=\\overrightarrow{OD}$). Các đẳng thức còn lại đều đúng, chẳng hạn $\\overrightarrow{BC}+\\overrightarrow{FE}=2\\overrightarrow{OD}=\\overrightarrow{AD}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 40,
+      "dang": "Độ dài vectơ tổng, hiệu",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tam giác đều $ABC$ cạnh $a$. Độ dài của vectơ $\\overrightarrow{AB}+\\overrightarrow{AC}$ bằng",
+        "opts": [
+          "$a\\sqrt{6}$",
+          "$a\\sqrt{3}$",
+          "$2a\\sqrt{3}$",
+          "$\\dfrac{a\\sqrt{3}}{3}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $M$ là trung điểm $BC$: $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}$. Đường trung tuyến $AM=\\dfrac{a\\sqrt{3}}{2}$, nên độ dài cần tìm là $a\\sqrt{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 41,
+      "dang": "Độ dài vectơ tổng, hiệu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tam giác đều $ABC$ cạnh $a$. Độ dài của vectơ $\\overrightarrow{AB}-\\overrightarrow{CA}$ bằng",
+        "opts": [
+          "$a\\sqrt{3}$",
+          "$2a$",
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$a$"
+        ],
+        "key": "A",
+        "expl": "$\\overrightarrow{AB}-\\overrightarrow{CA}=\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}$ với $M$ là trung điểm $BC$. Vì $AM=\\dfrac{a\\sqrt{3}}{2}$ nên độ dài bằng $a\\sqrt{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 42,
+      "dang": "Vectơ bằng nhau, vectơ đối",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tam giác $ABC$ cân tại $A$ có đường cao $AH$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$\\overrightarrow{BC}=2\\overrightarrow{HC}$",
+          "$\\overrightarrow{AB}=\\overrightarrow{AC}$",
+          "$\\overrightarrow{HC}=-\\overrightarrow{HB}$",
+          "$|\\overrightarrow{AB}|=|\\overrightarrow{AC}|$"
+        ],
+        "key": "B",
+        "expl": "$H$ là trung điểm $BC$, nên $\\overrightarrow{HC}=-\\overrightarrow{HB}$ và $\\overrightarrow{BC}=2\\overrightarrow{HC}$. Hai cạnh $AB$, $AC$ dài bằng nhau nhưng hai vectơ khác hướng, nên $\\overrightarrow{AB}\\ne\\overrightarrow{AC}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 43,
+      "dang": "Biểu diễn vectơ trong hình vuông",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Gọi $O$ là tâm hình vuông $ABCD$. Vectơ nào sau đây bằng $\\overrightarrow{CA}$?",
+        "opts": [
+          "$\\overrightarrow{BC}+\\overrightarrow{AB}$",
+          "$\\overrightarrow{DC}-\\overrightarrow{CB}$",
+          "$-\\overrightarrow{OA}+\\overrightarrow{OC}$",
+          "$\\overrightarrow{BA}+\\overrightarrow{DA}$"
+        ],
+        "key": "D",
+        "expl": "Theo quy tắc hình bình hành tại đỉnh $A$: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, nên $\\overrightarrow{BA}+\\overrightarrow{DA}=-\\overrightarrow{AC}=\\overrightarrow{CA}$. Hai phương án $\\overrightarrow{BC}+\\overrightarrow{AB}$ và $-\\overrightarrow{OA}+\\overrightarrow{OC}$ đều bằng $\\overrightarrow{AC}$, ngược hướng với $\\overrightarrow{CA}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/vector-sum-difference",
+      "no": 44,
+      "dang": "Tổng hợp lực",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ba lực $\\overrightarrow{F_1}=\\overrightarrow{MA}$, $\\overrightarrow{F_2}=\\overrightarrow{MB}$, $\\overrightarrow{F_3}=\\overrightarrow{MC}$ cùng tác động vào một vật tại $M$ và vật đứng yên. Biết $\\overrightarrow{F_1}$, $\\overrightarrow{F_2}$ đều có cường độ $50$ N và $\\widehat{AMB}=60^\\circ$. Cường độ của $\\overrightarrow{F_3}$ là",
+        "opts": [
+          "$25\\sqrt{3}$ N",
+          "$50\\sqrt{2}$ N",
+          "$50\\sqrt{3}$ N",
+          "$100\\sqrt{3}$ N"
+        ],
+        "key": "C",
+        "expl": "Vật đứng yên nên $\\overrightarrow{F_3}=-(\\overrightarrow{F_1}+\\overrightarrow{F_2})$. Hai lực cùng cường độ $50$ N hợp góc $60^\\circ$ có hợp lực bằng hai lần đường cao của tam giác đều cạnh $50$: $2\\cdot\\dfrac{50\\sqrt{3}}{2}=50\\sqrt{3}$ N."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/scalar-multiplication",
+      "no": 45,
+      "dang": "Trung điểm, trọng tâm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho tam giác $ABC$ có trọng tâm $G$ và $M$ là trung điểm $BC$. Đẳng thức nào sau đây đúng?",
+        "opts": [
+          "$2\\overrightarrow{AM}=3\\overrightarrow{AG}$",
+          "$\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{GM}$",
+          "$\\overrightarrow{AB}+\\overrightarrow{AC}=\\dfrac{3}{2}\\overrightarrow{AG}$",
+          "$\\overrightarrow{AM}=2\\overrightarrow{AG}$"
+        ],
+        "key": "A",
+        "expl": "Trọng tâm nằm trên trung tuyến và $\\overrightarrow{AG}=\\dfrac{2}{3}\\overrightarrow{AM}$, tức $2\\overrightarrow{AM}=3\\overrightarrow{AG}$. Ngoài ra $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}=3\\overrightarrow{AG}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/scalar-multiplication",
+      "no": 46,
+      "dang": "Trung điểm, trọng tâm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho tam giác $ABC$ có trọng tâm $G$ và $M$ là trung điểm $BC$. Đẳng thức nào sau đây đúng?",
+        "opts": [
+          "$\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AG}$",
+          "$\\overrightarrow{GA}+\\overrightarrow{GB}=\\overrightarrow{GC}$",
+          "$\\overrightarrow{GB}+\\overrightarrow{GC}=2\\overrightarrow{GA}$",
+          "$\\overrightarrow{GB}+\\overrightarrow{GC}=2\\overrightarrow{GM}$"
+        ],
+        "key": "D",
+        "expl": "$M$ là trung điểm $BC$ nên với mọi điểm $G$: $\\overrightarrow{GB}+\\overrightarrow{GC}=2\\overrightarrow{GM}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/scalar-multiplication",
+      "no": 47,
+      "dang": "Biểu diễn một vectơ theo hai vectơ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho tam giác $ABC$ và điểm $E$ trên đoạn $BC$ sao cho $BE=\\dfrac{1}{4}BC$. Đẳng thức nào sau đây đúng?",
+        "opts": [
+          "$\\overrightarrow{AE}=\\dfrac{1}{4}\\overrightarrow{AB}+\\dfrac{1}{4}\\overrightarrow{AC}$",
+          "$\\overrightarrow{AE}=\\dfrac{3}{4}\\overrightarrow{AB}+\\dfrac{1}{4}\\overrightarrow{AC}$",
+          "$\\overrightarrow{AE}=3\\overrightarrow{AB}+4\\overrightarrow{AC}$",
+          "$\\overrightarrow{AE}=\\dfrac{1}{4}\\overrightarrow{AB}+\\dfrac{3}{4}\\overrightarrow{AC}$"
+        ],
+        "key": "B",
+        "expl": "$\\overrightarrow{BE}=\\dfrac{1}{4}\\overrightarrow{BC}$, nên $\\overrightarrow{AE}=\\overrightarrow{AB}+\\dfrac{1}{4}(\\overrightarrow{AC}-\\overrightarrow{AB})=\\dfrac{3}{4}\\overrightarrow{AB}+\\dfrac{1}{4}\\overrightarrow{AC}$. Hệ số lớn hơn đi với đỉnh gần $E$ hơn."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/scalar-multiplication",
+      "no": 48,
+      "dang": "Hai vectơ cùng phương",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho ba điểm phân biệt $A$, $B$, $C$ thoả mãn $\\overrightarrow{AB}=-3\\overrightarrow{AC}$. Đẳng thức nào sau đây đúng?",
+        "opts": [
+          "$\\overrightarrow{BC}=-4\\overrightarrow{AC}$",
+          "$\\overrightarrow{BC}=2\\overrightarrow{AC}$",
+          "$\\overrightarrow{BC}=4\\overrightarrow{AC}$",
+          "$\\overrightarrow{BC}=-2\\overrightarrow{AC}$"
+        ],
+        "key": "C",
+        "expl": "$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{AC}+3\\overrightarrow{AC}=4\\overrightarrow{AC}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/scalar-multiplication",
+      "no": 49,
+      "dang": "Hai vectơ cùng phương",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm $M$ nằm trên đoạn thẳng $AB$ và $MA=\\dfrac{1}{5}AB$. Khẳng định nào sau đây sai?",
+        "opts": [
+          "$\\overrightarrow{AM}=\\dfrac{1}{5}\\overrightarrow{AB}$",
+          "$\\overrightarrow{MA}=-\\dfrac{1}{4}\\overrightarrow{MB}$",
+          "$\\overrightarrow{MB}=-4\\overrightarrow{MA}$",
+          "$\\overrightarrow{MB}=-\\dfrac{4}{5}\\overrightarrow{AB}$"
+        ],
+        "key": "D",
+        "expl": "$MB=\\dfrac{4}{5}AB$ và $\\overrightarrow{MB}$ cùng hướng với $\\overrightarrow{AB}$, nên $\\overrightarrow{MB}=\\dfrac{4}{5}\\overrightarrow{AB}$, không có dấu trừ. Hai vectơ $\\overrightarrow{MA}$, $\\overrightarrow{MB}$ ngược hướng và $MB=4MA$, nên hai khẳng định với hệ số $-\\dfrac{1}{4}$ và $-4$ đều đúng."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/dot-product",
+      "no": 50,
+      "dang": "Tính chất của tích vô hướng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho bốn điểm $M$, $N$, $P$, $Q$ tuỳ ý. Hệ thức nào sau đây sai?",
+        "opts": [
+          "$\\overrightarrow{MN}\\cdot\\overrightarrow{PQ}=\\overrightarrow{PQ}\\cdot\\overrightarrow{MN}$",
+          "$(\\overrightarrow{MN}-\\overrightarrow{PQ})\\cdot(\\overrightarrow{MN}+\\overrightarrow{PQ})=MN^2-PQ^2$",
+          "$\\overrightarrow{MP}\\cdot\\overrightarrow{MN}=-\\overrightarrow{MN}\\cdot\\overrightarrow{MP}$",
+          "$\\overrightarrow{MN}\\cdot(\\overrightarrow{NP}+\\overrightarrow{PQ})=\\overrightarrow{MN}\\cdot\\overrightarrow{NP}+\\overrightarrow{MN}\\cdot\\overrightarrow{PQ}$"
+        ],
+        "key": "C",
+        "expl": "Tích vô hướng có tính giao hoán: $\\overrightarrow{MP}\\cdot\\overrightarrow{MN}=\\overrightarrow{MN}\\cdot\\overrightarrow{MP}$, nên hệ thức có dấu trừ là sai (trừ khi tích bằng $0$). Các hệ thức còn lại là tính phân phối, giao hoán và hằng đẳng thức."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/dot-product",
+      "no": 51,
+      "dang": "Góc giữa hai vectơ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hình chữ nhật $ABCD$ có $AB=\\sqrt{2}$, $AD=1$. Góc giữa hai vectơ $\\overrightarrow{AC}$ và $\\overrightarrow{BD}$ gần nhất với",
+        "opts": [
+          "$71^\\circ$",
+          "$109^\\circ$",
+          "$92^\\circ$",
+          "$89^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Đặt $A(0;0)$, $B(\\sqrt{2};0)$, $D(0;1)$, $C(\\sqrt{2};1)$. Khi đó $\\overrightarrow{AC}=(\\sqrt{2};1)$, $\\overrightarrow{BD}=(-\\sqrt{2};1)$, tích vô hướng bằng $-2+1=-1$, mỗi vectơ dài $\\sqrt{3}$. Vậy $\\cos=-\\dfrac{1}{3}$, góc khoảng $109{,}5^\\circ$. Số $71^\\circ$ là góc giữa hai đường chéo, không phải góc giữa hai vectơ."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/dot-product",
+      "no": 52,
+      "dang": "Góc trong tam giác bằng toạ độ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong mặt phẳng $Oxy$ cho $A(1;2)$, $B(4;1)$, $C(5;4)$. Số đo góc $\\widehat{BAC}$ là",
+        "opts": [
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$120^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$\\overrightarrow{AB}=(3;-1)$, $\\overrightarrow{AC}=(4;2)$. $\\cos\\widehat{BAC}=\\dfrac{12-2}{\\sqrt{10}\\cdot\\sqrt{20}}=\\dfrac{10}{10\\sqrt{2}}=\\dfrac{1}{\\sqrt{2}}$, nên $\\widehat{BAC}=45^\\circ$."
+      }
+    },
+    {
+      "pack": "pdl-g10-1",
+      "lesson": "g10/dot-product",
+      "no": 53,
+      "dang": "Nhận dạng tam giác bằng toạ độ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong mặt phẳng $Oxy$ cho $A(-1;1)$, $B(2;4)$, $C(6;0)$. Tam giác $ABC$",
+        "opts": [
+          "có một góc tù",
+          "là tam giác đều",
+          "có ba góc nhọn",
+          "có một góc vuông"
+        ],
+        "key": "D",
+        "expl": "$AB^2=9+9=18$, $BC^2=16+16=32$, $AC^2=49+1=50$. Vì $18+32=50$ nên tam giác vuông tại $B$ (cũng có thể kiểm $\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=(-3)\\cdot 4+(-3)\\cdot(-4)=0$)."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/statements",
+      "no": 1,
+      "dang": "Mệnh đề đảo",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mệnh đề nào sau đây có mệnh đề đảo đúng?",
+        "opts": [
+          "Nếu hai tam giác bằng nhau thì chúng có diện tích bằng nhau.",
+          "Nếu $a$ chia hết cho $3$ thì $a$ chia hết cho $9$.",
+          "Nếu một số tận cùng bằng $0$ thì số đó chia hết cho $5$.",
+          "Nếu $a$ và $b$ cùng chia hết cho $c$ thì $a+b$ chia hết cho $c$."
+        ],
+        "key": "B",
+        "expl": "Mệnh đề đảo của câu đầu là “Nếu $a$ chia hết cho $9$ thì $a$ chia hết cho $3$”, luôn đúng. Ba mệnh đề đảo còn lại đều sai, chẳng hạn $a=1$, $b=2$, $c=3$ có $a+b$ chia hết cho $3$; số $5$ chia hết cho $5$ nhưng không tận cùng bằng $0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/statements",
+      "no": 2,
+      "dang": "Mệnh đề kéo theo, định lí",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong các mệnh đề sau, mệnh đề nào đúng?",
+        "opts": [
+          "$\\forall x\\in\\mathbb{R},\\ x^2>4\\Rightarrow x>2$",
+          "$\\forall x\\in\\mathbb{R},\\ x>-2\\Rightarrow x^2>4$",
+          "Nếu $a+b$ chia hết cho $3$ thì $a$, $b$ đều chia hết cho $3$.",
+          "$\\forall x\\in\\mathbb{R},\\ x>2\\Rightarrow x^2>4$"
+        ],
+        "key": "D",
+        "expl": "Với $x>2$ thì $x^2>4$, đúng với mọi $x$. Các mệnh đề còn lại có phản ví dụ: $x=0$ thoả $x>-2$ nhưng $x^2=0$; $x=-3$ có $x^2=9>4$ nhưng $x<2$; $a=1$, $b=2$ có tổng chia hết cho $3$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/functions",
+      "no": 3,
+      "dang": "Tìm x khi biết giá trị của hàm số",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=|x+5|$. Các giá trị của $x$ để $f(x)=2$ là",
+        "opts": [
+          "$x=-7$",
+          "$x=-3$",
+          "$x=-3$ và $x=-7$",
+          "$x=3$ và $x=7$"
+        ],
+        "key": "C",
+        "expl": "$|x+5|=2$ khi $x+5=2$ hoặc $x+5=-2$, tức $x=-3$ hoặc $x=-7$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 4,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Parabol $(P): y=ax^2+bx+2$ đi qua hai điểm $A(1;5)$ và $B(-2;8)$. Parabol đó là",
+        "opts": [
+          "$y=2x^2+x+2$",
+          "$y=-x^2+2x+2$",
+          "$y=x^2-4x+2$",
+          "$y=2x^2+x+1$"
+        ],
+        "key": "A",
+        "expl": "Thay toạ độ hai điểm: $a+b+2=5$ và $4a-2b+2=8$, tức $a+b=3$ và $2a-b=3$. Cộng lại được $a=2$, $b=1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 5,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Parabol $(P): y=-2x^2+bx+c$ có đỉnh $I(1;3)$. Parabol đó là",
+        "opts": [
+          "$y=-2x^2+4x+1$",
+          "$y=-2x^2+3x+1$",
+          "$y=-2x^2+4x-1$",
+          "$y=-2x^2-4x+1$"
+        ],
+        "key": "A",
+        "expl": "Hoành độ đỉnh $-\\dfrac{b}{2\\cdot(-2)}=1$ cho $b=4$. Đỉnh thuộc $(P)$: $-2+4+c=3$, nên $c=1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 6,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=2x^2+bx+c$ đi qua điểm $M(0;4)$ và có trục đối xứng là đường thẳng $x=1$. Hàm số đó là",
+        "opts": [
+          "$y=2x^2+x+4$",
+          "$y=2x^2-4x+4$",
+          "$y=2x^2-3x+4$",
+          "$y=2x^2+4x-3$"
+        ],
+        "key": "B",
+        "expl": "Đi qua $M(0;4)$ nên $c=4$. Trục đối xứng $x=-\\dfrac{b}{4}=1$ nên $b=-4$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 7,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=2x^2+bx+c$ có đỉnh $I(-1;-2)$. Hàm số đó là",
+        "opts": [
+          "$y=2x^2-3x+4$",
+          "$y=2x^2-4x$",
+          "$y=2x^2+4x$",
+          "$y=2x^2-4x+4$"
+        ],
+        "key": "C",
+        "expl": "$-\\dfrac{b}{4}=-1$ nên $b=4$. Đỉnh thuộc đồ thị: $2-4+c=-2$, nên $c=0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 8,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=x^2+bx+c$ có đỉnh $I(-2;0)$. Hàm số đó là",
+        "opts": [
+          "$y=x^2-4x-12$",
+          "$y=x^2-2x-8$",
+          "$y=x^2+2x$",
+          "$y=x^2+4x+4$"
+        ],
+        "key": "D",
+        "expl": "$-\\dfrac{b}{2}=-2$ nên $b=4$. Đỉnh thuộc đồ thị: $4-8+c=0$, nên $c=4$. Có thể kiểm lại: $x^2+4x+4=(x+2)^2$ có đỉnh $(-2;0)$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 9,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=ax^2-2x+c$ có trục đối xứng $x=1$ và đi qua điểm $A(-4;0)$. Hàm số đó là",
+        "opts": [
+          "$y=-x^2-2x+8$",
+          "$y=2x^2-2x-40$",
+          "$y=-2x^2-2x+24$",
+          "$y=x^2-2x-24$"
+        ],
+        "key": "D",
+        "expl": "Trục đối xứng $x=-\\dfrac{-2}{2a}=\\dfrac{1}{a}=1$ nên $a=1$. Đi qua $A(-4;0)$: $16+8+c=0$, nên $c=-24$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 10,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Parabol $y=ax^2+bx+c$ đi qua ba điểm $A(0;-1)$, $B(1;-1)$, $C(-1;1)$ là",
+        "opts": [
+          "$y=x^2+x+1$",
+          "$y=x^2-x-1$",
+          "$y=x^2-x+1$",
+          "$y=x^2+x-1$"
+        ],
+        "key": "B",
+        "expl": "Từ $A$: $c=-1$. Từ $B$: $a+b=0$. Từ $C$: $a-b=2$. Suy ra $a=1$, $b=-1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 11,
+      "dang": "Xác định hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Parabol $(P): y=ax^2-4x+c$ có đỉnh $I\\left(\\dfrac{1}{2};-2\\right)$. Parabol đó là",
+        "opts": [
+          "$y=-4x^2-4x+1$",
+          "$y=-2x^2-4x+\\dfrac{1}{2}$",
+          "$y=4x^2-4x-1$",
+          "$y=2x^2-4x-\\dfrac{1}{2}$"
+        ],
+        "key": "C",
+        "expl": "Hoành độ đỉnh $\\dfrac{4}{2a}=\\dfrac{1}{2}$ nên $a=4$. Đỉnh thuộc $(P)$: $4\\cdot\\dfrac{1}{4}-2+c=-2$, nên $c=-1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 12,
+      "dang": "Giá trị lớn nhất, nhỏ nhất liên quan hàm số bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $f(x)=\\dfrac{2}{x^2-5x+9}$ bằng",
+        "opts": [
+          "$\\dfrac{8}{11}$",
+          "$\\dfrac{4}{11}$",
+          "$\\dfrac{11}{8}$",
+          "$\\dfrac{11}{4}$"
+        ],
+        "key": "A",
+        "expl": "Mẫu số $x^2-5x+9=\\left(x-\\dfrac{5}{2}\\right)^2+\\dfrac{11}{4}\\ge\\dfrac{11}{4}>0$, nhỏ nhất bằng $\\dfrac{11}{4}$ khi $x=\\dfrac{5}{2}$. Khi mẫu nhỏ nhất thì phân số lớn nhất: $f\\le 2:\\dfrac{11}{4}=\\dfrac{8}{11}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 13,
+      "dang": "Giao điểm của parabol và đường thẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Toạ độ giao điểm của parabol $(P): y=x^2-4x$ và đường thẳng $d: y=-x-2$ là",
+        "opts": [
+          "$(1;-3)$ và $(2;-4)$",
+          "$(-3;1)$ và $(3;-5)$",
+          "$(-1;-1)$ và $(-2;0)$",
+          "$(0;-2)$ và $(2;-4)$"
+        ],
+        "key": "A",
+        "expl": "Phương trình hoành độ giao điểm: $x^2-4x=-x-2$, tức $x^2-3x+2=0$, có nghiệm $x=1$, $x=2$. Thay vào $d$ được $y=-3$ và $y=-4$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 14,
+      "dang": "Giao điểm của parabol và đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Parabol $(P): y=2x-x^2$ cắt đường thẳng $\\Delta: y=3x-6$ tại hai điểm $A(a;b)$ và $B(c;d)$. Giá trị $b+d$ bằng",
+        "opts": [
+          "$7$",
+          "$15$",
+          "$-15$",
+          "$-7$"
+        ],
+        "key": "C",
+        "expl": "$2x-x^2=3x-6$ tương đương $x^2+x-6=0$, nên $x=2$ hoặc $x=-3$. Tung độ tương ứng là $0$ và $-15$, tổng bằng $-15$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/quadratic-function",
+      "no": 15,
+      "dang": "Giao điểm của parabol và đường thẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Số điểm chung của parabol $y=x^2+4x+4$ với trục hoành là",
+        "opts": [
+          "$3$",
+          "$1$",
+          "$0$",
+          "$2$"
+        ],
+        "key": "B",
+        "expl": "$x^2+4x+4=(x+2)^2=0$ chỉ có nghiệm $x=-2$, nên parabol tiếp xúc với trục hoành tại một điểm."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 16,
+      "dang": "Bất phương trình quy về bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $1<\\dfrac{x^2-3x+8}{x^2+x+1}<2$ là",
+        "opts": [
+          "$1<x<\\dfrac{7}{4}$",
+          "$-6<x<1$",
+          "$x<-6$ hoặc $x>1$",
+          "$x<-6$ hoặc $1<x<\\dfrac{7}{4}$"
+        ],
+        "key": "D",
+        "expl": "Mẫu $x^2+x+1>0$ với mọi $x$, nên nhân cả hai vế với mẫu. Vế trái: $x^2-3x+8>x^2+x+1\\Leftrightarrow x<\\dfrac{7}{4}$. Vế phải: $x^2-3x+8<2x^2+2x+2\\Leftrightarrow x^2+5x-6>0\\Leftrightarrow x<-6$ hoặc $x>1$. Kết hợp hai điều kiện được đáp án."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 17,
+      "dang": "Bất phương trình quy về bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $2<\\dfrac{x^2-3x+2}{x^2-x+1}<3$ là",
+        "opts": [
+          "$(-1;0)$",
+          "$(-\\infty;1)\\cup(2;+\\infty)$",
+          "$(-1;2)$",
+          "$(-\\infty;-1)\\cup(0;+\\infty)$"
+        ],
+        "key": "A",
+        "expl": "Mẫu $x^2-x+1>0$ với mọi $x$. Vế phải: $x^2-3x+2<3x^2-3x+3\\Leftrightarrow 2x^2+1>0$, luôn đúng. Vế trái: $x^2-3x+2>2x^2-2x+2\\Leftrightarrow x^2+x<0\\Leftrightarrow -1<x<0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 18,
+      "dang": "Bất phương trình quy về bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $x^2+(x-2)^2\\ge\\dfrac{8}{x^2-2x+2}$ là",
+        "opts": [
+          "$[-2;2]$",
+          "$[0;2]$",
+          "$(-\\infty;-2)\\cup(2;+\\infty)$",
+          "$(-\\infty;0]\\cup[2;+\\infty)$"
+        ],
+        "key": "D",
+        "expl": "Đặt $u=x^2-2x+2=(x-1)^2+1>0$. Vế trái bằng $2x^2-4x+4=2u$. Bất phương trình thành $2u\\ge\\dfrac{8}{u}\\Leftrightarrow u^2\\ge 4\\Leftrightarrow u\\ge 2$, tức $x^2-2x\\ge 0$, nên $x\\le 0$ hoặc $x\\ge 2$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 19,
+      "dang": "Bất phương trình quy về bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $(x^2+x)^2-(x^2+x)-2\\ge 0$ là",
+        "opts": [
+          "$(-\\infty;-1]\\cup[2;+\\infty)$",
+          "$(-\\infty;-2]\\cup[1;+\\infty)$",
+          "$[-2;1]$",
+          "$[-1;2]$"
+        ],
+        "key": "B",
+        "expl": "Đặt $t=x^2+x$: $t^2-t-2\\ge 0\\Leftrightarrow t\\le -1$ hoặc $t\\ge 2$. Trường hợp $x^2+x\\le -1$ vô nghiệm vì $x^2+x+1>0$. Trường hợp $x^2+x\\ge 2\\Leftrightarrow(x+2)(x-1)\\ge 0\\Leftrightarrow x\\le -2$ hoặc $x\\ge 1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 20,
+      "dang": "Bất phương trình quy về bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của bất phương trình $x^4-8x^3+23x^2-28x+12\\le 0$ là",
+        "opts": [
+          "$[1;2]\\cup[3;+\\infty)$",
+          "$\\{2\\}$",
+          "$[1;3]$",
+          "$(-\\infty;1]\\cup[3;+\\infty)$"
+        ],
+        "key": "C",
+        "expl": "Đặt $u=x^2-4x$: vế trái bằng $u^2+7u+12=(u+3)(u+4)=(x^2-4x+3)(x-2)^2$. Vì $(x-2)^2\\ge 0$, bất phương trình đúng khi $x=2$ hoặc $x^2-4x+3\\le 0$, tức $1\\le x\\le 3$. Điểm $x=2$ đã nằm trong đoạn này."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 21,
+      "dang": "Hệ bất phương trình bậc hai",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của hệ bất phương trình $\\begin{cases}x^2-2x-3\\le 0\\\\ x^2+x-2\\ge 0\\\\ x^2-x-6\\le 0\\end{cases}$ là",
+        "opts": [
+          "$[-1;1]\\cup[3;+\\infty)$",
+          "$[-2;3]$",
+          "$(-\\infty;-1]\\cup[3;+\\infty)$",
+          "$[1;3]$"
+        ],
+        "key": "D",
+        "expl": "Ba bất phương trình lần lượt cho $-1\\le x\\le 3$; $x\\le -2$ hoặc $x\\ge 1$; $-2\\le x\\le 3$. Phần chung là $1\\le x\\le 3$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 22,
+      "dang": "Hệ bất phương trình bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của hệ bất phương trình $\\begin{cases}2x^2-x-6\\le 0\\\\ x^3+x^2-x-1\\ge 0\\end{cases}$ là",
+        "opts": [
+          "$\\{-1\\}\\cup[1;2]$",
+          "$[1;2]$",
+          "$\\left[-\\dfrac{3}{2};2\\right]$",
+          "$[-1;2]$"
+        ],
+        "key": "A",
+        "expl": "$2x^2-x-6\\le 0\\Leftrightarrow -\\dfrac{3}{2}\\le x\\le 2$. Phân tích $x^3+x^2-x-1=(x+1)^2(x-1)\\ge 0$, đúng khi $x=-1$ hoặc $x\\ge 1$. Phần chung là $x=-1$ hoặc $1\\le x\\le 2$. Chú ý đừng bỏ sót $x=-1$, nơi vế trái bằng $0$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 23,
+      "dang": "Hệ bất phương trình bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của hệ bất phương trình $\\begin{cases}(2x+3)^2-(x+3)^2\\le 0\\\\ 2x^2+5x+3\\ge 0\\end{cases}$ là",
+        "opts": [
+          "$[-2;-1]$",
+          "$\\left[-2;-\\dfrac{3}{2}\\right]\\cup[-1;0]$",
+          "$(-\\infty;-1]\\cup[0;+\\infty)$",
+          "$(-\\infty;-2]\\cup[-1;+\\infty)$"
+        ],
+        "key": "B",
+        "expl": "Bất phương trình thứ nhất: $(2x+3-x-3)(2x+3+x+3)=x(3x+6)\\le 0\\Leftrightarrow -2\\le x\\le 0$. Bất phương trình thứ hai: $(2x+3)(x+1)\\ge 0\\Leftrightarrow x\\le -\\dfrac{3}{2}$ hoặc $x\\ge -1$. Lấy phần chung được đáp án."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/sign-of-quadratic",
+      "no": 24,
+      "dang": "Hệ bất phương trình bậc hai",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của hệ bất phương trình $\\begin{cases}x^2-2x-8\\ge 0\\\\ x^3-2x^2-x+2\\le 0\\end{cases}$ là",
+        "opts": [
+          "$[-1;1]\\cup[2;+\\infty)$",
+          "$[-2;1]$",
+          "$(-\\infty;-2]$",
+          "$[1;2]$"
+        ],
+        "key": "C",
+        "expl": "Bất phương trình thứ nhất cho $x\\le -2$ hoặc $x\\ge 4$. Phân tích $x^3-2x^2-x+2=(x-2)(x-1)(x+1)\\le 0$, đúng khi $x\\le -1$ hoặc $1\\le x\\le 2$. Phần chung là $x\\le -2$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/equations-reducible-quadratic",
+      "no": 25,
+      "dang": "Phương trình chứa căn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của phương trình $(x+3)\\sqrt{10-x^2}=x^2-x-12$ là",
+        "opts": [
+          "$\\{-3\\}$",
+          "$\\{-3;1\\}$",
+          "$\\{-3;3\\}$",
+          "$\\{-3;1;3\\}$"
+        ],
+        "key": "A",
+        "expl": "Điều kiện $-\\sqrt{10}\\le x\\le\\sqrt{10}$. Vế phải bằng $(x+3)(x-4)$, nên phương trình thành $(x+3)\\left(\\sqrt{10-x^2}-x+4\\right)=0$. Nhân tử đầu cho $x=-3$. Nhân tử sau cần $\\sqrt{10-x^2}=x-4$, đòi hỏi $x\\ge 4>\\sqrt{10}$, vô nghiệm. Vậy chỉ có $x=-3$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/equations-reducible-quadratic",
+      "no": 26,
+      "dang": "Phương trình chứa căn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nghiệm của phương trình $2x-x^2-\\sqrt{6x^2-12x+7}=0$ là",
+        "opts": [
+          "$x=1$ hoặc $x=-7$",
+          "Phương trình vô nghiệm",
+          "$x=1$",
+          "$x=-7$"
+        ],
+        "key": "C",
+        "expl": "Đặt $t=\\sqrt{6x^2-12x+7}\\ge 0$, khi đó $2x-x^2=\\dfrac{7-t^2}{6}$. Phương trình thành $\\dfrac{7-t^2}{6}=t\\Leftrightarrow t^2+6t-7=0$, nên $t=1$ (loại $t=-7$). Từ $6x^2-12x+7=1$ được $(x-1)^2=0$, tức $x=1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 27,
+      "dang": "Phương trình chính tắc của elip",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Elip có độ dài trục lớn $2a=10$ và tiêu cự $2c=6$ có phương trình chính tắc là",
+        "opts": [
+          "$\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$",
+          "$\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$",
+          "$\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1$",
+          "$\\dfrac{x^2}{5}+\\dfrac{y^2}{3}=1$"
+        ],
+        "key": "B",
+        "expl": "$a=5$, $c=3$, nên $b^2=a^2-c^2=16$. Phương trình chính tắc là $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 28,
+      "dang": "Phương trình chính tắc của elip",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Elip có độ dài trục lớn bằng $8$ và độ dài trục nhỏ bằng $6$ có phương trình chính tắc là",
+        "opts": [
+          "$\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=1$",
+          "$\\dfrac{x^2}{64}+\\dfrac{y^2}{36}=1$",
+          "$\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$",
+          "$\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$"
+        ],
+        "key": "D",
+        "expl": "$2a=8$, $2b=6$ nên $a=4$, $b=3$. Phương trình chính tắc là $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$. Chú ý dưới mẫu là $a^2$, $b^2$, không phải $(2a)^2$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 29,
+      "dang": "Phương trình chính tắc của elip",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Elip có độ dài trục lớn bằng $8$ và tiêu cự bằng $6$ có phương trình chính tắc là",
+        "opts": [
+          "$\\dfrac{x^2}{16}+\\dfrac{y^2}{7}=1$",
+          "$\\dfrac{x^2}{7}+\\dfrac{y^2}{16}=1$",
+          "$\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$",
+          "$\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$"
+        ],
+        "key": "A",
+        "expl": "$a=4$, $c=3$, nên $b^2=a^2-c^2=16-9=7$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 30,
+      "dang": "Phương trình chính tắc của elip",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Elip có phương trình chính tắc đi qua hai điểm $M\\left(-2\\sqrt{3};\\dfrac{3}{2}\\right)$ và $N\\left(2;\\dfrac{3\\sqrt{3}}{2}\\right)$ là",
+        "opts": [
+          "$\\dfrac{x^2}{12}+\\dfrac{y^2}{9}=1$",
+          "$\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=1$",
+          "$\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$",
+          "$\\dfrac{x^2}{12}+\\dfrac{y^2}{6}=1$"
+        ],
+        "key": "C",
+        "expl": "Đặt $u=\\dfrac{1}{a^2}$, $v=\\dfrac{1}{b^2}$. Hai điểm cho $12u+\\dfrac{9}{4}v=1$ và $4u+\\dfrac{27}{4}v=1$. Nhân phương trình sau với $3$ rồi trừ: $18v=2$, $v=\\dfrac{1}{9}$; suy ra $u=\\dfrac{1}{16}$. Vậy $a^2=16$, $b^2=9$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 31,
+      "dang": "Các yếu tố của elip",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm thuộc elip $16x^2+25y^2=100$ có tổng khoảng cách đến hai tiêu điểm bằng",
+        "opts": [
+          "$10$",
+          "$5$",
+          "$4\\sqrt{3}$",
+          "$2\\sqrt{2}$"
+        ],
+        "key": "B",
+        "expl": "Chia hai vế cho $100$: $\\dfrac{x^2}{25/4}+\\dfrac{y^2}{4}=1$, nên $a=\\dfrac{5}{2}$. Với mọi điểm trên elip, tổng khoảng cách đến hai tiêu điểm bằng $2a=5$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 32,
+      "dang": "Các yếu tố của elip",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hình chữ nhật cơ sở của elip $9x^2+25y^2=225$ có diện tích bằng",
+        "opts": [
+          "$15$",
+          "$40$",
+          "$30$",
+          "$60$"
+        ],
+        "key": "D",
+        "expl": "Elip có dạng $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$, $a=5$, $b=3$. Hình chữ nhật cơ sở có hai cạnh $2a=10$ và $2b=6$, diện tích $60$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 33,
+      "dang": "Các yếu tố của elip",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm $M$ chạy trên elip $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$. Độ dài đoạn $OM$ luôn thoả mãn",
+        "opts": [
+          "$OM\\ge 5$",
+          "$3\\le OM\\le 4$",
+          "$4\\le OM\\le 5$",
+          "$OM\\le 3$"
+        ],
+        "key": "B",
+        "expl": "Từ phương trình elip, $y^2=9-\\dfrac{9x^2}{16}$ với $0\\le x^2\\le 16$. Khi đó $OM^2=x^2+y^2=9+\\dfrac{7x^2}{16}$, nằm giữa $9$ và $16$. Vậy $3\\le OM\\le 4$: ngắn nhất ở đỉnh trên trục nhỏ, dài nhất ở đỉnh trên trục lớn."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 34,
+      "dang": "Các yếu tố của elip",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho elip $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ $(0<b<a)$. Dây cung của elip đi qua một tiêu điểm và vuông góc với trục lớn có độ dài là",
+        "opts": [
+          "$\\dfrac{a^2}{c}$",
+          "$\\dfrac{2c^2}{a}$",
+          "$\\dfrac{2b^2}{a}$",
+          "$\\dfrac{2a^2}{c}$"
+        ],
+        "key": "C",
+        "expl": "Dây đi qua $F_1(-c;0)$ nằm trên đường $x=-c$. Thay vào elip: $\\dfrac{y^2}{b^2}=1-\\dfrac{c^2}{a^2}=\\dfrac{b^2}{a^2}$, nên $y=\\pm\\dfrac{b^2}{a}$. Độ dài dây là $\\dfrac{2b^2}{a}$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 35,
+      "dang": "Giao điểm của đường thẳng và elip",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đường thẳng $d: x-2y+4=0$ cắt elip $3x^2+4y^2-48=0$ tại các điểm",
+        "opts": [
+          "$(-4;0)$ và $(2;3)$",
+          "$(0;4)$ và $(-2;3)$",
+          "$(4;0)$ và $(3;2)$",
+          "$(0;-4)$ và $(-2;-3)$"
+        ],
+        "key": "A",
+        "expl": "Từ $d$: $x=2y-4$. Thay vào elip: $3(2y-4)^2+4y^2=48\\Leftrightarrow 16y^2-48y=0$, nên $y=0$ hoặc $y=3$, tương ứng $x=-4$ và $x=2$."
+      }
+    },
+    {
+      "pack": "pdl-g10-2",
+      "lesson": "g10/conic-sections",
+      "no": 36,
+      "dang": "Giao điểm của đường thẳng và elip",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đường thẳng $x=-4$ cắt elip $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ tại hai điểm $M$, $N$. Độ dài $MN$ bằng",
+        "opts": [
+          "$\\dfrac{18}{25}$",
+          "$\\dfrac{9}{25}$",
+          "$\\dfrac{9}{5}$",
+          "$\\dfrac{18}{5}$"
+        ],
+        "key": "D",
+        "expl": "Với $x=-4$: $\\dfrac{y^2}{9}=1-\\dfrac{16}{25}=\\dfrac{9}{25}$, nên $y=\\pm\\dfrac{9}{5}$. Vậy $MN=\\dfrac{18}{5}$."
+      }
     }
   ]
 }
