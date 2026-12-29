@@ -1308,6 +1308,7 @@ function questionBankPage(lang, bank) {
   const library = relDir(d, libraryDir(lang));
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + library + '">' + esc(libraryText[lang].nav) + '</a></nav>\n' +
     '<p class="hero-actions"><a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a></p>' +
+    (lang === 'vi' ? '<p><a class="btn" href="/vi/ngan-hang-cau-hoi/cuoi-hk2/">Câu hỏi cuối học kì II · Lọc và in phiếu</a></p>' : '') +
     renderQuestionBank(lang, bank, relFile(d, lang === 'en' ? 'assets/question-bank-data-en.json' : 'assets/question-bank-data.json'), library,
       API_URL && API_URL + '/v1/worksheet-image');
   put(lang, d, alt, shell({
@@ -3709,6 +3710,7 @@ async function main() {
   urls.push(...require('./hn18/render').sitemap(OUT));
   stackLatePages('vi/on-hk1');
   urls.push({lang:'vi', dir:require('./hki-downloads').build(OUT, ANALYTICS), altDir:null});
+  urls.push({lang:'vi', dir:require('./final2-bank.js')(OUT), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildFinal2(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildSecondMidterm(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildMidterm(OUT, ANALYTICS), altDir:null});

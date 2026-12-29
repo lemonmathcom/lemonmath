@@ -65,7 +65,7 @@ nav{display:flex;gap:8px;flex-wrap:wrap}nav a,span a{display:inline-block;paddin
 <body><main><a href="/vi/tai-lieu/">← Thư viện LemonMath</a><h1>${title}</h1>
 <p><a href="${midterm ? '/vi/on-hk1/tai-ve/' : '/vi/giua-hk1/tai-ve/'}">${midterm ? 'Tải đề cuối học kì I' : 'Tải đề giữa học kì I'} →</a></p>
 ${second ? '<p><a href="/vi/giua-hk1/tai-ve/">Tải đề giữa học kì I →</a></p><p>Với các tuyển tập từ PDF, trang đầu mỗi đề ghi điểm từng câu. Một số đoạn văn, công thức và hình vẽ trong bản Word được giữ dưới dạng ảnh để bảo toàn bố cục gốc.</p>' : '<p><a href="/vi/giua-hk2/tai-ve/">Tải đề giữa học kì II →</a></p>'}
-${final2 ? '<p>Trong các tuyển tập, xem trang đầu mỗi đề để biết điểm từng câu. Với tài liệu chuyển từ PDF, một số đoạn văn, biểu thức và hình vẽ trong Word được giữ ở dạng ảnh. Ưu tiên dùng thang điểm hiệu chỉnh của LemonMath khi bản gốc ghi khác.</p>' : '<p><a href="/vi/cuoi-hk2/tai-ve/">Tải đề cuối học kì II →</a></p>'}
+${final2 ? '<p><a href="/vi/ngan-hang-cau-hoi/cuoi-hk2/">Chọn câu hỏi từ các đề và in phiếu →</a></p><p>Trong các tuyển tập, xem trang đầu mỗi đề để biết điểm từng câu. Với tài liệu chuyển từ PDF, một số đoạn văn, biểu thức và hình vẽ trong Word được giữ ở dạng ảnh. Ưu tiên dùng thang điểm hiệu chỉnh của LemonMath khi bản gốc ghi khác.</p>' : '<p><a href="/vi/cuoi-hk2/tai-ve/">Tải đề cuối học kì II →</a></p>'}
 <p>Chọn lớp để tải đề học sinh hoặc lời giải dành cho giáo viên. Mỗi đề có thang điểm 10. Bản Word có thể chỉnh sửa, bản PDF dùng để in khổ A4.</p>
 <p>Hướng dẫn chấm do LemonMath biên soạn để tham khảo. Một số hình và biểu thức toán trong Word được giữ dưới dạng ảnh theo bản gốc.</p>
 <nav>${grades.map(g=>'<a href="#lop-'+g+'">Lớp '+g+'</a>').join('')}</nav>${content}</main>${analytics}</body></html>`);
