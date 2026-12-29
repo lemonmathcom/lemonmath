@@ -31,17 +31,20 @@ Chủ dự án, 25/12/2026: "bạn kiểm tra thư mục này sau mỗi 2h để
 Gói quá lớn cho một lượt: đăng phần đã kiểm xong, ghi phần còn lại vào mục "Đang dở" cuối trang này, để tệp ở `dang-lam` (khoá hết hạn sau 6 giờ, lượt sau làm tiếp từ mục đó).
 
 ## 5. Kiểm, đăng, ghi sổ
-1. `node tools/check.js --all`, `node --test tools/test/*.test.js`, `LM_FIGURE_CHECK=0 NODE_OPTIONS=--max-old-space-size=7000 npm run build` đạt hết; xem vài trang trên màn điện thoại.
+1. `node tools/check.js --all`, `node --test tools/test/*.test.js`, `LM_FIGURE_CHECK=0 NODE_OPTIONS=--max-old-space-size=4800 npm run build` đạt hết (máy 8 GB: đặt 6500 trở lên thì bị tắt giữa chừng vì hết bộ nhớ); xem vài trang trên màn điện thoại.
 2. `ghi … da-dang "<trang nào>" …`, commit, fetch, rebase, push `main`. Đợi workflow "Build and deploy website" xong rồi mở địa chỉ thật để kiểm. Lỗi mà không sửa được thì revert, không để web hỏng.
 3. Báo chủ dự án bằng tiếng Việt, ngắn: đã đăng gì, ở đâu, sửa lỗi nào, giữ lại gì và vì sao.
 
 ## Đang dở
-Cập nhật 28/12/2026 (phiên 23h10). Các tệp dưới đây CHƯA khoá trong sổ, lượt sau lấy một lô, khoá đúng lô đó rồi làm. Thứ tự đề nghị:
-1. `outputs/nhan-doi-2512/de-luyen-34-so-bo-sung-day-du.zip`: 102 đề, đề 04–06 của 34 Sở (đã gồm hai tệp dot-1, dot-2). 177 chỗ `[Hình: …]` phải vẽ. Lấy khoảng 24–30 đề mỗi lượt. Bảng 34 Sở trong tools/on-thi-2027.js mới có 3 cột đề 01–03, cần thêm cột. Mã trang: `<tỉnh>-de-luyen-04`.
+Cập nhật 29/12/2026 (phiên 15h10). Các tệp dưới đây CHƯA khoá trong sổ, lượt sau lấy một lô, khoá đúng lô đó rồi làm. Thứ tự đề nghị:
+1. `outputs/nhan-doi-2512/de-luyen-34-so-bo-sung-day-du.zip`: 102 đề, đề 04–06 của 34 Sở. ĐÃ ĐĂNG 30 đề của Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Huế, Nghệ An, Thanh Hoá, Đồng Nai, Gia Lai, Khánh Hoà (29/12). CÒN 72 đề của 24 tỉnh: An Giang, Bắc Ninh, Cà Mau, Cần Thơ, Cao Bằng, Đắk Lắk, Điện Biên, Đồng Tháp, Hà Tĩnh, Hưng Yên, Lai Châu, Lâm Đồng, Lạng Sơn, Lào Cai, Ninh Bình, Phú Thọ, Quảng Ngãi, Quảng Ninh, Quảng Trị, Sơn La, Tây Ninh, Thái Nguyên, Tuyên Quang, Vĩnh Long. Mỗi lượt 24–30 đề:
+   - Tách đề vào một thư mục, soát theo SOAT.md, ghi tệp sửa .json. Lỗi hay gặp: `3,14` trong công thức phải là `3{,}14`; `h² = b'.c'` viết "theo hệ thức lượng" thì thêm cặp tam giác đồng dạng; "9/1" là tên lớp thì viết "lớp 9/1"; chữ Việt trong công thức; dấu cách sát dấu $.
+   - Vẽ hình: bút ở tools/on-thi-2027/but_ve.py (hình phẳng, khối tròn xoay, biểu đồ), mẫu tools/on-thi-2027/hinh_34_so_lo1.py (tiếp tuyến Ax, By; dây CD vuông góc AB…). Danh sách hình theo đúng thứ tự `[Hình …]` trong tệp. Hình nằm trong ô bảng thì đưa ra ngoài bảng (xem ba đề Huế).
+   - `python3 tools/on-thi-2027/them.py <đề> --sua … --hinh … --ghi`. Bảng 34 Sở tự hiện đề 04–06 khi có trong dữ liệu.
 2. `outputs/de-muc-tieu-2512/`: 12 đề vào 10 (Hà Nội, TP.HCM, Thanh Hoá, Khánh Hoà × mục tiêu 6, 8, 10) và 9 đề THPT. Hai đề Hà Nội, Khánh Hoà mục tiêu 10 lấy bản trong `ban-sua-2812.zip`. Thêm mục "Theo mục tiêu 6, 8, 10" vào trang /vi/on-thi/2027/. NGHIEN-CUU.md là ghi chú nội bộ, có nhận xét về sách và trang khác, không đăng.
-3. `outputs/ngan-hang-nbv-2512/` chuyên đề 02–05: 185 + 165 + 123 + 125 câu Toán 12, trình bày như /vi/on-thi/2027/tinh-don-dieu/ (data/nbv12-cd01.md). Câu `can_hinh` phải có hình.
+3. `outputs/ngan-hang-nbv-2512/` chuyên đề 02–05 (185 + 165 + 123 + 125 câu Toán 12) và chuyên đề 06 hàm phân thức, 07 toán thực tế đạo hàm (thêm 29/12), trình bày như /vi/on-thi/2027/tinh-don-dieu/ (data/nbv12-cd01.md). Câu `can_hinh` phải có hình.
 4. `outputs/ngan-hang-theo-sach-2712/`: 1.072 câu tương tự theo sách (Cánh diều 7, 8, 9 tập 1; KNTT 6 tập 2, 9 tập 2), cùng mẫu `bank` trong data/on-thi-2027.json và tools/book-questions.js.
-5. `outputs/ap-mo-rong-2612/`: 4 đề AP Calculus AB/BC 2–3, 6 đề AP Precalculus 4–9, 6 đề AP Statistics 4–9, 9 gói chuyên đề AP Statistics.
+5. `outputs/ap-mo-rong-2612/`: 4 đề AP Calculus AB/BC 2–3, 6 đề AP Precalculus 4–9, 6 đề AP Statistics 4–9, 9 gói chuyên đề AP Statistics, 9 gói chuyên đề AP Precalculus (thêm 29/12).
 6. `ap-calculus-ab-bo-day-du/`: bản đầy đủ của 8 gói unit AP Calculus AB. Web đã có bản ngắn (apcalc-ab-unit-N-worksheet và -extra): so từng câu, chỉ đăng câu mới, thêm bài lỗi hay gặp và tóm tắt unit.
 7. `outputs/danh-gia-nang-luc-2712/`: trang kiểm tra năng lực vào 10 (một tệp html, 76 câu). Điền `skillLinks` tới /vi/on-thi/2027/v10-NN…/, để `reportUrl: null`.
 

@@ -64,7 +64,7 @@ module.exports=function({put,shell,examsDir}){
  page('de-cu','Đề Toán vào lớp 10 năm 2025 và 2026','57 đề tuyển sinh vào lớp 10, gồm 146 trang ảnh. Chọn địa phương và năm học để xem đề kèm hình.',list(sources));
  const provinces=keys.filter(k=>k.endsWith('-de-luyen-01')).map(k=>k.split('-de-luyen')[0]);
  const region=p=>title(p+'-de-luyen-01').split('GD&ĐT ')[1].split(' – ')[0];
- const table=provinces.sort((a,b)=>region(a).localeCompare(region(b),'vi')).map(p=>'<tr><th scope="row">'+esc(region(p))+(docs[p]?'<br>'+link(p,'Cấu trúc'):'')+'</th>'+[1,2,3].map(i=>'<td>'+link(p+'-de-luyen-0'+i,'Đề 0'+i)+'</td>').join('')+'</tr>').join('');
+ const table=provinces.sort((a,b)=>region(a).localeCompare(region(b),'vi')).map(p=>'<tr><th scope="row">'+esc(region(p))+(docs[p]?'<br>'+link(p,'Cấu trúc'):'')+'</th>'+[[1,4],[2,5],[3,6]].map(a=>'<td>'+a.filter(i=>docs[p+'-de-luyen-0'+i]).map(i=>link(p+'-de-luyen-0'+i,'Đề 0'+i)).join('<br>')+'</td>').join('')+'</tr>').join('');
  const note='Đề luyện do LemonMath biên soạn. Cấu trúc và điểm từng ý chỉ để tham khảo. Hình vẽ minh họa có thể không theo đúng tỉ lệ.';
  // bản đồ, đề kiểm tra đầu vào, các chuyên đề, sổ tay và kĩ năng, rồi các đề theo dạng
  const order=k=>k.includes('-00-')?0:k.endsWith('-kiem-tra-dau-vao')?1:/-\d\d-/.test(k)?2:3;
@@ -72,10 +72,12 @@ module.exports=function({put,shell,examsDir}){
   (docs[k+'-bo-sung']?' · '+link(k+'-bo-sung','Câu luyện thêm'):'')))+list([7,8,9,10].map(n=>'Mốc '+n+' điểm · '+keys.filter(k=>k.startsWith(prefix+'-de-moc-'+n+'-so-')).map(k=>link(k,'Đề '+k.split('-so-')[1])).join(' · ')));
  page('','Ôn thi Toán 2027','Chọn chuyên đề theo mục tiêu điểm hoặc luyện đề theo tỉnh, thành phố.',
  '<p class="hero-actions"><a class="btn" href="#vao10">Vào lớp 10</a> <a class="btn" href="#thpt">Tốt nghiệp THPT</a> <a class="btn" href="#so">34 Sở</a></p>'+
- '<section id="vao10">'+track('v10','Vào lớp 10 theo mốc điểm')+'</section><section id="thpt">'+track('thpt','Tốt nghiệp THPT theo mốc điểm')+extra+'</section><section id="so"><h2>Đề luyện vào lớp 10 theo 34 Sở</h2><p>'+note+'</p><p>'+link('lich-on','Lịch ôn')+' · '+link('de-cu','Đề 2025 và 2026')+' · '+link('de-2024-nguon','Nguồn đề 2024')+'</p><table><thead><tr><th>Địa phương</th><th>Tháng 2</th><th>Tháng 4</th><th>Tháng 5</th></tr></thead><tbody>'+table+'</tbody></table></section>');
+ '<section id="vao10">'+track('v10','Vào lớp 10 theo mốc điểm')+'</section><section id="thpt">'+track('thpt','Tốt nghiệp THPT theo mốc điểm')+extra+'</section><section id="so"><h2>Đề luyện vào lớp 10 theo 34 Sở</h2><p>'+note+'</p><p>'+link('lich-on','Lịch ôn')+' · '+link('de-cu','Đề 2025 và 2026')+' · '+link('de-2024-nguon','Nguồn đề 2024')+'</p><table><thead><tr><th>Địa phương</th><th>Tháng 2 và 3</th><th>Tháng 4 và đầu tháng 5</th><th>Tháng 5, sát ngày thi</th></tr></thead><tbody>'+table+'</tbody></table></section>');
  for(const k of keys){
   // bốn phương án viết chung một dòng: mỗi phương án một dòng để render.js xếp cột
   let s=docs[k].replace(/^#[^\n]*\n/,'').replace(/^A\. (.+?)\s+B\. (.+?)\s+C\. (.+?)\s+D\. (.+)$/gm,(m,...o)=>'ABCD'.split('').map((c,i)=>c+'. '+o[i].trim()).join('\n'));
+  // ý a), b), c) viết thụt vào trong một câu đánh số: mỗi ý xuống một dòng
+  s=s.replace(/([^\n ])\n(?=[ \t]+[a-h]\) )/g,'$1  \n');
   const diagrams=figures[k]||[];
   diagrams.forEach(([source],index)=>{
    if(!s.includes(source))throw Error(k+' hình '+index);
