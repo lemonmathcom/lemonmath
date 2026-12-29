@@ -4,7 +4,7 @@ name: Danh sách tài liệu mới toanmath
 # thcs.toanmath.com, sorted by grade and kind, and mails the list to the owner. Reads only the list of posts
 # (title, date, link); never downloads a file (robots.txt of toanmath.com forbids /toanmath-pdf/ and
 # /toanmath-word/). Script: tools/toanmath-moi.js.
-# Needs two secrets: RESEND_API_KEY (same one the API uses) and DANH_SACH_EMAIL (the address that gets the list).
+# Needs RESEND_API_KEY (secret, same one the API uses) and DANH_SACH_EMAIL (the address that gets the list; a secret, or a repository variable).
 # Without them the list only shows in the run summary. By hand: Actions → this workflow → Run workflow.
 
 on:
@@ -45,7 +45,7 @@ jobs:
       - name: Mail settings
         env:
           RESEND_RAW: ${{ secrets.RESEND_API_KEY }}
-          TO_RAW: ${{ secrets.DANH_SACH_EMAIL }}
+          TO_RAW: ${{ secrets.DANH_SACH_EMAIL || vars.DANH_SACH_EMAIL }}
         run: |
           K=$(printf %s "$RESEND_RAW" | tr -d "[:space:]\"'")
           T=$(printf %s "$TO_RAW" | tr -d "[:space:]\"'")
