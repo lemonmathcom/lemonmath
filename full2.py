@@ -51,4 +51,5 @@ def one(a):
         return p,{'md':md[:50000],'src':src,'ole':len(bins),'ok':sum(1 for v in mm.values() if v.startswith('<math'))}
     except Exception as e: return p,{'err':str(e)[:150]}
 with ThreadPoolExecutor(4) as ex:
-    for p,v in ex.map(one,list(enumerate(U.items()))[:N]): print('@@'+json.dumps([p,v],ensure_ascii=False))
+    it=sorted(U.items(),key=lambda x:x[0].startswith('Lớp 10/B')) if N<len(U) else list(U.items())
+    for p,v in ex.map(one,list(enumerate(it))[:N]): print('@@'+json.dumps([p,v],ensure_ascii=False))

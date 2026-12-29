@@ -11,5 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq poppler-utils libreoffice-writer pandoc ruby-dev build-essential >/dev/null
-      - run: sudo gem install --no-document mathtype_to_mathml >/dev/null 2>&1; ruby -e "require %q(mathtype_to_mathml); puts :ok"
+      - run: sudo gem install --no-document pry mathtype_to_mathml >/dev/null 2>&1; ruby -e "require %q(mathtype_to_mathml); puts :ok"
       - run: N=12 python3 full2.py
