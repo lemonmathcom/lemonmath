@@ -2588,7 +2588,7 @@ function writeBank(lang, questionBank) {
     out.items.push(...added);
     const key = g.exam ? g.id : 'g' + g.n;
     const extended = extra && !g.exam ? bankExtra(g, key, out.name, baseOf, extra, used, lang, dir) : null;
-    const nh = extended?.total || 0, nhDistinct = extended?.distinct || 0;
+    const nh = extended?.total || 0;
     if (!out.items.length && !nh) return;
     fs.mkdirSync(path.join(OUT, dir, 'bank'), { recursive: true });
     const json = JSON.stringify(out);
@@ -2622,7 +2622,7 @@ function writeBank(lang, questionBank) {
     }
     // a teacher's tool downloads the whole file of a grade: past 1 MB it is time to split it by chapter or serve it from D1 (stage 2)
     if (lang === 'vi' && Buffer.byteLength(json) > 1048576) warn('ngân hàng câu hỏi ' + key + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB (trên 1 MB): nên chia theo chương hoặc đưa vào D1.');
-    index.push({ id: key, name: out.name, n: out.items.filter(it => !it.legacy).length, ...(nh ? { nh, nd: nhDistinct } : {}), ...(g.exam ? { exam: true } : {}) });
+    index.push({ id: key, name: out.name, n: out.items.filter(it => !it.legacy).length, ...(nh ? { nh } : {}), ...(g.exam ? { exam: true } : {}) });
   });
   if (extra) {
     const left = [...extra.byLesson.keys()].filter((k) => !used.has(k));
@@ -2650,7 +2650,6 @@ function writeBank(lang, questionBank) {
 function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const idx = { name, chapters: [], src: [] }, srcAt = new Map(), files = [];
   let ui = 0, total = 0;
-  const families = new Set();   // generated copies of one pattern (same lesson, same skill, numbers changed) count once (29/12/2026)
   g.chapters.concat(extra.books.filter(ch => ch.grade === g.n)).forEach((ch) => {
     const lessons = [], items = [];
     ch.lessons.forEach((ls) => {
@@ -2668,7 +2667,6 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
         if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
         const item = key === 'g10' ? require('./practice-steps')(it, ls.id, lang) : it;
         items.push({ ...item, l: ui, s: srcAt.get(it.s) });
-        families.add(it.g && it.sk ? 'f' + ui + '|' + it.sk : 'q' + total + '.' + items.length);
       });
       lessons.push({ i: ui, id: ls.id, t: C.meta.title, b });
       ui++;
@@ -2690,7 +2688,7 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const practiceFiles = require('./practice-parts')(files, (part, json) => {
     fs.writeFileSync(path.join(nhDir, key + '-' + part + '.json'), json);
   });
-  return { idx, files: practiceFiles, total, distinct: families.size };
+  return { idx, files: practiceFiles, total };
 }
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)

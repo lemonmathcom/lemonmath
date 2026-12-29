@@ -35,7 +35,7 @@
     n: 'Sĩ số', mean: 'Điểm trung bình', med: 'Trung vị', hi: 'Cao nhất', lo: 'Thấp nhất', pass: 'Từ 5 trở lên', good: 'Từ 8 trở lên', dist: 'Phân bố theo mức', notes: 'Gợi ý cho thầy cô', each: 'Nhận xét gửi phụ huynh từng học sinh', copy: 'Sao chép tất cả nhận xét', copied: 'Đã sao chép', student: 'Học sinh', pts: 'điểm', outOf: 'quy ra thang 10',
 
     mxOn: 'Chia số câu theo mức độ (ma trận Nhận biết – Thông hiểu – Vận dụng – Vận dụng cao)', mxAny: 'Mức bất kì', lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' },
-    mxHint: 'Mỗi ô là số câu cần lấy ở mức đó; số nhỏ bên dưới là số câu khác nhau đang có trong các bài đã chọn (các câu tự sinh cùng một dạng, chỉ khác số, tính là một câu và mỗi đề chỉ lấy một câu). Câu đúng sai xếp theo ý khó nhất trong 4 ý. Tổng của mỗi hàng tự điền vào ô Số câu hỏi ở trên.',
+    mxHint: 'Mỗi ô là số câu cần lấy ở mức đó; số nhỏ bên dưới là số câu đang có trong các bài đã chọn. Câu đúng sai xếp theo ý khó nhất trong 4 ý. Tổng của mỗi hàng tự điền vào ô Số câu hỏi ở trên.',
     mxShort: function (k, lv, w, h) { return k + ', ' + lv + ': chỉ có ' + h + ' câu (cần ' + w + ').'; }, mxLine: 'Ma trận', lvOf: 'mức'
   } : {
     tqH: 'Build a test your way',
@@ -52,7 +52,7 @@
     n: 'Students', mean: 'Mean', med: 'Median', hi: 'Highest', lo: 'Lowest', pass: '5 or above', good: '8 or above', dist: 'Distribution by level', notes: 'Suggestions for the teacher', each: 'A note to each student’s parents', copy: 'Copy all comments', copied: 'Copied', student: 'Student', pts: 'points', outOf: 'on the 10-point scale',
 
     mxOn: 'Split the questions by cognitive level (a Recall – Understanding – Application – Advanced application matrix)', mxAny: 'Any level', lvN: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' },
-    mxHint: 'Each box is the number of questions to take at that level; the small number under it is how many different questions the chosen lessons hold (generated questions of one pattern, with only the numbers changed, count once and a test takes at most one of them). A true/false question counts at the level of its hardest statement. Each row’s total fills the Number of questions box above.',
+    mxHint: 'Each box is the number of questions to take at that level; the small number under it is how many questions the chosen lessons hold. A true/false question counts at the level of its hardest statement. Each row’s total fills the Number of questions box above.',
     mxShort: function (k, lv, w, h) { return k + ', ' + lv + ': only ' + h + ' available (you asked for ' + w + ').'; }, mxLine: 'Matrix', lvOf: 'level'
   };
 
@@ -69,7 +69,9 @@
     wayAutoP: 'Mỗi lần bấm Tạo đề, máy lấy ngẫu nhiên đủ số câu ở trên (hoặc theo ma trận), rải đều các bài đã chọn.',
     fType: 'Phần', fLevel: 'Mức', fAll: 'Tất cả', find: 'Tìm trong câu hỏi, dạng bài…',
     yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' }, yName: { mc: 'Nhiều lựa chọn', tf: 'Đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' },
-    famN: function (n) { return '+' + n + ' câu cùng dạng, chỉ khác số'; }, famT: 'Câu tự sinh: các câu cùng dạng chỉ khác số, tính là một câu. Đề do máy chọn chỉ lấy một câu của mỗi dạng.',
+    famN: function (n) { return '+' + n + ' câu cùng dạng, chỉ khác số'; }, famT: 'Bấm để hiện các câu này và chọn thêm',
+    famHelp: 'Câu cùng dạng, chỉ khác số được gộp vào một dòng.',
+    famSame: function (n) { return 'Các bài đã chọn không đủ dạng khác nhau, nên đề có ' + n + ' câu cùng dạng với câu khác, chỉ khác số.'; },
     pickedN: function (n) { return 'Đã chọn ' + n + ' câu'; }, fill: '🎲 Máy chọn thêm cho đủ', clearPick: 'Bỏ chọn hết', only: 'Chỉ hiện câu đã chọn', showOpt: 'Hiện phương án',
     makeN: function (n) { return 'Tạo đề' + (n ? ' (' + n + ' câu)' : ''); }, again2: 'Tạo lại đề',
     shown: function (n, all) { return n === all ? fmtN(n) + ' câu.' : fmtN(n) + ' / ' + fmtN(all) + ' câu khớp bộ lọc.'; },
@@ -93,7 +95,9 @@
     wayAutoP: 'Each time you press Build the test, the computer takes the numbers of questions above (or the matrix) at random, spread over the chosen lessons.',
     fType: 'Part', fLevel: 'Level', fAll: 'All', find: 'Search questions…',
     yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' }, yName: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written' },
-    famN: function (n) { return '+' + n + ' more of this pattern, only the numbers change'; }, famT: 'Generated questions: copies of one pattern count once, and a random test takes only one of them.',
+    famN: function (n) { return '+' + n + ' more of this pattern, only the numbers change'; }, famT: 'Press to show these questions and pick more of them',
+    famHelp: 'Questions of one pattern, with only the numbers changed, share one row.',
+    famSame: function (n) { return 'The chosen lessons do not have enough different patterns, so ' + n + (n === 1 ? ' question repeats' : ' questions repeat') + ' a pattern with new numbers.'; },
     pickedN: function (n) { return n + (n === 1 ? ' question' : ' questions') + ' picked'; }, fill: '🎲 Fill up at random', clearPick: 'Untick all', only: 'Show picked only', showOpt: 'Show options',
     makeN: function (n) { return 'Build the test' + (n ? ' (' + n + ')' : ''); }, again2: 'Build again',
     shown: function (n, all) { return n === all ? fmtN(n) + ' questions.' : fmtN(n) + ' of ' + fmtN(all) + ' questions match.'; },
@@ -160,7 +164,7 @@
       exams.label = vi ? 'Kỳ thi riêng' : 'Separate exam collections';
       list.forEach(function (g) {
         meta[g.id] = g;
-        var o = el('option', '', esc(g.name) + ' (' + fmtN(g.n + (g.nd != null ? g.nd : g.nh || 0)) + ')');   // nd: different questions
+        var o = el('option', '', esc(g.name) + ' (' + fmtN(g.n + (g.nh || 0)) + ')');   // every question; the grades add up to the total in the lead
         o.value = g.id;
         (g.exam || !/^g\d+$/.test(g.id) ? exams : school).appendChild(o);
       });
@@ -190,8 +194,7 @@
         items.forEach(function (it, i) { it.$o = i; });
         items.sort(function (a, c) { return a.l - c.l || KINDS.indexOf(a.y) - KINDS.indexOf(c.y) || lvRank(a) - lvRank(c) || a.$o - c.$o; });
         var g = { name: x ? x.idx.name : b.name, chapters: chapters, items: items, src: src, cnt: {}, lt: {}, tl: false };
-        var seenFam = {};
-        items.forEach(function (it) { var f = fam(it); if (!f || !seenFam[f]) { g.cnt[it.l] = (g.cnt[it.l] || 0) + 1; if (f) seenFam[f] = 1; } if (it.y === 'tl') g.tl = true; });
+        items.forEach(function (it) { g.cnt[it.l] = (g.cnt[it.l] || 0) + 1; if (it.y === 'tl') g.tl = true; });
         chapters.forEach(function (ch) { ch.lessons.forEach(function (ls) { g.lt[ls.i] = ls.t; }); });
         return (cache[id] = g);
       });
@@ -210,12 +213,12 @@
     /* cognitive level of a bank item: NB, TH, VD, VDC; a true/false question counts at its hardest statement */
     function lvOf(it) { var v = it.v; if (!v) return ''; if (typeof v === 'string') return v; var b = ''; v.forEach(function (x) { if (LV.indexOf(x) > LV.indexOf(b)) b = x; }); return b; }
     function lvRank(it) { var i = LV.indexOf(lvOf(it)); return i < 0 ? 9 : i; }
-    /* Generated questions come in families: one pattern of one lesson (same skill), only the numbers changed. A family counts
-       as one question and a test takes at most one question of it (29/12/2026, owner: "tổng số câu rất lớn mà mỗi chương lại ít";
-       79 of the 151 questions of "Luỹ thừa với số mũ thực" were 4 patterns, and a random test could get two of the same). */
+    /* Generated questions come in families: one pattern of one lesson (same skill), only the numbers changed. Every number on
+       the page counts all of them, so lessons, parts and levels add up to the grade and the grades to the bank (30/12/2026,
+       owner). A family still shares one row of the list, and a random test takes a second question of a family only when the
+       chosen lessons have no other pattern left (29/12/2026: a random test could get two of the same). */
     function fam(it) { return it.g && it.sk ? it.l + '|' + it.sk : ''; }
-    function countDistinct(list) { var seen = {}, n = 0; list.forEach(function (it) { var f = fam(it); if (!f) n++; else if (!seen[f]) { seen[f] = 1; n++; } }); return n; }
-    var famUsed = null;   // the families already in the test being picked (shared by all its parts)
+    var famUsed = null, famSame = 0;   // the families already in the test being picked (shared by all its parts); questions that repeat one
     function hand() { return $('input[name="tq-way"]:checked', app).value === 'hand'; }
     function mxOn() { return $('#tq-mx').checked; }
     function kinds() { return bank && bank.tl ? KINDS : KINDS.slice(0, 3); }
@@ -242,16 +245,14 @@
     $('#tq-ver').addEventListener('input', checkPaper);
     function avail() {
       checkPaper();
-      var on = onMap(), n = { mc: 0, tf: 0, sa: 0, tl: 0 }, nl = {}, p = { mc: 0, tf: 0, sa: 0, tl: 0 }, seen = {};
+      var on = onMap(), n = { mc: 0, tf: 0, sa: 0, tl: 0 }, nl = {}, p = { mc: 0, tf: 0, sa: 0, tl: 0 };
       if (bank) bank.items.forEach(function (it) {
         if (!on[it.l]) return;
         if (it.$p) p[it.y]++;
-        var f = fam(it);
-        if (f) { if (seen[f]) return; seen[f] = 1; }   // one family, one question
         n[it.y]++; var key = it.y + (lvOf(it) || '?'); nl[key] = (nl[key] || 0) + 1;
       });
       var h = hand();
-      KINDS.forEach(function (k) { $('#tq-h-' + k).textContent = T.havePick(n[k], h ? p[k] : null); LV.forEach(function (l) { $('[data-mh="' + k + l + '"]', app).textContent = T.have + ' ' + (nl[k + l] || 0); }); $('[data-mh="' + k + '*"]', app).textContent = T.have + ' ' + n[k]; });
+      KINDS.forEach(function (k) { $('#tq-h-' + k).textContent = T.havePick(n[k], h ? p[k] : null); LV.forEach(function (l) { $('[data-mh="' + k + l + '"]', app).textContent = T.have + ' ' + fmtN(nl[k + l]); }); $('[data-mh="' + k + '*"]', app).textContent = T.have + ' ' + fmtN(n[k]); });
       var total = p.mc + p.tf + p.sa + p.tl;
       var target = kinds().reduce(function (sum, k) {
         return sum + Math.max(0, Math.min(60, parseInt($('#tq-n-' + k).value, 10) || 0));
@@ -270,12 +271,11 @@
       bank.chapters.forEach(function (ch, ci) {
         var ls = {}, cnt = {};
         ch.lessons.forEach(function (x) { ls[x.i] = 1; });
-        var seen = {};
-        bank.items.forEach(function (it) { if (ls[it.l]) { var f = fam(it); if (f) { if (seen[f]) return; seen[f] = 1; } var l = lvOf(it); if (l) cnt[l] = (cnt[l] || 0) + 1; } });
-        var det = el('details', 'tq-ch'), sum = el('summary', '', '<label class="tool-check"><input type="checkbox" data-ch="' + ci + '"> <b>' + esc(ch.t) + '</b></label> <small class="tq-lvc">' + LV.map(function (l) { return l + ' ' + (cnt[l] || 0); }).join(' · ') + '</small>');
+        bank.items.forEach(function (it) { if (ls[it.l]) { var l = lvOf(it); if (l) cnt[l] = (cnt[l] || 0) + 1; } });
+        var det = el('details', 'tq-ch'), sum = el('summary', '', '<label class="tool-check"><input type="checkbox" data-ch="' + ci + '"> <b>' + esc(ch.t) + '</b></label> <small class="tq-lvc">' + LV.map(function (l) { return l + ' ' + fmtN(cnt[l]); }).join(' · ') + '</small>');
         det.appendChild(sum);
         var ul = el('ul');
-        ch.lessons.forEach(function (x) { ul.appendChild(el('li', '', '<label class="tool-check"><input type="checkbox" data-l="' + x.i + '" data-c="' + ci + '"> ' + esc(x.t) + ' <small>(' + (bank.cnt[x.i] || 0) + ')</small></label>')); });
+        ch.lessons.forEach(function (x) { ul.appendChild(el('li', '', '<label class="tool-check"><input type="checkbox" data-l="' + x.i + '" data-c="' + ci + '"> ' + esc(x.t) + ' <small>(' + fmtN(bank.cnt[x.i]) + ')</small></label>')); });
         det.appendChild(ul); tree.appendChild(det);
       });
       if (bank.chapters.length === 1) $('details', tree).open = true;
@@ -356,11 +356,9 @@
     function chip(group, value, label, n) { var on = value ? F[group].indexOf(value) !== -1 : !F[group].length; return '<button type="button" class="cr-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-g="' + group + '" data-v="' + value + '">' + label + (n != null ? ' <small>' + fmtN(n) + '</small>' : '') + '</button>'; }
     function drawChips() {
       if (!bank) return;
-      var on = onMap(), ny = {}, nv = {}, seen = {};
+      var on = onMap(), ny = {}, nv = {};
       bank.items.forEach(function (it) {
         if (!on[it.l]) return;
-        var f = fam(it);
-        if (f) { if (seen[f]) return; seen[f] = 1; }
         ny[it.y] = (ny[it.y] || 0) + 1;
         if (!F.y.length || F.y.indexOf(it.y) !== -1) { var l = lvOf(it) || '?'; nv[l] = (nv[l] || 0) + 1; }
       });
@@ -381,33 +379,35 @@
     $('#tq-only').addEventListener('change', function () { F.only = this.checked; drawList(); });
     $('#tq-sopt').addEventListener('change', function () { F.opt = this.checked; drawList(); });
 
-    var shown = [], drawn = 0, lastPos = -1, inLessons = 0, BATCH = 120;
+    var shown = [], drawn = 0, lastPos = -1, inLessons = 0, matched = 0, BATCH = 120;
     function filtered() {
       var on = onMap(), words = norm(F.q).split(/\s+/).filter(Boolean);
       inLessons = 0;
-      var inside = [];
       var out = bank.items.filter(function (it) {
         if (!on[it.l]) return false;
-        inside.push(it);
+        inLessons++;
         if (F.only) return !!it.$p;
         if (F.y.length && F.y.indexOf(it.y) === -1) return false;
         if (F.v.length && F.v.indexOf(lvOf(it)) === -1) return false;
         if (words.length) { var h = hay(it); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) === -1) return false; }
         return true;
       });
-      inLessons = countDistinct(inside);
+      matched = out.length;
+      out.forEach(function (it) { it.$rest = null; });
       if (F.only) return out;
-      // one row per family of generated copies: the ticked copies if any, otherwise the first one, with the size of the family
-      var size = {}, ticked = {}, first = {};
-      out.forEach(function (it) { var f = fam(it); if (f) { size[f] = (size[f] || 0) + 1; if (it.$p) ticked[f] = 1; } });
-      return out.filter(function (it) {
-        var f = fam(it); if (!f) return true;
-        it.$fn = size[f];
-        if (ticked[f]) return !!it.$p;
-        if (first[f]) return false;
-        return (first[f] = true);
+      // one row per family of generated copies: the ticked copies if any, otherwise the first one; the others wait in $rest of
+      // the family's last row, behind its "+N" button
+      var all = {}, rows = {};
+      out.forEach(function (it) { var f = fam(it); if (f) (all[f] = all[f] || []).push(it); });
+      Object.keys(all).forEach(function (f) {
+        var on = all[f].filter(function (it) { return it.$p; });
+        rows[f] = on.length ? on : [all[f][0]];
+        var rest = all[f].filter(function (it) { return rows[f].indexOf(it) === -1; });
+        if (rest.length) rows[f][rows[f].length - 1].$rest = rest;
       });
+      return out.filter(function (it) { var f = fam(it); return !f || rows[f].indexOf(it) !== -1; });
     }
+    function questionsIn(rows) { return rows.reduce(function (n, it) { return n + 1 + (it.$rest ? it.$rest.length : 0); }, 0); }
     function drawList() {
       if (!bank || !hand()) return;
       $$('.tq-chips button, #tq-q', app).forEach(function (field) { field.disabled = F.only; });
@@ -438,7 +438,7 @@
       }
       $('#tq-pinfo').textContent = F.only && chosen().length
         ? (vi ? 'Đang xem tất cả câu đã chọn. Tắt chế độ này để dùng lại bộ lọc.' : 'Showing all picks. Turn this off to restore your filters.')
-        : shown.length ? T.shown(shown.length, inLessons) + ' ' + T.help : '';
+        : shown.length ? T.shown(matched, inLessons) + ' ' + (matched > shown.length ? T.famHelp + ' ' : '') + T.help : '';
       more();
     }
     function optLine(it) {
@@ -454,7 +454,7 @@
       r.innerHTML = '<input type="checkbox"' + (it.$p ? ' checked' : '') + ' aria-label="' + esc(strip(it.t || it.q).replace(/\s+/g, ' ').trim().slice(0, 90)) + '">' +
         '<span class="tq-bd"><b title="' + esc(T.yName[it.y]) + '">' + T.yShort[it.y] + '</b>' + (lv ? '<i class="v-' + lv + '" title="' + esc(T.lvN[lv]) + '">' + lv + '</i>' : '') + '</span>' +
         '<div class="tq-rc"><div class="tq-rq">' + ic + (it.t ? '<b class="tq-rt">' + esc(it.t) + '.</b> ' : '') + it.q + '</div>' + (F.opt ? optLine(it) : '') +
-          (it.$fn > 1 && fam(it) && !F.only ? '<small class="tq-fam" title="' + esc(T.famT) + '">' + esc(T.famN(it.$fn - 1)) + '</small>' : '') + '</div>' +
+          (it.$rest ? '<button type="button" class="tq-fam" title="' + esc(T.famT) + '">' + esc(T.famN(it.$rest.length)) + '</button>' : '') + '</div>' +
         '<button type="button" class="tq-rx" aria-expanded="false" aria-label="' + esc(T.expand) + '" title="' + esc(T.expand) + '">▸</button>';
       return r;
     }
@@ -468,7 +468,28 @@
       list.appendChild(frag);
       add.forEach(function (r) { drawMath(r, true); });
       drawn = end; moreBtn.hidden = drawn >= shown.length;
-      if (!moreBtn.hidden) moreBtn.textContent = T.more + ' (' + (vi ? 'còn ' + fmtN(shown.length - drawn) : fmtN(shown.length - drawn) + ' left') + ')';
+      var left = moreBtn.hidden ? 0 : questionsIn(shown.slice(drawn));
+      if (left) moreBtn.textContent = T.more + ' (' + (vi ? 'còn ' + fmtN(left) : fmtN(left) + ' left') + ')';
+    }
+    /* "+N questions of this pattern": put them in the list as rows of their own, right after this one */
+    function openFamily(r) {
+      var i = +r.getAttribute('data-i'), rest = shown[i].$rest, frag = d.createDocumentFragment();
+      shown[i].$rest = null; $('.tq-fam', r).remove();
+      $$('.tq-r', list).forEach(function (x) { var j = +x.getAttribute('data-i'); if (j > i) x.setAttribute('data-i', j + rest.length); });
+      shown.splice.apply(shown, [i + 1, 0].concat(rest)); drawn += rest.length;
+      if (lastPos > i) lastPos += rest.length;
+      var added = rest.map(function (it, k) { var x = row(it, i + 1 + k); frag.appendChild(x); return x; });
+      var after = r.nextElementSibling && r.nextElementSibling.classList.contains('tq-rd') ? r.nextElementSibling : r;
+      list.insertBefore(frag, after.nextSibling);
+      added.forEach(function (x) { drawMath(x, true); });
+      $('input', added[0]).focus({ preventScroll: true });
+    }
+    /* draw the list again where the reader is: a question ticked by the computer may have been behind a "+N" button */
+    function redrawList() {
+      var had = drawn, y = window.scrollY;
+      drawList();
+      while (drawn < had && drawn < shown.length) more();
+      window.scrollTo(0, y);
     }
     // Only on a click: rows that came by themselves while scrolling kept pushing the test settings below out of reach
     // (a chapter can hold 900 questions; the step link "4 · Tạo đề" stopped 4,000 px short of them, 24/12/2026).
@@ -503,6 +524,7 @@
     list.addEventListener('click', function (e) {
       var t = e.target, r = t.closest ? t.closest('.tq-r') : null;
       if (!r) return;
+      if (t.closest('.tq-fam')) { openFamily(r); return; }
       if (t.closest('.tq-rx')) {
         var nx = r.nextElementSibling, x = $('.tq-rx', r);
         if (nx && nx.classList.contains('tq-rd')) { nx.remove(); x.setAttribute('aria-expanded', 'false'); x.textContent = '▸'; r.classList.remove('open'); }
@@ -532,10 +554,11 @@
       var ids = chosen(); if (!bank || !ids.length) { pmsg.textContent = T.needLesson; return; }
       if (mxOn()) mxSync();
       var notes = [], added = 0;
-      famUsed = {}; pickedOf().forEach(function (it) { var f = fam(it); if (f) famUsed[f] = 1; });
+      famUsed = {}; famSame = 0; pickedOf().forEach(function (it) { var f = fam(it); if (f) famUsed[f] = 1; });
       kinds().forEach(function (k) { pick(k, ids, 200, notes, pickedOf(k)).forEach(function (it) { if (!it.$p) { it.$p = 1; added++; } }); });
       famUsed = null;
-      if (F.only) drawList(); else syncRows();
+      if (famSame) notes.push(T.famSame(famSame));
+      if (F.only) drawList(); else redrawList();
       avail(); pmsg.textContent = T.filled(added) + (notes.length ? ' ' + notes.join(' ') : '');
     });
     $('#tq-unpick').addEventListener('click', function () { if (!bank || !confirmLoss(pickedOf().length)) return; bank.items.forEach(function (it) { it.$p = 0; }); if (F.only) drawList(); else syncRows(); avail(); pmsg.textContent = ''; });
@@ -550,14 +573,15 @@
       order = shuffle(order);
       var used = famUsed || {};
       (skip || []).forEach(function (it) { var f = fam(it); if (f) used[f] = 1; });
+      var spare = {}, repeat = false;   // copies of a pattern the test already has: only when no other pattern is left
       while (res.length < n) {
         var took = false;
         for (var i = 0; i < order.length && res.length < n; i++) {
-          var x = by[order[i]].pop();
-          while (x && fam(x) && used[fam(x)]) x = by[order[i]].pop();   // a copy of a pattern the test already has
-          if (x) { if (fam(x)) used[fam(x)] = 1; res.push(x); took = true; }
+          var l = order[i], pool = repeat ? spare[l] || [] : by[l], x = pool.pop();
+          while (!repeat && x && fam(x) && used[fam(x)]) { (spare[l] = spare[l] || []).push(x); x = pool.pop(); }
+          if (x) { if (fam(x)) used[fam(x)] = 1; if (repeat) famSame++; res.push(x); took = true; }
         }
-        if (!took) break;
+        if (!took) { if (repeat) break; repeat = true; }
       }
       return res;
     }
@@ -613,12 +637,13 @@
       if (!bank || !ids.length) { msg.textContent = pmsg.textContent = T.needLesson; return; }
       if (mxOn()) mxSync();
       var mine = h && pickedOf().length > 0;   // nothing ticked yet: the computer picks by the numbers above, as before
-      famUsed = {};
+      famUsed = {}; famSame = 0;
       kinds().forEach(function (k) {
         picked[k] = mine ? pickedOf(k).sort(byLesson) : pick(k, ids, 60, notes);
         total += picked[k].length;
       });
       famUsed = null;
+      if (famSame) notes.push(T.famSame(famSame));
       if (h && !mine) notes.unshift(T.autoNote);
       if (!total) { msg.textContent = pmsg.textContent = notes.length > (h ? 1 : 0) ? notes.slice(h ? 1 : 0).join(' ') : T.needCount; return; }
       var withExpl = $('#tq-expl').checked;
