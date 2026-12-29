@@ -267,6 +267,8 @@
   }
 
   var button = box.querySelector('[data-paper-open]'), out = box.querySelector('.paper-dl-out'), note = box.querySelector('.paper-dl-note');
+  // a page whose #tai-de only links to prepared Word and PDF files (tools/hki-downloads.js) has no button: the links work as plain links
+  if (!button) return;
   var opened = false;
   // the "Tải đề về máy" link above the questions opens the pages straight away (28/12/2026)
   Array.prototype.slice.call(d.querySelectorAll('a[href="#tai-de"]')).forEach(function (link) {

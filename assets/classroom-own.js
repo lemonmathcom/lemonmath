@@ -132,7 +132,10 @@
     function texHtml(s) {
       s = String(s || '').replace(/\r/g, '').replace(/^\s+|\s+$/g, '');
       var out = '', last = 0, re = /\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]|\$([^$\n]+?)\$|\\\(([\s\S]+?)\\\)/g, m;
-      var text = function (t) { return esc(t).replace(/\n/g, '<br>'); };
+      var text = function (t) {   // a vector pasted from Word (u⃗, (AB)⃗) becomes TeX: assets/vec-arrows.js
+        var parts = window.lmArrows ? window.lmArrows.split(t) : [t];
+        return parts.map(function (x, i) { return i % 2 ? '<span class="tex">' + esc(x) + '</span>' : esc(x).replace(/\n/g, '<br>'); }).join('');
+      };
       while ((m = re.exec(s))) {
         out += text(s.slice(last, m.index));
         var disp = m[1] != null || m[2] != null, tex = m[1] || m[2] || m[3] || m[4];

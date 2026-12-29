@@ -6723,6 +6723,111 @@
       ]
     },
     {
+      "id": "hinh-vao-10",
+      "group": "sets",
+      "only": "vi",
+      "forGrades": [
+        9
+      ],
+      "icon": "triangle",
+      "vi": "Chuyên đề hình ôn thi vào 10",
+      "en": "Grade 10 entrance exam: geometry",
+      "facts": {
+        "vi": "12 trang, 123 bài hình hay gặp trong đề thi vào 10, mỗi bài có hình vẽ, dòng nghĩ ngược và lời giải chi tiết.",
+        "en": "Common geometry models in the Vietnamese grade 10 entrance exam, in Vietnamese."
+      },
+      "summary": {
+        "vi": "Lời giải chỉ dùng góc nội tiếp, tam giác đồng dạng và định lí Pythagore, đọc được với mọi bộ sách.",
+        "en": "Vietnamese-only topic set."
+      },
+      "chapters": [
+        {
+          "id": "hv10-mo-hinh",
+          "icon": "triangle",
+          "vi": "Các mô hình hình học",
+          "en": "Geometry models",
+          "summary": {
+            "vi": "Hộp công cụ, cách nghĩ ngược và từng mô hình kèm ví dụ, bài luyện.",
+            "en": "Toolkit, working backwards and each model with examples and exercises."
+          },
+          "lessons": [
+            {
+              "id": "hv10-nen-tang",
+              "vi": "Hộp công cụ và cách nghĩ ngược",
+              "en": "Toolkit and working backwards",
+              "minutes": 30
+            },
+            {
+              "id": "hv10-tiep-tuyen",
+              "vi": "Mô hình hai tiếp tuyến và cát tuyến",
+              "en": "Two tangents and a secant",
+              "minutes": 90
+            },
+            {
+              "id": "hv10-trung-diem",
+              "vi": "Bổ đề trung điểm, đường thẳng chia đôi một đoạn vuông góc",
+              "en": "The midpoint lemma",
+              "minutes": 150
+            },
+            {
+              "id": "hv10-thales-dao",
+              "vi": "Định lí Thalès đảo và hai đường song song",
+              "en": "The converse of Thales and parallel lines",
+              "minutes": 100
+            },
+            {
+              "id": "hv10-thang-hang-1",
+              "vi": "Chứng minh ba điểm thẳng hàng (phần 1)",
+              "en": "Collinear points (part 1)",
+              "minutes": 150
+            },
+            {
+              "id": "hv10-thang-hang-2",
+              "vi": "Chứng minh ba điểm thẳng hàng (phần 2)",
+              "en": "Collinear points (part 2)",
+              "minutes": 180
+            },
+            {
+              "id": "hv10-ba-duong-cao",
+              "vi": "Tam giác nhọn, ba đường cao và các đường phân giác",
+              "en": "Altitudes and angle bisectors",
+              "minutes": 70
+            },
+            {
+              "id": "hv10-trung-diem-dong-dang",
+              "vi": "Chứng minh trung điểm bằng song song và phân giác",
+              "en": "Midpoints from parallels and bisectors",
+              "minutes": 90
+            },
+            {
+              "id": "hv10-dong-quy",
+              "vi": "Đường trung trực và tâm đường tròn ngoại tiếp",
+              "en": "Perpendicular bisectors and circumcentres",
+              "minutes": 90
+            },
+            {
+              "id": "hv10-cat-tuyen",
+              "vi": "Tiếp tuyến và cát tuyến",
+              "en": "Tangents and secants",
+              "minutes": 100
+            },
+            {
+              "id": "hv10-tong-hop-1",
+              "vi": "Bài tổng hợp (phần 1)",
+              "en": "Mixed problems (part 1)",
+              "minutes": 300
+            },
+            {
+              "id": "hv10-tong-hop-2",
+              "vi": "Bài tổng hợp (phần 2)",
+              "en": "Mixed problems (part 2)",
+              "minutes": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "algebra-1",
       "group": "sets",
       "icon": "equation",

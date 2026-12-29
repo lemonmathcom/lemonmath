@@ -605,6 +605,11 @@
   })();
   window.lmMe = me;
 
+  /* "Làm bài" (29/12/2026): a link to the folded test box (#lam-bai) opens it and scrolls to it, also on arrival by link */
+  function openLive(scroll) { var box = document.getElementById('lam-bai'); if (!box || box.tagName !== 'DETAILS') return; box.open = true; if (scroll) box.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+  $$('a[href="#lam-bai"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); openLive(true); if (history.replaceState) history.replaceState(null, '', '#lam-bai'); }); });
+  if (location.hash === '#lam-bai') openLive(true);
+
   /* the menu groups (Practice, Resources) close when you click elsewhere or press Escape; opening one closes the other */
   var menus = $$('.nav-more');
   if (menus.length) {

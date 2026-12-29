@@ -42,6 +42,7 @@
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   function drawMath(root) {
     if (!window.katex) return;
+    if (window.lmArrows) window.lmArrows.fix(root);   // vectors pasted from Word (assets/vec-arrows.js)
     Array.prototype.slice.call(root.querySelectorAll('.tex')).forEach(function (s) {
       try { window.lmDocument.renderExportMath(s); } catch (e) {}
     });
