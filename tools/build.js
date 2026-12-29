@@ -930,6 +930,12 @@ function examsPage(lang, intro) {
 
 // Record the first appearance of each paper, not the last change to the shared file.
 let schoolList;
+function hkiPaperCount() {
+  const root = path.join(ROOT, 'tools', 'hki-files');
+  if (!fs.existsSync(root)) return 0;
+  return fs.readdirSync(root).map((id) => path.join(root, id, 'info.json')).filter((f) => fs.existsSync(f))
+    .reduce((n, f) => n + (JSON.parse(fs.readFileSync(f, 'utf8')).items || []).length, 0);
+}
 function recentSchoolDocs() {
   if (schoolList) return schoolList;
   const days = new Map();
@@ -1256,13 +1262,21 @@ function newBox(lang, d, latestCount, totalCount) {
   add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
   if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12 + đáp án', '/' + require('./hcm22/page').ROOT + '/');
   if (vi) add('2026-12-24', '10 đề ôn Toán Hải Phòng, kiểm tra ngày 29/12 · Lớp 5, 9, 12 + đáp án', '/' + require('./hp29/page').ROOT + '/');
+  // These collections have their own pages outside the library. Use the publication day in Vietnam.
+  const updated = (...paths) => paths.map(file => {
+    const stamp = gitDate(file);
+    return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
+  }).sort().pop();
+  // Vietnamese papers show on the English home page too, marked as Vietnamese, like the library's documents (28/12/2026).
+  const viOnly = vi ? '' : 'vi';
+  for (const doc of recentSchoolDocs()) add(doc.date, doc.title + ' + đáp án', doc.href, viOnly);
+  const hki = hkiPaperCount();
+  if (hki) add(updated('tools/hki-downloads.js'), hki + ' đề cuối học kì I Toán lớp 1–12 · Word, PDF + đáp án', '/vi/on-hk1/tai-ve/', viOnly);
+  if (!vi && latestCount) {
+    bankNotice = '<div class="hn-counts"><span><a class="hn-bank" href="/' + questionBankDir('en') + '/?moi=1" title="See the questions added most recently"><strong>' +
+      latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span></div>';
+  }
   if (vi) {
-    // These collections have their own pages outside the library. Use the publication day in Vietnam.
-    const updated = (...paths) => paths.map(file => {
-      const stamp = gitDate(file);
-      return stamp ? new Date(Date.parse(stamp) + 7 * 3600000).toISOString().slice(0, 10) : '2026-12-26';
-    }).sort().pop();
-    for (const doc of recentSchoolDocs()) add(doc.date, doc.title + ' + đáp án', doc.href);
     const root = '/vi/on-thi/2027/';
     const { docs } = require('../data/on-thi-2027.json');
     const exams = Object.keys(require('../data/de-vao-10-2027.json'));
@@ -3516,6 +3530,17 @@ async function main() {
     console.warn('Cannot verify the previous question bank. Omitting the notice:', err.message);
   }
   await writeQuestionBank(OUT, grades, 'en', englishQuestionBank);
+  // The English bank shows the same "recently added" questions as the Vietnamese one (28/12/2026).
+  let latestCountEn = 0;
+  try {
+    const viIndex = JSON.parse(fs.readFileSync(path.join(OUT, 'assets', 'question-bank-data.json'), 'utf8'));
+    const enFile = path.join(OUT, 'assets', 'question-bank-data-en.json');
+    const enIndex = JSON.parse(fs.readFileSync(enFile, 'utf8'));
+    const enKeys = new Set(englishQuestionBank.questions.map((q) => q.code + '#' + q.anchor));
+    const keys = (viIndex.latestKeys || []).filter((k) => enKeys.has(k));
+    fs.writeFileSync(enFile, JSON.stringify({ ...enIndex, latestKeys: keys }));
+    latestCountEn = latestCount ? keys.length : 0;
+  } catch (err) { console.warn('English recently added questions unavailable:', err.message); }
   figureReport(questionBank);
 
   LANGS.forEach((lang) => {
@@ -3583,7 +3608,7 @@ async function main() {
     if (offline[lang]) offlinePage(lang, offline[lang]);
     const worldFeature = lang === 'vi' ? require('./world-exams')({ shell, esc, put, abs }) : '';
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs, worldFeature });
-    homePage(lang, latestCount, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
+    homePage(lang, lang === 'vi' ? latestCount : latestCountEn, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 
