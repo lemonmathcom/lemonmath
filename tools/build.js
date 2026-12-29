@@ -965,7 +965,7 @@ function recentSchoolDocs() {
 }
 function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
 function schoolPaperLinks() {
-  return '<p><a href="/vi/on-hk1/toan-5/">60 đề luyện cuối học kì I Toán lớp 5</a></p><details class="box"><summary>Đề Toán lớp 5, 8, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
+  return '<p><a href="/vi/on-hk1/toan-5/">60 đề luyện cuối học kì I Toán lớp 5</a> · <a href="/vi/giua-hk2/toan-9-ha-noi/">15 đề giữa học kì II Toán 9 Hà Nội</a></p><details class="box"><summary>Đề Toán lớp 5, 8, 9, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
     recentSchoolDocs().map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
 }
 /* "Tải đề về máy" on the papers of bo-sung-2612.json and the 60 grade 5 papers (28/12/2026, chủ dự án: "Có tính năng làm và
@@ -1060,6 +1060,20 @@ function schoolPapers() {
     list.slice(k*20,k*20+20).map((doc,i) => '<a class="btn btn-ghost" href="' + doc.href + '">Đề ' + String(20*k+i+1).padStart(2,'0') + ' · ' + (doc.parts[0][1]+doc.parts[1][1]) + ' câu</a>').join('') + '</div>').join('');
   put('vi',hub,null,shell({lang:'vi',dir:hub,altDir:libraryDir('en'),noHreflang:true,title:seoTitle(heading),description:intro,level:'primary',
     body:'<nav class="crumbs"><a href="/vi/on-hk1/">Ôn học kì I</a> · <a href="/vi/ngan-hang-cau-hoi/">Ngân hàng câu hỏi</a></nav><h1>'+heading+'</h1><p class="lead">'+intro+'</p>'+files5.downloads()+grid}), '2026-12-28');
+  /* 15 đề giữa học kì II Toán 9 của các trường ở Hà Nội (29/12/2026, chủ dự án gửi tuyển tập: "đưa bộ đề này lên web").
+   * Đề gõ lại từ đề của trường, lời giải Lemonmath, dữ liệu và hình do tools/goi-luyen/gk2_hn9_de.py, gk2_hn9.py ghi. */
+  const hn9 = Object.entries(schoolDocs()).filter(([code]) => code.startsWith('gkhn')).map(([, doc]) => doc);
+  if (hn9.length) {
+    const hn9Dir = 'vi/giua-hk2/toan-9-ha-noi', hn9Title = hn9.length + ' đề giữa học kì II Toán 9 Hà Nội có lời giải';
+    const hn9Lead = 'Đề của các trường ở Hà Nội, gõ lại đầy đủ, mỗi câu có lời giải chi tiết do LemonMath biên soạn và đã giải lại. Bạn chọn một đề, bấm giờ làm trên giấy như một buổi thi thật, rồi tự chấm theo lời giải ở cuối trang.';
+    const year = doc => (/(\d{4})\s*[–-]\s*(\d{4})/.exec(doc.title) || [, '', ''])[0];
+    const years = [...new Set(hn9.map(year))].sort().reverse();
+    const hn9List = years.map(y => '<h2>Năm học ' + esc(y) + '</h2><ul>' + hn9.filter(d => year(d) === y).map(d =>
+      '<li><a href="' + d.href + '">' + esc(d.title.replace(/ · \d{4}\s*[–-]\s*\d{4}/, '')) + '</a></li>').join('') + '</ul>').join('');
+    put('vi', hn9Dir, null, shell({ lang: 'vi', dir: hn9Dir, altDir: libraryDir('en'), noHreflang: true, title: seoTitle(hn9Title), description: hn9Lead, level: 'middle',
+      body: '<nav class="crumbs"><a href="/vi/tai-lieu/">Thư viện</a> · <a href="/vi/giua-hk2/tai-ve/">Đề giữa học kì II</a></nav><h1>' + esc(hn9Title) + '</h1><p class="lead">' + esc(hn9Lead) + '</p>' +
+        '<p>Mỗi trang đề có nút tải đề về máy (PDF, Word) dàn trang như đề thi. Một số đề trường ra theo dạng riêng, ghi rõ ở đầu trang.</p>' + hn9List }), '2026-12-29');
+  }
   const { questions } = require('./question-bank').vietnamesePapers(grades, true);
   for (const [code, doc] of Object.entries({...schoolDocs(), ...hk5})) {
     const dir = doc.href.slice(1, -1), lang = 'vi', primary = code === 'tn5tnh';
@@ -1079,7 +1093,7 @@ function schoolPapers() {
       group.map((q,i) => {
         const type = q.type;
         const mark = (hk5[code] || ddDownloads[code]) && doc.scoring.marks[q.anchor];
-        const number = mark ? (i + 1) + ' (' + mark.points + ' điểm)' : code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1;
+        const number = mark ? (i + 1) + ' (' + mark.points + ' điểm)' : doc.labels?.[q.anchor] || (code === 'badinh' ? (label.startsWith('Bài V.') ? ['1','2a','2b','2c'][i] : i + 1) : i + 1);
         const id = q.anchor, ref = answers ? 'giai-' : 'de-', other = answers ? 'de-' : 'giai-';
         const list = q.options.length ? '<ol class="worksheet-choice-list" type="' + (type === 'tf' ? 'a' : 'A') + '">' +
           q.options.map(x => '<li>' + x + '</li>').join('') + '</ol>' : '';
