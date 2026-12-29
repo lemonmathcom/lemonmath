@@ -22,6 +22,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function drawMath(root) {
     if (!window.katex) return;
+    if (window.lmArrows) window.lmArrows.fix(root);   // vectors pasted from Word (assets/vec-arrows.js)
     $$('.tex', root).forEach(function (s) { try { window.katex.render(s.textContent, s, { displayMode: s.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' }); s.classList.remove('tex'); } catch (e) {} });
   }
   /* Questions come from the site's question bank, but through the teacher's account: keep only harmless markup. */
