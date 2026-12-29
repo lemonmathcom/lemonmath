@@ -300,7 +300,14 @@ function renderDropboxPage(lang, page) {
     <ul class="dropbox-archive-files">${page.files.map((file) => {
       const download = dropboxDownloadUrl(file.path);
       const digitized = digitizedBySource.get(file.path) || [];
-      const online = digitized.map((sheet) => {
+      const updatedMidterm = vi && file.path.startsWith('Lớp 12/Bộ đề minh họa đề giữa kì 1 Toán 12.')
+          ? ' <a href="/vi/giua-hk1/tai-ve/#minh-hoa-12">Bản hiệu chỉnh · 5 đề và lời giải có thang điểm</a>' : '';
+        const secondPack = vi && ({
+          'Lớp 06/bo-de-giua-hoc-ki-2-toan-6-ket-noi-tri-thuc-voi-cuoc-song-cau-truc-moi.pdf':'kn-6',
+          'Lớp 09/TUYỂN TẬP ĐỀ GIỮA KÌ 2 TOÁN 9.pdf':'hn-9',
+          'Lớp 10/10-de-kiem-tra-giua-hoc-ki-2-toan-10-ket-noi-tri-thuc-voi-cuoc-song.pdf':'kn-10'
+        })[file.path.normalize('NFC')];
+        const online = (secondPack ? ' <a href="/vi/giua-hk2/tai-ve/#'+secondPack+'">Tải đề và lời giải có thang điểm · Word, PDF</a>' : '') + updatedMidterm + digitized.map((sheet) => {
         const label = digitized.length === 1
           ? (vi ? 'Xem bản số hóa' : 'View digitized version')
           : sheet.tieu_de;
