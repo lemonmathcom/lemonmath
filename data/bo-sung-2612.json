@@ -1625,6 +1625,174 @@
      }
     }
    }
+  },
+  "phltma": {
+   "grade": 10,
+   "title": "Phiếu luyện học kỳ I · Toán 10 · Tổng hợp",
+   "href": "/vi/tai-lieu/phieu-luyen-hk1-toan-10-2912/",
+   "info": "LemonMath biên soạn theo các dạng bài cuối học kỳ I · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "phltmb": {
+   "grade": 11,
+   "title": "Phiếu luyện học kỳ I · Toán 11 · Tổng hợp",
+   "href": "/vi/tai-lieu/phieu-luyen-hk1-toan-11-2912/",
+   "info": "LemonMath biên soạn theo các dạng bài cuối học kỳ I · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "phltmc": {
+   "grade": 12,
+   "title": "Phiếu luyện học kỳ I · Toán 12 · Tổng hợp",
+   "href": "/vi/tai-lieu/phieu-luyen-hk1-toan-12-2912/",
+   "info": "LemonMath biên soạn theo các dạng bài cuối học kỳ I · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -16195,6 +16363,486 @@
    "options": [],
    "answer": "$y = x^2/100 + 9; 60 m$",
    "solution": "Ta có $y = ax^2 + 9$. Ta có $25 = 1600a + 9, a = 1/100$. Ta có $x^2/100 + 9 = 18, x^2 = 900$. Hai hoành độ là $-30;30$. Khoảng cách là $60$ m.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Giao hai tập hợp",
+   "skill": "Giao hai tập hợp",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số nguyên thuộc cả $[-12;8)$ và $(-7;14]$?",
+   "options": [],
+   "answer": "14",
+   "solution": "Giao là $(-7;8)$. Từ $-6$ đến $7$ có $7-(-6)+1=14$ số.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Miền nghiệm",
+   "skill": "Miền nghiệm",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu giá trị nguyên không âm của $t$ để $(t;3)$ thỏa $5x+2y<42$?",
+   "options": [],
+   "answer": "8",
+   "solution": "Thay tọa độ được $5t<36$. Các giá trị là $0,1,\\ldots,7$ nên có $8$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tích vô hướng",
+   "skill": "Tích vô hướng",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai vectơ có độ dài $8$ và $11$, góc giữa chúng bằng $120^\\circ$. Tính tích vô hướng.",
+   "options": [],
+   "answer": "-44",
+   "solution": "Nhân hai độ dài với cosin của góc xen giữa được $8\\cdot11\\cos120^\\circ=88(-1/2)=-44$.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng tứ phân vị",
+   "skill": "Khoảng tứ phân vị",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm khoảng tứ phân vị của mẫu $3;5;8;12;15;19;20;28$.",
+   "options": [],
+   "answer": "13",
+   "solution": "Trung vị của hai nửa lần lượt là $(5+8)/2=6{,}5$ và $(19+20)/2=19{,}5$. Hiệu là $13$.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Mệnh đề chứa biến",
+   "skill": "Mệnh đề chứa biến",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số nguyên từ $1$ đến $60$, có bao nhiêu số chia hết cho $4$ nhưng không chia hết cho $6$?",
+   "options": [],
+   "answer": "10",
+   "solution": "Có $15$ bội của $4$. Loại $5$ bội của $12$ vì chúng cũng chia hết cho $6$, còn $10$ số.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Số phần tử",
+   "skill": "Số phần tử",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập các giá trị $x^2$ với $x$ nguyên và $-8\\le x\\le5$ có bao nhiêu phần tử?",
+   "options": [],
+   "answer": "9",
+   "solution": "Hai số đối nhau có cùng bình phương. Các giá trị khác nhau là $0^2,1^2,\\ldots,8^2$, có $9$ số.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Khoảng cách",
+   "skill": "Khoảng cách",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $A(-7;6)$ và $B(5;b)$ với $b<6$. Biết $AB=13$, tìm $b$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có $12^2+(b-6)^2=169$. Do $b<6$ nên $b-6=-5$, suy ra $b=1$.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Trọng tâm",
+   "skill": "Trọng tâm",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác có các đỉnh $A(2;8),B(9;-3),C(-5;10)$. Tính tổng hai tọa độ trọng tâm.",
+   "options": [],
+   "answer": "7",
+   "solution": "Lấy trung bình từng tọa độ được $G(6/3;15/3)=(2;5)$. Tổng bằng $7$.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Số nghiệm",
+   "skill": "Số nghiệm",
+   "lesson": "g10/statements",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên $m$ khiến mệnh đề “phương trình $x^2-8x+m=0$ có hai nghiệm nguyên dương phân biệt” đúng?",
+   "options": [],
+   "answer": "3",
+   "solution": "Hai nghiệm có tổng $8$. Các cặp là $(1;7),(2;6),(3;5)$ nên các tích $m$ là $7,12,15$.",
+   "variant": false
+  },
+  {
+   "code": "phltma",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Trung điểm",
+   "skill": "Trung điểm",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $M$ là trung điểm của $AB$ và $P$ bất kỳ, biết $PM=17$. Tính  $\\lVert\\overrightarrow{PA}+\\overrightarrow{PB}\\rVert$.",
+   "options": [],
+   "answer": "34",
+   "solution": "Hai vectơ từ trung điểm đến hai đầu mút đối nhau nên tổng đã cho bằng $2\\overrightarrow{PM}$. Độ dài là $2\\cdot17=34$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Giới hạn dãy số",
+   "skill": "Giới hạn dãy số",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\lim_{n\\to\\infty}(17n^2-5n+1)/(n^2+9)$.",
+   "options": [],
+   "answer": "17",
+   "solution": "Chia cả tử và mẫu cho $n^2$. Các số hạng chứa $1/n$ hoặc $1/n^2$ tiến về không, còn $17/1=17$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Trung bình ghép nhóm",
+   "skill": "Trung bình ghép nhóm",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian đọc sách theo phút thuộc các nhóm $[0;20),[20;40),[40;60)$ có tần số $6,9,5$. Tính trung bình theo điểm giữa nhóm.",
+   "options": [],
+   "answer": "29",
+   "solution": "Các điểm giữa là $10,30,50$. Trung bình bằng $(60+270+250)/20=29$ phút.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Giá trị nhỏ nhất",
+   "skill": "Giá trị nhỏ nhất",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giá trị nhỏ nhất của $y=13-7\\sin(3x+1)$ trên tập số thực.",
+   "options": [],
+   "answer": "6",
+   "solution": "Hệ số của sin âm nên giá trị nhỏ nhất đạt khi $\\sin(3x+1)=1$. Khi đó $y=13-7=6$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khử dạng vô định",
+   "skill": "Khử dạng vô định",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\lim_{x\\to5}(x^3-125)/(x-5)$.",
+   "options": [],
+   "answer": "75",
+   "solution": "Với $x\\ne5$, thương bằng $x^2+5x+25$. Thay $x=5$ vào đa thức được $75$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Thủy triều",
+   "skill": "Thủy triều",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Độ sâu của kênh tính bằng mét là $h(t)=6+2\\cos(\\pi(t-2)/6)$ với $0\\le t<24$. Lần thứ hai đạt độ sâu lớn nhất là lúc mấy giờ?",
+   "options": [],
+   "answer": "14",
+   "solution": "Cosin bằng $1$ khi $t=2+12k$ với $k$ nguyên. Hai thời điểm trong ngày là $2$ và $14$ giờ.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Cấp số cộng",
+   "skill": "Cấp số cộng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cấp số cộng có $u_4=-2$ và $u_{11}=26$. Tính tổng mười một số hạng đầu.",
+   "options": [],
+   "answer": "66",
+   "solution": "Công sai là $28/7=4$, nên $u_1=-14$. Vậy $S_{11}=11(-14+26)/2=66$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Công bội",
+   "skill": "Công bội",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cấp số nhân có $u_2=18$ và $u_5=-486$. Tìm $u_4$.",
+   "options": [],
+   "answer": "162",
+   "solution": "Ta có $q^3=-486/18=-27$ nên $q=-3$. Do đó $u_4=18q^2=162$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Tăng trưởng",
+   "skill": "Tăng trưởng",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Rừng có diện tích $12500$ ha và mỗi năm giảm $4\\%$ so với năm trước. Sau hai năm còn bao nhiêu héc-ta?",
+   "options": [],
+   "answer": "11520",
+   "solution": "Mỗi năm còn lại $96\\%$ diện tích trước đó. Sau hai năm còn $12500(0{,}96)^2=11520$ ha.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tỉ số lượng giác",
+   "skill": "Tỉ số lượng giác",
+   "lesson": "g11/trig-formulas",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $\\tan x=-3/4$. Tính $25\\cos(2x)$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Dùng $\\cos(2x)=(1-\\tan^2 x)/(1+\\tan^2 x)=(16-9)/(16+9)=7/25$. Nhân với $25$ được $7$.",
+   "variant": false
+  },
+  {
+   "code": "phltmb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Nhóm chứa trung vị",
+   "skill": "Nhóm chứa trung vị",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba nhóm $[5;15),[15;25),[25;35)$ có tần số $8,13,10$. Tìm điểm giữa của nhóm chứa trung vị.",
+   "options": [],
+   "answer": "20",
+   "solution": "Quan sát thứ $16$ thuộc nhóm thứ hai vì tần số tích lũy là $8,21,31$. Điểm giữa là $(15+25)/2=20$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Góc giữa hai vectơ",
+   "skill": "Góc giữa hai vectơ",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $u=(m;2;-1)$ và $v=(2;-3;5)$. Có bao nhiêu số nguyên dương $m$ để góc giữa hai vectơ là góc tù?",
+   "options": [],
+   "answer": "5",
+   "solution": "Hai vectơ không cùng phương. Tích vô hướng âm khi $2m-11<0$, tức là $m=1,2,3,4,5$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tiệm cận ngang",
+   "skill": "Tiệm cận ngang",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị $y=(ax+9)/(4x-7)$ có tiệm cận ngang $y=-3$. Tìm $a$.",
+   "options": [],
+   "answer": "-12",
+   "solution": "Giới hạn ở vô cực bằng tỉ số hệ số của $x$. Từ $a/4=-3$ suy ra $a=-12$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Độ dài đoạn thẳng",
+   "skill": "Độ dài đoạn thẳng",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian cho $A(-3;7;8),B(1;3;1)$. Tính độ dài đoạn $AB$.",
+   "options": [],
+   "answer": "9",
+   "solution": "Hiệu tọa độ là $(4;-4;-7)$. Độ dài bằng $\\sqrt{16+16+49}=9$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Cực trị",
+   "skill": "Cực trị",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hàm số có đạo hàm $f'(x)=(x+4)(x-1)^2(x-7)$. Tính tổng các hoành độ cực trị.",
+   "options": [],
+   "answer": "3",
+   "solution": "Đạo hàm chỉ đổi dấu tại $-4$ và $7$. Nghiệm kép $1$ không làm đổi dấu. Tổng là $3$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khoảng biến thiên",
+   "skill": "Khoảng biến thiên",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian tập thể dục theo phút được ghép thành các nhóm $[12;24),[24;36),[36;48),[48;60)$ với tần số $5,8,6,2$. Tính khoảng biến thiên ghép nhóm.",
+   "options": [],
+   "answer": "48",
+   "solution": "Lấy đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu được $60-12=48$ phút.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tiệm cận xiên",
+   "skill": "Tiệm cận xiên",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tiệm cận xiên của $y=(3x^2-4x+9)/(x-2)$ cắt trục tung tại tung độ nào?",
+   "options": [],
+   "answer": "2",
+   "solution": "Chia đa thức được $y=3x+2+13/(x-2)$. Số hạng cuối tiến về không ở vô cực nên tung độ cần tìm bằng $2$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hình hộp chữ nhật",
+   "skill": "Hình hộp chữ nhật",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình hộp chữ nhật có một đỉnh ở gốc tọa độ và ba đỉnh kề là $(3;0;0),(0;4;0),(0;0;12)$. Tính độ dài đường chéo không gian.",
+   "options": [],
+   "answer": "13",
+   "solution": "Đỉnh đối diện gốc tọa độ là $(3;4;12)$. Đường chéo dài $\\sqrt{9+16+144}=13$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Tham số và tính đơn điệu",
+   "skill": "Tham số và tính đơn điệu",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên $m$ để $f(x)=x^3-3mx^2+27x$ đồng biến trên toàn trục số?",
+   "options": [],
+   "answer": "7",
+   "solution": "Ta có $f'(x)=3((x-m)^2+9-m^2)$. Đạo hàm không âm mọi nơi khi $\\lvert m\\rvert\\le3$ và chỉ có thể bằng không tại một điểm, nên có $7$ giá trị.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Vuông góc",
+   "skill": "Vuông góc",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai vectơ $u,v$ vuông góc và có độ dài lần lượt là $6$ và $8$. Tìm $k$ để $u+v$ vuông góc với $16u-kv$.",
+   "options": [],
+   "answer": "9",
+   "solution": "Khai triển tích vô hướng và dùng $u\\cdot v=0$ được $16\\cdot36-64k=0$. Suy ra $k=9$.",
+   "variant": false
+  },
+  {
+   "code": "phltmc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tối ưu trên đoạn",
+   "skill": "Tối ưu trên đoạn",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm giá trị lớn nhất của $f(x)=2x^2-12x+23$ trên $[-1;6]$.",
+   "options": [],
+   "answer": "37",
+   "solution": "Viết $f(x)=2(x-3)^2+5$. Điểm xa $3$ nhất trong đoạn là $-1$, nên giá trị lớn nhất bằng $2\\cdot16+5=37$.",
    "variant": false
   }
  ]
