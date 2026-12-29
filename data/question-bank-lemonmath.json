@@ -13967,6 +13967,4017 @@
         "key": "B",
         "expl": "$A'B'\\parallel AB$ nên $\\overrightarrow{A'B'}$ cùng phương với $\\overrightarrow{AB}$."
       }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 1,
+      "dang": "Tích phân và tích phân từng phần",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ có đạo hàm cấp hai liên tục trên $[0;1]$ và $\\displaystyle\\int_0^1 e^xf(x)\\,dx=\\int_0^1 e^xf'(x)\\,dx=\\int_0^1 e^xf''(x)\\,dx\\ne 0$. Giá trị của $\\dfrac{ef'(1)-f'(0)}{ef(1)-f(0)}$ bằng",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$-2$",
+          "$-1$"
+        ],
+        "key": "B",
+        "expl": "Gọi $L$ là giá trị chung của ba tích phân. Từng phần: $\\displaystyle\\int_0^1 e^xf'(x)\\,dx=ef(1)-f(0)-\\int_0^1 e^xf(x)\\,dx$, nên $ef(1)-f(0)=2L$. Tương tự $\\displaystyle\\int_0^1 e^xf''(x)\\,dx=ef'(1)-f'(0)-\\int_0^1 e^xf'(x)\\,dx$, nên $ef'(1)-f'(0)=2L$. Thương bằng $1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 2,
+      "dang": "Tích phân của hàm thoả mãn một đẳng thức",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ có đạo hàm liên tục, đồng biến trên $[1;4]$, thoả mãn $x+2xf(x)=[f'(x)]^2$ với mọi $x\\in[1;4]$ và $f(1)=\\dfrac{3}{2}$. Giá trị của $\\displaystyle\\int_1^4 f(x)\\,dx$ là",
+        "opts": [
+          "$\\dfrac{1186}{45}$",
+          "$\\dfrac{1222}{45}$",
+          "$\\dfrac{1201}{45}$",
+          "$\\dfrac{1174}{45}$"
+        ],
+        "key": "A",
+        "expl": "Vì $f$ đồng biến nên $f'(x)=\\sqrt{x}\\sqrt{1+2f(x)}$, tức $\\dfrac{f'(x)}{\\sqrt{1+2f(x)}}=\\sqrt{x}$. Lấy nguyên hàm: $\\sqrt{1+2f(x)}=\\dfrac{2}{3}x\\sqrt{x}+C$; với $x=1$ được $C=\\dfrac{4}{3}$. Do đó $f(x)=\\dfrac{1}{2}\\left[\\dfrac{(2x\\sqrt{x}+4)^2}{9}-1\\right]$, và tính trực tiếp $\\displaystyle\\int_1^4 f(x)\\,dx=\\dfrac{1186}{45}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 3,
+      "dang": "Bất đẳng thức tích phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ có đạo hàm liên tục trên $\\mathbb{R}$, thoả mãn $f(x)+f'(x)\\le 1$ với mọi $x$ và $f(0)=0$. Giá trị lớn nhất của $f(1)$ là",
+        "opts": [
+          "$1$",
+          "$e-1$",
+          "$\\dfrac{e-1}{e}$",
+          "$\\dfrac{1}{e}$"
+        ],
+        "key": "C",
+        "expl": "Nhân hai vế với $e^x>0$: $\\left(e^xf(x)\\right)'\\le e^x$. Lấy tích phân từ $0$ đến $1$: $ef(1)-0\\le e-1$, nên $f(1)\\le\\dfrac{e-1}{e}$. Hàm $f(x)=1-e^{-x}$ thoả mãn với dấu bằng, nên giá trị lớn nhất là $\\dfrac{e-1}{e}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 4,
+      "dang": "Tích phân hàm chẵn, hàm lẻ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\displaystyle\\int_{-2}^{2}\\dfrac{x^{2018}}{e^x+1}\\,dx$ là",
+        "opts": [
+          "$0$",
+          "$\\dfrac{2^{2018}}{2018}$",
+          "$\\dfrac{2^{2020}}{2019}$",
+          "$\\dfrac{2^{2019}}{2019}$"
+        ],
+        "key": "D",
+        "expl": "Đổi biến $x=-t$: $I=\\displaystyle\\int_{-2}^{2}\\dfrac{t^{2018}e^t}{e^t+1}\\,dt$. Cộng với tích phân ban đầu: $2I=\\displaystyle\\int_{-2}^{2}x^{2018}\\,dx=\\dfrac{2\\cdot 2^{2019}}{2019}$, nên $I=\\dfrac{2^{2019}}{2019}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 5,
+      "dang": "Tích phân của hàm thoả mãn một đẳng thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ liên tục và $f(x)+2f\\left(\\dfrac{1}{x}\\right)=3x$ với mọi $x\\ne 0$. Giá trị của $\\displaystyle\\int_{\\frac{1}{2}}^{2}\\dfrac{f(x)}{x}\\,dx$ là",
+        "opts": [
+          "$\\dfrac{7}{2}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{3}{2}$",
+          "$\\dfrac{5}{2}$"
+        ],
+        "key": "C",
+        "expl": "Thay $x$ bởi $\\dfrac{1}{x}$: $f\\left(\\dfrac{1}{x}\\right)+2f(x)=\\dfrac{3}{x}$. Giải hệ hai đẳng thức được $f(x)=\\dfrac{2}{x}-x$. Khi đó $\\displaystyle\\int_{\\frac{1}{2}}^{2}\\left(\\dfrac{2}{x^2}-1\\right)dx=\\left[-\\dfrac{2}{x}-x\\right]_{\\frac{1}{2}}^{2}=-3+\\dfrac{9}{2}=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 6,
+      "dang": "Tích phân hàm chẵn, hàm lẻ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ chẵn, liên tục trên $\\mathbb{R}$ và $\\displaystyle\\int_0^2 f(x)\\,dx=10$. Giá trị của $\\displaystyle\\int_{-2}^{2}\\dfrac{f(x)}{2^x+1}\\,dx$ là",
+        "opts": [
+          "$20$",
+          "$5$",
+          "$\\dfrac{10}{3}$",
+          "$10$"
+        ],
+        "key": "D",
+        "expl": "Đổi biến $x=-t$ và dùng $f(-t)=f(t)$: tích phân bằng $\\displaystyle\\int_{-2}^{2}\\dfrac{2^tf(t)}{2^t+1}\\,dt$. Cộng hai cách viết: $2I=\\displaystyle\\int_{-2}^{2}f(x)\\,dx=20$, nên $I=10$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 7,
+      "dang": "Tích phân hàm chẵn, hàm lẻ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)$ liên tục và khác $0$ trên $[-1;1]$. Đặt $g(x)=\\dfrac{f(x)+f(-x)}{f(x)f(-x)}$. Mệnh đề nào đúng?",
+        "opts": [
+          "$\\displaystyle\\int_{-1}^{1}g(x)\\,dx=2\\int_0^1 g(x)\\,dx$",
+          "$\\displaystyle\\int_0^1 g(x)\\,dx=0$",
+          "$\\displaystyle\\int_{-1}^{1}g(x)\\,dx=0$",
+          "$\\displaystyle\\int_{-1}^{1}g(x)\\,dx=-2\\int_0^1 g(x)\\,dx$"
+        ],
+        "key": "A",
+        "expl": "$g(-x)=\\dfrac{f(-x)+f(x)}{f(-x)f(x)}=g(x)$, nên $g$ là hàm chẵn, và tích phân trên đoạn đối xứng bằng hai lần tích phân trên nửa đoạn."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 8,
+      "dang": "Tích phân hàm chẵn, hàm lẻ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $f(x)+f(-x)=\\cos x$ với mọi $x$. Giá trị của $\\displaystyle\\int_{-\\frac{\\pi}{6}}^{\\frac{\\pi}{6}}f(x)\\,dx$ là",
+        "opts": [
+          "$2$",
+          "$\\dfrac{1}{2}$",
+          "$-2$",
+          "$\\dfrac{\\sqrt{3}}{4}$"
+        ],
+        "key": "B",
+        "expl": "Đổi biến $x=-t$ cho $\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\int_{-a}^{a}f(-x)\\,dx$. Do đó $2I=\\displaystyle\\int_{-\\frac{\\pi}{6}}^{\\frac{\\pi}{6}}\\cos x\\,dx=2\\sin\\dfrac{\\pi}{6}=1$, nên $I=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 9,
+      "dang": "Tích phân hàm chẵn, hàm lẻ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ chẵn, liên tục trên $\\mathbb{R}$ và $\\displaystyle\\int_{-1}^{1}\\dfrac{f(2x)}{1+2^x}\\,dx=8$. Giá trị của $\\displaystyle\\int_0^2 f(x)\\,dx$ là",
+        "opts": [
+          "$4$",
+          "$2$",
+          "$16$",
+          "$8$"
+        ],
+        "key": "C",
+        "expl": "Đặt $u=2x$: $\\displaystyle\\int_{-2}^{2}\\dfrac{f(u)}{1+2^{u/2}}\\,du=16$. Với $f$ chẵn, $\\displaystyle\\int_{-a}^{a}\\dfrac{f(u)}{1+b^u}\\,du=\\int_0^a f(u)\\,du$ (cộng với tích phân sau khi đổi $u=-v$). Vậy $\\displaystyle\\int_0^2 f(x)\\,dx=16$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/antiderivatives",
+      "no": 10,
+      "dang": "Tìm hàm số từ một đẳng thức đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có đạo hàm trên $\\mathbb{R}$, thoả mãn $f(x)+f'(x)=\\sin x$ với mọi $x$ và $f(0)=1$. Giá trị của $e^{\\pi}f(\\pi)$ là",
+        "opts": [
+          "$\\dfrac{3-e^{\\pi}}{2}$",
+          "$\\dfrac{e^{\\pi}+1}{2}$",
+          "$\\dfrac{e^{\\pi}-1}{2}$",
+          "$\\dfrac{e^{\\pi}+3}{2}$"
+        ],
+        "key": "D",
+        "expl": "Nhân với $e^x$: $\\left(e^xf(x)\\right)'=e^x\\sin x$. Một nguyên hàm của $e^x\\sin x$ là $\\dfrac{e^x(\\sin x-\\cos x)}{2}$, nên $e^xf(x)=\\dfrac{e^x(\\sin x-\\cos x)}{2}+C$. Từ $f(0)=1$ được $C=\\dfrac{3}{2}$. Tại $x=\\pi$: $e^{\\pi}f(\\pi)=\\dfrac{e^{\\pi}}{2}+\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/definite-integrals",
+      "no": 11,
+      "dang": "Tích phân hàm chẵn, hàm lẻ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $f(x)+f(-x)=\\sqrt{2-2\\cos 2x}$ với mọi $x$. Giá trị của $\\displaystyle\\int_{-\\frac{3\\pi}{2}}^{\\frac{3\\pi}{2}}f(x)\\,dx$ là",
+        "opts": [
+          "$6$",
+          "$3$",
+          "$8$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "$\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\int_0^a[f(x)+f(-x)]\\,dx$, và $\\sqrt{2-2\\cos 2x}=2|\\sin x|$. Vậy tích phân bằng $\\displaystyle\\int_0^{\\frac{3\\pi}{2}}2|\\sin x|\\,dx=2(2+1)=6$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/asymptotes",
+      "no": 12,
+      "dang": "Tâm đối xứng là giao của hai tiệm cận",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=2x+m-\\dfrac{1}{2x+1}$ có tâm đối xứng là điểm",
+        "opts": [
+          "$\\left(\\dfrac{1}{2};\\ m+1\\right)$",
+          "$\\left(-\\dfrac{1}{2};\\ m-1\\right)$",
+          "$\\left(-\\dfrac{1}{2};\\ -1\\right)$",
+          "$\\left(\\dfrac{1}{2};\\ 1\\right)$"
+        ],
+        "key": "B",
+        "expl": "Đồ thị có tiệm cận đứng $x=-\\dfrac{1}{2}$ và tiệm cận xiên $y=2x+m$. Tâm đối xứng là giao của hai tiệm cận: $x=-\\dfrac{1}{2}$, $y=-1+m$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/graphing-functions",
+      "no": 13,
+      "dang": "Tâm đối xứng của đồ thị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tâm đối xứng của đồ thị hàm số nào sau đây cách gốc toạ độ xa nhất?",
+        "opts": [
+          "$y=2x^3-3x^2-2$",
+          "$y=\\dfrac{2x-1}{x+3}$",
+          "$y=-x^3+3x-2$",
+          "$y=\\dfrac{1-x}{1+x}$"
+        ],
+        "key": "B",
+        "expl": "Các tâm đối xứng lần lượt là $(-3;2)$, $(-1;-1)$, $\\left(\\dfrac{1}{2};-\\dfrac{5}{2}\\right)$ và $(0;-2)$, cách $O$ các khoảng $\\sqrt{13}$, $\\sqrt{2}$, $\\dfrac{\\sqrt{26}}{2}$, $2$. Lớn nhất là $\\sqrt{13}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/graphing-functions",
+      "no": 14,
+      "dang": "Tâm đối xứng của đồ thị",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số nào dưới đây có tâm đối xứng là điểm $I(1;-2)$?",
+        "opts": [
+          "$y=\\dfrac{2-2x}{1-x}$",
+          "$y=\\dfrac{2x-3}{2x+4}$",
+          "$y=-2x^3+6x^2+x-1$",
+          "$y=2x^3-6x^2+x+1$"
+        ],
+        "key": "D",
+        "expl": "Đồ thị hàm bậc ba đối xứng qua điểm có hoành độ là nghiệm của $y''=0$. Với $y=2x^3-6x^2+x+1$: $y''=12x-12=0$ khi $x=1$, và $y(1)=-2$. Hàm $-2x^3+6x^2+x-1$ cho $y(1)=4$; hai hàm phân thức có tâm $(-2;1)$ và không có tâm (hàm hằng trên miền xác định)."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/asymptotes",
+      "no": 15,
+      "dang": "Tâm đối xứng là giao của hai tiệm cận",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=\\dfrac{3x-1}{2x+1}$ có tâm đối xứng là điểm",
+        "opts": [
+          "$\\left(\\dfrac{1}{2};\\ \\dfrac{3}{2}\\right)$",
+          "$\\left(-\\dfrac{1}{2};\\ -\\dfrac{3}{2}\\right)$",
+          "$\\left(-\\dfrac{1}{2};\\ \\dfrac{3}{2}\\right)$",
+          "$\\left(\\dfrac{1}{2};\\ -\\dfrac{3}{2}\\right)$"
+        ],
+        "key": "C",
+        "expl": "Tiệm cận đứng $x=-\\dfrac{1}{2}$, tiệm cận ngang $y=\\dfrac{3}{2}$. Tâm đối xứng là giao điểm của chúng."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/asymptotes",
+      "no": 16,
+      "dang": "Điều kiện có tiệm cận",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=\\dfrac{2x+4}{x-m}$ có tiệm cận đứng khi và chỉ khi",
+        "opts": [
+          "$m\\ne -2$",
+          "$m<-2$",
+          "$m>-2$",
+          "$m=-2$"
+        ],
+        "key": "A",
+        "expl": "Mẫu bằng $0$ tại $x=m$. Đường $x=m$ là tiệm cận đứng khi tử khác $0$ tại đó: $2m+4\\ne 0$, tức $m\\ne -2$. Khi $m=-2$ hàm số là $y=2$ (với $x\\ne -2$), không có tiệm cận đứng."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/asymptotes",
+      "no": 17,
+      "dang": "Điều kiện có tiệm cận",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tập hợp các giá trị của $m$ để đồ thị hàm số $y=\\dfrac{x-3}{\\sqrt{x^2+m}}$ có đúng ba đường tiệm cận là",
+        "opts": [
+          "$\\{0;\\ -9\\}$",
+          "$\\{0\\}$",
+          "$(0;+\\infty)$",
+          "$\\{0;\\ 9\\}$"
+        ],
+        "key": "A",
+        "expl": "Luôn có hai tiệm cận ngang $y=1$ và $y=-1$. Khi $m>0$: không có tiệm cận đứng. Khi $m=0$: $y=\\dfrac{x-3}{|x|}$ có một tiệm cận đứng $x=0$. Khi $m<0$: mẫu bằng $0$ tại $x=\\pm\\sqrt{-m}$; cả hai là tiệm cận đứng trừ khi tử cũng bằng $0$, tức $\\sqrt{-m}=3$, $m=-9$. Với $m=-9$, gần $x=3$ hàm số dần tới $0$, chỉ còn tiệm cận đứng $x=-3$. Vậy $m\\in\\{0;-9\\}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 18,
+      "dang": "Đường thẳng qua hai điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đường thẳng đi qua hai điểm cực trị của đồ thị hàm số $y=\\dfrac{x^2+2x+3}{2x+1}$ là",
+        "opts": [
+          "$y=1-x$",
+          "$y=x+1$",
+          "$y=2x+2$",
+          "$y=2x+1$"
+        ],
+        "key": "B",
+        "expl": "Với $y=\\dfrac{u}{v}$, tại điểm cực trị $y'=0$ cho $u'v=uv'$, nên $y=\\dfrac{u'}{v'}=\\dfrac{2x+2}{2}=x+1$. Hai điểm cực trị đều nằm trên đường $y=x+1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 19,
+      "dang": "Điểm cực trị thoả điều kiện hình học",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gọi $S$ là tập các giá trị của $m$ để đồ thị hàm số $y=\\dfrac{x^2+mx+m^2}{x-1}$ có hai điểm cực trị $A$, $B$ với $\\widehat{AOB}=90^\\circ$. Tổng bình phương các phần tử của $S$ là",
+        "opts": [
+          "$16$",
+          "$8$",
+          "$\\dfrac{1}{16}$",
+          "$\\dfrac{1}{8}$"
+        ],
+        "key": "C",
+        "expl": "$y'=0\\Leftrightarrow x^2-2x-(m^2+m)=0$, luôn có hai nghiệm khác $1$. Tại điểm cực trị $y=2x+m$. Điều kiện $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=0$: $5x_1x_2+2m(x_1+x_2)+m^2=-4m^2-m=0$, nên $m=0$ hoặc $m=-\\dfrac{1}{4}$. Với $m=0$ một cực trị là $O$, góc không xác định. Vậy $S=\\left\\{-\\dfrac{1}{4}\\right\\}$, tổng bình phương $\\dfrac{1}{16}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 20,
+      "dang": "Khoảng cách giữa hai điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Khoảng cách giữa hai điểm cực trị của đồ thị hàm số $y=\\dfrac{x^2-mx+m}{x-1}$ bằng",
+        "opts": [
+          "$4\\sqrt{5}$",
+          "$\\sqrt{5}$",
+          "$5\\sqrt{2}$",
+          "$2\\sqrt{5}$"
+        ],
+        "key": "D",
+        "expl": "$y'=\\dfrac{x^2-2x}{(x-1)^2}=0$ khi $x=0$ hoặc $x=2$. Hai điểm cực trị là $(0;-m)$ và $(2;4-m)$, cách nhau $\\sqrt{4+16}=2\\sqrt{5}$, không phụ thuộc $m$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/max-min-values",
+      "no": 21,
+      "dang": "Giá trị nhỏ nhất trên một khoảng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị nhỏ nhất của hàm số $y=\\sqrt{x+\\dfrac{1}{x}}$ trên $(0;+\\infty)$ là",
+        "opts": [
+          "$2$",
+          "$0$",
+          "$\\sqrt{2}$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "Với $x>0$: $x+\\dfrac{1}{x}\\ge 2$, dấu bằng khi $x=1$. Vậy $y\\ge\\sqrt{2}$ và đạt $\\sqrt{2}$ tại $x=1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/derivative-real-problems",
+      "no": 22,
+      "dang": "Bài toán diện tích lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người có $2400$ m hàng rào và muốn rào một mảnh đất hình chữ nhật sát bờ sông, không cần rào phía bờ sông. Diện tích lớn nhất có thể rào được là",
+        "opts": [
+          "$720\\,000$ m$^2$",
+          "$702\\,000$ m$^2$",
+          "$630\\,000$ m$^2$",
+          "$360\\,000$ m$^2$"
+        ],
+        "key": "A",
+        "expl": "Gọi hai cạnh vuông góc với sông dài $x$, cạnh song song dài $2400-2x$. Diện tích $S(x)=x(2400-2x)$, $S'(x)=2400-4x=0$ khi $x=600$. Khi đó $S=600\\cdot 1200=720\\,000$ m$^2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 23,
+      "dang": "Điều kiện để hàm số đơn điệu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các giá trị của $m$ để hàm số $y=mx+(m+1)\\sqrt{x-2}$ nghịch biến trên $[2;+\\infty)$ là",
+        "opts": [
+          "$-2\\le m\\le 1$",
+          "$m\\ge 0$",
+          "$m<-1$",
+          "$m\\le -1$"
+        ],
+        "key": "D",
+        "expl": "$y'=m+\\dfrac{m+1}{2\\sqrt{x-2}}$ với $x>2$. Khi $x\\to 2^+$, nếu $m+1>0$ thì $y'\\to+\\infty$, không được. Nếu $m+1<0$ thì $m<-1<0$ và $y'<0$ với mọi $x>2$. Nếu $m=-1$ thì $y=-x$, nghịch biến. Vậy $m\\le -1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/graphing-functions",
+      "no": 24,
+      "dang": "Tương giao thoả điều kiện hình học",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $y=x^4-3x^2-2$. Số thực dương $m$ để đường thẳng $y=m$ cắt đồ thị tại hai điểm $A$, $B$ sao cho tam giác $OAB$ vuông tại $O$ là",
+        "opts": [
+          "$m=3$",
+          "$m=2$",
+          "$m=\\dfrac{3}{2}$",
+          "$m=1$"
+        ],
+        "key": "B",
+        "expl": "Với $m>0$, phương trình $t^2-3t-2-m=0$ ($t=x^2$) có đúng một nghiệm dương $t_0$, cho $A(-\\sqrt{t_0};m)$, $B(\\sqrt{t_0};m)$. Điều kiện $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=-t_0+m^2=0$ cho $t_0=m^2$, thay vào: $m^4-3m^2-2-m=0$. Phương trình có nghiệm dương $m=2$ (kiểm tra: $16-12-2-2=0$)."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/graphing-functions",
+      "no": 25,
+      "dang": "Tương giao thoả điều kiện độ dài",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $m$ để đường thẳng $y=x+m-1$ cắt đồ thị hàm số $y=\\dfrac{2x+1}{x+1}$ tại hai điểm phân biệt $A$, $B$ với $AB=2\\sqrt{3}$ là",
+        "opts": [
+          "$m=4\\pm\\sqrt{10}$",
+          "$m=4\\pm\\sqrt{3}$",
+          "$m=2\\pm\\sqrt{10}$",
+          "$m=2\\pm\\sqrt{3}$"
+        ],
+        "key": "A",
+        "expl": "Phương trình hoành độ: $x^2+(m-2)x+m-2=0$ ($x\\ne -1$; $x=-1$ không là nghiệm). Vì hai điểm nằm trên đường thẳng hệ số góc $1$ nên $AB^2=2(x_1-x_2)^2=2[(m-2)^2-4(m-2)]=12$. Đặt $k=m-2$: $k^2-4k-6=0$, $k=2\\pm\\sqrt{10}$, nên $m=4\\pm\\sqrt{10}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/graphing-functions",
+      "no": 26,
+      "dang": "Tương giao thoả điều kiện độ dài",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tổng bình phương các giá trị của $m$ để đường thẳng $y=-x-m$ cắt đồ thị $y=\\dfrac{x-2}{x-1}$ tại hai điểm phân biệt $A$, $B$ với $AB=\\sqrt{10}$ là",
+        "opts": [
+          "$13$",
+          "$10$",
+          "$5$",
+          "$17$"
+        ],
+        "key": "B",
+        "expl": "Phương trình hoành độ: $x^2+mx-m-2=0$, có biệt thức $m^2+4m+8>0$ và $x=1$ không là nghiệm. $AB^2=2(x_1-x_2)^2=2(m^2+4m+8)=10$ cho $m^2+4m+3=0$, tức $m=-1$ hoặc $m=-3$. Tổng bình phương $1+9=10$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/graphing-functions",
+      "no": 27,
+      "dang": "Tương giao với trục hoành",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=x^4-2(m+1)x^2+2m+1$ cắt trục hoành tại bốn điểm phân biệt $A, B, C, D$ (theo thứ tự hoành độ tăng) với $AB=BC=CD$. Tổng các giá trị của $m$ là",
+        "opts": [
+          "$\\dfrac{44}{9}$",
+          "$4$",
+          "$5$",
+          "$\\dfrac{32}{9}$"
+        ],
+        "key": "D",
+        "expl": "Với $t=x^2$: $t^2-2(m+1)t+2m+1=0$ có nghiệm $t=1$ và $t=2m+1$. Các hoành độ là $\\pm 1$ và $\\pm\\sqrt{2m+1}$ (cần $2m+1>0$, $2m+1\\ne 1$). Cách đều khi $\\sqrt{2m+1}=3$ ($m=4$) hoặc $\\sqrt{2m+1}=\\dfrac{1}{3}$ ($m=-\\dfrac{4}{9}$). Tổng bằng $\\dfrac{32}{9}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g11/perpendicular-planes",
+      "no": 28,
+      "dang": "Hình chóp đều",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Khẳng định nào sau đây đúng?",
+        "opts": [
+          "Hình chóp đều là tứ diện đều.",
+          "Hình chóp đều là hình chóp có đáy là một đa giác đều.",
+          "Hình chóp đều là hình chóp có đáy là đa giác đều và các cạnh bên bằng nhau.",
+          "Hình chóp đều là hình chóp có các cạnh bên bằng nhau."
+        ],
+        "key": "C",
+        "expl": "Hình chóp đều cần cả hai điều kiện: đáy là đa giác đều và các cạnh bên bằng nhau (khi đó chân đường cao là tâm của đáy). Tứ diện đều chỉ là một trường hợp riêng."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g11/line-perpendicular-plane",
+      "no": 29,
+      "dang": "Đường cao của hình chóp",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có hai mặt phẳng $(SAB)$ và $(SAD)$ cùng vuông góc với $(ABCD)$. Đường cao của hình chóp là",
+        "opts": [
+          "$SC$",
+          "$SA$",
+          "$SB$",
+          "$SD$"
+        ],
+        "key": "B",
+        "expl": "Hai mặt phẳng cùng vuông góc với mặt phẳng thứ ba thì giao tuyến của chúng vuông góc với mặt phẳng đó. Giao tuyến của $(SAB)$ và $(SAD)$ là $SA$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/plane-equation",
+      "no": 30,
+      "dang": "Mặt phẳng chứa đường thẳng, vuông góc mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho đường thẳng $d:\\dfrac{x-1}{2}=\\dfrac{y}{1}=\\dfrac{z+1}{3}$ và mặt phẳng $(Q):2x+y-z=0$. Mặt phẳng $(P)$ chứa $d$ và vuông góc với $(Q)$ có phương trình",
+        "opts": [
+          "$x-2y-1=0$",
+          "$-x+2y-1=0$",
+          "$x+2y+z=0$",
+          "$x-y+z=0$"
+        ],
+        "key": "A",
+        "expl": "Vectơ pháp tuyến của $(P)$ vuông góc với $\\vec{u}_d=(2;1;3)$ và $\\vec{n}_Q=(2;1;-1)$: $[\\vec{u}_d,\\vec{n}_Q]=(-4;8;0)$, chọn $(1;-2;0)$. $(P)$ đi qua $(1;0;-1)$: $x-1-2y=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/plane-equation",
+      "no": 31,
+      "dang": "Mặt phẳng qua giao tuyến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho ba mặt phẳng $(P):x+2z-4=0$, $(Q):x+y-z-3=0$, $(R):x+y+z-2=0$. Mặt phẳng $(\\alpha)$ chứa giao tuyến của $(P)$, $(Q)$ và vuông góc với $(R)$ có phương trình",
+        "opts": [
+          "$x+2y-3z+4=0$",
+          "$2x-3y-z-4=0$",
+          "$2x+3y-5z-5=0$",
+          "$3x-2y-5z-5=0$"
+        ],
+        "key": "C",
+        "expl": "Hai điểm của giao tuyến: $z=0$ cho $(4;-1;0)$, $z=1$ cho $(2;2;1)$. Mặt phẳng $2x+3y-5z-5=0$ đi qua cả hai điểm ($8-3-5=0$; $4+6-5-5=0$) và có pháp tuyến $(2;3;-5)$ vuông góc với $(1;1;1)$. Các phương án khác không đi qua $(4;-1;0)$ hoặc không vuông góc với $(R)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/plane-equation",
+      "no": 32,
+      "dang": "Mặt phẳng theo đoạn chắn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua $A(1;1;1)$, $B(0;2;2)$ và cắt các tia $Ox$, $Oy$ tại $M$, $N$ (khác $O$) với $OM=2ON$ có phương trình",
+        "opts": [
+          "$2x+3y-z-4=0$",
+          "$2x+y+z-4=0$",
+          "$3x+y+2z-6=0$",
+          "$x+2y-z-2=0$"
+        ],
+        "key": "D",
+        "expl": "$x+2y-z-2=0$ đi qua $A$ ($1+2-1-2=0$) và $B$ ($0+4-2-2=0$), cắt $Ox$ tại $(2;0;0)$ và $Oy$ tại $(0;1;0)$, nên $OM=2=2ON$. Phương án $2x+y+z-4=0$ cũng qua $A$, $B$ nhưng cho $OM=2$, $ON=4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/plane-equation",
+      "no": 33,
+      "dang": "Mặt phẳng theo đoạn chắn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua $C(0;0;3)$, $M(-1;3;2)$ và chắn trên hai nửa trục dương $Ox$, $Oy$ hai đoạn bằng nhau có phương trình",
+        "opts": [
+          "$x+y+2z-6=0$",
+          "$x+y+z-6=0$",
+          "$x+y+z-3=0$",
+          "$x+y+2z-1=0$"
+        ],
+        "key": "A",
+        "expl": "Gọi các giao điểm là $(a;0;0)$, $(0;a;0)$ với $a>0$: $(P):\\dfrac{x}{a}+\\dfrac{y}{a}+\\dfrac{z}{3}=1$. Thay $M$: $\\dfrac{2}{a}+\\dfrac{2}{3}=1$, nên $a=6$, và $(P):x+y+2z-6=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/plane-equation",
+      "no": 34,
+      "dang": "Khoảng cách từ một điểm đến mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;0;0)$, $B(0;-1;0)$, $C(0;0;-2)$. Điểm $M$ thay đổi trên mặt phẳng $(ABC)$. Độ dài $OM$ nhỏ nhất bằng",
+        "opts": [
+          "$20$",
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{2}{3}$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "$(ABC):\\dfrac{x}{1}+\\dfrac{y}{-1}+\\dfrac{z}{-2}=1$, tức $2x-2y-z-2=0$. $OM$ nhỏ nhất bằng khoảng cách từ $O$ đến mặt phẳng: $\\dfrac{|-2|}{\\sqrt{4+4+1}}=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/plane-equation",
+      "no": 35,
+      "dang": "Hình chiếu của một điểm lên mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $O$ tiếp xúc với mặt phẳng $(P):x-2y+2z+9=0$ tại $H(a;b;c)$. Tổng $a+b+c$ bằng",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$-2$",
+          "$-1$"
+        ],
+        "key": "D",
+        "expl": "$H$ là hình chiếu của $O$ lên $(P)$: $H=t(1;-2;2)$ với $t+4t+4t+9=0$, $t=-1$. Vậy $H(-1;2;-2)$ và $a+b+c=-1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 36,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d:\\dfrac{x-3}{1}=\\dfrac{y-3}{3}=\\dfrac{z}{2}$, mặt phẳng $(P):x+y-z+3=0$ và $A(1;2;-1)$. Đường thẳng $\\Delta$ đi qua $A$, cắt $d$ và song song với $(P)$. Khoảng cách từ $O$ đến $\\Delta$ là",
+        "opts": [
+          "$\\dfrac{16}{3}$",
+          "$\\dfrac{4\\sqrt{3}}{3}$",
+          "$\\sqrt{3}$",
+          "$\\dfrac{2\\sqrt{3}}{3}$"
+        ],
+        "key": "B",
+        "expl": "Gọi $M(3+t;3+3t;2t)$ là giao điểm. $\\overrightarrow{AM}=(2+t;1+3t;2t+1)$ vuông góc với $(1;1;-1)$: $2+2t=0$, $t=-1$, nên $\\overrightarrow{AM}=(1;-2;-1)$. Chân đường vuông góc từ $O$: $H=A+s(1;-2;-1)$ với $\\overrightarrow{OH}\\cdot(1;-2;-1)=0$, cho $s=\\dfrac{1}{3}$, $H\\left(\\dfrac{4}{3};\\dfrac{4}{3};-\\dfrac{4}{3}\\right)$. Vậy $OH=\\dfrac{4\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 37,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d:\\begin{cases}x=-4+t\\\\ y=1-4t\\\\ z=3+2t\\end{cases}$ và $(Q):x+y-2z+9=0$. Đường thẳng $\\Delta$ đi qua $A(-1;2;3)$, vuông góc với $d$ và song song với $(Q)$. Khoảng cách từ giao điểm của $d$ và $(Q)$ đến $\\Delta$ là",
+        "opts": [
+          "$\\dfrac{\\sqrt{146}}{2}$",
+          "$\\dfrac{\\sqrt{506}}{3}$",
+          "$\\dfrac{\\sqrt{114}}{3}$",
+          "$\\dfrac{\\sqrt{182}}{7}$"
+        ],
+        "key": "D",
+        "expl": "Giao điểm: $(-4+t)+(1-4t)-2(3+2t)+9=-7t=0$, nên $B(-4;1;3)$. $\\Delta$ có vectơ chỉ phương $[(1;-4;2),(1;1;-2)]=(6;4;5)$. Với $\\overrightarrow{AB}=(-3;-1;0)$, khoảng cách bằng $\\dfrac{|[\\overrightarrow{AB},\\vec{u}]|}{|\\vec{u}|}=\\dfrac{\\sqrt{286}}{\\sqrt{77}}=\\dfrac{\\sqrt{182}}{7}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 38,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, khoảng cách từ $M(1;2;-6)$ đến đường thẳng $d:\\dfrac{x-2}{2}=\\dfrac{y-1}{-1}=\\dfrac{z+3}{1}$ là",
+        "opts": [
+          "$\\sqrt{6}$",
+          "$\\sqrt{5}$",
+          "$2\\sqrt{2}$",
+          "$3$"
+        ],
+        "key": "B",
+        "expl": "Hình chiếu $H(2+2t;1-t;-3+t)$ thoả $\\overrightarrow{MH}\\cdot(2;-1;1)=0$: $(1+2t)\\cdot 2-(-1-t)+(3+t)=6+6t=0$, $t=-1$. Vậy $H(0;2;-4)$, $MH=\\sqrt{1+0+4}=\\sqrt{5}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 39,
+      "dang": "Đường thẳng thoả điều kiện khoảng cách nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(-3;0;1)$, $B(1;-1;3)$ và $(P):x-2y+2z-5=0$. Đường thẳng $d$ đi qua $A$, song song với $(P)$ sao cho khoảng cách từ $B$ đến $d$ nhỏ nhất có phương trình",
+        "opts": [
+          "$\\dfrac{x+3}{26}=\\dfrac{y}{11}=\\dfrac{z-1}{2}$",
+          "$\\dfrac{x+3}{-26}=\\dfrac{y}{11}=\\dfrac{z-1}{-2}$",
+          "$\\dfrac{x+3}{26}=\\dfrac{y}{11}=\\dfrac{z-1}{-2}$",
+          "$\\dfrac{x+3}{26}=\\dfrac{y}{-11}=\\dfrac{z-1}{2}$"
+        ],
+        "key": "C",
+        "expl": "$d$ nằm trong mặt phẳng $(Q)$ qua $A$ song song với $(P)$. Khoảng cách từ $B$ đến $d$ nhỏ nhất (bằng khoảng cách từ $B$ đến $(Q)$) khi $d$ đi qua hình chiếu $K$ của $B$ trên $(Q)$. $\\overrightarrow{AK}=\\overrightarrow{AB}-\\dfrac{\\overrightarrow{AB}\\cdot\\vec{n}}{|\\vec{n}|^2}\\vec{n}=(4;-1;2)-\\dfrac{10}{9}(1;-2;2)=\\dfrac{1}{9}(26;11;-2)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 40,
+      "dang": "Đường thẳng thoả điều kiện khoảng cách lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(-3;0;1)$, $B(1;-1;3)$ và $(P):x-2y+2z-5=0$. Đường thẳng $d$ đi qua $A$, song song với $(P)$ sao cho khoảng cách từ $B$ đến $d$ lớn nhất có phương trình",
+        "opts": [
+          "$\\dfrac{x+3}{2}=\\dfrac{y}{-6}=\\dfrac{z-1}{-7}$",
+          "$\\dfrac{x-1}{1}=\\dfrac{y}{-2}=\\dfrac{z-1}{2}$",
+          "$\\dfrac{x+3}{1}=\\dfrac{y}{-1}=\\dfrac{z-1}{2}$",
+          "$\\dfrac{x+3}{3}=\\dfrac{y}{-2}=\\dfrac{z-1}{2}$"
+        ],
+        "key": "A",
+        "expl": "Vì $d$ qua $A$ nên khoảng cách từ $B$ đến $d$ không vượt quá $AB$, đạt bằng khi $d\\perp AB$. Vậy vectơ chỉ phương vuông góc với $\\overrightarrow{AB}=(4;-1;2)$ và $\\vec{n}=(1;-2;2)$: $[\\overrightarrow{AB},\\vec{n}]=(2;-6;-7)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 41,
+      "dang": "Đường phân giác của góc tạo bởi hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho hai đường thẳng cắt nhau $\\Delta_1:\\begin{cases}x=2+t\\\\ y=2+2t\\\\ z=-1-t\\end{cases}$ và $\\Delta_2:\\begin{cases}x=1-t'\\\\ y=-t'\\\\ z=2t'\\end{cases}$. Đường phân giác của góc nhọn tạo bởi $\\Delta_1$ và $\\Delta_2$ là",
+        "opts": [
+          "$\\dfrac{x-1}{2}=\\dfrac{y}{3}=\\dfrac{z}{-3}$",
+          "$\\dfrac{x+1}{2}=\\dfrac{y}{-3}=\\dfrac{z}{3}$",
+          "$\\dfrac{x-1}{1}=\\dfrac{y}{-1}=\\dfrac{z}{2}$",
+          "$\\dfrac{x-1}{1}=\\dfrac{y}{1}=\\dfrac{z}{1}$"
+        ],
+        "key": "A",
+        "expl": "Giao điểm $I(1;0;0)$ (ứng với $t=-1$, $t'=0$). Hai vectơ chỉ phương $\\vec{u}_1=(1;2;-1)$, $\\vec{u}_2=(-1;-1;2)$ cùng độ dài $\\sqrt{6}$ và $\\vec{u}_1\\cdot\\vec{u}_2=-5<0$, nên góc giữa chúng tù. Phân giác góc nhọn có vectơ chỉ phương $\\vec{u}_1-\\vec{u}_2=(2;3;-3)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 42,
+      "dang": "Đường thẳng vuông góc với mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho tam giác $ABC$ với $A(0;0;2)$, $B(0;1;0)$, $C(-2;0;0)$ và $H$ là trực tâm tam giác. Đường thẳng $OH$ có phương trình",
+        "opts": [
+          "$\\dfrac{x}{1}=\\dfrac{y}{2}=\\dfrac{z}{-1}$",
+          "$\\dfrac{x}{-2}=\\dfrac{y}{1}=\\dfrac{z}{2}$",
+          "$\\dfrac{x}{1}=\\dfrac{y}{-2}=\\dfrac{z}{-1}$",
+          "$\\dfrac{x}{2}=\\dfrac{y}{1}=\\dfrac{z}{-2}$"
+        ],
+        "key": "C",
+        "expl": "$OA$, $OB$, $OC$ đôi một vuông góc, nên $OH\\perp(ABC)$. $(ABC):\\dfrac{x}{-2}+\\dfrac{y}{1}+\\dfrac{z}{2}=1$, tức $-x+2y+z-2=0$, có pháp tuyến $(-1;2;1)$, cùng phương với $(1;-2;-1)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 43,
+      "dang": "Tiếp tuyến của mặt cầu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho mặt cầu $(S):x^2+y^2+z^2-2x+4y+2z-3=0$ và $(P):x+y+2z+4=0$. Đường thẳng $d$ tiếp xúc với $(S)$ tại $A(3;-1;-3)$ và song song với $(P)$ có phương trình",
+        "opts": [
+          "$\\dfrac{x-3}{-4}=\\dfrac{y+1}{2}=\\dfrac{z+3}{-1}$",
+          "$\\dfrac{x-3}{-4}=\\dfrac{y+1}{6}=\\dfrac{z+3}{-1}$",
+          "$\\dfrac{x-3}{-4}=\\dfrac{y+1}{6}=\\dfrac{z+3}{3}$",
+          "$\\dfrac{x-3}{1}=\\dfrac{y+1}{6}=\\dfrac{z+3}{-1}$"
+        ],
+        "key": "B",
+        "expl": "Tâm $I(1;-2;-1)$. $d$ vuông góc với $\\overrightarrow{IA}=(2;1;-2)$ và với $\\vec{n}=(1;1;2)$: $[\\overrightarrow{IA},\\vec{n}]=(4;-6;1)$, cùng phương với $(-4;6;-1)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 44,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, đường thẳng $d$ đi qua $A(3;-1;1)$, nằm trong $(P):x-y+z-5=0$ và tạo với $\\Delta:\\dfrac{x}{1}=\\dfrac{y-2}{2}=\\dfrac{z}{2}$ góc $45^\\circ$. Phương trình nào sau đây là một đường thẳng $d$ như vậy?",
+        "opts": [
+          "$\\begin{cases}x=3+t\\\\ y=-1-t\\\\ z=1\\end{cases}$",
+          "$\\begin{cases}x=3+t\\\\ y=-1+2t\\\\ z=1+2t\\end{cases}$",
+          "$\\begin{cases}x=3+7t\\\\ y=-1-8t\\\\ z=-1-15t\\end{cases}$",
+          "$\\begin{cases}x=3+7t\\\\ y=-1-8t\\\\ z=1-15t\\end{cases}$"
+        ],
+        "key": "D",
+        "expl": "Vectơ $(7;-8;-15)$ vuông góc với $(1;-1;1)$ nên đường thẳng nằm trong $(P)$ (và qua $A$). $\\cos=\\dfrac{|7-16-30|}{\\sqrt{338}\\cdot 3}=\\dfrac{39}{39\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}$. Phương án thứ hai không qua $A$; hai phương án cuối có vectơ $(1;-1;0)$, $(1;2;2)$ không nằm trong $(P)$. (Đường thẳng còn lại thoả đề có vectơ chỉ phương $(1;1;0)$.)"
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 45,
+      "dang": "Đường thẳng nằm trong mặt phẳng, cắt và vuông góc đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d:\\dfrac{x}{2}=\\dfrac{y-3}{1}=\\dfrac{z-2}{-3}$ và $(P):x-y+2z-6=0$. Đường thẳng nằm trong $(P)$, cắt và vuông góc với $d$ có phương trình",
+        "opts": [
+          "$\\dfrac{x-2}{1}=\\dfrac{y+2}{7}=\\dfrac{z+5}{3}$",
+          "$\\dfrac{x+2}{1}=\\dfrac{y-2}{7}=\\dfrac{z-5}{3}$",
+          "$\\dfrac{x-2}{1}=\\dfrac{y-4}{7}=\\dfrac{z+1}{3}$",
+          "$\\dfrac{x+2}{1}=\\dfrac{y+4}{7}=\\dfrac{z-1}{3}$"
+        ],
+        "key": "B",
+        "expl": "Giao điểm $M(2t;3+t;2-3t)$ của $d$ với $(P)$: $-5t-5=0$, $t=-1$, $M(-2;2;5)$. Vectơ chỉ phương $[(2;1;-3),(1;-1;2)]=(-1;-7;-3)$, cùng phương với $(1;7;3)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 46,
+      "dang": "Đường thẳng nằm trong mặt phẳng, cắt và vuông góc đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $(P):x+2y+z-4=0$ và $d:\\dfrac{x+1}{2}=\\dfrac{y}{1}=\\dfrac{z+2}{3}$. Đường thẳng $\\Delta$ nằm trong $(P)$, cắt và vuông góc với $d$ có phương trình",
+        "opts": [
+          "$\\dfrac{x-1}{5}=\\dfrac{y+1}{-1}=\\dfrac{z-1}{2}$",
+          "$\\dfrac{x-1}{5}=\\dfrac{y-1}{2}=\\dfrac{z-1}{3}$",
+          "$\\dfrac{x-1}{5}=\\dfrac{y-1}{-1}=\\dfrac{z-1}{-3}$",
+          "$\\dfrac{x+1}{5}=\\dfrac{y+3}{-1}=\\dfrac{z-1}{3}$"
+        ],
+        "key": "C",
+        "expl": "Giao điểm $(-1+2t;t;-2+3t)$ với $(P)$: $7t-7=0$, $t=1$, điểm $(1;1;1)$. Vectơ chỉ phương $[(2;1;3),(1;2;1)]=(-5;1;3)$, cùng phương với $(5;-1;-3)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 47,
+      "dang": "Đường thẳng nằm trong mặt phẳng, cắt và vuông góc đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $\\Delta:\\dfrac{x-3}{1}=\\dfrac{y+5}{1}=\\dfrac{z-1}{-1}$ và $(P):x+2y-3z+4=0$. Đường thẳng $d$ nằm trong $(P)$, cắt và vuông góc với $\\Delta$ có một vectơ chỉ phương là",
+        "opts": [
+          "$(-1;2;1)$",
+          "$(-1;2;-1)$",
+          "$(1;2;1)$",
+          "$(-1;-2;1)$"
+        ],
+        "key": "A",
+        "expl": "Vectơ chỉ phương của $d$ vuông góc với $(1;1;-1)$ và $(1;2;-3)$: $[(1;1;-1),(1;2;-3)]=(-1;2;1)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 48,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, hình chiếu vuông góc của $A(-1;1;6)$ trên đường thẳng $\\Delta:\\begin{cases}x=2+t\\\\ y=1-2t\\\\ z=2t\\end{cases}$ là",
+        "opts": [
+          "$(1;3;-2)$",
+          "$(11;-17;18)$",
+          "$(2;1;0)$",
+          "$(3;-1;2)$"
+        ],
+        "key": "D",
+        "expl": "$H(2+t;1-2t;2t)$, $\\overrightarrow{AH}=(3+t;-2t;2t-6)$ vuông góc với $(1;-2;2)$: $9t-9=0$, $t=1$. Vậy $H(3;-1;2)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 49,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(2;-3;-4)$ tiếp xúc với $d:\\dfrac{x+2}{3}=\\dfrac{y+2}{2}=\\dfrac{z}{-1}$ tại $H$. Toạ độ $H$ là",
+        "opts": [
+          "$\\left(-\\dfrac{1}{2};0;\\dfrac{1}{2}\\right)$",
+          "$(4;2;-2)$",
+          "$\\left(-\\dfrac{1}{2};-1;-\\dfrac{1}{2}\\right)$",
+          "$(1;0;-1)$"
+        ],
+        "key": "D",
+        "expl": "$H$ là hình chiếu của $I$ lên $d$. $H(-2+3t;-2+2t;-t)$, $\\overrightarrow{IH}=(-4+3t;1+2t;4-t)$ vuông góc với $(3;2;-1)$: $14t-14=0$, $t=1$, $H(1;0;-1)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 50,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, hình chiếu của $A(1;1;1)$ trên đường thẳng $d:\\begin{cases}x=6-4t\\\\ y=-2-t\\\\ z=-1+2t\\end{cases}$ là",
+        "opts": [
+          "$(2;3;1)$",
+          "$(-2;3;1)$",
+          "$(2;-3;1)$",
+          "$(2;-3;-1)$"
+        ],
+        "key": "C",
+        "expl": "$\\overrightarrow{AH}=(5-4t;-3-t;-2+2t)$ vuông góc với $(-4;-1;2)$: $21t-21=0$, $t=1$, $H(2;-3;1)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 51,
+      "dang": "Hình chiếu của điểm lên đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, $A(0;-1;2)$ và $B(1;0;-2)$ lần lượt là hình chiếu vuông góc của điểm $I(a;b;c)$ trên $\\Delta:\\dfrac{x}{4}=\\dfrac{y+1}{1}=\\dfrac{z-2}{-1}$ và trên $(P):2x-y-2z-6=0$. Giá trị $a+b+c$ là",
+        "opts": [
+          "$3+\\sqrt{2}$",
+          "$0$",
+          "$5+\\sqrt{3}$",
+          "$4+\\sqrt{3}$"
+        ],
+        "key": "B",
+        "expl": "$I$ nằm trên đường qua $B$ vuông góc với $(P)$: $I=(1+2s;-s;-2-2s)$. $\\overrightarrow{AI}=(1+2s;1-s;-4-2s)$ vuông góc với $(4;1;-1)$: $9+9s=0$, $s=-1$. Vậy $I(-1;1;0)$, $a+b+c=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 52,
+      "dang": "Điểm trên đường thẳng gần một điểm nhất",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $M(2;-2;-5)$ và $d:\\dfrac{x-1}{2}=\\dfrac{y+1}{1}=\\dfrac{z}{-1}$. Điểm $N(a;b;c)$ thuộc $d$ có $MN$ ngắn nhất. Tổng $a+b+c$ là",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$4$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$N(1+2t;-1+t;-t)$, $MN^2=(2t-1)^2+(t+1)^2+(5-t)^2=6t^2-12t+27=6(t-1)^2+21$, nhỏ nhất khi $t=1$. $N(3;0;-1)$, tổng bằng $2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/line-equation-space",
+      "no": 53,
+      "dang": "Dây cung dài nhất của mặt cầu",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, điểm $A(-3;3;-3)$ thuộc $(\\alpha):2x-2y+z+15=0$; mặt cầu $(S):(x-2)^2+(y-3)^2+(z-5)^2=100$. Đường thẳng $\\Delta$ qua $A$, nằm trong $(\\alpha)$, cắt $(S)$ tại $A$ và $B$. Để $AB$ dài nhất, $\\Delta$ có phương trình",
+        "opts": [
+          "$\\dfrac{x+3}{1}=\\dfrac{y-3}{1}=\\dfrac{z+3}{3}$",
+          "$\\begin{cases}x=-3+5t\\\\ y=3\\\\ z=-3+8t\\end{cases}$",
+          "$\\dfrac{x+3}{1}=\\dfrac{y-3}{4}=\\dfrac{z+3}{6}$",
+          "$\\dfrac{x+3}{16}=\\dfrac{y-3}{11}=\\dfrac{z+3}{-10}$"
+        ],
+        "key": "C",
+        "expl": "$AB=2\\sqrt{R^2-d^2}$ với $d$ là khoảng cách từ tâm $I(2;3;5)$ đến $\\Delta$; $AB$ lớn nhất khi $d$ nhỏ nhất, tức $\\Delta$ đi qua hình chiếu $H$ của $I$ trên $(\\alpha)$. $H=I-\\dfrac{18}{9}(2;-2;1)=(-2;7;3)$, nên $\\overrightarrow{AH}=(1;4;6)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/sphere-equation",
+      "no": 54,
+      "dang": "Mặt cầu tiếp xúc với trục toạ độ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(3;2;4)$ tiếp xúc với trục $Oy$ có phương trình",
+        "opts": [
+          "$x^2+y^2+z^2-6x-4y-8z+3=0$",
+          "$x^2+y^2+z^2-6x-4y-8z+1=0$",
+          "$x^2+y^2+z^2-6x-4y-8z+2=0$",
+          "$x^2+y^2+z^2-6x-4y-8z+4=0$"
+        ],
+        "key": "D",
+        "expl": "Bán kính bằng khoảng cách từ $I$ đến $Oy$: $\\sqrt{3^2+4^2}=5$. Khai triển $(x-3)^2+(y-2)^2+(z-4)^2=25$ được hệ số tự do $9+4+16-25=4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/sphere-equation",
+      "no": 55,
+      "dang": "Mặt cầu tiếp xúc với trục toạ độ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(0;2;3)$ tiếp xúc với trục $Oy$ có phương trình",
+        "opts": [
+          "$x^2+(y+2)^2+(z+3)^2=9$",
+          "$x^2+(y-2)^2+(z-3)^2=9$",
+          "$x^2+(y+2)^2+(z+3)^2=3$",
+          "$x^2+(y-2)^2+(z-3)^2=4$"
+        ],
+        "key": "B",
+        "expl": "Hình chiếu của $I$ lên $Oy$ là $(0;2;0)$, nên bán kính bằng $3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/sphere-equation",
+      "no": 56,
+      "dang": "Mặt cầu tiếp xúc với đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(-1;0;0)$ tiếp xúc với đường thẳng $d:\\begin{cases}x=2+t\\\\ y=1+2t\\\\ z=1+t\\end{cases}$ có phương trình",
+        "opts": [
+          "$(x+1)^2+y^2+z^2=5$",
+          "$(x-1)^2+y^2+z^2=5$",
+          "$(x+1)^2+y^2+z^2=10$",
+          "$(x-1)^2+y^2+z^2=10$"
+        ],
+        "key": "A",
+        "expl": "Hình chiếu $H(2+t;1+2t;1+t)$ của $I$: $\\overrightarrow{IH}=(3+t;1+2t;1+t)$ vuông góc với $(1;2;1)$, cho $6+6t=0$, $t=-1$, $\\overrightarrow{IH}=(2;-1;0)$. Bán kính bình phương bằng $5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/sphere-equation",
+      "no": 57,
+      "dang": "Mặt cầu tiếp xúc với đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(1;3;5)$ tiếp xúc với đường thẳng $\\dfrac{x}{1}=\\dfrac{y+1}{-1}=\\dfrac{z-2}{-1}$ có phương trình",
+        "opts": [
+          "$(x-1)^2+(y-3)^2+(z-5)^2=256$",
+          "$(x-1)^2+(y-3)^2+(z-5)^2=7$",
+          "$(x-1)^2+(y-3)^2+(z-5)^2=14$",
+          "$(x-1)^2+(y-3)^2+(z-5)^2=49$"
+        ],
+        "key": "C",
+        "expl": "Hình chiếu $H(t;-1-t;2-t)$: $\\overrightarrow{IH}=(t-1;-4-t;-3-t)$ vuông góc với $(1;-1;-1)$ cho $3t+6=0$, $t=-2$, $\\overrightarrow{IH}=(-3;-2;-1)$. Bán kính bình phương $9+4+1=14$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/sphere-equation",
+      "no": 58,
+      "dang": "Giao của mặt cầu và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Mặt phẳng $Oxy$ cắt mặt cầu $(S):(x-1)^2+(y-2)^2+(z-3)^2=14$ theo đường tròn tâm $H$, bán kính $r$. Khẳng định nào đúng?",
+        "opts": [
+          "$H(1;2;0)$, $r=\\sqrt{5}$",
+          "$H(-1;-2;0)$, $r=\\sqrt{5}$",
+          "$H(1;2;0)$, $r=5$",
+          "$H(1;0;2)$, $r=\\sqrt{5}$"
+        ],
+        "key": "A",
+        "expl": "Tâm mặt cầu $I(1;2;3)$, khoảng cách đến $(Oxy)$ là $3$. $H$ là hình chiếu của $I$: $(1;2;0)$, và $r=\\sqrt{14-9}=\\sqrt{5}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/sphere-equation",
+      "no": 59,
+      "dang": "Tập hợp điểm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;2;1)$, $B(2;1;1)$, $C(1;1;2)$. Tập hợp các điểm $M$ trên mặt phẳng $(\\alpha):3x+6y-6z-1=0$ sao cho $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}+\\overrightarrow{MB}\\cdot\\overrightarrow{MC}+\\overrightarrow{MC}\\cdot\\overrightarrow{MA}=0$ là",
+        "opts": [
+          "một điểm",
+          "một mặt cầu",
+          "một mặt phẳng",
+          "một đường tròn"
+        ],
+        "key": "D",
+        "expl": "Gọi $G\\left(\\dfrac{4}{3};\\dfrac{4}{3};\\dfrac{4}{3}\\right)$ là trọng tâm. Chèn $G$: tổng bằng $3MG^2+(\\overrightarrow{GA}\\cdot\\overrightarrow{GB}+\\overrightarrow{GB}\\cdot\\overrightarrow{GC}+\\overrightarrow{GC}\\cdot\\overrightarrow{GA})=3MG^2-1$. Vậy $M$ nằm trên mặt cầu tâm $G$ bán kính $\\dfrac{1}{\\sqrt{3}}$. Khoảng cách từ $G$ đến $(\\alpha)$ là $\\dfrac{3}{9}=\\dfrac{1}{3}<\\dfrac{1}{\\sqrt{3}}$, nên giao là một đường tròn."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/coordinate-system-space",
+      "no": 60,
+      "dang": "Điểm đối xứng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, điểm $B$ đối xứng với $A(-1;2;3)$ qua mặt phẳng $(Oyz)$ là",
+        "opts": [
+          "$B(1;2;-3)$",
+          "$B(1;2;3)$",
+          "$B(-1;-2;-3)$",
+          "$B(1;-2;3)$"
+        ],
+        "key": "B",
+        "expl": "Đối xứng qua $(Oyz)$ chỉ đổi dấu hoành độ."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/coordinate-system-space",
+      "no": 61,
+      "dang": "Điểm đối xứng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, điểm $A'$ đối xứng với $A(-2;3;-1)$ qua trục hoành là",
+        "opts": [
+          "$A'(0;-3;1)$",
+          "$A'(-2;-3;1)$",
+          "$A'(-2;0;0)$",
+          "$A'(2;-3;1)$"
+        ],
+        "key": "B",
+        "expl": "Đối xứng qua trục $Ox$ giữ nguyên hoành độ và đổi dấu tung độ, cao độ."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/coordinate-system-space",
+      "no": 62,
+      "dang": "Điểm trên mặt phẳng làm tổng khoảng cách nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $E(1;-2;4)$, $F(1;-2;-3)$. Điểm $M$ thuộc mặt phẳng $(Oxy)$ sao cho $ME+MF$ nhỏ nhất là",
+        "opts": [
+          "$M(1;2;0)$",
+          "$M(-1;-2;0)$",
+          "$M(-1;2;0)$",
+          "$M(1;-2;0)$"
+        ],
+        "key": "D",
+        "expl": "$E$ và $F$ nằm khác phía với $(Oxy)$, nên $ME+MF\\ge EF$, dấu bằng khi $M$ là giao điểm của đoạn $EF$ với $(Oxy)$. Đoạn $EF$ song song với $Oz$ tại $x=1$, $y=-2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-1",
+      "lesson": "g12/coordinate-system-space",
+      "no": 63,
+      "dang": "Biểu thức toạ độ nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(0;2;-4)$, $B(-3;5;2)$. Điểm $M$ làm $MA^2+2MB^2$ nhỏ nhất là",
+        "opts": [
+          "$M(-2;4;0)$",
+          "$M(-3;7;-2)$",
+          "$M(-1;3;-2)$",
+          "$M\\left(-\\dfrac{3}{2};\\dfrac{7}{2};-1\\right)$"
+        ],
+        "key": "A",
+        "expl": "Gọi $I$ thoả $\\overrightarrow{IA}+2\\overrightarrow{IB}=\\vec{0}$, tức $I=\\dfrac{A+2B}{3}=(-2;4;0)$. Khi đó $MA^2+2MB^2=3MI^2+IA^2+2IB^2$, nhỏ nhất khi $M\\equiv I$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/line-equation-space",
+      "no": 1,
+      "dang": "Điểm trên đường thẳng thoả điều kiện khoảng cách",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d:\\dfrac{x}{1}=\\dfrac{y+1}{2}=\\dfrac{z+2}{3}$ và $(P):x+2y-2z+3=0$. Điểm $M$ thuộc $d$, có hoành độ âm và cách $(P)$ một khoảng bằng $2$. Tung độ của $M$ là",
+        "opts": [
+          "$-1$",
+          "$-5$",
+          "$-21$",
+          "$-3$"
+        ],
+        "key": "D",
+        "expl": "$M(t;-1+2t;-2+3t)$, khoảng cách đến $(P)$ là $\\dfrac{|t-2+4t+4-6t+3|}{3}=\\dfrac{|5-t|}{3}=2$, nên $t=-1$ hoặc $t=11$. Hoành độ âm cho $t=-1$, tung độ $-3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/line-equation-space",
+      "no": 2,
+      "dang": "Hình chiếu của điểm lên đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d:\\dfrac{x-1}{1}=\\dfrac{y-2}{1}=\\dfrac{z-1}{2}$ và $A(2;1;4)$. Điểm $H(a;b;c)$ thuộc $d$ làm $AH$ ngắn nhất. Giá trị $a^3+b^3+c^3$ là",
+        "opts": [
+          "$62$",
+          "$\\sqrt{5}$",
+          "$13$",
+          "$8$"
+        ],
+        "key": "A",
+        "expl": "$H(1+t;2+t;1+2t)$, $\\overrightarrow{AH}=(t-1;t+1;2t-3)$ vuông góc với $(1;1;2)$: $6t-6=0$, $t=1$. $H(2;3;3)$, tổng lập phương $8+27+27=62$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/line-equation-space",
+      "no": 3,
+      "dang": "Điểm trên đường thẳng thoả điều kiện hình học",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, hình thoi $ABCD$ có $A(-1;2;1)$, $B(2;3;2)$ và tâm $I$ thuộc $d:\\dfrac{x+1}{-1}=\\dfrac{y}{-1}=\\dfrac{z-2}{1}$. Toạ độ đỉnh $D$ có thể là",
+        "opts": [
+          "$(0;-1;-2)$",
+          "$(-2;-1;0)$",
+          "$(2;1;0)$",
+          "$(0;1;2)$"
+        ],
+        "key": "B",
+        "expl": "$I(-1-t;-t;2+t)$. Hai đường chéo vuông góc: $\\overrightarrow{IA}\\cdot\\overrightarrow{IB}=3t^2+9t+6=0$, nên $t=-1$ hoặc $t=-2$. Với $t=-1$: $I(0;1;1)$, $D=2I-B=(-2;-1;0)$. (Với $t=-2$: $D(0;1;-2)$, không có trong các phương án.)"
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/line-equation-space",
+      "no": 4,
+      "dang": "Vị trí tương đối của hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $\\Delta_1:\\dfrac{x-8}{2}=\\dfrac{y+2}{4}=\\dfrac{z-3}{m-1}$ và $\\Delta_2:\\begin{cases}x=4+4t\\\\ y=3-t\\\\ z=2+2t\\end{cases}$. Hai đường thẳng cắt nhau khi",
+        "opts": [
+          "$m=-\\dfrac{25}{8}$",
+          "$m=-3$",
+          "$m=\\dfrac{25}{8}$",
+          "$m=3$"
+        ],
+        "key": "C",
+        "expl": "Viết $\\Delta_1$: $(8+2s;-2+4s;3+(m-1)s)$. Từ hai toạ độ đầu: $8+2s=4+4t$ và $-2+4s=3-t$, giải được $t=\\dfrac{13}{9}$, $s=\\dfrac{8}{9}$. Toạ độ thứ ba: $3+\\dfrac{8}{9}(m-1)=2+\\dfrac{26}{9}$, nên $m-1=\\dfrac{17}{8}$, $m=\\dfrac{25}{8}$. Hai vectơ chỉ phương không cùng phương nên hai đường thẳng cắt nhau."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/line-equation-space",
+      "no": 5,
+      "dang": "Vị trí tương đối của hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d_1:\\begin{cases}x=1+mt\\\\ y=t\\\\ z=-1+2t\\end{cases}$ và $d_2:\\dfrac{x-1}{-1}=\\dfrac{y-2}{2}=\\dfrac{z-3}{-1}$. Hai đường thẳng cắt nhau khi",
+        "opts": [
+          "$m=2$",
+          "$m=0$",
+          "$m=1$",
+          "$m=-1$"
+        ],
+        "key": "B",
+        "expl": "$d_2$: $(1-k;2+2k;3-k)$. Từ $t=2+2k$ và $-1+2t=3-k$ được $k=0$, $t=2$. Toạ độ $x$: $1+2m=1$, nên $m=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/vector-coordinate-operations",
+      "no": 6,
+      "dang": "Ba điểm thẳng hàng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(2;-1;5)$, $B(5;-5;7)$, $M(x;y;1)$. Ba điểm $A, B, M$ thẳng hàng khi",
+        "opts": [
+          "$x=4$, $y=7$",
+          "$x=-4$, $y=-7$",
+          "$x=4$, $y=-7$",
+          "$x=-4$, $y=7$"
+        ],
+        "key": "D",
+        "expl": "$\\overrightarrow{AB}=(3;-4;2)$, $\\overrightarrow{AM}=(x-2;y+1;-4)$. Cùng phương khi $\\overrightarrow{AM}=-2\\overrightarrow{AB}$: $x-2=-6$, $y+1=8$, tức $x=-4$, $y=7$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/vector-coordinate-operations",
+      "no": 7,
+      "dang": "Hai vectơ cùng phương",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, hai vectơ khác $\\vec{0}$ là $\\vec{a}$ và $\\vec{b}$ cùng phương khi và chỉ khi",
+        "opts": [
+          "$[\\vec{a},\\vec{b}]=\\vec{0}$",
+          "$\\vec{a}\\cdot\\vec{b}=0$",
+          "$\\vec{a}+\\vec{b}=\\vec{0}$",
+          "$\\vec{a}-\\vec{b}=\\vec{0}$"
+        ],
+        "key": "A",
+        "expl": "Tích có hướng bằng $\\vec{0}$ đúng khi hai vectơ cùng phương. $\\vec{a}\\cdot\\vec{b}=0$ là điều kiện vuông góc; hai đẳng thức còn lại chỉ là trường hợp riêng (ngược hướng cùng độ dài, hoặc bằng nhau)."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/volumes",
+      "no": 8,
+      "dang": "Hình chóp có mặt bên vuông góc với đáy",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, mặt bên $SAB$ là tam giác đều và nằm trong mặt phẳng vuông góc với đáy. Thể tích khối chóp là",
+        "opts": [
+          "$\\dfrac{a^3\\sqrt{3}}{2}$",
+          "$\\dfrac{a^3}{3}$",
+          "$\\dfrac{a^3\\sqrt{3}}{6}$",
+          "$a^3\\sqrt{3}$"
+        ],
+        "key": "C",
+        "expl": "Gọi $H$ là trung điểm $AB$: $SH\\perp AB$ nên $SH\\perp(ABCD)$ và $SH=\\dfrac{a\\sqrt{3}}{2}$. $V=\\dfrac{1}{3}\\cdot\\dfrac{a\\sqrt{3}}{2}\\cdot a^2=\\dfrac{a^3\\sqrt{3}}{6}$ (xấp xỉ $0{,}29a^3$)."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/volumes",
+      "no": 9,
+      "dang": "Hình chóp có mặt bên vuông góc với đáy",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=2a\\sqrt{3}$, $AD=2a$; mặt bên $SAB$ là tam giác đều nằm trong mặt phẳng vuông góc với đáy. Thể tích khối chóp $S.ABD$ là",
+        "opts": [
+          "$\\dfrac{2\\sqrt{3}}{3}a^3$",
+          "$2\\sqrt{3}a^3$",
+          "$4a^3$",
+          "$4\\sqrt{3}a^3$"
+        ],
+        "key": "B",
+        "expl": "Đường cao $SH=\\dfrac{2a\\sqrt{3}\\cdot\\sqrt{3}}{2}=3a$, diện tích tam giác $ABD$ là $\\dfrac{1}{2}\\cdot 2a\\sqrt{3}\\cdot 2a=2\\sqrt{3}a^2$. $V=\\dfrac{1}{3}\\cdot 3a\\cdot 2\\sqrt{3}a^2=2\\sqrt{3}a^3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/volumes",
+      "no": 10,
+      "dang": "Hình chóp có mặt bên vuông góc với đáy",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Khối chóp $S.ABC$ có tam giác $SAB$ vuông cân tại $S$, nằm trong mặt phẳng vuông góc với $(ABC)$; $AB=2a$ và diện tích tam giác $ABC$ bằng $3a^2$. Thể tích khối chóp là",
+        "opts": [
+          "$a^3$",
+          "$3a^3$",
+          "$6a^3$",
+          "$2a^3\\sqrt{3}$"
+        ],
+        "key": "A",
+        "expl": "Đường cao là trung tuyến $SH$ của tam giác vuông cân, $SH=\\dfrac{AB}{2}=a$. $V=\\dfrac{1}{3}\\cdot 3a^2\\cdot a=a^3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/volumes",
+      "no": 11,
+      "dang": "Hình chóp có mặt bên vuông góc với đáy",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $(SAD)\\perp(ABCD)$, $SA=SD$ và $SC=\\dfrac{a\\sqrt{21}}{2}$. Thể tích khối chóp là",
+        "opts": [
+          "$2a^3$",
+          "$\\dfrac{a^3\\sqrt{7}}{2}$",
+          "$\\dfrac{a^3\\sqrt{7}}{6}$",
+          "$\\dfrac{2a^3}{3}$"
+        ],
+        "key": "D",
+        "expl": "Gọi $H$ là trung điểm $AD$: $SH\\perp(ABCD)$. $HC^2=a^2+\\dfrac{a^2}{4}=\\dfrac{5a^2}{4}$, nên $SH^2=\\dfrac{21a^2}{4}-\\dfrac{5a^2}{4}=4a^2$, $SH=2a$. $V=\\dfrac{1}{3}\\cdot 2a\\cdot a^2=\\dfrac{2a^3}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 12,
+      "dang": "Nhận biết tiệm cận ngang",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị của hàm số nào sau đây có tiệm cận ngang?",
+        "opts": [
+          "$y=\\dfrac{1+2x^2}{\\sqrt{x}}$",
+          "$y=\\dfrac{1+2x^2}{x}$",
+          "$y=\\dfrac{1+2x}{x}$",
+          "$y=\\dfrac{\\sqrt{1-x^2}}{x}$"
+        ],
+        "key": "C",
+        "expl": "$\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{1+2x}{x}=2$, nên $y=2$ là tiệm cận ngang. Hai hàm có tử bậc hai dần tới vô cực, còn hàm chứa $\\sqrt{1-x^2}$ chỉ xác định trên $[-1;1]$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 13,
+      "dang": "Nhận biết tiệm cận ngang",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đồ thị của hàm số nào dưới đây có tiệm cận ngang?",
+        "opts": [
+          "$y=-x^3+3x^2+3x+1$",
+          "$y=\\dfrac{x^2+x+1}{x-1}$",
+          "$y=x^4+x^2$",
+          "$y=\\dfrac{3x+1}{x-1}$"
+        ],
+        "key": "D",
+        "expl": "$\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{3x+1}{x-1}=3$. Đa thức và phân thức có bậc tử lớn hơn bậc mẫu đều không có tiệm cận ngang."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 14,
+      "dang": "Giao điểm hai tiệm cận",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giao điểm hai đường tiệm cận của đồ thị hàm số nào dưới đây nằm trên đường thẳng $y=x$?",
+        "opts": [
+          "$y=\\dfrac{x+4}{x-1}$",
+          "$y=\\dfrac{2x-1}{x+3}$",
+          "$y=\\dfrac{1}{x+3}$",
+          "$y=\\dfrac{2x+1}{x+2}$"
+        ],
+        "key": "A",
+        "expl": "Giao điểm hai tiệm cận lần lượt là $(1;1)$, $(-3;2)$, $(-2;2)$, $(-3;0)$. Chỉ $(1;1)$ nằm trên $y=x$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 15,
+      "dang": "Tìm hàm số từ tiệm cận",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số nào dưới đây cắt trục tung tại $M(0;1)$ và có giao điểm hai đường tiệm cận là $I(1;-1)$?",
+        "opts": [
+          "$y=\\dfrac{x+1}{x-1}$",
+          "$y=\\dfrac{x-2}{-x-2}$",
+          "$y=\\dfrac{x+1}{1-x}$",
+          "$y=\\dfrac{2x-1}{x-1}$"
+        ],
+        "key": "C",
+        "expl": "Cần tiệm cận đứng $x=1$, tiệm cận ngang $y=-1$ và $y(0)=1$. Hàm $\\dfrac{x+1}{1-x}$ thoả cả ba. $\\dfrac{x+1}{x-1}$ cho $y(0)=-1$; $\\dfrac{x-2}{-x-2}$ có tiệm cận đứng $x=-2$; $\\dfrac{2x-1}{x-1}$ có tiệm cận ngang $y=2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 16,
+      "dang": "Tìm tiệm cận của hàm phân thức",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{3x+2}{x+1}$ là",
+        "opts": [
+          "$x=-1$",
+          "$y=3$",
+          "$x=3$",
+          "$y=2$"
+        ],
+        "key": "B",
+        "expl": "$\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{3x+2}{x+1}=3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 17,
+      "dang": "Tính chất đồ thị hàm phân thức",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Gọi $(C)$ là đồ thị hàm số $y=\\dfrac{2x-4}{x-3}$. Mệnh đề nào sau đây sai?",
+        "opts": [
+          "$(C)$ có đúng một tiệm cận đứng.",
+          "$(C)$ có đúng một tiệm cận ngang.",
+          "$(C)$ có đúng một tâm đối xứng.",
+          "$(C)$ có đúng một trục đối xứng."
+        ],
+        "key": "D",
+        "expl": "$(C)$ có tiệm cận đứng $x=3$, tiệm cận ngang $y=2$ và tâm đối xứng $(3;2)$. Đồ thị hàm $\\dfrac{ax+b}{cx+d}$ là một hypebol, có hai trục đối xứng (hai đường phân giác của góc tạo bởi hai tiệm cận), nên câu “đúng một trục đối xứng” sai."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/asymptotes",
+      "no": 18,
+      "dang": "Tìm tiệm cận của hàm phân thức",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{2x+1}{x-1}$ là",
+        "opts": [
+          "$y=2$",
+          "$x=1$",
+          "$x=2$",
+          "$y=1$"
+        ],
+        "key": "B",
+        "expl": "Khi $x\\to 1^\\pm$, tử dần tới $3$ còn mẫu dần tới $0$, nên $y\\to\\pm\\infty$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 19,
+      "dang": "Tích phân của đạo hàm một tích",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$, $g(x)$ có đạo hàm liên tục trên $[0;2]$ với $\\displaystyle\\int_0^2 g(x)f'(x)\\,dx=2$ và $\\displaystyle\\int_0^2 g'(x)f(x)\\,dx=3$. Giá trị của $\\displaystyle\\int_0^2 [f(x)g(x)]'\\,dx$ là",
+        "opts": [
+          "$1$",
+          "$-1$",
+          "$5$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "$[f(x)g(x)]'=f'(x)g(x)+f(x)g'(x)$, nên tích phân bằng $2+3=5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 20,
+      "dang": "Tích phân từng phần",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $F(x)=\\dfrac{1}{2x^2}$ là một nguyên hàm của $\\dfrac{f(x)}{x}$. Giá trị của $\\displaystyle\\int_1^e f'(x)\\ln x\\,dx$ là",
+        "opts": [
+          "$\\dfrac{e^2-3}{2e^2}$",
+          "$\\dfrac{e^2-2}{e^2}$",
+          "$\\dfrac{2-e^2}{e^2}$",
+          "$\\dfrac{3-e^2}{2e^2}$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{f(x)}{x}=F'(x)=-\\dfrac{1}{x^3}$, nên $f(x)=-\\dfrac{1}{x^2}$. Từng phần: $\\displaystyle\\int_1^e f'(x)\\ln x\\,dx=\\left[f(x)\\ln x\\right]_1^e-\\int_1^e\\dfrac{f(x)}{x}\\,dx=-\\dfrac{1}{e^2}-\\left(\\dfrac{1}{2e^2}-\\dfrac{1}{2}\\right)=\\dfrac{e^2-3}{2e^2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 21,
+      "dang": "Tích phân từng phần",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Với mỗi số nguyên dương $n$, đặt $I_n=\\displaystyle\\int_0^1 x^2(1-x^2)^n\\,dx$. Giá trị của $\\lim\\dfrac{I_{n+1}}{I_n}$ là",
+        "opts": [
+          "$5$",
+          "$1$",
+          "$2$",
+          "$3$"
+        ],
+        "key": "B",
+        "expl": "Đặt $J_n=\\displaystyle\\int_0^1(1-x^2)^n\\,dx$. Từng phần cho $I_n=\\dfrac{J_{n+1}}{2n+2}$, và $J_{n+1}=J_n-I_n$; từ đó $I_n=\\dfrac{J_n}{2n+3}$ và $J_{n+1}=\\dfrac{2n+2}{2n+3}J_n$. Suy ra $\\dfrac{I_{n+1}}{I_n}=\\dfrac{2n+2}{2n+5}\\to 1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 22,
+      "dang": "Tích phân từng phần",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có đạo hàm liên tục trên $[0;2]$, $f(2)=16$ và $\\displaystyle\\int_0^2 f(x)\\,dx=4$. Giá trị của $\\displaystyle\\int_0^1 x f'(2x)\\,dx$ là",
+        "opts": [
+          "$12$",
+          "$20$",
+          "$7$",
+          "$13$"
+        ],
+        "key": "C",
+        "expl": "Từng phần với $u=x$, $v=\\dfrac{f(2x)}{2}$: tích phân bằng $\\dfrac{f(2)}{2}-\\dfrac{1}{2}\\displaystyle\\int_0^1 f(2x)\\,dx=8-\\dfrac{1}{4}\\int_0^2 f(t)\\,dt=8-1=7$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 23,
+      "dang": "Nguyên hàm từng phần",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Họ nguyên hàm của $f(x)=\\ln\\sqrt{2x+1}$ là",
+        "opts": [
+          "$\\dfrac{1}{2}x\\ln(2x+1)-\\dfrac{1}{2}x+\\dfrac{1}{4}\\ln(2x+1)+C$",
+          "$\\dfrac{1}{2}x\\ln(2x+1)+C$",
+          "$\\dfrac{1}{2}x\\ln(2x+1)-x+\\dfrac{1}{2}\\ln(2x+1)+C$",
+          "$\\dfrac{1}{2}x\\ln(2x+1)+\\dfrac{1}{4}\\ln(2x+1)+C$"
+        ],
+        "key": "A",
+        "expl": "$\\ln\\sqrt{2x+1}=\\dfrac{1}{2}\\ln(2x+1)$. Từng phần: $\\displaystyle\\int\\ln(2x+1)\\,dx=x\\ln(2x+1)-\\int\\dfrac{2x}{2x+1}\\,dx=x\\ln(2x+1)-x+\\dfrac{1}{2}\\ln(2x+1)+C$. Nhân với $\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 24,
+      "dang": "Tích phân với phép đổi biến đối xứng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a>0$ và hàm số $f(x)$ liên tục, luôn dương trên $[0;a]$, thoả $f(x)f(a-x)=1$. Giá trị của $\\displaystyle\\int_0^a\\dfrac{dx}{1+f(x)}$ là",
+        "opts": [
+          "$\\dfrac{2a}{3}$",
+          "$a$",
+          "$\\dfrac{a}{3}$",
+          "$\\dfrac{a}{2}$"
+        ],
+        "key": "D",
+        "expl": "Đổi biến $x=a-t$: tích phân bằng $\\displaystyle\\int_0^a\\dfrac{dt}{1+f(a-t)}=\\int_0^a\\dfrac{f(t)}{f(t)+1}\\,dt$. Cộng với tích phân ban đầu được $\\displaystyle\\int_0^a 1\\,dx=a$, nên tích phân bằng $\\dfrac{a}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 25,
+      "dang": "Tích phân và tổng tổ hợp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $T=\\dfrac{C_{2018}^0}{3}-\\dfrac{C_{2018}^1}{4}+\\dfrac{C_{2018}^2}{5}-\\ldots-\\dfrac{C_{2018}^{2017}}{2020}+\\dfrac{C_{2018}^{2018}}{2021}$ là",
+        "opts": [
+          "$\\dfrac{1}{4121202990}$",
+          "$\\dfrac{1}{4121202992}$",
+          "$\\dfrac{1}{4121202991}$",
+          "$\\dfrac{1}{4121202989}$"
+        ],
+        "key": "A",
+        "expl": "$T=\\displaystyle\\int_0^1 x^2(1-x)^{2018}\\,dx$ (khai triển rồi lấy tích phân từng số hạng). Đổi $u=1-x$: $\\displaystyle\\int_0^1(1-u)^2u^{2018}\\,du=\\dfrac{1}{2019}-\\dfrac{2}{2020}+\\dfrac{1}{2021}=\\dfrac{2}{2019\\cdot 2020\\cdot 2021}=\\dfrac{1}{4121202990}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 26,
+      "dang": "Tích phân của hàm thoả mãn một đẳng thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục trên $[0;1]$ và $2f(x)-3f(1-x)=x\\sqrt{1-x}$. Giá trị của $\\displaystyle\\int_0^1 f(x)\\,dx$ là",
+        "opts": [
+          "$\\dfrac{1}{25}$",
+          "$-\\dfrac{1}{15}$",
+          "$\\dfrac{4}{75}$",
+          "$-\\dfrac{4}{15}$"
+        ],
+        "key": "D",
+        "expl": "Lấy tích phân hai vế trên $[0;1]$, chú ý $\\displaystyle\\int_0^1 f(1-x)\\,dx=\\int_0^1 f(x)\\,dx=I$: $2I-3I=\\displaystyle\\int_0^1 x\\sqrt{1-x}\\,dx=\\dfrac{2}{3}-\\dfrac{2}{5}=\\dfrac{4}{15}$. Vậy $I=-\\dfrac{4}{15}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 27,
+      "dang": "Tích phân đổi biến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục, $\\displaystyle\\int_0^{\\frac{\\pi}{4}}f(\\tan x)\\,dx=4$ và $\\displaystyle\\int_0^1\\dfrac{x^2f(x)}{x^2+1}\\,dx=2$. Giá trị của $\\displaystyle\\int_0^1 f(x)\\,dx$ là",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$6$",
+          "$3$"
+        ],
+        "key": "C",
+        "expl": "Đặt $t=\\tan x$: $\\displaystyle\\int_0^{\\frac{\\pi}{4}}f(\\tan x)\\,dx=\\int_0^1\\dfrac{f(t)}{1+t^2}\\,dt=4$. Cộng với tích phân thứ hai: $\\displaystyle\\int_0^1\\dfrac{(1+x^2)f(x)}{x^2+1}\\,dx=6$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 28,
+      "dang": "Tìm hàm số từ một đẳng thức đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ dương trên $(0;+\\infty)$, $f(1)=1$ và $f(x)=f'(x)\\sqrt{3x+1}$ với mọi $x>0$. Mệnh đề nào đúng?",
+        "opts": [
+          "$1<f(5)<2$",
+          "$3<f(5)<4$",
+          "$2<f(5)<3$",
+          "$4<f(5)<5$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{f'(x)}{f(x)}=\\dfrac{1}{\\sqrt{3x+1}}$, nên $\\ln f(x)=\\dfrac{2}{3}\\sqrt{3x+1}+C$. Với $f(1)=1$: $C=-\\dfrac{4}{3}$. Vậy $f(5)=e^{\\frac{8}{3}-\\frac{4}{3}}=e^{\\frac{4}{3}}\\approx 3{,}79$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 29,
+      "dang": "Tích phân có cận là biến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập các giá trị của $a$ để $\\displaystyle\\int_0^x\\left(\\dfrac{1}{2}t+2(a+1)\\right)dt\\ge -1$ với mọi $x$ là",
+        "opts": [
+          "$\\left[-\\dfrac{3}{2};-\\dfrac{1}{2}\\right]$",
+          "$[-2;-1]$",
+          "$[0;1]$",
+          "$(-\\infty;0]$"
+        ],
+        "key": "A",
+        "expl": "Tích phân bằng $\\dfrac{x^2}{4}+2(a+1)x$. Cần $\\dfrac{x^2}{4}+2(a+1)x+1\\ge 0$ với mọi $x$, tức biệt thức $4(a+1)^2-1\\le 0$, hay $|a+1|\\le\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 30,
+      "dang": "Tìm hệ số của nguyên hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "$F(x)=(ax^3+bx^2+cx+d)e^x$ là một nguyên hàm của $f(x)=(2x^3+9x^2-2x+5)e^x$. Giá trị $a^2+b^2+c^2+d^2$ là",
+        "opts": [
+          "$247$",
+          "$245$",
+          "$244$",
+          "$246$"
+        ],
+        "key": "D",
+        "expl": "$F'(x)=[ax^3+(3a+b)x^2+(2b+c)x+(c+d)]e^x$. So sánh hệ số: $a=2$, $b=3$, $c=-8$, $d=13$. Tổng bình phương $4+9+64+169=246$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 31,
+      "dang": "Tìm hệ số của nguyên hàm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "$F(x)=ax^3+(a+b)x^2+(2a-b+c)x+1$ là một nguyên hàm của $f(x)=3x^2+6x+2$. Giá trị $a+b+c$ là",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$5$",
+          "$2$"
+        ],
+        "key": "C",
+        "expl": "$F'(x)=3ax^2+2(a+b)x+(2a-b+c)$. So sánh: $a=1$, $b=2$, $2-2+c=2$ nên $c=2$. Tổng $5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 32,
+      "dang": "Nguyên hàm của hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int(\\sin 2x-\\cos 2x)^2\\,dx=x+\\dfrac{a}{b}\\cos 4x+C$ với $a$, $b$ nguyên dương và $\\dfrac{a}{b}$ tối giản. Giá trị $a+b$ là",
+        "opts": [
+          "$3$",
+          "$5$",
+          "$2$",
+          "$4$"
+        ],
+        "key": "B",
+        "expl": "$(\\sin 2x-\\cos 2x)^2=1-\\sin 4x$, có nguyên hàm $x+\\dfrac{1}{4}\\cos 4x+C$. Vậy $a=1$, $b=4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 33,
+      "dang": "Nguyên hàm của tổng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Họ nguyên hàm của $f(x)=4^x+\\sin^2 x$ là",
+        "opts": [
+          "$\\dfrac{4^x}{\\ln 4}+\\dfrac{x}{2}-\\dfrac{1}{4}\\sin 2x+C$",
+          "$4^x\\ln 4-\\dfrac{\\sin^3 x}{3}+C$",
+          "$\\dfrac{4^x}{\\ln 4}-\\dfrac{1}{4}\\sin 2x+C$",
+          "$4^x\\ln 4+\\dfrac{\\sin^3 x}{3}+C$"
+        ],
+        "key": "A",
+        "expl": "$\\sin^2 x=\\dfrac{1-\\cos 2x}{2}$, nên nguyên hàm là $\\dfrac{4^x}{\\ln 4}+\\dfrac{x}{2}-\\dfrac{\\sin 2x}{4}+C$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/antiderivatives",
+      "no": 34,
+      "dang": "Nguyên hàm của hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nguyên hàm $\\displaystyle\\int\\dfrac{dx}{2\\tan x+1}$ bằng",
+        "opts": [
+          "$\\dfrac{x}{5}-\\dfrac{1}{5}\\ln|2\\sin x+\\cos x|+C$",
+          "$\\dfrac{x}{5}+\\dfrac{1}{5}\\ln|2\\sin x+\\cos x|+C$",
+          "$\\dfrac{2x}{5}-\\dfrac{1}{5}\\ln|2\\sin x+\\cos x|+C$",
+          "$\\dfrac{x}{5}+\\dfrac{2}{5}\\ln|2\\sin x+\\cos x|+C$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{1}{2\\tan x+1}=\\dfrac{\\cos x}{2\\sin x+\\cos x}$. Viết $\\cos x=\\dfrac{1}{5}(2\\sin x+\\cos x)+\\dfrac{2}{5}(2\\cos x-\\sin x)$, mà $2\\cos x-\\sin x$ là đạo hàm của mẫu. Do đó nguyên hàm là $\\dfrac{x}{5}+\\dfrac{2}{5}\\ln|2\\sin x+\\cos x|+C$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 35,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_{-\\frac{\\pi}{3}}^{0}\\cos 2x\\cos 4x\\,dx=a+b\\sqrt{3}$ với $a$, $b$ hữu tỉ. Giá trị $e^a+\\log_2|b|$ là",
+        "opts": [
+          "$0$",
+          "$-2$",
+          "$-3$",
+          "$\\dfrac{1}{8}$"
+        ],
+        "key": "B",
+        "expl": "$\\cos 2x\\cos 4x=\\dfrac{1}{2}(\\cos 6x+\\cos 2x)$, tích phân bằng $\\dfrac{1}{2}\\left[\\dfrac{\\sin 6x}{6}+\\dfrac{\\sin 2x}{2}\\right]_{-\\frac{\\pi}{3}}^{0}=\\dfrac{\\sqrt{3}}{8}$. Vậy $a=0$, $b=\\dfrac{1}{8}$, và $e^0+\\log_2\\dfrac{1}{8}=1-3=-2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 36,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}}\\dfrac{dx}{\\sin^2 x\\cos^2 x}=a+b\\sqrt{3}$ với $a$, $b$ hữu tỉ. Giá trị $a-b$ là",
+        "opts": [
+          "$\\dfrac{2}{3}$",
+          "$-\\dfrac{1}{3}$",
+          "$-\\dfrac{2}{3}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{1}{\\sin^2 x\\cos^2 x}=\\dfrac{4}{\\sin^2 2x}$, có nguyên hàm $-2\\cot 2x$. Tích phân bằng $-2\\cot\\dfrac{\\pi}{2}+2\\cot\\dfrac{\\pi}{3}=\\dfrac{2\\sqrt{3}}{3}$. Vậy $a=0$, $b=\\dfrac{2}{3}$, $a-b=-\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 37,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}}\\dfrac{1-\\sin^3 x}{\\sin^2 x}\\,dx=a\\sqrt{3}+b\\sqrt{2}+c$ với $a, b, c$ hữu tỉ. Tổng $a+b+c$ là",
+        "opts": [
+          "$0$",
+          "$1$",
+          "$2$",
+          "$-1$"
+        ],
+        "key": "A",
+        "expl": "Hàm dưới dấu tích phân bằng $\\dfrac{1}{\\sin^2 x}-\\sin x$, có nguyên hàm $-\\cot x+\\cos x$. Tích phân bằng $\\left(-1+\\dfrac{\\sqrt{2}}{2}\\right)-\\left(-\\sqrt{3}+\\dfrac{\\sqrt{3}}{2}\\right)=\\dfrac{\\sqrt{3}}{2}+\\dfrac{\\sqrt{2}}{2}-1$. Tổng $\\dfrac{1}{2}+\\dfrac{1}{2}-1=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 38,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\sin 3x\\sin 2x\\,dx=a+\\dfrac{b\\sqrt{2}}{10}$ với $a$, $b$ nguyên. Giá trị $a+b$ là",
+        "opts": [
+          "$-3$",
+          "$3$",
+          "$-2$",
+          "$2$"
+        ],
+        "key": "B",
+        "expl": "$\\sin 3x\\sin 2x=\\dfrac{1}{2}(\\cos x-\\cos 5x)$, tích phân bằng $\\dfrac{1}{2}\\left[\\sin x-\\dfrac{\\sin 5x}{5}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{2}\\left(\\dfrac{\\sqrt{2}}{2}+\\dfrac{\\sqrt{2}}{10}\\right)=\\dfrac{3\\sqrt{2}}{10}$. Vậy $a=0$, $b=3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 39,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^2 x\\,dx$ là",
+        "opts": [
+          "$\\dfrac{\\pi}{3}$",
+          "$2$",
+          "$\\ln 2$",
+          "$1-\\dfrac{\\pi}{4}$"
+        ],
+        "key": "D",
+        "expl": "$\\tan^2 x=\\dfrac{1}{\\cos^2 x}-1$, nguyên hàm $\\tan x-x$. Tích phân bằng $1-\\dfrac{\\pi}{4}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/definite-integrals",
+      "no": 40,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\cos 2x}{1+\\sin x}\\,dx=a+b\\pi$ với $a$, $b$ hữu tỉ. Giá trị $P=1+a^3+b^2$ là",
+        "opts": [
+          "$29$",
+          "$9$",
+          "$-25$",
+          "$11$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{1-2\\sin^2 x}{1+\\sin x}=2-2\\sin x-\\dfrac{1}{1+\\sin x}$. Trên $\\left[0;\\dfrac{\\pi}{2}\\right]$: $\\displaystyle\\int 2\\,dx=\\pi$, $\\displaystyle\\int 2\\sin x\\,dx=2$, $\\displaystyle\\int\\dfrac{dx}{1+\\sin x}=1$. Tích phân bằng $\\pi-3$, nên $a=-3$, $b=1$ và $P=1-27+1=-25$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/integral-applications",
+      "no": 41,
+      "dang": "Diện tích hình phẳng giữa hai đồ thị",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi $y=x^2$ và $y=2x^2-2x$ là",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$\\dfrac{4}{3}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "C",
+        "expl": "Hai đồ thị cắt nhau tại $x=0$ và $x=2$. $S=\\displaystyle\\int_0^2|x^2-2x|\\,dx=\\int_0^2(2x-x^2)\\,dx=4-\\dfrac{8}{3}=\\dfrac{4}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/integral-applications",
+      "no": 42,
+      "dang": "Diện tích hình phẳng giới hạn bởi ba đường",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi các đường $y=x^2$, $y=\\dfrac{x^2}{8}$, $y=\\dfrac{27}{x}$ là",
+        "opts": [
+          "$27\\ln 2-\\dfrac{63}{8}$",
+          "$27\\ln 2$",
+          "$\\dfrac{63}{8}$",
+          "$27\\ln 2-\\dfrac{63}{4}$"
+        ],
+        "key": "B",
+        "expl": "Giao điểm: $x^2=\\dfrac{27}{x}$ tại $x=3$; $\\dfrac{x^2}{8}=\\dfrac{27}{x}$ tại $x=6$. $S=\\displaystyle\\int_0^3\\dfrac{7x^2}{8}\\,dx+\\int_3^6\\left(\\dfrac{27}{x}-\\dfrac{x^2}{8}\\right)dx=\\dfrac{63}{8}+27\\ln 2-\\dfrac{63}{8}=27\\ln 2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/integral-applications",
+      "no": 43,
+      "dang": "Diện tích hình phẳng giới hạn bởi ba đường",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi đồ thị $y=\\sqrt{x}$, trục hoành và đường thẳng $y=x-2$ là",
+        "opts": [
+          "$\\dfrac{10}{3}$",
+          "$2$",
+          "$\\dfrac{16}{3}$",
+          "$\\dfrac{17}{2}$"
+        ],
+        "key": "A",
+        "expl": "$\\sqrt{x}=x-2$ tại $x=4$; đường thẳng cắt trục hoành tại $x=2$. $S=\\displaystyle\\int_0^4\\sqrt{x}\\,dx-\\int_2^4(x-2)\\,dx=\\dfrac{16}{3}-2=\\dfrac{10}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/integral-applications",
+      "no": 44,
+      "dang": "Thể tích khối tròn xoay",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Thể tích khối tròn xoay tạo thành khi quay hình phẳng giới hạn bởi $y=\\sqrt{x}$, $y=0$, $x=0$, $x=2$ quanh trục hoành là",
+        "opts": [
+          "$4\\pi$",
+          "$4$",
+          "$2$",
+          "$2\\pi$"
+        ],
+        "key": "D",
+        "expl": "$V=\\pi\\displaystyle\\int_0^2 x\\,dx=\\pi\\cdot 2=2\\pi$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/integral-applications",
+      "no": 45,
+      "dang": "Diện tích hình phẳng giới hạn bởi ba đường",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi nhánh $y=x^2$ ($x\\ge 0$), đường thẳng $y=2-x$ và trục hoành là",
+        "opts": [
+          "$\\dfrac{7}{6}$",
+          "$2$",
+          "$\\dfrac{5}{6}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "C",
+        "expl": "$x^2=2-x$ tại $x=1$; đường thẳng cắt trục hoành tại $x=2$. $S=\\displaystyle\\int_0^1 x^2\\,dx+\\int_1^2(2-x)\\,dx=\\dfrac{1}{3}+\\dfrac{1}{2}=\\dfrac{5}{6}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/max-min-values",
+      "no": 46,
+      "dang": "Điều kiện có nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập các giá trị của $m$ để phương trình $\\sqrt[4]{x^2+1}-\\sqrt{x}=m$ có nghiệm là",
+        "opts": [
+          "$(-\\infty;0]$",
+          "$(0;1]$",
+          "$(0;1)$",
+          "$(1;+\\infty)$"
+        ],
+        "key": "B",
+        "expl": "Đặt $t=\\sqrt{x}\\ge 0$: $g(t)=\\sqrt[4]{t^4+1}-t=\\dfrac{1}{(\\sqrt[4]{t^4+1})^3+(\\sqrt[4]{t^4+1})^2t+\\sqrt[4]{t^4+1}\\,t^2+t^3}$, nghịch biến, $g(0)=1$ và dần tới $0$ khi $t\\to+\\infty$. Tập giá trị là $(0;1]$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/max-min-values",
+      "no": 47,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên đoạn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gọi $m$, $M$ là giá trị nhỏ nhất, lớn nhất của $y=x-\\sqrt{4-x^2}$. Giá trị $M-m$ là",
+        "opts": [
+          "$2(\\sqrt{2}+1)$",
+          "$2-\\sqrt{2}$",
+          "$2(\\sqrt{2}-1)$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "Tập xác định $[-2;2]$. $y'=1+\\dfrac{x}{\\sqrt{4-x^2}}=0$ khi $x=-\\sqrt{2}$, $y=-2\\sqrt{2}$. Hai đầu mút: $y(-2)=-2$, $y(2)=2$. Vậy $M=2$, $m=-2\\sqrt{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/derivative-real-problems",
+      "no": 48,
+      "dang": "Bài toán diện tích lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Diện tích lớn nhất của hình chữ nhật nội tiếp nửa đường tròn bán kính $6$, có một cạnh nằm trên đường kính, là",
+        "opts": [
+          "$96\\pi$",
+          "$36\\pi$",
+          "$18$",
+          "$36$"
+        ],
+        "key": "D",
+        "expl": "Gọi nửa cạnh nằm trên đường kính là $x$ ($0<x<6$), cạnh kia là $\\sqrt{36-x^2}$. $S=2x\\sqrt{36-x^2}\\le x^2+(36-x^2)=36$, dấu bằng khi $x=3\\sqrt{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/max-min-values",
+      "no": 49,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên đoạn",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Gọi $m$, $M$ là giá trị nhỏ nhất, lớn nhất của $f(x)=\\dfrac{1}{2}x-\\sqrt{x+1}$ trên $[0;3]$. Giá trị $2m+3M$ là",
+        "opts": [
+          "$4$",
+          "$-\\dfrac{3}{2}$",
+          "$-\\dfrac{7}{2}$",
+          "$-3$"
+        ],
+        "key": "C",
+        "expl": "$f'(x)=\\dfrac{1}{2}-\\dfrac{1}{2\\sqrt{x+1}}\\ge 0$ trên $[0;3]$, nên $f$ đồng biến: $m=f(0)=-1$, $M=f(3)=-\\dfrac{1}{2}$. $2m+3M=-2-\\dfrac{3}{2}=-\\dfrac{7}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/max-min-values",
+      "no": 50,
+      "dang": "Giá trị lớn nhất, nhỏ nhất trên đoạn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=(x-1)\\sqrt{3-x^2}$ là",
+        "opts": [
+          "$\\dfrac{\\sqrt{6}}{4}$",
+          "$0$",
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{\\sqrt{3}}{4}$"
+        ],
+        "key": "D",
+        "expl": "Tập xác định $[-\\sqrt{3};\\sqrt{3}]$. $y'=\\dfrac{-2x^2+x+3}{\\sqrt{3-x^2}}=0$ khi $x=\\dfrac{3}{2}$ hoặc $x=-1$. $y\\left(\\dfrac{3}{2}\\right)=\\dfrac{1}{2}\\cdot\\dfrac{\\sqrt{3}}{2}=\\dfrac{\\sqrt{3}}{4}$, $y(-1)=-2\\sqrt{2}$, hai đầu mút cho $0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/max-min-values",
+      "no": 51,
+      "dang": "Điều kiện có nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Phương trình $\\sqrt{2-x}+\\sqrt{2+x}-\\sqrt{4-x^2}=m$ có nghiệm khi và chỉ khi $m\\in[a;b]$. Giá trị $T=(a+2)\\sqrt{2}+b$ là",
+        "opts": [
+          "$6$",
+          "$3\\sqrt{2}+2$",
+          "$8$",
+          "$0$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=\\sqrt{2-x}+\\sqrt{2+x}\\in[2;2\\sqrt{2}]$, khi đó $\\sqrt{4-x^2}=\\dfrac{t^2-4}{2}$ và $m=-\\dfrac{t^2}{2}+t+2$, nghịch biến trên đoạn này. $m$ chạy từ $2\\sqrt{2}-2$ đến $2$. Vậy $T=2\\sqrt{2}\\cdot\\sqrt{2}+2=6$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 52,
+      "dang": "Phương trình mũ đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với phương trình $25^{x+1}-26\\cdot 5^x+1=0$, đặt $t=5^x$ ($t>0$) thì phương trình trở thành",
+        "opts": [
+          "$t^2-26t=0$",
+          "$25t^2-26t+1=0$",
+          "$t^2-26t+1=0$",
+          "$25t^2-26t=0$"
+        ],
+        "key": "B",
+        "expl": "$25^{x+1}=25\\cdot(5^x)^2=25t^2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 53,
+      "dang": "Phương trình mũ đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Phương trình $3^{2x+1}-28\\cdot 3^x+9=0$ có hai nghiệm $x_1<x_2$. Giá trị $x_1-2x_2$ là",
+        "opts": [
+          "$-5$",
+          "$0$",
+          "$-3$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=3^x$: $3t^2-28t+9=0$, $t=9$ hoặc $t=\\dfrac{1}{3}$. Vậy $x_1=-1$, $x_2=2$, và $x_1-2x_2=-5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 54,
+      "dang": "Phương trình mũ đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $9^x+2\\cdot 3^{x+1}-7=0$ là",
+        "opts": [
+          "$2$",
+          "$0$",
+          "$1$",
+          "$4$"
+        ],
+        "key": "C",
+        "expl": "Đặt $t=3^x>0$: $t^2+6t-7=0$, $t=1$ hoặc $t=-7$ (loại). Chỉ có $x=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 55,
+      "dang": "Bất phương trình mũ đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với bất phương trình $5^{2x}-3\\cdot 5^{x+2}+32<0$, đặt $t=5^x$ thì bất phương trình trở thành",
+        "opts": [
+          "$t^2-3t+32<0$",
+          "$t^2-16t+32<0$",
+          "$t^2-6t+32<0$",
+          "$t^2-75t+32<0$"
+        ],
+        "key": "D",
+        "expl": "$3\\cdot 5^{x+2}=75\\cdot 5^x=75t$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 56,
+      "dang": "Phương trình mũ đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Với phương trình $3^{2x+10}-6\\cdot 3^{x+4}-2=0$, đặt $t=3^{x+5}$ ($t>0$) thì phương trình trở thành",
+        "opts": [
+          "$9t^2-2t-2=0$",
+          "$t^2-2t-2=0$",
+          "$9t^2-6t-2=0$",
+          "$t^2-18t-2=0$"
+        ],
+        "key": "B",
+        "expl": "$3^{2x+10}=t^2$ và $6\\cdot 3^{x+4}=6\\cdot\\dfrac{t}{3}=2t$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 57,
+      "dang": "Phương trình mũ đẳng cấp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Nghiệm của phương trình $64\\cdot 9^x-84\\cdot 12^x+27\\cdot 16^x=0$ là",
+        "opts": [
+          "vô nghiệm",
+          "$x=-1$; $x=-2$",
+          "$x=1$; $x=2$",
+          "$x=\\dfrac{9}{16}$; $x=\\dfrac{3}{4}$"
+        ],
+        "key": "C",
+        "expl": "Chia cho $16^x$ và đặt $u=\\left(\\dfrac{3}{4}\\right)^x$: $64u^2-84u+27=0$, $u=\\dfrac{3}{4}$ hoặc $u=\\dfrac{9}{16}$. Vậy $x=1$ hoặc $x=2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 58,
+      "dang": "Phương trình mũ đặt ẩn phụ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tập nghiệm của phương trình $4^{x+\\frac{1}{2}}-5\\cdot 2^x+2=0$ là",
+        "opts": [
+          "$\\{-1\\}$",
+          "$\\{-1;1\\}$",
+          "$(-1;1)$",
+          "$\\{1\\}$"
+        ],
+        "key": "B",
+        "expl": "$4^{x+\\frac{1}{2}}=2\\cdot 4^x$. Đặt $t=2^x$: $2t^2-5t+2=0$, $t=2$ hoặc $t=\\dfrac{1}{2}$, tức $x=1$ hoặc $x=-1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 59,
+      "dang": "Phương trình lôgarit cơ bản",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Nghiệm của phương trình $\\log_3(4x+1)=4$ là",
+        "opts": [
+          "$x=\\dfrac{63}{4}$",
+          "$x=\\dfrac{11}{4}$",
+          "$x=\\dfrac{21}{2}$",
+          "$x=20$"
+        ],
+        "key": "D",
+        "expl": "$4x+1=3^4=81$, nên $x=20$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/exp-log-equations",
+      "no": 60,
+      "dang": "Phương trình lôgarit cơ bản",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Nghiệm của phương trình $\\log_2(x-1)=3$ là",
+        "opts": [
+          "$x=9$",
+          "$x=5$",
+          "$x=2$",
+          "$x=12$"
+        ],
+        "key": "A",
+        "expl": "$x-1=2^3=8$, nên $x=9$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g11/logarithms",
+      "no": 61,
+      "dang": "Giá trị nhỏ nhất với lôgarit",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai số thực dương $x$, $y$ thoả $\\ln x+\\ln y=0$. Giá trị nhỏ nhất của $x+y$ là",
+        "opts": [
+          "$\\sqrt{3}$",
+          "$2$",
+          "$3$",
+          "$\\sqrt{2}$"
+        ],
+        "key": "B",
+        "expl": "$\\ln(xy)=0$ nên $xy=1$. Khi đó $x+y\\ge 2\\sqrt{xy}=2$, dấu bằng khi $x=y=1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 62,
+      "dang": "Phương trình mặt cầu",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(0;3;-1)$, bán kính $3$ có phương trình",
+        "opts": [
+          "$x^2+(y+3)^2+(z+1)^2=3$",
+          "$x^2+(y+3)^2+(z-1)^2=9$",
+          "$x^2+(y-3)^2+(z+1)^2=9$",
+          "$x^2+(y-3)^2+(z+1)^2=3$"
+        ],
+        "key": "C",
+        "expl": "Phương trình $(x-a)^2+(y-b)^2+(z-c)^2=R^2$ với $(a;b;c)=(0;3;-1)$, $R^2=9$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 63,
+      "dang": "Mặt cầu qua bốn điểm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu đi qua $O$, $A(1;0;0)$, $B(0;-2;0)$, $C(0;0;4)$ có phương trình",
+        "opts": [
+          "$x^2+y^2+z^2-x+2y-4z=0$",
+          "$x^2+y^2+z^2+x-2y+4z=0$",
+          "$x^2+y^2+z^2+2x-4y+8z=0$",
+          "$x^2+y^2+z^2-2x+4y-8z=0$"
+        ],
+        "key": "A",
+        "expl": "Dạng $x^2+y^2+z^2-2ax-2by-2cz+d=0$. Qua $O$: $d=0$. Qua $A$, $B$, $C$: $a=\\dfrac{1}{2}$, $b=-1$, $c=2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 64,
+      "dang": "Mặt cầu ngoại tiếp tứ diện vuông",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(2;0;0)$, $B(0;-3;0)$, $C(0;0;6)$. Bán kính mặt cầu ngoại tiếp hình chóp $OABC$ là",
+        "opts": [
+          "$\\sqrt{11}$",
+          "$\\dfrac{7}{3}$",
+          "$11$",
+          "$\\dfrac{7}{2}$"
+        ],
+        "key": "D",
+        "expl": "Tâm là $\\left(1;-\\dfrac{3}{2};3\\right)$, cách $O$ một khoảng $\\sqrt{1+\\dfrac{9}{4}+9}=\\dfrac{7}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 65,
+      "dang": "Mặt cầu ngoại tiếp tứ diện vuông",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, $m$, $n$ là hai số dương với $m+2n=1$. Mặt phẳng $(P):mx+ny+mnz-mn=0$ cắt $Ox$, $Oy$, $Oz$ tại $A$, $B$, $C$. Khi mặt cầu ngoại tiếp tứ diện $OABC$ có bán kính nhỏ nhất thì $2m+n$ bằng",
+        "opts": [
+          "$\\dfrac{2}{5}$",
+          "$\\dfrac{4}{5}$",
+          "$\\dfrac{3}{5}$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$(P):\\dfrac{x}{n}+\\dfrac{y}{m}+\\dfrac{z}{1}=1$, nên bán kính bằng $\\dfrac{1}{2}\\sqrt{n^2+m^2+1}$. Với $m=1-2n$: $n^2+m^2=5n^2-4n+1$, nhỏ nhất khi $n=\\dfrac{2}{5}$, $m=\\dfrac{1}{5}$. Vậy $2m+n=\\dfrac{4}{5}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 66,
+      "dang": "Tâm mặt cầu ngoại tiếp tứ diện",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tứ diện $ABCD$ có $A(1;1;1)$, $B(1;2;1)$, $C(1;1;2)$, $D(2;2;1)$. Tâm mặt cầu ngoại tiếp tứ diện là",
+        "opts": [
+          "$(3;-3;3)$",
+          "$(3;3;3)$",
+          "$\\left(\\dfrac{3}{2};\\dfrac{3}{2};\\dfrac{3}{2}\\right)$",
+          "$\\left(\\dfrac{3}{2};-\\dfrac{3}{2};\\dfrac{3}{2}\\right)$"
+        ],
+        "key": "C",
+        "expl": "$IA=IB$ cho $b=\\dfrac{3}{2}$, $IA=IC$ cho $c=\\dfrac{3}{2}$, $IA=ID$ cho $a+b=3$, nên $a=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 67,
+      "dang": "Mặt cầu có tâm thuộc trục toạ độ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu đi qua $A(1;1;2)$, $B(3;0;1)$ và có tâm thuộc trục $Ox$ có phương trình",
+        "opts": [
+          "$(x-1)^2+y^2+z^2=5$",
+          "$(x+1)^2+y^2+z^2=5$",
+          "$(x-1)^2+y^2+z^2=\\sqrt{5}$",
+          "$(x+1)^2+y^2+z^2=\\sqrt{5}$"
+        ],
+        "key": "A",
+        "expl": "Tâm $I(a;0;0)$, $IA=IB$: $(a-1)^2+5=(a-3)^2+1$, nên $a=1$ và bán kính bình phương $5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 68,
+      "dang": "Mặt cầu có tâm thuộc mặt phẳng toạ độ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu có tâm $I$ thuộc $(Oxy)$ và đi qua $A(1;2;-4)$, $B(1;-3;1)$, $C(2;2;3)$. Toạ độ $I$ là",
+        "opts": [
+          "$(0;0;-2)$",
+          "$(2;-1;0)$",
+          "$(0;0;1)$",
+          "$(-2;1;0)$"
+        ],
+        "key": "D",
+        "expl": "$I(a;b;0)$. $IA=IB$: $(b-2)^2+16=(b+3)^2+1$, nên $b=1$. $IA=IC$: $(a-1)^2+16=(a-2)^2+9$, nên $a=-2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 69,
+      "dang": "Mặt cầu có tâm thuộc mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mặt cầu tâm $I(a;b;c)$, bán kính $R$, có tâm thuộc mặt phẳng $x+y+z-2=0$ và đi qua $(2;0;1)$, $(1;0;0)$, $(1;1;1)$. Giá trị $(a+2b+3c)R$ là",
+        "opts": [
+          "$6$",
+          "$4$",
+          "$12$",
+          "$8$"
+        ],
+        "key": "B",
+        "expl": "Từ hai điểm đầu: $a+c=2$; từ hai điểm sau: $b+c=1$; cùng với $a+b+c=2$ được $c=1$, $a=1$, $b=0$. $R$ là khoảng cách từ $(1;0;1)$ đến $(1;0;0)$, bằng $1$. Kết quả $(1+0+3)\\cdot 1=4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 70,
+      "dang": "Vị trí của điểm và mặt cầu",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(3;0;0)$, $B(0;3;0)$, $C(0;0;3)$. Mặt cầu $(S)$ có một đường tròn lớn là đường tròn ngoại tiếp tam giác $ABC$. Mệnh đề nào đúng?",
+        "opts": [
+          "Điểm $O$ nằm trên $(S)$.",
+          "Điểm $O$ là tâm của $(S)$.",
+          "Điểm $O$ nằm ngoài $(S)$.",
+          "Điểm $O$ nằm trong $(S)$."
+        ],
+        "key": "D",
+        "expl": "Tam giác $ABC$ đều nên tâm $(S)$ là trọng tâm $G(1;1;1)$, bán kính $GA=\\sqrt{6}$. Vì $OG=\\sqrt{3}<\\sqrt{6}$ nên $O$ nằm trong $(S)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/sphere-equation",
+      "no": 71,
+      "dang": "Mặt phẳng cắt mặt cầu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $M(1;-1;2)$ và mặt cầu $(S):x^2+y^2+z^2=9$. Mặt phẳng qua $M$ cắt $(S)$ theo đường tròn có bán kính nhỏ nhất có phương trình",
+        "opts": [
+          "$x-y+2z=0$",
+          "$x-y+2z-2=0$",
+          "$x-y+2z-6=0$",
+          "$x-y+2z-4=0$"
+        ],
+        "key": "C",
+        "expl": "Bán kính đường tròn $\\sqrt{9-d^2}$ nhỏ nhất khi khoảng cách $d$ từ $O$ đến mặt phẳng lớn nhất. Vì $d\\le OM$, cần mặt phẳng vuông góc với $OM$ tại $M$: $(x-1)-(y+1)+2(z-2)=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/plane-equation",
+      "no": 72,
+      "dang": "Mặt phẳng vuông góc với hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt phẳng đi qua $M(1;-2;5)$ và vuông góc với hai mặt phẳng $x+y-z=0$, $x-2y+3z=4$ có phương trình",
+        "opts": [
+          "$x-4y-3z+6=0$",
+          "$5x+2y-z+4=0$",
+          "$x-4y-3z-6=0$",
+          "$5x+2y-z+14=0$"
+        ],
+        "key": "A",
+        "expl": "Vectơ pháp tuyến $[(1;1;-1),(1;-2;3)]=(1;-4;-3)$. Qua $M$: $(x-1)-4(y+2)-3(z-5)=0$, tức $x-4y-3z+6=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/plane-equation",
+      "no": 73,
+      "dang": "Mặt phẳng qua giao tuyến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mặt phẳng $(\\alpha)$ đi qua giao tuyến của $2x-y-z-1=0$ và $3x-y+z-1=0$, vuông góc với $x-2y-z+1=0$ có phương trình",
+        "opts": [
+          "$7x+y-9z-1=0$",
+          "$7x+y+9z-1=0$",
+          "$7x-y+9z-1=0$",
+          "$7x-y-9z-1=0$"
+        ],
+        "key": "C",
+        "expl": "Hai điểm của giao tuyến: $(0;-1;0)$ và $(-2;-6;1)$; cả hai thoả $7x-y+9z-1=0$. Pháp tuyến $(7;-1;9)$ vuông góc với $(1;-2;-1)$ vì $7+2-9=0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/plane-equation",
+      "no": 74,
+      "dang": "Mặt phẳng tiếp xúc mặt cầu",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $(S):(x-1)^2+(y-2)^2+(z-3)^2=9$ và $\\Delta:\\dfrac{x-6}{-3}=\\dfrac{y-2}{2}=\\dfrac{z-2}{2}$. Một mặt phẳng đi qua $M(4;3;4)$, song song với $\\Delta$ và tiếp xúc với $(S)$ là",
+        "opts": [
+          "$2x-y-2z-10=0$",
+          "$2x+y+2z-19=0$",
+          "$x-2y+2z-1=0$",
+          "$2x+2y+z-16=0$"
+        ],
+        "key": "B",
+        "expl": "$2x+y+2z-19=0$ đi qua $M$ ($8+3+8-19=0$), có pháp tuyến vuông góc với $(-3;2;2)$ và cách tâm $(1;2;3)$ một khoảng $\\dfrac{|2+2+6-19|}{3}=3=R$. Ba phương án còn lại không đi qua $M$. (Mặt phẳng $2x+2y+z-18=0$ cũng thoả đề.)"
+      }
+    },
+    {
+      "pack": "pdl-g12-2",
+      "lesson": "g12/plane-equation",
+      "no": 75,
+      "dang": "Mặt phẳng chứa đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $d:\\dfrac{x-2}{1}=\\dfrac{y-1}{2}=\\dfrac{z}{-1}$. Mặt phẳng $(P)$ chứa $d$, cắt $Ox$, $Oy$ tại $A$, $B$ sao cho $AB\\perp d$ có phương trình",
+        "opts": [
+          "$x+2y+5z-4=0$",
+          "$x+2y-z-4=0$",
+          "$x+2y+5z-5=0$",
+          "$2x-y-3=0$"
+        ],
+        "key": "A",
+        "expl": "$x+2y+5z-4=0$ chứa điểm $(2;1;0)$ của $d$ và có pháp tuyến vuông góc với $(1;2;-1)$, nên chứa $d$. Nó cắt các trục tại $A(4;0;0)$, $B(0;2;0)$, và $\\overrightarrow{AB}=(-4;2;0)$ vuông góc với $(1;2;-1)$. Các phương án khác hoặc không chứa $d$, hoặc cho $AB$ không vuông góc với $d$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/volumes",
+      "no": 1,
+      "dang": "Tỉ số thể tích",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Khối chóp $S.ABC$ có thể tích $V$; $A'$, $B'$, $C'$ lần lượt là trung điểm của $SA$, $SB$, $SC$. Thể tích khối chóp $S.A'B'C'$ là",
+        "opts": [
+          "$\\dfrac{V}{2}$",
+          "$\\dfrac{V}{8}$",
+          "$\\dfrac{V}{16}$",
+          "$\\dfrac{V}{4}$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{V_{S.A'B'C'}}{V_{S.ABC}}=\\dfrac{SA'}{SA}\\cdot\\dfrac{SB'}{SB}\\cdot\\dfrac{SC'}{SC}=\\dfrac{1}{8}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/volumes",
+      "no": 2,
+      "dang": "Tỉ số thể tích",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Khối chóp $S.ABC$ có $G$ là trọng tâm tam giác $ABC$. Tỉ số $\\dfrac{V_{S.ABC}}{V_{S.AGC}}$ bằng",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{3}{2}$",
+          "$3$",
+          "$\\dfrac{2}{3}$"
+        ],
+        "key": "C",
+        "expl": "Hai khối chóp chung đường cao từ $S$, nên tỉ số thể tích bằng tỉ số diện tích đáy. $G$ là trọng tâm nên diện tích tam giác $AGC$ bằng $\\dfrac{1}{3}$ diện tích tam giác $ABC$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/volumes",
+      "no": 3,
+      "dang": "Tỉ số thể tích",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trên các cạnh $SA$, $SB$, $SC$ của khối chóp $S.ABC$ lấy $A'$, $B'$, $C'$ với $SA'=\\dfrac{1}{3}SA$, $SB'=\\dfrac{1}{3}SB$, $SC'=\\dfrac{1}{3}SC$. Tỉ số $\\dfrac{V_{S.A'B'C'}}{V_{S.ABC}}$ là",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{1}{9}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{1}{27}$"
+        ],
+        "key": "D",
+        "expl": "Tích ba tỉ số: $\\dfrac{1}{3}\\cdot\\dfrac{1}{3}\\cdot\\dfrac{1}{3}=\\dfrac{1}{27}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/volumes",
+      "no": 4,
+      "dang": "Tỉ số thể tích",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hình chóp $S.ABC$ có $A'$, $B'$ lần lượt là trung điểm của $SA$, $SB$. Tỉ số $\\dfrac{V_{S.ABC}}{V_{S.A'B'C}}$ là",
+        "opts": [
+          "$4$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{4}$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{V_{S.A'B'C}}{V_{S.ABC}}=\\dfrac{SA'}{SA}\\cdot\\dfrac{SB'}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{4}$, nên tỉ số cần tìm là $4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/volumes",
+      "no": 5,
+      "dang": "Tỉ số thể tích",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Khối chóp $S.ABC$ có thể tích $V$; $M$ là trung điểm $AB$, $N$ thuộc đoạn $AC$ với $AN=2NC$. Gọi $V_1$ là thể tích khối chóp $S.AMN$. Tỉ số $\\dfrac{V_1}{V}$ là",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "Xem hai khối có chung đỉnh $A$: $\\dfrac{V_1}{V}=\\dfrac{AS}{AS}\\cdot\\dfrac{AM}{AB}\\cdot\\dfrac{AN}{AC}=1\\cdot\\dfrac{1}{2}\\cdot\\dfrac{2}{3}=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/volumes",
+      "no": 6,
+      "dang": "Thể tích khối chóp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$; $M$, $N$ là trung điểm của $AB$, $AD$; $H$ là giao điểm của $CN$ và $DM$. Biết $SH\\perp(ABCD)$ và $SH=a\\sqrt{3}$. Thể tích khối chóp $S.CDNM$ là",
+        "opts": [
+          "$\\dfrac{5\\sqrt{3}a^3}{12}$",
+          "$\\dfrac{5\\sqrt{3}a^3}{24}$",
+          "$\\dfrac{\\sqrt{3}a^3}{3}$",
+          "$\\dfrac{5\\sqrt{3}a^3}{8}$"
+        ],
+        "key": "B",
+        "expl": "Diện tích đáy $CDNM$ bằng $a^2-\\dfrac{a^2}{8}-\\dfrac{a^2}{4}=\\dfrac{5a^2}{8}$ (bỏ hai tam giác $AMN$ và $BCM$). $V=\\dfrac{1}{3}\\cdot a\\sqrt{3}\\cdot\\dfrac{5a^2}{8}=\\dfrac{5\\sqrt{3}a^3}{24}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/graphing-functions",
+      "no": 7,
+      "dang": "Điểm có toạ độ nguyên trên đồ thị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trên đồ thị hàm số $y=\\dfrac{-x^2+2x-5}{x-1}$ có bao nhiêu điểm có toạ độ là các số nguyên?",
+        "opts": [
+          "$3$",
+          "$5$",
+          "$4$",
+          "$6$"
+        ],
+        "key": "D",
+        "expl": "$y=-x+1-\\dfrac{4}{x-1}$. Với $x$ nguyên, $y$ nguyên khi $x-1$ là ước của $4$: $x-1\\in\\{\\pm 1;\\pm 2;\\pm 4\\}$, cho $6$ điểm."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/graphing-functions",
+      "no": 8,
+      "dang": "Điểm có toạ độ nguyên trên đồ thị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trên đồ thị hàm số $y=\\dfrac{2x-5}{3x-1}$ có bao nhiêu điểm có toạ độ là các số nguyên?",
+        "opts": [
+          "$0$",
+          "$4$",
+          "$2$",
+          "vô số"
+        ],
+        "key": "C",
+        "expl": "$3y=2-\\dfrac{13}{3x-1}$. Cần $3x-1\\in\\{\\pm 1;\\pm 13\\}$ với $x$ nguyên: chỉ $x=0$ (cho $y=5$) và $x=-4$ (cho $y=1$)."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/graphing-functions",
+      "no": 9,
+      "dang": "Cực trị của hàm chứa dấu giá trị tuyệt đối",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $y=|4x^3-6x^2+1|$ có bao nhiêu điểm cực trị?",
+        "opts": [
+          "$5$",
+          "$1$",
+          "$2$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$f(x)=4x^3-6x^2+1$ có cực đại $f(0)=1>0$ và cực tiểu $f(1)=-1<0$, nên cắt trục hoành tại ba điểm. Đồ thị $|f|$ có $2$ cực trị của $f$ và thêm $3$ điểm cực tiểu tại các nghiệm, tổng cộng $5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/graphing-functions",
+      "no": 10,
+      "dang": "Cực trị của hàm chứa dấu giá trị tuyệt đối",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có đạo hàm $f'(x)=(x+1)^4(x-2)^5(x+3)^3$. Số điểm cực trị của hàm số $f(|x|)$ là",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$5$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "$f'$ đổi dấu tại $x=2$ và $x=-3$, không đổi dấu tại $x=-1$. Với $x>0$, $f(|x|)=f(x)$ có một cực trị tại $x=2$; đồ thị đối xứng qua trục tung cho thêm $x=-2$, và $x=0$ cũng là cực trị. Tổng $3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/graphing-functions",
+      "no": 11,
+      "dang": "Cực trị của hàm chứa dấu giá trị tuyệt đối",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phương trình $ax^3+bx^2+cx+d=0$ ($a\\ne 0$) có đúng hai nghiệm thực. Đồ thị hàm số $y=|ax^3+bx^2+cx+d|$ có bao nhiêu điểm cực trị?",
+        "opts": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$5$"
+        ],
+        "key": "B",
+        "expl": "Hàm bậc ba có đúng hai nghiệm thì một cực trị nằm trên trục hoành (nghiệm kép) và có một nghiệm đơn. Đồ thị $|f|$ có hai cực trị cũ và thêm một cực tiểu tại nghiệm đơn, tổng $3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 12,
+      "dang": "Cực trị của hàm chứa dấu giá trị tuyệt đối",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gọi $S$ là tập các giá trị nguyên của $m$ để đồ thị $y=|x^3-3x^2+m|$ có $5$ điểm cực trị. Tổng các phần tử của $S$ là",
+        "opts": [
+          "$10$",
+          "$3$",
+          "$6$",
+          "$5$"
+        ],
+        "key": "C",
+        "expl": "$g(x)=x^3-3x^2+m$ có cực đại $g(0)=m$, cực tiểu $g(2)=m-4$. Cần $g$ có ba nghiệm phân biệt: $m-4<0<m$, tức $0<m<4$. $S=\\{1;2;3\\}$, tổng $6$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 13,
+      "dang": "Tìm tham số theo điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $y=2x^3+9ax^2+12a^2x+1$ có cực đại, cực tiểu và hoành độ điểm cực tiểu bằng $1$ khi",
+        "opts": [
+          "$a=-1$",
+          "$a=1$",
+          "$a=\\dfrac{1}{2}$",
+          "$a=-\\dfrac{1}{2}$"
+        ],
+        "key": "D",
+        "expl": "$y'=6(x+a)(x+2a)$, hai nghiệm $-a$ và $-2a$ (cần $a\\ne 0$). Hệ số $x^3$ dương nên cực tiểu ở nghiệm lớn hơn. Nếu $a>0$, cực tiểu tại $-a<0$, không thể bằng $1$. Nếu $a<0$, cực tiểu tại $-2a=1$, nên $a=-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 14,
+      "dang": "Cực trị của hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tất cả các điểm cực trị của hàm số $y=\\dfrac{1}{2}\\sin 2x+\\cos x-2017$ là",
+        "opts": [
+          "$x=-\\dfrac{\\pi}{6}+\\dfrac{k2\\pi}{3}$",
+          "$x=\\dfrac{\\pi}{6}+k2\\pi$ và $x=\\dfrac{5\\pi}{6}+k2\\pi$",
+          "$x=-\\dfrac{\\pi}{6}+k2\\pi$ và $x=\\dfrac{7\\pi}{6}+k2\\pi$",
+          "$x=\\dfrac{\\pi}{6}+\\dfrac{k2\\pi}{3}$"
+        ],
+        "key": "B",
+        "expl": "$y'=\\cos 2x-\\sin x=-(2\\sin x-1)(\\sin x+1)$. Thừa số $\\sin x+1\\ge 0$ không làm $y'$ đổi dấu, nên cực trị chỉ tại $\\sin x=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 15,
+      "dang": "Đọc tính đơn điệu từ đạo hàm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có đạo hàm $f'(x)=(x+2)(x-1)^2$. Khẳng định nào đúng?",
+        "opts": [
+          "$f$ đồng biến trên $(-2;+\\infty)$.",
+          "$f$ đạt cực đại tại $x=-2$.",
+          "$f$ đạt cực tiểu tại $x=1$.",
+          "$f$ nghịch biến trên $(-2;1)$."
+        ],
+        "key": "A",
+        "expl": "$f'(x)>0$ với mọi $x>-2$, $x\\ne 1$, nên $f$ đồng biến trên $(-2;+\\infty)$. Tại $x=1$ đạo hàm không đổi dấu; tại $x=-2$ đạo hàm đổi từ âm sang dương, là cực tiểu."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 16,
+      "dang": "Cực trị của hàm mũ",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hoành độ điểm cực đại của hàm số $y=e^{x^3-\\frac{5}{2}x^2+2x-1}$ là",
+        "opts": [
+          "không có cực đại",
+          "$1$",
+          "$\\dfrac{2}{3}$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "$y'=(3x^2-5x+2)e^{(\\ldots)}$, đổi dấu từ dương sang âm tại $x=\\dfrac{2}{3}$ và từ âm sang dương tại $x=1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 17,
+      "dang": "Cực trị của hàm chứa dấu giá trị tuyệt đối",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hàm số $y=x^2-2|x|+2$ có bao nhiêu điểm cực trị?",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$4$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "Với $x\\ge 0$: $y=(x-1)^2+1$, cực tiểu tại $x=1$; đối xứng cho cực tiểu tại $x=-1$; còn $x=0$ là cực đại. Tổng $3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 18,
+      "dang": "Tìm hàm số từ điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $f(x)=ax^4+bx^2+c$ có hai điểm cực trị $A(0;2)$ và $B(2;-14)$. Giá trị $f(1)$ là",
+        "opts": [
+          "$0$",
+          "$-7$",
+          "$-5$",
+          "$-6$"
+        ],
+        "key": "C",
+        "expl": "$f(0)=c=2$; $f'(2)=32a+4b=0$ cho $b=-8a$; $f(2)=16a+4b+2=-16a+2=-14$ cho $a=1$, $b=-8$. Vậy $f(1)=1-8+2=-5$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 19,
+      "dang": "Điều kiện của hai điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)=\\dfrac{1}{3}x^3-(m+1)x^2-(2m-1)x+m+2$ có hai điểm cực trị $x_1$, $x_2$. Giá trị nhỏ nhất của $T=x_1^2+x_2^2-10(x_1+x_2)$ là",
+        "opts": [
+          "$78$",
+          "$-22$",
+          "$1$",
+          "$-18$"
+        ],
+        "key": "B",
+        "expl": "$x_1+x_2=2(m+1)$, $x_1x_2=1-2m$ (cần $m^2+4m>0$). $T=4(m+1)^2-2(1-2m)-20(m+1)=4m^2-8m-18=4(m-1)^2-22$. Với $m=1$, điều kiện $m^2+4m=5>0$ thoả, nên $T$ nhỏ nhất bằng $-22$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 20,
+      "dang": "Điều kiện của hai điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hàm số $y=x^3-3x^2+mx-1$ có hai điểm cực trị $x_1$, $x_2$ với $x_1^2+x_2^2=3$ khi",
+        "opts": [
+          "$m=\\dfrac{3}{2}$",
+          "$m=1$",
+          "$m=-\\dfrac{3}{2}$",
+          "$m=3$"
+        ],
+        "key": "A",
+        "expl": "$y'=3x^2-6x+m$ có hai nghiệm khi $m<3$; $x_1+x_2=2$, $x_1x_2=\\dfrac{m}{3}$. $4-\\dfrac{2m}{3}=3$ cho $m=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 21,
+      "dang": "Điều kiện của hai điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hàm số $y=\\dfrac{1}{3}x^3-x^2-\\dfrac{1}{3}mx$ có hai điểm cực trị $x_1$, $x_2$ với $x_1+x_2+2x_1x_2=0$ khi",
+        "opts": [
+          "$m=3$",
+          "$m=-3$",
+          "$m=\\dfrac{4}{3}$",
+          "$m=2$"
+        ],
+        "key": "A",
+        "expl": "$y'=x^2-2x-\\dfrac{m}{3}$, có hai nghiệm khi $m>-3$; $x_1+x_2=2$, $x_1x_2=-\\dfrac{m}{3}$. $2-\\dfrac{2m}{3}=0$ cho $m=3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 22,
+      "dang": "Vị trí điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm cực tiểu của đồ thị hàm số $y=x^3+x^2+mx-1$ nằm bên phải trục tung khi và chỉ khi",
+        "opts": [
+          "$0<m<\\dfrac{1}{3}$",
+          "$m<0$",
+          "không có $m$ nào",
+          "$m<\\dfrac{1}{3}$"
+        ],
+        "key": "B",
+        "expl": "$y'=3x^2+2x+m$ có hai nghiệm khi $m<\\dfrac{1}{3}$; cực tiểu ở nghiệm lớn $x_2=\\dfrac{-1+\\sqrt{1-3m}}{3}$. $x_2>0$ khi $\\sqrt{1-3m}>1$, tức $m<0$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 23,
+      "dang": "Điều kiện của hai điểm cực trị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đồ thị $y=\\dfrac{2}{3}x^3-mx^2-2(3m^2-1)x+\\dfrac{2}{3}$ có hai điểm cực trị với hoành độ $x_1$, $x_2$ thoả $x_1x_2+2(x_1+x_2)=1$ khi",
+        "opts": [
+          "$m=-\\dfrac{1}{2}$",
+          "$m=0$",
+          "$m=-\\dfrac{2}{3}$",
+          "$m=\\dfrac{2}{3}$"
+        ],
+        "key": "D",
+        "expl": "$y'=2(x^2-mx-3m^2+1)$, có hai nghiệm khi $13m^2-4>0$. $x_1x_2+2(x_1+x_2)=1-3m^2+2m=1$ cho $m=0$ hoặc $m=\\dfrac{2}{3}$; chỉ $m=\\dfrac{2}{3}$ thoả $13m^2>4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 24,
+      "dang": "Khoảng cách từ điểm cực trị đến đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $y=-x^3+3x+2$. Gọi $A$ là điểm cực tiểu của đồ thị và $d$ là đường thẳng qua $M(0;2)$ có hệ số góc $k$. Khoảng cách từ $A$ đến $d$ bằng $1$ khi",
+        "opts": [
+          "$k=-\\dfrac{3}{4}$",
+          "$k=-1$",
+          "$k=\\dfrac{3}{4}$",
+          "$k=1$"
+        ],
+        "key": "C",
+        "expl": "$y'=-3x^2+3$, cực tiểu tại $x=-1$, $A(-1;0)$. $d:kx-y+2=0$, khoảng cách $\\dfrac{|2-k|}{\\sqrt{k^2+1}}=1$ cho $4-4k=1$, $k=\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 25,
+      "dang": "So sánh giá trị nhờ tính đơn điệu",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có $f'(x)=(x^2-1)(x+1)(5-x)$. Mệnh đề nào đúng?",
+        "opts": [
+          "$f(1)<f(4)<f(2)$",
+          "$f(1)<f(2)<f(4)$",
+          "$f(4)<f(2)<f(1)$",
+          "$f(2)<f(1)<f(4)$"
+        ],
+        "key": "B",
+        "expl": "$f'(x)=(x-1)(x+1)^2(5-x)>0$ trên $(1;5)$, nên $f$ đồng biến trên đoạn $[1;4]$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/asymptotes",
+      "no": 26,
+      "dang": "Tiệm cận và diện tích",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai tiệm cận của đồ thị $y=\\dfrac{mx+1}{2m+1-x}$ cùng hai trục toạ độ tạo thành hình chữ nhật có diện tích $3$. Các giá trị của $m$ là",
+        "opts": [
+          "$m=1$; $m=-\\dfrac{3}{2}$",
+          "$m=1$; $m=\\dfrac{3}{2}$",
+          "$m=-1$; $m=3$",
+          "$m=-1$; $m=-\\dfrac{3}{2}$"
+        ],
+        "key": "A",
+        "expl": "Tiệm cận đứng $x=2m+1$, tiệm cận ngang $y=-m$ (hàm không suy biến vì $2m^2+m+1\\ne 0$). Diện tích $|2m+1|\\cdot|m|=3$: $2m^2+m-3=0$ cho $m=1$ hoặc $m=-\\dfrac{3}{2}$; $2m^2+m+3=0$ vô nghiệm."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/asymptotes",
+      "no": 27,
+      "dang": "Giao điểm hai tiệm cận",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Với $m\\ne 0$, giao điểm hai tiệm cận của đồ thị $y=\\dfrac{2mx+1}{x-m}$ luôn thuộc đường thẳng",
+        "opts": [
+          "$2x+y=0$",
+          "$x+2y=0$",
+          "$x-2y=0$",
+          "$y=2x$"
+        ],
+        "key": "D",
+        "expl": "Tiệm cận đứng $x=m$, tiệm cận ngang $y=2m$; giao điểm $(m;2m)$ nằm trên $y=2x$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/asymptotes",
+      "no": 28,
+      "dang": "Tiệm cận và diện tích",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hai tiệm cận của đồ thị $y=\\dfrac{2x+3}{x-1}$ tạo với hai trục toạ độ một hình chữ nhật có diện tích",
+        "opts": [
+          "$1$",
+          "$6$",
+          "$2$",
+          "$3$"
+        ],
+        "key": "C",
+        "expl": "Tiệm cận $x=1$ và $y=2$, hình chữ nhật có hai cạnh $1$ và $2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/max-min-values",
+      "no": 29,
+      "dang": "Giá trị lớn nhất trên đoạn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của $f(x)=\\dfrac{\\cos x}{x}$ trên $\\left[\\dfrac{\\pi}{6};\\dfrac{\\pi}{3}\\right]$ có dạng $\\dfrac{a\\sqrt{b}}{\\pi}$ với $a$, $b$ nguyên dương. Có bao nhiêu cặp $(a;b)$ như vậy?",
+        "opts": [
+          "vô số",
+          "$1$",
+          "$3$",
+          "$2$"
+        ],
+        "key": "D",
+        "expl": "$f'(x)=\\dfrac{-x\\sin x-\\cos x}{x^2}<0$, nên giá trị lớn nhất là $f\\left(\\dfrac{\\pi}{6}\\right)=\\dfrac{3\\sqrt{3}}{\\pi}$. Các cặp với $a\\sqrt{b}=3\\sqrt{3}$, tức $a^2b=27$: $(3;3)$ và $(1;27)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/max-min-values",
+      "no": 30,
+      "dang": "Giá trị lớn nhất trên đoạn",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của $y=xe^{-x}$ trên $[-2;2]$ là",
+        "opts": [
+          "$\\dfrac{1}{e}$",
+          "$\\dfrac{2}{e^2}$",
+          "$-e$",
+          "$0$"
+        ],
+        "key": "A",
+        "expl": "$y'=(1-x)e^{-x}=0$ khi $x=1$. So sánh $y(-2)=-2e^2$, $y(1)=\\dfrac{1}{e}$, $y(2)=\\dfrac{2}{e^2}$: lớn nhất là $\\dfrac{1}{e}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/derivative-real-problems",
+      "no": 31,
+      "dang": "Thiết kế hình trụ tốn ít vật liệu nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một lon hình trụ có thể tích $V$ cho trước. Để diện tích toàn phần nhỏ nhất, bán kính đáy $R$ bằng",
+        "opts": [
+          "$\\sqrt[3]{\\dfrac{V}{\\pi}}$",
+          "$\\sqrt[3]{\\dfrac{V}{2\\pi}}$",
+          "$\\sqrt{\\dfrac{V}{2\\pi}}$",
+          "$\\sqrt{\\dfrac{V}{\\pi}}$"
+        ],
+        "key": "B",
+        "expl": "$h=\\dfrac{V}{\\pi R^2}$, diện tích $S(R)=2\\pi R^2+\\dfrac{2V}{R}$. $S'(R)=4\\pi R-\\dfrac{2V}{R^2}=0$ khi $R^3=\\dfrac{V}{2\\pi}$. (Khi đó $h=2R$.)"
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/sphere-equation",
+      "no": 32,
+      "dang": "Mặt cầu tiếp xúc mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt cầu tâm $I(1;1;0)$ tiếp xúc với $(P):x+y-2z+3=0$ có phương trình",
+        "opts": [
+          "$(x+1)^2+(y+1)^2+z^2=\\dfrac{25}{6}$",
+          "$(x-1)^2+(y-1)^2+z^2=\\dfrac{5}{6}$",
+          "$(x-1)^2+(y-1)^2+z^2=\\dfrac{25}{6}$",
+          "$(x-1)^2+(y-1)^2+z^2=\\dfrac{5}{\\sqrt{6}}$"
+        ],
+        "key": "C",
+        "expl": "Bán kính bằng khoảng cách từ $I$ đến $(P)$: $\\dfrac{|1+1+3|}{\\sqrt{6}}=\\dfrac{5}{\\sqrt{6}}$, bình phương bằng $\\dfrac{25}{6}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/sphere-equation",
+      "no": 33,
+      "dang": "Mặt cầu tiếp xúc mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt phẳng $(\\alpha)$ đi qua $H(1;2;-2)$ và cắt $Ox$, $Oy$, $Oz$ tại $A$, $B$, $C$ sao cho $H$ là trực tâm tam giác $ABC$. Mặt cầu tâm $O$ tiếp xúc với $(\\alpha)$ có phương trình",
+        "opts": [
+          "$x^2+y^2+z^2=9$",
+          "$x^2+y^2+z^2=81$",
+          "$x^2+y^2+z^2=1$",
+          "$x^2+y^2+z^2=25$"
+        ],
+        "key": "A",
+        "expl": "Với tứ diện vuông $OABC$, trực tâm $H$ của tam giác $ABC$ là hình chiếu của $O$ lên $(ABC)$, nên bán kính bằng $OH=\\sqrt{1+4+4}=3$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/antiderivatives",
+      "no": 34,
+      "dang": "Nguyên hàm trên từng khoảng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ xác định trên $\\mathbb{R}\\setminus\\{1\\}$, $f'(x)=\\dfrac{1}{x-1}$, $f(0)=2017$, $f(2)=2018$. Giá trị $f(3)-f(-1)$ là",
+        "opts": [
+          "$\\ln 2$",
+          "$4$",
+          "$1$",
+          "$\\ln 4035$"
+        ],
+        "key": "C",
+        "expl": "Trên mỗi khoảng $f(x)=\\ln|x-1|+C$, với hằng số riêng: $C_1=2017$ khi $x<1$ và $C_2=2018$ khi $x>1$. $f(3)-f(-1)=(\\ln 2+2018)-(\\ln 2+2017)=1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/antiderivatives",
+      "no": 35,
+      "dang": "Nguyên hàm trên từng khoảng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ xác định trên $\\mathbb{R}\\setminus\\{0\\}$, $f'(x)=\\dfrac{1}{x^3+x^5}$, $f(1)=a$ và $f(-2)=b$. Giá trị $f(-1)+f(2)$ là",
+        "opts": [
+          "$-a-b$",
+          "$a+b$",
+          "$a-b$",
+          "$b-a$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{1}{x^3(1+x^2)}=\\dfrac{1}{x^3}-\\dfrac{1}{x}+\\dfrac{x}{x^2+1}$, nên trên mỗi khoảng $f(x)=g(x)+C$ với $g(x)=-\\dfrac{1}{2x^2}-\\ln|x|+\\dfrac{1}{2}\\ln(x^2+1)$ là hàm chẵn. Gọi $C_+$, $C_-$ là hằng số trên $(0;+\\infty)$ và $(-\\infty;0)$: $a=g(1)+C_+$, $b=g(2)+C_-$, còn $f(-1)+f(2)=g(1)+C_-+g(2)+C_+=a+b$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/antiderivatives",
+      "no": 36,
+      "dang": "Bài toán thực tế với nguyên hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số lượng vi khuẩn ngày thứ $t$ là $N(t)$, với $N'(t)=\\dfrac{4000}{1+0{,}5t}$ và ban đầu có $250\\,000$ con. Sau $10$ ngày, số vi khuẩn xấp xỉ là",
+        "opts": [
+          "$253\\,584$ con",
+          "$258\\,959$ con",
+          "$257\\,167$ con",
+          "$264\\,334$ con"
+        ],
+        "key": "D",
+        "expl": "$N(t)=8000\\ln(1+0{,}5t)+C$, với $N(0)=250\\,000$ nên $C=250\\,000$. $N(10)=8000\\ln 6+250\\,000\\approx 264\\,334$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/antiderivatives",
+      "no": 37,
+      "dang": "Tìm tham số của nguyên hàm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $f(x)=\\dfrac{a}{\\pi}+\\cos^2 x$. Giá trị của $a$ để $f(x)$ có một nguyên hàm $F(x)$ với $F(0)=\\dfrac{1}{4}$, $F\\left(\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{4}$ là",
+        "opts": [
+          "$\\pi-1$",
+          "$\\pi-2$",
+          "$\\dfrac{\\pi}{2}-1$",
+          "$\\dfrac{\\pi}{2}-2$"
+        ],
+        "key": "D",
+        "expl": "$F(x)=\\left(\\dfrac{a}{\\pi}+\\dfrac{1}{2}\\right)x+\\dfrac{\\sin 2x}{4}+C$. $F(0)=C=\\dfrac{1}{4}$. $F\\left(\\dfrac{\\pi}{4}\\right)=\\dfrac{a}{4}+\\dfrac{\\pi}{8}+\\dfrac{1}{2}=\\dfrac{\\pi}{4}$, nên $a=\\dfrac{\\pi}{2}-2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/exp-log-equations",
+      "no": 38,
+      "dang": "Phương trình lôgarit chứa tham số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phương trình $\\log_3^2 x-m\\log_3 x+2m-7=0$ có hai nghiệm $x_1$, $x_2$ với $x_1x_2=81$ khi",
+        "opts": [
+          "$m=-4$",
+          "$m=4$",
+          "$m=44$",
+          "$m=81$"
+        ],
+        "key": "B",
+        "expl": "Đặt $t=\\log_3 x$: $t^2-mt+2m-7=0$. $x_1x_2=81$ tức $t_1+t_2=4=m$. Với $m=4$ phương trình $t^2-4t+1=0$ có hai nghiệm."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/exp-log-equations",
+      "no": 39,
+      "dang": "Phương trình lôgarit chứa tham số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gọi $S$ là tập các số nguyên không dương $m$ để $\\log_{\\frac{1}{5}}(x+m)+\\log_5(2-x)=0$ có nghiệm. Tập $S$ có bao nhiêu tập con?",
+        "opts": [
+          "$1$",
+          "$3$",
+          "$4$",
+          "$2$"
+        ],
+        "key": "C",
+        "expl": "Phương trình tương đương $x+m=2-x>0$, cho $x=\\dfrac{2-m}{2}$ và cần $x<2$, tức $m>-2$. Các số nguyên không dương: $m\\in\\{-1;0\\}$, tập có $2^2=4$ tập con."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/exp-log-equations",
+      "no": 40,
+      "dang": "Điều kiện xác định với lôgarit",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $y=\\dfrac{1}{m\\log_3^2 x-4\\log_3 x+m+3}$ xác định trên $(0;+\\infty)$ khi và chỉ khi",
+        "opts": [
+          "$m\\in(-\\infty;-4)\\cup(1;+\\infty)$",
+          "$m\\in[1;+\\infty)$",
+          "$m\\in(-4;1)$",
+          "$m\\in(1;+\\infty)$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=\\log_3 x\\in\\mathbb{R}$; cần $mt^2-4t+m+3\\ne 0$ với mọi $t$. Khi $m=0$ có nghiệm $t=\\dfrac{3}{4}$. Khi $m\\ne 0$: $\\Delta'=4-m(m+3)<0$, tức $m^2+3m-4>0$, $m<-4$ hoặc $m>1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/exp-log-equations",
+      "no": 41,
+      "dang": "Phương trình lôgarit chứa tham số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Phương trình $\\log_3^2 x+\\sqrt{\\log_3^2 x+1}-2m-1=0$ có ít nhất một nghiệm trên $\\left[1;3^{\\sqrt{3}}\\right]$ khi",
+        "opts": [
+          "$-1\\le m\\le 3$",
+          "$0\\le m\\le 3$",
+          "$0\\le m\\le 2$",
+          "$-1\\le m\\le 2$"
+        ],
+        "key": "C",
+        "expl": "Đặt $t=\\sqrt{\\log_3^2 x+1}$, với $x$ trên đoạn đã cho thì $t\\in[1;2]$. Phương trình thành $t^2+t-2=2m$; vế trái đồng biến, chạy từ $0$ đến $4$. Vậy $0\\le m\\le 2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/definite-integrals",
+      "no": 42,
+      "dang": "Tích phân của hàm thoả mãn một đẳng thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $f(x)=4xf(x^2)+2x+1$. Giá trị của $\\displaystyle\\int_0^1 f(x)\\,dx$ là",
+        "opts": [
+          "$-2$",
+          "$2$",
+          "$-6$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "Đổi biến $t=x^2$: $\\displaystyle\\int_0^1 4xf(x^2)\\,dx=2\\int_0^1 f(t)\\,dt=2I$. Lấy tích phân hai vế: $I=2I+1+1$, nên $I=-2$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/antiderivatives",
+      "no": 43,
+      "dang": "Tìm hàm số từ một đẳng thức đạo hàm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục trên $\\mathbb{R}\\setminus\\{0;-1\\}$, $f(1)=-2\\ln 2$ và $x(x+1)f'(x)+f(x)=x^2+x$. Biết $f(2)=a+b\\ln 3$ với $a$, $b$ hữu tỉ. Giá trị $a^2+b^2$ là",
+        "opts": [
+          "$\\dfrac{25}{4}$",
+          "$\\dfrac{13}{4}$",
+          "$\\dfrac{5}{2}$",
+          "$\\dfrac{9}{2}$"
+        ],
+        "key": "D",
+        "expl": "Chia hai vế cho $(x+1)^2$: $\\left[\\dfrac{x}{x+1}f(x)\\right]'=\\dfrac{x}{x+1}$, nên $\\dfrac{x}{x+1}f(x)=x-\\ln|x+1|+C$. Với $x=1$: $-\\ln 2=1-\\ln 2+C$, $C=-1$. Với $x=2$: $\\dfrac{2}{3}f(2)=1-\\ln 3$, $f(2)=\\dfrac{3}{2}-\\dfrac{3}{2}\\ln 3$. Vậy $a^2+b^2=\\dfrac{9}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/definite-integrals",
+      "no": 44,
+      "dang": "Tích phân tách phân thức",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\displaystyle\\int_1^e\\dfrac{(1+2x)\\ln x+3}{1+x\\ln x}\\,dx$ là",
+        "opts": [
+          "$2e-2+\\ln 2$",
+          "$2e-2+\\ln(1+e)$",
+          "$2e+\\ln(1+e)$",
+          "$e-1+\\ln(1+e)$"
+        ],
+        "key": "B",
+        "expl": "Tử số bằng $2(1+x\\ln x)+(1+\\ln x)$, và $1+\\ln x$ là đạo hàm của $1+x\\ln x$. Tích phân bằng $2(e-1)+\\left[\\ln(1+x\\ln x)\\right]_1^e=2e-2+\\ln(1+e)$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/definite-integrals",
+      "no": 45,
+      "dang": "Tích phân hàm lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin x}{2\\sin x+\\cos x}\\,dx=a\\pi+b\\ln 2$ với $a$, $b$ hữu tỉ. Giá trị $a+b$ là",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$\\dfrac{1}{2}$",
+          "$0$"
+        ],
+        "key": "D",
+        "expl": "Viết $\\sin x=\\dfrac{2}{5}(2\\sin x+\\cos x)-\\dfrac{1}{5}(2\\cos x-\\sin x)$. Tích phân bằng $\\dfrac{2}{5}\\cdot\\dfrac{\\pi}{2}-\\dfrac{1}{5}\\left[\\ln|2\\sin x+\\cos x|\\right]_0^{\\frac{\\pi}{2}}=\\dfrac{\\pi}{5}-\\dfrac{\\ln 2}{5}$. Vậy $a=\\dfrac{1}{5}$, $b=-\\dfrac{1}{5}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/definite-integrals",
+      "no": 46,
+      "dang": "Tích phân với phép đổi biến đối xứng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biết $\\displaystyle\\int_0^{\\pi}\\dfrac{x\\sin^{2018}x}{\\sin^{2018}x+\\cos^{2018}x}\\,dx=\\dfrac{\\pi^a}{b}$ với $a$, $b$ nguyên dương. Giá trị $2a+b$ là",
+        "opts": [
+          "$12$",
+          "$6$",
+          "$8$",
+          "$10$"
+        ],
+        "key": "C",
+        "expl": "Đổi $x=\\pi-t$ rồi cộng: $2I=\\pi\\displaystyle\\int_0^{\\pi}\\dfrac{\\sin^{2018}x}{\\sin^{2018}x+\\cos^{2018}x}\\,dx$. Tích phân cuối bằng $\\dfrac{\\pi}{2}$ (trên mỗi nửa đoạn, đổi $x\\to\\dfrac{\\pi}{2}-x$ cho $\\dfrac{\\pi}{4}$). Vậy $I=\\dfrac{\\pi^2}{4}$, $a=2$, $b=4$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/definite-integrals",
+      "no": 47,
+      "dang": "Tích phân đổi biến và từng phần",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có đạo hàm liên tục, $f(1)=1$ và $\\displaystyle\\int_0^1 f(t)\\,dt=\\dfrac{1}{3}$. Giá trị của $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin 2x\\,f'(\\sin x)\\,dx$ là",
+        "opts": [
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{4}{3}$",
+          "$-\\dfrac{2}{3}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "B",
+        "expl": "Đặt $t=\\sin x$: tích phân bằng $\\displaystyle\\int_0^1 2tf'(t)\\,dt=\\left[2tf(t)\\right]_0^1-2\\int_0^1 f(t)\\,dt=2-\\dfrac{2}{3}=\\dfrac{4}{3}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g12/definite-integrals",
+      "no": 48,
+      "dang": "Tích phân đổi biến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số tự nhiên $n$ thoả $\\displaystyle\\int_0^1(x^2-1)^n x\\,dx=-\\dfrac{1}{20}$. Giá trị của $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin^n x\\cos x\\,dx$ là",
+        "opts": [
+          "$\\dfrac{1}{10}$",
+          "$\\dfrac{1}{5}$",
+          "$\\dfrac{1}{15}$",
+          "$\\dfrac{1}{20}$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=x^2-1$: $\\dfrac{1}{2}\\displaystyle\\int_{-1}^{0}t^n\\,dt=\\dfrac{(-1)^n}{2(n+1)}=-\\dfrac{1}{20}$, nên $n$ lẻ và $n+1=10$, $n=9$. Khi đó $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin^9 x\\cos x\\,dx=\\dfrac{1}{10}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/derivative-definition",
+      "no": 49,
+      "dang": "Tiếp tuyến có hệ số góc cho trước",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đường thẳng $x+y=2m$ là tiếp tuyến của đường cong $y=-x^3+2x+4$ khi $m$ bằng",
+        "opts": [
+          "$-3$ hoặc $-1$",
+          "$1$ hoặc $3$",
+          "$-3$ hoặc $1$",
+          "$-1$ hoặc $3$"
+        ],
+        "key": "B",
+        "expl": "Tiếp tuyến có hệ số góc $-1$: $-3x^2+2=-1$, $x=\\pm 1$. Tiếp điểm $(1;5)$ cho $2m=6$; tiếp điểm $(-1;3)$ cho $2m=2$. Vậy $m=3$ hoặc $m=1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/derivative-definition",
+      "no": 50,
+      "dang": "Tiếp tuyến đi qua một điểm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $y=x^3+3mx^2+(m+1)x+1$. Khi $m=m_0$, tiếp tuyến tại điểm có hoành độ $-1$ đi qua $A(1;3)$. Khẳng định nào đúng?",
+        "opts": [
+          "$-2<m_0<-1$",
+          "$-1<m_0<0$",
+          "$0<m_0<1$",
+          "$1<m_0<2$"
+        ],
+        "key": "C",
+        "expl": "$y(-1)=2m-1$, $y'(-1)=4-5m$. Tiếp tuyến $y=(4-5m)(x+1)+2m-1$ qua $A(1;3)$: $3=8-10m+2m-1$, nên $m_0=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/derivative-definition",
+      "no": 51,
+      "dang": "Hệ số góc nhỏ nhất của tiếp tuyến",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đồ thị $(C)$ của $y=ax^3+bx^2+cx+d$ ($a\\ne 0$) có tiếp tuyến với hệ số góc nhỏ nhất khi",
+        "opts": [
+          "$a>0$ và hoành độ tiếp điểm bằng $\\dfrac{b}{3a}$",
+          "$a<0$ và hoành độ tiếp điểm bằng $-\\dfrac{b}{3a}$",
+          "$a<0$ và hoành độ tiếp điểm bằng $\\dfrac{b}{3a}$",
+          "$a>0$ và hoành độ tiếp điểm bằng $-\\dfrac{b}{3a}$"
+        ],
+        "key": "D",
+        "expl": "Hệ số góc $y'=3ax^2+2bx+c$ là tam thức bậc hai; có giá trị nhỏ nhất khi $a>0$, đạt tại $x=-\\dfrac{2b}{2\\cdot 3a}=-\\dfrac{b}{3a}$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/derivative-definition",
+      "no": 52,
+      "dang": "Tiếp tuyến nằm ngang",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đường thẳng $y=m$ tiếp xúc với đồ thị $y=-2x^4+4x^2-1$ tại hai điểm phân biệt. Tung độ tiếp điểm là",
+        "opts": [
+          "$1$",
+          "$3$",
+          "$-1$",
+          "$0$"
+        ],
+        "key": "A",
+        "expl": "Tiếp tuyến nằm ngang tại điểm có $y'=-8x^3+8x=0$: $x=0$ hoặc $x=\\pm 1$. Hai tiếp điểm phân biệt cùng tung độ ứng với $x=\\pm 1$, tung độ $-2+4-1=1$."
+      }
+    },
+    {
+      "pack": "pdl-g12-3",
+      "lesson": "g11/derivative-definition",
+      "no": 53,
+      "dang": "Tiếp tuyến đi qua một điểm",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tiếp tuyến của đồ thị $y=2x^3-3(m+1)x^2+mx+m+1$ tại điểm có hoành độ $-1$ đi qua $A(0;8)$ khi",
+        "opts": [
+          "$m=1$",
+          "$m=3$",
+          "$m=2$",
+          "$m=0$"
+        ],
+        "key": "D",
+        "expl": "$y(-1)=-3m-4$, $y'(-1)=12+7m$. Tiếp tuyến $y=(12+7m)(x+1)-3m-4$ qua $(0;8)$: $8=8+4m$, nên $m=0$."
+      }
     }
   ]
 }
