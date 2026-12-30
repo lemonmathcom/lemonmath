@@ -3527,6 +3527,174 @@
      }
     }
    }
+  },
+  "m3ktxa": {
+   "grade": 10,
+   "title": "Đề kiểm tra Toán 10 · Tập hợp, tổ hợp và xác suất",
+   "href": "/vi/tai-lieu/de-kiem-tra-toan-10-tap-hop-to-hop-xac-suat-m3/",
+   "info": "LemonMath biên soạn từ các dạng toán chọn lọc · 45 phút · 10 điểm.",
+   "parts": [
+    [
+     "I. Trắc nghiệm một lựa chọn (4 điểm)",
+     4
+    ],
+    [
+     "II. Trả lời ngắn (2 điểm)",
+     2
+    ],
+    [
+     "III. Tự luận (4 điểm)",
+     2
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc3": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc4": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "tl1": {
+      "points": "2",
+      "guide": "Nhận ra hai trường hợp (0,5 điểm). Đếm đúng trường hợp thứ nhất (0,5 điểm). Đếm đúng trường hợp thứ hai (0,5 điểm). Cộng và kết luận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     },
+     "tl2": {
+      "points": "2",
+      "guide": "Đếm tổng số nhóm (0,5 điểm). Đếm nhóm cùng khối (0,5 điểm). Đếm nhóm có cả hai khối (0,5 điểm). Tính và rút gọn xác suất (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     }
+    }
+   }
+  },
+  "m3ktxb": {
+   "grade": 11,
+   "title": "Đề kiểm tra Toán 11 · Dãy số và tăng trưởng",
+   "href": "/vi/tai-lieu/de-kiem-tra-toan-11-day-so-va-tang-truong-m3/",
+   "info": "LemonMath biên soạn từ các dạng toán chọn lọc · 45 phút · 10 điểm.",
+   "parts": [
+    [
+     "I. Trắc nghiệm một lựa chọn (4 điểm)",
+     4
+    ],
+    [
+     "II. Trả lời ngắn (2 điểm)",
+     2
+    ],
+    [
+     "III. Tự luận (4 điểm)",
+     2
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc3": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc4": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "tl1": {
+      "points": "2",
+      "guide": "Lập mô hình tăng theo quý (0,5 điểm). Tính diện tích sau mười lăm quý (0,5 điểm). Kiểm tra quý tiếp theo (0,5 điểm). Dùng tính tăng để kết luận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     },
+     "tl2": {
+      "points": "2",
+      "guide": "Tách lượt rơi đầu (0,5 điểm). Xác định cấp số và điều kiện hội tụ (0,5 điểm). Tính tổng chiều đi lên (0,5 điểm). Tính cả chiều xuống và kết luận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     }
+    }
+   }
+  },
+  "m3ktxc": {
+   "grade": 12,
+   "title": "Đề kiểm tra Toán 12 · Xác suất trong kiểm định chất lượng",
+   "href": "/vi/tai-lieu/de-kiem-tra-toan-12-xac-suat-kiem-dinh-chat-luong-m3/",
+   "info": "LemonMath biên soạn từ các dạng toán chọn lọc · 45 phút · 10 điểm.",
+   "parts": [
+    [
+     "I. Trắc nghiệm một lựa chọn (4 điểm)",
+     4
+    ],
+    [
+     "II. Trả lời ngắn (2 điểm)",
+     2
+    ],
+    [
+     "III. Tự luận (4 điểm)",
+     2
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc3": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc4": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "tl1": {
+      "points": "2",
+      "guide": "Tính phần lỗi của xưởng I (0,5 điểm). Tính phần lỗi của xưởng II (0,5 điểm). Tính xác suất lỗi chung (0,5 điểm). Áp dụng Bayes và làm tròn (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     },
+     "tl2": {
+      "points": "2",
+      "guide": "Tính xác suất báo đúng (0,5 điểm). Tính xác suất báo nhầm (0,5 điểm). Tính xác suất có điều kiện (0,5 điểm). Làm tròn và kết luận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -24769,6 +24937,450 @@
    "options": [],
    "answer": "-10",
    "solution": "Tích có hướng của AB và AC là ($1$; $1$; $−2$). Cộng vectơ này vào D để hoành độ bằng $2$, được M($2$; $2$; $−5$). Tích cần tìm là $−10$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Hiệu hai tập hợp",
+   "skill": "Hiệu hai tập hợp",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Lớp có $25$ bạn giỏi Toán, $15$ bạn giỏi Vật lí và $10$ bạn giỏi cả hai môn. Có bao nhiêu bạn giỏi Toán nhưng không giỏi Vật lí?",
+   "options": [
+    "$5$",
+    "$10$",
+    "$15$",
+    "$30$"
+   ],
+   "answer": "C",
+   "solution": "Bỏ nhóm giỏi cả hai khỏi nhóm giỏi Toán được $25$ − $10$ = $15$ bạn.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Cặp điểm có thứ tự",
+   "skill": "Cặp điểm có thứ tự",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Từ chín điểm phân biệt, có bao nhiêu cách chọn một điểm đầu và một điểm cuối khác nhau cho một vectơ?",
+   "options": [
+    "$72$",
+    "$36$",
+    "$81$",
+    "$18$"
+   ],
+   "answer": "A",
+   "solution": "Có $9$ cách chọn điểm đầu và $8$ cách chọn điểm cuối. Tích là $72$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Tứ giác nội tiếp",
+   "skill": "Tứ giác nội tiếp",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên một đường tròn có $15$ điểm phân biệt. Có bao nhiêu tứ giác lồi có bốn đỉnh thuộc các điểm này?",
+   "options": [
+    "$455$",
+    "$1820$",
+    "$2730$",
+    "$1365$"
+   ],
+   "answer": "D",
+   "solution": "Mỗi bộ bốn điểm xác định một tứ giác lồi. Số tổ hợp chập bốn của $15$ là $1365$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Xác suất theo màu",
+   "skill": "Xác suất theo màu",
+   "lesson": "g10/events-classical-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong hộp có $6$ bi xanh, $5$ bi đỏ và $4$ bi vàng. Rút đều ngẫu nhiên một viên. Xác suất rút được bi đỏ hoặc vàng là bao nhiêu?",
+   "options": [
+    "$0{,}4$",
+    "$0{,}6$",
+    "$0{,}5$",
+    "$0{,}9$"
+   ],
+   "answer": "B",
+   "solution": "Có $9$ viên đỏ hoặc vàng trong $15$ viên nên xác suất là $9$ ÷ $15$ = $0{,}6$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tìm số phần tử giao",
+   "skill": "Tìm số phần tử giao",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lớp có $40$ bạn, trong đó $15$ bạn giỏi Văn, $22$ bạn giỏi Toán và $14$ bạn không giỏi môn nào trong hai môn. Có bao nhiêu bạn giỏi cả hai?",
+   "options": [],
+   "answer": "11",
+   "solution": "Có $40$ − $14$ = $26$ bạn giỏi ít nhất một môn. Số bạn giỏi cả hai là $15$ + $22$ − $26$ = $11$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Chỉnh hợp câu hỏi",
+   "skill": "Chỉnh hợp câu hỏi",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ $10$ câu hỏi khác nhau, cô chọn bốn câu không lặp và xếp thứ tự để tạo một bài kiểm tra. Có bao nhiêu bài khác nhau nếu đổi thứ tự cũng tính là bài mới?",
+   "options": [],
+   "answer": "5040",
+   "solution": "Bốn vị trí lần lượt có $10$, $9$, $8$ và $7$ lựa chọn. Nhân lại được $5040$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Tam giác trên hai đường thẳng",
+   "skill": "Tam giác trên hai đường thẳng",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai đường thẳng song song phân biệt lần lượt chứa $5$ và $8$ điểm được đánh dấu. Hỏi có bao nhiêu tam giác có ba đỉnh là các điểm đã đánh dấu? Trình bày cách đếm.",
+   "options": [],
+   "answer": "220",
+   "solution": "Mỗi tam giác phải lấy hai điểm trên một đường và một điểm trên đường kia. Lấy hai điểm trên đường thứ nhất có $10$ × $8$ = $80$ cách. Lấy hai điểm trên đường thứ hai có $28$ × $5$ = $140$ cách. Hai trường hợp rời nhau nên có $220$ tam giác.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxa",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Đội tình nguyện",
+   "skill": "Đội tình nguyện",
+   "lesson": "g10/probability-practice",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đội tình nguyện có $9$ bạn lớp mười và $7$ bạn lớp mười một. Chọn đều ngẫu nhiên ba bạn. Tính xác suất nhóm được chọn có cả hai khối. Viết kết quả dưới dạng phân số tối giản và giải thích.",
+   "options": [],
+   "answer": "63/80",
+   "solution": "Có $560$ nhóm ba bạn. Nhóm cùng khối có $84$ cách chọn từ khối mười và $35$ cách từ khối mười một. Còn $560$ − $84$ − $35$ = $441$ nhóm có cả hai khối. Xác suất là $441$/$560$ = $63$/$80$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Giảm đều theo năm",
+   "skill": "Giảm đều theo năm",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một máy tính có giá ban đầu $24$ triệu đồng. Sau mỗi năm giá trị giảm $3$ triệu đồng. Sau sáu năm máy còn bao nhiêu triệu đồng?",
+   "options": [
+    "$3$",
+    "$6$",
+    "$9$",
+    "$18$"
+   ],
+   "answer": "B",
+   "solution": "Sáu năm giảm $6$ × $3$ = $18$ triệu đồng. Máy còn $24$ − $18$ = $6$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Hệ số giảm",
+   "skill": "Hệ số giảm",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá niêm yết của một sản phẩm giảm $2\\%$ mỗi năm so với năm trước. Dãy giá qua các năm có công bội bằng bao nhiêu?",
+   "options": [
+    "$0{,}02$",
+    "$1{,}02$",
+    "$0{,}8$",
+    "$0{,}98$"
+   ],
+   "answer": "D",
+   "solution": "Mỗi năm còn $100\\%$ − $2\\%$ = $98\\%$ giá cũ. Công bội là $0{,}98$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Thu nhập theo năm",
+   "skill": "Thu nhập theo năm",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Năm đầu một nhân viên nhận $35000$ đơn vị tiền. Mỗi năm sau tăng $1400$ đơn vị so với năm trước. Năm thứ năm người đó nhận bao nhiêu đơn vị?",
+   "options": [
+    "$40600$",
+    "$42000$",
+    "$39200$",
+    "$36400$"
+   ],
+   "answer": "A",
+   "solution": "Đến năm thứ năm có bốn lần tăng nên thu nhập là $35000$ + $4$ × $1400$ = $40600$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Tăng trưởng hằng năm",
+   "skill": "Tăng trưởng hằng năm",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một kho lưu trữ có $120$ GB dữ liệu. Dung lượng tăng $6\\%$ mỗi năm. Sau hai năm, dung lượng theo GB là bao nhiêu?",
+   "options": [
+    "$134{,}4$",
+    "$127{,}2$",
+    "$134{,}832$",
+    "$135$"
+   ],
+   "answer": "C",
+   "solution": "Nhân liên tiếp với hệ số tăng được $120$ × $1{,}06$ × $1{,}06$ = $134{,}832$ GB.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Ngưỡng tăng tuyến tính",
+   "skill": "Ngưỡng tăng tuyến tính",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Năm đầu một xưởng làm $170$ sản phẩm. Mỗi năm tiếp theo làm thêm $15$ sản phẩm so với năm trước cho đến khi đạt $320$ sản phẩm mỗi năm. Năm thứ mấy xưởng đạt mức này lần đầu?",
+   "options": [],
+   "answer": "11",
+   "solution": "Cần ($320$ − $170$) ÷ $15$ = $10$ lần tăng. Tính cả năm đầu, đó là năm thứ $11$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tổng theo quý",
+   "skill": "Tổng theo quý",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một nhóm thu gom $4{,}5$ tấn giấy trong quý đầu. Mỗi quý sau thu thêm $0{,}3$ tấn so với quý trước. Trong ba năm nhóm thu được tất cả bao nhiêu tấn?",
+   "options": [],
+   "answer": "73,8",
+   "solution": "Có $12$ quý. Quý cuối thu $4{,}5$ + $11$ × $0{,}3$ = $7{,}8$ tấn. Tổng là $6$ × ($4{,}5$ + $7{,}8$) = $73{,}8$ tấn.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Tìm thời điểm vượt ngưỡng",
+   "skill": "Tìm thời điểm vượt ngưỡng",
+   "lesson": "g11/exp-log-equations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vùng cây xanh ban đầu rộng $27$ ha, mỗi quý tăng $1{,}85\\%$ so với cuối quý trước. Sau ít nhất bao nhiêu quý diện tích đạt $36$ ha? Chứng minh tính tối thiểu.",
+   "options": [],
+   "answer": "16",
+   "solution": "Mỗi quý nhân diện tích với $1{,}0185$ nên dãy tăng. Sau mười lăm quý, nhân $27$ với lũy thừa bậc mười lăm của $1{,}0185$ được khoảng $35{,}545$ ha. Nhân thêm một lần được khoảng $36{,}203$ ha. Vì vậy cần ít nhất $16$ quý.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxb",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Tổng đường đi của bóng",
+   "skill": "Tổng đường đi của bóng",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thả một quả bóng từ độ cao $12$ m. Sau mỗi lần chạm đất, bóng nảy lên tới hai phần ba độ cao của lượt rơi vừa qua. Tính tổng quãng đường theo mét trong mô hình vô hạn. Giải thích vì sao tổng hữu hạn.",
+   "options": [],
+   "answer": "60",
+   "solution": "Lượt rơi đầu dài $12$ m. Độ cao nảy lên tạo cấp số nhân bắt đầu từ $8$ m với công bội $2$/$3$ nhỏ hơn một nên tổng hội tụ. Tổng chiều cao nảy lên là $8$ ÷ ($1$ − $2$/$3$) = $24$ m. Tính cả chiều xuống được $12$ + $2$ × $24$ = $60$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Độc lập và điều kiện",
+   "skill": "Độc lập và điều kiện",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai động cơ hoạt động độc lập. Xác suất chạy tốt của động cơ thứ nhất và thứ hai lần lượt là $0{,}8$ và $0{,}7$. Biết động cơ thứ hai hỏng, xác suất động cơ thứ nhất chạy tốt bằng bao nhiêu?",
+   "options": [
+    "$0{,}56$",
+    "$0{,}24$",
+    "$0{,}7$",
+    "$0{,}8$"
+   ],
+   "answer": "D",
+   "solution": "Do độc lập, thông tin về động cơ thứ hai không làm thay đổi xác suất $0{,}8$ của động cơ thứ nhất.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Hai động cơ còn lại",
+   "skill": "Hai động cơ còn lại",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ba động cơ hoạt động độc lập với xác suất chạy tốt lần lượt là $70\\%$, $80\\%$ và $85\\%$. Biết động cơ đầu hỏng, xác suất hai động cơ còn lại đều chạy tốt là bao nhiêu?",
+   "options": [
+    "$0{,}12$",
+    "$0{,}68$",
+    "$0{,}97$",
+    "$0{,}476$"
+   ],
+   "answer": "B",
+   "solution": "Hai động cơ sau vẫn độc lập với nhau và với động cơ đầu. Xác suất là $0{,}8$ × $0{,}85$ = $0{,}68$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Giao của hai biến cố",
+   "skill": "Giao của hai biến cố",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trường có $52\\%$ học sinh nữ. Trong số học sinh nữ có $18\\%$ tham gia câu lạc bộ nghệ thuật. Chọn đều ngẫu nhiên một học sinh toàn trường. Xác suất chọn được bạn nữ thuộc câu lạc bộ là bao nhiêu?",
+   "options": [
+    "$0{,}0936$",
+    "$0{,}18$",
+    "$0{,}34$",
+    "$0{,}70$"
+   ],
+   "answer": "A",
+   "solution": "Nhân tỉ lệ nữ với tỉ lệ tham gia trong nhóm nữ được $0{,}52$ × $0{,}18$ = $0{,}0936$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Hệ thống mắc nối tiếp",
+   "skill": "Hệ thống mắc nối tiếp",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai linh kiện hỏng độc lập với xác suất $0{,}02$ và $0{,}03$. Mạch chỉ hoạt động khi cả hai đều tốt. Biết linh kiện thứ nhất tốt, xác suất mạch hỏng là bao nhiêu?",
+   "options": [
+    "$0{,}02$",
+    "$0{,}05$",
+    "$0{,}03$",
+    "$0{,}06$"
+   ],
+   "answer": "C",
+   "solution": "Khi linh kiện đầu tốt, mạch hỏng đúng khi linh kiện sau hỏng. Do độc lập, xác suất là $0{,}03$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tỉ lệ lỗi chung",
+   "skill": "Tỉ lệ lỗi chung",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai máy làm lần lượt $35\\%$ và $65\\%$ sản lượng. Tỉ lệ lỗi tương ứng là $0{,}3\\%$ và $0{,}7\\%$. Chọn đều ngẫu nhiên một sản phẩm. Xác suất sản phẩm lỗi bằng bao nhiêu phần trăm? Chỉ ghi số trước dấu phần trăm.",
+   "options": [],
+   "answer": "0,56",
+   "solution": "Theo xác suất toàn phần, tỉ lệ phần trăm là $0{,}35$ × $0{,}3$ + $0{,}65$ × $0{,}7$ = $0{,}56$. Tỉ lệ lỗi là $0{,}56\\%$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Hàng còn lại sau kiểm tra",
+   "skill": "Hàng còn lại sau kiểm tra",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một lô có $14$ sản phẩm gồm hai sản phẩm lỗi. Lấy lần lượt hai sản phẩm ngẫu nhiên không hoàn lại. Biết sản phẩm đầu đạt chuẩn, tính xác suất sản phẩm sau lỗi, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,15",
+   "solution": "Còn hai sản phẩm lỗi trong $13$ sản phẩm. Chia $2$ cho $13$ rồi làm tròn được $0{,}15$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Truy nguồn sản phẩm",
+   "skill": "Truy nguồn sản phẩm",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xưởng I làm $65\\%$ sản lượng, xưởng II làm phần còn lại. Tỉ lệ đạt chuẩn lần lượt là $90\\%$ và $85\\%$. Chọn đều ngẫu nhiên một sản phẩm. Biết sản phẩm không đạt chuẩn, tính xác suất nó đến từ xưởng II. Làm tròn đến hai chữ số thập phân và giải thích.",
+   "options": [],
+   "answer": "0,45",
+   "solution": "Xưởng II làm $35\\%$ sản lượng. Xác suất lỗi từ xưởng I là $0{,}65$ × $0{,}10$ = $0{,}065$. Xác suất lỗi từ xưởng II là $0{,}35$ × $0{,}15$ = $0{,}0525$. Tổng xác suất lỗi là $0{,}1175$. Chia $0{,}0525$ cho $0{,}1175$ rồi làm tròn được $0{,}45$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktxc",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Kiểm tra cảnh báo",
+   "skill": "Kiểm tra cảnh báo",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một kho, $2\\%$ kiện hàng bị móp. Máy báo động với $95\\%$ kiện móp và $3\\%$ kiện nguyên vẹn. Một kiện chọn đều ngẫu nhiên làm máy báo động. Có thể kết luận xác suất kiện đó bị móp lớn hơn một nửa không? Tính xác suất đến hai chữ số thập phân và giải thích.",
+   "options": [],
+   "answer": "0,39",
+   "solution": "Xác suất báo đúng là $0{,}02$ × $0{,}95$ = $0{,}019$. Xác suất báo nhầm là $0{,}98$ × $0{,}03$ = $0{,}0294$. Tổng xác suất báo động là $0{,}0484$. Chia $0{,}019$ cho $0{,}0484$ được khoảng $0{,}39$. Kết quả nhỏ hơn một nửa nên không thể kết luận như vậy.",
    "variant": false
   }
  ]
