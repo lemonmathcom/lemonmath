@@ -74,6 +74,31 @@
       "grade": 11,
       "title": "LemonMath · Toán 11 · Đề 3645",
       "href": "/assets/luyen-de-moi/bo-32e3a1e5d60e86c4-5.html"
+    },
+    "rswwca": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 8101",
+      "href": "/assets/luyen-de-moi/bo-04b2566e161435eb-1.html"
+    },
+    "rz7br4": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 8102",
+      "href": "/assets/luyen-de-moi/bo-04b2566e161435eb-2.html"
+    },
+    "rekppn": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 8103",
+      "href": "/assets/luyen-de-moi/bo-04b2566e161435eb-3.html"
+    },
+    "rtffym": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 8104",
+      "href": "/assets/luyen-de-moi/bo-04b2566e161435eb-4.html"
+    },
+    "rphrek": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 8105",
+      "href": "/assets/luyen-de-moi/bo-04b2566e161435eb-5.html"
     }
   },
   "questions": [
@@ -5596,6 +5621,2226 @@
       "options": [],
       "answer": "29,9",
       "solution": "Lần rơi đầu tiên, bóng đi được $12{,}8$ m. Sau lần chạm sàn thứ $k$, bóng nảy lên độ cao $12{,}8\\left(\\dfrac25\\right)^k$ m rồi rơi xuống một quãng đường bằng độ cao đó. Do vậy $S_n=12{,}8+2\\cdot12{,}8\\sum_{k=1}^{n-1}\\left(\\dfrac25\\right)^k$. Vì $\\left|\\dfrac25\\right|\\lt1$ nên $\\sum_{k=1}^{\\infty}\\left(\\dfrac25\\right)^k=\\dfrac{2/5}{1-2/5}=\\dfrac23$. Suy ra $\\lim_{n\\to+\\infty}S_n=12{,}8+25{,}6\\cdot\\dfrac23=29{,}8666\\ldots$ m. Làm tròn đến hàng phần mười được $29{,}9$ m."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q1",
+      "title": "Tiệm cận đứng",
+      "skill": "Tiệm cận đứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của hàm số nào dưới đây có tiệm cận đứng?",
+      "options": [
+        "$y=\\frac{x^2-9}{x-3}$",
+        "$y=\\frac{2x+1}{x-3}$",
+        "$y=\\sqrt{x^2-9}$",
+        "$y=\\frac{3x}{x^2+9}$"
+      ],
+      "answer": "B",
+      "solution": "Với $y=\\frac{2x+1}{x-3}$: khi $x\\to 3^+$, tử số dần tới $7$ và mẫu số dần tới $0^+$ nên $y\\to+\\infty$. Vậy $x=3$ là tiệm cận đứng. Hàm $y=\\frac{x^2-9}{x-3}$ rút gọn thành $y=x+3$ với $x\\ne 3$ nên không có tiệm cận đứng. Hàm $y=\\sqrt{x^2-9}$ có giới hạn hữu hạn tại mọi điểm hữu hạn thuộc biên tập xác định. Hàm $y=\\frac{3x}{x^2+9}$ liên tục trên $\\mathbb{R}$. Chọn B."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q2",
+      "title": "Thể tích lăng trụ",
+      "skill": "Thể tích lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khối lăng trụ có diện tích đáy $B=5a^2$ và chiều cao $h=3a$. Tính thể tích của khối lăng trụ đó.",
+      "options": [
+        "$5a^3$",
+        "$8a^3$",
+        "$45a^3$",
+        "$15a^3$"
+      ],
+      "answer": "D",
+      "solution": "Thể tích khối lăng trụ là $V=B\\cdot h$. Suy ra $V=5a^2\\cdot 3a=15a^3$. Chọn D."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q3",
+      "title": "Vectơ trong hình hộp",
+      "skill": "Vectơ trong hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình hộp $MNPQ.M'N'P'Q'$ có các cạnh bên $MM'$, $NN'$, $PP'$, $QQ'$. Tổng $\\overrightarrow{NM}+\\overrightarrow{NP}+\\overrightarrow{NN'}$ bằng vectơ nào sau đây?",
+      "options": [
+        "$\\overrightarrow{NQ'}$",
+        "$\\overrightarrow{NQ}$",
+        "$\\overrightarrow{Q'N}$",
+        "$\\overrightarrow{N'Q}$"
+      ],
+      "answer": "A",
+      "solution": "Đáy $MNPQ$ là hình bình hành nên $\\overrightarrow{NM}+\\overrightarrow{NP}=\\overrightarrow{NQ}$. Mặt khác $\\overrightarrow{NN'}=\\overrightarrow{QQ'}$. Do đó tổng đã cho bằng $\\overrightarrow{NQ}+\\overrightarrow{QQ'}=\\overrightarrow{NQ'}$. Chọn A."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q4",
+      "title": "Cực trị hàm số",
+      "skill": "Cực trị hàm số",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=x^4-6x^2+12$ có giá trị cực tiểu bằng",
+      "options": [
+        "$12$",
+        "$0$",
+        "$3$",
+        "$-3$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $y'=4x^3-12x=4x(x^2-3)$. Các nghiệm của $y'=0$ là $x=0$ và $x=\\pm\\sqrt{3}$. Đạo hàm đổi dấu từ âm sang dương khi qua $x=\\pm\\sqrt{3}$ nên hàm số đạt cực tiểu tại hai điểm này. Giá trị cực tiểu là $9-18+12=3$. Chọn C."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q5",
+      "title": "Ứng dụng đạo hàm",
+      "skill": "Ứng dụng đạo hàm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $f(x)$ liên tục trên đoạn $[-3;3]$. Hàm số đồng biến trên mỗi khoảng $(-3;-1)$, $(2;3)$ và nghịch biến trên khoảng $(-1;2)$. Biết $f(-3)=-4$, $f(-1)=5$, $f(2)=-3$, $f(3)=3$. Gọi $m$, $M$ lần lượt là giá trị nhỏ nhất và giá trị lớn nhất của hàm số trên $[-3;3]$. Giá trị của $3m-2M$ bằng",
+      "options": [
+        "$-19$",
+        "$-18$",
+        "$-23$",
+        "$-22$"
+      ],
+      "answer": "D",
+      "solution": "Từ tính đơn điệu, giá trị lớn nhất và nhỏ nhất chỉ đạt tại các điểm $-3$, $-1$, $2$, $3$. So sánh các giá trị $-4$, $5$, $-3$, $3$ được $m=-4$ và $M=5$. Vậy $3m-2M=-12-10=-22$. Chọn D."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q6",
+      "title": "Hình lăng trụ",
+      "skill": "Hình lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình lăng trụ tam giác $DEF.D'E'F'$ có các cạnh bên $DD'$, $EE'$, $FF'$. Đẳng thức nào sau đây đúng?",
+      "options": [
+        "$\\overrightarrow{E'D'}-\\overrightarrow{E'F'}=\\overrightarrow{D'F'}$",
+        "$\\overrightarrow{ED}+\\overrightarrow{DD'}-\\overrightarrow{EF}=\\overrightarrow{FD'}$",
+        "$\\overrightarrow{EF'}-\\overrightarrow{ED}=\\overrightarrow{F'D}$",
+        "$\\overrightarrow{ED}+\\overrightarrow{EE'}=\\overrightarrow{EF'}$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $\\overrightarrow{ED}+\\overrightarrow{DD'}=\\overrightarrow{ED'}$ và $\\overrightarrow{ED'}-\\overrightarrow{EF}=\\overrightarrow{FD'}$ nên phương án B đúng. Các phương án còn lại sai vì $\\overrightarrow{E'D'}-\\overrightarrow{E'F'}=\\overrightarrow{F'D'}$, $\\overrightarrow{EF'}-\\overrightarrow{ED}=\\overrightarrow{DF'}$ và $\\overrightarrow{ED}+\\overrightarrow{EE'}=\\overrightarrow{ED'}$. Chọn B."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q7",
+      "title": "Xác suất",
+      "skill": "Xác suất",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Tại cổng một cảng biển, hai máy quét X và Y làm việc độc lập. Với một container có niêm phong bị lỗi, máy X phát hiện lỗi với xác suất $0{,}7$ và máy Y phát hiện lỗi với xác suất $0{,}6$. Container phải kiểm tra thủ công nếu có đúng một máy phát hiện lỗi. Xác suất để một container có niêm phong bị lỗi phải kiểm tra thủ công là",
+      "options": [
+        "$0{,}46$",
+        "$0{,}54$",
+        "$0{,}42$",
+        "$0{,}12$"
+      ],
+      "answer": "A",
+      "solution": "Trường hợp chỉ máy X phát hiện: $0{,}7\\cdot 0{,}4=0{,}28$. Trường hợp chỉ máy Y phát hiện: $0{,}3\\cdot 0{,}6=0{,}18$. Hai trường hợp xung khắc nên xác suất cần tìm là $0{,}28+0{,}18=0{,}46$. Chọn A."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q8",
+      "title": "Quan hệ vuông góc",
+      "skill": "Quan hệ vuông góc",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình chóp $S.MNP$ có đáy $MNP$ là tam giác vuông tại $N$ và $SM\\perp(MNP)$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$MN\\perp(SNP)$",
+        "$MP\\perp(SMN)$",
+        "$NP\\perp(SMN)$",
+        "$NP\\perp(SMP)$"
+      ],
+      "answer": "C",
+      "solution": "Tam giác $MNP$ vuông tại $N$ nên $NP\\perp MN$. Vì $SM\\perp(MNP)$ nên $NP\\perp SM$. Hai đường thẳng $MN$ và $SM$ cắt nhau trong $(SMN)$, suy ra $NP\\perp(SMN)$. Các phương án khác sai: $MN$ không vuông góc với $SN$ vì tam giác $SMN$ vuông tại $M$; $MP$ không vuông góc với $MN$ và $NP$ không vuông góc với $MP$ vì tam giác $MNP$ vuông tại $N$. Chọn C."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q9",
+      "title": "Tiệm cận và tâm đối xứng",
+      "skill": "Tiệm cận và tâm đối xứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của một hàm số có tiệm cận đứng $x=-3$, tiệm cận ngang $y=2$ và cắt trục tung tại điểm có tung độ $-1$. Hàm số đó là hàm số nào sau đây?",
+      "options": [
+        "$y=\\frac{2x+3}{x-3}$",
+        "$y=\\frac{2x+9}{x+3}$",
+        "$y=\\frac{3x-3}{x+3}$",
+        "$y=\\frac{2x-3}{x+3}$"
+      ],
+      "answer": "D",
+      "solution": "Tiệm cận đứng $x=-3$ loại $y=\\frac{2x+3}{x-3}$. Tiệm cận ngang $y=2$ loại $y=\\frac{3x-3}{x+3}$. Tại $x=0$, hàm $y=\\frac{2x+9}{x+3}$ có giá trị $3$ nên bị loại, còn hàm $y=\\frac{2x-3}{x+3}$ có giá trị $-1$, thỏa mãn. Chọn D."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q10",
+      "title": "Thể tích khối chóp",
+      "skill": "Thể tích khối chóp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho khối chóp $S.MNPQ$ có đáy $MNPQ$ là hình vuông cạnh $3a$, cạnh bên $SM$ vuông góc với mặt phẳng đáy và $SM=2a$. Thể tích của khối chóp đó bằng",
+      "options": [
+        "$18a^3$",
+        "$6a^3$",
+        "$2a^3$",
+        "$9a^3$"
+      ],
+      "answer": "B",
+      "solution": "Diện tích đáy là $(3a)^2=9a^2$. Thể tích khối chóp là $V=\\frac{1}{3}\\cdot 9a^2\\cdot 2a=6a^3$. Chọn B."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q11",
+      "title": "Hàm số bậc ba",
+      "skill": "Hàm số bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=ax^3+bx^2+cx+d$ có $\\lim\\limits_{x\\to+\\infty}y=-\\infty$. Hàm số có hai điểm cực trị là $x=-1$ và $x=3$, đồ thị cắt trục tung tại điểm có tung độ $-3$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$a<0,\\ b<0,\\ c>0,\\ d<0$",
+        "$a<0,\\ b>0,\\ c<0,\\ d<0$",
+        "$a<0,\\ b>0,\\ c>0,\\ d<0$",
+        "$a>0,\\ b<0,\\ c<0,\\ d<0$"
+      ],
+      "answer": "C",
+      "solution": "Vì $y\\to-\\infty$ khi $x\\to+\\infty$ nên $a<0$. Đạo hàm $y'=3ax^2+2bx+c$ có hai nghiệm $-1$ và $3$. Tổng hai nghiệm: $-\\frac{2b}{3a}=2$ nên $b=-3a>0$. Tích hai nghiệm: $\\frac{c}{3a}=-3$ nên $c=-9a>0$. Tung độ giao điểm với trục tung cho $d=-3<0$. Chọn C."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q12",
+      "title": "Đạo hàm và cực trị",
+      "skill": "Đạo hàm và cực trị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$. Biết $f'(x)>0$ trên các khoảng $(-\\infty;-3)$ và $(0;3)$; $f'(x)<0$ trên các khoảng $(-3;0)$ và $(3;+\\infty)$. Hàm số đã cho đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "$(0;3)$",
+        "$(-3;0)$",
+        "$(3;+\\infty)$",
+        "$(-\\infty;3)$"
+      ],
+      "answer": "A",
+      "solution": "Vì $f'(x)>0$ với mọi $x\\in(0;3)$ nên hàm số đồng biến trên $(0;3)$. Trên $(-3;0)$ và $(3;+\\infty)$ hàm số nghịch biến. Khoảng $(-\\infty;3)$ chứa $(-3;0)$ nên hàm số không đồng biến trên cả khoảng này. Chọn A."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q13",
+      "title": "Bài toán thực tế",
+      "skill": "Bài toán thực tế",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một bến cảng nhận xếp dỡ container lạnh và container thường. Mỗi container lạnh có chi phí xếp dỡ $700\\,000$ đồng và thu của khách $1\\,000\\,000$ đồng. Mỗi container thường có chi phí $150\\,000$ đồng và thu $200\\,000$ đồng. Mỗi tháng bến luôn xếp dỡ đúng $30$ container lạnh, còn số container thường là $x$ ($x\\in\\mathbb{N}$). Chi phí cố định mỗi tháng là $27\\,000\\,000$ đồng. Gọi $L(x)$ (đồng/container) là tiền lãi trung bình trên mỗi container được xếp dỡ trong tháng, tính chung cả hai loại và đã trừ chi phí cố định. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tổng tiền lãi trong tháng, đã trừ chi phí cố định, là $50\\,000x+9\\,000\\,000$ đồng.",
+        "$L(x)=\\frac{50\\,000x-18\\,000\\,000}{x+30}$.",
+        "Bến có lãi trong tháng khi và chỉ khi xếp dỡ nhiều hơn $360$ container thường.",
+        "Khi $x$ tăng thì $L(x)$ tăng nhưng luôn nhỏ hơn $49\\,000$ đồng."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Lãi từ container lạnh, chưa trừ chi phí cố định, là $30\\cdot 300\\,000=9\\,000\\,000$ đồng; từ container thường là $50\\,000x$ đồng. Trừ chi phí cố định $27\\,000\\,000$ đồng, tổng lãi là $50\\,000x-18\\,000\\,000$ đồng.\nb) Đúng. Tổng số container là $x+30$ nên $L(x)=\\frac{50\\,000x-18\\,000\\,000}{x+30}$.\nc) Đúng. Bến có lãi khi $50\\,000x>18\\,000\\,000$, tức là $x>360$.\nd) Sai. Ta có $L(x)=50\\,000-\\frac{19\\,500\\,000}{x+30}$ nên $L(x)$ tăng theo $x$ và dần tới $50\\,000$. Điều kiện $L(x)\\ge 49\\,000$ tương đương $x+30\\ge 19\\,500$, tức là $x\\ge 19\\,470$. Vậy $L(x)$ không luôn nhỏ hơn $49\\,000$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q14",
+      "title": "Hàm phân thức",
+      "skill": "Hàm phân thức",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax^2+bx+c}{x+d}$ có đồ thị $(C)$. Biết $(C)$ có tiệm cận đứng $x=3$, điểm cực đại $(1;-2)$ và điểm cực tiểu $(5;6)$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Hàm số nghịch biến trên khoảng $(-\\infty;3)$.",
+        "Đồ thị $(C)$ có tiệm cận xiên $y=x-1$.",
+        "$a+b+c+2d=-2$.",
+        "Có đúng $32$ giá trị nguyên của $m\\in[-30;33]$ để đường thẳng $y=mx-1$ cắt $(C)$ tại hai điểm phân biệt thuộc hai nhánh của $(C)$."
+      ],
+      "answer": "FTTT",
+      "solution": "Tiệm cận đứng $x=3$ cho $d=-3$. Viết $y=ax+e+\\frac{f}{x-3}$, khi đó $y'=a-\\frac{f}{(x-3)^2}$. Từ $y'(1)=0$ được $f=4a$. Điều kiện $y(1)=-2$ cho $e-a=-2$; điều kiện $y(5)=6$ cho $7a+e=6$. Suy ra $a=1$, $e=-1$, $f=4$. Vậy $y=x-1+\\frac{4}{x-3}$, hay $y=\\frac{x^2-4x+7}{x-3}$.\na) Sai. Hàm số đồng biến trên $(-\\infty;1)$ và chỉ nghịch biến trên $(1;3)$, $(3;5)$.\nb) Đúng. Vì $\\frac{4}{x-3}\\to 0$ khi $x\\to\\pm\\infty$ nên tiệm cận xiên là $y=x-1$.\nc) Đúng. Với $a=1$, $b=-4$, $c=7$, $d=-3$, tổng bằng $1-4+7-6=-2$.\nd) Đúng. Phương trình hoành độ giao điểm: $x-1+\\frac{4}{x-3}=mx-1$. Đặt $p=1-m$, ta được $px^2-3px+4=0$ với $x\\ne 3$. Đặt vế trái là $g(x)$ thì $g(3)=4$. Hai nghiệm nằm về hai phía của $3$ khi và chỉ khi $p\\cdot g(3)<0$, tức là $p<0$ hay $m>1$. Các số nguyên $m$ từ $2$ đến $33$ gồm $32$ giá trị."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q15",
+      "title": "Vectơ trong không gian",
+      "skill": "Vectơ trong không gian",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $SMNP$ có $SM=3$, $SN=4$, $SP=8$. Biết $\\widehat{MSN}=60^\\circ$, $\\widehat{NSP}=90^\\circ$, $\\widehat{PSM}=120^\\circ$. Gọi $G$ là trọng tâm tam giác $MNP$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Góc giữa hai vectơ $\\overrightarrow{MS}$ và $\\overrightarrow{SP}$ bằng $60^\\circ$.",
+        "$\\overrightarrow{SN}\\cdot\\overrightarrow{SP}=32$.",
+        "$\\overrightarrow{MG}=-\\frac{2}{3}\\overrightarrow{SM}+\\frac{1}{3}\\overrightarrow{SN}+\\frac{1}{3}\\overrightarrow{SP}$.",
+        "$\\left|\\overrightarrow{SM}+\\overrightarrow{SN}-\\overrightarrow{SP}\\right|=5\\sqrt{5}$."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Góc giữa $\\overrightarrow{SM}$ và $\\overrightarrow{SP}$ bằng $120^\\circ$. Vì $\\overrightarrow{MS}=-\\overrightarrow{SM}$ nên góc cần tìm là $180^\\circ-120^\\circ=60^\\circ$.\nb) Sai. Vì $\\widehat{NSP}=90^\\circ$ nên $\\overrightarrow{SN}\\cdot\\overrightarrow{SP}=0$.\nc) Đúng. Ta có $\\overrightarrow{SG}=\\frac{1}{3}(\\overrightarrow{SM}+\\overrightarrow{SN}+\\overrightarrow{SP})$ và $\\overrightarrow{MG}=\\overrightarrow{SG}-\\overrightarrow{SM}$. Suy ra hệ số của $\\overrightarrow{SM}$ là $\\frac{1}{3}-1=-\\frac{2}{3}$, hai hệ số còn lại bằng $\\frac{1}{3}$.\nd) Đúng. Ta có $\\overrightarrow{SM}\\cdot\\overrightarrow{SN}=3\\cdot 4\\cdot\\frac{1}{2}=6$ và $\\overrightarrow{SM}\\cdot\\overrightarrow{SP}=3\\cdot 8\\cdot\\left(-\\frac{1}{2}\\right)=-12$. Tổng bình phương ba độ dài là $9+16+64=89$. Bình phương độ dài cần tính bằng $89+2\\cdot 6-2\\cdot(-12)-2\\cdot 0=125$. Vậy độ dài đó là $\\sqrt{125}=5\\sqrt{5}$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q16",
+      "title": "Hàm số chứa tham số",
+      "skill": "Hàm số chứa tham số",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=x^3-9x^2+mx+3$ với $m$ là tham số. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Khi $m=0$, đồ thị hàm số cắt trục hoành tại $3$ điểm phân biệt.",
+        "Khi $m=0$, điểm cực tiểu của đồ thị hàm số có hoành độ $x=0$.",
+        "Hàm số đồng biến trên khoảng $(3;+\\infty)$ khi và chỉ khi $m\\ge 27$.",
+        "Khi đồ thị hàm số cắt trục $Ox$ tại ba điểm phân biệt có hoành độ lập thành một cấp số cộng, khoảng cách giữa giao điểm có hoành độ nhỏ nhất và giao điểm có hoành độ lớn nhất bằng $\\sqrt{10}$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Khi $m=0$, $y'=3x^2-18x$ có nghiệm $x=0$ và $x=6$. Ta có $y(0)=3>0$ và $y(6)=216-324+3=-105<0$. Hai giá trị cực trị trái dấu nên đồ thị cắt trục hoành tại $3$ điểm phân biệt.\nb) Sai. Đạo hàm $y'=3x(x-6)$ đổi dấu từ âm sang dương khi qua $x=6$ nên điểm cực tiểu có hoành độ $6$; $x=0$ là hoành độ điểm cực đại.\nc) Đúng. Ta có $y'=3x^2-18x+m=3(x-3)^2+m-27$. Trên $(3;+\\infty)$, biểu thức $3(x-3)^2$ nhận mọi giá trị dương. Do đó $y'\\ge 0$ trên khoảng này khi và chỉ khi $m\\ge 27$.\nd) Sai. Tổng ba hoành độ bằng $9$ nên hoành độ ở giữa bằng $3$. Thay $x=3$: $27-81+3m+3=0$, suy ra $m=17$. Khi đó phương trình trở thành $(x-3)(x^2-6x-1)=0$, có các nghiệm $3$ và $3\\pm\\sqrt{10}$. Khoảng cách cần tìm là $2\\sqrt{10}$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q17",
+      "title": "Tối ưu thể tích",
+      "skill": "Tối ưu thể tích",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng cơ khí ở cảng có tấm thép hình vuông cạnh $18$ dm. Người thợ cắt bỏ ở bốn góc bốn hình vuông bằng nhau cạnh $x$ (dm), với $0<x<9$, rồi gập các phần còn lại lên để được một khay dạng hình hộp chữ nhật không nắp, chiều cao $x$ (dm). Tìm $x$ để thể tích của khay lớn nhất.",
+      "options": [],
+      "answer": "3",
+      "solution": "Đáy khay là hình vuông cạnh $18-2x$ nên $V=x(18-2x)^2$ với $0<x<9$. Ta có $V'=(18-2x)^2-4x(18-2x)$, hay $V'=(18-2x)(18-6x)$. Trên $(0;9)$, $V'=0$ khi $x=3$; $V'>0$ trên $(0;3)$ và $V'<0$ trên $(3;9)$. Vậy thể tích lớn nhất khi $x=3$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q18",
+      "title": "Tọa độ không gian",
+      "skill": "Tọa độ không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trên bản đồ một vùng nước cảng biển có hệ trục $Oxy$, mỗi đơn vị trên trục ứng với $10$ m. Một luồng tàu, coi như không có bề rộng, chạy dọc theo parabol $(P)$ có đỉnh $O$, trục đối xứng $Oy$ và đi qua điểm $A(6;12)$. Khu neo đậu là hình tròn tâm $I(8;3)$, bán kính $30$ m. Người ta mở rộng khu neo đậu thành hình tròn mới vẫn có tâm $I$, bán kính lớn nhất có thể nhưng không lấn qua luồng tàu (được phép tiếp xúc). Hỏi bán kính tăng thêm bao nhiêu mét (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "answer": "16",
+      "solution": "Parabol có dạng $y=ax^2$. Thay $A(6;12)$ được $a=\\frac{1}{3}$. Lấy $M\\left(x;\\frac{x^2}{3}\\right)$ thuộc $(P)$. Bán kính lớn nhất bằng giá trị nhỏ nhất của $IM$. Đặt $h(x)=IM^2=(x-8)^2+\\left(\\frac{x^2}{3}-3\\right)^2$. Ta có $h'(x)=\\frac{2}{9}(2x^3-9x-72)$. Phương trình $2x^3-9x-72=0$ có nghiệm thực duy nhất $x_0\\approx 3{,}7537$; $h'$ đổi dấu từ âm sang dương tại đó nên $h$ nhỏ nhất tại $x_0$. Khi đó $IM^2\\approx 20{,}910$ và $IM\\approx 4{,}573$ đơn vị, tức khoảng $45{,}73$ m. Bán kính tăng thêm $45{,}73-30=15{,}73$ m, làm tròn được $16$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q19",
+      "title": "Tổng hợp lực",
+      "skill": "Tổng hợp lực",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một đèn báo hiệu hình tròn ở cầu cảng có khối lượng $3$ kg, bán kính $18$ cm. Đèn được treo song song với mặt phẳng nằm ngang bởi ba sợi dây không dãn, khối lượng không đáng kể, dài bằng nhau, cùng xuất phát từ điểm $O$ và buộc vào ba điểm $D$, $E$, $F$ trên vành đèn sao cho tam giác $DEF$ đều. Khi đèn cân bằng, các lực căng dây và trọng lực thỏa mãn $\\vec{F_1}+\\vec{F_2}+\\vec{F_3}+\\vec{P}=\\vec{0}$. Mỗi sợi dây chịu được lực căng tối đa $12{,}5$ N. Lấy $g=10$ m/s$^2$. Tìm chiều dài tối thiểu (đơn vị cm) của mỗi sợi dây để không dây nào bị đứt.",
+      "options": [],
+      "answer": "30",
+      "solution": "Trọng lượng của đèn là $P=3\\cdot 10=30$ N. Gọi $\\alpha$ là góc giữa mỗi dây và phương thẳng đứng, $T$ là độ lớn lực căng mỗi dây. Do đối xứng, chiếu lên phương thẳng đứng được $3T\\cos\\alpha=30$, nên $T=\\frac{10}{\\cos\\alpha}$. Điều kiện $T\\le 12{,}5$ cho $\\cos\\alpha\\ge 0{,}8$, suy ra $\\sin\\alpha\\le 0{,}6$. Tâm đèn cách mỗi điểm buộc $18$ cm nên chiều dài dây là $\\ell=\\frac{18}{\\sin\\alpha}\\ge\\frac{18}{0{,}6}=30$. Vậy chiều dài tối thiểu là $30$ cm."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q20",
+      "title": "Đồ thị hàm số",
+      "skill": "Đồ thị hàm số",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax+b}{x+c}$ với $a,b,c\\in\\mathbb{R}$. Đồ thị hàm số có tiệm cận đứng $x=3$, tiệm cận ngang $y=-2$ và cắt trục hoành tại điểm có hoành độ $6$. Tính $a+b+c$.",
+      "options": [],
+      "answer": "7",
+      "solution": "Tiệm cận đứng $x=-c=3$ nên $c=-3$. Tiệm cận ngang $y=a$ nên $a=-2$. Đồ thị đi qua $(6;0)$ nên $6a+b=0$, suy ra $b=12$. Vậy $a+b+c=-2+12-3=7$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q21",
+      "title": "Quy tắc đếm",
+      "skill": "Quy tắc đếm",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một dãy bãi ở cảng có $27$ ô xếp container được đánh số từ $1$ đến $27$ theo thứ tự từ trái sang phải. Người ta chọn ngẫu nhiên $3$ ô để đặt container ưu tiên, các ô còn lại để trống. Gọi $\\frac{m}{n}$ (với $m,n\\in\\mathbb{N}^*$, phân số tối giản) là xác suất để giữa hai container ưu tiên liền kề nhau bất kì (theo thứ tự trong dãy) đều không có đúng $4$ ô trống. Tính $n-m$.",
+      "options": [],
+      "answer": "89",
+      "solution": "Số cách chọn là $C_{27}^3=2925$. Gọi ba ô được chọn là $u<v<w$. Có đúng $4$ ô trống giữa hai ô liền kề khi hiệu hai số thứ tự bằng $5$. Trường hợp $v-u=5$: với mỗi $u$ từ $1$ đến $21$, có $22-u$ cách chọn $w$, tổng là $21+20+\\cdots+1=231$. Trường hợp $w-v=5$: do đối xứng cũng có $231$ cách. Cả hai điều kiện xảy ra khi $u+10\\le 27$, có $17$ cách. Số cách không thỏa mãn là $231+231-17=445$. Số cách thỏa mãn là $2925-445=2480$. Xác suất bằng $\\frac{2480}{2925}=\\frac{496}{585}$, là phân số tối giản. Vậy $n-m=585-496=89$."
+    },
+    {
+      "code": "rswwca",
+      "anchor": "q22",
+      "title": "Hình học không gian",
+      "skill": "Hình học không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Mái che một kho hàng rời ở cảng có dạng hình chóp $S.MNPQ$ với đáy là hình vuông cạnh $30$ m, các cạnh bên bằng nhau và dài $27$ m. Tính góc tạo bởi cạnh bên và mặt phẳng đáy (đơn vị độ, làm tròn kết quả đến hàng đơn vị).",
+      "options": [],
+      "answer": "38",
+      "solution": "Gọi $H$ là tâm hình vuông $MNPQ$. Các cạnh bên bằng nhau nên $SH\\perp(MNPQ)$. Góc giữa $SM$ và mặt đáy là $\\widehat{SMH}$. Ta có $MH=\\frac{30\\sqrt{2}}{2}=15\\sqrt{2}$. Do đó $\\cos\\widehat{SMH}=\\frac{15\\sqrt{2}}{27}\\approx 0{,}7857$. Suy ra $\\widehat{SMH}\\approx 38{,}2^\\circ$, làm tròn được $38$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q1",
+      "title": "Tiệm cận đứng",
+      "skill": "Tiệm cận đứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Tìm tiệm cận đứng của đồ thị $y=\\dfrac{x^2-4}{x^2+x-6}$.",
+      "options": [
+        "$x=2$",
+        "$x=-3$",
+        "$x=-2$",
+        "$x=3$"
+      ],
+      "answer": "B",
+      "solution": "Với $x\\ne2,-3$, hàm số bằng $\\dfrac{x+2}{x+3}$. Tại $2$ giới hạn hữu hạn, còn tại $-3$ tử khác không và mẫu bằng không. Vậy tiệm cận đứng là $x=-3$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q2",
+      "title": "Thể tích lăng trụ",
+      "skill": "Thể tích lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một bục trao giải có dạng khối lăng trụ với diện tích đáy $B=5a^2$ và chiều cao $h=4a$. Thể tích của khối lăng trụ đó bằng",
+      "options": [
+        "$\\frac{20a^3}{3}$",
+        "$9a^3$",
+        "$10a^3$",
+        "$20a^3$"
+      ],
+      "answer": "D",
+      "solution": "Thể tích khối lăng trụ là $V=B\\cdot h$. Thay số: $V=5a^2\\cdot 4a=20a^3$. Chọn D."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q3",
+      "title": "Vectơ trong hình hộp",
+      "skill": "Vectơ trong hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Vectơ $\\overrightarrow{AC'}-\\overrightarrow{AB}-\\overrightarrow{AA'}$ bằng vectơ nào?",
+      "options": [
+        "$\\overrightarrow{BD}$",
+        "$\\overrightarrow{DA}$",
+        "$\\overrightarrow{BC}$",
+        "$\\overrightarrow{DC}$"
+      ],
+      "answer": "C",
+      "solution": "Theo quy tắc hình hộp, $\\overrightarrow{AC'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}$. Hiệu cần tìm bằng $\\overrightarrow{AD}=\\overrightarrow{BC}$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q4",
+      "title": "Cực trị hàm số",
+      "skill": "Cực trị hàm số",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=x^4-8x^2+5$ có giá trị cực tiểu bằng",
+      "options": [
+        "$5$",
+        "$-11$",
+        "$-2$",
+        "$-16$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $y'=4x^3-16x=4x(x-2)(x+2)$. Phương trình $y'=0$ có các nghiệm $x=0$, $x=2$, $x=-2$. Đạo hàm đổi dấu từ âm sang dương khi qua $x=-2$ và $x=2$ nên đây là hai điểm cực tiểu. Giá trị cực tiểu là $y(\\pm 2)=16-32+5=-11$. Chọn B."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q5",
+      "title": "Ứng dụng đạo hàm",
+      "skill": "Ứng dụng đạo hàm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $f(x)$ liên tục trên đoạn $[-3;5]$. Hàm số đồng biến trên $(-3;-1)$, nghịch biến trên $(-1;2)$ và đồng biến trên $(2;5)$. Biết $f(-3)=-4$, $f(-1)=6$, $f(2)=-5$, $f(5)=3$. Gọi $m$, $M$ lần lượt là giá trị nhỏ nhất và giá trị lớn nhất của hàm số trên đoạn $[-3;5]$. Giá trị của $3m-2M$ bằng",
+      "options": [
+        "$-24$",
+        "$-21$",
+        "$-27$",
+        "$8$"
+      ],
+      "answer": "C",
+      "solution": "Do hàm số liên tục và đơn điệu trên từng khoảng đã cho, giá trị lớn nhất và nhỏ nhất nằm trong các số $-4$, $6$, $-5$, $3$. Suy ra $m=-5$ và $M=6$. Vậy $3m-2M=-15-12=-27$. Chọn C."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q6",
+      "title": "Hình lăng trụ",
+      "skill": "Hình lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho lăng trụ đứng $ABC.A^\\prime B^\\prime C^\\prime$. Tích vô hướng $\\overrightarrow{AA^\\prime}\\cdot\\overrightarrow{BC}$ bằng",
+      "options": [
+        "$AA^\\prime\\cdot BC$",
+        "$-AA^\\prime\\cdot BC$",
+        "$BC^2$",
+        "$0$"
+      ],
+      "answer": "D",
+      "solution": "Cạnh bên vuông góc với mặt đáy nên góc giữa hai vectơ bằng $90^\\circ$. Tích vô hướng bằng $0$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q7",
+      "title": "Xác suất",
+      "skill": "Xác suất",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Tại vạch đích của cuộc thi chạy có hai camera hoạt động độc lập. Khi một vận động viên về đích, camera thứ nhất ghi được hình với xác suất $0{,}85$, camera thứ hai ghi được hình với xác suất $0{,}95$. Trọng tài phải kiểm tra lại nếu chỉ có đúng một camera ghi được hình. Xác suất để trọng tài phải kiểm tra lại khi một vận động viên về đích là",
+      "options": [
+        "$0{,}185$",
+        "$0{,}815$",
+        "$0{,}8075$",
+        "$0{,}0075$"
+      ],
+      "answer": "A",
+      "solution": "Trường hợp chỉ camera thứ nhất ghi được hình: $0{,}85\\cdot 0{,}05=0{,}0425$. Trường hợp chỉ camera thứ hai ghi được hình: $0{,}15\\cdot 0{,}95=0{,}1425$. Hai trường hợp xung khắc nên xác suất cần tìm là $0{,}0425+0{,}1425=0{,}185$. Chọn A."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q8",
+      "title": "Quan hệ vuông góc",
+      "skill": "Quan hệ vuông góc",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình chóp $S.ABC$ có $SA\\perp(ABC)$, $SA=6$, $AB=8$. Khoảng cách từ $S$ đến đường thẳng $AB$ bằng",
+      "options": [
+        "$8$",
+        "$6$",
+        "$10$",
+        "$14$"
+      ],
+      "answer": "B",
+      "solution": "Vì $SA$ vuông góc với đáy nên $SA\\perp AB$. Chân đường vuông góc từ $S$ xuống $AB$ là $A$, do đó khoảng cách bằng $SA=6$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q9",
+      "title": "Tiệm cận và tâm đối xứng",
+      "skill": "Tiệm cận và tâm đối xứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của một trong bốn hàm số dưới đây có tiệm cận đứng là đường thẳng $x=5$, tiệm cận ngang là đường thẳng $y=2$ và cắt trục tung tại điểm $(0;-1)$. Đó là hàm số nào?",
+      "options": [
+        "$y=\\frac{2x-5}{x+5}$",
+        "$y=\\frac{x+5}{x-5}$",
+        "$y=\\frac{2x+5}{x-5}$",
+        "$y=\\frac{2x-15}{x-5}$"
+      ],
+      "answer": "C",
+      "solution": "Hàm số $y=\\frac{2x+5}{x-5}$ có tiệm cận đứng $x=5$, tiệm cận ngang $y=2$ và $y(0)=\\frac{5}{-5}=-1$, thỏa mãn mọi điều kiện. Hàm $y=\\frac{2x-5}{x+5}$ có tiệm cận đứng $x=-5$; hàm $y=\\frac{x+5}{x-5}$ có tiệm cận ngang $y=1$; hàm $y=\\frac{2x-15}{x-5}$ có $y(0)=3$ nên đều bị loại. Chọn C."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q10",
+      "title": "Thể tích khối chóp",
+      "skill": "Thể tích khối chóp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho khối chóp $S.MNPQ$ có đáy $MNPQ$ là hình vuông cạnh $3a$, cạnh $SM$ vuông góc với mặt phẳng đáy và $SM=5a$. Thể tích của khối chóp đã cho bằng",
+      "options": [
+        "$15a^3$",
+        "$45a^3$",
+        "$5a^3$",
+        "$\\frac{15a^3}{2}$"
+      ],
+      "answer": "A",
+      "solution": "Diện tích đáy là $(3a)^2=9a^2$, chiều cao là $SM=5a$. Thể tích khối chóp là $V=\\frac{1}{3}\\cdot 9a^2\\cdot 5a=15a^3$. Chọn A."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q11",
+      "title": "Hàm số bậc ba",
+      "skill": "Hàm số bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=ax^3+bx^2+cx+d$ với $a\\ne 0$. Biết $y\\to-\\infty$ khi $x\\to+\\infty$, hàm số có hai điểm cực trị là $x=-1$ và $x=5$, đồ thị cắt trục tung tại điểm $(0;-5)$. Mệnh đề nào sau đây đúng?",
+      "options": [
+        "$a\\lt 0,\\ b\\lt 0,\\ c\\gt 0,\\ d\\lt 0$",
+        "$a\\gt 0,\\ b\\lt 0,\\ c\\lt 0,\\ d\\gt 0$",
+        "$a\\lt 0,\\ b\\gt 0,\\ c\\lt 0,\\ d\\lt 0$",
+        "$a\\lt 0,\\ b\\gt 0,\\ c\\gt 0,\\ d\\lt 0$"
+      ],
+      "answer": "D",
+      "solution": "Vì $y\\to-\\infty$ khi $x\\to+\\infty$ nên $a\\lt 0$. Đồ thị cắt trục tung tại $(0;-5)$ nên $d=-5\\lt 0$. Ta có $y'=3ax^2+2bx+c$ có hai nghiệm $-1$ và $5$. Theo định lí Viète: $-\\frac{2b}{3a}=4$ nên $b=-6a\\gt 0$; $\\frac{c}{3a}=-5$ nên $c=-15a\\gt 0$. Chọn D."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q12",
+      "title": "Đạo hàm và cực trị",
+      "skill": "Đạo hàm và cực trị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$. Biết $f'(x)=0$ chỉ tại $x=-5$, $x=0$, $x=5$; $f'(x)\\gt 0$ trên các khoảng $(-\\infty;-5)$ và $(0;5)$; $f'(x)\\lt 0$ trên các khoảng $(-5;0)$ và $(5;+\\infty)$. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(5;+\\infty)$",
+        "$(-4;1)$",
+        "$(1;4)$",
+        "$(-6;2)$"
+      ],
+      "answer": "C",
+      "solution": "Hàm số đồng biến trên $(-\\infty;-5)$ và $(0;5)$. Khoảng $(1;4)$ nằm trong $(0;5)$ nên hàm số đồng biến trên $(1;4)$. Trên $(5;+\\infty)$ hàm số nghịch biến; các khoảng $(-4;1)$ và $(-6;2)$ đều chứa những khoảng con mà $f'(x)\\lt 0$. Chọn C."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q13",
+      "title": "Bài toán thực tế",
+      "skill": "Bài toán thực tế",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một gian hàng trong ngày hội thể thao bán áo thi đấu và cờ cổ vũ. Mỗi chiếc áo có giá vốn $90\\,000$ đồng, bán với giá $140\\,000$ đồng. Mỗi lá cờ có giá vốn $15\\,000$ đồng, bán với giá $25\\,000$ đồng. Gian hàng chắc chắn bán hết $30$ chiếc áo đã được đặt trước và bán thêm được $x$ lá cờ ($x\\in\\mathbb{N}$). Chi phí cố định của gian hàng là $2\\,000\\,000$ đồng. Gọi $L(x)$ (đồng/sản phẩm) là tiền lãi trung bình trên mỗi sản phẩm bán ra, tính chung cả hai loại và đã trừ chi phí cố định. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tổng tiền lãi của gian hàng sau khi trừ chi phí cố định là $10\\,000x+1\\,500\\,000$ đồng.",
+        "$L(x)=\\frac{10\\,000x-500\\,000}{x+30}$.",
+        "Gian hàng có lãi khi và chỉ khi bán được nhiều hơn $50$ lá cờ.",
+        "Khi số lá cờ bán ra tăng lên thì $L(x)$ tăng nhưng luôn nhỏ hơn $10\\,000$ đồng."
+      ],
+      "answer": "FTTT",
+      "solution": "a) Sai. Mỗi áo lãi $50\\,000$ đồng nên $30$ áo lãi $1\\,500\\,000$ đồng; mỗi lá cờ lãi $10\\,000$ đồng. Trừ chi phí cố định $2\\,000\\,000$ đồng, tổng tiền lãi là $10\\,000x-500\\,000$ đồng. b) Đúng. Tổng số sản phẩm bán ra là $x+30$ nên $L(x)=\\frac{10\\,000x-500\\,000}{x+30}$. c) Đúng. Gian hàng có lãi khi và chỉ khi $10\\,000x-500\\,000\\gt 0$, tức là $x\\gt 50$. d) Đúng. Ta có $L(x)=10\\,000-\\frac{800\\,000}{x+30}$. Khi $x\\ge 0$ tăng thì $\\frac{800\\,000}{x+30}$ giảm và luôn dương, do đó $L(x)$ tăng và $L(x)\\lt 10\\,000$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q14",
+      "title": "Hàm phân thức",
+      "skill": "Hàm phân thức",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax^2+bx+c}{x+d}$ với $a,b,c,d$ là các số thực. Biết đồ thị hàm số có tiệm cận đứng $x=5$, điểm cực đại $(3;-4)$ và điểm cực tiểu $(7;4)$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Hàm số nghịch biến trên khoảng $(3;5)$.",
+        "Đồ thị hàm số có tiệm cận xiên là đường thẳng $y=x+5$.",
+        "$a+b+c+2d=10$.",
+        "Có đúng $24$ giá trị nguyên của tham số $m\\in[-10;25]$ để đường thẳng $y=mx+1$ cắt đồ thị hàm số tại hai điểm phân biệt thuộc hai nhánh của đồ thị."
+      ],
+      "answer": "TFTT",
+      "solution": "Tiệm cận đứng $x=5$ cho $d=-5$. Viết $y=ax+e+\\frac{p}{x-5}$ thì $y'=a-\\frac{p}{(x-5)^2}$. Từ $y'(3)=y'(7)=0$ có $p=4a$. Từ $y(3)=-4$, $y(7)=4$ có $a+e=-4$ và $9a+e=4$, suy ra $a=1$, $e=-5$, $p=4$. Vậy $y=x-5+\\frac{4}{x-5}=\\frac{x^2-10x+29}{x-5}$. a) Đúng. Với $x\\in(3;5)$ thì $0\\lt(x-5)^2\\lt 4$ nên $y'=1-\\frac{4}{(x-5)^2}\\lt 0$. b) Sai. Vì $\\frac{4}{x-5}\\to 0$ khi $x\\to\\pm\\infty$ nên tiệm cận xiên là $y=x-5$. c) Đúng. Ta có $a=1$, $b=-10$, $c=29$, $d=-5$ nên $a+b+c+2d=1-10+29-10=10$. d) Đúng. Đặt $t=x-5$, $t\\ne 0$. Phương trình hoành độ giao điểm $t+\\frac{4}{t}=m(t+5)+1$ trở thành $(m-1)t^2+(5m+1)t-4=0$. Hai giao điểm thuộc hai nhánh khi và chỉ khi phương trình có hai nghiệm $t$ trái dấu, tức là $-4(m-1)\\lt 0$, hay $m\\gt 1$. Các giá trị nguyên là $m=2,3,\\ldots,25$, gồm $24$ giá trị."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q15",
+      "title": "Vectơ trong không gian",
+      "skill": "Vectơ trong không gian",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $IMNP$ có $IM=5$, $IN=2$, $IP=4$ và $\\widehat{MIN}=60^\\circ$, $\\widehat{NIP}=90^\\circ$, $\\widehat{PIM}=120^\\circ$. Gọi $G$ là trọng tâm của tam giác $MNP$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Góc giữa hai vectơ $\\overrightarrow{MI}$ và $\\overrightarrow{IP}$ bằng $120^\\circ$.",
+        "$\\overrightarrow{IN}\\cdot\\overrightarrow{IP}=0$.",
+        "$\\overrightarrow{MG}=\\frac{2}{3}\\overrightarrow{IM}+\\frac{1}{3}\\overrightarrow{IN}+\\frac{1}{3}\\overrightarrow{IP}$.",
+        "$\\left|\\overrightarrow{IM}+\\overrightarrow{IN}-\\overrightarrow{IP}\\right|=5\\sqrt{3}$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Góc giữa $\\overrightarrow{IM}$ và $\\overrightarrow{IP}$ bằng $120^\\circ$; vì $\\overrightarrow{MI}=-\\overrightarrow{IM}$ nên góc giữa $\\overrightarrow{MI}$ và $\\overrightarrow{IP}$ bằng $180^\\circ-120^\\circ=60^\\circ$. b) Đúng. $\\overrightarrow{IN}\\cdot\\overrightarrow{IP}=2\\cdot 4\\cdot\\cos 90^\\circ=0$. c) Sai. Ta có $\\overrightarrow{IG}=\\frac{1}{3}\\left(\\overrightarrow{IM}+\\overrightarrow{IN}+\\overrightarrow{IP}\\right)$ và $\\overrightarrow{MG}=\\overrightarrow{IG}-\\overrightarrow{IM}$, nên $\\overrightarrow{MG}=-\\frac{2}{3}\\overrightarrow{IM}+\\frac{1}{3}\\overrightarrow{IN}+\\frac{1}{3}\\overrightarrow{IP}$. Hệ số của $\\overrightarrow{IM}$ phải là $-\\frac{2}{3}$. d) Đúng. Ta có $\\overrightarrow{IM}\\cdot\\overrightarrow{IN}=5\\cdot 2\\cdot\\frac{1}{2}=5$ và $\\overrightarrow{IM}\\cdot\\overrightarrow{IP}=5\\cdot 4\\cdot\\left(-\\frac{1}{2}\\right)=-10$. Bình phương độ dài cần tìm bằng $25+4+16$ $+2\\cdot 5-2\\cdot(-10)-2\\cdot 0=75$. Do đó độ dài bằng $\\sqrt{75}=5\\sqrt{3}$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q16",
+      "title": "Hàm số chứa tham số",
+      "skill": "Hàm số chứa tham số",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=x^3-6x^2+mx+10$, trong đó $m$ là tham số thực. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Khi $m=0$, đồ thị hàm số cắt trục hoành tại $3$ điểm phân biệt.",
+        "Khi $m=0$, điểm cực tiểu của đồ thị hàm số có hoành độ $x=0$.",
+        "Hàm số đồng biến trên khoảng $(5;+\\infty)$ khi và chỉ khi $m\\ge -15$.",
+        "Khi đồ thị hàm số cắt trục hoành tại ba điểm phân biệt có hoành độ lập thành một cấp số cộng, khoảng cách giữa giao điểm có hoành độ nhỏ nhất và giao điểm có hoành độ lớn nhất bằng $3$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Khi $m=0$, $y'=3x^2-12x=3x(x-4)$. Giá trị cực đại $y(0)=10$, giá trị cực tiểu $y(4)=64-96+10=-22$. Hai giá trị này trái dấu nên đồ thị cắt trục hoành tại $3$ điểm phân biệt. b) Sai. Khi qua $x=0$, $y'$ đổi dấu từ dương sang âm nên đó là điểm cực đại; điểm cực tiểu có hoành độ $x=4$. c) Đúng. Ta có $y'=3x^2-12x+m$. Hàm số đồng biến trên $(5;+\\infty)$ khi và chỉ khi $m\\ge -3x^2+12x$ với mọi $x\\gt 5$. Hàm $g(x)=-3x^2+12x$ nghịch biến trên $(5;+\\infty)$ và $g(5)=-15$ nên $g(x)\\lt -15$, có thể gần $-15$ tùy ý. Vậy điều kiện là $m\\ge -15$. d) Sai. Gọi ba hoành độ là $x_1\\lt x_2\\lt x_3$. Theo định lí Viète $x_1+x_2+x_3=6$, kết hợp $x_1+x_3=2x_2$ được $x_2=2$. Thay vào: $8-24+2m+10=0$ nên $m=3$. Khi đó $x^3-6x^2+3x+10=(x-2)(x^2-4x-5)$ có các nghiệm $-1$, $2$, $5$. Khoảng cách cần tìm bằng $5-(-1)=6$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q17",
+      "title": "Tối ưu thể tích",
+      "skill": "Tối ưu thể tích",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Để làm hộp đựng huy chương, ban tổ chức dùng một tấm bìa hình vuông cạnh $30$ cm, cắt bỏ ở bốn góc bốn hình vuông bằng nhau có cạnh $x$ (cm), rồi gấp phần còn lại thành một hộp chữ nhật không nắp có chiều cao $x$. Tìm $x$ (đơn vị: cm) để hộp có thể tích lớn nhất.",
+      "options": [],
+      "answer": "5",
+      "solution": "Đáy hộp là hình vuông cạnh $30-2x$ với $0\\lt x\\lt 15$. Thể tích $V(x)=x(30-2x)^2$. Đạo hàm $V'(x)=(30-2x)^2-4x(30-2x)$, tức là $V'(x)=(30-2x)(30-6x)$. Trên $(0;15)$, $V'(x)=0$ khi $x=5$. Đạo hàm đổi dấu từ dương sang âm qua $x=5$ nên $V$ lớn nhất tại $x=5$, khi đó $V=5\\cdot 20^2=2000$ cm³."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q18",
+      "title": "Tọa độ không gian",
+      "skill": "Tọa độ không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Sơ đồ khu tổ chức ngày hội thể thao được gắn hệ trục tọa độ $Oxy$, mỗi đơn vị trên trục ứng với $10$ m. Đường chạy (coi bề rộng không đáng kể) có dạng parabol $(P)$ đỉnh $O$, trục đối xứng $Oy$ và đi qua điểm $A(10;20)$. Khu khởi động là hình tròn tâm $I(9;3)$, bán kính $15$ m. Ban tổ chức muốn mở rộng khu khởi động thành hình tròn mới vẫn có tâm $I$, bán kính lớn nhất có thể nhưng không lấn qua đường chạy (được phép tiếp xúc). Hỏi bán kính được tăng thêm nhiều nhất bao nhiêu mét (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "answer": "30",
+      "solution": "Parabol có dạng $y=ax^2$, đi qua $A(10;20)$ nên $a=\\frac{1}{5}$. Lấy $M\\left(x;\\frac{x^2}{5}\\right)$ thuộc $(P)$, ta có $IM^2=D(x)=(x-9)^2+\\left(\\frac{x^2}{5}-3\\right)^2$. Đạo hàm $D'(x)=2(x-9)+\\frac{4x}{5}\\left(\\frac{x^2}{5}-3\\right)$, rút gọn được $D'(x)=\\frac{2}{25}(2x^3-5x-225)$. Phân tích $2x^3-5x-225=(x-5)(2x^2+10x+45)$, trong đó $2x^2+10x+45\\gt 0$ với mọi $x$ vì $\\Delta=100-360\\lt 0$. Vậy $D'(x)$ đổi dấu từ âm sang dương tại $x=5$ và $D$ nhỏ nhất bằng $D(5)=16+4=20$. Khoảng cách ngắn nhất từ $I$ đến $(P)$ là $2\\sqrt{5}$ đơn vị, tức là $20\\sqrt{5}\\approx 44{,}72$ m. Bán kính tăng thêm nhiều nhất $44{,}72-15=29{,}72$ m, làm tròn thành $30$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q19",
+      "title": "Tổng hợp lực",
+      "skill": "Tổng hợp lực",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một vòng tròn trang trí đồng chất có khối lượng $3{,}6$ kg và bán kính $25$ cm được treo nằm ngang bởi ba sợi dây không dãn, khối lượng không đáng kể, dài bằng nhau. Ba dây cùng xuất phát từ điểm $O$ và buộc vào ba điểm $A$, $B$, $C$ trên vòng sao cho tam giác $ABC$ đều. Khi vòng cân bằng, các lực căng dây và trọng lực thỏa mãn $\\overrightarrow{F_1}+\\overrightarrow{F_2}+\\overrightarrow{F_3}+\\overrightarrow{P}=\\vec{0}$. Mỗi dây chỉ chịu được lực căng tối đa $13$ N và lấy $g=10$ m/s². Tìm chiều dài tối thiểu của mỗi sợi dây (đơn vị: cm) để không có dây nào bị đứt.",
+      "options": [],
+      "answer": "65",
+      "solution": "Trọng lực có độ lớn $P=3{,}6\\cdot 10=36$ N. Gọi $G$ là tâm vòng, $\\alpha$ là góc giữa mỗi dây và đường thẳng đứng $OG$, $F$ là độ lớn lực căng mỗi dây. Chiếu lên phương thẳng đứng: $3F\\cos\\alpha=36$ nên $F=\\frac{12}{\\cos\\alpha}$. Điều kiện $F\\le 13$ cho $\\cos\\alpha\\ge\\frac{12}{13}$, suy ra $\\sin\\alpha\\le\\frac{5}{13}$. Gọi chiều dài dây là $\\ell$, ta có $\\sin\\alpha=\\frac{25}{\\ell}$. Do đó $\\frac{25}{\\ell}\\le\\frac{5}{13}$, hay $\\ell\\ge 65$. Chiều dài tối thiểu là $65$ cm."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q20",
+      "title": "Đồ thị hàm số",
+      "skill": "Đồ thị hàm số",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax+b}{x+c}$ với $a,b,c$ là các số thực. Biết đồ thị hàm số có tiệm cận đứng $x=5$, tiệm cận ngang $y=-2$ và cắt trục hoành tại điểm có hoành độ bằng $4$. Tính $a+b+c$.",
+      "options": [],
+      "answer": "1",
+      "solution": "Tiệm cận đứng $x=-c=5$ nên $c=-5$. Tiệm cận ngang $y=a=-2$. Đồ thị đi qua $(4;0)$ nên $4a+b=0$, suy ra $b=8$. Hàm số $y=\\frac{-2x+8}{x-5}$ có tử số tại $x=5$ bằng $-2\\ne 0$ nên thỏa mãn. Vậy $a+b+c=-2+8-5=1$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q21",
+      "title": "Quy tắc đếm",
+      "skill": "Quy tắc đếm",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Dọc đường diễu hành của ngày hội thể thao có $20$ cột cờ xếp thành một hàng, đánh số từ $1$ đến $20$ theo thứ tự. Chọn ngẫu nhiên $3$ cột để treo cờ đỏ, các cột còn lại để trống. Gọi $\\frac{m}{n}$ (với $m,n\\in\\mathbb{N}^*$, phân số tối giản) là xác suất để giữa hai cột treo cờ đỏ liên tiếp bất kì (theo thứ tự trong hàng) đều không có đúng $5$ cột trống. Tính $n-m$.",
+      "options": [],
+      "answer": "29",
+      "solution": "Số cách chọn là $C_{20}^3=1140$. Gọi các số được chọn là $u\\lt v\\lt w$. Giữa hai cột liên tiếp có đúng $5$ cột trống khi hiệu hai số bằng $6$. Trường hợp $v-u=6$: với mỗi $u$ từ $1$ đến $13$ có $20-(u+6)=14-u$ cách chọn $w$, tổng cộng $13+12+\\cdots+1=91$ cách. Tương tự, trường hợp $w-v=6$ có $91$ cách. Cả hai cùng xảy ra khi $w=u+12\\le 20$, có $8$ cách. Số cách vi phạm là $91+91-8=174$. Xác suất cần tìm là $\\frac{1140-174}{1140}=\\frac{966}{1140}=\\frac{161}{190}$, đây là phân số tối giản. Vậy $n-m=190-161=29$."
+    },
+    {
+      "code": "rz7br4",
+      "anchor": "q22",
+      "title": "Hình học không gian",
+      "skill": "Hình học không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một lều có dạng hình chóp $S.MNPQ$ với đáy là hình vuông cạnh $10$ m, các cạnh bên đều dài $10$ m. Tính góc giữa $SM$ và mặt phẳng đáy theo đơn vị độ.",
+      "options": [],
+      "answer": "45",
+      "solution": "Gọi $O$ là tâm hình vuông. Vì các cạnh bên bằng nhau nên $SO$ vuông góc với đáy. Ta có $OM=5\\sqrt{2}$ m. Góc cần tìm là $\\widehat{SMO}$, có côsin bằng $\\dfrac{OM}{SM}=\\dfrac{\\sqrt{2}}2$. Vậy góc bằng $45^\\circ$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q1",
+      "title": "Tiệm cận đứng",
+      "skill": "Tiệm cận đứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị hàm số $y=\\dfrac{2x+1}{x^2-16}$ có bao nhiêu tiệm cận đứng?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$3$"
+      ],
+      "answer": "B",
+      "solution": "Mẫu số có hai nghiệm $4$ và $-4$. Tử số khác không tại cả hai nghiệm, nên có hai tiệm cận đứng."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q2",
+      "title": "Thể tích lăng trụ",
+      "skill": "Thể tích lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khối lăng trụ có diện tích đáy $S=7a^2$ và chiều cao $h=5a$. Thể tích khối lăng trụ đó là",
+      "options": [
+        "$12a^3$",
+        "$\\frac{35a^3}{3}$",
+        "$35a^3$",
+        "$70a^3$"
+      ],
+      "answer": "C",
+      "solution": "Thể tích khối lăng trụ là $V=S\\cdot h=7a^2\\cdot 5a=35a^3$. Chọn C."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q3",
+      "title": "Vectơ trong hình hộp",
+      "skill": "Vectơ trong hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình hộp chữ nhật có ba kích thước $2,3,6$. Độ dài vectơ nối hai đỉnh đối diện qua tâm hình hộp là",
+      "options": [
+        "$11$",
+        "$\\sqrt{13}$",
+        "$49$",
+        "$7$"
+      ],
+      "answer": "D",
+      "solution": "Độ dài vectơ bằng độ dài đường chéo không gian, tức $\\sqrt{2^2+3^2+6^2}=7$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q4",
+      "title": "Cực trị hàm số",
+      "skill": "Cực trị hàm số",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=x^4-8x^2+7$ có giá trị cực tiểu bằng",
+      "options": [
+        "$-9$",
+        "$7$",
+        "$0$",
+        "$-2$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $y'=4x^3-16x=4x(x-2)(x+2)$. Đạo hàm đổi dấu từ âm sang dương tại $x=-2$ và $x=2$, nên đây là hai điểm cực tiểu. Giá trị cực tiểu là $y(\\pm 2)=16-32+7=-9$. Chọn A."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q5",
+      "title": "Ứng dụng đạo hàm",
+      "skill": "Ứng dụng đạo hàm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=f(x)$ liên tục trên đoạn $[-3;4]$, đồng biến trên $(-3;-1)$, nghịch biến trên $(-1;2)$ và đồng biến trên $(2;4)$. Biết $f(-3)=-7$, $f(-1)=5$, $f(2)=-4$, $f(4)=3$. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên $[-3;4]$. Giá trị của $3m-2M$ là",
+      "options": [
+        "$-22$",
+        "$-31$",
+        "$-27$",
+        "$-29$"
+      ],
+      "answer": "B",
+      "solution": "Do hàm số liên tục và đơn điệu trên từng khoảng, giá trị lớn nhất và nhỏ nhất đạt tại các điểm $-3$, $-1$, $2$, $4$. So sánh các giá trị $-7$, $5$, $-4$, $3$ được $M=5$ và $m=-7$. Vậy $3m-2M=-21-10=-31$. Chọn B."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q6",
+      "title": "Hình lăng trụ",
+      "skill": "Hình lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho lăng trụ $ABC.A^\\prime B^\\prime C^\\prime$. Gọi $G,G^\\prime$ là trọng tâm hai đáy tương ứng. Vectơ $\\overrightarrow{GG^\\prime}$ bằng",
+      "options": [
+        "$\\overrightarrow{A^\\prime A}$",
+        "$3\\overrightarrow{AA^\\prime}$",
+        "$\\overrightarrow{AA^\\prime}$",
+        "$\\vec{0}$"
+      ],
+      "answer": "C",
+      "solution": "Phép tịnh tiến theo $\\overrightarrow{AA^\\prime}$ biến ba đỉnh đáy dưới thành ba đỉnh tương ứng của đáy trên nên biến $G$ thành $G^\\prime$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q7",
+      "title": "Xác suất",
+      "skill": "Xác suất",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong xưởng sản xuất đồ điện, mỗi ấm điện được kiểm tra bởi hai máy hoạt động độc lập. Với một ấm bị lỗi cách điện, máy thứ nhất phát hiện lỗi với xác suất $0{,}7$ và máy thứ hai phát hiện lỗi với xác suất $0{,}9$. Ấm phải kiểm tra lại nếu chỉ một trong hai máy báo lỗi. Xác suất để một ấm bị lỗi cách điện phải kiểm tra lại là",
+      "options": [
+        "$0{,}34$",
+        "$0{,}63$",
+        "$0{,}66$",
+        "$0{,}03$"
+      ],
+      "answer": "A",
+      "solution": "Có hai trường hợp xung khắc. Chỉ máy thứ nhất báo lỗi: $0{,}7\\cdot 0{,}1=0{,}07$. Chỉ máy thứ hai báo lỗi: $0{,}3\\cdot 0{,}9=0{,}27$. Xác suất cần tìm là $0{,}07+0{,}27=0{,}34$. Chọn A."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q8",
+      "title": "Quan hệ vuông góc",
+      "skill": "Quan hệ vuông góc",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình chóp $S.MNP$ có $SP\\perp(MNP)$ và tam giác $MNP$ vuông tại $P$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$MN\\perp(SMP)$",
+        "$NP\\perp(SMN)$",
+        "$MN\\perp(SNP)$",
+        "$MP\\perp(SNP)$"
+      ],
+      "answer": "D",
+      "solution": "Tam giác $MNP$ vuông tại $P$ nên $MP\\perp NP$. Vì $SP\\perp(MNP)$ nên $MP\\perp SP$. Hai đường thẳng $NP$, $SP$ cắt nhau và nằm trong $(SNP)$, do đó $MP\\perp(SNP)$. Các khẳng định khác sai vì $MN$ không vuông góc với $MP$, $NP$ không vuông góc với $MN$. Chọn D."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q9",
+      "title": "Tiệm cận và tâm đối xứng",
+      "skill": "Tiệm cận và tâm đối xứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của một hàm số có tiệm cận đứng $x=-1$, tiệm cận ngang $y=3$ và cắt trục tung tại điểm $(0;-7)$. Hàm số đó là hàm số nào dưới đây?",
+      "options": [
+        "$y=\\frac{3x+7}{x+1}$",
+        "$y=\\frac{3x-7}{x+1}$",
+        "$y=\\frac{3x-7}{x-1}$",
+        "$y=\\frac{7x-3}{x+1}$"
+      ],
+      "answer": "B",
+      "solution": "Tiệm cận đứng $x=-1$ loại hàm $y=\\frac{3x-7}{x-1}$. Tiệm cận ngang $y=3$ loại hàm $y=\\frac{7x-3}{x+1}$. Tại $x=0$, hàm $y=\\frac{3x+7}{x+1}$ nhận giá trị $7$ nên bị loại, còn hàm $y=\\frac{3x-7}{x+1}$ nhận giá trị $-7$, thỏa mãn. Chọn B."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q10",
+      "title": "Thể tích khối chóp",
+      "skill": "Thể tích khối chóp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Khối chóp $S.EFGH$ có đáy $EFGH$ là hình vuông cạnh $3a$, cạnh bên $SE$ vuông góc với mặt phẳng đáy và $SE=7a$. Thể tích khối chóp đã cho bằng",
+      "options": [
+        "$21a^3$",
+        "$63a^3$",
+        "$7a^3$",
+        "$42a^3$"
+      ],
+      "answer": "A",
+      "solution": "Diện tích đáy là $(3a)^2=9a^2$, chiều cao là $SE=7a$. Thể tích khối chóp là $V=\\frac{1}{3}\\cdot 9a^2\\cdot 7a=21a^3$. Chọn A."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q11",
+      "title": "Hàm số bậc ba",
+      "skill": "Hàm số bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ có $y\\to-\\infty$ khi $x\\to+\\infty$. Hàm số có hai điểm cực trị là $x=-1$ và $x=7$, đồ thị cắt trục tung tại điểm $(0;-2)$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$a<0,\\ b<0,\\ c>0,\\ d<0$",
+        "$a<0,\\ b>0,\\ c<0,\\ d<0$",
+        "$a<0,\\ b>0,\\ c>0,\\ d<0$",
+        "$a>0,\\ b<0,\\ c<0,\\ d<0$"
+      ],
+      "answer": "C",
+      "solution": "Vì $y\\to-\\infty$ khi $x\\to+\\infty$ nên $a<0$. Đồ thị cắt trục tung tại $(0;-2)$ nên $d=-2<0$. Phương trình $3ax^2+2bx+c=0$ có hai nghiệm $-1$ và $7$. Tổng hai nghiệm: $-\\frac{2b}{3a}=6$ nên $b=-9a>0$. Tích hai nghiệm: $\\frac{c}{3a}=-7$ nên $c=-21a>0$. Chọn C."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q12",
+      "title": "Đạo hàm và cực trị",
+      "skill": "Đạo hàm và cực trị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$. Biết $f'(x)>0$ trên các khoảng $(-\\infty;-7)$ và $(0;7)$; $f'(x)<0$ trên các khoảng $(-7;0)$ và $(7;+\\infty)$. Hàm số đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(-7;0)$",
+        "$(7;+\\infty)$",
+        "$(-\\infty;0)$",
+        "$(0;7)$"
+      ],
+      "answer": "D",
+      "solution": "Trên $(0;7)$ có $f'(x)>0$ nên hàm số đồng biến. Trên $(-7;0)$ và $(7;+\\infty)$ hàm số nghịch biến. Khoảng $(-\\infty;0)$ chứa $(-7;0)$ là khoảng hàm số nghịch biến nên không thỏa mãn. Chọn D."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q13",
+      "title": "Bài toán thực tế",
+      "skill": "Bài toán thực tế",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng sản xuất đồ điện làm quạt bàn và ổ cắm. Mỗi quạt có chi phí sản xuất $350\\,000$ đồng, giá bán $500\\,000$ đồng. Mỗi ổ cắm có chi phí sản xuất $63\\,000$ đồng, giá bán $98\\,000$ đồng. Hằng tháng xưởng làm và bán hết $40$ quạt, đồng thời làm và bán hết $x$ ổ cắm ($x\\in\\mathbb{N}$). Chi phí cố định mỗi tháng là $13\\,000\\,000$ đồng. Gọi $L(x)$ (đồng) là tiền lãi trung bình trên mỗi sản phẩm bán ra trong tháng, tính chung cả hai loại và đã trừ chi phí cố định. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tổng tiền lãi trong tháng, đã trừ chi phí cố định, là $35\\,000x-7\\,000\\,000$ đồng.",
+        "$L(x)=\\frac{35\\,000x+6\\,000\\,000}{x+40}$.",
+        "Xưởng có lãi trong tháng khi và chỉ khi bán được nhiều hơn $200$ ổ cắm.",
+        "Khi số ổ cắm bán ra tăng thì $L(x)$ tăng nhưng luôn nhỏ hơn $35\\,000$ đồng."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Mỗi quạt lãi $150\\,000$ đồng nên $40$ quạt lãi $6\\,000\\,000$ đồng. Mỗi ổ cắm lãi $35\\,000$ đồng. Trừ chi phí cố định $13\\,000\\,000$ đồng, tổng lãi là $35\\,000x-7\\,000\\,000$ đồng.\nb) Sai. Tổng số sản phẩm là $x+40$ nên $L(x)=\\frac{35\\,000x-7\\,000\\,000}{x+40}$. Biểu thức đã nêu chưa trừ chi phí cố định.\nc) Đúng. Xưởng có lãi khi $35\\,000x>7\\,000\\,000$, tức là $x>200$.\nd) Đúng. Ta viết $L(x)=35\\,000-\\frac{8\\,400\\,000}{x+40}$. Khi $x$ tăng, phân số dương $\\frac{8\\,400\\,000}{x+40}$ giảm nên $L(x)$ tăng và luôn nhỏ hơn $35\\,000$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q14",
+      "title": "Hàm phân thức",
+      "skill": "Hàm phân thức",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax^2+bx+c}{x+d}$ với $a,b,c,d$ là các số thực. Đồ thị hàm số có tiệm cận đứng $x=1$, điểm cực đại $(-1;4)$ và điểm cực tiểu $(3;12)$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Hàm số nghịch biến trên khoảng $(-\\infty;1)$.",
+        "Đồ thị hàm số có tiệm cận xiên $y=x+7$.",
+        "$a+b+c+2d=6$.",
+        "Có đúng $26$ giá trị nguyên của $m\\in[-20;27]$ để đường thẳng $y=mx+7$ cắt đồ thị tại hai điểm phân biệt thuộc hai nhánh."
+      ],
+      "answer": "FTFT",
+      "solution": "Tiệm cận đứng $x=1$ cho $d=-1$. Viết $y=ax+e+\\frac{f}{x-1}$, khi đó $y'=a-\\frac{f}{(x-1)^2}$. Từ $y'(3)=0$ được $f=4a$. Từ $y(3)=12$ và $y(-1)=4$ được $5a+e=12$ và $-3a+e=4$. Suy ra $a=1$, $e=7$, $f=4$. Vậy $y=x+7+\\frac{4}{x-1}=\\frac{x^2+6x-3}{x-1}$.\na) Sai. $y'=1-\\frac{4}{(x-1)^2}>0$ khi $x<-1$, nên hàm số đồng biến trên $(-\\infty;-1)$ và chỉ nghịch biến trên $(-1;1)$ ở nhánh trái.\nb) Đúng. $y-(x+7)=\\frac{4}{x-1}\\to 0$ khi $x\\to\\pm\\infty$.\nc) Sai. Có $a=1$, $b=6$, $c=-3$, $d=-1$ nên $a+b+c+2d=1+6-3-2=2$.\nd) Đúng. Phương trình hoành độ giao điểm: $x+\\frac{4}{x-1}=mx$, tức là $(m-1)x(x-1)=4$ với $x\\ne 1$. Đặt $g(x)=(m-1)x^2-(m-1)x-4$. Hai giao điểm thuộc hai nhánh khi $g$ có hai nghiệm nằm về hai phía của $1$, tức là $(m-1)g(1)<0$. Vì $g(1)=-4$ nên $m>1$. Các số nguyên từ $2$ đến $27$ gồm $26$ giá trị."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q15",
+      "title": "Vectơ trong không gian",
+      "skill": "Vectơ trong không gian",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $SMNP$ có $SM=4$, $SN=7$, $SP=6$. Biết $\\widehat{MSN}=60^\\circ$, $\\widehat{NSP}=90^\\circ$, $\\widehat{PSM}=120^\\circ$. Gọi $G$ là trọng tâm tam giác $MNP$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Góc giữa hai vectơ $\\overrightarrow{SM}$ và $\\overrightarrow{SP}$ bằng $120^\\circ$.",
+        "$\\overrightarrow{SN}\\cdot\\overrightarrow{SP}=42$.",
+        "$\\overrightarrow{MG}=\\frac{1}{3}\\overrightarrow{SM}+\\frac{1}{3}\\overrightarrow{SN}+\\frac{1}{3}\\overrightarrow{SP}$.",
+        "$\\left|\\overrightarrow{SM}+\\overrightarrow{SN}-\\overrightarrow{SP}\\right|=3\\sqrt{17}$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Hai vectơ chung gốc $S$ nên góc giữa chúng là $\\widehat{PSM}=120^\\circ$.\nb) Sai. $\\overrightarrow{SN}\\cdot\\overrightarrow{SP}=7\\cdot 6\\cdot\\cos 90^\\circ=0$.\nc) Sai. Vế phải bằng $\\overrightarrow{SG}$. Ta có $\\overrightarrow{MG}=\\overrightarrow{SG}-\\overrightarrow{SM}$, nên hệ số của $\\overrightarrow{SM}$ là $-\\frac{2}{3}$, còn hệ số của $\\overrightarrow{SN}$ và $\\overrightarrow{SP}$ là $\\frac{1}{3}$.\nd) Đúng. Ta có $\\overrightarrow{SM}\\cdot\\overrightarrow{SN}=4\\cdot 7\\cdot\\frac{1}{2}=14$ và $\\overrightarrow{SM}\\cdot\\overrightarrow{SP}=4\\cdot 6\\cdot\\left(-\\frac{1}{2}\\right)=-12$. Tổng bình phương ba độ dài là $16+49+36=101$. Bình phương độ dài cần tìm là $101+2\\cdot 14-2\\cdot(-12)-2\\cdot 0=153$. Vậy độ dài bằng $\\sqrt{153}=3\\sqrt{17}$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q16",
+      "title": "Hàm số chứa tham số",
+      "skill": "Hàm số chứa tham số",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=x^3-6x^2+mx+6$ với $m$ là tham số thực. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Khi $m=0$, đồ thị hàm số cắt trục hoành tại đúng một điểm.",
+        "Khi $m=0$, điểm cực tiểu của đồ thị hàm số có hoành độ $x=4$.",
+        "Hàm số đồng biến trên khoảng $(2;+\\infty)$ khi và chỉ khi $m\\ge 12$.",
+        "Khi đồ thị cắt trục $Ox$ tại ba điểm phân biệt có hoành độ lập thành cấp số cộng, khoảng cách giữa hai giao điểm ngoài cùng bằng $\\sqrt{7}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Khi $m=0$, $y'=3x^2-12x=3x(x-4)$. Giá trị cực đại $y(0)=6>0$, giá trị cực tiểu $y(4)=64-96+6=-26<0$ nên đồ thị cắt trục hoành tại ba điểm phân biệt.\nb) Đúng. $y'$ đổi dấu từ âm sang dương khi qua $x=4$.\nc) Đúng. $y'=3x^2-12x+m=3(x-2)^2+m-12$. Trên $(2;+\\infty)$, biểu thức $3(x-2)^2$ nhận mọi giá trị dương, nên $y'\\ge 0$ với mọi $x>2$ khi và chỉ khi $m\\ge 12$.\nd) Sai. Tổng ba hoành độ bằng $6$ nên hoành độ ở giữa là $2$. Thay vào: $8-24+2m+6=0$, được $m=5$. Khi đó $y=(x-2)(x^2-4x-3)$ có ba nghiệm $2$ và $2\\pm\\sqrt{7}$. Khoảng cách giữa hai giao điểm ngoài cùng là $2\\sqrt{7}$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q17",
+      "title": "Tối ưu thể tích",
+      "skill": "Tối ưu thể tích",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Để làm hộp đựng linh kiện điện, người thợ dùng một tấm tôn hình vuông cạnh $42$ cm. Người thợ cắt bỏ ở mỗi góc một hình vuông cạnh $x$ (cm), rồi gập các phần còn lại lên thành một hộp chữ nhật không nắp có chiều cao $x$. Tìm $x$ (đơn vị cm) để hộp có thể tích lớn nhất.",
+      "options": [],
+      "answer": "7",
+      "solution": "Đáy hộp là hình vuông cạnh $42-2x$ với $0<x<21$. Thể tích hộp là $V=x(42-2x)^2$. Ta có $V'=(42-2x)(42-6x)$. Trên $(0;21)$, $V'=0$ khi $x=7$; $V'>0$ khi $x<7$ và $V'<0$ khi $x>7$. Vậy thể tích lớn nhất khi $x=7$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q18",
+      "title": "Tọa độ không gian",
+      "skill": "Tọa độ không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Mặt bằng một khu sản xuất đồ điện được gắn hệ trục $Oxy$, mỗi đơn vị trên trục ứng với $10$ m. Đường ray chở linh kiện chạy theo parabol có đỉnh $O$, trục đối xứng $Oy$ và đi qua điểm $A(2;4)$. Một bể nước làm mát hình tròn có tâm $I(7;1)$ và bán kính $20$ m. Người ta mở rộng bể thành hình tròn vẫn có tâm $I$, không lấn qua đường ray nhưng được phép tiếp xúc. Bỏ qua bề rộng đường ray. Hỏi bán kính bể tăng thêm nhiều nhất bao nhiêu mét (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "answer": "36",
+      "solution": "Parabol có dạng $y=ax^2$, đi qua $A(2;4)$ nên $a=1$. Lấy $M(x;x^2)$ trên parabol, ta có $IM^2=(x-7)^2+(x^2-1)^2$. Đặt $h(x)=IM^2$ thì $h'(x)=2(x-7)+4x(x^2-1)$, tức là $h'(x)=2(2x^3-x-7)$. Phương trình $2x^3-x-7=0$ có nghiệm thực duy nhất $x_0\\approx 1{,}628$, và $h'$ đổi dấu từ âm sang dương tại đó nên $h$ đạt giá trị nhỏ nhất. Khi đó $IM^2\\approx 31{,}58$ nên $IM\\approx 5{,}62$, ứng với khoảng $56{,}2$ m. Bán kính tăng thêm nhiều nhất khoảng $56{,}2-20=36{,}2$ m, làm tròn được $36$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q19",
+      "title": "Tổng hợp lực",
+      "skill": "Tổng hợp lực",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một đèn trang trí hình tròn có khối lượng $3{,}6$ kg, bán kính $21$ cm, trọng tâm trùng với tâm hình tròn. Đèn được treo nằm ngang bởi ba sợi dây không dãn dài bằng nhau, cùng xuất phát từ điểm $O$ trên trần và buộc vào ba điểm $D$, $E$, $F$ trên vành đèn sao cho tam giác $DEF$ đều. Khi đèn cân bằng, tổng ba lực căng dây và trọng lực bằng $\\vec{0}$. Mỗi dây chịu được lực căng tối đa $15$ N, lấy $g=10$ m/s$^2$. Tìm chiều dài tối thiểu của mỗi dây (đơn vị cm) để không dây nào bị đứt.",
+      "options": [],
+      "answer": "35",
+      "solution": "Trọng lượng của đèn là $P=3{,}6\\cdot 10=36$ N. Gọi $l$ (cm) là chiều dài mỗi dây, $\\alpha$ là góc giữa dây và phương thẳng đứng. Do đối xứng, ba lực căng có cùng độ lớn $T$ và $3T\\cos\\alpha=36$, suy ra $T=\\frac{12}{\\cos\\alpha}$. Điều kiện $T\\le 15$ cho $\\cos\\alpha\\ge\\frac{4}{5}$, do đó $\\sin\\alpha\\le\\frac{3}{5}$. Vì $\\sin\\alpha=\\frac{21}{l}$ nên $\\frac{21}{l}\\le\\frac{3}{5}$, tức là $l\\ge 35$. Chiều dài tối thiểu là $35$ cm."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q20",
+      "title": "Đồ thị hàm số",
+      "skill": "Đồ thị hàm số",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax+b}{x+c}$ với $a,b,c\\in\\mathbb{R}$. Đồ thị hàm số có tiệm cận đứng $x=7$, tiệm cận ngang $y=2$ và cắt trục hoành tại điểm $(-4;0)$. Tính $a+b+c$.",
+      "options": [],
+      "answer": "3",
+      "solution": "Tiệm cận đứng là $x=-c=7$ nên $c=-7$. Tiệm cận ngang là $y=a=2$. Đồ thị đi qua $(-4;0)$ nên $-4a+b=0$, suy ra $b=8$. Vậy $a+b+c=2+8-7=3$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q21",
+      "title": "Quy tắc đếm",
+      "skill": "Quy tắc đếm",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trên một dây chuyền lắp ráp đồ điện có $24$ vị trí xếp thành một hàng, đánh số từ $1$ đến $24$. Người ta chọn ngẫu nhiên $3$ vị trí để gắn đèn báo, các vị trí còn lại để trống. Gọi $\\frac{m}{n}$ (phân số tối giản, $m,n\\in\\mathbb{N}^*$) là xác suất để giữa hai đèn báo liên tiếp bất kì trong hàng đều không có đúng $4$ vị trí trống. Tính $n-m$.",
+      "options": [],
+      "answer": "41",
+      "solution": "Có $C_{24}^3=2024$ bộ $u<v<w$. Điều kiện bị vi phạm khi $v-u=5$ hoặc $w-v=5$. Với $v-u=5$, cặp $(u,w-5)$ là hai số tăng dần trong $1,\\ldots,19$ nên có $C_{19}^2=171$ bộ. Trường hợp còn lại cũng có $171$ bộ do đối xứng. Cả hai cùng xảy ra với $14$ bộ dạng $(u,u+5,u+10)$. Vậy có $2\\cdot 171-14=328$ bộ vi phạm. Xác suất cần tìm là $\\frac{1696}{2024}=\\frac{212}{253}$. Do đó $n-m=41$."
+    },
+    {
+      "code": "rekppn",
+      "anchor": "q22",
+      "title": "Hình học không gian",
+      "skill": "Hình học không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một chụp đèn có dạng hình chóp $S.ABCD$ với đáy là hình vuông cạnh $70$ cm, các cạnh bên đều dài $80$ cm. Tính góc giữa cạnh bên $SA$ và mặt đáy theo đơn vị độ, làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "52",
+      "solution": "Gọi $O$ là tâm đáy. Vì $S$ cách đều bốn đỉnh đáy nên $SO\\perp(ABCD)$. Hình chiếu của $SA$ là $OA$ với $OA=35\\sqrt{2}$ cm. Ta có $\\cos\\widehat{SAO}=\\dfrac{35\\sqrt{2}}{80}$ nên $\\widehat{SAO}\\approx51{,}78^\\circ$. Làm tròn được $52^\\circ$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q1",
+      "title": "Tiệm cận đứng",
+      "skill": "Tiệm cận đứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của hàm số nào dưới đây nhận đường thẳng $x=9$ làm tiệm cận đứng?",
+      "options": [
+        "$y=\\frac{x^2-10x+9}{x-9}$",
+        "$y=\\frac{x+2}{x-9}$",
+        "$y=\\sqrt{x^2-81}$",
+        "$y=\\frac{x^2}{x^2+9}$"
+      ],
+      "answer": "B",
+      "solution": "Xét $y=\\frac{x+2}{x-9}$: khi $x\\to 9^+$, tử dần tới $11>0$, mẫu dần tới $0$ và dương nên $y\\to+\\infty$. Vậy $x=9$ là tiệm cận đứng. Với hàm thứ nhất, $x^2-10x+9=(x-1)(x-9)$ nên $y=x-1$ khi $x\\neq 9$, đồ thị không có tiệm cận đứng. Hàm $y=\\sqrt{x^2-81}$ có giới hạn hữu hạn khi $x\\to 9^+$. Hàm cuối liên tục trên $\\mathbb{R}$ nên không có tiệm cận đứng. Chọn B."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q2",
+      "title": "Thể tích lăng trụ",
+      "skill": "Thể tích lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khối lăng trụ có diện tích đáy $B=9a^2$ và chiều cao $h=4a$. Thể tích của khối lăng trụ đó bằng",
+      "options": [
+        "$12a^3$",
+        "$13a^3$",
+        "$36a^3$",
+        "$18a^3$"
+      ],
+      "answer": "C",
+      "solution": "Thể tích khối lăng trụ là $V=B\\cdot h$. Suy ra $V=9a^2\\cdot 4a=36a^3$. Chọn C."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q3",
+      "title": "Vectơ trong hình hộp",
+      "skill": "Vectơ trong hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình hộp $ABCD.A^\\prime B^\\prime C^\\prime D^\\prime$ có tâm $O$. Tổng $\\overrightarrow{OA}+\\overrightarrow{OC}+\\overrightarrow{OB^\\prime}+\\overrightarrow{OD^\\prime}$ bằng",
+      "options": [
+        "$\\overrightarrow{AB}$",
+        "$\\overrightarrow{AC}$",
+        "$\\overrightarrow{AA^\\prime}$",
+        "$\\vec{0}$"
+      ],
+      "answer": "D",
+      "solution": "Gọi $I,J$ là tâm hai đáy. Tổng bằng $2\\overrightarrow{OI}+2\\overrightarrow{OJ}=\\vec{0}$ vì $O$ là trung điểm $IJ$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q4",
+      "title": "Cực trị hàm số",
+      "skill": "Cực trị hàm số",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=x^4-8x^2+9$ có giá trị cực tiểu bằng",
+      "options": [
+        "$-7$",
+        "$9$",
+        "$2$",
+        "$-2$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $y'=4x^3-16x=4x(x-2)(x+2)$. Phương trình $y'=0$ có các nghiệm $x=0$, $x=2$, $x=-2$. Đạo hàm đổi dấu từ âm sang dương khi qua $x=-2$ và $x=2$ nên đây là các điểm cực tiểu. Giá trị cực tiểu là $y(\\pm 2)=16-32+9=-7$. Chọn A."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q5",
+      "title": "Ứng dụng đạo hàm",
+      "skill": "Ứng dụng đạo hàm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $f(x)$ liên tục trên đoạn $[-3;4]$, đồng biến trên các khoảng $(-3;-1)$ và $(2;4)$, nghịch biến trên khoảng $(-1;2)$. Biết $f(-3)=-5$, $f(-1)=9$, $f(2)=-2$ và $f(4)=6$. Gọi $m$, $M$ lần lượt là giá trị nhỏ nhất và giá trị lớn nhất của $f(x)$ trên $[-3;4]$. Giá trị của $2m-3M$ bằng",
+      "options": [
+        "$-31$",
+        "$-28$",
+        "$-37$",
+        "$-33$"
+      ],
+      "answer": "C",
+      "solution": "Do tính đơn điệu trên từng khoảng, giá trị lớn nhất và nhỏ nhất đạt tại một trong các điểm $-3$, $-1$, $2$, $4$. So sánh các giá trị $-5$, $9$, $-2$, $6$ được $m=-5$ và $M=9$. Vậy $2m-3M=-10-27=-37$. Chọn C."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q6",
+      "title": "Hình lăng trụ",
+      "skill": "Hình lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho lăng trụ tam giác $ABC.A'B'C'$. Gọi $I$ là trung điểm của $B'C'$. Tổng $\\overrightarrow{AB'}+\\overrightarrow{AC'}$ bằng",
+      "options": [
+        "$2\\overrightarrow{AI}$",
+        "$\\overrightarrow{AI}$",
+        "$2\\overrightarrow{IA}$",
+        "$\\overrightarrow{B'C'}$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\overrightarrow{AB'}=\\overrightarrow{AI}+\\overrightarrow{IB'}$ và $\\overrightarrow{AC'}=\\overrightarrow{AI}+\\overrightarrow{IC'}$. Vì $\\overrightarrow{IB'}+\\overrightarrow{IC'}=\\vec{0}$ nên tổng bằng $2\\overrightarrow{AI}$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q7",
+      "title": "Xác suất",
+      "skill": "Xác suất",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hai cảm biến hoạt động độc lập, có xác suất phát hiện một vật lần lượt là $0{,}65$ và $0{,}8$. Xác suất để ít nhất một cảm biến phát hiện vật đó bằng",
+      "options": [
+        "$0{,}52$",
+        "$0{,}07$",
+        "$0{,}28$",
+        "$0{,}93$"
+      ],
+      "answer": "D",
+      "solution": "Xác suất cả hai cùng bỏ sót là $(1-0{,}65)(1-0{,}8)=0{,}07$. Xác suất cần tìm bằng $1-0{,}07=0{,}93$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q8",
+      "title": "Quan hệ vuông góc",
+      "skill": "Quan hệ vuông góc",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\\perp(ABCD)$ và $SA=a\\sqrt{2}$. Góc giữa $SC$ và mặt đáy bằng",
+      "options": [
+        "$45^\\circ$",
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "answer": "A",
+      "solution": "Hình chiếu của $SC$ lên đáy là $AC$. Tam giác $SAC$ vuông cân tại $A$ do $SA=AC=a\\sqrt{2}$ nên $\\widehat{SCA}=45^\\circ$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q9",
+      "title": "Tiệm cận và tâm đối xứng",
+      "skill": "Tiệm cận và tâm đối xứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của một trong bốn hàm số dưới đây có tiệm cận đứng $x=9$, tiệm cận ngang $y=2$ và cắt trục tung tại điểm $(0;1)$. Đó là hàm số nào?",
+      "options": [
+        "$y=\\frac{2x+9}{x-9}$",
+        "$y=\\frac{2x-9}{x+9}$",
+        "$y=\\frac{2x-9}{x-9}$",
+        "$y=\\frac{9x-9}{x-9}$"
+      ],
+      "answer": "C",
+      "solution": "Hàm số $y=\\frac{2x-9}{x-9}$ có tiệm cận đứng $x=9$, tiệm cận ngang $y=2$ và $y(0)=\\frac{-9}{-9}=1$, thỏa mãn mọi điều kiện. Hàm thứ nhất có $y(0)=-1$. Hàm thứ hai có tiệm cận đứng $x=-9$. Hàm thứ tư có tiệm cận ngang $y=9$. Chọn C."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q10",
+      "title": "Thể tích khối chóp",
+      "skill": "Thể tích khối chóp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho khối chóp $S.MNPQ$ có đáy $MNPQ$ là hình vuông cạnh $3a$, cạnh $SM$ vuông góc với mặt phẳng đáy và $SM=9a$. Thể tích của khối chóp $S.MNPQ$ bằng",
+      "options": [
+        "$81a^3$",
+        "$27a^3$",
+        "$9a^3$",
+        "$54a^3$"
+      ],
+      "answer": "B",
+      "solution": "Diện tích đáy là $(3a)^2=9a^2$, chiều cao là $SM=9a$. Thể tích khối chóp là $V=\\frac{1}{3}\\cdot 9a^2\\cdot 9a=27a^3$. Chọn B."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q11",
+      "title": "Hàm số bậc ba",
+      "skill": "Hàm số bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=ax^3+bx^2+cx+d$ với $a\\neq 0$. Biết $y\\to+\\infty$ khi $x\\to+\\infty$, hàm số đạt cực đại tại $x=-9$, đạt cực tiểu tại $x=1$ và đồ thị cắt trục tung tại điểm $(0;-2)$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$a>0$, $b<0$, $c<0$, $d<0$",
+        "$a>0$, $b>0$, $c>0$, $d<0$",
+        "$a<0$, $b>0$, $c<0$, $d<0$",
+        "$a>0$, $b>0$, $c<0$, $d<0$"
+      ],
+      "answer": "D",
+      "solution": "Vì $y\\to+\\infty$ khi $x\\to+\\infty$ nên $a>0$. Đạo hàm $y'=3ax^2+2bx+c$ có hai nghiệm $-9$ và $1$. Tổng hai nghiệm là $-\\frac{2b}{3a}=-8$ nên $b=12a>0$. Tích hai nghiệm là $\\frac{c}{3a}=-9$ nên $c=-27a<0$. Đồ thị cắt trục tung tại $(0;-2)$ nên $d=-2<0$. Chọn D."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q12",
+      "title": "Đạo hàm và cực trị",
+      "skill": "Đạo hàm và cực trị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$. Biết $f'(x)>0$ trên các khoảng $(-\\infty;-9)$ và $(0;9)$, còn $f'(x)<0$ trên các khoảng $(-9;0)$ và $(9;+\\infty)$. Hàm số đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(0;9)$",
+        "$(-9;0)$",
+        "$(9;+\\infty)$",
+        "$(-\\infty;9)$"
+      ],
+      "answer": "A",
+      "solution": "Trên khoảng $(0;9)$ ta có $f'(x)>0$ nên hàm số đồng biến. Trên $(-9;0)$ và $(9;+\\infty)$ thì $f'(x)<0$ nên hàm số nghịch biến. Khoảng $(-\\infty;9)$ chứa $(-9;0)$ nên hàm số không đồng biến trên toàn khoảng này. Chọn A."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q13",
+      "title": "Bài toán thực tế",
+      "skill": "Bài toán thực tế",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khu du lịch sinh thái kinh doanh hai dịch vụ: gói tham quan rừng và vé chèo thuyền. Mỗi gói tham quan có chi phí phục vụ $650\\,000$ đồng và giá bán $900\\,000$ đồng. Mỗi vé chèo thuyền có chi phí phục vụ $45\\,000$ đồng và giá bán $90\\,000$ đồng. Mỗi tháng khu du lịch luôn bán được đúng $30$ gói tham quan và phải trả chi phí cố định $16\\,500\\,000$ đồng. Giả sử trong một tháng khu du lịch bán được $x$ vé chèo thuyền ($x\\in\\mathbb{N}$). Gọi $L(x)$ (đồng) là tiền lãi trung bình trên mỗi sản phẩm bán ra trong tháng, tính chung cả gói và vé, đã trừ chi phí cố định. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tổng tiền lãi trong tháng, đã trừ chi phí cố định, là $45\\,000x-9\\,000\\,000$ đồng.",
+        "$L(x)=\\frac{45\\,000x-9\\,000\\,000}{x+30}$.",
+        "Khu du lịch có lãi trong tháng khi và chỉ khi bán được ít nhất $200$ vé chèo thuyền.",
+        "Khi số vé chèo thuyền bán ra tăng lên thì $L(x)$ tăng nhưng luôn nhỏ hơn $45\\,000$ đồng."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Mỗi gói lãi $250\\,000$ đồng nên $30$ gói lãi $7\\,500\\,000$ đồng. Mỗi vé lãi $45\\,000$ đồng. Trừ chi phí cố định, phần hằng số là $7\\,500\\,000-16\\,500\\,000=-9\\,000\\,000$. Tổng lãi là $45\\,000x-9\\,000\\,000$ đồng. b) Đúng. Tổng số sản phẩm bán ra là $x+30$ nên $L(x)=\\frac{45\\,000x-9\\,000\\,000}{x+30}$. c) Sai. Có lãi khi $45\\,000x-9\\,000\\,000>0$, tức là $x>200$. Khi $x=200$ thì tiền lãi bằng $0$, vì vậy phải bán ít nhất $201$ vé. d) Đúng. Ta viết $L(x)=45\\,000-\\frac{10\\,350\\,000}{x+30}$. Khi $x$ tăng, phân số được trừ giảm nên $L(x)$ tăng. Phân số này luôn dương nên $L(x)<45\\,000$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q14",
+      "title": "Hàm phân thức",
+      "skill": "Hàm phân thức",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax^2+bx+c}{x+d}$ với $a$, $b$, $c$, $d$ là các số thực. Đồ thị hàm số có tiệm cận đứng $x=1$, điểm cực đại $(-2;-6)$ và điểm cực tiểu $(4;6)$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Hàm số nghịch biến trên khoảng $(-2;4)$.",
+        "Đồ thị hàm số có tiệm cận xiên $y=x-1$.",
+        "$a+b+c+d=8$.",
+        "Có đúng $99$ giá trị nguyên của tham số $m\\in[-9;99]$ để đường thẳng $y=mx+2$ cắt đồ thị tại hai điểm phân biệt thuộc hai nhánh của đồ thị."
+      ],
+      "answer": "FTTF",
+      "solution": "Tiệm cận đứng $x=1$ cho $d=-1$. Viết $y=ax+e+\\frac{g}{x-1}$, khi đó $y'=a-\\frac{g}{(x-1)^2}$. Từ $y'(4)=0$ được $g=9a$. Từ $y(4)=6$ được $7a+e=6$, từ $y(-2)=-6$ được $-5a+e=-6$. Suy ra $a=1$, $e=-1$, $g=9$. Vậy $y=x-1+\\frac{9}{x-1}=\\frac{x^2-2x+10}{x-1}$. a) Sai. Hàm số không xác định tại $x=1\\in(-2;4)$, nó chỉ nghịch biến trên từng khoảng $(-2;1)$ và $(1;4)$. b) Đúng. Vì $\\frac{9}{x-1}\\to 0$ khi $x\\to\\pm\\infty$ nên tiệm cận xiên là $y=x-1$. c) Đúng. Ta có $a=1$, $b=-2$, $c=10$, $d=-1$ nên tổng bằng $1-2+10-1=8$. d) Sai. Đặt $t=x-1$ với $t\\neq 0$. Phương trình hoành độ giao điểm là $t+\\frac{9}{t}=mt+m+2$, hay $(1-m)t^2-(m+2)t+9=0$. Hai giao điểm thuộc hai nhánh khi phương trình có hai nghiệm $t$ trái dấu, tức là $9(1-m)<0$, hay $m>1$. Với $m$ nguyên thuộc $[-9;99]$ thì $m$ nhận các giá trị từ $2$ đến $99$, gồm $98$ giá trị."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q15",
+      "title": "Vectơ trong không gian",
+      "skill": "Vectơ trong không gian",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $SMNP$ có $SM=2$, $SN=9$, $SP=4$, $\\widehat{MSN}=60^\\circ$, $\\widehat{NSP}=90^\\circ$ và $\\widehat{PSM}=120^\\circ$. Gọi $G$ là trọng tâm của tam giác $MNP$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Góc giữa hai vectơ $\\overrightarrow{SM}$ và $\\overrightarrow{SP}$ bằng $60^\\circ$.",
+        "$\\overrightarrow{SM}\\cdot\\overrightarrow{SN}=9$.",
+        "$\\overrightarrow{MG}=\\frac{1}{3}\\overrightarrow{SM}+\\frac{1}{3}\\overrightarrow{SN}+\\frac{1}{3}\\overrightarrow{SP}$.",
+        "$|\\overrightarrow{SM}+\\overrightarrow{SN}-\\overrightarrow{SP}|=\\sqrt{127}$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Hai vectơ $\\overrightarrow{SM}$ và $\\overrightarrow{SP}$ có chung điểm đầu $S$ nên góc giữa chúng bằng $\\widehat{PSM}=120^\\circ$. b) Đúng. Ta có $\\overrightarrow{SM}\\cdot\\overrightarrow{SN}=2\\cdot 9\\cdot\\cos 60^\\circ=9$. c) Sai. Vế phải bằng $\\overrightarrow{SG}$. Vì $\\overrightarrow{MG}=\\overrightarrow{SG}-\\overrightarrow{SM}$ nên $\\overrightarrow{MG}=-\\frac{2}{3}\\overrightarrow{SM}+\\frac{1}{3}\\overrightarrow{SN}+\\frac{1}{3}\\overrightarrow{SP}$. d) Đúng. Ta có $\\overrightarrow{SN}\\cdot\\overrightarrow{SP}=0$ và $\\overrightarrow{SM}\\cdot\\overrightarrow{SP}=2\\cdot 4\\cdot\\cos 120^\\circ=-4$. Tổng bình phương ba độ dài là $4+81+16=101$. Bình phương độ dài cần tìm bằng $101+2\\cdot 9-2\\cdot(-4)-2\\cdot 0=127$. Vậy độ dài bằng $\\sqrt{127}$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q16",
+      "title": "Hàm số chứa tham số",
+      "skill": "Hàm số chứa tham số",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=-x^3-9x^2+mx+9$ với $m$ là tham số thực. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Khi $m=0$, đồ thị hàm số cắt trục hoành tại $3$ điểm phân biệt.",
+        "Khi $m=0$, điểm cực tiểu của đồ thị hàm số có hoành độ $x=0$.",
+        "Hàm số nghịch biến trên khoảng $(-3;+\\infty)$ khi và chỉ khi $m\\le -27$.",
+        "Khi đồ thị hàm số cắt trục $Ox$ tại ba điểm phân biệt có hoành độ lập thành cấp số cộng, khoảng cách giữa giao điểm có hoành độ nhỏ nhất và giao điểm có hoành độ lớn nhất bằng $2\\sqrt{3}$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Khi $m=0$, $y'=-3x^2-18x=-3x(x+6)$ có hai nghiệm $x=-6$ và $x=0$. Ta có $y(-6)=216-324+9=-99$ và $y(0)=9$. Hai giá trị cực trị trái dấu nên đồ thị cắt trục hoành tại $3$ điểm phân biệt. b) Sai. Đạo hàm đổi dấu từ âm sang dương khi qua $x=-6$ nên điểm cực tiểu có hoành độ $-6$, còn $x=0$ là hoành độ điểm cực đại. c) Đúng. Ta có $y'=-3x^2-18x+m$. Hàm số nghịch biến trên $(-3;+\\infty)$ khi và chỉ khi $m\\le 3x^2+18x$ với mọi $x>-3$. Vì $3x^2+18x=3(x+3)^2-27>-27$ với $x>-3$ và dần tới $-27$ khi $x\\to -3^+$, điều kiện là $m\\le -27$. d) Sai. Tổng ba hoành độ bằng $-9$ nên số hạng giữa của cấp số cộng là $-3$. Thay $x=-3$ được $27-81-3m+9=0$, suy ra $m=-15$. Khi đó phương trình trở thành $(x+3)(x^2+6x-3)=0$, có các nghiệm $-3$ và $-3\\pm 2\\sqrt{3}$, thỏa mãn điều kiện. Khoảng cách cần tìm là $4\\sqrt{3}$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q17",
+      "title": "Tối ưu thể tích",
+      "skill": "Tối ưu thể tích",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Để làm khay ươm cây cho du khách trải nghiệm, người ta dùng một tấm bìa tái chế hình vuông cạnh $54$ cm. Ở mỗi góc tấm bìa, người ta cắt bỏ một hình vuông cạnh $x$ cm ($0<x<27$), rồi gập phần còn lại thành một chiếc khay dạng hình hộp chữ nhật không nắp có chiều cao $x$ cm. Tìm $x$ để thể tích khay lớn nhất.",
+      "options": [],
+      "answer": "9",
+      "solution": "Đáy khay là hình vuông cạnh $54-2x$ nên $V(x)=x(54-2x)^2$ với $0<x<27$. Ta có $V'(x)=(54-2x)^2-4x(54-2x)$, hay $V'(x)=(54-2x)(54-6x)$. Trên $(0;27)$, $V'(x)=0$ khi $x=9$. Đạo hàm dương trên $(0;9)$ và âm trên $(9;27)$ nên $V$ lớn nhất tại $x=9$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q18",
+      "title": "Tọa độ không gian",
+      "skill": "Tọa độ không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Bản đồ một khu du lịch sinh thái được gắn hệ trục tọa độ $Oxy$, mỗi đơn vị trên trục ứng với $10$ m. Đường dạo bộ (bề rộng không đáng kể) chạy dọc theo parabol có đỉnh $O$, trục đối xứng $Oy$ và đi qua điểm $A(9;9)$. Một hồ sen có bờ là đường tròn tâm $I(15;6)$, bán kính $30$ m. Người ta mở rộng hồ thành hồ hình tròn mới vẫn có tâm $I$, bờ hồ được phép tiếp xúc nhưng không được lấn qua đường dạo bộ. Bán kính hồ tăng thêm được nhiều nhất bao nhiêu mét (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "answer": "37",
+      "solution": "Parabol có dạng $y=ax^2$, đi qua $A(9;9)$ nên $a=\\frac{1}{9}$. Lấy điểm $M\\left(x;\\frac{x^2}{9}\\right)$ trên parabol và đặt $g(x)=IM^2$. Ta có $g(x)=(x-15)^2+\\left(\\frac{x^2}{9}-6\\right)^2$. Suy ra $g'(x)=2(x-15)+\\frac{4x}{9}\\left(\\frac{x^2}{9}-6\\right)$. Phương trình $g'(x)=0$ tương đương với $2x^3-27x-1215=0$, hay $(x-9)(2x^2+18x+135)=0$. Tam thức $2x^2+18x+135$ có $\\Delta=-756<0$ nên phương trình có nghiệm duy nhất $x=9$. Đạo hàm đổi dấu từ âm sang dương tại đó nên $g$ nhỏ nhất tại $x=9$, với $g(9)=36+9=45$. Khoảng cách nhỏ nhất từ $I$ đến đường dạo bộ là $\\sqrt{45}$ đơn vị, tức là $10\\sqrt{45}\\approx 67{,}08$ m. Bán kính tăng thêm nhiều nhất là $67{,}08-30=37{,}08$ m, làm tròn được $37$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q19",
+      "title": "Tổng hợp lực",
+      "skill": "Tổng hợp lực",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một giá hoa hình tròn có khối lượng $3{,}6$ kg và bán kính $27$ cm được treo nằm ngang trong nhà chờ của khu du lịch sinh thái. Giá được giữ bởi ba sợi dây không dãn dài bằng nhau, cùng xuất phát từ điểm $O$ trên trần và buộc vào ba điểm $M$, $N$, $P$ trên vành giá sao cho tam giác $MNP$ đều. Khi cân bằng, ba lực căng dây và trọng lực $\\vec{P_0}$ thỏa mãn $\\vec{F_1}+\\vec{F_2}+\\vec{F_3}+\\vec{P_0}=\\vec{0}$. Mỗi sợi dây chịu được lực căng tối đa $15$ N, lấy $g=10$ m/s$^2$. Tìm chiều dài tối thiểu của mỗi sợi dây (đơn vị cm) để không có dây nào bị đứt.",
+      "options": [],
+      "answer": "45",
+      "solution": "Trọng lượng của giá hoa là $3{,}6\\cdot 10=36$ N. Gọi $G$ là tâm giá, $L$ (cm) là chiều dài mỗi dây và $\\alpha$ là góc giữa dây và đường thẳng đứng $OG$. Do tính đối xứng, ba lực căng có cùng độ lớn $F$, chiếu lên phương thẳng đứng được $3F\\cos\\alpha=36$, suy ra $F=\\frac{12}{\\cos\\alpha}$. Điều kiện $F\\le 15$ cho $\\cos\\alpha\\ge 0{,}8$, tương đương với $\\sin\\alpha\\le 0{,}6$ vì $\\alpha$ nhọn. Mà $\\sin\\alpha=\\frac{27}{L}$ nên $L\\ge\\frac{27}{0{,}6}=45$. Vậy chiều dài tối thiểu là $45$ cm."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q20",
+      "title": "Đồ thị hàm số",
+      "skill": "Đồ thị hàm số",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax+b}{x+c}$ với $a$, $b$, $c$ là các số thực. Đồ thị hàm số có tiệm cận đứng $x=9$, tiệm cận ngang $y=-2$ và cắt trục hoành tại điểm có hoành độ $4$. Tính $a+b+c$.",
+      "options": [],
+      "answer": "-3",
+      "solution": "Tiệm cận đứng $x=-c=9$ nên $c=-9$. Tiệm cận ngang $y=a=-2$ nên $a=-2$. Đồ thị đi qua điểm $(4;0)$ nên $4a+b=0$, suy ra $b=8$. Hàm số là $y=\\frac{-2x+8}{x-9}$, thỏa mãn các điều kiện. Vậy $a+b+c=-2+8-9=-3$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q21",
+      "title": "Quy tắc đếm",
+      "skill": "Quy tắc đếm",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Dọc bờ suối của khu du lịch sinh thái có $30$ lều nghỉ xếp thành một hàng, đánh số từ $1$ đến $30$ theo thứ tự từ trái sang phải. Ban quản lí chọn ngẫu nhiên $3$ lều để treo đèn, các lều còn lại không treo đèn. Gọi $\\frac{m}{n}$ (phân số tối giản, $m,n\\in\\mathbb{N}^*$) là xác suất để giữa hai lều treo đèn liên tiếp bất kì (theo thứ tự trong hàng) đều không có đúng $4$ lều không treo đèn. Tính $n-m$.",
+      "options": [],
+      "answer": "1",
+      "solution": "Có $C_{30}^3=4060$ bộ $u<v<w$. Điều kiện bị vi phạm khi $v-u=5$ hoặc $w-v=5$. Với $v-u=5$, cặp $(u,w-5)$ là hai số tăng dần trong $1,\\ldots,25$ nên có $C_{25}^2=300$ bộ. Trường hợp còn lại cũng có $300$ bộ do đối xứng. Cả hai cùng xảy ra với $20$ bộ dạng $(u,u+5,u+10)$. Vậy có $2\\cdot 300-20=580$ bộ vi phạm. Xác suất cần tìm là $\\frac{3480}{4060}=\\frac{6}{7}$. Do đó $n-m=1$."
+    },
+    {
+      "code": "rtffym",
+      "anchor": "q22",
+      "title": "Hình học không gian",
+      "skill": "Hình học không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Nhà đón khách của một khu du lịch sinh thái có mái dạng hình chóp $S.MNPQ$ với đáy $MNPQ$ là hình vuông cạnh $18$ m, các cạnh bên bằng nhau và dài $15$ m. Tính số đo góc (đơn vị độ) giữa cạnh bên và mặt phẳng đáy, làm tròn kết quả đến hàng đơn vị.",
+      "options": [],
+      "answer": "32",
+      "solution": "Gọi $H$ là tâm hình vuông $MNPQ$. Vì các cạnh bên bằng nhau nên $SH\\perp(MNPQ)$, do đó góc giữa $SM$ và mặt đáy là $\\widehat{SMH}$. Ta có $MH=\\frac{18\\sqrt{2}}{2}=9\\sqrt{2}$ m. Trong tam giác $SMH$ vuông tại $H$, $\\cos\\widehat{SMH}=\\frac{9\\sqrt{2}}{15}=\\frac{3\\sqrt{2}}{5}\\approx 0{,}8485$. Suy ra $\\widehat{SMH}\\approx 31{,}95^\\circ$, làm tròn được $32$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q1",
+      "title": "Tiệm cận đứng",
+      "skill": "Tiệm cận đứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Với $m\\ne0$, đồ thị $y=\\dfrac{x+2}{mx-1}$ nhận $x=5$ làm tiệm cận đứng. Giá trị của $m$ là",
+      "options": [
+        "$5$",
+        "$-5$",
+        "$-\\dfrac15$",
+        "$\\dfrac15$"
+      ],
+      "answer": "D",
+      "solution": "Tại $x=5$ tử số bằng $7\\ne0$. Mẫu bằng không khi $5m-1=0$, tức $m=\\dfrac15$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q2",
+      "title": "Thể tích lăng trụ",
+      "skill": "Thể tích lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khối giá thể trồng cây có dạng khối lăng trụ với diện tích đáy $11a^2$ và chiều cao $4a$. Thể tích của khối giá thể đó bằng",
+      "options": [
+        "$\\frac{44a^3}{3}$",
+        "$44a^3$",
+        "$15a^3$",
+        "$132a^3$"
+      ],
+      "answer": "B",
+      "solution": "Thể tích khối lăng trụ là $V=Bh=11a^2\\cdot 4a=44a^3$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q3",
+      "title": "Vectơ trong hình hộp",
+      "skill": "Vectơ trong hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình hộp $MNPQ.M'N'P'Q'$. Tính $\\overrightarrow{P'M'}+\\overrightarrow{MN}+\\overrightarrow{MQ'}$.",
+      "options": [
+        "$\\overrightarrow{MP}$",
+        "$\\overrightarrow{M'M}$",
+        "$\\overrightarrow{MM'}$",
+        "$\\overrightarrow{MP'}$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $\\overrightarrow{P'M'}=-\\overrightarrow{MP}$ và $\\overrightarrow{MN}+\\overrightarrow{MQ'}=\\overrightarrow{MP'}$. Tổng cần tìm bằng $\\overrightarrow{PM}+\\overrightarrow{MP'}=\\overrightarrow{PP'}=\\overrightarrow{MM'}$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q4",
+      "title": "Cực trị hàm số",
+      "skill": "Cực trị hàm số",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số $y=x^4-8x^2+27$ có giá trị cực tiểu bằng",
+      "options": [
+        "$11$",
+        "$27$",
+        "$2$",
+        "$-2$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $y'=4x^3-16x=4x(x-2)(x+2)$. Đạo hàm đổi dấu từ âm sang dương khi qua $x=-2$ và $x=2$ nên hàm số đạt cực tiểu tại hai điểm này. Giá trị cực tiểu là $y(\\pm 2)=16-32+27=11$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q5",
+      "title": "Ứng dụng đạo hàm",
+      "skill": "Ứng dụng đạo hàm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Nhiệt độ (đơn vị: °C) của một kho lạnh bảo quản hạt giống được mô tả bởi hàm số $f(x)$ liên tục trên đoạn $[-3;4]$. Biết $f(x)$ đồng biến trên các khoảng $(-3;-1)$ và $(2;4)$, nghịch biến trên khoảng $(-1;2)$. Ngoài ra $f(-3)=-5$, $f(-1)=11$, $f(2)=-2$, $f(4)=6$. Gọi $m$ và $M$ lần lượt là giá trị nhỏ nhất và giá trị lớn nhất của $f(x)$ trên $[-3;4]$. Giá trị của $3m+2M$ bằng",
+      "options": [
+        "$16$",
+        "$-3$",
+        "$23$",
+        "$7$"
+      ],
+      "answer": "D",
+      "solution": "Do hàm số liên tục và đơn điệu trên từng khoảng đã cho, giá trị nhỏ nhất và lớn nhất nằm trong các số $-5$, $11$, $-2$, $6$. Suy ra $m=-5$ và $M=11$. Vậy $3m+2M=-15+22=7$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q6",
+      "title": "Hình lăng trụ",
+      "skill": "Hình lăng trụ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho lăng trụ tam giác $DEF.D^\\prime E^\\prime F^\\prime$. Gọi $I$ là trung điểm $DD^\\prime$. Hiệu $\\overrightarrow{DI}-\\overrightarrow{DD^\\prime}$ bằng",
+      "options": [
+        "$\\dfrac12\\overrightarrow{DD^\\prime}$",
+        "$-\\dfrac12\\overrightarrow{DD^\\prime}$",
+        "$\\overrightarrow{DD^\\prime}$",
+        "$\\vec{0}$"
+      ],
+      "answer": "B",
+      "solution": "Vì $I$ là trung điểm nên $\\overrightarrow{DI}=\\dfrac12\\overrightarrow{DD^\\prime}$. Trừ $\\overrightarrow{DD^\\prime}$ ta được $-\\dfrac12\\overrightarrow{DD^\\prime}$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q7",
+      "title": "Xác suất",
+      "skill": "Xác suất",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một nhà màng dùng hai thiết bị cảnh báo sâu bệnh hoạt động độc lập. Khi có sâu bệnh, thiết bị thứ nhất phát hiện được với xác suất $0{,}89$ và thiết bị thứ hai phát hiện được với xác suất $0{,}7$. Người quản lí phải kiểm tra trực tiếp nếu chỉ đúng một thiết bị phát hiện được. Khi có sâu bệnh, xác suất để người quản lí phải kiểm tra trực tiếp là",
+      "options": [
+        "$0{,}344$",
+        "$0{,}656$",
+        "$0{,}623$",
+        "$0{,}033$"
+      ],
+      "answer": "A",
+      "solution": "Xác suất không phát hiện được của hai thiết bị lần lượt là $0{,}11$ và $0{,}3$. Trường hợp chỉ thiết bị thứ nhất phát hiện: $0{,}89\\cdot 0{,}3=0{,}267$. Trường hợp chỉ thiết bị thứ hai phát hiện: $0{,}11\\cdot 0{,}7=0{,}077$. Xác suất cần tìm là $0{,}267+0{,}077=0{,}344$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q8",
+      "title": "Quan hệ vuông góc",
+      "skill": "Quan hệ vuông góc",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện đều $ABCD$ và $M$ là trung điểm $BC$. Đường thẳng nào vuông góc với mặt phẳng $(AMD)$?",
+      "options": [
+        "$AD$",
+        "$AB$",
+        "$BC$",
+        "$CD$"
+      ],
+      "answer": "C",
+      "solution": "Hai tam giác đều $ABC,DBC$ cho $AM\\perp BC$ và $DM\\perp BC$. Do $AM,DM$ cắt nhau nên $BC\\perp(AMD)$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q9",
+      "title": "Tiệm cận và tâm đối xứng",
+      "skill": "Tiệm cận và tâm đối xứng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của một hàm số có tiệm cận đứng $x=11$, tiệm cận ngang $y=2$ và cắt trục tung tại điểm có tung độ $-1$. Hàm số đó là hàm số nào dưới đây?",
+      "options": [
+        "$y=\\frac{2x+11}{x-11}$",
+        "$y=\\frac{2x-11}{x+11}$",
+        "$y=\\frac{2x-11}{x-11}$",
+        "$y=\\frac{11x+2}{x-11}$"
+      ],
+      "answer": "A",
+      "solution": "Hàm số $y=\\frac{2x+11}{x-11}$ có tiệm cận đứng $x=11$, tiệm cận ngang $y=2$ và $y(0)=\\frac{11}{-11}=-1$ nên thỏa mãn. Hàm thứ hai có tiệm cận đứng $x=-11$; hàm thứ ba có $y(0)=1$; hàm thứ tư có tiệm cận ngang $y=11$ nên đều bị loại."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q10",
+      "title": "Thể tích khối chóp",
+      "skill": "Thể tích khối chóp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho khối chóp $S.EFGH$ có đáy $EFGH$ là hình vuông cạnh $3a$, cạnh $SE$ vuông góc với mặt phẳng đáy và $SE=11a$. Thể tích của khối chóp $S.EFGH$ bằng",
+      "options": [
+        "$99a^3$",
+        "$11a^3$",
+        "$363a^3$",
+        "$33a^3$"
+      ],
+      "answer": "D",
+      "solution": "Diện tích đáy là $(3a)^2=9a^2$, chiều cao là $SE=11a$. Vậy $V=\\frac{1}{3}\\cdot 9a^2\\cdot 11a=33a^3$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q11",
+      "title": "Hàm số bậc ba",
+      "skill": "Hàm số bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ có $y\\to-\\infty$ khi $x\\to+\\infty$. Hàm số đạt cực tiểu tại $x=-11$, đạt cực đại tại $x=1$ và đồ thị cắt trục tung tại điểm có tung độ $-4$. Mệnh đề nào sau đây đúng?",
+      "options": [
+        "$a<0$, $b>0$, $c>0$, $d<0$",
+        "$a<0$, $b<0$, $c<0$, $d<0$",
+        "$a<0$, $b<0$, $c>0$, $d<0$",
+        "$a>0$, $b>0$, $c<0$, $d<0$"
+      ],
+      "answer": "C",
+      "solution": "Vì $y\\to-\\infty$ khi $x\\to+\\infty$ nên $a<0$. Đồ thị cắt trục tung tại điểm có tung độ $d=-4<0$. Phương trình $3ax^2+2bx+c=0$ có hai nghiệm $-11$ và $1$. Tổng hai nghiệm là $-\\frac{2b}{3a}=-10$ nên $b=15a<0$. Tích hai nghiệm là $\\frac{c}{3a}=-11$ nên $c=-33a>0$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q12",
+      "title": "Đạo hàm và cực trị",
+      "skill": "Đạo hàm và cực trị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$. Biết $f'(x)=0$ chỉ tại $x=-11$, $x=0$, $x=11$. Đạo hàm $f'(x)$ dương trên các khoảng $(-\\infty;-11)$ và $(0;11)$, âm trên các khoảng $(-11;0)$ và $(11;+\\infty)$. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(-11;0)$",
+        "$(3;11)$",
+        "$(-\\infty;11)$",
+        "$(11;+\\infty)$"
+      ],
+      "answer": "B",
+      "solution": "Vì $f'(x)>0$ trên $(0;11)$ và $(3;11)\\subset(0;11)$ nên hàm số đồng biến trên $(3;11)$. Các khoảng $(-11;0)$ và $(11;+\\infty)$ là khoảng nghịch biến. Khoảng $(-\\infty;11)$ chứa $(-11;0)$ nên hàm số không đồng biến trên khoảng này."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q13",
+      "title": "Bài toán thực tế",
+      "skill": "Bài toán thực tế",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một trang trại công nghệ cao bán nấm dược liệu và rau mầm. Mỗi giỏ nấm có chi phí sản xuất $700\\,000$ đồng và giá bán $1\\,000\\,000$ đồng. Mỗi khay rau mầm có chi phí sản xuất $35\\,000$ đồng và giá bán $60\\,000$ đồng. Hằng tháng trang trại luôn bán hết $11$ giỏ nấm và $x$ khay rau mầm ($x\\in\\mathbb{N}$). Chi phí cố định mỗi tháng là $8\\,800\\,000$ đồng. Gọi $L(x)$ (đồng/sản phẩm) là tiền lãi trung bình trên mỗi sản phẩm bán ra trong tháng, tính chung cả giỏ nấm và khay rau, đã trừ chi phí cố định. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tổng tiền lãi trong tháng, đã trừ chi phí cố định, là $25\\,000x-5\\,500\\,000$ đồng.",
+        "$L(x)=\\frac{25\\,000x+3\\,300\\,000}{x+11}$.",
+        "Trang trại có lãi (tổng tiền lãi dương) khi và chỉ khi bán được ít nhất $220$ khay rau mầm.",
+        "Khi số khay rau mầm bán ra tăng thì $L(x)$ tăng nhưng luôn nhỏ hơn $25\\,000$ đồng."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Lãi từ nấm là $11\\cdot 300\\,000=3\\,300\\,000$ đồng, lãi từ rau là $25\\,000x$ đồng. Trừ chi phí cố định $8\\,800\\,000$ đồng, tổng lãi là $25\\,000x-5\\,500\\,000$ đồng. b) Sai. Tổng số sản phẩm là $x+11$ nên $L(x)=\\frac{25\\,000x-5\\,500\\,000}{x+11}$; biểu thức đã nêu chưa trừ chi phí cố định. c) Sai. Tổng lãi dương khi $25\\,000x>5\\,500\\,000$, tức $x>220$. Khi $x=220$ thì lãi bằng $0$, nên phải bán ít nhất $221$ khay. d) Đúng. Ta có $L(x)=25\\,000-\\frac{5\\,775\\,000}{x+11}$. Khi $x$ tăng, phân số được trừ giảm nhưng luôn dương, nên $L(x)$ tăng và luôn nhỏ hơn $25\\,000$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q14",
+      "title": "Hàm phân thức",
+      "skill": "Hàm phân thức",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax^2+bx+c}{x+d}$ có đồ thị $(C)$. Biết $(C)$ có tiệm cận đứng $x=11$, điểm cực đại $(9;-2)$ và điểm cực tiểu $(13;6)$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Hàm số đã cho nghịch biến trên khoảng $(9;13)$.",
+        "Đồ thị $(C)$ có tiệm cận xiên là đường thẳng $y=x-9$.",
+        "$a+b+c+2d=84$.",
+        "Có đúng $2010$ giá trị nguyên của tham số $m\\in[-2011;2011]$ để đường thẳng $y=mx+1$ cắt $(C)$ tại hai điểm phân biệt thuộc hai nhánh của $(C)$."
+      ],
+      "answer": "FTFT",
+      "solution": "Viết $y=ax+p+\\frac{q}{x-11}$, khi đó $y'=a-\\frac{q}{(x-11)^2}$. Từ $y'(9)=0$ có $q=4a$. Từ $y(9)=-2$ và $y(13)=6$ có $9a+p-2a=-2$ và $13a+p+2a=6$. Suy ra $a=1$, $p=-9$, $q=4$. Vậy $y=x-9+\\frac{4}{x-11}$, hay $y=\\frac{x^2-20x+103}{x-11}$. a) Sai. Hàm số không xác định tại $x=11\\in(9;13)$; nó chỉ nghịch biến trên từng khoảng $(9;11)$ và $(11;13)$. b) Đúng. Vì $\\frac{4}{x-11}\\to 0$ khi $x\\to\\pm\\infty$ nên tiệm cận xiên là $y=x-9$. c) Sai. Ta có $a=1$, $b=-20$, $c=103$, $d=-11$ nên $a+b+c+2d=84-22=62$. d) Đúng. Đặt $t=x-11\\ne 0$, phương trình hoành độ giao điểm là $mt+11m+1=t+2+\\frac{4}{t}$. Biến đổi được $(m-1)t^2+(11m-1)t-4=0$. Hai giao điểm thuộc hai nhánh khi phương trình có hai nghiệm $t$ trái dấu, tức $-4(m-1)<0$, hay $m>1$. Các giá trị nguyên là $2;3;\\ldots;2011$, gồm $2010$ giá trị."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q15",
+      "title": "Vectơ trong không gian",
+      "skill": "Vectơ trong không gian",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $SMNP$ có $SM=11$, $SN=4$, $SP=9$. Biết $\\widehat{MSN}=60^\\circ$, $\\widehat{NSP}=90^\\circ$, $\\widehat{PSM}=120^\\circ$. Gọi $G$ là trọng tâm tam giác $MNP$. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Góc giữa hai vectơ $\\overrightarrow{MS}$ và $\\overrightarrow{SP}$ bằng $60^\\circ$.",
+        "$\\overrightarrow{SM}\\cdot\\overrightarrow{SN}=22$.",
+        "$\\overrightarrow{MG}=\\frac{1}{3}\\overrightarrow{SM}+\\frac{1}{3}\\overrightarrow{SN}+\\frac{1}{3}\\overrightarrow{SP}$.",
+        "$|\\overrightarrow{SM}+\\overrightarrow{SN}-\\overrightarrow{SP}|=19$."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Góc giữa $\\overrightarrow{SM}$ và $\\overrightarrow{SP}$ bằng $120^\\circ$, mà $\\overrightarrow{MS}=-\\overrightarrow{SM}$ nên góc cần tìm là $180^\\circ-120^\\circ=60^\\circ$. b) Đúng. $\\overrightarrow{SM}\\cdot\\overrightarrow{SN}=11\\cdot 4\\cdot\\cos 60^\\circ=22$. c) Sai. Vế phải bằng $\\overrightarrow{SG}$. Vì $\\overrightarrow{MG}=\\overrightarrow{SG}-\\overrightarrow{SM}$ nên $\\overrightarrow{MG}=-\\frac{2}{3}\\overrightarrow{SM}+\\frac{1}{3}\\overrightarrow{SN}+\\frac{1}{3}\\overrightarrow{SP}$. d) Đúng. Ta có $\\overrightarrow{SN}\\cdot\\overrightarrow{SP}=0$ và $\\overrightarrow{SM}\\cdot\\overrightarrow{SP}=11\\cdot 9\\cdot\\left(-\\frac{1}{2}\\right)=-\\frac{99}{2}$. Tổng bình phương ba độ dài là $121+16+81=218$. Bình phương độ dài cần tính bằng $218+2\\cdot 22+99=361$, nên độ dài bằng $19$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q16",
+      "title": "Hàm số chứa tham số",
+      "skill": "Hàm số chứa tham số",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=x^3-6x^2+mx+11$ với $m$ là tham số. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Khi $m=0$, đồ thị hàm số cắt trục hoành tại $3$ điểm phân biệt.",
+        "Khi $m=0$, điểm cực đại của đồ thị hàm số có hoành độ $x=4$.",
+        "Hàm số đã cho đồng biến trên khoảng $(2;+\\infty)$ khi và chỉ khi $m\\ge 12$.",
+        "Khi đồ thị hàm số cắt trục $Ox$ tại ba điểm phân biệt có hoành độ lập thành một cấp số cộng, khoảng cách giữa giao điểm có hoành độ nhỏ nhất và giao điểm có hoành độ lớn nhất bằng $\\sqrt{38}$."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Khi $m=0$, $y'=3x^2-12x=3x(x-4)$. Hai giá trị cực trị là $y(0)=11$ và $y(4)=64-96+11=-21$, trái dấu nhau nên đồ thị cắt trục hoành tại $3$ điểm phân biệt. b) Sai. $y'$ đổi dấu từ dương sang âm khi qua $x=0$ nên điểm cực đại có hoành độ $0$; còn $x=4$ là hoành độ điểm cực tiểu. c) Đúng. Ta có $y'=3x^2-12x+m=3(x-2)^2+m-12$. Trên $(2;+\\infty)$, biểu thức $3(x-2)^2$ nhận mọi giá trị dương, nên $y'\\ge 0$ với mọi $x>2$ khi và chỉ khi $m\\ge 12$. d) Đúng. Tổng ba nghiệm bằng $6$ nên nghiệm ở giữa là $x=2$. Thay vào: $8-24+2m+11=0$, suy ra $m=\\frac{5}{2}$. Khi đó phương trình trở thành $(x-2)\\left(x^2-4x-\\frac{11}{2}\\right)=0$. Hai nghiệm còn lại có tổng $4$ và tích $-\\frac{11}{2}$ nên khoảng cách là $\\sqrt{16+22}=\\sqrt{38}$. Ba nghiệm phân biệt nên giá trị $m$ này thỏa mãn."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q17",
+      "title": "Tối ưu thể tích",
+      "skill": "Tối ưu thể tích",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Từ một tấm nhựa hình vuông cạnh $66$ cm, người ta cắt bỏ ở bốn góc bốn hình vuông bằng nhau có cạnh $x$ cm, rồi gập các phần còn lại lên để được một khay ươm cây dạng hình hộp chữ nhật không nắp có chiều cao $x$ cm. Tìm $x$ để thể tích của khay lớn nhất.",
+      "options": [],
+      "answer": "11",
+      "solution": "Đáy khay là hình vuông cạnh $66-2x$ với $0<x<33$. Thể tích là $V=x(66-2x)^2$. Ta có $V'=(66-2x)^2-4x(66-2x)$, hay $V'=(66-2x)(66-6x)$. Trên $(0;33)$, $V'=0$ khi $x=11$; $V'>0$ với $x<11$ và $V'<0$ với $x>11$. Vậy thể tích lớn nhất khi $x=11$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q18",
+      "title": "Tọa độ không gian",
+      "skill": "Tọa độ không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Bản đồ một khu nông nghiệp công nghệ cao được gắn hệ trục tọa độ $Oxy$, mỗi đơn vị trên trục ứng với $10$ m. Một tuyến ống tưới (bề rộng không đáng kể) chạy dọc theo parabol $(P)$ có đỉnh $O$, trục đối xứng $Oy$ và đi qua điểm $A(6;9)$. Một ao trữ nước có bờ là đường tròn tâm $I(11;2)$, bán kính $15$ m, nằm ở miền ngoài của $(P)$. Người ta mở rộng ao thành hình tròn mới vẫn có tâm $I$, bờ ao được phép tiếp xúc nhưng không được vượt qua tuyến ống. Hỏi bán kính ao tăng thêm được nhiều nhất bao nhiêu mét (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "answer": "57",
+      "solution": "Parabol có dạng $y=ax^2$, đi qua $A(6;9)$ nên $a=\\frac{1}{4}$. Lấy $M\\left(t;\\frac{t^2}{4}\\right)\\in(P)$. Khi đó $IM^2=f(t)=(t-11)^2+\\left(\\frac{t^2}{4}-2\\right)^2$. Ta có $f'(t)=2(t-11)+t\\left(\\frac{t^2}{4}-2\\right)=\\frac{t^3}{4}-22$. Do đó $f'(t)=0$ khi $t=\\sqrt[3]{88}\\approx 4{,}448$, và $f'$ đổi dấu từ âm sang dương nên $f$ đạt giá trị nhỏ nhất tại đây. Khi đó $f(t)\\approx 51{,}609$ nên $IM\\approx 7{,}184$, ứng với $71{,}84$ m. Bán kính tăng thêm nhiều nhất $71{,}84-15=56{,}84$ m, làm tròn là $57$ m."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q19",
+      "title": "Tổng hợp lực",
+      "skill": "Tổng hợp lực",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một đèn LED trồng cây hình tròn bán kính $44$ cm, khối lượng $3{,}6$ kg, được treo song song với mặt phẳng nằm ngang bởi ba sợi dây không dãn, dài bằng nhau, khối lượng không đáng kể. Ba dây cùng xuất phát từ điểm $O$ trên trần nhà kính và buộc vào ba điểm $D$, $E$, $F$ trên vành đèn sao cho tam giác $DEF$ đều. Khi đèn cân bằng, tổng ba lực căng dây $\\vec{F_1}$, $\\vec{F_2}$, $\\vec{F_3}$ và trọng lực $\\vec{P}$ bằng $\\vec{0}$. Trọng tâm của đèn trùng với tâm hình tròn. Mỗi dây chịu được lực căng tối đa $20$ N, lấy $g=10$ m/s². Tính chiều dài tối thiểu của mỗi sợi dây (đơn vị: cm) để không dây nào bị đứt.",
+      "options": [],
+      "answer": "55",
+      "solution": "Trọng lượng của đèn là $P=3{,}6\\cdot 10=36$ N. Gọi $\\ell$ là chiều dài mỗi dây, $\\alpha$ là góc giữa dây và phương thẳng đứng. Do đối xứng, ba lực căng có cùng độ lớn $T$ và $3T\\cos\\alpha=36$, suy ra $T=\\frac{12}{\\cos\\alpha}$. Điều kiện $T\\le 20$ cho $\\cos\\alpha\\ge 0{,}6$, nên $\\sin\\alpha\\le 0{,}8$. Mà $\\sin\\alpha=\\frac{44}{\\ell}$ nên $\\ell\\ge\\frac{44}{0{,}8}=55$. Vậy chiều dài tối thiểu là $55$ cm."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q20",
+      "title": "Đồ thị hàm số",
+      "skill": "Đồ thị hàm số",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số $y=\\frac{ax+b}{x+c}$ với $a,b,c\\in\\mathbb{R}$. Đồ thị hàm số có tiệm cận đứng $x=11$, tiệm cận ngang $y=3$ và cắt trục hoành tại điểm có hoành độ $-7$. Tính $a+b+c$.",
+      "options": [],
+      "answer": "13",
+      "solution": "Tiệm cận đứng $x=-c=11$ nên $c=-11$. Tiệm cận ngang $y=a=3$ nên $a=3$. Đồ thị đi qua điểm $(-7;0)$ nên $3\\cdot(-7)+b=0$, suy ra $b=21$. Vậy $a+b+c=3+21-11=13$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q21",
+      "title": "Quy tắc đếm",
+      "skill": "Quy tắc đếm",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một luống rau thủy canh có $22$ hốc trồng xếp thành một hàng, đánh số từ $1$ đến $22$ theo thứ tự từ trái sang phải. Kĩ thuật viên chọn ngẫu nhiên $3$ hốc để gắn cảm biến, các hốc còn lại không gắn. Gọi $\\frac{m}{n}$ (với $m,n\\in\\mathbb{N}^*$, phân số tối giản) là xác suất để trong cả hai cặp hốc gắn cảm biến liên tiếp theo thứ tự trong hàng, không cặp nào có đúng $2$ hốc không gắn cảm biến nằm giữa. Tính $n-m$.",
+      "options": [],
+      "answer": "163",
+      "solution": "Số cách chọn là $C_{22}^3=1540$. Gọi ba hốc được chọn là $x<y<z$. Giữa hai hốc liên tiếp có đúng $2$ hốc trống khi hiệu số thứ tự bằng $3$. Số cách có $y-x=3$: với mỗi $x$ từ $1$ đến $18$ có $19-x$ cách chọn $z$, tổng là $18+17+\\ldots+1=171$. Tương tự, số cách có $z-y=3$ là $171$. Số cách có cả hai điều kiện: $x+6\\le 22$ nên có $16$ cách. Số cách vi phạm là $171+171-16=326$. Số cách thỏa mãn là $1540-326=1214$. Xác suất là $\\frac{1214}{1540}=\\frac{607}{770}$, tối giản. Vậy $n-m=770-607=163$."
+    },
+    {
+      "code": "rphrek",
+      "anchor": "q22",
+      "title": "Hình học không gian",
+      "skill": "Hình học không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Mái của một nhà kính trưng bày cây giống có dạng hình chóp $S.ABCD$ với đáy $ABCD$ là hình vuông cạnh $22$ m, các cạnh bên bằng nhau và dài $20$ m. Tính góc tạo bởi cạnh bên và mặt phẳng đáy (đơn vị đo góc là độ, làm tròn kết quả đến hàng đơn vị).",
+      "options": [],
+      "answer": "39",
+      "solution": "Gọi $O$ là tâm của hình vuông $ABCD$. Vì các cạnh bên bằng nhau nên $SO\\perp(ABCD)$, do đó góc cần tìm là $\\widehat{SAO}$. Ta có $OA=\\frac{22\\sqrt{2}}{2}=11\\sqrt{2}$. Trong tam giác $SAO$ vuông tại $O$: $\\cos\\widehat{SAO}=\\frac{11\\sqrt{2}}{20}\\approx 0{,}7778$. Suy ra $\\widehat{SAO}\\approx 38{,}9^\\circ$, làm tròn là $39^\\circ$."
     }
   ]
 }
