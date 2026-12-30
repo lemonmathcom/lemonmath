@@ -149,6 +149,31 @@
       "grade": 12,
       "title": "LemonMath · Toán 12 · Đề 1205",
       "href": "/assets/luyen-de-moi/bo-f83bd9dafceee13b-5.html"
+    },
+    "r44qqq": {
+      "title": "LemonMath · Toán 8 · Đề 9671",
+      "grade": 8,
+      "href": "/assets/luyen-de-moi/bo-7b1961374b6db9b2-1.html"
+    },
+    "rj2sxt": {
+      "title": "LemonMath · Toán 8 · Đề 9672",
+      "grade": 8,
+      "href": "/assets/luyen-de-moi/bo-7b1961374b6db9b2-2.html"
+    },
+    "rd4a7q": {
+      "title": "LemonMath · Toán 8 · Đề 9673",
+      "grade": 8,
+      "href": "/assets/luyen-de-moi/bo-7b1961374b6db9b2-3.html"
+    },
+    "r5m43u": {
+      "title": "LemonMath · Toán 8 · Đề 9674",
+      "grade": 8,
+      "href": "/assets/luyen-de-moi/bo-7b1961374b6db9b2-4.html"
+    },
+    "rtmfk4": {
+      "title": "LemonMath · Toán 8 · Đề 9675",
+      "grade": 8,
+      "href": "/assets/luyen-de-moi/bo-7b1961374b6db9b2-5.html"
     }
   },
   "questions": [
@@ -11894,6 +11919,486 @@
       "options": [],
       "answer": "12,5",
       "solution": "Vì K là trung điểm QR nên vectơ SK = (1/2)SQ + (1/2)SR.\nSuy ra vectơ PK = SK − SP = (1/2)SQ + (1/2)SR − SP.\nDo SP, SQ, SR đôi một vuông góc nên SQ·SR = 0 và SQ·SP = 0.\nVậy SQ·PK = (1/2)·SQ² + 0 − 0 = (1/2)·5² = 12,5."
+    },
+    {
+      "code": "r44qqq",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Rút gọn đa thức",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Rút gọn các biểu thức. a) $4x-2y+3x+y$. b) $(x-4)(x+4)-x^2+7$. c) $x(11-x)+(x-2)^2$.",
+      "options": [],
+      "answer": "a) $7x-y$. b) $-9$. c) $7x+4$.",
+      "solution": "a) Nhóm các hạng tử đồng dạng, được $(4+3)x-(2-1)y=7x-y$. b) Dùng hiệu hai bình phương, được $x^2-16-x^2+7=-9$. c) Khai triển và thu gọn, được $11x-x^2+x^2-4x+4=7x+4$."
+    },
+    {
+      "code": "r44qqq",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Phân tích đa thức thành nhân tử",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Phân tích thành nhân tử. a) $2x^2-8x$. b) $16x^2-9$. c) $x^2+14x-4y^2+49$.",
+      "options": [],
+      "answer": "a) $2x(x-4)$. b) $(4x-3)(4x+3)$. c) $(x+7-2y)(x+7+2y)$.",
+      "solution": "a) Đặt $2x$ làm nhân tử chung, được $2x(x-4)$. b) Ta có $(4x)^2-3^2=(4x-3)(4x+3)$. c) Gom ba hạng tử chứa $x$ hoặc hằng số thành bình phương, được $(x+7)^2-(2y)^2$, tức $(x+7-2y)(x+7+2y)$."
+    },
+    {
+      "code": "r44qqq",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Giải phương trình bằng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Tìm $x$. a) $x(x+4)-x^2=12$. b) $x^2-16+x(x-4)=0$. c) $(2x+1)(4x^2-2x+1)-x(8x^2+7)=0$.",
+      "options": [],
+      "answer": "a) $x=3$. b) $x=4$ hoặc $x=-2$. c) $x=1/7$.",
+      "solution": "a) Rút gọn vế trái, ta có $4x=12$, suy ra $x=3$. b) Đặt nhân tử chung sau khi phân tích hiệu hai bình phương, ta có $(x-4)(x+4+x)=0$. Do đó $x=4$ hoặc $x=-2$. c) Theo hằng đẳng thức tổng hai lập phương, tích đầu bằng $8x^3+1$. Khử hai hạng tử bậc ba, được $1-7x=0$, nên $x=1/7$."
+    },
+    {
+      "code": "r44qqq",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Diện tích hình chữ nhật",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Một vườn rau hình vuông cạnh $x$ mét ($x>0$) được mở rộng thêm một dải rộng 3 m dọc trọn một cạnh. a) Viết đa thức diện tích mới theo $x$ và cho biết bậc của nó. b) Tính diện tích mới, biết cạnh ban đầu là 10 m.",
+      "options": [],
+      "answer": "a) $S=x^2+3x$ (m²), bậc 2. b) $130$ m².",
+      "solution": "a) Chiều rộng vẫn là $x$, chiều dài là $x+3$. Vậy $S=x(x+3)=x^2+3x$ (m²), là đa thức bậc 2. b) Thay $x=10$, ta được $S=10\\cdot 13=130$ m²."
+    },
+    {
+      "code": "r44qqq",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Đường trung bình và tứ giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/rectangles",
+      "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$, $H\\in BC$. Gọi $M,N$ là trung điểm của $AB,AC$. Lấy $D$ đối xứng với $H$ qua $M$. Biết $MN=6$ cm và $AB=10$ cm. a) Tính $BC,AH$. b) Chứng minh $AHBD$ là hình chữ nhật. c) Chứng minh $AMHN$ là hình thoi. Tính chu vi hình thoi đó.",
+      "options": [],
+      "answer": "a) $BC=12$ cm, $AH=8$ cm. b) $AHBD$ là hình chữ nhật. c) $AMHN$ là hình thoi, chu vi 20 cm.",
+      "solution": "a) Vì $MN$ là đường trung bình nên $BC=2MN=12$ cm. Đường cao ứng với đáy của tam giác cân cũng là trung tuyến, do đó $BH=MN=6$ cm. Theo định lí Pythagore, $AH=\\sqrt{10^2-6^2}=8$ cm. b) Hai đường chéo $AB,HD$ của $AHBD$ cắt nhau tại trung điểm chung $M$, nên đây là hình bình hành. Vì $AH\\perp HB$ nên $AHBD$ là hình chữ nhật. c) $MH\\parallel AC$ và $NH\\parallel AB$ theo định lí đường trung bình, nên $AMHN$ là hình bình hành. Vì $AM=AN=AB/2$, đó là hình thoi có chu vi $2AB=20$ cm."
+    },
+    {
+      "code": "r44qqq",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Vận dụng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/cubes-of-sums-differences",
+      "prompt": "Cho $a+b+c=0$. Chứng minh $a^3+b^3+c^3=3abc$.",
+      "options": [],
+      "answer": "$a^3+b^3+c^3=3abc$.",
+      "solution": "Thay $c=-(a+b)$. Khi đó $a^3+b^3+c^3=a^3+b^3-(a+b)^3$. Khai triển được $-3ab(a+b)=3abc$."
+    },
+    {
+      "code": "rj2sxt",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Rút gọn đa thức",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Rút gọn các biểu thức. a) $5x-3y+5x+y$. b) $(x-5)(x+5)-x^2+8$. c) $x(14-x)+(x-3)^2$.",
+      "options": [],
+      "answer": "a) $10x-2y$. b) $-17$. c) $8x+9$.",
+      "solution": "a) Nhóm các hạng tử đồng dạng, được $(5+5)x-(3-1)y=10x-2y$. b) Dùng hiệu hai bình phương, được $x^2-25-x^2+8=-17$. c) Khai triển và thu gọn, được $14x-x^2+x^2-6x+9=8x+9$."
+    },
+    {
+      "code": "rj2sxt",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Phân tích đa thức thành nhân tử",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Phân tích thành nhân tử. a) $3x^2-15x$. b) $25x^2-25$. c) $x^2+16x-9y^2+64$.",
+      "options": [],
+      "answer": "a) $3x(x-5)$. b) $(5x-5)(5x+5)$. c) $(x+8-3y)(x+8+3y)$.",
+      "solution": "a) Đặt $3x$ làm nhân tử chung, được $3x(x-5)$. b) Ta có $(5x)^2-5^2=(5x-5)(5x+5)$. c) Gom ba hạng tử chứa $x$ hoặc hằng số thành bình phương, được $(x+8)^2-(3y)^2$, tức $(x+8-3y)(x+8+3y)$."
+    },
+    {
+      "code": "rj2sxt",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Giải phương trình bằng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Tìm $x$. a) $x(x+5)-x^2=25$. b) $x^2-36+x(x-6)=0$. c) $(3x+1)(9x^2-3x+1)-x(27x^2+8)=0$.",
+      "options": [],
+      "answer": "a) $x=5$. b) $x=6$ hoặc $x=-3$. c) $x=1/8$.",
+      "solution": "a) Rút gọn vế trái, ta có $5x=25$, suy ra $x=5$. b) Đặt nhân tử chung sau khi phân tích hiệu hai bình phương, ta có $(x-6)(x+6+x)=0$. Do đó $x=6$ hoặc $x=-3$. c) Theo hằng đẳng thức tổng hai lập phương, tích đầu bằng $27x^3+1$. Khử hai hạng tử bậc ba, được $1-8x=0$, nên $x=1/8$."
+    },
+    {
+      "code": "rj2sxt",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Diện tích hình chữ nhật",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Một sân tập hình vuông cạnh $x$ mét ($x>0$) được mở rộng thêm một dải rộng 4 m dọc trọn một cạnh. a) Viết đa thức diện tích mới theo $x$ và cho biết bậc của nó. b) Tính diện tích mới, biết chu vi mới là 56 m.",
+      "options": [],
+      "answer": "a) $S=x^2+4x$ (m²), bậc 2. b) $192$ m².",
+      "solution": "a) Chiều rộng vẫn là $x$, chiều dài là $x+4$. Vậy $S=x(x+4)=x^2+4x$ (m²), là đa thức bậc 2. b) Từ $4x+8=56$ suy ra $x=12$, ta được $S=12\\cdot 16=192$ m²."
+    },
+    {
+      "code": "rj2sxt",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Đường trung bình và tứ giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/rectangles",
+      "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$, $H\\in BC$. Gọi $M,N$ là trung điểm của $AB,AC$. Lấy $D$ đối xứng với $H$ qua $M$. Biết $MN=5$ cm và $AB=13$ cm. a) Tính $BC,AH$. b) Chứng minh $AHBD$ là hình chữ nhật. c) Chứng minh $DANH$ là hình thang. Tính diện tích tam giác $DMN$.",
+      "options": [],
+      "answer": "a) $BC=10$ cm, $AH=12$ cm. b) $AHBD$ là hình chữ nhật. c) $DANH$ là hình thang, diện tích $DMN$ bằng 15 cm².",
+      "solution": "a) Vì $MN$ là đường trung bình nên $BC=2MN=10$ cm. Đường cao ứng với đáy của tam giác cân cũng là trung tuyến, do đó $BH=MN=5$ cm. Theo định lí Pythagore, $AH=\\sqrt{13^2-5^2}=12$ cm. b) Hai đường chéo $AB,HD$ của $AHBD$ cắt nhau tại trung điểm chung $M$, nên đây là hình bình hành. Vì $AH\\perp HB$ nên $AHBD$ là hình chữ nhật. c) Ta có $DM\\parallel AC$ vì $M,H$ là trung điểm của $AB,BC$ và $D,M,H$ thẳng hàng. Do đó $DH\\parallel AN$ và $DANH$ là hình thang. Vì $DA\\parallel MN$ và $MN$ đi qua trung điểm của $AB$ nên khoảng cách từ $D$ đến $MN$ bằng $AH/2$. Suy ra $S_{DMN}=MN\\cdot AH/4=15$ cm²."
+    },
+    {
+      "code": "rj2sxt",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Vận dụng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/cubes-of-sums-differences",
+      "prompt": "Với $a,b$ thực thỏa mãn $a^3+b^3=ab(a+b)$, chứng minh $a=b$ hoặc $a=-b$.",
+      "options": [],
+      "answer": "$a=b$ hoặc $a=-b$.",
+      "solution": "Chuyển vế, dùng tổng hai lập phương và đặt nhân tử chung ta được $(a+b)(a^2-2ab+b^2)=0$, hay $(a+b)(a-b)^2=0$. Suy ra $a=-b$ hoặc $a=b$."
+    },
+    {
+      "code": "rd4a7q",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Rút gọn đa thức",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Rút gọn các biểu thức. a) $6x-4y+7x+y$. b) $(x-6)(x+6)-x^2+9$. c) $x(17-x)+(x-4)^2$.",
+      "options": [],
+      "answer": "a) $13x-3y$. b) $-27$. c) $9x+16$.",
+      "solution": "a) Nhóm các hạng tử đồng dạng, được $(6+7)x-(4-1)y=13x-3y$. b) Dùng hiệu hai bình phương, được $x^2-36-x^2+9=-27$. c) Khai triển và thu gọn, được $17x-x^2+x^2-8x+16=9x+16$."
+    },
+    {
+      "code": "rd4a7q",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Phân tích đa thức thành nhân tử",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Phân tích thành nhân tử. a) $4x^2-24x$. b) $36x^2-49$. c) $x^2+18x-16y^2+81$.",
+      "options": [],
+      "answer": "a) $4x(x-6)$. b) $(6x-7)(6x+7)$. c) $(x+9-4y)(x+9+4y)$.",
+      "solution": "a) Đặt $4x$ làm nhân tử chung, được $4x(x-6)$. b) Ta có $(6x)^2-7^2=(6x-7)(6x+7)$. c) Gom ba hạng tử chứa $x$ hoặc hằng số thành bình phương, được $(x+9)^2-(4y)^2$, tức $(x+9-4y)(x+9+4y)$."
+    },
+    {
+      "code": "rd4a7q",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Giải phương trình bằng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Tìm $x$. a) $x(x+6)-x^2=42$. b) $x^2-64+x(x-8)=0$. c) $(4x+1)(16x^2-4x+1)-x(64x^2+9)=0$.",
+      "options": [],
+      "answer": "a) $x=7$. b) $x=8$ hoặc $x=-4$. c) $x=1/9$.",
+      "solution": "a) Rút gọn vế trái, ta có $6x=42$, suy ra $x=7$. b) Đặt nhân tử chung sau khi phân tích hiệu hai bình phương, ta có $(x-8)(x+8+x)=0$. Do đó $x=8$ hoặc $x=-4$. c) Theo hằng đẳng thức tổng hai lập phương, tích đầu bằng $64x^3+1$. Khử hai hạng tử bậc ba, được $1-9x=0$, nên $x=1/9$."
+    },
+    {
+      "code": "rd4a7q",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Diện tích hình chữ nhật",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Một bãi cỏ hình vuông cạnh $x$ mét ($x>0$) được mở rộng thêm một dải rộng 5 m dọc trọn một cạnh. a) Viết đa thức diện tích mới theo $x$ và cho biết bậc của nó. b) Tính diện tích mới, biết diện tích tăng thêm 70 m².",
+      "options": [],
+      "answer": "a) $S=x^2+5x$ (m²), bậc 2. b) $266$ m².",
+      "solution": "a) Chiều rộng vẫn là $x$, chiều dài là $x+5$. Vậy $S=x(x+5)=x^2+5x$ (m²), là đa thức bậc 2. b) Dải mới có diện tích $5x=70$ nên $x=14$, ta được $S=14\\cdot 19=266$ m²."
+    },
+    {
+      "code": "rd4a7q",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Đường trung bình và tứ giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/rectangles",
+      "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$, $H\\in BC$. Gọi $M,N$ là trung điểm của $AB,AC$. Lấy $D$ đối xứng với $H$ qua $M$. Biết $MN=8$ cm và $AB=17$ cm. a) Tính $BC,AH$. b) Chứng minh $AHBD$ là hình chữ nhật. c) Chứng minh $DANM$ là hình bình hành. Tính chu vi $DANM$.",
+      "options": [],
+      "answer": "a) $BC=16$ cm, $AH=15$ cm. b) $AHBD$ là hình chữ nhật. c) $DANM$ là hình bình hành, chu vi 33 cm.",
+      "solution": "a) Vì $MN$ là đường trung bình nên $BC=2MN=16$ cm. Đường cao ứng với đáy của tam giác cân cũng là trung tuyến, do đó $BH=MN=8$ cm. Theo định lí Pythagore, $AH=\\sqrt{17^2-8^2}=15$ cm. b) Hai đường chéo $AB,HD$ của $AHBD$ cắt nhau tại trung điểm chung $M$, nên đây là hình bình hành. Vì $AH\\perp HB$ nên $AHBD$ là hình chữ nhật. c) $DA\\parallel MN$ và $DA=BH=MN$, nên $DANM$ là hình bình hành. Khi đó $AN=AC/2=17/2$ cm. Chu vi bằng $2DA+2AN=33$ cm."
+    },
+    {
+      "code": "rd4a7q",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Vận dụng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Cho hai số thực $x,y$ thỏa mãn $x^2+y^2+10=2x+6y$. Tính $x^3+y^3$.",
+      "options": [],
+      "answer": "$28$",
+      "solution": "Chuyển vế và hoàn thành bình phương, được $(x-1)^2+(y-3)^2=0$. Hai số hạng không âm nên $x=1,y=3$. Do đó $x^3+y^3=28$."
+    },
+    {
+      "code": "r5m43u",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Rút gọn đa thức",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Rút gọn các biểu thức. a) $7x-5y+9x+y$. b) $(x-7)(x+7)-x^2+10$. c) $x(20-x)+(x-5)^2$.",
+      "options": [],
+      "answer": "a) $16x-4y$. b) $-39$. c) $10x+25$.",
+      "solution": "a) Nhóm các hạng tử đồng dạng, được $(7+9)x-(5-1)y=16x-4y$. b) Dùng hiệu hai bình phương, được $x^2-49-x^2+10=-39$. c) Khai triển và thu gọn, được $20x-x^2+x^2-10x+25=10x+25$."
+    },
+    {
+      "code": "r5m43u",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Phân tích đa thức thành nhân tử",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Phân tích thành nhân tử. a) $5x^2-35x$. b) $49x^2-81$. c) $x^2+20x-25y^2+100$.",
+      "options": [],
+      "answer": "a) $5x(x-7)$. b) $(7x-9)(7x+9)$. c) $(x+10-5y)(x+10+5y)$.",
+      "solution": "a) Đặt $5x$ làm nhân tử chung, được $5x(x-7)$. b) Ta có $(7x)^2-9^2=(7x-9)(7x+9)$. c) Gom ba hạng tử chứa $x$ hoặc hằng số thành bình phương, được $(x+10)^2-(5y)^2$, tức $(x+10-5y)(x+10+5y)$."
+    },
+    {
+      "code": "r5m43u",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Giải phương trình bằng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Tìm $x$. a) $x(x+7)-x^2=63$. b) $x^2-100+x(x-10)=0$. c) $(5x+1)(25x^2-5x+1)-x(125x^2+10)=0$.",
+      "options": [],
+      "answer": "a) $x=9$. b) $x=10$ hoặc $x=-5$. c) $x=1/10$.",
+      "solution": "a) Rút gọn vế trái, ta có $7x=63$, suy ra $x=9$. b) Đặt nhân tử chung sau khi phân tích hiệu hai bình phương, ta có $(x-10)(x+10+x)=0$. Do đó $x=10$ hoặc $x=-5$. c) Theo hằng đẳng thức tổng hai lập phương, tích đầu bằng $125x^3+1$. Khử hai hạng tử bậc ba, được $1-10x=0$, nên $x=1/10$."
+    },
+    {
+      "code": "r5m43u",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Diện tích hình chữ nhật",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Một sân phơi hình vuông cạnh $x$ mét ($x>0$) được mở rộng thêm một dải rộng 6 m dọc trọn một cạnh. a) Viết đa thức diện tích mới theo $x$ và cho biết bậc của nó. b) Tính diện tích mới, biết chiều dài mới là 22 m.",
+      "options": [],
+      "answer": "a) $S=x^2+6x$ (m²), bậc 2. b) $352$ m².",
+      "solution": "a) Chiều rộng vẫn là $x$, chiều dài là $x+6$. Vậy $S=x(x+6)=x^2+6x$ (m²), là đa thức bậc 2. b) Từ $x+6=22$ được $x=16$, ta được $S=16\\cdot 22=352$ m²."
+    },
+    {
+      "code": "r5m43u",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Đường trung bình và tứ giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/rectangles",
+      "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$, $H\\in BC$. Gọi $M,N$ là trung điểm của $AB,AC$. Lấy $D$ đối xứng với $H$ qua $M$. Biết $MN=9$ cm và $AB=15$ cm. a) Tính $BC,AH$. b) Chứng minh $AHBD$ là hình chữ nhật. c) Gọi $O=AH\\cap MN$. Chứng minh $O$ là trung điểm của $AH$ và $AMHN$ là hình thoi. Tính diện tích hình thoi đó.",
+      "options": [],
+      "answer": "a) $BC=18$ cm, $AH=12$ cm. b) $AHBD$ là hình chữ nhật. c) $O$ là trung điểm $AH$, hình thoi $AMHN$ có diện tích 54 cm².",
+      "solution": "a) Vì $MN$ là đường trung bình nên $BC=2MN=18$ cm. Đường cao ứng với đáy của tam giác cân cũng là trung tuyến, do đó $BH=MN=9$ cm. Theo định lí Pythagore, $AH=\\sqrt{15^2-9^2}=12$ cm. b) Hai đường chéo $AB,HD$ của $AHBD$ cắt nhau tại trung điểm chung $M$, nên đây là hình bình hành. Vì $AH\\perp HB$ nên $AHBD$ là hình chữ nhật. c) Trong tam giác $ABH$, $M$ là trung điểm $AB$ và $MO\\parallel BH$, nên $O$ là trung điểm $AH$. Hai đường trung bình $MH,NH$ song song với $AC,AB$, nên $AMHN$ là hình bình hành. Lại có $AM=AN$ nên đó là hình thoi, diện tích $AH\\cdot MN/2=54$ cm²."
+    },
+    {
+      "code": "r5m43u",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Vận dụng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/cubes-of-sums-differences",
+      "prompt": "Cho $a+b=4$ và $a^3+b^3=28$. Tính $a^2+b^2$ mà không tìm riêng từng số.",
+      "options": [],
+      "answer": "$10$",
+      "solution": "Từ $(a+b)^3=a^3+b^3+3ab(a+b)$, suy ra $64=28+12ab$ nên $ab=3$. Do đó $a^2+b^2=(a+b)^2-2ab=16-6=10$."
+    },
+    {
+      "code": "rtmfk4",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Rút gọn đa thức",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Rút gọn các biểu thức. a) $8x-6y+11x+y$. b) $(x-8)(x+8)-x^2+11$. c) $x(23-x)+(x-6)^2$.",
+      "options": [],
+      "answer": "a) $19x-5y$. b) $-53$. c) $11x+36$.",
+      "solution": "a) Nhóm các hạng tử đồng dạng, được $(8+11)x-(6-1)y=19x-5y$. b) Dùng hiệu hai bình phương, được $x^2-64-x^2+11=-53$. c) Khai triển và thu gọn, được $23x-x^2+x^2-12x+36=11x+36$."
+    },
+    {
+      "code": "rtmfk4",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Phân tích đa thức thành nhân tử",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Phân tích thành nhân tử. a) $6x^2-48x$. b) $64x^2-121$. c) $x^2+22x-36y^2+121$.",
+      "options": [],
+      "answer": "a) $6x(x-8)$. b) $(8x-11)(8x+11)$. c) $(x+11-6y)(x+11+6y)$.",
+      "solution": "a) Đặt $6x$ làm nhân tử chung, được $6x(x-8)$. b) Ta có $(8x)^2-11^2=(8x-11)(8x+11)$. c) Gom ba hạng tử chứa $x$ hoặc hằng số thành bình phương, được $(x+11)^2-(6y)^2$, tức $(x+11-6y)(x+11+6y)$."
+    },
+    {
+      "code": "rtmfk4",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Giải phương trình bằng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/factorising-polynomials",
+      "prompt": "Tìm $x$. a) $x(x+8)-x^2=88$. b) $x^2-144+x(x-12)=0$. c) $(6x+1)(36x^2-6x+1)-x(216x^2+11)=0$.",
+      "options": [],
+      "answer": "a) $x=11$. b) $x=12$ hoặc $x=-6$. c) $x=1/11$.",
+      "solution": "a) Rút gọn vế trái, ta có $8x=88$, suy ra $x=11$. b) Đặt nhân tử chung sau khi phân tích hiệu hai bình phương, ta có $(x-12)(x+12+x)=0$. Do đó $x=12$ hoặc $x=-6$. c) Theo hằng đẳng thức tổng hai lập phương, tích đầu bằng $216x^3+1$. Khử hai hạng tử bậc ba, được $1-11x=0$, nên $x=1/11$."
+    },
+    {
+      "code": "rtmfk4",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Diện tích hình chữ nhật",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/polynomials-several-variables",
+      "prompt": "Một vườn hoa hình vuông cạnh $x$ mét ($x>0$) được mở rộng thêm một dải rộng 7 m dọc trọn một cạnh. a) Viết đa thức diện tích mới theo $x$ và cho biết bậc của nó. b) Tính diện tích mới, biết nửa chu vi mới là 43 m.",
+      "options": [],
+      "answer": "a) $S=x^2+7x$ (m²), bậc 2. b) $450$ m².",
+      "solution": "a) Chiều rộng vẫn là $x$, chiều dài là $x+7$. Vậy $S=x(x+7)=x^2+7x$ (m²), là đa thức bậc 2. b) Từ $2x+7=43$ suy ra $x=18$, ta được $S=18\\cdot 25=450$ m²."
+    },
+    {
+      "code": "rtmfk4",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Đường trung bình và tứ giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/rectangles",
+      "prompt": "Cho tam giác $ABC$ cân tại $A$, đường cao $AH$, $H\\in BC$. Gọi $M,N$ là trung điểm của $AB,AC$. Lấy $D$ đối xứng với $H$ qua $M$. Biết $MN=12$ cm và $AB=20$ cm. a) Tính $BC,AH$. b) Chứng minh $AHBD$ là hình chữ nhật. c) Gọi $K=DC\\cap AB$. Chứng minh $K$ là trọng tâm tam giác $DAH$. Tính $AK$.",
+      "options": [],
+      "answer": "a) $BC=24$ cm, $AH=16$ cm. b) $AHBD$ là hình chữ nhật. c) $K$ là trọng tâm tam giác $DAH$, $AK=20/3$ cm.",
+      "solution": "a) Vì $MN$ là đường trung bình nên $BC=2MN=24$ cm. Đường cao ứng với đáy của tam giác cân cũng là trung tuyến, do đó $BH=MN=12$ cm. Theo định lí Pythagore, $AH=\\sqrt{20^2-12^2}=16$ cm. b) Hai đường chéo $AB,HD$ của $AHBD$ cắt nhau tại trung điểm chung $M$, nên đây là hình bình hành. Vì $AH\\perp HB$ nên $AHBD$ là hình chữ nhật. c) Gọi $I=AH\\cap MN$. Vì $AMHN$ là hình bình hành (hai cặp cạnh đối song song theo định lí đường trung bình) nên $I$ là trung điểm $AH$. Trong hình chữ nhật $AHBD$, $DA=BH=HC$ và $DA\\parallel HC$, nên $DACH$ là hình bình hành. Hai đường chéo $DC,AH$ cắt nhau tại $I$. Vậy $DI,AM$ là hai trung tuyến của tam giác $DAH$. Giao điểm $K$ là trọng tâm nên $AK=2AM/3=AB/3=20/3$ cm."
+    },
+    {
+      "code": "rtmfk4",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Vận dụng hằng đẳng thức",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g8/cubes-of-sums-differences",
+      "prompt": "Chứng minh $a^3+b^3+c^3-3abc\\ge0$ với mọi số thực $a,b,c$ có $a+b+c>0$. Khi nào xảy ra dấu bằng?",
+      "options": [],
+      "answer": "Bất đẳng thức đúng, dấu bằng khi và chỉ khi $a=b=c>0$.",
+      "solution": "Nhân phân phối để kiểm tra $a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$. Thừa số thứ hai bằng $[(a-b)^2+(b-c)^2+(c-a)^2]/2\\ge0$. Vì tổng ba số dương nên tích không âm. Đẳng thức khi và chỉ khi $a=b=c>0$."
     }
   ]
 }
