@@ -7,7 +7,7 @@ order: 7.11
 date: 2026-12-30
 ---
 
-*The roots · Principle 1: Learning means learning on your own, not piling on extra classes. Part 1 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The roots · Principle 1: Think it through yourself first, then ask. Part 1 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 A week packed with extra classes is no guarantee that your child truly understands. What moves your child forward is the minutes they spend alone with a problem, thinking it through.
 

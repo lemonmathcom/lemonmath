@@ -7,7 +7,7 @@ order: 7.14
 date: 2026-12-30
 ---
 
-*Tầng thân · Nguyên lý 4: Kiến thức cần được hệ thống hóa, không để rời rạc. Bài 4/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng thân · Nguyên lý 4: Nối bài mới với bài cũ. Bài 4/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Toán học được xây chồng lên nhau qua từng năm học giống như một ngôi nhà nhiều tầng. Khi con biết nối các mảnh ghép lại với nhau, mỗi bài mới sẽ không còn là một ngọn núi xa lạ.
 

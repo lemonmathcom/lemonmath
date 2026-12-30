@@ -7,7 +7,7 @@ order: 7.14
 date: 2026-12-30
 ---
 
-*The trunk · Principle 4: Knowledge needs to be organised into a connected whole, not left in scattered pieces. Part 4 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The trunk · Principle 4: Link each new lesson to an old one. Part 4 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 Maths is built up year on year, like a house with many floors. When your child learns to join the pieces together, each new lesson stops feeling like a strange, distant mountain.
 

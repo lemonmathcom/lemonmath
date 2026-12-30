@@ -7,7 +7,7 @@ order: 7.17
 date: 2026-12-30
 ---
 
-*The fruit · Principle 7: Exams stand on foundations, not on tricks. Part 7 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The fruit · Principle 7: Build strong basics, don't just learn tricks. Part 7 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 A trick only works for the exact type of question it was made for. Solid foundations go with your child into every exam room, even when the questions are completely unfamiliar.
 

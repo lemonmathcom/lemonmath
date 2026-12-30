@@ -7,7 +7,7 @@ order: 7.13
 date: 2026-12-30
 ---
 
-*The trunk · Principle 3: Memory starts with understanding, not learning by rote. Part 3 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The trunk · Principle 3: Understand why, then learn it by heart. Part 3 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 What your child truly understands stays for a long time and can be used even in unfamiliar problems. What they have only learnt by heart slips away as soon as the question changes a little.
 

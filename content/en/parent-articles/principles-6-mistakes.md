@@ -7,7 +7,7 @@ order: 7.16
 date: 2026-12-30
 ---
 
-*The fruit · Principle 6: A mistake is a chance to work out what went wrong, not something to copy out and forget. Part 6 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The fruit · Principle 6: When you get it wrong, find out why. Part 6 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 Copying out the correct solution only wipes the mistake off the page. Only when your child truly understands why they went wrong is the mistake wiped clean from their mind.
 

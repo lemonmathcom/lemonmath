@@ -7,7 +7,7 @@ order: 7.15
 date: 2026-12-30
 ---
 
-*The fruit · Principle 5: Practice papers are for finding patterns, not for chasing numbers. Part 5 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The fruit · Principle 5: One paper done, one lesson learnt. Part 5 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 The real value of a practice paper isn't the moment your child writes the final answer. What helps them improve is the patterns they quietly draw out after they put the pen down.
 

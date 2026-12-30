@@ -7,7 +7,7 @@ order: 7.17
 date: 2026-12-30
 ---
 
-*Tầng quả · Nguyên lý 7: Thi cử đứng trên nền tảng, không đứng trên mẹo vặt. Bài 7/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng quả · Nguyên lý 7: Học chắc từ gốc, đừng chỉ học mẹo. Bài 7/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Mẹo vặt chỉ đúng với đúng dạng đề mà nó được nghĩ ra ban đầu. Còn nền tảng vững chắc sẽ đi cùng con qua mọi phòng thi, kể cả những đề bài lạ lẫm nhất.
 

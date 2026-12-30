@@ -14,17 +14,17 @@ Thật ra, học giỏi Toán không đến từ việc ngồi thêm nhiều gi�
 Để bố mẹ dễ hình dung, Lemonmath mượn chính hình ảnh một cây chanh đang lớn để kể câu chuyện này. Bảy nguyên lý không đứng cạnh nhau rời rạc, mà nối liền vào nhau như rễ, thân và quả.
 
 **Tầng rễ, người học và thời gian của người học:**
-- [Bài 1. Học là tự học, không phải học thêm thật nhiều](/vi/phu-huynh/hoc-la-tu-hoc/)
-- [Bài 2. Thời gian là sự tập trung sâu, không phải ngồi thật lâu](/vi/phu-huynh/tap-trung-sau-khong-phai-ngoi-lau/)
+- [Bài 1. Tự mình nghĩ trước, rồi mới hỏi](/vi/phu-huynh/hoc-la-tu-hoc/)
+- [Bài 2. Học tập trung một lúc, hơn ngồi lâu cả tối](/vi/phu-huynh/tap-trung-sau-khong-phai-ngoi-lau/)
 
 **Tầng thân, hiểu và kết nối:**
-- [Bài 3. Ghi nhớ bắt đầu từ hiểu bản chất, không phải học vẹt](/vi/phu-huynh/hieu-ban-chat-truoc-ghi-nho-sau/)
-- [Bài 4. Kiến thức cần được hệ thống hóa, không để rời rạc](/vi/phu-huynh/he-thong-hoa-kien-thuc-toan/)
+- [Bài 3. Hiểu vì sao rồi hãy học thuộc](/vi/phu-huynh/hieu-ban-chat-truoc-ghi-nho-sau/)
+- [Bài 4. Nối bài mới với bài cũ](/vi/phu-huynh/he-thong-hoa-kien-thuc-toan/)
 
 **Tầng quả, luyện tập và thi cử:**
-- [Bài 5. Luyện đề là để đúc kết quy luật, không phải chạy theo số lượng](/vi/phu-huynh/luyen-de-de-duc-ket-quy-luat/)
-- [Bài 6. Làm sai là cơ hội phân tích lỗi, không phải chép lại cho xong](/vi/phu-huynh/phan-tich-loi-sai/)
-- [Bài 7. Thi cử đứng trên nền tảng, không đứng trên mẹo vặt](/vi/phu-huynh/thi-cu-dung-tren-nen-tang/)
+- [Bài 5. Làm xong một đề, rút ra một điều](/vi/phu-huynh/luyen-de-de-duc-ket-quy-luat/)
+- [Bài 6. Làm sai thì tìm xem vì sao sai](/vi/phu-huynh/phan-tich-loi-sai/)
+- [Bài 7. Học chắc từ gốc, đừng chỉ học mẹo](/vi/phu-huynh/thi-cu-dung-tren-nen-tang/)
 
 Một cái cây không có rễ sâu thì bố mẹ tưới bao nhiêu nước cũng khó mà lớn xanh. Khi con chưa quen tự học và chưa biết tập trung, mọi mẹo hay đều dễ trôi qua kẽ tay. Thân cây vững thì chất dinh dưỡng mới chảy đều từ gốc lên cành, nuôi từng chiếc lá non. Nghĩa là khi con hiểu bản chất và biết nối các ý, kiến thức mới chảy tới được bài tập. Và quả chanh chỉ thơm ngọt lúc thu hoạch khi cả rễ lẫn thân đều đã khỏe từ trước. Cuối cùng, bài thứ bảy sẽ khép tròn vòng lại về bài thứ nhất, nơi thói quen tự nghĩ bắt đầu.
 

@@ -7,7 +7,7 @@ order: 7.12
 date: 2026-12-30
 ---
 
-*The roots · Principle 2: Time means deep focus, not sitting for hours. Part 2 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The roots · Principle 2: A short, focused stretch beats a long evening at the desk. Part 2 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 Real progress does not come from the hours your child sits quietly at the desk each evening. What makes the difference is the minutes their mind is fully with the problem.
 
