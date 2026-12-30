@@ -3648,6 +3648,13 @@ async function main() {
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
     if (lang === 'vi') schoolPapers(pairedDownloads);
     libraryPage(lang, localizedBank);
+    if (lang === 'vi') {
+      const { paper, body } = require('./hsgqg-2026');
+      put(lang, paper.dir, null, shell({
+        lang, dir: paper.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+        title: seoTitle(paper.tieu_de), description: paper.description, body: body()
+      }), paper.ngay_dang);
+    }
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
     const publicBank = lang === 'vi' ? viPublicBank : englishQuestionBank;
