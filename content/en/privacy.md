@@ -3,7 +3,7 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*Updated on 25 December 2026.* (The previous version took effect on 19 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
+*Updated on 30 December 2026.* (The previous version took effect on 19 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
 
 When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, or sign up for new-materials emails, and only what that feature needs. It deletes it once it is no longer needed.
 
@@ -25,7 +25,7 @@ Lemonmath (lemonmath.com) is the controller and processor of personal data on th
 - The local mistake notebook keeps up to 200 question excerpts, choices, dates and reasons. Fixed mistakes leave the notebook after seven days.
 - **Saving lessons for offline study:** the lesson pages, so you can read without an internet connection.
 - **Playing Lemon Arena on your own or taking today's challenge:** scores, best scores, games played, your nickname and picture. Used to show your best score and stars for each deck.
-- **Building a test or analysing class scores in the Maths Teaching Assistant:** the names and scores the teacher pastes in are worked out on the teacher's own device.
+- **Building a test or analysing class scores in the Maths Teaching Assistant:** the names and scores the teacher pastes in are worked out on the teacher's own device. The device also remembers the codes of the questions in earlier tests, worksheets and homework, so that the next one gets different questions. Press “Forget them” in the test builder or the worksheet tool to delete this.
 - **Using Lemon Calculator:** stored variables (A–F, x, y, z, M, Ans), calculation history, statistics data, matrices, vectors and the calculator's setup. Used so that everything is still there next time; the calculator sends nothing anywhere.
 - **Maths tools (classroom timer, random name picker, group maker, graphing calculator, equation editor, whiteboard and others):** class lists, who has been picked, the groups you made, the functions and formulas you typed, what is on the whiteboard (strokes, text, formulas, pictures you put on it), settings and favourite tools; the boards, graphs, variation tables, graph papers and worksheets you save with a name; the students marked as away for the day (cleared the next day); the days you practised, today's number of questions and the questions you missed, to try again (Math Practice); one line per tool about the work you left. Pictures put on the whiteboard are not uploaded anywhere. When you press “Copy link”, the content (functions, a calculation, a table…) sits inside the link itself, after the #, so it is never sent to any server, Lemonmath's included; a link never holds class lists or students’ names. Used so they are ready next time. Delete them with the “Delete what this tool saved” button in each tool.
 

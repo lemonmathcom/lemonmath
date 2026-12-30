@@ -657,3 +657,4 @@ html.tl-embed .tl-learn { display: none; }
 /* on a phone the picture stays in view while a slider below it moves */
 @media (max-width: 900px) and (min-height: 700px) { .cl-pic { position: sticky; top: calc(var(--topbar) + 4px); z-index: 2; box-shadow: 0 6px 16px rgba(0, 0, 0, .08); } }
 @media (max-width: 480px) { .cl-tabs { display: grid; grid-template-columns: 1fr 1fr; border-radius: 16px; } .cl-tick { font-size: 21px; } .cl-pic { padding: 8px 12px 8px 8px; } .cl-cap { margin: 0; line-height: 1.35; } .cl-row + .cl-row { margin-top: 3px; } }
+#ws-mem { margin: .5em 0 0; font-weight: 400; }

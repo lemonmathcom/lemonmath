@@ -38,7 +38,7 @@
   }
   const rows = Array.from(grid.children, card => {
     const d = card.dataset;
-    return entry(d.libraryGrade, d.libraryType, d.libraryPeriod, card.querySelector('h2').textContent, d.format, card);
+    return entry(d.libraryGrade, d.libraryType, d.libraryPeriod, card.querySelector('h2').textContent, d.formats || d.format, card);
   });
   for (const file of archive) rows.push(entry(file[0], file[1], file[7], file[2], file[4], null, file));
   function fileCard(row) {
@@ -91,7 +91,7 @@
       if (nhom && !kinds[nhom].includes(row.type)) return false;
       if (loai && loai !== row.type) return false;
       if (dot && dot !== row.period) return false;
-      if (dinhdang && dinhdang !== row.format) return false;
+      if (dinhdang && !String(row.format).split(' ').includes(dinhdang)) return false;
       if (entrance && row.period !== 'vao-10') return false;
       if (!legacy && !dot && !entrance && (lop === '9' || lop === '10') && row.period === 'vao-10') return false;
       return words.every(w => /^\d+$/.test(w) ? row.words.split(' ').includes(w) : row.words.includes(w));

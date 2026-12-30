@@ -1,0 +1,45 @@
+.area-lab, .area-route {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--surface);
+  margin: 1.3rem 0;
+  break-inside: avoid;
+}
+.area-lab { display: grid; grid-template-columns: minmax(0,1fr); }
+.area-task, .area-route { padding: .85rem 1.1rem; background: var(--surface2); }
+.area-task b { display: block; color: var(--lvl-ink); font-size: .9rem; }
+.area-scene { display: contents; }
+.area-lab svg { display: block; width: 100%; height: auto; max-width: 32rem; margin: 0 auto; background: #fff; border-radius: 12px; }
+.area-values, .area-hit { padding: .55rem .7rem; text-align: center; font-variant-numeric: tabular-nums; }
+.area-values b, .area-values span { display: block; }
+.area-values b { font-size: .92em; color: var(--muted); }
+.area-values span { font-weight: 700; font-size: clamp(.9rem, 3.7vw, 1.13rem); }
+.area-hit { grid-row: 5; background: #d5f5e8; color: #165437; font-weight: 600; }
+.area-controls:not([hidden]) {
+  display: flex; align-items: center; gap: .65rem; padding: 0 1.15rem .9rem;
+  font-size: .9rem; font-weight: 650; white-space: nowrap;
+}
+.area-controls input[type="range"] {
+  flex: 1; min-width: 0; width: 100%; height: 44px; margin: 0; padding: 0; accent-color: var(--lvl); cursor: pointer;
+}
+.area-controls button, .area-route a {
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: .8rem; padding: .4rem .8rem; cursor: pointer; font: inherit; font-weight: 650;
+  min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+}
+.area-route a { color: var(--link); text-underline-offset: 3px; }
+.area-route { scroll-margin-top: 7rem; }
+.area-route div { display: flex; gap: .45rem; flex-wrap: wrap; margin-top: .5rem; }
+.area-controls button:hover, .area-route a:hover { border-color: var(--link); }
+.area-lab :focus-visible, .area-route :focus-visible { outline: 3px solid var(--lvl); outline-offset: 2px; }
+@media (max-width: 430px) {
+  .area-controls:not([hidden]) { padding: 0 .6rem .6rem; gap: .35rem; font-size: .8rem; }
+  .area-controls button { padding: .35rem .55rem; }
+  .area-route a { padding: .35rem .6rem; font-size: .9rem; }
+}
+@media print {
+  .area-lab { display: block; }
+  .area-lab svg { max-height: 56mm; print-color-adjust: exact; }
+  .area-lab .area-controls:not([hidden]), .area-hit, .area-route { display: none; }
+}

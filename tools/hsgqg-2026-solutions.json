@@ -1,0 +1,293 @@
+{
+  "rules": [
+    "Thí sinh giải theo cách khác mà lập luận đúng, đủ thì cho điểm tối đa của phần tương ứng.",
+    "Bước sau dùng kết quả sai của bước trước thì không cho điểm bước sau. Trong cùng một câu, thí sinh được dùng kết quả ý trước để làm ý sau dù chưa chứng minh được ý trước.",
+    "Điểm toàn bài là tổng điểm các câu, không làm tròn."
+  ],
+  "questions": [
+    {
+      "title": "Giá trị lớn nhất trên các hoán vị",
+      "parts": [
+        {
+          "label": "a",
+          "steps": [
+            [
+              100,
+              "Với $k=3$, tập $S_3$ có 6 hoán vị. Tính trực tiếp:",
+              "$T(1;2;3)=0$;    $T(2;1;3)=T(1;3;2)=1+1=2$;    $T(3;2;1)=2\\sqrt[3]{2}$;",
+              "$T(2;3;1)=1+1+\\sqrt[3]{2}=2+\\sqrt[3]{2}$;    $T(3;1;2)=\\sqrt[3]{2}+1+1=2+\\sqrt[3]{2}$."
+            ],
+            [
+              25,
+              "Vì $\\sqrt[3]{2}<2$ nên $2\\sqrt[3]{2}<2+\\sqrt[3]{2}$; hiển nhiên $2<2+\\sqrt[3]{2}$."
+            ],
+            [
+              25,
+              "Vậy giá trị lớn nhất của $T(\\sigma )$ là $2+\\sqrt[3]{2}$, đạt được tại $(2;3;1)$ và $(3;1;2)$."
+            ]
+          ]
+        },
+        {
+          "label": "b",
+          "steps": [
+            [
+              0,
+              "Đặt $d_i=|x_i-i|\\ge 0$ với $i=1,2,\\ldots ,54$. Khi đó $T(\\sigma )=\\sqrt[3]{d_1}+\\sqrt[3]{d_2}+\\cdots +\\sqrt[3]{d_{54}}$.",
+              "**Bước 1. Chứng minh** $d_1+d_2+\\cdots +d_{54}\\le 1458$."
+            ],
+            [
+              75,
+              "Ta có $d_i=\\max\\{x_i;i\\}-\\min\\{x_i;i\\}$. Xét 108 số gồm $x_1,x_2,\\ldots ,x_{54}$ và $1,2,\\ldots ,54$; trong đó mỗi số từ 1 đến 54 xuất hiện đúng hai lần. Do vậy $d_1+d_2+\\cdots +d_{54}$ bằng tổng của 54 số trong 108 số này trừ đi tổng của 54 số còn lại.",
+              "Tổng của 54 số bất kì trong 108 số đó không lớn hơn $2(28+29+\\cdots +54)$ và không nhỏ hơn $2(1+2+\\cdots +27)$. Do đó"
+            ],
+            [
+              75,
+              ">$d_1+d_2+\\cdots +d_{54}\\le 2(28+29+\\cdots +54)-2(1+2+\\cdots +27)$",
+              ">$=2\\cdot 27\\cdot 27=1458$."
+            ],
+            [
+              0,
+              "**Bước 2. Chứng minh** $T(\\sigma )\\le 162$.",
+              "Áp dụng bất đẳng thức AM–GM cho ba số không âm $d_i,27,27$, ta có"
+            ],
+            [
+              75,
+              ">$9\\sqrt[3]{d_i}=\\sqrt[3]{d_i\\cdot 27\\cdot 27}\\le \\frac{d_i+27+27}{3}\\,\\,\\Rightarrow \\,\\,\\sqrt[3]{d_i}\\le \\frac{d_i+54}{27}$."
+            ],
+            [
+              0,
+              "Cộng 54 bất đẳng thức trên theo vế và sử dụng Bước 1, ta được"
+            ],
+            [
+              50,
+              ">$T(\\sigma )\\le \\frac{(d_1+d_2+\\cdots +d_{54})+54\\cdot 54}{27}\\le \\frac{1458+2916}{27}=162$."
+            ],
+            [
+              0,
+              "**Bước 3. Chỉ ra dấu bằng xảy ra.**"
+            ],
+            [
+              50,
+              "Chọn $\\sigma =(28;29;\\ldots ;54;1;2;\\ldots ;27)$, tức là $x_i=i+27$ với $1\\le i\\le 27$ và $x_i=i-27$ với $28\\le i\\le 54$. Đây là một hoán vị thuộc $S_{54}$ và $d_i=27$ với mọi $i$, nên $T(\\sigma )=54\\cdot \\sqrt[3]{27}=162$."
+            ],
+            [
+              25,
+              "Vậy khi $k=54$, giá trị lớn nhất của $T(\\sigma )$ là **162**."
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Chỉ nêu đáp số 162 kèm hoán vị thỏa mãn mà không chứng minh cận trên: cho 0,50 điểm của Bước 3."
+      ]
+    },
+    {
+      "title": "Vị trí đặt trạm phát sóng",
+      "parts": [
+        {
+          "label": "",
+          "steps": [
+            [
+              50,
+              "Vì 1 đơn vị trên trục ứng với 10 mét và trạm phát sóng đặt phía trên mặt đất, cách mặt đất 40 mét, nên $I(a;b;4)$ với $a,b\\in \\mathbb{R}$."
+            ],
+            [
+              75,
+              "Ba điểm $A,B,C$ nằm trong vùng phủ sóng khi và chỉ khi $10IA\\le R$, $10IB\\le R$, $10IC\\le R$ ($IA$, $IB$, $IC$ tính theo đơn vị của hệ trục), tức là $IA^2$, $IB^2$, $IC^2$ đều không vượt quá $\\frac{R^2}{100}$."
+            ],
+            [
+              50,
+              "Ta có $IA^2=(a-4)^2+(b-6)^2+16$;   $IB^2=(a+3)^2+(b-5)^2+16$;",
+              "$IC^2=(a-1)^2+(b+3)^2+16$.",
+              "Suy ra"
+            ],
+            [
+              125,
+              ">$4IA^2+3IB^2+5IC^2=12a^2+12b^2-24a-48b+552$",
+              ">$=12(a-1)^2+12(b-2)^2+492$."
+            ],
+            [
+              0,
+              "Mặt khác $4IA^2+3IB^2+5IC^2\\le (4+3+5)\\cdot \\frac{R^2}{100}=\\frac{12R^2}{100}$. Do đó"
+            ],
+            [
+              100,
+              ">$\\frac{12R^2}{100}\\ge 492\\,\\,\\Rightarrow \\,\\,R^2\\ge 4100\\,\\,\\Rightarrow \\,\\,R\\ge 10\\sqrt{41}$."
+            ],
+            [
+              75,
+              "Nếu $R=10\\sqrt{41}$ thì phải có $(a-1)^2+(b-2)^2=0$, tức là $a=1$, $b=2$. Ngược lại, với $I(1;2;4)$ ta có $IA^2=IB^2=IC^2=25+16=41$, nên $R=10\\sqrt{41}$ thỏa mãn yêu cầu."
+            ],
+            [
+              25,
+              "Vậy $I(1;2;4)$; khi đó bán kính phủ sóng nhỏ nhất là $R=10\\sqrt{41}\\approx 64{,}03$ mét."
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Thí sinh thừa nhận $I$ cách đều $A,B,C$ mà không chứng minh trường hợp đó cho $R$ nhỏ nhất, tìm đúng $I(1;2;4)$: cho tối đa 2,50 điểm. Bài coi mặt đất chỉ là mặt phẳng và nêu thêm $I(1;2;-4)$: trừ 0,25 điểm."
+      ],
+      "other": "Gọi $H(a;b;0)$ là hình chiếu của $I$ trên $(Oxy)$. Tam giác $ABC$ có $AB^2=50$, $BC^2=80$, $CA^2=90$ nên nhọn, tâm đường tròn ngoại tiếp là $J(1;2;0)$, bán kính bằng 5. Vì $4\\overrightarrow{JA}+3\\overrightarrow{JB}+5\\overrightarrow{JC}=\\overrightarrow{0}$ nên với mọi $H\\ne J$, có một đỉnh $X$ mà $\\overrightarrow{JH}\\cdot \\overrightarrow{JX}\\le 0$, suy ra $HX>JX=5$. Vậy $H\\equiv J$."
+    },
+    {
+      "title": "Giá trị lớn nhất của đa thức trên các đoạn",
+      "parts": [
+        {
+          "label": "a",
+          "steps": [
+            [
+              50,
+              "Ta có $f'(x)=4x+1>0$ và $g'(x)=2x+6>0$ với mọi $x\\ge 0$, nên $f(x)$ và $g(x)$ đồng biến trên $[0;+\\infty )$."
+            ],
+            [
+              50,
+              "Do đó $\\max\\limits_{[0;1]}\\,f(x)=f(1)=8$ và $\\max\\limits_{[0;1]}\\,g(x)=g(1)=8$, hai giá trị này bằng nhau."
+            ],
+            [
+              50,
+              "Tương tự $\\max\\limits_{[2;4]}\\,f(x)=f(4)=41$ và $\\max\\limits_{[2;4]}\\,g(x)=g(4)=41$, hai giá trị này bằng nhau. Ta có điều phải chứng minh."
+            ]
+          ]
+        },
+        {
+          "label": "b",
+          "steps": [
+            [
+              0,
+              "**Trả lời: Có.** Đánh số lại các đoạn (cùng các số $M_i$ tương ứng) để $I_1,I_2,\\ldots ,I_n$, với $I_i=[a_i;b_i]$, xếp từ trái sang phải trên trục số. Với đa thức $P$, kí hiệu $F_i(P)=\\max\\limits_{I_i}\\,P(x)$."
+            ],
+            [
+              50,
+              "Ta chứng minh khẳng định $(\\ast )$: *với mỗi số thực $c\\ne 0$, tồn tại đa thức $P$ bậc $n$, hệ số bậc $n$ bằng $c$, sao cho $F_i(P)=M_i$ với mọi $i=\\overline{1,n}$.*"
+            ],
+            [
+              0,
+              "**Bước 1. Chứng minh tồn tại đa thức có sai lệch nhỏ nhất.**",
+              "Xét các đa thức dạng $P(x)=cx^n+q(x)$, $\\deg\\,q\\le n-1$, và đặt $E(P)=\\max\\limits_{1\\le i\\le n}\\,|F_i(P)-M_i|$."
+            ],
+            [
+              25,
+              "Vì $|F_i(P)-F_i(\\tilde{P})|\\le \\max\\limits_{I_i}\\,|P-\\tilde{P}|$ nên $E$ là hàm liên tục theo $n$ hệ số của $q$."
+            ],
+            [
+              0,
+              "Lấy một đa thức $P_0$ có dạng trên, đặt $K=E(P_0)$. Xét $P$ bất kì có $E(P)\\le K$. Chọn $t_i\\in I_i$ sao cho $P(t_i)=F_i(P)$; khi đó $|P(t_i)|\\le |M_i|+K$, nên các số $q(t_i)=P(t_i)-ct_i^n$ bị chặn bởi một hằng số không phụ thuộc $P$. Theo công thức nội suy Lagrange",
+              ">$q(x)=\\sum_{i=1}^{n}{q(t_i)\\prod_{j\\ne i}{\\frac{x-t_j}{t_i-t_j}}}$."
+            ],
+            [
+              50,
+              "Các đoạn $I_i$ đôi một không có điểm chung nên $|t_i-t_j|\\ge \\delta >0$ với $\\delta$ là khoảng cách nhỏ nhất giữa hai đoạn; các $t_i$ cũng bị chặn vì thuộc các đoạn cố định. Vậy các hệ số của $q$ bị chặn."
+            ],
+            [
+              25,
+              "Tập các bộ hệ số của $q$ mà $E(P)\\le K$ khác rỗng, đóng và bị chặn trong $\\mathbb{R}^n$, nên hàm liên tục $E$ đạt giá trị nhỏ nhất tại một đa thức $P$. Đặt $E(P)=m\\ge 0$."
+            ],
+            [
+              0,
+              "**Bước 2. Chứng minh** $m=0$.",
+              "Giả sử $m>0$. Đặt $e_i=F_i(P)-M_i$ thì $|e_i|\\le m$. Đặt $s_i=-1$ nếu $e_i>0$ và $s_i=1$ nếu $e_i\\le 0$."
+            ],
+            [
+              75,
+              "Với mỗi chỉ số $i\\le n-1$ mà $s_i\\ne s_{i+1}$, lấy một điểm $g_i$ nằm giữa hai đoạn $I_i$ và $I_{i+1}$ (không thuộc hai đoạn đó). Gọi $h(x)$ là tích của tất cả các nhân tử $x-g_i$ như vậy (nếu không có nhân tử nào thì $h(x)=1$). Khi đó $\\deg\\,h\\le n-1$, $h$ không có nghiệm trên các đoạn $I_i$ và chỉ đổi dấu tại các $g_i$. Đổi dấu $h$ nếu cần, ta được $h(x)$ cùng dấu với $s_i$ trên $I_i$, với mọi $i=\\overline{1,n}$.",
+              "Do $h$ liên tục và khác 0 trên các đoạn, tồn tại $0<\\alpha \\le \\beta$ sao cho $\\alpha \\le |h(x)|\\le \\beta$ trên mọi $I_i$. Lấy $0<\\varepsilon <\\frac{m}{\\beta }$ và xét $P_\\varepsilon =P+\\varepsilon h$. Đa thức này vẫn có bậc $n$ và hệ số bậc $n$ bằng $c$.",
+              "• Nếu $e_i>0$ thì $-\\varepsilon \\beta \\le \\varepsilon h\\le -\\varepsilon \\alpha$ trên $I_i$, nên",
+              ">$-m<e_i-\\varepsilon \\beta \\le F_i(P_\\varepsilon )-M_i\\le e_i-\\varepsilon \\alpha <m$.",
+              "• Nếu $e_i\\le 0$ thì $\\varepsilon \\alpha \\le \\varepsilon h\\le \\varepsilon \\beta$ trên $I_i$, nên",
+              ">$-m<e_i+\\varepsilon \\alpha \\le F_i(P_\\varepsilon )-M_i\\le e_i+\\varepsilon \\beta <m$."
+            ],
+            [
+              75,
+              "Suy ra $E(P_\\varepsilon )<m$, mâu thuẫn với cách chọn $P$. Vậy $m=0$ và $(\\ast )$ được chứng minh."
+            ],
+            [
+              0,
+              "**Bước 3. Kết luận.**"
+            ],
+            [
+              50,
+              "Áp dụng $(\\ast )$ với $c=1$ và $c=2$, ta được hai đa thức $P(x),Q(x)$ hệ số thực, cùng bậc $n$, phân biệt (vì hệ số bậc $n$ khác nhau) và $\\max\\limits_{[a_i;b_i]}\\,P(x)=\\max\\limits_{[a_i;b_i]}\\,Q(x)=M_i$, $\\forall i=\\overline{1,n}$. Vậy câu trả lời là **có**."
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Chỉ trả lời “Có” mà không lập luận: không cho điểm. Lập luận trên đúng với mọi $n\\ge 1$, giả thiết $n\\ge 2026$ không cần dùng đến."
+      ]
+    },
+    {
+      "title": "Trò chơi ghi các cặp số",
+      "parts": [
+        {
+          "label": "a",
+          "steps": [
+            [
+              0,
+              "Bạn An thực hiện lần lượt ba lượt chơi sau:"
+            ],
+            [
+              50,
+              "• Lượt 1: dùng $T_1$ với cặp $(1;15)$, viết thêm $(1+2\\cdot 15;7\\cdot 1+8\\cdot 15)=(31;127)$."
+            ],
+            [
+              75,
+              "• Lượt 2: dùng $T_1$ với cặp $(31;127)$, viết thêm $(-127;31+4\\cdot 127)=(-127;539)$."
+            ],
+            [
+              0,
+              "• Lượt 3: dùng $T_2$ với hai cặp $(1;15)$ và $(-127;539)$, viết thêm",
+              ">$(1-(-127);\\,15-539)=(128;-524)$."
+            ],
+            [
+              75,
+              "Vậy cặp số $(128;-524)$ xuất hiện trên bảng sau 3 lượt chơi."
+            ]
+          ]
+        },
+        {
+          "label": "b",
+          "steps": [
+            [
+              75,
+              "**Trả lời: Không.** Ta chứng minh mọi cặp số $(x;y)$ xuất hiện trên bảng đều là cặp số nguyên thỏa mãn $x+6y$ chia hết cho 13.       (1)"
+            ],
+            [
+              25,
+              "Cặp ban đầu $(1;15)$ có $1+6\\cdot 15=91=13\\cdot 7$, thỏa mãn (1)."
+            ],
+            [
+              0,
+              "Giả sử các cặp đang có trên bảng đều thỏa mãn (1). Cặp được viết thêm ở lượt tiếp theo hiển nhiên là cặp số nguyên, hơn nữa:"
+            ],
+            [
+              50,
+              "• Với $(x+2y;7x+8y)$: $(x+2y)+6(7x+8y)=43x+50y=4(x+6y)+13(3x+2y)$, chia hết cho 13."
+            ],
+            [
+              50,
+              "• Với $(-y;x+4y)$:",
+              "$-y+6(x+4y)=6x+23y=6(x+6y)-13y$, chia hết cho 13."
+            ],
+            [
+              25,
+              "• Với $(x-z;y-t)$:",
+              "$(x-z)+6(y-t)=(x+6y)-(z+6t)$, chia hết cho 13."
+            ],
+            [
+              25,
+              "Theo nguyên lý quy nạp, (1) đúng với mọi cặp số xuất hiện trên bảng sau hữu hạn lượt chơi."
+            ],
+            [
+              50,
+              "Mà $2026+6\\cdot 2030=14206=13\\cdot 1092+10$ không chia hết cho 13. Vậy cặp số $(2026;2030)$ **không thể** xuất hiện trên bảng."
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Chỉ trả lời “Không” mà không lập luận: không cho điểm."
+      ]
+    }
+  ]
+}

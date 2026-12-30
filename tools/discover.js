@@ -11,6 +11,8 @@
  */
 const fs = require('fs');
 const path = require('path');
+const areaLab = require('../assets/discover-area.js');
+const checkLab = require('../assets/discover-checks.js');
 
 const DIR = { vi: 'kham-pha', en: 'discover' };
 const TEXT = {
@@ -71,14 +73,38 @@ function make(ctx) {
     }).join('\n');
   }
 
+  function areaRoute(lang, dir) {
+    const entries = ITEMS[lang].filter(it => it.meta.area);
+    if (!entries.length) return '';
+    const title = lang === 'vi' ? 'Khám phá diện tích qua hình vẽ tương tác' : 'Explore area with interactive diagrams';
+    const links = entries.map(it => '<a href="' + relDir(dir, itemDir(lang, it)) + '" title="' + esc(it.meta.title) + '">' +
+      esc(TEXT[lang].grade(it.grade.n)) + '</a>');
+    return '<nav id="area" class="area-route" aria-label="' + title + '"><b>' + title + '</b><div>' + links.join('') + '</div></nav>';
+  }
+
+  function checkRoute(lang, dir) {
+    const entries = ITEMS[lang].filter(it => it.meta.check);
+    if (!entries.length) return '';
+    const title = lang === 'vi' ? 'Dự đoán rồi kiểm tra' : 'Predict and check';
+    const short = {
+      brackets: ['Dấu trừ trước ngoặc', 'Subtracting brackets'],
+      square: ['Bình phương', 'Squares'],
+      parabola: ['Parabol', 'Parabolas'],
+      quartiles: ['Tứ phân vị', 'Quartiles']
+    };
+    const links = entries.map(it => '<a href="' + relDir(dir, itemDir(lang, it)) + '" title="' + esc(it.meta.title) + '">' +
+      esc(TEXT[lang].grade(it.grade.n) + ' · ' + short[it.meta.check][lang === 'vi' ? 0 : 1]) + '</a>');
+    return '<nav id="predict" class="area-route" aria-label="' + title + '"><b>' + title + '</b><div>' + links.join('') + '</div></nav>';
+  }
+
   function hubPage(lang) {
     const page = hub[lang];
     if (!page) return;
     const T = UI[lang], d = hubDir(lang), alt = hubDir(other(lang));
-    const html = resolveLinks(page.rendered.html, d, lang, 'discover').replace('<p>[[discover-list]]</p>', () => list(lang, d));
+    const html = resolveLinks(page.rendered.html, d, lang, 'discover').replace('<p>[[discover-list]]</p>', () => checkRoute(lang, d) + areaRoute(lang, d) + list(lang, d));
     const body = '<article class="lesson about dc-hub"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
       '<h1>' + esc(page.meta.title) + '</h1>\n<div class="prose">\n' + html + '\n</div></article>';
-    put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || seoTitle(page.meta.title), description: page.meta.description || clip(page.meta.title, 160), body,
+    put(lang, d, alt, shell({ lang, dir: d, altDir: alt, styles: ['assets/discover-area.css'], title: page.meta.seotitle || seoTitle(page.meta.title), description: page.meta.description || clip(page.meta.title, 160), body,
       jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }),
       maxDay(ITEMS[lang].map((it) => it.modified).concat(page.modified)));
   }
@@ -86,13 +112,26 @@ function make(ctx) {
   function itemPage(lang, it) {
     const T = UI[lang], X = TEXT[lang], d = itemDir(lang, it), alt = itemDir(other(lang), it.pair[other(lang)]), hd = hubDir(lang);
     const title = hub[lang] ? hub[lang].meta.title : X.nav;
+    const area = it.meta.area, check = it.meta.check;
+    const asset = area ? 'assets/discover-area' : check ? 'assets/discover-checks' : '';
+    let article = resolveLinks(it.rendered.html, d, lang, it.rel);
+    if (asset) {
+      const marker = area ? '<p>[[area-lab]]</p>' : '<p>[[check-lab]]</p>';
+      if (article.split(marker).length !== 2 || (area && check)) fail(it.rel + ': expected a single interactive diagram');
+      article = article.replace(marker, () => area ? areaLab.html(area, lang) : checkLab.html(check, lang));
+      const label = area ? ['Xem các bài khác về diện tích', 'Explore more area diagrams'] :
+        ['Thử các bài dự đoán khác', 'Try more predictions'];
+      article += '<p><a href="' + relDir(d, hd) + (area ? '#area' : '#predict') + '">' +
+        label[lang === 'vi' ? 0 : 1] + '</a></p>';
+    }
     const body = '<article class="lesson about dc-item-page"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, hd) + '">' + esc(title) + '</a></nav>\n' +
       '<h1>' + esc(it.meta.title) + '</h1>\n<p class="meta">' + esc(X.grade(it.grade.n) + (it.minutes ? ' · ' + X.mins(it.minutes) : '')) + '</p>\n' + pageActions(lang, d) +
-      '<div class="prose">\n' + resolveLinks(it.rendered.html, d, lang, it.rel) + '\n</div>\n' +
+      '<div class="prose">\n' + article + '\n</div>\n' +
       (ITEMS[lang].length > 1 ? '<section class="dc-more"><h2>' + esc(X.more) + '</h2>' + list(lang, d, it) + '</section>\n' : '') +
       '<p><a href="' + relDir(d, hd) + '">← ' + esc(X.all) + '</a></p></article>';
     put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: it.meta.seotitle || seoTitle(it.meta.title), description: it.meta.description, body, ogType: 'article',
-      math: it.rendered.math > 0, scripts: ['assets/learn.js'],
+      math: it.rendered.math > 0, styles: asset ? [asset + '.css'] : [],
+      scripts: ['assets/learn.js'].concat(asset ? [asset + '.js'] : []),
       jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: title, url: abs(hd) }, { name: it.meta.title, url: abs(d) }])] }), it.modified);
   }
 

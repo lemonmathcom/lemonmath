@@ -14,8 +14,9 @@ const wordDocuments = require('../data/library-word.json').map(row => ({ ...row,
 const originalDocuments = [...wordDocuments, ...onlineWorksheets, ...require('../data/library.json'), ...require('../data/library-pdf.json').map(row => ({ ...row, pdfOnly: true }))];
 const replacedPdfs = new Set(originalDocuments.map(row => row.thay_the_pdf).filter(Boolean));
 const webPapers = require('../data/library-web-papers.json').filter(row => !replacedPdfs.has(row.storage?.key)).map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
-const documents = [...originalDocuments, ...printWorksheets, ...webPapers];
-const pastPapers = [...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
+const { paper: hsgqg } = require('./hsgqg-2026');
+const documents = [hsgqg, ...originalDocuments, ...printWorksheets, ...webPapers];
+const pastPapers = [hsgqg, ...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
   en: {
     lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Preview PDFs or open the source page.',
@@ -268,6 +269,16 @@ function libraryCard(row, lang, period, titles) {
   const title = lang === 'en' && titles?.[row.ma] || row.tieu_de;
   const titleLang = lang === 'en' && titles?.[row.ma] ? 'en' : 'vi';
   const titleId = 'library-' + row.ma;
+  if (row === hsgqg) {
+    const vi = lang === 'vi';
+    return renderLibraryCard(row, lang, {
+      titleId, period, grade: vi ? 'THPT' : 'High school', href: documentHref(row, lang),
+      preview: ' data-formats="PDF Word"',
+      actions: `<a href="${esc(row.word)}" download aria-describedby="${titleId}">${vi ? 'Tải Word' : 'Download Word'}</a>
+        <a href="${esc(row.tep_pdf)}" download aria-describedby="${titleId}">${vi ? 'Tải PDF' : 'Download PDF'}</a>`,
+      details: `<p class="library-description">${vi ? 'Đề thi kèm lời giải và hướng dẫn chấm đề xuất.' : 'Exam with suggested solutions and marking guide.'}</p>`
+    });
+  }
   if (row.wordOnly) {
     const href = PDF_ORIGIN + '/' + row.tep_word + '?download=1';
     return renderLibraryCard(row, lang, {
@@ -377,6 +388,7 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders, ti
 /* The newest documents for the home page's "Mới bổ sung" box (20/12/2026): date, title and where the title link of the
  * library card goes (the same address as in libraryCard and webPaperCard). */
 function documentHref(row, lang) {
+  if (row === hsgqg) return '/' + row.dir + '/';
   if (row.url) {
     const source = row.storage?.key, revised = source && footerVersions[source];
     const key = revised ? source.slice(0, -4) + '-qr7.pdf' : source;

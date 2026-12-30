@@ -841,6 +841,7 @@
       "deps": [
         "assets/katex/katex.min.js",
         "assets/paper.js",
+        "assets/question-pick.js",
         "assets/tools/exgen.js",
         "assets/tools/worksheet-use.js"
       ],
