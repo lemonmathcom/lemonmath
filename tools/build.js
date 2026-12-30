@@ -3652,7 +3652,8 @@ async function main() {
       const { paper, body } = require('./hsgqg-2026');
       put(lang, paper.dir, null, shell({
         lang, dir: paper.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
-        title: seoTitle(paper.tieu_de), description: paper.description, body: body()
+        title: seoTitle(paper.tieu_de), description: paper.description, body: body(katex),
+          math: true, styles: ['assets/hsgqg-2026.css']
       }), paper.ngay_dang);
     }
     dropboxLibraryPages(lang);

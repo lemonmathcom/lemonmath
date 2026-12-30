@@ -11,16 +11,20 @@ const paper = {
   exam: base + 'de-thi-' + slug + '.pdf',
   solutions: base + 'loi-giai-de-xuat-' + slug + '.pdf',
   word: base + 'de-va-loi-giai-' + slug + '.docx',
-  description: 'Đề thi ngày 30/12/2026 gồm 4 câu tự luận, thời gian làm bài 180 phút. Tải đề, lời giải và hướng dẫn chấm đề xuất dạng Word chỉnh sửa được và PDF.'
+  description: 'Đề thi ngày 30/12/2026 gồm 4 câu tự luận, thời gian làm bài 180 phút. Đọc lời giải và hướng dẫn chấm đề xuất từng câu, tải Word và PDF.'
 };
 
-function body() {
+function body(katex) {
   return `<nav class="crumbs" aria-label="Đường dẫn"><a href="/vi/">Trang chủ</a><span aria-hidden="true">›</span><a href="/vi/tai-lieu/">Thư viện</a><span aria-hidden="true">›</span><a href="/vi/tai-lieu/?dot=hsg">Học sinh giỏi</a></nav>
     <header>
       <p class="eyebrow">Ngày thi thứ nhất · 30/12/2026</p>
       <h1>${paper.tieu_de}</h1>
       <p class="lead">180 phút · 4 câu tự luận · 5 điểm mỗi câu</p>
     </header>
+    <nav class="hs-nav no-print" aria-label="Nội dung tài liệu">
+      <a href="#de-thi">Xem đề thi</a>
+      <a href="#loi-giai">Đọc lời giải và hướng dẫn chấm</a>
+    </nav>
     <section aria-labelledby="tai-pdf" class="box no-print">
       <h2 id="tai-pdf">Tải đề thi và lời giải</h2>
       <p>Bản Word cho phép chỉnh sửa văn bản, công thức toán và bảng điểm. Bản PDF giữ nguyên các trang gốc để in trên giấy A4.</p>
@@ -42,8 +46,8 @@ function body() {
       <h2 id="de-thi">Đề thi</h2>
       <p>Bốn câu lần lượt về hoán vị, vị trí đặt trạm phát sóng, giá trị lớn nhất của đa thức và trò chơi ghi các cặp số.</p>
       <a href="${paper.exam}"><img src="${base}de-thi.png" alt="Mở bản PDF đề thi Toán ngày 30/12/2026" width="1449" height="2048" style="display:block;width:100%;height:auto"></a>
-      <p class="hero-actions no-print"><a class="btn btn-ghost" href="${paper.solutions}">Xem lời giải và hướng dẫn chấm đề xuất</a></p>
-    </section>`;
+    </section>
+    ${require('./hsgqg-2026-solutions.js').solutions(katex)}`;
 }
 
 module.exports = { paper, body };
