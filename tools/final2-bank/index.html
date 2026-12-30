@@ -81,5 +81,5 @@ for(let id of ['grade','pack','paper','kind','search'])el(id).oninput=()=>{if(id
 el('picked').onclick=()=>{picked=!picked;page=0;show()};el('clear').onclick=()=>{selection.clear();picked=false;page=0;show()};
 el('print').onclick=async()=>{picked=true;page=0;if(await show())window.print();else el('count').textContent='Chưa tải đủ ảnh để in. Vui lòng thử lại.'};
 for(let id of ['back','next'])el(id).onclick=()=>{page+=id==='back'?-1:1;show();scrollTo(0,0)};
-fetch('index.json?v=vi-en-142').then(r=>r.json()).then(rows=>{data=rows;for(let g of [...new Set(data.map(q=>q.g))].sort((a,b)=>a-b))el('grade').add(new Option('Lớp '+g,g));packs();show()}).catch(()=>el('count').textContent='Không tải được ngân hàng câu hỏi. Hãy tải lại trang.');
+fetch('index.json?v=vi-en-241').then(r=>r.json()).then(rows=>{data=rows;for(let g of [...new Set(data.map(q=>q.g))].sort((a,b)=>a-b))el('grade').add(new Option('Lớp '+g,g));packs();show()}).catch(()=>el('count').textContent='Không tải được ngân hàng câu hỏi. Hãy tải lại trang.');
 </script></body></html>
