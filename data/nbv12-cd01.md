@@ -721,7 +721,7 @@ Ta có $y'=\dfrac{6-m^{2}}{\left( x+6 \right)^{2}}$.
 
 Hàm số đồng biến trên từng khoảng xác định $\Leftrightarrow 6-m^{2}>0\Leftrightarrow -\sqrt{6}<m<\sqrt{6}$.
 
-Vì $m\in \mathbb{Z}$ và $\sqrt{6}\approx 2,45$ nên $m\in \left\{ -2;-1;0;1;2 \right\}$. Có $5$ giá trị.
+Vì $m\in \mathbb{Z}$ và $\sqrt{6}\approx 2{,}45$ nên $m\in \left\{ -2;-1;0;1;2 \right\}$. Có $5$ giá trị.
 
 Chọn B.
 
@@ -1890,7 +1890,7 @@ d) Có đúng $13$ giá trị nguyên của $m$ để hàm số đồng biến t
 a) Đúng: khi $m=1$, $y'=3x^2+12>0$ với mọi $x$.
 b) Đúng.
 Hàm số đồng biến trên $\mathbb{R}\Leftrightarrow y'\ge 0,\ \forall x\in\mathbb{R}\Leftrightarrow \Delta'=(m-1)^2-36\le 0\Leftrightarrow -6\le m-1\le 6\Leftrightarrow -5\le m\le 7$ (hệ số $3>0$).
-c) Sai: các giá trị nguyên dương là $1,2,\ldots,7$, gồm $7$ giá trị.
+c) Sai: các giá trị nguyên dương là $1;2;\ldots;7$, gồm $7$ giá trị.
 d) Đúng: các giá trị nguyên $m\in\{-5;-4;\ldots;7\}$, gồm $13$ giá trị.
 Đáp án: a) Đ, b) Đ, c) S, d) Đ.
 
@@ -2319,7 +2319,7 @@ Có bao nhiêu giá trị nguyên của tham số $m$ thuộc khoảng $\left( -
 **Lời giải.** Ta có $y'=6x^{2}-18x-m$.
 Hàm số đồng biến trên $\left( 1;+\infty \right)\Leftrightarrow 6x^{2}-18x-m\ge 0,\ \forall x\in \left( 1;+\infty \right)\Leftrightarrow m\le 6x^{2}-18x,\ \forall x\in \left( 1;+\infty \right)$.
 Xét $g\left( x \right)=6x^{2}-18x$ trên $\left( 1;+\infty \right)$: $g'\left( x \right)=12x-18=0\Leftrightarrow x=\dfrac{3}{2}$. $g$ nghịch biến trên $\left( 1;\dfrac{3}{2} \right)$, đồng biến trên $\left( \dfrac{3}{2};+\infty \right)$ nên $\min_{\left( 1;+\infty \right)}g\left( x \right)=g\left( \dfrac{3}{2} \right)=-\dfrac{27}{2}$.
-Do đó $m\le -\dfrac{27}{2}=-13,5$. Kết hợp $m\in \mathbb{Z}$, $m\in \left( -1000;1000 \right)$: $m\in \left\{ -999;-998;\ldots ;-14 \right\}$, có $999-14+1=986$ giá trị.
+Do đó $m\le -\dfrac{27}{2}=-13{,}5$. Kết hợp $m\in \mathbb{Z}$, $m\in \left( -1000;1000 \right)$: $m\in \left\{ -999;-998;\ldots ;-14 \right\}$, có $999-14+1=986$ giá trị.
 Đáp số: $986$.
 
 **Câu 8** (nbv12-cd01-E008, mức độ TH)  
@@ -2344,7 +2344,7 @@ Xét đa thức bậc ba $f\left( x \right)=x^{3}-\left( m-1 \right)x^{2}-\left(
 Vì $m^{2}+2m+4=\left( m+1 \right)^{2}+3>0$ với mọi $m$ nên tích hai nghiệm $x_{1}x_{2}=-\dfrac{m^{2}+2m+4}{3}<0$: phương trình $f'\left( x \right)=0$ luôn có hai nghiệm trái dấu $x_{1}<0<x_{2}$, và $f'\left( x \right)\ge 0\Leftrightarrow x\le x_{1}$ hoặc $x\ge x_{2}$.
 Hàm số đồng biến trên $\left( 3;+\infty \right)\Leftrightarrow f'\left( x \right)\ge 0,\ \forall x\in \left( 3;+\infty \right)\Leftrightarrow x_{2}\le 3$. Do $x_{1}<0<3$ nên điều này tương đương $f'\left( 3 \right)\ge 0$.
 $f'\left( 3 \right)=27-6\left( m-1 \right)-\left( m^{2}+2m+4 \right)=-m^{2}-8m+29\ge 0\Leftrightarrow m^{2}+8m-29\le 0\Leftrightarrow -4-3\sqrt{5}\le m\le -4+3\sqrt{5}$.
-Vì $-4-3\sqrt{5}\approx -10,71$ và $-4+3\sqrt{5}\approx 2,71$ nên các giá trị nguyên là $m\in \left\{ -10;-9;\ldots ;2 \right\}$, có $13$ giá trị.
+Vì $-4-3\sqrt{5}\approx -10{,}71$ và $-4+3\sqrt{5}\approx 2{,}71$ nên các giá trị nguyên là $m\in \left\{ -10;-9;\ldots ;2 \right\}$, có $13$ giá trị.
 Đáp số: $13$.
 
 **Câu 10** (nbv12-cd01-E010, mức độ VD)  
@@ -2356,7 +2356,7 @@ Gọi $S$ là tập hợp các giá trị nguyên của tham số $m$ thuộc kh
 **Lời giải.** Ta có $y'=9x^{2}+2mx+2$.
 Hàm số đồng biến trên $\left( 0;2 \right)\Leftrightarrow 9x^{2}+2mx+2\ge 0,\ \forall x\in \left( 0;2 \right)$. Vì $x>0$ nên chia hai vế cho $2x$: $m\ge -\left( \dfrac{9x}{2}+\dfrac{1}{x} \right),\ \forall x\in \left( 0;2 \right)$.
 Xét $g\left( x \right)=\dfrac{9x}{2}+\dfrac{1}{x}$ trên $\left( 0;2 \right)$: $g'\left( x \right)=\dfrac{9}{2}-\dfrac{1}{x^{2}}=0\Leftrightarrow x=\dfrac{\sqrt{2}}{3}\in \left( 0;2 \right)$. Lập bảng biến thiên, $\min_{\left( 0;2 \right)}g\left( x \right)=g\left( \dfrac{\sqrt{2}}{3} \right)=\dfrac{3\sqrt{2}}{2}+\dfrac{3}{\sqrt{2}}=3\sqrt{2}$.
-Điều kiện trở thành $m\ge \max_{\left( 0;2 \right)}\left[ -g\left( x \right) \right]=-3\sqrt{2}\approx -4,24$.
+Điều kiện trở thành $m\ge \max_{\left( 0;2 \right)}\left[ -g\left( x \right) \right]=-3\sqrt{2}\approx -4{,}24$.
 Vì $m\in \mathbb{Z}$, $m\in \left( -50;50 \right)$ nên $m\in \left\{ -4;-3;\ldots ;49 \right\}$, có $49-\left( -4 \right)+1=54$ giá trị.
 Đáp số: $54$.
 
@@ -2369,7 +2369,7 @@ Cho $m$ là một số nguyên dương. Xét hàm số $y=x^{2}-mx+4\ln \left( x
 **Lời giải.** Tập xác định $D=\left( 2;+\infty \right)$. Ta có $y'=2x-m+\dfrac{4}{x-2}$.
 Hàm số đồng biến trên $\left( 2;+\infty \right)\Leftrightarrow y'\ge 0,\ \forall x>2\Leftrightarrow m\le 2x+\dfrac{4}{x-2},\ \forall x>2$.
 Với $x>2$: $2x+\dfrac{4}{x-2}=2\left( x-2 \right)+\dfrac{4}{x-2}+4\ge 2\sqrt{2\left( x-2 \right)\cdot \dfrac{4}{x-2}}+4=4\sqrt{2}+4$, dấu bằng khi $\left( x-2 \right)^{2}=2\Leftrightarrow x=2+\sqrt{2}$.
-Do đó $\min_{\left( 2;+\infty \right)}\left( 2x+\dfrac{4}{x-2} \right)=4+4\sqrt{2}\approx 9,66$ và điều kiện là $m\le 4+4\sqrt{2}$.
+Do đó $\min_{\left( 2;+\infty \right)}\left( 2x+\dfrac{4}{x-2} \right)=4+4\sqrt{2}\approx 9{,}66$ và điều kiện là $m\le 4+4\sqrt{2}$.
 Vì $m$ nguyên dương nên $m\in \left\{ 1;2;\ldots ;9 \right\}$, có $9$ giá trị.
 Đáp số: $9$.
 
@@ -2382,7 +2382,7 @@ Có bao nhiêu giá trị nguyên của tham số $m$ thuộc khoảng $\left( -
 **Lời giải.** • Với $m=0$: $y=6x^{2}+1$, $y'=12x>0$ trên $\left( 1;+\infty \right)$. Nhận $m=0$.
 • Với $m\ne 0$: $y'=4m^{2}x^{3}-4\left( 5m-3 \right)x=4x\left[ m^{2}x^{2}-\left( 5m-3 \right) \right]$.
 Trên $\left( 1;+\infty \right)$ ta có $4x>0$ nên hàm số đồng biến $\Leftrightarrow m^{2}x^{2}\ge 5m-3,\ \forall x>1$. Vì $m^{2}x^{2}$ tăng theo $x$ trên $\left( 1;+\infty \right)$ và dần tới $m^{2}$ khi $x\to 1^{+}$ nên điều kiện tương đương $m^{2}\ge 5m-3\Leftrightarrow m^{2}-5m+3\ge 0\Leftrightarrow m\le \dfrac{5-\sqrt{13}}{2}$ hoặc $m\ge \dfrac{5+\sqrt{13}}{2}$.
-Ta có $\dfrac{5-\sqrt{13}}{2}\approx 0,70$; $\dfrac{5+\sqrt{13}}{2}\approx 4,30$.
+Ta có $\dfrac{5-\sqrt{13}}{2}\approx 0{,}70$; $\dfrac{5+\sqrt{13}}{2}\approx 4{,}30$.
 Kết hợp $m\in \mathbb{Z}$, $m\in \left( -10;10 \right)$: $m\in \left\{ -9;-8;\ldots ;0 \right\}\cup \left\{ 5;6;7;8;9 \right\}$, có $10+5=15$ giá trị.
 Đáp số: $15$.
 
@@ -2437,8 +2437,8 @@ Xét các số nguyên $m$ nhỏ hơn $10$. Với bao nhiêu số $m$ như thế
 Hàm số $y=\left| f\left( x \right) \right|$ đồng biến trên $\left( 2;+\infty \right)$ thì trước hết $f$ phải xác định trên khoảng đó: $-m-1\le 2\Leftrightarrow m\ge -3$.
 • $m=-3$: $f\left( x \right)=\dfrac{-3x+3}{x-2}=-3-\dfrac{3}{x-2}<0$ với $x>2$, nên $\left| f\left( x \right) \right|=3+\dfrac{3}{x-2}$ nghịch biến trên $\left( 2;+\infty \right)$. Loại.
 • $m>-3$: $f$ xác định tại $x=2$ và $f\left( 2 \right)=\dfrac{2m+3}{m+3}$. Khi đó $y=\left| f \right|$ đồng biến trên $\left( 2;+\infty \right)\Leftrightarrow \left\{ \begin{array}{l}f'\left( x \right)>0 \\ f\left( 2 \right)\ge 0\end{array} \right.$ hoặc $\left\{ \begin{array}{l}f'\left( x \right)<0 \\ f\left( 2 \right)\le 0\end{array} \right.$ (trường hợp $m^{2}+m-3=0$ không có $m$ nguyên).
-Trường hợp 1: $m^{2}+m-3>0\Leftrightarrow m<\dfrac{-1-\sqrt{13}}{2}\approx -2,30$ hoặc $m>\dfrac{-1+\sqrt{13}}{2}\approx 1,30$; kết hợp $m>-3$, $m\in \mathbb{Z}$ được $m\ge 2$, khi đó $f\left( 2 \right)=\dfrac{2m+3}{m+3}>0$. Nhận $m\ge 2$.
-Trường hợp 2: $m^{2}+m-3<0\Leftrightarrow -2,30\approx \dfrac{-1-\sqrt{13}}{2}<m<\dfrac{-1+\sqrt{13}}{2}\approx 1,30$, tức $m\in \left\{ -2;-1;0;1 \right\}$; cần $f\left( 2 \right)=\dfrac{2m+3}{m+3}\le 0\Leftrightarrow -3<m\le -\dfrac{3}{2}$. Chỉ có $m=-2$ thỏa mãn.
+Trường hợp 1: $m^{2}+m-3>0\Leftrightarrow m<\dfrac{-1-\sqrt{13}}{2}\approx -2{,}30$ hoặc $m>\dfrac{-1+\sqrt{13}}{2}\approx 1{,}30$; kết hợp $m>-3$, $m\in \mathbb{Z}$ được $m\ge 2$, khi đó $f\left( 2 \right)=\dfrac{2m+3}{m+3}>0$. Nhận $m\ge 2$.
+Trường hợp 2: $m^{2}+m-3<0\Leftrightarrow -2{,}30\approx \dfrac{-1-\sqrt{13}}{2}<m<\dfrac{-1+\sqrt{13}}{2}\approx 1{,}30$, tức $m\in \left\{ -2;-1;0;1 \right\}$; cần $f\left( 2 \right)=\dfrac{2m+3}{m+3}\le 0\Leftrightarrow -3<m\le -\dfrac{3}{2}$. Chỉ có $m=-2$ thỏa mãn.
 Vậy $m\in \left\{ -2 \right\}\cup \left\{ 2;3;\ldots ;9 \right\}$ (do $m<10$), có $1+8=9$ giá trị.
 Đáp số: $9$.
 
@@ -2450,8 +2450,8 @@ Với $m$ là tham số, xét hàm số $y=x^{4}-\dfrac{100}{x}-mx$ trên khoả
 
 **Lời giải.** Ta có $y'=4x^{3}+\dfrac{100}{x^{2}}-m$.
 Hàm số đồng biến trên $\left( 0;+\infty \right)\Leftrightarrow y'\ge 0,\ \forall x>0\Leftrightarrow m\le g\left( x \right)=4x^{3}+\dfrac{100}{x^{2}},\ \forall x>0\Leftrightarrow m\le \min_{\left( 0;+\infty \right)}g\left( x \right)$.
-$g'\left( x \right)=12x^{2}-\dfrac{200}{x^{3}}=0\Leftrightarrow x^{5}=\dfrac{50}{3}\Leftrightarrow x_{0}=\sqrt[5]{\dfrac{50}{3}}\approx 1,755$. $g'$ âm trên $\left( 0;x_{0} \right)$, dương trên $\left( x_{0};+\infty \right)$ nên $\min_{\left( 0;+\infty \right)}g\left( x \right)=g\left( x_{0} \right)=\dfrac{4x_{0}^{5}+100}{x_{0}^{2}}=\dfrac{500}{3x_{0}^{2}}\approx 54,09$.
-Suy ra $m\le 54,09\ldots$. Các số nguyên dương thỏa mãn là $m\in \left\{ 1;2;\ldots ;54 \right\}$, trong đó số lớn nhất là $54$.
+$g'\left( x \right)=12x^{2}-\dfrac{200}{x^{3}}=0\Leftrightarrow x^{5}=\dfrac{50}{3}\Leftrightarrow x_{0}=\sqrt[5]{\dfrac{50}{3}}\approx 1{,}755$. $g'$ âm trên $\left( 0;x_{0} \right)$, dương trên $\left( x_{0};+\infty \right)$ nên $\min_{\left( 0;+\infty \right)}g\left( x \right)=g\left( x_{0} \right)=\dfrac{4x_{0}^{5}+100}{x_{0}^{2}}=\dfrac{500}{3x_{0}^{2}}\approx 54{,}09$.
+Suy ra $m\le 54{,}09\ldots$. Các số nguyên dương thỏa mãn là $m\in \left\{ 1;2;\ldots ;54 \right\}$, trong đó số lớn nhất là $54$.
 Đáp số: $54$.
 
 **Câu 18** (nbv12-cd01-E018, mức độ VDC)  
@@ -2511,7 +2511,7 @@ Cho hàm số $y=f\left( x \right)$ có đạo hàm $f'\left( x \right)=\left( x
 **Lời giải.** Ta có $g'\left( x \right)=2f'\left( 2x+1 \right)$. Đặt $t=2x+1$; khi $x\in \left( 1;2 \right)$ thì $t\in \left( 3;5 \right)$ và $g'\left( x \right)=2\left( t-1 \right)^{2}\left( t+2 \right)\left( t^{2}-2mt+4 \right)$.
 Với $t\in \left( 3;5 \right)$: $\left( t-1 \right)^{2}>0$, $t+2>0$. Do đó $g$ đồng biến trên $\left( 1;2 \right)\Leftrightarrow t^{2}-2mt+4\ge 0,\ \forall t\in \left( 3;5 \right)\Leftrightarrow 2m\le t+\dfrac{4}{t},\ \forall t\in \left( 3;5 \right)$.
 Xét $h\left( t \right)=t+\dfrac{4}{t}$ trên $\left[ 3;5 \right]$: $h'\left( t \right)=1-\dfrac{4}{t^{2}}>0$ nên $h$ đồng biến, suy ra $h\left( t \right)>h\left( 3 \right)=\dfrac{13}{3}$ với $t\in \left( 3;5 \right)$ và $h\left( t \right)$ nhận giá trị gần $\dfrac{13}{3}$ tùy ý.
-Vậy điều kiện là $2m\le \dfrac{13}{3}\Leftrightarrow m\le \dfrac{13}{6}\approx 2,17$.
+Vậy điều kiện là $2m\le \dfrac{13}{3}\Leftrightarrow m\le \dfrac{13}{6}\approx 2{,}17$.
 Kết hợp $m\in \mathbb{Z}$, $m\in \left[ -10;10 \right]$: $m\in \left\{ -10;-9;\ldots ;2 \right\}$, có $13$ giá trị.
 Đáp số: $13$.
 

@@ -1,5 +1,6 @@
 'use strict';
 const {docs,old}=require('../data/on-thi-2027.json');
+const path=require('path');
 const {render,esc}=require('./render');
 const marked=require('marked').marked, katex=require('katex');
 const figures=require('../data/hinh-2027.json');
@@ -7,7 +8,16 @@ const root='vi/on-thi/2027';
 const keys=Object.keys(docs).sort((a,b)=>a.localeCompare(b,'vi',{numeric:true}));
 const title=k=>docs[k].split('\n')[0].replace(/^#\s*/,'').trim();
 const md=s=>render(s,{marked,katex,lang:'vi',warn:m=>console.warn(m)}).html;
-const hasAnswers=k=>k==='tinh-don-dieu'||/^## (?:\d+\. )?(?:Đáp án|Hướng dẫn chấm|Lời giải)|^\*{1,2}(?:Lời giải|Đáp án)[.*:]/mi.test(docs[k]||'');
+// mỗi dòng trong các câu tương tự là một bước riêng: giữ nguyên xuống dòng
+const lines=s=>render(s,{marked,katex,lang:'vi',breaks:true,warn:m=>console.warn(m)}).html;
+const levels={NB:'nhận biết',TH:'thông hiểu',VD:'vận dụng',VDC:'vận dụng cao'};
+const topics=[['01','tinh-don-dieu','Tính đơn điệu của hàm số'],['02','cuc-tri','Cực trị của hàm số'],
+ ['03','gia-tri-lon-nhat-nho-nhat','Giá trị lớn nhất và giá trị nhỏ nhất của hàm số']].map(([file,key,name])=>{
+ const text=require('fs').readFileSync(path.join(__dirname,'../data/nbv12-cd'+file+'.md'),'utf8');
+ const parts=['C','D','E'].map(c=>text.split('(nbv12-').slice(1).filter(s=>s[5]===c).length);
+ return {file,key,name,text,parts,count:parts[0]+parts[1]+parts[2]};
+});
+const hasAnswers=k=>topics.some(t=>t.key===k)||/^## (?:\d+\. )?(?:Đáp án|Hướng dẫn chấm|Lời giải)|^\*{1,2}(?:Lời giải|Đáp án)[.*:]/mi.test(docs[k]||'');
 const link=(k,t)=>'<a href="/'+root+'/'+(k?k+'/':'')+'">'+t+(hasAnswers(k)?' + đáp án':'')+'</a>';
 // Tên tệp nhắc trong bài (`v10-08-duong-tron.md`, `v10-02-...`) thành liên kết tới trang đó, chữ hiện là tên ngắn của trang.
 const short=k=>{
@@ -30,16 +40,20 @@ module.exports=function({put,shell,examsDir}){
   put('vi',dir,null,shell({lang:'vi',dir,altDir:examsDir('en'),noHreflang:true,math:true,
    title:t+' | LemonMath',description:lead,body:crumb+'<article class="prose"><h1>'+esc(t)+'</h1><p class="lead">'+esc(lead)+'</p>'+body+'<hr>'+crumb+'</article>'}),'2026-12-26');
  }
- const extra=link('tinh-don-dieu','Toán 12 · Tính đơn điệu của hàm số (147 câu)');
- const mono=require('fs').readFileSync(require.resolve('../data/nbv12-cd01.md'),'utf8');
- const parts=mono.split(/^(?=## PHẦN |\*\*Câu \d+\*\*)/m);
- const questions=parts.slice(1).map(s=>{
-  const i=s.indexOf('**Đáp án');
-  const code=s.match(/nbv12-cd01-C0*(\d+),/);
-  const picture=code?figures['nbv:'+code[1]]||'':'';
-  return i<0?md(s):md(s.slice(0,i))+picture+fold('Đáp án và lời giải',md(s.slice(i)));
- });
- page('tinh-don-dieu','Tính đơn điệu của hàm số · Toán 12','147 câu tương tự do LemonMath biên soạn theo tài liệu nhóm NBV, gồm 82 câu trắc nghiệm, 22 câu đúng sai và 43 câu trả lời ngắn.',questions.join(''));
+ // Ngân hàng câu tương tự Toán 12: mỗi bài một tệp data/nbv12-cdNN.md, thêm bài mới là thêm một dòng ở `topics` đầu tệp.
+ const extra='<h3>Câu hỏi Toán 12 theo bài</h3>'+list(topics.map(t=>link(t.key,'Toán 12 · '+t.name+' ('+t.count+' câu)')));
+ for(const t of topics){
+  const questions=t.text.split(/^(?=## PHẦN |\*\*Câu \d+\*\*)/m).slice(1).map(s=>{
+   const code=(s.match(/nbv12-cd\d\d-[CDE]\d{3}/)||[''])[0];
+   const picture=figures['nbv:'+(t.file==='01'?code.replace(/^nbv12-cd01-C0*/,''):code)]||'';
+   s=s.replace(/^(\*\*Câu \d+\*\*) \(nbv12-cd\d\d-[CDE]\d{3}, mức độ (NB|TH|VDC|VD)\)/,(m,n,v)=>n+' ('+levels[v]+')')
+    // dòng viết ngay dưới danh sách là câu kết của cả lời giải, không thuộc ý cuối
+    .replace(/^([ \t]*(?:[-+]|\d+\.) .*)\n(?=[^\s\-+|])(?!\d+\. )/gm,'$1\n\n');
+   const i=s.indexOf('**Đáp án'), body=i<0?md(s):lines(s.slice(0,i))+picture+fold('Đáp án và lời giải',lines(s.slice(i)));
+   return code?'<div id="'+code.slice(6)+'">'+body+'</div>':body;
+  });
+  page(t.key,t.name+' · Toán 12',t.count+' câu tương tự do LemonMath biên soạn theo tài liệu nhóm NBV, gồm '+t.parts[0]+' câu trắc nghiệm, '+t.parts[1]+' câu đúng sai và '+t.parts[2]+' câu trả lời ngắn.',questions.join(''));
+ }
  // Keep old bookmarks working without listing a second bank in navigation or the sitemap.
  function redirect(key,url){
   const dest=esc(url);
@@ -98,4 +112,4 @@ module.exports=function({put,shell,examsDir}){
   page(k,title(k).replace('$y=ax^2\\ (a\\neq 0)$','y = ax² (a ≠ 0)'),lead,body);
  }
 };
-
+module.exports.topics=topics;
