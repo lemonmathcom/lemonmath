@@ -3655,6 +3655,13 @@ async function main() {
         title: seoTitle(paper.tieu_de), description: paper.description, body: body(katex),
           math: true, styles: ['assets/hsgqg-2026.css']
       }), paper.ngay_dang);
+      for (const item of require('./hsgqg-2026-more.js').additional(katex)) {
+        put(lang, item.dir, null, shell({
+          lang, dir: item.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+          title: seoTitle(item.title), description: item.description, body: item.body,
+          math: true, styles: ['assets/hsgqg-2026.css']
+        }), '2026-12-30');
+      }
     }
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
