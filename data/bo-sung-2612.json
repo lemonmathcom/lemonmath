@@ -2967,6 +2967,62 @@
      }
     }
    }
+  },
+  "m3thop": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Quy tắc đếm trong thực tế",
+   "href": "/vi/tai-lieu/toan-10-quy-tac-dem-trong-thuc-te/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -22609,6 +22665,166 @@
    "options": [],
    "answer": "115",
    "solution": "Sau $k$ lần tăng, doanh thu tính bằng nghìn đồng là $(80+5k)(300-10k)=26450-50(k-7)^2$. Chọn $k=7$, giá là $115$.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Chọn một cuốn sách",
+   "skill": "Chọn một cuốn sách",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kệ sách có $8$ cuốn Toán, $6$ cuốn Vật lí và $5$ cuốn Hóa học, tất cả đều khác nhau. Có bao nhiêu cách lấy một cuốn?",
+   "options": [],
+   "answer": "19",
+   "solution": "Ba nhóm sách không giao nhau nên có $8+6+5=19$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Lập đôi cầu lông",
+   "skill": "Lập đôi cầu lông",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một câu lạc bộ có $10$ tay vợt nam và $8$ tay vợt nữ. Có bao nhiêu cách lập một đôi nam nữ?",
+   "options": [],
+   "answer": "80",
+   "solution": "Mỗi người trong $10$ nam có thể ghép với một trong $8$ nữ. Có $10×8=80$ đôi.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đi qua hai cổng khác nhau",
+   "skill": "Đi qua hai cổng khác nhau",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chợ Bến Thành có $4$ cổng. Nếu đi ra bằng cổng khác cổng đã đi vào, khách có bao nhiêu cách chọn cổng vào rồi cổng ra?",
+   "options": [],
+   "answer": "12",
+   "solution": "Có $4$ cách chọn cổng vào. Mỗi lần chọn còn $3$ cổng ra, nên có $4×3=12$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Ghi kết quả theo thứ tự",
+   "skill": "Ghi kết quả theo thứ tự",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo một xúc xắc sáu mặt đánh số từ $1$ đến $6$ ba lần. Có thể ghi được bao nhiêu dãy kết quả theo thứ tự gieo?",
+   "options": [],
+   "answer": "216",
+   "solution": "Mỗi lần gieo có sáu kết quả, được phép lặp. Số dãy là $6×6×6=216$.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Loại cặp cùng gia đình",
+   "skill": "Loại cặp cùng gia đình",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có $10$ cặp vợ chồng dự tiệc. Có bao nhiêu cách mời một người chồng và một người vợ thuộc hai cặp khác nhau phát biểu?",
+   "options": [],
+   "answer": "90",
+   "solution": "Chọn một trong $10$ người chồng. Loại vợ của người đã chọn thì còn $9$ người vợ, nên có $10×9=90$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đếm trận vòng bảng",
+   "skill": "Đếm trận vòng bảng",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một giải có $8$ bảng, mỗi bảng $4$ đội. Trong mỗi bảng, hai đội bất kỳ gặp nhau đúng một lần. Vòng bảng có bao nhiêu trận?",
+   "options": [],
+   "answer": "48",
+   "solution": "Mỗi bảng có $4×3÷2=6$ trận vì đổi thứ tự hai đội vẫn là cùng một trận. Tổng cộng có $8×6=48$ trận.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Phân công ba chức vụ",
+   "skill": "Phân công ba chức vụ",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một nhóm có $9$ bạn. Có bao nhiêu cách chọn ba bạn khác nhau làm nhóm trưởng, thư ký và thủ quỹ, mỗi bạn một chức vụ?",
+   "options": [],
+   "answer": "504",
+   "solution": "Lần lượt có $9$, $8$ và $7$ lựa chọn cho ba chức vụ. Có $9×8×7=504$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Ghép thư với phong bì",
+   "skill": "Ghép thư với phong bì",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có $6$ lá thư khác nhau và $6$ phong bì khác nhau. Có bao nhiêu cách cho mỗi phong bì đúng một lá thư?",
+   "options": [],
+   "answer": "720",
+   "solution": "Xét các phong bì theo thứ tự cố định. Số thư còn lại giảm dần nên có $6×5×4×3×2×1=720$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Xếp sách theo khối",
+   "skill": "Xếp sách theo khối",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xếp $3$ cuốn Toán và $4$ cuốn tiếng Anh khác nhau thành một hàng. Có bao nhiêu cách để các cuốn cùng môn đứng liền nhau?",
+   "options": [],
+   "answer": "288",
+   "solution": "Hai khối có $2$ thứ tự. Bên trong từng khối có $3!$ và $4!$ cách xếp. Vậy có $2×3!×4!=288$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3thop",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Xếp hàng xen kẽ",
+   "skill": "Xếp hàng xen kẽ",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có $4$ bạn nữ và $4$ bạn nam. Có bao nhiêu cách xếp cả nhóm thành một hàng sao cho hai bạn đứng cạnh nhau luôn khác giới?",
+   "options": [],
+   "answer": "1152",
+   "solution": "Có $2$ cách chọn nhóm đứng ở các vị trí lẻ. Mỗi nhóm có $4!$ cách xếp vào vị trí của mình. Có $2×4!×4!=1152$ cách.",
    "variant": false
   }
  ]
