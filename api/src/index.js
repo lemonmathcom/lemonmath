@@ -27,6 +27,8 @@
  *   POST /v1/journey/new | /sync | /view | /delete | /mocks (a student's learning code and saved mock exams)
  *   POST /v1/groups/new | /peek | /join | /sync | /cheer | /room | /admin | /leave | /delete (study groups, no accounts)
  *   GET  /v1/info (e-mail and Google availability)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
+ *   POST /v1/auth/signup-link | /v1/auth/signup-check (sign-up by a one-time link mailed to the address; with e-mail on,
+ *     POST /v1/auth/signup needs the link's key t)
  * Two kinds of assignment: homework (mode "home", any window, time limit optional) and tests (mode "test": a start time,
  * a time limit, a few minutes to come in late, personal code and shuffling always on, answers shown after closing).
  * E-mail (welcome mail with the recovery code, password reset codes) goes through Resend when the secret RESEND_API_KEY
@@ -54,6 +56,9 @@ const MAXP = { mc: 0.25, tf: 1, sa: 0.5 }, TFP = [0, 0.1, 0.25, 0.5, 1];
 const CODE_ABC = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 const MAIL_PER_DAY = 90;           // Resend's free plan allows 100 e-mails a day
 const RESET_MIN = 15, RESET_TRIES = 5, RESET_PER_HOUR = 3;
+// Sign-up by e-mail link (30/12/2026): the link works this many minutes, at most SIGNUP_PER_HOUR mails an hour to one
+// address, at most SIGNUP_PER_IP requests a day from one network.
+const SIGNUP_MIN = 60, SIGNUP_PER_HOUR = 3, SIGNUP_PER_IP = 20;
 // Date of the privacy policy and teacher terms in force. Change it (and the "updated" line of both pages) when a change
 // needs fresh consent: teachers then confirm again before they can use their classes.
 const CONSENT_VER = '2026-12-19';
@@ -118,6 +123,8 @@ async function route(req, env, ctx) {
   if (a === 'insight' && b === 'hint' && p.length === 3 && m === 'POST') return insightHint(req, env);
   if (a === 'auth') {
     if (m === 'POST' && b === 'signup') return signup(req, env, ctx);
+    if (m === 'POST' && b === 'signup-link') return signupLink(req, env, ctx);
+    if (m === 'POST' && b === 'signup-check') return signupCheck(req, env);
     if (m === 'POST' && b === 'reset-request') return resetRequest(req, env, ctx);
     if (m === 'POST' && b === 'reset') return resetWithCode(req, env);
     if (m === 'POST' && b === 'login') return login(req, env);
@@ -286,16 +293,86 @@ async function auth(req, env, any) {
   return row;
 }
 
+/* Sign-up by e-mail link. Step 1 (signup-link): the teacher types an address and Lemonmath mails a one-time link to
+   the classroom page (#/dang-ki/<key>); the page posts the key, so a mail scanner that opens links does nothing.
+   The answer is the same whether or not the address already has an account (that address gets a mail saying so).
+   Step 2 (signup-check): the page shows the address the link belongs to. Step 3 (signup with t): the account is made
+   for that address only, and the link stops working. Without RESEND_API_KEY, sign-up stays one step (no link). */
+const signupPage = (env, lang) => String(env.SITE_URL || 'https://lemonmath.com').replace(/\/+$/, '') + (lang === 'en' ? '/classroom/' : '/vi/lop-hoc/');
+function mailSignup(env, lang, key) {
+  const link = signupPage(env, lang) + (lang === 'en' ? '#/signup/' : '#/dang-ki/') + key;
+  return lang === 'en' ? {
+    subject: 'Your link to create a Lemonmath teacher account',
+    text: 'Hello,\n\nSomeone (probably you) started creating a Lemonmath teacher account with this e-mail address. To go on, open this link:\n' + link +
+      '\n\nThe link works for ' + SIGNUP_MIN + ' minutes, once. If it was not you, just ignore this mail: no account is created.\n\nLemonmath'
+  } : {
+    subject: 'Link tạo tài khoản giáo viên Lemonmath',
+    text: 'Kính chào thầy cô,\n\nThầy cô vừa bắt đầu tạo tài khoản giáo viên Lemonmath bằng email này. Để tiếp tục, thầy cô mở link sau:\n' + link +
+      '\n\nLink dùng được trong ' + SIGNUP_MIN + ' phút và chỉ dùng một lần. Nếu không phải thầy cô, xin cứ bỏ qua thư này: sẽ không có tài khoản nào được tạo.\n\nLemonmath'
+  };
+}
+function mailHaveAccount(env, lang) {
+  const page = signupPage(env, lang);
+  return lang === 'en' ? {
+    subject: 'You already have a Lemonmath teacher account',
+    text: 'Hello,\n\nSomeone (probably you) asked to create a Lemonmath teacher account with this e-mail address, but it already has one. Sign in at:\n' + page +
+      '\n\nForgot the password? Choose "Forgot your password?" on that page. If you signed up with Google, choose "Sign in with Google".\n\nLemonmath'
+  } : {
+    subject: 'Email này đã có tài khoản giáo viên Lemonmath',
+    text: 'Kính chào thầy cô,\n\nCó người (có lẽ là thầy cô) vừa yêu cầu tạo tài khoản giáo viên Lemonmath bằng email này, nhưng email đã có tài khoản rồi. Thầy cô đăng nhập tại:\n' + page +
+      '\n\nNếu quên mật khẩu, thầy cô chọn "Quên mật khẩu?" trên trang đó. Nếu đã đăng ký bằng Google, thầy cô chọn "Đăng nhập bằng Google".\n\nLemonmath'
+  };
+}
+async function signupLink(req, env, ctx) {
+  const b = await readBody(req, 4000), email = normEmail(b.email), lang = b.lang === 'en' ? 'en' : 'vi', now = Date.now();
+  if (!env.RESEND_API_KEY) fail(503, 'email_off');
+  if (!isEmail(email)) fail(400, 'bad_email');
+  const rk = await rateKey(env, req, 'signup', SIGNUP_PER_IP, now);
+  await rateBump(env, rk, now);
+  const r = await env.DB.prepare('SELECT * FROM signup_links WHERE email = ?').bind(email).first();
+  const inHour = r && r.window_start > now - 3600e3 ? r.sent : 0;
+  const answer = { ok: true, minutes: SIGNUP_MIN, now };
+  if (inHour >= SIGNUP_PER_HOUR) return json(answer);
+  const key = randId(24);
+  await env.DB.prepare('INSERT INTO signup_links (email, token, expires_at, sent, window_start) VALUES (?, ?, ?, 1, ?) ON CONFLICT (email) DO UPDATE SET token = excluded.token, expires_at = excluded.expires_at, sent = CASE WHEN signup_links.window_start > ? THEN signup_links.sent + 1 ELSE 1 END, window_start = CASE WHEN signup_links.window_start > ? THEN signup_links.window_start ELSE excluded.window_start END')
+    .bind(email, await hmac(env, 'signup:' + key), now + SIGNUP_MIN * MIN, now, now - 3600e3, now - 3600e3).run();
+  const taken = await env.DB.prepare('SELECT 1 FROM teachers WHERE email = ?').bind(email).first();
+  if (!await mailLater(env, ctx, 'signup', email, taken ? mailHaveAccount(env, lang) : mailSignup(env, lang, key))) fail(503, 'mail_busy');
+  if (env.MAIL_DEBUG === '1') return json(Object.assign(answer, taken ? { debug_taken: true } : { debug_key: key }));   // local tests only (.dev.vars)
+  return json(answer);
+}
+/* The sign-up link a page holds: the address it belongs to, while it still works. */
+async function signupRow(env, key, now) {
+  if (typeof key !== 'string' || !/^[a-z0-9]{24}$/.test(key)) fail(400, 'bad_link');
+  const r = await env.DB.prepare('SELECT * FROM signup_links WHERE token = ?').bind(await hmac(env, 'signup:' + key)).first();
+  if (!r || r.expires_at < now) fail(404, 'bad_link');
+  return r;
+}
+async function signupCheck(req, env) {
+  const b = await readBody(req, 1000), now = Date.now(), r = await signupRow(env, b.t, now);
+  if (await env.DB.prepare('SELECT 1 FROM teachers WHERE email = ?').bind(r.email).first()) fail(409, 'email_taken');
+  return json({ email: r.email, minutes: Math.max(1, Math.round((r.expires_at - now) / MIN)), now });
+}
+
 async function signup(req, env, ctx) {
-  const b = await readBody(req), email = normEmail(b.email), name = clean(b.name, 80), school = clean(b.school, 120);
+  const b = await readBody(req), email = normEmail(b.email), name = clean(b.name, 80), school = clean(b.school, 120), now = Date.now();
   if (b.agree !== true) fail(400, 'need_agree');
   if (!isEmail(email)) fail(400, 'bad_email');
   if (!name) fail(400, 'bad_name');
   if (!isPwHash(b.pw)) fail(400, 'bad_password');
-  const id = randId(16), rc = randCode(12), now = Date.now();
-  const created = await env.DB.prepare('INSERT INTO teachers (id, email, name, school, pw, rc, created_at, consent_ver, consent_at, seen_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING RETURNING id')
-    .bind(id, email, name, school, await hmac(env, 'pw:' + email + ':' + b.pw), await hmac(env, 'rc:' + email + ':' + rc), now, CONSENT_VER, now, now).first();
+  // With e-mail on, an account is made only through the link mailed to that address (the password hash is salted
+  // with the address in the browser, so the page sends the address of the link).
+  let link = null;
+  if (env.RESEND_API_KEY) {
+    if (b.t == null) fail(400, 'need_link');
+    link = await signupRow(env, b.t, now);
+    if (link.email !== email) fail(400, 'bad_link');
+  }
+  const id = randId(16), rc = randCode(12);
+  const created = await env.DB.prepare('INSERT INTO teachers (id, email, name, school, pw, rc, created_at, consent_ver, consent_at, seen_at, verified_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING RETURNING id')
+    .bind(id, email, name, school, await hmac(env, 'pw:' + email + ':' + b.pw), await hmac(env, 'rc:' + email + ':' + rc), now, CONSENT_VER, now, now, link ? now : null).first();
   if (!created) fail(409, 'email_taken');
+  if (link) await env.DB.prepare('DELETE FROM signup_links WHERE email = ?').bind(email).run();
   const token = await newSession(env, id), shown = rc.match(/.{4}/g).join('-');
   const mailed = await mailLater(env, ctx, 'welcome', email, mailWelcome(name, shown, b.lang === 'en'));
   return json({ token, teacher: { id, email, name, school, consent_ok: true }, recovery: shown, mailed, now });
@@ -339,7 +416,7 @@ async function exportMe(req, env) {
   }));
   const body = {
     exported_at: Date.now(), service: 'lemonmath.com', times: 'milliseconds since 1970-01-01 UTC',
-    teacher: { email: t.email, name: t.name, school: t.school, signed_up_with: t.google_sub ? 'google' : 'password', created_at: t.created_at,
+    teacher: { email: t.email, name: t.name, school: t.school, signed_up_with: t.google_sub ? 'google' : 'password', created_at: t.created_at, email_confirmed_at: t.verified_at || null,
       consent_version: t.consent_ver, consent_at: t.consent_at, last_used_at: t.seen_at },
     classes: out,
     // the photos themselves stay in the account: open the assignment's results to see them
@@ -414,8 +491,8 @@ async function googleAuth(req, env) {
     // Only the openid and email scopes are asked for, so the name is the one the teacher typed (else the e-mail's first part).
     const name = clean(b.name, 80) || clean(email.split('@')[0], 80), now = Date.now();
     // The empty password and recovery fields disable those methods for Google accounts.
-    await env.DB.prepare("INSERT INTO teachers (id, email, name, school, pw, rc, created_at, google_sub, consent_ver, consent_at, seen_at) VALUES (?, ?, ?, ?, '', '', ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING")
-      .bind(randId(16), email, name, clean(b.school, 120), now, profile.sub, CONSENT_VER, now, now).run();
+    await env.DB.prepare("INSERT INTO teachers (id, email, name, school, pw, rc, created_at, google_sub, consent_ver, consent_at, seen_at, verified_at) VALUES (?, ?, ?, ?, '', '', ?, ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING")
+      .bind(randId(16), email, name, clean(b.school, 120), now, profile.sub, CONSENT_VER, now, now, now).run();
     t = await findTeacher();
     if (!t) fail(409, 'google_email_taken');
   }
@@ -2565,6 +2642,7 @@ async function cleanup(env) {
     env.DB.prepare('DELETE FROM class_report_assignments WHERE close_at < ?').bind(retainedSince),
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now),
     env.DB.prepare('DELETE FROM resets WHERE expires_at < ?').bind(now - DAY),
+    env.DB.prepare('DELETE FROM signup_links WHERE expires_at < ?').bind(now - DAY),
     env.DB.prepare('DELETE FROM mail_log WHERE at < ?').bind(now - 2 * DAY),
     env.DB.prepare('DELETE FROM subscribers WHERE confirmed_at IS NULL AND created_at < ?').bind(now - SUB_PENDING),
     env.DB.prepare('DELETE FROM journeys WHERE updated_at < ?').bind(now - J_IDLE),

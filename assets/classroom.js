@@ -61,7 +61,13 @@
     privName: function (n) { return 'Dòng “' + n + '” có số điện thoại, ngày sinh, email hoặc địa chỉ web. Thầy cô chỉ để lại họ tên rồi bấm lại nhé.'; },
     exportH: 'Tải dữ liệu của tôi', exportLead: 'Một tệp JSON gồm thông tin tài khoản, các lớp, danh sách học sinh, bài đã giao, bài làm và điểm còn lưu. Thầy cô cất ở chỗ an toàn vì tệp có họ tên học sinh.', exportGo: 'Tải dữ liệu (JSON)',
     idleNote: 'Tài khoản không được dùng trong 2 năm sẽ bị xóa cùng mọi lớp và bài làm. Lemonmath gửi email báo trước 30 ngày; chỉ cần đăng nhập lại là tài khoản được giữ.',
-    needAgree: 'Thầy cô vui lòng đánh dấu ô đồng ý ở trên.', short: 'Mật khẩu cần ít nhất 8 kí tự.', mismatch: 'Hai mật khẩu chưa giống nhau.', fill: 'Thầy cô điền đủ các ô nhé.',
+    tooManyQ: function (n) { return 'Mỗi bài giao tối đa 80 câu (đang chọn ' + n + ' câu). Thầy cô bớt số câu nhé.'; }, needAgree: 'Thầy cô vui lòng đánh dấu ô đồng ý ở trên.', short: 'Mật khẩu cần ít nhất 8 kí tự.', mismatch: 'Hai mật khẩu chưa giống nhau.', fill: 'Thầy cô điền đủ các ô nhé.',
+    linkLead: 'Thầy cô nhập email đang dùng. Lemonmath sẽ gửi vào email này một link để tạo tài khoản, nhờ vậy không ai dùng được email của thầy cô để mở tài khoản.', sendLink: 'Gửi link đăng ký', resendLink: 'Gửi lại link',
+    sentLink: function (e, m) { return 'Lemonmath vừa gửi thư tới ' + e + '. Thầy cô mở thư “Link tạo tài khoản giáo viên Lemonmath” và bấm vào link trong thư để tạo tài khoản. Link dùng được trong ' + m + ' phút. Sau vài phút chưa thấy thư, thầy cô xem thêm mục Thư rác hoặc Quảng cáo.'; },
+    linkH: 'Tạo tài khoản giáo viên', linkFor: 'Email của tài khoản', linkLeft: function (m) { return 'Link này còn dùng được khoảng ' + m + ' phút.'; },
+    linkBad: 'Link đăng ký đã hết hạn hoặc đã được dùng. Thầy cô nhập lại email để nhận link mới nhé.', newLink: 'Nhận link mới',
+    gNeed: 'Để đăng ký bằng Google, thầy cô điền họ tên hiển thị, đánh dấu ô đồng ý ở dưới rồi bấm lại nút Đăng ký bằng Google.',
+    errs2: { bad_link: 'Link đăng ký đã hết hạn hoặc đã được dùng. Thầy cô nhập lại email để nhận link mới nhé.', need_link: 'Thầy cô mở link trong email để tạo tài khoản nhé.', mail_busy: 'Hôm nay Lemonmath đã gửi nhiều thư, thầy cô thử lại sau ít giờ nhé.', too_many: 'Mạng này đã gửi nhiều yêu cầu trong hôm nay. Thầy cô thử lại vào ngày mai nhé.' },
     errs: { bad_login: 'Email hoặc mật khẩu chưa đúng.', bad_recovery: 'Email hoặc mã khôi phục chưa đúng.', email_taken: 'Email này đã có tài khoản. Thầy cô chọn Đăng nhập và dùng phương thức đã đăng ký nhé.', bad_email: 'Email chưa đúng dạng.', locked: 'Thử sai nhiều lần nên tài khoản tạm khóa 15 phút. Thầy cô thử lại sau nhé.', offline: 'Chưa kết nối được máy chủ. Thầy cô kiểm tra mạng rồi thử lại.', too_many_today: 'Hôm nay thầy cô đã giao nhiều bài, mai thử lại nhé.', bad_time: 'Giờ đóng phải sau giờ mở.', need_duration: 'Bài kiểm tra cần thời gian làm bài (phút).', bad_code: 'Mã chưa đúng hoặc đã hết hạn.', email_off: 'Chưa bật gửi email. Thầy cô dùng mã khôi phục nhé.', past: 'Giờ đóng đã qua rồi.', too_long: 'Mỗi bài mở tối đa 60 ngày.', no_students: 'Danh sách học sinh đang trống.', too_many_students: 'Mỗi lớp tối đa 80 học sinh.', too_many_classes: 'Mỗi tài khoản tối đa 40 lớp.', started: 'Đã có em bắt đầu làm nên không đổi được mục này.', started_shorter: 'Đã có em bắt đầu làm: chỉ được kéo dài thời gian, không rút ngắn. Muốn dừng sớm, dùng “Đóng bài ngay”.', test_closed: 'Bài kiểm tra đã đóng và đã có em làm, nên không mở lại được (đáp án đã hiện). Thầy cô giao bài kiểm tra mới nhé.', server: 'Máy chủ gặp lỗi. Thầy cô thử lại sau ít phút.' },
     rcTitle: 'Mã khôi phục của thầy cô', rcLead: 'Thầy cô chép lại mã này và cất ở chỗ an toàn (sổ tay, ghi chú trên điện thoại). Khi quên mật khẩu, mã này giúp đặt mật khẩu mới. Mã chỉ hiện một lần trên màn hình.', rcMailed: 'Mã cũng đã được gửi vào email đăng kí của thầy cô (xem cả mục Thư rác nếu chưa thấy).',
     viaMail: 'Nhận mã qua email', viaRc: 'Dùng mã khôi phục', sendCode: 'Gửi mã vào email', code6: 'Mã 6 số trong email', sentCode: function (m) { return 'Nếu email này có tài khoản dùng mật khẩu, Lemonmath vừa gửi một mã 6 số (dùng được trong ' + m + ' phút). Xem cả mục Thư rác.'; }, setPw: 'Đặt mật khẩu mới',
@@ -154,7 +160,13 @@
     privName: function (n) { return 'The line “' + n + '” contains a phone number, date of birth, email or web address. Please leave just the name and try again.'; },
     exportH: 'Download my data', exportLead: 'A JSON file with your account details, classes, class lists, assignments, students’ work and the scores still kept. Store it safely: it contains students’ names.', exportGo: 'Download data (JSON)',
     idleNote: 'An account not used for 2 years is deleted with all its classes and work. Lemonmath emails you 30 days before; signing in once keeps the account.',
-    needAgree: 'Please tick the agreement box above.', short: 'The password needs at least 8 characters.', mismatch: 'The two passwords are not the same.', fill: 'Please fill in every box.',
+    tooManyQ: function (n) { return 'An assignment holds at most 80 questions (' + n + ' chosen). Please choose fewer.'; }, needAgree: 'Please tick the agreement box above.', short: 'The password needs at least 8 characters.', mismatch: 'The two passwords are not the same.', fill: 'Please fill in every box.',
+    linkLead: 'Enter the email address you use. Lemonmath sends a link to it to create your account, so nobody else can open an account with your address.', sendLink: 'Email me a sign-up link', resendLink: 'Send the link again',
+    sentLink: function (e, m) { return 'Lemonmath has just sent a mail to ' + e + '. Open “Your link to create a Lemonmath teacher account” and press the link in it to create your account. The link works for ' + m + ' minutes. No mail after a few minutes? Check the spam or promotions folder.'; },
+    linkH: 'Create a teacher account', linkFor: 'Account email', linkLeft: function (m) { return 'This link works for about ' + m + ' more minutes.'; },
+    linkBad: 'This sign-up link has expired or has been used. Enter your email again for a new link.', newLink: 'Get a new link',
+    gNeed: 'To sign up with Google, fill in your display name, tick the agreement box below, then press Sign up with Google again.',
+    errs2: { bad_link: 'This sign-up link has expired or has been used. Enter your email again for a new link.', need_link: 'Please open the link in your email to create the account.', mail_busy: 'Lemonmath has sent many mails today. Please try again in a few hours.', too_many: 'Many requests came from this network today. Please try again tomorrow.' },
     errs: { bad_login: 'Email or password is not right.', bad_recovery: 'Email or recovery code is not right.', email_taken: 'This email already has an account. Choose Log in and use the method you registered with.', bad_email: 'That email does not look right.', locked: 'Too many wrong tries, so the account is locked for 15 minutes. Please try later.', offline: 'Could not reach the server. Check your connection and try again.', too_many_today: 'You have set many assignments today. Please try tomorrow.', bad_time: 'The closing time must be after the opening time.', need_duration: 'A test needs a time limit (minutes).', bad_code: 'The code is not right or has expired.', email_off: 'Email is not switched on yet. Please use your recovery code.', past: 'The closing time has already passed.', too_long: 'An assignment can stay open for at most 60 days.', no_students: 'The class list is empty.', too_many_students: 'A class can have at most 80 students.', too_many_classes: 'An account can have at most 40 classes.', started: 'A student has already started, so this cannot change.', started_shorter: 'A student has already started: time can be extended, not cut. To stop early, use “Close now”.', test_closed: 'The test has closed and students have taken it, so it cannot reopen (the answers are out). Please set a new test.', server: 'The server hit an error. Please try again in a few minutes.' },
     rcTitle: 'Your recovery code', rcLead: 'Write this code down and keep it somewhere safe (a notebook, a note on your phone). If you forget your password, it lets you set a new one. It is shown on screen only once.', rcMailed: 'It has also been sent to your sign-up email (check the spam folder if you cannot see it).',
     viaMail: 'Get a code by email', viaRc: 'Use my recovery code', sendCode: 'Email me a code', code6: '6-digit code from the email', sentCode: function (m) { return 'If this email has a password account, Lemonmath has just sent a 6-digit code (it works for ' + m + ' minutes). Check the spam folder too.'; }, setPw: 'Set the new password',
@@ -246,6 +258,7 @@
       });
     }, function () { throw { error: 'offline' }; });
   }
+  Object.keys(T.errs2).forEach(function (k) { if (!T.errs[k]) T.errs[k] = T.errs2[k]; });
   function errText(e) {
     if (e && e.error === 'need_agree') return T.needAgree;
     if (e && e.error === 'need_consent') return '';
@@ -304,7 +317,12 @@
     var h = location.hash.replace(/^#\/?/, '').split('/'), lead = d.querySelector('.teach .lead');
     if (lead) lead.hidden = h[0] === 'ket-qua' || !!(me && me.token);
     if (h[0] === 'ket-qua') { studentReportView(h[1], h[2]); window.scrollTo(0, 0); return; }
-    if (!me || !me.token) { if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot'); else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login'); return; }
+    if (!me || !me.token) {
+      if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot');
+      else if ((h[0] === 'dang-ki' || h[0] === 'signup') && h[1]) signupFinishView(h[1]);   // the link mailed to the teacher
+      else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login');
+      return;
+    }
     if (me.teacher && me.teacher.consent_ok === false && h[0] !== 'tai-khoan') { consentView(); window.scrollTo(0, 0); return; }
     var o = ownKit();
     if (o && o.route(h)) { window.scrollTo(0, 0); return; }
@@ -343,7 +361,8 @@
     return btoa(String.fromCharCode.apply(null, bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   }
   async function startGoogle(clientId, mode, form, btn) {
-    var msg = $('#cr-google-msg', form), signup = mode === 'signup';
+    var msg = $('#cr-google-msg', form), signup = mode === 'signup', gx = $('#cr-gx', form);
+    if (signup && gx && gx.hidden) { gx.hidden = false; msg.textContent = T.gNeed; $('#cr-name', form).focus(); return; }   // sign-up by link: name and agreement only for Google
     if (signup && !$('#cr-agree', form).checked) { msg.textContent = T.needAgree; $('#cr-agree', form).focus(); return; }
     // only openid + email are asked of Google, so the display name comes from this form
     if (signup && !$('#cr-name', form).value.trim()) { msg.textContent = T.fill; $('#cr-name', form).focus(); return; }
@@ -385,13 +404,9 @@
     history.replaceState(null, '', url.href);
     if (me && me.token) { render(); return true; }
     function showError(e) {
+      gFill = { err: errText(e) };
+      if (mode === 'signup' && pending.state === state) { gFill.name = pending.name || ''; gFill.school = pending.school || ''; gFill.agree = pending.agree === true; }
       authView(mode);
-      if (mode === 'signup' && pending.state === state) {
-        $('#cr-name').value = pending.name || '';
-        $('#cr-school').value = pending.school || '';
-        $('#cr-agree').checked = pending.agree === true;
-      }
-      $('#cr-google-msg').textContent = errText(e);
     }
     if (!pending || pending.state !== state || Date.now() - pending.at > 10 * 60e3 ||
         !code || error || (issuer && issuer !== 'https://accounts.google.com')) {
@@ -407,6 +422,17 @@
     return true;
   }
 
+  /* what a failed Google sign-up leaves on the form when it comes back (the sign-up form may wait for /v1/info) */
+  var gFill = null;
+  function applyFill(form) {
+    var x = gFill; gFill = null;
+    if (!x || !form) return;
+    if (x.name != null && $('#cr-name', form)) {
+      if ($('#cr-gx', form)) $('#cr-gx', form).hidden = false;
+      $('#cr-name', form).value = x.name; $('#cr-school', form).value = x.school; $('#cr-agree', form).checked = x.agree;
+    }
+    if ($('#cr-google-msg', form)) $('#cr-google-msg', form).textContent = x.err;
+  }
   function authView(mode, way) {
     var tab = function (m, label, href) { return '<a href="' + href + '" class="cr-tab' + (mode === m ? ' on' : '') + '">' + label + '</a>'; };
     var f = function (id, label, type, extra, hint) { return '<label>' + label + (hint ? '<small class="cr-hint">' + hint + '</small>' : '') + '<input id="' + id + '" type="' + type + '" ' + (extra || '') + '></label>'; };
@@ -419,6 +445,16 @@
     }
     var ways = mode === 'forgot' && info && info.email ? '<p class="cr-ways">' + ['mail', 'rc'].map(function (w) { return '<button type="button" class="cr-way' + (w === way ? ' on' : '') + '" data-w="' + w + '" aria-pressed="' + (w === way) + '">' + (w === 'mail' ? T.viaMail : T.viaRc) + '</button>'; }).join('') + '</p>' : '';
     if (mode === 'forgot' && way === 'mail') return mailResetView(tabs + ways, f);
+    /* With e-mail on, a teacher signs up through a link mailed to the address (or with Google). */
+    if (mode === 'signup' && !way) {
+      if (!info) {
+        app.innerHTML = tabs + '<p>' + T.loading + '</p>';
+        getInfo().then(function (i) { if (/dang-ki|signup/.test(location.hash) && !(me && me.token)) authView('signup', i.email ? 'link' : 'form'); });
+        return;
+      }
+      way = info.email ? 'link' : 'form';
+    }
+    if (mode === 'signup' && way === 'link') return signupStartView(tabs, f);
     app.innerHTML = tabs + ways +
       '<form class="jn-form cr-auth" id="cr-f">' +
       (mode === 'signup' ? f('cr-name', T.name, 'text', 'maxlength="80" autocomplete="name"', T.nameHint) + f('cr-school', T.school, 'text', 'maxlength="120" autocomplete="organization"') : '') +
@@ -442,6 +478,7 @@
       $('.cr-or-email', form).hidden = false;
       btn.addEventListener('click', function () { startGoogle(i.google, mode, form, btn); });
     });
+    applyFill(form);
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var msg = $('#cr-msg'), btn = $('#cr-go'), email = $('#cr-email').value.trim(), pw = $('#cr-pw').value;
@@ -462,6 +499,71 @@
         if (r.recovery) recoveryView(r.recovery, r.mailed); else go('#/');
       }).catch(function (er) { busy(btn, false); busy(google, false); msg.textContent = errText(er); });
     });
+  }
+  /* Sign-up, step 1: Google, or an e-mail address that gets a one-time link (POST /v1/auth/signup-link). */
+  function signupStartView(tabs, f) {
+    app.innerHTML = tabs + '<form class="jn-form cr-auth" id="cr-f">' +
+      '<div id="cr-google-option" hidden><button type="button" class="cr-google" id="cr-google"><img width="20" height="20" alt="" referrerpolicy="no-referrer">' + T.googleSignup + '</button></div>' + msgBox('cr-google-msg') +
+      '<div id="cr-gx" hidden>' + f('cr-name', T.name, 'text', 'maxlength="80" autocomplete="name"', T.nameHint) + f('cr-school', T.school, 'text', 'maxlength="120" autocomplete="organization"') +
+      '<label class="tool-check cr-agree"><input type="checkbox" id="cr-agree"> <span>' + T.agree + '</span></label></div>' +
+      '<p class="cr-or-email" hidden>' + T.orEmail + '</p><p class="tool-mini">' + T.linkLead + '</p>' +
+      f('cr-email', T.email, 'email', 'autocomplete="email" maxlength="254"') +
+      '<button class="btn" type="submit" id="cr-go">' + T.sendLink + '</button>' + msgBox('cr-msg') + '</form>';
+    var form = $('#cr-f');
+    getInfo().then(function (i) {
+      if (!i.google || !form.isConnected) return;
+      var option = $('#cr-google-option', form), btn = $('#cr-google', option);
+      $('img', btn).src = 'https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg';
+      option.hidden = false; $('.cr-or-email', form).hidden = false;
+      btn.addEventListener('click', function () { startGoogle(i.google, 'signup', form, btn); });
+    });
+    applyFill(form);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = $('#cr-msg'), btn = $('#cr-go'), email = $('#cr-email').value.trim();
+      if (!email) { msg.textContent = T.fill; $('#cr-email').focus(); return; }
+      busy(btn, true); msg.textContent = T.loading;
+      api('POST', '/v1/auth/signup-link', { email: email, lang: LANG }).then(function (r) {
+        msg.textContent = T.sentLink(email, r.minutes); btn.textContent = T.resendLink;
+        setTimeout(function () { busy(btn, false); }, 30000);
+      }).catch(function (er) { busy(btn, false); msg.textContent = errText(er); });
+    });
+  }
+  /* Sign-up, step 2: the link from the mail (#/dang-ki/<key>) opens the account form for that address only. */
+  function signupFinishView(key) {
+    var f = function (id, label, type, extra, hint) { return '<label>' + label + (hint ? '<small class="cr-hint">' + hint + '</small>' : '') + '<input id="' + id + '" type="' + type + '" ' + (extra || '') + '></label>'; };
+    var head = '<h2 class="cr-h">' + T.linkH + '</h2>';
+    var bad = function (e) {
+      app.innerHTML = head + '<p class="tool-msg">' + esc(e && e.error === 'email_taken' ? T.errs.email_taken : e && e.error === 'offline' ? T.errs.offline : T.linkBad) + '</p>' +
+        '<p class="tool-actions"><a class="btn" href="#/dang-ki">' + T.newLink + '</a><a class="btn btn-outline" href="#/">' + T.login + '</a></p>';
+    };
+    app.innerHTML = head + '<p>' + T.loading + '</p>';
+    api('POST', '/v1/auth/signup-check', { t: key }).then(function (r) {
+      var email = r.email;
+      app.innerHTML = head + '<form class="jn-form cr-auth" id="cr-f">' +
+        '<label>' + T.linkFor + '<input id="cr-email" type="email" value="' + esc(email) + '" readonly autocomplete="username"></label>' +
+        f('cr-name', T.name, 'text', 'maxlength="80" autocomplete="name"', T.nameHint) + f('cr-school', T.school, 'text', 'maxlength="120" autocomplete="organization"') +
+        f('cr-pw', T.pw, 'password', 'autocomplete="new-password" maxlength="200"', T.pwHint) + f('cr-pw2', T.pw2, 'password', 'autocomplete="new-password" maxlength="200"') +
+        '<label class="tool-check cr-agree"><input type="checkbox" id="cr-agree"> <span>' + T.agree + '</span></label>' +
+        '<button class="btn" type="submit" id="cr-go">' + T.signup + '</button>' + msgBox('cr-msg') + '<p class="tool-mini">' + T.linkLeft(r.minutes) + '</p></form>';
+      $('#cr-name').focus();
+      $('#cr-f').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var msg = $('#cr-msg'), btn = $('#cr-go'), pw = $('#cr-pw').value;
+        if (!pw || !$('#cr-name').value.trim()) { msg.textContent = T.fill; return; }
+        if (pw.length < 8) { msg.textContent = T.short; return; }
+        if (pw !== $('#cr-pw2').value) { msg.textContent = T.mismatch; return; }
+        if (!$('#cr-agree').checked) { msg.textContent = T.needAgree; return; }
+        busy(btn, true); msg.textContent = T.loading;
+        pwHash(email, pw).then(function (h) {
+          return api('POST', '/v1/auth/signup', { email: email, t: key, pw: h, name: $('#cr-name').value, school: $('#cr-school').value, lang: LANG, agree: true });
+        }).then(function (res) {
+          history.replaceState(null, '', location.pathname + location.search + '#/');   // the used link leaves the address bar
+          setMe({ token: res.token, teacher: res.teacher });
+          recoveryView(res.recovery, res.mailed);
+        }).catch(function (er) { if (er && er.error === 'bad_link') return bad(er); busy(btn, false); msg.textContent = errText(er); });
+      });
+    }).catch(bad);
   }
   function bindWays() {
     $$('.cr-way').forEach(function (b) { b.addEventListener('click', function () { authView('forgot', b.getAttribute('data-w')); }); });
@@ -1042,8 +1144,8 @@
   }
   function newHwView(classId, paperId) {
     app.innerHTML = top('<a href="#/lop/' + esc(classId) + '">' + T.backClass + '</a> · ') + '<p>' + T.loading + '</p>';
-    Promise.all([api('GET', '/v1/classes/' + classId), fetch(BANK + 'index.json').then(function (r) { return r.json(); })]).then(function (res) {
-      var c = res[0].class, nStu = res[0].students.length, banks = res[1], g = parseInt(c.grade, 10) || 0, primary = g >= 1 && g <= 5;
+    Promise.all([api('GET', '/v1/classes/' + classId)]).then(function (res) {
+      var c = res[0].class, nStu = res[0].students.length, g = parseInt(c.grade, 10) || 0, primary = g >= 1 && g <= 5;
       var today = new Intl.DateTimeFormat(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric' }).format(new Date());
       var kinds = primary ? ['free'] : ['home', 'test'];
       var step = function (i, inner, id, hidden) { return '<fieldset class="tool-set cr-step"' + (id ? ' id="' + id + '"' : '') + (hidden ? ' hidden' : '') + '><legend><span class="cr-sn">' + (i + 1) + '</span> ' + T.steps[i] + '</legend>' + inner + '</fieldset>'; };
@@ -1054,10 +1156,8 @@
           return '<label class="cr-kind"><input type="radio" name="nw-mode" value="' + m + '"' + (i === 0 ? ' checked' : '') + (kinds.length === 1 ? ' hidden' : '') + '><span><b>' + T.modes[m] + '</b><small>' + T.kindShort[m] + '</small></span></label>';
         }).join('') + '</div>' + (primary ? '<p class="tool-mini">' + T.freeNote + '</p>' : '')) +
         step(1, '<label class="cr-field">' + T.hwName + '<input type="text" id="nw-title" maxlength="120" value="' + esc(T.hwNameV(today)) + '"></label>' + (src ? src.html : '') +
-          '<div id="nw-bankbox"><label class="cr-field">' + T.bank + '<select id="nw-bank"><option value="">' + T.pickBank + '</option>' +
-          banks.map(function (b) { return '<option value="' + esc(b.id) + '"' + (b.id === 'g' + g ? ' selected' : '') + '>' + esc(b.name) + ' (' + b.n + ')</option>'; }).join('') + '</select></label>' +
-          '<div id="nw-ls" hidden><p class="cr-sub">' + T.lessons + ' <span class="tool-mini"><button type="button" class="tool-link" id="nw-all">' + T.all + '</button> · <button type="button" class="tool-link" id="nw-none">' + T.none + '</button></span></p><div id="nw-tree" class="cr-tree"></div></div>' +
-          '<p class="cr-sub">' + T.count + '</p><div class="cr-counts">' + ['mc', 'tf', 'sa'].map(function (k, i) { return '<label>' + T[k] + '<input type="number" id="nw-' + k + '" min="0" max="40" value="' + [10, 0, 0][i] + '" inputmode="numeric"><small id="nw-h-' + k + '"></small></label>'; }).join('') + '</div></div>' +
+          // the question picker of "Create a test" (assets/teacher.js): lessons, numbers or the level matrix, picking question by question
+          '<div id="nw-bankbox"><div id="tq-app" class="nw-builder"></div></div>' +
           '<p class="cr-est" id="nw-est"></p>') +
         step(2, '<div class="cr-chips">' + T.presets.map(function (p, i) { return chip('cr-pre', 'data-p="' + i + '"', p); }).join('') + '</div>' +
           '<div class="cr-two"><label class="cr-field">' + T.from + '<input type="datetime-local" id="nw-open"></label><label class="cr-field">' + T.to + '<input type="datetime-local" id="nw-close"></label></div>' +
@@ -1072,7 +1172,7 @@
           '<label class="cr-field cr-inline">' + T.keyL + '<select id="nw-key"><option value="submit" selected>' + T.keyO.submit + '</option><option value="close">' + T.keyO.close + '</option></select></label>', 'nw-opt') +
         step(3, '<p class="cr-sub">' + T.testFixedH + '</p><ul class="cr-fixed">' + T.testFixed.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>', 'nw-topt', true) +
         '<p id="nw-summary" aria-live="polite"></p><p class="tool-actions"><button type="button" class="btn" id="nw-go" aria-describedby="nw-summary">' + (primary ? T.give : T.giveHw) + '</button></p>' + msgBox('nw-msg') + '</section>';
-      var bank = null, cache = {}, tree = $('#nw-tree');
+      var builder = window.lmTestBuilder ? window.lmTestBuilder($('#tq-app'), { bank: BANK, grade: 'g' + g, onChange: function () { est(); } }) : null;
       var setWin = function (a, b, el) { $('#nw-open').value = toInput(a); $('#nw-close').value = toInput(b); $$('.cr-pre').forEach(function (x) { x.classList.toggle('on', x === el); }); est(); };
       var late = Date.now() > at(20, 0, 0), sunday = (7 - new Date().getDay()) % 7 || (late ? 7 : 0);
       var pb = function (i) { return $('.cr-pre[data-p="' + i + '"]'); };
@@ -1114,67 +1214,23 @@
         est();
       }
       $$('input[name="nw-mode"]').forEach(function (r) { r.addEventListener('change', showKind); });
-      function chosen() { return $$('input[data-l]:checked', tree).map(function (i) { return +i.getAttribute('data-l'); }); }
-      function avail() {
-        var ids = chosen(), n = { mc: 0, tf: 0, sa: 0 };
-        if (bank) bank.items.forEach(function (it) { if (ids.indexOf(it.l) !== -1) n[it.y]++; });
-        ['mc', 'tf', 'sa'].forEach(function (k) { $('#nw-h-' + k).textContent = ids.length ? T.maxN(n[k]) : ''; });
-        est();
-      }
       function est() {
         var box = $('#nw-est'); if (!box) return;
         var mode = kind(), times = mode === 'test' ? testWin() : { open: fromInput($('#nw-open').value), close: fromInput($('#nw-close').value) };
         var schedule = times.close > times.open ? fmtDT(times.open, true) + ' → ' + fmtDT(times.close, true) : T.errs.bad_time;
         $('#nw-summary').textContent = c.name + ' · ' + T.modes[mode] + ' · ' + schedule;
         if (src && src.mine()) { var pm = src.minutes(minutesOf); box.textContent = pm ? T.est(pm) : ''; return; }
-        if (!bank) { box.textContent = ''; return; }
-        var ids = chosen(), mins = 0;
-        ['mc', 'tf', 'sa'].forEach(function (k) {
-          var pool = bank.items.filter(function (it) { return it.y === k && ids.indexOf(it.l) !== -1; }), n = Math.min(pool.length, parseInt($('#nw-' + k).value, 10) || 0);
-          if (n) mins += n * pool.reduce(function (s, it) { return s + minutesOf(it); }, 0) / pool.length;
-        });
-        mins = Math.round(mins);
+        if (!builder || !builder.ready()) { box.textContent = ''; return; }
+        var mins = builder.estimate(minutesOf);
         var t = kind() === 'test', win = (fromInput($('#nw-close').value) - fromInput($('#nw-open').value)) / 60e3, lim = t ? testWin().dur : parseInt($('#nw-dur').value, 10) || 0;
         box.textContent = mins ? T.est(mins) + (mins > 60 && !t ? T.estLong : '') + (lim > 0 && lim < mins ? T.estShort : !t && win > 0 && win < mins ? T.estWin : '') : '';
       }
-      function drawTree() {
-        tree.innerHTML = '';
-        bank.chapters.forEach(function (ch, ci) {
-          var det = el('details', 'tq-ch'), sum = el('summary', '', '<label class="tool-check"><input type="checkbox" data-ch="' + ci + '"> <b>' + esc(ch.t) + '</b></label>'), ul = el('ul', 'tq-ls');
-          ch.lessons.forEach(function (ls) { ul.appendChild(el('li', '', '<label class="tool-check"><input type="checkbox" data-l="' + ls.i + '" data-c="' + ci + '"> ' + esc(ls.t) + ' <small>(' + (ls.n[0] + ls.n[1] + ls.n[2]) + ')</small></label>')); });
-          det.appendChild(sum); det.appendChild(ul); tree.appendChild(det);
-        });
-        $('#nw-ls').hidden = false; avail();
-      }
-      tree.addEventListener('change', function (e) {
-        var t = e.target, ci;
-        if (t.hasAttribute('data-ch')) { ci = t.getAttribute('data-ch'); $$('input[data-c="' + ci + '"]', tree).forEach(function (i) { i.checked = t.checked; }); }
-        else if (t.hasAttribute('data-c')) { ci = t.getAttribute('data-c'); var all = $$('input[data-c="' + ci + '"]', tree); var chapter = $('input[data-ch="' + ci + '"]', tree);
-          chapter.checked = all.every(function (i) { return i.checked; });
-          chapter.indeterminate = !chapter.checked && all.some(function (i) { return i.checked; }); }
-        avail();
-      });
-      $('#nw-all').addEventListener('click', function () { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = true; i.indeterminate = false; }); avail(); });
-      $('#nw-none').addEventListener('click', function () { $$('input[type=checkbox]', tree).forEach(function (i) { i.checked = false; i.indeterminate = false; }); avail(); });
-      ['nw-mc', 'nw-tf', 'nw-sa', 'nw-open', 'nw-close', 'nw-dur'].forEach(function (id) { $('#' + id).addEventListener('input', est); });
-      var loadBank = function () {
-        var id = $('#nw-bank').value; bank = null; $('#nw-ls').hidden = true; est();
-        if (!id) return;
-        if (cache[id]) { bank = cache[id]; drawTree(); return; }
-        fetch(BANK + id + '.json').then(function (r) { return r.json(); }).then(function (b) { cache[id] = b; if ($('#nw-bank').value === id) { bank = b; drawTree(); } }).catch(function () { $('#nw-msg').textContent = T.loadErr; });
-      };
-      $('#nw-bank').addEventListener('change', loadBank); loadBank();
+      ['nw-open', 'nw-close', 'nw-dur'].forEach(function (id) { $('#' + id).addEventListener('input', est); });
       if (src) src.bind(function () {
         var ti = $('#nw-title'), t = src.mine() && src.title();
         if (t && (ti.value === T.hwNameV(today) || ti.value === T.testNameV(today) || ti.getAttribute('data-auto') === ti.value)) { ti.value = t; ti.setAttribute('data-auto', t); }
         est();
       });
-      function lessonTitle(i) { var t = ''; bank.chapters.forEach(function (ch) { ch.lessons.forEach(function (l) { if (l.i === i) t = l.t; }); }); return t; }
-      /* n questions of one kind, spread evenly over the chosen lessons, the ones earlier tests had last (question-pick.js) */
-      function take(kind, n, ids, used) {
-        return window.lmPick.take(bank.items.filter(function (it) { return it.y === kind && ids.indexOf(it.l) !== -1; }), n, { memory: window.lmPick.memory($('#nw-bank').value), used: used })
-          .sort(function (a, b) { return a.l - b.l; });
-      }
       var invalidField;
       function clearProblem() {
         if (!invalidField) return;
@@ -1202,32 +1258,32 @@
       });
       $('#nw-go').addEventListener('click', function () {
         clearProblem();
-        var btn = this, msg = $('#nw-msg'), ids = chosen(), list = [], paper = src && src.mine();
+        var btn = this, msg = $('#nw-msg'), list = [], paper = src && src.mine();
         if (paper) {
           if (!src.paper()) return problem(src.select(), o.O.needPaper);
           list = src.paper().items;
         }
-        else if (!bank) return problem($('#nw-bank'), msg.textContent === T.loadErr ? T.loadErr : T.needLesson);
+        else if (!builder || !builder.ready()) return problem(builder ? builder.field('grade') : btn, builder ? T.needLesson : T.loadErr);
         msg.textContent = '';
         if (!paper) {
-          if (!ids.length) return problem($('input[data-ch]', tree) || $('#nw-bank'), T.needLesson);
-          var used = {};
-          ['mc', 'tf', 'sa'].forEach(function (k) { var n = Math.max(0, Math.min(40, parseInt($('#nw-' + k).value, 10) || 0)); if (n) list = list.concat(take(k, n, ids, used)); });
-          if (!list.length) return problem($('#nw-mc'), T.needCount);
+          var got = builder.collect(40);
+          if (got.error === 'lessons') return problem(builder.field('lessons'), T.needLesson);
+          if (got.error) return problem(builder.field('counts'), (got.notes && got.notes.length ? got.notes.join(' ') + ' ' : '') + T.needCount);
+          list = got.items;
+          if (list.length > 80) return problem(builder.field('counts'), T.tooManyQ(list.length));
         }
         var mode = kind(), test = mode === 'test', tw = testWin();
         var open = test ? tw.open : fromInput($('#nw-open').value), close = test ? tw.close : fromInput($('#nw-close').value);
         if (test && !(tw.dur >= 1)) return problem($('#nw-tdur'), T.errs.need_duration);
         if (!(close > open)) return problem($(test ? '#nw-tstart' : isNaN(open) ? '#nw-open' : '#nw-close'), T.errs.bad_time);
-        var bankId = $('#nw-bank').value;
         busy(btn, true); msg.textContent = T.loading;
         api('POST', '/v1/assignments', {
-          class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: paper ? '' : $('#nw-bank').value, mode: mode,
+          class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: paper ? '' : builder.bankId(), mode: mode,
           open_at: open, close_at: close, duration_min: test ? tw.dur : parseInt($('#nw-dur').value, 10) || 0,
           require_pin: test || $('#nw-pin').checked, show_key: test ? 'close' : $('#nw-key').value, shuffle: test || $('#nw-shuf').checked,
           track_away: mode === 'home' && $('#nw-away').checked,
-          items: paper ? list : list.map(function (it) { var o = { y: it.y, q: it.q, k: it.k, e: it.e || '', lt: lessonTitle(it.l) }; if (it.o) o.o = it.o; if (it.c) o.c = it.c; if (it.x) o.x = 1; if (it.v) o.v = it.v; return o; })
-        }).then(function (r) { if (!paper) window.lmPick.memory(bankId).note(list); location.hash = '#/bai/' + r.assignment.code + '/gui'; })
+          items: paper ? list : list.map(function (it) { var o = { y: it.y, q: it.q, k: it.k, e: it.e || '', lt: builder.lessonTitle(it.l) }; if (it.o) o.o = it.o; if (it.c) o.c = it.c; if (it.x) o.x = 1; if (it.v) o.v = it.v; return o; })
+        }).then(function (r) { if (!paper) builder.remember(list); location.hash = '#/bai/' + r.assignment.code + '/gui'; })
           .catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
       });
       est();

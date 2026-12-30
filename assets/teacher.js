@@ -1,5 +1,5 @@
 /*
- * Lemonmath, teachers' corner (loaded on that page only):
+ * Lemonmath, teachers' corner (also loaded on "My classes", where window.lmTestBuilder picks the questions of an assignment):
  *   1. test builder: pick lessons, how many questions of each kind and how many versions; the test and its answer key appear as
  *      A4 pages, exactly as their PDF, to download or print (assets/paper.js);
  *   2. class scores: paste a list of names and scores; get the statistics and a short comment for every student.
@@ -118,15 +118,21 @@
   function fmtN(n) { n = +n || 0; return vi ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
 
   /* ================= 1. test builder ================= */
-  var app = $('#tq-app'), out = $('#tq-out');
-  if (app && out) (function () {
+  /* The same builder (lessons, numbers of questions, the level matrix, picking question by question) also chooses the
+     questions of an assignment on "My classes" (30/12/2026, owner): window.lmTestBuilder(element, { bank, grade, onChange })
+     mounts it without the versions, printing and live parts, and leaves out written questions (homework has no key for them).
+     It answers collect(): the questions, as "Build the test" would take them. */
+  var app = null, out = null, ASSIGN = false, OPTS = {};
+  function testBuilder(appEl, outEl, opts) {
+    app = appEl; out = outEl || el('div'); OPTS = opts || {}; ASSIGN = !!OPTS.assign;
+    return (function () {
     var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'];
-    var bankUrl = app.getAttribute('data-bank'), bank = null, cache = {}, meta = {};
+    var bankUrl = OPTS.bank || app.getAttribute('data-bank'), bank = null, cache = {}, meta = {};
     var F = { y: [], v: [], q: '', only: false, opt: false, hide: false };
     app.hidden = false;
-    if (location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
+    if (!ASSIGN && location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
     var mxRow = function (k) { return '<tr' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; };
-    app.innerHTML = '<h2>' + T.tqH + '</h2>' +
+    app.innerHTML = (ASSIGN ? '' : '<h2>' + T.tqH + '</h2>') +
       '<div class="tool-row"><label class="grow">' + T.grade + ' <select id="tq-grade"><option value="">' + T.pick + '</option></select></label></div>' +
       '<p class="tool-mini" id="tq-intro">' + T.tqLead(+app.getAttribute('data-total') || 0, +app.getAttribute('data-nh') || 0, +app.getAttribute('data-public') || (+app.getAttribute('data-total') + +app.getAttribute('data-nh'))) + '</p>' +
       '<nav id="tq-steps" hidden aria-label="' + (vi ? 'Các bước tạo đề' : 'Test settings') + '">' +
@@ -162,6 +168,7 @@
       '<p class="tool-actions"><button type="button" class="btn" id="tq-make" aria-describedby="tq-summary">' + T.make + '</button></p>' +
       '<p id="tq-msg" class="tool-msg" aria-live="polite"></p></fieldset>';
     var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg'), list = $('#tq-plist'), moreBtn = $('#tq-more'), pmsg = $('#tq-pmsg');
+    if (ASSIGN) { $('#tq-intro').hidden = true; $('#tq-make2').hidden = true; app.classList.add('tq-assign'); }
     function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
     getJSON(bankUrl + 'index.json').then(function (list) {
       var school = el('optgroup'), exams = el('optgroup');
@@ -175,6 +182,7 @@
       });
       if (school.children.length) gradeSel.appendChild(school);
       if (exams.children.length) gradeSel.appendChild(exams);
+      if (ASSIGN && OPTS.grade && meta[OPTS.grade]) { gradeSel.value = OPTS.grade; gradeSel.dispatchEvent(new Event('change')); }
     }).catch(function () { app.appendChild(el('p', 'tool-msg', T.loadErr)); });
 
     /* a grade's questions: the lessons' own (bank/<id>.json) and, on the Vietnamese page, the Ngân hàng câu hỏi's (bank/nh/).
@@ -195,6 +203,7 @@
           x.files.forEach(function (f, ci) { if (f) f.items.forEach(function (it, j) { it.ref = 'n' + ci + '.' + j; it.nh = 1; items.push(it); }); });
           chapters = x.idx.chapters; src = x.idx.src || [];
         }
+        if (ASSIGN) items = items.filter(function (it) { return it.y !== 'tl'; });   // an assignment has no written part from the bank
         // the list reads lesson by lesson, part I to IV, easy to hard
         items.forEach(function (it, i) { it.$o = i; });
         items.sort(function (a, c) { return a.l - c.l || KINDS.indexOf(a.y) - KINDS.indexOf(c.y) || lvRank(a) - lvRank(c) || a.$o - c.$o; });
@@ -282,6 +291,7 @@
       $('#tq-pc').textContent = T.pickedN(total);
       $('#tq-pp').innerHTML = kinds().map(function (k) { var want = parseInt($('#tq-n-' + k).value, 10) || 0; return '<span class="' + (want && p[k] >= want ? 'ok' : '') + '" title="' + esc(T[k]) + '">' + T.yShort[k] + ' <b>' + p[k] + '</b>' + (want ? '/' + want : '') + '</span>'; }).join('');
       $('#tq-make2').textContent = T.makeN(total);
+      if (OPTS.onChange) OPTS.onChange();
       return n;
     }
     function drawTree() {
@@ -351,10 +361,10 @@
       activeGrade = gradeSel.value;
       previousLessons = [];
       $('#tq-intro').hidden = !!gradeSel.value;
-      $('#tq-steps').hidden = !gradeSel.value;
+      $('#tq-steps').hidden = !gradeSel.value || ASSIGN;
       $('#tq-summary').textContent = '';
       var id = gradeSel.value; bank = null; printedSettings = ''; out.hidden = true; out.innerHTML = ''; msg.textContent = ''; pmsg.textContent = '';
-      $('#tq-lessons').hidden = $('#tq-opts').hidden = $('#tq-way').hidden = $('#tq-ver').hidden = !id;
+      $('#tq-lessons').hidden = $('#tq-opts').hidden = $('#tq-way').hidden = !id; $('#tq-ver').hidden = !id || ASSIGN;
       if (!id) return;
       tree.textContent = T.loading; list.innerHTML = ''; moreBtn.hidden = true;
       loadGrade(id).then(function (g) {
@@ -1042,7 +1052,43 @@
         }).catch(function () {});
       } catch (e) {}
     })();
-  })();
+    return {
+      ready: function () { return !!bank; },
+      bankId: function () { return gradeSel.value; },
+      lessonTitle: lessonTitle,
+      field: function (what) { return what === 'lessons' ? $('input[data-ch]', tree) || gradeSel : what === 'counts' ? $('#tq-n-mc') : gradeSel; },
+      /* minutes the chosen questions take, on average (fn: minutes of one question) */
+      estimate: function (fn) {
+        if (!bank) return 0;
+        var on = onMap(), mine = hand() ? pickedOf() : [], mins = 0;
+        if (!Object.keys(on).length) return 0;
+        if (mine.length) return Math.round(mine.reduce(function (s, it) { return s + fn(it); }, 0));
+        kinds().forEach(function (k) {
+          var pool = bank.items.filter(function (it) { return it.y === k && on[it.l]; });
+          var n = Math.min(pool.length, mxOn() ? Object.values(mxWant(k)).reduce(function (a, b) { return a + b; }, 0) : parseInt($('#tq-n-' + k).value, 10) || 0);
+          if (n) mins += n * pool.reduce(function (s, it) { return s + fn(it); }, 0) / pool.length;
+        });
+        return Math.round(mins);
+      },
+      /* the questions of the assignment: those ticked by hand, else picked by the numbers or the matrix */
+      collect: function (cap) {
+        var ids = chosen(), notes = [], items = [], h = hand();
+        if (!bank) return { error: 'bank' };
+        if (!ids.length) return { error: 'lessons' };
+        if (mxOn()) mxSync();
+        var mine = h && pickedOf().length > 0;
+        startPick();
+        kinds().forEach(function (k) { items = items.concat(mine ? pickedOf(k).sort(byLesson) : pick(k, ids, cap || 40, notes)); });
+        endPick(notes);
+        if (!items.length) return { error: 'count', notes: notes };
+        return { items: items, notes: notes, mine: mine };
+      },
+      remember: function (items) { if (mem) remember(items); }
+    };
+    })();
+  }
+  window.lmTestBuilder = function (appEl, opts) { return testBuilder(appEl, null, Object.assign({}, opts, { assign: true })); };
+  if ($('#tq-app') && $('#tq-out')) testBuilder($('#tq-app'), $('#tq-out'), {});
 
   /* ================= 2. class scores ================= */
   var sc = $('#sc-app');
