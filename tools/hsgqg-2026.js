@@ -2,6 +2,7 @@
 
 const slug = 'toan-hsgqg-2026-2027-ngay-1';
 const base = '/assets/de-kiem-tra/' + slug + '/';
+const wordFile = pdf => pdf.replace(/\.pdf$/, '.docx');
 const paper = {
   ma: 'hsgqga', lop: 12, loai: 'de-thi', ngay_dang: '2026-12-30',
   tieu_de: 'Đề Toán học sinh giỏi quốc gia THPT 2026–2027 · Ngày 1',
@@ -9,7 +10,8 @@ const paper = {
   tep_pdf: base + 'de-va-loi-giai-' + slug + '.pdf',
   exam: base + 'de-thi-' + slug + '.pdf',
   solutions: base + 'loi-giai-de-xuat-' + slug + '.pdf',
-  description: 'Đề thi ngày 30/12/2026 gồm 4 câu tự luận, thời gian làm bài 180 phút. Tải PDF đề thi, lời giải và hướng dẫn chấm đề xuất cho từng câu.'
+  word: base + 'de-va-loi-giai-' + slug + '.docx',
+  description: 'Đề thi ngày 30/12/2026 gồm 4 câu tự luận, thời gian làm bài 180 phút. Tải đề, lời giải và hướng dẫn chấm đề xuất dạng Word chỉnh sửa được và PDF.'
 };
 
 function body() {
@@ -20,13 +22,21 @@ function body() {
       <p class="lead">180 phút · 4 câu tự luận · 5 điểm mỗi câu</p>
     </header>
     <section aria-labelledby="tai-pdf" class="box no-print">
-      <h2 id="tai-pdf">Tải PDF khổ A4</h2>
+      <h2 id="tai-pdf">Tải đề thi và lời giải</h2>
+      <p>Bản Word cho phép chỉnh sửa văn bản, công thức toán và bảng điểm. Bản PDF giữ nguyên các trang gốc để in trên giấy A4.</p>
       <p>Lời giải và hướng dẫn chấm là <strong>bản đề xuất</strong>, không phải đáp án chính thức của Bộ Giáo dục và Đào tạo.</p>
-      <p class="hero-actions">
-        <a class="btn" download href="${paper.tep_pdf}">Đề và lời giải · 4 trang</a>
-        <a class="btn btn-ghost" download href="${paper.exam}">Đề thi · 1 trang</a>
-        <a class="btn btn-ghost" download href="${paper.solutions}">Lời giải đề xuất · 3 trang</a>
-      </p>
+      ${[
+        ['Đề và lời giải', paper.tep_pdf],
+        ['Đề thi', paper.exam],
+        ['Lời giải và hướng dẫn chấm đề xuất', paper.solutions]
+      ].map(([label, pdf]) => `<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding:.8rem 0;border-top:1px solid var(--line)">
+        <strong>${label}</strong>
+        <span style="display:flex;gap:.55rem;flex-wrap:wrap">
+          <a class="btn" download href="${wordFile(pdf)}" aria-label="Tải ${label} dạng Word">Word</a>
+          <a class="btn btn-ghost" download href="${pdf}" aria-label="Tải ${label} dạng PDF">PDF</a>
+        </span>
+      </div>`).join('')}
+      <p><a download href="${base}word-${slug}.zip">Tải cả 3 tệp Word (.zip)</a></p>
     </section>
     <section aria-labelledby="de-thi">
       <h2 id="de-thi">Đề thi</h2>

@@ -273,7 +273,10 @@ function libraryCard(row, lang, period, titles) {
     const vi = lang === 'vi';
     return renderLibraryCard(row, lang, {
       titleId, period, grade: vi ? 'THPT' : 'High school', href: documentHref(row, lang),
-      actions: `<a href="${esc(row.tep_pdf)}" download aria-describedby="${titleId}">${vi ? 'Tải đề và lời giải đề xuất (PDF)' : 'Download paper and suggested solutions (PDF)'}</a>`
+      preview: ' data-formats="PDF Word"',
+      actions: `<a href="${esc(row.word)}" download aria-describedby="${titleId}">${vi ? 'Tải Word' : 'Download Word'}</a>
+        <a href="${esc(row.tep_pdf)}" download aria-describedby="${titleId}">${vi ? 'Tải PDF' : 'Download PDF'}</a>`,
+      details: `<p class="library-description">${vi ? 'Đề thi kèm lời giải và hướng dẫn chấm đề xuất.' : 'Exam with suggested solutions and marking guide.'}</p>`
     });
   }
   if (row.wordOnly) {
