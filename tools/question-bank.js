@@ -1418,7 +1418,7 @@ function vietnamesePapers(grades, print = false) {
   const documents = { ...outlineBank.documents, ...extra.documents };
   // Keep stable question IDs and use the lesson link instead of the withdrawn worksheet.
   for (const [code, doc] of Object.entries(extra.documents)) {
-    if (bankOnly(doc)) documents[code] = { ...doc, href: null, title: doc.title.replace(/^Phiếu luyện /i, '') };
+    if (bankOnly(doc)) documents[code] = { ...doc, href: null };
   }
   const rows = print ? extra.questions.filter(q => extra.documents[q.code]) :
     [...extra.questions, ...outlineBank.questions.filter(q => reviewed.has(q.code + '#' + q.anchor))];
