@@ -1403,6 +1403,7 @@ module.exports.addBookQuestions = bank => require('./book-questions').merge(bank
 // for questions that were already reviewed in the source collection.
 function vietnamesePapers(grades, print = false) {
   const prior = require('../data/bo-sung-2612.json');
+  const { bankOnly } = require('./bank-only');
   const hk5 = require('./hk5-papers');
   const extra = { documents: {...prior.documents, ...hk5.documents}, questions: prior.questions.concat(hk5.questions) };
   const reviewed = new Set(['tn26ab#sa2', 'tn26ae#sa6', 'tn26da#mc8', 'tn26da#sa4']);
@@ -1415,6 +1416,10 @@ function vietnamesePapers(grades, print = false) {
     extra.questions.push(...similar.questions);
   }
   const documents = { ...outlineBank.documents, ...extra.documents };
+  // Keep stable question IDs and use the lesson link instead of the withdrawn worksheet.
+  for (const [code, doc] of Object.entries(extra.documents)) {
+    if (bankOnly(doc)) documents[code] = { ...doc, href: null, title: doc.title.replace(/^Phiếu luyện /i, '') };
+  }
   const rows = print ? extra.questions.filter(q => extra.documents[q.code]) :
     [...extra.questions, ...outlineBank.questions.filter(q => reviewed.has(q.code + '#' + q.anchor))];
   const { questions } = outlineQuestions(grades, { documents, questions: rows }, print ? require('katex') : tex);

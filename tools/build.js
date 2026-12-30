@@ -963,7 +963,8 @@ function recentSchoolDocs() {
   }).sort((a,b) => b.date.localeCompare(a.date));
   return schoolList;
 }
-function schoolDocs() { return require('../data/bo-sung-2612.json').documents; }
+const paperPolicy = require('./bank-only');
+function schoolDocs() { return paperPolicy.publicPapers(require('../data/bo-sung-2612.json').documents); }
 function schoolPaperLinks() {
   return '<p><a href="/vi/on-hk1/toan-5/">60 đề luyện cuối học kì I Toán lớp 5</a> · <a href="/vi/giua-hk2/toan-9-ha-noi/">15 đề giữa học kì II Toán 9 Hà Nội</a></p><details class="box"><summary>Đề Toán lớp 5, 8, 9, 10, 11, 12 có lời giải · Mới nhất trước</summary><ul>' +
     recentSchoolDocs().map(doc => '<li><a href="' + doc.href + '">' + esc(doc.title) + ' + đáp án</a></li>').join('') + '</ul></details>';
@@ -3126,7 +3127,11 @@ function searchIndex(lang) {
 
 function copyAssets() {
   const src = path.join(ROOT, 'assets');
-  if (fs.existsSync(src)) fs.cpSync(src, path.join(OUT, 'assets'), { recursive: true });
+  const hidden = paperPolicy.privateDownloads(require('../data/bo-sung-2612.json').documents, ddDownloads);
+  if (fs.existsSync(src)) fs.cpSync(src, path.join(OUT, 'assets'), {
+    recursive: true,
+    filter: file => !hidden.has('/assets/' + path.relative(src, file).split(path.sep).join('/'))
+  });
   fs.writeFileSync(path.join(OUT, 'assets', 'lemonmath-mark.svg'), mascot({ mood: 'wow' }).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '));
 
   // KaTeX styles and fonts are served from this site, not from a third-party CDN.
