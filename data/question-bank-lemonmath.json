@@ -26105,804 +26105,6 @@
       }
     },
     {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 1,
-      "dang": "Góc lượng giác, số đo radian",
-      "type": "mc",
-      "levels": [
-        "NB"
-      ],
-      "vi": {
-        "q": "Góc có số đo $135^\\circ$ đổi sang radian bằng",
-        "opts": [
-          "$\\dfrac{3\\pi}{4}$",
-          "$\\dfrac{5\\pi}{6}$",
-          "$\\dfrac{2\\pi}{3}$",
-          "$\\dfrac{3\\pi}{5}$"
-        ],
-        "key": "A",
-        "expl": "$135^\\circ=135\\cdot\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 2,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\sin\\alpha=\\dfrac{3}{5}$ với $\\dfrac{\\pi}{2}<\\alpha<\\pi$. Giá trị của $\\tan\\alpha$ bằng",
-        "opts": [
-          "$\\dfrac{3}{4}$",
-          "$-\\dfrac{4}{3}$",
-          "$\\dfrac{4}{3}$",
-          "$-\\dfrac{3}{4}$"
-        ],
-        "key": "D",
-        "expl": "Góc ở góc phần tư thứ hai nên $\\cos\\alpha<0$: $\\cos\\alpha=-\\sqrt{1-\\dfrac{9}{25}}=-\\dfrac{4}{5}$. Vậy $\\tan\\alpha=\\dfrac{3/5}{-4/5}=-\\dfrac{3}{4}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 3,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\cos\\alpha=-\\dfrac{12}{13}$ với $\\pi<\\alpha<\\dfrac{3\\pi}{2}$. Giá trị của $\\cot\\alpha$ bằng",
-        "opts": [
-          "$\\dfrac{5}{12}$",
-          "$\\dfrac{12}{5}$",
-          "$-\\dfrac{12}{5}$",
-          "$-\\dfrac{5}{12}$"
-        ],
-        "key": "B",
-        "expl": "Ở góc phần tư thứ ba, $\\sin\\alpha<0$: $\\sin\\alpha=-\\dfrac{5}{13}$. Vậy $\\cot\\alpha=\\dfrac{-12/13}{-5/13}=\\dfrac{12}{5}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 4,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\tan\\alpha=2$ với $\\pi<\\alpha<\\dfrac{3\\pi}{2}$. Giá trị của $\\cos\\alpha$ bằng",
-        "opts": [
-          "$\\dfrac{\\sqrt{5}}{5}$",
-          "$\\dfrac{2\\sqrt{5}}{5}$",
-          "$-\\dfrac{\\sqrt{5}}{5}$",
-          "$-\\dfrac{2\\sqrt{5}}{5}$"
-        ],
-        "key": "C",
-        "expl": "$\\cos^{2}\\alpha=\\dfrac{1}{1+\\tan^{2}\\alpha}=\\dfrac{1}{5}$; ở góc phần tư thứ ba $\\cos\\alpha<0$ nên $\\cos\\alpha=-\\dfrac{\\sqrt{5}}{5}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 5,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\tan\\alpha=3$. Giá trị của biểu thức $\\dfrac{\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha-\\cos\\alpha}$ bằng",
-        "opts": [
-          "$4$",
-          "$2$",
-          "$\\dfrac{1}{2}$",
-          "$-2$"
-        ],
-        "key": "B",
-        "expl": "Chia cả tử và mẫu cho $\\cos\\alpha\\neq0$: $\\dfrac{\\tan\\alpha+1}{\\tan\\alpha-1}=\\dfrac{4}{2}=2$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 6,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\sin\\alpha+\\cos\\alpha=\\dfrac{1}{2}$. Giá trị của $\\sin\\alpha\\cos\\alpha$ bằng",
-        "opts": [
-          "$-\\dfrac{3}{4}$",
-          "$\\dfrac{1}{4}$",
-          "$-\\dfrac{3}{8}$",
-          "$\\dfrac{3}{8}$"
-        ],
-        "key": "C",
-        "expl": "Bình phương hai vế: $1+2\\sin\\alpha\\cos\\alpha=\\dfrac{1}{4}$, nên $\\sin\\alpha\\cos\\alpha=-\\dfrac{3}{8}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 7,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Rút gọn biểu thức $A=\\sin(\\pi-\\alpha)+\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)+\\sin(\\pi+\\alpha)$ ta được",
-        "opts": [
-          "$\\sin\\alpha$",
-          "$3\\sin\\alpha$",
-          "$2\\sin\\alpha+\\cos\\alpha$",
-          "$-\\sin\\alpha$"
-        ],
-        "key": "A",
-        "expl": "$\\sin(\\pi-\\alpha)=\\sin\\alpha$, $\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\sin\\alpha$, $\\sin(\\pi+\\alpha)=-\\sin\\alpha$. Vậy $A=\\sin\\alpha$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 8,
-      "dang": "Góc lượng giác, số đo radian",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Kim phút của một chiếc đồng hồ dài $10$ cm. Sau $20$ phút, đầu kim phút vạch nên một cung tròn có độ dài bằng",
-        "opts": [
-          "$\\dfrac{10\\pi}{3}$ cm",
-          "$\\dfrac{40\\pi}{3}$ cm",
-          "$20\\pi$ cm",
-          "$\\dfrac{20\\pi}{3}$ cm"
-        ],
-        "key": "D",
-        "expl": "Trong $20$ phút kim phút quay $\\dfrac{1}{3}$ vòng, tức góc $\\dfrac{2\\pi}{3}$. Độ dài cung $l=R\\alpha=10\\cdot\\dfrac{2\\pi}{3}=\\dfrac{20\\pi}{3}$ cm."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 9,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Giá trị của $\\sin\\dfrac{31\\pi}{6}$ bằng",
-        "opts": [
-          "$-\\dfrac{1}{2}$",
-          "$\\dfrac{\\sqrt{3}}{2}$",
-          "$-\\dfrac{\\sqrt{3}}{2}$",
-          "$\\dfrac{1}{2}$"
-        ],
-        "key": "A",
-        "expl": "$\\dfrac{31\\pi}{6}=4\\pi+\\dfrac{7\\pi}{6}$, nên $\\sin\\dfrac{31\\pi}{6}=\\sin\\dfrac{7\\pi}{6}=-\\sin\\dfrac{\\pi}{6}=-\\dfrac{1}{2}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 10,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\cot\\alpha=-2$ với $\\dfrac{3\\pi}{2}<\\alpha<2\\pi$. Giá trị của $\\sin\\alpha$ bằng",
-        "opts": [
-          "$-\\dfrac{2\\sqrt{5}}{5}$",
-          "$-\\dfrac{\\sqrt{5}}{5}$",
-          "$\\dfrac{2\\sqrt{5}}{5}$",
-          "$\\dfrac{\\sqrt{5}}{5}$"
-        ],
-        "key": "B",
-        "expl": "$\\sin^{2}\\alpha=\\dfrac{1}{1+\\cot^{2}\\alpha}=\\dfrac{1}{5}$; ở góc phần tư thứ tư $\\sin\\alpha<0$ nên $\\sin\\alpha=-\\dfrac{\\sqrt{5}}{5}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 11,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Cho $\\sin\\alpha+\\cos\\alpha=\\sqrt{2}$. Giá trị của $\\sin^{4}\\alpha+\\cos^{4}\\alpha$ bằng",
-        "opts": [
-          "$1$",
-          "$\\dfrac{1}{4}$",
-          "$\\dfrac{1}{2}$",
-          "$\\dfrac{3}{4}$"
-        ],
-        "key": "C",
-        "expl": "Bình phương: $1+2\\sin\\alpha\\cos\\alpha=2$ nên $\\sin\\alpha\\cos\\alpha=\\dfrac{1}{2}$. Khi đó $\\sin^{4}\\alpha+\\cos^{4}\\alpha=1-2\\sin^{2}\\alpha\\cos^{2}\\alpha=1-\\dfrac{1}{2}=\\dfrac{1}{2}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 12,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Cho $\\tan\\alpha=2$. Giá trị của $B=2\\sin^{2}\\alpha+3\\sin\\alpha\\cos\\alpha$ bằng",
-        "opts": [
-          "$\\dfrac{7}{5}$",
-          "$14$",
-          "$\\dfrac{11}{5}$",
-          "$\\dfrac{14}{5}$"
-        ],
-        "key": "D",
-        "expl": "Viết $B=\\dfrac{2\\sin^{2}\\alpha+3\\sin\\alpha\\cos\\alpha}{\\sin^{2}\\alpha+\\cos^{2}\\alpha}$ rồi chia tử và mẫu cho $\\cos^{2}\\alpha$: $B=\\dfrac{2\\tan^{2}\\alpha+3\\tan\\alpha}{\\tan^{2}\\alpha+1}=\\dfrac{8+6}{5}=\\dfrac{14}{5}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 13,
-      "dang": "Giá trị lượng giác và hệ thức cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Cho $0<\\alpha<\\dfrac{\\pi}{2}$ và $\\sin\\alpha-\\cos\\alpha=\\dfrac{1}{5}$. Giá trị của $\\tan\\alpha$ bằng",
-        "opts": [
-          "$\\dfrac{3}{4}$",
-          "$\\dfrac{5}{4}$",
-          "$\\dfrac{12}{25}$",
-          "$\\dfrac{4}{3}$"
-        ],
-        "key": "D",
-        "expl": "Bình phương: $1-2\\sin\\alpha\\cos\\alpha=\\dfrac{1}{25}$, nên $2\\sin\\alpha\\cos\\alpha=\\dfrac{24}{25}$ và $(\\sin\\alpha+\\cos\\alpha)^{2}=\\dfrac{49}{25}$, tức $\\sin\\alpha+\\cos\\alpha=\\dfrac{7}{5}$ (vì cả hai dương). Suy ra $\\sin\\alpha=\\dfrac{4}{5}$, $\\cos\\alpha=\\dfrac{3}{5}$, $\\tan\\alpha=\\dfrac{4}{3}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/angle-trig-values",
-      "no": 14,
-      "dang": "Góc lượng giác, số đo radian",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Lúc $2$ giờ $15$ phút, góc (không vượt quá $180^\\circ$) giữa kim giờ và kim phút của đồng hồ có số đo bằng",
-        "opts": [
-          "$\\dfrac{\\pi}{8}$",
-          "$0$",
-          "$\\dfrac{\\pi}{12}$",
-          "$\\dfrac{\\pi}{6}$"
-        ],
-        "key": "A",
-        "expl": "Kim phút chỉ số $3$, lệch $90^\\circ$ so với số $12$. Kim giờ lệch $2\\cdot30^\\circ+15\\cdot0{,}5^\\circ=67{,}5^\\circ$. Góc giữa hai kim là $22{,}5^\\circ=\\dfrac{\\pi}{8}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 15,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\cos a=\\dfrac{1}{3}$. Giá trị của $\\cos2a$ bằng",
-        "opts": [
-          "$-\\dfrac{1}{3}$",
-          "$-\\dfrac{7}{9}$",
-          "$\\dfrac{7}{9}$",
-          "$\\dfrac{2}{3}$"
-        ],
-        "key": "B",
-        "expl": "$\\cos2a=2\\cos^{2}a-1=\\dfrac{2}{9}-1=-\\dfrac{7}{9}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 16,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\sin a=\\dfrac{3}{5}$ với $0<a<\\dfrac{\\pi}{2}$. Giá trị của $\\sin2a$ bằng",
-        "opts": [
-          "$\\dfrac{12}{25}$",
-          "$\\dfrac{6}{5}$",
-          "$\\dfrac{24}{25}$",
-          "$-\\dfrac{24}{25}$"
-        ],
-        "key": "C",
-        "expl": "$\\cos a=\\dfrac{4}{5}$, nên $\\sin2a=2\\sin a\\cos a=\\dfrac{24}{25}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 17,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\tan a=2$. Giá trị của $\\tan\\left(a+\\dfrac{\\pi}{4}\\right)$ bằng",
-        "opts": [
-          "$-3$",
-          "$-\\dfrac{1}{3}$",
-          "$3$",
-          "$\\dfrac{1}{3}$"
-        ],
-        "key": "A",
-        "expl": "$\\tan\\left(a+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\tan a+1}{1-\\tan a}=\\dfrac{3}{-1}=-3$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 18,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Giá trị của $\\sin75^\\circ$ bằng",
-        "opts": [
-          "$\\dfrac{\\sqrt{3}+1}{2}$",
-          "$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$",
-          "$\\dfrac{\\sqrt{2}+1}{2}$",
-          "$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$"
-        ],
-        "key": "B",
-        "expl": "$\\sin75^\\circ=\\sin(45^\\circ+30^\\circ)=\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{\\sqrt{3}}{2}+\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{1}{2}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 19,
-      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Giá trị của $\\cos75^\\circ\\cos15^\\circ$ bằng",
-        "opts": [
-          "$\\dfrac{\\sqrt{3}}{4}$",
-          "$\\dfrac{1}{2}$",
-          "$\\dfrac{1}{4}$",
-          "$0$"
-        ],
-        "key": "C",
-        "expl": "$\\cos75^\\circ\\cos15^\\circ=\\dfrac{1}{2}\\left[\\cos90^\\circ+\\cos60^\\circ\\right]=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}=\\dfrac{1}{4}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 20,
-      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Biểu thức $\\sin5x+\\sin x$ bằng",
-        "opts": [
-          "$\\sin6x$",
-          "$2\\sin3x\\sin2x$",
-          "$2\\cos3x\\sin2x$",
-          "$2\\sin3x\\cos2x$"
-        ],
-        "key": "D",
-        "expl": "$\\sin a+\\sin b=2\\sin\\dfrac{a+b}{2}\\cos\\dfrac{a-b}{2}$ nên $\\sin5x+\\sin x=2\\sin3x\\cos2x$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 21,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Với điều kiện các biểu thức có nghĩa, $\\dfrac{\\sin2a}{1+\\cos2a}$ bằng",
-        "opts": [
-          "$2\\tan a$",
-          "$\\sin a$",
-          "$\\tan a$",
-          "$\\cot a$"
-        ],
-        "key": "C",
-        "expl": "$\\dfrac{\\sin2a}{1+\\cos2a}=\\dfrac{2\\sin a\\cos a}{2\\cos^{2}a}=\\tan a$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 22,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Giá trị của $\\cos^{2}15^\\circ-\\sin^{2}15^\\circ$ bằng",
-        "opts": [
-          "$\\dfrac{\\sqrt{3}}{2}$",
-          "$\\dfrac{1}{2}$",
-          "$\\dfrac{\\sqrt{2}}{2}$",
-          "$1$"
-        ],
-        "key": "A",
-        "expl": "$\\cos^{2}15^\\circ-\\sin^{2}15^\\circ=\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 23,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Cho $\\sin a=\\dfrac{4}{5}$ với $\\dfrac{\\pi}{2}<a<\\pi$. Giá trị của $\\cos\\left(a-\\dfrac{\\pi}{3}\\right)$ bằng",
-        "opts": [
-          "$\\dfrac{4\\sqrt{3}+3}{10}$",
-          "$\\dfrac{3\\sqrt{3}-4}{10}$",
-          "$\\dfrac{3-4\\sqrt{3}}{10}$",
-          "$\\dfrac{4\\sqrt{3}-3}{10}$"
-        ],
-        "key": "D",
-        "expl": "$\\cos a=-\\dfrac{3}{5}$. $\\cos\\left(a-\\dfrac{\\pi}{3}\\right)=\\cos a\\cdot\\dfrac{1}{2}+\\sin a\\cdot\\dfrac{\\sqrt{3}}{2}=-\\dfrac{3}{10}+\\dfrac{4\\sqrt{3}}{10}=\\dfrac{4\\sqrt{3}-3}{10}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 24,
-      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Giá trị lớn nhất của biểu thức $3\\sin x+4\\cos x$ bằng",
-        "opts": [
-          "$4$",
-          "$5$",
-          "$7$",
-          "$1$"
-        ],
-        "key": "B",
-        "expl": "$3\\sin x+4\\cos x=5\\left(\\dfrac{3}{5}\\sin x+\\dfrac{4}{5}\\cos x\\right)=5\\sin(x+\\varphi)$ với $\\cos\\varphi=\\dfrac{3}{5}$, $\\sin\\varphi=\\dfrac{4}{5}$. Giá trị lớn nhất là $5$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 25,
-      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Giá trị nhỏ nhất của biểu thức $\\sin^{4}x+\\cos^{4}x$ bằng",
-        "opts": [
-          "$1$",
-          "$0$",
-          "$\\dfrac{1}{4}$",
-          "$\\dfrac{1}{2}$"
-        ],
-        "key": "D",
-        "expl": "$\\sin^{4}x+\\cos^{4}x=1-2\\sin^{2}x\\cos^{2}x=1-\\dfrac{1}{2}\\sin^{2}2x\\ge\\dfrac{1}{2}$, dấu bằng khi $\\sin^{2}2x=1$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 26,
-      "dang": "Công thức cộng, nhân đôi",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Giá trị của $(1+\\tan20^\\circ)(1+\\tan25^\\circ)$ bằng",
-        "opts": [
-          "$\\sqrt{2}$",
-          "$2$",
-          "$\\sqrt{3}$",
-          "$1$"
-        ],
-        "key": "B",
-        "expl": "$\\tan45^\\circ=\\dfrac{\\tan20^\\circ+\\tan25^\\circ}{1-\\tan20^\\circ\\tan25^\\circ}=1$, nên $\\tan20^\\circ+\\tan25^\\circ=1-\\tan20^\\circ\\tan25^\\circ$. Do đó tích bằng $1+(\\tan20^\\circ+\\tan25^\\circ)+\\tan20^\\circ\\tan25^\\circ=2$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-formulas",
-      "no": 27,
-      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Giá trị của $\\sin10^\\circ\\sin50^\\circ\\sin70^\\circ$ bằng",
-        "opts": [
-          "$\\dfrac{1}{8}$",
-          "$\\dfrac{1}{4}$",
-          "$\\dfrac{\\sqrt{3}}{8}$",
-          "$\\dfrac{1}{2}$"
-        ],
-        "key": "A",
-        "expl": "$\\sin50^\\circ\\sin70^\\circ=\\dfrac{1}{2}(\\cos20^\\circ-\\cos120^\\circ)=\\dfrac{1}{2}\\cos20^\\circ+\\dfrac{1}{4}$. Nhân với $\\sin10^\\circ$: $\\dfrac{1}{2}\\sin10^\\circ\\cos20^\\circ+\\dfrac{1}{4}\\sin10^\\circ=\\dfrac{1}{4}(\\sin30^\\circ-\\sin10^\\circ)+\\dfrac{1}{4}\\sin10^\\circ=\\dfrac{1}{8}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 28,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Chu kì tuần hoàn của hàm số $y=3\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)$ là",
-        "opts": [
-          "$\\dfrac{\\pi}{2}$",
-          "$2\\pi$",
-          "$\\pi$",
-          "$\\dfrac{2\\pi}{3}$"
-        ],
-        "key": "C",
-        "expl": "Hàm số $y=\\sin(ax+b)$ có chu kì $\\dfrac{2\\pi}{|a|}$; ở đây $\\dfrac{2\\pi}{2}=\\pi$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 29,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Tập giá trị của hàm số $y=2\\cos x-1$ là",
-        "opts": [
-          "$[-3;1]$",
-          "$[-2;2]$",
-          "$[-1;1]$",
-          "$[-3;3]$"
-        ],
-        "key": "A",
-        "expl": "$-1\\le\\cos x\\le1$ nên $-3\\le2\\cos x-1\\le1$, và hai giá trị biên đều đạt được."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 30,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VD"
-      ],
-      "vi": {
-        "q": "Độ sâu của nước ở một cảng biển được cho bởi $h(t)=3\\cos\\dfrac{\\pi t}{6}+12$ (mét), với $t$ là số giờ tính từ lúc nửa đêm. Độ sâu lớn nhất của nước ở cảng là",
-        "opts": [
-          "$18$ m",
-          "$12$ m",
-          "$9$ m",
-          "$15$ m"
-        ],
-        "key": "D",
-        "expl": "$\\cos\\dfrac{\\pi t}{6}\\le1$ nên $h(t)\\le15$, đạt khi $t=0$ hoặc $t=12$. Độ sâu lớn nhất là $15$ m."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 31,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $2\\sin x=m$ có nghiệm?",
-        "opts": [
-          "$4$",
-          "$5$",
-          "$3$",
-          "vô số"
-        ],
-        "key": "B",
-        "expl": "Phương trình có nghiệm khi và chỉ khi $-1\\le\\dfrac{m}{2}\\le1$, tức $-2\\le m\\le2$: có $5$ giá trị nguyên."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 32,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Giá trị lớn nhất của hàm số $y=\\sin x+\\cos x$ bằng",
-        "opts": [
-          "$2$",
-          "$1$",
-          "$\\sqrt{2}$",
-          "$\\dfrac{\\sqrt{2}}{2}$"
-        ],
-        "key": "C",
-        "expl": "$y=\\sqrt{2}\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\le\\sqrt{2}$, đạt khi $x=\\dfrac{\\pi}{4}+k2\\pi$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 33,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Giá trị lớn nhất của hàm số $y=\\cos^{2}x-\\sin x$ bằng",
-        "opts": [
-          "$2$",
-          "$1$",
-          "$\\dfrac{5}{4}$",
-          "$\\dfrac{3}{4}$"
-        ],
-        "key": "C",
-        "expl": "Đặt $s=\\sin x\\in[-1;1]$: $y=1-s^{2}-s=\\dfrac{5}{4}-\\left(s+\\dfrac{1}{2}\\right)^{2}\\le\\dfrac{5}{4}$, đạt khi $s=-\\dfrac{1}{2}$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/trig-function-graphs",
-      "no": 34,
-      "dang": "Tính chất và đồ thị hàm số lượng giác",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Số giờ có ánh sáng mặt trời của một thành phố vào ngày thứ $t$ của năm (không nhuận) được ước tính bởi $d(t)=3\\sin\\left[\\dfrac{\\pi}{182}(t-80)\\right]+12$. Ngày có nhiều giờ ánh sáng nhất là ngày thứ",
-        "opts": [
-          "$80$",
-          "$182$",
-          "$262$",
-          "$171$"
-        ],
-        "key": "D",
-        "expl": "$d(t)$ lớn nhất khi $\\dfrac{\\pi}{182}(t-80)=\\dfrac{\\pi}{2}$, tức $t-80=91$, $t=171$ (giá trị này nằm trong $[1;365]$)."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/basic-trig-equations",
-      "no": 35,
-      "dang": "Phương trình lượng giác cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Số nghiệm của phương trình $\\sin2x=\\dfrac{1}{2}$ trên đoạn $[0;2\\pi]$ là",
-        "opts": [
-          "$6$",
-          "$4$",
-          "$2$",
-          "$3$"
-        ],
-        "key": "B",
-        "expl": "$2x=\\dfrac{\\pi}{6}+k2\\pi$ hoặc $2x=\\dfrac{5\\pi}{6}+k2\\pi$, tức $x=\\dfrac{\\pi}{12}+k\\pi$ hoặc $x=\\dfrac{5\\pi}{12}+k\\pi$. Trên $[0;2\\pi]$ có $\\dfrac{\\pi}{12}$, $\\dfrac{13\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{17\\pi}{12}$: $4$ nghiệm."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/basic-trig-equations",
-      "no": 36,
-      "dang": "Phương trình lượng giác cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Tổng các nghiệm của phương trình $\\cos x=-\\dfrac{1}{2}$ trên đoạn $[0;2\\pi]$ bằng",
-        "opts": [
-          "$2\\pi$",
-          "$\\pi$",
-          "$3\\pi$",
-          "$\\dfrac{4\\pi}{3}$"
-        ],
-        "key": "A",
-        "expl": "$x=\\pm\\dfrac{2\\pi}{3}+k2\\pi$. Trên $[0;2\\pi]$ có $\\dfrac{2\\pi}{3}$ và $\\dfrac{4\\pi}{3}$, tổng bằng $2\\pi$."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/basic-trig-equations",
-      "no": 37,
-      "dang": "Phương trình lượng giác cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Số nghiệm của phương trình $2\\cos^{2}x-3\\cos x+1=0$ trên nửa khoảng $[0;2\\pi)$ là",
-        "opts": [
-          "$3$",
-          "$1$",
-          "$4$",
-          "$2$"
-        ],
-        "key": "A",
-        "expl": "Đặt $c=\\cos x$: $2c^{2}-3c+1=0$ cho $c=1$ hoặc $c=\\dfrac{1}{2}$. $\\cos x=1$ cho $x=0$; $\\cos x=\\dfrac{1}{2}$ cho $x=\\dfrac{\\pi}{3}$, $\\dfrac{5\\pi}{3}$. Có $3$ nghiệm."
-      }
-    },
-    {
-      "pack": "lm11-lg",
-      "lesson": "g11/basic-trig-equations",
-      "no": 38,
-      "dang": "Phương trình lượng giác cơ bản",
-      "type": "mc",
-      "levels": [
-        "VDC"
-      ],
-      "vi": {
-        "q": "Một vật dao động có li độ $x(t)=4\\cos(\\pi t)$ (cm), $t$ tính bằng giây. Thời điểm đầu tiên sau lúc bắt đầu ($t>0$) vật có li độ $2$ cm là",
-        "opts": [
-          "$\\dfrac{2}{3}$ s",
-          "$\\dfrac{1}{3}$ s",
-          "$\\dfrac{1}{2}$ s",
-          "$\\dfrac{1}{6}$ s"
-        ],
-        "key": "B",
-        "expl": "$\\cos(\\pi t)=\\dfrac{1}{2}$ cho $\\pi t=\\pm\\dfrac{\\pi}{3}+k2\\pi$. Giá trị dương nhỏ nhất là $t=\\dfrac{1}{3}$ s."
-      }
-    },
-    {
       "pack": "lm11-dgh",
       "lesson": "g11/sequence-limits",
       "no": 1,
@@ -28494,6 +27696,825 @@
         ],
         "key": "D",
         "expl": "$A$ có $10$ kết quả, $B$ có $6$ kết quả, $A\\cap B$ (chia hết cho $6$) có $3$ kết quả: $6$, $12$, $18$. Vậy $A\\cup B$ có $10+6-3=13$ kết quả."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 1,
+      "dang": "Góc lượng giác, số đo radian",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc có số đo $135^\\circ$ đổi sang radian bằng",
+        "opts": [
+          "$\\dfrac{3\\pi}{4}$",
+          "$\\dfrac{5\\pi}{6}$",
+          "$\\dfrac{2\\pi}{3}$",
+          "$\\dfrac{3\\pi}{5}$"
+        ],
+        "key": "A",
+        "expl": "$135^\\circ=135\\cdot\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 2,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin\\alpha=\\dfrac{3}{5}$ với $\\dfrac{\\pi}{2}<\\alpha<\\pi$. Giá trị của $\\tan\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{3}{4}$",
+          "$-\\dfrac{4}{3}$",
+          "$\\dfrac{4}{3}$",
+          "$-\\dfrac{3}{4}$"
+        ],
+        "key": "D",
+        "expl": "Góc ở góc phần tư thứ hai nên $\\cos\\alpha<0$: $\\cos\\alpha=-\\sqrt{1-\\dfrac{9}{25}}=-\\dfrac{4}{5}$. Vậy $\\tan\\alpha=\\dfrac{3/5}{-4/5}=-\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 3,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\cos\\alpha=-\\dfrac{12}{13}$ với $\\pi<\\alpha<\\dfrac{3\\pi}{2}$. Giá trị của $\\cot\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{5}{12}$",
+          "$\\dfrac{12}{5}$",
+          "$-\\dfrac{12}{5}$",
+          "$-\\dfrac{5}{12}$"
+        ],
+        "key": "B",
+        "expl": "Ở góc phần tư thứ ba, $\\sin\\alpha<0$: $\\sin\\alpha=-\\dfrac{5}{13}$. Vậy $\\cot\\alpha=\\dfrac{-12/13}{-5/13}=\\dfrac{12}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 4,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\tan\\alpha=2$ với $\\pi<\\alpha<\\dfrac{3\\pi}{2}$. Giá trị của $\\cos\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{2\\sqrt{5}}{5}$",
+          "$-\\dfrac{\\sqrt{5}}{5}$",
+          "$-\\dfrac{2\\sqrt{5}}{5}$"
+        ],
+        "key": "C",
+        "expl": "$\\cos^{2}\\alpha=\\dfrac{1}{1+\\tan^{2}\\alpha}=\\dfrac{1}{5}$; ở góc phần tư thứ ba $\\cos\\alpha<0$ nên $\\cos\\alpha=-\\dfrac{\\sqrt{5}}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 5,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\tan\\alpha=3$. Giá trị của biểu thức $\\dfrac{\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha-\\cos\\alpha}$ bằng",
+        "opts": [
+          "$4$",
+          "$2$",
+          "$\\dfrac{1}{2}$",
+          "$-2$"
+        ],
+        "key": "B",
+        "expl": "Chia cả tử và mẫu cho $\\cos\\alpha\\neq0$: $\\dfrac{\\tan\\alpha+1}{\\tan\\alpha-1}=\\dfrac{4}{2}=2$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 6,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin\\alpha+\\cos\\alpha=\\dfrac{1}{2}$. Giá trị của $\\sin\\alpha\\cos\\alpha$ bằng",
+        "opts": [
+          "$-\\dfrac{3}{4}$",
+          "$\\dfrac{1}{4}$",
+          "$-\\dfrac{3}{8}$",
+          "$\\dfrac{3}{8}$"
+        ],
+        "key": "C",
+        "expl": "Bình phương hai vế: $1+2\\sin\\alpha\\cos\\alpha=\\dfrac{1}{4}$, nên $\\sin\\alpha\\cos\\alpha=-\\dfrac{3}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 7,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Rút gọn biểu thức $A=\\sin(\\pi-\\alpha)+\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)+\\sin(\\pi+\\alpha)$ ta được",
+        "opts": [
+          "$\\sin\\alpha$",
+          "$3\\sin\\alpha$",
+          "$2\\sin\\alpha+\\cos\\alpha$",
+          "$-\\sin\\alpha$"
+        ],
+        "key": "A",
+        "expl": "$\\sin(\\pi-\\alpha)=\\sin\\alpha$, $\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\sin\\alpha$, $\\sin(\\pi+\\alpha)=-\\sin\\alpha$. Vậy $A=\\sin\\alpha$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 8,
+      "dang": "Góc lượng giác, số đo radian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Kim phút của một chiếc đồng hồ dài $10$ cm. Sau $20$ phút, đầu kim phút vạch nên một cung tròn có độ dài bằng",
+        "opts": [
+          "$\\dfrac{10\\pi}{3}$ cm",
+          "$\\dfrac{40\\pi}{3}$ cm",
+          "$20\\pi$ cm",
+          "$\\dfrac{20\\pi}{3}$ cm"
+        ],
+        "key": "D",
+        "expl": "Trong $20$ phút kim phút quay $\\dfrac{1}{3}$ vòng, tức góc $\\dfrac{2\\pi}{3}$. Độ dài cung $l=R\\alpha=10\\cdot\\dfrac{2\\pi}{3}=\\dfrac{20\\pi}{3}$ cm."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 9,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\sin\\dfrac{31\\pi}{6}$ bằng",
+        "opts": [
+          "$-\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$-\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{31\\pi}{6}=4\\pi+\\dfrac{7\\pi}{6}$, nên $\\sin\\dfrac{31\\pi}{6}=\\sin\\dfrac{7\\pi}{6}=-\\sin\\dfrac{\\pi}{6}=-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 10,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\cot\\alpha=-2$ với $\\dfrac{3\\pi}{2}<\\alpha<2\\pi$. Giá trị của $\\sin\\alpha$ bằng",
+        "opts": [
+          "$-\\dfrac{2\\sqrt{5}}{5}$",
+          "$-\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{2\\sqrt{5}}{5}$",
+          "$\\dfrac{\\sqrt{5}}{5}$"
+        ],
+        "key": "B",
+        "expl": "$\\sin^{2}\\alpha=\\dfrac{1}{1+\\cot^{2}\\alpha}=\\dfrac{1}{5}$; ở góc phần tư thứ tư $\\sin\\alpha<0$ nên $\\sin\\alpha=-\\dfrac{\\sqrt{5}}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 11,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $\\sin\\alpha+\\cos\\alpha=\\sqrt{2}$. Giá trị của $\\sin^{4}\\alpha+\\cos^{4}\\alpha$ bằng",
+        "opts": [
+          "$1$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{3}{4}$"
+        ],
+        "key": "C",
+        "expl": "Bình phương: $1+2\\sin\\alpha\\cos\\alpha=2$ nên $\\sin\\alpha\\cos\\alpha=\\dfrac{1}{2}$. Khi đó $\\sin^{4}\\alpha+\\cos^{4}\\alpha=1-2\\sin^{2}\\alpha\\cos^{2}\\alpha=1-\\dfrac{1}{2}=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 12,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $\\tan\\alpha=2$. Giá trị của $B=2\\sin^{2}\\alpha+3\\sin\\alpha\\cos\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{7}{5}$",
+          "$14$",
+          "$\\dfrac{11}{5}$",
+          "$\\dfrac{14}{5}$"
+        ],
+        "key": "D",
+        "expl": "Viết $B=\\dfrac{2\\sin^{2}\\alpha+3\\sin\\alpha\\cos\\alpha}{\\sin^{2}\\alpha+\\cos^{2}\\alpha}$ rồi chia tử và mẫu cho $\\cos^{2}\\alpha$: $B=\\dfrac{2\\tan^{2}\\alpha+3\\tan\\alpha}{\\tan^{2}\\alpha+1}=\\dfrac{8+6}{5}=\\dfrac{14}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 13,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $0<\\alpha<\\dfrac{\\pi}{2}$ và $\\sin\\alpha-\\cos\\alpha=\\dfrac{1}{5}$. Giá trị của $\\tan\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{5}{4}$",
+          "$\\dfrac{12}{25}$",
+          "$\\dfrac{4}{3}$"
+        ],
+        "key": "D",
+        "expl": "Bình phương: $1-2\\sin\\alpha\\cos\\alpha=\\dfrac{1}{25}$, nên $2\\sin\\alpha\\cos\\alpha=\\dfrac{24}{25}$ và $(\\sin\\alpha+\\cos\\alpha)^{2}=\\dfrac{49}{25}$, tức $\\sin\\alpha+\\cos\\alpha=\\dfrac{7}{5}$ (vì cả hai dương). Suy ra $\\sin\\alpha=\\dfrac{4}{5}$, $\\cos\\alpha=\\dfrac{3}{5}$, $\\tan\\alpha=\\dfrac{4}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 14,
+      "dang": "Góc lượng giác, số đo radian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Lúc $2$ giờ $15$ phút, góc (không vượt quá $180^\\circ$) giữa kim giờ và kim phút của đồng hồ có số đo bằng",
+        "opts": [
+          "$\\dfrac{\\pi}{8}$",
+          "$0$",
+          "$\\dfrac{\\pi}{12}$",
+          "$\\dfrac{\\pi}{6}$"
+        ],
+        "key": "A",
+        "expl": "Kim phút chỉ số $3$, lệch $90^\\circ$ so với số $12$. Kim giờ lệch $2\\cdot30^\\circ+15\\cdot0{,}5^\\circ=67{,}5^\\circ$. Góc giữa hai kim là $22{,}5^\\circ=\\dfrac{\\pi}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 15,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\cos a=\\dfrac{1}{3}$. Giá trị của $\\cos2a$ bằng",
+        "opts": [
+          "$-\\dfrac{1}{3}$",
+          "$-\\dfrac{7}{9}$",
+          "$\\dfrac{7}{9}$",
+          "$\\dfrac{2}{3}$"
+        ],
+        "key": "B",
+        "expl": "$\\cos2a=2\\cos^{2}a-1=\\dfrac{2}{9}-1=-\\dfrac{7}{9}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 16,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin a=\\dfrac{3}{5}$ với $0<a<\\dfrac{\\pi}{2}$. Giá trị của $\\sin2a$ bằng",
+        "opts": [
+          "$\\dfrac{12}{25}$",
+          "$\\dfrac{6}{5}$",
+          "$\\dfrac{24}{25}$",
+          "$-\\dfrac{24}{25}$"
+        ],
+        "key": "C",
+        "expl": "$\\cos a=\\dfrac{4}{5}$, nên $\\sin2a=2\\sin a\\cos a=\\dfrac{24}{25}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 17,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\tan a=2$. Giá trị của $\\tan\\left(a+\\dfrac{\\pi}{4}\\right)$ bằng",
+        "opts": [
+          "$-3$",
+          "$-\\dfrac{1}{3}$",
+          "$3$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "A",
+        "expl": "$\\tan\\left(a+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\tan a+1}{1-\\tan a}=\\dfrac{3}{-1}=-3$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 18,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\sin75^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}+1}{2}$",
+          "$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$",
+          "$\\dfrac{\\sqrt{2}+1}{2}$",
+          "$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$"
+        ],
+        "key": "B",
+        "expl": "$\\sin75^\\circ=\\sin(45^\\circ+30^\\circ)=\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{\\sqrt{3}}{2}+\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{1}{2}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 19,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\cos75^\\circ\\cos15^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{4}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{4}$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "$\\cos75^\\circ\\cos15^\\circ=\\dfrac{1}{2}\\left[\\cos90^\\circ+\\cos60^\\circ\\right]=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}=\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 20,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu thức $\\sin5x+\\sin x$ bằng",
+        "opts": [
+          "$\\sin6x$",
+          "$2\\sin3x\\sin2x$",
+          "$2\\cos3x\\sin2x$",
+          "$2\\sin3x\\cos2x$"
+        ],
+        "key": "D",
+        "expl": "$\\sin a+\\sin b=2\\sin\\dfrac{a+b}{2}\\cos\\dfrac{a-b}{2}$ nên $\\sin5x+\\sin x=2\\sin3x\\cos2x$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 21,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với điều kiện các biểu thức có nghĩa, $\\dfrac{\\sin2a}{1+\\cos2a}$ bằng",
+        "opts": [
+          "$2\\tan a$",
+          "$\\sin a$",
+          "$\\tan a$",
+          "$\\cot a$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{\\sin2a}{1+\\cos2a}=\\dfrac{2\\sin a\\cos a}{2\\cos^{2}a}=\\tan a$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 22,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\cos^{2}15^\\circ-\\sin^{2}15^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{2}}{2}$",
+          "$1$"
+        ],
+        "key": "A",
+        "expl": "$\\cos^{2}15^\\circ-\\sin^{2}15^\\circ=\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 23,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin a=\\dfrac{4}{5}$ với $\\dfrac{\\pi}{2}<a<\\pi$. Giá trị của $\\cos\\left(a-\\dfrac{\\pi}{3}\\right)$ bằng",
+        "opts": [
+          "$\\dfrac{4\\sqrt{3}+3}{10}$",
+          "$\\dfrac{3\\sqrt{3}-4}{10}$",
+          "$\\dfrac{3-4\\sqrt{3}}{10}$",
+          "$\\dfrac{4\\sqrt{3}-3}{10}$"
+        ],
+        "key": "D",
+        "expl": "$\\cos a=-\\dfrac{3}{5}$. $\\cos\\left(a-\\dfrac{\\pi}{3}\\right)=\\cos a\\cdot\\dfrac{1}{2}+\\sin a\\cdot\\dfrac{\\sqrt{3}}{2}=-\\dfrac{3}{10}+\\dfrac{4\\sqrt{3}}{10}=\\dfrac{4\\sqrt{3}-3}{10}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 24,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của biểu thức $3\\sin x+4\\cos x$ bằng",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$7$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$3\\sin x+4\\cos x=5\\left(\\dfrac{3}{5}\\sin x+\\dfrac{4}{5}\\cos x\\right)=5\\sin(x+\\varphi)$ với $\\cos\\varphi=\\dfrac{3}{5}$, $\\sin\\varphi=\\dfrac{4}{5}$. Giá trị lớn nhất là $5$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 25,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị nhỏ nhất của biểu thức $\\sin^{4}x+\\cos^{4}x$ bằng",
+        "opts": [
+          "$1$",
+          "$0$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "D",
+        "expl": "$\\sin^{4}x+\\cos^{4}x=1-2\\sin^{2}x\\cos^{2}x=1-\\dfrac{1}{2}\\sin^{2}2x\\ge\\dfrac{1}{2}$, dấu bằng khi $\\sin^{2}2x=1$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 26,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $(1+\\tan20^\\circ)(1+\\tan25^\\circ)$ bằng",
+        "opts": [
+          "$\\sqrt{2}$",
+          "$2$",
+          "$\\sqrt{3}$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$\\tan45^\\circ=\\dfrac{\\tan20^\\circ+\\tan25^\\circ}{1-\\tan20^\\circ\\tan25^\\circ}=1$, nên $\\tan20^\\circ+\\tan25^\\circ=1-\\tan20^\\circ\\tan25^\\circ$. Do đó tích bằng $1+(\\tan20^\\circ+\\tan25^\\circ)+\\tan20^\\circ\\tan25^\\circ=2$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 27,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\sin10^\\circ\\sin50^\\circ\\sin70^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{1}{8}$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{\\sqrt{3}}{8}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "$\\sin50^\\circ\\sin70^\\circ=\\dfrac{1}{2}(\\cos20^\\circ-\\cos120^\\circ)=\\dfrac{1}{2}\\cos20^\\circ+\\dfrac{1}{4}$. Nhân với $\\sin10^\\circ$: $\\dfrac{1}{2}\\sin10^\\circ\\cos20^\\circ+\\dfrac{1}{4}\\sin10^\\circ=\\dfrac{1}{4}(\\sin30^\\circ-\\sin10^\\circ)+\\dfrac{1}{4}\\sin10^\\circ=\\dfrac{1}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 28,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chu kì tuần hoàn của hàm số $y=3\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)$ là",
+        "opts": [
+          "$\\dfrac{\\pi}{2}$",
+          "$2\\pi$",
+          "$\\pi$",
+          "$\\dfrac{2\\pi}{3}$"
+        ],
+        "key": "C",
+        "expl": "Hàm số $y=\\sin(ax+b)$ có chu kì $\\dfrac{2\\pi}{|a|}$; ở đây $\\dfrac{2\\pi}{2}=\\pi$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 29,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập giá trị của hàm số $y=2\\cos x-1$ là",
+        "opts": [
+          "$[-3;1]$",
+          "$[-2;2]$",
+          "$[-1;1]$",
+          "$[-3;3]$"
+        ],
+        "key": "A",
+        "expl": "$-1\\le\\cos x\\le1$ nên $-3\\le2\\cos x-1\\le1$, và hai giá trị biên đều đạt được."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 30,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ sâu của nước ở một cảng biển được cho bởi $h(t)=3\\cos\\dfrac{\\pi t}{6}+12$ (mét), với $t$ là số giờ tính từ lúc nửa đêm. Độ sâu lớn nhất của nước ở cảng là",
+        "opts": [
+          "$18$ m",
+          "$12$ m",
+          "$9$ m",
+          "$15$ m"
+        ],
+        "key": "D",
+        "expl": "$\\cos\\dfrac{\\pi t}{6}\\le1$ nên $h(t)\\le15$, đạt khi $t=0$ hoặc $t=12$. Độ sâu lớn nhất là $15$ m."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 31,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $2\\sin x=m$ có nghiệm?",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$3$",
+          "vô số"
+        ],
+        "key": "B",
+        "expl": "Phương trình có nghiệm khi và chỉ khi $-1\\le\\dfrac{m}{2}\\le1$, tức $-2\\le m\\le2$: có $5$ giá trị nguyên."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 32,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=\\sin x+\\cos x$ bằng",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$\\sqrt{2}$",
+          "$\\dfrac{\\sqrt{2}}{2}$"
+        ],
+        "key": "C",
+        "expl": "$y=\\sqrt{2}\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\le\\sqrt{2}$, đạt khi $x=\\dfrac{\\pi}{4}+k2\\pi$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 33,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=\\cos^{2}x-\\sin x$ bằng",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$\\dfrac{5}{4}$",
+          "$\\dfrac{3}{4}$"
+        ],
+        "key": "C",
+        "expl": "Đặt $s=\\sin x\\in[-1;1]$: $y=1-s^{2}-s=\\dfrac{5}{4}-\\left(s+\\dfrac{1}{2}\\right)^{2}\\le\\dfrac{5}{4}$, đạt khi $s=-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 34,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị nhỏ nhất của hàm số $y=2\\sin^{2}x-2\\sin x+1$ bằng",
+        "opts": [
+          "$1$",
+          "$5$",
+          "$0$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "D",
+        "expl": "Đặt $s=\\sin x\\in[-1;1]$: $y=2s^{2}-2s+1=2\\left(s-\\dfrac{1}{2}\\right)^{2}+\\dfrac{1}{2}\\ge\\dfrac{1}{2}$, đạt khi $\\sin x=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 35,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số giờ có ánh sáng mặt trời của một thành phố vào ngày thứ $t$ của năm (không nhuận) được ước tính bởi $d(t)=3\\sin\\left[\\dfrac{\\pi}{182}(t-80)\\right]+12$. Ngày có nhiều giờ ánh sáng nhất là ngày thứ",
+        "opts": [
+          "$182$",
+          "$171$",
+          "$80$",
+          "$262$"
+        ],
+        "key": "B",
+        "expl": "$d(t)$ lớn nhất khi $\\dfrac{\\pi}{182}(t-80)=\\dfrac{\\pi}{2}$, tức $t-80=91$, $t=171$ (giá trị này nằm trong $[1;365]$)."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 36,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $\\sin2x=\\dfrac{1}{2}$ trên đoạn $[0;2\\pi]$ là",
+        "opts": [
+          "$4$",
+          "$2$",
+          "$6$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$2x=\\dfrac{\\pi}{6}+k2\\pi$ hoặc $2x=\\dfrac{5\\pi}{6}+k2\\pi$, tức $x=\\dfrac{\\pi}{12}+k\\pi$ hoặc $x=\\dfrac{5\\pi}{12}+k\\pi$. Trên $[0;2\\pi]$ có $\\dfrac{\\pi}{12}$, $\\dfrac{13\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{17\\pi}{12}$: $4$ nghiệm."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 37,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng các nghiệm của phương trình $\\cos x=-\\dfrac{1}{2}$ trên đoạn $[0;2\\pi]$ bằng",
+        "opts": [
+          "$2\\pi$",
+          "$3\\pi$",
+          "$\\dfrac{4\\pi}{3}$",
+          "$\\pi$"
+        ],
+        "key": "A",
+        "expl": "$x=\\pm\\dfrac{2\\pi}{3}+k2\\pi$. Trên $[0;2\\pi]$ có $\\dfrac{2\\pi}{3}$ và $\\dfrac{4\\pi}{3}$, tổng bằng $2\\pi$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 38,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $2\\cos^{2}x-3\\cos x+1=0$ trên nửa khoảng $[0;2\\pi)$ là",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$1$",
+          "$2$"
+        ],
+        "key": "B",
+        "expl": "Đặt $c=\\cos x$: $2c^{2}-3c+1=0$ cho $c=1$ hoặc $c=\\dfrac{1}{2}$. $\\cos x=1$ cho $x=0$; $\\cos x=\\dfrac{1}{2}$ cho $x=\\dfrac{\\pi}{3}$, $\\dfrac{5\\pi}{3}$. Có $3$ nghiệm."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 39,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một vật dao động có li độ $x(t)=4\\cos(\\pi t)$ (cm), $t$ tính bằng giây. Thời điểm đầu tiên sau lúc bắt đầu ($t>0$) vật có li độ $2$ cm là",
+        "opts": [
+          "$\\dfrac{2}{3}$ s",
+          "$\\dfrac{1}{6}$ s",
+          "$\\dfrac{1}{2}$ s",
+          "$\\dfrac{1}{3}$ s"
+        ],
+        "key": "D",
+        "expl": "$\\cos(\\pi t)=\\dfrac{1}{2}$ cho $\\pi t=\\pm\\dfrac{\\pi}{3}+k2\\pi$. Giá trị dương nhỏ nhất là $t=\\dfrac{1}{3}$ s."
       }
     }
   ]
