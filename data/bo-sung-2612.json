@@ -3695,6 +3695,174 @@
      }
     }
    }
+  },
+  "m3ktya": {
+   "grade": 10,
+   "title": "Đề kiểm tra Toán 10 · Bất phương trình và hàm bậc hai",
+   "href": "/vi/tai-lieu/de-kiem-tra-toan-10-bat-phuong-trinh-ham-bac-hai-m3/",
+   "info": "LemonMath biên soạn từ các dạng toán chọn lọc · 45 phút · 10 điểm.",
+   "parts": [
+    [
+     "I. Trắc nghiệm một lựa chọn (4 điểm)",
+     4
+    ],
+    [
+     "II. Trả lời ngắn (2 điểm)",
+     2
+    ],
+    [
+     "III. Tự luận (4 điểm)",
+     2
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc3": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc4": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "tl1": {
+      "points": "2",
+      "guide": "Đặt ẩn và nêu điều kiện (0,5 điểm). Lập hai ràng buộc (0,5 điểm). Chứng minh cận trên của tổng thu (0,5 điểm). Tìm diện tích đạt cận và kết luận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     },
+     "tl2": {
+      "points": "2",
+      "guide": "Đặt ẩn và nêu miền giá trị (0,5 điểm). Lập hàm lợi nhuận (0,5 điểm). Tìm giá trị lớn nhất và điều kiện đạt (0,5 điểm). Kết luận giá bán và lợi nhuận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     }
+    }
+   }
+  },
+  "m3ktyb": {
+   "grade": 11,
+   "title": "Đề kiểm tra Toán 11 · Dãy số và chuyển động tròn",
+   "href": "/vi/tai-lieu/de-kiem-tra-toan-11-day-so-chuyen-dong-tron-m3/",
+   "info": "LemonMath biên soạn từ các dạng toán chọn lọc · 45 phút · 10 điểm.",
+   "parts": [
+    [
+     "I. Trắc nghiệm một lựa chọn (4 điểm)",
+     4
+    ],
+    [
+     "II. Trả lời ngắn (2 điểm)",
+     2
+    ],
+    [
+     "III. Tự luận (4 điểm)",
+     2
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc3": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc4": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "tl1": {
+      "points": "2",
+      "guide": "Đổi đơn vị và lập cấp số cộng (0,5 điểm). Tính tổng sau hai mươi ngày (0,5 điểm). Tính tổng ngày tiếp theo (0,5 điểm). Dựa vào tính tăng để kết luận (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     },
+     "tl2": {
+      "points": "2",
+      "guide": "Tính góc quay mỗi phút (0,5 điểm). Thiết lập quan hệ độ cao với góc (0,5 điểm). Tính độ cao sau hai mươi phút (0,5 điểm). Tìm thời điểm đầu tiên (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     }
+    }
+   }
+  },
+  "m3ktyc": {
+   "grade": 12,
+   "title": "Đề kiểm tra Toán 12 · Tọa độ và xác suất có điều kiện",
+   "href": "/vi/tai-lieu/de-kiem-tra-toan-12-toa-do-va-xac-suat-m3/",
+   "info": "LemonMath biên soạn từ các dạng toán chọn lọc · 45 phút · 10 điểm.",
+   "parts": [
+    [
+     "I. Trắc nghiệm một lựa chọn (4 điểm)",
+     4
+    ],
+    [
+     "II. Trả lời ngắn (2 điểm)",
+     2
+    ],
+    [
+     "III. Tự luận (4 điểm)",
+     2
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "mc1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc3": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "mc4": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp án đúng được 1 điểm."
+     },
+     "tl1": {
+      "points": "2",
+      "guide": "Chứng minh cận trên (0,5 điểm). Nêu điều kiện đạt và tìm pháp tuyến (0,5 điểm). Viết đúng phương trình (0,5 điểm). Tính khoảng cách và làm tròn (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     },
+     "tl2": {
+      "points": "2",
+      "guide": "Tính xác suất chỉ nữ thích (0,5 điểm). Tính xác suất chỉ nam thích (0,5 điểm). Tính xác suất của điều kiện (0,5 điểm). Chia và làm tròn đúng (0,5 điểm). Chấp nhận cách giải đúng tương đương."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -25381,6 +25549,450 @@
    "options": [],
    "answer": "0,39",
    "solution": "Xác suất báo đúng là $0{,}02$ × $0{,}95$ = $0{,}019$. Xác suất báo nhầm là $0{,}98$ × $0{,}03$ = $0{,}0294$. Tổng xác suất báo động là $0{,}0484$. Chia $0{,}019$ cho $0{,}0484$ được khoảng $0{,}39$. Kết quả nhỏ hơn một nửa nên không thể kết luận như vậy.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Mức thu nhập tối thiểu",
+   "skill": "Mức thu nhập tối thiểu",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Lương giờ ngày thường là $25$ nghìn đồng, cuối tuần là $40$ nghìn đồng. Đã làm $16$ giờ ngày thường. Cần thêm ít nhất bao nhiêu giờ cuối tuần để đạt $800$ nghìn đồng?",
+   "options": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$16$"
+   ],
+   "answer": "B",
+   "solution": "Đã nhận $400$ nghìn đồng. Phần thiếu là $400$ nghìn đồng, cần $400$ ÷ $40$ = $10$ giờ.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Kiểm tra ngân sách",
+   "skill": "Kiểm tra ngân sách",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một bó gồm ba bông giá $15$ nghìn đồng mỗi bông và hai bông giá $20$ nghìn đồng mỗi bông. Với $200$ nghìn đồng, mua được nhiều nhất bao nhiêu bó như vậy?",
+   "options": [
+    "$1$",
+    "$3$",
+    "$4$",
+    "$2$"
+   ],
+   "answer": "D",
+   "solution": "Mỗi bó giá $3$ × $15$ + $2$ × $20$ = $85$ nghìn đồng. Hai bó giá $170$ nghìn, ba bó vượt ngân sách.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Ràng buộc nguyên liệu",
+   "skill": "Ràng buộc nguyên liệu",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một kg sản phẩm I cần $2$ kg nguyên liệu, một kg sản phẩm II cần $4$ kg. Có $200$ kg nguyên liệu. Nếu làm $30$ kg sản phẩm I thì làm thêm tối đa bao nhiêu kg sản phẩm II?",
+   "options": [
+    "$35$",
+    "$40$",
+    "$50$",
+    "$70$"
+   ],
+   "answer": "A",
+   "solution": "Còn $200$ − $2$ × $30$ = $140$ kg nguyên liệu. Chia cho $4$ được $35$ kg sản phẩm II.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Lợi nhuận tháng",
+   "skill": "Lợi nhuận tháng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một đôi giày có giá nhập $40$ nghìn đồng. Nếu bán giá x nghìn đồng, cửa hàng bán được $120$ − x đôi mỗi tháng. Bỏ qua phí khác. Bán giá $70$ nghìn đồng thì lãi bao nhiêu nghìn đồng mỗi tháng?",
+   "options": [
+    "$1200$",
+    "$1400$",
+    "$1500$",
+    "$3500$"
+   ],
+   "answer": "C",
+   "solution": "Lãi mỗi đôi $30$ nghìn đồng, bán được $50$ đôi nên tổng lãi là $1500$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hai mức giá hòa lợi nhuận",
+   "skill": "Hai mức giá hòa lợi nhuận",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá nhập máy tính là $11$ triệu đồng. Với giá bán x triệu đồng, mỗi tháng bán được $20$ − x máy. Ngoài giá $14$ triệu đồng, mức giá nào theo triệu đồng cũng cho lãi $18$ triệu đồng? Bỏ qua phí khác.",
+   "options": [],
+   "answer": "17",
+   "solution": "Tích (x − $11$)($20$ − x) bằng $18$. Hai thừa số có tổng $9$ nên là $3$ và $6$. Đổi thứ tự hai thừa số cho mức giá $17$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Dùng hết diện tích",
+   "skill": "Dùng hết diện tích",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trồng hết $6$ ha bằng hai loại cây có chi phí $3$ và $4$ triệu đồng mỗi ha. Tổng chi không quá $20$ triệu đồng. Trồng được nhiều nhất bao nhiêu ha loại đắt hơn?",
+   "options": [],
+   "answer": "2",
+   "solution": "Nếu chỉ trồng loại rẻ thì chi $18$ triệu đồng. Mỗi ha đổi sang loại đắt tốn thêm một triệu đồng nên đổi được tối đa $2$ ha.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Tối ưu trên miền nghiệm",
+   "skill": "Tối ưu trên miền nghiệm",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có tối đa $8$ ha đất và $180$ ngày công. Mỗi ha dứa cần $20$ công, thu $3$ triệu đồng. Mỗi ha củ đậu cần $30$ công, thu $4$ triệu đồng. Tìm diện tích từng loại để tổng thu cao nhất và chứng minh.",
+   "options": [],
+   "answer": "6 ha dứa, 2 ha củ đậu, thu 26 triệu đồng",
+   "solution": "Gọi x, y là số ha dứa và củ đậu, đều không âm. Ta có x + y ≤ $8$ và $2$x + $3$y ≤ $18$. Cộng hai bất đẳng thức được $3$x + $4$y ≤ $26$. Cả hai dấu bằng xảy ra khi x = $6$ và y = $2$. Vậy thu tối đa $26$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "m3ktya",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Điều chỉnh giá bánh",
+   "skill": "Điều chỉnh giá bánh",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bánh có giá nhập $30$ nghìn đồng, bán giá $50$ nghìn thì bán được $40$ chiếc mỗi ngày. Mỗi lần giảm một nghìn đồng, bán thêm $10$ chiếc. Chỉ xét các mức giá nguyên nghìn không dưới giá nhập. Tìm giá bán tối ưu và lãi lớn nhất mỗi ngày nếu không có phí khác.",
+   "options": [],
+   "answer": "42 nghìn đồng mỗi chiếc, lãi 1440 nghìn đồng",
+   "solution": "Gọi x là số lần giảm, nguyên từ $0$ đến $20$. Lãi theo nghìn đồng là ($20$ − x)($40$ + $10$x) = $1440$ − $10$(x − $8$)². Bình phương không âm nên lãi lớn nhất là $1440$ nghìn đồng khi x = $8$. Giá bán là $42$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Độ cao ruộng bậc thang",
+   "skill": "Độ cao ruộng bậc thang",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc ruộng đầu ở độ cao $950$ m. Mỗi bậc sau cao hơn bậc trước $1{,}5$ m. Bậc thứ mười hai cao bao nhiêu mét?",
+   "options": [
+    "$965$",
+    "$966{,}5$",
+    "$968$",
+    "$969{,}5$"
+   ],
+   "answer": "B",
+   "solution": "Có mười một lần tăng, nên độ cao là $950$ + $11$ × $1{,}5$ = $966{,}5$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Chiều quay và dấu",
+   "skill": "Chiều quay và dấu",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một đu quay quay đều theo chiều kim đồng hồ, hết $15$ phút mỗi vòng. Lấy chiều ngược kim đồng hồ là dương. Góc quay tích lũy trong $10$ phút là bao nhiêu độ?",
+   "options": [
+    "-$240$",
+    "-$120$",
+    "$120$",
+    "$240$"
+   ],
+   "answer": "A",
+   "solution": "Quay theo chiều âm được hai phần ba vòng nên góc là $−360$ × $2$ ÷ $3$ = $−240$ độ.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Biên độ của chuyển động",
+   "skill": "Biên độ của chuyển động",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tâm đu quay cao $12$ m. Khi ở thấp nhất, một cabin cao $3$ m. Bỏ qua kích thước cabin. Độ cao lớn nhất của cabin tính theo mét là bao nhiêu?",
+   "options": [
+    "$9$",
+    "$15$",
+    "$18$",
+    "$21$"
+   ],
+   "answer": "D",
+   "solution": "Bán kính là $12$ − $3$ = $9$ m. Độ cao lớn nhất bằng $12$ + $9$ = $21$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Quãng đường từng giây",
+   "skill": "Quãng đường từng giây",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một vật đi được $16$, $48$, $80$, $112$ cm trong bốn giây liên tiếp. Quãng đường từng giây lập cấp số cộng. Riêng giây thứ sáu vật đi được bao nhiêu cm?",
+   "options": [
+    "$144$",
+    "$160$",
+    "$176$",
+    "$192$"
+   ],
+   "answer": "C",
+   "solution": "Công sai bằng $32$. Quãng đường giây thứ sáu bằng $16$ + $5$ × $32$ = $176$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Độ cao sau nhiều lần nảy",
+   "skill": "Độ cao sau nhiều lần nảy",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một quả bóng rơi từ $25{,}6$ m. Mỗi lần nảy lên, bóng đạt ba phần tư độ cao của lượt rơi trước đó. Tìm độ cao theo mét ở lần nảy thứ tư.",
+   "options": [],
+   "answer": "8,1",
+   "solution": "Nhân liên tiếp với $0{,}75$, các độ cao theo mét là $19{,}2$; $14{,}4$; $10{,}8$ và $8{,}1$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Xác định chỉ số của bậc",
+   "skill": "Xác định chỉ số của bậc",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bậc đầu cao $900$ m, mỗi bậc tiếp theo cao thêm $1{,}5$ m. Tính từ bậc thứ nhất, bậc đầu tiên cao hơn $927$ m là bậc thứ mấy?",
+   "options": [],
+   "answer": "20",
+   "solution": "Sau $18$ lần tăng đạt đúng $927$ m ở bậc $19$. Phải lên thêm một bậc, tức bậc $20$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Kế hoạch bơi",
+   "skill": "Kế hoạch bơi",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ngày đầu bơi $500$ m, mỗi ngày sau bơi thêm $50$ m so với hôm trước. Cần ít nhất bao nhiêu ngày để tổng quãng đường đạt $20$ km? Giải thích vì sao không thể sớm hơn.",
+   "options": [],
+   "answer": "21",
+   "solution": "Mục tiêu là $20000$ m. Ngày thứ hai mươi bơi $1450$ m nên tổng là $10$ × ($500$ + $1450$) = $19500$ m. Ngày sau bơi $1500$ m, tổng đạt $21000$ m. Tổng tăng mỗi ngày nên cần ít nhất $21$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyb",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Độ cao cabin theo thời gian",
+   "skill": "Độ cao cabin theo thời gian",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vòng quay đều có bán kính $75$ m, tâm cao $90$ m và chu kỳ $30$ phút. Cabin xuất phát ở vị trí thấp nhất. Tính độ cao sau $20$ phút và tìm lần đầu tiên cabin đạt độ cao đó. Bỏ qua kích thước cabin.",
+   "options": [],
+   "answer": "127,5 m sau 20 phút, lần đầu sau 10 phút",
+   "solution": "Mỗi phút quay $12$°. Độ cao bằng $90$ trừ tích của $75$ với côsin góc quay từ vị trí thấp nhất. Sau $20$ phút góc là $240$°, côsin bằng $−0{,}5$ nên độ cao là $127{,}5$ m. Lần đầu côsin bằng $−0{,}5$ tại $120$°, tức sau $10$ phút.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "mc1",
+   "type": "mc",
+   "title": "Kiểm tra vùng phủ sóng",
+   "skill": "Kiểm tra vùng phủ sóng",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trạm phát tại T($3$; $4$; $5$) phủ sóng trong khối cầu có bán kính bằng khoảng cách từ T đến trục Ox. Bình phương bán kính bằng bao nhiêu?",
+   "options": [
+    "$25$",
+    "$34$",
+    "$41$",
+    "$50$"
+   ],
+   "answer": "C",
+   "solution": "Bình phương khoảng cách đến trục Ox là $4$² + $5$² = $41$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "mc2",
+   "type": "mc",
+   "title": "Hai dự án",
+   "skill": "Hai dự án",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xác suất trúng dự án thứ nhất là $0{,}4$, trúng dự án thứ hai là $0{,}5$ và trúng cả hai là $0{,}3$. Biết đã trúng dự án đầu, xác suất trúng dự án sau bằng bao nhiêu?",
+   "options": [
+    "$0{,}75$",
+    "$0{,}6$",
+    "$0{,}3$",
+    "$0{,}2$"
+   ],
+   "answer": "A",
+   "solution": "Chia xác suất trúng cả hai cho xác suất trúng dự án đầu được $0{,}3$ ÷ $0{,}4$ = $0{,}75$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "mc3",
+   "type": "mc",
+   "title": "Cú sút bị cản",
+   "skill": "Cú sút bị cản",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có $25\\%$ cú sút không thành bàn. Trong toàn bộ các cú sút, $20\\%$ được thủ môn cản thành công. Chọn ngẫu nhiên một cú sút không thành bàn. Xác suất cú đó được cản thành công là bao nhiêu?",
+   "options": [
+    "$0{,}05$",
+    "$0{,}2$",
+    "$0{,}45$",
+    "$0{,}8$"
+   ],
+   "answer": "D",
+   "solution": "Mọi cú cản thành công đều không thành bàn. Xác suất cần tìm là $20$ ÷ $25$ = $0{,}8$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "mc4",
+   "type": "mc",
+   "title": "Thành viên câu lạc bộ",
+   "skill": "Thành viên câu lạc bộ",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trường có $200$ nam và $300$ nữ. Có $30\\%$ nam và $25\\%$ nữ tham gia câu lạc bộ. Chọn đều ngẫu nhiên một học sinh. Xác suất chọn được thành viên là bao nhiêu?",
+   "options": [
+    "$0{,}25$",
+    "$0{,}27$",
+    "$0{,}3$",
+    "$0{,}55$"
+   ],
+   "answer": "B",
+   "solution": "Có $60$ nam và $75$ nữ tham gia. Xác suất là $135$ ÷ $500$ = $0{,}27$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Độ dài trong không gian",
+   "skill": "Độ dài trong không gian",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong Oxyz với đơn vị mét, một trạm ở I($200$; $450$; $60$), người nhận ở A($−100$; $50$; $10$). Khoảng cách IA bằng bao nhiêu phần trăm bán kính phủ sóng $600$ m? Làm tròn đến phần trăm nguyên, chỉ ghi số.",
+   "options": [],
+   "answer": "84",
+   "solution": "Bình phương khoảng cách là $300$² + $400$² + $50$² = $252500$. Lấy căn bậc hai rồi chia cho $600$ và nhân với $100$ được khoảng $84\\%$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "So sánh nguồn lỗi",
+   "skill": "So sánh nguồn lỗi",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai xưởng làm $40\\%$ và $60\\%$ sản lượng, tỉ lệ lỗi lần lượt $3\\%$ và $2\\%$. Chọn ngẫu nhiên một sản phẩm lỗi từ toàn bộ sản phẩm lỗi. Tính xác suất sản phẩm đến từ xưởng đầu.",
+   "options": [],
+   "answer": "0,5",
+   "solution": "Mỗi xưởng đóng góp cùng tỉ lệ lỗi trên tổng sản lượng vì $0{,}4$ × $0{,}03$ = $0{,}6$ × $0{,}02$. Vì vậy xác suất bằng $0{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "tl1",
+   "type": "tl",
+   "title": "Khoảng cách lớn nhất",
+   "skill": "Khoảng cách lớn nhất",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong Oxyz, cho A($−1$; $2$; $4$) và B($0$; $1$; $5$). Trong các mặt phẳng qua A, tìm mặt phẳng cách B xa nhất. Viết phương trình và tính khoảng cách từ gốc tọa độ tới mặt phẳng đó, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "x − y + z = 1, khoảng cách xấp xỉ 0,58",
+   "solution": "Khoảng cách từ B đến mặt phẳng không vượt quá BA. Dấu bằng khi BA vuông góc mặt phẳng. Lấy pháp tuyến ($1$; $−1$; $1$) và thay tọa độ A được x − y + z = $1$. Khoảng cách từ gốc bằng một chia căn bậc hai của ba, xấp xỉ $0{,}58$.",
+   "variant": false
+  },
+  {
+   "code": "m3ktyc",
+   "anchor": "tl2",
+   "type": "tl",
+   "title": "Điều kiện chỉ một người thích",
+   "skill": "Điều kiện chỉ một người thích",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong trường, $30\\%$ nữ và $25\\%$ nam thích bóng bàn. Chọn đều ngẫu nhiên và độc lập một nữ, một nam. Biết chỉ có một bạn thích bóng bàn, tính xác suất đó là bạn nữ. Làm tròn đến ba chữ số thập phân và giải thích.",
+   "options": [],
+   "answer": "0,563",
+   "solution": "Xác suất chỉ nữ thích là $0{,}3$ × $0{,}75$ = $0{,}225$. Xác suất chỉ nam thích là $0{,}7$ × $0{,}25$ = $0{,}175$. Hai trường hợp rời nhau nên xác suất có đúng một bạn thích là $0{,}4$. Chia $0{,}225$ cho $0{,}4$ được $0{,}5625$, làm tròn thành $0{,}563$.",
    "variant": false
   }
  ]
