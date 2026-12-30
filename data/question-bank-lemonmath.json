@@ -26103,6 +26103,2398 @@
         "key": "$G_1G_2=4$",
         "expl": "Gọi $I$, $J$ lần lượt là trung điểm của $AD$, $BC$. Khi đó $\\dfrac{SG_1}{SI}=\\dfrac{SG_2}{SJ}=\\dfrac{2}{3}$, nên trong tam giác $SIJ$ ta có $G_1G_2\\parallel IJ$ và $G_1G_2=\\dfrac{2}{3}IJ$.\n\n$IJ$ là đường trung bình của hình thang $ABCD$: $IJ\\parallel AB$ và $IJ=\\dfrac{AB+CD}{2}=6$.\n\nVậy $G_1G_2\\parallel AB$ và $G_1G_2=\\dfrac{2}{3}\\cdot6=4$."
       }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 1,
+      "dang": "Góc lượng giác, số đo radian",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc có số đo $135^\\circ$ đổi sang radian bằng",
+        "opts": [
+          "$\\dfrac{3\\pi}{4}$",
+          "$\\dfrac{5\\pi}{6}$",
+          "$\\dfrac{2\\pi}{3}$",
+          "$\\dfrac{3\\pi}{5}$"
+        ],
+        "key": "A",
+        "expl": "$135^\\circ=135\\cdot\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 2,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin\\alpha=\\dfrac{3}{5}$ với $\\dfrac{\\pi}{2}<\\alpha<\\pi$. Giá trị của $\\tan\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{3}{4}$",
+          "$-\\dfrac{4}{3}$",
+          "$\\dfrac{4}{3}$",
+          "$-\\dfrac{3}{4}$"
+        ],
+        "key": "D",
+        "expl": "Góc ở góc phần tư thứ hai nên $\\cos\\alpha<0$: $\\cos\\alpha=-\\sqrt{1-\\dfrac{9}{25}}=-\\dfrac{4}{5}$. Vậy $\\tan\\alpha=\\dfrac{3/5}{-4/5}=-\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 3,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\cos\\alpha=-\\dfrac{12}{13}$ với $\\pi<\\alpha<\\dfrac{3\\pi}{2}$. Giá trị của $\\cot\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{5}{12}$",
+          "$\\dfrac{12}{5}$",
+          "$-\\dfrac{12}{5}$",
+          "$-\\dfrac{5}{12}$"
+        ],
+        "key": "B",
+        "expl": "Ở góc phần tư thứ ba, $\\sin\\alpha<0$: $\\sin\\alpha=-\\dfrac{5}{13}$. Vậy $\\cot\\alpha=\\dfrac{-12/13}{-5/13}=\\dfrac{12}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 4,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\tan\\alpha=2$ với $\\pi<\\alpha<\\dfrac{3\\pi}{2}$. Giá trị của $\\cos\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{2\\sqrt{5}}{5}$",
+          "$-\\dfrac{\\sqrt{5}}{5}$",
+          "$-\\dfrac{2\\sqrt{5}}{5}$"
+        ],
+        "key": "C",
+        "expl": "$\\cos^{2}\\alpha=\\dfrac{1}{1+\\tan^{2}\\alpha}=\\dfrac{1}{5}$; ở góc phần tư thứ ba $\\cos\\alpha<0$ nên $\\cos\\alpha=-\\dfrac{\\sqrt{5}}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 5,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\tan\\alpha=3$. Giá trị của biểu thức $\\dfrac{\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha-\\cos\\alpha}$ bằng",
+        "opts": [
+          "$4$",
+          "$2$",
+          "$\\dfrac{1}{2}$",
+          "$-2$"
+        ],
+        "key": "B",
+        "expl": "Chia cả tử và mẫu cho $\\cos\\alpha\\neq0$: $\\dfrac{\\tan\\alpha+1}{\\tan\\alpha-1}=\\dfrac{4}{2}=2$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 6,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin\\alpha+\\cos\\alpha=\\dfrac{1}{2}$. Giá trị của $\\sin\\alpha\\cos\\alpha$ bằng",
+        "opts": [
+          "$-\\dfrac{3}{4}$",
+          "$\\dfrac{1}{4}$",
+          "$-\\dfrac{3}{8}$",
+          "$\\dfrac{3}{8}$"
+        ],
+        "key": "C",
+        "expl": "Bình phương hai vế: $1+2\\sin\\alpha\\cos\\alpha=\\dfrac{1}{4}$, nên $\\sin\\alpha\\cos\\alpha=-\\dfrac{3}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 7,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Rút gọn biểu thức $A=\\sin(\\pi-\\alpha)+\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)+\\sin(\\pi+\\alpha)$ ta được",
+        "opts": [
+          "$\\sin\\alpha$",
+          "$3\\sin\\alpha$",
+          "$2\\sin\\alpha+\\cos\\alpha$",
+          "$-\\sin\\alpha$"
+        ],
+        "key": "A",
+        "expl": "$\\sin(\\pi-\\alpha)=\\sin\\alpha$, $\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\sin\\alpha$, $\\sin(\\pi+\\alpha)=-\\sin\\alpha$. Vậy $A=\\sin\\alpha$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 8,
+      "dang": "Góc lượng giác, số đo radian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Kim phút của một chiếc đồng hồ dài $10$ cm. Sau $20$ phút, đầu kim phút vạch nên một cung tròn có độ dài bằng",
+        "opts": [
+          "$\\dfrac{10\\pi}{3}$ cm",
+          "$\\dfrac{40\\pi}{3}$ cm",
+          "$20\\pi$ cm",
+          "$\\dfrac{20\\pi}{3}$ cm"
+        ],
+        "key": "D",
+        "expl": "Trong $20$ phút kim phút quay $\\dfrac{1}{3}$ vòng, tức góc $\\dfrac{2\\pi}{3}$. Độ dài cung $l=R\\alpha=10\\cdot\\dfrac{2\\pi}{3}=\\dfrac{20\\pi}{3}$ cm."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 9,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\sin\\dfrac{31\\pi}{6}$ bằng",
+        "opts": [
+          "$-\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$-\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{31\\pi}{6}=4\\pi+\\dfrac{7\\pi}{6}$, nên $\\sin\\dfrac{31\\pi}{6}=\\sin\\dfrac{7\\pi}{6}=-\\sin\\dfrac{\\pi}{6}=-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 10,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\cot\\alpha=-2$ với $\\dfrac{3\\pi}{2}<\\alpha<2\\pi$. Giá trị của $\\sin\\alpha$ bằng",
+        "opts": [
+          "$-\\dfrac{2\\sqrt{5}}{5}$",
+          "$-\\dfrac{\\sqrt{5}}{5}$",
+          "$\\dfrac{2\\sqrt{5}}{5}$",
+          "$\\dfrac{\\sqrt{5}}{5}$"
+        ],
+        "key": "B",
+        "expl": "$\\sin^{2}\\alpha=\\dfrac{1}{1+\\cot^{2}\\alpha}=\\dfrac{1}{5}$; ở góc phần tư thứ tư $\\sin\\alpha<0$ nên $\\sin\\alpha=-\\dfrac{\\sqrt{5}}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 11,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $\\sin\\alpha+\\cos\\alpha=\\sqrt{2}$. Giá trị của $\\sin^{4}\\alpha+\\cos^{4}\\alpha$ bằng",
+        "opts": [
+          "$1$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{3}{4}$"
+        ],
+        "key": "C",
+        "expl": "Bình phương: $1+2\\sin\\alpha\\cos\\alpha=2$ nên $\\sin\\alpha\\cos\\alpha=\\dfrac{1}{2}$. Khi đó $\\sin^{4}\\alpha+\\cos^{4}\\alpha=1-2\\sin^{2}\\alpha\\cos^{2}\\alpha=1-\\dfrac{1}{2}=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 12,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $\\tan\\alpha=2$. Giá trị của $B=2\\sin^{2}\\alpha+3\\sin\\alpha\\cos\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{7}{5}$",
+          "$14$",
+          "$\\dfrac{11}{5}$",
+          "$\\dfrac{14}{5}$"
+        ],
+        "key": "D",
+        "expl": "Viết $B=\\dfrac{2\\sin^{2}\\alpha+3\\sin\\alpha\\cos\\alpha}{\\sin^{2}\\alpha+\\cos^{2}\\alpha}$ rồi chia tử và mẫu cho $\\cos^{2}\\alpha$: $B=\\dfrac{2\\tan^{2}\\alpha+3\\tan\\alpha}{\\tan^{2}\\alpha+1}=\\dfrac{8+6}{5}=\\dfrac{14}{5}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 13,
+      "dang": "Giá trị lượng giác và hệ thức cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $0<\\alpha<\\dfrac{\\pi}{2}$ và $\\sin\\alpha-\\cos\\alpha=\\dfrac{1}{5}$. Giá trị của $\\tan\\alpha$ bằng",
+        "opts": [
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{5}{4}$",
+          "$\\dfrac{12}{25}$",
+          "$\\dfrac{4}{3}$"
+        ],
+        "key": "D",
+        "expl": "Bình phương: $1-2\\sin\\alpha\\cos\\alpha=\\dfrac{1}{25}$, nên $2\\sin\\alpha\\cos\\alpha=\\dfrac{24}{25}$ và $(\\sin\\alpha+\\cos\\alpha)^{2}=\\dfrac{49}{25}$, tức $\\sin\\alpha+\\cos\\alpha=\\dfrac{7}{5}$ (vì cả hai dương). Suy ra $\\sin\\alpha=\\dfrac{4}{5}$, $\\cos\\alpha=\\dfrac{3}{5}$, $\\tan\\alpha=\\dfrac{4}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/angle-trig-values",
+      "no": 14,
+      "dang": "Góc lượng giác, số đo radian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Lúc $2$ giờ $15$ phút, góc (không vượt quá $180^\\circ$) giữa kim giờ và kim phút của đồng hồ có số đo bằng",
+        "opts": [
+          "$\\dfrac{\\pi}{8}$",
+          "$0$",
+          "$\\dfrac{\\pi}{12}$",
+          "$\\dfrac{\\pi}{6}$"
+        ],
+        "key": "A",
+        "expl": "Kim phút chỉ số $3$, lệch $90^\\circ$ so với số $12$. Kim giờ lệch $2\\cdot30^\\circ+15\\cdot0{,}5^\\circ=67{,}5^\\circ$. Góc giữa hai kim là $22{,}5^\\circ=\\dfrac{\\pi}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 15,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\cos a=\\dfrac{1}{3}$. Giá trị của $\\cos2a$ bằng",
+        "opts": [
+          "$-\\dfrac{1}{3}$",
+          "$-\\dfrac{7}{9}$",
+          "$\\dfrac{7}{9}$",
+          "$\\dfrac{2}{3}$"
+        ],
+        "key": "B",
+        "expl": "$\\cos2a=2\\cos^{2}a-1=\\dfrac{2}{9}-1=-\\dfrac{7}{9}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 16,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin a=\\dfrac{3}{5}$ với $0<a<\\dfrac{\\pi}{2}$. Giá trị của $\\sin2a$ bằng",
+        "opts": [
+          "$\\dfrac{12}{25}$",
+          "$\\dfrac{6}{5}$",
+          "$\\dfrac{24}{25}$",
+          "$-\\dfrac{24}{25}$"
+        ],
+        "key": "C",
+        "expl": "$\\cos a=\\dfrac{4}{5}$, nên $\\sin2a=2\\sin a\\cos a=\\dfrac{24}{25}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 17,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\tan a=2$. Giá trị của $\\tan\\left(a+\\dfrac{\\pi}{4}\\right)$ bằng",
+        "opts": [
+          "$-3$",
+          "$-\\dfrac{1}{3}$",
+          "$3$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "A",
+        "expl": "$\\tan\\left(a+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\tan a+1}{1-\\tan a}=\\dfrac{3}{-1}=-3$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 18,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\sin75^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}+1}{2}$",
+          "$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$",
+          "$\\dfrac{\\sqrt{2}+1}{2}$",
+          "$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$"
+        ],
+        "key": "B",
+        "expl": "$\\sin75^\\circ=\\sin(45^\\circ+30^\\circ)=\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{\\sqrt{3}}{2}+\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{1}{2}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 19,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\cos75^\\circ\\cos15^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{4}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{4}$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "$\\cos75^\\circ\\cos15^\\circ=\\dfrac{1}{2}\\left[\\cos90^\\circ+\\cos60^\\circ\\right]=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}=\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 20,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu thức $\\sin5x+\\sin x$ bằng",
+        "opts": [
+          "$\\sin6x$",
+          "$2\\sin3x\\sin2x$",
+          "$2\\cos3x\\sin2x$",
+          "$2\\sin3x\\cos2x$"
+        ],
+        "key": "D",
+        "expl": "$\\sin a+\\sin b=2\\sin\\dfrac{a+b}{2}\\cos\\dfrac{a-b}{2}$ nên $\\sin5x+\\sin x=2\\sin3x\\cos2x$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 21,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với điều kiện các biểu thức có nghĩa, $\\dfrac{\\sin2a}{1+\\cos2a}$ bằng",
+        "opts": [
+          "$2\\tan a$",
+          "$\\sin a$",
+          "$\\tan a$",
+          "$\\cot a$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{\\sin2a}{1+\\cos2a}=\\dfrac{2\\sin a\\cos a}{2\\cos^{2}a}=\\tan a$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 22,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\cos^{2}15^\\circ-\\sin^{2}15^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{3}}{2}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{\\sqrt{2}}{2}$",
+          "$1$"
+        ],
+        "key": "A",
+        "expl": "$\\cos^{2}15^\\circ-\\sin^{2}15^\\circ=\\cos30^\\circ=\\dfrac{\\sqrt{3}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 23,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $\\sin a=\\dfrac{4}{5}$ với $\\dfrac{\\pi}{2}<a<\\pi$. Giá trị của $\\cos\\left(a-\\dfrac{\\pi}{3}\\right)$ bằng",
+        "opts": [
+          "$\\dfrac{4\\sqrt{3}+3}{10}$",
+          "$\\dfrac{3\\sqrt{3}-4}{10}$",
+          "$\\dfrac{3-4\\sqrt{3}}{10}$",
+          "$\\dfrac{4\\sqrt{3}-3}{10}$"
+        ],
+        "key": "D",
+        "expl": "$\\cos a=-\\dfrac{3}{5}$. $\\cos\\left(a-\\dfrac{\\pi}{3}\\right)=\\cos a\\cdot\\dfrac{1}{2}+\\sin a\\cdot\\dfrac{\\sqrt{3}}{2}=-\\dfrac{3}{10}+\\dfrac{4\\sqrt{3}}{10}=\\dfrac{4\\sqrt{3}-3}{10}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 24,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của biểu thức $3\\sin x+4\\cos x$ bằng",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$7$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$3\\sin x+4\\cos x=5\\left(\\dfrac{3}{5}\\sin x+\\dfrac{4}{5}\\cos x\\right)=5\\sin(x+\\varphi)$ với $\\cos\\varphi=\\dfrac{3}{5}$, $\\sin\\varphi=\\dfrac{4}{5}$. Giá trị lớn nhất là $5$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 25,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị nhỏ nhất của biểu thức $\\sin^{4}x+\\cos^{4}x$ bằng",
+        "opts": [
+          "$1$",
+          "$0$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "D",
+        "expl": "$\\sin^{4}x+\\cos^{4}x=1-2\\sin^{2}x\\cos^{2}x=1-\\dfrac{1}{2}\\sin^{2}2x\\ge\\dfrac{1}{2}$, dấu bằng khi $\\sin^{2}2x=1$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 26,
+      "dang": "Công thức cộng, nhân đôi",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $(1+\\tan20^\\circ)(1+\\tan25^\\circ)$ bằng",
+        "opts": [
+          "$\\sqrt{2}$",
+          "$2$",
+          "$\\sqrt{3}$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$\\tan45^\\circ=\\dfrac{\\tan20^\\circ+\\tan25^\\circ}{1-\\tan20^\\circ\\tan25^\\circ}=1$, nên $\\tan20^\\circ+\\tan25^\\circ=1-\\tan20^\\circ\\tan25^\\circ$. Do đó tích bằng $1+(\\tan20^\\circ+\\tan25^\\circ)+\\tan20^\\circ\\tan25^\\circ=2$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-formulas",
+      "no": 27,
+      "dang": "Biến đổi tổng thành tích, tích thành tổng; giá trị lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\sin10^\\circ\\sin50^\\circ\\sin70^\\circ$ bằng",
+        "opts": [
+          "$\\dfrac{1}{8}$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{\\sqrt{3}}{8}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "$\\sin50^\\circ\\sin70^\\circ=\\dfrac{1}{2}(\\cos20^\\circ-\\cos120^\\circ)=\\dfrac{1}{2}\\cos20^\\circ+\\dfrac{1}{4}$. Nhân với $\\sin10^\\circ$: $\\dfrac{1}{2}\\sin10^\\circ\\cos20^\\circ+\\dfrac{1}{4}\\sin10^\\circ=\\dfrac{1}{4}(\\sin30^\\circ-\\sin10^\\circ)+\\dfrac{1}{4}\\sin10^\\circ=\\dfrac{1}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 28,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chu kì tuần hoàn của hàm số $y=3\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)$ là",
+        "opts": [
+          "$\\dfrac{\\pi}{2}$",
+          "$2\\pi$",
+          "$\\pi$",
+          "$\\dfrac{2\\pi}{3}$"
+        ],
+        "key": "C",
+        "expl": "Hàm số $y=\\sin(ax+b)$ có chu kì $\\dfrac{2\\pi}{|a|}$; ở đây $\\dfrac{2\\pi}{2}=\\pi$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 29,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập giá trị của hàm số $y=2\\cos x-1$ là",
+        "opts": [
+          "$[-3;1]$",
+          "$[-2;2]$",
+          "$[-1;1]$",
+          "$[-3;3]$"
+        ],
+        "key": "A",
+        "expl": "$-1\\le\\cos x\\le1$ nên $-3\\le2\\cos x-1\\le1$, và hai giá trị biên đều đạt được."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 30,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Độ sâu của nước ở một cảng biển được cho bởi $h(t)=3\\cos\\dfrac{\\pi t}{6}+12$ (mét), với $t$ là số giờ tính từ lúc nửa đêm. Độ sâu lớn nhất của nước ở cảng là",
+        "opts": [
+          "$18$ m",
+          "$12$ m",
+          "$9$ m",
+          "$15$ m"
+        ],
+        "key": "D",
+        "expl": "$\\cos\\dfrac{\\pi t}{6}\\le1$ nên $h(t)\\le15$, đạt khi $t=0$ hoặc $t=12$. Độ sâu lớn nhất là $15$ m."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 31,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $2\\sin x=m$ có nghiệm?",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$3$",
+          "vô số"
+        ],
+        "key": "B",
+        "expl": "Phương trình có nghiệm khi và chỉ khi $-1\\le\\dfrac{m}{2}\\le1$, tức $-2\\le m\\le2$: có $5$ giá trị nguyên."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 32,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=\\sin x+\\cos x$ bằng",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$\\sqrt{2}$",
+          "$\\dfrac{\\sqrt{2}}{2}$"
+        ],
+        "key": "C",
+        "expl": "$y=\\sqrt{2}\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\le\\sqrt{2}$, đạt khi $x=\\dfrac{\\pi}{4}+k2\\pi$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 33,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=\\cos^{2}x-\\sin x$ bằng",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$\\dfrac{5}{4}$",
+          "$\\dfrac{3}{4}$"
+        ],
+        "key": "C",
+        "expl": "Đặt $s=\\sin x\\in[-1;1]$: $y=1-s^{2}-s=\\dfrac{5}{4}-\\left(s+\\dfrac{1}{2}\\right)^{2}\\le\\dfrac{5}{4}$, đạt khi $s=-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/trig-function-graphs",
+      "no": 34,
+      "dang": "Tính chất và đồ thị hàm số lượng giác",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số giờ có ánh sáng mặt trời của một thành phố vào ngày thứ $t$ của năm (không nhuận) được ước tính bởi $d(t)=3\\sin\\left[\\dfrac{\\pi}{182}(t-80)\\right]+12$. Ngày có nhiều giờ ánh sáng nhất là ngày thứ",
+        "opts": [
+          "$80$",
+          "$182$",
+          "$262$",
+          "$171$"
+        ],
+        "key": "D",
+        "expl": "$d(t)$ lớn nhất khi $\\dfrac{\\pi}{182}(t-80)=\\dfrac{\\pi}{2}$, tức $t-80=91$, $t=171$ (giá trị này nằm trong $[1;365]$)."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 35,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $\\sin2x=\\dfrac{1}{2}$ trên đoạn $[0;2\\pi]$ là",
+        "opts": [
+          "$6$",
+          "$4$",
+          "$2$",
+          "$3$"
+        ],
+        "key": "B",
+        "expl": "$2x=\\dfrac{\\pi}{6}+k2\\pi$ hoặc $2x=\\dfrac{5\\pi}{6}+k2\\pi$, tức $x=\\dfrac{\\pi}{12}+k\\pi$ hoặc $x=\\dfrac{5\\pi}{12}+k\\pi$. Trên $[0;2\\pi]$ có $\\dfrac{\\pi}{12}$, $\\dfrac{13\\pi}{12}$, $\\dfrac{5\\pi}{12}$, $\\dfrac{17\\pi}{12}$: $4$ nghiệm."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 36,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng các nghiệm của phương trình $\\cos x=-\\dfrac{1}{2}$ trên đoạn $[0;2\\pi]$ bằng",
+        "opts": [
+          "$2\\pi$",
+          "$\\pi$",
+          "$3\\pi$",
+          "$\\dfrac{4\\pi}{3}$"
+        ],
+        "key": "A",
+        "expl": "$x=\\pm\\dfrac{2\\pi}{3}+k2\\pi$. Trên $[0;2\\pi]$ có $\\dfrac{2\\pi}{3}$ và $\\dfrac{4\\pi}{3}$, tổng bằng $2\\pi$."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 37,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $2\\cos^{2}x-3\\cos x+1=0$ trên nửa khoảng $[0;2\\pi)$ là",
+        "opts": [
+          "$3$",
+          "$1$",
+          "$4$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "Đặt $c=\\cos x$: $2c^{2}-3c+1=0$ cho $c=1$ hoặc $c=\\dfrac{1}{2}$. $\\cos x=1$ cho $x=0$; $\\cos x=\\dfrac{1}{2}$ cho $x=\\dfrac{\\pi}{3}$, $\\dfrac{5\\pi}{3}$. Có $3$ nghiệm."
+      }
+    },
+    {
+      "pack": "lm11-lg",
+      "lesson": "g11/basic-trig-equations",
+      "no": 38,
+      "dang": "Phương trình lượng giác cơ bản",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một vật dao động có li độ $x(t)=4\\cos(\\pi t)$ (cm), $t$ tính bằng giây. Thời điểm đầu tiên sau lúc bắt đầu ($t>0$) vật có li độ $2$ cm là",
+        "opts": [
+          "$\\dfrac{2}{3}$ s",
+          "$\\dfrac{1}{3}$ s",
+          "$\\dfrac{1}{2}$ s",
+          "$\\dfrac{1}{6}$ s"
+        ],
+        "key": "B",
+        "expl": "$\\cos(\\pi t)=\\dfrac{1}{2}$ cho $\\pi t=\\pm\\dfrac{\\pi}{3}+k2\\pi$. Giá trị dương nhỏ nhất là $t=\\dfrac{1}{3}$ s."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 1,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\lim\\left(\\sqrt{n^{2}+3n}-n\\right)$ bằng",
+        "opts": [
+          "$+\\infty$",
+          "$\\dfrac{3}{2}$",
+          "$3$",
+          "$0$"
+        ],
+        "key": "B",
+        "expl": "Nhân liên hợp: $\\sqrt{n^{2}+3n}-n=\\dfrac{3n}{\\sqrt{n^{2}+3n}+n}=\\dfrac{3}{\\sqrt{1+\\frac{3}{n}}+1}\\to\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 2,
+      "dang": "Cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số thập phân vô hạn tuần hoàn $0{,}(27)=0{,}272727\\ldots$ được viết dưới dạng phân số tối giản là",
+        "opts": [
+          "$\\dfrac{27}{90}$",
+          "$\\dfrac{27}{100}$",
+          "$\\dfrac{9}{37}$",
+          "$\\dfrac{3}{11}$"
+        ],
+        "key": "D",
+        "expl": "$0{,}(27)=\\dfrac{27}{100}+\\dfrac{27}{100^{2}}+\\cdots=\\dfrac{27/100}{1-1/100}=\\dfrac{27}{99}=\\dfrac{3}{11}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 3,
+      "dang": "Cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thả một quả bóng từ độ cao $10$ m xuống mặt sàn. Mỗi lần chạm sàn, bóng nảy lên độ cao bằng $\\dfrac{3}{4}$ độ cao trước đó. Tổng quãng đường bóng di chuyển đến khi dừng hẳn bằng",
+        "opts": [
+          "$60$ m",
+          "$80$ m",
+          "$70$ m",
+          "$40$ m"
+        ],
+        "key": "C",
+        "expl": "Quãng đường gồm lần rơi đầu $10$ m và mỗi lần nảy thì đi lên rồi rơi xuống cùng một độ cao. Tổng các độ cao nảy là $\\dfrac{7{,}5}{1-3/4}=30$ m. Tổng quãng đường $10+2\\cdot30=70$ m."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 4,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho dãy số $(u_n)$ với $u_n=\\dfrac{2n+1}{n+3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\lim u_n=2$.",
+          "$u_1=\\dfrac{3}{4}$.",
+          "$(u_n)$ là dãy số tăng.",
+          "$u_n>2$ với mọi $n\\ge1$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: chia tử và mẫu cho $n$. b) Đúng. c) Đúng: $u_n=2-\\dfrac{5}{n+3}$ tăng theo $n$. d) Sai: $u_n=2-\\dfrac{5}{n+3}<2$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 5,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau về giới hạn của dãy số.",
+        "opts": [
+          "$\\lim\\dfrac{1}{n^{2}}=0$.",
+          "$\\lim\\left(\\dfrac{2}{3}\\right)^{n}=0$.",
+          "$\\lim\\left(\\dfrac{3}{2}\\right)^{n}=0$.",
+          "$\\lim\\left(n^{2}-n\\right)=+\\infty$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $\\lim q^{n}=0$ khi $|q|<1$. c) Sai: $q=\\dfrac{3}{2}>1$ nên $\\lim q^{n}=+\\infty$. d) Đúng: $n^{2}-n=n^{2}\\left(1-\\dfrac{1}{n}\\right)\\to+\\infty$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 6,
+      "dang": "Cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho cấp số nhân lùi vô hạn $(u_n)$ có $u_1=6$ và công bội $q=\\dfrac{1}{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tổng của cấp số nhân bằng $18$.",
+          "$u_3=\\dfrac{2}{3}$.",
+          "Tổng của cấp số nhân bằng $9$.",
+          "$\\lim u_n=0$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai, c) Đúng: $S=\\dfrac{u_1}{1-q}=\\dfrac{6}{2/3}=9$. b) Đúng: $u_3=6\\cdot\\dfrac{1}{9}$. d) Đúng: $|q|<1$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 7,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\lim\\dfrac{3n^{2}+n}{n^{2}-2}=3$.",
+          "$\\lim\\dfrac{n+1}{n^{2}+1}=0$.",
+          "$\\lim\\dfrac{n^{3}-2n}{n^{2}+1}=1$.",
+          "$\\lim\\dfrac{\\sqrt{4n^{2}+1}}{n+1}=2$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: chia tử, mẫu cho $n^{2}$. b) Đúng: bậc tử nhỏ hơn bậc mẫu. c) Sai: bậc tử lớn hơn bậc mẫu, hệ số cao nhất dương, nên giới hạn là $+\\infty$. d) Đúng: chia tử, mẫu cho $n$ được $\\dfrac{\\sqrt{4+1/n^{2}}}{1+1/n}\\to2$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 8,
+      "dang": "Cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "VD",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau về số thập phân vô hạn tuần hoàn.",
+        "opts": [
+          "$0{,}(6)=\\dfrac{2}{3}$.",
+          "$0{,}(12)=\\dfrac{12}{100}$.",
+          "$0{,}(6)$ là tổng của cấp số nhân lùi vô hạn $0{,}6+0{,}06+0{,}006+\\cdots$.",
+          "$0{,}(9)=1$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $\\dfrac{0{,}6}{1-0{,}1}=\\dfrac{2}{3}$. b) Sai: $0{,}(12)=\\dfrac{12}{99}=\\dfrac{4}{33}$. c) Đúng: công bội $0{,}1$. d) Đúng: $\\dfrac{0{,}9}{1-0{,}1}=1$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 9,
+      "dang": "Cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Thả một quả bóng từ độ cao $8$ m. Mỗi lần chạm đất, bóng nảy lên độ cao bằng một nửa độ cao trước đó. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau lần chạm đất thứ nhất, bóng nảy lên $4$ m.",
+          "Sau lần chạm đất thứ $n$, bóng nảy lên $\\dfrac{8}{2^{n}}$ m.",
+          "Tổng quãng đường bóng đi lên (các lần nảy) là $16$ m.",
+          "Tổng quãng đường bóng di chuyển đến khi dừng là $24$ m."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: các độ cao nảy là cấp số nhân $4,2,1,\\ldots$. c) Sai: $4+2+1+\\cdots=\\dfrac{4}{1-1/2}=8$ m. d) Đúng: $8+2\\cdot8=24$ m."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 10,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\lim\\left(\\sqrt{n^{2}+2n}-n\\right)=1$.",
+          "$\\lim\\left(\\sqrt{n^{2}+1}-\\sqrt{n^{2}-1}\\right)=1$.",
+          "$\\lim\\left(n-\\sqrt{n^{2}-4n}\\right)=2$.",
+          "$\\lim\\sqrt{n}\\left(\\sqrt{n+1}-\\sqrt{n}\\right)=\\dfrac{1}{2}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $\\dfrac{2n}{\\sqrt{n^{2}+2n}+n}\\to1$. b) Sai: $\\dfrac{2}{\\sqrt{n^{2}+1}+\\sqrt{n^{2}-1}}\\to0$. c) Đúng: $\\dfrac{4n}{n+\\sqrt{n^{2}-4n}}\\to2$. d) Đúng: $\\dfrac{\\sqrt{n}}{\\sqrt{n+1}+\\sqrt{n}}\\to\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 11,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho dãy số $(u_n)$ với $u_n=\\dfrac{(-1)^{n}}{n}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\lim u_n=0$.",
+          "Dãy $(u_n)$ bị chặn.",
+          "Dãy $(u_n)$ là dãy số giảm.",
+          "Với mọi $n>100$ ta có $|u_n|<0{,}01$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $|u_n|=\\dfrac{1}{n}\\to0$. b) Đúng: $|u_n|\\le1$. c) Sai: dãy đổi dấu liên tục, $u_1=-1<u_2=\\dfrac{1}{2}$ nhưng $u_2>u_3$. d) Đúng: $|u_n|=\\dfrac{1}{n}<\\dfrac{1}{100}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 12,
+      "dang": "Cấp số nhân lùi vô hạn, số thập phân vô hạn tuần hoàn",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Từ hình vuông thứ nhất cạnh $4$, nối trung điểm bốn cạnh được hình vuông thứ hai; lặp lại cách làm đó mãi mãi. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hình vuông thứ hai có cạnh bằng $2$.",
+          "Diện tích các hình vuông lập thành cấp số nhân có công bội $\\dfrac{1}{2}$.",
+          "Tổng diện tích của tất cả các hình vuông bằng $32$.",
+          "Tổng chu vi của tất cả các hình vuông bằng $32$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: cạnh hình vuông thứ hai là $\\dfrac{4\\sqrt{2}}{2}=2\\sqrt{2}$. b) Đúng: cạnh nhân $\\dfrac{\\sqrt{2}}{2}$ nên diện tích nhân $\\dfrac{1}{2}$. c) Đúng: $\\dfrac{16}{1-1/2}=32$. d) Sai: tổng chu vi $\\dfrac{16}{1-\\sqrt{2}/2}=32+16\\sqrt{2}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequence-limits",
+      "no": 13,
+      "dang": "Giới hạn hữu hạn và vô cực của dãy số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho dãy số $u_n=\\dfrac{an^{2}+1}{2n^{2}+n}$ với $a$ là số thực. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nếu $a=4$ thì $\\lim u_n=4$.",
+          "$\\lim u_n=\\dfrac{a}{2}$.",
+          "$\\lim u_n=3$ khi và chỉ khi $a=6$.",
+          "Nếu $a=0$ thì $\\lim u_n=\\dfrac{1}{2}$."
+        ],
+        "key": "SĐĐS",
+        "expl": "Chia tử, mẫu cho $n^{2}$: $\\lim u_n=\\dfrac{a}{2}$. a) Sai: bằng $2$. b) Đúng. c) Đúng. d) Sai: bằng $0$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequences-intro",
+      "no": 14,
+      "dang": "Dãy số tăng, giảm, bị chặn; số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho dãy số $(u_n)$ với $u_n=n^{2}-6n+10$. Số hạng nhỏ nhất của dãy bằng",
+        "opts": [
+          "$1$",
+          "$5$",
+          "$0$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "$u_n=(n-3)^{2}+1\\ge1$, đạt tại $n=3$. Số hạng nhỏ nhất là $u_3=1$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequences-intro",
+      "no": 15,
+      "dang": "Dãy số tăng, giảm, bị chặn; số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho dãy số $(u_n)$ xác định bởi $u_1=1$ và $u_{n+1}=u_n+2n$ với mọi $n\\ge1$. Giá trị của $u_{10}$ bằng",
+        "opts": [
+          "$101$",
+          "$90$",
+          "$91$",
+          "$111$"
+        ],
+        "key": "C",
+        "expl": "$u_n=1+2(1+2+\\cdots+(n-1))=1+n(n-1)$. Vậy $u_{10}=1+90=91$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequences-intro",
+      "no": 16,
+      "dang": "Dãy số tăng, giảm, bị chặn; số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho dãy số $(u_n)$ với $u_n=\\dfrac{n+1}{2n+1}$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "Dãy tăng và bị chặn trên bởi $\\dfrac{1}{2}$",
+          "Dãy giảm và $\\dfrac{1}{2}<u_n\\le\\dfrac{2}{3}$ với mọi $n\\ge1$",
+          "Dãy không tăng, không giảm",
+          "Dãy giảm và không bị chặn dưới"
+        ],
+        "key": "B",
+        "expl": "$u_n=\\dfrac{1}{2}+\\dfrac{1}{2(2n+1)}$: phần thứ hai giảm khi $n$ tăng và luôn dương, nên dãy giảm, $u_n>\\dfrac{1}{2}$ và $u_n\\le u_1=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/sequences-intro",
+      "no": 17,
+      "dang": "Dãy số tăng, giảm, bị chặn; số hạng tổng quát",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho dãy số $(u_n)$ xác định bởi $u_1=2$ và $u_{n+1}=2u_n-1$ với mọi $n\\ge1$. Giá trị của $u_{10}$ bằng",
+        "opts": [
+          "$513$",
+          "$257$",
+          "$512$",
+          "$1025$"
+        ],
+        "key": "A",
+        "expl": "Đặt $v_n=u_n-1$: $v_{n+1}=2v_n$, $v_1=1$, nên $v_n=2^{n-1}$ và $u_n=2^{n-1}+1$. Vậy $u_{10}=2^{9}+1=513$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 18,
+      "dang": "Cấp số cộng: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cấp số cộng $(u_n)$ có $u_3=7$ và $u_8=22$. Tổng $10$ số hạng đầu bằng",
+        "opts": [
+          "$160$",
+          "$155$",
+          "$130$",
+          "$145$"
+        ],
+        "key": "D",
+        "expl": "$5d=u_8-u_3=15$ nên $d=3$, $u_1=u_3-2d=1$. $S_{10}=\\dfrac{10}{2}\\left[2\\cdot1+9\\cdot3\\right]=145$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 19,
+      "dang": "Cấp số cộng: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tổng $1+4+7+\\cdots+100$ bằng",
+        "opts": [
+          "$1700$",
+          "$1683$",
+          "$1717$",
+          "$1751$"
+        ],
+        "key": "C",
+        "expl": "Đây là cấp số cộng $u_1=1$, $d=3$, $u_n=100$ nên $n=34$. Tổng bằng $\\dfrac{34(1+100)}{2}=1717$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 20,
+      "dang": "Cấp số cộng: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ba số lập thành cấp số cộng có tổng bằng $15$ và tích bằng $80$. Số lớn nhất trong ba số đó là",
+        "opts": [
+          "$8$",
+          "$7$",
+          "$10$",
+          "$9$"
+        ],
+        "key": "A",
+        "expl": "Gọi ba số là $5-d$, $5$, $5+d$ (tổng $15$). Tích $5(25-d^{2})=80$ nên $d^{2}=9$. Ba số là $2$, $5$, $8$; số lớn nhất là $8$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 21,
+      "dang": "Cấp số cộng: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một khán phòng có $15$ hàng ghế. Hàng đầu có $20$ ghế, mỗi hàng sau nhiều hơn hàng trước $2$ ghế. Khán phòng có tất cả bao nhiêu ghế?",
+        "opts": [
+          "$480$",
+          "$510$",
+          "$300$",
+          "$540$"
+        ],
+        "key": "B",
+        "expl": "Số ghế các hàng là cấp số cộng $u_1=20$, $d=2$; $u_{15}=48$. Tổng $\\dfrac{15(20+48)}{2}=510$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/arithmetic-progressions",
+      "no": 22,
+      "dang": "Cấp số cộng: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của tham số $m$ để phương trình $x^{3}-3x^{2}-9x+m=0$ có ba nghiệm phân biệt lập thành cấp số cộng là",
+        "opts": [
+          "$m=1$",
+          "$m=9$",
+          "$m=-11$",
+          "$m=11$"
+        ],
+        "key": "D",
+        "expl": "Tổng ba nghiệm bằng $3$ (định lí Viète) nên nghiệm ở giữa là $1$. Thay $x=1$: $1-3-9+m=0$, $m=11$. Thử lại: $x^{3}-3x^{2}-9x+11=(x-1)(x^{2}-2x-11)$ có ba nghiệm $1-2\\sqrt{3}$, $1$, $1+2\\sqrt{3}$ lập cấp số cộng."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/geometric-progressions",
+      "no": 23,
+      "dang": "Cấp số nhân: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cấp số nhân $(u_n)$ có $u_1=3$ và công bội $q=2$. Tổng $6$ số hạng đầu bằng",
+        "opts": [
+          "$192$",
+          "$189$",
+          "$96$",
+          "$381$"
+        ],
+        "key": "B",
+        "expl": "$S_6=u_1\\cdot\\dfrac{q^{6}-1}{q-1}=3\\cdot63=189$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/geometric-progressions",
+      "no": 24,
+      "dang": "Cấp số nhân: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Ba số dương lập thành cấp số nhân có tổng bằng $21$ và tích bằng $216$. Số lớn nhất trong ba số đó là",
+        "opts": [
+          "$9$",
+          "$18$",
+          "$16$",
+          "$12$"
+        ],
+        "key": "D",
+        "expl": "Số ở giữa là $\\sqrt[3]{216}=6$; gọi ba số là $\\dfrac{6}{q}$, $6$, $6q$. Từ $\\dfrac{6}{q}+6q=15$ được $2q^{2}-5q+2=0$, $q=2$ hoặc $q=\\dfrac{1}{2}$. Ba số là $3$, $6$, $12$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/geometric-progressions",
+      "no": 25,
+      "dang": "Cấp số nhân: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Bác An gửi $100$ triệu đồng vào ngân hàng với lãi suất $6\\%$ một năm, tiền lãi mỗi năm được nhập vào vốn. Sau $5$ năm, bác có khoảng (làm tròn đến hàng phần trăm triệu đồng)",
+        "opts": [
+          "$126{,}25$ triệu đồng",
+          "$141{,}85$ triệu đồng",
+          "$133{,}82$ triệu đồng",
+          "$130{,}00$ triệu đồng"
+        ],
+        "key": "C",
+        "expl": "Số tiền sau mỗi năm lập cấp số nhân công bội $1{,}06$. Sau $5$ năm: $100\\cdot1{,}06^{5}\\approx133{,}82$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/geometric-progressions",
+      "no": 26,
+      "dang": "Cấp số nhân: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một loại vi khuẩn cứ $20$ phút lại nhân đôi số lượng. Ban đầu có $1000$ con. Sau $3$ giờ, số vi khuẩn là",
+        "opts": [
+          "$512\\,000$",
+          "$9\\,000$",
+          "$256\\,000$",
+          "$1\\,024\\,000$"
+        ],
+        "key": "A",
+        "expl": "$3$ giờ gồm $9$ lần nhân đôi, nên số vi khuẩn là $1000\\cdot2^{9}=512\\,000$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/geometric-progressions",
+      "no": 27,
+      "dang": "Cấp số nhân: số hạng, tổng và bài toán thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Ba số dương lập thành cấp số cộng có tổng bằng $15$. Nếu cộng thêm lần lượt $1$, $4$, $19$ vào ba số đó thì được ba số lập thành cấp số nhân. Công bội của cấp số nhân đó bằng",
+        "opts": [
+          "$3$",
+          "$\\dfrac{1}{3}$",
+          "$2$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "Gọi ba số là $5-d$, $5$, $5+d$. Ba số mới $6-d$, $9$, $24+d$ lập cấp số nhân: $(6-d)(24+d)=81$, tức $d^{2}+18d-63=0$, $d=3$ hoặc $d=-21$. Ba số dương nên $d=3$: cấp số nhân $3$, $9$, $27$ có công bội $3$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/function-limits",
+      "no": 28,
+      "dang": "Giới hạn dạng vô định của hàm số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\displaystyle\\lim_{x\\to1}\\dfrac{\\sqrt{x+3}-2}{x-1}$ bằng",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$0$",
+          "$4$",
+          "$\\dfrac{1}{4}$"
+        ],
+        "key": "D",
+        "expl": "Nhân liên hợp: $\\dfrac{\\sqrt{x+3}-2}{x-1}=\\dfrac{1}{\\sqrt{x+3}+2}\\to\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/function-limits",
+      "no": 29,
+      "dang": "Giới hạn dạng vô định của hàm số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\displaystyle\\lim_{x\\to+\\infty}\\left(\\sqrt{x^{2}+x}-x\\right)$ bằng",
+        "opts": [
+          "$+\\infty$",
+          "$\\dfrac{1}{2}$",
+          "$0$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$\\sqrt{x^{2}+x}-x=\\dfrac{x}{\\sqrt{x^{2}+x}+x}=\\dfrac{1}{\\sqrt{1+\\frac{1}{x}}+1}\\to\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/function-limits",
+      "no": 30,
+      "dang": "Giới hạn dạng vô định của hàm số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\displaystyle\\lim_{x\\to2}\\dfrac{x^{3}-8}{x^{2}-4}$ bằng",
+        "opts": [
+          "$2$",
+          "$12$",
+          "$3$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{x^{3}-8}{x^{2}-4}=\\dfrac{(x-2)(x^{2}+2x+4)}{(x-2)(x+2)}=\\dfrac{x^{2}+2x+4}{x+2}\\to\\dfrac{12}{4}=3$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/continuity",
+      "no": 31,
+      "dang": "Hàm số liên tục; ứng dụng vào nghiệm phương trình",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{x^{2}-1}{x-1}$ khi $x\\neq1$ và $f(1)=m$. Hàm số liên tục tại $x=1$ khi $m$ bằng",
+        "opts": [
+          "$2$",
+          "$-1$",
+          "$0$",
+          "$1$"
+        ],
+        "key": "A",
+        "expl": "$\\displaystyle\\lim_{x\\to1}\\dfrac{x^{2}-1}{x-1}=\\lim_{x\\to1}(x+1)=2$, nên cần $m=2$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/continuity",
+      "no": 32,
+      "dang": "Hàm số liên tục; ứng dụng vào nghiệm phương trình",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=\\dfrac{\\sqrt{x+1}-1}{x}$ khi $x\\neq0$ (và $x\\ge-1$), $f(0)=a$. Hàm số liên tục tại $x=0$ khi $a$ bằng",
+        "opts": [
+          "$0$",
+          "$\\dfrac{1}{2}$",
+          "$1$",
+          "$2$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{\\sqrt{x+1}-1}{x}=\\dfrac{1}{\\sqrt{x+1}+1}\\to\\dfrac{1}{2}$ khi $x\\to0$, nên $a=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/continuity",
+      "no": 33,
+      "dang": "Hàm số liên tục; ứng dụng vào nghiệm phương trình",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=x^{2}+ax+b$ khi $x<1$, $f(1)=3$ và $f(x)=2x+b$ khi $x>1$. Biết $f$ liên tục tại $x=1$. Giá trị của $a+b$ bằng",
+        "opts": [
+          "$1$",
+          "$3$",
+          "$2$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "Giới hạn phải bằng $2+b$, giới hạn trái bằng $1+a+b$, và cả hai bằng $f(1)=3$. Suy ra $b=1$, $a=1$, $a+b=2$."
+      }
+    },
+    {
+      "pack": "lm11-dgh",
+      "lesson": "g11/continuity",
+      "no": 34,
+      "dang": "Hàm số liên tục; ứng dụng vào nghiệm phương trình",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $x^{3}-3x+1=0$ trên khoảng $(-2;2)$ là",
+        "opts": [
+          "$2$",
+          "$0$",
+          "$1$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "$f(x)=x^{3}-3x+1$ liên tục, $f(-2)=-1$, $f(0)=1$, $f(1)=-1$, $f(2)=3$: đổi dấu trên ba khoảng $(-2;0)$, $(0;1)$, $(1;2)$, nên có ít nhất ba nghiệm. Phương trình bậc ba có không quá ba nghiệm, vậy có đúng $3$ nghiệm."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 1,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho điểm $M$ không thuộc mặt phẳng $(P)$. Khoảng cách từ $M$ đến $(P)$ là",
+        "opts": [
+          "độ dài đoạn nối $M$ với hình chiếu song song của $M$ trên $(P)$",
+          "độ dài đoạn nối $M$ với một điểm bất kì của $(P)$",
+          "độ dài lớn nhất của các đoạn nối $M$ với các điểm của $(P)$",
+          "độ dài đoạn $MH$, với $H$ là hình chiếu vuông góc của $M$ trên $(P)$"
+        ],
+        "key": "D",
+        "expl": "Theo định nghĩa, khoảng cách từ $M$ đến $(P)$ là $MH$ với $H$ là hình chiếu vuông góc của $M$ trên $(P)$; đó là đoạn ngắn nhất nối $M$ với $(P)$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 2,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Khoảng cách giữa hai đường thẳng chéo nhau bằng",
+        "opts": [
+          "khoảng cách từ một điểm bất kì của đường thẳng này đến đường thẳng kia",
+          "độ dài đoạn vuông góc chung của hai đường thẳng đó",
+          "$0$",
+          "độ dài một đoạn bất kì nối hai điểm trên hai đường thẳng"
+        ],
+        "key": "B",
+        "expl": "Hai đường thẳng chéo nhau có duy nhất một đường vuông góc chung; độ dài đoạn vuông góc chung là khoảng cách giữa chúng."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 3,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, $SA$ vuông góc với mặt phẳng đáy và $SA=a$. Khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng",
+        "opts": [
+          "$a\\sqrt{2}$",
+          "$\\dfrac{a\\sqrt{3}}{3}$",
+          "$\\dfrac{a\\sqrt{2}}{2}$",
+          "$a$"
+        ],
+        "key": "C",
+        "expl": "$BC\\perp(SAB)$. Kẻ $AH\\perp SB$ thì $AH\\perp(SBC)$. Tam giác $SAB$ vuông cân tại $A$ cạnh $a$ nên $AH=\\dfrac{a\\sqrt{2}}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 4,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Khoảng cách từ $A$ đến mặt phẳng $(A'BD)$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{3}}{3}$",
+          "$a$",
+          "$\\dfrac{a\\sqrt{2}}{2}$",
+          "$\\dfrac{a\\sqrt{6}}{3}$"
+        ],
+        "key": "A",
+        "expl": "$AB$, $AD$, $AA'$ đôi một vuông góc và bằng $a$. Với $h$ là khoảng cách cần tìm: $\\dfrac{1}{h^{2}}=\\dfrac{1}{a^{2}}+\\dfrac{1}{a^{2}}+\\dfrac{1}{a^{2}}$, nên $h=\\dfrac{a\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 5,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Khoảng cách giữa hai đường thẳng $BD$ và $CD'$ bằng",
+        "opts": [
+          "$a$",
+          "$\\dfrac{a\\sqrt{2}}{2}$",
+          "$\\dfrac{a}{2}$",
+          "$\\dfrac{a\\sqrt{3}}{3}$"
+        ],
+        "key": "D",
+        "expl": "$CD'\\parallel BA'$ nên $CD'\\parallel(A'BD)$, do đó khoảng cách cần tìm bằng $d(C,(A'BD))$. $AC$ cắt $(A'BD)$ tại trung điểm $O$ của $AC$, nên $d(C,(A'BD))=d(A,(A'BD))=\\dfrac{a\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 6,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, cạnh bên bằng $a\\sqrt{2}$ và $O$ là tâm đáy. Khoảng cách từ $O$ đến mặt phẳng $(SCD)$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{6}}{2}$",
+          "$\\dfrac{a\\sqrt{42}}{14}$",
+          "$\\dfrac{a\\sqrt{7}}{7}$",
+          "$\\dfrac{a\\sqrt{2}}{2}$"
+        ],
+        "key": "B",
+        "expl": "$SO=\\sqrt{2a^{2}-\\dfrac{a^{2}}{2}}=\\dfrac{a\\sqrt{6}}{2}$. Với $M$ là trung điểm $CD$, $OM=\\dfrac{a}{2}$, và khoảng cách là đường cao $OH$ của tam giác vuông $SOM$: $OH=\\dfrac{SO\\cdot OM}{\\sqrt{SO^{2}+OM^{2}}}=\\dfrac{a\\sqrt{6}/4}{\\sqrt{7}/2}=\\dfrac{a\\sqrt{42}}{14}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/distances-space",
+      "no": 7,
+      "dang": "Khoảng cách từ điểm đến mặt phẳng, giữa hai đường thẳng chéo nhau",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $a$, $SA$ vuông góc với mặt phẳng $(ABC)$ và $SA=a$. Khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng",
+        "opts": [
+          "$\\dfrac{a\\sqrt{3}}{2}$",
+          "$\\dfrac{a\\sqrt{2}}{2}$",
+          "$\\dfrac{a\\sqrt{21}}{7}$",
+          "$\\dfrac{a\\sqrt{7}}{7}$"
+        ],
+        "key": "C",
+        "expl": "Với $M$ là trung điểm $BC$: $BC\\perp(SAM)$, nên khoảng cách là đường cao $AH$ của tam giác vuông $SAM$. $AM=\\dfrac{a\\sqrt{3}}{2}$, $AH=\\dfrac{a\\cdot\\frac{a\\sqrt{3}}{2}}{\\sqrt{a^{2}+\\frac{3a^{2}}{4}}}=\\dfrac{a\\sqrt{3}}{\\sqrt{7}}=\\dfrac{a\\sqrt{21}}{7}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/volumes",
+      "no": 8,
+      "dang": "Thể tích khối chóp, khối lăng trụ, khối chóp cụt",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều có cạnh đáy bằng $a$, góc giữa cạnh bên và mặt đáy bằng $60^\\circ$. Thể tích khối chóp bằng",
+        "opts": [
+          "$\\dfrac{a^{3}\\sqrt{6}}{6}$",
+          "$\\dfrac{a^{3}\\sqrt{3}}{6}$",
+          "$\\dfrac{a^{3}\\sqrt{6}}{2}$",
+          "$\\dfrac{a^{3}\\sqrt{2}}{6}$"
+        ],
+        "key": "A",
+        "expl": "Chiều cao $SO=OA\\tan60^\\circ=\\dfrac{a\\sqrt{2}}{2}\\cdot\\sqrt{3}=\\dfrac{a\\sqrt{6}}{2}$. $V=\\dfrac{1}{3}a^{2}\\cdot\\dfrac{a\\sqrt{6}}{2}=\\dfrac{a^{3}\\sqrt{6}}{6}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/volumes",
+      "no": 9,
+      "dang": "Thể tích khối chóp, khối lăng trụ, khối chóp cụt",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$, mặt phẳng $(A'BC)$ tạo với đáy góc $60^\\circ$. Thể tích khối lăng trụ bằng",
+        "opts": [
+          "$\\dfrac{a^{3}\\sqrt{3}}{4}$",
+          "$\\dfrac{3a^{3}}{8}$",
+          "$\\dfrac{3a^{3}\\sqrt{3}}{8}$",
+          "$\\dfrac{a^{3}\\sqrt{3}}{8}$"
+        ],
+        "key": "C",
+        "expl": "Với $M$ là trung điểm $BC$, góc giữa $(A'BC)$ và đáy là $\\widehat{A'MA}$, nên $AA'=AM\\tan60^\\circ=\\dfrac{a\\sqrt{3}}{2}\\cdot\\sqrt{3}=\\dfrac{3a}{2}$. $V=\\dfrac{a^{2}\\sqrt{3}}{4}\\cdot\\dfrac{3a}{2}=\\dfrac{3a^{3}\\sqrt{3}}{8}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/volumes",
+      "no": 10,
+      "dang": "Thể tích khối chóp, khối lăng trụ, khối chóp cụt",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thể tích của khối tứ diện đều cạnh $a$ bằng",
+        "opts": [
+          "$\\dfrac{a^{3}\\sqrt{3}}{12}$",
+          "$\\dfrac{a^{3}\\sqrt{2}}{4}$",
+          "$\\dfrac{a^{3}}{6}$",
+          "$\\dfrac{a^{3}\\sqrt{2}}{12}$"
+        ],
+        "key": "D",
+        "expl": "Chiều cao $h=\\sqrt{a^{2}-\\left(\\dfrac{a\\sqrt{3}}{3}\\right)^{2}}=\\dfrac{a\\sqrt{6}}{3}$. $V=\\dfrac{1}{3}\\cdot\\dfrac{a^{2}\\sqrt{3}}{4}\\cdot\\dfrac{a\\sqrt{6}}{3}=\\dfrac{a^{3}\\sqrt{2}}{12}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/volumes",
+      "no": 11,
+      "dang": "Thể tích khối chóp, khối lăng trụ, khối chóp cụt",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$. Gọi $M$, $N$ lần lượt là trung điểm của $SB$, $SC$. Tỉ số thể tích của khối chóp $S.AMN$ và khối chóp $S.ABC$ bằng",
+        "opts": [
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{1}{8}$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "A",
+        "expl": "Hai khối chóp có chung đỉnh $A$; tam giác $SMN$ đồng dạng tam giác $SBC$ tỉ số $\\dfrac{1}{2}$ nên có diện tích bằng $\\dfrac{1}{4}$, khoảng cách từ $A$ đến hai mặt phẳng là như nhau. Tỉ số thể tích bằng $\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/volumes",
+      "no": 12,
+      "dang": "Thể tích khối chóp, khối lăng trụ, khối chóp cụt",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=a$, $AD=2a$, $SA$ vuông góc với mặt phẳng đáy và $SC$ tạo với mặt phẳng đáy góc $45^\\circ$. Tính thể tích khối chóp $S.ABCD$.",
+        "opts": [],
+        "key": "$V=\\dfrac{2a^{3}\\sqrt{5}}{3}$",
+        "expl": "$SA\\perp(ABCD)$ nên $AC$ là hình chiếu của $SC$ trên đáy, góc giữa $SC$ và đáy là $\\widehat{SCA}=45^\\circ$.\n\n$AC=\\sqrt{a^{2}+4a^{2}}=a\\sqrt{5}$, tam giác $SAC$ vuông cân tại $A$ nên $SA=a\\sqrt{5}$.\n\n$V=\\dfrac{1}{3}\\cdot S_{ABCD}\\cdot SA=\\dfrac{1}{3}\\cdot2a^{2}\\cdot a\\sqrt{5}=\\dfrac{2a^{3}\\sqrt{5}}{3}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/volumes",
+      "no": 13,
+      "dang": "Thể tích khối chóp, khối lăng trụ, khối chóp cụt",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một bể chứa có dạng khối chóp cụt tứ giác đều, đáy lớn là hình vuông cạnh $4$ m, đáy nhỏ là hình vuông cạnh $2$ m, chiều cao $3$ m. Tính thể tích của bể.",
+        "opts": [],
+        "key": "$28$ m$^{3}$",
+        "expl": "Thể tích khối chóp cụt: $V=\\dfrac{h}{3}\\left(S+S'+\\sqrt{SS'}\\right)$ với $S=16$, $S'=4$, $h=3$.\n\n$V=\\dfrac{3}{3}\\left(16+4+\\sqrt{64}\\right)=28$ m$^{3}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 14,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong mẫu số liệu ghép nhóm, giá trị đại diện của nhóm $[a;b)$ là",
+        "opts": [
+          "$b$",
+          "$\\dfrac{a+b}{2}$",
+          "$b-a$",
+          "$a$"
+        ],
+        "key": "B",
+        "expl": "Giá trị đại diện của một nhóm là trung điểm của nhóm, $\\dfrac{a+b}{2}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 15,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong mẫu số liệu ghép nhóm, nhóm chứa mốt là nhóm",
+        "opts": [
+          "đứng chính giữa bảng",
+          "có giá trị đại diện lớn nhất",
+          "có tần số tích luỹ lớn nhất",
+          "có tần số lớn nhất"
+        ],
+        "key": "D",
+        "expl": "Mốt nằm trong nhóm có tần số lớn nhất."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 16,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Mẫu số liệu ghép nhóm có cỡ mẫu $n$. Nhóm chứa trung vị là",
+        "opts": [
+          "nhóm đầu tiên có tần số tích luỹ lớn hơn hoặc bằng $\\dfrac{n}{2}$",
+          "nhóm có tần số lớn nhất",
+          "nhóm đầu tiên có tần số lớn hơn $\\dfrac{n}{2}$",
+          "nhóm cuối cùng của bảng"
+        ],
+        "key": "A",
+        "expl": "Trung vị là giá trị đứng giữa; nó nằm trong nhóm đầu tiên mà tần số tích luỹ đạt từ $\\dfrac{n}{2}$ trở lên."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 17,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Số trung bình của mẫu số liệu là",
+        "opts": [
+          "$25$",
+          "$24{,}2$",
+          "$24{,}6$",
+          "$23{,}5$"
+        ],
+        "key": "C",
+        "expl": "Dùng giá trị đại diện $5$, $15$, $25$, $35$, $45$: $\\bar x=\\dfrac{5\\cdot5+15\\cdot12+25\\cdot18+35\\cdot10+45\\cdot5}{50}=\\dfrac{1230}{50}=24{,}6$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 18,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Trung vị của mẫu số liệu xấp xỉ bằng",
+        "opts": [
+          "$25{,}00$",
+          "$24{,}44$",
+          "$24{,}29$",
+          "$23{,}89$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{n}{2}=25$; tần số tích luỹ $5$, $17$, $35$ nên trung vị thuộc nhóm $[20;30)$. $M_e=20+\\dfrac{25-17}{18}\\cdot10\\approx24{,}44$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 19,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Mốt của mẫu số liệu xấp xỉ bằng",
+        "opts": [
+          "$24{,}44$",
+          "$24{,}29$",
+          "$25{,}00$",
+          "$26{,}00$"
+        ],
+        "key": "B",
+        "expl": "Nhóm chứa mốt là $[20;30)$ (tần số $18$), nhóm trước có tần số $12$, nhóm sau có tần số $10$. $M_o=20+\\dfrac{18-12}{(18-12)+(18-10)}\\cdot10=20+\\dfrac{60}{14}\\approx24{,}29$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 20,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu bằng",
+        "opts": [
+          "$15{,}00$",
+          "$12{,}50$",
+          "$16{,}25$",
+          "$17{,}50$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{n}{4}=12{,}5$ thuộc nhóm $[10;20)$ (tần số tích luỹ trước đó $5$). $Q_1=10+\\dfrac{12{,}5-5}{12}\\cdot10=16{,}25$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 21,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Tứ phân vị thứ ba $Q_3$ của mẫu số liệu bằng",
+        "opts": [
+          "$30$",
+          "$37{,}5$",
+          "$35$",
+          "$32{,}5$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{3n}{4}=37{,}5$ thuộc nhóm $[30;40)$ (tần số tích luỹ trước đó $35$). $Q_3=30+\\dfrac{37{,}5-35}{10}\\cdot10=32{,}5$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 22,
+      "dang": "Tìm tần số chưa biết",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Mẫu số liệu ghép nhóm có các nhóm $[0;2)$, $[2;4)$, $[4;6)$, $[6;8)$ với tần số lần lượt $3$, $x$, $7$, $2$. Biết số trung bình bằng $4$. Giá trị của $x$ là",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$6$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$\\bar x=\\dfrac{1\\cdot3+3x+5\\cdot7+7\\cdot2}{12+x}=\\dfrac{52+3x}{12+x}=4$, suy ra $52+3x=48+4x$, $x=4$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 23,
+      "dang": "Tìm tần số chưa biết",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Mẫu số liệu ghép nhóm có các nhóm $[10;20)$, $[20;30)$, $[30;40)$, $[40;50)$ với tần số lần lượt $4$, $x$, $10$, $6$ ($x<10$). Biết mốt của mẫu số liệu bằng $35$. Giá trị của $x$ là",
+        "opts": [
+          "$8$",
+          "$4$",
+          "$6$",
+          "$2$"
+        ],
+        "key": "C",
+        "expl": "Nhóm chứa mốt là $[30;40)$: $M_o=30+\\dfrac{10-x}{(10-x)+(10-6)}\\cdot10=35$, tức $\\dfrac{10-x}{14-x}=\\dfrac{1}{2}$, nên $x=6$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 24,
+      "dang": "Tìm tần số chưa biết",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Mẫu số liệu ghép nhóm có các nhóm $[0;10)$, $[10;20)$, $[20;30)$, $[30;40)$ với tần số lần lượt $4$, $x$, $8$, $4$. Biết trung vị của mẫu số liệu bằng $20$. Giá trị của $x$ là",
+        "opts": [
+          "$8$",
+          "$10$",
+          "$6$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "Cỡ mẫu $n=16+x$. Trung vị bằng $20$, đúng đầu mút phải của nhóm $[10;20)$, nên tần số tích luỹ đến hết nhóm này bằng $\\dfrac{n}{2}$: $4+x=\\dfrac{16+x}{2}$, $x=8$. Thử lại: $M_e=10+\\dfrac{12-4}{8}\\cdot10=20$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-central-tendency",
+      "no": 25,
+      "dang": "Số trung bình, trung vị, mốt, tứ phân vị của mẫu ghép nhóm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian tập thể dục mỗi ngày (phút) của $40$ học sinh: nhóm $[0;20)$ có $6$ em, $[20;40)$ có $14$ em, $[40;60)$ có $12$ em, $[60;80)$ có $8$ em. Tứ phân vị thứ ba của mẫu số liệu xấp xỉ bằng",
+        "opts": [
+          "$53{,}33$",
+          "$56{,}67$",
+          "$60{,}00$",
+          "$50{,}00$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{3n}{4}=30$ thuộc nhóm $[40;60)$ (tần số tích luỹ trước đó $20$). $Q_3=40+\\dfrac{30-20}{12}\\cdot20\\approx56{,}67$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 26,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chiều cao (cm) của học sinh được ghép thành các nhóm có độ dài $5$, bắt đầu từ $150$: $[150;155)$, $[155;160)$, … Một bạn cao $158$ cm thuộc nhóm",
+        "opts": [
+          "$[160;165)$",
+          "$[158;163)$",
+          "$[150;155)$",
+          "$[155;160)$"
+        ],
+        "key": "D",
+        "expl": "$155\\le158<160$ nên bạn đó thuộc nhóm $[155;160)$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 27,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cân nặng (kg) của một lớp có giá trị nhỏ nhất là $41$ và lớn nhất là $68$. Người ta chia thành $6$ nhóm có độ dài bằng nhau, nhóm đầu bắt đầu từ $40$ và nhóm cuối kết thúc ở $70$. Độ dài mỗi nhóm là",
+        "opts": [
+          "$5$",
+          "$6$",
+          "$4$",
+          "$4{,}5$"
+        ],
+        "key": "A",
+        "expl": "Khoảng $[40;70)$ dài $30$, chia đều $6$ nhóm nên mỗi nhóm dài $5$; mọi giá trị từ $41$ đến $68$ đều thuộc một nhóm."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 28,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một nhóm trong mẫu số liệu ghép nhóm có tần số $12$, cỡ mẫu là $50$. Tần số tương đối của nhóm đó là",
+        "opts": [
+          "$38\\%$",
+          "$24\\%$",
+          "$6\\%$",
+          "$12\\%$"
+        ],
+        "key": "B",
+        "expl": "Tần số tương đối bằng $\\dfrac{12}{50}=0{,}24=24\\%$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 29,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số con trong mỗi gia đình của một khu phố là các số nguyên từ $0$ đến $5$. Khi chuyển sang mẫu ghép nhóm với các nhóm $[-0{,}5;1{,}5)$, $[1{,}5;3{,}5)$, $[3{,}5;5{,}5)$, gia đình có $2$ con thuộc nhóm",
+        "opts": [
+          "$[3{,}5;5{,}5)$",
+          "$[-0{,}5;1{,}5)$",
+          "$[1{,}5;3{,}5)$",
+          "không thuộc nhóm nào"
+        ],
+        "key": "C",
+        "expl": "Các đầu mút được lùi $0{,}5$ để không số nguyên nào rơi đúng đầu mút; $1{,}5\\le2<3{,}5$ nên thuộc nhóm $[1{,}5;3{,}5)$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 30,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Tỉ lệ học sinh hoàn thành bài trong dưới $30$ phút là",
+        "opts": [
+          "$34\\%$",
+          "$60\\%$",
+          "$36\\%$",
+          "$70\\%$"
+        ],
+        "key": "D",
+        "expl": "Tần số tích luỹ đến hết nhóm $[20;30)$ là $5+12+18=35$, chiếm $\\dfrac{35}{50}=70\\%$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 31,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Thời gian (phút) hoàn thành một bài tập của $50$ học sinh được cho trong bảng: nhóm $[0;10)$ có $5$ em, $[10;20)$ có $12$ em, $[20;30)$ có $18$ em, $[30;40)$ có $10$ em, $[40;50)$ có $5$ em. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Cỡ mẫu là $50$.",
+          "Nhóm $[20;30)$ có tần số lớn nhất.",
+          "Tần số tương đối của nhóm $[0;10)$ là $5\\%$.",
+          "Có $15$ học sinh cần từ $30$ phút trở lên."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: tần số $18$. c) Sai: $\\dfrac{5}{50}=10\\%$. d) Đúng: $10+5=15$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 32,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Chiều cao (cm) của một nhóm học sinh nằm trong khoảng từ $150$ đến dưới $175$. Người ta ghép nhóm với độ dài $5$, bắt đầu từ $150$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nhóm $[150;155)$ chứa giá trị $155$.",
+          "Có $5$ nhóm.",
+          "Giá trị đại diện của nhóm $[160;165)$ là $162{,}5$.",
+          "Bạn cao $164{,}9$ cm thuộc nhóm $[160;165)$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: nhóm nửa khoảng không chứa đầu mút phải. b) Đúng: $[150;155)$, $[155;160)$, $[160;165)$, $[165;170)$, $[170;175)$. c) Đúng. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 33,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Mẫu số liệu ghép nhóm có các nhóm $[0;2)$, $[2;4)$, $[4;6)$, $[6;8)$ với tần số lần lượt $3$, $8$, $12$, $7$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Cỡ mẫu là $30$.",
+          "Tần số tích luỹ đến hết nhóm $[4;6)$ là $23$.",
+          "Một nửa số giá trị nhỏ hơn $4$.",
+          "Trung vị thuộc nhóm $[4;6)$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $3+8+12$. c) Sai: chỉ $11$ trong $30$ giá trị nhỏ hơn $4$. d) Đúng: $\\dfrac{n}{2}=15$ và $11<15\\le23$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 34,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "tl",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra của $20$ học sinh là: $5{,}5$; $6$; $6{,}5$; $7$; $7{,}25$; $7{,}5$; $7{,}75$; $8$; $8$; $8{,}25$; $8{,}5$; $8{,}5$; $8{,}75$; $9$; $9$; $9{,}25$; $9{,}5$; $6{,}75$; $7$; $8$. Lập bảng tần số ghép nhóm với các nhóm $[5;6)$, $[6;7)$, $[7;8)$, $[8;9)$, $[9;10]$.",
+        "opts": [],
+        "key": "Tần số lần lượt $1$, $3$, $5$, $7$, $4$.",
+        "expl": "Đếm số giá trị trong từng nhóm:\n\n$[5;6)$: $5{,}5$, có $1$ giá trị. $[6;7)$: $6$; $6{,}5$; $6{,}75$, có $3$ giá trị. $[7;8)$: $7$; $7$; $7{,}25$; $7{,}5$; $7{,}75$, có $5$ giá trị.\n\n$[8;9)$: $8$; $8$; $8$; $8{,}25$; $8{,}5$; $8{,}5$; $8{,}75$, có $7$ giá trị. $[9;10]$: $9$; $9$; $9{,}25$; $9{,}5$, có $4$ giá trị.\n\nTổng $1+3+5+7+4=20$, khớp với cỡ mẫu."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/grouped-data",
+      "no": 35,
+      "dang": "Lập bảng tần số ghép nhóm, tần số tương đối và tích luỹ",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Với bảng tần số ghép nhóm các nhóm $[5;6)$, $[6;7)$, $[7;8)$, $[8;9)$, $[9;10]$ có tần số lần lượt $1$, $3$, $5$, $7$, $4$, hãy tính tần số tương đối của từng nhóm và cho biết nhóm nào chiếm tỉ lệ lớn nhất.",
+        "opts": [],
+        "key": "$5\\%$, $15\\%$, $25\\%$, $35\\%$, $20\\%$; nhóm $[8;9)$ lớn nhất.",
+        "expl": "Cỡ mẫu $n=20$. Tần số tương đối của mỗi nhóm bằng tần số chia cho $20$:\n\n$\\dfrac{1}{20}=5\\%$, $\\dfrac{3}{20}=15\\%$, $\\dfrac{5}{20}=25\\%$, $\\dfrac{7}{20}=35\\%$, $\\dfrac{4}{20}=20\\%$.\n\nNhóm $[8;9)$ chiếm tỉ lệ lớn nhất, $35\\%$; tổng các tỉ lệ bằng $100\\%$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/addition-rule",
+      "no": 36,
+      "dang": "Quy tắc cộng xác suất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một lớp có $40$ học sinh, trong đó $25$ em thích Toán, $20$ em thích Văn và $10$ em thích cả hai môn. Chọn ngẫu nhiên $2$ học sinh. Xác suất để cả hai em đều thích ít nhất một trong hai môn bằng",
+        "opts": [
+          "$\\dfrac{35}{78}$",
+          "$\\dfrac{7}{8}$",
+          "$\\dfrac{49}{64}$",
+          "$\\dfrac{119}{156}$"
+        ],
+        "key": "D",
+        "expl": "Theo quy tắc cộng, số em thích ít nhất một môn là $25+20-10=35$. Xác suất cần tìm $\\dfrac{\\binom{35}{2}}{\\binom{40}{2}}=\\dfrac{595}{780}=\\dfrac{119}{156}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/multiplication-rule",
+      "no": 37,
+      "dang": "Quy tắc nhân xác suất cho biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai xạ thủ bắn độc lập vào một bia, xác suất bắn trúng lần lượt là $0{,}8$ và $0{,}7$. Xác suất để cả hai cùng bắn trúng là",
+        "opts": [
+          "$0{,}94$",
+          "$0{,}56$",
+          "$1{,}5$",
+          "$0{,}75$"
+        ],
+        "key": "B",
+        "expl": "Hai biến cố độc lập nên $P=0{,}8\\cdot0{,}7=0{,}56$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/multiplication-rule",
+      "no": 38,
+      "dang": "Quy tắc nhân xác suất cho biến cố độc lập",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Ba xạ thủ bắn độc lập vào một bia với xác suất trúng lần lượt $0{,}6$; $0{,}7$; $0{,}8$. Xác suất để bia bị trúng ít nhất một viên là",
+        "opts": [
+          "$0{,}976$",
+          "$0{,}7$",
+          "$0{,}024$",
+          "$0{,}336$"
+        ],
+        "key": "A",
+        "expl": "Biến cố đối là cả ba cùng trượt, xác suất $0{,}4\\cdot0{,}3\\cdot0{,}2=0{,}024$. Vậy $P=1-0{,}024=0{,}976$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/union-intersection-events",
+      "no": 39,
+      "dang": "Biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối. Gọi $A$ là biến cố “xuất hiện mặt có số chấm chẵn”, $B$ là biến cố “xuất hiện mặt có số chấm lớn hơn hoặc bằng $4$”. Biến cố $A\\cap B$ là",
+        "opts": [
+          "$\\{2;4;6\\}$",
+          "$\\{2;4;5;6\\}$",
+          "$\\{4;6\\}$",
+          "$\\{4;5;6\\}$"
+        ],
+        "key": "C",
+        "expl": "$A=\\{2;4;6\\}$, $B=\\{4;5;6\\}$, nên $A\\cap B=\\{4;6\\}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/union-intersection-events",
+      "no": 40,
+      "dang": "Biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc cân đối. Gọi $A$ là biến cố “xuất hiện mặt có số chấm chẵn”, $B$ là biến cố “xuất hiện mặt có số chấm lớn hơn hoặc bằng $4$”. Biến cố $A\\cup B$ là",
+        "opts": [
+          "$\\{1;2;4;5;6\\}$",
+          "$\\{2;4;5;6\\}$",
+          "$\\{2;4;6\\}$",
+          "$\\{4;6\\}$"
+        ],
+        "key": "B",
+        "expl": "$A\\cup B$ gồm các kết quả thuộc ít nhất một trong hai biến cố: $\\{2;4;5;6\\}$."
+      }
+    },
+    {
+      "pack": "lm11-cl",
+      "lesson": "g11/union-intersection-events",
+      "no": 41,
+      "dang": "Biến cố hợp, biến cố giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Rút ngẫu nhiên một thẻ từ hộp có $20$ thẻ đánh số từ $1$ đến $20$. Gọi $A$ là biến cố “số trên thẻ chia hết cho $2$”, $B$ là biến cố “số trên thẻ chia hết cho $3$”. Số kết quả thuận lợi cho biến cố $A\\cup B$ là",
+        "opts": [
+          "$10$",
+          "$16$",
+          "$3$",
+          "$13$"
+        ],
+        "key": "D",
+        "expl": "$A$ có $10$ kết quả, $B$ có $6$ kết quả, $A\\cap B$ (chia hết cho $6$) có $3$ kết quả: $6$, $12$, $18$. Vậy $A\\cup B$ có $10+6-3=13$ kết quả."
+      }
     }
   ]
 }
