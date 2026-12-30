@@ -40,7 +40,7 @@ module.exports=function({put,shell,examsDir}){
   const dir=root+(k?'/'+k:'');
   const crumb='<nav class="crumbs"><a href="/vi/on-thi/">Ôn thi</a>'+(k?' › '+link('','Ôn thi 2027'):'')+'</nav>';
   put('vi',dir,null,shell({lang:'vi',dir,altDir:examsDir('en'),noHreflang:true,math:true,
-   title:t+' | LemonMath',description:lead,body:crumb+'<article class="prose"><h1>'+esc(t)+'</h1><p class="lead">'+esc(lead)+'</p>'+body+'<hr>'+crumb+'</article>'}),'2026-12-26');
+   title:t+' | LemonMath',description:lead,body:crumb+'<article class="prose steps-prose"><h1>'+esc(t)+'</h1><p class="lead">'+esc(lead)+'</p>'+body+'<hr>'+crumb+'</article>'}),'2026-12-26');
  }
  // Ngân hàng câu tương tự Toán 12: mỗi bài một tệp data/nbv12-cdNN.md, thêm bài mới là thêm một dòng ở `topics` đầu tệp.
  const extra='<h3>Câu hỏi Toán 12 theo bài</h3>'+list(topics.map(t=>link(t.key,'Toán 12 · '+t.name+' ('+t.count+' câu)')));
