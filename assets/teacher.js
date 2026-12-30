@@ -169,6 +169,7 @@
       '<p id="tq-msg" class="tool-msg" aria-live="polite"></p></fieldset>';
     var gradeSel = $('#tq-grade'), tree = $('#tq-tree'), msg = $('#tq-msg'), list = $('#tq-plist'), moreBtn = $('#tq-more'), pmsg = $('#tq-pmsg');
     if (ASSIGN) { $('#tq-intro').hidden = true; $('#tq-make2').hidden = true; app.classList.add('tq-assign'); }
+    var wayAuto = ASSIGN ? (vi ? 'Khi thầy cô giao bài, máy lấy ngẫu nhiên đủ số câu ở trên (hoặc theo ma trận), rải đều các bài đã chọn.' : 'When you set the assignment, the computer takes the numbers of questions above (or the matrix) at random, spread over the chosen lessons.') : T.wayAutoP;
     function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
     getJSON(bankUrl + 'index.json').then(function (list) {
       var school = el('optgroup'), exams = el('optgroup');
@@ -348,7 +349,7 @@
     $$('input[name="tq-way"]', app).forEach(function (r) {
       r.addEventListener('change', function () {
         var h = hand();
-        $('#tq-pick').hidden = !h; $('#tq-wayp').textContent = h ? T.wayHandP : T.wayAutoP;
+        $('#tq-pick').hidden = !h; $('#tq-wayp').textContent = h ? T.wayHandP : wayAuto;
         $('#tq-make').textContent = T.make; avail();
         if (h) drawList();
       });
