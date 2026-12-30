@@ -1,0 +1,2091 @@
+{
+  "documents": {
+    "rkczrq": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 4641",
+      "href": "/assets/luyen-de-moi/bo-745e7415749c967f-1.html"
+    },
+    "rbqjcx": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 4642",
+      "href": "/assets/luyen-de-moi/bo-745e7415749c967f-2.html"
+    },
+    "rnhruy": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 4643",
+      "href": "/assets/luyen-de-moi/bo-745e7415749c967f-3.html"
+    },
+    "rl7hw5": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 4644",
+      "href": "/assets/luyen-de-moi/bo-745e7415749c967f-4.html"
+    },
+    "rgb5jg": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 4645",
+      "href": "/assets/luyen-de-moi/bo-745e7415749c967f-5.html"
+    }
+  },
+  "questions": [
+    {
+      "code": "rkczrq",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Tính giới hạn bằng cách nhân với biểu thức liên hợp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Giới hạn $\\lim_{n\\to+\\infty}\\left(\\sqrt{4n^2+12n}-2n\\right)$ có giá trị bằng bao nhiêu?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$3$",
+        "$0$"
+      ],
+      "answer": "C",
+      "solution": "Với $n\\ge 1$, biểu thức dưới căn dương. Nhân và chia cho biểu thức liên hợp, ta có $\\sqrt{4n^2+12n}-2n=\\dfrac{12n}{\\sqrt{4n^2+12n}+2n}=\\dfrac{12}{\\sqrt{4+12/n}+2}$. Khi $n\\to+\\infty$, ta có $12/n\\to 0$. Vậy giới hạn bằng $\\dfrac{12}{2+2}=3$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tính tổng hai số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một cấp số nhân $(w_n)$ có số hạng đầu bằng $81$ và công bội bằng $-\\dfrac13$. Giá trị của $w_2+w_3$ là",
+      "options": [
+        "$-36$",
+        "$18$",
+        "$36$",
+        "$-18$"
+      ],
+      "answer": "D",
+      "solution": "Áp dụng $w_{n+1}=qw_n$, ta được $w_2=81\\cdot\\left(-\\dfrac13\\right)=-27$ và $w_3=(-27)\\cdot\\left(-\\dfrac13\\right)=9$. Vậy $w_2+w_3=-27+9=-18$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Áp dụng các phép toán giới hạn của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Biết $\\lim_{n\\to+\\infty}b_n=2$. Dãy số có số hạng tổng quát $3b_n^2-4b_n+5$ tiến tới giá trị nào?",
+      "options": [
+        "$9$",
+        "$17$",
+        "$25$",
+        "$5$"
+      ],
+      "answer": "A",
+      "solution": "Do $\\lim b_n=2$ nên $\\lim b_n^2=2^2=4$. Áp dụng các phép toán giới hạn, ta được $\\lim(3b_n^2-4b_n+5)=3\\cdot4-4\\cdot2+5=9$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận biết hai mặt phẳng song song trong hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Trong hình lập phương $EFGH.E'F'G'H'$ cạnh $6$ cm, các đỉnh tương ứng của hai đáy được nối bởi $EE',FF',GG',HH'$. Mặt phẳng đi qua $F,H,E'$ song song với mặt phẳng nào?",
+      "options": [
+        "$(EFG)$",
+        "$(FHH')$",
+        "$(GF'H')$",
+        "$(E'F'G')$"
+      ],
+      "answer": "C",
+      "solution": "Từ các mặt đối diện của hình lập phương, ta có $FE'\\parallel GH'$ và $HE'\\parallel GF'$. Hai đường thẳng $FE',HE'$ cắt nhau tại $E'$, hai đường thẳng $GH',GF'$ cắt nhau tại $G$. Mặt phẳng $(FHE')$ cắt đáy theo $FH$, trong khi $G$ không thuộc $FH$, nên hai mặt phẳng phân biệt. Suy ra $(FHE')\\parallel(GF'H')$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Xác định công bội từ hai số hạng liên tiếp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Hai số hạng liên tiếp của cấp số nhân $(x_n)$ thỏa mãn $x_3=-8$ và $x_4=12$. Hãy xác định công bội của dãy số này.",
+      "options": [
+        "$\\dfrac23$",
+        "$-\\dfrac32$",
+        "$\\dfrac32$",
+        "$-\\dfrac23$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $x_4=qx_3$. Do $x_3=-8\\ne0$ nên $q=\\dfrac{x_4}{x_3}=\\dfrac{12}{-8}=-\\dfrac32$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Nhận biết tập nghiệm của phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Với $t\\in\\mathbb R$, phương trình $\\cos t=0$ có tập nghiệm nào dưới đây?",
+      "options": [
+        "$\\{2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$\\{\\pi+2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$\\{k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$\\left\\{\\dfrac\\pi2+k\\pi\\mid k\\in\\mathbb Z\\right\\}$"
+      ],
+      "answer": "D",
+      "solution": "Hàm số $\\cos t$ xác định trên $\\mathbb R$. Các điểm trên đường tròn lượng giác có hoành độ bằng $0$ ứng với các góc $\\dfrac\\pi2$ và $\\dfrac{3\\pi}2$ theo chu kì $2\\pi$. Do đó nghiệm tổng quát là $t=\\dfrac\\pi2+k\\pi$, $k\\in\\mathbb Z$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Tính giới hạn của phân thức có tử và mẫu cùng bậc",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Dãy số $y_n=\\dfrac{7-4n^2}{3n^2+5n}$, $n\\ge1$, có giới hạn bằng bao nhiêu khi $n\\to+\\infty$?",
+      "options": [
+        "$-\\dfrac34$",
+        "$\\dfrac43$",
+        "$-\\dfrac43$",
+        "$0$"
+      ],
+      "answer": "C",
+      "solution": "Với $n\\ge1$, ta có $3n^2+5n>0$. Chia cả tử và mẫu cho $n^2$, suy ra $y_n=\\dfrac{7/n^2-4}{3+5/n}$. Khi $n\\to+\\infty$, tử tiến tới $-4$ và mẫu tiến tới $3\\ne0$. Vậy $\\lim y_n=-\\dfrac43$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Vận dụng định lí Thalès đảo để nhận biết hai đường thẳng song song",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-lines-space",
+      "prompt": "Xét hình chóp $T.EFGH$ có đáy là hình thoi. Trên các cạnh $TF,TG$ lấy hai điểm $U,V$ sao cho $TU=\\dfrac13TF$ và $TV=\\dfrac13TG$. Đường thẳng nào dưới đây song song với $UV$?",
+      "options": [
+        "$EH$",
+        "$EF$",
+        "$TH$",
+        "$EG$"
+      ],
+      "answer": "A",
+      "solution": "Trong tam giác $TFG$, ta có $\\dfrac{TU}{TF}=\\dfrac{TV}{TG}=\\dfrac13$. Theo định lí Thalès đảo, $UV\\parallel FG$. Hình thoi $EFGH$ có $FG\\parallel EH$. Vì $UV$ nằm ngoài mặt phẳng đáy nên $UV$ và $EH$ phân biệt. Suy ra $UV\\parallel EH$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Áp dụng công thức tang của một tổng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-formulas",
+      "prompt": "Cho góc $\\alpha$ thỏa mãn $\\tan\\alpha=\\dfrac14$. Giá trị của $\\tan\\left(\\alpha+\\dfrac\\pi4\\right)$ là",
+      "options": [
+        "$\\dfrac35$",
+        "$-\\dfrac35$",
+        "$-\\dfrac53$",
+        "$\\dfrac53$"
+      ],
+      "answer": "D",
+      "solution": "Ta có $\\tan\\dfrac\\pi4=1$ và $1-\\tan\\alpha\\tan\\dfrac\\pi4=1-\\dfrac14=\\dfrac34\\ne0$. Do đó tang của tổng xác định. Áp dụng công thức cộng, ta được $\\tan\\left(\\alpha+\\dfrac\\pi4\\right)=\\dfrac{1/4+1}{1-1/4}=\\dfrac{5/4}{3/4}=\\dfrac53$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Xác định giao tuyến của hai mặt phẳng qua hai điểm chung",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho tứ diện $PXYZ$. Điểm $U$ là trung điểm của $YZ$, điểm $V$ là trung điểm của $XZ$. Hai đường thẳng $XU$ và $YV$ gặp nhau tại $G$. Hai mặt phẳng $(PXU)$ và $(PYV)$ cắt nhau theo đường thẳng nào?",
+      "options": [
+        "$XU$",
+        "$PG$",
+        "$PV$",
+        "$XY$"
+      ],
+      "answer": "B",
+      "solution": "Từ $G\\in XU$ và $G\\in YV$, suy ra $G$ thuộc cả hai mặt phẳng đã cho. Điểm $P$ là điểm chung thứ hai và $P\\ne G$ vì $P$ nằm ngoài $(XYZ)$. Hai mặt phẳng phân biệt do giao tuyến của chúng với $(XYZ)$ lần lượt là $XU$ và $YV$. Vậy giao tuyến cần tìm là $PG$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết điều kiện để đường thẳng song song với mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Trong tứ diện $ABCD$, lấy $M,N$ lần lượt là trung điểm của $AB,AC$. Vị trí tương đối của đường thẳng $MN$ và mặt phẳng $(BCD)$ là gì?",
+      "options": [
+        "$MN\\subset(BCD)$.",
+        "$MN$ cắt $(BCD)$ tại $M$.",
+        "$MN\\parallel(BCD)$.",
+        "$MN$ cắt $(BCD)$ tại $N$."
+      ],
+      "answer": "C",
+      "solution": "Trong tam giác $ABC$, đoạn $MN$ là đường trung bình nên $MN\\parallel BC$. Ta có $BC\\subset(BCD)$. Vì $AB$ chỉ cắt $(BCD)$ tại $B$ và $M\\ne B$ nên $M\\notin(BCD)$, suy ra $MN\\not\\subset(BCD)$. Theo dấu hiệu nhận biết, $MN\\parallel(BCD)$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tìm tham số trong giới hạn của phân thức",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Với $m\\ne0$, biết rằng $\\lim_{n\\to+\\infty}\\dfrac{6n^2+n}{mn^2+4}=-3$. Giá trị của $m$ là",
+      "options": [
+        "$-2$",
+        "$2$",
+        "$-18$",
+        "$-\\dfrac12$"
+      ],
+      "answer": "A",
+      "solution": "Do $m\\ne0$, phân thức xác định với mọi $n$ đủ lớn. Chia tử và mẫu cho $n^2$, ta được $\\lim\\dfrac{6+1/n}{m+4/n^2}=\\dfrac6m$. Từ $\\dfrac6m=-3$ suy ra $m=-2$. Thay lại, giới hạn bằng $6/(-2)=-3$, đúng với giả thiết."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Xét quan hệ liên thuộc và song song trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình chóp $T.EFGH$ có đáy là hình thang với $EF\\parallel GH$, $EF=2GH$. Hai đường chéo $EG,FH$ cắt nhau tại $J$. Gọi $U,V,W,Z$ lần lượt là trung điểm của $TE,TF,FG,EH$. Xét tính đúng sai của các khẳng định sau.",
+      "options": [
+        "$J$ thuộc cả hai mặt phẳng $(TEG)$ và $(TFH)$.",
+        "Hai đường thẳng $UV$ và $GH$ song song.",
+        "Đường thẳng $UW$ song song với mặt phẳng $(TGH)$.",
+        "Bốn điểm $U,V,W,Z$ đồng phẳng và mặt phẳng chứa chúng song song với $(TGH)$."
+      ],
+      "answer": "TTTT",
+      "solution": "a) Đúng. Từ $J\\in EG$ và $J\\in FH$, suy ra $J\\in(TEG)\\cap(TFH)$. b) Đúng. Trong tam giác $TEF$, $UV$ là đường trung bình nên $UV\\parallel EF$. Vì $EF\\parallel GH$ và $UV$ nằm ngoài đáy nên $UV\\parallel GH$. c) Đúng. Trong tam giác $TFG$, $VW\\parallel TG$. Mặt khác, $UV\\parallel GH$. Hai đường thẳng $UV,VW$ cắt nhau tại $V$ và lần lượt song song với $GH,TG$. Vì $W\\in FG$, $W\\ne G$ nên $W\\notin(TGH)$. Suy ra $(UVW)\\parallel(TGH)$. Do $UW\\subset(UVW)$ nên $UW\\parallel(TGH)$. d) Đúng. Đoạn $WZ$ nối trung điểm hai cạnh bên của hình thang nên $WZ\\parallel EF$. Từ $UV\\parallel EF$ suy ra $UV\\parallel WZ$, trong đó hai đường thẳng phân biệt vì $UV$ nằm ngoài đáy. Do đó $U,V,W,Z$ đồng phẳng. Theo kết quả câu c), mặt phẳng này song song với $(TGH)$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Tính số hạng và xét tính đơn điệu của dãy số",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Với mỗi số nguyên dương $n$, đặt $v_n=\\dfrac{3n+8}{n+1}$. Hãy xác định tính đúng sai của từng nhận định dưới đây.",
+      "options": [
+        "$v_1=\\dfrac{11}{2}$.",
+        "$v_5=4$.",
+        "Dãy $(v_n)$ giảm nghiêm ngặt.",
+        "Số $\\dfrac{65}{20}$ là số hạng thứ $19$ của dãy $(v_n)$."
+      ],
+      "answer": "TFTT",
+      "solution": "Với $n\\ge1$, mẫu số $n+1>0$. a) Đúng. Ta có $v_1=\\dfrac{3+8}{1+1}=\\dfrac{11}{2}$. b) Sai. Thay $n=5$, ta được $v_5=\\dfrac{15+8}{6}=\\dfrac{23}{6}\\ne4$. c) Đúng. Ta viết $v_n=3+\\dfrac5{n+1}$. Suy ra $v_{n+1}-v_n=\\dfrac5{n+2}-\\dfrac5{n+1}=-\\dfrac5{(n+1)(n+2)}\\lt0$ với mọi $n\\ge1$. Vậy dãy giảm nghiêm ngặt. d) Đúng. Thay $n=19$, ta có $v_{19}=\\dfrac{3\\cdot19+8}{19+1}=\\dfrac{65}{20}$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Tìm giá trị của tổng vô hạn $P=5+2+\\dfrac45+\\dfrac8{25}+\\cdots$, biết các số hạng lập thành một cấp số nhân. Ghi kết quả đến một chữ số thập phân.",
+      "options": [],
+      "answer": "8,3",
+      "solution": "Số hạng đầu là $5$, công bội là $q=\\dfrac25$. Vì $|q|\\lt1$, tổng vô hạn hội tụ và bằng $P=\\dfrac5{1-2/5}=\\dfrac{25}{3}=8{,}333\\ldots$. Chữ số hàng phần trăm là $3\\lt5$ nên giữ nguyên chữ số hàng phần mười. Kết quả là $8{,}3$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Ước lượng trung vị của mẫu số liệu ghép nhóm bằng nội suy",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một cơ sở đóng gói đo khối lượng của $80$ túi trà. Các khoảng khối lượng tính bằng gam là $[90;95)$, $[95;100)$, $[100;105)$, $[105;110)$, với số túi tương ứng là $8$, $22$, $32$, $18$. Hãy ước lượng trung vị của mẫu số liệu ghép nhóm bằng nội suy, theo đơn vị gam, làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "101,6",
+      "solution": "Cỡ mẫu là $n=8+22+32+18=80$. Tần số tích lũy lần lượt là $8,30,62,80$. Vì $30\\lt n/2=40\\le62$, nhóm chứa trung vị là $[100;105)$. Cận dưới của nhóm là $100$, độ rộng là $5$, tần số là $32$ và tần số tích lũy trước nhóm là $30$. Nội suy cho $M_e=100+\\dfrac{40-30}{32}\\cdot5=101{,}5625$ gam. Chữ số hàng phần trăm là $6\\ge5$ nên tăng chữ số hàng phần mười thêm một đơn vị. Kết quả là $101{,}6$ gam."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Vận dụng tổng cấp số cộng trong bài toán thực tế",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một khán đài có $18$ hàng ghế. Hàng gần sân nhất được bố trí $24$ ghế. Kể từ hàng thứ hai, mỗi hàng có thêm $4$ ghế so với hàng liền trước. Nếu tất cả các hàng đều được lắp đủ ghế theo thiết kế thì khán đài có bao nhiêu ghế?",
+      "options": [],
+      "answer": "1044",
+      "solution": "Số ghế theo thứ tự từ hàng gần sân nhất tạo thành cấp số cộng với $u_1=24$, $d=4$ và $n=18$. Hàng cuối có $u_{18}=24+17\\cdot4=92$ ghế. Áp dụng công thức tổng cấp số cộng, ta được $S_{18}=\\dfrac{18(24+92)}2=1044$. Kết quả là số nguyên dương nên khán đài có đúng $1044$ ghế."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Xác định giao điểm của đường thẳng với mặt phẳng và tính tỉ số bằng định lí Thalès",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Đáy của hình chóp $V.EFGH$ là hình thang $EFGH$ có $EF\\parallel GH$, $EF=25$ cm và $GH=5$ cm. Đường thẳng $FG$ gặp mặt phẳng $(VEH)$ tại $K$. Hãy biểu diễn tỉ số $\\dfrac{KH}{EH}$ dưới dạng số thập phân.",
+      "options": [],
+      "answer": "0,25",
+      "solution": "Mặt phẳng $(VEH)$ cắt mặt phẳng đáy theo $EH$. Vì $FG$ nằm trong đáy nên $K=FG\\cap EH$. Do $EF>GH$ và $EF\\parallel GH$, điểm $H$ nằm giữa $K$ và $E$. Trong tam giác $KEF$, đoạn $HG$ song song với $EF$ nên $\\dfrac{KH}{KE}=\\dfrac{HG}{EF}=\\dfrac5{25}=\\dfrac15$. Suy ra $KE=5KH$, do đó $EH=KE-KH=4KH$. Vậy $\\dfrac{KH}{EH}=\\dfrac14=0{,}25$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Giải phương trình sin bằng sin và lọc nghiệm trên khoảng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Tìm tất cả các giá trị $t$ thuộc khoảng $(0;\\pi)$ thỏa mãn $\\sin\\left(2t-\\dfrac\\pi4\\right)=\\sin\\left(t+\\dfrac\\pi6\\right)$.",
+      "options": [],
+      "answer": "$S=\\left\\{\\dfrac{13\\pi}{36},\\dfrac{5\\pi}{12}\\right\\}$.",
+      "solution": "Hai vế xác định với mọi $t\\in\\mathbb R$. Dùng công thức nghiệm của phương trình $\\sin u=\\sin v$, ta xét hai trường hợp với $k\\in\\mathbb Z$. Trường hợp 1, $2t-\\dfrac\\pi4=t+\\dfrac\\pi6+2k\\pi$, suy ra $t=\\dfrac{5\\pi}{12}+2k\\pi$. Điều kiện $0\\lt t\\lt\\pi$ cho $-\\dfrac5{24}\\lt k\\lt\\dfrac7{24}$. Vì vậy $k=0$, được $t=\\dfrac{5\\pi}{12}$. Trường hợp 2, $2t-\\dfrac\\pi4=\\pi-t-\\dfrac\\pi6+2k\\pi$. Suy ra $3t=\\dfrac{13\\pi}{12}+2k\\pi$, hay $t=\\dfrac{13\\pi}{36}+\\dfrac{2k\\pi}3$. Điều kiện $0\\lt t\\lt\\pi$ tương đương $-\\dfrac{13}{24}\\lt k\\lt\\dfrac{23}{24}$. Do đó chỉ có $k=0$, được $t=\\dfrac{13\\pi}{36}$. Vậy $S=\\left\\{\\dfrac{13\\pi}{36},\\dfrac{5\\pi}{12}\\right\\}$."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định giao tuyến và vận dụng tính chất trọng tâm tam giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp $T.EFGH$ có đáy là hình thang với $EF\\parallel GH$ và $EF=2GH$. Điểm $U$ là trung điểm của $EH$, điểm $V$ là trung điểm của $EF$. Lấy $W$ trên cạnh $TH$ sao cho $TW=2WH$. Đường thẳng $FU$ cắt mặt phẳng $(TVW)$ tại $R$. a) Tìm giao tuyến của $(TVW)$ với mặt phẳng đáy. b) Biết $FU=15$ cm, tính độ dài $RU$.",
+      "options": [],
+      "answer": "a) $(TVW)\\cap(EFGH)=HV$. b) $RU=5$ cm.",
+      "solution": "a) Vì $W\\in TH$ và $TW=2WH$ nên $T,W,H$ thẳng hàng và $T\\ne W$. Mặt phẳng $(TVW)$ chứa đường thẳng $TW$, do đó chứa $H$. Điểm $V$ thuộc $EF$ nên cũng thuộc mặt phẳng đáy. Hai điểm $H,V$ phân biệt cùng thuộc $(TVW)$ và $(EFGH)$. Hai mặt phẳng phân biệt vì $T$ nằm ngoài đáy. Suy ra $(TVW)\\cap(EFGH)=HV$. b) Đường thẳng $FU$ nằm trong đáy nên $R=FU\\cap HV$. Trong tam giác $EFH$, $U$ là trung điểm của $EH$ và $V$ là trung điểm của $EF$. Vì vậy $FU,HV$ là hai đường trung tuyến, giao nhau tại trọng tâm $R$. Theo tính chất trọng tâm, $FR=\\dfrac23FU$ và $RU=\\dfrac13FU$. Thay $FU=15$ cm, ta được $RU=\\dfrac13\\cdot15=5$ cm."
+    },
+    {
+      "code": "rkczrq",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính giới hạn của tổng bằng phương pháp phân tích và triệt tiêu",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Xác định giới hạn $P=\\lim_{n\\to+\\infty}\\left(\\dfrac3{1\\cdot5}+\\dfrac3{2\\cdot6}+\\cdots+\\dfrac3{n(n+4)}\\right)$.",
+      "options": [],
+      "answer": "$P=\\dfrac{25}{16}$.",
+      "solution": "Với $k\\ge1$, ta có $k(k+4)>0$. Phân tích số hạng tổng quát thành $\\dfrac3{k(k+4)}=\\dfrac34\\left(\\dfrac1k-\\dfrac1{k+4}\\right)$. Đặt $P_n=\\displaystyle\\sum_{k=1}^n\\dfrac3{k(k+4)}$. Suy ra $P_n=\\dfrac34\\left(\\displaystyle\\sum_{k=1}^n\\dfrac1k-\\displaystyle\\sum_{k=5}^{n+4}\\dfrac1k\\right)$. Với $n\\ge5$, các số hạng từ $\\dfrac15$ đến $\\dfrac1n$ triệt tiêu. Vì thế $P_n=\\dfrac34\\left(1+\\dfrac12+\\dfrac13+\\dfrac14-\\dfrac1{n+1}-\\dfrac1{n+2}-\\dfrac1{n+3}-\\dfrac1{n+4}\\right)$. Khi $n\\to+\\infty$, bốn phân số cuối cùng đều tiến tới $0$. Vậy $P=\\dfrac34\\left(1+\\dfrac12+\\dfrac13+\\dfrac14\\right)=\\dfrac34\\cdot\\dfrac{25}{12}=\\dfrac{25}{16}$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Tính giới hạn bằng cách nhân với biểu thức liên hợp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Xác định giới hạn của dãy số $u_n=\\sqrt{9n^2+30n}-3n$ khi $n\\to+\\infty$.",
+      "options": [
+        "$10$",
+        "$15$",
+        "$5$",
+        "$+\\infty$"
+      ],
+      "answer": "C",
+      "solution": "Với $n\\ge1$, biểu thức dưới dấu căn dương. Nhân cả tử và mẫu với biểu thức liên hợp, ta được $u_n=\\dfrac{30n}{\\sqrt{9n^2+30n}+3n}=\\dfrac{30}{\\sqrt{9+30/n}+3}$. Khi $n\\to+\\infty$, ta có $30/n\\to0$. Do đó $\\lim_{n\\to+\\infty}u_n=\\dfrac{30}{3+3}=5$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tính tổng hai số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Cường độ của các xung sáng liên tiếp trong một thí nghiệm lập thành cấp số nhân $(I_n)$ với $I_1=48$ và công bội $q=\\dfrac14$. Các cường độ được đo theo cùng một đơn vị. Tính $I_2+I_4$.",
+      "options": [
+        "$15$",
+        "$\\dfrac{15}{4}$",
+        "$\\dfrac{49}{4}$",
+        "$\\dfrac{51}{4}$"
+      ],
+      "answer": "D",
+      "solution": "Từ công thức $I_n=I_1q^{n-1}$, suy ra $I_2=48\\cdot\\dfrac14=12$ và $I_4=48\\left(\\dfrac14\\right)^3=\\dfrac34$. Vậy $I_2+I_4=12+\\dfrac34=\\dfrac{51}{4}$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Áp dụng các phép toán giới hạn của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Giả sử dãy số $(c_n)$ thỏa mãn $\\lim_{n\\to+\\infty}c_n=-2$. Giới hạn $\\lim_{n\\to+\\infty}(4c_n^2-3c_n+2)$ bằng bao nhiêu?",
+      "options": [
+        "$24$",
+        "$12$",
+        "$-8$",
+        "$20$"
+      ],
+      "answer": "A",
+      "solution": "Do $c_n\\to-2$ nên $c_n^2\\to(-2)^2=4$. Áp dụng các quy tắc tính giới hạn hữu hạn, ta được $\\lim_{n\\to+\\infty}(4c_n^2-3c_n+2)=4\\cdot4-3\\cdot(-2)+2=24$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận biết hai mặt phẳng song song trong hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M,N,P$ lần lượt là trung điểm của các cạnh $AA',BB',CC'$. Mặt phẳng $(MNP)$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        "$(ABB')$",
+        "$(ABC)$",
+        "$(ACC')$",
+        "$(BCC')$"
+      ],
+      "answer": "B",
+      "solution": "Vì $M,N$ lần lượt là trung điểm của hai cạnh đối $AA',BB'$ của hình bình hành $ABB'A'$ nên $MN\\parallel AB$. Tương tự, trong hình bình hành $BCC'B'$, ta có $NP\\parallel BC$. Hai đường thẳng $MN,NP$ cắt nhau tại $N$ và lần lượt song song với hai đường thẳng $AB,BC$ cắt nhau trong mặt phẳng $(ABC)$. Lại có $M\\notin(ABC)$ nên $(MNP)\\parallel(ABC)$. Các mặt phẳng $(ABB')$, $(ACC')$, $(BCC')$ lần lượt cắt $(MNP)$ theo các đường thẳng $MN,MP,NP$ nên các phương án A, C, D đều sai. Chọn B."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Xác định công bội từ hai số hạng liên tiếp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Trong cấp số nhân $(a_n)$, số hạng thứ tư bằng $-15$ và số hạng thứ năm bằng $-6$. Công bội của cấp số nhân là",
+      "options": [
+        "$-\\dfrac25$",
+        "$\\dfrac25$",
+        "$\\dfrac52$",
+        "$-\\dfrac52$"
+      ],
+      "answer": "B",
+      "solution": "Vì $a_5=a_4q$ và $a_4=-15\\ne0$ nên $q=\\dfrac{a_5}{a_4}=\\dfrac{-6}{-15}=\\dfrac25$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Nhận biết tập nghiệm của phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Phương trình $\\sin t=-1$ có tập nghiệm trên $\\mathbb R$ là tập hợp nào sau đây?",
+      "options": [
+        "$S=\\left\\{\\dfrac\\pi2+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\left\\{-\\dfrac\\pi2+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\{\\pi+2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\left\\{-\\dfrac\\pi2+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$"
+      ],
+      "answer": "D",
+      "solution": "Trên đường tròn lượng giác, điểm duy nhất có tung độ bằng $-1$ ứng với góc $-\\dfrac\\pi2$ theo chu kì $2\\pi$. Vì vậy $\\sin t=-1\\Leftrightarrow t=-\\dfrac\\pi2+2k\\pi$, với $k\\in\\mathbb Z$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Tính giới hạn của phân thức có tử và mẫu cùng bậc",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Giá trị của $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{5n^3-2n+1}{8n^3+3n^2}$ là",
+      "options": [
+        "$\\dfrac85$",
+        "$0$",
+        "$\\dfrac58$",
+        "$-\\dfrac23$"
+      ],
+      "answer": "C",
+      "solution": "Mẫu số $8n^3+3n^2$ dương với mọi $n\\ge1$. Chia tử và mẫu cho $n^3$, ta được $\\dfrac{5-2/n^2+1/n^3}{8+3/n}$. Tử số tiến tới $5$, mẫu số tiến tới $8\\ne0$. Vậy giới hạn bằng $\\dfrac58$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Vận dụng tính chất đường trung bình để nhận biết hai đường thẳng song song",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-lines-space",
+      "prompt": "Một khung mô hình có dạng hình chóp $V.KLMN$ với đáy $KLMN$ là hình chữ nhật, $KL=10$ cm và $LM=6$ cm. Hai cảm biến $E,F$ được đặt tại trung điểm của $VM,VN$. Đường thẳng đi qua hai cảm biến song song với đường thẳng nào?",
+      "options": [
+        "$KL$",
+        "$KN$",
+        "$VK$",
+        "$VL$"
+      ],
+      "answer": "A",
+      "solution": "Trong tam giác $VMN$, đoạn $EF$ là đường trung bình nên $EF\\parallel MN$. Đáy $KLMN$ là hình chữ nhật nên $MN\\parallel KL$. Vì $E$ nằm ngoài mặt phẳng đáy nên $EF$ phân biệt với $KL$. Suy ra $EF\\parallel KL$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Áp dụng công thức tang của một hiệu",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-formulas",
+      "prompt": "Biết $\\tan\\beta=5$. Hãy tính $B=\\tan\\left(\\beta-\\dfrac\\pi4\\right)$.",
+      "options": [
+        "$\\dfrac32$",
+        "$-\\dfrac32$",
+        "$-\\dfrac23$",
+        "$\\dfrac23$"
+      ],
+      "answer": "D",
+      "solution": "Ta có $\\tan\\dfrac\\pi4=1$ và $1+\\tan\\beta\\tan\\dfrac\\pi4=6\\ne0$ nên $B$ xác định. Theo công thức tang của một hiệu, $B=\\dfrac{\\tan\\beta-\\tan\\frac\\pi4}{1+\\tan\\beta\\tan\\frac\\pi4}=\\dfrac{5-1}{1+5}=\\dfrac23$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Xác định giao tuyến của hai mặt phẳng qua hai điểm chung",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Xét hình chóp $P.KLMN$ có đáy là hình thang với $KL\\parallel MN$ và $KL=3MN$. Hai đường thẳng $KN$ và $LM$ cắt nhau tại $H$. Giao tuyến của hai mặt phẳng $(PKN)$ và $(PLM)$ là",
+      "options": [
+        "$KL$",
+        "$PH$",
+        "$KN$",
+        "$PM$"
+      ],
+      "answer": "B",
+      "solution": "Do $H\\in KN$ và $H\\in LM$ nên $H$ thuộc cả hai mặt phẳng $(PKN)$ và $(PLM)$. Đỉnh $P$ cũng là điểm chung của hai mặt phẳng và $P\\ne H$. Hai mặt phẳng phân biệt vì giao tuyến của chúng với đáy lần lượt là $KN$ và $LM$. Suy ra $(PKN)\\cap(PLM)=PH$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết điều kiện để đường thẳng song song với mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Mặt bàn quang học được mô hình hóa bởi mặt phẳng $(P)$. Một tia laser có đường thẳng chứa tia là $a$ đi qua điểm $A\\notin(P)$. Biết $a$ song song với đường thẳng $b$ được kẻ trên mặt bàn. Kết luận nào sau đây đúng?",
+      "options": [
+        "$a\\parallel(P)$.",
+        "$a\\subset(P)$.",
+        "$a$ có đúng một điểm chung với $(P)$.",
+        "$a$ và $b$ là hai đường thẳng chéo nhau."
+      ],
+      "answer": "A",
+      "solution": "Vì $A\\in a$ và $A\\notin(P)$ nên $a\\not\\subset(P)$. Mặt khác, $a\\parallel b$ và $b\\subset(P)$. Theo dấu hiệu nhận biết đường thẳng song song với mặt phẳng, ta có $a\\parallel(P)$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tìm tham số trong giới hạn của phân thức",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Số thực $p\\ne0$ nhận giá trị nào để $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{4n^3-5n}{pn^3+2}=6$?",
+      "options": [
+        "$p=\\dfrac32$",
+        "$p=-\\dfrac23$",
+        "$p=\\dfrac23$",
+        "$p=-\\dfrac32$"
+      ],
+      "answer": "C",
+      "solution": "Với $p\\ne0$, mẫu số khác $0$ khi $n$ đủ lớn. Chia cả tử và mẫu cho $n^3$, ta được $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{4-5/n^2}{p+2/n^3}=\\dfrac4p$. Do đó $\\dfrac4p=6\\Leftrightarrow p=\\dfrac23$. Với giá trị này, mẫu số dương với mọi $n\\ge1$ và giới hạn bằng $6$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Xét quan hệ liên thuộc và song song trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình chóp $V.KLMN$ có đáy $KLMN$ là hình chữ nhật với $KL=12$ cm, $LM=8$ cm. Hai đường chéo $KM,LN$ gặp nhau tại $J$. Gọi $E,F,G,H$ lần lượt là trung điểm của $VL,VM,MN,KL$. Hãy xét tính đúng sai của từng mệnh đề.",
+      "options": [
+        "Điểm $J$ thuộc cả hai mặt phẳng $(VKM)$ và $(VLN)$.",
+        "Hai đường thẳng $EF$ và $KL$ song song với nhau.",
+        "Đường thẳng $JE$ song song với mặt phẳng $(VKN)$.",
+        "Mặt phẳng chứa bốn điểm $E,F,G,H$ song song với mặt phẳng $(VLM)$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Từ $J=KM\\cap LN$ suy ra $J\\in(VKM)$ và $J\\in(VLN)$. b) Sai. Trong tam giác $VLM$, ta có $EF\\parallel LM$. Vì $LM$ cắt $KL$ tại $L$ nên $EF$ không song song với $KL$. c) Đúng. Trong tam giác $VLN$, hai điểm $J,E$ lần lượt là trung điểm của $LN,VL$ nên $JE\\parallel VN$. Mặt phẳng $(VKN)$ cắt đáy theo $KN$ và $J\\notin KN$ nên $J\\notin(VKN)$. Do $VN\\subset(VKN)$, suy ra $JE\\parallel(VKN)$. d) Sai. Vì $G,H$ là trung điểm của hai cạnh đối $MN,KL$ của hình chữ nhật nên $GH\\parallel LM$. Do đó $EF$ và $GH$ là hai đường thẳng song song phân biệt, xác định mặt phẳng $(EFGH)$. Mặt phẳng này chứa $EF\\subset(VLM)$ và có $G\\notin(VLM)$ nên cắt $(VLM)$ theo $EF$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Tính số hạng và xét tính đơn điệu của dãy số",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Trong một mô hình toán học, chỉ số ở bước thứ $n$ được cho bởi $w_n=\\dfrac{4n+3}{n+3}$ với $n\\in\\mathbb N^*$. Xác định tính đúng sai của các phát biểu dưới đây.",
+      "options": [
+        "Chỉ số ở bước đầu tiên bằng $\\dfrac74$.",
+        "Ở bước thứ sáu, chỉ số bằng $\\dfrac{10}{3}$.",
+        "Dãy số $(w_n)$ giảm.",
+        "Giá trị của chỉ số ở bước thứ $57$ là $\\dfrac{77}{20}$."
+      ],
+      "answer": "TFFT",
+      "solution": "Với $n\\ge1$, ta có $n+3>0$ nên mọi số hạng đều xác định. a) Đúng. Ta có $w_1=\\dfrac{4+3}{1+3}=\\dfrac74$. b) Sai. Ta có $w_6=\\dfrac{24+3}{6+3}=3\\ne\\dfrac{10}{3}$. c) Sai. Viết $w_n=4-\\dfrac9{n+3}$. Khi đó $w_{n+1}-w_n=\\dfrac9{(n+3)(n+4)}>0$ với mọi $n\\ge1$. Vậy dãy số tăng. d) Đúng. Thay $n=57$, ta được $w_{57}=\\dfrac{4\\cdot57+3}{57+3}=\\dfrac{231}{60}=\\dfrac{77}{20}$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Trong một mô hình phản xạ ánh sáng, năng lượng ghi nhận ở lần đầu là $7$ mJ. Từ lần thứ hai, năng lượng ghi nhận ở mỗi lần bằng $\\dfrac14$ năng lượng ghi nhận ở lần ngay trước đó. Tính tổng năng lượng ghi nhận qua vô hạn lần theo mô hình này, tính bằng mJ và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "9,3",
+      "solution": "Các giá trị năng lượng tính bằng mJ lập thành cấp số nhân có $u_1=7$ và $q=\\dfrac14$. Vì $|q|<1$ nên tổng năng lượng qua vô hạn lần là $S=\\dfrac{7}{1-1/4}=\\dfrac{28}{3}=9{,}333\\ldots$ mJ. Làm tròn đến hàng phần mười, ta được $9{,}3$ mJ."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Ước lượng trung vị của mẫu số liệu ghép nhóm bằng nội suy",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một nhóm nghiên cứu đo chiều dài của $72$ mẫu tinh thể. Bảng tần số ghép nhóm gồm bốn khoảng chiều dài tính bằng mm là $[4;7)$, $[7;10)$, $[10;13)$, $[13;16)$. Số mẫu tương ứng trong từng khoảng là $12$, $28$, $22$, $10$. Hãy ước lượng trung vị của mẫu số liệu ghép nhóm bằng phương pháp nội suy, tính bằng mm và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "9,6",
+      "solution": "Cỡ mẫu là $n=12+28+22+10=72$. Tần số tích lũy của bốn nhóm lần lượt là $12$, $40$, $62$, $72$. Vì $12<\\dfrac n2=36\\le40$ nên nhóm chứa trung vị là $[7;10)$. Nhóm này có cận dưới $7$, độ rộng $3$, tần số $28$ và tần số tích lũy trước nhóm là $12$. Nội suy được $M_e=7+\\dfrac{36-12}{28}\\cdot3=\\dfrac{67}{7}=9{,}5714\\ldots$ mm. Vậy trung vị ước lượng sau khi làm tròn là $9{,}6$ mm."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Vận dụng tổng cấp số cộng trong bài toán thực tế",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một đài quan sát thực hiện chương trình chụp ảnh bầu trời trong $16$ đêm. Đêm đầu tiên, kính thiên văn chụp $35$ ảnh. Theo kế hoạch, mỗi đêm tiếp theo kính chụp nhiều hơn đêm liền trước $6$ ảnh. Nếu hoàn thành đúng kế hoạch thì kính thiên văn chụp được tổng cộng bao nhiêu ảnh?",
+      "options": [],
+      "answer": "1280",
+      "solution": "Số ảnh chụp trong từng đêm lập thành cấp số cộng có số hạng đầu $u_1=35$, công sai $d=6$. Đêm thứ $16$ chụp được $u_{16}=35+15\\cdot6=125$ ảnh. Tổng số ảnh trong cả chương trình là $S_{16}=\\dfrac{16(35+125)}2=1280$. Vậy kính thiên văn chụp được $1280$ ảnh."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Xác định giao điểm của đường thẳng với mặt phẳng và tính tỉ số bằng định lí Thalès",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp $T.MNPQ$ có đáy $MNPQ$ là hình thang với $MN\\parallel PQ$, $MN=18$ cm và $PQ=8$ cm. Gọi $X$ là giao điểm của đường thẳng $MQ$ với mặt phẳng $(TNP)$. Tính tỉ số $\\dfrac{XP}{NP}$ dưới dạng số thập phân.",
+      "options": [],
+      "answer": "0,8",
+      "solution": "Do $MQ$ nằm trong mặt phẳng đáy và $(TNP)\\cap(MNPQ)=NP$ nên $X=MQ\\cap NP$. Vì $MN>PQ$ và $MN\\parallel PQ$ nên $P$ nằm giữa $X$ và $N$, còn $Q$ nằm giữa $X$ và $M$. Áp dụng định lí Thalès trong tam giác $XMN$, ta có $\\dfrac{XP}{XN}=\\dfrac{PQ}{MN}=\\dfrac8{18}=\\dfrac49$. Suy ra $NP=XN-XP=\\dfrac59XN$. Vậy $\\dfrac{XP}{NP}=\\dfrac45=0{,}8$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Giải phương trình sin bằng sin và lọc nghiệm trên khoảng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Hai tín hiệu dao động có giá trị lần lượt là $\\sin\\left(2x-\\dfrac\\pi3\\right)$ và $\\sin\\left(x+\\dfrac{5\\pi}{12}\\right)$. Tìm tất cả $x\\in(0;\\pi)$ để hai tín hiệu có giá trị bằng nhau.",
+      "options": [],
+      "answer": "$S=\\left\\{\\dfrac{11\\pi}{36},\\dfrac{3\\pi}{4},\\dfrac{35\\pi}{36}\\right\\}$.",
+      "solution": "Hai biểu thức đều xác định trên $\\mathbb R$. Đặt $u=2x-\\dfrac\\pi3$ và $v=x+\\dfrac{5\\pi}{12}$. Phương trình $\\sin u=\\sin v$ tương đương với $u=v+2k\\pi$ hoặc $u=\\pi-v+2k\\pi$, trong đó $k\\in\\mathbb Z$. Trường hợp thứ nhất, ta có $2x-\\dfrac\\pi3=x+\\dfrac{5\\pi}{12}+2k\\pi$, suy ra $x=\\dfrac{3\\pi}{4}+2k\\pi$. Điều kiện $0<x<\\pi$ cho $-\\dfrac38<k<\\dfrac18$, nên $k=0$ và $x=\\dfrac{3\\pi}{4}$. Trường hợp thứ hai, ta có $2x-\\dfrac\\pi3=\\pi-x-\\dfrac{5\\pi}{12}+2k\\pi$, suy ra $3x=\\dfrac{11\\pi}{12}+2k\\pi$. Do đó $x=\\dfrac{11\\pi}{36}+\\dfrac{2k\\pi}{3}$. Điều kiện $0<x<\\pi$ tương đương $-\\dfrac{11}{24}<k<\\dfrac{25}{24}$, nên $k=0$ hoặc $k=1$. Hai nghiệm tương ứng là $\\dfrac{11\\pi}{36}$ và $\\dfrac{35\\pi}{36}$. Vậy $S=\\left\\{\\dfrac{11\\pi}{36},\\dfrac{3\\pi}{4},\\dfrac{35\\pi}{36}\\right\\}$."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định giao tuyến và vận dụng tính chất trọng tâm tam giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Một mô hình có dạng hình chóp $P.KLMN$ với đáy $KLMN$ là hình chữ nhật, $KL=12$ cm và $LM=8$ cm. Gọi $A,B$ lần lượt là trung điểm của $KN,KL$. Trên cạnh $PN$ lấy điểm $C$ sao cho $PC=3CN$. Đường thẳng $LA$ gặp mặt phẳng $(PBC)$ tại $D$. a) Xác định giao tuyến của $(PBC)$ và mặt phẳng đáy. b) Tính tỉ số $\\dfrac{LD}{DA}$ và độ dài đoạn $DA$.",
+      "options": [],
+      "answer": "a) $(PBC)\\cap(KLMN)=NB$. b) $\\dfrac{LD}{DA}=2$, $DA=\\dfrac{4\\sqrt{10}}3$ cm.",
+      "solution": "a) Vì $C$ thuộc cạnh $PN$ và $PC=3CN$ nên $P,C,N$ thẳng hàng và $P\\ne C$. Do đó $PN\\subset(PBC)$, suy ra $N\\in(PBC)$. Điểm $B$ thuộc $KL$ nên $B$ cũng nằm trong mặt phẳng đáy. Hai mặt phẳng $(PBC)$ và $(KLMN)$ phân biệt vì $P\\notin(KLMN)$. Chúng có hai điểm chung phân biệt $N,B$ nên $(PBC)\\cap(KLMN)=NB$. b) Do $LA\\subset(KLMN)$ nên $D=LA\\cap NB$. Trong tam giác $LKN$, hai đoạn $LA,NB$ là các đường trung tuyến vì $A,B$ lần lượt là trung điểm của $KN,KL$. Vậy $D$ là trọng tâm tam giác $LKN$, suy ra $LD=2DA$ và $DA=\\dfrac13LA$. Vì $KLMN$ là hình chữ nhật nên $KA=\\dfrac12KN=4$ cm và $KL\\perp KA$. Áp dụng định lí Pythagore trong tam giác vuông $LKA$, ta được $LA=\\sqrt{12^2+4^2}=4\\sqrt{10}$ cm. Do đó $\\dfrac{LD}{DA}=2$ và $DA=\\dfrac{4\\sqrt{10}}3$ cm."
+    },
+    {
+      "code": "rbqjcx",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính giới hạn của tổng bằng phương pháp phân tích và triệt tiêu",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Cho $S_n=\\dfrac{2}{1\\cdot6}+\\dfrac{2}{2\\cdot7}+\\cdots+\\dfrac{2}{n(n+5)}$ với $n$ là số nguyên dương. Tính $\\displaystyle\\lim_{n\\to+\\infty}S_n$.",
+      "options": [],
+      "answer": "$\\displaystyle\\lim_{n\\to+\\infty}S_n=\\dfrac{137}{150}$.",
+      "solution": "Với mỗi số nguyên $k\\ge1$, ta có $k(k+5)>0$ và $\\dfrac{2}{k(k+5)}=\\dfrac25\\left(\\dfrac1k-\\dfrac1{k+5}\\right)$. Vì vậy $S_n=\\dfrac25\\left(\\displaystyle\\sum_{k=1}^n\\dfrac1k-\\displaystyle\\sum_{k=6}^{n+5}\\dfrac1k\\right)$. Với $n\\ge6$, các số hạng từ $\\dfrac16$ đến $\\dfrac1n$ trong hai tổng triệt tiêu nhau. Suy ra $S_n=\\dfrac25\\left(1+\\dfrac12+\\dfrac13+\\dfrac14+\\dfrac15-\\displaystyle\\sum_{j=1}^5\\dfrac1{n+j}\\right)$. Khi $n\\to+\\infty$, mỗi phân số $\\dfrac1{n+j}$ với $1\\le j\\le5$ đều tiến tới $0$. Do đó $\\displaystyle\\lim_{n\\to+\\infty}S_n=\\dfrac25\\left(1+\\dfrac12+\\dfrac13+\\dfrac14+\\dfrac15\\right)=\\dfrac25\\cdot\\dfrac{137}{60}=\\dfrac{137}{150}$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Tính giới hạn bằng cách nhân với biểu thức liên hợp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Dãy số $x_n=\\sqrt{16n^2+24n}-4n$ có giới hạn bằng bao nhiêu khi $n\\to+\\infty$?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$3$",
+        "$+\\infty$"
+      ],
+      "answer": "C",
+      "solution": "Với $n\\ge1$, biểu thức dưới dấu căn dương. Nhân và chia cho biểu thức liên hợp, ta có $x_n=\\dfrac{24n}{\\sqrt{16n^2+24n}+4n}=\\dfrac{24}{\\sqrt{16+24/n}+4}$. Khi $n\\to+\\infty$, ta được $\\lim x_n=\\dfrac{24}{4+4}=3$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tính tổng hai số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Độ cao cực đại mà một quả bóng đạt được sau các lần nảy liên tiếp tạo thành cấp số nhân $(h_n)$, với $h_1=135$ cm và công bội $q=\\dfrac23$. Tổng độ cao cực đại sau lần nảy thứ ba và lần nảy thứ tư bằng bao nhiêu?",
+      "options": [
+        "$100$ cm",
+        "$150$ cm",
+        "$90$ cm",
+        "$60$ cm"
+      ],
+      "answer": "A",
+      "solution": "Áp dụng công thức $h_n=h_1q^{n-1}$, ta tính được $h_3=135\\left(\\dfrac23\\right)^2=60$ cm và $h_4=135\\left(\\dfrac23\\right)^3=40$ cm. Vậy $h_3+h_4=100$ cm."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Áp dụng các phép toán giới hạn của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Cho dãy số $(z_n)$ có giới hạn bằng $-4$ khi $n\\to+\\infty$. Tìm $\\displaystyle\\lim_{n\\to+\\infty}(2z_n^2+5z_n-3)$.",
+      "options": [
+        "$49$",
+        "$15$",
+        "$-55$",
+        "$9$"
+      ],
+      "answer": "D",
+      "solution": "Do $\\lim z_n=-4$ nên $\\lim z_n^2=(-4)^2=16$. Áp dụng các phép toán giới hạn, ta được $\\lim(2z_n^2+5z_n-3)=2\\cdot16+5\\cdot(-4)-3=9$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận biết hai mặt phẳng song song trong hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một thùng đựng dụng cụ thể thao có dạng hình hộp chữ nhật $ABCD.EFGH$, trong đó $AE,BF,CG,DH$ là các cạnh bên, $AB=9$ dm, $BC=6$ dm và $AE=5$ dm. Mặt phẳng nào song song với $(BCF)$?",
+      "options": [
+        "$(ABF)$",
+        "$(ADH)$",
+        "$(BDH)$",
+        "$(ADG)$"
+      ],
+      "answer": "B",
+      "solution": "Hai mặt $BCGF$ và $ADHE$ là hai mặt đối diện của hình hộp chữ nhật nên $(BCF)\\parallel(ADH)$. Các mặt phẳng $(ABF)$ và $(BDH)$ đều có điểm chung $B$ với $(BCF)$. Mặt phẳng $(ADG)$ có điểm chung $G$ với $(BCF)$. Do đó chỉ có phương án B đúng."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Xác định công bội từ hai số hạng liên tiếp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một cấp số nhân $(b_n)$ có $b_5=16$ và $b_6=-40$. Giá trị của công bội $q$ là",
+      "options": [
+        "$-\\dfrac25$",
+        "$-\\dfrac52$",
+        "$\\dfrac52$",
+        "$\\dfrac25$"
+      ],
+      "answer": "B",
+      "solution": "Theo định nghĩa, $b_6=b_5q$. Do $b_5=16\\ne0$, ta có $q=\\dfrac{b_6}{b_5}=\\dfrac{-40}{16}=-\\dfrac52$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Nhận biết tập nghiệm của phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Tập hợp tất cả các nghiệm thực của phương trình $\\cos x=-1$ là",
+      "options": [
+        "$S=\\{2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\{k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\{\\pi+2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\left\\{\\dfrac\\pi2+k\\pi\\mid k\\in\\mathbb Z\\right\\}$"
+      ],
+      "answer": "C",
+      "solution": "Hàm số $\\cos x$ xác định trên $\\mathbb R$. Điểm trên đường tròn lượng giác có hoành độ bằng $-1$ ứng với góc $\\pi$ và các góc sai khác góc này một bội nguyên của $2\\pi$. Vậy $x=\\pi+2k\\pi$ với $k\\in\\mathbb Z$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Tính giới hạn của phân thức có tử và mẫu cùng bậc",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Tìm giới hạn $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{9n^2-4n+2}{6n^2+n+3}$.",
+      "options": [
+        "$\\dfrac32$",
+        "$\\dfrac23$",
+        "$-4$",
+        "$0$"
+      ],
+      "answer": "A",
+      "solution": "Mẫu số dương với mọi $n\\ge1$. Chia tử số và mẫu số cho $n^2$, ta được $\\dfrac{9-4/n+2/n^2}{6+1/n+3/n^2}$. Khi $n\\to+\\infty$, tử số tiến tới $9$, mẫu số tiến tới $6\\ne0$. Vậy giới hạn bằng $\\dfrac96=\\dfrac32$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Vận dụng tính chất đường trung bình để nhận biết hai đường thẳng song song",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-lines-space",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $O$ là giao điểm của hai đường chéo đáy và $M$ là trung điểm của cạnh $SA$. Đường thẳng $OM$ song song với đường thẳng nào dưới đây?",
+      "options": [
+        "$SB$",
+        "$SC$",
+        "$SD$",
+        "$AC$"
+      ],
+      "answer": "B",
+      "solution": "Vì $ABCD$ là hình bình hành nên hai đường chéo cắt nhau tại trung điểm của mỗi đường. Do đó $O$ là trung điểm của $AC$. Trong tam giác $SAC$, đoạn $OM$ nối trung điểm của hai cạnh $AC$ và $AS$ nên $OM\\parallel SC$. Hai đường thẳng $SB$ và $SD$ đều cắt $SC$ tại $S$ nên không thể song song với $OM$. Đường thẳng $AC$ cắt $OM$ tại $O$ nên cũng không song song với $OM$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Áp dụng công thức tang của một hiệu",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-formulas",
+      "prompt": "Với góc $t$ thỏa mãn $\\tan t=-2$, biểu thức $H=\\tan\\left(t-\\dfrac\\pi4\\right)$ nhận giá trị nào?",
+      "options": [
+        "$-3$",
+        "$3$",
+        "$\\dfrac13$",
+        "$-\\dfrac13$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $\\tan\\dfrac\\pi4=1$ và $1+\\tan t\\tan\\dfrac\\pi4=1-2=-1\\ne0$. Do đó $H$ xác định. Theo công thức tang của một hiệu, $H=\\dfrac{-2-1}{1+(-2)\\cdot1}=3$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Xác định giao tuyến của hai mặt phẳng qua hai điểm chung",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Trong hình chóp $V.ABCD$ có đáy là hình vuông, lấy $M$ trên cạnh $AB$ sao cho $AM=2MB$. Hai đoạn thẳng $CM$ và $BD$ gặp nhau tại $J$. Đường thẳng nào là giao tuyến của $(VCM)$ và $(VBD)$?",
+      "options": [
+        "$VJ$",
+        "$VM$",
+        "$CJ$",
+        "$VD$"
+      ],
+      "answer": "A",
+      "solution": "Từ $J\\in CM$ và $J\\in BD$ suy ra $J$ thuộc cả hai mặt phẳng đã cho. Đỉnh $V$ cũng là điểm chung của chúng và $V\\ne J$. Hai mặt phẳng phân biệt vì các giao tuyến của chúng với mặt phẳng đáy là $CM$ và $BD$ phân biệt. Vậy $(VCM)\\cap(VBD)=VJ$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết tính chất của đường thẳng song song với mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Trong không gian, cho đường thẳng $a$ song song với mặt phẳng $(P)$. Có bao nhiêu đường thẳng nằm trong $(P)$ và song song với $a$?",
+      "options": [
+        "Không có đường thẳng nào.",
+        "Có đúng một đường thẳng.",
+        "Có đúng hai đường thẳng.",
+        "Có vô số đường thẳng."
+      ],
+      "answer": "D",
+      "solution": "Vì $a\\parallel(P)$ nên tồn tại một đường thẳng $b\\subset(P)$ sao cho $b\\parallel a$. Trong mặt phẳng $(P)$, có vô số đường thẳng song song với $b$. Mỗi đường thẳng đó đều phân biệt với $a$ vì $a$ không có điểm chung với $(P)$. Theo tính chất hai đường thẳng phân biệt cùng song song với một đường thẳng thứ ba, tất cả các đường thẳng đó đều song song với $a$. Vậy có vô số đường thẳng thỏa mãn yêu cầu, loại các phương án A, B và C."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tìm tham số trong giới hạn của phân thức",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Xác định $a\\in\\mathbb R\\setminus\\{0\\}$ để $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{5n^2+3n-1}{an^2+7}=4$.",
+      "options": [
+        "$a=\\dfrac45$",
+        "$a=-\\dfrac54$",
+        "$a=\\dfrac54$",
+        "$a=20$"
+      ],
+      "answer": "C",
+      "solution": "Với $a\\ne0$, mẫu số khác $0$ khi $n$ đủ lớn. Chia tử và mẫu cho $n^2$, ta được giới hạn $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{5+3/n-1/n^2}{a+7/n^2}=\\dfrac5a$. Do đó $\\dfrac5a=4$, suy ra $a=\\dfrac54$. Với giá trị này, mẫu số luôn dương và giới hạn bằng $4$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Xét quan hệ liên thuộc và song song trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình chóp $P.ABCD$ có đáy là hình thoi với hai đường chéo $AC=16$ cm và $BD=12$ cm cắt nhau tại $O$. Gọi $E,F,G,H$ lần lượt là trung điểm của $PC,PD,DA,CB$. Xác định tính đúng sai của từng phát biểu sau.",
+      "options": [
+        "Điểm $O$ thuộc cả hai mặt phẳng $(PAC)$ và $(PBD)$.",
+        "Đường thẳng $EF$ song song với $AD$.",
+        "Đường thẳng $OE$ nằm trong mặt phẳng $(PAB)$.",
+        "Các điểm $E,F,G,H$ cùng nằm trên một mặt phẳng song song với $(PAB)$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Do $O=AC\\cap BD$ nên $O\\in(PAC)$ và $O\\in(PBD)$. b) Sai. Trong tam giác $PCD$, ta có $EF\\parallel CD$. Hai đường thẳng $CD$ và $AD$ cắt nhau tại $D$ nên $EF$ không song song với $AD$. c) Sai. Điểm $O$ là trung điểm của $AC$ nên $OE\\parallel PA$ theo tính chất đường trung bình của tam giác $PCA$. Mặt khác, $(PAB)\\cap(ABCD)=AB$ và $O\\notin AB$, suy ra $O\\notin(PAB)$. Vì vậy $OE\\parallel(PAB)$. d) Đúng. Vì $G,H$ là trung điểm của hai cạnh đối $DA,CB$ của hình thoi nên $GH\\parallel CD\\parallel EF$. Hai đường thẳng $GH,EF$ phân biệt và song song nên xác định mặt phẳng $(EFGH)$. Trong tam giác $PDA$, ta có $FG\\parallel PA$. Hai đường thẳng $EF,FG$ cắt nhau và lần lượt song song với $AB,PA$ thuộc $(PAB)$. Vì $G\\notin(PAB)$ nên $(EFGH)\\parallel(PAB)$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Tính số hạng và xét tính đơn điệu của dãy số",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Thời gian nghỉ dự kiến sau lượt tập thứ $n$ của một vận động viên được mô hình hóa bởi $t_n=\\dfrac{5n+17}{n+2}$ phút, với $n\\in\\mathbb N^*$. Hãy xét tính đúng sai của các nhận định sau.",
+      "options": [
+        "Sau lượt tập đầu tiên, thời gian nghỉ là $7$ phút.",
+        "Sau lượt tập thứ năm, thời gian nghỉ là $6$ phút.",
+        "Dãy thời gian nghỉ $(t_n)$ giảm nghiêm ngặt.",
+        "Sau lượt tập thứ $68$, thời gian nghỉ là $5{,}1$ phút."
+      ],
+      "answer": "FTTT",
+      "solution": "Với mọi $n\\ge1$, ta có $n+2>0$ và $t_n>0$. a) Sai. Ta tính được $t_1=\\dfrac{5+17}{3}=\\dfrac{22}{3}\\ne7$ phút. b) Đúng. Ta có $t_5=\\dfrac{25+17}{7}=6$ phút. c) Đúng. Viết $t_n=5+\\dfrac7{n+2}$. Khi đó $t_{n+1}-t_n=-\\dfrac7{(n+2)(n+3)}\\lt0$ với mọi $n\\ge1$. Vậy dãy số giảm nghiêm ngặt. d) Đúng. Thay $n=68$, ta được $t_{68}=5+\\dfrac7{70}=5{,}1$ phút."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Trong một mô hình chuyển động của quả bóng bàn, khoảng cách theo phương ngang giữa hai lần chạm bàn liên tiếp đầu tiên là $1{,}8$ m. Mỗi khoảng cách tiếp theo bằng $\\dfrac58$ khoảng cách ngay trước đó. Giả sử quá trình tiếp diễn vô hạn trên một mặt phẳng đủ rộng và bóng luôn tiến theo cùng một hướng. Tính tổng các khoảng cách này theo mét, làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "4,8",
+      "solution": "Các khoảng cách lập thành cấp số nhân có số hạng đầu $u_1=1{,}8$ m và công bội $q=\\dfrac58$. Vì $|q|\\lt1$ nên tổng vô hạn là $S=\\dfrac{u_1}{1-q}=\\dfrac{1{,}8}{1-5/8}=4{,}8$ m. Kết quả đến hàng phần mười là $4{,}8$ m."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Ước lượng trung vị của mẫu số liệu ghép nhóm bằng nội suy",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Ban tổ chức một giải chạy ghi nhận thời gian hoàn thành cự li $5$ km của $90$ vận động viên. Các nhóm thời gian tính bằng phút là $[20;24)$, $[24;28)$, $[28;32)$ và $[32;36)$. Số vận động viên thuộc từng nhóm lần lượt là $14$, $23$, $30$ và $23$. Hãy ước lượng trung vị của mẫu số liệu ghép nhóm bằng phương pháp nội suy, theo đơn vị phút và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "29,1",
+      "solution": "Tổng số vận động viên là $n=14+23+30+23=90$. Tần số tích lũy lần lượt là $14$, $37$, $67$, $90$. Vì $37\\lt n/2=45\\le67$ nên nhóm chứa trung vị là $[28;32)$. Nhóm này có cận dưới $28$, độ rộng $4$, tần số $30$ và tần số tích lũy trước nhóm là $37$. Nội suy cho ta $M_e=28+\\dfrac{45-37}{30}\\cdot4=29{,}0666\\ldots$ phút. Làm tròn đến hàng phần mười, ta được $29{,}1$ phút."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Vận dụng tổng cấp số cộng trong bài toán thực tế",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một vận động viên bơi lội thực hiện kế hoạch tập luyện trong $14$ buổi. Ở buổi đầu, vận động viên bơi $20$ lượt, mỗi lượt dài $25$ m. Từ buổi thứ hai, số lượt bơi tăng thêm $2$ lượt sau mỗi buổi. Tính tổng quãng đường vận động viên bơi trong cả kế hoạch, theo đơn vị mét.",
+      "options": [],
+      "answer": "11550",
+      "solution": "Số lượt bơi qua các buổi lập thành cấp số cộng với $u_1=20$, $d=2$ và $n=14$. Buổi cuối có $u_{14}=20+13\\cdot2=46$ lượt. Tổng số lượt bơi là $S_{14}=\\dfrac{14(20+46)}2=462$. Mỗi lượt dài $25$ m nên tổng quãng đường là $462\\cdot25=11550$ m."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Xác định giao điểm của đường thẳng với mặt phẳng và tính tỉ số bằng định lí Thalès",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Một mô hình mái che sân tập có dạng hình chóp $S.KLMN$ với đáy là hình thang $KLMN$, trong đó $KL\\parallel MN$, $KL=21$ cm và $MN=9$ cm. Đường thẳng $LM$ cắt mặt phẳng $(SKN)$ tại $R$. Tính $\\dfrac{RN}{KN}$ dưới dạng số thập phân.",
+      "options": [],
+      "answer": "0,75",
+      "solution": "Do $LM$ nằm trong mặt phẳng đáy và $(SKN)\\cap(KLMN)=KN$ nên $R=LM\\cap KN$. Vì $KL\\parallel MN$ và $KL>MN$ nên $N$ nằm giữa $R$ và $K$, còn $M$ nằm giữa $R$ và $L$. Áp dụng định lí Thalès trong tam giác $RKL$, ta có $\\dfrac{RN}{RK}=\\dfrac{MN}{KL}=\\dfrac9{21}=\\dfrac37$. Suy ra $RK=\\dfrac73RN$ và $KN=RK-RN=\\dfrac43RN$. Vậy $\\dfrac{RN}{KN}=\\dfrac34=0{,}75$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Giải phương trình sin bằng sin và lọc nghiệm trên khoảng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Tìm nghiệm trên khoảng $(0;\\pi)$ của phương trình $\\sin\\left(2x-\\dfrac\\pi8\\right)=\\sin\\left(x+\\dfrac{3\\pi}8\\right)$.",
+      "options": [],
+      "answer": "$S=\\left\\{\\dfrac\\pi4,\\dfrac\\pi2,\\dfrac{11\\pi}{12}\\right\\}$.",
+      "solution": "Hai vế đều xác định với mọi $x\\in\\mathbb R$. Dùng công thức nghiệm của phương trình $\\sin u=\\sin v$, ta xét hai trường hợp với $k\\in\\mathbb Z$. Trường hợp 1, $2x-\\dfrac\\pi8=x+\\dfrac{3\\pi}8+2k\\pi$, suy ra $x=\\dfrac\\pi2+2k\\pi$. Điều kiện $0\\lt x\\lt\\pi$ cho $-\\dfrac14\\lt k\\lt\\dfrac14$, do đó $k=0$ và $x=\\dfrac\\pi2$. Trường hợp 2, $2x-\\dfrac\\pi8=\\pi-x-\\dfrac{3\\pi}8+2k\\pi$, suy ra $3x=\\dfrac{3\\pi}4+2k\\pi$, hay $x=\\dfrac\\pi4+\\dfrac{2k\\pi}3$. Điều kiện $0\\lt x\\lt\\pi$ tương đương $-\\dfrac38\\lt k\\lt\\dfrac98$. Với $k=0$ hoặc $k=1$, ta được $x=\\dfrac\\pi4$ hoặc $x=\\dfrac{11\\pi}{12}$. Vậy $S=\\left\\{\\dfrac\\pi4,\\dfrac\\pi2,\\dfrac{11\\pi}{12}\\right\\}$."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định giao tuyến và vận dụng tính chất trọng tâm tam giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thoi cạnh $10$ cm và đường chéo $AC=12$ cm. Gọi $M,N$ lần lượt là trung điểm của $AC,BC$. Trên cạnh $SA$ lấy điểm $E$ sao cho $SE=\\dfrac14SA$. Đường thẳng $BM$ cắt mặt phẳng $(SEN)$ tại $G$. a) Tìm giao tuyến của $(SEN)$ và $(ABCD)$. b) Tính tỉ số $\\dfrac{GM}{BM}$ và độ dài đoạn $BG$.",
+      "options": [],
+      "answer": "a) $(SEN)\\cap(ABCD)=AN$. b) $\\dfrac{GM}{BM}=\\dfrac13$, $BG=\\dfrac{16}{3}$ cm.",
+      "solution": "a) Do $E\\in SA$ và $SE=\\dfrac14SA$ nên $S,E$ là hai điểm phân biệt và đường thẳng $SE$ trùng với đường thẳng $SA$. Suy ra $A\\in(SEN)$. Điểm $N$ thuộc cạnh $BC$ nên cũng là điểm chung của $(SEN)$ và $(ABCD)$. Hai mặt phẳng phân biệt vì $S$ không thuộc mặt phẳng đáy. Vậy giao tuyến cần tìm là $AN$. b) Vì $BM\\subset(ABCD)$ nên $G=BM\\cap AN$. Trong tam giác $ABC$, hai đường thẳng $BM$ và $AN$ là hai đường trung tuyến, do đó $G$ là trọng tâm. Suy ra $\\dfrac{GM}{BM}=\\dfrac13$ và $BG=\\dfrac23BM$. Tam giác $ABC$ cân tại $B$ nên trung tuyến $BM$ vuông góc với $AC$. Ta có $AM=\\dfrac{AC}2=6$ cm. Áp dụng định lí Pythagore trong tam giác vuông $ABM$, ta được $BM=\\sqrt{10^2-6^2}=8$ cm. Vậy $BG=\\dfrac23\\cdot8=\\dfrac{16}{3}$ cm."
+    },
+    {
+      "code": "rnhruy",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính giới hạn của tổng bằng phương pháp phân tích và triệt tiêu",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Với mỗi số nguyên dương $n$, xét tổng $T_n=\\dfrac4{2\\cdot5}+\\dfrac4{3\\cdot6}+\\cdots+\\dfrac4{(n+1)(n+4)}$. Tìm $\\displaystyle\\lim_{n\\to+\\infty}T_n$.",
+      "options": [],
+      "answer": "$\\displaystyle\\lim_{n\\to+\\infty}T_n=\\dfrac{13}{9}$.",
+      "solution": "Với $k\\ge1$, các mẫu số đều dương và $\\dfrac4{(k+1)(k+4)}=\\dfrac43\\left(\\dfrac1{k+1}-\\dfrac1{k+4}\\right)$. Do đó $T_n=\\dfrac43\\left(\\displaystyle\\sum_{k=2}^{n+1}\\dfrac1k-\\displaystyle\\sum_{k=5}^{n+4}\\dfrac1k\\right)$. Với $n\\ge4$, triệt tiêu các số hạng chung của hai tổng, ta được $T_n=\\dfrac43\\left(\\dfrac{13}{12}-\\dfrac1{n+2}-\\dfrac1{n+3}-\\dfrac1{n+4}\\right)$ vì $\\dfrac12+\\dfrac13+\\dfrac14=\\dfrac{13}{12}$. Khi $n\\to+\\infty$, ba phân số cuối đều tiến tới $0$. Suy ra $\\displaystyle\\lim_{n\\to+\\infty}T_n=\\dfrac43\\cdot\\dfrac{13}{12}=\\dfrac{13}{9}$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Tính giới hạn bằng cách nhân với biểu thức liên hợp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Giá trị của $\\displaystyle\\lim_{n\\to+\\infty}\\left(\\sqrt{25n^2+40n}-5n\\right)$ là",
+      "options": [
+        "$8$",
+        "$20$",
+        "$4$",
+        "$+\\infty$"
+      ],
+      "answer": "C",
+      "solution": "Với $n\\ge1$, biểu thức dưới dấu căn dương. Nhân với biểu thức liên hợp, ta có $\\sqrt{25n^2+40n}-5n=\\dfrac{40n}{\\sqrt{25n^2+40n}+5n}=\\dfrac{40}{\\sqrt{25+40/n}+5}$. Khi $n\\to+\\infty$, ta có $40/n\\to0$. Do đó giới hạn cần tìm bằng $\\dfrac{40}{5+5}=4$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tính tổng hai số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một vườn ươm bố trí cây giống thành các hàng. Số cây ở các hàng liên tiếp lập thành cấp số nhân $(a_n)$ với $a_1=16$ và công bội $q=\\dfrac32$. Hai hàng thứ hai và thứ tư có tổng cộng bao nhiêu cây?",
+      "options": [
+        "$60$",
+        "$78$",
+        "$90$",
+        "$72$"
+      ],
+      "answer": "B",
+      "solution": "Số cây ở hàng thứ hai là $a_2=16\\cdot\\dfrac32=24$. Số cây ở hàng thứ tư là $a_4=16\\left(\\dfrac32\\right)^3=54$. Vậy hai hàng có tổng cộng $24+54=78$ cây."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Áp dụng các phép toán giới hạn của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Biết dãy số $(y_n)$ thỏa mãn $\\displaystyle\\lim_{n\\to+\\infty}y_n=3$. Tính $\\displaystyle\\lim_{n\\to+\\infty}(2y_n^2-5y_n+4)$.",
+      "options": [
+        "$37$",
+        "$11$",
+        "$3$",
+        "$7$"
+      ],
+      "answer": "D",
+      "solution": "Theo quy tắc giới hạn của tích, $\\lim y_n^2=(\\lim y_n)^2=9$. Áp dụng quy tắc giới hạn của tổng, ta được $\\lim(2y_n^2-5y_n+4)=2\\cdot9-5\\cdot3+4=7$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận biết hai mặt phẳng song song trong hình hộp bằng hai cặp đường thẳng song song",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M,N,P$ lần lượt là trung điểm của các cạnh $AB,AD,A'B'$. Mặt phẳng $(MNP)$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        "$(ABC)$",
+        "$(BDD')$",
+        "$(ACC')$",
+        "$(ABB')$"
+      ],
+      "answer": "B",
+      "solution": "Trong tam giác $ABD$, đoạn $MN$ là đường trung bình nên $MN\\parallel BD$. Trong hình bình hành $ABB'A'$, ta có $MP\\parallel BB'$. Hai đường thẳng $MN,MP$ cắt nhau tại $M$, còn $BD,BB'$ cắt nhau tại $B$. Mặt khác, $(BDD')$ cắt đáy theo $BD$ và $M\\notin BD$ nên $M\\notin(BDD')$. Suy ra $(MNP)\\parallel(BDD')$. Mặt phẳng $(MNP)$ có chung đường thẳng $MN$ với $(ABC)$ và chung đường thẳng $MP$ với $(ABB')$. Đường chéo $AC$ cắt $MN$ tại trung điểm của $MN$ nên $(ACC')$ cũng có điểm chung với $(MNP)$. Vậy chọn B."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Xác định công bội từ hai số hạng liên tiếp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Cấp số nhân $(r_n)$ có số hạng thứ hai bằng $18$ và số hạng thứ ba bằng $-12$. Hãy tìm công bội của dãy số.",
+      "options": [
+        "$q=-\\dfrac32$",
+        "$q=\\dfrac23$",
+        "$q=-\\dfrac23$",
+        "$q=\\dfrac32$"
+      ],
+      "answer": "C",
+      "solution": "Từ $r_3=r_2q$ và $r_2=18\\ne0$, suy ra $q=\\dfrac{r_3}{r_2}=\\dfrac{-12}{18}=-\\dfrac23$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Nhận biết tập nghiệm của phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Tìm tập nghiệm trên $\\mathbb R$ của phương trình $\\cos t=1$.",
+      "options": [
+        "$S=\\{k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\{\\pi+2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\left\\{\\dfrac\\pi2+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\{2k\\pi\\mid k\\in\\mathbb Z\\}$"
+      ],
+      "answer": "D",
+      "solution": "Hàm số côsin xác định trên $\\mathbb R$. Trên đường tròn lượng giác, điểm có hoành độ bằng $1$ ứng với góc $0$ và các góc sai khác $0$ một bội nguyên của $2\\pi$. Vậy $t=2k\\pi$ với $k\\in\\mathbb Z$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Tính giới hạn của phân thức có tử và mẫu cùng bậc",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Khi $n\\to+\\infty$, dãy số có số hạng tổng quát $v_n=\\dfrac{4n-7n^2}{2n^2+5}$ tiến tới giá trị nào?",
+      "options": [
+        "$-\\dfrac72$",
+        "$\\dfrac72$",
+        "$-\\dfrac27$",
+        "$2$"
+      ],
+      "answer": "A",
+      "solution": "Với mọi $n\\ge1$, ta có $2n^2+5>0$. Chia tử và mẫu cho $n^2$, được $v_n=\\dfrac{4/n-7}{2+5/n^2}$. Vì $4/n\\to0$ và $5/n^2\\to0$ nên $\\lim v_n=\\dfrac{0-7}{2+0}=-\\dfrac72$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Vận dụng tính chất đường trung bình để nhận biết hai đường thẳng song song trong tứ diện",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-lines-space",
+      "prompt": "Cho tứ diện $ABCD$. Gọi $M,N,P,Q$ lần lượt là trung điểm của các cạnh $AB,AC,CD,BD$. Đường thẳng nào dưới đây song song với $MN$?",
+      "options": [
+        "$MP$",
+        "$NQ$",
+        "$AD$",
+        "$PQ$"
+      ],
+      "answer": "D",
+      "solution": "Trong tam giác $ABC$, đoạn $MN$ là đường trung bình nên $MN\\parallel BC$. Trong tam giác $DBC$, đoạn $PQ$ là đường trung bình nên $PQ\\parallel BC$. Hai đường thẳng $MN,PQ$ phân biệt vì $P\\notin(ABC)$. Do đó $MN\\parallel PQ$. Hai đường thẳng $MP,NQ$ lần lượt cắt $MN$ tại $M,N$. Nếu $AD\\parallel MN$ thì $AD\\parallel BC$, trái với việc $AD,BC$ là hai cạnh đối chéo nhau của tứ diện. Vậy chọn D."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Áp dụng công thức tang của một hiệu khi biết tang của hai góc",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-formulas",
+      "prompt": "Cho hai góc $\\alpha,\\beta$ thỏa mãn $\\tan\\alpha=3$ và $\\tan\\beta=\\dfrac12$. Tính $K=\\tan(\\alpha-\\beta)$.",
+      "options": [
+        "$1$",
+        "$-5$",
+        "$\\dfrac75$",
+        "$-1$"
+      ],
+      "answer": "A",
+      "solution": "Hai giá trị $\\tan\\alpha$ và $\\tan\\beta$ đều xác định. Ta có $1+\\tan\\alpha\\tan\\beta=1+3\\cdot\\dfrac12=\\dfrac52\\ne0$, nên $\\tan(\\alpha-\\beta)$ xác định. Áp dụng công thức tang của một hiệu, ta được $K=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}=\\dfrac{3-\\frac12}{1+3\\cdot\\frac12}=\\dfrac{5/2}{5/2}=1$. Chỉ phương án A có giá trị bằng $1$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Xác định giao tuyến của hai mặt phẳng qua hai điểm chung",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp $R.EFGH$ có đáy là hình chữ nhật với $EF=8$ cm và $FG=5$ cm. Gọi $U,V$ lần lượt là trung điểm của $EF,GH$. Đường thẳng $UV$ cắt đường chéo $EG$ tại $J$. Hai mặt phẳng $(RUV)$ và $(REG)$ có giao tuyến là đường thẳng nào?",
+      "options": [
+        "$RJ$",
+        "$UV$",
+        "$RG$",
+        "$EJ$"
+      ],
+      "answer": "A",
+      "solution": "Từ $J\\in UV$ và $J\\in EG$ suy ra $J$ thuộc cả hai mặt phẳng. Đỉnh $R$ cũng là điểm chung của chúng và $R\\ne J$. Hai mặt phẳng có giao tuyến với đáy lần lượt là $UV$ và $EG$, đây là hai đường thẳng phân biệt. Vậy $(RUV)\\cap(REG)=RJ$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết quan hệ giữa đường thẳng song song với mặt phẳng và giao tuyến của hai mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Trong không gian, cho hai mặt phẳng phân biệt $(P)$ và $(Q)$ cắt nhau theo đường thẳng $d$. Đường thẳng $a$ nằm trong $(P)$ và song song với $(Q)$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$a$ và $d$ chéo nhau.",
+        "$a$ cắt $d$ tại đúng một điểm.",
+        "$a\\parallel d$.",
+        "$a$ trùng với $d$."
+      ],
+      "answer": "C",
+      "solution": "Vì $a\\parallel(Q)$ nên $a$ không có điểm chung với $(Q)$. Mà $d\\subset(Q)$ nên $a$ không có điểm chung với $d$. Do đó $a$ không cắt và cũng không trùng với $d$. Mặt khác, $a$ và $d$ cùng nằm trong $(P)$ nên chúng không chéo nhau. Hai đường thẳng đồng phẳng và không có điểm chung thì song song với nhau. Vậy $a\\parallel d$, chọn C."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tìm tham số trong giới hạn của phân thức",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Cho $b$ là số thực khác $0$. Tìm $b$ để $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{3n^2-4n+2}{bn^2+5}=-2$.",
+      "options": [
+        "$b=\\dfrac32$",
+        "$b=-\\dfrac23$",
+        "$b=-\\dfrac32$",
+        "$b=\\dfrac23$"
+      ],
+      "answer": "C",
+      "solution": "Với $b\\ne0$, mẫu số khác $0$ khi $n$ đủ lớn. Ta có $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{3-4/n+2/n^2}{b+5/n^2}=\\dfrac3b$. Từ $\\dfrac3b=-2$ suy ra $b=-\\dfrac32$. Giá trị này thỏa mãn điều kiện và cho giới hạn bằng $-2$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Xét quan hệ liên thuộc và song song trong hình chóp bằng định lí Thalès và tính chất hai mặt phẳng song song",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$. Trên các cạnh $SA,SB,SC$ lần lượt lấy các điểm $M,N,P$ sao cho $SM=\\dfrac13SA$, $SN=\\dfrac13SB$ và $SP=\\dfrac12SC$. Gọi $I$ là trung điểm của $MP$. Xét tính đúng sai của từng mệnh đề dưới đây.",
+      "options": [
+        "Điểm $I$ thuộc mặt phẳng $(SAC)$.",
+        "Hai đường thẳng $MP$ và $AC$ song song với nhau.",
+        "Đường thẳng $MN$ song song với mặt phẳng $(ABC)$.",
+        "Mặt phẳng $(MNP)$ song song với mặt phẳng $(ABC)$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Vì $M\\in SA$ và $P\\in SC$ nên $M,P\\in(SAC)$. Do đó $MP\\subset(SAC)$. Điểm $I$ thuộc $MP$ nên $I\\in(SAC)$. b) Sai. Trong tam giác $SAC$, ta có $\\dfrac{SM}{SA}=\\dfrac13\\ne\\dfrac12=\\dfrac{SP}{SC}$. Nếu $MP\\parallel AC$ thì theo định lí Thalès, hai tỉ số trên phải bằng nhau. Vậy $MP$ không song song với $AC$. c) Đúng. Trong tam giác $SAB$, do $\\dfrac{SM}{SA}=\\dfrac{SN}{SB}=\\dfrac13$ nên $MN\\parallel AB$ theo định lí Thalès đảo. Vì $AB\\subset(ABC)$ và $M\\notin(ABC)$ nên $MN\\parallel(ABC)$. d) Sai. Mặt phẳng $(SAC)$ cắt $(MNP)$ theo $MP$ và cắt $(ABC)$ theo $AC$. Nếu $(MNP)\\parallel(ABC)$ thì hai giao tuyến $MP$ và $AC$ phải song song với nhau. Điều này trái với kết quả ở ý b). Vậy $(MNP)$ không song song với $(ABC)$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Tính số hạng và xét tính đơn điệu của dãy số",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Trong một mô hình tưới nhỏ giọt, lượng nước tính bằng lít cấp cho một cây ở lần tưới thứ $n$ được xác định bởi $u_n=\\dfrac{3n+2}{n+4}$, với $n\\in\\mathbb N^*$. Hãy cho biết mỗi nhận định sau đúng hay sai.",
+      "options": [
+        "Ở lần tưới đầu tiên, cây nhận được $1$ lít nước.",
+        "Ở lần tưới thứ sáu, cây nhận được $2{,}2$ lít nước.",
+        "Lượng nước cấp cho cây giảm dần qua các lần tưới.",
+        "Ở lần tưới thứ $76$, lượng nước cấp cho cây là $\\dfrac{23}{8}$ lít."
+      ],
+      "answer": "TFFT",
+      "solution": "Với $n\\ge1$, mẫu số $n+4$ luôn dương. a) Đúng. Ta có $u_1=\\dfrac{3+2}{1+4}=1$ lít. b) Sai. Ta có $u_6=\\dfrac{18+2}{6+4}=2$ lít. c) Sai. Viết $u_n=3-\\dfrac{10}{n+4}$. Khi đó $u_{n+1}-u_n=\\dfrac{10}{(n+4)(n+5)}>0$ với mọi $n\\ge1$. Vậy lượng nước tăng dần. d) Đúng. Thay $n=76$, ta được $u_{76}=\\dfrac{230}{80}=\\dfrac{23}{8}$ lít."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Theo một mô hình phân giải phân hữu cơ, lượng chất dinh dưỡng được giải phóng trong tuần đầu là $8$ kg. Mỗi tuần tiếp theo, lượng chất dinh dưỡng được giải phóng bằng $\\dfrac25$ lượng của tuần trước. Nếu quá trình kéo dài vô hạn theo mô hình này thì tổng lượng chất dinh dưỡng được giải phóng là bao nhiêu kilôgam? Làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "13,3",
+      "solution": "Lượng chất dinh dưỡng được giải phóng mỗi tuần lập thành cấp số nhân có $u_1=8$ và $q=\\dfrac25$. Vì $|q|<1$ nên tổng vô hạn là $S=\\dfrac{8}{1-2/5}=\\dfrac{40}{3}=13{,}333\\ldots$ kg. Làm tròn đến hàng phần mười được $13{,}3$ kg."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Ước lượng trung vị của mẫu số liệu ghép nhóm bằng nội suy",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một hợp tác xã cân $100$ quả cà chua vừa thu hoạch. Các nhóm khối lượng tính bằng gam là $[100;120)$, $[120;140)$, $[140;160)$ và $[160;180)$. Số quả trong từng nhóm lần lượt là $16$, $26$, $35$ và $23$. Hãy ước lượng trung vị của mẫu số liệu ghép nhóm bằng phương pháp nội suy, theo đơn vị gam và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "144,6",
+      "solution": "Cỡ mẫu là $n=16+26+35+23=100$. Tần số tích lũy của các nhóm lần lượt bằng $16,42,77,100$. Vì $42<\\dfrac n2=50\\le77$ nên nhóm chứa trung vị là $[140;160)$. Nhóm này có cận dưới $140$, độ rộng $20$ và tần số $35$. Tần số tích lũy trước nhóm là $42$. Nội suy cho $M_e=140+\\dfrac{50-42}{35}\\cdot20=144{,}5714\\ldots$ gam. Kết quả làm tròn đến hàng phần mười là $144{,}6$ gam."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Vận dụng tổng cấp số cộng trong bài toán thực tế",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một trang trại trồng cây ăn quả trên $22$ luống được đánh số từ $1$ đến $22$. Luống đầu tiên trồng $18$ cây. Mỗi luống tiếp theo trồng nhiều hơn luống liền trước $3$ cây. Trang trại cần chuẩn bị tổng cộng bao nhiêu cây giống để trồng đủ các luống?",
+      "options": [],
+      "answer": "1089",
+      "solution": "Số cây trên các luống tạo thành cấp số cộng có $u_1=18$, $d=3$ và $n=22$. Luống cuối cùng có $u_{22}=18+21\\cdot3=81$ cây. Tổng số cây giống cần chuẩn bị là $S_{22}=\\dfrac{22(18+81)}2=1089$ cây."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Xác định giao điểm của đường thẳng với mặt phẳng và tính tỉ số bằng định lí Thalès",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Mô hình mái che của một vườn ươm là hình chóp $V.ABCD$ có đáy là hình thang với $AB\\parallel CD$, $AB=32$ cm và $CD=12$ cm. Đường thẳng $AD$ gặp mặt phẳng $(VBC)$ tại $J$. Hãy tính $\\dfrac{JC}{BC}$ dưới dạng số thập phân.",
+      "options": [],
+      "answer": "0,6",
+      "solution": "Hai mặt phẳng $(VBC)$ và $(ABCD)$ cắt nhau theo $BC$. Vì $AD$ nằm trong mặt phẳng đáy nên $J=AD\\cap BC$. Do $AB\\parallel CD$ và $AB>CD$, điểm $C$ nằm giữa $J$ và $B$, điểm $D$ nằm giữa $J$ và $A$. Áp dụng định lí Thalès trong tam giác $JAB$, ta được $\\dfrac{JC}{JB}=\\dfrac{CD}{AB}=\\dfrac{12}{32}=\\dfrac38$. Suy ra $\\dfrac{BC}{JB}=1-\\dfrac38=\\dfrac58$. Vậy $\\dfrac{JC}{BC}=\\dfrac35=0{,}6$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Giải phương trình sin bằng sin và lọc nghiệm trên khoảng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Xác định tất cả các nghiệm $x\\in(0;\\pi)$ của phương trình $\\sin\\left(2x-\\dfrac\\pi{12}\\right)=\\sin\\left(x+\\dfrac\\pi4\\right)$.",
+      "options": [],
+      "answer": "$S=\\left\\{\\dfrac{5\\pi}{18},\\dfrac\\pi3,\\dfrac{17\\pi}{18}\\right\\}$.",
+      "solution": "Phương trình xác định với mọi $x\\in\\mathbb R$. Dùng điều kiện $\\sin u=\\sin v\\Leftrightarrow u=v+2k\\pi$ hoặc $u=\\pi-v+2k\\pi$, với $k\\in\\mathbb Z$. Trường hợp thứ nhất, $2x-\\dfrac\\pi{12}=x+\\dfrac\\pi4+2k\\pi$, suy ra $x=\\dfrac\\pi3+2k\\pi$. Điều kiện $0<x<\\pi$ cho $-\\dfrac16<k<\\dfrac13$. Vì vậy $k=0$ và $x=\\dfrac\\pi3$. Trường hợp thứ hai, $2x-\\dfrac\\pi{12}=\\pi-x-\\dfrac\\pi4+2k\\pi$, suy ra $3x=\\dfrac{5\\pi}6+2k\\pi$. Khi đó $x=\\dfrac{5\\pi}{18}+\\dfrac{2k\\pi}3$. Điều kiện $0<x<\\pi$ tương đương $-\\dfrac5{12}<k<\\dfrac{13}{12}$ nên $k\\in\\{0,1\\}$. Hai nghiệm tương ứng là $\\dfrac{5\\pi}{18}$ và $\\dfrac{17\\pi}{18}$. Vậy $S=\\left\\{\\dfrac{5\\pi}{18},\\dfrac\\pi3,\\dfrac{17\\pi}{18}\\right\\}$."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định giao tuyến và vận dụng tính chất trọng tâm tam giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp $T.ABCD$ có đáy là hình chữ nhật với $AB=16$ cm và $BC=6$ cm. Gọi $E,F$ lần lượt là trung điểm của $AB,BC$. Trên cạnh $TA$ lấy điểm $K$ sao cho $TK=\\dfrac25TA$. Đường thẳng $CE$ cắt mặt phẳng $(TFK)$ tại $G$. a) Xác định giao tuyến của $(TFK)$ với mặt phẳng đáy. b) Tính tỉ số $\\dfrac{GE}{GC}$ và độ dài đoạn $CG$.",
+      "options": [],
+      "answer": "a) $(TFK)\\cap(ABCD)=AF$. b) $\\dfrac{GE}{GC}=\\dfrac12$ và $CG=\\dfrac{20}{3}$ cm.",
+      "solution": "a) Vì $K\\in TA$ và $0<TK<TA$ nên $T,K$ là hai điểm phân biệt của đường thẳng $TA$. Do đó $TA\\subset(TFK)$, suy ra $A\\in(TFK)$. Điểm $F$ thuộc $BC$ nên $F$ cũng nằm trong mặt phẳng đáy. Hai mặt phẳng có hai điểm chung phân biệt $A,F$ và không trùng nhau vì $T\\notin(ABCD)$. Vậy $(TFK)\\cap(ABCD)=AF$. b) Vì $CE\\subset(ABCD)$ nên $G=CE\\cap AF$. Trong tam giác $ABC$, các đoạn $CE,AF$ là hai đường trung tuyến nên $G$ là trọng tâm. Suy ra $CG=2GE$ và $\\dfrac{GE}{GC}=\\dfrac12$. Ta có $BE=\\dfrac{AB}2=8$ cm. Tam giác $CBE$ vuông tại $B$ nên $CE=\\sqrt{CB^2+BE^2}=\\sqrt{6^2+8^2}=10$ cm. Theo tính chất trọng tâm, $CG=\\dfrac23CE=\\dfrac{20}{3}$ cm."
+    },
+    {
+      "code": "rl7hw5",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính giới hạn của tổng bằng phương pháp phân tích và triệt tiêu",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Với $n\\in\\mathbb N^*$, đặt $A_n=\\dfrac5{3\\cdot5}+\\dfrac5{4\\cdot6}+\\cdots+\\dfrac5{(n+2)(n+4)}$. Tính giới hạn $L=\\displaystyle\\lim_{n\\to+\\infty}A_n$.",
+      "options": [],
+      "answer": "$L=\\dfrac{35}{24}$.",
+      "solution": "Với mọi số nguyên $k\\ge1$, ta có $\\dfrac5{(k+2)(k+4)}=\\dfrac52\\left(\\dfrac1{k+2}-\\dfrac1{k+4}\\right)$. Các mẫu số đều dương. Do đó $A_n=\\dfrac52\\left(\\displaystyle\\sum_{k=1}^n\\dfrac1{k+2}-\\displaystyle\\sum_{k=1}^n\\dfrac1{k+4}\\right)$. Với $n\\ge3$, sau khi triệt tiêu các số hạng chung từ $\\dfrac15$ đến $\\dfrac1{n+2}$, ta được $A_n=\\dfrac52\\left(\\dfrac13+\\dfrac14-\\dfrac1{n+3}-\\dfrac1{n+4}\\right)$. Khi $n\\to+\\infty$, hai phân số cuối cùng đều tiến tới $0$. Vậy $L=\\dfrac52\\left(\\dfrac13+\\dfrac14\\right)=\\dfrac52\\cdot\\dfrac7{12}=\\dfrac{35}{24}$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Tính giới hạn bằng cách nhân với biểu thức liên hợp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Tìm giới hạn của dãy số $a_n=\\sqrt{36n^2-60n+25+11n}-6n$ khi $n\\to+\\infty$.",
+      "options": [
+        "$-\\dfrac{49}{6}$",
+        "$\\dfrac{49}{12}$",
+        "$-\\dfrac{49}{12}$",
+        "$0$"
+      ],
+      "answer": "C",
+      "solution": "Với $n\\ge1$, biểu thức dưới dấu căn bằng $(6n-5)^2+11n>0$. Nhân và chia cho biểu thức liên hợp, ta được $a_n=\\dfrac{-49n+25}{\\sqrt{36n^2-49n+25}+6n}$. Chia cả tử và mẫu cho $n$, ta có $a_n=\\dfrac{-49+25/n}{\\sqrt{36-49/n+25/n^2}+6}$. Khi $n\\to+\\infty$, tử số tiến tới $-49$ và mẫu số tiến tới $12$. Vậy giới hạn bằng $-\\dfrac{49}{12}$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tính tổng hai số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Trong một mô hình thử phanh, quãng đường xe đi được ở các khoảng thời gian liên tiếp có độ dài bằng nhau lập thành cấp số nhân $(s_n)$ với $s_1=64$ m và công bội $q=\\dfrac34$. Xe đi được tổng cộng bao nhiêu mét trong khoảng thời gian thứ ba và thứ tư?",
+      "options": [
+        "$63$",
+        "$84$",
+        "$48$",
+        "$72$"
+      ],
+      "answer": "A",
+      "solution": "Quãng đường trong khoảng thời gian thứ ba là $s_3=64\\left(\\dfrac34\\right)^2=36$ m. Quãng đường trong khoảng thời gian thứ tư là $s_4=36\\cdot\\dfrac34=27$ m. Tổng quãng đường cần tìm là $36+27=63$ m."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Áp dụng các phép toán giới hạn của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Dãy số $(p_n)$ có $\\displaystyle\\lim_{n\\to+\\infty}p_n=-5$. Giá trị của $\\displaystyle\\lim_{n\\to+\\infty}(3p_n^2+4p_n-6)$ là",
+      "options": [
+        "$89$",
+        "$61$",
+        "$-101$",
+        "$49$"
+      ],
+      "answer": "D",
+      "solution": "Theo quy tắc tính giới hạn của lũy thừa, tổng và tích, giới hạn cần tìm bằng $3(-5)^2+4(-5)-6=75-20-6=49$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận biết hai mặt phẳng song song trong hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M,N,P$ lần lượt là trung điểm của ba cạnh $AB,AD,AA'$. Mặt phẳng $(MNP)$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        "$(ABC)$",
+        "$(ACC')$",
+        "$(BDA')$",
+        "$(ABB')$"
+      ],
+      "answer": "C",
+      "solution": "Trong tam giác $ABD$, đoạn $MN$ là đường trung bình nên $MN\\parallel BD$. Trong tam giác $ABA'$, đoạn $MP$ là đường trung bình nên $MP\\parallel BA'$. Hai đường thẳng cắt nhau $MN,MP$ lần lượt song song với hai đường thẳng cắt nhau $BD,BA'$ thuộc mặt phẳng $(BDA')$. Mặt khác, $(BDA')$ cắt mặt phẳng $(ABC)$ theo đường thẳng $BD$ và $M\\notin BD$ nên $M\\notin(BDA')$. Do đó $(MNP)\\parallel(BDA')$. Các mặt phẳng $(ABC)$, $(ACC')$, $(ABB')$ lần lượt có điểm chung $M,P,M$ với $(MNP)$ nên đều không song song với $(MNP)$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Xác định công bội từ hai số hạng liên tiếp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Trong cấp số nhân $(c_n)$, hai số hạng liên tiếp là $c_6=-21$ và $c_7=7$. Công bội của dãy số bằng bao nhiêu?",
+      "options": [
+        "$3$",
+        "$-\\dfrac13$",
+        "$-3$",
+        "$\\dfrac13$"
+      ],
+      "answer": "B",
+      "solution": "Vì $c_6\\ne0$ và $c_7=c_6q$ nên $q=\\dfrac{c_7}{c_6}=\\dfrac7{-21}=-\\dfrac13$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Nhận biết tập nghiệm của phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Phương trình $\\sin u=1$ có tập nghiệm thực nào sau đây?",
+      "options": [
+        "$S=\\left\\{\\dfrac\\pi2+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\{2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$S=\\left\\{-\\dfrac\\pi2+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\left\\{\\dfrac\\pi2+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$"
+      ],
+      "answer": "D",
+      "solution": "Trên đường tròn lượng giác, điểm có tung độ bằng $1$ ứng với góc $\\dfrac\\pi2$ và các góc sai khác góc đó một bội nguyên của $2\\pi$. Vì vậy $u=\\dfrac\\pi2+2k\\pi$, với $k\\in\\mathbb Z$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Tính giới hạn của phân thức có tử và mẫu cùng bậc",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Xác định $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{8n^3+3n^2-2}{5n-12n^3}$.",
+      "options": [
+        "$-\\dfrac23$",
+        "$-\\dfrac32$",
+        "$\\dfrac23$",
+        "$0$"
+      ],
+      "answer": "A",
+      "solution": "Với $n\\ge1$, ta có $5n-12n^3=n(5-12n^2)<0$. Chia tử số và mẫu số cho $n^3$, ta được $\\dfrac{8+3/n-2/n^3}{5/n^2-12}$. Khi $n\\to+\\infty$, phân thức tiến tới $\\dfrac8{-12}=-\\dfrac23$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Vận dụng tính chất đường trung bình để nhận biết hai đường thẳng song song",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-lines-space",
+      "prompt": "Cho tứ diện $ABCD$. Gọi $M,N,P$ lần lượt là trung điểm của $AB,AC,AD$. Cặp đường thẳng nào sau đây song song với nhau?",
+      "options": [
+        "$MN$ và $CD$",
+        "$MP$ và $BD$",
+        "$NP$ và $BC$",
+        "$MP$ và $AC$"
+      ],
+      "answer": "B",
+      "solution": "Trong tam giác $ABD$, hai điểm $M,P$ lần lượt là trung điểm của $AB,AD$ nên $MP$ là đường trung bình. Do đó $MP\\parallel BD$. Tương tự, trong các tam giác $ABC$ và $ACD$, ta có $MN\\parallel BC$ và $NP\\parallel CD$. Vì $BC$ và $CD$ cắt nhau tại $C$ nên $MN$ không song song với $CD$ và $NP$ không song song với $BC$. Hai đường thẳng $AC$ và $BD$ chéo nhau nên $MP$ không song song với $AC$. Vậy chọn B."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Áp dụng công thức tang của một hiệu",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-formulas",
+      "prompt": "Góc $\\theta$ thỏa mãn $\\tan\\theta=-4$. Tính $P=\\tan\\left(\\theta-\\dfrac{3\\pi}{4}\\right)$.",
+      "options": [
+        "$-\\dfrac53$",
+        "$\\dfrac35$",
+        "$-\\dfrac35$",
+        "$\\dfrac53$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $\\tan\\dfrac{3\\pi}{4}=-1$ và $1+(-4)(-1)=5\\ne0$, nên tang của hiệu đã cho xác định. Áp dụng công thức, ta được $P=\\dfrac{-4-(-1)}{1+(-4)(-1)}=-\\dfrac35$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Xác định giao tuyến của hai mặt phẳng qua hai điểm chung",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp $W.MNPQ$ có đáy là hình bình hành. Điểm $A$ thuộc cạnh $MN$ và thỏa mãn $MA=3AN$. Gọi $B$ là trung điểm của $PQ$, $I$ là giao điểm của $AB$ với đường chéo $NQ$. Giao tuyến của $(WAB)$ và $(WNQ)$ là đường thẳng nào?",
+      "options": [
+        "$WI$",
+        "$AB$",
+        "$WN$",
+        "$NQ$"
+      ],
+      "answer": "A",
+      "solution": "Từ $I\\in AB$ và $I\\in NQ$ suy ra $I$ thuộc cả hai mặt phẳng đã cho. Hai mặt phẳng còn có điểm chung $W$ nằm ngoài đáy nên $W\\ne I$. Vì $AB$ và $NQ$ là hai giao tuyến khác nhau của chúng với mặt phẳng đáy nên hai mặt phẳng phân biệt. Vậy giao tuyến cần tìm là $WI$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết vị trí tương đối của hai đường thẳng khi một đường thẳng song song với mặt phẳng chứa đường thẳng kia",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Trong không gian, cho đường thẳng $a$ song song với mặt phẳng $(P)$. Đường thẳng $b$ nằm trong $(P)$ và không song song với $a$. Hai đường thẳng $a$ và $b$ có vị trí tương đối nào sau đây?",
+      "options": [
+        "Cắt nhau.",
+        "Chéo nhau.",
+        "Trùng nhau.",
+        "Song song với nhau."
+      ],
+      "answer": "B",
+      "solution": "Vì $a\\parallel(P)$ nên $a$ không có điểm chung với $(P)$. Mà $b\\subset(P)$ nên $a$ và $b$ không có điểm chung. Do đó chúng không thể cắt nhau hoặc trùng nhau, loại A và C. Theo giả thiết, $a$ và $b$ không song song với nhau, loại D. Nếu $a$ và $b$ đồng phẳng thì hai đường thẳng này phải song song vì chúng không có điểm chung, trái với giả thiết. Vậy $a$ và $b$ không đồng phẳng, tức là chúng chéo nhau. Chọn B."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tìm tham số trong giới hạn của phân thức",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Với giá trị thực nào của $h\\ne0$ thì $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{7n^2-2n+3}{hn^2-4}=-5$?",
+      "options": [
+        "$h=\\dfrac57$",
+        "$h=-\\dfrac57$",
+        "$h=\\dfrac75$",
+        "$h=-\\dfrac75$"
+      ],
+      "answer": "D",
+      "solution": "Do $h\\ne0$, mẫu số khác $0$ với mọi $n$ đủ lớn. Chia cả tử và mẫu cho $n^2$, ta được giới hạn $\\dfrac7h$. Điều kiện đề bài trở thành $\\dfrac7h=-5$, suy ra $h=-\\dfrac75$. Với giá trị này, $hn^2-4<0$ với mọi $n\\ge1$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Xét quan hệ liên thuộc và song song trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Mô hình mái che một bãi đỗ xe là hình chóp $T.KLMN$ có đáy là hình bình hành với $KL=10$ m, $KN=6$ m và $\\widehat{LKN}=60^\\circ$. Hai đường chéo $KM,LN$ cắt nhau tại $J$. Gọi $A,B,C,D$ lần lượt là trung điểm của $TK,TL,LM,KN$. Xét tính đúng sai của các phát biểu sau.",
+      "options": [
+        "Điểm $J$ thuộc cả hai mặt phẳng $(TKM)$ và $(TLN)$.",
+        "Hai đường thẳng $AB$ và $MN$ cắt nhau.",
+        "Đường thẳng $JA$ song song với mặt phẳng $(TMN)$.",
+        "Bốn điểm $A,B,C,D$ cùng nằm trong một mặt phẳng song song với $(TMN)$."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Vì $J\\in KM$ và $J\\in LN$ nên $J\\in(TKM)$ và $J\\in(TLN)$. b) Sai. Trong tam giác $TKL$, ta có $AB\\parallel KL$. Mà $KL\\parallel MN$ và $AB$ nằm ngoài mặt phẳng đáy nên $AB\\parallel MN$. c) Đúng. Điểm $J$ là trung điểm của $KM$. Trong tam giác $TKM$, ta có $JA\\parallel TM$. Do $(TMN)$ cắt đáy theo $MN$ và $J\\notin MN$ nên $J\\notin(TMN)$. Suy ra $JA\\parallel(TMN)$. d) Đúng. Trong hình bình hành $KLMN$, đoạn nối hai trung điểm $C,D$ của $LM,KN$ song song với $KL$. Vì thế $AB\\parallel CD$ và hai đường thẳng phân biệt này xác định mặt phẳng $(ABCD)$. Trong tam giác $TKN$, ta có $AD\\parallel TN$. Hai đường thẳng cắt nhau $AB,AD$ lần lượt song song với $MN,TN$ thuộc $(TMN)$. Do $D\\notin(TMN)$ nên $(ABCD)\\parallel(TMN)$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Tính số hạng và xét tính đơn điệu của dãy số",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Trong một mô hình điều phối xe buýt, thời gian chờ trung bình dự kiến ở ngày thứ $n$ là $t_n=\\dfrac{6n+34}{n+4}$ phút, với $n\\in\\mathbb N^*$. Hãy xác định tính đúng sai của từng nhận định.",
+      "options": [
+        "Ngày đầu tiên, thời gian chờ trung bình dự kiến là $8$ phút.",
+        "Giá trị của $t_6$ bằng $\\dfrac{36}{5}$ phút.",
+        "Dãy số $(t_n)$ giảm.",
+        "Ở ngày thứ $46$, thời gian chờ trung bình dự kiến là $6{,}2$ phút."
+      ],
+      "answer": "TFTT",
+      "solution": "Với mọi $n\\ge1$, mẫu số $n+4>0$. a) Đúng. Ta có $t_1=\\dfrac{6+34}{1+4}=8$ phút. b) Sai. Ta có $t_6=\\dfrac{36+34}{6+4}=7$ phút, khác $\\dfrac{36}{5}$ phút. c) Đúng. Viết $t_n=6+\\dfrac{10}{n+4}$. Khi đó $t_{n+1}-t_n=-\\dfrac{10}{(n+4)(n+5)}<0$ với mọi $n\\ge1$. Vậy dãy số giảm. d) Đúng. Thay $n=46$, ta được $t_{46}=6+\\dfrac{10}{50}=6{,}2$ phút."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Trong một mô phỏng giảm tốc, xe tự hành đi được $12$ m ở giây đầu tiên. Quãng đường xe đi được trong mỗi giây tiếp theo bằng $\\dfrac37$ quãng đường đi được trong giây ngay trước đó. Theo mô hình này, tính tổng quãng đường xe đi được trong vô hạn giây, theo đơn vị mét và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "21,0",
+      "solution": "Quãng đường xe đi được trong từng giây tạo thành cấp số nhân có $u_1=12$ và $q=\\dfrac37$. Vì $|q|<1$, tổng quãng đường là $S=\\dfrac{12}{1-3/7}=\\dfrac{12\\cdot7}{4}=21$ m. Viết kết quả đến hàng phần mười, ta được $21{,}0$ m."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Ước lượng trung vị của mẫu số liệu ghép nhóm bằng nội suy",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một trạm thu phí ghi nhận thời gian xử lí giao dịch của $84$ xe. Các nhóm thời gian tính bằng giây là $[5;8)$, $[8;11)$, $[11;14)$ và $[14;17)$. Số xe tương ứng với từng nhóm là $13$, $21$, $27$ và $23$. Hãy ước lượng trung vị của mẫu số liệu ghép nhóm bằng phương pháp nội suy, theo đơn vị giây và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "11,9",
+      "solution": "Tổng số xe là $13+21+27+23=84$. Các tần số tích lũy lần lượt là $13$, $34$, $61$, $84$. Vì $34<\\dfrac{84}{2}=42\\le61$ nên nhóm chứa trung vị là $[11;14)$. Nhóm này có cận dưới $11$, độ rộng $3$, tần số $27$ và tần số tích lũy trước nhóm là $34$. Nội suy cho $M_e=11+\\dfrac{42-34}{27}\\cdot3=11+\\dfrac89\\approx11{,}8889$ giây. Làm tròn đến hàng phần mười, ta được $11{,}9$ giây."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Vận dụng tổng cấp số cộng trong bài toán thực tế",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một đơn vị thi công lắp cọc tiêu dọc tuyến đường mới trong $20$ ngày. Ngày đầu, đơn vị lắp được $32$ cọc. Theo kế hoạch, mỗi ngày tiếp theo số cọc được lắp tăng thêm $5$ cọc so với ngày trước. Nếu thực hiện đúng kế hoạch, đơn vị lắp được tất cả bao nhiêu cọc tiêu?",
+      "options": [],
+      "answer": "1590",
+      "solution": "Số cọc tiêu được lắp mỗi ngày tạo thành cấp số cộng có số hạng đầu $u_1=32$ và công sai $d=5$. Ngày thứ $20$, số cọc được lắp là $u_{20}=32+19\\cdot5=127$. Tổng số cọc tiêu trong $20$ ngày là $S_{20}=\\dfrac{20(32+127)}2=1590$ cọc."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Xác định giao điểm của đường thẳng với mặt phẳng và tính tỉ số bằng định lí Thalès",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Khung mái của một nhà chờ tàu được mô hình hóa bằng hình chóp $P.EFGH$ có đáy là hình thang với $EF\\parallel GH$, $EF=28$ m và $GH=8$ m. Gọi $X$ là giao điểm của đường thẳng $EH$ với mặt phẳng $(PFG)$. Tính $\\dfrac{XG}{FG}$ dưới dạng số thập phân.",
+      "options": [],
+      "answer": "0,4",
+      "solution": "Do $(PFG)\\cap(EFGH)=FG$ và $EH\\subset(EFGH)$ nên $X=EH\\cap FG$. Vì $EF>GH$ nên hai cạnh bên kéo dài gặp nhau về phía đáy nhỏ $GH$, do đó $G$ nằm giữa $X$ và $F$. Trong tam giác $XEF$, từ $GH\\parallel EF$ suy ra $\\dfrac{XG}{XF}=\\dfrac{GH}{EF}=\\dfrac{8}{28}=\\dfrac27$. Vì $FG=XF-XG$ nên $\\dfrac{XG}{FG}=\\dfrac{2}{7-2}=\\dfrac25=0{,}4$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Giải phương trình sin bằng sin và lọc nghiệm trên khoảng",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Tìm tập nghiệm của phương trình $\\sin\\left(2x-\\dfrac\\pi5\\right)=\\sin\\left(x+\\dfrac{2\\pi}5\\right)$ trên khoảng $(0;\\pi)$.",
+      "options": [],
+      "answer": "$S=\\left\\{\\dfrac{4\\pi}{15},\\dfrac{3\\pi}{5},\\dfrac{14\\pi}{15}\\right\\}$.",
+      "solution": "Hai vế xác định với mọi $x\\in\\mathbb R$. Với $k\\in\\mathbb Z$, xét hai trường hợp của phương trình sin bằng sin. Trường hợp 1, $2x-\\dfrac\\pi5=x+\\dfrac{2\\pi}5+2k\\pi$, suy ra $x=\\dfrac{3\\pi}5+2k\\pi$. Từ $0<x<\\pi$, ta có $-\\dfrac3{10}<k<\\dfrac15$, nên $k=0$. Khi đó $x=\\dfrac{3\\pi}5$. Trường hợp 2, $2x-\\dfrac\\pi5=\\pi-x-\\dfrac{2\\pi}5+2k\\pi$, suy ra $3x=\\dfrac{4\\pi}5+2k\\pi$. Do đó $x=\\dfrac{4\\pi}{15}+\\dfrac{2k\\pi}3$. Điều kiện $0<x<\\pi$ tương đương $-\\dfrac25<k<\\dfrac{11}{10}$, nên $k=0$ hoặc $k=1$. Hai nghiệm tương ứng là $\\dfrac{4\\pi}{15}$ và $\\dfrac{14\\pi}{15}$. Vậy $S=\\left\\{\\dfrac{4\\pi}{15},\\dfrac{3\\pi}5,\\dfrac{14\\pi}{15}\\right\\}$."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định giao tuyến và vận dụng tính chất trọng tâm tam giác",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Một mô hình mái nhà ga có dạng hình chóp $V.EFGH$ với đáy là hình chữ nhật, $EF=18$ cm và $FG=12$ cm. Gọi $M,N$ lần lượt là trung điểm của $FG,GH$. Điểm $K$ thuộc cạnh $VF$ và thỏa mãn $VK=4KF$. Đường thẳng $HM$ cắt mặt phẳng $(VNK)$ tại $R$. a) Tìm giao tuyến của $(VNK)$ với mặt phẳng $(EFGH)$. b) Tính tỉ số $\\dfrac{HR}{RM}$ và độ dài đoạn $RM$.",
+      "options": [],
+      "answer": "a) $(VNK)\\cap(EFGH)=FN$. b) $\\dfrac{HR}{RM}=2$ và $RM=2\\sqrt{10}$ cm.",
+      "solution": "a) Vì $V,K,F$ thẳng hàng và $V\\ne K$ nên $VF\\subset(VNK)$, suy ra $F\\in(VNK)$. Điểm $N$ thuộc $GH$ nên cũng thuộc mặt phẳng đáy. Hai mặt phẳng đã cho phân biệt vì $V$ nằm ngoài đáy và có hai điểm chung phân biệt $F,N$. Vậy giao tuyến là $FN$. b) Do $HM$ nằm trong mặt phẳng đáy nên $R=HM\\cap FN$. Trong tam giác $HFG$, các đoạn $HM,FN$ là hai đường trung tuyến vì $M,N$ lần lượt là trung điểm của $FG,GH$. Vì vậy $R$ là trọng tâm, suy ra $HR=2RM$ và $RM=\\dfrac13HM$. Ta có $HG=18$ cm, $GM=\\dfrac{12}2=6$ cm và $HG\\perp GM$. Theo định lí Pythagore, $HM=\\sqrt{18^2+6^2}=6\\sqrt{10}$ cm. Vậy $\\dfrac{HR}{RM}=2$ và $RM=2\\sqrt{10}$ cm."
+    },
+    {
+      "code": "rgb5jg",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính giới hạn của tổng bằng phương pháp phân tích và triệt tiêu",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Với $n$ là số nguyên dương, cho $B_n=\\dfrac6{2\\cdot6}+\\dfrac6{3\\cdot7}+\\cdots+\\dfrac6{(n+1)(n+5)}$. Tính $\\displaystyle\\lim_{n\\to+\\infty}B_n$.",
+      "options": [],
+      "answer": "$\\displaystyle\\lim_{n\\to+\\infty}B_n=\\dfrac{77}{40}$.",
+      "solution": "Với mọi số nguyên $k\\ge2$, ta có $\\dfrac6{k(k+4)}=\\dfrac32\\left(\\dfrac1k-\\dfrac1{k+4}\\right)$. Suy ra $B_n=\\dfrac32\\left(\\displaystyle\\sum_{k=2}^{n+1}\\dfrac1k-\\displaystyle\\sum_{k=6}^{n+5}\\dfrac1k\\right)$. Với $n\\ge5$, triệt tiêu các số hạng chung của hai tổng, ta được $B_n=\\dfrac32\\left(\\dfrac12+\\dfrac13+\\dfrac14+\\dfrac15-R_n\\right)$, trong đó $R_n=\\dfrac1{n+2}+\\dfrac1{n+3}+\\dfrac1{n+4}+\\dfrac1{n+5}$. Khi $n\\to+\\infty$, ta có $R_n\\to0$. Vậy $\\displaystyle\\lim_{n\\to+\\infty}B_n=\\dfrac32\\cdot\\dfrac{77}{60}=\\dfrac{77}{40}$."
+    }
+  ]
+}
