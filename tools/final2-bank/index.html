@@ -59,7 +59,7 @@ async function show(){
    links[0].textContent='Tệp nguồn';
    links[0].href=q.sourceURL+'#page='+q.pg;
    links[1].remove();
-   card.querySelector('span').textContent+=' · '+q.school;
+   card.querySelector('span').textContent+=' · Biên soạn từ đề của '+q.school;
    const add=(target,lang,content)=>{
     const box=document.createElement('div');box.className='pair';box.dataset.lang=lang;box.lang=lang;
     const tag=document.createElement('span');tag.className='tag';tag.textContent=lang==='vi'?'TIẾNG VIỆT':'ENGLISH';
@@ -69,8 +69,8 @@ async function show(){
    const detail=document.createElement('details'),summary=document.createElement('summary');
    summary.textContent='Đáp án và lời giải · Answer and solution';detail.append(summary);
    const answer=q.bi.answer;
-   add(detail,'vi',answer.replaceAll('T ','Đ ').replaceAll('F ','S ').replace(/ T$/,' Đ').replace(/ F$/,' S')+'\n'+q.bi.solution_vi);
-   add(detail,'en',answer+'\n'+q.bi.solution_en);
+   add(detail,'vi',answer.split(' / ')[0].replace(/(\d)\.(\d)/g,'$1,$2').replaceAll('T ','Đ ').replaceAll('F ','S ').replace(/ T$/,' Đ').replace(/ F$/,' S')+'\n'+q.bi.solution_vi);
+   add(detail,'en',answer.split(' / ').at(-1)+'\n'+q.bi.solution_en);
    card.append(detail);continue;
  }
  tasks.push(imageFile(name).then(arr=>{img.src='data:image/webp;base64,'+arr[q.j];return img.decode()}).then(()=>{img.style.width=Math.min(img.naturalWidth,850)+'px'}).catch(()=>{img.alt='Không tải được câu hỏi. Mở đề gốc để xem.';return false}))
@@ -81,5 +81,5 @@ for(let id of ['grade','pack','paper','kind','search'])el(id).oninput=()=>{if(id
 el('picked').onclick=()=>{picked=!picked;page=0;show()};el('clear').onclick=()=>{selection.clear();picked=false;page=0;show()};
 el('print').onclick=async()=>{picked=true;page=0;if(await show())window.print();else el('count').textContent='Chưa tải đủ ảnh để in. Vui lòng thử lại.'};
 for(let id of ['back','next'])el(id).onclick=()=>{page+=id==='back'?-1:1;show();scrollTo(0,0)};
-fetch('index.json?v=vi-en-46').then(r=>r.json()).then(rows=>{data=rows;for(let g of [...new Set(data.map(q=>q.g))].sort((a,b)=>a-b))el('grade').add(new Option('Lớp '+g,g));packs();show()}).catch(()=>el('count').textContent='Không tải được ngân hàng câu hỏi. Hãy tải lại trang.');
+fetch('index.json?v=vi-en-142').then(r=>r.json()).then(rows=>{data=rows;for(let g of [...new Set(data.map(q=>q.g))].sort((a,b)=>a-b))el('grade').add(new Option('Lớp '+g,g));packs();show()}).catch(()=>el('count').textContent='Không tải được ngân hàng câu hỏi. Hãy tải lại trang.');
 </script></body></html>
