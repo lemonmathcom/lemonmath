@@ -11,10 +11,10 @@
  * The choosing of bank questions is the plain part below (unit-tested in tools/test/worksheet-bank.test.js).
  */
 (function (root, factory) {
-  var api = factory();
+  var api = factory(typeof module === 'object' && module.exports ? require('../question-pick.js') : root.lmPick);
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
   if (root.LMT && root.EXG && root.LMWorksheetUse) wsUI(root, api);
-})(typeof window !== 'undefined' ? window : globalThis, function () {
+})(typeof window !== 'undefined' ? window : globalThis, function (P) {
   'use strict';
   var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'];
   /** the level of a question (a true/false question: its hardest statement) */
@@ -58,14 +58,21 @@
     return ((g && g.items) || []).filter(function (it) { var v = lvOf(it); return on[it.l] && (!v || lv[v]); });
   }
   function counts(list) { var c = { mc: 0, tf: 0, sa: 0, tl: 0 }; (list || []).forEach(function (it) { c[it.y]++; }); return c; }
-  /** n[kind] questions of each kind at random (R = EXG.rng(seed): the same code gives the same worksheet), in lesson order */
-  function pick(list, n, R) {
-    var out = {};
+  /**
+   * n[kind] questions of each kind at random (R = EXG.rng(seed)), in lesson order. One pattern counts as one question, and
+   * with a memory (lmPick.memory) the questions of earlier tests come last. keep: questions the worksheet already has.
+   */
+  function pick(list, n, R, opt) {
+    opt = opt || {};
+    var out = {}, used = {}, keep = opt.keep || [], place = new Map();
+    list.forEach(function (it, i) { place.set(it, i); });
+    keep.forEach(function (it) { if (P.fam(it)) used[P.fam(it)] = 1; });
     KINDS.forEach(function (k) {
-      var some = list.filter(function (it) { return it.y === k; }), idx = some.map(function (x, i) { return i; });
-      for (var i = idx.length - 1; i > 0; i--) { var j = Math.floor(R.next() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
       var want = Math.max(0, Math.min(60, Math.floor(+(n && n[k]) || 0)));
-      out[k] = idx.slice(0, want).sort(function (a, b) { return a - b; }).map(function (i) { return some[i]; });
+      var have = keep.filter(function (it) { return it.y === k; }).slice(0, want);
+      var some = list.filter(function (it) { return it.y === k && have.indexOf(it) < 0; });
+      out[k] = have.concat(P.take(some, want - have.length, { next: function () { return R.next(); }, memory: opt.memory, used: used, stats: opt.stats }))
+        .sort(function (a, b) { return place.get(a) - place.get(b); });
     });
     return out;
   }
@@ -86,13 +93,15 @@
 
 function wsUI(root, B) {
   'use strict';
-  var L = root.LMT, d = root.document, E = root.EXG, U = root.LMWorksheetUse;
+  var L = root.LMT, d = root.document, E = root.EXG, U = root.LMWorksheetUse, P0 = root.lmPick;
   L.tool('worksheet-generator', function (app, ctx) {
     var vi = ctx.vi, esc = L.esc, store = ctx.store, bankUrl = app.getAttribute('data-bank') || '';
     var S = vi ? {
       grade: 'Lớp', all: 'Tất cả các lớp', topic: 'Chủ đề', kind: 'Dạng bài', level: 'Mức độ', levels: ['Dễ', 'Vừa', 'Khó'], count: 'Số câu', range: 'Các số không quá', cols: 'Số cột', space: 'Chỗ trống để làm bài',
       spaces: ['Không', 'Ít', 'Vừa', 'Nhiều'], nice: 'Chỉ ra bài có đáp số đẹp (số nguyên, số thập phân hữu hạn)', key: 'Kèm trang đáp án', lang: 'Ngôn ngữ của phiếu', title: 'Tiêu đề phiếu', info: 'Dòng Họ và tên, Lớp, Ngày',
-      versions: 'Số mã đề', seed: 'Mã bộ câu hỏi', again: '🎲 Bộ câu khác', seedHelp: 'Nhập lại đúng mã này để tạo lại đúng phiếu này.', make: 'Tạo phiếu', settings: 'Tuỳ chỉnh phiếu', preview: 'Xem trước',
+      versions: 'Số mã đề', seed: 'Mã bộ câu hỏi', again: '🎲 Bộ câu khác', seedHelp: 'Nhập lại đúng mã này để tạo lại đúng phiếu này.', seedBank: 'Trên máy này, nhập lại đúng mã với cùng bài và số câu thì được đúng phiếu này.',
+      memP: function (n) { return 'Máy ưu tiên câu chưa dùng. Máy này đang nhớ ' + n + ' câu đã ra ở các phiếu và đề trước của lớp này.'; }, memClear: 'Xoá ghi nhớ',
+      again2: function (n) { return 'Các bài đã chọn không còn đủ câu mới, nên có ' + n + ' câu đã dùng ở phiếu trước.'; }, same: function (n) { return 'Các bài đã chọn không đủ dạng khác nhau, nên có ' + n + ' câu cùng dạng với câu khác, chỉ khác số.'; }, make: 'Tạo phiếu', settings: 'Tuỳ chỉnh phiếu', preview: 'Xem trước',
       defTitle: 'Phiếu bài tập', version: function (n) { return 'Mã đề ' + n; }, few: function (n, k) { return 'Phạm vi này chỉ có ' + n + ' câu khác nhau, nên có ' + (k - n) + ' câu được lặp lại.'; }, file: 'phieu-bai-tap',
       src: 'Ngân hàng đề', srcBank: 'Theo bài học', srcGen: 'Theo dạng bài',
       bgrade: 'Lớp hoặc lộ trình ôn thi', pickGrade: '— Chọn lớp —', lessons: 'Chọn chương, bài', allL: 'Chọn tất cả', noneL: 'Bỏ chọn', perKind: 'Số câu mỗi dạng', lvl: 'Mức độ',
@@ -106,7 +115,9 @@ function wsUI(root, B) {
     } : {
       grade: 'Grade', all: 'All grades', topic: 'Topic', kind: 'Question type', level: 'Level', levels: ['Easy', 'Medium', 'Hard'], count: 'Questions', range: 'Numbers up to', cols: 'Columns', space: 'Working space',
       spaces: ['None', 'A little', 'Some', 'Lots'], nice: 'Only nice answers (whole numbers, terminating decimals)', key: 'Add an answer page', lang: 'Worksheet language', title: 'Title', info: 'Name, class and date line',
-      versions: 'Versions', seed: 'Question set code', again: '🎲 New questions', seedHelp: 'Type the same code again to make exactly this worksheet again.', make: 'Make worksheet', settings: 'Worksheet settings', preview: 'Preview',
+      versions: 'Versions', seed: 'Question set code', again: '🎲 New questions', seedHelp: 'Type the same code again to make exactly this worksheet again.', seedBank: 'On this device, the same code with the same lessons and counts gives exactly this worksheet again.',
+      memP: function (n) { return 'Questions not used yet come first. This device remembers ' + n + (n === '1' ? ' question' : ' questions') + ' from earlier worksheets and tests for this grade.'; }, memClear: 'Forget them',
+      again2: function (n) { return 'The chosen lessons have too few new questions left, so ' + n + (n === 1 ? ' question comes' : ' questions come') + ' from an earlier worksheet.'; }, same: function (n) { return 'The chosen lessons do not have enough different patterns, so ' + n + (n === 1 ? ' question repeats' : ' questions repeat') + ' a pattern with new numbers.'; }, make: 'Make worksheet', settings: 'Worksheet settings', preview: 'Preview',
       defTitle: 'Maths worksheet', version: function (n) { return 'Version ' + n; }, few: function (n, k) { return 'This range only has ' + n + ' different questions, so ' + (k - n) + ' are repeated.'; }, file: 'worksheet',
       src: 'Question bank', srcBank: 'By lesson', srcGen: 'By question type',
       bgrade: 'Grade or exam track', pickGrade: '— Choose a grade —', lessons: 'Choose chapters and lessons', allL: 'Select all', noneL: 'Clear', perKind: 'Questions of each kind', lvl: 'Levels',
@@ -144,7 +155,7 @@ function wsUI(root, B) {
       // the question bank: grade → chapter → lesson, how many of each kind, which levels
       '<div class="ws-f ws-wide ws-bank"><label class="ws-f">' + esc(S.bgrade) + '<select id="ws-bg"><option value="">' + esc(S.pickGrade) + '</option></select></label></div>' +
       '<fieldset class="ws-f ws-wide ws-bank ws-lessons" id="ws-lessons" hidden><legend>' + esc(S.lessons) + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="ws-lall">' + esc(S.allL) + '</button> · <button type="button" class="tool-link" id="ws-lnone">' + esc(S.noneL) + '</button></p><div class="ws-tree" id="ws-tree"></div></fieldset>' +
-      '<div class="ws-f ws-wide ws-bank"><span>' + esc(S.perKind) + '</span><div class="ws-kinds">' + B.KINDS.map(function (k) { return '<label class="ws-kn"><span>' + esc(S.kinds[k]) + ' <small id="ws-h-' + k + '"></small></span><input type="number" min="0" max="60" inputmode="numeric" id="ws-n-' + k + '" value="' + (+o.n[k] || 0) + '"></label>'; }).join('') + '</div></div>' +
+      '<div class="ws-f ws-wide ws-bank"><span>' + esc(S.perKind) + '</span><div class="ws-kinds">' + B.KINDS.map(function (k) { return '<label class="ws-kn"><span>' + esc(S.kinds[k]) + ' <small id="ws-h-' + k + '"></small></span><input type="number" min="0" max="60" inputmode="numeric" id="ws-n-' + k + '" value="' + (+o.n[k] || 0) + '"></label>'; }).join('') + '</div><p class="tool-mini" id="ws-mem" hidden><span></span> <button type="button" class="tool-link">' + esc(S.memClear) + '</button></p></div>' +
       '<div class="ws-f ws-wide ws-bank"><span>' + esc(S.lvl) + '</span><div class="ws-lv">' + B.LV.map(function (l) { return '<label class="tl-check" title="' + esc(S.lvN[l]) + '"><input type="checkbox" data-lv="' + l + '"' + (o.lv.indexOf(l) >= 0 ? ' checked' : '') + '> ' + l + ' <small>' + esc(S.lvN[l]) + '</small></label>'; }).join('') + '</div></div>' +
       // generated practice
       '<label class="ws-f ws-gen">' + esc(S.grade) + '<select id="ws-grade">' + opt(0, S.all, !o.grade) + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (g) { return opt(g, (vi ? 'Lớp ' : 'Grade ') + g, o.grade === g); }).join('') + '</select></label>' +
@@ -161,7 +172,7 @@ function wsUI(root, B) {
       '<label class="ws-f ws-wide">' + esc(S.title) + '<input type="text" id="ws-title" maxlength="80" placeholder="' + esc(S.defTitle) + '"></label>' +
       '<div class="ws-f ws-wide ws-checks"><label class="tl-check"><input type="checkbox" id="ws-info"' + (o.info ? ' checked' : '') + '> ' + esc(S.info) + '</label><label class="tl-check"><input type="checkbox" id="ws-key"' + (o.key ? ' checked' : '') + '> ' + esc(S.key) + '</label>' +
       '<label class="tl-check ws-bank"><input type="checkbox" id="ws-expl"' + (o.expl ? ' checked' : '') + '> ' + esc(S.expl) + '</label><label class="tl-check ws-gen"><input type="checkbox" id="ws-nice"' + (o.nice ? ' checked' : '') + '> ' + esc(S.nice) + '</label></div>' +
-      '<div class="ws-f ws-wide"><span>' + esc(S.seed) + '</span><span class="ws-seed"><input type="number" id="ws-seed" min="1" max="999999999" value="' + o.seed + '"><button type="button" class="btn btn-outline btn-sm" id="ws-again">' + esc(S.again) + '</button></span><small class="tl-help">' + esc(S.seedHelp) + '</small></div>' +
+      '<div class="ws-f ws-wide"><span>' + esc(S.seed) + '</span><span class="ws-seed"><input type="number" id="ws-seed" min="1" max="999999999" value="' + o.seed + '"><button type="button" class="btn btn-outline btn-sm" id="ws-again">' + esc(S.again) + '</button></span><small class="tl-help" id="ws-seedhelp">' + esc(S.seedHelp) + '</small></div>' +
       '</div><p class="tl-msg" id="ws-msg" role="status"></p></form>' +
       '<section class="ws-view" aria-label="' + esc(S.preview) + '">' +
       '<div id="ws-saved" class="ws-saved"></div>' +
@@ -271,6 +282,20 @@ function wsUI(root, B) {
       }) : Promise.resolve(null);
       return Promise.all([base, nh]).then(function (v) { return (cache[id] = B.merge(v[0], v[1])); });
     }
+    /* the worksheet was printed, downloaded, shared, opened to work on, or passed over for another: its questions now wait */
+    function commit() {
+      var g = cache[o.bg];
+      if (shared || o.src !== 'bank' || !g || !current || !o.set) return;
+      var ids = {}; o.set.ids.forEach(function (id) { ids[id] = 1; });
+      P0.memory(o.bg).note(g.items.filter(function (it) { return ids[P0.id(it)]; }));
+      store.set('sheets', [o.set].concat(store.get('sheets', []).filter(function (x) { return x.k !== o.set.k; })).slice(0, 30));
+      syncMemory();
+    }
+    function syncMemory() {
+      var n = o.src === 'bank' && o.bg && !shared ? P0.memory(o.bg).size() : 0;
+      $('ws-mem').hidden = !n;
+      $('ws-mem').firstChild.textContent = n ? S.memP(fmtN(n)) : '';
+    }
     function drawTree(g) {
       var tree = $('ws-tree'), on = {};
       o.ls.forEach(function (l) { on[l] = 1; });
@@ -300,9 +325,18 @@ function wsUI(root, B) {
         if (exact.some(function (it) { return !it; })) return { docs: [], note: S.missing };
         picked = Object.fromEntries(B.KINDS.map(function (k) { return [k, exact.filter(function (it) { return it.y === k; })]; }));
       } else {
-        var list = B.pool(g, o.ls, o.lv), have = B.counts(list);
-        picked = B.pick(list, o.n, E.rng(o.seed));
+        var list = B.pool(g, o.ls, o.lv), have = B.counts(list), stats = {}, mem = P0.memory(o.bg), keep = [];
+        // The code alone does not fix the questions any more (used ones are avoided), so the worksheet keeps its own list:
+        // in the settings, in "My worksheets" (o.set) and, once it was printed or shared, among the last 30 (store 'sheets').
+        var key = U.fingerprint([o.bg, o.seed, o.ls.slice().sort(function (a, b) { return a - b; }), o.lv.slice().sort(), B.KINDS.map(function (k) { return o.n[k]; })]);
+        var known = o.set && o.set.k === key ? o.set : store.get('sheets', []).filter(function (x) { return x.k === key; })[0];
+        if (known) { var at = new Map(list.map(function (it) { return [P0.id(it), it]; })); keep = known.ids.map(function (id) { return at.get(id); }).filter(Boolean); }
+        picked = B.pick(list, o.n, E.rng(o.seed), { memory: mem, keep: keep, stats: stats });
+        o.set = { k: key, ids: B.KINDS.flatMap(function (k) { return picked[k].map(P0.id); }) };
+        if (!freshGrade) store.set('opts', o);
         B.KINDS.forEach(function (k) { if (o.n[k] > have[k]) notes.push(S.short(S.kinds[k], o.n[k], have[k])); });
+        if (stats.same) notes.push(S.same(stats.same));
+        if (stats.again) notes.push(S.again2(stats.again));
       }
       var total = B.KINDS.reduce(function (s, k) { return s + picked[k].length; }, 0);
       if (!total) return { docs: [], note: notes.length ? notes.join(' ') : S.needCount };
@@ -380,7 +414,9 @@ function wsUI(root, B) {
       app.querySelectorAll('.ws-gen').forEach(function (x) { x.hidden = bank; });
       if (bank && !cache[o.bg]) $('ws-lessons').hidden = true;
       app.querySelectorAll('#ws-src button').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-s') === o.src ? 'true' : 'false'); });
+      $('ws-seedhelp').textContent = bank ? S.seedBank : S.seedHelp;
       fillTopic();
+      syncMemory();
     }
     var timer = 0, current = null, mode = shared ? 'study' : 'edit';
     var form = app.querySelector('.ws-set'), wrap = app.querySelector('.ws-wrap');
@@ -476,6 +512,7 @@ function wsUI(root, B) {
       timer = 0;
       o.bg = id;
       if (!keepLessons) o.ls = [];
+      syncMemory();
       setSheet(null);
       $('ws-lessons').hidden = true;
       $('ws-tip').hidden = true;
@@ -487,6 +524,7 @@ function wsUI(root, B) {
     }
     $('ws-study-button').onclick = function () {
       if (timer) build();
+      commit();
       if (current) showMode('study', true);
     };
     $('ws-preview').onclick = function () {
@@ -499,6 +537,7 @@ function wsUI(root, B) {
     $('ws-share').onclick = async function () {
       if (timer) build();
       if (!current) return;
+      commit();
       var url = new URL(newUrl);
       url.hash = shared ? initialHash : U.makeHash(o, current);
       var link = $('ws-link');
@@ -544,7 +583,9 @@ function wsUI(root, B) {
     form.addEventListener('input', function (e) { if (e.target.matches('input[type=text], input[type=number]')) soon(); });
     form.addEventListener('submit', function (e) { e.preventDefault(); build(); });
     $('ws-level').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; o.level = Number(b.getAttribute('data-l')); fillTopic(); if (E.topic(o.topic).range) { $('ws-max').value = String([20, 100, 1000][o.level - 1]); } soon(); };
-    $('ws-again').onclick = function () { $('ws-seed').value = String(1000 + L.randInt(900000)); build(); };
+    $('ws-paper').addEventListener('click', function (e) { if (e.target.closest('[data-lp]')) commit(); }, true);
+    $('ws-mem').querySelector('button').onclick = function () { P0.memory(o.bg).clear(); syncMemory(); };
+    $('ws-again').onclick = function () { if (timer) build(); commit(); $('ws-seed').value = String(1000 + L.randInt(900000)); build(); };
     $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readTree(); soon(); };
     $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readTree(); soon(); };
     if ($('ws-src')) $('ws-src').onclick = function (e) {

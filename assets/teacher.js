@@ -72,6 +72,8 @@
     famN: function (n) { return '+' + n + ' câu cùng dạng, chỉ khác số'; }, famT: 'Bấm để hiện các câu này và chọn thêm',
     famHelp: 'Câu cùng dạng, chỉ khác số được gộp vào một dòng.',
     famSame: function (n) { return 'Các bài đã chọn không đủ dạng khác nhau, nên đề có ' + n + ' câu cùng dạng với câu khác, chỉ khác số.'; },
+    again: function (n) { return 'Các bài đã chọn không còn đủ câu mới, nên có ' + n + ' câu đã dùng ở đề trước.'; },
+    memP: function (n) { return 'Máy ưu tiên câu chưa dùng. Máy này đang nhớ ' + fmtN(n) + ' câu đã ra ở các đề trước của lớp này.'; }, memClear: 'Xoá ghi nhớ', usedTag: 'đã dùng', usedT: 'Câu này đã có trong một đề trước', hideUsed: 'Ẩn câu đã dùng',
     pickedN: function (n) { return 'Đã chọn ' + n + ' câu'; }, fill: '🎲 Máy chọn thêm cho đủ', clearPick: 'Bỏ chọn hết', only: 'Chỉ hiện câu đã chọn', showOpt: 'Hiện phương án',
     makeN: function (n) { return 'Tạo đề' + (n ? ' (' + n + ' câu)' : ''); }, again2: 'Tạo lại đề',
     shown: function (n, all) { return n === all ? fmtN(n) + ' câu.' : fmtN(n) + ' / ' + fmtN(all) + ' câu khớp bộ lọc.'; },
@@ -98,6 +100,8 @@
     famN: function (n) { return '+' + n + ' more of this pattern, only the numbers change'; }, famT: 'Press to show these questions and pick more of them',
     famHelp: 'Questions of one pattern, with only the numbers changed, share one row.',
     famSame: function (n) { return 'The chosen lessons do not have enough different patterns, so ' + n + (n === 1 ? ' question repeats' : ' questions repeat') + ' a pattern with new numbers.'; },
+    again: function (n) { return 'The chosen lessons have too few new questions left, so ' + n + (n === 1 ? ' question comes' : ' questions come') + ' from an earlier test.'; },
+    memP: function (n) { return 'Questions not used yet come first. This device remembers ' + fmtN(n) + (n === 1 ? ' question' : ' questions') + ' from earlier tests for this grade.'; }, memClear: 'Forget them', usedTag: 'used', usedT: 'An earlier test had this question', hideUsed: 'Hide used questions',
     pickedN: function (n) { return n + (n === 1 ? ' question' : ' questions') + ' picked'; }, fill: '🎲 Fill up at random', clearPick: 'Untick all', only: 'Show picked only', showOpt: 'Show options',
     makeN: function (n) { return 'Build the test' + (n ? ' (' + n + ')' : ''); }, again2: 'Build again',
     shown: function (n, all) { return n === all ? fmtN(n) + ' questions.' : fmtN(n) + ' of ' + fmtN(all) + ' questions match.'; },
@@ -118,7 +122,7 @@
   if (app && out) (function () {
     var LV = ['NB', 'TH', 'VD', 'VDC'], KINDS = ['mc', 'tf', 'sa', 'tl'];
     var bankUrl = app.getAttribute('data-bank'), bank = null, cache = {}, meta = {};
-    var F = { y: [], v: [], q: '', only: false, opt: false };
+    var F = { y: [], v: [], q: '', only: false, opt: false, hide: false };
     app.hidden = false;
     if (location.hash === '#tq-app') setTimeout(function () { app.scrollIntoView({ block: 'start' }); }, 0);   // "create a test now" links
     var mxRow = function (k) { return '<tr' + (k === 'tl' ? ' class="tq-tl" hidden' : '') + '><th>' + T[k] + '</th>' + LV.concat(['*']).map(function (l) { return '<td><input type="number" min="0" max="60" value="0" inputmode="numeric" data-mk="' + k + '" data-ml="' + l + '" aria-label="' + esc(T[k] + ' · ' + (l === '*' ? T.mxAny : T.lvN[l])) + '"><small data-mh="' + k + l + '"></small></td>'; }).join('') + '</tr>'; };
@@ -139,11 +143,12 @@
       '<section id="tq-way" class="tq-way" hidden><h3>' + T.way + '</h3>' +
       '<div class="tq-seg" role="radiogroup" aria-label="' + esc(T.way) + '"><label><input type="radio" name="tq-way" value="hand" checked><span>' + T.wayHand + '</span></label><label><input type="radio" name="tq-way" value="auto"><span>' + T.wayAuto + '</span></label></div>' +
       '<p class="tool-mini" id="tq-wayp">' + T.wayHandP + '</p>' +
+      '<p class="tool-mini" id="tq-mem" hidden><span id="tq-memp"></span> <button type="button" class="tool-link" id="tq-memx">' + T.memClear + '</button></p>' +
       '<div id="tq-pick"><div class="tq-filt">' +
       '<div class="tq-fg"><span class="tq-fl">' + T.fType + '</span><div class="tq-chips" id="tq-fy"></div></div>' +
       '<div class="tq-fg"><span class="tq-fl">' + T.fLevel + '</span><div class="tq-chips" id="tq-fv"></div></div>' +
       '<label class="tq-find"><span class="sr">' + T.find + '</span><input type="search" id="tq-q" placeholder="' + esc(T.find) + '" autocomplete="off"></label>' +
-      '<span class="tq-view"><label class="tool-check"><input type="checkbox" id="tq-only"> ' + T.only + '</label><label class="tool-check"><input type="checkbox" id="tq-sopt"> ' + T.showOpt + '</label></span></div>' +
+      '<span class="tq-view"><label class="tool-check"><input type="checkbox" id="tq-only"> ' + T.only + '</label><label class="tool-check"><input type="checkbox" id="tq-sopt"> ' + T.showOpt + '</label><span id="tq-hidebox" hidden><label class="tool-check"><input type="checkbox" id="tq-hide"> ' + T.hideUsed + '</label></span></span></div>' +
       '<div class="tq-pbar"><b id="tq-pc"></b><span id="tq-pp" class="tq-pp"></span><span class="tq-pbtns">' +
       '<button type="button" class="btn btn-outline" id="tq-fill">' + T.fill + '</button><button type="button" class="tool-link" id="tq-unpick">' + T.clearPick + '</button>' +
       '<button type="button" class="btn" id="tq-make2">' + T.makeN(0) + '</button></span><p class="tq-pmsg" id="tq-pmsg" aria-live="polite"></p></div>' +
@@ -217,8 +222,21 @@
        the page counts all of them, so lessons, parts and levels add up to the grade and the grades to the bank (30/12/2026,
        owner). A family still shares one row of the list, and a random test takes a second question of a family only when the
        chosen lessons have no other pattern left (29/12/2026: a random test could get two of the same). */
-    function fam(it) { return it.g && it.sk ? it.l + '|' + it.sk : ''; }
-    var famUsed = null, famSame = 0;   // the families already in the test being picked (shared by all its parts); questions that repeat one
+    var P = window.lmPick, fam = P.fam, mem = null;   // mem: the questions of earlier tests of this grade, on this device (question-pick.js)
+    var famUsed = null, tally = {};   // the families already in the test being picked (shared by all its parts); tally: see lmPick.take
+    function startPick() { famUsed = {}; tally = {}; }
+    function endPick(notes) { famUsed = null; if (tally.same) notes.push(T.famSame(tally.same)); if (tally.again) notes.push(T.again(tally.again)); }
+    /* a test was made: its questions wait until the others have been used */
+    function remember(items) { mem.note(items); markUsed(); }
+    function markUsed() {
+      var n = mem ? mem.size() : 0;
+      $('#tq-mem').hidden = $('#tq-hidebox').hidden = !n;
+      if (!n) $('#tq-hide').checked = F.hide = false;
+      $('#tq-memp').textContent = n ? T.memP(n) : '';
+      $$('.tq-r', list).forEach(function (r) { r.classList.toggle('used', mem.has(shown[+r.getAttribute('data-i')])); });
+    }
+    $('#tq-memx').addEventListener('click', function () { if (!mem) return; mem.clear(); markUsed(); drawList(); });
+    $('#tq-hide').addEventListener('change', function () { F.hide = this.checked; drawList(); });
     function hand() { return $('input[name="tq-way"]:checked', app).value === 'hand'; }
     function mxOn() { return $('#tq-mx').checked; }
     function kinds() { return bank && bank.tl ? KINDS : KINDS.slice(0, 3); }
@@ -341,11 +359,11 @@
       tree.textContent = T.loading; list.innerHTML = ''; moreBtn.hidden = true;
       loadGrade(id).then(function (g) {
         if (gradeSel.value !== id) return;
-        bank = g; g.items.forEach(function (it) { it.$p = 0; });
+        bank = g; mem = P.memory(id); g.items.forEach(function (it) { it.$p = 0; });
         F.y = []; F.v = []; F.q = ''; F.only = false; $('#tq-q').value = ''; $('#tq-only').checked = false;
         $$('.tq-tl', app).forEach(function (x) { x.hidden = !g.tl; });
         if (!g.tl) { $('#tq-n-tl').value = 0; $$('input[data-mk="tl"]', app).forEach(function (i) { i.value = 0; }); }
-        drawTree(); avail(); drawChips(); drawList(); $('#tq-sub').value = T.subV(g.name);
+        drawTree(); avail(); drawChips(); markUsed(); drawList(); $('#tq-sub').value = T.subV(g.name);
       }).catch(function () { if (gradeSel.value === id) tree.textContent = T.loadErr; });
     });
 
@@ -387,6 +405,7 @@
         if (!on[it.l]) return false;
         inLessons++;
         if (F.only) return !!it.$p;
+        if (F.hide && !it.$p && mem.has(it)) return false;
         if (F.y.length && F.y.indexOf(it.y) === -1) return false;
         if (F.v.length && F.v.indexOf(lvOf(it)) === -1) return false;
         if (words.length) { var h = hay(it); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) === -1) return false; }
@@ -401,7 +420,7 @@
       out.forEach(function (it) { var f = fam(it); if (f) (all[f] = all[f] || []).push(it); });
       Object.keys(all).forEach(function (f) {
         var on = all[f].filter(function (it) { return it.$p; });
-        rows[f] = on.length ? on : [all[f][0]];
+        rows[f] = on.length ? on : [all[f].filter(function (it) { return !mem.has(it); })[0] || all[f][0]];
         var rest = all[f].filter(function (it) { return rows[f].indexOf(it) === -1; });
         if (rest.length) rows[f][rows[f].length - 1].$rest = rest;
       });
@@ -429,8 +448,8 @@
         reset.type = 'button';
         reset.onclick = function () {
           clearTimeout(qT);
-          F.y = []; F.v = []; F.q = ''; F.only = false;
-          $('#tq-q').value = ''; $('#tq-only').checked = false;
+          F.y = []; F.v = []; F.q = ''; F.only = F.hide = false;
+          $('#tq-q').value = ''; $('#tq-only').checked = $('#tq-hide').checked = false;
           drawChips(); drawList();
           $('#tq-q').focus();
         };
@@ -448,12 +467,12 @@
       return '';
     }
     function row(it, i) {
-      var lv = lvOf(it), r = el('div', 'tq-r' + (it.$p ? ' on' : ''));
+      var lv = lvOf(it), r = el('div', 'tq-r' + (it.$p ? ' on' : '') + (mem.has(it) ? ' used' : ''));
       r.setAttribute('data-i', i);
       var ic = (/<img\b/.test(it.q) ? '<span class="tq-ic" title="' + esc(T.fig) + '">🖼</span>' : '') + (/<table\b/.test(it.q) ? '<span class="tq-ic" title="' + esc(T.tab) + '">▦</span>' : '');
       r.innerHTML = '<input type="checkbox"' + (it.$p ? ' checked' : '') + ' aria-label="' + esc(strip(it.t || it.q).replace(/\s+/g, ' ').trim().slice(0, 90)) + '">' +
         '<span class="tq-bd"><b title="' + esc(T.yName[it.y]) + '">' + T.yShort[it.y] + '</b>' + (lv ? '<i class="v-' + lv + '" title="' + esc(T.lvN[lv]) + '">' + lv + '</i>' : '') + '</span>' +
-        '<div class="tq-rc"><div class="tq-rq">' + ic + (it.t ? '<b class="tq-rt">' + esc(it.t) + '.</b> ' : '') + it.q + '</div>' + (F.opt ? optLine(it) : '') +
+        '<div class="tq-rc"><small class="tq-used" title="' + esc(T.usedT) + '">' + esc(T.usedTag) + '</small><div class="tq-rq">' + ic + (it.t ? '<b class="tq-rt">' + esc(it.t) + '.</b> ' : '') + it.q + '</div>' + (F.opt ? optLine(it) : '') +
           (it.$rest ? '<button type="button" class="tq-fam" title="' + esc(T.famT) + '">' + esc(T.famN(it.$rest.length)) + '</button>' : '') + '</div>' +
         '<button type="button" class="tq-rx" aria-expanded="false" aria-label="' + esc(T.expand) + '" title="' + esc(T.expand) + '">▸</button>';
       return r;
@@ -554,10 +573,9 @@
       var ids = chosen(); if (!bank || !ids.length) { pmsg.textContent = T.needLesson; return; }
       if (mxOn()) mxSync();
       var notes = [], added = 0;
-      famUsed = {}; famSame = 0; pickedOf().forEach(function (it) { var f = fam(it); if (f) famUsed[f] = 1; });
+      startPick(); pickedOf().forEach(function (it) { var f = fam(it); if (f) famUsed[f] = 1; });
       kinds().forEach(function (k) { pick(k, ids, 200, notes, pickedOf(k)).forEach(function (it) { if (!it.$p) { it.$p = 1; added++; } }); });
-      famUsed = null;
-      if (famSame) notes.push(T.famSame(famSame));
+      endPick(notes);
       if (F.only) drawList(); else redrawList();
       avail(); pmsg.textContent = T.filled(added) + (notes.length ? ' ' + notes.join(' ') : '');
     });
@@ -566,24 +584,10 @@
 
     /* take n questions of one kind, spread as evenly as possible over the chosen lessons */
     function take(kind, n, ids, lv, skip, ok) {
-      var by = {}, order = [], res = [], on = {};
+      var on = {}, used = famUsed || {};
       ids.forEach(function (i) { on[i] = 1; });
-      bank.items.forEach(function (it) { if (it.y === kind && on[it.l] && (!lv || lvOf(it) === lv) && !(skip && skip.indexOf(it) !== -1) && (!ok || ok(it))) { if (!by[it.l]) { by[it.l] = []; order.push(it.l); } by[it.l].push(it); } });
-      order.forEach(function (l) { by[l] = shuffle(by[l]); });
-      order = shuffle(order);
-      var used = famUsed || {};
       (skip || []).forEach(function (it) { var f = fam(it); if (f) used[f] = 1; });
-      var spare = {}, repeat = false;   // copies of a pattern the test already has: only when no other pattern is left
-      while (res.length < n) {
-        var took = false;
-        for (var i = 0; i < order.length && res.length < n; i++) {
-          var l = order[i], pool = repeat ? spare[l] || [] : by[l], x = pool.pop();
-          while (!repeat && x && fam(x) && used[fam(x)]) { (spare[l] = spare[l] || []).push(x); x = pool.pop(); }
-          if (x) { if (fam(x)) used[fam(x)] = 1; if (repeat) famSame++; res.push(x); took = true; }
-        }
-        if (!took) { if (repeat) break; repeat = true; }
-      }
-      return res;
+      return P.take(bank.items.filter(function (it) { return it.y === kind && on[it.l] && (!lv || lvOf(it) === lv) && !(skip && skip.indexOf(it) !== -1) && (!ok || ok(it)); }), n, { memory: mem, used: used, stats: tally });
     }
     function byLesson(a, b) { return a.l - b.l || lvRank(a) - lvRank(b) || a.$o - b.$o; }
     /* the questions of one part: those already in hand (ticked), plus what the number of questions or the matrix row still
@@ -637,17 +641,17 @@
       if (!bank || !ids.length) { msg.textContent = pmsg.textContent = T.needLesson; return; }
       if (mxOn()) mxSync();
       var mine = h && pickedOf().length > 0;   // nothing ticked yet: the computer picks by the numbers above, as before
-      famUsed = {}; famSame = 0;
+      startPick();
       kinds().forEach(function (k) {
         picked[k] = mine ? pickedOf(k).sort(byLesson) : pick(k, ids, 60, notes);
         total += picked[k].length;
       });
-      famUsed = null;
-      if (famSame) notes.push(T.famSame(famSame));
+      endPick(notes);
       if (h && !mine) notes.unshift(T.autoNote);
       if (!total) { msg.textContent = pmsg.textContent = notes.length > (h ? 1 : 0) ? notes.slice(h ? 1 : 0).join(' ') : T.needCount; return; }
       var withExpl = $('#tq-expl').checked;
       var items = [].concat.apply([], kinds().map(function (k) { return picked[k]; }));
+      remember(items);
       var versions = makeVersions(items, $('#tq-shuf').checked && !withExpl), codes = versions.length;
       var same = versions.filter(function (v) { return v.again; }).length;
       if (same) notes.push(T.sameOrder(codes - same, codes));
@@ -772,8 +776,9 @@
         if (hand() && pickedOf().length) {
           ['mc', 'tf', 'sa'].forEach(function (k) { var mine = pickedOf(k).sort(byLesson), ok = mine.filter(live); skip += mine.length - ok.length; list = list.concat(ok.slice(0, caps[k])); });
           skip += pickedOf('tl').length;
-        } else { famUsed = {}; ['mc', 'tf', 'sa'].forEach(function (k) { list = list.concat(pick(k, ids, caps[k], null, null, live)); }); famUsed = null; }
+        } else { startPick(); ['mc', 'tf', 'sa'].forEach(function (k) { list = list.concat(pick(k, ids, caps[k], null, null, live)); }); famUsed = null; }
         if (!list.length) { msg.textContent = L.noMc; return; }
+        remember(list);
         var bankId = gradeSel.value, title = ($('#tq-title').value || '').trim().slice(0, 80);
         var mix = { q: $('#tq-shuf-q').checked, o: $('#tq-shuf').checked };
         btn.disabled = true;

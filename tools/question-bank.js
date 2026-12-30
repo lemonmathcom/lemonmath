@@ -1406,6 +1406,14 @@ function vietnamesePapers(grades, print = false) {
   const hk5 = require('./hk5-papers');
   const extra = { documents: {...prior.documents, ...hk5.documents}, questions: prior.questions.concat(hk5.questions) };
   const reviewed = new Set(['tn26ab#sa2', 'tn26ae#sa6', 'tn26da#mc8', 'tn26da#sa4']);
+  if (!print) {
+    const similar = require('../data/bo-tuong-tu.json');
+    for (const code of Object.keys(similar.documents)) {
+      if (extra.documents[code] || outlineBank.documents[code]) throw new Error('Duplicate paper ' + code);
+    }
+    Object.assign(extra.documents, similar.documents);
+    extra.questions.push(...similar.questions);
+  }
   const documents = { ...outlineBank.documents, ...extra.documents };
   const rows = print ? extra.questions.filter(q => extra.documents[q.code]) :
     [...extra.questions, ...outlineBank.questions.filter(q => reviewed.has(q.code + '#' + q.anchor))];
