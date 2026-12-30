@@ -1157,7 +1157,7 @@
         }).join('') + '</div>' + (primary ? '<p class="tool-mini">' + T.freeNote + '</p>' : '')) +
         step(1, '<label class="cr-field">' + T.hwName + '<input type="text" id="nw-title" maxlength="120" value="' + esc(T.hwNameV(today)) + '"></label>' + (src ? src.html : '') +
           // the question picker of "Create a test" (assets/teacher.js): lessons, numbers or the level matrix, picking question by question
-          '<div id="nw-bankbox"><div id="tq-app" class="nw-builder"></div></div>' +
+          '<div id="nw-bankbox"><div id="tq-app" class="nw-builder tq-assign"></div></div>' +
           '<p class="cr-est" id="nw-est"></p>') +
         step(2, '<div class="cr-chips">' + T.presets.map(function (p, i) { return chip('cr-pre', 'data-p="' + i + '"', p); }).join('') + '</div>' +
           '<div class="cr-two"><label class="cr-field">' + T.from + '<input type="datetime-local" id="nw-open"></label><label class="cr-field">' + T.to + '<input type="datetime-local" id="nw-close"></label></div>' +
