@@ -3359,6 +3359,174 @@
      }
     }
    }
+  },
+  "m3ddta": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Hệ thức trong tam giác",
+   "href": "/vi/tai-lieu/toan-10-he-thuc-trong-tam-giac-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "m3ddtb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Góc quay và độ dài cung",
+   "href": "/vi/tai-lieu/toan-11-goc-quay-do-dai-cung-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "m3ddtc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Tọa độ trong không gian",
+   "href": "/vi/tai-lieu/toan-12-toa-do-trong-khong-gian-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -24121,6 +24289,486 @@
    "options": [],
    "answer": "11",
    "solution": "Với x máy, chi phí là $48x$ + $5320$/x. Đạo hàm đổi từ âm sang dương gần $10{,}53$. So sánh $10$ và $11$ máy cho chi phí $1012$ và khoảng $1011{,}64$ nghìn đồng. Chọn $11$ máy.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Bán kính nội tiếp",
+   "skill": "Bán kính nội tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tam giác có độ dài ba cạnh là $5$, $12$ và $13$ cm. Tính bán kính đường tròn nội tiếp theo cm.",
+   "options": [],
+   "answer": "2",
+   "solution": "Tam giác vuông có diện tích $30$ và nửa chu vi $15$. Bán kính nội tiếp bằng $30$ ÷ $15$ = $2$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Bán kính ngoại tiếp",
+   "skill": "Bán kính ngoại tiếp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một tam giác có ba cạnh dài $6$, $8$, $10$ cm. Bán kính đường tròn ngoại tiếp bằng bao nhiêu cm?",
+   "options": [],
+   "answer": "5",
+   "solution": "Vì $36$ + $64$ = $100$ nên đây là tam giác vuông. Bán kính ngoại tiếp bằng nửa cạnh huyền, tức $5$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Góc cách đều",
+   "skill": "Góc cách đều",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ba góc của một tam giác vuông, xếp từ nhỏ đến lớn, có hai hiệu liên tiếp bằng nhau. Tính góc nhỏ nhất theo độ.",
+   "options": [],
+   "answer": "30",
+   "solution": "Góc giữa bằng trung bình ba góc là $60$ độ. Góc lớn nhất là $90$ độ nên góc nhỏ nhất là $30$ độ.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Đường cao ứng với cạnh huyền",
+   "skill": "Đường cao ứng với cạnh huyền",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tam giác có ba cạnh dài $3$, $4$ và $5$ cm. Tính chiều cao ứng với cạnh dài nhất theo cm.",
+   "options": [],
+   "answer": "2,4",
+   "solution": "Hai cạnh ngắn vuông góc nên diện tích là $6$. Chiều cao cần tìm là $2$ × $6$ ÷ $5$ = $2{,}4$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Định lí côsin",
+   "skill": "Định lí côsin",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác có ba cạnh dài $2$, $3$ và $4$ cm. Tính côsin của góc nhỏ nhất.",
+   "options": [],
+   "answer": "0,875",
+   "solution": "Góc nhỏ nhất đối diện cạnh $2$ cm. Theo định lí côsin, kết quả là ($9$ + $16$ − $4$) ÷ ($2$ × $3$ × $4$) = $0{,}875$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Công thức Heron",
+   "skill": "Công thức Heron",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính diện tích tam giác có ba cạnh dài $5$, $6$, $7$ cm theo xentimét vuông. Làm tròn đến một chữ số thập phân.",
+   "options": [],
+   "answer": "14,7",
+   "solution": "Nửa chu vi là $9$. Theo công thức Heron, diện tích là căn bậc hai của $9$ × $4$ × $3$ × $2$ = $216$, làm tròn được $14{,}7$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Độ dài từ đỉnh đến trọng tâm",
+   "skill": "Độ dài từ đỉnh đến trọng tâm",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác đều có cạnh $8$ cm. Tính khoảng cách từ một đỉnh đến trọng tâm theo cm, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "4,62",
+   "solution": "Đường cao bằng căn bậc hai của $64$ − $16$ = $48$. Lấy hai phần ba đường cao được khoảng $4{,}62$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Góc nâng tới đỉnh tháp",
+   "skill": "Góc nâng tới đỉnh tháp",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đỉnh hải đăng cao $40$ m so với mặt nước. Từ một điểm trên mặt nước, góc nâng đến đỉnh là $5$°. Tính khoảng cách ngang đến chân tháp, làm tròn đến mét.",
+   "options": [],
+   "answer": "457",
+   "solution": "Tang của góc nâng bằng chiều cao chia khoảng cách ngang. Lấy $40$ chia cho tang của $5$° được khoảng $457$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Diện tích tam giác đều",
+   "skill": "Diện tích tam giác đều",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một tấm bìa hình tam giác đều cạnh $2$ dm. Tính diện tích theo đềximét vuông, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "1,73",
+   "solution": "Đường cao là căn bậc hai của $4$ − $1$ = $3$. Nhân đường cao với nửa đáy bằng một, được diện tích khoảng $1{,}73$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddta",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Đo cao từ hai vị trí",
+   "skill": "Đo cao từ hai vị trí",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai điểm trên cùng tia nằm ngang xuất phát từ chân núi cách nhau $200$ m. Góc nâng tới đỉnh từ điểm xa và gần là $40$° và $70$°. Đỉnh ở thẳng trên chân núi. Tính chiều cao, làm tròn đến mét.",
+   "options": [],
+   "answer": "242",
+   "solution": "Hai khoảng cách ngang bằng chiều cao nhân với côtang của từng góc. Lấy $200$ chia cho hiệu côtang của $40$° và côtang của $70$° được khoảng $242$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Số đo cung",
+   "skill": "Số đo cung",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một cung dài $3$ cm trên đường tròn bán kính $6$ cm. Tìm số đo của cung theo radian.",
+   "options": [],
+   "answer": "0,5",
+   "solution": "Lấy độ dài cung chia bán kính được $3$ ÷ $6$ = $0{,}5$ radian.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đổi số vòng ra độ",
+   "skill": "Đổi số vòng ra độ",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bánh xe quay đều, thực hiện $2$ vòng trong $5$ giây. Trong hai giây bánh xe quay được bao nhiêu độ?",
+   "options": [],
+   "answer": "288",
+   "solution": "Hai giây ứng với $0{,}8$ vòng. Góc quay là $0{,}8$ × $360$ = $288$ độ.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đổi vòng quay ra radian",
+   "skill": "Đổi vòng quay ra radian",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một bánh xe quay đều được $10$ vòng trong $5$ giây. Tính góc quay trong hai giây theo radian, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "25,13",
+   "solution": "Trong hai giây bánh xe quay $4$ vòng. Mỗi vòng bằng hai pi radian nên góc quay xấp xỉ $25{,}13$ radian.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Góc quay của cánh quạt",
+   "skill": "Góc quay của cánh quạt",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Quạt quay đều $45$ vòng mỗi phút. Trong ba giây, một cánh quạt quét được góc bao nhiêu radian? Làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "14,14",
+   "solution": "Số vòng là $45$ × $3$ ÷ $60$ = $2{,}25$. Nhân với hai pi rồi làm tròn được $14{,}14$ radian.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tốc độ của xe đạp",
+   "skill": "Tốc độ của xe đạp",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bánh xe đường kính $70$ cm lăn không trượt, quay $120$ vòng mỗi phút. Tính tốc độ xe theo km/h, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "15,8",
+   "solution": "Một vòng đi được $0{,}7$ lần pi mét. Nhân với $120$ rồi nhân với $0{,}06$ để đổi từ mét mỗi phút sang km/h, được khoảng $15{,}8$ km/h.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Cung do kim giờ quét",
+   "skill": "Cung do kim giờ quét",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kim giờ dài $10{,}25$ cm, chuyển động đều. Trong nửa giờ, đầu kim đi được bao nhiêu cm? Làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "2,68",
+   "solution": "Nửa giờ bằng một phần hai mươi tư chu kỳ. Lấy chu vi đường tròn bán kính $10{,}25$ cm chia cho $24$ được khoảng $2{,}68$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tần số quay",
+   "skill": "Tần số quay",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe chạy đều $30$ km/h. Bánh xe đường kính $55$ cm lăn không trượt. Tính số vòng mỗi giây, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "4,8",
+   "solution": "Tốc độ theo m/s là $30$ ÷ $3{,}6$. Chia tốc độ đó cho chu vi bằng $0{,}55$ lần pi mét được khoảng $4{,}8$ vòng mỗi giây.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Góc từ quãng đường",
+   "skill": "Góc từ quãng đường",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xe đạp đi đều $494{,}8$ m trong hai phút. Bánh xe đường kính $700$ mm lăn không trượt. Tính góc quay trong ba giây theo radian, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "35,34",
+   "solution": "Trong ba giây xe đi $494{,}8$ ÷ $40$ = $12{,}37$ m. Chia cho bán kính $0{,}35$ m được khoảng $35{,}34$ radian.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tổng hai độ dài cung",
+   "skill": "Tổng hai độ dài cung",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Kim giờ dài $8$ cm, kim phút dài $10$ cm, cả hai quay đều. Trong $40$ phút, tổng quãng đường hai đầu kim đi được là bao nhiêu cm? Làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "44,68",
+   "solution": "Kim giờ quay $1$/$18$ vòng, kim phút quay $2$/$3$ vòng. Tổng quãng đường bằng $16$/$18$ lần pi cộng $40$/$3$ lần pi, xấp xỉ $44{,}68$ cm.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Góc giữa hai kim",
+   "skill": "Góc giữa hai kim",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai kim đồng hồ quay đều. Từ đúng bốn giờ, sau ít nhất bao nhiêu phút hai kim vuông góc? Làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "5,45",
+   "solution": "Ban đầu hai kim cách nhau $120$°. Mỗi phút kim phút đuổi gần $6$ − $0{,}5$ = $5{,}5$ độ. Để giảm góc còn $90$°, cần $30$ ÷ $5{,}5$ phút, xấp xỉ $5{,}45$ phút.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đối xứng qua mặt phẳng tọa độ",
+   "skill": "Đối xứng qua mặt phẳng tọa độ",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong Oxyz, điểm M($2$; $5$; $4$) đối xứng với N qua mặt phẳng Oyz. Tìm tổng ba tọa độ của N.",
+   "options": [],
+   "answer": "7",
+   "solution": "Đổi dấu hoành độ, giữ nguyên hai tọa độ kia. Tổng là $−2$ + $5$ + $4$ = $7$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khoảng cách đến trục",
+   "skill": "Khoảng cách đến trục",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong Oxyz, tính khoảng cách từ điểm A($−2$; $3$; $4$) đến trục Ox.",
+   "options": [],
+   "answer": "5",
+   "solution": "Hình chiếu có cùng hoành độ và hai tọa độ còn lại bằng không. Khoảng cách bằng căn bậc hai của $9$ + $16$, tức $5$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Chiều cao vòm cầu",
+   "skill": "Chiều cao vòm cầu",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong Oxyz với đơn vị mét, vòm là phần mặt cầu tâm I($1$; $2$; $20$), bán kính $50$ m nằm phía trên mặt phẳng Oxy. Tìm chiều cao vòm tính từ mặt phẳng này theo mét.",
+   "options": [],
+   "answer": "70",
+   "solution": "Điểm cao nhất nằm thẳng trên tâm một khoảng bằng bán kính. Chiều cao là $20$ + $50$ = $70$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách từ trọng tâm",
+   "skill": "Khoảng cách từ trọng tâm",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong Oxyz, tam giác có ba đỉnh A($1$; $2$; $5$), B($2$; $4$; $−3$), C($3$; $3$; $1$). Tính khoảng cách từ trọng tâm đến mặt phẳng Oxy.",
+   "options": [],
+   "answer": "1",
+   "solution": "Cao độ trọng tâm là ($5$ − $3$ + $1$) ÷ $3$ = $1$. Trị tuyệt đối của cao độ cho khoảng cách bằng $1$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Chuyển động theo vectơ",
+   "skill": "Chuyển động theo vectơ",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một vật chuyển động thẳng đều từ A($800$; $500$; $7$) đến B($940$; $550$; $8$) trong $10$ phút và tiếp tục như cũ. Sau khi qua B năm phút, hoành độ của vật là bao nhiêu?",
+   "options": [],
+   "answer": "1010",
+   "solution": "Trong năm phút, hoành độ tăng thêm ($940$ − $800$) ÷ $2$ = $70$. Hoành độ mới là $940$ + $70$ = $1010$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Mặt cầu tiếp xúc với trục",
+   "skill": "Mặt cầu tiếp xúc với trục",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mặt cầu tâm I($2$; $−4$; $3$) tiếp xúc với trục Ox. Tính diện tích mặt cầu chia cho số pi.",
+   "options": [],
+   "answer": "100",
+   "solution": "Bình phương bán kính là bình phương khoảng cách từ tâm đến trục, bằng $16$ + $9$ = $25$. Chia diện tích cho pi được $4$ × $25$ = $100$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Đoạn chắn trên trục",
+   "skill": "Đoạn chắn trên trục",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong Oxyz, A($1$; $0$; $0$), B($0$; $0$; $2$) và C thuộc tia Oy. Tứ diện OABC có thể tích $2$. Tìm độ dài OC.",
+   "options": [],
+   "answer": "6",
+   "solution": "Đáy OAB là tam giác vuông có diện tích $1$. Chiều cao OC bằng ba lần thể tích chia diện tích đáy, tức $3$ × $2$ ÷ $1$ = $6$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Giao điểm với mặt phẳng ngang",
+   "skill": "Giao điểm với mặt phẳng ngang",
+   "lesson": "g12/line-equation-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tia xuất phát từ A($5$; $0$; $5$) qua B($10$; $10$; $3$) cắt mặt phẳng Oxy tại M. Tìm tổng hoành độ và tung độ của M.",
+   "options": [],
+   "answer": "42,5",
+   "solution": "Mỗi bước theo vectơ AB làm cao độ giảm $2$ và tổng hai tọa độ đầu tăng $15$. Để cao độ bằng không cần $2{,}5$ bước. Tổng là $5$ + $2{,}5$ × $15$ = $42{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Góc đường thẳng với mặt phẳng",
+   "skill": "Góc đường thẳng với mặt phẳng",
+   "lesson": "g12/angle-formulas-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong Oxyz, cho A($3$; $−2$; $3$) và B($8$; $8$; $0$). Tính góc giữa AB và mặt phẳng Oxy theo độ, làm tròn đến hàng đơn vị.",
+   "options": [],
+   "answer": "15",
+   "solution": "Vectơ AB có tọa độ ($5$; $10$; $−3$), độ dài là căn bậc hai của $134$. Sin của góc bằng $3$ chia cho độ dài này. Suy ra góc xấp xỉ $15$°.",
+   "variant": false
+  },
+  {
+   "code": "m3ddtc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Đường thẳng pháp tuyến",
+   "skill": "Đường thẳng pháp tuyến",
+   "lesson": "g12/line-equation-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho A($2$; $−1$; $0$), B($1$; $2$; $1$), C($3$; $−2$; $0$), D($1$; $1$; $−3$). Đường thẳng qua D vuông góc với mặt phẳng ABC đi qua M($2$; a; b). Tính tích của a và b.",
+   "options": [],
+   "answer": "-10",
+   "solution": "Tích có hướng của AB và AC là ($1$; $1$; $−2$). Cộng vectơ này vào D để hoành độ bằng $2$, được M($2$; $2$; $−5$). Tích cần tìm là $−10$.",
    "variant": false
   }
  ]
