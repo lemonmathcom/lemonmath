@@ -12,7 +12,9 @@ const md=s=>render(s,{marked,katex,lang:'vi',warn:m=>console.warn(m)}).html;
 const lines=s=>render(s,{marked,katex,lang:'vi',breaks:true,warn:m=>console.warn(m)}).html;
 const levels={NB:'nhận biết',TH:'thông hiểu',VD:'vận dụng',VDC:'vận dụng cao'};
 const topics=[['01','tinh-don-dieu','Tính đơn điệu của hàm số'],['02','cuc-tri','Cực trị của hàm số'],
- ['03','gia-tri-lon-nhat-nho-nhat','Giá trị lớn nhất và giá trị nhỏ nhất của hàm số']].map(([file,key,name])=>{
+ ['03','gia-tri-lon-nhat-nho-nhat','Giá trị lớn nhất và giá trị nhỏ nhất của hàm số'],
+ ['06','ham-phan-thuc','Khảo sát và vẽ đồ thị hàm số phân thức hữu tỉ'],
+ ['07','toan-thuc-te-dao-ham','Ứng dụng đạo hàm để giải bài toán thực tế']].map(([file,key,name])=>{
  const text=require('fs').readFileSync(path.join(__dirname,'../data/nbv12-cd'+file+'.md'),'utf8');
  const parts=['C','D','E'].map(c=>text.split('(nbv12-').slice(1).filter(s=>s[5]===c).length);
  return {file,key,name,text,parts,count:parts[0]+parts[1]+parts[2]};
