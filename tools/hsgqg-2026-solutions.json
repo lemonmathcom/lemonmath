@@ -159,7 +159,7 @@
             ],
             [
               50,
-              "Ta chứng minh khẳng định $(\\ast )$: *với mỗi số thực $c\\ne 0$, tồn tại đa thức $P$ bậc $n$, hệ số bậc $n$ bằng $c$, sao cho $F_i(P)=M_i$ với mọi $i=\\overline{1,n}$.*"
+              "Ta chứng minh khẳng định $(\\ast )$: với mỗi số thực $c\\ne 0$, tồn tại đa thức $P$ bậc $n$, hệ số bậc $n$ bằng $c$, sao cho $F_i(P)=M_i$ với mọi $i=\\overline{1,n}$."
             ],
             [
               0,

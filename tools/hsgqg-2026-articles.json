@@ -1,7 +1,7 @@
 [
   {
     "title": "Bốn câu hỏi và bốn chỗ dễ dừng quá sớm",
-    "lead": "Trong 180 phút, một thí sinh có thể đã viết đúng số 162, tìm ra điểm đặt trạm và nói đúng “có” ở câu 3, “không” ở câu 4.",
+    "lead": "Từ hoán vị đạt 162 đến trò chơi ghi cặp số, mỗi câu của đề Toán ngày 1 có một bước dễ bỏ sót khi chuyển từ dự đoán sang chứng minh.",
     "content": [
       "Trong 180 phút, một thí sinh có thể đã viết đúng số 162, tìm ra điểm đặt trạm và nói đúng “có” ở câu 3, “không” ở câu 4. Những kết quả ấy còn cách một bài làm trọn vẹn bao xa? Nhìn vào điều phải chứng minh ở cuối mỗi câu sẽ thấy bốn khoảng cách rất khác nhau.",
       "@Một ví dụ tốt giải quyết được nửa nào?",
@@ -16,7 +16,7 @@
   },
   {
     "title": "Câu 1. Vì sao đổi hai nửa lại hơn đảo ngược?",
-    "lead": "Hãy bắt đầu bằng ba số.",
+    "lead": "Vì sao tổng độ lệch lớn nhất vẫn chưa đủ? Từ ba số đến 54 số, tìm hoán vị duy nhất làm tổng các căn bậc ba lớn nhất.",
     "content": [
       "Hãy bắt đầu bằng ba số. Đảo thứ tự cho hoán vị $(3;2;1)$ với độ lệch $2,0,2$. Dịch vòng cho $(2;3;1)$ với độ lệch $1,1,2$. Cả hai dãy độ lệch đều có tổng 4, nhưng sau khi lấy căn bậc ba, dãy thứ hai thắng. Khoản mất do để một vị trí đứng yên lớn hơn khoản được từ việc đẩy một số khác ra xa.",
       "@Hai mục tiêu cùng tồn tại",
@@ -31,7 +31,7 @@
   },
   {
     "title": "Câu 2. Ba trọng số 4, 3, 5 đến từ đâu?",
-    "lead": "Tìm được điểm cách đều ba máy thu là một bước hợp lý.",
+    "lead": "Từ ba vectơ trên mặt đất, tìm ra các trọng số 4, 3, 5 và chứng minh vị trí tối ưu duy nhất của trạm phát sóng.",
     "content": [
       "Tìm được điểm cách đều ba máy thu là một bước hợp lý. Nhưng nếu ba máy thu gần thẳng hàng, đặt tâm ở trung điểm của hai đầu xa nhất có thể đã đủ phủ cả ba. Vì vậy, một lời giải trọn vẹn cần trả lời thêm vì sao dịch trạm khỏi điểm cách đều sẽ làm ít nhất một khoảng cách tăng.",
       "@Bỏ phần độ cao chung",
@@ -46,7 +46,7 @@
   },
   {
     "title": "Câu 3. Có thể dựng đa thức mà không cần tối ưu sai số?",
-    "lead": "Lời giải đề xuất chứng minh một kết quả mạnh.",
+    "lead": "Dùng nội suy và chọn đầu mút xen kẽ để dựng hai đa thức đạt các giá trị lớn nhất cho trước trên các đoạn rời nhau.",
     "content": [
       "Lời giải đề xuất chứng minh một kết quả mạnh. Với mỗi hệ số đầu khác 0 cho trước, có một đa thức đạt đúng các mức cực đại đã định. Đề bài chỉ cần hai đa thức khác nhau. Khoảng cách giữa hai yêu cầu này gợi ra một cách dựng ngắn hơn bằng nội suy và chọn dấu.",
       "@Chọn đầu mút từ phải sang trái",
@@ -63,7 +63,7 @@
   },
   {
     "title": "Câu 4. Vì sao nghĩ đến số 13, và số 13 đã đủ chưa?",
-    "lead": "Bắt đầu từ $u=(1;15)$.",
+    "lead": "Từ hai phép biến đổi trên bảng, tìm điều kiện chia hết cho 26 và so sánh với cách loại đích bằng môđun 13.",
     "content": [
       "Bắt đầu từ $u=(1;15)$. Hai lựa chọn của thuật toán thứ nhất sinh $v=(31;127)$ và $w=(-15;61)$. Thay vì thử ngay các số nguyên tố, hãy dùng phép trừ để làm tọa độ đầu bằng 0. Ta sẽ thấy hai số có một ước chung đáng chú ý.",
       "@Từ hai vectơ thẳng đứng",
