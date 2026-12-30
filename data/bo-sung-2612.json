@@ -3023,6 +3023,174 @@
      }
     }
    }
+  },
+  "m3bdta": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Đọc và phân tích số liệu",
+   "href": "/vi/tai-lieu/toan-10-thong-ke-mau-so-lieu-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "m3bdtb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Cấp số cộng và cấp số nhân",
+   "href": "/vi/tai-lieu/toan-11-cap-so-cong-va-cap-so-nhan-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "m3bdtc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Xác suất có điều kiện",
+   "href": "/vi/tai-lieu/toan-12-xac-suat-co-dieu-kien-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -22825,6 +22993,486 @@
    "options": [],
    "answer": "1152",
    "solution": "Có $2$ cách chọn nhóm đứng ở các vị trí lẻ. Mỗi nhóm có $4!$ cách xếp vào vị trí của mình. Có $2×4!×4!=1152$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Trung bình cộng",
+   "skill": "Trung bình cộng",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Năm bạn có điểm Toán là $7$, $6$, $5$, $4$ và $3$. Tính điểm trung bình của nhóm.",
+   "options": [],
+   "answer": "5",
+   "solution": "Tổng điểm là $25$. Chia đều cho $5$ bạn được $25$ ÷ $5$ = $5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Trung vị của mẫu lẻ",
+   "skill": "Trung vị của mẫu lẻ",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bảy điểm kiểm tra là $7$, $3$, $9$, $1$, $8$, $4$ và $5$. Tìm trung vị.",
+   "options": [],
+   "answer": "5",
+   "solution": "Xếp tăng dần được $1$, $3$, $4$, $5$, $7$, $8$, $9$. Số ở vị trí thứ tư là $5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Khoảng biến thiên",
+   "skill": "Khoảng biến thiên",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các điểm thi là $4{,}5$; $5$; $6{,}5$; $7{,}3$; $8{,}2$; $9$; $9{,}4$; $9{,}7$. Khoảng biến thiên bằng bao nhiêu?",
+   "options": [],
+   "answer": "5,2",
+   "solution": "Lấy điểm cao nhất trừ điểm thấp nhất được $9{,}7$ − $4{,}5$ = $5{,}2$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Mốt từ tần số",
+   "skill": "Mốt từ tần số",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian lên mạng mỗi ngày là $0$, $1$, $3$, $4$, $5$, $6$ giờ với tần số tương ứng $2$, $2$, $1$, $1$, $3$, $1$. Tìm mốt theo giờ.",
+   "options": [],
+   "answer": "5",
+   "solution": "Tần số cao nhất là $3$, ứng với thời gian $5$ giờ. Mốt là $5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tứ phân vị trên",
+   "skill": "Tứ phân vị trên",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sản lượng trong chín ngày là $27$, $26$, $21$, $28$, $25$, $30$, $26$, $23$, $26$ sản phẩm. Tìm tứ phân vị trên, bỏ trung vị khi chia mẫu.",
+   "options": [],
+   "answer": "27,5",
+   "solution": "Bốn giá trị lớn nhất là $26$, $27$, $28$, $30$. Trung vị của nửa trên là ($27$ + $28$) ÷ $2$ = $27{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Trung bình có trọng số",
+   "skill": "Trung bình có trọng số",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong một lượt chạy, thời gian $8{,}3$; $8{,}4$; $8{,}5$; $8{,}7$; $8{,}8$ giây có tần số tương ứng $2$, $3$, $9$, $5$, $1$. Tính thời gian trung bình theo giây.",
+   "options": [],
+   "answer": "8,53",
+   "solution": "Nhân từng thời gian với tần số rồi cộng được $170{,}6$ giây. Trung bình là $170{,}6$ ÷ $20$ = $8{,}53$ giây.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Trung vị từ tần số",
+   "skill": "Trung vị từ tần số",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Các điểm $4$, $5$, $6$, $7$, $8$, $9$, $10$ có tần số lần lượt là $1$, $2$, $3$, $4$, $5$, $4$, $1$. Tìm trung vị của mẫu.",
+   "options": [],
+   "answer": "7,5",
+   "solution": "Có $20$ điểm. Khi xếp tăng dần, vị trí $10$ và $11$ là $7$ và $8$. Trung vị là ($7$ + $8$) ÷ $2$ = $7{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Khoảng tứ phân vị",
+   "skill": "Khoảng tứ phân vị",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Điểm từ $3$ đến $10$ theo thứ tự tăng có tần số $2$, $3$, $7$, $18$, $3$, $2$, $4$, $1$. Tính khoảng tứ phân vị.",
+   "options": [],
+   "answer": "1,5",
+   "solution": "Vị trí $10$ và $11$ đều là $5$. Vị trí $30$ và $31$ là $6$ và $7$. Khoảng tứ phân vị bằng $6{,}5$ − $5$ = $1{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Phương sai",
+   "skill": "Phương sai",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính phương sai của mẫu điểm $2$, $4$, $5$, $6$, $7$, $8$, $10$ theo công thức chia cho số phần tử của mẫu.",
+   "options": [],
+   "answer": "6",
+   "solution": "Trung bình là $6$. Tổng bình phương độ lệch là $2$ × ($16$ + $4$ + $1$) = $42$. Phương sai là $42$ ÷ $7$ = $6$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdta",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Độ lệch chuẩn",
+   "skill": "Độ lệch chuẩn",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mẫu gồm các điểm $2$, $4$, $5$, $7$, $8$, $10$. Tính độ lệch chuẩn với phương sai chia cho $6$, làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "2,65",
+   "solution": "Trung bình là $6$. Phương sai là $42$ ÷ $6$ = $7$. Lấy căn bậc hai của $7$ rồi làm tròn được $2{,}65$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Xác định công sai",
+   "skill": "Xác định công sai",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cấp số cộng bắt đầu bằng $15$, $10$, $5$, $0$. Công sai bằng bao nhiêu?",
+   "options": [],
+   "answer": "-5",
+   "solution": "Lấy số hạng thứ hai trừ số hạng đầu được $10$ − $15$ = $−5$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Công bội âm",
+   "skill": "Công bội âm",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cấp số nhân có các số hạng đầu là $−1$, $3$, $−9$, $27$. Tìm công bội.",
+   "options": [],
+   "answer": "-3",
+   "solution": "Chia số hạng thứ ba cho số hạng thứ hai được $−9$ ÷ $3$ = $−3$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Số hạng theo chỉ số",
+   "skill": "Số hạng theo chỉ số",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cấp số cộng có số hạng đầu bằng $5$ và công sai bằng $2$. Số hạng thứ $37$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "77",
+   "solution": "Từ số hạng đầu đến số hạng cần tìm có $36$ bước. Kết quả là $5$ + $36$ × $2$ = $77$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tìm số hạng đầu từ tổng",
+   "skill": "Tìm số hạng đầu từ tổng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cấp số cộng có công sai $−2$. Tổng tám số hạng đầu là $72$. Tìm số hạng đầu.",
+   "options": [],
+   "answer": "16",
+   "solution": "Trung bình là $72$ ÷ $8$ = $9$. Hai số hạng đầu và cuối cách nhau $14$ nên số hạng đầu bằng $9$ + $7$ = $16$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tổng số ghế trong rạp",
+   "skill": "Tổng số ghế trong rạp",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một rạp có $15$ hàng. Hàng đầu có $15$ ghế, mỗi hàng sau hơn hàng trước $3$ ghế. Rạp có tất cả bao nhiêu ghế?",
+   "options": [],
+   "answer": "540",
+   "solution": "Hàng cuối có $15$ + $14$ × $3$ = $57$ ghế. Tổng số ghế là $15$ × ($15$ + $57$) ÷ $2$ = $540$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Công bội từ hai số hạng",
+   "skill": "Công bội từ hai số hạng",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong một cấp số nhân, số hạng thứ năm bằng $80$, số hạng thứ tám bằng $640$. Tìm số hạng thứ mười.",
+   "options": [],
+   "answer": "2560",
+   "solution": "Lập phương của công bội là $640$ ÷ $80$ = $8$ nên công bội là $2$. Số cần tìm là $640$ × $2$ × $2$ = $2560$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tăng trưởng gấp đôi",
+   "skill": "Tăng trưởng gấp đôi",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một mẫu lát nền có $20$ ô ở bước đầu. Sau mỗi lần biến đổi, số ô tăng gấp đôi. Có bao nhiêu ô sau sáu lần biến đổi?",
+   "options": [],
+   "answer": "1280",
+   "solution": "Sáu lần nhân đôi cho hệ số $64$. Số ô cuối cùng là $20$ × $64$ = $1280$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "So sánh hai tổng",
+   "skill": "So sánh hai tổng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong cấp số cộng, tổng số hạng thứ nhất và thứ bảy là $30$, tổng số hạng thứ ba và thứ sáu là $35$. Tìm số hạng thứ bảy.",
+   "options": [],
+   "answer": "30",
+   "solution": "So với tổng đầu, tổng sau tăng hai bước rồi giảm một bước nên công sai là $35$ − $30$ = $5$. Số hạng thứ tư là $15$. Số hạng thứ bảy là $15$ + $3$ × $5$ = $30$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tìm số hàng ghế",
+   "skill": "Tìm số hàng ghế",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khán đài có $930$ ghế. Hàng đầu có $20$ ghế, mỗi hàng tiếp theo thêm $6$ ghế. Tìm số hàng.",
+   "options": [],
+   "answer": "15",
+   "solution": "Với $15$ hàng, hàng cuối có $20$ + $14$ × $6$ = $104$ ghế. Tổng là $15$ × ($20$ + $104$) ÷ $2$ = $930$. Tổng tăng theo số hàng nên chỉ có một đáp án.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tăng theo tỉ lệ cố định",
+   "skill": "Tăng theo tỉ lệ cố định",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Diện tích một vùng cây xanh là $18$ ha và tăng $8\\%$ mỗi năm so với năm trước. Sau bảy năm diện tích là bao nhiêu ha? Làm tròn đến một chữ số thập phân.",
+   "options": [],
+   "answer": "30,8",
+   "solution": "Mỗi năm nhân diện tích với $1{,}08$. Nhân $18$ với $1{,}08$ bảy lần được khoảng $30{,}8488$ ha, làm tròn thành $30{,}8$ ha.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Thu hẹp không gian mẫu",
+   "skill": "Thu hẹp không gian mẫu",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Lớp có $25$ nam và $15$ nữ. Có $16$ nam và $6$ nữ thích thể thao. Chọn ngẫu nhiên một bạn. Biết bạn đó là nữ, tính xác suất bạn ấy thích thể thao.",
+   "options": [],
+   "answer": "0,4",
+   "solution": "Chỉ xét $15$ bạn nữ. Có $6$ bạn thích thể thao nên xác suất là $6$ ÷ $15$ = $0{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Rút bi không hoàn lại",
+   "skill": "Rút bi không hoàn lại",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hộp có $9$ bi xanh và $7$ bi đỏ. Rút ngẫu nhiên hai lần, mỗi lần một bi, không hoàn lại. Biết lần đầu rút bi đỏ, tính xác suất lần sau rút bi xanh.",
+   "options": [],
+   "answer": "0,6",
+   "solution": "Sau lần đầu còn $15$ bi, trong đó có $9$ bi xanh. Xác suất là $9$ ÷ $15$ = $0{,}6$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Từ xác suất hợp đến xác suất có điều kiện",
+   "skill": "Từ xác suất hợp đến xác suất có điều kiện",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai biến cố A và B có xác suất lần lượt $0{,}6$ và $0{,}5$. Xác suất ít nhất một biến cố xảy ra là $0{,}8$. Tính xác suất A xảy ra khi biết B đã xảy ra.",
+   "options": [],
+   "answer": "0,6",
+   "solution": "Xác suất giao là $0{,}6$ + $0{,}5$ − $0{,}8$ = $0{,}3$. Chia cho xác suất của B được $0{,}3$ ÷ $0{,}5$ = $0{,}6$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Lấy phần bù trong nhóm",
+   "skill": "Lấy phần bù trong nhóm",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $55$ nữ sinh viên có $11$ người là sinh viên quốc tế, còn lại là sinh viên trong nước. Chọn ngẫu nhiên một nữ sinh viên. Tính xác suất chọn được sinh viên trong nước.",
+   "options": [],
+   "answer": "0,8",
+   "solution": "Có $55$ − $11$ = $44$ sinh viên trong nước thuộc nhóm này. Xác suất là $44$ ÷ $55$ = $0{,}8$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Điều kiện thích ít nhất một môn",
+   "skill": "Điều kiện thích ít nhất một môn",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $30$ bạn có $19$ bạn thích bóng đá, $17$ bạn thích bóng bàn, $15$ bạn thích cả hai. Chọn ngẫu nhiên từ nhóm thích ít nhất một môn. Tính xác suất thích cả hai, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,71",
+   "solution": "Nhóm được chọn có $19$ + $17$ − $15$ = $21$ bạn. Chia $15$ cho $21$ rồi làm tròn được $0{,}71$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Hai lần lấy liên tiếp",
+   "skill": "Hai lần lấy liên tiếp",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một lô có $20$ sản phẩm, gồm $5$ sản phẩm lỗi. Lấy ngẫu nhiên hai sản phẩm không hoàn lại. Tính xác suất cả hai đều lỗi, làm tròn đến ba chữ số thập phân.",
+   "options": [],
+   "answer": "0,053",
+   "solution": "Nếu lần đầu lấy trúng sản phẩm lỗi thì còn $4$ sản phẩm lỗi trong $19$ sản phẩm. Tích ($5$ ÷ $20$) × ($4$ ÷ $19$) làm tròn được $0{,}053$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Đảo điều kiện khảo sát",
+   "skill": "Đảo điều kiện khảo sát",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có $40\\%$ khách xem quảng cáo, $25\\%$ mua hàng. Trong số người mua, $60\\%$ đã xem quảng cáo. Chọn ngẫu nhiên một khách đã xem quảng cáo. Tính xác suất khách đó mua hàng.",
+   "options": [],
+   "answer": "0,375",
+   "solution": "Tỉ lệ vừa xem vừa mua là $0{,}25$ × $0{,}6$ = $0{,}15$. Trong nhóm đã xem, xác suất mua là $0{,}15$ ÷ $0{,}4$ = $0{,}375$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Điều kiện đúng ít nhất một bài",
+   "skill": "Điều kiện đúng ít nhất một bài",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "An làm đúng bài đầu với xác suất $0{,}7$. Xác suất đúng bài sau là $0{,}8$ nếu đúng bài đầu và $0{,}2$ nếu sai bài đầu. Biết An đúng ít nhất một bài, tính xác suất đúng cả hai, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,74",
+   "solution": "Xác suất đúng cả hai là $0{,}7$ × $0{,}8$ = $0{,}56$. Xác suất đúng ít nhất một là $0{,}7$ + $0{,}3$ × $0{,}2$ = $0{,}76$. Chia $0{,}56$ cho $0{,}76$ rồi làm tròn được $0{,}74$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Đếm nhóm có điều kiện",
+   "skill": "Đếm nhóm có điều kiện",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Chọn đều ngẫu nhiên ba bạn từ $5$ nam và $7$ nữ. Biết có ít nhất một nữ được chọn, tính xác suất cả ba đều là nữ. Làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,17",
+   "solution": "Trong $220$ nhóm có $10$ nhóm toàn nam, còn $210$ nhóm hợp lệ. Có $35$ cách chọn ba nữ từ bảy nữ. Chia $35$ cho $210$ rồi làm tròn được $0{,}17$.",
+   "variant": false
+  },
+  {
+   "code": "m3bdtc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Truy nguồn quả bóng",
+   "skill": "Truy nguồn quả bóng",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hộp I có $6$ bóng đỏ, $4$ vàng. Hộp II có $7$ đỏ, $3$ vàng. Chuyển ngẫu nhiên một bóng từ I sang II rồi rút ngẫu nhiên một bóng từ II. Biết bóng rút ra màu đỏ, tính xác suất đó là bóng vừa chuyển, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,08",
+   "solution": "Có $6$ × $8$ + $4$ × $7$ = $76$ cặp chuyển và rút đồng khả năng cho bóng rút màu đỏ. Trong đó $6$ cặp rút đúng bóng vừa chuyển. Chia $6$ cho $76$ rồi làm tròn được $0{,}08$.",
    "variant": false
   }
  ]
