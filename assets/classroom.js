@@ -1170,17 +1170,10 @@
         est();
       });
       function lessonTitle(i) { var t = ''; bank.chapters.forEach(function (ch) { ch.lessons.forEach(function (l) { if (l.i === i) t = l.t; }); }); return t; }
-      /* n questions of one kind, spread evenly over the chosen lessons */
-      function take(kind, n, ids) {
-        var by = {}, order = [], res = [];
-        bank.items.forEach(function (it) { if (it.y === kind && ids.indexOf(it.l) !== -1) { if (!by[it.l]) { by[it.l] = []; order.push(it.l); } by[it.l].push(it); } });
-        order.forEach(function (l) { by[l] = shuffle(by[l]); });
-        for (var round = 0; res.length < n; round++) {
-          var added = 0;
-          order.forEach(function (l) { if (res.length < n && by[l][round]) { res.push(by[l][round]); added++; } });
-          if (!added) break;
-        }
-        return res.sort(function (a, b) { return a.l - b.l; });
+      /* n questions of one kind, spread evenly over the chosen lessons, the ones earlier tests had last (question-pick.js) */
+      function take(kind, n, ids, used) {
+        return window.lmPick.take(bank.items.filter(function (it) { return it.y === kind && ids.indexOf(it.l) !== -1; }), n, { memory: window.lmPick.memory($('#nw-bank').value), used: used })
+          .sort(function (a, b) { return a.l - b.l; });
       }
       var invalidField;
       function clearProblem() {
@@ -1218,13 +1211,15 @@
         msg.textContent = '';
         if (!paper) {
           if (!ids.length) return problem($('input[data-ch]', tree) || $('#nw-bank'), T.needLesson);
-          ['mc', 'tf', 'sa'].forEach(function (k) { var n = Math.max(0, Math.min(40, parseInt($('#nw-' + k).value, 10) || 0)); if (n) list = list.concat(take(k, n, ids)); });
+          var used = {};
+          ['mc', 'tf', 'sa'].forEach(function (k) { var n = Math.max(0, Math.min(40, parseInt($('#nw-' + k).value, 10) || 0)); if (n) list = list.concat(take(k, n, ids, used)); });
           if (!list.length) return problem($('#nw-mc'), T.needCount);
         }
         var mode = kind(), test = mode === 'test', tw = testWin();
         var open = test ? tw.open : fromInput($('#nw-open').value), close = test ? tw.close : fromInput($('#nw-close').value);
         if (test && !(tw.dur >= 1)) return problem($('#nw-tdur'), T.errs.need_duration);
         if (!(close > open)) return problem($(test ? '#nw-tstart' : isNaN(open) ? '#nw-open' : '#nw-close'), T.errs.bad_time);
+        var bankId = $('#nw-bank').value;
         busy(btn, true); msg.textContent = T.loading;
         api('POST', '/v1/assignments', {
           class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: paper ? '' : $('#nw-bank').value, mode: mode,
@@ -1232,7 +1227,7 @@
           require_pin: test || $('#nw-pin').checked, show_key: test ? 'close' : $('#nw-key').value, shuffle: test || $('#nw-shuf').checked,
           track_away: mode === 'home' && $('#nw-away').checked,
           items: paper ? list : list.map(function (it) { var o = { y: it.y, q: it.q, k: it.k, e: it.e || '', lt: lessonTitle(it.l) }; if (it.o) o.o = it.o; if (it.c) o.c = it.c; if (it.x) o.x = 1; if (it.v) o.v = it.v; return o; })
-        }).then(function (r) { location.hash = '#/bai/' + r.assignment.code + '/gui'; })
+        }).then(function (r) { if (!paper) window.lmPick.memory(bankId).note(list); location.hash = '#/bai/' + r.assignment.code + '/gui'; })
           .catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
       });
       est();

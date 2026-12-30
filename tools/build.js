@@ -2779,7 +2779,7 @@ function teachersPage(lang, page, questionBank) {
     (API_URL ? '<p>' + esc(T.teachClassLead) + ' <a href="' + relDir(d, classroomDir(lang)) + '#/dang-ki">' + esc(T.teachClassSignup) + '</a></p>\n' : '') +
     (API_URL ? '<p class="sg-teach">📬 <a href="' + relDir(d, newsDir(lang)) + '">' + esc(T.sub.h) + '</a></p>\n' : '') +
     '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'teachers') + '\n</div></article>\n<div id="tq-out" hidden></div>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/question-pick.js', 'assets/teacher.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -2799,7 +2799,7 @@ function classroomPage(lang) {
     '<p><a href="' + relDir(d, studentResultsDir(lang)) + '">' + esc(T.studentResults) + '</a></p>\n' +
     '<div id="cr-app" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-hw="' + esc(abs(homeworkDir(lang))) + '" data-sc="' + relDir(d, teachersDir(lang)) + '" hidden></div>\n' +
     '<template id="cr-qr">' + qrSvg(abs(homeworkDir(lang))) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/ink.js', 'assets/vec-arrows.js', 'assets/classroom-own.js', 'assets/classroom.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/ink.js', 'assets/vec-arrows.js', 'assets/classroom-own.js', 'assets/question-pick.js', 'assets/classroom.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.teachers, url: abs(teachersDir(lang)) }, { name: T.crTitle, url: abs(d) }])] }), null);
 }
 
