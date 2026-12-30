@@ -5,7 +5,7 @@
 </style></head><body>
 <header><a href="/vi/ngan-hang-cau-hoi/">← Ngân hàng câu hỏi</a><a href="/vi/cuoi-hk2/tai-ve/">Tải đề, lời giải và thang điểm</a></header>
 <h1>Câu hỏi cuối học kì II</h1><h2 id="printTitle">Toán · Ôn tập cuối học kì II</h2>
-<section>Chọn câu để in thành phiếu. Các câu có hình ảnh giống hệt nhau được gộp và kèm liên kết tới những đề khác cùng sử dụng câu đó. Với câu dùng chung hình vẽ hoặc dữ kiện, mở đề gốc để xem đầy đủ. Với câu trích từ đề trường, nhấn “Tệp nguồn” để đối chiếu. Chỉ các câu có điểm ghi rõ mới được cộng vào tổng điểm của phiếu.
+<section>Chọn câu để in thành phiếu. Các câu có hình ảnh giống hệt nhau được gộp và kèm liên kết tới những đề khác cùng sử dụng câu đó. Với câu dùng chung hình vẽ hoặc dữ kiện, mở đề gốc để xem đầy đủ. Lời giải được sắp theo thứ tự trong từng đề.
 <div class="bar"><select id="grade" aria-label="Lớp"><option value="">Tất cả lớp</option></select><select id="pack" aria-label="Bộ đề"></select><select id="paper" aria-label="Số đề"></select><select id="kind" aria-label="Dạng câu"><option value="">Mọi dạng</option><option value="mc">Chọn đáp án</option><option value="tf">Đúng sai</option><option value="sa">Trả lời ngắn</option><option value="tl">Tự luận</option></select><input id="search" placeholder="Tìm theo từ khóa trong đề" aria-label="Từ khóa"></div></section>
 <section class="bar pick"><button id="picked">Đã chọn (0)</button><button id="print" class="primary">In các câu đã chọn</button><button id="clear">Bỏ chọn tất cả</button><span id="score"></span></section><div id="count" role="status" class="meta">Đang tải câu hỏi…</div>
 <main></main><footer><button id="back">Trang trước</button><span id="page"></span><button id="next">Trang tiếp</button></footer>
@@ -18,7 +18,7 @@ function update(){
  el('picked').textContent=picked?'Xem tất cả':'Đã chọn ('+selection.size+')';
  el('picked').setAttribute('aria-pressed',String(picked));
  for(let a of ['print','clear'])el(a).disabled=!selection.size;
- const unscored=[...selection].filter(q=>q.pt==null).length;el('score').textContent=selection.size+' câu · '+Number([...selection].reduce((a,q)=>a+q.pt,0).toFixed(2)).toLocaleString('vi')+' điểm'+(unscored?' · '+unscored+' câu chưa gán điểm':'');
+ el('score').textContent=selection.size+' câu · '+Number([...selection].reduce((a,q)=>a+q.pt,0).toFixed(2)).toLocaleString('vi')+' điểm';
 }
 function packs(){
  opt('pack',[['','Tất cả bộ đề'],...Object.entries(Object.fromEntries(data.filter(q=>!el('grade').value||q.g==el('grade').value).map(q=>[q.d,q.name])))]);
@@ -33,7 +33,7 @@ function imageFile(name){
 }
 async function show(){
  let ver=++rev;update();
- let key=norm(el('search').value.trim()),list=picked?[...selection]:data.filter(q=>[['g','grade'],['k','kind']].every(([x,id])=>!el(id).value||q[x]==el(id).value)&&sources(q).some(matches)&&norm(q.words+' '+(q.school||'')+' '+(q.code||'')).includes(key));
+ let key=norm(el('search').value.trim()),list=picked?[...selection]:data.filter(q=>[['g','grade'],['k','kind']].every(([x,id])=>!el(id).value||q[x]==el(id).value)&&sources(q).some(matches)&&norm(q.words).includes(key));
  let size=picked?Math.max(1,list.length):10,limit=Math.max(1,Math.ceil(list.length/size));
  page=Math.max(0,Math.min(page,limit-1));el('count').textContent=list.length+' câu · '+(picked?'Phiếu đã chọn':'Kết quả lọc');el('page').textContent=(page+1)+' / '+limit;el('back').disabled=!page;el('next').disabled=page+1>=limit;
  main.replaceChildren();let tasks=[];
@@ -46,15 +46,9 @@ async function show(){
  let card=document.createElement('article'),base='/vi/cuoi-hk2/tai-ve/'+q.d+'/'+q.d+'-';
  card.innerHTML='<div><b></b><span></span><a target="_blank" rel="noopener">Đề gốc</a><a target="_blank" rel="noopener">Lời giải</a><button></button></div><img>';
  let label=q.name+' · Đề '+pad(q.i)+' · '+q.label;
- card.querySelector('b').textContent=(picked?'Câu '+(idx+1):label)+(q.pt==null?'':' · '+q.pt.toLocaleString('vi')+' đ');
+ card.querySelector('b').textContent=(picked?'Câu '+(idx+1):label)+' · '+q.pt.toLocaleString('vi')+' đ';
  card.querySelector('span').textContent=(picked?label+' · ':'')+el('kind').querySelector('option[value="'+q.k+'"]').textContent;
  let links=card.querySelectorAll('a');links[0].href=base+'de-'+pad(q.i)+'.pdf#page='+q.pg;links[1].href=base+'giai-'+pad(q.i)+'.pdf';
- if(q.sourceURL){
-   links[0].textContent='Tệp nguồn';
-   links[0].href=q.sourceURL+(q.sourceURL.endsWith('.pdf')?'#page='+q.pg:'');
-   links[1].remove();
-   card.querySelector('span').textContent+=' · '+q.school+' · Trang '+q.pg;
- }
  if(q.also){for(const [pack,num,question,pg] of q.also){
  let a=document.createElement('a');a.textContent=pack+' · Đề '+pad(num)+' · '+question;
  a.href='/vi/cuoi-hk2/tai-ve/#'+pack+'-'+num;a.target='_blank';a.rel='noopener';links[1].after(a)}}
@@ -68,5 +62,5 @@ for(let id of ['grade','pack','paper','kind','search'])el(id).oninput=()=>{if(id
 el('picked').onclick=()=>{picked=!picked;page=0;show()};el('clear').onclick=()=>{selection.clear();picked=false;page=0;show()};
 el('print').onclick=async()=>{picked=true;page=0;if(await show())window.print();else el('count').textContent='Chưa tải đủ ảnh để in. Vui lòng thử lại.'};
 for(let id of ['back','next'])el(id).onclick=()=>{page+=id==='back'?-1:1;show();scrollTo(0,0)};
-fetch('index.json?v=nguon59').then(r=>r.json()).then(rows=>{data=rows;for(let g of [...new Set(data.map(q=>q.g))].sort((a,b)=>a-b))el('grade').add(new Option('Lớp '+g,g));packs();show()}).catch(()=>el('count').textContent='Không tải được ngân hàng câu hỏi. Hãy tải lại trang.');
+fetch('index.json').then(r=>r.json()).then(rows=>{data=rows;for(let g of [...new Set(data.map(q=>q.g))].sort((a,b)=>a-b))el('grade').add(new Option('Lớp '+g,g));packs();show()}).catch(()=>el('count').textContent='Không tải được ngân hàng câu hỏi. Hãy tải lại trang.');
 </script></body></html>
