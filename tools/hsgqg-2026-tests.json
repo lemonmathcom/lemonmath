@@ -1,0 +1,332 @@
+[
+  {
+    "no": "01",
+    "theme": "Khi nào đạt dấu bằng?",
+    "tasks": [
+      {
+        "title": "Hoán vị và căn bậc hai",
+        "query": [
+          "Cho $(x_1,\\ldots ,x_{32})$ là một hoán vị của các số nguyên từ 1 đến 32. Đặt $d_i=|x_i-i|$.",
+          "a) (1,00 điểm) Chứng minh $d_1+\\cdots +d_{32}\\le 512$.",
+          "b) (1,50 điểm) Tìm giá trị lớn nhất của $\\sqrt{d_1}+\\cdots +\\sqrt{d_{32}}$ và xác định tất cả các hoán vị đạt giá trị đó."
+        ],
+        "solution": [
+          "**a)** Viết $d_i=\\max\\{x_i,i\\}-\\min\\{x_i,i\\}$. Trong 64 số đang xét, mỗi số từ 1 đến 32 có mặt đúng hai lần.",
+          "Tổng 32 số lớn trừ tổng 32 số nhỏ không vượt quá $2(17+\\cdots +32)-2(1+\\cdots +16)=512$.",
+          "**b)** Bất đẳng thức Cauchy cho bình phương của tổng cần xét không vượt quá $32\\cdot 512=128^2$.",
+          "Để đạt 128, mọi $d_i$ phải bằng nhau và tổng bằng 512, nên $d_i=16$ với mọi $i$.",
+          "Với $i\\le 16$ chỉ có thể lấy $x_i=i+16$; với $i>16$ phải lấy $x_i=i-16$. Hoán vị này hợp lệ và cho tổng $32\\cdot 4=128$, nên đó là nghiệm duy nhất."
+        ]
+      },
+      {
+        "title": "Ba điểm thu sóng",
+        "query": [
+          "Trong hệ trục $Oxyz$ tính bằng mét, đặt ba máy thu ở $A(7;1;0)$, $B(-1;5;0)$ và $C(-1;-3;0)$. Tâm phát $I$ nằm trên mặt phẳng $z=12$. Bán kính phủ sóng $R$ phải thỏa mãn $IA,IB,IC\\le R$.",
+          "a) (1,00 điểm) Tìm vị trí $I$ cách đều ba máy thu.",
+          "b) (1,50 điểm) Chứng minh đó là vị trí tối ưu duy nhất và tính bán kính nhỏ nhất."
+        ],
+        "solution": [
+          "**a)** Đặt $I(x;y;12)$. Từ $IB=IC$ suy ra $(y-5)^2=(y+3)^2$, nên $y=1$.",
+          "Từ $IA=IB$ có $(x-7)^2=(x+1)^2+16$, suy ra $x=2$. Khi ấy ba khoảng cách cùng bằng $\\sqrt{25+144}=13$.",
+          "**b)** Đặt $H(x;y;0)$ và $J(2;1;0)$. Từ các tọa độ suy ra $6\\overrightarrow{JA}+5\\overrightarrow{JB}+5\\overrightarrow{JC}=\\overrightarrow{0}$.",
+          "Khai triển bình phương và triệt tiêu tích vô hướng theo đẳng thức trên được $6IA^2+5IB^2+5IC^2=16(HJ^2+169)$.",
+          "Vế trái không quá $16R^2$, nên $R\\ge 13$. Dấu bằng buộc $HJ=0$. Điểm $I(2;1;12)$ đạt được cận này, do đó là nghiệm duy nhất."
+        ]
+      },
+      {
+        "title": "Hai đa thức có cùng cực đại",
+        "query": [
+          "Cho $n\\ge 2$ đoạn đóng hữu hạn đôi một rời nhau. Hai đa thức thực $P,Q$ có cùng giá trị lớn nhất trên từng đoạn, giá trị này có thể thay đổi theo đoạn.",
+          "a) (1,00 điểm) Chứng minh mỗi đoạn chứa một nghiệm của $P-Q$.",
+          "b) (1,50 điểm) Nếu $P,Q$ có cùng bậc $n$ và cùng hệ số bậc cao nhất, chứng minh $P=Q$. Cho ví dụ với $n=2$ cho thấy không thể bỏ điều kiện về hệ số."
+        ],
+        "solution": [
+          "**a)** Trên một đoạn, gọi $u,v$ lần lượt là điểm đạt giá trị lớn nhất của $P,Q$. Khi đó $P(u)-Q(u)\\ge 0$ và $P(v)-Q(v)\\le 0$.",
+          "Nếu $u=v$ thì đã có nghiệm. Nếu khác nhau, tính liên tục cho một nghiệm giữa hai điểm, kể cả hai đầu.",
+          "**b)** Các đoạn rời nhau cho ít nhất $n$ nghiệm phân biệt. Hệ số bậc cao nhất triệt tiêu, nên nếu khác không thì $P-Q$ có bậc không quá $n-1$. Vậy $P=Q$.",
+          "Chọn $P(x)=x^2$, $Q(x)=2x^2-3x+2$ trên hai đoạn $[\\frac{4}{5};1]$ và $[\\frac{3}{2};2]$. Ta có $Q(x)-P(x)=(x-1)(x-2)$.",
+          "Trên hai đoạn này, $P'(x)=2x\\ge 0$ và $Q'(x)=4x-3\\ge 0$. Tại 1 và 2 hai đa thức cùng nhận lần lượt 1 và 4, dù hệ số đầu khác nhau."
+        ]
+      },
+      {
+        "title": "Trò chơi lấy hiệu",
+        "query": [
+          "Ban đầu bảng có $(1;2)$. Mỗi lượt được thêm $(-y;x+3y)$ từ một cặp $(x;y)$ đã có, hoặc thêm hiệu theo từng tọa độ của hai cặp đã có. Được chọn lại cùng một cặp, các cặp cũ được giữ nguyên.",
+          "a) (1,00 điểm) Chỉ ra cách tạo $(-1;20)$.",
+          "b) (1,50 điểm) Xác định chính xác tất cả các cặp số nguyên có thể xuất hiện."
+        ],
+        "solution": [
+          "**a)** Gọi $u=(1;2)$, tạo $v=(-2;7)$. Từ $u-u$ có cặp không, rồi từ $0-w$ có cặp đối của mỗi $w$.",
+          "Phép cộng được thực hiện bằng $s-(0-t)$. Cộng ba lần $u$ và hai lần $v$ cho $3u+2v=(-1;20)$.",
+          "**b)** Mọi cặp đạt được đều có $y-2x$ là bội của 11. Thật vậy, ban đầu hiệu bằng 0 và phép lấy hiệu bảo toàn tính chất.",
+          "Sau phép biến đổi thứ nhất, hiệu mới là $x+5y=5(y-2x)+11x$, vẫn là bội của 11.",
+          "Ngược lại, nếu $y-2x=11b$ với $b$ nguyên thì đặt $a=x+2b$. Khi đó $(x;y)=au+bv$. Các phép ở ý a tạo được mọi tổ hợp nguyên này."
+        ]
+      }
+    ]
+  },
+  {
+    "no": "02",
+    "theme": "Ranh giới giữa hai trường hợp",
+    "tasks": [
+      {
+        "title": "Hoán vị có số phần tử lẻ",
+        "query": [
+          "Cho $(x_1,\\ldots ,x_{17})$ là hoán vị của các số từ 1 đến 17. Đặt $d_i=|x_i-i|$.",
+          "a) (1,00 điểm) Chứng minh $d_1+\\cdots +d_{17}\\le 144$.",
+          "b) (1,50 điểm) Tìm giá trị lớn nhất của tích $(1+d_1)(1+d_2)\\cdots (1+d_{17})$."
+        ],
+        "solution": [
+          "**a)** Ghép $i$ với $x_i$. Mỗi hiệu tuyệt đối bằng số lớn trừ số nhỏ. Trong 34 số, mỗi số từ 1 đến 17 xuất hiện hai lần.",
+          "Tổng 17 số lớn nhất trừ tổng 17 số nhỏ nhất bằng $2(10+\\cdots +17)-2(1+\\cdots +8)=144$, vì hai bản sao của 9 triệt tiêu.",
+          "**b)** Xét rộng hơn mọi dãy 17 số nguyên không âm có tổng không quá 144. Để tích lớn nhất phải dùng hết tổng vì tăng một số sẽ tăng tích.",
+          "Nếu $a\\ge b+2$, thay $a,b$ bằng $a-1,b+1$ làm tích hai thừa số tăng $a-b-1>0$. Vì thế dãy tối ưu gồm chín số 8 và tám số 9.",
+          "Cận trên là $9^9\\cdot 10^8$. Chọn $x_i=i+8$ nếu $i\\le 9$ và $x_i=i-9$ nếu $i\\ge 10$. Hai nhóm phủ đúng các số từ 1 đến 17 và đạt cận."
+        ]
+      },
+      {
+        "title": "Điểm thứ ba có quyết định bán kính?",
+        "query": [
+          "Ba máy thu đặt ở $A(0;0;0)$, $B(12;0;0)$ và $C(5;t;0)$ với $t\\ge 0$. Máy phát $I$ có độ cao 8. Đặt $R=\\max\\{IA,IB,IC\\}$.",
+          "a) (1,00 điểm) Tìm mọi $t$ để bán kính nhỏ nhất bằng 10.",
+          "b) (1,50 điểm) Với $t=7$, xác định vị trí tối ưu và bán kính nhỏ nhất."
+        ],
+        "solution": [
+          "**a)** Gọi $H$ là hình chiếu của $I$, $M$ là trung điểm $AB$. Ta có $R^2\\ge \\frac{IA^2+IB^2}{2}=HM^2+100$. Đẳng thức với 100 buộc $H=M$.",
+          "Tại $H=M$, ta có $IC^2=65+t^2$. Do đó giá trị nhỏ nhất bằng 10 đúng khi $0\\le t\\le \\sqrt{35}$.",
+          "**b)** Tâm cách đều $A,B$ có dạng $J(6;u;0)$. Điều kiện $JA=JC$ cho $36+u^2=1+(7-u)^2$, suy ra $u=1$.",
+          "Tính theo tọa độ, trung bình có trọng số của $A,B,C$ với trọng số $35,37,12$ bằng $J$. Do đó $35\\overrightarrow{JA}+37\\overrightarrow{JB}+12\\overrightarrow{JC}=\\overrightarrow{0}$.",
+          "Vì $JA^2=JB^2=JC^2=37$, lấy trung bình có trọng số trên cho $R^2\\ge HJ^2+37+64$. Vậy $I(6;1;8)$ là nghiệm duy nhất và $R=\\sqrt{101}$."
+        ]
+      },
+      {
+        "title": "Các đoạn kề nhau",
+        "query": [
+          "Cho số nguyên $m\\ge 2$. Xét các đa thức thực khác đa thức không, có giá trị lớn nhất bằng 0 trên mỗi đoạn $[j;j+1]$, với $j=0,1,\\ldots ,2m-1$.",
+          "a) (1,00 điểm) Chứng minh bậc của đa thức ít nhất là $2m$.",
+          "b) (1,50 điểm) Xác định tất cả các đa thức có bậc đúng $2m$ thỏa mãn."
+        ],
+        "solution": [
+          "**a)** Đa thức không dương trên $[0;2m]$. Mỗi nghiệm trong khoảng mở có bội chẵn, ít nhất là 2, vì đa thức không đổi dấu tại đó.",
+          "Mỗi nghiệm trong có thể phục vụ tối đa hai đoạn, nghiệm ở 0 hoặc $2m$ chỉ phục vụ một đoạn. Tổng số đoạn được phủ không vượt tổng bội, nên bậc ít nhất là $2m$.",
+          "**b)** Khi bậc bằng $2m$, mỗi đoạn được phủ đúng một lần. Nghiệm trong phải là số nguyên có bội 2, hai đầu nếu là nghiệm thì có bội 1.",
+          "Nếu 0 không là nghiệm, các cặp đoạn liên tiếp lần lượt buộc có nghiệm $1,3,\\ldots ,2m-1$. Đa thức là $-c(x-1)^2(x-3)^2\\cdots (x-(2m-1))^2$ với $c>0$.",
+          "Nếu 0 là nghiệm, tiếp theo buộc có $2,4,\\ldots ,2m-2$ rồi $2m$. Ta được $cx(x-2m)(x-2)^2\\cdots (x-(2m-2))^2$, với $c>0$ (tích lấy trên các số chẵn từ 2 đến $2m-2$, mỗi số một lần). Cả hai dạng đều không dương và có nghiệm trên từng đoạn."
+        ]
+      },
+      {
+        "title": "Hai phép trượt",
+        "query": [
+          "Từ $(1;0)$, được thêm $(x+2y;y)$ hoặc $(x;y+3x)$ từ một cặp đã có. Cũng được thêm hiệu của hai cặp đã có, theo từng tọa độ, kể cả chọn trùng. Các cặp cũ không bị xóa.",
+          "a) (1,00 điểm) Tìm mọi cặp nguyên có thể tạo thành.",
+          "b) (1,50 điểm) Nếu bỏ phép lấy hiệu, có thể tạo $(43;24)$ hoặc $(55;24)$ không? Chứng minh kết luận cho từng cặp."
+        ],
+        "solution": [
+          "**a)** Tung độ ban đầu bằng 0. Hai phép trượt và phép lấy hiệu bảo toàn điều kiện tung độ là bội của 3.",
+          "Tạo $(1;3)$ rồi trừ $(1;0)$ để có $(0;3)$. Từ hiệu của một cặp với chính nó có cặp không, nên tạo được cặp đối và tổng. Vì thế mọi $(a;3b)$ với $a,b$ nguyên đều đạt được.",
+          "**b)** Các cặp luôn không âm. Nếu $x,y>0$ thì lượt cuối phải có $x\\ge 2y$ hoặc $y\\ge 3x$. Cặp $(43;24)$ không thỏa điều kiện nào.",
+          "Với $(55;24)$, lần lượt trừ $2y$ khỏi $x$, rồi trừ $3x$ khỏi $y$ cho $(7;24)$, $(7;3)$. Tiếp tục thu được $(1;3)$, $(1;0)$.",
+          "Đọc ngược ta có $(1;0)\\to (1;3)\\to (7;3)\\to (7;24)\\to (55;24)$. Các bước xen kẽ hai phép trượt nên cặp thứ hai đạt được."
+        ]
+      }
+    ]
+  },
+  {
+    "no": "03",
+    "theme": "Từ nghiệm tối ưu đến nghiệm kế tiếp",
+    "tasks": [
+      {
+        "title": "Hai giá trị lớn nhất",
+        "query": [
+          "Với một hoán vị $(x_1,\\ldots ,x_{20})$ của các số từ 1 đến 20, đặt $S=\\sum_{i=1}^{20}{(x_i-i)^2}$.",
+          "a) (1,00 điểm) Tìm giá trị lớn nhất của $S$ và mọi hoán vị đạt giá trị đó.",
+          "b) (1,50 điểm) Tìm giá trị lớn thứ hai của $S$. Có bao nhiêu hoán vị đạt giá trị này?"
+        ],
+        "solution": [
+          "**a)** Khai triển được $S=2\\sum_{i=1}^{20}{i^2}-2\\sum_{i=1}^{20}{ix_i}$. Nếu $x_i<x_{i+1}$, đổi chỗ hai số này làm $S$ tăng $2(x_{i+1}-x_i)$.",
+          "Hoán vị tối ưu phải giảm nghiêm ngặt, tức $x_i=21-i$. Thay vào được $\\sum_{i=1}^{20}{(21-2i)^2}=2660$.",
+          "**b)** Mọi giá trị đều chẵn. Đổi chỗ hai phần tử liền kề trong hoán vị giảm làm tổng giảm 2, nên giá trị lớn thứ hai là 2658.",
+          "Mọi hoán vị cho 2658 có một cặp liền kề tăng. Đổi cặp đó làm tổng tăng ít nhất 2, do đó phải đạt đúng 2660.",
+          "Vậy mỗi hoán vị cần tìm thu được bằng một lần đổi chỗ hai phần tử liền kề của hoán vị giảm. Có đúng 19 cách khác nhau."
+        ]
+      },
+      {
+        "title": "Máy phát trên đường ray",
+        "query": [
+          "Trên mặt đất có $A(-4;0;0)$, $B(6;2;0)$ và $C(0;4;0)$. Tâm phát chỉ được di chuyển dọc đường ray $I(t;2;5)$ với $t$ thực, các tọa độ tính bằng mét.",
+          "a) (1,00 điểm) Chứng minh máy thu tại $C$ không làm tăng bán kính cần thiết, bất kể $t$.",
+          "b) (1,50 điểm) Xác định toàn bộ vị trí có bán kính nhỏ nhất và tính giá trị đó."
+        ],
+        "solution": [
+          "**a)** Ta có $IA^2=t^2+8t+45$, $IB^2=t^2-12t+61$ và $IC^2=t^2+29$.",
+          "Nếu $t\\ge 0$ thì $IA^2>IC^2$. Nếu $t<0$ thì $IB^2>IC^2$. Vì thế chỉ cần xét hai máy thu đầu.",
+          "**b)** Hiệu $IA^2-IB^2=20t-16$ đổi dấu tại $t=\\frac{4}{5}$.",
+          "Khi $t\\le \\frac{4}{5}$, bình phương bán kính là $(t-6)^2+25$, giảm nghiêm ngặt. Khi $t\\ge \\frac{4}{5}$, nó bằng $(t+4)^2+29$, tăng nghiêm ngặt.",
+          "Vậy chỉ có $I(\\frac{4}{5};2;5)$. Bình phương bán kính tối ưu là $\\frac{1301}{25}$, nên $R=\\frac{\\sqrt{1301}}{5}$ mét."
+        ]
+      },
+      {
+        "title": "Dựng đa thức theo các đầu mút",
+        "query": [
+          "Cho $n\\ge 2$ đoạn $[a_i;b_i]$ với $a_i<b_i<a_{i+1}$ khi $i<n$ và $a_n<b_n$. Cho các số thực $M_1,\\ldots ,M_n$.",
+          "a) (1,00 điểm) Chọn một đầu mút $t_i$ trên mỗi đoạn sao cho $W(x)=(x-t_1)\\cdots (x-t_n)$ không dương trên tất cả các đoạn.",
+          "b) (1,50 điểm) Chứng minh với mọi số $c$ đủ lớn, có đa thức bậc $n$ hệ số đầu $c$, đạt giá trị lớn nhất $M_i$ tại $t_i$ trên từng đoạn."
+        ],
+        "solution": [
+          "**a)** Trên đoạn thứ $i$, tích các thừa số khác $x-t_i$ có dấu $(-1)^{n-i}$ vì đúng $n-i$ đầu mút nằm bên phải.",
+          "Chọn $t_i=b_i$ nếu $n-i$ chẵn, $t_i=a_i$ nếu $n-i$ lẻ. Khi đó $W\\le 0$, chỉ bằng 0 tại $t_i$ trong đoạn thứ $i$.",
+          "**b)** Nội suy Lagrange cho đa thức $Q$ bậc không quá $n-1$ với $Q(t_i)=M_i$. Đặt $P=Q+cW$.",
+          "Gọi $\\delta >0$ là khoảng cách nhỏ nhất giữa các đoạn, $L$ là cận trên của $|Q'|$ trên hợp các đoạn. Trên đoạn thứ $i$ có $W(x)\\le -\\delta ^{n-1}|x-t_i|$ và $Q(x)-M_i\\le L|x-t_i|$.",
+          "Chọn $c>\\frac{L}{\\delta ^{n-1}}$. Khi đó $P(x)-M_i\\le (L-c\\delta ^{n-1})|x-t_i|\\le 0$ và $P(t_i)=M_i$. Hệ số bậc $n$ đúng bằng $c$."
+        ]
+      },
+      {
+        "title": "Hai phép thay thế",
+        "query": [
+          "Từ $(1;1)$, mỗi lượt thay $(x;y)$ bằng $(3y-x;y)$ hoặc $(x;3x-y)$, với điều kiện cả hai tọa độ vẫn nguyên dương.",
+          "a) (1,00 điểm) Chứng minh $x^2+y^2+1=3xy$ luôn đúng. Cặp $(89;233)$ có thể xuất hiện không?",
+          "b) (1,50 điểm) Chứng minh mọi nghiệm nguyên dương của phương trình trên đều có thể xuất hiện."
+        ],
+        "solution": [
+          "**a)** Thay $x$ bằng $3y-x$ giữ nguyên $x^2+y^2-3xy$; phép còn lại tương tự. Giá trị ban đầu là $-1$.",
+          "Dãy $(1;1)\\to (1;2)\\to (5;2)\\to (5;13)\\to (34;13)\\to (34;89)\\to (233;89)$ hợp lệ. Đổi vai hai tọa độ trong toàn bộ dãy cho đích $(89;233)$.",
+          "**b)** Xét nghiệm với $x\\ge y$, trường hợp kia đối xứng. Nếu $y=1$ thì $x=1$ hoặc $x=2$; từ $(2;1)$ có thể về $(1;1)$.",
+          "Nếu $y\\ge 2$, đa thức $F(t)=t^2-3yt+y^2+1$ có $F(0)>0$, $F(y)=1-y^2<0$. Vì $x\\ge y$ là một nghiệm, nghiệm kia $3y-x$ là số nguyên nằm giữa 0 và $y$.",
+          "Thay tọa độ lớn hơn bằng nghiệm kia làm tổng hai tọa độ giảm nghiêm ngặt. Quá trình về $(1;1)$ sau hữu hạn bước. Mỗi phép tự nghịch nên đảo trình tự sẽ tạo được nghiệm đã cho."
+        ]
+      }
+    ]
+  },
+  {
+    "no": "04",
+    "theme": "Từ hình học đến số học",
+    "tasks": [
+      {
+        "title": "Xếp số quanh vòng tròn",
+        "query": [
+          "Xếp các số $1,2,\\ldots ,30$ quanh một vòng tròn, mỗi số xuất hiện đúng một lần. Gọi $S$ là tổng 30 giá trị tuyệt đối của hiệu hai số kề nhau, kể cả cặp nối cuối với đầu.",
+          "a) (1,00 điểm) Chứng minh $S\\le 450$.",
+          "b) (1,50 điểm) Tìm mọi cách đạt dấu bằng và đếm số cách nếu các phép quay được xem là như nhau nhưng hai chiều đọc được phân biệt."
+        ],
+        "solution": [
+          "**a)** Mỗi cạnh đóng góp số lớn trừ số nhỏ. Mỗi số có hai bản sao do thuộc hai cạnh, nên có 30 bản sao mang dấu cộng và 30 bản sao mang dấu trừ.",
+          "Do đó $S\\le 2(16+\\cdots +30)-2(1+\\cdots +15)=450$.",
+          "**b)** Để đạt dấu bằng, mọi bản sao của số từ 16 đến 30 phải mang dấu cộng, các bản sao còn lại mang dấu trừ.",
+          "Điều này tương đương mỗi cạnh nối hai nhóm khác nhau. Mọi cách xếp xen kẽ đều đạt 450 và chỉ những cách đó mới đạt.",
+          "Cố định số 1 để loại phép quay. Xếp 14 số nhỏ còn lại vào các vị trí xen kẽ theo $14!$ cách, rồi xếp nhóm lớn theo $15!$ cách. Đáp số là $14!\\cdot 15!$."
+        ]
+      },
+      {
+        "title": "Máy thu ở các độ cao khác nhau",
+        "query": [
+          "Máy phát $I(x;y;6)$ phải phủ tới $A(0;0;0)$, $B(8;0;4)$ và $C(3;4;2)$. Bán kính cần thiết bằng khoảng cách lớn nhất từ $I$ đến ba máy thu.",
+          "a) (1,00 điểm) Tìm một cận dưới sắc cho bán kính khi chỉ xét $A,B$.",
+          "b) (1,50 điểm) Tìm nghiệm tối ưu với cả ba máy. Nếu thay $C$ bởi $C_t(3;t;2)$, với những $t$ nào nghiệm đó vẫn tối ưu?"
+        ],
+        "solution": [
+          "**a)** Ta có $IA^2=x^2+y^2+36$ và $IB^2=(x-8)^2+y^2+4$. Muốn cân bằng hai khoảng cách thì $x=2$.",
+          "Với mọi vị trí, $\\frac{3IA^2+IB^2}{4}=(x-2)^2+y^2+40$. Do đó bán kính ít nhất $\\sqrt{40}$, đạt duy nhất tại $I_0(2;0;6)$.",
+          "**b)** Tại $I_0$, $I_0C^2=33<40$. Thêm máy $C$ vẫn cho bán kính tối ưu $\\sqrt{40}$ và tâm duy nhất $I_0$.",
+          "Ta có $I_0C_t^2=t^2+17$. Nếu $|t|\\le \\sqrt{23}$ thì máy này thuộc vùng phủ cũ, nên tâm cũ vẫn tối ưu.",
+          "Nếu $|t|>\\sqrt{23}$, chỉ $C_t$ ở xa nhất. Dịch $I_0$ một đoạn nhỏ theo phương ngang về phía $C_t$ làm khoảng cách ấy giảm. Do tính liên tục, hai khoảng cách kia vẫn nhỏ hơn bán kính ban đầu. Tâm cũ mất tối ưu."
+        ]
+      },
+      {
+        "title": "Cận cho hệ số bậc cao nhất",
+        "query": [
+          "Đa thức thực $P$ bậc không quá 3 thỏa $|P(x)|\\le 1$ với mọi $x\\in [-1;1]$. Gọi $a$ là hệ số của $x^3$.",
+          "a) (1,00 điểm) Dùng nội suy tại $-1,-\\frac{1}{2},\\frac{1}{2},1$ để chứng minh $|a|\\le 4$.",
+          "b) (1,50 điểm) Chứng minh cận này đạt được và tìm tất cả các đa thức cho dấu bằng."
+        ],
+        "solution": [
+          "**a)** Tại mỗi nút $t$, hệ số bậc ba của đa thức cơ sở Lagrange bằng nghịch đảo tích ba hiệu $t-u$ với các nút còn lại.",
+          "Các hệ số lần lượt là $-\\frac{2}{3},\\frac{4}{3},-\\frac{4}{3},\\frac{2}{3}$. Dùng bất đẳng thức tam giác và $|P(t)|\\le 1$ cho $|a|\\le 4$.",
+          "**b)** Nếu $a=4$, mỗi số hạng trong tổng nội suy phải đạt cận trên. Giá trị của $P$ theo thứ tự bốn nút là $-1,1,-1,1$.",
+          "Đa thức $T(x)=4x^3-3x$ nhận đúng các giá trị ấy. Do tính duy nhất của nội suy, $P=T$. Nếu $a=-4$ thì xét $-P$, suy ra $P=-T$.",
+          "Vì $T'(x)=12x^2-3$ chỉ triệt tiêu tại $x=\\pm \\frac{1}{2}$, cực trị trên đoạn nằm trong bốn nút đã xét. Vậy cả $T$ và $-T$ đều thỏa đề bài."
+        ]
+      },
+      {
+        "title": "Phép quay và phép ghép",
+        "query": [
+          "Trên bảng ban đầu có $u=(1;2)$. Được thêm $R(x;y)=(-y;x)$ từ một cặp đã có, hoặc thêm $p-q+r$ từ ba cặp đã có, được phép chọn trùng. Các phép cộng trừ thực hiện theo từng tọa độ. Các cặp cũ vẫn còn.",
+          "a) (1,00 điểm) Chứng minh mọi cặp $(x;y)$ tạo được có $y-2x$ chia hết cho 5 và $x+y$ lẻ.",
+          "b) (1,50 điểm) Chứng minh hai điều kiện ấy cũng đủ."
+        ],
+        "solution": [
+          "**a)** Với phép quay, hiệu mới là $x+2y=2(y-2x)+5x$. Tổng mới $x-y$ cùng tính chẵn lẻ với $x+y$.",
+          "Phép ghép giữ tính chia hết do tính tuyến tính và giữ tổng lẻ vì lẻ trừ lẻ cộng lẻ vẫn lẻ. Cặp đầu thỏa cả hai điều kiện.",
+          "**b)** Đặt $v=Ru=(-2;1)$. Với cặp thỏa điều kiện, $b=\\frac{y-2x}{5}$ và $a=x+2b$ là số nguyên, nên $(x;y)=au+bv$.",
+          "Tổng tọa độ bằng $3a-b$ lẻ, nên $a+b$ lẻ. Vì $R^2u=-u$, ta có sẵn $u,v,-u$.",
+          "Từ $p$ có thể cộng hoặc trừ $v-u$ và $2u$ bằng phép ghép. Từ $u$ tạo $u+b(v-u)+\\frac{a+b-1}{2}\\cdot 2u=au+bv$, vì cả hai hệ số dịch đều nguyên."
+        ]
+      }
+    ]
+  },
+  {
+    "no": "05",
+    "theme": "Tính duy nhất và tham số",
+    "tasks": [
+      {
+        "title": "Độ dịch chuyển nhỏ nhất",
+        "query": [
+          "Với một hoán vị $(x_1,\\ldots ,x_{24})$ của các số từ 1 đến 24, đặt $D$ bằng số nhỏ nhất trong 24 số $|x_i-i|$.",
+          "a) (1,00 điểm) Tìm giá trị lớn nhất của $D$ và mọi hoán vị đạt được.",
+          "b) (1,50 điểm) Có bao nhiêu hoán vị thỏa $D\\ge 11$ và có đúng 12 vị trí $i$ mà $x_i>i$?"
+        ],
+        "solution": [
+          "**a)** Với $i=12$ thì $|x_i-i|\\le 12$. Phép đổi hai nửa, tức $x_i=i+12$ khi $i\\le 12$ và $x_i=i-12$ khi $i>12$, đạt $D=12$.",
+          "Khi $D=12$, xét lần lượt $i=12,11,\\ldots ,1$, mỗi bước chỉ còn $i+12$ khả dụng. Xét $i=13,\\ldots ,24$ tương tự, được duy nhất phép đổi hai nửa.",
+          "**b)** Gọi $S$ là tập vị trí dịch lên, $T$ là tập ảnh của chúng. Vì $D\\ge 11$, $S$ gồm $1,\\ldots ,11$ và có thể thêm 12, 13. Tương tự $T$ gồm $14,\\ldots ,24$ và có thể thêm 12, 13. Mỗi tập có đúng 12 phần tử, nên mỗi tập chọn thêm đúng một trong hai số này.",
+          "Đặt $a=1$ nếu $13\\in S$, nếu không đặt $a=0$. Đặt $b=1$ nếu $12\\in T$, ngược lại $b=0$. Với $a=b=0$, chọn từ vị trí 12 xuống 2, mỗi bước có hai ảnh còn trống; vị trí 1 nhận ảnh cuối.",
+          "Nếu $a=1$ thì vị trí 13 buộc nhận 24 thay vì hai lựa chọn tại 12. Nếu $b=1$ thì 1 buộc nhận 12, khiến vị trí 2 chỉ còn một cách. Số cách nửa trên là $2^{11-a-b}$, nửa dưới giống vậy qua đối xứng $i\\to 25-i$. Cộng bốn tích được $2^{22}+2\\cdot 2^{20}+2^{18}=6553600$."
+        ]
+      },
+      {
+        "title": "Bốn thiết bị và một tham số",
+        "query": [
+          "Trên mặt phẳng nằm ngang có $A(-3;0;0)$, $B(3;0;0)$, $C(0;4;0)$ và $D(0;-t;0)$ với $t\\ge 0$. Tâm phát $I(x;y;5)$ phủ tất cả thiết bị với bán kính $R$.",
+          "a) (1,00 điểm) Chứng minh mọi vị trí tối ưu đều có $x=0$.",
+          "b) (1,50 điểm) Tìm vị trí tối ưu và bán kính nhỏ nhất theo $t$."
+        ],
+        "solution": [
+          "**a)** Bình phương khoảng cách lớn hơn tới $A,B$ bằng $(|x|+3)^2+y^2+25$. Hai bình phương còn lại bằng $x^2+(y-4)^2+25$ và $x^2+(y+t)^2+25$.",
+          "Nếu $x\\ne 0$, đặt lại $x=0$ làm cả ba biểu thức giảm nghiêm ngặt, nên mọi nghiệm tối ưu đều nằm trên trục đối xứng khi chiếu xuống đất.",
+          "**b)** Bỏ hằng số 25, trước hết chỉ xét $9+y^2$ và $(y-4)^2$. Chúng bằng nhau tại $y=\\frac{7}{8}$; về bên trái biểu thức thứ hai lớn hơn giá trị ở đó, về bên phải biểu thức thứ nhất lớn hơn.",
+          "Khi $0\\le t\\le \\frac{9}{4}$, tại $y=\\frac{7}{8}$ ta có $|y+t|\\le \\frac{25}{8}$. Vậy tâm là $(0;\\frac{7}{8};5)$ và $R=\\sqrt{25+(\\frac{25}{8})^2}$.",
+          "Khi $t>\\frac{9}{4}$, hai đầu $C,D$ buộc bán kính ngang ít nhất $\\frac{4+t}{2}$. Tại $y=\\frac{4-t}{2}$, bình phương cận này trừ $9+y^2$ là $4t-9>0$. Tâm duy nhất là $(0;\\frac{4-t}{2};5)$ và $R=\\sqrt{25+(\\frac{4+t}{2})^2}$."
+        ]
+      },
+      {
+        "title": "Độ ổn định của hệ số",
+        "query": [
+          "Cho $P,Q$ là hai đa thức bậc ba cùng hệ số của $x^3$. Trên mỗi đoạn $[0;1]$, $[2;3]$, $[4;5]$, hai giá trị lớn nhất của $P$ và $Q$ chênh nhau không quá 1. Đặt $P(x)-Q(x)=ax^2+bx+c$.",
+          "a) (1,00 điểm) Chứng minh trong mỗi đoạn có một điểm $t$ sao cho $|P(t)-Q(t)|\\le 1$.",
+          "b) (1,50 điểm) Chứng minh $|a|\\le 1$. Tìm cận trên tốt nhất cho $|a|$ suy ra chỉ từ vị trí ba điểm ở ý a và các bất đẳng thức tại chúng."
+        ],
+        "solution": [
+          "**a)** Trên một đoạn, gọi $u,v$ là các điểm đạt giá trị lớn nhất của $P,Q$ tương ứng. Đặt $F=P-Q$, $d=P(u)-Q(v)$. Khi ấy $F(v)\\le d\\le F(u)$.",
+          "Theo tính liên tục, có $t$ giữa hai điểm sao cho $F(t)=d$. Do $|d|\\le 1$ nên điểm đó thỏa yêu cầu.",
+          "**b)** Gọi ba điểm là $t_1<t_2<t_3$, đặt $p=t_2-t_1$, $q=t_3-t_2$. Nội suy bậc hai cho $a=\\frac{F(t_1)}{p(p+q)}-\\frac{F(t_2)}{pq}+\\frac{F(t_3)}{q(p+q)}$, nên $|a|\\le \\frac{2}{pq}$.",
+          "Ta có $p,q\\ge 1$ và $p+q\\ge 3$. Vì $(p-1)(q-1)\\ge 0$ nên $pq\\ge p+q-1\\ge 2$. Do đó $|a|\\le 1$.",
+          "Chọn ba điểm $1,2,4$ và giá trị $1,-1,1$. Đa thức $F(x)=(x-1)(x-4)+1$ đạt các giá trị đó, có $a=1$. Điều này chứng minh tính sắc cho dữ kiện ba điểm, không đòi hỏi dựng lại hai đa thức ban đầu."
+        ]
+      },
+      {
+        "title": "Một luật chơi thay đổi theo tham số",
+        "query": [
+          "Cho số nguyên dương $m$. Bảng ban đầu có $(1;2)$. Từ $(x;y)$ được thêm $(-y;x)$ hoặc $(x;y+mx)$. Cũng được thêm hiệu hai cặp đã có theo từng tọa độ, cho phép chọn trùng. Mọi cặp cũ được giữ lại.",
+          "a) (1,00 điểm) Nếu $m$ là bội của 5, hãy mô tả chính xác các cặp đạt được.",
+          "b) (1,50 điểm) Tìm mọi $m$ để có thể tạo tất cả các cặp số nguyên."
+        ],
+        "solution": [
+          "**a)** Khi $m$ là bội của 5, điều kiện $y-2x$ chia hết cho 5 được bảo toàn. Phép quay cho $x+2y=2(y-2x)+5x$, phép thứ hai cộng thêm $mx$ vào hiệu, phép trừ giữ tính chia hết.",
+          "Đặt $u=(1;2)$ và $v=(-2;1)$. Mọi tổ hợp nguyên tạo được vì có $0=u-u$, cặp đối và phép cộng. Nếu $y-2x=5b$ thì $(x;y)=(x+2b)u+bv$, chứng minh chiều đủ.",
+          "**b)** Nếu $m$ là bội của 5 thì không thể tạo $(0;1)$. Vậy $m$ không được chia hết cho 5.",
+          "Từ $2u+v=(0;5)$ và $(1;2+m)-u=(0;m)$ có hai cặp thẳng đứng. Nếu $m$ không chia hết cho 5, tồn tại các số nguyên $r,s$ sao cho $5r+ms=1$ theo Bézout.",
+          "Tổ hợp tương ứng cho $(0;1)$. Quay rồi lấy đối cho $(1;0)$, từ đó tạo được mọi cặp. Kết luận là mọi số nguyên dương $m$ không chia hết cho 5."
+        ]
+      }
+    ]
+  }
+]

@@ -11,7 +11,7 @@ const paper = {
   exam: base + 'de-thi-' + slug + '.pdf',
   solutions: base + 'loi-giai-de-xuat-' + slug + '.pdf',
   word: base + 'de-va-loi-giai-' + slug + '.docx',
-  description: 'Đề thi ngày 30/12/2026 gồm 4 câu tự luận, thời gian làm bài 180 phút. Đọc lời giải và hướng dẫn chấm đề xuất từng câu, tải Word và PDF.'
+  description: 'Đề thi ngày 30/12/2026 gồm 4 câu tự luận, thời gian làm bài 180 phút. Đọc lời giải và hướng dẫn chấm đề xuất từng câu, xem 5 bài bình luận và làm 5 đề luyện có lời giải.'
 };
 
 function body(katex) {
@@ -24,6 +24,8 @@ function body(katex) {
     <nav class="hs-nav no-print" aria-label="Nội dung tài liệu">
       <a href="#de-thi">Xem đề thi</a>
       <a href="#loi-giai">Đọc lời giải và hướng dẫn chấm</a>
+      <a href="#binh-luan">5 bài bình luận</a>
+      <a href="#de-luyen">5 đề luyện có lời giải</a>
     </nav>
     <section aria-labelledby="tai-pdf" class="box no-print">
       <h2 id="tai-pdf">Tải đề thi và lời giải</h2>
@@ -47,7 +49,8 @@ function body(katex) {
       <p>Bốn câu lần lượt về hoán vị, vị trí đặt trạm phát sóng, giá trị lớn nhất của đa thức và trò chơi ghi các cặp số.</p>
       <a href="${paper.exam}"><img src="${base}de-thi.png" alt="Mở bản PDF đề thi Toán ngày 30/12/2026" width="1449" height="2048" style="display:block;width:100%;height:auto"></a>
     </section>
-    ${require('./hsgqg-2026-solutions.js').solutions(katex)}`;
+    ${require('./hsgqg-2026-solutions.js').solutions(katex)}
+    ${require('./hsgqg-2026-more.js').hub()}`;
 }
 
 module.exports = { paper, body };

@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Bốn câu hỏi và bốn chỗ dễ dừng quá sớm",
+    "lead": "Trong 180 phút, một thí sinh có thể đã viết đúng số 162, tìm ra điểm đặt trạm và nói đúng “có” ở câu 3, “không” ở câu 4.",
+    "content": [
+      "Trong 180 phút, một thí sinh có thể đã viết đúng số 162, tìm ra điểm đặt trạm và nói đúng “có” ở câu 3, “không” ở câu 4. Những kết quả ấy còn cách một bài làm trọn vẹn bao xa? Nhìn vào điều phải chứng minh ở cuối mỗi câu sẽ thấy bốn khoảng cách rất khác nhau.",
+      "@Một ví dụ tốt giải quyết được nửa nào?",
+      "Ở câu 1, đổi chỗ hai nửa của dãy 54 số cho 54 độ lệch bằng 27. Tổng các căn bậc ba bằng 162. Thí sinh vừa chứng minh giá trị lớn nhất ít nhất là 162. Nếu viết ngay “vậy lớn nhất bằng 162”, chiều khó hơn vẫn còn nguyên. Bản hướng dẫn đề xuất chỉ dành 0,50 điểm ở bước dựng hoán vị khi thiếu chứng minh cận trên.",
+      "Câu 2 đảo chiều câu hỏi. Đặt trạm ở $I(1;2;4)$ phủ được cả ba điểm với bán kính $10\\sqrt{41}$ mét. Lần này ta biết bán kính nhỏ nhất không vượt quá con số ấy. Cần chỉ ra mọi vị trí khác đều cần bán kính lớn hơn. Một cách tự kiểm tra là viết dấu bất đẳng thức vừa chứng minh bên lề bài làm trước khi ghi kết luận.",
+      "@Thử một trường hợp và chứng minh cho mọi dữ liệu",
+      "Hai đa thức ở câu 3a cùng tăng trên hai đoạn đã cho. Việc so sánh chỉ còn là thay 1 và 4. Sang ý b, người ra đề cho phép chọn các giá trị $M_i$ tùy ý. Chỉ cần ba mức liên tiếp tăng rồi giảm, cách bắt cả hai đa thức đồng biến trên toàn trục đã gặp trở ngại. Điều đáng giữ từ ý a là hai đa thức có thể chạm cùng mức ở những vị trí được lựa chọn cẩn thận.",
+      "Câu 4 lại đổi hướng. Đích đầu tiên chỉ cần một chuỗi thao tác hợp lệ. Với đích thứ hai, thử thêm vài trăm lượt vẫn để ngỏ khả năng thành công ở lượt tiếp theo. Muốn loại nó, phải tìm một tính chất đúng từ đầu và không mất đi sau bất cứ phép nào.",
+      "@Một cách đọc lại bài trước khi nộp",
+      "Hãy che đáp số và đọc câu mở đầu, câu kết của từng chứng minh. Với bài cực trị, tìm đủ một cận và một cấu hình chạm cận. Với bài tồn tại, xác định dữ liệu nào tùy ý và đối tượng nào do mình chọn. Với trò chơi, kiểm tra cả hai nhánh của thuật toán thứ nhất rồi mới xét phép trừ. Cách đọc này đặc biệt có ích ở đề ngày 1 vì cả bốn câu đều cho phép đoán đúng khá lâu trước khi chứng minh xong."
+    ]
+  },
+  {
+    "title": "Câu 1. Vì sao đổi hai nửa lại hơn đảo ngược?",
+    "lead": "Hãy bắt đầu bằng ba số.",
+    "content": [
+      "Hãy bắt đầu bằng ba số. Đảo thứ tự cho hoán vị $(3;2;1)$ với độ lệch $2,0,2$. Dịch vòng cho $(2;3;1)$ với độ lệch $1,1,2$. Cả hai dãy độ lệch đều có tổng 4, nhưng sau khi lấy căn bậc ba, dãy thứ hai thắng. Khoản mất do để một vị trí đứng yên lớn hơn khoản được từ việc đẩy một số khác ra xa.",
+      "@Hai mục tiêu cùng tồn tại",
+      "Đặt $d_i=|x_i-i|$. Ta muốn tổng các $d_i$ lớn, đồng thời muốn chúng gần nhau. Hàm căn bậc ba lõm nghiêm ngặt trên nửa trục không âm. Vì vậy, ở cùng một tổng, chia đều là phương án tốt nhất nếu các điều kiện của hoán vị cho phép.",
+      "Làm sao tìm tổng lớn nhất mà không duyệt $54!$ hoán vị? Mỗi cặp $(i,x_i)$ đóng góp một số với dấu cộng và một số với dấu trừ. Trải 54 cặp ra, ta có hai bản sao của từng số từ 1 đến 54. Ngay cả khi được tự do chọn 54 số mang dấu cộng, ta cũng chỉ lấy được hai bản sao của các số từ 28 đến 54.",
+      "@Từ tổng 1458 đến con số 27",
+      "Cận trên cho tổng độ lệch là $2\\cdot27^2=1458$. Chia cho 54 được 27. Đến đây, hai số 27 trong phép áp dụng AM–GM của lời giải đã có lý do xuất hiện. Ta muốn bất đẳng thức trở thành đẳng thức đúng tại độ lệch trung bình tối ưu.",
+      "Với $d\\ge0$, áp dụng AM–GM cho $d,27,27$ cho $\\sqrt[3]{d}\\le\\frac{d+54}{27}$. Cộng lại được 162. Dấu bằng ép từng $d_i$ bằng 27. Nếu $i\\le27$ thì $i-27$ nằm ngoài dãy. Nếu $i>27$ thì $i+27$ vượt 54. Mỗi vị trí chỉ còn một lựa chọn, nên phép đổi hai nửa còn là nghiệm duy nhất.",
+      "@Khi số phần tử lẻ",
+      "Thử thay 54 bằng 5. Cận tổng là 12, nghĩa là trung bình 2,4. Không một độ lệch nguyên nào bằng 2,4. Dịch vòng hai vị trí cho $2,2,2,3,3$. Bài toán mới đòi hỏi hiểu cách chia đều trên các số nguyên. Đây cũng là lý do đề luyện 02 đặt câu hỏi với số phần tử lẻ."
+    ]
+  },
+  {
+    "title": "Câu 2. Ba trọng số 4, 3, 5 đến từ đâu?",
+    "lead": "Tìm được điểm cách đều ba máy thu là một bước hợp lý.",
+    "content": [
+      "Tìm được điểm cách đều ba máy thu là một bước hợp lý. Nhưng nếu ba máy thu gần thẳng hàng, đặt tâm ở trung điểm của hai đầu xa nhất có thể đã đủ phủ cả ba. Vì vậy, một lời giải trọn vẹn cần trả lời thêm vì sao dịch trạm khỏi điểm cách đều sẽ làm ít nhất một khoảng cách tăng.",
+      "@Bỏ phần độ cao chung",
+      "Mỗi đơn vị bằng 10 mét nên độ cao 40 mét ứng với tọa độ $z=4$. Gọi $H$ là hình chiếu của tâm phát $I$ xuống mặt đất. Với từng máy thu $X$, ta có $IX^2=HX^2+16$. Phần cộng thêm giống nhau ở cả ba khoảng cách. Ta chỉ việc chọn $H$ sao cho khoảng cách xa nhất trên mặt đất nhỏ nhất.",
+      "Giải hai phương trình $JA^2=JB^2$ và $JA^2=JC^2$ trên mặt đất cho $J(1;2;0)$. Ba vectơ xuất phát từ $J$ có hai tọa độ đầu lần lượt là $(3;4)$, $(-4;3)$ và $(0;-5)$. Cả ba có độ dài 5.",
+      "@Tìm hệ số bằng cách triệt tiêu từng tọa độ",
+      "Muốn tổng có trọng số của ba vectơ bằng không, trước tiên phải có $3u-4v=0$. Chọn $u=4,v=3$. Tọa độ thứ hai khi đó bằng $16+9-5w$, nên $w=5$. Cả ba trọng số dương. Đây là chi tiết cho phép đem một trung bình có trọng số so sánh với giá trị lớn nhất.",
+      "Khi khai triển bình phương, các tích vô hướng với vectơ dịch chuyển triệt tiêu. Ta được $\\frac{4IA^2+3IB^2+5IC^2}{12}=41+HJ^2$. Ngay khi $H$ rời $J$, trung bình ấy lớn hơn 41, nên ít nhất một bình phương khoảng cách cũng lớn hơn 41. Tại $H=J$, cả ba đều bằng 41. Đổi về mét cho bán kính $10\\sqrt{41}$.",
+      "@Một phép thử cho cách giải",
+      "Đặt ba máy thu khác tại $(0;0)$, $(12;0)$ và $(5;2)$. Đường tròn đường kính nối hai máy đầu đã chứa máy thứ ba ở bên trong. Bán kính ngang tối ưu bằng 6 dù khoảng cách từ tâm đến máy thứ ba chỉ là $\\sqrt5$. Ví dụ nhỏ này giải thích vì sao lời giải của đề gốc cần thêm bước chứng minh tối ưu sau khi tìm ra tâm."
+    ]
+  },
+  {
+    "title": "Câu 3. Có thể dựng đa thức mà không cần tối ưu sai số?",
+    "lead": "Lời giải đề xuất chứng minh một kết quả mạnh.",
+    "content": [
+      "Lời giải đề xuất chứng minh một kết quả mạnh. Với mỗi hệ số đầu khác 0 cho trước, có một đa thức đạt đúng các mức cực đại đã định. Đề bài chỉ cần hai đa thức khác nhau. Khoảng cách giữa hai yêu cầu này gợi ra một cách dựng ngắn hơn bằng nội suy và chọn dấu.",
+      "@Chọn đầu mút từ phải sang trái",
+      "Đánh số lại các đoạn $I_i=[a_i;b_i]$ từ trái sang phải, mang theo giá trị $M_i$ tương ứng. Ta cần một đa thức $W$ bậc $n$, không dương trên từng đoạn và bằng 0 tại đúng một điểm của mỗi đoạn. Thử lấy $W(x)=\\prod_{j=1}^{n}(x-t_j)$ với $t_j$ là một đầu mút của đoạn thứ $j$.",
+      "Trên $I_i$, mọi nhân tử trừ $x-t_i$ đều có dấu cố định. Có đúng $n-i$ nhân tử âm. Nếu $n-i$ chẵn thì chọn $t_i=b_i$ để nhân tử còn lại không dương. Nếu $n-i$ lẻ thì chọn $t_i=a_i$. Với ba đoạn, thứ tự chọn từ trái sang phải là phải, trái, phải.",
+      "@Kéo đồ thị xuống nhưng giữ nguyên điểm chạm",
+      "Nội suy một đa thức $Q$ bậc không quá $n-1$ sao cho $Q(t_i)=M_i$. Đặt $P_c=Q+cW$. Tất cả các điểm chạm đều được giữ lại. Vấn đề còn lại là chọn một hệ số $c$ đủ lớn cho cả $n$ đoạn, kể cả tại những điểm rất gần $t_i$.",
+      "Gọi $\\delta>0$ là khoảng cách nhỏ nhất giữa hai đoạn và $L$ là giá trị lớn nhất của $|Q'|$ trên hợp các đoạn. Khi $x\\in I_i$, mỗi nhân tử ngoài $x-t_i$ có độ lớn ít nhất $\\delta$. Bởi vậy $W(x)\\le-\\delta^{n-1}|x-t_i|$. Định lý giá trị trung bình cho $Q(x)-M_i\\le L|x-t_i|$. Cộng hai ước lượng với trọng số thích hợp, ta có",
+      ">$P_c(x)-M_i\\le(L-c\\delta^{n-1})|x-t_i|.$",
+      "@Chọn hai hệ số là đủ",
+      "Chỉ cần lấy hai số khác nhau cùng lớn hơn $\\frac{L}{\\delta^{n-1}}$. Ta có hai đa thức bậc đúng $n$, khác hệ số đầu, thỏa toàn bộ điều kiện. Nếu một đoạn co lại thành một điểm, việc chọn đầu trái hay đầu phải trên đoạn ấy cũng không gây vướng mắc.",
+      "Cách dựng này làm rõ vai trò của giả thiết các đoạn không có điểm chung. Giá phải trả là ta không tùy ý ấn định hệ số đầu nhỏ hay lớn. Đó chính là phần mạnh hơn mà phương pháp cực tiểu hóa sai số trong bản lời giải đề xuất giải quyết được."
+    ]
+  },
+  {
+    "title": "Câu 4. Vì sao nghĩ đến số 13, và số 13 đã đủ chưa?",
+    "lead": "Bắt đầu từ $u=(1;15)$.",
+    "content": [
+      "Bắt đầu từ $u=(1;15)$. Hai lựa chọn của thuật toán thứ nhất sinh $v=(31;127)$ và $w=(-15;61)$. Thay vì thử ngay các số nguyên tố, hãy dùng phép trừ để làm tọa độ đầu bằng 0. Ta sẽ thấy hai số có một ước chung đáng chú ý.",
+      "@Từ hai vectơ thẳng đứng",
+      "Tính được $v-31u=(0;-338)$ và $w+15u=(0;286)$. Ta có $338=13\\cdot26$ và $286=11\\cdot26$. Vì thế, đại lượng $y-15x$ đáng được thử theo môđun 26. Hai phép tính ban đầu mới chỉ gợi ý, ta còn phải kiểm tra tính chất với một cặp bất kỳ.",
+      "Đặt $D=y-15x$. Sau phép $(x;y)\\mapsto(x+2y;7x+8y)$, hiệu mới là $-338x-22D$. Với phép $(x;y)\\mapsto(-y;x+4y)$, hiệu mới là $286x+19D$. Phép lấy hiệu hai cặp cũng lấy hiệu hai giá trị của $D$. Từ $D=0$ ban đầu, suy ra $D$ luôn là bội của 26.",
+      "@Đối chiếu với lời giải đề xuất",
+      "Theo môđun 13, điều kiện trên cho $y\\equiv2x$, tương đương $x+6y\\equiv0$. Với đích $(2026;2030)$, tổng $2026+6\\cdot2030=14206$ dư 10 khi chia cho 13. Chỉ riêng môđun 13 đã đủ để loại đích. Tuy nhiên, cặp $(0;13)$ vượt qua phép thử này mà không thỏa điều kiện theo môđun 26.",
+      "@Thử đi chiều ngược lại",
+      "Để xét chiều đủ, ta dùng quy ước cho phép chọn cùng một cặp hai lần trong phép lấy hiệu. Khi đó $u-u=(0;0)$. Nếu bổ sung quy tắc bắt buộc chọn hai cặp có giá trị khác nhau, riêng cặp không sẽ không thể sinh ra bằng phép trừ. Việc loại đích ở ý b không phụ thuộc vào quy ước này.",
+      "Khi đã có cặp không, lấy $0-p$ để có cặp đối rồi dùng $p-(0-q)$ để cộng. Từ $6\\cdot286-5\\cdot338=26$ ta tạo được $(0;26)$. Mọi cặp có $y-15x=26k$ đều viết được thành $xu+k(0;26)$. Như vậy, với phép lấy hiệu cho phép chọn trùng, điều kiện theo môđun 26 mô tả đúng toàn bộ tập cặp có thể xuất hiện."
+    ]
+  }
+]
