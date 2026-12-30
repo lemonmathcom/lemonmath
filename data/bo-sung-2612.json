@@ -2799,6 +2799,174 @@
     "tl12": "1"
    },
    "added": "2026-12-29"
+  },
+  "nhltma": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Vectơ và thống kê",
+   "href": "/vi/tai-lieu/phieu-toan-10-hoc-ky-mot-3012-sang/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhltmb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Giới hạn và dãy số",
+   "href": "/vi/tai-lieu/phieu-toan-11-hoc-ky-mot-3012-sang/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhltmc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Hàm số và không gian",
+   "href": "/vi/tai-lieu/phieu-toan-12-hoc-ky-mot-3012-sang/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -21961,6 +22129,486 @@
    "options": [],
    "answer": "Chiều dài 120 m, chiều rộng 50 m (diện tích 6000 m²).",
    "solution": "Gọi chiều dài (cạnh song song với tường) là $x$ m và chiều rộng là $y$ m ($x,y>0$). Tiền vật liệu: $50\\,000x+3\\cdot40\\,000y=12\\,000\\,000$, tức $5x+12y=1200$.\n\nDiện tích $S=xy=\\dfrac{5x\\cdot12y}{60}$. Ta có $5x\\cdot12y\\le\\left(\\dfrac{5x+12y}{2}\\right)^2=600^2$, nên $S\\le\\dfrac{360\\,000}{60}=6000$ (m²). Dấu bằng khi $5x=12y=600$, tức $x=120$, $y=50$. Vậy khu đất dài 120 m, rộng 50 m thì diện tích trồng rau lớn nhất là 6000 m².",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tần số còn thiếu",
+   "skill": "Tần số còn thiếu",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các điểm $5,7,9$ có tần số lần lượt $4,k,6$. Điểm trung bình bằng $7{,}2$. Tìm $k$.",
+   "options": [],
+   "answer": "10",
+   "solution": "Tổng độ lệch so với $7$ là $4$. Do đó $0{,}2(10+k)=4$, suy ra $k=10$.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đổi đơn vị",
+   "skill": "Đổi đơn vị",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương sai của chiều dài một số thanh gỗ là $36$ xăng-ti-mét vuông. Tính độ lệch chuẩn theo mi-li-mét.",
+   "options": [],
+   "answer": "60",
+   "solution": "Độ lệch chuẩn là $6$ cm, tương ứng $60$ mm.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Thành phần vuông góc",
+   "skill": "Thành phần vuông góc",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai vectơ $u=(4;-3)$ và $v=(2;t)$ thỏa $u$ vuông góc với $u+v$. Tính $t$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Tích vô hướng bằng $24-3(t-3)=0$, nên $t=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Mảnh vườn tam giác",
+   "skill": "Mảnh vườn tam giác",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vườn tam giác có ba cạnh dài $13,14,15$ m. Tính chiều cao theo mét ứng với cạnh dài nhất.",
+   "options": [],
+   "answer": "11,2",
+   "solution": "Nửa chu vi là $21$. Diện tích bằng $\\sqrt{21\\cdot8\\cdot7\\cdot6}=84$ m². Chiều cao là $168/15=11{,}2$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tọa độ trọng tâm",
+   "skill": "Tọa độ trọng tâm",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trọng tâm tam giác $ABC$ là $(3;-2)$. Biết $A(1;5),B(-2;4)$. Tính tổng hai tọa độ của $C$.",
+   "options": [],
+   "answer": "-5",
+   "solution": "Tổng từng loại tọa độ bằng ba lần tọa độ trọng tâm. Suy ra $C(10;-15)$ và tổng là $-5$.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Sai số của chu vi",
+   "skill": "Sai số của chu vi",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai kích thước của tấm bìa chữ nhật được đo với sai số tuyệt đối tối đa lần lượt $2$ mm và $3$ mm. Tìm sai số tuyệt đối lớn nhất có thể của chu vi theo mm.",
+   "options": [],
+   "answer": "10",
+   "solution": "Sai số tối đa là $2(2+3)=10$ mm, đạt được khi cả hai số đo cùng lệch tối đa về một phía.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Dòng chảy",
+   "skill": "Dòng chảy",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ca nô chạy vuông góc bờ so với nước với tốc độ $16$ km/h. Vận tốc so với bờ có độ lớn $20$ km/h. Sau $15$ phút, ca nô trôi dọc bờ bao nhiêu km nếu dòng chảy đều song song bờ?",
+   "options": [],
+   "answer": "3",
+   "solution": "Tốc độ dòng nước là $\\sqrt{400-256}=12$ km/h. Quãng trôi là $12/4=3$ km.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Bổ sung số liệu",
+   "skill": "Bổ sung số liệu",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thêm số thực $x$ vào mẫu $2,4,6,8$. Tìm $x$ để phương sai mẫu mới nhỏ nhất.",
+   "options": [],
+   "answer": "5",
+   "solution": "Trung bình mới là $(20+x)/5$. Phương sai mới là $4+4(x-5)^2/25$, nhỏ nhất tại $x=5$.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tổng hai lực",
+   "skill": "Tổng hai lực",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai lực đồng quy có độ lớn $7$ N và $8$ N, hợp lực có độ lớn $13$ N. Tìm góc giữa hai lực theo độ.",
+   "options": [],
+   "answer": "60",
+   "solution": "Gọi góc là $a$. Từ $169=49+64+112\\cos a$ có $\\cos a=1/2$, nên $a=60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhltma",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Điểm cách đều",
+   "skill": "Điểm cách đều",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Điểm $M$ thuộc trục tung cách đều $A(-6;2)$ và $B(2;6)$. Tính tung độ của $M$.",
+   "options": [],
+   "answer": "0",
+   "solution": "Đặt $M(0;t)$. Ta có $36+(t-2)^2=4+(t-6)^2$, suy ra $8t=0$ nên $t=0$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Công bội âm",
+   "skill": "Công bội âm",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cấp số nhân có $u_2=12,u_5=-96$. Tính $u_1$.",
+   "options": [],
+   "answer": "-6",
+   "solution": "Công bội thỏa $q^3=-8$ nên $q=-2$. Suy ra $u_1=12/(-2)=-6$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Ước lượng trung bình",
+   "skill": "Ước lượng trung bình",
+   "lesson": "g11/grouped-data",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ba nhóm $[0;4),[4;8),[8;12)$ có tần số $3,5,12$. Tính trung bình theo giá trị đại diện.",
+   "options": [],
+   "answer": "7,8",
+   "solution": "Dùng các trung điểm $2,6,10$ được $(6+30+120)/20=7{,}8$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hệ số bậc cao nhất",
+   "skill": "Hệ số bậc cao nhất",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dãy $u_n=(an^2+7n)/(4-3n^2)$ có giới hạn $5$. Tìm $a$.",
+   "options": [],
+   "answer": "-15",
+   "solution": "Chia cho $n^2$ được giới hạn $-a/3=5$, nên $a=-15$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Đoạn nối trung điểm",
+   "skill": "Đoạn nối trung điểm",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, gọi $M,N$ là trung điểm của $AB,AC$ và $P,Q$ là trung điểm của $DM,DN$. Biết $BC=38$. Tính $PQ$.",
+   "options": [],
+   "answer": "9,5",
+   "solution": "Hai lần dùng đường trung bình cho $MN=BC/2=19$ và $PQ=MN/2=9{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Nối hai nhánh",
+   "skill": "Nối hai nhánh",
+   "lesson": "g11/continuity",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số bằng $3x+a$ khi $x<2$ và bằng $ax^2-3$ khi $x$ từ $2$ trở lên. Tìm $a$ để hàm liên tục tại $2$.",
+   "options": [],
+   "answer": "3",
+   "solution": "Hai nhánh phải khớp tại $2$, tức $6+a=4a-3$, nên $a=3$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Mốt nội suy",
+   "skill": "Mốt nội suy",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian chờ theo phút chia thành các nhóm $[0;6),[6;12),[12;18)$ có tần số $7,15,11$. Tính mốt ghép nhóm.",
+   "options": [],
+   "answer": "10",
+   "solution": "Nhóm giữa có tần số lớn nhất. Mốt là $6+6\\cdot8/(8+4)=10$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Giới hạn bên trái",
+   "skill": "Giới hạn bên trái",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính giới hạn của $(x^2-9)/\\lvert x-3\\rvert$ khi $x$ tiến tới $3$ từ bên trái.",
+   "options": [],
+   "answer": "-6",
+   "solution": "Với $x<3$, biểu thức bằng $-(x+3)$ nên giới hạn là $-6$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Các hàng ghế",
+   "skill": "Các hàng ghế",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba hàng ghế có số ghế tăng theo cấp số nhân. Tổng là $76$, hàng cuối có $36$ ghế. Hàng đầu có bao nhiêu ghế?",
+   "options": [],
+   "answer": "16",
+   "solution": "Gọi số ghế hàng giữa là $b$. Khi đó $b^2=36(40-b)$ hay $(b-24)(b+60)=0$. Lấy $b=24$, hàng đầu có $16$ ghế.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Trung vị thời lượng",
+   "skill": "Trung vị thời lượng",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba nhóm thời lượng $[5;15),[15;25),[25;35)$ phút có tần số $8,20,12$. Tính trung vị ghép nhóm theo phút.",
+   "options": [],
+   "answer": "21",
+   "solution": "Vị trí nội suy là $40/2=20$ trong nhóm hai. Trung vị bằng $15+10(20-8)/20=21$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Khử căn ở vô cực",
+   "skill": "Khử căn ở vô cực",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $a$ để $\\sqrt{x^2+ax+7}+x$ tiến tới $4$ khi $x$ tiến tới âm vô cực.",
+   "options": [],
+   "answer": "-8",
+   "solution": "Nhân liên hợp được $(ax+7)/(\\sqrt{x^2+ax+7}-x)$. Chia cả hai phần cho $-x$ cho giới hạn $-a/2=4$, nên $a=-8$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Tâm đối xứng",
+   "skill": "Tâm đối xứng",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị $y=(5x-7)/(2x+6)$ có tâm $I(a;b)$. Tính $2a+4b$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Hai tiệm cận là $x=-3$ và $y=5/2$. Suy ra $2a+4b=-6+10=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tích vô hướng trong không gian",
+   "skill": "Tích vô hướng trong không gian",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $u=(1;-4;3),v=(2;1;t)$. Tìm $t$ để tích vô hướng của hai vectơ bằng $13$.",
+   "options": [],
+   "answer": "5",
+   "solution": "Ta có $2-4+3t=13$, suy ra $t=5$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đối xứng qua điểm",
+   "skill": "Đối xứng qua điểm",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian tọa độ, điểm $A(-3;6;4)$ đối xứng với $B$ qua $I(2;1;-1)$. Tính tổng tọa độ của $B$.",
+   "options": [],
+   "answer": "-3",
+   "solution": "Vì $I$ là trung điểm nên $B(7;-4;-6)$. Tổng là $-3$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Biên của nhóm",
+   "skill": "Biên của nhóm",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu ghép nhóm gồm bốn khoảng liên tiếp cùng độ dài, đều có dữ liệu. Nhóm thứ ba là $[46;58)$. Tính khoảng biến thiên ghép nhóm.",
+   "options": [],
+   "answer": "48",
+   "solution": "Mỗi nhóm rộng $58-46=12$. Khoảng biến thiên là $4\\cdot12=48$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tìm hệ số của mẫu",
+   "skill": "Tìm hệ số của mẫu",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số $y=(9x-8)/(mx+1)$ có tiệm cận ngang $y=-3$. Tìm hoành độ giao điểm hai tiệm cận, nhân với $12$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Từ $9/m=-3$ có $m=-3$. Mẫu triệt tiêu ở $1/3$, tử khác không, nên kết quả là $12/3=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Biên độ giá trị",
+   "skill": "Biên độ giá trị",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính hiệu giá trị lớn nhất và nhỏ nhất của $f(x)=x^3-12x+1$ trên $[-1;3]$.",
+   "options": [],
+   "answer": "27",
+   "solution": "Đạo hàm $3x^2-12$ chỉ triệt tiêu tại $2$ trong đoạn. Ba giá trị $f(-1)=12,f(2)=-15,f(3)=-8$ cho hiệu $27$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Đường chéo hình hộp",
+   "skill": "Đường chéo hình hộp",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình hộp chữ nhật có ba kích thước $4,5,8$ cm. Tính tích vô hướng của vectơ đường chéo khối và vectơ đường chéo mặt $4$ cm nhân $5$ cm cùng gốc tại một đỉnh, theo cm².",
+   "options": [],
+   "answer": "41",
+   "solution": "Chọn các trục theo cạnh. Hai vectơ có tọa độ $(4;5;8)$ và $(4;5;0)$ nên tích là $16+25=41$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Độ phân tán của khối lượng",
+   "skill": "Độ phân tán của khối lượng",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Các nhóm khối lượng $[10;16),[16;22),[22;28)$ gam có tần số tương ứng $5,8,5$. Tính phương sai ghép nhóm theo gam vuông.",
+   "options": [],
+   "answer": "20",
+   "solution": "Các trung điểm là $13,19,25$, trung bình là $19$. Phương sai bằng $(5+5)\\cdot36/18=20$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Khoảng nghịch biến",
+   "skill": "Khoảng nghịch biến",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hàm số có $f'(x)=(x+4)(x-1)^2(x-5)$. Tính độ dài khoảng nghịch biến lớn nhất.",
+   "options": [],
+   "answer": "9",
+   "solution": "Đạo hàm âm trên $(-4;5)$ trừ tại $1$ bằng không, dương bên ngoài. Độ dài là $5-(-4)=9$.",
+   "variant": false
+  },
+  {
+   "code": "nhltmc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Giá bán vé",
+   "skill": "Giá bán vé",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Vé giá $80$ nghìn đồng thu hút $300$ khách. Mỗi lần tăng $5$ nghìn đồng thì giảm $10$ khách. Với số lần tăng nguyên không âm và lượng khách không âm, giá vé bao nhiêu nghìn đồng cho doanh thu lớn nhất?",
+   "options": [],
+   "answer": "115",
+   "solution": "Sau $k$ lần tăng, doanh thu tính bằng nghìn đồng là $(80+5k)(300-10k)=26450-50(k-7)^2$. Chọn $k=7$, giá là $115$.",
    "variant": false
   }
  ]
