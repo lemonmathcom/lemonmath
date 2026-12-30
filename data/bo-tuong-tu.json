@@ -99,6 +99,56 @@
       "grade": 12,
       "title": "LemonMath · Toán 12 · Đề 8105",
       "href": "/assets/luyen-de-moi/bo-04b2566e161435eb-5.html"
+    },
+    "rwbjzp": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 2201",
+      "href": "/assets/luyen-de-moi/bo-bd070884edc8ba60-1.html"
+    },
+    "rlo2yd": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 2202",
+      "href": "/assets/luyen-de-moi/bo-bd070884edc8ba60-2.html"
+    },
+    "ryybvh": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 2203",
+      "href": "/assets/luyen-de-moi/bo-bd070884edc8ba60-3.html"
+    },
+    "r5wzgw": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 2204",
+      "href": "/assets/luyen-de-moi/bo-bd070884edc8ba60-4.html"
+    },
+    "rbpkma": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 2205",
+      "href": "/assets/luyen-de-moi/bo-bd070884edc8ba60-5.html"
+    },
+    "r4zdb3": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 1201",
+      "href": "/assets/luyen-de-moi/bo-f83bd9dafceee13b-1.html"
+    },
+    "r3c5zq": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 1202",
+      "href": "/assets/luyen-de-moi/bo-f83bd9dafceee13b-2.html"
+    },
+    "r4y6c7": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 1203",
+      "href": "/assets/luyen-de-moi/bo-f83bd9dafceee13b-3.html"
+    },
+    "rgpn7s": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 1204",
+      "href": "/assets/luyen-de-moi/bo-f83bd9dafceee13b-4.html"
+    },
+    "rl5vaq": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Đề 1205",
+      "href": "/assets/luyen-de-moi/bo-f83bd9dafceee13b-5.html"
     }
   },
   "questions": [
@@ -7841,6 +7891,4009 @@
       "options": [],
       "answer": "39",
       "solution": "Gọi $O$ là tâm của hình vuông $ABCD$. Vì các cạnh bên bằng nhau nên $SO\\perp(ABCD)$, do đó góc cần tìm là $\\widehat{SAO}$. Ta có $OA=\\frac{22\\sqrt{2}}{2}=11\\sqrt{2}$. Trong tam giác $SAO$ vuông tại $O$: $\\cos\\widehat{SAO}=\\frac{11\\sqrt{2}}{20}\\approx 0{,}7778$. Suy ra $\\widehat{SAO}\\approx 38{,}9^\\circ$, làm tròn là $39^\\circ$."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Nhận biết tiệm cận đứng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/asymptotes",
+      "prompt": "Tìm tiệm cận đứng của đồ thị y = (3x + 1)/(x − 7).",
+      "options": [
+        "x = 7",
+        "x = 3",
+        "y = 3",
+        "x = −7"
+      ],
+      "answer": "A",
+      "solution": "Mẫu triệt tiêu tại x = 7, còn tử bằng 22 khác 0. Khi x tiến đến 7, độ lớn của thương tăng vô hạn, nên tiệm cận đứng là x = 7."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Nội suy tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Thời gian hoàn thành bài tập (phút) của 40 bạn được chia vào bốn nhóm liên tiếp rộng 2 phút, từ [12; 14) đến [18; 20). Tần số lần lượt là 5, 10, 20, 5. Tìm tứ phân vị thứ ba.",
+      "options": [
+        "16,00",
+        "18,50",
+        "17,50",
+        "16,50"
+      ],
+      "answer": "C",
+      "solution": "Vị trí 3 × 40/4 = 30 thuộc nhóm thứ ba. Có 15 bạn ở hai nhóm trước. Nội suy Q₃ = 16 + 2 × (30 − 15)/20 = 17,50 phút."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Đọc hệ số theo cơ sở chuẩn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/coordinate-system-space",
+      "prompt": "Trong Oxyz với cơ sở chuẩn i, j, k, vectơ u = 7j − 3k + 1i có tọa độ nào?",
+      "options": [
+        "(1; 7; 3)",
+        "(7; -3; 1)",
+        "(1; -3; 7)",
+        "(1; 7; -3)"
+      ],
+      "answer": "D",
+      "solution": "Sắp theo thứ tự i, j, k ta được u = 1i + 7j − 3k, nên tọa độ là (1; 7; -3)."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận dạng đồ thị bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/graphing-functions",
+      "prompt": "Hàm bậc ba nào có nhánh phải đi lên, cực đại tại (0; 7) và cực tiểu tại x = 6?",
+      "options": [
+        "−x³ + 9x² + 7",
+        "x³ − 9x² + 7",
+        "x³ + 9x² + 7",
+        "x³ − 9x + 7"
+      ],
+      "answer": "B",
+      "solution": "Hệ số bậc ba dương. Hàm x³ − 9x² + 7 có đạo hàm 3x(x − 6), dấu lần lượt dương, âm, dương qua hai nghiệm 0 và 6. Tại 0 hàm nhận giá trị 7. Các lựa chọn còn lại sai hướng nhánh hoặc sai điểm dừng."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Tính tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (3; -1; 3), v = (2; 4; 7). Tính tích vô hướng u · v.",
+      "options": [
+        "-23",
+        "31",
+        "2",
+        "23"
+      ],
+      "answer": "D",
+      "solution": "Nhân các tọa độ tương ứng rồi cộng, ta được 3 × 2 − 1 × 4 + 3 × 7 = 23."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Góc giữa hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong lăng trụ ABC.A′B′C′, góc ABC bằng 49°. Tính góc giữa hai vectơ A′B′ và BC.",
+      "options": [
+        "90°",
+        "41°",
+        "131°",
+        "49°"
+      ],
+      "answer": "C",
+      "solution": "Vectơ A′B′ bằng AB, ngược hướng với BA. Góc cần tìm bù với góc ABC nên bằng 180° − 49° = 131°."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Đọc điểm cực trị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Cho hàm số $f$ liên tục trên $\\mathbb{R}$. Đạo hàm của f đổi dấu từ dương sang âm tại −3, từ âm sang dương tại 7. Biết f(−3) = 10 và f(7) = −1. Chọn điểm cực tiểu của đồ thị.",
+      "options": [
+        "(-1; 7)",
+        "(-3; 10)",
+        "(7; 10)",
+        "(7; -1)"
+      ],
+      "answer": "D",
+      "solution": "Hàm số giảm rồi tăng khi qua x = 7, vì vậy đồ thị có điểm cực tiểu với hoành độ 7 và tung độ −1."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "So sánh giá trị trên đoạn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/max-min-values",
+      "prompt": "Hàm f liên tục trên [−7; 7], đơn điệu trên từng đoạn nối hai mốc liên tiếp -7, 0, 1, 7. Các giá trị tương ứng là -1, 7, 0, 3. Tìm giá trị lớn nhất.",
+      "options": [
+        "7",
+        "0",
+        "3",
+        "-1"
+      ],
+      "answer": "A",
+      "solution": "Mỗi đoạn con đạt giá trị lớn nhất ở một đầu mút. So sánh bốn giá trị đã cho, giá trị lớn nhất là f(0) = 7."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tọa độ vectơ nối hai điểm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho M(3; -1; 3) và N(2; 4; 7). Tìm tọa độ vectơ MN.",
+      "options": [
+        "(1; -5; -4)",
+        "(-1; 5; 4)",
+        "(-1; 5; -4)",
+        "(5; 3; 10)"
+      ],
+      "answer": "B",
+      "solution": "Lấy tọa độ điểm cuối trừ điểm đầu, MN = (2 − 3; 4 + 1; 7 − 3) = (-1; 5; 4)."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Tổ hợp tuyến tính",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (3; -1; 3), v = (2; 4; 7) và w = (1; 2; -1). Tính 2u − v + w.",
+      "options": [
+        "(5; -4; -2)",
+        "(3; -8; 0)",
+        "(8; 2; 13)",
+        "(2; -3; -5)"
+      ],
+      "answer": "A",
+      "solution": "Ta có 2u = (6; -2; 6). Trừ v được (4; -6; -1), cộng w được (5; -4; -2)."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Khoảng tứ phân vị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Một mẫu ghép nhóm có Q₁ = 3, Q₂ = 6, Q₃ = 10. Tính khoảng tứ phân vị.",
+      "options": [
+        "3",
+        "7",
+        "13",
+        "4"
+      ],
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị là Q₃ − Q₁ = 10 − 3 = 7. Trung vị không tham gia phép tính."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Cộng vectơ trong hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong hình hộp ABCD.A′B′C′D′, hiệu vectơ AB − C′C bằng vectơ nào?",
+      "options": [
+        "AD′",
+        "AC′",
+        "AB′",
+        "B′A"
+      ],
+      "answer": "C",
+      "solution": "Đổi dấu vectơ C′C ta được CC′ bằng BB′. Theo quy tắc ba điểm, AB + BB′ = AB′."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra thống kê ghép nhóm",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Thời gian (giây) của 60 lượt chạy được chia thành bốn nhóm liên tiếp, mỗi nhóm rộng 3 giây, từ [105; 108) đến [114; 117). Tần số lần lượt là 10, 20, 20, 10. Xét từng nhận định.",
+      "options": [
+        "Độ lệch chuẩn làm tròn đến 0,01 giây là 3,07 giây.",
+        "Khoảng biến thiên là 12 giây.",
+        "Khoảng tứ phân vị bằng 4,5 giây.",
+        "Trung bình mẫu là 112 giây."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Khoảng cách từ trung điểm các nhóm đến trung bình là 3/2 ở hai nhóm trong và 9/2 ở hai nhóm ngoài. Phương sai là [40 × (3/2)² + 20 × (9/2)²]/60. Lấy căn được khoảng 2,87 giây. b) Đúng. Hiệu hai biên ngoài là 117 − 105 = 12 giây. c) Đúng. Nội suy ở vị trí 15 và 45 cho Q₁ = 108 + 3 × 5/20 và Q₃ = 111 + 3 × 15/20. Hiệu bằng 4,5 giây. d) Sai. Các trung điểm và tần số đối xứng qua 111, nên trung bình là 111 giây."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Hình học tọa độ trong không gian",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Trong Oxyz, cho tam giác ABC với A(1; 1; 2), B(7; 5; -2), C(4; 5; 2). Xét từng nhận định.",
+      "options": [
+        "Nếu vectơ AD = 2AC thì D(7; 8; 2).",
+        "Độ dài BC bằng 5.",
+        "AB cắt mặt phẳng (Oxy) tại E(u; v; w) với u + 2v = 9.",
+        "Trung điểm AB là (4; 3; 0)."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. AC = (3; 4; 0) nên D = A + (6; 8; 0) = (7; 9; 2). b) Đúng. Vectơ BC = (−3; 0; 4) có độ dài √(9 + 16) = 5. c) Sai. Trên AB, cao độ là 2 − 4t. Cho cao độ bằng 0 được t = 1/2. Vậy E là trung điểm AB và u + 2v = 4 + 6 = 10. d) Đúng. Lấy trung bình cộng từng cặp tọa độ của A và B được (4; 3; 0)."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Cực tiểu khoảng cách",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/review-optimisation-real-life",
+      "prompt": "Trong 20 giây, hai thiết bị bay có vị trí A(t) = (t; 2t; 10 + 2t) và B(t) = (18 − 2t; 24 − 2t; 24 + t) trong hệ tọa độ tính bằng mét, t tính bằng giây. Khoảng cách ngắn nhất giữa chúng bằng bao nhiêu mét? Làm tròn đến 0,1 m.",
+      "options": [],
+      "answer": "7,8",
+      "solution": "Hiệu tọa độ là (3(6 − t); 4(6 − t); 14 − t). Bình phương khoảng cách bằng 25(6 − t)² + (14 − t)², là tam thức bậc hai có hệ số đầu 26, nhỏ nhất khi t = 164/26 nằm trong [0; 20]. Thay vào rồi lấy căn được 7,845 m, làm tròn thành 7,8 m."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Tính phương sai",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Khối lượng (kg) của 20 kiện hàng được chia thành 5 nhóm liên tiếp rộng 2 kg, từ [10; 12) đến [18; 20). Tần số lần lượt là 2, 4, 8, 4, 2. Tính phương sai mẫu ghép nhóm theo kg², làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "4,80",
+      "solution": "Trung điểm các nhóm là 11,0; 13,0; 15,0; 17,0; 19,0. Nhân từng trung điểm với tần số tương ứng rồi cộng, chia 20 được trung bình 15,00 kg. Tổng có trọng số của các bình phương trung điểm là 4596,00. Phương sai bằng 4596,00/20 − 15,00² ≈ 4,80 kg²."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Giá trị cực tiểu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Tìm giá trị cực tiểu của hàm số y = x³ − 6x² + 13.",
+      "options": [],
+      "answer": "-19",
+      "solution": "Đạo hàm y′ = 3x(x − 4) đổi dấu từ âm sang dương tại x = 4. Thay vào hàm số ta được 64 − 96 + 13 = -19."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Góc giữa hai tia trong không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Một camera M tại góc trần cao 5 m, nơi hai tường vuông góc gặp nhau. A trên tường thứ nhất cách tường thứ hai 1 m. B trên tường thứ hai cách tường thứ nhất 3 m. Cả hai điểm cao 3 m so với sàn. Tính góc AMB theo độ, làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "60,3",
+      "solution": "Chọn hai trục ngang theo hai tường và trục đứng hướng lên. MA = (1; 0; −2), MB = (0; 3; −2). Tích vô hướng là 4, hai độ dài là √5 và √13. Vì vậy góc bằng arccos(4/√65) ≈ 60,3°."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Khoảng cách trong không gian",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/coordinate-system-space",
+      "prompt": "Một cột thẳng đứng cao 7 m ở gốc tọa độ trên sân ngang. Ba neo có tọa độ theo mét (3; 4), (−3; 4), (0; −6). Mỗi dây nối đỉnh cột tới một neo cần dư 0,4 m để buộc. Tính tổng chiều dài dây cần chuẩn bị, làm tròn đến 0,1 m.",
+      "options": [],
+      "answer": "27,6 m",
+      "solution": "Hai neo đầu cách chân cột √(3² + 4²) = 5 m, neo cuối cách 6 m. Theo định lý Pythagore, tổng độ dài ba đoạn thẳng là 2√74 + √85 m. Cộng thêm 3 × 0,4 = 1,2 m, ta được 27,624 m, xấp xỉ 27,6 m."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Tối ưu diện tích hộp",
+      "levels": [
+        "VDC"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/derivative-real-problems",
+      "prompt": "Một xưởng làm khay chữ nhật không nắp có thể tích 2304 cm³, chiều dài đáy gấp đôi chiều rộng. Vật liệu giá 22000 đồng/m². Bỏ qua hao hụt, chi phí vật liệu thấp nhất mỗi khay bằng bao nhiêu đồng? Làm tròn đến đơn vị.",
+      "options": [],
+      "answer": "1901 đồng",
+      "solution": "Gọi chiều rộng là x > 0 (cm). Chiều dài 2x, chiều cao 1152/x². Diện tích đáy và bốn mặt bên là S = 2x² + 6912/x. Đạo hàm S′ = 4x − 6912/x² đổi từ âm sang dương tại x = ∛1728 = 12. Khi đó S nhỏ nhất bằng 864 cm². Đổi sang m² rồi nhân với đơn giá được 864 × 22000/10000 ≈ 1901 đồng."
+    },
+    {
+      "code": "rwbjzp",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tối đa hóa lợi nhuận",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/derivative-real-problems",
+      "prompt": "Một cơ sở có thể bán x tấn sản phẩm, 2 ≤ x ≤ 12. Giá mỗi tấn là 60 − 2x triệu đồng. Tổng chi phí là 40x + 28 triệu đồng. Tìm sản lượng tối ưu và lợi nhuận lớn nhất.",
+      "options": [],
+      "answer": "5 tấn, 22 triệu đồng",
+      "solution": "Doanh thu bằng sản lượng nhân đơn giá. Trừ chi phí, lợi nhuận tính theo triệu đồng là P(x) = −2x² + 20x − 28 = 22 − 2(x − 5)². Vì 5 thuộc [2; 12], giá trị lớn nhất là 22 triệu đồng khi bán 5 tấn."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Nhận biết tiệm cận đứng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/asymptotes",
+      "prompt": "Tìm tiệm cận đứng của đồ thị y = (4x + 2)/(x − 8).",
+      "options": [
+        "x = 8",
+        "x = −8",
+        "y = 4",
+        "x = 4"
+      ],
+      "answer": "A",
+      "solution": "Mẫu triệt tiêu tại x = 8, còn tử bằng 34 khác 0. Khi x tiến đến 8, độ lớn của thương tăng vô hạn, nên tiệm cận đứng là x = 8."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Nội suy tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Thời gian hoàn thành bài tập (phút) của 40 bạn được chia vào bốn nhóm liên tiếp rộng 2 phút, từ [14; 16) đến [20; 22). Tần số lần lượt là 6, 10, 20, 4. Tìm tứ phân vị thứ ba.",
+      "options": [
+        "20,40",
+        "18,00",
+        "19,40",
+        "18,40"
+      ],
+      "answer": "C",
+      "solution": "Vị trí 3 × 40/4 = 30 thuộc nhóm thứ ba. Có 16 bạn ở hai nhóm trước. Nội suy Q₃ = 18 + 2 × (30 − 16)/20 = 19,40 phút."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Đọc hệ số theo cơ sở chuẩn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/coordinate-system-space",
+      "prompt": "Trong Oxyz với cơ sở chuẩn i, j, k, vectơ u = 8j − 4k + 2i có tọa độ nào?",
+      "options": [
+        "(2; 8; 4)",
+        "(2; 8; -4)",
+        "(2; -4; 8)",
+        "(8; -4; 2)"
+      ],
+      "answer": "B",
+      "solution": "Sắp theo thứ tự i, j, k ta được u = 2i + 8j − 4k, nên tọa độ là (2; 8; -4)."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận dạng đồ thị bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/graphing-functions",
+      "prompt": "Hàm bậc ba nào có nhánh phải đi lên, cực đại tại (0; 8) và cực tiểu tại x = 8?",
+      "options": [
+        "x³ − 12x² + 8",
+        "x³ − 12x + 8",
+        "x³ + 12x² + 8",
+        "−x³ + 12x² + 8"
+      ],
+      "answer": "A",
+      "solution": "Hệ số bậc ba dương. Hàm x³ − 12x² + 8 có đạo hàm 3x(x − 8), dấu lần lượt dương, âm, dương qua hai nghiệm 0 và 8. Tại 0 hàm nhận giá trị 8. Các lựa chọn còn lại sai hướng nhánh hoặc sai điểm dừng."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Tính tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (4; -2; 3), v = (2; 4; 8). Tính tích vô hướng u · v.",
+      "options": [
+        "-24",
+        "24",
+        "0",
+        "40"
+      ],
+      "answer": "B",
+      "solution": "Nhân các tọa độ tương ứng rồi cộng, ta được 4 × 2 − 2 × 4 + 3 × 8 = 24."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Góc giữa hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong lăng trụ ABC.A′B′C′, góc ABC bằng 56°. Tính góc giữa hai vectơ A′B′ và BC.",
+      "options": [
+        "90°",
+        "56°",
+        "124°",
+        "34°"
+      ],
+      "answer": "C",
+      "solution": "Vectơ A′B′ bằng AB, ngược hướng với BA. Góc cần tìm bù với góc ABC nên bằng 180° − 56° = 124°."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Đọc điểm cực trị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Cho hàm số $f$ liên tục trên $\\mathbb{R}$. Đạo hàm của f đổi dấu từ dương sang âm tại −4, từ âm sang dương tại 8. Biết f(−4) = 11 và f(8) = −2. Chọn điểm cực tiểu của đồ thị.",
+      "options": [
+        "(-2; 8)",
+        "(-4; 11)",
+        "(8; 11)",
+        "(8; -2)"
+      ],
+      "answer": "D",
+      "solution": "Hàm số giảm rồi tăng khi qua x = 8, vì vậy đồ thị có điểm cực tiểu với hoành độ 8 và tung độ −2."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "So sánh giá trị trên đoạn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/max-min-values",
+      "prompt": "Hàm f liên tục trên [−8; 8], đơn điệu trên từng đoạn nối hai mốc liên tiếp -8, 0, 2, 8. Các giá trị tương ứng là 0, 8, -2, 4. Tìm giá trị lớn nhất.",
+      "options": [
+        "-2",
+        "0",
+        "4",
+        "8"
+      ],
+      "answer": "D",
+      "solution": "Mỗi đoạn con đạt giá trị lớn nhất ở một đầu mút. So sánh bốn giá trị đã cho, giá trị lớn nhất là f(0) = 8."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tọa độ vectơ nối hai điểm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho M(4; -2; 3) và N(2; 4; 8). Tìm tọa độ vectơ MN.",
+      "options": [
+        "(-2; 6; -5)",
+        "(2; -6; -5)",
+        "(-2; 6; 5)",
+        "(6; 2; 11)"
+      ],
+      "answer": "C",
+      "solution": "Lấy tọa độ điểm cuối trừ điểm đầu, MN = (2 − 4; 4 + 2; 8 − 3) = (-2; 6; 5)."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Tổ hợp tuyến tính",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (4; -2; 3), v = (2; 4; 8) và w = (1; 2; -1). Tính 2u − v + w.",
+      "options": [
+        "(10; 0; 14)",
+        "(3; -4; -6)",
+        "(5; -10; -1)",
+        "(7; -6; -3)"
+      ],
+      "answer": "D",
+      "solution": "Ta có 2u = (8; -4; 6). Trừ v được (6; -8; -2), cộng w được (7; -6; -3)."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Khoảng tứ phân vị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Một mẫu ghép nhóm có Q₁ = 4, Q₂ = 7, Q₃ = 12. Tính khoảng tứ phân vị.",
+      "options": [
+        "3",
+        "8",
+        "16",
+        "5"
+      ],
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị là Q₃ − Q₁ = 12 − 4 = 8. Trung vị không tham gia phép tính."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tổng hai vectơ đối nhau",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Cho hình hộp $ABCD.A^\\prime B^\\prime C^\\prime D^\\prime$ có tâm $O$. Tính $\\overrightarrow{OA}+\\overrightarrow{OC^\\prime}$.",
+      "options": [
+        "$\\vec{0}$",
+        "$\\overrightarrow{AC}$",
+        "$\\overrightarrow{AB}$",
+        "$\\overrightarrow{AD}$"
+      ],
+      "answer": "A",
+      "solution": "Vì $O$ là trung điểm đường chéo $AC^\\prime$ nên hai vectơ đã cho đối nhau. Tổng bằng $\\vec{0}$."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra thống kê ghép nhóm",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Thời gian (giây) của 60 lượt chạy được chia thành bốn nhóm liên tiếp, mỗi nhóm rộng 4 giây, từ [110; 114) đến [122; 126). Tần số lần lượt là 10, 20, 20, 10. Xét từng nhận định.",
+      "options": [
+        "Trung bình mẫu là 119 giây.",
+        "Khoảng biến thiên là 16 giây.",
+        "Độ lệch chuẩn làm tròn đến 0,01 giây là 4,03 giây.",
+        "Khoảng tứ phân vị bằng 6,0 giây."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Các trung điểm và tần số đối xứng qua 118, nên trung bình là 118 giây. b) Đúng. Hiệu hai biên ngoài là 126 − 110 = 16 giây. c) Sai. Khoảng cách từ trung điểm các nhóm đến trung bình là 4/2 ở hai nhóm trong và 12/2 ở hai nhóm ngoài. Phương sai là [40 × (4/2)² + 20 × (12/2)²]/60. Lấy căn được khoảng 3,83 giây. d) Đúng. Nội suy ở vị trí 15 và 45 cho Q₁ = 114 + 4 × 5/20 và Q₃ = 118 + 4 × 15/20. Hiệu bằng 6,0 giây."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Hình học tọa độ trong không gian",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1;0;2)$, $B(4;4;2)$ và $C(1;0;8)$. Xét các mệnh đề sau.",
+      "options": [
+        "$\\overrightarrow{AB}=(3;4;2)$.",
+        "$AB=5$.",
+        "Tam giác $ABC$ vuông tại $A$.",
+        "Diện tích tam giác $ABC$ bằng $30$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai vì $\\overrightarrow{AB}=(3;4;0)$. b) Đúng vì $AB=\\sqrt{9+16}=5$. c) Đúng vì $\\overrightarrow{AC}=(0;0;6)$ nên $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0$. d) Sai vì diện tích bằng $\\dfrac12\\cdot5\\cdot6=15$."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Tính phương sai",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Khối lượng (kg) của 20 kiện hàng được chia thành 5 nhóm liên tiếp rộng 3 kg, từ [10; 13) đến [22; 25). Tần số lần lượt là 2, 5, 7, 4, 2. Tính phương sai mẫu ghép nhóm theo kg², làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "11,23",
+      "solution": "Trung điểm các nhóm là 11,5; 14,5; 17,5; 20,5; 23,5. Nhân từng trung điểm với tần số tương ứng rồi cộng, chia 20 được trung bình 17,35 kg. Tổng có trọng số của các bình phương trung điểm là 6245,00. Phương sai bằng 6245,00/20 − 17,35² ≈ 11,23 kg²."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Giá trị cực tiểu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Tìm giá trị cực tiểu của hàm số y = x³ − 9x² + 29.",
+      "options": [],
+      "answer": "-79",
+      "solution": "Đạo hàm y′ = 3x(x − 6) đổi dấu từ âm sang dương tại x = 6. Thay vào hàm số ta được 216 − 324 + 29 = -79."
+    },
+    {
+      "code": "rlo2yd",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tối đa hóa lợi nhuận",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/derivative-real-problems",
+      "prompt": "Một cơ sở có thể bán x tấn sản phẩm, 2 ≤ x ≤ 12. Giá mỗi tấn là 76 − 3x triệu đồng. Tổng chi phí là 40x + 31 triệu đồng. Tìm sản lượng tối ưu và lợi nhuận lớn nhất.",
+      "options": [],
+      "answer": "6 tấn, 77 triệu đồng",
+      "solution": "Doanh thu bằng sản lượng nhân đơn giá. Trừ chi phí, lợi nhuận tính theo triệu đồng là P(x) = −3x² + 36x − 31 = 77 − 3(x − 6)². Vì 6 thuộc [2; 12], giá trị lớn nhất là 77 triệu đồng khi bán 6 tấn."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Nhận biết tiệm cận đứng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/asymptotes",
+      "prompt": "Tìm tiệm cận đứng của đồ thị y = (5x + 3)/(x − 9).",
+      "options": [
+        "y = 5",
+        "x = 5",
+        "x = 9",
+        "x = −9"
+      ],
+      "answer": "C",
+      "solution": "Mẫu triệt tiêu tại x = 9, còn tử bằng 48 khác 0. Khi x tiến đến 9, độ lớn của thương tăng vô hạn, nên tiệm cận đứng là x = 9."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Nội suy tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Thời gian hoàn thành bài tập (phút) của 40 bạn được chia vào bốn nhóm liên tiếp rộng 2 phút, từ [16; 18) đến [22; 24). Tần số lần lượt là 7, 10, 20, 3. Tìm tứ phân vị thứ ba.",
+      "options": [
+        "20,00",
+        "20,30",
+        "22,30",
+        "21,30"
+      ],
+      "answer": "D",
+      "solution": "Vị trí 3 × 40/4 = 30 thuộc nhóm thứ ba. Có 17 bạn ở hai nhóm trước. Nội suy Q₃ = 20 + 2 × (30 − 17)/20 = 21,30 phút."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Đọc hệ số theo cơ sở chuẩn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/coordinate-system-space",
+      "prompt": "Trong Oxyz với cơ sở chuẩn i, j, k, vectơ u = 9j − 5k + 3i có tọa độ nào?",
+      "options": [
+        "(3; -5; 9)",
+        "(3; 9; -5)",
+        "(3; 9; 5)",
+        "(9; -5; 3)"
+      ],
+      "answer": "B",
+      "solution": "Sắp theo thứ tự i, j, k ta được u = 3i + 9j − 5k, nên tọa độ là (3; 9; -5)."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận dạng đồ thị bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/graphing-functions",
+      "prompt": "Hàm bậc ba nào có nhánh phải đi lên, cực đại tại (0; 9) và cực tiểu tại x = 10?",
+      "options": [
+        "x³ − 15x² + 9",
+        "x³ − 15x + 9",
+        "−x³ + 15x² + 9",
+        "x³ + 15x² + 9"
+      ],
+      "answer": "A",
+      "solution": "Hệ số bậc ba dương. Hàm x³ − 15x² + 9 có đạo hàm 3x(x − 10), dấu lần lượt dương, âm, dương qua hai nghiệm 0 và 10. Tại 0 hàm nhận giá trị 9. Các lựa chọn còn lại sai hướng nhánh hoặc sai điểm dừng."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Tính tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (5; -3; 3), v = (2; 4; 9). Tính tích vô hướng u · v.",
+      "options": [
+        "-25",
+        "-2",
+        "49",
+        "25"
+      ],
+      "answer": "D",
+      "solution": "Nhân các tọa độ tương ứng rồi cộng, ta được 5 × 2 − 3 × 4 + 3 × 9 = 25."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Góc giữa hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong lăng trụ ABC.A′B′C′, góc ABC bằng 63°. Tính góc giữa hai vectơ A′B′ và BC.",
+      "options": [
+        "90°",
+        "117°",
+        "27°",
+        "63°"
+      ],
+      "answer": "B",
+      "solution": "Vectơ A′B′ bằng AB, ngược hướng với BA. Góc cần tìm bù với góc ABC nên bằng 180° − 63° = 117°."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Đọc điểm cực trị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Cho hàm số $f$ liên tục trên $\\mathbb{R}$. Đạo hàm của f đổi dấu từ dương sang âm tại −5, từ âm sang dương tại 9. Biết f(−5) = 12 và f(9) = −3. Chọn điểm cực tiểu của đồ thị.",
+      "options": [
+        "(-5; 12)",
+        "(-3; 9)",
+        "(9; -3)",
+        "(9; 12)"
+      ],
+      "answer": "C",
+      "solution": "Hàm số giảm rồi tăng khi qua x = 9, vì vậy đồ thị có điểm cực tiểu với hoành độ 9 và tung độ −3."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "So sánh giá trị trên đoạn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/max-min-values",
+      "prompt": "Hàm f liên tục trên [−9; 9], đơn điệu trên từng đoạn nối hai mốc liên tiếp -9, 0, 3, 9. Các giá trị tương ứng là 9, 5, -3, 0. Tìm giá trị lớn nhất.",
+      "options": [
+        "5",
+        "-3",
+        "0",
+        "9"
+      ],
+      "answer": "D",
+      "solution": "Mỗi đoạn con đạt giá trị lớn nhất ở một đầu mút. So sánh bốn giá trị đã cho, giá trị lớn nhất là f(-9) = 9."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tọa độ vectơ nối hai điểm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho M(5; -3; 3) và N(2; 4; 9). Tìm tọa độ vectơ MN.",
+      "options": [
+        "(-3; 7; 6)",
+        "(-3; 7; -6)",
+        "(3; -7; -6)",
+        "(7; 1; 12)"
+      ],
+      "answer": "A",
+      "solution": "Lấy tọa độ điểm cuối trừ điểm đầu, MN = (2 − 5; 4 + 3; 9 − 3) = (-3; 7; 6)."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Tổ hợp tuyến tính",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (5; -3; 3), v = (2; 4; 9) và w = (1; 2; -1). Tính 2u − v + w.",
+      "options": [
+        "(9; -8; -4)",
+        "(7; -12; -2)",
+        "(4; -5; -7)",
+        "(12; -2; 15)"
+      ],
+      "answer": "A",
+      "solution": "Ta có 2u = (10; -6; 6). Trừ v được (8; -10; -3), cộng w được (9; -8; -4)."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Khoảng tứ phân vị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Một mẫu ghép nhóm có Q₁ = 5, Q₂ = 8, Q₃ = 14. Tính khoảng tứ phân vị.",
+      "options": [
+        "6",
+        "9",
+        "19",
+        "3"
+      ],
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị là Q₃ − Q₁ = 14 − 5 = 9. Trung vị không tham gia phép tính."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Độ dài tổng hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong hình lập phương cạnh $3$, đáy $ABCD$, độ dài của $\\overrightarrow{AB}+\\overrightarrow{AD}$ là",
+      "options": [
+        "$6$",
+        "$3$",
+        "$3\\sqrt{2}$",
+        "$3\\sqrt{3}$"
+      ],
+      "answer": "C",
+      "solution": "Tổng hai vectơ bằng $\\overrightarrow{AC}$. Đường chéo đáy dài $\\sqrt{3^2+3^2}=3\\sqrt{2}$."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra thống kê ghép nhóm",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Thời gian (giây) của 60 lượt chạy được chia thành bốn nhóm liên tiếp, mỗi nhóm rộng 5 giây, từ [115; 120) đến [130; 135). Tần số lần lượt là 10, 20, 20, 10. Xét từng nhận định.",
+      "options": [
+        "Khoảng tứ phân vị bằng 7,5 giây.",
+        "Khoảng biến thiên là 20 giây.",
+        "Trung bình mẫu là 126 giây.",
+        "Độ lệch chuẩn làm tròn đến 0,01 giây là 4,99 giây."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng. Nội suy ở vị trí 15 và 45 cho Q₁ = 120 + 5 × 5/20 và Q₃ = 125 + 5 × 15/20. Hiệu bằng 7,5 giây. b) Đúng. Hiệu hai biên ngoài là 135 − 115 = 20 giây. c) Sai. Các trung điểm và tần số đối xứng qua 125, nên trung bình là 125 giây. d) Sai. Khoảng cách từ trung điểm các nhóm đến trung bình là 5/2 ở hai nhóm trong và 15/2 ở hai nhóm ngoài. Phương sai là [40 × (5/2)² + 20 × (15/2)²]/60. Lấy căn được khoảng 4,79 giây."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Hình học tọa độ trong không gian",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Trong không gian $Oxyz$, cho $A(-2;1;3)$, $B(4;-2;0)$ và $C(1;4;6)$. Gọi $G$ là trọng tâm tam giác $ABC$.",
+      "options": [
+        "$G(1;1;3)$.",
+        "$\\overrightarrow{AG}=(3;1;0)$.",
+        "$AG=3$.",
+        "Điểm $G$ thuộc mặt phẳng $(Oxy)$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Lấy trung bình cộng các tọa độ tương ứng của ba đỉnh được $G(1;1;3)$. b) Sai vì $\\overrightarrow{AG}=(3;0;0)$. c) Đúng vì $AG=\\sqrt{3^2}=3$. d) Sai vì cao độ của $G$ bằng $3$, khác $0$."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Tính phương sai",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Khối lượng (kg) của 20 kiện hàng được chia thành 5 nhóm liên tiếp rộng 4 kg, từ [10; 14) đến [26; 30). Tần số lần lượt là 2, 6, 6, 4, 2. Tính phương sai mẫu ghép nhóm theo kg², làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "20,64",
+      "solution": "Trung điểm các nhóm là 12,0; 16,0; 20,0; 24,0; 28,0. Nhân từng trung điểm với tần số tương ứng rồi cộng, chia 20 được trung bình 19,60 kg. Tổng có trọng số của các bình phương trung điểm là 8096,00. Phương sai bằng 8096,00/20 − 19,60² ≈ 20,64 kg²."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Giá trị cực tiểu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Tìm giá trị cực tiểu của hàm số y = x³ − 12x² + 51.",
+      "options": [],
+      "answer": "-205",
+      "solution": "Đạo hàm y′ = 3x(x − 8) đổi dấu từ âm sang dương tại x = 8. Thay vào hàm số ta được 512 − 768 + 51 = -205."
+    },
+    {
+      "code": "ryybvh",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tối đa hóa lợi nhuận",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/derivative-real-problems",
+      "prompt": "Một cơ sở có thể bán x tấn sản phẩm, 2 ≤ x ≤ 12. Giá mỗi tấn là 96 − 4x triệu đồng. Tổng chi phí là 40x + 34 triệu đồng. Tìm sản lượng tối ưu và lợi nhuận lớn nhất.",
+      "options": [],
+      "answer": "7 tấn, 162 triệu đồng",
+      "solution": "Doanh thu bằng sản lượng nhân đơn giá. Trừ chi phí, lợi nhuận tính theo triệu đồng là P(x) = −4x² + 56x − 34 = 162 − 4(x − 7)². Vì 7 thuộc [2; 12], giá trị lớn nhất là 162 triệu đồng khi bán 7 tấn."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Nhận biết tiệm cận đứng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/asymptotes",
+      "prompt": "Tìm tiệm cận đứng của đồ thị y = (6x + 4)/(x − 10).",
+      "options": [
+        "y = 6",
+        "x = 10",
+        "x = 6",
+        "x = −10"
+      ],
+      "answer": "B",
+      "solution": "Mẫu triệt tiêu tại x = 10, còn tử bằng 64 khác 0. Khi x tiến đến 10, độ lớn của thương tăng vô hạn, nên tiệm cận đứng là x = 10."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Nội suy tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Thời gian hoàn thành bài tập (phút) của 40 bạn được chia vào bốn nhóm liên tiếp rộng 2 phút, từ [18; 20) đến [24; 26). Tần số lần lượt là 8, 10, 20, 2. Tìm tứ phân vị thứ ba.",
+      "options": [
+        "22,20",
+        "24,20",
+        "22,00",
+        "23,20"
+      ],
+      "answer": "D",
+      "solution": "Vị trí 3 × 40/4 = 30 thuộc nhóm thứ ba. Có 18 bạn ở hai nhóm trước. Nội suy Q₃ = 22 + 2 × (30 − 18)/20 = 23,20 phút."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Đọc hệ số theo cơ sở chuẩn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/coordinate-system-space",
+      "prompt": "Trong Oxyz với cơ sở chuẩn i, j, k, vectơ u = 10j − 6k + 4i có tọa độ nào?",
+      "options": [
+        "(4; -6; 10)",
+        "(4; 10; 6)",
+        "(10; -6; 4)",
+        "(4; 10; -6)"
+      ],
+      "answer": "D",
+      "solution": "Sắp theo thứ tự i, j, k ta được u = 4i + 10j − 6k, nên tọa độ là (4; 10; -6)."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận dạng đồ thị bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/graphing-functions",
+      "prompt": "Hàm bậc ba nào có nhánh phải đi lên, cực đại tại (0; 10) và cực tiểu tại x = 12?",
+      "options": [
+        "−x³ + 18x² + 10",
+        "x³ − 18x + 10",
+        "x³ + 18x² + 10",
+        "x³ − 18x² + 10"
+      ],
+      "answer": "D",
+      "solution": "Hệ số bậc ba dương. Hàm x³ − 18x² + 10 có đạo hàm 3x(x − 12), dấu lần lượt dương, âm, dương qua hai nghiệm 0 và 12. Tại 0 hàm nhận giá trị 10. Các lựa chọn còn lại sai hướng nhánh hoặc sai điểm dừng."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Tính tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (6; -4; 3), v = (2; 4; 10). Tính tích vô hướng u · v.",
+      "options": [
+        "26",
+        "-26",
+        "-4",
+        "58"
+      ],
+      "answer": "A",
+      "solution": "Nhân các tọa độ tương ứng rồi cộng, ta được 6 × 2 − 4 × 4 + 3 × 10 = 26."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Góc giữa hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong lăng trụ ABC.A′B′C′, góc ABC bằng 70°. Tính góc giữa hai vectơ A′B′ và BC.",
+      "options": [
+        "70°",
+        "110°",
+        "90°",
+        "20°"
+      ],
+      "answer": "B",
+      "solution": "Vectơ A′B′ bằng AB, ngược hướng với BA. Góc cần tìm bù với góc ABC nên bằng 180° − 70° = 110°."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Đọc điểm cực trị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Cho hàm số $f$ liên tục trên $\\mathbb{R}$. Đạo hàm của f đổi dấu từ dương sang âm tại −6, từ âm sang dương tại 10. Biết f(−6) = 13 và f(10) = −4. Chọn điểm cực tiểu của đồ thị.",
+      "options": [
+        "(-6; 13)",
+        "(-4; 10)",
+        "(10; -4)",
+        "(10; 13)"
+      ],
+      "answer": "C",
+      "solution": "Hàm số giảm rồi tăng khi qua x = 10, vì vậy đồ thị có điểm cực tiểu với hoành độ 10 và tung độ −4."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "So sánh giá trị trên đoạn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/max-min-values",
+      "prompt": "Hàm f liên tục trên [−10; 10], đơn điệu trên từng đoạn nối hai mốc liên tiếp -10, 0, 4, 10. Các giá trị tương ứng là 6, 10, -4, 0. Tìm giá trị lớn nhất.",
+      "options": [
+        "10",
+        "0",
+        "6",
+        "-4"
+      ],
+      "answer": "A",
+      "solution": "Mỗi đoạn con đạt giá trị lớn nhất ở một đầu mút. So sánh bốn giá trị đã cho, giá trị lớn nhất là f(0) = 10."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tọa độ vectơ nối hai điểm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho M(6; -4; 3) và N(2; 4; 10). Tìm tọa độ vectơ MN.",
+      "options": [
+        "(4; -8; -7)",
+        "(8; 0; 13)",
+        "(-4; 8; 7)",
+        "(-4; 8; -7)"
+      ],
+      "answer": "C",
+      "solution": "Lấy tọa độ điểm cuối trừ điểm đầu, MN = (2 − 6; 4 + 4; 10 − 3) = (-4; 8; 7)."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Tổ hợp tuyến tính",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (6; -4; 3), v = (2; 4; 10) và w = (1; 2; -1). Tính 2u − v + w.",
+      "options": [
+        "(5; -6; -8)",
+        "(9; -14; -3)",
+        "(11; -10; -5)",
+        "(14; -4; 16)"
+      ],
+      "answer": "C",
+      "solution": "Ta có 2u = (12; -8; 6). Trừ v được (10; -12; -4), cộng w được (11; -10; -5)."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Khoảng tứ phân vị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Một mẫu ghép nhóm có Q₁ = 6, Q₂ = 9, Q₃ = 16. Tính khoảng tứ phân vị.",
+      "options": [
+        "3",
+        "10",
+        "7",
+        "22"
+      ],
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị là Q₃ − Q₁ = 16 − 6 = 10. Trung vị không tham gia phép tính."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra thống kê ghép nhóm",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Thời gian (giây) của 60 lượt chạy được chia thành bốn nhóm liên tiếp, mỗi nhóm rộng 6 giây, từ [120; 126) đến [138; 144). Tần số lần lượt là 10, 20, 20, 10. Xét từng nhận định.",
+      "options": [
+        "Khoảng biến thiên là 24 giây.",
+        "Trung bình mẫu là 133 giây.",
+        "Độ lệch chuẩn làm tròn đến 0,01 giây là 5,94 giây.",
+        "Khoảng tứ phân vị bằng 9,0 giây."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Hiệu hai biên ngoài là 144 − 120 = 24 giây. b) Sai. Các trung điểm và tần số đối xứng qua 132, nên trung bình là 132 giây. c) Sai. Khoảng cách từ trung điểm các nhóm đến trung bình là 6/2 ở hai nhóm trong và 18/2 ở hai nhóm ngoài. Phương sai là [40 × (6/2)² + 20 × (18/2)²]/60. Lấy căn được khoảng 5,74 giây. d) Đúng. Nội suy ở vị trí 15 và 45 cho Q₁ = 126 + 6 × 5/20 và Q₃ = 132 + 6 × 15/20. Hiệu bằng 9,0 giây."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Hình học tọa độ trong không gian",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1;2;-1)$ và $B(5;0;3)$. Gọi $M$ là điểm đối xứng của $A$ qua $B$.",
+      "options": [
+        "$M(9;-2;7)$.",
+        "$AB=6$.",
+        "$\\overrightarrow{AM}=2\\overrightarrow{BA}$.",
+        "Khoảng cách từ $M$ đến mặt phẳng $(Oyz)$ bằng $7$."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng. Vì $B$ là trung điểm $AM$ nên $M(9;-2;7)$. b) Đúng vì $AB=\\sqrt{16+4+16}=6$. c) Sai vì $\\overrightarrow{AM}=2\\overrightarrow{AB}$. d) Sai vì khoảng cách bằng giá trị tuyệt đối của hoành độ, tức $9$."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Tính phương sai",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Khối lượng (kg) của 20 kiện hàng được chia thành 5 nhóm liên tiếp rộng 5 kg, từ [10; 15) đến [30; 35). Tần số lần lượt là 2, 7, 5, 4, 2. Tính phương sai mẫu ghép nhóm theo kg², làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "33,19",
+      "solution": "Trung điểm các nhóm là 12,5; 17,5; 22,5; 27,5; 32,5. Nhân từng trung điểm với tần số tương ứng rồi cộng, chia 20 được trung bình 21,75 kg. Tổng có trọng số của các bình phương trung điểm là 10125,00. Phương sai bằng 10125,00/20 − 21,75² ≈ 33,19 kg²."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Giá trị cực tiểu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Tìm giá trị cực tiểu của hàm số y = x³ − 15x² + 79.",
+      "options": [],
+      "answer": "-421",
+      "solution": "Đạo hàm y′ = 3x(x − 10) đổi dấu từ âm sang dương tại x = 10. Thay vào hàm số ta được 1000 − 1500 + 79 = -421."
+    },
+    {
+      "code": "r5wzgw",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tối đa hóa lợi nhuận",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/derivative-real-problems",
+      "prompt": "Một cơ sở có thể bán x tấn sản phẩm, 2 ≤ x ≤ 12. Giá mỗi tấn là 120 − 5x triệu đồng. Tổng chi phí là 40x + 37 triệu đồng. Tìm sản lượng tối ưu và lợi nhuận lớn nhất.",
+      "options": [],
+      "answer": "8 tấn, 283 triệu đồng",
+      "solution": "Doanh thu bằng sản lượng nhân đơn giá. Trừ chi phí, lợi nhuận tính theo triệu đồng là P(x) = −5x² + 80x − 37 = 283 − 5(x − 8)². Vì 8 thuộc [2; 12], giá trị lớn nhất là 283 triệu đồng khi bán 8 tấn."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Nhận biết tiệm cận đứng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/asymptotes",
+      "prompt": "Tìm tiệm cận đứng của đồ thị y = (7x + 5)/(x − 11).",
+      "options": [
+        "x = −11",
+        "y = 7",
+        "x = 7",
+        "x = 11"
+      ],
+      "answer": "D",
+      "solution": "Mẫu triệt tiêu tại x = 11, còn tử bằng 82 khác 0. Khi x tiến đến 11, độ lớn của thương tăng vô hạn, nên tiệm cận đứng là x = 11."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Nội suy tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Thời gian hoàn thành bài tập (phút) của 40 bạn được chia vào bốn nhóm liên tiếp rộng 2 phút, từ [20; 22) đến [26; 28). Tần số lần lượt là 9, 10, 20, 1. Tìm tứ phân vị thứ ba.",
+      "options": [
+        "25,10",
+        "26,10",
+        "24,00",
+        "24,10"
+      ],
+      "answer": "A",
+      "solution": "Vị trí 3 × 40/4 = 30 thuộc nhóm thứ ba. Có 19 bạn ở hai nhóm trước. Nội suy Q₃ = 24 + 2 × (30 − 19)/20 = 25,10 phút."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Đọc hệ số theo cơ sở chuẩn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/coordinate-system-space",
+      "prompt": "Trong Oxyz với cơ sở chuẩn i, j, k, vectơ u = 11j − 7k + 5i có tọa độ nào?",
+      "options": [
+        "(5; 11; 7)",
+        "(5; 11; -7)",
+        "(11; -7; 5)",
+        "(5; -7; 11)"
+      ],
+      "answer": "B",
+      "solution": "Sắp theo thứ tự i, j, k ta được u = 5i + 11j − 7k, nên tọa độ là (5; 11; -7)."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Nhận dạng đồ thị bậc ba",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/graphing-functions",
+      "prompt": "Hàm bậc ba nào có nhánh phải đi lên, cực đại tại (0; 11) và cực tiểu tại x = 14?",
+      "options": [
+        "x³ + 21x² + 11",
+        "−x³ + 21x² + 11",
+        "x³ − 21x² + 11",
+        "x³ − 21x + 11"
+      ],
+      "answer": "C",
+      "solution": "Hệ số bậc ba dương. Hàm x³ − 21x² + 11 có đạo hàm 3x(x − 14), dấu lần lượt dương, âm, dương qua hai nghiệm 0 và 14. Tại 0 hàm nhận giá trị 11. Các lựa chọn còn lại sai hướng nhánh hoặc sai điểm dừng."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Tính tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (7; -5; 3), v = (2; 4; 11). Tính tích vô hướng u · v.",
+      "options": [
+        "-27",
+        "67",
+        "27",
+        "-6"
+      ],
+      "answer": "C",
+      "solution": "Nhân các tọa độ tương ứng rồi cộng, ta được 7 × 2 − 5 × 4 + 3 × 11 = 27."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Góc giữa hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Trong lăng trụ ABC.A′B′C′, góc ABC bằng 77°. Tính góc giữa hai vectơ A′B′ và BC.",
+      "options": [
+        "90°",
+        "77°",
+        "13°",
+        "103°"
+      ],
+      "answer": "D",
+      "solution": "Vectơ A′B′ bằng AB, ngược hướng với BA. Góc cần tìm bù với góc ABC nên bằng 180° − 77° = 103°."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Đọc điểm cực trị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Cho hàm số $f$ liên tục trên $\\mathbb{R}$. Đạo hàm của f đổi dấu từ dương sang âm tại −7, từ âm sang dương tại 11. Biết f(−7) = 14 và f(11) = −5. Chọn điểm cực tiểu của đồ thị.",
+      "options": [
+        "(-5; 11)",
+        "(11; -5)",
+        "(11; 14)",
+        "(-7; 14)"
+      ],
+      "answer": "B",
+      "solution": "Hàm số giảm rồi tăng khi qua x = 11, vì vậy đồ thị có điểm cực tiểu với hoành độ 11 và tung độ −5."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "So sánh giá trị trên đoạn",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/max-min-values",
+      "prompt": "Hàm f liên tục trên [−11; 11], đơn điệu trên từng đoạn nối hai mốc liên tiếp -11, 0, 5, 11. Các giá trị tương ứng là -5, 7, 11, 0. Tìm giá trị lớn nhất.",
+      "options": [
+        "0",
+        "7",
+        "11",
+        "-5"
+      ],
+      "answer": "C",
+      "solution": "Mỗi đoạn con đạt giá trị lớn nhất ở một đầu mút. So sánh bốn giá trị đã cho, giá trị lớn nhất là f(5) = 11."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tọa độ vectơ nối hai điểm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho M(7; -5; 3) và N(2; 4; 11). Tìm tọa độ vectơ MN.",
+      "options": [
+        "(-5; 9; -8)",
+        "(5; -9; -8)",
+        "(9; -1; 14)",
+        "(-5; 9; 8)"
+      ],
+      "answer": "D",
+      "solution": "Lấy tọa độ điểm cuối trừ điểm đầu, MN = (2 − 7; 4 + 5; 11 − 3) = (-5; 9; 8)."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Tổ hợp tuyến tính",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Cho u = (7; -5; 3), v = (2; 4; 11) và w = (1; 2; -1). Tính 2u − v + w.",
+      "options": [
+        "(13; -12; -6)",
+        "(16; -6; 17)",
+        "(6; -7; -9)",
+        "(11; -16; -4)"
+      ],
+      "answer": "A",
+      "solution": "Ta có 2u = (14; -10; 6). Trừ v được (12; -14; -5), cộng w được (13; -12; -6)."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Khoảng tứ phân vị",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/grouped-range-iqr",
+      "prompt": "Một mẫu ghép nhóm có Q₁ = 7, Q₂ = 10, Q₃ = 18. Tính khoảng tứ phân vị.",
+      "options": [
+        "11",
+        "8",
+        "3",
+        "25"
+      ],
+      "answer": "A",
+      "solution": "Khoảng tứ phân vị là Q₃ − Q₁ = 18 − 7 = 11. Trung vị không tham gia phép tính."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Góc giữa hai vectơ trong không gian",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/vectors-in-space",
+      "prompt": "Cho hình hộp chữ nhật $ABCD.A^\\prime B^\\prime C^\\prime D^\\prime$. Góc giữa $\\overrightarrow{AB}$ và $\\overrightarrow{C^\\prime D^\\prime}$ bằng",
+      "options": [
+        "$0^\\circ$",
+        "$180^\\circ$",
+        "$90^\\circ$",
+        "$45^\\circ$"
+      ],
+      "answer": "B",
+      "solution": "Vì $\\overrightarrow{C^\\prime D^\\prime}=\\overrightarrow{BA}$ nên hai vectơ ngược hướng. Góc giữa chúng là $180^\\circ$."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra thống kê ghép nhóm",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Thời gian (giây) của 60 lượt chạy được chia thành bốn nhóm liên tiếp, mỗi nhóm rộng 7 giây, từ [125; 132) đến [146; 153). Tần số lần lượt là 10, 20, 20, 10. Xét từng nhận định.",
+      "options": [
+        "Trung bình mẫu là 140 giây.",
+        "Khoảng biến thiên là 28 giây.",
+        "Độ lệch chuẩn làm tròn đến 0,01 giây là 6,90 giây.",
+        "Khoảng tứ phân vị bằng 10,5 giây."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Các trung điểm và tần số đối xứng qua 139, nên trung bình là 139 giây. b) Đúng. Hiệu hai biên ngoài là 153 − 125 = 28 giây. c) Sai. Khoảng cách từ trung điểm các nhóm đến trung bình là 7/2 ở hai nhóm trong và 21/2 ở hai nhóm ngoài. Phương sai là [40 × (7/2)² + 20 × (21/2)²]/60. Lấy căn được khoảng 6,70 giây. d) Đúng. Nội suy ở vị trí 15 và 45 cho Q₁ = 132 + 7 × 5/20 và Q₃ = 139 + 7 × 15/20. Hiệu bằng 10,5 giây."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Hình học tọa độ trong không gian",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/vector-coordinate-operations",
+      "prompt": "Trong không gian $Oxyz$, cho $A(2;1;0)$, $B(5;1;4)$, $C(5;3;4)$. Gọi $D$ là đỉnh thứ tư của hình bình hành $ABCD$.",
+      "options": [
+        "$\\overrightarrow{BC}=(0;2;0)$.",
+        "$D(2;3;0)$.",
+        "$ABCD$ là hình thoi.",
+        "Độ dài đường chéo $AC$ bằng $7$."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng vì $\\overrightarrow{BC}=(5-5;3-1;4-4)=(0;2;0)$. b) Đúng vì $\\overrightarrow{AD}=\\overrightarrow{BC}$ nên $D(2;3;0)$. c) Sai vì $AB=5$ và $BC=2$. d) Sai vì $AC=\\sqrt{3^2+2^2+4^2}=\\sqrt{29}$."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Tính phương sai",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/grouped-variance-sd",
+      "prompt": "Khối lượng (kg) của 20 kiện hàng được chia thành 5 nhóm liên tiếp rộng 6 kg, từ [10; 16) đến [34; 40). Tần số lần lượt là 2, 8, 4, 4, 2. Tính phương sai mẫu ghép nhóm theo kg², làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "48,96",
+      "solution": "Trung điểm các nhóm là 13,0; 19,0; 25,0; 31,0; 37,0. Nhân từng trung điểm với tần số tương ứng rồi cộng, chia 20 được trung bình 23,80 kg. Tổng có trọng số của các bình phương trung điểm là 12308,00. Phương sai bằng 12308,00/20 − 23,80² ≈ 48,96 kg²."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Giá trị cực tiểu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/monotonicity-extrema",
+      "prompt": "Tìm giá trị cực tiểu của hàm số y = x³ − 18x² + 113.",
+      "options": [],
+      "answer": "-751",
+      "solution": "Đạo hàm y′ = 3x(x − 12) đổi dấu từ âm sang dương tại x = 12. Thay vào hàm số ta được 1728 − 2592 + 113 = -751."
+    },
+    {
+      "code": "rbpkma",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tối đa hóa lợi nhuận",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "tl",
+      "lesson": "g12/derivative-real-problems",
+      "prompt": "Một cơ sở có thể bán x tấn sản phẩm, 2 ≤ x ≤ 12. Giá mỗi tấn là 148 − 6x triệu đồng. Tổng chi phí là 40x + 40 triệu đồng. Tìm sản lượng tối ưu và lợi nhuận lớn nhất.",
+      "options": [],
+      "answer": "9 tấn, 446 triệu đồng",
+      "solution": "Doanh thu bằng sản lượng nhân đơn giá. Trừ chi phí, lợi nhuận tính theo triệu đồng là P(x) = −6x² + 108x − 40 = 446 − 6(x − 9)². Vì 9 thuộc [2; 12], giá trị lớn nhất là 446 triệu đồng khi bán 9 tấn."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Câu 1",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, độ dịch chuyển của hai thiết bị bay quan trắc được biểu diễn bởi hai vectơ a = (4; −1; 5) và b = (2; 3; −1). Tọa độ của vectơ a − b là",
+      "options": [
+        "(−2; 4; −6)",
+        "(6; 2; 4)",
+        "(2; −4; 6)",
+        "(2; 2; 4)"
+      ],
+      "answer": "C",
+      "solution": "Trừ từng tọa độ tương ứng: a − b = (4 − 2; −1 − 3; 5 − (−1)) = (2; −4; 6). Chọn C."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Câu 2",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số y = f(x) xác định và có đạo hàm trên ℝ \\ {1}. Biết f(x) đồng biến trên mỗi khoảng (−∞; −1) và (3; +∞), nghịch biến trên mỗi khoảng (−1; 1) và (1; 3); f(−1) = −5 và f(3) = 7. Giá trị cực đại của hàm số là",
+      "options": [
+        "7",
+        "−5",
+        "−1",
+        "3"
+      ],
+      "answer": "B",
+      "solution": "Khi x đi qua −1, hàm số chuyển từ đồng biến sang nghịch biến nên đạt cực đại tại x = −1. Giá trị cực đại là f(−1) = −5. Số 7 là giá trị cực tiểu, đạt tại x = 3. Chọn B."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Câu 3",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị hàm số y = 2x − 5 + 3/(x + 1) có đường tiệm cận xiên là",
+      "options": [
+        "y = 2x + 5",
+        "y = 2x",
+        "y = −2x − 5",
+        "y = 2x − 5"
+      ],
+      "answer": "D",
+      "solution": "Ta có y − (2x − 5) = 3/(x + 1). Khi x → +∞ hoặc x → −∞, biểu thức này dần tới 0. Vậy tiệm cận xiên là đường thẳng y = 2x − 5. Chọn D."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Câu 4",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một trạm quan trắc ghi lại nhiệt độ không khí (đơn vị °C) và lập được mẫu số liệu ghép nhóm có phương sai bằng 1,44. Độ lệch chuẩn của mẫu số liệu đó bằng",
+      "options": [
+        "1,2",
+        "0,72",
+        "2,88",
+        "2,0736"
+      ],
+      "answer": "A",
+      "solution": "Độ lệch chuẩn là căn bậc hai số học của phương sai: s = √1,44 = 1,2 (°C). Chọn A."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Câu 5",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Thời gian chờ cất cánh (phút) của các chuyến bay trong một ngày được ghép nhóm, có các tứ phân vị Q₁ = 13, Q₂ = 18, Q₃ = 27. Khoảng tứ phân vị của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "9",
+        "14",
+        "5",
+        "40"
+      ],
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị là Δ = Q₃ − Q₁ = 27 − 13 = 14 (phút). Chọn B."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Câu 6",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị của một hàm số bậc ba y = f(x) có điểm cực đại (−3; 4) và điểm cực tiểu (1; −2). Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "(−3; 1)",
+        "(−2; 4)",
+        "(1; +∞)",
+        "(−∞; −3)"
+      ],
+      "answer": "A",
+      "solution": "Hàm số bậc ba có điểm cực đại x = −3 và điểm cực tiểu x = 1 nên đồng biến trên (−∞; −3), nghịch biến trên (−3; 1) và đồng biến trên (1; +∞). Khoảng (−2; 4) chứa cả phần đồng biến (1; 4) nên không thỏa mãn. Chọn A."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Câu 7",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz với các vectơ đơn vị i, j, k lần lượt trên các trục Ox, Oy, Oz, một bóng thám không ở vị trí điểm H thỏa mãn vectơ OH = 5j − 2i + 4k. Tọa độ của điểm H là",
+      "options": [
+        "(5; −2; 4)",
+        "(2; 5; 4)",
+        "(−2; 4; 5)",
+        "(−2; 5; 4)"
+      ],
+      "answer": "D",
+      "solution": "Viết lại theo thứ tự i, j, k: OH = −2i + 5j + 4k. Tọa độ của H chính là tọa độ của vectơ OH, nên H(−2; 5; 4). Chọn D."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Câu 8",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Tốc độ gió (km/h) trong 60 lần đo tại một sân bay được ghép nhóm như sau: nhóm [13; 18) có 6 lần; nhóm [18; 23) có 15 lần; nhóm [23; 28) có 24 lần; nhóm [28; 33) có 11 lần; nhóm [33; 38) có 4 lần. Khoảng biến thiên của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "38",
+        "20",
+        "25",
+        "5"
+      ],
+      "answer": "C",
+      "solution": "Nhóm đầu tiên và nhóm cuối cùng đều có tần số khác 0. Đầu mút trái của nhóm đầu là 13, đầu mút phải của nhóm cuối là 38. Khoảng biến thiên là R = 38 − 13 = 25 (km/h). Chọn C."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Câu 9",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số y = f(x) liên tục trên ℝ, đồng biến trên mỗi khoảng (−∞; −1) và (3; +∞), nghịch biến trên khoảng (−1; 3). Biết f(−1) = 7, f(0) = 2, f(3) = −25 và f(5) = 7. Trên đoạn [0; 5], hàm số đạt giá trị nhỏ nhất tại",
+      "options": [
+        "x = 0",
+        "x = 3",
+        "x = 5",
+        "x = −1"
+      ],
+      "answer": "B",
+      "solution": "Trên đoạn [0; 5], hàm số giảm từ x = 0 đến x = 3 rồi tăng từ x = 3 đến x = 5. Do đó f(x) ≥ f(3) = −25 với mọi x thuộc [0; 5]. Giá trị nhỏ nhất đạt tại x = 3. Chọn B."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Câu 10",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai trạm quan trắc đặt tại P(−3; 7; 1) và Q(7; −1; 5). Một trạm trung chuyển được đặt tại trung điểm của đoạn thẳng PQ. Tọa độ của trạm trung chuyển là",
+      "options": [
+        "(4; 6; 6)",
+        "(5; −4; 2)",
+        "(10; −8; 4)",
+        "(2; 3; 3)"
+      ],
+      "answer": "D",
+      "solution": "Tọa độ trung điểm của PQ là ((−3 + 7)/2; (7 + (−1))/2; (1 + 5)/2) = (2; 3; 3). Chọn D."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Câu 11",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số phân thức y = f(x) xác định trên ℝ \\ {4}. Biết f(x) → −∞ khi x → 4⁻, f(x) → +∞ khi x → 4⁺ và f(x) → −1 khi x → ±∞. Đường tiệm cận đứng của đồ thị hàm số có phương trình là",
+      "options": [
+        "x = 4",
+        "y = 4",
+        "x = −1",
+        "y = −1"
+      ],
+      "answer": "A",
+      "solution": "Vì f(x) dần tới vô cực khi x dần tới 4 từ mỗi phía nên đường thẳng x = 4 là tiệm cận đứng. Đường thẳng y = −1 là tiệm cận ngang. Chọn A."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Câu 12",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Khung đỡ của một ăng-ten có dạng hình lăng trụ tam giác MNP.M′N′P′. Vectơ nào sau đây bằng vectơ PM?",
+      "options": [
+        "Vectơ N′M′",
+        "Vectơ M′P′",
+        "Vectơ P′M′",
+        "Vectơ P′N′"
+      ],
+      "answer": "C",
+      "solution": "Mặt bên MPP′M′ của lăng trụ là hình bình hành nên PM song song và bằng P′M′. Hai vectơ PM và P′M′ cùng hướng, cùng độ dài nên bằng nhau. Vectơ M′P′ có cùng độ dài nhưng ngược hướng. Chọn C."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Câu 13",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một trạm quan trắc ghi nhiệt độ (°C) của 50 lần đo và ghép nhóm như sau: [10; 12) có 4 lần; [12; 14) có 6 lần; [14; 16) có 14 lần; [16; 18) có 15 lần; [18; 20) có 8 lần; [20; 22) có 3 lần. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Có 10 lần đo cho nhiệt độ thấp hơn 14 °C.",
+        "Giá trị đại diện của nhóm thứ tư là 16 °C.",
+        "Nhiệt độ trung bình của mẫu số liệu ghép nhóm bằng 16,04 °C.",
+        "Phương sai của mẫu số liệu ghép nhóm nhỏ hơn 6."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Các lần đo dưới 14 °C thuộc hai nhóm đầu, có 4 + 6 = 10 lần.\nb) Sai. Nhóm thứ tư là [16; 18) nên giá trị đại diện là (16 + 18)/2 = 17 °C.\nc) Đúng. Các giá trị đại diện là 11; 13; 15; 17; 19; 21. Số trung bình bằng (4·11 + 6·13 + 14·15 + 15·17 + 8·19 + 3·21)/50 = 802/50 = 16,04 °C.\nd) Sai. Trung bình của bình phương các giá trị đại diện là (4·121 + 6·169 + 14·225 + 15·289 + 8·361 + 3·441)/50 = 13194/50 = 263,88. Phương sai là s² = 263,88 − 16,04² = 263,88 − 257,2816 = 6,5984 > 6."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Câu 14",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (2x − 1)/(x + 3). Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tập xác định của hàm số là ℝ \\ {−3}.",
+        "Đạo hàm của hàm số là f′(x) = 5/(x + 3)².",
+        "Hàm số đồng biến trên khoảng (−3; +∞).",
+        "Đồ thị hàm số không có điểm cực trị."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Hàm số xác định khi x + 3 ≠ 0, tức là x ≠ −3.\nb) Sai. f′(x) = [2(x + 3) − (2x − 1)]/(x + 3)² = 7/(x + 3)².\nc) Đúng. f′(x) = 7/(x + 3)² > 0 với mọi x > −3 nên hàm số đồng biến trên (−3; +∞).\nd) Đúng. f′(x) > 0 tại mọi điểm thuộc tập xác định nên f′(x) không đổi dấu, do đó đồ thị không có điểm cực trị."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Câu 15",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khung thiết bị quan trắc có dạng lăng trụ đứng DEF.D′E′F′, trong đó DE, DF, DD′ đôi một vuông góc và DE = 3, DF = 6, DD′ = 6. Chọn hệ tọa độ Oxyz có gốc O trùng D, các tia Ox, Oy, Oz lần lượt trùng với các tia DE, DF, DD′. Gọi G là trọng tâm tam giác D′EF. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Điểm F có tọa độ (6; 0; 0).",
+        "Điểm G có tọa độ (1; 2; 2).",
+        "Vectơ DF′ có tọa độ (0; 6; 6).",
+        "Côsin của góc giữa hai vectơ DG và DF′ bằng (2√2)/3."
+      ],
+      "answer": "FTTT",
+      "solution": "a) Sai. Điểm F nằm trên tia Oy và DF = 6 nên F(0; 6; 0).\nb) Đúng. Ta có D′(0; 0; 6), E(3; 0; 0), F(0; 6; 0). Suy ra G((0 + 3 + 0)/3; (0 + 0 + 6)/3; (6 + 0 + 0)/3) = (1; 2; 2).\nc) Đúng. Vectơ DF′ = DF + DD′ = (0; 6; 0) + (0; 0; 6) = (0; 6; 6).\nd) Đúng. DG = (1; 2; 2) có độ dài √(1 + 4 + 4) = 3; DF′ có độ dài √(36 + 36) = 6√2. Tích vô hướng DG · DF′ = 1·0 + 2·6 + 2·6 = 24. Vậy côsin của góc cần tìm bằng 24/(3·6√2) = 4/(3√2) = (2√2)/3."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Câu 16",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một công ty cung cấp dịch vụ bay khảo sát khí tượng với giá 45 triệu đồng mỗi chuyến. Chi phí để thực hiện x chuyến trong một tháng là C(x) = 0,01x³ + 33x + 60 (triệu đồng). Mỗi tháng công ty thực hiện tối đa 35 chuyến và chuyến nào cũng có khách đặt. Gọi P(x) là lợi nhuận mỗi tháng, tính bằng triệu đồng. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Doanh thu khi thực hiện x chuyến là 45x triệu đồng.",
+        "P(x) = −0,01x³ + 12x − 60.",
+        "P′(x) = −0,03x² + 33.",
+        "Lợi nhuận lớn nhất trong một tháng là 100 triệu đồng."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Mỗi chuyến thu 45 triệu đồng nên x chuyến thu 45x triệu đồng.\nb) Đúng. P(x) = 45x − C(x) = 45x − 0,01x³ − 33x − 60 = −0,01x³ + 12x − 60.\nc) Sai. Đạo hàm của P(x) là P′(x) = −0,03x² + 12.\nd) Đúng. Xét trên đoạn [0; 35]: P′(x) = 0 khi x² = 400, tức là x = 20. P′(x) > 0 trên (0; 20) và P′(x) < 0 trên (20; 35) nên P(x) lớn nhất tại x = 20, là một số chuyến nguyên hợp lệ. Khi đó P(20) = −80 + 240 − 60 = 100 (triệu đồng)."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Câu 17",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (x² − 5x + m)/(x − h), với m, h là các số thực. Biết đồ thị hàm số có tiệm cận đứng là đường thẳng x = 4 và cắt trục tung tại điểm có tung độ bằng −3. Tính giá trị của m + 2h.",
+      "options": [],
+      "answer": "20",
+      "solution": "Tiệm cận đứng của đồ thị chỉ có thể là x = h, nên h = 4.\nĐồ thị cắt trục tung tại điểm có tung độ −3 nên f(0) = −3, tức là m/(−4) = −3, suy ra m = 12.\nKiểm tra: tại x = 4, tử số bằng 16 − 20 + 12 = 8 ≠ 0 nên x = 4 đúng là tiệm cận đứng.\nVậy m + 2h = 12 + 2·4 = 20."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Câu 18",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hướng bay của hai máy bay được biểu diễn bởi hai vectơ u = (2; −1; 3) và v = (−6; y; z). Biết hai vectơ này cùng phương, tính y² + z².",
+      "options": [],
+      "answer": "90",
+      "solution": "Vì u khác vectơ-không và hai vectơ cùng phương nên tồn tại số k sao cho v = k·u.\nSo sánh hoành độ: −6 = 2k, suy ra k = −3.\nDo đó y = −3·(−1) = 3 và z = −3·3 = −9.\nVậy y² + z² = 9 + 81 = 90."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Câu 19",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong hệ tọa độ Oxyz (đơn vị trên mỗi trục là ki-lô-mét), một máy bay chuyển động thẳng với vận tốc không đổi, đi từ điểm E(210; 190; 9) đến điểm F(170; 162; 9) trong 4 phút. Máy bay giữ nguyên hướng và tốc độ, sau 3 phút tiếp theo thì đến điểm K. Trạm ra-đa đặt tại T(0; 0; 0,2). Khoảng cách từ K đến trạm ra-đa bằng bao nhiêu ki-lô-mét? (Làm tròn kết quả đến hàng đơn vị.)",
+      "options": [],
+      "answer": "199",
+      "solution": "Vectơ EF = (−40; −28; 0) là độ dịch chuyển trong 4 phút.\nMáy bay giữ nguyên hướng và tốc độ nên trong 3 phút tiếp theo, vectơ FK = (3/4)·EF = (−30; −21; 0).\nSuy ra K(170 − 30; 162 − 21; 9) = (140; 141; 9).\nVectơ TK = (140; 141; 8,8).\nKhoảng cách TK = √(140² + 141² + 8,8²) = √(19600 + 19881 + 77,44) = √39558,44 ≈ 198,89.\nLàm tròn đến hàng đơn vị được 199 km."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Câu 20",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Người ta dùng vừa đủ 364 cm thanh kim loại để làm 12 cạnh của một khung bảo vệ cảm biến có dạng hình chóp cụt tứ giác đều. Cạnh đáy lớn dài gấp ba lần cạnh đáy nhỏ. Bỏ qua hao hụt tại các mối nối. Để thể tích khối chóp cụt lớn nhất thì cạnh đáy nhỏ dài bao nhiêu xăng-ti-mét?",
+      "options": [],
+      "answer": "13",
+      "solution": "Bước 1. Gọi cạnh đáy nhỏ là x (cm), x > 0; cạnh đáy lớn là 3x và cạnh bên là b. Tổng độ dài 12 cạnh: 4x + 12x + 4b = 364, suy ra b = 91 − 4x.\nBước 2. Tính chiều cao h. Nửa đường chéo hai đáy lần lượt là (x√2)/2 và (3x√2)/2, hiệu của chúng là x√2. Xét hình thang vuông tạo bởi hai tâm đáy và một cạnh bên: h² = b² − (x√2)² = (91 − 4x)² − 2x² = 14x² − 728x + 8281.\nĐiều kiện: 91 − 4x > x√2, tức là 0 < x < 91/(4 + √2) ≈ 16,81.\nBước 3. Thể tích: V = (h/3)·(x² + 9x² + x·3x) = (13/3)·x²·h.\nVì V > 0 nên V lớn nhất khi g(x) = x⁴·h² = 14x⁶ − 728x⁵ + 8281x⁴ lớn nhất.\nBước 4. g′(x) = 84x⁵ − 3640x⁴ + 33124x³ = 28x³(3x² − 130x + 1183).\nPhương trình 3x² − 130x + 1183 = 0 có hai nghiệm x = 13 và x = 91/3. Chỉ x = 13 thỏa mãn điều kiện, vì 91/3 > 16,81.\nBước 5. g′(x) > 0 khi 0 < x < 13 và g′(x) < 0 khi 13 < x < 91/(4 + √2). Do đó g(x), và vì vậy V, lớn nhất tại x = 13.\nKhi đó cạnh đáy lớn là 39 cm, cạnh bên là 39 cm và tổng độ dài là 4·13 + 4·39 + 4·39 = 364 cm.\nVậy cạnh đáy nhỏ dài 13 cm."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Câu 21",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) có đạo hàm f′(x) = x(x − 4)²(x² − 9) với mọi x thuộc ℝ. Hàm số f(x) có bao nhiêu điểm cực trị?",
+      "options": [],
+      "answer": "3",
+      "solution": "f′(x) = 0 khi x = −3, x = 0, x = 3 hoặc x = 4.\nXét dấu: f′(x) < 0 trên (−∞; −3); f′(x) > 0 trên (−3; 0); f′(x) < 0 trên (0; 3); f′(x) > 0 trên (3; 4) và trên (4; +∞).\nĐạo hàm đổi dấu khi qua x = −3, x = 0, x = 3 và không đổi dấu khi qua x = 4, vì (x − 4)² ≥ 0.\nVậy hàm số có 3 điểm cực trị."
+    },
+    {
+      "code": "r4zdb3",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Câu 22",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện SPQR có SP, SQ, SR đôi một vuông góc, SP = 8, SQ = 5, SR = 3. Gọi N là trung điểm của đoạn thẳng PR. Tính tích vô hướng của hai vectơ SP và QN.",
+      "options": [],
+      "answer": "32",
+      "solution": "Vì N là trung điểm của PR nên vectơ SN = (1/2)(SP + SR).\nSuy ra vectơ QN = SN − SQ = (1/2)SP + (1/2)SR − SQ.\nDo SP, SQ, SR đôi một vuông góc nên SP · SR = 0 và SP · SQ = 0.\nVậy SP · QN = (1/2)·SP² = (1/2)·8² = 32."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Câu 1",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian $Oxyz$, cho $A(2;-1;4)$ và $B(-3;5;1)$. Tọa độ của $\\overrightarrow{AB}$ là",
+      "options": [
+        "$(5;-6;3)$",
+        "$(-1;4;5)$",
+        "$(-5;6;-3)$",
+        "$(-5;4;-3)$"
+      ],
+      "answer": "C",
+      "solution": "Lấy tọa độ điểm cuối trừ tọa độ điểm đầu, ta có $\\overrightarrow{AB}=(-3-2;5+1;1-4)=(-5;6;-3)$."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Câu 2",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) có đạo hàm trên ℝ. Biết f′(x) > 0 trên các khoảng (−∞; −6) và (2; +∞); f′(x) < 0 trên khoảng (−6; 2); f′(−6) = f′(2) = 0; f(−6) = 8 và f(2) = −3. Giá trị cực đại của hàm số đã cho bằng",
+      "options": [
+        "−6",
+        "2",
+        "8",
+        "−3"
+      ],
+      "answer": "C",
+      "solution": "Khi x đi qua −6, f′(x) đổi dấu từ dương sang âm nên hàm số đạt cực đại tại x = −6, giá trị cực đại là f(−6) = 8. Khi x đi qua 2, f′(x) đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại x = 2, giá trị cực tiểu là f(2) = −3. Vậy giá trị cực đại bằng 8. Chọn C."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Câu 3",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đường tiệm cận xiên của đồ thị hàm số y = (−2x² + 10x − 7)/(x − 2) có phương trình là",
+      "options": [
+        "y = −2x + 10",
+        "y = 2x − 6",
+        "y = −2x + 2",
+        "y = −2x + 6"
+      ],
+      "answer": "D",
+      "solution": "Ta có (−2x + 6)(x − 2) = −2x² + 10x − 12, nên −2x² + 10x − 7 = (−2x + 6)(x − 2) + 5. Do đó y = −2x + 6 + 5/(x − 2) với x ≠ 2. Khi x → +∞ hoặc x → −∞, y − (−2x + 6) = 5/(x − 2) dần tới 0. Vậy tiệm cận xiên là đường thẳng y = −2x + 6. Chọn D."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Câu 4",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Khối lượng (đơn vị kg) của một lô đĩa gốm được cho dưới dạng mẫu số liệu ghép nhóm có phương sai bằng 0,0144. Độ lệch chuẩn của mẫu số liệu đó bằng",
+      "options": [
+        "0,12",
+        "0,0072",
+        "0,012",
+        "1,2"
+      ],
+      "answer": "A",
+      "solution": "Độ lệch chuẩn là căn bậc hai số học của phương sai: s = √0,0144 = 0,12 (kg). Chọn A."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Câu 5",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Thời gian bốc hàng (đơn vị giờ) của các tàu tại một cảng biển được ghép nhóm, có các tứ phân vị Q₁ = 14, Q₂ = 19, Q₃ = 27. Khoảng tứ phân vị của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "5",
+        "8",
+        "13",
+        "41"
+      ],
+      "answer": "C",
+      "solution": "Khoảng tứ phân vị là Δ_Q = Q₃ − Q₁ = 27 − 14 = 13 giờ. Chọn C."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Câu 6",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số bậc ba y = f(x) đạt cực đại tại x = −4 và đạt cực tiểu tại x = 2. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "(3; +∞)",
+        "(−4; 2)",
+        "(−5; 0)",
+        "(−3; +∞)"
+      ],
+      "answer": "A",
+      "solution": "Hàm số bậc ba đạt cực đại tại x = −4 và cực tiểu tại x = 2 nên đồng biến trên (−∞; −4), nghịch biến trên (−4; 2) và đồng biến trên (2; +∞). Vì (3; +∞) nằm trong (2; +∞) nên hàm số đồng biến trên (3; +∞). Các khoảng (−4; 2), (−5; 0) và (−3; +∞) đều chứa phần mà hàm số nghịch biến nên không thỏa mãn. Chọn A."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Câu 7",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz với i, j, k lần lượt là các vectơ đơn vị trên các trục Ox, Oy, Oz, điểm P thỏa mãn vectơ OP = −2i + 5k − 4j. Tọa độ của điểm P là",
+      "options": [
+        "(−2; 5; −4)",
+        "(2; −4; 5)",
+        "(−2; 4; 5)",
+        "(−2; −4; 5)"
+      ],
+      "answer": "D",
+      "solution": "Sắp xếp lại theo thứ tự i, j, k: vectơ OP = −2i − 4j + 5k. Vậy P(−2; −4; 5). Chọn D."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Câu 8",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Thời gian neo đậu (đơn vị giờ) của 80 tàu biển được ghép nhóm như sau: [20; 26) có 9 tàu; [26; 32) có 18 tàu; [32; 38) có 25 tàu; [38; 44) có 20 tàu; [44; 50) có 8 tàu. Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
+      "options": [
+        "30",
+        "24",
+        "50",
+        "6"
+      ],
+      "answer": "A",
+      "solution": "Nhóm đầu tiên và nhóm cuối cùng đều có tần số khác 0. Khoảng biến thiên bằng hiệu giữa đầu mút phải của nhóm cuối và đầu mút trái của nhóm đầu: R = 50 − 20 = 30 (giờ). Chọn A."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Câu 9",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho $f(x)=x^3-3x^2+2$. Giá trị nhỏ nhất của $f$ trên đoạn $[-1;3]$ bằng bao nhiêu?",
+      "options": [
+        "$-4$",
+        "$0$",
+        "$-2$",
+        "$2$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $f^\\prime(x)=3x(x-2)$ nên các điểm tới hạn trong đoạn là $0$ và $2$. Vì $f(-1)=-2$, $f(0)=2$, $f(2)=-2$, $f(3)=2$ nên giá trị nhỏ nhất bằng $-2$."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Câu 10",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, cho điểm E(2; −3; 5) và điểm I(4; 1; 2). Biết I là trung điểm của đoạn thẳng EF. Tọa độ của điểm F là",
+      "options": [
+        "(6; 5; −1)",
+        "(3; −1; 7/2)",
+        "(2; 4; −3)",
+        "(6; −2; 7)"
+      ],
+      "answer": "A",
+      "solution": "Vì I là trung điểm của EF nên tọa độ F bằng hai lần tọa độ I trừ tọa độ E: F(2·4 − 2; 2·1 − (−3); 2·2 − 5) = (6; 5; −1). Chọn A."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Câu 11",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số phân thức y = f(x) = (ax + b)/(cx + d) có giới hạn bằng 3 khi x → +∞ và khi x → −∞; f(x) → +∞ khi x → −4 từ bên phải; f(x) → −∞ khi x → −4 từ bên trái. Đường tiệm cận đứng của đồ thị hàm số có phương trình là",
+      "options": [
+        "x = 3",
+        "y = −4",
+        "y = 3",
+        "x = −4"
+      ],
+      "answer": "D",
+      "solution": "Khi x dần tới −4 từ mỗi phía, f(x) dần tới vô cực nên đường thẳng x = −4 là tiệm cận đứng. Giới hạn bằng 3 tại vô cực cho tiệm cận ngang y = 3. Chọn D."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Câu 12",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tam giác $ABC$ có trọng tâm $G$. Tổng $\\overrightarrow{GA}+\\overrightarrow{GB}$ bằng",
+      "options": [
+        "$\\overrightarrow{GC}$",
+        "$\\overrightarrow{CG}$",
+        "$\\overrightarrow{AB}$",
+        "$\\vec{0}$"
+      ],
+      "answer": "B",
+      "solution": "Theo tính chất trọng tâm, $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec{0}$ nên tổng cần tìm là $-\\overrightarrow{GC}=\\overrightarrow{CG}$."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Câu 13",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng gốm đo chiều cao (đơn vị cm) của 50 chiếc bình và ghép nhóm như sau: [20; 22) có 4 bình; [22; 24) có 8 bình; [24; 26) có 14 bình; [26; 28) có 12 bình; [28; 30) có 8 bình; [30; 32) có 4 bình. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Có 12 chiếc bình thấp hơn 24 cm.",
+        "Giá trị đại diện của nhóm thứ tư là 26 cm.",
+        "Chiều cao trung bình của mẫu số liệu ghép nhóm bằng 25,96 cm.",
+        "Phương sai của mẫu số liệu ghép nhóm nhỏ hơn 7 cm²."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Số bình thấp hơn 24 cm thuộc hai nhóm đầu: 4 + 8 = 12.\nb) Sai. Nhóm thứ tư là [26; 28), có giá trị đại diện (26 + 28)/2 = 27 (cm).\nc) Đúng. Các giá trị đại diện là 21; 23; 25; 27; 29; 31. Trung bình bằng (4·21 + 8·23 + 14·25 + 12·27 + 8·29 + 4·31)/50 = 1298/50 = 25,96 (cm).\nd) Sai. Trung bình của các bình phương là (4·21² + 8·23² + 14·25² + 12·27² + 8·29² + 4·31²)/50 = 34066/50 = 681,32. Phương sai bằng 681,32 − 25,96² = 681,32 − 673,9216 = 7,3984 cm² > 7 cm²."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Câu 14",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (3x + 7)/(x − 2). Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tập xác định của hàm số là ℝ \\ {2}.",
+        "f′(x) = 13/(x − 2)² với mọi x thuộc tập xác định.",
+        "Hàm số nghịch biến trên khoảng (2; +∞).",
+        "Giá trị lớn nhất của hàm số trên đoạn [3; 5] bằng 22/3."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Điều kiện xác định là x − 2 ≠ 0, tức x ≠ 2. Tập xác định là ℝ \\ {2}.\nb) Sai. f′(x) = [3(x − 2) − (3x + 7)]/(x − 2)² = −13/(x − 2)².\nc) Đúng. Trên (2; +∞), hàm số xác định và f′(x) = −13/(x − 2)² < 0 nên hàm số nghịch biến.\nd) Sai. Đoạn [3; 5] nằm trong (2; +∞) nên hàm số nghịch biến trên đoạn này. Giá trị lớn nhất là f(3) = (3·3 + 7)/(3 − 2) = 16, còn f(5) = 22/3 là giá trị nhỏ nhất."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Câu 15",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình lăng trụ đứng DEF.D′E′F′ có DE, DF, DD′ đôi một vuông góc và DE = 3, DF = 6, DD′ = 6. Chọn hệ trục tọa độ Oxyz có gốc O trùng D, các tia Ox, Oy, Oz lần lượt chứa E, F, D′. Gọi G là trọng tâm của tam giác D′EF. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Điểm F có tọa độ (0; 6; 0).",
+        "Điểm G có tọa độ (1; 2; 3).",
+        "Vectơ DF′ có tọa độ (0; 6; 6).",
+        "Côsin của góc giữa hai vectơ DG và DF′ bằng (2√2)/3."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. F thuộc tia Oy và DF = 6 nên F(0; 6; 0).\nb) Sai. Ta có D′(0; 0; 6), E(3; 0; 0), F(0; 6; 0). Trọng tâm G có tọa độ ((0 + 3 + 0)/3; (0 + 0 + 6)/3; (6 + 0 + 0)/3) = (1; 2; 2).\nc) Đúng. Vectơ DF′ = vectơ DF + vectơ DD′ = (0; 6; 0) + (0; 0; 6) = (0; 6; 6).\nd) Đúng. Vectơ DG = (1; 2; 2) có độ dài √(1 + 4 + 4) = 3; vectơ DF′ có độ dài √(36 + 36) = 6√2. Tích vô hướng bằng 1·0 + 2·6 + 2·6 = 24. Côsin của góc bằng 24/(3·6√2) = 4/(3√2) = (2√2)/3."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Câu 16",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng gốm bán mỗi bộ bình trang trí với giá 20 triệu đồng. Chi phí để làm x bộ bình trong một tháng là C(x) = 0,02x³ + 6,5x + 25 (triệu đồng), với x là số nguyên dương. Mỗi tháng xưởng làm không quá 30 bộ và bán hết số bộ làm ra. Gọi P(x) là lợi nhuận mỗi tháng, tính bằng triệu đồng. Khi xét đạo hàm, coi x là biến thực trên đoạn [1; 30]. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Doanh thu khi bán x bộ bình là 20x triệu đồng.",
+        "P(x) = −0,02x³ + 13,5x − 25.",
+        "P′(x) = −0,06x² + 13,5.",
+        "Lợi nhuận mỗi tháng của xưởng có thể vượt 112 triệu đồng."
+      ],
+      "answer": "TTTF",
+      "solution": "a) Đúng. Mỗi bộ bán được 20 triệu đồng nên x bộ thu về 20x triệu đồng.\nb) Đúng. P(x) = 20x − (0,02x³ + 6,5x + 25) = −0,02x³ + 13,5x − 25.\nc) Đúng. P′(x) = −0,02·3x² + 13,5 = −0,06x² + 13,5.\nd) Sai. P′(x) = 0 khi x² = 225, tức x = 15 (vì x > 0). P′(x) > 0 khi 1 ≤ x < 15 và P′(x) < 0 khi 15 < x ≤ 30, nên P(x) lớn nhất tại x = 15. Khi đó P(15) = −67,5 + 202,5 − 25 = 110. Lợi nhuận lớn nhất là 110 triệu đồng, không vượt 112 triệu đồng."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Câu 17",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (x² − 5x + m)/(x − h) với m, h là các số thực. Đồ thị hàm số có tiệm cận đứng là đường thẳng x = 2 và cắt trục tung tại điểm có tung độ bằng −4. Tính giá trị của m + 2h.",
+      "options": [],
+      "answer": "12",
+      "solution": "Bước 1. Tiệm cận đứng chỉ có thể là đường thẳng x = h, nên h = 2.\nBước 2. Đồ thị cắt trục tung tại điểm có tung độ −4 nên f(0) = −4, tức m/(−2) = −4, suy ra m = 8.\nBước 3. Kiểm tra: tại x = 2, tử số bằng 4 − 10 + 8 = 2 ≠ 0 nên x = 2 đúng là tiệm cận đứng.\nVậy m + 2h = 8 + 2·2 = 12."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Câu 18",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, cho hai vectơ p = (2; −1; 3) và q = (x; 4; z) cùng phương. Tính giá trị của x² + z².",
+      "options": [],
+      "answer": "208",
+      "solution": "Vì p khác vectơ không và hai vectơ cùng phương nên tồn tại số thực k sao cho q = kp. So sánh tung độ: 4 = −k, suy ra k = −4. Do đó x = 2·(−4) = −8 và z = 3·(−4) = −12. Vậy x² + z² = 64 + 144 = 208."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Câu 19",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong hệ tọa độ Oxyz (đơn vị trên mỗi trục là km), mặt biển được coi là mặt phẳng (Oxy). Một tàu biển chạy thẳng đều từ điểm H(60; 85; 0) đến điểm K(45; 65; 0) trong 50 phút. Tàu giữ nguyên hướng và tốc độ, sau 20 phút tiếp theo thì đến điểm L. Một trạm quan sát đặt trên ngọn hải đăng tại điểm T(0; 0; 0,1). Khoảng cách từ L đến T là bao nhiêu ki-lô-mét? Làm tròn kết quả đến hàng đơn vị.",
+      "options": [],
+      "answer": "69",
+      "solution": "Bước 1. Vectơ HK = (45 − 60; 65 − 85; 0) = (−15; −20; 0).\nBước 2. Tàu chạy thẳng đều nên vectơ KL = (20/50)·vectơ HK = (2/5)·(−15; −20; 0) = (−6; −8; 0).\nBước 3. Suy ra L(45 − 6; 65 − 8; 0) = (39; 57; 0).\nBước 4. LT = √(39² + 57² + 0,1²) = √(1521 + 3249 + 0,01) = √4770,01 ≈ 69,07.\nLàm tròn đến hàng đơn vị, khoảng cách là 69 km."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Câu 20",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng gốm dùng vừa đủ 336 cm thanh thép để làm 12 cạnh của một khung kệ trưng bày có dạng hình chóp cụt tứ giác đều. Cạnh đáy lớn dài gấp ba lần cạnh đáy nhỏ. Bỏ qua hao hụt tại các mối hàn và bề dày thanh thép. Để thể tích khối chóp cụt lớn nhất, cạnh đáy lớn phải dài bao nhiêu xăng-ti-mét?",
+      "options": [],
+      "answer": "36",
+      "solution": "Bước 1. Đặt ẩn. Gọi cạnh đáy nhỏ là a (cm), cạnh đáy lớn là 3a, cạnh bên là b. Tổng độ dài 12 cạnh: 4a + 12a + 4b = 336, suy ra b = 84 − 4a.\nBước 2. Tính chiều cao. Nửa đường chéo của đáy lớn và đáy nhỏ lần lượt là (3a√2)/2 và (a√2)/2, hiệu của chúng bằng a√2. Xét tam giác vuông có cạnh huyền là cạnh bên, một cạnh góc vuông bằng chiều cao h và cạnh góc vuông còn lại bằng a√2, ta có h² = b² − 2a² = (84 − 4a)² − 2a² = 14a² − 672a + 7056 = 14(a² − 48a + 504).\nĐiều kiện: a > 0 và 84 − 4a > a√2, tức 0 < a < 84/(4 + √2) ≈ 15,5.\nBước 3. Lập thể tích. V = (h/3)(a² + a·3a + 9a²) = (13/3)a²h. Vì V > 0 nên V lớn nhất khi và chỉ khi a⁴h² lớn nhất. Xét g(a) = a⁴h² = 14(a⁶ − 48a⁵ + 504a⁴).\nBước 4. Khảo sát. g′(a) = 14(6a⁵ − 240a⁴ + 2016a³) = 84a³(a² − 40a + 336) = 84a³(a − 12)(a − 28).\nTrên khoảng điều kiện, g′(a) = 0 chỉ tại a = 12; g′(a) > 0 khi 0 < a < 12 và g′(a) < 0 khi a > 12. Vậy g(a) lớn nhất tại a = 12.\nBước 5. Kết luận. Khi a = 12, cạnh bên b = 36 và h² = 1008 > 0 nên khung tồn tại. Cạnh đáy lớn dài 3·12 = 36 cm."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Câu 21",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) có đạo hàm f′(x) = (x + 2)³(x − 1)²(x − 6) với mọi x thuộc ℝ. Hàm số đã cho có bao nhiêu điểm cực trị?",
+      "options": [],
+      "answer": "2",
+      "solution": "f′(x) = 0 khi x = −2, x = 1 hoặc x = 6. Nghiệm x = −2 là nghiệm bội ba và x = 6 là nghiệm đơn, đều là nghiệm bội lẻ nên f′(x) đổi dấu khi đi qua mỗi nghiệm này. Nghiệm x = 1 là nghiệm kép nên f′(x) không đổi dấu khi đi qua. Cụ thể, f′(x) > 0 trên (−∞; −2) và (6; +∞); f′(x) < 0 trên (−2; 1) và (1; 6). Hàm số đạt cực đại tại x = −2 và cực tiểu tại x = 6. Vậy hàm số có 2 điểm cực trị."
+    },
+    {
+      "code": "r3c5zq",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Câu 22",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện SPQR có SP, SQ, SR đôi một vuông góc và SP = 4, SQ = 6, SR = 5. Gọi N là trung điểm của cạnh PQ. Tính tích vô hướng của hai vectơ SQ và RN.",
+      "options": [],
+      "answer": "18",
+      "solution": "Bước 1. Vì N là trung điểm của PQ nên vectơ SN = (1/2)(vectơ SP + vectơ SQ). Do đó vectơ RN = vectơ SN − vectơ SR = (1/2)·vectơ SP + (1/2)·vectơ SQ − vectơ SR.\nBước 2. Vì SP, SQ, SR đôi một vuông góc nên tích vô hướng của vectơ SQ với vectơ SP và với vectơ SR đều bằng 0.\nBước 3. Vậy tích vô hướng của vectơ SQ và vectơ RN bằng (1/2)·SQ² = (1/2)·36 = 18."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Câu 1",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai thiết bị bay phun thuốc có vectơ dịch chuyển lần lượt là a = (4; −1; 6) và b = (2; 3; −5). Tọa độ của vectơ a − b là",
+      "options": [
+        "(6; 2; 1)",
+        "(−2; 4; −11)",
+        "(2; −4; 11)",
+        "(2; 2; 1)"
+      ],
+      "answer": "C",
+      "solution": "Trừ từng tọa độ tương ứng: a − b = (4 − 2; −1 − 3; 6 − (−5)) = (2; −4; 11). Chọn C."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Câu 2",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = g(x) có đạo hàm trên R. Hàm số đồng biến trên các khoảng (−∞; −8) và (5; +∞), nghịch biến trên khoảng (−8; 5). Biết g(−8) = 10 và g(5) = −4. Giá trị cực đại của hàm số là",
+      "options": [
+        "−8",
+        "10",
+        "5",
+        "−4"
+      ],
+      "answer": "B",
+      "solution": "Khi x đi qua −8, hàm số chuyển từ đồng biến sang nghịch biến nên đạt cực đại tại x = −8. Giá trị cực đại là g(−8) = 10. Tại x = 5, hàm số chuyển từ nghịch biến sang đồng biến nên đạt cực tiểu, giá trị cực tiểu là −4. Chọn B."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Câu 3",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị hàm số y = (−3x² + 14x − 20)/(x − 2) có đường tiệm cận xiên là",
+      "options": [
+        "y = 3x − 8",
+        "y = −3x + 14",
+        "y = −3x + 8",
+        "y = −3x + 2"
+      ],
+      "answer": "C",
+      "solution": "Ta có (−3x + 8)(x − 2) = −3x² + 14x − 16 nên −3x² + 14x − 20 = (−3x + 8)(x − 2) − 4.\nSuy ra y = −3x + 8 − 4/(x − 2) với x ≠ 2.\nKhi x → +∞ hoặc x → −∞ thì y − (−3x + 8) = −4/(x − 2) → 0.\nVậy tiệm cận xiên là đường thẳng y = −3x + 8. Chọn C."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Câu 4",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Độ ẩm đất đo tại nhiều vị trí của một thửa ruộng được lập thành mẫu số liệu ghép nhóm có phương sai bằng 0,1225. Độ lệch chuẩn của mẫu số liệu đó bằng",
+      "options": [
+        "0,035",
+        "0,35",
+        "0,06125",
+        "0,1225"
+      ],
+      "answer": "B",
+      "solution": "Độ lệch chuẩn là căn bậc hai số học của phương sai: s = √0,1225 = 0,35, vì 0,35² = 0,1225. Chọn B."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Câu 5",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Chiều cao (đơn vị cm) của các cây giống trong một nhà kính được ghép nhóm và có các tứ phân vị Q₁ = 18,5; Q₂ = 24; Q₃ = 32. Khoảng tứ phân vị của mẫu số liệu này bằng",
+      "options": [
+        "13,5",
+        "5,5",
+        "8",
+        "50,5"
+      ],
+      "answer": "A",
+      "solution": "Khoảng tứ phân vị là Δ = Q₃ − Q₁ = 32 − 18,5 = 13,5. Chọn A."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Câu 6",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số bậc ba y = f(x) có đồ thị nhận điểm (−5; 6) làm điểm cực đại và điểm (3; −1) làm điểm cực tiểu. Hàm số nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "(−∞; −5)",
+        "(−7; 0)",
+        "(0; 5)",
+        "(−4; 2)"
+      ],
+      "answer": "D",
+      "solution": "Hàm số bậc ba có cực đại tại x = −5 và cực tiểu tại x = 3 nên đồng biến trên (−∞; −5) và (3; +∞), nghịch biến trên (−5; 3).\nKhoảng (−4; 2) nằm trong (−5; 3) nên hàm số nghịch biến trên (−4; 2).\nTrên (−∞; −5) hàm số đồng biến. Khoảng (−7; 0) chứa (−7; −5) và khoảng (0; 5) chứa (3; 5), là các khoảng mà hàm số đồng biến, nên đều không thỏa mãn. Chọn D."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Câu 7",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz với i, j, k lần lượt là các vectơ đơn vị trên các trục Ox, Oy, Oz, vị trí P của một thiết bị bay thỏa mãn vectơ OP = −2i + 5k − j. Tọa độ của điểm P là",
+      "options": [
+        "(−2; 5; −1)",
+        "(−2; −1; 5)",
+        "(2; 1; −5)",
+        "(−2; 1; 5)"
+      ],
+      "answer": "B",
+      "solution": "Sắp xếp lại theo thứ tự i, j, k: OP = −2i − j + 5k. Do đó P(−2; −1; 5). Chọn B."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Câu 8",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Thời gian bay (đơn vị phút) của 60 chuyến bay phun phân bón được ghép nhóm như sau: nhóm [12; 15) có 8 chuyến; nhóm [15; 18) có 14 chuyến; nhóm [18; 21) có 22 chuyến; nhóm [21; 24) có 10 chuyến; nhóm [24; 27) có 6 chuyến. Khoảng biến thiên của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "15",
+        "3",
+        "16",
+        "27"
+      ],
+      "answer": "A",
+      "solution": "Nhóm đầu tiên có đầu mút trái là 12, nhóm cuối cùng có đầu mút phải là 27 và cả hai nhóm đều có tần số khác 0. Khoảng biến thiên là R = 27 − 12 = 15. Chọn A."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Câu 9",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số y = h(x) liên tục trên đoạn [−1; 5], đồng biến trên đoạn [−1; 1], nghịch biến trên đoạn [1; 4] và đồng biến trên đoạn [4; 5]. Biết h(−1) = −3; h(1) = 6; h(4) = −4; h(5) = 2. Trên đoạn [−1; 5], hàm số đạt giá trị lớn nhất tại",
+      "options": [
+        "x = 4",
+        "x = −1",
+        "x = 5",
+        "x = 1"
+      ],
+      "answer": "D",
+      "solution": "Từ sự biến thiên, giá trị lớn nhất trên đoạn [−1; 5] là số lớn nhất trong các giá trị h(1) và h(5). Vì h(1) = 6 > h(5) = 2 nên giá trị lớn nhất bằng 6, đạt tại x = 1. Chọn D."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Câu 10",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai thiết bị bay đang ở các vị trí E(−4; 7; 2) và F(6; 1; 8). Một trạm chuyển tiếp tín hiệu được đặt đúng trung điểm của đoạn thẳng EF. Tọa độ của trạm là",
+      "options": [
+        "(2; 8; 10)",
+        "(5; −3; 3)",
+        "(1; 4; 5)",
+        "(1; 3; 5)"
+      ],
+      "answer": "C",
+      "solution": "Tọa độ trung điểm của EF là ((−4 + 6)/2; (7 + 1)/2; (2 + 8)/2) = (1; 4; 5). Chọn C."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Câu 11",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số phân thức y = f(x) xác định trên R \\ {−4}. Biết f(x) → +∞ khi x → −4 từ bên trái, f(x) → −∞ khi x → −4 từ bên phải và f(x) → 3 khi x → −∞ cũng như khi x → +∞. Đường tiệm cận đứng của đồ thị hàm số có phương trình là",
+      "options": [
+        "x = 3",
+        "x = −4",
+        "y = 3",
+        "y = −4"
+      ],
+      "answer": "B",
+      "solution": "Vì f(x) có giới hạn vô cực khi x tiến đến −4 từ mỗi phía nên đường thẳng x = −4 là tiệm cận đứng. Đường thẳng y = 3 là tiệm cận ngang. Chọn B."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Câu 12",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$. Vectơ $\\overrightarrow{AB}+\\overrightarrow{AD}$ bằng",
+      "options": [
+        "$\\overrightarrow{AO}$",
+        "$2\\overrightarrow{OA}$",
+        "$\\overrightarrow{BD}$",
+        "$2\\overrightarrow{AO}$"
+      ],
+      "answer": "D",
+      "solution": "Theo quy tắc hình bình hành, tổng bằng $\\overrightarrow{AC}$. Vì $O$ là trung điểm $AC$ nên $\\overrightarrow{AC}=2\\overrightarrow{AO}$."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Câu 13",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một nông trại cân 50 bắp ngô và ghép nhóm khối lượng (đơn vị gam) như sau: nhóm [340; 350) có 3 bắp; nhóm [350; 360) có 8 bắp; nhóm [360; 370) có 14 bắp; nhóm [370; 380) có 15 bắp; nhóm [380; 390) có 6 bắp; nhóm [390; 400) có 4 bắp. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Có 11 bắp ngô nhẹ hơn 360 g.",
+        "Giá trị đại diện của nhóm thứ tư là 370 g.",
+        "Khối lượng trung bình của mẫu số liệu ghép nhóm bằng 370 g.",
+        "Phương sai của mẫu số liệu ghép nhóm nhỏ hơn 160."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Số bắp nhẹ hơn 360 g thuộc hai nhóm đầu: 3 + 8 = 11.\nb) Sai. Nhóm thứ tư là [370; 380) nên giá trị đại diện là (370 + 380)/2 = 375 g.\nc) Đúng. Các giá trị đại diện là 345; 355; 365; 375; 385; 395. Trung bình bằng (3·345 + 8·355 + 14·365 + 15·375 + 6·385 + 4·395)/50 = 18500/50 = 370 g.\nd) Sai. Độ lệch của các giá trị đại diện so với trung bình là −25; −15; −5; 5; 15; 25. Phương sai bằng (3·625 + 8·225 + 14·25 + 15·25 + 6·225 + 4·625)/50 = 8250/50 = 165, lớn hơn 160."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Câu 14",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (2x + 7)/(x + 1). Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tập xác định của hàm số là R \\ {−1}.",
+        "f′(x) = −5/(x + 1)² với mọi x ≠ −1.",
+        "Hàm số đồng biến trên khoảng (−1; +∞).",
+        "Đồ thị hàm số không có điểm cực trị."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Hàm số xác định khi x + 1 ≠ 0, tức là x ≠ −1.\nb) Đúng. f′(x) = [2(x + 1) − (2x + 7)]/(x + 1)² = −5/(x + 1)².\nc) Sai. Vì f′(x) < 0 với mọi x ≠ −1 nên hàm số nghịch biến trên khoảng (−1; +∞).\nd) Đúng. Đạo hàm luôn âm trên từng khoảng xác định, không đổi dấu, nên đồ thị không có điểm cực trị."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Câu 15",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1;2;0)$, $B(4;2;4)$, $C(1;6;0)$. Gọi $I$ là trung điểm $BC$. Xét các khẳng định sau.",
+      "options": [
+        "$\\overrightarrow{AB}=(3;0;-4)$.",
+        "$AC=4$.",
+        "Tam giác $ABC$ vuông tại $A$.",
+        "$AI=\\dfrac{\\sqrt{41}}{2}$."
+      ],
+      "answer": "FTTT",
+      "solution": "a) Sai vì $\\overrightarrow{AB}=(3;0;4)$. b) Đúng vì $\\overrightarrow{AC}=(0;4;0)$. c) Đúng vì $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0$. d) Đúng vì $AB=5$, $BC=\\sqrt{25+16}=\\sqrt{41}$ và trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Câu 16",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng lắp ráp thiết bị bay nông nghiệp bán mỗi thiết bị với giá 35 triệu đồng. Tổng chi phí để lắp ráp x thiết bị trong một tháng là C(x) = 0,01x³ + 23x + 40 (triệu đồng). Mỗi tháng xưởng lắp ráp được nhiều nhất 30 thiết bị và bán hết số thiết bị làm ra. Gọi P(x) là lợi nhuận hằng tháng (triệu đồng). Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Doanh thu khi bán x thiết bị là 35x triệu đồng.",
+        "P(x) = −0,01x³ + 12x + 40.",
+        "P′(x) = −0,03x² + 12.",
+        "Xưởng có thể đạt lợi nhuận hằng tháng vượt 115 triệu đồng."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Mỗi thiết bị bán 35 triệu đồng nên doanh thu của x thiết bị là 35x triệu đồng.\nb) Sai. P(x) = 35x − (0,01x³ + 23x + 40) = −0,01x³ + 12x − 40.\nc) Đúng. Đạo hàm của P(x) = −0,01x³ + 12x − 40 là P′(x) = −0,03x² + 12.\nd) Đúng. Trên đoạn [0; 30], P′(x) = 0 khi x² = 400, tức là x = 20. P′(x) > 0 khi 0 ≤ x < 20 và P′(x) < 0 khi 20 < x ≤ 30, nên P(x) lớn nhất tại x = 20. Khi đó P(20) = −80 + 240 − 40 = 120 > 115."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Câu 17",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (x² + 3x + m)/(x − h) với m, h là các hằng số. Biết đồ thị hàm số có tiệm cận đứng là đường thẳng x = 8 và cắt trục tung tại điểm có tung độ bằng −2. Tính m + 3h.",
+      "options": [],
+      "answer": "40",
+      "solution": "Tiệm cận đứng của đồ thị chỉ có thể là x = h, nên h = 8.\nĐồ thị cắt trục tung tại điểm có tung độ −2 nên f(0) = m/(−8) = −2, suy ra m = 16.\nKiểm tra: tại x = 8, tử số bằng 64 + 24 + 16 = 104 ≠ 0 nên x = 8 đúng là tiệm cận đứng.\nVậy m + 3h = 16 + 24 = 40."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Câu 18",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai thiết bị bay di chuyển theo hai hướng có vectơ chỉ hướng a = (2; −1; 3) và b = (p; −3; q). Biết a và b cùng phương. Tính p² + q².",
+      "options": [],
+      "answer": "117",
+      "solution": "Vì a và b cùng phương, a khác vectơ 0 nên tồn tại số k sao cho b = k·a.\nSo sánh tung độ: −3 = −k, suy ra k = 3.\nDo đó p = 2·3 = 6 và q = 3·3 = 9.\nVậy p² + q² = 36 + 81 = 117."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Câu 19",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong hệ tọa độ Oxyz (đơn vị trên mỗi trục là mét), một thiết bị bay giám sát đồng lúa bay thẳng đều từ điểm E(120; 90; 30) đến điểm F(180; 130; 30) trong 5 giây. Thiết bị giữ nguyên hướng và tốc độ, sau 3 giây tiếp theo thì đến điểm H. Khoảng cách từ H đến bộ thu tín hiệu đặt tại T(0; 0; 2) bằng bao nhiêu mét? Làm tròn kết quả đến hàng đơn vị.",
+      "options": [],
+      "answer": "267",
+      "solution": "Vectơ EF = (60; 40; 0) là độ dịch chuyển trong 5 giây.\nVì thiết bị bay thẳng đều nên vectơ FH = (3/5)·EF = (36; 24; 0).\nSuy ra H(180 + 36; 130 + 24; 30) = (216; 154; 30).\nVectơ TH = (216; 154; 28).\nTH = √(216² + 154² + 28²) = √(46656 + 23716 + 784) = √71156 ≈ 266,75.\nLàm tròn đến hàng đơn vị, khoảng cách là 267 mét."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Câu 20",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Người ta dùng vừa đủ 140 cm thanh nhôm để làm 12 cạnh của một khung bảo vệ thiết bị bay có dạng hình chóp cụt tứ giác đều. Cạnh đáy lớn dài gấp ba lần cạnh đáy nhỏ, bỏ qua hao hụt tại các mối nối. Khi thể tích khối chóp cụt lớn nhất, mỗi cạnh bên của khung dài bao nhiêu xăng-ti-mét?",
+      "options": [],
+      "answer": "15",
+      "solution": "Gọi cạnh đáy nhỏ là a (cm), cạnh đáy lớn là 3a, cạnh bên là b.\nKhung có 4 cạnh đáy nhỏ, 4 cạnh đáy lớn và 4 cạnh bên nên 4a + 12a + 4b = 140, suy ra b = 35 − 4a.\nNửa đường chéo của hai đáy lần lượt là (a√2)/2 và (3a√2)/2, hiệu của chúng bằng a√2. Xét hình thang vuông tạo bởi hai tâm đáy và một cạnh bên, chiều cao h thỏa mãn h² = b² − 2a² = (35 − 4a)² − 2a² = 14a² − 280a + 1225.\nĐiều kiện: a > 0, b > 0 và h² > 0, tức là 35 − 4a > a√2, hay 0 < a < 35/(4 + √2) ≈ 6,46.\nThể tích: V = (h/3)·(a² + 3a² + 9a²) = (13/3)·a²·h.\nV lớn nhất khi g(a) = a⁴·h² = 14a⁶ − 280a⁵ + 1225a⁴ lớn nhất.\nTa có g′(a) = 84a⁵ − 1400a⁴ + 4900a³ = 28a³(3a² − 50a + 175).\ng′(a) = 0 với a > 0 khi a = 5 hoặc a = 35/3. Chỉ a = 5 thuộc khoảng đang xét.\ng′(a) > 0 khi 0 < a < 5 và g′(a) < 0 khi 5 < a < 35/(4 + √2), nên g(a) đạt giá trị lớn nhất tại a = 5.\nKhi đó b = 35 − 4·5 = 15. Vậy mỗi cạnh bên dài 15 cm."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Câu 21",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f có đạo hàm f′(x) = (x + 4)(x + 1)³(x − 3)⁴(x − 6) với mọi x thuộc R. Hàm số f có bao nhiêu điểm cực trị?",
+      "options": [],
+      "answer": "3",
+      "solution": "f′(x) = 0 khi x = −4, x = −1, x = 3 hoặc x = 6.\nCác nghiệm x = −4, x = 6 là nghiệm đơn và x = −1 là nghiệm bội ba nên f′(x) đổi dấu khi qua các điểm này.\nNghiệm x = 3 là nghiệm bội bốn nên f′(x) không đổi dấu khi qua x = 3.\nVậy hàm số có 3 điểm cực trị là x = −4, x = −1 và x = 6."
+    },
+    {
+      "code": "r4y6c7",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Câu 22",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $SDEF$ có $SD,SE,SF$ đôi một vuông góc, $SD=6$, $SE=5$, $SF=4$. Gọi $Q$ là trung điểm $DF$. Tính $(\\overrightarrow{SD}+\\overrightarrow{SE})\\cdot\\overrightarrow{EQ}$.",
+      "options": [],
+      "answer": "-7",
+      "solution": "Vì $Q$ là trung điểm $DF$ nên $\\overrightarrow{EQ}=\\dfrac12(\\overrightarrow{SD}+\\overrightarrow{SF})-\\overrightarrow{SE}$. Ba cạnh xuất phát từ $S$ đôi một vuông góc nên tích vô hướng cần tìm bằng $\\dfrac12 SD^2-SE^2=18-25=-7$."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Câu 1",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, một nhóm khảo sát địa hình ghi nhận hai vectơ dịch chuyển a = (4; −1; 6) và b = (−2; 3; 5). Vectơ c thỏa mãn c + b = a có tọa độ là",
+      "options": [
+        "(2; 2; 11)",
+        "(6; −4; 1)",
+        "(−6; 4; −1)",
+        "(6; 2; 1)"
+      ],
+      "answer": "B",
+      "solution": "Từ c + b = a suy ra c = a − b. Do đó c = (4 − (−2); −1 − 3; 6 − 5) = (6; −4; 1). Chọn B."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Câu 2",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) có đạo hàm liên tục trên ℝ. Biết f′(x) > 0 trên các khoảng (−∞; −9) và (2; +∞); f′(x) < 0 trên khoảng (−9; 2); f(−9) = 11 và f(2) = −6. Giá trị cực đại của hàm số là",
+      "options": [
+        "−9",
+        "11",
+        "2",
+        "−6"
+      ],
+      "answer": "B",
+      "solution": "Khi x đi qua −9, f′(x) đổi dấu từ dương sang âm nên hàm số đạt cực đại tại x = −9. Khi x đi qua 2, f′(x) đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại x = 2. Vậy giá trị cực đại của hàm số là f(−9) = 11. Chọn B."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Câu 3",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Tiệm cận xiên của đồ thị hàm số y = −4x + 9 − 7/(x − 2) là đường thẳng nào sau đây?",
+      "options": [
+        "y = 4x + 9",
+        "y = −4x − 9",
+        "y = −4x + 2",
+        "y = −4x + 9"
+      ],
+      "answer": "D",
+      "solution": "Ta có y − (−4x + 9) = −7/(x − 2). Khi x → +∞ hoặc x → −∞ thì −7/(x − 2) → 0. Vậy tiệm cận xiên của đồ thị hàm số là đường thẳng y = −4x + 9. Chọn D."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Câu 4",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Nhiệt độ trong một nhà kính được ghi lại thành mẫu số liệu ghép nhóm có độ lệch chuẩn bằng 1,2 (°C). Phương sai của mẫu số liệu đó bằng",
+      "options": [
+        "2,4",
+        "0,6",
+        "1,44",
+        "1,2"
+      ],
+      "answer": "C",
+      "solution": "Phương sai bằng bình phương độ lệch chuẩn: s² = (1,2 °C)² = 1,44 °C². Chọn C."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Câu 5",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Độ dốc của các thửa đất trong một đợt khảo sát được lập thành mẫu số liệu ghép nhóm có các tứ phân vị Q₁ = 18,5; Q₂ = 22; Q₃ = 27,3. Khoảng tứ phân vị của mẫu số liệu này là",
+      "options": [
+        "3,5",
+        "8,8",
+        "5,3",
+        "45,8"
+      ],
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị là Δ = Q₃ − Q₁ = 27,3 − 18,5 = 8,8. Chọn B."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Câu 6",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số bậc ba y = g(x) có đồ thị với điểm cực đại (−6; 9) và điểm cực tiểu (4; −1). Hàm số nghịch biến trên khoảng nào sau đây?",
+      "options": [
+        "(−5; 3)",
+        "(−8; 0)",
+        "(0; 6)",
+        "(4; +∞)"
+      ],
+      "answer": "A",
+      "solution": "Hàm số bậc ba đạt cực đại tại x = −6 và đạt cực tiểu tại x = 4 nên đồng biến trên các khoảng (−∞; −6) và (4; +∞), nghịch biến trên khoảng (−6; 4).\nVì (−5; 3) nằm trong (−6; 4) nên hàm số nghịch biến trên (−5; 3).\nKhoảng (−8; 0) chứa phần (−8; −6) và khoảng (0; 6) chứa phần (4; 6) mà trên đó hàm số đồng biến; trên (4; +∞) hàm số cũng đồng biến. Các khoảng này đều không thỏa mãn. Chọn A."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Câu 7",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz với i, j, k lần lượt là các vectơ đơn vị trên các trục Ox, Oy, Oz, vị trí một cảm biến trong nhà kính là điểm P thỏa mãn vectơ OP = −4i + 5k − 2j. Tọa độ của điểm P là",
+      "options": [
+        "(−4; −2; 5)",
+        "(−4; 5; −2)",
+        "(4; 2; −5)",
+        "(−4; 2; 5)"
+      ],
+      "answer": "A",
+      "solution": "Viết lại theo đúng thứ tự i, j, k: OP = −4i − 2j + 5k. Vậy P(−4; −2; 5). Chọn A."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Câu 8",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Nhiệt độ (°C) tại 60 thời điểm trong một nhà kính được ghép nhóm như sau: nhóm [16; 19) có 8 thời điểm; nhóm [19; 22) có 15 thời điểm; nhóm [22; 25) có 21 thời điểm; nhóm [25; 28) có 12 thời điểm; nhóm [28; 31) có 4 thời điểm. Khoảng biến thiên của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "3",
+        "17",
+        "31",
+        "15"
+      ],
+      "answer": "D",
+      "solution": "Nhóm đầu tiên và nhóm cuối cùng đều có tần số khác 0. Khoảng biến thiên bằng đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu: R = 31 − 16 = 15 °C. Chọn D."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Câu 9",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số y = h(x) liên tục trên đoạn [−2; 5], đồng biến trên các khoảng (−2; 0) và (3; 5), nghịch biến trên khoảng (0; 3). Biết h(0) = 2, h(3) = −4 và h(5) = 6. Trên đoạn [0; 5], hàm số đạt giá trị lớn nhất tại",
+      "options": [
+        "x = 0",
+        "x = 5",
+        "x = 3",
+        "x = 6"
+      ],
+      "answer": "B",
+      "solution": "Trên đoạn [0; 5], hàm số giảm từ h(0) = 2 xuống h(3) = −4 rồi tăng lên h(5) = 6. So sánh các giá trị 2; −4; 6, ta được giá trị lớn nhất là 6, đạt tại x = 5. Chọn B."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Câu 10",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai cọc mốc được đặt tại P và Q. Biết P(−3; 7; 2) và trung điểm của đoạn thẳng PQ là I(1; 4; −1). Tọa độ của điểm Q là",
+      "options": [
+        "(−1; 11/2; 1/2)",
+        "(4; −3; −3)",
+        "(5; 1; −4)",
+        "(−7; 10; 5)"
+      ],
+      "answer": "C",
+      "solution": "Vì I là trung điểm của PQ nên tọa độ Q bằng hai lần tọa độ I trừ tọa độ P: Q(2·1 − (−3); 2·4 − 7; 2·(−1) − 2) = (5; 1; −4). Chọn C."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Câu 11",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị hàm số $y=\\dfrac{3x-5}{2x+6}$ có tiệm cận đứng nào sau đây?",
+      "options": [
+        "$x=3$",
+        "$y=-3$",
+        "$y=\\dfrac32$",
+        "$x=-3$"
+      ],
+      "answer": "D",
+      "solution": "Mẫu số bằng $0$ tại $x=-3$, còn tử số bằng $-14\\ne0$. Do đó $x=-3$ là tiệm cận đứng."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Câu 12",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện $ABCD$. Vectơ $\\overrightarrow{AC}-\\overrightarrow{AD}$ bằng",
+      "options": [
+        "$\\overrightarrow{DC}$",
+        "$\\overrightarrow{CD}$",
+        "$\\overrightarrow{BC}$",
+        "$\\overrightarrow{AB}$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\overrightarrow{AC}-\\overrightarrow{AD}=\\overrightarrow{DA}+\\overrightarrow{AC}=\\overrightarrow{DC}$."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Câu 13",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Chiều cao (cm) của 40 cây giống trong một nhà kính được ghép nhóm như sau: nhóm [20; 24) có 4 cây; nhóm [24; 28) có 10 cây; nhóm [28; 32) có 14 cây; nhóm [32; 36) có 8 cây; nhóm [36; 40) có 4 cây. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Có 14 cây giống thấp hơn 28 cm.",
+        "Giá trị đại diện của nhóm thứ tư là 34 cm.",
+        "Chiều cao trung bình của mẫu số liệu ghép nhóm bằng 30,2 cm.",
+        "Phương sai của mẫu số liệu ghép nhóm nhỏ hơn 20 cm²."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Số cây thấp hơn 28 cm thuộc hai nhóm đầu: 4 + 10 = 14.\nb) Đúng. Giá trị đại diện của nhóm [32; 36) là (32 + 36)/2 = 34.\nc) Sai. Các giá trị đại diện là 22; 26; 30; 34; 38. Số trung bình là (4·22 + 10·26 + 14·30 + 8·34 + 4·38)/40 = 1192/40 = 29,8 cm.\nd) Đúng. Phương sai là s² = [4·(22 − 29,8)² + 10·(26 − 29,8)² + 14·(30 − 29,8)² + 8·(34 − 29,8)² + 4·(38 − 29,8)²]/40 = (243,36 + 144,4 + 0,56 + 141,12 + 268,96)/40 = 798,4/40 = 19,96 cm² < 20 cm²."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Câu 14",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (3x + 10)/(x − 4). Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Tập xác định của hàm số là ℝ \\ {4}.",
+        "f′(x) = −22/(x − 4)² với mọi x ≠ 4.",
+        "Hàm số đồng biến trên khoảng (4; +∞).",
+        "Giá trị lớn nhất của hàm số trên đoạn [5; 15] bằng 25."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Hàm số xác định khi x − 4 ≠ 0, tức là x ≠ 4.\nb) Đúng. f′(x) = [3(x − 4) − (3x + 10)]/(x − 4)² = −22/(x − 4)².\nc) Sai. Vì f′(x) = −22/(x − 4)² < 0 với mọi x > 4 nên hàm số nghịch biến trên khoảng (4; +∞).\nd) Đúng. Đoạn [5; 15] nằm trong khoảng (4; +∞) nên hàm số nghịch biến trên đoạn này. Do đó giá trị lớn nhất là f(5) = (15 + 10)/(5 − 4) = 25."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Câu 15",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khối nhà kính có dạng lăng trụ đứng DEF.D′E′F′, trong đó DE, DF, DD′ đôi một vuông góc và DE = 3, DF = 6, DD′ = 6 (đơn vị: mét). Chọn hệ tọa độ Oxyz có gốc O trùng D, các tia Ox, Oy, Oz lần lượt trùng với các tia DE, DF, DD′. Gọi G là trọng tâm của tam giác D′EF. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Điểm E có tọa độ (0; 3; 0).",
+        "Điểm G có tọa độ (1; 2; 2).",
+        "Vectơ DF′ có tọa độ (0; 6; 6).",
+        "Côsin của góc giữa hai vectơ DG và DF′ bằng √2/3."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Điểm E thuộc tia Ox và DE = 3 nên E(3; 0; 0).\nb) Đúng. Ta có D′(0; 0; 6), E(3; 0; 0), F(0; 6; 0), nên G((0 + 3 + 0)/3; (0 + 0 + 6)/3; (6 + 0 + 0)/3) = (1; 2; 2).\nc) Đúng. Vì vectơ FF′ bằng vectơ DD′ = (0; 0; 6) nên F′(0; 6; 6). Do D là gốc tọa độ, vectơ DF′ = (0; 6; 6).\nd) Sai. Vectơ DG = (1; 2; 2) có độ dài √(1 + 4 + 4) = 3; vectơ DF′ có độ dài √(36 + 36) = 6√2. Tích vô hướng là 1·0 + 2·6 + 2·6 = 24. Côsin của góc cần tìm là 24/(3·6√2) = 4/(3√2) = 2√2/3, khác √2/3."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Câu 16",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng sản xuất bộ khung nhà kính bán mỗi bộ với giá 60 triệu đồng. Chi phí để làm x bộ khung trong một tháng là C(x) = 0,01x³ + 48x + 30 (triệu đồng). Mỗi tháng xưởng làm tối đa 35 bộ và bán hết số bộ làm ra. Gọi P(x) là lợi nhuận hằng tháng, tính bằng triệu đồng, với x là số nguyên và 0 ≤ x ≤ 35. Khi tính đạo hàm, xem x là biến thực trên đoạn [0; 35]. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Doanh thu khi bán x bộ khung là 60x triệu đồng.",
+        "P(x) = −0,01x³ + 12x + 30.",
+        "P′(x) = −0,03x² + 12.",
+        "Lợi nhuận trong một tháng có thể vượt 135 triệu đồng."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Mỗi bộ bán với giá 60 triệu đồng nên doanh thu là 60x triệu đồng.\nb) Sai. P(x) = 60x − (0,01x³ + 48x + 30) = −0,01x³ + 12x − 30.\nc) Đúng. Đạo hàm của P(x) = −0,01x³ + 12x − 30 là P′(x) = −0,03x² + 12.\nd) Sai. P′(x) = 0 khi x² = 400, tức x = 20 (vì x ≥ 0). P′(x) > 0 trên (0; 20) và P′(x) < 0 trên (20; 35), nên P(x) lớn nhất tại x = 20. Khi đó P(20) = −80 + 240 − 30 = 130 < 135. Vậy lợi nhuận không thể vượt 135 triệu đồng."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Câu 17",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (x² − 3x + n)/(x − k), với n, k là các số thực. Biết đồ thị hàm số có tiệm cận đứng là đường thẳng x = 9 và cắt trục tung tại điểm có tung độ bằng −2. Tính n + 3k.",
+      "options": [],
+      "answer": "45",
+      "solution": "Tiệm cận đứng của đồ thị chỉ có thể là x = k, nên k = 9.\nĐồ thị cắt trục tung tại điểm có tung độ −2 nên f(0) = −2, tức n/(−9) = −2, suy ra n = 18.\nKiểm tra: tại x = 9, tử số bằng 81 − 27 + 18 = 72 ≠ 0 nên x = 9 đúng là tiệm cận đứng.\nVậy n + 3k = 18 + 27 = 45."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Câu 18",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai đường ống dẫn nước thẳng có vectơ chỉ phương lần lượt là a = (−2; 3; 1) và b = (m; 15; n). Biết hai vectơ a và b cùng phương. Tính 3n − m.",
+      "options": [],
+      "answer": "25",
+      "solution": "Hai vectơ cùng phương và a khác vectơ-không nên tồn tại số thực t sao cho b = t·a.\nSo sánh tung độ: 15 = 3t, suy ra t = 5.\nDo đó m = −2·5 = −10 và n = 1·5 = 5.\nVậy 3n − m = 15 + 10 = 25."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Câu 19",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong hệ tọa độ Oxyz (đơn vị trên mỗi trục là mét), một thiết bị bay khảo sát địa hình chuyển động thẳng đều từ điểm M(40; 160; 50) đến điểm N(100; 120; 60) trong 5 giây. Thiết bị giữ nguyên hướng và tốc độ, sau 3 giây tiếp theo thì đến điểm K. Khoảng cách từ K đến trạm thu tín hiệu T(0; 0; 2) bằng bao nhiêu mét? Làm tròn kết quả đến hàng đơn vị.",
+      "options": [],
+      "answer": "178",
+      "solution": "Vectơ MN = (60; −40; 10).\nThiết bị chuyển động thẳng đều, giữ nguyên hướng nên vectơ NK = (3/5)·MN = (36; −24; 6).\nSuy ra K(100 + 36; 120 − 24; 60 + 6) = (136; 96; 66).\nVectơ TK = (136; 96; 64), do đó TK = √(136² + 96² + 64²) = √(18496 + 9216 + 4096) = √31808 ≈ 178,35.\nLàm tròn đến hàng đơn vị, khoảng cách là 178 mét."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Câu 20",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng cơ khí dùng vừa đủ 224 dm thanh nhôm để làm 12 cạnh của một khung đèn trang trí có dạng hình chóp cụt tứ giác đều. Cạnh đáy lớn dài gấp ba lần cạnh đáy nhỏ, bỏ qua hao hụt tại các mối nối. Khi thể tích khối chóp cụt lớn nhất, tổng độ dài của một cạnh đáy lớn và một cạnh đáy nhỏ bằng bao nhiêu đề-xi-mét?",
+      "options": [],
+      "answer": "32",
+      "solution": "Gọi cạnh đáy nhỏ là x (dm), x > 0. Khi đó cạnh đáy lớn là 3x và gọi cạnh bên là l.\nTổng độ dài 12 cạnh: 4x + 4·3x + 4l = 224, suy ra l = 56 − 4x.\nNửa đường chéo của hai đáy lần lượt là x√2/2 và 3x√2/2, hiệu của chúng bằng x√2. Chiều cao h thỏa mãn h² = l² − (x√2)² = (56 − 4x)² − 2x² = 14x² − 448x + 3136 = 14(x² − 32x + 224).\nĐiều kiện l > 0 và h > 0 cho 56 − 4x > x√2, tức 0 < x < 56/(4 + √2) ≈ 10,34.\nThể tích: V = (h/3)·(x² + 9x² + √(x²·9x²)) = (13/3)x²h.\nVì V > 0 nên V lớn nhất khi g(x) = x⁴h² = 14(x⁶ − 32x⁵ + 224x⁴) lớn nhất.\nTa có g′(x) = 14(6x⁵ − 160x⁴ + 896x³) = 28x³(3x² − 80x + 448) = 28x³(x − 8)(3x − 56).\nNghiệm x = 56/3 ≈ 18,67 không thuộc khoảng đang xét nên trên khoảng này g′(x) = 0 chỉ tại x = 8. Hơn nữa g′(x) > 0 khi 0 < x < 8 và g′(x) < 0 khi 8 < x < 56/(4 + √2). Vậy V lớn nhất tại x = 8.\nKhi đó l = 56 − 32 = 24 và h² = 24² − 2·8² = 448 > 0, thỏa mãn.\nCạnh đáy nhỏ dài 8 dm, cạnh đáy lớn dài 24 dm, tổng bằng 8 + 24 = 32 dm."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Câu 21",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) có đạo hàm f′(x) = (x + 1)(x − 3)³(x + 4)²(x² − 36) với mọi x ∈ ℝ. Hàm số đã cho có bao nhiêu điểm cực trị?",
+      "options": [],
+      "answer": "4",
+      "solution": "Ta có f′(x) = (x + 1)(x − 3)³(x + 4)²(x − 6)(x + 6). Các nghiệm của f′(x) là −6; −4; −1; 3; 6.\nCác nghiệm −6; −1; 6 là nghiệm đơn và nghiệm 3 là nghiệm bội ba, đều là nghiệm bội lẻ nên f′(x) đổi dấu khi x đi qua các điểm này. Nghiệm x = −4 là nghiệm kép nên f′(x) không đổi dấu khi x đi qua −4.\nCụ thể, f′(x) > 0 trên (−∞; −6), f′(x) < 0 trên (−6; −4) và (−4; −1), f′(x) > 0 trên (−1; 3), f′(x) < 0 trên (3; 6), f′(x) > 0 trên (6; +∞).\nVậy hàm số có 4 điểm cực trị."
+    },
+    {
+      "code": "rgpn7s",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Câu 22",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện SABC có ba cạnh SA, SB, SC đôi một vuông góc, SA = 4, SB = 10, SC = 6. Gọi N là trung điểm của cạnh BC. Tính tích vô hướng của hai vectơ SB và AN.",
+      "options": [],
+      "answer": "50",
+      "solution": "Vì N là trung điểm của BC nên vectơ SN = (1/2)(SB + SC), viết theo vectơ.\nSuy ra vectơ AN = SN − SA = (1/2)SB + (1/2)SC − SA.\nDo SA, SB, SC đôi một vuông góc nên SB·SC = 0 và SB·SA = 0.\nVậy SB·AN = (1/2)SB² + (1/2)SB·SC − SB·SA = (1/2)·10² = 50."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Câu 1",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai lực đẩy tác dụng lên một quả tạ được biểu diễn bởi vectơ a = (5; −1; 4) và vectơ b = (2; 3; −2). Vectơ a − b có tọa độ là",
+      "options": [
+        "(−3; 4; −6)",
+        "(7; 2; 2)",
+        "(3; −4; 6)",
+        "(3; 2; 6)"
+      ],
+      "answer": "C",
+      "solution": "Trừ từng tọa độ tương ứng: a − b = (5 − 2; −1 − 3; 4 − (−2)) = (3; −4; 6). Chọn C."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Câu 2",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) xác định và có đạo hàm trên R. Hàm số đồng biến trên các khoảng (−∞; −11) và (2; +∞), nghịch biến trên khoảng (−11; 2). Biết f(−11) = 13 và f(2) = −6. Khẳng định nào sau đây đúng?",
+      "options": [
+        "Hàm số đạt cực đại tại x = 13",
+        "Giá trị cực đại của hàm số bằng 13",
+        "Hàm số đạt cực tiểu tại x = −6",
+        "Giá trị cực đại của hàm số bằng −11"
+      ],
+      "answer": "B",
+      "solution": "Khi x đi qua −11, hàm số chuyển từ đồng biến sang nghịch biến nên đạt cực đại tại x = −11, giá trị cực đại là f(−11) = 13. Khi x đi qua 2, hàm số chuyển từ nghịch biến sang đồng biến nên đạt cực tiểu tại x = 2, giá trị cực tiểu là f(2) = −6. Các phương án A, C, D nhầm lẫn giữa điểm cực trị và giá trị cực trị. Chọn B."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Câu 3",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đường tiệm cận xiên của đồ thị hàm số y = (−5x² + 21x − 26)/(x − 2) là đường thẳng",
+      "options": [
+        "y = −5x + 21",
+        "y = 5x + 11",
+        "y = −5x + 11",
+        "y = −5x − 11"
+      ],
+      "answer": "C",
+      "solution": "Ta có (−5x + 11)(x − 2) = −5x² + 21x − 22, nên −5x² + 21x − 26 = (−5x + 11)(x − 2) − 4.\nSuy ra y = −5x + 11 − 4/(x − 2) với x ≠ 2.\nKhi x → +∞ hoặc x → −∞ thì y − (−5x + 11) = −4/(x − 2) → 0.\nVậy tiệm cận xiên là đường thẳng y = −5x + 11. Chọn C."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Câu 4",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Mẫu số liệu ghép nhóm về chiều dài linh kiện (mm) có phương sai $2{,}89$ mm². Độ lệch chuẩn của mẫu bằng bao nhiêu milimét?",
+      "options": [
+        "$1{,}7$",
+        "$2{,}89$",
+        "$1{,}445$",
+        "$8{,}3521$"
+      ],
+      "answer": "A",
+      "solution": "Độ lệch chuẩn là căn bậc hai không âm của phương sai, nên $s=\\sqrt{2{,}89}=1{,}7$ mm."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Câu 5",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Thành tích ném lao (đơn vị mét) của một đội tuyển được ghép nhóm và có các tứ phân vị Q₁ = 42,5; Q₂ = 51; Q₃ = 57. Khoảng tứ phân vị của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "8,5",
+        "6",
+        "14,5",
+        "99,5"
+      ],
+      "answer": "C",
+      "solution": "Khoảng tứ phân vị là Δ = Q₃ − Q₁ = 57 − 42,5 = 14,5. Chọn C."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Câu 6",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số bậc ba y = g(x) có đồ thị với điểm cực đại (−7; 9) và điểm cực tiểu (5; −3). Hàm số đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "(−7; 5)",
+        "(−10; 0)",
+        "(5; +∞)",
+        "(−4; 8)"
+      ],
+      "answer": "C",
+      "solution": "Hàm số bậc ba đạt cực đại tại x = −7 và cực tiểu tại x = 5 nên đồng biến trên các khoảng (−∞; −7) và (5; +∞), nghịch biến trên khoảng (−7; 5).\nKhoảng (−10; 0) chứa phần (−7; 0) và khoảng (−4; 8) chứa phần (−4; 5), trên các phần đó hàm số nghịch biến, nên hai khoảng này không thỏa mãn. Chọn C."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Câu 7",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz với các vectơ đơn vị i, j, k lần lượt trên các trục Ox, Oy, Oz, vị trí K của một quả cầu lông thỏa mãn vectơ OK = 4j − i + 5k. Tọa độ điểm K là",
+      "options": [
+        "(4; −1; 5)",
+        "(−1; 4; 5)",
+        "(1; 4; 5)",
+        "(−1; 5; 4)"
+      ],
+      "answer": "B",
+      "solution": "Viết lại theo đúng thứ tự: OK = −i + 4j + 5k. Các hệ số của i, j, k lần lượt là hoành độ, tung độ, cao độ của K. Vậy K(−1; 4; 5). Chọn B."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Câu 8",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Thời gian hoàn thành cự li chạy 10 km (đơn vị phút) của 50 vận động viên được ghép nhóm như sau: [40; 44) có 6 người; [44; 48) có 14 người; [48; 52) có 18 người; [52; 56) có 9 người; [56; 60) có 3 người. Khoảng biến thiên của mẫu số liệu ghép nhóm này bằng",
+      "options": [
+        "20",
+        "4",
+        "15",
+        "60"
+      ],
+      "answer": "A",
+      "solution": "Nhóm đầu tiên có đầu mút trái là 40, nhóm cuối cùng có đầu mút phải là 60, cả hai nhóm đều có tần số khác 0. Khoảng biến thiên là R = 60 − 40 = 20 (phút). Chọn A."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Câu 9",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Hàm số y = f(x) liên tục trên R, đồng biến trên các khoảng (−∞; −3) và (2; +∞), nghịch biến trên khoảng (−3; 2). Biết f(−3) = 8, f(0) = 1, f(2) = −4, f(5) = 6. Trên đoạn [0; 5], hàm số đạt giá trị lớn nhất tại",
+      "options": [
+        "x = −3",
+        "x = 0",
+        "x = 5",
+        "x = 2"
+      ],
+      "answer": "C",
+      "solution": "Trên đoạn [0; 5], hàm số giảm từ f(0) = 1 xuống f(2) = −4 rồi tăng lên f(5) = 6. Do đó giá trị lớn nhất là số lớn hơn trong hai giá trị f(0) = 1 và f(5) = 6, tức là 6, đạt tại x = 5. Điểm x = −3 không thuộc đoạn đang xét. Chọn C."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Câu 10",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, một thanh gỗ thẳng có hai đầu mút là E(−1; 7; 3) và F(5; 1; −9). Người thợ khoan một lỗ tại đúng trung điểm của thanh gỗ. Tọa độ vị trí lỗ khoan là",
+      "options": [
+        "(2; 4; −3)",
+        "(4; 8; −6)",
+        "(3; −3; −6)",
+        "(2; 4; 3)"
+      ],
+      "answer": "A",
+      "solution": "Tọa độ trung điểm của EF là ((−1 + 5)/2; (7 + 1)/2; (3 + (−9))/2) = (2; 4; −3). Chọn A."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Câu 11",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Đồ thị hàm phân thức bậc nhất trên bậc nhất có hai tiệm cận $x=-4$ và $y=2$. Tâm đối xứng của đồ thị là điểm nào?",
+      "options": [
+        "$(-2;4)$",
+        "$(2;-4)$",
+        "$(4;-2)$",
+        "$(-4;2)$"
+      ],
+      "answer": "D",
+      "solution": "Theo giả thiết, hai tiệm cận là $x=-4$ và $y=2$. Giao điểm $I(-4;2)$ của chúng là tâm đối xứng của đồ thị."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Câu 12",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho đoạn thẳng $AB$ và điểm $M$ nằm giữa $A,B$ sao cho $AM=3MB$. Biểu diễn $\\overrightarrow{MA}$ theo $\\overrightarrow{MB}$.",
+      "options": [
+        "$3\\overrightarrow{MB}$",
+        "$-3\\overrightarrow{MB}$",
+        "$-\\dfrac13\\overrightarrow{MB}$",
+        "$\\dfrac13\\overrightarrow{MB}$"
+      ],
+      "answer": "B",
+      "solution": "Hai vectơ ngược hướng và $MA=3MB$ nên $\\overrightarrow{MA}=-3\\overrightarrow{MB}$."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Câu 13",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng gỗ đo chiều dài (đơn vị cm) của 40 thanh nan ghế và ghép nhóm như sau: [51; 53) có 2 thanh; [53; 55) có 6 thanh; [55; 57) có 12 thanh; [57; 59) có 11 thanh; [59; 61) có 6 thanh; [61; 63) có 3 thanh. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Có 8 thanh ngắn hơn 55 cm.",
+        "Giá trị đại diện của nhóm thứ tư là 57 cm.",
+        "Chiều dài trung bình của mẫu số liệu ghép nhóm bằng 57,1 cm.",
+        "Phương sai của mẫu số liệu ghép nhóm nhỏ hơn 6 cm²."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Số thanh ngắn hơn 55 cm thuộc hai nhóm đầu: 2 + 6 = 8.\nb) Sai. Nhóm thứ tư là [57; 59), có giá trị đại diện (57 + 59)/2 = 58 cm.\nc) Đúng. Các giá trị đại diện là 52; 54; 56; 58; 60; 62. Trung bình = (2·52 + 6·54 + 12·56 + 11·58 + 6·60 + 3·62)/40 = 2284/40 = 57,1 cm.\nd) Sai. Độ lệch của các giá trị đại diện so với trung bình là −5,1; −3,1; −1,1; 0,9; 2,9; 4,9. Phương sai = (2·26,01 + 6·9,61 + 12·1,21 + 11·0,81 + 6·8,41 + 3·24,01)/40 = 255,6/40 = 6,39 cm² > 6 cm²."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Câu 14",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (3x + 12)/(x − 5). Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "f′(x) = −27/(x − 5)² với mọi x ≠ 5.",
+        "Hàm số nghịch biến trên khoảng (−∞; 5).",
+        "Đồ thị hàm số có đúng một điểm cực trị.",
+        "Giá trị lớn nhất của hàm số trên đoạn [6; 8] bằng 30."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. f′(x) = [3(x − 5) − (3x + 12)]/(x − 5)² = −27/(x − 5)² với mọi x ≠ 5.\nb) Đúng. f′(x) = −27/(x − 5)² < 0 với mọi x < 5 nên hàm số nghịch biến trên khoảng (−∞; 5).\nc) Sai. f′(x) < 0 tại mọi điểm thuộc tập xác định, đạo hàm không đổi dấu trên từng khoảng xác định nên đồ thị hàm số không có điểm cực trị.\nd) Đúng. Đoạn [6; 8] nằm trong khoảng (5; +∞), trên đó hàm số nghịch biến, nên giá trị lớn nhất là f(6) = (3·6 + 12)/(6 − 5) = 30."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Câu 15",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một khối gỗ hình lăng trụ đứng DEF.D′E′F′ có DE, DF, DD′ đôi một vuông góc với DE = 6, DF = 9, DD′ = 3 (đơn vị dm). Chọn hệ tọa độ Oxyz có gốc O trùng D, các tia Ox, Oy, Oz lần lượt trùng với các tia DE, DF, DD′. Gọi G là trọng tâm tam giác D′EF. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Điểm F có tọa độ (9; 0; 0).",
+        "Điểm G có tọa độ (2; 3; 1).",
+        "Vectơ DF′ có tọa độ (6; 0; 3).",
+        "Côsin của góc giữa hai vectơ DG và DF′ bằng √(5/7)."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. F nằm trên tia Oy và DF = 9 nên F(0; 9; 0).\nb) Đúng. D′(0; 0; 3), E(6; 0; 0), F(0; 9; 0) nên G((0 + 6 + 0)/3; (0 + 0 + 9)/3; (3 + 0 + 0)/3) = (2; 3; 1).\nc) Sai. Vectơ DF′ = DF + DD′ = (0; 9; 0) + (0; 0; 3) = (0; 9; 3). Bộ số (6; 0; 3) là tọa độ của vectơ DE′.\nd) Đúng. DG = (2; 3; 1), DF′ = (0; 9; 3). Tích vô hướng: 2·0 + 3·9 + 1·3 = 30. Độ dài: |DG| = √14, |DF′| = √90. Do đó côsin = 30/√(14·90) = 30/√1260 = 30/(6√35) = 5/√35 = √(25/35) = √(5/7)."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Câu 16",
+      "levels": [
+        "VD",
+        "VD",
+        "VD",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một xưởng đồ gỗ bán mỗi bộ bàn ghế với giá 57 triệu đồng. Chi phí để sản xuất x bộ trong một tháng là C(x) = 0,02x³ + 43,5x + 20 (triệu đồng). Mỗi tháng xưởng sản xuất tối đa 30 bộ và bán hết số sản phẩm làm ra. Gọi P(x) là lợi nhuận mỗi tháng, tính bằng triệu đồng. Xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "Doanh thu khi bán hết x bộ là 57x triệu đồng.",
+        "P(x) = −0,02x³ + 13,5x − 20.",
+        "P′(x) = −0,06x² + 13,5.",
+        "Lợi nhuận một tháng của xưởng có thể vượt 120 triệu đồng."
+      ],
+      "answer": "TTTF",
+      "solution": "a) Đúng. Doanh thu bằng giá bán nhân số lượng: 57x (triệu đồng).\nb) Đúng. P(x) = 57x − (0,02x³ + 43,5x + 20) = −0,02x³ + 13,5x − 20.\nc) Đúng. Mở rộng đa thức lợi nhuận lên đoạn thực [0; 30] rồi lấy đạo hàm: P′(x) = −0,02·3x² + 13,5 = −0,06x² + 13,5.\nd) Sai. Trên đoạn [0; 30], P′(x) = 0 khi x² = 225, tức là x = 15. P′(x) > 0 trên (0; 15) và P′(x) < 0 trên (15; 30) nên P(x) lớn nhất tại x = 15. Vì 15 là số nguyên nên phương án này khả thi. Khi đó P(15) = −0,02·3375 + 13,5·15 − 20 = −67,5 + 202,5 − 20 = 115 < 120. Vậy lợi nhuận không thể vượt 120 triệu đồng."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Câu 17",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số f(x) = (x² − 3x + m)/(x − h), với m, h là các hằng số thực. Biết đồ thị hàm số có tiệm cận đứng là đường thẳng x = 11 và đi qua điểm A(0; 4). Tính giá trị của biểu thức 2h − m.",
+      "options": [],
+      "answer": "66",
+      "solution": "Tiệm cận đứng x = 11 phải ứng với nghiệm của mẫu nên h = 11.\nĐồ thị đi qua A(0; 4) nên f(0) = 4, tức là m/(−11) = 4, suy ra m = −44.\nKiểm tra: tại x = 11, tử số bằng 121 − 33 − 44 = 44 ≠ 0 nên x = 11 đúng là tiệm cận đứng.\nVậy 2h − m = 2·11 − (−44) = 66."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Câu 18",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz, hai thanh thép của một giàn mái được lắp song song với nhau và có vectơ chỉ phương lần lượt là u = (−2; 5; −1) và v = (−12; y; z). Tính giá trị của biểu thức y + 2z.",
+      "options": [],
+      "answer": "18",
+      "solution": "Hai thanh thép song song nên hai vectơ u và v cùng phương, tức là tồn tại số k sao cho v = k·u.\nTừ hoành độ: −12 = −2k, suy ra k = 6.\nDo đó y = 6·5 = 30 và z = 6·(−1) = −6.\nVậy y + 2z = 30 + 2·(−6) = 18."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Câu 19",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Trong không gian Oxyz (đơn vị trên mỗi trục là mét), một thiết bị bay quay phim giải đua xe đạp chuyển động thẳng đều từ điểm H(120; −80; 30) đến điểm K(90; −40; 30) trong 5 giây. Thiết bị giữ nguyên vận tốc và hướng bay, sau 3 giây tiếp theo thì tới điểm L. Khoảng cách từ L đến trạm điều khiển T(0; 0; 2) là bao nhiêu mét? Làm tròn kết quả đến hàng đơn vị.",
+      "options": [],
+      "answer": "79",
+      "solution": "Vectơ HK = (90 − 120; −40 + 80; 30 − 30) = (−30; 40; 0), ứng với 5 giây bay.\nVì vận tốc không đổi nên vectơ KL = (3/5)·HK = (−18; 24; 0).\nSuy ra L(90 − 18; −40 + 24; 30) = (72; −16; 30).\nVectơ TL = (72; −16; 28) nên TL = √(72² + 16² + 28²) = √(5184 + 256 + 784) = √6224 ≈ 78,89.\nLàm tròn đến hàng đơn vị, khoảng cách là 79 mét."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Câu 20",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Một thợ mộc dùng vừa đủ 252 cm nẹp gỗ để làm 12 cạnh của một khung đèn hình chóp cụt tứ giác đều, trong đó cạnh đáy lớn gấp ba lần cạnh đáy nhỏ. Bỏ qua hao hụt tại các mối ghép và bề dày của nẹp. Để thể tích khối chóp cụt lớn nhất, cạnh đáy lớn phải dài bao nhiêu xăng-ti-mét?",
+      "options": [],
+      "answer": "27",
+      "solution": "Bước 1. Đặt ẩn: gọi cạnh đáy nhỏ là x (cm, x > 0), cạnh đáy lớn là 3x, cạnh bên là b.\nTổng độ dài 12 cạnh: 4x + 4·3x + 4b = 252, suy ra b = 63 − 4x.\nBước 2. Tính chiều cao: nửa đường chéo đáy lớn là 3x√2/2, nửa đường chéo đáy nhỏ là x√2/2, hiệu của chúng là x√2. Xét hình thang vuông tạo bởi trục và một cạnh bên: h² = b² − (x√2)² = (63 − 4x)² − 2x² = 14x² − 504x + 3969.\nĐiều kiện b > 0 và h² > 0 cho 63 − 4x > x√2, tức là 0 < x < 63/(4 + √2) ≈ 11,64.\nBước 3. Thể tích: diện tích hai đáy là x² và 9x² nên V = (h/3)·(x² + 9x² + √(x²·9x²)) = (13/3)·x²·h.\nVì V > 0 nên V lớn nhất khi g(x) = x⁴·h² = 14x⁶ − 504x⁵ + 3969x⁴ lớn nhất.\nBước 4. Đạo hàm: g′(x) = 84x⁵ − 2520x⁴ + 15876x³ = 84x³(x² − 30x + 189) = 84x³(x − 9)(x − 21).\nTrên khoảng (0; 63/(4 + √2)), g′(x) = 0 chỉ tại x = 9. Ta có g′(x) > 0 khi 0 < x < 9 và g′(x) < 0 khi 9 < x < 63/(4 + √2), nên g(x) lớn nhất tại x = 9.\nBước 5. Kết luận: cạnh đáy nhỏ bằng 9 cm, cạnh bên b = 63 − 36 = 27 cm, cạnh đáy lớn bằng 3·9 = 27 cm."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Câu 21",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho hàm số y = f(x) có đạo hàm f′(x) = x³(x + 4)(x − 1)²(x − 6)(x² − 9) với mọi x thuộc R. Hàm số f có bao nhiêu điểm cực trị?",
+      "options": [],
+      "answer": "5",
+      "solution": "Phân tích: x² − 9 = (x + 3)(x − 3), nên f′(x) = x³(x + 4)(x − 1)²(x − 6)(x + 3)(x − 3).\nf′(x) = 0 khi x = −4, x = −3, x = 0, x = 1, x = 3 hoặc x = 6.\nCác nghiệm −4; −3; 3; 6 là nghiệm đơn và x = 0 là nghiệm bội ba, đều là nghiệm bội lẻ, nên f′(x) đổi dấu khi đi qua mỗi điểm này. Nghiệm x = 1 là nghiệm kép nên f′(x) không đổi dấu khi đi qua 1.\nVậy hàm số có 5 điểm cực trị."
+    },
+    {
+      "code": "rl5vaq",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Câu 22",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g12/practice-paper-thpt-1",
+      "prompt": "Cho tứ diện SPQR có ba cạnh SP, SQ, SR đôi một vuông góc, SP = 8, SQ = 5, SR = 6. Gọi K là trung điểm của QR. Tính tích vô hướng của hai vectơ SQ và PK.",
+      "options": [],
+      "answer": "12,5",
+      "solution": "Vì K là trung điểm QR nên vectơ SK = (1/2)SQ + (1/2)SR.\nSuy ra vectơ PK = SK − SP = (1/2)SQ + (1/2)SR − SP.\nDo SP, SQ, SR đôi một vuông góc nên SQ·SR = 0 và SQ·SP = 0.\nVậy SQ·PK = (1/2)·SQ² + 0 − 0 = (1/2)·5² = 12,5."
     }
   ]
 }
