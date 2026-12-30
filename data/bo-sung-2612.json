@@ -3191,6 +3191,174 @@
      }
     }
    }
+  },
+  "m3cdta": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Đếm cách chọn và sắp xếp",
+   "href": "/vi/tai-lieu/toan-10-chon-va-sap-xep-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "m3cdtb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Cộng và nhân xác suất",
+   "href": "/vi/tai-lieu/toan-11-cong-va-nhan-xac-suat-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "m3cdtc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Chuyển động và tối ưu hóa",
+   "href": "/vi/tai-lieu/toan-12-chuyen-dong-va-toi-uu-m3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -23473,6 +23641,486 @@
    "options": [],
    "answer": "0,08",
    "solution": "Có $6$ × $8$ + $4$ × $7$ = $76$ cặp chuyển và rút đồng khả năng cho bóng rút màu đỏ. Trong đó $6$ cặp rút đúng bóng vừa chuyển. Chia $6$ cho $76$ rồi làm tròn được $0{,}08$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Chọn một cặp",
+   "skill": "Chọn một cặp",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một đội có $18$ bạn nam và $12$ bạn nữ. Có bao nhiêu cách chọn hai bạn cùng giới tính?",
+   "options": [],
+   "answer": "219",
+   "solution": "Chọn hai nam có $18$ × $17$ ÷ $2$ = $153$ cách, hai nữ có $12$ × $11$ ÷ $2$ = $66$ cách. Tổng là $219$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Xếp hàng với vị trí cố định",
+   "skill": "Xếp hàng với vị trí cố định",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tám bạn ngồi trên một hàng tám ghế. Hai bạn đầu tiên trong danh sách phải ngồi hai ghế ngoài cùng. Có bao nhiêu cách xếp?",
+   "options": [],
+   "answer": "1440",
+   "solution": "Có hai cách phân hai ghế ngoài cùng. Sáu bạn còn lại có $720$ hoán vị. Tổng cộng $2$ × $720$ = $1440$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đếm đường chéo",
+   "skill": "Đếm đường chéo",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số đường chéo của một đa giác đều gấp đôi số cạnh. Tìm số cạnh.",
+   "options": [],
+   "answer": "7",
+   "solution": "Mỗi đỉnh nối được với mọi đỉnh trừ chính nó và hai đỉnh kề. Mỗi đường chéo được đếm hai lần nên số đỉnh là $2$ × $2$ + $3$ = $7$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Gộp hai vị trí liền nhau",
+   "skill": "Gộp hai vị trí liền nhau",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai bạn nữ và ba bạn nam ngồi trên một hàng năm ghế. Có bao nhiêu cách xếp để hai bạn nữ ngồi cạnh nhau?",
+   "options": [],
+   "answer": "48",
+   "solution": "Gộp hai bạn nữ thành một khối. Bốn đối tượng có $24$ cách xếp. Đổi chỗ trong khối cho $24$ × $2$ = $48$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Chọn nhóm theo cơ cấu",
+   "skill": "Chọn nhóm theo cơ cấu",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lớp có $15$ nam và $20$ nữ. Có bao nhiêu nhóm gồm đúng hai nam và một nữ, không phân vai?",
+   "options": [],
+   "answer": "2100",
+   "solution": "Chọn hai nam có $15$ × $14$ ÷ $2$ = $105$ cách. Với mỗi cặp chọn một trong $20$ nữ, được $105$ × $20$ = $2100$ nhóm.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Hệ số trong khai triển",
+   "skill": "Hệ số trong khai triển",
+   "lesson": "g10/binomial-theorem",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nhân bốn thừa số giống nhau, mỗi thừa số là tổng của a và b. Hệ số của số hạng chứa đúng hai thừa số a và hai thừa số b bằng bao nhiêu?",
+   "options": [],
+   "answer": "6",
+   "solution": "Chọn hai trong bốn vị trí để lấy a, hai vị trí còn lại lấy b. Hệ số là $4$ × $3$ ÷ $2$ = $6$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Chữ số tận cùng",
+   "skill": "Chữ số tận cùng",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Dùng các chữ số từ $0$ đến $6$, lập được bao nhiêu số có ba chữ số khác nhau và chia hết cho $5$?",
+   "options": [],
+   "answer": "55",
+   "solution": "Tận cùng $0$ có $6$ × $5$ = $30$ số. Tận cùng $5$ có $5$ × $5$ = $25$ số vì hàng trăm khác không. Tổng là $55$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Đếm số chẵn có giới hạn",
+   "skill": "Đếm số chẵn có giới hạn",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ các chữ số $1$ đến $9$, lập được bao nhiêu số chẵn có bốn chữ số khác nhau và không vượt quá $2011$?",
+   "options": [],
+   "answer": "168",
+   "solution": "Hàng nghìn phải là $1$ vì không có chữ số không. Hàng đơn vị có $4$ cách, hai vị trí giữa còn $7$ rồi $6$ cách. Có $4$ × $7$ × $6$ = $168$ số.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Chọn sách có điều kiện",
+   "skill": "Chọn sách có điều kiện",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Kệ có $5$ sách Văn và $7$ sách Toán, tất cả khác nhau. Có bao nhiêu cách lấy bốn cuốn sao cho có sách của cả hai môn?",
+   "options": [],
+   "answer": "455",
+   "solution": "Có $495$ cách lấy bốn trong mười hai cuốn. Loại $5$ nhóm toàn Văn và $35$ nhóm toàn Toán, còn $495$ − $5$ − $35$ = $455$ cách.",
+   "variant": false
+  },
+  {
+   "code": "m3cdta",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Chọn đủ ba nhóm",
+   "skill": "Chọn đủ ba nhóm",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba nhóm Toán, Văn, Anh không có thành viên chung, lần lượt có $5$, $8$, $7$ bạn. Chọn bốn bạn có đủ ba nhóm. Có bao nhiêu cách?",
+   "options": [],
+   "answer": "2380",
+   "solution": "Một nhóm góp hai bạn. Nếu đó là Toán, Văn hoặc Anh thì số cách lần lượt là $10$ × $8$ × $7$, $28$ × $5$ × $7$ và $21$ × $5$ × $8$. Tổng là $2380$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Ba lần tung đồng xu",
+   "skill": "Ba lần tung đồng xu",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tung một đồng xu cân đối ba lần độc lập. Tính xác suất cả ba lần đều ra mặt ngửa.",
+   "options": [],
+   "answer": "0,125",
+   "solution": "Mỗi lần có xác suất ngửa là $0{,}5$. Nhân ba xác suất được $0{,}5$ × $0{,}5$ × $0{,}5$ = $0{,}125$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Biến cố đối trong một ván cờ",
+   "skill": "Biến cố đối trong một ván cờ",
+   "lesson": "g11/addition-rule",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong một ván cờ, xác suất An thắng là $0{,}3$ và Bình thắng là $0{,}4$. Tính xác suất hòa.",
+   "options": [],
+   "answer": "0,3",
+   "solution": "Hai kết quả thắng loại trừ nhau. Xác suất hòa là $1$ − $0{,}3$ − $0{,}4$ = $0{,}3$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Ít nhất một lần thành công",
+   "skill": "Ít nhất một lần thành công",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cầu thủ ném phạt hai lần độc lập, mỗi lần ghi điểm với xác suất $0{,}7$. Tính xác suất ghi điểm ít nhất một lần.",
+   "options": [],
+   "answer": "0,91",
+   "solution": "Xác suất trượt cả hai là $0{,}3$ × $0{,}3$ = $0{,}09$. Xác suất cần tìm là $1$ − $0{,}09$ = $0{,}91$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Đúng một người vượt qua",
+   "skill": "Đúng một người vượt qua",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai bạn thi độc lập, mỗi bạn có xác suất đỗ là $60\\%$. Tính xác suất đúng một bạn đỗ.",
+   "options": [],
+   "answer": "0,48",
+   "solution": "Có hai trường hợp loại trừ nhau tùy người đỗ. Xác suất là $2$ × $0{,}6$ × $0{,}4$ = $0{,}48$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Ba lần gieo cùng kết quả",
+   "skill": "Ba lần gieo cùng kết quả",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo một xúc xắc cân đối sáu mặt ba lần độc lập. Tính xác suất ba kết quả giống nhau, làm tròn đến ba chữ số thập phân.",
+   "options": [],
+   "answer": "0,028",
+   "solution": "Lần đầu tùy ý. Hai lần sau đều phải trùng lần đầu nên xác suất là $1$ ÷ $36$, làm tròn được $0{,}028$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đồng xu không cân đối",
+   "skill": "Đồng xu không cân đối",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một đồng xu có xác suất ra mặt sấp là $0{,}6$. Tung ba lần độc lập. Tính xác suất có đúng hai lần sấp.",
+   "options": [],
+   "answer": "0,432",
+   "solution": "Có ba vị trí cho lần ngửa duy nhất. Cộng xác suất của ba trường hợp được $3$ × $0{,}4$ × $0{,}6$ × $0{,}6$ = $0{,}432$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Trò chơi theo lượt",
+   "skill": "Trò chơi theo lượt",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bình gieo xúc xắc trước, thắng ngay nếu ra số lẻ. Nếu Bình chưa thắng, An gieo và thắng nếu ra $6$. Hai lượt độc lập, xúc xắc cân đối sáu mặt. Tính xác suất có người thắng trong hai lượt đầu, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,58",
+   "solution": "Không ai thắng khi Bình ra số chẵn và An không ra sáu. Có $3$ × $5$ = $15$ cặp như vậy trong $36$ cặp. Xác suất thắng là $21$ ÷ $36$, làm tròn được $0{,}58$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Dùng biến cố đối khi chọn mẫu",
+   "skill": "Dùng biến cố đối khi chọn mẫu",
+   "lesson": "g11/addition-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có $12$ bóng đèn gồm $4$ bóng hỏng. Chọn ngẫu nhiên đồng thời ba bóng. Tính xác suất có ít nhất một bóng hỏng, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "0,75",
+   "solution": "Trong $220$ cách chọn có $56$ cách lấy cả ba từ tám bóng tốt. Xác suất cần tìm là $1$ − $56$ ÷ $220$, làm tròn được $0{,}75$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Hệ thống đèn độc lập",
+   "skill": "Hệ thống đèn độc lập",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba đèn hỏng độc lập với xác suất lần lượt là $0{,}05$; $0{,}04$; $0{,}03$. Tính xác suất cả ba đèn đều sáng, làm tròn đến ba chữ số thập phân.",
+   "options": [],
+   "answer": "0,885",
+   "solution": "Xác suất hoạt động của từng đèn là $0{,}95$; $0{,}96$; $0{,}97$. Nhân lại được $0{,}88464$, làm tròn thành $0{,}885$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Thắng một trận đấu",
+   "skill": "Thắng một trận đấu",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai người đấu đến khi một người thắng ba ván. Các ván độc lập, không hòa. An thắng mỗi ván với xác suất $0{,}6$. Tính xác suất An thắng trận sau đúng bốn ván.",
+   "options": [],
+   "answer": "0,2592",
+   "solution": "An phải thắng ván cuối và thua đúng một trong ba ván đầu. Có ba vị trí cho ván thua. Xác suất là $3$ × $0{,}4$ × $0{,}6$ × $0{,}6$ × $0{,}6$ = $0{,}2592$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Quãng đường từ tốc độ",
+   "skill": "Quãng đường từ tốc độ",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tốc độ của một vật tăng đều từ $30$ m/s ở giây thứ hai đến $50$ m/s ở giây thứ tư. Tính quãng đường theo mét trong khoảng này.",
+   "options": [],
+   "answer": "80",
+   "solution": "Diện tích hình thang dưới đồ thị tốc độ là ($30$ + $50$) × $2$ ÷ $2$ = $80$ mét.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Quãng đường khi giảm tốc",
+   "skill": "Quãng đường khi giảm tốc",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một xe mô hình cách vạch đích $45$ m. Tốc độ ban đầu là $20$ m/s và giảm đều mỗi giây $5$ m/s đến khi dừng. Xe dừng cách vạch đích bao nhiêu mét?",
+   "options": [],
+   "answer": "5",
+   "solution": "Xe dừng sau $20$ ÷ $5$ = $4$ giây. Quãng đường là $20$ × $4$ ÷ $2$ = $40$ m. Khoảng cách còn lại là $45$ − $40$ = $5$ m.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Vận tốc từ gia tốc",
+   "skill": "Vận tốc từ gia tốc",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vận tốc ban đầu của vật là $10$ m/s. Sau t giây, gia tốc bằng $3t^2$ + $2t$, đơn vị m/s². Tính vận tốc theo m/s sau hai giây.",
+   "options": [],
+   "answer": "22",
+   "solution": "Nguyên hàm của gia tốc là $t^3$ + $t^2$ cộng hằng số. Độ tăng vận tốc bằng $8$ + $4$ = $12$ m/s. Vận tốc cuối là $10$ + $12$ = $22$ m/s.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tích lũy theo thời gian",
+   "skill": "Tích lũy theo thời gian",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tại thời điểm t năm, tốc độ tạo doanh thu của một máy là $783$ − $3t^2$ triệu đồng mỗi năm. Trong hai năm đầu máy tạo ra bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "1558",
+   "solution": "Một nguyên hàm là $783t$ − $t^3$. Lấy giá trị tại hai trừ giá trị tại không được $783$ × $2$ − $8$ = $1558$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Diện tích tam giác vuông",
+   "skill": "Diện tích tam giác vuông",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một tam giác vuông có cạnh huyền dài $5$ cm. Diện tích lớn nhất của tam giác bằng bao nhiêu xentimét vuông?",
+   "options": [],
+   "answer": "6,25",
+   "solution": "Tổng bình phương hai cạnh góc vuông là $25$, ít nhất bằng hai lần tích của chúng. Diện tích lớn nhất là $25$ ÷ $4$ = $6{,}25$ khi hai cạnh bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Mức bán cho doanh thu lớn nhất",
+   "skill": "Mức bán cho doanh thu lớn nhất",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu bán x sản phẩm thì giá mỗi sản phẩm là $1000$ − $25x$ nghìn đồng. Với x nguyên từ $1$ đến $40$, bán bao nhiêu sản phẩm để doanh thu lớn nhất?",
+   "options": [],
+   "answer": "20",
+   "solution": "Doanh thu là $1000x$ − $25x^2$. Đạo hàm $1000$ − $50x$ đổi từ dương sang âm tại x = $20$. Giá trị này thuộc miền cho phép.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Chiều cao khối nón",
+   "skill": "Chiều cao khối nón",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khối nón tròn xoay có đường sinh $10$ cm. Tìm chiều cao theo cm để thể tích lớn nhất, làm tròn đến hai chữ số thập phân.",
+   "options": [],
+   "answer": "5,77",
+   "solution": "Với chiều cao h từ $0$ đến $10$, thể tích tỉ lệ với $100h$ − $h^3$. Đạo hàm $100$ − $3h^2$ đổi dấu từ dương sang âm tại căn bậc hai của $100$ ÷ $3$, xấp xỉ $5{,}77$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Giá cho thuê tối ưu",
+   "skill": "Giá cho thuê tối ưu",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khu nhà cho thuê hết $120$ căn ở mức $7$ triệu đồng mỗi căn mỗi tháng. Mỗi lần tăng $0{,}1$ triệu đồng có thêm một căn trống. Tìm giá thuê theo triệu đồng để doanh thu tháng lớn nhất.",
+   "options": [],
+   "answer": "9,5",
+   "solution": "Sau x lần tăng, doanh thu là ($7$ + $0{,}1x$)($120$ − x). Đạo hàm $5$ − $0{,}2x$ đổi từ dương sang âm tại x = $25$. Giá tối ưu là $9{,}5$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tối ưu khi có hàng dư",
+   "skill": "Tối ưu khi có hàng dư",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bán hết $1000$ kg rau ở giá $30$ nghìn đồng/kg. Mỗi lần tăng $1$ nghìn đồng/kg làm dư thêm $20$ kg, bán lại toàn bộ phần dư ở giá $2$ nghìn đồng/kg. Tìm giá chính theo nghìn đồng/kg cho tổng thu lớn nhất.",
+   "options": [],
+   "answer": "41",
+   "solution": "Với x lần tăng, tổng thu là ($30$ + x)($1000$ − $20x$) + $40x$. Đạo hàm $440$ − $40x$ đổi từ dương sang âm tại x = $11$. Giá chính là $41$.",
+   "variant": false
+  },
+  {
+   "code": "m3cdtc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Số máy in tối ưu",
+   "skill": "Số máy in tối ưu",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xưởng có $13$ máy, mỗi máy in $12$ m vải mỗi giờ. Cần in $2280$ m vải, các máy chạy đồng thời với năng suất liên tục. Phí mở mỗi máy là $48$ nghìn đồng, phí giám sát chung là $28$ nghìn đồng mỗi giờ tính theo thời gian thực. Dùng bao nhiêu máy để chi phí thấp nhất?",
+   "options": [],
+   "answer": "11",
+   "solution": "Với x máy, chi phí là $48x$ + $5320$/x. Đạo hàm đổi từ âm sang dương gần $10{,}53$. So sánh $10$ và $11$ máy cho chi phí $1012$ và khoảng $1011{,}64$ nghìn đồng. Chọn $11$ máy.",
    "variant": false
   }
  ]
