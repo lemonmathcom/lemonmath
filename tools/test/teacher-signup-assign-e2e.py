@@ -104,7 +104,7 @@ def run(br):
     # a test: first chapter, the computer picks 2 NB + 2 TH multiple-choice questions from the matrix
     t.check('input[name="nw-mode"][value="test"]')
     t.locator('#tq-tree input[data-ch]').first.check()
-    t.check('input[name="tq-way"][value="auto"]')
+    t.click('.tq-seg label:has(input[value="auto"])')
     t.check('#tq-mx')
     t.fill('input[data-mk="mc"][data-ml="NB"]', '2'); t.fill('input[data-mk="mc"][data-ml="TH"]', '2')
     t.fill('input[data-mk="tf"][data-ml="*"]', '0'); t.fill('input[data-mk="sa"][data-ml="*"]', '0')
