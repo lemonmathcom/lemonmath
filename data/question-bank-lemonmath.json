@@ -28689,63 +28689,63 @@
       "pack": "lm10-ds1",
       "lesson": "g10/statements",
       "no": 9,
-      "dang": "Mệnh đề chứa tham số",
+      "dang": "Mệnh đề kéo theo, mệnh đề đảo, điều kiện cần và đủ",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m$ để mệnh đề “$\\forall x\\in\\mathbb{R},\\ x^{2}-2mx+m+2>0$” là mệnh đề đúng?",
+        "q": "Cho tam giác $ABC$ và hai mệnh đề $P$: “Tam giác $ABC$ có hai góc bằng $45^\\circ$”, $Q$: “Tam giác $ABC$ vuông cân”. Khẳng định nào sau đây đúng?",
         "opts": [
-          "$4$",
-          "$2$",
-          "$3$",
-          "$1$"
+          "$P\\Rightarrow Q$ đúng nhưng $Q\\Rightarrow P$ sai",
+          "$P\\Leftrightarrow Q$ là mệnh đề đúng",
+          "$Q\\Rightarrow P$ đúng nhưng $P\\Rightarrow Q$ sai",
+          "$P\\Leftrightarrow Q$ là mệnh đề sai"
         ],
         "key": "B",
-        "expl": "Tam thức có hệ số $a=1>0$ nên dương với mọi $x$ khi $\\Delta'=m^{2}-m-2<0$, tức $-1<m<2$. Các số nguyên là $0$ và $1$."
+        "expl": "Nếu tam giác có hai góc $45^\\circ$ thì góc còn lại bằng $90^\\circ$ và hai cạnh góc vuông bằng nhau: tam giác vuông cân. Ngược lại, tam giác vuông cân có hai góc nhọn bằng nhau, mỗi góc $45^\\circ$. Hai chiều đều đúng nên $P\\Leftrightarrow Q$ đúng."
       }
     },
     {
       "pack": "lm10-ds1",
       "lesson": "g10/statements",
       "no": 10,
-      "dang": "Mệnh đề chứa tham số",
+      "dang": "Mệnh đề chứa lượng từ và mệnh đề phủ định",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Tập hợp các giá trị của $m$ để mệnh đề “$\\exists x\\in\\mathbb{R},\\ x^{2}+2x+m\\le0$” là mệnh đề sai là",
+        "q": "Mệnh đề phủ định của mệnh đề “Với mọi số thực $x$, nếu $x^{2}>4$ thì $x>2$” là",
         "opts": [
-          "$(1;+\\infty)$",
-          "$[1;+\\infty)$",
-          "$(-\\infty;1]$",
-          "$(-\\infty;1)$"
+          "“Tồn tại số thực $x$ sao cho $x^{2}>4$ và $x\\le2$”",
+          "“Với mọi số thực $x$, $x^{2}>4$ và $x\\le2$”",
+          "“Tồn tại số thực $x$ sao cho $x^{2}\\le4$ và $x>2$”",
+          "“Tồn tại số thực $x$ sao cho nếu $x^{2}>4$ thì $x\\le2$”"
         ],
         "key": "A",
-        "expl": "Mệnh đề sai khi $x^{2}+2x+m>0$ với mọi $x$, tức $\\Delta'=1-m<0$, hay $m>1$."
+        "expl": "Phủ định của “$\\forall x,\\ P(x)\\Rightarrow Q(x)$” là “$\\exists x,\\ P(x)$ và không $Q(x)$”. Mệnh đề phủ định này đúng, chẳng hạn $x=-3$, nên mệnh đề ban đầu sai."
       }
     },
     {
       "pack": "lm10-ds1",
       "lesson": "g10/statements",
       "no": 11,
-      "dang": "Mệnh đề chứa tham số",
+      "dang": "Mệnh đề kéo theo, mệnh đề đảo, điều kiện cần và đủ",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Giá trị nguyên nhỏ nhất của $m$ để mệnh đề “$\\forall x\\in[1;3],\\ x^{2}-mx+2\\le0$” đúng là",
+        "q": "Cho mệnh đề “Với hai số thực $a$, $b$, nếu $a+b$ là số vô tỉ thì ít nhất một trong hai số $a$, $b$ là số vô tỉ”. Khẳng định nào sau đây đúng?",
         "opts": [
-          "$5$",
-          "$2$",
-          "$3$",
-          "$4$"
+          "Mệnh đề sai, mệnh đề đảo đúng",
+          "Mệnh đề và mệnh đề đảo đều sai",
+          "Mệnh đề và mệnh đề đảo đều đúng",
+          "Mệnh đề đúng, mệnh đề đảo sai"
         ],
         "key": "D",
-        "expl": "Đồ thị $f(x)=x^{2}-mx+2$ là parabola quay bề lõm lên trên, nên $f(x)\\le0$ trên $[1;3]$ khi và chỉ khi $f(1)\\le0$ và $f(3)\\le0$: $3-m\\le0$ và $11-3m\\le0$, tức $m\\ge\\dfrac{11}{3}$. Số nguyên nhỏ nhất là $4$."
+        "expl": "Mệnh đề đúng: nếu $a$, $b$ đều hữu tỉ thì $a+b$ hữu tỉ. Mệnh đề đảo “nếu ít nhất một trong hai số vô tỉ thì $a+b$ vô tỉ” sai: $\\sqrt{2}+(-\\sqrt{2})=0$."
       }
     },
     {
@@ -28816,15 +28816,15 @@
         "VD"
       ],
       "vi": {
-        "q": "Cho $A=(-\\infty;m]$ và $B=(2;+\\infty)$. Điều kiện để $A\\cap B\\ne\\varnothing$ là",
+        "q": "Cho $A=(-3;5]$ và $B=[2;7)$. Các tập $A\\cup B$ và $A\\cap B$ lần lượt là",
         "opts": [
-          "$m\\ge2$",
-          "$m<2$",
-          "$m>2$",
-          "$m\\le2$"
+          "$(-3;7]$ và $[2;5)$",
+          "$[2;5]$ và $(-3;7)$",
+          "$(-3;7)$ và $[2;5]$",
+          "$(-3;7)$ và $(2;5]$"
         ],
         "key": "C",
-        "expl": "$A\\cap B=(2;m]$ khác rỗng khi và chỉ khi $m>2$. Với $m=2$ thì $(2;2]=\\varnothing$."
+        "expl": "$A\\cup B$ gồm các số $-3<x<7$; $A\\cap B$ gồm các số thoả cả $-3<x\\le5$ và $2\\le x<7$, tức $2\\le x\\le5$."
       }
     },
     {
@@ -28900,15 +28900,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Cho $A=[m;m+2]$ và $B=[-1;3]$. Có bao nhiêu số nguyên $m$ để $A\\subset B$?",
+        "q": "Cho $A=[1;4]$, $B=(2;6)$, $C=(3;8)$. Tập hợp $(A\\cap B)\\cup C$ là",
         "opts": [
-          "$4$",
-          "$3$",
-          "$2$",
-          "$1$"
+          "$(2;4]$",
+          "$(2;8)$",
+          "$(3;4]$",
+          "$[1;8)$"
         ],
         "key": "B",
-        "expl": "$A\\subset B$ khi $m\\ge-1$ và $m+2\\le3$, tức $-1\\le m\\le1$. Các số nguyên: $-1$, $0$, $1$."
+        "expl": "$A\\cap B=(2;4]$. Hợp với $C=(3;8)$: các số $2<x<8$."
       }
     },
     {
@@ -28921,15 +28921,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Cho $A=(m-1;m+3)$ và $B=[0;2]$. Tập hợp các giá trị của $m$ để $B\\subset A$ là",
+        "q": "Cho $A$ là tập các ước tự nhiên của $12$ và $B$ là tập các ước tự nhiên của $18$. Số phần tử của $A\\cup B$ là",
         "opts": [
-          "$[-1;1]$",
-          "$(-1;1]$",
-          "$[-1;1)$",
-          "$(-1;1)$"
+          "$12$",
+          "$4$",
+          "$10$",
+          "$8$"
         ],
         "key": "D",
-        "expl": "$B\\subset A$ khi $m-1<0$ và $m+3>2$ (các đầu mút của $A$ không thuộc $A$), tức $-1<m<1$."
+        "expl": "$A=\\{1;2;3;4;6;12\\}$, $B=\\{1;2;3;6;9;18\\}$, $A\\cap B=\\{1;2;3;6\\}$. Số phần tử của $A\\cup B$: $6+6-4=8$."
       }
     },
     {
@@ -29005,15 +29005,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Cho điểm $M(m;m+1)$. Điều kiện của $m$ để $M$ thuộc miền nghiệm của bất phương trình $x+y>5$ nhưng không thuộc miền nghiệm của bất phương trình $x-2y\\ge-6$ là",
+        "q": "Bạn Lan có $300$ nghìn đồng để mua bút (giá $15$ nghìn đồng/chiếc) và vở (giá $12$ nghìn đồng/quyển), trong đó phải mua ít nhất $5$ quyển vở. Số bút nhiều nhất Lan có thể mua là",
         "opts": [
-          "$2<m\\le4$",
-          "$m\\ge4$",
-          "$m>2$",
-          "$m>4$"
+          "$20$",
+          "$12$",
+          "$15$",
+          "$16$"
         ],
         "key": "D",
-        "expl": "$M$ thuộc miền nghiệm $x+y>5$: $2m+1>5$, tức $m>2$. $M$ không thuộc miền nghiệm $x-2y\\ge-6$: $-m-2<-6$, tức $m>4$. Kết hợp: $m>4$."
+        "expl": "Gọi $x$, $y$ là số bút và số vở: $15x+12y\\le300$, $y\\ge5$. Số bút nhiều nhất khi $y=5$: $15x\\le240$, $x\\le16$."
       }
     },
     {
@@ -29236,15 +29236,15 @@
         "VD"
       ],
       "vi": {
-        "q": "Đồ thị hàm số $y=mx^{2}+x-2$ đi qua điểm $A(1;3)$ khi",
+        "q": "Đồ thị hàm số $y=2x^{2}-3x+1$ đi qua điểm nào sau đây?",
         "opts": [
-          "$m=6$",
-          "$m=4$",
-          "$m=-4$",
-          "$m=2$"
+          "$(0;-1)$",
+          "$(2;3)$",
+          "$(-1;4)$",
+          "$(1;1)$"
         ],
         "key": "B",
-        "expl": "Thay $x=1$, $y=3$: $m+1-2=3$, nên $m=4$."
+        "expl": "$y(2)=8-6+1=3$. Các điểm còn lại không thoả: $y(1)=0$, $y(-1)=6$, $y(0)=1$."
       }
     },
     {
@@ -29257,15 +29257,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Giá trị của $m$ để tập xác định của hàm số $y=\\sqrt{x-m}+\\sqrt{6-2x}$ là một đoạn có độ dài bằng $2$ là",
+        "q": "Tập xác định của hàm số $y=\\sqrt{x+1}+\\sqrt{5-x}+\\dfrac{1}{x-2}$ là",
         "opts": [
-          "$m=2$",
-          "$m=5$",
-          "$m=-1$",
-          "$m=1$"
+          "$[-1;5]$",
+          "$[-1;2)$",
+          "$(-1;5)\\setminus\\{2\\}$",
+          "$[-1;5]\\setminus\\{2\\}$"
         ],
         "key": "D",
-        "expl": "Điều kiện: $x\\ge m$ và $x\\le3$. Tập xác định là đoạn $[m;3]$ (khi $m\\le3$), có độ dài $3-m=2$, nên $m=1$."
+        "expl": "Điều kiện: $x+1\\ge0$, $5-x\\ge0$ và $x\\ne2$, tức $-1\\le x\\le5$, $x\\ne2$."
       }
     },
     {
@@ -29278,36 +29278,36 @@
         "VDC"
       ],
       "vi": {
-        "q": "Hàm số $y=\\dfrac{1}{\\sqrt{x^{2}-2x+m}}$ có tập xác định là $\\mathbb{R}$ khi và chỉ khi",
+        "q": "Tập giá trị của hàm số $y=\\sqrt{4-x^{2}}$ là",
         "opts": [
-          "$m>1$",
-          "$m>0$",
-          "$m\\ge1$",
-          "$m<1$"
+          "$[0;2]$",
+          "$[0;+\\infty)$",
+          "$[-2;2]$",
+          "$[0;4]$"
         ],
         "key": "A",
-        "expl": "Cần $x^{2}-2x+m>0$ với mọi $x$, tức $\\Delta'=1-m<0$, hay $m>1$. Với $m=1$ thì biểu thức dưới căn bằng $0$ tại $x=1$."
+        "expl": "Tập xác định $[-2;2]$, khi đó $0\\le4-x^{2}\\le4$ nên $0\\le y\\le2$; $y=0$ tại $x=\\pm2$, $y=2$ tại $x=0$."
       }
     },
     {
       "pack": "lm10-ds1",
       "lesson": "g10/functions",
       "no": 38,
-      "dang": "Sự đồng biến, nghịch biến của hàm số",
+      "dang": "Tập xác định và giá trị của hàm số",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m\\in[-5;5]$ để hàm số $y=(m^{2}-4)x+1$ đồng biến trên $\\mathbb{R}$?",
+        "q": "Giá trị nhỏ nhất của hàm số $f(x)=|x-1|+|x+1|$ là",
         "opts": [
-          "$7$",
-          "$6$",
-          "$5$",
-          "$4$"
+          "$0$",
+          "$2$",
+          "$4$",
+          "$1$"
         ],
         "key": "B",
-        "expl": "Hàm bậc nhất đồng biến khi hệ số góc dương: $m^{2}-4>0$, tức $m<-2$ hoặc $m>2$. Các số nguyên trong $[-5;5]$: $\\pm3$, $\\pm4$, $\\pm5$, có $6$ số."
+        "expl": "$|x-1|+|x+1|=|1-x|+|x+1|\\ge|(1-x)+(x+1)|=2$, dấu bằng khi $-1\\le x\\le1$."
       }
     },
     {
@@ -29477,63 +29477,63 @@
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 4,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Dấu của tam thức bậc hai, bất phương trình bậc hai",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m$ để $x^{2}-2(m+1)x+m+7>0$ với mọi $x\\in\\mathbb{R}$?",
+        "q": "Số nghiệm nguyên của bất phương trình $(x^{2}-4)(x^{2}-6x+5)<0$ là",
         "opts": [
-          "$5$",
+          "$3$",
           "$4$",
           "$6$",
-          "$3$"
+          "$5$"
         ],
         "key": "B",
-        "expl": "Cần $\\Delta'=(m+1)^{2}-(m+7)=m^{2}+m-6<0$, tức $-3<m<2$. Các số nguyên: $-2$, $-1$, $0$, $1$."
+        "expl": "Vế trái là $(x+2)(x-1)(x-2)(x-5)$, đổi dấu qua các nghiệm $-2$, $1$, $2$, $5$ và dương khi $x>5$. Tập nghiệm $(-2;1)\\cup(2;5)$, gồm các số nguyên $-1$, $0$, $3$, $4$."
       }
     },
     {
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 5,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Dấu của tam thức bậc hai, bất phương trình bậc hai",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Tập hợp các giá trị của $m$ để $(m-1)x^{2}-2(m-1)x+3\\ge0$ với mọi $x\\in\\mathbb{R}$ là",
+        "q": "Tập nghiệm của bất phương trình $x^{2}-3|x|+2<0$ là",
         "opts": [
-          "$[1;4)$",
-          "$(1;4)$",
-          "$(1;4]$",
-          "$[1;4]$"
+          "$(-2;2)$",
+          "$(-2;-1]\\cup[1;2)$",
+          "$(1;2)$",
+          "$(-2;-1)\\cup(1;2)$"
         ],
         "key": "D",
-        "expl": "$m=1$: bất phương trình thành $3\\ge0$, luôn đúng. $m\\ne1$: cần $m-1>0$ và $\\Delta'=(m-1)^{2}-3(m-1)=(m-1)(m-4)\\le0$, tức $1<m\\le4$. Gộp lại: $1\\le m\\le4$."
+        "expl": "Đặt $t=|x|\\ge0$: $t^{2}-3t+2<0\\Leftrightarrow1<t<2$, tức $1<|x|<2$."
       }
     },
     {
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 6,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Bất phương trình bậc hai trong thực tế",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Tập hợp các giá trị của $m$ để bất phương trình $x^{2}-(m+2)x+2m<0$ có đúng $3$ nghiệm nguyên là",
+        "q": "Mỗi ngày một xưởng làm $x$ sản phẩm ($0<x\\le100$) với chi phí $C(x)=x^{2}+20x+300$ (nghìn đồng) và bán mỗi sản phẩm $80$ nghìn đồng. Xưởng có lãi khi và chỉ khi",
         "opts": [
-          "$[-2;-1)\\cup(5;6]$",
-          "$(-2;-1]\\cup(5;6]$",
-          "$(5;6]$",
-          "$[-2;-1)\\cup(5;6)$"
+          "$6\\le x\\le54$",
+          "$6\\le x\\le60$",
+          "$5\\le x\\le55$",
+          "$x\\ge6$"
         ],
         "key": "A",
-        "expl": "Bất phương trình là $(x-2)(x-m)<0$. Nếu $m>2$: tập nghiệm $(2;m)$ chứa đúng $3$ số nguyên $3$, $4$, $5$ khi $5<m\\le6$. Nếu $m<2$: tập nghiệm $(m;2)$ chứa đúng $1$, $0$, $-1$ khi $-2\\le m<-1$. Với $m=2$ bất phương trình vô nghiệm."
+        "expl": "Lãi khi $80x-(x^{2}+20x+300)>0\\Leftrightarrow x^{2}-60x+300<0\\Leftrightarrow30-10\\sqrt{6}<x<30+10\\sqrt{6}$, tức khoảng $5{,}5<x<54{,}5$. Vì $x$ nguyên: $6\\le x\\le54$."
       }
     },
     {
@@ -29594,15 +29594,15 @@
         "VD"
       ],
       "vi": {
-        "q": "Cho tam thức $f(x)=x^{2}-2x+m$. Xét tính đúng sai của các khẳng định sau.",
+        "q": "Cho hai tam thức $f(x)=x^{2}-6x+9$ và $g(x)=-x^{2}+2x-2$. Xét tính đúng sai của các khẳng định sau.",
         "opts": [
-          "Với $m=2$, $f(x)>0$ với mọi $x$.",
-          "Với $m=1$, $f(x)>0$ với mọi $x$.",
-          "$f(x)\\ge0$ với mọi $x$ khi và chỉ khi $m\\ge1$.",
-          "Bất phương trình $f(x)<0$ có nghiệm khi và chỉ khi $m\\le1$."
+          "$f(x)\\ge0$ với mọi $x$.",
+          "$f(x)>0$ với mọi $x$.",
+          "$g(x)<0$ với mọi $x$.",
+          "Bất phương trình $f(x)>g(x)$ nghiệm đúng với mọi $x$."
         ],
-        "key": "ĐSĐS",
-        "expl": "$\\Delta'=1-m$. a) Đúng: $\\Delta'=-1<0$. b) Sai: $f(1)=0$. c) Đúng: cần $\\Delta'\\le0$. d) Sai: $f(x)<0$ có nghiệm khi $\\Delta'>0$, tức $m<1$; với $m=1$ thì $f(x)=(x-1)^{2}\\ge0$."
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng: $f(x)=(x-3)^{2}$. b) Sai: $f(3)=0$. c) Đúng: $\\Delta'=1-2<0$ và $a=-1<0$. d) Đúng: $f(x)-g(x)=2x^{2}-8x+11$ có $\\Delta'=16-22<0$, $a>0$."
       }
     },
     {
@@ -29705,7 +29705,7 @@
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 14,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Dấu của tam thức bậc hai, bất phương trình bậc hai",
       "type": "tf",
       "levels": [
         "NB",
@@ -29714,22 +29714,22 @@
         "VD"
       ],
       "vi": {
-        "q": "Cho tam thức $f(x)=x^{2}-2mx+4$. Xét tính đúng sai của các khẳng định sau.",
+        "q": "Cho tam thức $f(x)=2x^{2}-7x+3$. Xét tính đúng sai của các khẳng định sau.",
         "opts": [
-          "Với $m=1$, $f(x)>0$ với mọi $x$.",
-          "Với $m=2$, $f(x)\\ge0$ với mọi $x$.",
-          "$f(x)>0$ với mọi $x$ khi và chỉ khi $-2<m<2$.",
-          "Có $5$ số nguyên $m$ để $f(x)>0$ với mọi $x$."
+          "$f(x)$ có hai nghiệm $\\dfrac{1}{2}$ và $3$.",
+          "$f(x)<0$ khi và chỉ khi $\\dfrac{1}{2}<x<3$.",
+          "Bất phương trình $f(x)\\ge0$ có tập nghiệm $\\left(-\\infty;\\dfrac{1}{2}\\right]\\cup[3;+\\infty)$.",
+          "Bất phương trình $f(x)<0$ có $3$ nghiệm nguyên."
         ],
         "key": "ĐĐĐS",
-        "expl": "$\\Delta'=m^{2}-4$. a) Đúng: $\\Delta'=-3$. b) Đúng: $f(x)=(x-2)^{2}$. c) Đúng: $\\Delta'<0$. d) Sai: chỉ có $-1$, $0$, $1$."
+        "expl": "a) Đúng. b) Đúng: $a=2>0$. c) Đúng. d) Sai: chỉ có $1$ và $2$."
       }
     },
     {
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 15,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Dấu của tam thức bậc hai, bất phương trình bậc hai",
       "type": "tf",
       "levels": [
         "TH",
@@ -29738,15 +29738,15 @@
         "VD"
       ],
       "vi": {
-        "q": "Cho $f(x)=mx^{2}-2x+1$. Xét tính đúng sai của các khẳng định sau.",
+        "q": "Cho hai bất phương trình $x^{2}-5x+4\\le0$ (1) và $x^{2}-4>0$ (2). Xét tính đúng sai của các khẳng định sau.",
         "opts": [
-          "Với $m=0$, $f(x)>0$ khi và chỉ khi $x<\\dfrac{1}{2}$.",
-          "Với $m=1$, $f(x)>0$ với mọi $x$.",
-          "Với $m=2$, $f(x)>0$ với mọi $x$.",
-          "$f(x)>0$ với mọi $x$ khi và chỉ khi $m>1$."
+          "(1) có tập nghiệm $[1;4]$.",
+          "(2) có tập nghiệm $(-2;2)$.",
+          "Hệ gồm (1) và (2) có tập nghiệm $(2;4]$.",
+          "Hệ gồm (1) và (2) có $2$ nghiệm nguyên."
         ],
         "key": "ĐSĐĐ",
-        "expl": "a) Đúng: $-2x+1>0$. b) Sai: $f(x)=(x-1)^{2}$ bằng $0$ tại $x=1$. c) Đúng: $\\Delta'=1-2<0$, $a=2>0$. d) Đúng: $m=0$ không thoả; $m\\ne0$ cần $m>0$ và $\\Delta'=1-m<0$."
+        "expl": "a) Đúng. b) Sai: (2) có tập nghiệm $(-\\infty;-2)\\cup(2;+\\infty)$. c) Đúng. d) Đúng: $3$ và $4$."
       }
     },
     {
@@ -29793,16 +29793,16 @@
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 18,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Dấu của tam thức bậc hai, bất phương trình bậc hai",
       "type": "sa",
       "levels": [
-        "VD"
+        "TH"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m\\in[-10;10]$ để $x^{2}+2mx+9>0$ với mọi $x\\in\\mathbb{R}$?",
+        "q": "Bất phương trình $-x^{2}+6x-5>0$ có bao nhiêu nghiệm nguyên?",
         "opts": [],
-        "key": "5",
-        "expl": "Cần $\\Delta'=m^{2}-9<0$, tức $-3<m<3$: $m\\in\\{-2;-1;0;1;2\\}$."
+        "key": "3",
+        "expl": "$-x^{2}+6x-5>0\\Leftrightarrow x^{2}-6x+5<0\\Leftrightarrow1<x<5$: các số $2$, $3$, $4$."
       }
     },
     {
@@ -29825,16 +29825,16 @@
       "pack": "lm10-ds2",
       "lesson": "g10/sign-of-quadratic",
       "no": 20,
-      "dang": "Tam thức không đổi dấu, bài toán chứa tham số",
+      "dang": "Dấu của tam thức bậc hai, bất phương trình bậc hai",
       "type": "tl",
       "levels": [
         "VD"
       ],
       "vi": {
-        "q": "Tìm $m$ để $(m+1)x^{2}-2(m+1)x+4>0$ với mọi $x\\in\\mathbb{R}$.",
+        "q": "Giải bất phương trình $(x-1)(x^{2}-5x+6)\\ge0$.",
         "opts": [],
-        "key": "$-1\\le m<3$",
-        "expl": "Với $m=-1$: bất phương trình thành $4>0$, luôn đúng.\n\nVới $m\\ne-1$: cần $m+1>0$ và $\\Delta'=(m+1)^{2}-4(m+1)=(m+1)(m-3)<0$, tức $-1<m<3$.\n\nGộp lại: $-1\\le m<3$."
+        "key": "$S=[1;2]\\cup[3;+\\infty)$",
+        "expl": "$(x-1)(x^{2}-5x+6)=(x-1)(x-2)(x-3)$, có các nghiệm $1$, $2$, $3$.\n\nLập bảng xét dấu: biểu thức dương khi $1<x<2$ hoặc $x>3$, âm khi $x<1$ hoặc $2<x<3$.\n\nTập nghiệm $[1;2]\\cup[3;+\\infty)$."
       }
     },
     {
@@ -30209,42 +30209,42 @@
       "pack": "lm10-ds2",
       "lesson": "g10/equations-reducible-quadratic",
       "no": 39,
-      "dang": "Phương trình chứa căn có tham số, bài toán thực tế",
+      "dang": "Phương trình dạng căn f(x) bằng g(x)",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Tập hợp các giá trị của $m$ để phương trình $\\sqrt{x^{2}+mx+2}=2x+1$ có hai nghiệm phân biệt là",
+        "q": "Tập nghiệm của phương trình $\\sqrt{x^{2}-2x+5}=2x-1$ là",
         "opts": [
-          "$\\left(\\dfrac{9}{2};+\\infty\\right)$",
-          "$\\left(-\\infty;\\dfrac{9}{2}\\right]$",
-          "$\\left[\\dfrac{9}{2};+\\infty\\right)$",
-          "$[4;+\\infty)$"
+          "$\\left\\{\\dfrac{1-\\sqrt{13}}{3};\\dfrac{1+\\sqrt{13}}{3}\\right\\}$",
+          "$\\left\\{\\dfrac{1-\\sqrt{13}}{3}\\right\\}$",
+          "$\\left\\{\\dfrac{1+\\sqrt{13}}{3}\\right\\}$",
+          "$\\varnothing$"
         ],
         "key": "C",
-        "expl": "Phương trình tương đương $x\\ge-\\dfrac{1}{2}$ và $3x^{2}+(4-m)x-1=0$. Phương trình bậc hai này có tích hai nghiệm $-\\dfrac{1}{3}<0$ nên luôn có hai nghiệm trái dấu $x_1<0<x_2$. Cần $x_1\\ge-\\dfrac{1}{2}$, tức $g\\left(-\\dfrac{1}{2}\\right)\\ge0$ với $g(x)=3x^{2}+(4-m)x-1$: $\\dfrac{3}{4}-\\dfrac{4-m}{2}-1\\ge0\\Leftrightarrow m\\ge\\dfrac{9}{2}$."
+        "expl": "Điều kiện $x\\ge\\dfrac{1}{2}$. Bình phương: $3x^{2}-2x-4=0$, $x=\\dfrac{1\\pm\\sqrt{13}}{3}$. Chỉ $\\dfrac{1+\\sqrt{13}}{3}\\approx1{,}54$ thoả điều kiện."
       }
     },
     {
       "pack": "lm10-ds2",
       "lesson": "g10/equations-reducible-quadratic",
       "no": 40,
-      "dang": "Phương trình chứa căn có tham số, bài toán thực tế",
+      "dang": "Phương trình dạng căn f(x) bằng g(x)",
       "type": "mc",
       "levels": [
         "VDC"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m\\in[-10;10]$ để phương trình $\\sqrt{2x^{2}+mx-3}=x+1$ có hai nghiệm phân biệt?",
+        "q": "Số nghiệm của phương trình $\\sqrt{x^{2}-3x+2}=x-3$ là",
         "opts": [
-          "$10$",
-          "$20$",
-          "$9$",
-          "$11$"
+          "$0$",
+          "$3$",
+          "$1$",
+          "$2$"
         ],
         "key": "A",
-        "expl": "Phương trình tương đương $x\\ge-1$ và $x^{2}+(m-2)x-4=0$. Tích hai nghiệm $-4<0$ nên có hai nghiệm trái dấu; cần nghiệm âm $\\ge-1$, tức $g(-1)=1-(m-2)-4=-m-1\\ge0$, hay $m\\le-1$. Các số nguyên từ $-10$ đến $-1$: có $10$ số."
+        "expl": "Điều kiện $x\\ge3$. Bình phương: $x^{2}-3x+2=x^{2}-6x+9$, $x=\\dfrac{7}{3}<3$, loại. Phương trình vô nghiệm."
       }
     },
     {
@@ -30278,15 +30278,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m$ để phương trình $\\sqrt{x^{2}-4x+m}=\\sqrt{x-1}$ có hai nghiệm phân biệt?",
+        "q": "Một cột đèn cao $8$ m dựng thẳng đứng. Một sợi dây căng từ đỉnh cột xuống mặt đất tại điểm cách chân cột $x$ m. Biết độ dài dây bằng hai lần $x$ trừ đi $2$ m. Giá trị của $x$ là",
         "opts": [
-          "$5$",
-          "$3$",
-          "$4$",
-          "$2$"
+          "$10$ m",
+          "$6$ m",
+          "$4$ m",
+          "$8$ m"
         ],
         "key": "B",
-        "expl": "Phương trình tương đương $x\\ge1$ và $x^{2}-5x+m+1=0$. Cần hai nghiệm phân biệt cùng $\\ge1$: $\\Delta=21-4m>0$, $g(1)=m-3\\ge0$ và $\\dfrac{S}{2}=\\dfrac{5}{2}>1$. Vậy $3\\le m<\\dfrac{21}{4}$: $m\\in\\{3;4;5\\}$."
+        "expl": "$\\sqrt{x^{2}+64}=2x-2$ ($x\\ge1$): $3x^{2}-8x-60=0$, $x=6$ hoặc $x=-\\dfrac{10}{3}$ (loại). Khi đó dây dài $10$ m."
       }
     },
     {
@@ -30389,24 +30389,24 @@
       "pack": "lm10-ds2",
       "lesson": "g10/equations-reducible-quadratic",
       "no": 47,
-      "dang": "Phương trình chứa căn có tham số, bài toán thực tế",
+      "dang": "Phương trình dạng căn f(x) bằng g(x)",
       "type": "tf",
       "levels": [
+        "NB",
         "TH",
         "TH",
-        "VD",
         "VD"
       ],
       "vi": {
-        "q": "Cho phương trình $\\sqrt{x^{2}+m}=x+2$ với $m$ là tham số. Xét tính đúng sai của các khẳng định sau.",
+        "q": "Cho phương trình $\\sqrt{x^{2}+5}=x+1$. Xét tính đúng sai của các khẳng định sau.",
         "opts": [
-          "Với $m=0$, phương trình có nghiệm $x=-1$.",
-          "Với $m=-8$, phương trình vô nghiệm.",
-          "Phương trình có nghiệm khi và chỉ khi $m>-4$.",
-          "Với mọi $m$, phương trình có nhiều nhất một nghiệm."
+          "Nghiệm của phương trình phải thoả mãn $x\\ge-1$.",
+          "Bình phương hai vế ta được $2x=4$.",
+          "Phương trình có nghiệm duy nhất $x=2$.",
+          "Phương trình $\\sqrt{x^{2}+5}=-x-1$ cũng có nghiệm $x=2$."
         ],
-        "key": "ĐĐSĐ",
-        "expl": "Phương trình tương đương $x\\ge-2$ và $x^{2}+m=x^{2}+4x+4$, tức $x=\\dfrac{m-4}{4}$. a) Đúng. b) Đúng: $x=-3<-2$. c) Sai: điều kiện là $\\dfrac{m-4}{4}\\ge-2\\Leftrightarrow m\\ge-4$; với $m=-4$ có nghiệm $x=-2$. d) Đúng."
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: vế phải không âm. b) Đúng: $x^{2}+5=x^{2}+2x+1$. c) Đúng: $x=2\\ge-1$. d) Sai: tại $x=2$ vế phải bằng $-3<0$; phương trình này vô nghiệm."
       }
     },
     {
@@ -30579,10 +30579,10 @@
         "TH"
       ],
       "vi": {
-        "q": "Tìm $m$ để phương trình $\\sqrt{x^{2}+mx+4}=x+1$ nhận $x=3$ làm nghiệm.",
+        "q": "Tìm nghiệm của phương trình $\\sqrt{x^{2}+7}=x+1$.",
         "opts": [],
-        "key": "1",
-        "expl": "Thay $x=3$: $\\sqrt{13+3m}=4\\Leftrightarrow13+3m=16\\Leftrightarrow m=1$."
+        "key": "3",
+        "expl": "Điều kiện $x\\ge-1$. Bình phương: $7=2x+1$, nên $x=3$."
       }
     },
     {
@@ -30605,16 +30605,16 @@
       "pack": "lm10-ds2",
       "lesson": "g10/equations-reducible-quadratic",
       "no": 59,
-      "dang": "Phương trình dạng căn f(x) bằng g(x)",
+      "dang": "Phương trình dạng căn f(x) bằng căn g(x)",
       "type": "sa",
       "levels": [
         "TH"
       ],
       "vi": {
-        "q": "Tìm $m$ để phương trình $\\sqrt{x+m}=x$ nhận $x=2$ làm nghiệm.",
+        "q": "Tính tổng các nghiệm của phương trình $\\sqrt{x^{2}-x+1}=\\sqrt{2x^{2}-3x-2}$.",
         "opts": [],
         "key": "2",
-        "expl": "Thay $x=2$: $\\sqrt{2+m}=2\\Leftrightarrow m=2$."
+        "expl": "Bình phương: $x^{2}-2x-3=0$, $x=3$ hoặc $x=-1$. Cả hai thoả vì $x^{2}-x+1>0$ với mọi $x$. Tổng bằng $2$."
       }
     },
     {
@@ -31079,42 +31079,42 @@
       "pack": "lm10-td",
       "lesson": "g10/lines-angles-distances",
       "no": 24,
-      "dang": "Đường thẳng có tham số, bài toán tìm điểm",
+      "dang": "Vị trí tương đối và góc giữa hai đường thẳng",
       "type": "mc",
       "levels": [
         "VD"
       ],
       "vi": {
-        "q": "Giá trị của $m$ để đường thẳng $mx+y-1=0$ vuông góc với đường thẳng $x-2y+3=0$ là",
+        "q": "Đường thẳng đi qua $M(1;2)$ và vuông góc với đường thẳng $x-2y+3=0$ có phương trình",
         "opts": [
-          "$m=\\dfrac{1}{2}$",
-          "$m=2$",
-          "$m=-2$",
-          "$m=-\\dfrac{1}{2}$"
+          "$2x-y=0$",
+          "$2x+y-4=0$",
+          "$x-2y+3=0$",
+          "$x+2y-5=0$"
         ],
         "key": "B",
-        "expl": "Điều kiện: $m\\cdot1+1\\cdot(-2)=0$, nên $m=2$."
+        "expl": "Vectơ chỉ phương $(2;1)$ của đường thẳng đã cho là vectơ pháp tuyến của đường cần tìm: $2(x-1)+(y-2)=0$, tức $2x+y-4=0$."
       }
     },
     {
       "pack": "lm10-td",
       "lesson": "g10/lines-angles-distances",
       "no": 25,
-      "dang": "Đường thẳng có tham số, bài toán tìm điểm",
+      "dang": "Vị trí tương đối và góc giữa hai đường thẳng",
       "type": "mc",
       "levels": [
         "VD"
       ],
       "vi": {
-        "q": "Giá trị của $m$ để đường thẳng $(m-1)x+2y+3=0$ song song với đường thẳng $x+y-1=0$ là",
+        "q": "Vị trí tương đối của hai đường thẳng $2x-4y+1=0$ và $x-2y+3=0$ là",
         "opts": [
-          "$m=3$",
-          "$m=-1$",
-          "$m=2$",
-          "$m=1$"
+          "song song",
+          "vuông góc",
+          "cắt nhau nhưng không vuông góc",
+          "trùng nhau"
         ],
         "key": "A",
-        "expl": "Hai vectơ pháp tuyến cùng phương: $\\dfrac{m-1}{1}=\\dfrac{2}{1}$, nên $m=3$. Khi đó đường thứ nhất là $2x+2y+3=0$, không trùng với $x+y-1=0$."
+        "expl": "$\\dfrac{2}{1}=\\dfrac{-4}{-2}\\ne\\dfrac{1}{3}$: hai vectơ pháp tuyến cùng phương nhưng hai phương trình không tỉ lệ, nên hai đường thẳng song song."
       }
     },
     {
@@ -31253,24 +31253,24 @@
       "pack": "lm10-td",
       "lesson": "g10/lines-angles-distances",
       "no": 32,
-      "dang": "Đường thẳng có tham số, bài toán tìm điểm",
+      "dang": "Vị trí tương đối và góc giữa hai đường thẳng",
       "type": "tf",
       "levels": [
         "NB",
         "TH",
-        "TH",
-        "VD"
+        "VD",
+        "TH"
       ],
       "vi": {
-        "q": "Cho hai đường thẳng $d_1$: $mx+y-2=0$ và $d_2$: $x+my-1=0$. Xét tính đúng sai của các khẳng định sau.",
+        "q": "Cho ba đường thẳng $d_1$: $x+y-3=0$, $d_2$: $x-y+1=0$, $d_3$: $2x+y-4=0$. Xét tính đúng sai của các khẳng định sau.",
         "opts": [
-          "Với $m=0$, $d_1$ vuông góc với $d_2$.",
-          "Với $m=1$, $d_1$ trùng $d_2$.",
-          "Với $m=-1$, $d_1$ trùng $d_2$.",
-          "$d_1$ cắt $d_2$ khi và chỉ khi $m\\ne\\pm1$."
+          "$d_1$ vuông góc với $d_2$.",
+          "$d_1$ và $d_2$ cắt nhau tại $(1;2)$.",
+          "Ba đường thẳng $d_1$, $d_2$, $d_3$ cùng đi qua một điểm.",
+          "$d_3$ song song với $d_1$."
         ],
-        "key": "ĐSSĐ",
-        "expl": "a) Đúng: $0\\cdot1+1\\cdot0=0$. b) Sai: $x+y-2=0$ và $x+y-1=0$ song song. c) Sai: $-x+y-2=0$ và $x-y-1=0$ song song. d) Đúng: cắt nhau khi $m\\cdot m-1\\cdot1\\ne0$."
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng: $1\\cdot1+1\\cdot(-1)=0$. b) Đúng. c) Đúng: $2\\cdot1+2-4=0$. d) Sai: $\\dfrac{2}{1}\\ne\\dfrac{1}{1}$, hai đường cắt nhau."
       }
     },
     {
@@ -31429,15 +31429,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Đường thẳng $x-y+m=0$ cắt đường tròn $x^{2}+y^{2}=4$ tại hai điểm $A$, $B$ với $AB=2\\sqrt{2}$ khi",
+        "q": "Đường thẳng $x-y+2=0$ cắt đường tròn $x^{2}+y^{2}=4$ tại hai điểm $A$, $B$. Độ dài đoạn $AB$ bằng",
         "opts": [
-          "$m=\\pm\\sqrt{2}$",
-          "$m=\\pm4$",
-          "$m=\\pm2$",
-          "$m=2$"
+          "$4$",
+          "$2$",
+          "$2\\sqrt{2}$",
+          "$\\sqrt{2}$"
         ],
         "key": "C",
-        "expl": "Khoảng cách từ tâm $O$ đến đường thẳng là $\\sqrt{R^{2}-\\left(\\dfrac{AB}{2}\\right)^{2}}=\\sqrt{4-2}=\\sqrt{2}$. Do đó $\\dfrac{|m|}{\\sqrt{2}}=\\sqrt{2}$, $m=\\pm2$."
+        "expl": "Khoảng cách từ tâm $O$ đến đường thẳng: $d=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}$. $AB=2\\sqrt{R^{2}-d^{2}}=2\\sqrt{4-2}=2\\sqrt{2}$."
       }
     },
     {
@@ -31450,15 +31450,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Có bao nhiêu số nguyên $m\\in[-5;5]$ để phương trình $x^{2}+y^{2}-2mx+4y+8=0$ là phương trình của một đường tròn?",
+        "q": "Đường tròn tâm $I(2;-1)$ tiếp xúc với đường thẳng $3x-4y+5=0$ có phương trình",
         "opts": [
-          "$6$",
-          "$7$",
-          "$4$",
-          "$8$"
+          "$(x-2)^{2}+(y+1)^{2}=9$",
+          "$(x-2)^{2}+(y+1)^{2}=15$",
+          "$(x-2)^{2}+(y+1)^{2}=3$",
+          "$(x+2)^{2}+(y-1)^{2}=9$"
         ],
         "key": "A",
-        "expl": "Cần $a^{2}+b^{2}-c=m^{2}+4-8>0$, tức $|m|>2$. Các số nguyên: $\\pm3$, $\\pm4$, $\\pm5$."
+        "expl": "Bán kính bằng khoảng cách từ $I$ đến đường thẳng: $R=\\dfrac{|6+4+5|}{5}=3$."
       }
     },
     {
@@ -33410,15 +33410,15 @@
         "VD"
       ],
       "vi": {
-        "q": "Hai vectơ $\\vec a=(2;m)$ và $\\vec b=(1;3)$ cùng phương khi",
+        "q": "Cho $A(1;1)$, $B(3;5)$, $C(4;7)$. Khẳng định nào sau đây đúng?",
         "opts": [
-          "$m=6$",
-          "$m=-6$",
-          "$m=\\dfrac{2}{3}$",
-          "$m=\\dfrac{3}{2}$"
+          "$A$, $B$, $C$ thẳng hàng và $B$ nằm giữa $A$ và $C$",
+          "$A$, $B$, $C$ thẳng hàng và $A$ nằm giữa $B$ và $C$",
+          "$A$, $B$, $C$ không thẳng hàng",
+          "$A$, $B$, $C$ thẳng hàng và $C$ nằm giữa $A$ và $B$"
         ],
         "key": "A",
-        "expl": "Cùng phương khi $2\\cdot3-m\\cdot1=0$, tức $m=6$."
+        "expl": "$\\overrightarrow{AB}=(2;4)$, $\\overrightarrow{AC}=(3;6)$, nên $\\overrightarrow{AB}=\\dfrac{2}{3}\\overrightarrow{AC}$: ba điểm thẳng hàng, $B$ nằm giữa $A$ và $C$."
       }
     },
     {
@@ -33599,15 +33599,15 @@
         "VDC"
       ],
       "vi": {
-        "q": "Hai vectơ $\\vec a=(m;2)$ và $\\vec b=(1;m+1)$ vuông góc với nhau khi",
+        "q": "Tam giác $ABC$ với $A(1;2)$, $B(3;4)$, $C(5;2)$ là tam giác",
         "opts": [
-          "$m=\\dfrac{1}{3}$",
-          "$m=\\dfrac{2}{3}$",
-          "$m=-\\dfrac{2}{3}$",
-          "$m=-2$"
+          "cân tại $A$",
+          "đều",
+          "vuông cân tại $B$",
+          "vuông tại $A$"
         ],
         "key": "C",
-        "expl": "$\\vec a\\cdot\\vec b=m+2(m+1)=3m+2=0$, nên $m=-\\dfrac{2}{3}$."
+        "expl": "$\\overrightarrow{BA}=(-2;-2)$, $\\overrightarrow{BC}=(2;-2)$: $\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=-4+4=0$ và $BA=BC=2\\sqrt{2}$. Tam giác vuông cân tại $B$."
       }
     },
     {
@@ -34367,7 +34367,7 @@
         "VDC"
       ],
       "vi": {
-        "q": "Một mẫu số liệu gồm giá trị $4$ có tần số $3$, giá trị $5$ có tần số $m$, giá trị $6$ có tần số $6$, giá trị $7$ có tần số $2$. Biết số trung bình bằng $5{,}5$. Giá trị của $m$ là",
+        "q": "Một mẫu số liệu gồm giá trị $4$ có tần số $3$, giá trị $5$ có tần số $n$, giá trị $6$ có tần số $6$, giá trị $7$ có tần số $2$. Biết số trung bình bằng $5{,}5$. Giá trị của $n$ là",
         "opts": [
           "$3$",
           "$5$",
@@ -34375,7 +34375,7 @@
           "$2$"
         ],
         "key": "A",
-        "expl": "$\\dfrac{12+5m+36+14}{11+m}=5{,}5\\Leftrightarrow62+5m=60{,}5+5{,}5m\\Leftrightarrow m=3$."
+        "expl": "$\\dfrac{12+5n+36+14}{11+n}=5{,}5\\Leftrightarrow62+5n=60{,}5+5{,}5n\\Leftrightarrow n=3$."
       }
     },
     {
