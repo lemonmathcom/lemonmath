@@ -224,6 +224,31 @@
       "grade": 12,
       "title": "LemonMath · Toán 12 · Đề 4295",
       "href": "/assets/luyen-de-moi/bo-a840e8b1d7a0e2ed-5.html"
+    },
+    "r2ehz4": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 6281",
+      "href": "/assets/luyen-de-moi/bo-a38f6a84228e8bc9-1.html"
+    },
+    "rllh24": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 6282",
+      "href": "/assets/luyen-de-moi/bo-a38f6a84228e8bc9-2.html"
+    },
+    "rl6c6s": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 6283",
+      "href": "/assets/luyen-de-moi/bo-a38f6a84228e8bc9-3.html"
+    },
+    "rsc4wv": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 6284",
+      "href": "/assets/luyen-de-moi/bo-a38f6a84228e8bc9-4.html"
+    },
+    "r3fpsj": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Đề 6285",
+      "href": "/assets/luyen-de-moi/bo-a38f6a84228e8bc9-5.html"
     }
   },
   "questions": [
@@ -16441,6 +16466,2226 @@
       "options": [],
       "answer": "20",
       "solution": "Với $x$ máy, thời gian là $24000/(60x)=400/x$ giờ. Chi phí tính theo nghìn đồng là $600(x+400/x)\\ge 24000$ theo bất đẳng thức trung bình cộng và trung bình nhân. Đẳng thức tại $x=20$, thỏa giới hạn máy."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Xác định giá trị đại diện của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Thời gian đọc sách mỗi ngày (phút) của 60 học sinh được chia thành các nhóm $[10;20),[20;30),[30;40),[40;50),[50;60)$ với tần số tương ứng là $8,15,20,12,5$. Nhóm $[30;40)$ có giá trị đại diện bằng bao nhiêu?",
+      "options": [
+        "$30$",
+        "$40$",
+        "$35$",
+        "$10$"
+      ],
+      "answer": "C",
+      "solution": "Hai đầu mút của nhóm cần xét là $30$ và $40$. Lấy trung bình cộng hai đầu mút, ta được giá trị đại diện $\\dfrac{30+40}{2}=35$ phút."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tìm tập xác định của hàm số tang",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Những giá trị thực nào của $x$ làm cho biểu thức $2\\tan x-3$ có nghĩa?",
+      "options": [
+        "$x\\in\\mathbb R\\setminus\\{k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$x\\in\\mathbb R$",
+        "$x\\in\\mathbb R\\setminus\\{2k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$x\\in\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{2}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$"
+      ],
+      "answer": "D",
+      "solution": "Vì $\\tan x=\\dfrac{\\sin x}{\\cos x}$ nên biểu thức có nghĩa khi $\\cos x\\ne0$. Các nghiệm của $\\cos x=0$ là $x=\\dfrac{\\pi}{2}+k\\pi$, $k\\in\\mathbb Z$. Loại các giá trị này khỏi $\\mathbb R$ được tập xác định ở phương án D."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Xác định giao tuyến của hai mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Cho hình chóp tam giác $P.MNK$ có đáy là tam giác $MNK$. Hai mặt phẳng $(PMN)$ và $(PNK)$ có giao tuyến là đường thẳng nào?",
+      "options": [
+        "$PN$",
+        "$MN$",
+        "$PK$",
+        "$NK$"
+      ],
+      "answer": "A",
+      "solution": "Hai mặt phẳng $(PMN)$ và $(PNK)$ phân biệt và có hai điểm chung $P,N$. Vì vậy giao tuyến của chúng là đường thẳng $PN$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Tính độ dài của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Khối lượng (gam) của 120 quả cam được thống kê theo các khoảng $[80;120),[120;160),[160;200),[200;240),[240;280)$ với số quả lần lượt là $12,25,43,28,12$. Mỗi khoảng khối lượng rộng bao nhiêu gam?",
+      "options": [
+        "$20$",
+        "$80$",
+        "$60$",
+        "$40$"
+      ],
+      "answer": "D",
+      "solution": "Xét khoảng đầu tiên, độ dài là $120-80=40$ gam. Hiệu giữa hai đầu mút của từng khoảng còn lại cũng bằng $40$ gam. Vậy độ dài mỗi nhóm là $40$ gam."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Nhận biết giới hạn cơ bản của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Dãy số $u_n=\\dfrac{7}{n^3}$ với $n\\ge1$ có giới hạn nào khi $n\\to+\\infty$?",
+      "options": [
+        "$7$",
+        "$+\\infty$",
+        "$0$",
+        "$-\\infty$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $u_n=7\\cdot\\dfrac{1}{n^3}$. Vì $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{1}{n^3}=0$ nên $\\displaystyle\\lim_{n\\to+\\infty}u_n=7\\cdot0=0$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Tìm công sai từ tổng các số hạng đầu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một cấp số cộng bắt đầu bằng số $5$. Biết tổng 15 số hạng đầu bằng $495$. Hiệu của mỗi số hạng kể từ số hạng thứ hai với số hạng đứng ngay trước nó bằng bao nhiêu?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$5$",
+        "$6$"
+      ],
+      "answer": "A",
+      "solution": "Gọi $d$ là công sai. Theo công thức tổng cấp số cộng, $495=\\dfrac{15}{2}(2\\cdot5+14d)$. Suy ra $10+14d=66$, hay $14d=56$. Vậy $d=4$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Áp dụng quy tắc giới hạn của hiệu",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/function-limits",
+      "prompt": "Hai hàm số $p,q$ thỏa mãn $\\displaystyle\\lim_{x\\to-1}p(x)=7$ và $\\displaystyle\\lim_{x\\to-1}q(x)=-4$. Giới hạn của $p(x)-q(x)$ khi $x\\to-1$ bằng bao nhiêu?",
+      "options": [
+        "$3$",
+        "$-28$",
+        "$-11$",
+        "$11$"
+      ],
+      "answer": "D",
+      "solution": "Vì hai hàm số có giới hạn hữu hạn tại $-1$ nên giới hạn của hiệu bằng hiệu các giới hạn. Kết quả là $7-(-4)=11$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Đổi số đo góc từ độ sang radian",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/angle-trig-values",
+      "prompt": "Một kim chỉ thị quay theo chiều dương một góc $75^\\circ$. Số đo radian của góc quay này bằng bao nhiêu?",
+      "options": [
+        "$\\dfrac{5\\pi}{12}$",
+        "$\\dfrac{5\\pi}{6}$",
+        "$\\dfrac{3\\pi}{8}$",
+        "$\\dfrac{7\\pi}{12}$"
+      ],
+      "answer": "A",
+      "solution": "Nhân số đo theo độ với $\\dfrac{\\pi}{180}$, ta được $75\\cdot\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{12}$ rad. Chiều quay dương nên số đo mang dấu dương."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tính số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Dãy $(v_n)$ là cấp số nhân có số hạng đầu bằng $4$ và công bội bằng $3$. Giá trị của số hạng thứ tư là bao nhiêu?",
+      "options": [
+        "$36$",
+        "$324$",
+        "$108$",
+        "$81$"
+      ],
+      "answer": "C",
+      "solution": "Từ số hạng đầu đến số hạng thứ tư có ba lần nhân với công bội. Vì vậy $v_4=v_1q^3=4\\cdot3^3=108$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Nhận biết đường thẳng song song với mặt phẳng bằng định lí Thalès",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Hình chóp $V.EFGH$ có đáy là hình thang với $EF\\parallel GH$ và $EF=2GH$. Trên các cạnh $VE,VF$ lần lượt lấy $P,Q$ sao cho $VP=\\dfrac13VE$ và $VQ=\\dfrac13VF$. Đường thẳng $PQ$ song song với mặt phẳng nào?",
+      "options": [
+        "$(VEF)$",
+        "$(VEG)$",
+        "$(VFH)$",
+        "$(VGH)$"
+      ],
+      "answer": "D",
+      "solution": "Trong tam giác $VEF$, ta có $\\dfrac{VP}{VE}=\\dfrac{VQ}{VF}=\\dfrac13$. Theo định lí Thalès đảo, $PQ\\parallel EF$, suy ra $PQ\\parallel GH$. Giao tuyến của $(VEF)$ và $(VGH)$ là đường thẳng qua $V$ song song với $EF$. Đường thẳng $PQ$ song song với giao tuyến này và không đi qua $V$, nên $PQ\\parallel(VGH)$. Đường thẳng $PQ$ nằm trong $(VEF)$ và lần lượt cắt $(VEG),(VFH)$ tại $P,Q$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết hai mặt phẳng đối diện của hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một khối hộp chữ nhật $MNPQ.M'N'P'Q'$ có $MN=6$ cm, $NP=4$ cm và $MM'=8$ cm. Mặt phẳng chứa mặt nào sau đây song song với mặt phẳng $(MNN'M')$?",
+      "options": [
+        "$MQQ'M'$",
+        "$QPP'Q'$",
+        "$MNPQ$",
+        "$NPP'N'$"
+      ],
+      "answer": "B",
+      "solution": "Mặt $MNN'M'$ và mặt $QPP'Q'$ nằm đối diện nhau trong khối hộp chữ nhật. Vì vậy $(MNN'M')\\parallel(QPP'Q')$. Ba mặt còn lại trong các lựa chọn đều có cạnh chung với mặt $MNN'M'$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tính số hạng từ công thức tổng quát",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Với mỗi số nguyên dương $n$, đặt $a_n=4n+3$. Tìm giá trị của $a_7$.",
+      "options": [
+        "$28$",
+        "$25$",
+        "$35$",
+        "$31$"
+      ],
+      "answer": "D",
+      "solution": "Số hạng $a_7$ ứng với chỉ số $n=7$. Thay vào công thức, ta có $a_7=4\\cdot7+3=31$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra giới hạn của dãy số và hàm số",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/function-limits",
+      "prompt": "Cho hai dãy số $a_n=\\dfrac{7n+2}{3n-4}$, $b_n=\\dfrac{2\\cdot7^n-3^n}{5\\cdot7^n+4^n}$ với $n$ nguyên dương và hai hàm số $p(x)=\\dfrac{x^2+2x+4}{x+3}$, $q(x)=\\dfrac{\\sqrt{3x+7}-4}{x^2-9}$. Xét tính đúng sai của các khẳng định sau.",
+      "options": [
+        "$\\displaystyle\\lim_{n\\to+\\infty}a_n=\\dfrac37$.",
+        "$\\displaystyle\\lim_{n\\to+\\infty}b_n=\\dfrac25$.",
+        "$\\displaystyle\\lim_{x\\to-1}p(x)=2$.",
+        "$\\displaystyle\\lim_{x\\to3}q(x)=\\dfrac1{16}$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Với $n$ nguyên dương, $3n-4\\ne0$. Chia cả tử và mẫu cho $n$, được $a_n=\\dfrac{7+2/n}{3-4/n}$. Giới hạn là $\\dfrac73$.\nb) Đúng. Mẫu số luôn dương. Chia cả tử và mẫu cho $7^n$, được $b_n=\\dfrac{2-(3/7)^n}{5+(4/7)^n}$. Hai cơ số $3/7$ và $4/7$ đều thuộc $(0;1)$ nên giới hạn là $\\dfrac25$.\nc) Sai. Điều kiện xác định là $x\\ne-3$. Thay trực tiếp $x=-1$ vào phân thức được giới hạn $\\dfrac{1-2+4}{-1+3}=\\dfrac32$.\nd) Đúng. Hàm số xác định khi $x\\ge-\\dfrac73$ và $x\\ne3$. Với $x$ gần $3$ và khác $3$, nhân cả tử và mẫu với $\\sqrt{3x+7}+4$ rồi rút gọn được $q(x)=\\dfrac{3}{(x+3)(\\sqrt{3x+7}+4)}$. Giới hạn bằng $\\dfrac3{6\\cdot8}=\\dfrac1{16}$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Xét tập xác định, giá trị và phương trình của hàm số côsin",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Xét hàm số $h(t)=\\cos t$ với biến thực $t$. Hãy đánh giá từng nhận định dưới đây.",
+      "options": [
+        "Hàm số $h$ có tập xác định là $\\mathbb R$.",
+        "$h\\left(\\dfrac{3\\pi}{4}\\right)=\\dfrac{\\sqrt2}{2}$.",
+        "Tất cả nghiệm của phương trình $h(t)=\\dfrac12$ được cho bởi $t=\\pm\\dfrac\\pi3+2k\\pi$, $k\\in\\mathbb Z$.",
+        "Phương trình $h(t)=-\\dfrac32$ không có nghiệm nào thuộc đoạn $[-10\\pi;12\\pi]$."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Hàm số côsin xác định tại mọi số thực.\nb) Sai. Ta có $\\cos\\dfrac{3\\pi}{4}=\\cos\\left(\\pi-\\dfrac\\pi4\\right)=-\\dfrac{\\sqrt2}{2}$.\nc) Đúng. Do $\\dfrac12=\\cos\\dfrac\\pi3$, áp dụng công thức nghiệm của phương trình côsin thu được $t=\\pm\\dfrac\\pi3+2k\\pi$, $k\\in\\mathbb Z$.\nd) Đúng. Giá trị của côsin luôn thuộc $[-1;1]$, trong khi $-\\dfrac32\\lt-1$. Phương trình không có nghiệm thực nên cũng không có nghiệm trên đoạn đã nêu."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính cỡ mẫu, tần số tích lũy, số trung bình và tứ phân vị",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một thư viện ghi nhận thời gian sử dụng phòng tự học (phút) của một số bạn đọc trong một buổi. Các khoảng $[10;20),[20;30),[30;40),[40;50),[50;60)$ có số bạn đọc lần lượt là $8,12,24,20,16$. Xác định tính đúng sai của từng nhận định.",
+      "options": [
+        "Có $80$ bạn đọc được ghi nhận.",
+        "Số bạn đọc sử dụng phòng dưới $30$ phút là $24$.",
+        "Thời gian sử dụng phòng trung bình ước lượng bằng $38$ phút.",
+        "Tứ phân vị thứ ba ước lượng bằng phương pháp nội suy là $48$ phút."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Cộng các tần số được $n=8+12+24+20+16=80$.\nb) Sai. Hai nhóm đầu gồm những người sử dụng phòng dưới $30$ phút, tổng cộng $8+12=20$ người.\nc) Đúng. Giá trị đại diện của các nhóm lần lượt là $15,25,35,45,55$. Tổng các tích của tần số với giá trị đại diện tương ứng là $120+300+840+900+880=3040$. Số trung bình ước lượng là $\\bar x=\\dfrac{3040}{80}=38$ phút.\nd) Đúng. Ta có $3n/4=60$. Tần số tích lũy đến hết nhóm thứ ba là $44$, đến hết nhóm thứ tư là $64$, nên nhóm chứa $Q_3$ là $[40;50)$. Nội suy được $Q_3=40+\\dfrac{60-44}{20}\\cdot10=48$ phút."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Xác định giao tuyến, quan hệ song song và tỉ số đoạn thẳng trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình chóp $V.EFGH$ có đáy là hình thang lồi $EFGH$, trong đó $EF\\parallel GH$ và $EF=4GH$. Hai đường chéo $EG,FH$ cắt nhau tại $I$. Trên các cạnh $VE,VF$ lần lượt lấy $P,Q$ sao cho $VP=\\dfrac25VE$, $VQ=\\dfrac25VF$. Xét các khẳng định sau.",
+      "options": [
+        "Hai mặt phẳng $(VEG)$ và $(VFH)$ giao nhau theo đường thẳng $VI$.",
+        "Hai đường thẳng $PQ$ và $GH$ song song.",
+        "Đường thẳng $GH$ nằm trong mặt phẳng $(PIQ)$.",
+        "Mặt phẳng qua $I$ song song với $(VEF)$ cắt $VG$ tại $K$ thỏa mãn $\\dfrac{VK}{VG}=\\dfrac15$."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng. Do $I\\in EG\\cap FH$, cả $V$ và $I$ đều thuộc hai mặt phẳng đã cho. Hai mặt phẳng phân biệt nên giao tuyến là $VI$.\nb) Đúng. Trong tam giác $VEF$, vì $VP/VE=VQ/VF=2/5$ nên $PQ\\parallel EF$. Từ $EF\\parallel GH$ và $PQ$ không nằm trong mặt phẳng đáy, suy ra $PQ\\parallel GH$.\nc) Sai. Nếu $(PIQ)$ chứa $GH$ thì mặt phẳng này chứa đường thẳng $GH$ và điểm $I$ ở ngoài đường thẳng đó, nên trùng với mặt phẳng đáy. Điều này vô lí vì $P$ không thuộc mặt phẳng đáy. Do $GH\\parallel PQ$ và $PQ\\subset(PIQ)$ nên $GH\\parallel(PIQ)$.\nd) Sai. Hai tam giác $IEF$ và $IGH$ đồng dạng nên $EI/IG=EF/GH=4$, suy ra $GI/GE=1/5$. Giao tuyến của mặt phẳng đã cho với $(VEG)$ là $IK\\parallel VE$. Theo định lí Thalès trong tam giác $GVE$, $GK/GV=GI/GE=1/5$. Do đó $VK/VG=1-1/5=4/5$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Mô hình hóa quá trình biến đổi tuần hoàn bằng cấp số nhân",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một bể nước dung tích $500$ lít luôn chứa đầy nước được khuấy đều. Ban đầu, nồng độ một chất khoáng là $60$ mg/l. Mỗi ngày, hai thiết bị đồng thời loại bỏ lượng chất khoáng lần lượt bằng $12\\%$ và $8\\%$ tổng lượng có trong bể vào đầu ngày. Hai tỉ lệ được tính độc lập theo lượng đầu ngày. Cuối ngày, người vận hành bổ sung $1000$ mg chất khoáng. Coi thể tích nước không đổi và chất khoáng được hòa tan đều sau mỗi giai đoạn. Tính nồng độ chất khoáng trong bể sau đúng $8$ ngày, theo mg/l. Giữ nguyên các kết quả trung gian và làm tròn kết quả cuối cùng đến hàng phần trăm.",
+      "options": [],
+      "answer": "18,39",
+      "solution": "Gọi $c_n$ là nồng độ chất khoáng (mg/l) sau $n$ ngày, với $c_0=60$. Tổng tỉ lệ bị loại bỏ mỗi ngày là $12\\%+8\\%=20\\%$. Lượng bổ sung làm nồng độ tăng $1000/500=2$ mg/l. Do đó $c_{n+1}=0{,}8c_n+2$. Viết lại thành $c_{n+1}-10=0{,}8(c_n-10)$. Dãy $(c_n-10)$ là cấp số nhân có số hạng tại $n=0$ bằng $50$ và công bội $0{,}8$. Suy ra $c_n=10+50(0{,}8)^n$. Thay $n=8$ được $c_8=10+50(0{,}8)^8=18{,}388608$ mg/l. Làm tròn đến hàng phần trăm được $18{,}39$ mg/l."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Ước lượng mốt của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một trung tâm thể thao thống kê thời gian tập luyện trong một buổi của $100$ người. Các khoảng thời gian (phút) $[20;30),[30;40),[40;50),[50;60),[60;70)$ có số người tương ứng là $10,22,34,26,8$. Dùng phương pháp nội suy để ước lượng mốt của mẫu số liệu ghép nhóm này, theo phút.",
+      "options": [],
+      "answer": "46",
+      "solution": "Các nhóm có cùng độ dài $10$ phút. Nhóm $[40;50)$ có tần số lớn nhất là $34$, nên đây là nhóm chứa mốt. Hai nhóm liền trước và liền sau có tần số tương ứng là $22$ và $26$. Hai hiệu tần số cần dùng là $34-22=12$ và $34-26=8$. Nội suy được $M_o=40+\\dfrac{12}{12+8}\\cdot10=46$ phút."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Tính tổng cấp số cộng trong tình huống thực tế",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một xưởng đóng gói lập kế hoạch làm việc trong $20$ ngày. Ngày đầu xưởng hoàn thành $1800$ sản phẩm. Nhờ cải tiến quy trình, mỗi ngày tiếp theo xưởng hoàn thành nhiều hơn ngày liền trước đúng $200$ sản phẩm. Sau khi kết thúc kế hoạch, xưởng đã hoàn thành bao nhiêu nghìn sản phẩm?",
+      "options": [],
+      "answer": "74",
+      "solution": "Số sản phẩm mỗi ngày tạo thành một cấp số cộng có $u_1=1800$ và $d=200$. Ngày thứ $20$ hoàn thành $u_{20}=1800+19\\cdot200=5600$ sản phẩm. Tổng số sản phẩm là $S_{20}=\\dfrac{20}{2}(1800+5600)=74000$. Chia cho $1000$, ta được $74$ nghìn sản phẩm."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định tham số từ nghiệm tổng quát của phương trình cô tang",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Toàn bộ nghiệm thực của phương trình $\\cot x=1$ được viết thành $x=\\dfrac{\\pi}{b}+kn\\pi$, $k\\in\\mathbb Z$, với $b$ là số nguyên dương chẵn và $n$ là số nguyên dương. Tính $P=5b-7n$.",
+      "options": [],
+      "answer": "13",
+      "solution": "Điều kiện xác định là $x\\ne k\\pi$, $k\\in\\mathbb Z$. Do $1=\\cot\\dfrac\\pi4$ nên nghiệm là $x=\\dfrac\\pi4+k\\pi$, $k\\in\\mathbb Z$, đều thỏa mãn điều kiện. Hai nghiệm liên tiếp cách nhau $\\pi$ nên $n=1$. Vì $b$ là số nguyên dương chẵn nên $0\\lt\\pi/b\\le\\pi/2$. Nghiệm duy nhất trong khoảng $(0;\\pi/2]$ là $\\pi/4$, do đó $b=4$. Suy ra $P=5\\cdot4-7\\cdot1=13$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Xét tổng vô hạn $A=2-\\dfrac23+\\dfrac29-\\dfrac2{27}+\\cdots$ có số hạng thứ $n$ là $2\\left(-\\dfrac13\\right)^{n-1}$ với $n\\ge1$. Tìm giá trị của $6A$.",
+      "options": [],
+      "answer": "9",
+      "solution": "Số hạng đầu là $2$, công bội là $q=-\\dfrac13$. Điều kiện hội tụ được thỏa mãn vì $|q|=\\dfrac13\\lt1$. Tổng của cấp số nhân lùi vô hạn là $A=\\dfrac{2}{1-(-1/3)}=\\dfrac32$. Do đó $6A=6\\cdot\\dfrac32=9$."
+    },
+    {
+      "code": "r2ehz4",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Tính độ dài đoạn thẳng bằng giao tuyến và đường trung bình trong lăng trụ",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một giá trưng bày có khung hình lăng trụ lục giác đều $MNPQRS.M'N'P'Q'R'S'$ cao $96$ cm. Trên các cạnh $MM',QQ',NN',RR'$ lần lượt đặt các chốt $M_1,Q_1,N_1,R_1$. Hai thanh nối $M_1Q_1$ và $N_1R_1$ đều song song với mặt phẳng đáy $(MNPQRS)$ và gặp nhau tại $J$. Gọi $I$ là tâm của đáy $MNPQRS$. Một tấm đỡ nằm trong mặt phẳng $(MN_1R_1)$ cắt cạnh $QQ'$ tại $K$. Biết $M'M_1=3MM_1$. Tính chiều dài đoạn $Q'K$ theo cm.",
+      "options": [],
+      "answer": "48",
+      "solution": "Vì lăng trụ đều nên $MM'=QQ'=96$ cm. Ta có $MM'=MM_1+M'M_1=4MM_1$, suy ra $MM_1=24$ cm. Trong lục giác đều, $MQ$ và $NR$ là hai đường chéo qua tâm, do đó $I=MQ\\cap NR$ và $I$ là trung điểm của $MQ$. Hai mặt phẳng $(MQQ'M')$ và $(NRR'N')$ giao nhau theo $IJ$. Chúng lần lượt chứa hai đường thẳng song song $MM'$ và $NN'$ nên $IJ\\parallel MM'$. Mặt khác, $M_1Q_1$ song song với mặt phẳng đáy nên $M_1Q_1\\parallel MQ$. Tứ giác $MM_1JI$ là hình bình hành, suy ra $IJ=MM_1=24$ cm. Vì $J\\in N_1R_1$, mặt phẳng $(MN_1R_1)$ giao với $(MQQ'M')$ theo đường thẳng $MJ$. Do đó $M,J,K$ thẳng hàng. Trong tam giác $MQK$, $I$ là trung điểm của $MQ$ và $IJ\\parallel QK$ nên $IJ$ là đường trung bình. Suy ra $QK=2IJ=48$ cm. Vậy $Q'K=QQ'-QK=96-48=48$ cm."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Xác định giá trị đại diện của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Một nhóm nghiên cứu đo chiều dài lá (mm) của $80$ mẫu thực vật. Các khoảng chiều dài $[12;18),[18;24),[24;30),[30;36),[36;42)$ có số mẫu lần lượt là $9,17,28,16,10$. Giá trị đại diện của nhóm $[24;30)$ bằng bao nhiêu milimét?",
+      "options": [
+        "$24$",
+        "$30$",
+        "$27$",
+        "$6$"
+      ],
+      "answer": "C",
+      "solution": "Lấy trung bình cộng hai đầu mút của nhóm $[24;30)$, ta được giá trị đại diện là $\\dfrac{24+30}{2}=27$ mm."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tìm tập xác định của hàm số cô tang",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Hàm số $y=4\\cot(2x)+1$ có tập xác định là tập nào sau đây?",
+      "options": [
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{k\\pi}{2}\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\{k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2}\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R$"
+      ],
+      "answer": "A",
+      "solution": "Biểu thức $\\cot(2x)$ có nghĩa khi $\\sin(2x)\\ne0$. Điều này tương đương với $2x\\ne k\\pi$ hay $x\\ne\\dfrac{k\\pi}{2}$ với mọi $k\\in\\mathbb Z$. Vì vậy tập xác định là $\\mathbb R\\setminus\\left\\{\\dfrac{k\\pi}{2}\\mid k\\in\\mathbb Z\\right\\}$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Xác định giao tuyến của hai mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Một mô hình phân tử có bốn đỉnh tạo thành tứ diện $EFGH$. Điểm $I$ là trung điểm của cạnh $GH$. Đường thẳng nào là giao tuyến của hai mặt phẳng $(EFI)$ và $(EGH)$?",
+      "options": [
+        "$EF$",
+        "$GH$",
+        "$FG$",
+        "$EI$"
+      ],
+      "answer": "D",
+      "solution": "Do $I\\in GH$ nên $I\\in(EGH)$. Hai mặt phẳng đã cho cùng chứa $E$ và $I$. Chúng phân biệt vì $F\\notin(EGH)$. Vậy giao tuyến là $EI$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Tính độ dài của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Một đài quan sát thống kê thời gian (giây) của $90$ lần ghi tín hiệu vô tuyến. Các nhóm $[15;40),[40;65),[65;90),[90;115),[115;140)$ có tần số lần lượt là $8,19,31,21,11$. Độ dài chung của các nhóm bằng bao nhiêu giây?",
+      "options": [
+        "$15$",
+        "$40$",
+        "$25$",
+        "$50$"
+      ],
+      "answer": "C",
+      "solution": "Hiệu hai đầu mút của nhóm đầu tiên là $40-15=25$ giây. Các nhóm tiếp theo đều có hiệu hai đầu mút bằng $25$ giây."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Nhận biết giới hạn cơ bản của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Giá trị của $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{-5}{n^4}$ là bao nhiêu?",
+      "options": [
+        "$-5$",
+        "$-\\infty$",
+        "$+\\infty$",
+        "$0$"
+      ],
+      "answer": "D",
+      "solution": "Vì $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{1}{n^4}=0$ nên $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{-5}{n^4}=-5\\cdot0=0$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Tìm công sai từ tổng các số hạng đầu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một cấp số cộng $(a_n)$ có $a_1=8$. Tổng của $16$ số hạng đầu bằng $608$. Công sai của dãy số này là bao nhiêu?",
+      "options": [
+        "$4$",
+        "$6$",
+        "$3$",
+        "$5$"
+      ],
+      "answer": "A",
+      "solution": "Theo công thức tính tổng cấp số cộng, $608=\\dfrac{16}{2}(2\\cdot8+15d)$. Suy ra $16+15d=76$, tức là $15d=60$. Vậy $d=4$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Áp dụng quy tắc giới hạn của tổng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/function-limits",
+      "prompt": "Hai đại lượng phụ thuộc vào biến $t$ được mô tả bởi các hàm $u(t),v(t)$ thỏa mãn $\\displaystyle\\lim_{t\\to3}u(t)=-6$ và $\\displaystyle\\lim_{t\\to3}v(t)=10$. Tìm $\\displaystyle\\lim_{t\\to3}[u(t)+v(t)]$.",
+      "options": [
+        "$-60$",
+        "$4$",
+        "$16$",
+        "$-4$"
+      ],
+      "answer": "B",
+      "solution": "Do cả hai giới hạn thành phần đều hữu hạn, giới hạn của tổng bằng tổng các giới hạn. Kết quả là $-6+10=4$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Đổi số đo góc từ độ sang radian",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/angle-trig-values",
+      "prompt": "Trong một thí nghiệm quang học, một gương phẳng được quay theo chiều dương một góc $135^\\circ$. Góc quay của gương bằng bao nhiêu radian?",
+      "options": [
+        "$\\dfrac{2\\pi}{3}$",
+        "$\\dfrac{5\\pi}{6}$",
+        "$\\dfrac{3\\pi}{4}$",
+        "$\\dfrac{\\pi}{4}$"
+      ],
+      "answer": "C",
+      "solution": "Đổi từ độ sang radian, ta được $135^\\circ=135\\cdot\\dfrac{\\pi}{180}\\text{ rad}=\\dfrac{3\\pi}{4}\\text{ rad}$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tính số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Cường độ ánh sáng đo được sau mỗi lớp vật liệu tạo thành cấp số nhân $(I_n)$ có $I_1=160$ và công bội $q=\\dfrac12$. Nếu dùng cùng một đơn vị đo, giá trị của $I_6$ là bao nhiêu?",
+      "options": [
+        "$10$",
+        "$20$",
+        "$2{,}5$",
+        "$5$"
+      ],
+      "answer": "D",
+      "solution": "Số hạng thứ sáu của cấp số nhân là $I_6=I_1q^5=160\\left(\\dfrac12\\right)^5=\\dfrac{160}{32}=5$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Chứng minh đường thẳng song song với mặt phẳng bằng đường trung bình",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Một khung thiết bị có dạng hình chóp $T.KLMN$ với đáy $KLMN$ là hình chữ nhật. Hai điểm $E,F$ lần lượt là trung điểm của $TL,TM$. Đường thẳng $EF$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        "$(TKL)$",
+        "$(TKN)$",
+        "$(TLM)$",
+        "$(TMN)$"
+      ],
+      "answer": "B",
+      "solution": "Trong tam giác $TLM$, đường trung bình $EF$ song song với $LM$. Do $LM\\parallel KN$ nên $EF\\parallel KN$. Hai mặt phẳng $(TLM)$ và $(TKN)$ cắt nhau theo đường thẳng qua $T$ song song với $LM$. Đường thẳng này phân biệt và song song với $EF$, do đó $EF\\parallel(TKN)$. Ngoài ra, $EF$ cắt $(TKL)$ tại $E$, cắt $(TMN)$ tại $F$ và nằm trong $(TLM)$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết hai mặt phẳng đối diện của hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Vỏ một cảm biến có dạng hình hộp $EFGH.IJKL$, trong đó $EI,FJ,GK,HL$ là các cạnh bên. Mặt phẳng nào song song với mặt phẳng chứa mặt $FGKJ$?",
+      "options": [
+        "$(EHLI)$",
+        "$(EFJI)$",
+        "$(IJKL)$",
+        "$(GHLK)$"
+      ],
+      "answer": "A",
+      "solution": "Hai mặt $FGKJ$ và $EHLI$ nằm đối diện nhau trong hình hộp nên $(FGKJ)\\parallel(EHLI)$. Các mặt phẳng $(EFJI)$, $(IJKL)$ và $(GHLK)$ lần lượt cắt $(FGKJ)$ theo các đường thẳng $FJ$, $JK$ và $GK$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tính số hạng từ công thức tổng quát",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Ở lần đo thứ $n$ với $n\\ge1$, giá trị dự báo của một chỉ số được tính theo công thức $b_n=7n-4$. Giá trị dự báo ở lần đo thứ tám bằng bao nhiêu?",
+      "options": [
+        "$56$",
+        "$60$",
+        "$52$",
+        "$45$"
+      ],
+      "answer": "C",
+      "solution": "Thay $n=8$ vào biểu thức của $b_n$, ta có $b_8=7\\cdot8-4=52$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra giới hạn của dãy số và hàm số",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/function-limits",
+      "prompt": "Với $n$ là số nguyên dương, xét các dãy $p_n=\\dfrac{9n-5}{3n+2}$ và $q_n=\\dfrac{3\\cdot8^n+5^n}{4\\cdot8^n-3^n}$. Xét thêm hai hàm số $F(x)=\\dfrac{x^2-2x+7}{x+4}$ và $G(x)=\\dfrac{\\sqrt{5x+5}-5}{x^2-16}$. Mỗi nhận định dưới đây đúng hay sai?",
+      "options": [
+        "$\\displaystyle\\lim_{n\\to+\\infty}p_n=\\dfrac13$.",
+        "$\\displaystyle\\lim_{n\\to+\\infty}q_n=\\dfrac34$.",
+        "$\\displaystyle\\lim_{x\\to2}F(x)=\\dfrac76$.",
+        "$\\displaystyle\\lim_{x\\to4}G(x)=\\dfrac18$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Mẫu số dương với $n\\ge1$. Chia cả tử và mẫu cho $n$ được $p_n=\\dfrac{9-5/n}{3+2/n}$, nên giới hạn bằng $\\dfrac93=3$.\nb) Đúng. Với $n\\ge1$, ta có $4\\cdot8^n-3^n>0$. Chia tử và mẫu cho $8^n$ được $q_n=\\dfrac{3+(5/8)^n}{4-(3/8)^n}$. Hai lũy thừa có cơ số thuộc $(0;1)$ đều tiến về $0$, nên giới hạn bằng $\\dfrac34$.\nc) Đúng. Hàm $F$ xác định khi $x\\ne-4$. Thay $x=2$ vào biểu thức, ta được giới hạn bằng $\\dfrac{4-4+7}{2+4}=\\dfrac76$.\nd) Sai. Hàm $G$ xác định khi $x\\ge-1$ và $x\\ne4$. Nhân cả tử và mẫu với $\\sqrt{5x+5}+5$ rồi rút gọn $x-4$, ta được $G(x)=\\dfrac{5}{(x+4)(\\sqrt{5x+5}+5)}$. Vì thế giới hạn tại $4$ bằng $\\dfrac{5}{8\\cdot10}=\\dfrac1{16}$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Xét tập xác định, giá trị và phương trình của hàm số sin",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Một tín hiệu dao động được mô tả bởi hàm số $s(t)=2\\sin t$, với $t$ là biến thực. Xét tính đúng sai của các phát biểu sau.",
+      "options": [
+        "Hàm số $s$ có tập xác định là $\\mathbb R$.",
+        "Tại $t=\\dfrac{7\\pi}{6}$, tín hiệu có giá trị bằng $1$.",
+        "Phương trình $s(t)=\\sqrt2$ có tất cả các nghiệm là $t=\\dfrac\\pi4+2k\\pi$ hoặc $t=\\dfrac{3\\pi}4+2k\\pi$, với $k\\in\\mathbb Z$.",
+        "Trên đoạn $[0;120\\pi]$, phương trình $s(t)=3$ có đúng $60$ nghiệm."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Biểu thức $2\\sin t$ có nghĩa với mọi $t\\in\\mathbb R$.\nb) Sai. Ta có $s\\left(\\dfrac{7\\pi}{6}\\right)=2\\sin\\left(\\pi+\\dfrac\\pi6\\right)=-1$.\nc) Đúng. Phương trình tương đương với $\\sin t=\\dfrac{\\sqrt2}{2}=\\sin\\dfrac\\pi4$. Do đó $t=\\dfrac\\pi4+2k\\pi$ hoặc $t=\\dfrac{3\\pi}4+2k\\pi$, với $k\\in\\mathbb Z$.\nd) Sai. Từ $-1\\le\\sin t\\le1$ suy ra $-2\\le s(t)\\le2$. Tín hiệu không thể đạt giá trị $3$, nên phương trình có $0$ nghiệm trên đoạn đã cho."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính cỡ mẫu, tần số tích lũy, số trung bình và tứ phân vị",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Trong một đợt khảo sát địa chất, người ta đo đường kính (mm) của các viên sỏi. Các nhóm đường kính $[2;4),[4;6),[6;8),[8;10),[10;12)$ có số viên sỏi lần lượt là $12,20,32,24,8$. Hãy đánh giá từng nhận định sau, trong đó tứ phân vị được ước lượng bằng nội suy tuyến tính từ số liệu ghép nhóm.",
+      "options": [
+        "Mẫu khảo sát gồm $98$ viên sỏi.",
+        "Có $32$ viên sỏi có đường kính nhỏ hơn $6$ mm.",
+        "Đường kính trung bình tính từ mẫu số liệu ghép nhóm bằng đúng $7$ mm.",
+        "Tứ phân vị thứ ba của mẫu số liệu ghép nhóm bằng $\\dfrac{26}{3}$ mm."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Cộng các tần số ta được $n=12+20+32+24+8=96$ viên.\nb) Đúng. Hai nhóm có đường kính dưới $6$ mm gồm $12+20=32$ viên.\nc) Sai. Các giá trị đại diện lần lượt là $3,5,7,9,11$. Tổng các tích của giá trị đại diện với tần số tương ứng là $36+100+224+216+88=664$. Số trung bình là $\\bar x=\\dfrac{664}{96}=\\dfrac{83}{12}$ mm, khác $7$ mm.\nd) Đúng. Ta có $3n/4=72$. Tần số tích lũy đến hết nhóm thứ ba và thứ tư lần lượt là $64$ và $88$, nên nhóm chứa $Q_3$ là $[8;10)$. Nội suy tuyến tính được $Q_3=8+\\dfrac{72-64}{24}\\cdot2=\\dfrac{26}{3}$ mm."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Xác định giao tuyến, quan hệ song song và tỉ số đoạn thẳng trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Xét hình chóp $P.KLMN$ có đáy là hình thang lồi $KLMN$ với $KL\\parallel MN$ và $KL=5MN$. Gọi $J$ là giao điểm của hai đường chéo $KM$ và $LN$. Các điểm $U,V$ lần lượt là trung điểm của $PM,PN$. Xác định tính đúng sai của từng mệnh đề sau.",
+      "options": [
+        "Hai mặt phẳng $(PKM)$ và $(PLN)$ cắt nhau theo đường thẳng $PJ$.",
+        "Hai đường thẳng $UV$ và $KL$ song song với nhau.",
+        "Đường thẳng $KL$ nằm trong mặt phẳng $(JUV)$.",
+        "Mặt phẳng $(\\beta)$ qua $J$ và song song với $(PMN)$ cắt $PK$ tại $W$. Khi đó $\\dfrac{PW}{PK}=\\dfrac56$."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng. Điểm $J$ thuộc cả $KM$ và $LN$, nên hai mặt phẳng phân biệt $(PKM)$ và $(PLN)$ cùng chứa $P,J$. Giao tuyến của chúng là $PJ$.\nb) Đúng. Trong tam giác $PMN$, ta có $UV\\parallel MN$ vì $U,V$ là trung điểm của $PM,PN$. Kết hợp với $MN\\parallel KL$ được $UV\\parallel KL$. Hai đường thẳng này phân biệt vì $U$ không thuộc mặt phẳng đáy.\nc) Sai. Nếu $(JUV)$ chứa $KL$ thì mặt phẳng này chứa đường thẳng $KL$ và điểm $J$ nằm ngoài $KL$, nên trùng với mặt phẳng đáy. Điều đó trái với $U\\notin(KLMN)$. Do $KL\\parallel UV$ và $UV\\subset(JUV)$, suy ra $KL\\parallel(JUV)$.\nd) Sai. Vì $KL\\parallel MN$ nên hai tam giác $JKL$ và $JMN$ đồng dạng. Do đó $\\dfrac{KJ}{JM}=\\dfrac{KL}{MN}=5$. Vì $J$ nằm giữa $K$ và $M$ nên $\\dfrac{KJ}{KM}=\\dfrac56$. Mặt phẳng $(PKM)$ cắt hai mặt phẳng song song $(\\beta)$ và $(PMN)$ lần lượt theo $JW$ và $PM$, nên $JW\\parallel PM$. Áp dụng định lí Thalès trong tam giác $KPM$, ta được $\\dfrac{KW}{KP}=\\dfrac{KJ}{KM}=\\dfrac56$. Vì $W$ nằm giữa $K$ và $P$ nên $\\dfrac{PW}{PK}=1-\\dfrac56=\\dfrac16$. Vậy mệnh đề đã cho sai."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Mô hình hóa quá trình biến đổi tuần hoàn bằng cấp số nhân",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một buồng thí nghiệm kín có thể tích không đổi $40$ m³, ban đầu chứa bụi mịn với nồng độ $32$ mg/m³. Trong mỗi chu kì vận hành, bộ lọc giữ lại $30\\%$ và quá trình lắng loại bỏ thêm $10\\%$ tổng lượng bụi lơ lửng ở đầu chu kì. Hai lượng bụi bị loại bỏ được tính riêng theo cùng lượng đầu chu kì và không trùng nhau. Cuối mỗi chu kì, thiết bị phát tán thêm $80$ mg bụi vào không khí trong buồng. Bụi lơ lửng được phân bố đều sau mỗi chu kì. Sau đúng $9$ chu kì, nồng độ bụi lơ lửng là bao nhiêu mg/m³? Chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.",
+      "options": [],
+      "answer": "5,27",
+      "solution": "Gọi $c_n$ là nồng độ bụi lơ lửng (mg/m³) sau $n$ chu kì, với $c_0=32$. Sau khi lọc và lắng, lượng bụi lơ lửng còn lại chiếm $100\\%-30\\%-10\\%=60\\%$ lượng đầu chu kì. Lượng bụi bổ sung làm nồng độ tăng $\\dfrac{80}{40}=2$ mg/m³. Do đó $c_{n+1}=0{,}6c_n+2$. Viết lại thành $c_{n+1}-5=0{,}6(c_n-5)$. Dãy $(c_n-5)$ là cấp số nhân có số hạng ứng với $n=0$ bằng $27$ và công bội $0{,}6$. Suy ra $c_n=5+27(0{,}6)^n$. Thay $n=9$ được $c_9=5{,}272097792$ mg/m³. Làm tròn đến hàng phần trăm được $5{,}27$ mg/m³."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Ước lượng mốt của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một trạm khí tượng đo tốc độ gió (km/h) tại $120$ thời điểm. Các khoảng tốc độ $[0;6),[6;12),[12;18),[18;24),[24;30)$ có số lần ghi nhận tương ứng là $14,26,42,34,4$. Hãy ước lượng mốt của mẫu số liệu ghép nhóm bằng phương pháp nội suy, theo đơn vị km/h.",
+      "options": [],
+      "answer": "16",
+      "solution": "Các nhóm đều rộng $6$ km/h. Nhóm $[12;18)$ có tần số lớn nhất là $42$. Chênh lệch giữa tần số của nhóm này với tần số hai nhóm liền trước và liền sau lần lượt là $42-26=16$ và $42-34=8$. Áp dụng công thức nội suy mốt, ta được $M_o=12+\\dfrac{16}{16+8}\\cdot6=16$ km/h."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Tính tổng cấp số cộng trong tình huống thực tế",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một kính thiên văn tự động thu được $1500$ ảnh trong đêm quan sát đầu tiên. Trong mỗi đêm tiếp theo, nhờ tăng thời gian quan sát, thiết bị thu được nhiều hơn đêm ngay trước đó đúng $300$ ảnh. Sau $30$ đêm liên tiếp, kính thiên văn đã thu được tổng cộng bao nhiêu nghìn ảnh?",
+      "options": [],
+      "answer": "175,5",
+      "solution": "Số ảnh thu được mỗi đêm tạo thành cấp số cộng có $u_1=1500$ và $d=300$. Đêm thứ $30$ thu được $u_{30}=1500+29\\cdot300=10200$ ảnh. Tổng số ảnh là $S_{30}=\\dfrac{30}{2}(1500+10200)=175500$ ảnh. Đổi sang đơn vị nghìn ảnh được $175{,}5$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định tham số từ nghiệm tổng quát của phương trình tang",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Tập nghiệm của phương trình $\\tan x=\\dfrac{\\sqrt3}{3}$ được viết dưới dạng $x=\\dfrac{\\pi}{a}+km\\pi$, với $k\\in\\mathbb Z$, $a$ là số nguyên dương chẵn và $m$ là số nguyên dương. Tính $B=2a-5m$.",
+      "options": [],
+      "answer": "7",
+      "solution": "Điều kiện xác định là $x\\ne\\dfrac\\pi2+k\\pi$ với $k\\in\\mathbb Z$. Vì $\\tan\\dfrac\\pi6=\\dfrac{\\sqrt3}{3}$ nên các nghiệm là $x=\\dfrac\\pi6+k\\pi$, $k\\in\\mathbb Z$, đều thỏa mãn điều kiện. Hai nghiệm liên tiếp cách nhau $\\pi$, do đó $m=1$. Vì $a$ là số nguyên dương chẵn nên $0<\\dfrac\\pi a\\le\\dfrac\\pi2$. Nghiệm duy nhất trong khoảng này là $\\dfrac\\pi6$, suy ra $a=6$. Vậy $B=2\\cdot6-5\\cdot1=7$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Cho tổng vô hạn $B=3-\\dfrac35+\\dfrac3{25}-\\dfrac3{125}+\\cdots$, trong đó số hạng thứ $n$ là $3\\left(-\\dfrac15\\right)^{n-1}$ với $n\\ge1$. Tính $8B$.",
+      "options": [],
+      "answer": "20",
+      "solution": "Cấp số nhân có số hạng đầu $3$ và công bội $q=-\\dfrac15$. Vì $|q|=\\dfrac15<1$ nên $B=\\dfrac{3}{1-(-1/5)}=\\dfrac52$. Do đó $8B=8\\cdot\\dfrac52=20$."
+    },
+    {
+      "code": "rllh24",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Tính độ dài đoạn thẳng bằng giao tuyến và đường trung bình trong lăng trụ",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Khung một buồng đo quang học có dạng hình lăng trụ lục giác đều $KLMNPQ.K'L'M'N'P'Q'$ với chiều cao $KK'=108$ cm. Trên các cạnh $KK',NN',MM',QQ'$ lần lượt gắn các điểm đánh dấu $K_1,N_1,M_1,Q_1$. Hai thanh $K_1N_1$ và $M_1Q_1$ cùng song song với mặt phẳng đáy $(KLMNPQ)$ và cắt nhau tại $I_1$. Gọi $I$ là tâm lục giác $KLMNPQ$. Một tấm chắn phẳng đi qua $K,M_1,Q_1$ cắt cạnh $NN'$ tại $R$. Biết $K'K_1=5KK_1$. Đoạn từ $R$ đến đầu trên $N'$ của cạnh $NN'$ dài bao nhiêu xentimét?",
+      "options": [],
+      "answer": "72",
+      "solution": "Từ $KK'=108$ cm và $K'K_1=5KK_1$, ta được $KK_1=108/6=18$ cm. Trong lục giác đều, $KN$ và $MQ$ là hai đường chéo đi qua tâm $I$, nên $I$ là trung điểm của $KN$. Hai mặt phẳng $(KNN'K')$ và $(MQQ'M')$ cùng chứa $I,I_1$ và cùng chứa phương của các cạnh bên. Do đó giao tuyến của chúng là $II_1\\parallel KK'$. Vì $K_1N_1$ song song với mặt phẳng đáy nên $K_1N_1\\parallel KN$. Suy ra $KK_1I_1I$ là hình bình hành và $II_1=KK_1=18$ cm. Mặt phẳng $(KM_1Q_1)$ chứa $K,I_1$ và cắt $(KNN'K')$ theo đường thẳng $KI_1$. Vì $R$ thuộc cả hai mặt phẳng nên $K,I_1,R$ thẳng hàng. Trong tam giác $KNR$, điểm $I$ là trung điểm của $KN$ và $II_1\\parallel NR$, nên $NR=2II_1=36$ cm. Giá trị này nhỏ hơn $NN'=108$ cm, phù hợp với vị trí của $R$ trên cạnh $NN'$. Vậy $N'R=108-36=72$ cm."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Xác định giá trị đại diện của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Ban tổ chức một giải chạy ghi nhận thời gian hoàn thành cự li $5$ km của $72$ vận động viên. Các nhóm thời gian (phút) là $[18;22),[22;26),[26;30),[30;34),[34;38)$ với số vận động viên lần lượt là $7,16,25,15,9$. Giá trị đại diện của nhóm $[26;30)$ bằng bao nhiêu phút?",
+      "options": [
+        "$26$",
+        "$30$",
+        "$28$",
+        "$4$"
+      ],
+      "answer": "C",
+      "solution": "Lấy trung bình cộng của hai đầu mút của nhóm $[26;30)$, ta được giá trị đại diện là $\\dfrac{26+30}{2}=28$ phút."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tìm tập xác định của hàm số cô tang",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Hàm số $y=3\\cot\\left(x-\\dfrac{\\pi}{4}\\right)$ xác định trên tập hợp nào?",
+      "options": [
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{4}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\left\\{-\\dfrac{\\pi}{4}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\{k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$\\mathbb R$"
+      ],
+      "answer": "A",
+      "solution": "Hàm số có nghĩa khi $\\sin\\left(x-\\dfrac{\\pi}{4}\\right)\\ne0$. Do đó $x-\\dfrac{\\pi}{4}\\ne k\\pi$ với mọi $k\\in\\mathbb Z$. Tập xác định là $\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{4}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Xác định giao tuyến của hai mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Bốn điểm $K,L,M,N$ là các đỉnh của một tứ diện. Trên cạnh $KL$ lấy điểm $P$ sao cho $KP=2PL$. Hai mặt phẳng $(MNP)$ và $(KLM)$ cắt nhau theo đường thẳng nào?",
+      "options": [
+        "$MN$",
+        "$KL$",
+        "$NP$",
+        "$MP$"
+      ],
+      "answer": "D",
+      "solution": "Vì $P\\in KL$ nên $P\\in(KLM)$. Hai điểm phân biệt $M,P$ cùng thuộc cả hai mặt phẳng đã cho. Mặt khác, $N\\notin(KLM)$ nên hai mặt phẳng phân biệt. Vậy giao tuyến của chúng là $MP$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Tính độ dài của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Trong một buổi tập bóng chuyền, thiết bị đo ghi lại tốc độ của $140$ quả phát bóng. Tốc độ (km/h) được phân thành các nhóm $[42;50),[50;58),[58;66),[66;74),[74;82)$ với tần số tương ứng là $13,29,47,34,17$. Độ dài mỗi nhóm bằng bao nhiêu km/h?",
+      "options": [
+        "$4$",
+        "$16$",
+        "$8$",
+        "$42$"
+      ],
+      "answer": "C",
+      "solution": "Hiệu giữa hai đầu mút của nhóm đầu tiên là $50-42=8$ km/h. Các nhóm tiếp theo đều có cùng độ dài là $8$ km/h."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Nhận biết giới hạn cơ bản của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Với $n$ nguyên dương, cho $a_n=\\dfrac{9}{n^5}$. Khi $n\\to+\\infty$, dãy số $(a_n)$ tiến tới giá trị nào?",
+      "options": [
+        "$9$",
+        "$+\\infty$",
+        "$1$",
+        "$0$"
+      ],
+      "answer": "D",
+      "solution": "Vì $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{1}{n^5}=0$ nên $\\displaystyle\\lim_{n\\to+\\infty}a_n=9\\cdot0=0$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Tìm công sai từ tổng các số hạng đầu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Số lần nhảy dây trong mỗi buổi tập của một học sinh tạo thành cấp số cộng. Buổi đầu học sinh thực hiện $40$ lần. Sau $12$ buổi, tổng số lần nhảy dây là $810$. Mỗi buổi tiếp theo, học sinh tăng thêm bao nhiêu lần nhảy dây so với buổi trước?",
+      "options": [
+        "$5$",
+        "$4$",
+        "$6$",
+        "$10$"
+      ],
+      "answer": "A",
+      "solution": "Gọi $d$ là công sai của cấp số cộng. Từ công thức tổng của $12$ số hạng đầu, ta có $810=\\dfrac{12}{2}(2\\cdot40+11d)$. Suy ra $80+11d=135$, nên $d=5$. Mỗi buổi học sinh tăng thêm $5$ lần nhảy dây."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Áp dụng quy tắc giới hạn của tổng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/function-limits",
+      "prompt": "Cho hai hàm số $h(x)$ và $k(x)$ có $\\displaystyle\\lim_{x\\to-2}h(x)=-8$ và $\\displaystyle\\lim_{x\\to-2}k(x)=5$. Giá trị của $\\displaystyle\\lim_{x\\to-2}[h(x)+k(x)]$ bằng bao nhiêu?",
+      "options": [
+        "$-13$",
+        "$-3$",
+        "$3$",
+        "$-40$"
+      ],
+      "answer": "B",
+      "solution": "Hai giới hạn thành phần đều hữu hạn. Theo quy tắc giới hạn của tổng, $\\displaystyle\\lim_{x\\to-2}[h(x)+k(x)]=-8+5=-3$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Đổi số đo góc từ độ sang radian",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/angle-trig-values",
+      "prompt": "Trong một động tác trượt băng, vận động viên xoay người theo chiều dương một góc $150^\\circ$. Số đo của góc xoay theo radian là bao nhiêu?",
+      "options": [
+        "$\\dfrac{2\\pi}{3}$",
+        "$\\dfrac{3\\pi}{4}$",
+        "$\\dfrac{5\\pi}{6}$",
+        "$\\dfrac{5\\pi}{12}$"
+      ],
+      "answer": "C",
+      "solution": "Áp dụng quy tắc đổi từ độ sang radian, ta có $150^\\circ=150\\cdot\\dfrac{\\pi}{180}\\,\\text{rad}=\\dfrac{5\\pi}{6}\\,\\text{rad}$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tính số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Độ cao cực đại của một quả bóng sau mỗi lần nảy trên sân tạo thành cấp số nhân $(h_n)$. Biết $h_1=128$ cm và công bội $q=\\dfrac34$. Sau lần nảy thứ tư, quả bóng đạt độ cao cực đại bằng bao nhiêu xentimét?",
+      "options": [
+        "$72$",
+        "$54$",
+        "$96$",
+        "$40{,}5$"
+      ],
+      "answer": "B",
+      "solution": "Sử dụng công thức $h_n=h_1q^{n-1}$, ta tính được $h_4=128\\left(\\dfrac34\\right)^3=128\\cdot\\dfrac{27}{64}=54$ cm."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Chứng minh đường thẳng song song với mặt phẳng bằng đường trung bình",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Cho hình chóp $R.ABCD$ có đáy $ABCD$ là hình thoi. Gọi $E,F$ lần lượt là trung điểm của $RA$ và $RD$. Trong các quan hệ sau, quan hệ nào đúng?",
+      "options": [
+        "$EF\\parallel(RAD)$",
+        "$EF\\parallel(RAC)$",
+        "$EF\\parallel(RBD)$",
+        "$EF\\parallel(RBC)$"
+      ],
+      "answer": "D",
+      "solution": "Trong tam giác $RAD$, đường trung bình $EF$ song song với $AD$. Vì $AD\\parallel BC$ nên $EF\\parallel BC$. Hai mặt phẳng $(RAD)$ và $(RBC)$ có giao tuyến là đường thẳng qua $R$ song song với $AD$. Đường thẳng $EF$ song song và phân biệt với giao tuyến này nên $EF\\parallel(RBC)$. Ngoài ra, $EF$ nằm trong $(RAD)$, cắt $(RAC)$ tại $E$ và cắt $(RBD)$ tại $F$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết hai mặt phẳng đối diện của hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một thùng đựng dụng cụ thể thao có dạng hình hộp chữ nhật $ABCD.MNPQ$, trong đó $AM,BN,CP,DQ$ là bốn cạnh bên. Mặt phẳng chứa mặt $CDQP$ song song với mặt phẳng nào?",
+      "options": [
+        "$(ABNM)$",
+        "$(ADQM)$",
+        "$(MNPQ)$",
+        "$(BCPN)$"
+      ],
+      "answer": "A",
+      "solution": "Hai mặt $CDQP$ và $ABNM$ đối diện nhau trong hình hộp chữ nhật nên $(CDQP)\\parallel(ABNM)$. Ba mặt phẳng còn lại lần lượt có giao tuyến với $(CDQP)$ là $DQ$, $PQ$ và $CP$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tính số hạng từ công thức tổng quát",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Trong một bài tập chạy biến tốc, quãng đường chạy nhanh ở lượt thứ $n$ được cho bởi $s_n=25n+50$ (m), với $n$ nguyên dương. Quãng đường chạy nhanh ở lượt thứ sáu dài bao nhiêu mét?",
+      "options": [
+        "$150$",
+        "$175$",
+        "$200$",
+        "$225$"
+      ],
+      "answer": "C",
+      "solution": "Thay $n=6$ vào công thức, ta được $s_6=25\\cdot6+50=200$ m."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra giới hạn của dãy số và hàm số",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/function-limits",
+      "prompt": "Cho hai dãy số $a_n=\\dfrac{8n+3}{4n-1}$, $b_n=\\dfrac{5\\cdot9^n-2\\cdot6^n}{3\\cdot9^n+4^n}$ với $n$ nguyên dương. Xét hai hàm số $u(x)=\\dfrac{x^2+3x-2}{x+2}$ và $v(x)=\\dfrac{\\sqrt{6x+6}-6}{x^2-25}$. Hãy xác định mỗi phát biểu sau đúng hay sai.",
+      "options": [
+        "$\\displaystyle\\lim_{n\\to+\\infty}a_n=4$.",
+        "$\\displaystyle\\lim_{n\\to+\\infty}b_n=\\dfrac53$.",
+        "$\\displaystyle\\lim_{x\\to2}u(x)=2$.",
+        "$\\displaystyle\\lim_{x\\to5}v(x)=\\dfrac1{10}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Với $n\\ge1$, ta có $4n-1>0$. Chia cả tử và mẫu cho $n$, ta được $a_n=\\dfrac{8+3/n}{4-1/n}$. Giới hạn của dãy bằng $\\dfrac84=2$.\nb) Đúng. Mẫu số luôn dương. Chia tử và mẫu cho $9^n$, ta có $b_n=\\dfrac{5-2(2/3)^n}{3+(4/9)^n}$. Hai lũy thừa ở biểu thức này đều tiến tới $0$ nên giới hạn bằng $\\dfrac53$.\nc) Đúng. Hàm số $u$ xác định khi $x\\ne-2$. Tại $x=2$, mẫu số khác $0$ nên giới hạn bằng $\\dfrac{4+6-2}{2+2}=2$.\nd) Sai. Điều kiện xác định của $v$ là $x\\ge-1$, $x\\ne5$. Nhân cả tử và mẫu với biểu thức liên hợp rồi rút gọn nhân tử $x-5$, ta được $v(x)=\\dfrac6{(x+5)(\\sqrt{6x+6}+6)}$. Do đó $\\displaystyle\\lim_{x\\to5}v(x)=\\dfrac6{10\\cdot12}=\\dfrac1{20}$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Xét tập xác định, giá trị và phương trình của hàm số sin",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Khi phân tích chuyển động của bàn đạp xe đạp, người ta mô tả độ cao của một điểm so với trục quay bằng hàm số $f(x)=15\\sin x$ (cm), trong đó $x$ là góc quay tính bằng radian. Xét các nhận định sau về hàm số này.",
+      "options": [
+        "Tập xác định của $f$ là $\\mathbb R$.",
+        "Ta có $f\\left(\\dfrac{7\\pi}{6}\\right)=\\dfrac{15}{2}$.",
+        "Phương trình $f(x)=\\dfrac{15\\sqrt2}{2}$ có nghiệm tổng quát là $x=\\dfrac\\pi4+2k\\pi$ hoặc $x=\\dfrac{3\\pi}4+2k\\pi$, với $k\\in\\mathbb Z$.",
+        "Trên đoạn $[0;12\\pi]$, phương trình $f(x)=15$ có đúng $12$ nghiệm."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Biểu thức $15\\sin x$ có nghĩa với mọi số thực $x$.\nb) Sai. Vì $\\sin\\dfrac{7\\pi}{6}=-\\dfrac12$ nên $f\\left(\\dfrac{7\\pi}{6}\\right)=-\\dfrac{15}{2}$ cm.\nc) Đúng. Chia hai vế cho $15$, ta được $\\sin x=\\dfrac{\\sqrt2}{2}$. Hai họ nghiệm là $x=\\dfrac\\pi4+2k\\pi$ và $x=\\dfrac{3\\pi}4+2k\\pi$, với $k\\in\\mathbb Z$.\nd) Sai. Phương trình tương đương $\\sin x=1$, tức là $x=\\dfrac\\pi2+2k\\pi$ với $k\\in\\mathbb Z$. Điều kiện $0\\le\\dfrac\\pi2+2k\\pi\\le12\\pi$ cho $k\\in\\{0,1,2,3,4,5\\}$. Vậy có đúng $6$ nghiệm."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính cỡ mẫu, tần số tích lũy, số trung bình và tứ phân vị",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một huấn luyện viên thống kê quãng đường đạp xe trong tuần của các thành viên một đội xe đạp phong trào. Các nhóm quãng đường (km) là $[10;20),[20;30),[30;40),[40;50),[50;60)$ với số thành viên tương ứng là $8,16,28,20,8$. Xét tính đúng sai của từng nhận định dưới đây. Tứ phân vị được ước lượng bằng nội suy tuyến tính từ số liệu ghép nhóm.",
+      "options": [
+        "Đội xe đạp có $84$ thành viên tham gia thống kê.",
+        "Có $24$ thành viên đạp xe dưới $30$ km trong tuần.",
+        "Quãng đường trung bình tính từ mẫu số liệu ghép nhóm là $35{,}5$ km.",
+        "Tứ phân vị thứ ba của mẫu số liệu ghép nhóm là $46$ km."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Số thành viên tham gia thống kê là $n=8+16+28+20+8=80$.\nb) Đúng. Hai nhóm đầu gồm những thành viên đạp xe dưới $30$ km. Tổng tần số của hai nhóm là $8+16=24$.\nc) Đúng. Giá trị đại diện của các nhóm lần lượt là $15,25,35,45,55$. Tổng các tích của tần số và giá trị đại diện tương ứng là $120+400+980+900+440=2840$. Vậy $\\bar x=\\dfrac{2840}{80}=35{,}5$ km.\nd) Sai. Vị trí của tứ phân vị thứ ba là $3n/4=60$. Tần số tích lũy đến hết nhóm thứ ba là $52$, đến hết nhóm thứ tư là $72$. Nội suy trong nhóm $[40;50)$ cho $Q_3=40+\\dfrac{60-52}{20}\\cdot10=44$ km."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Xác định giao tuyến, quan hệ song song và tỉ số đoạn thẳng trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Cho hình chóp $T.ABCD$ có đáy là hình thang lồi $ABCD$ với $AD\\parallel BC$ và $AD=2BC$. Hai đường chéo $AC,BD$ gặp nhau tại $I$. Lấy $E,F$ lần lượt trên các cạnh $TA,TD$ sao cho $TE=\\dfrac23TA$ và $TF=\\dfrac23TD$. Hãy xét tính đúng sai của các khẳng định sau.",
+      "options": [
+        "Giao tuyến của $(TAC)$ và $(TBD)$ là $TI$.",
+        "Đường thẳng $EF$ song song với đường thẳng $BC$.",
+        "Đường thẳng $BC$ nằm trong mặt phẳng $(IEF)$.",
+        "Mặt phẳng $(\\beta)$ qua $I$ và song song với $(TAD)$ cắt $TB$ tại $J$. Khi đó $\\dfrac{TJ}{TB}=\\dfrac23$."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Điểm $I$ thuộc cả $AC$ và $BD$. Hai mặt phẳng phân biệt $(TAC)$, $(TBD)$ cùng đi qua $T,I$ nên giao tuyến của chúng là $TI$.\nb) Đúng. Trong tam giác $TAD$, ta có $\\dfrac{TE}{TA}=\\dfrac{TF}{TD}=\\dfrac23$ nên $EF\\parallel AD$. Vì $AD\\parallel BC$ nên $EF\\parallel BC$.\nc) Sai. Nếu $(IEF)$ chứa $BC$ thì mặt phẳng này chứa đường thẳng $BC$ và điểm $I$ nằm ngoài $BC$, nên trùng với mặt phẳng đáy. Điều này trái với $E\\notin(ABCD)$. Vì $EF\\subset(IEF)$ và $BC\\parallel EF$ nên $BC\\parallel(IEF)$.\nd) Đúng. Hai tam giác $IAD$ và $ICB$ đồng dạng, do đó $\\dfrac{ID}{IB}=\\dfrac{AD}{BC}=2$. Suy ra $\\dfrac{BI}{BD}=\\dfrac13$. Mặt phẳng $(TBD)$ cắt hai mặt phẳng song song $(\\beta)$ và $(TAD)$ theo hai đường thẳng $IJ$ và $TD$ nên $IJ\\parallel TD$. Trong tam giác $BTD$, ta có $\\dfrac{BJ}{BT}=\\dfrac{BI}{BD}=\\dfrac13$. Vậy $\\dfrac{TJ}{TB}=1-\\dfrac13=\\dfrac23$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Mô hình hóa quá trình biến đổi tuần hoàn bằng cấp số nhân",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một thiết bị tập chèo thuyền có bánh đà được điều khiển theo từng chu kì. Ban đầu, động năng của bánh đà là $60$ J. Trong mỗi chu kì, lực cản không khí làm tiêu hao $18\\%$ và ma sát ở trục làm tiêu hao $12\\%$ động năng ở đầu chu kì. Hai phần năng lượng tiêu hao được tính riêng theo cùng giá trị đầu chu kì. Cuối mỗi chu kì, người tập truyền thêm đúng $3$ J động năng cho bánh đà. Bỏ qua mọi trao đổi năng lượng khác. Sau đúng $10$ chu kì, động năng của bánh đà bằng bao nhiêu jun? Không làm tròn kết quả trung gian, chỉ làm tròn đáp số đến hàng phần trăm.",
+      "options": [],
+      "answer": "11,41",
+      "solution": "Gọi $E_n$ là động năng của bánh đà tính bằng jun sau $n$ chu kì, với $E_0=60$. Tổng tỉ lệ động năng tiêu hao trong mỗi chu kì là $18\\%+12\\%=30\\%$. Sau khi nhận thêm năng lượng, bánh đà có động năng $E_{n+1}=0{,}7E_n+3$. Biến đổi được $E_{n+1}-10=0{,}7(E_n-10)$. Dãy số $v_n=E_n-10$ là cấp số nhân có $v_0=50$ và công bội $0{,}7$. Do đó $E_n=10+50(0{,}7)^n$. Sau $10$ chu kì, $E_{10}=10+50(0{,}7)^{10}=11{,}412376245$ J. Làm tròn đến hàng phần trăm được $11{,}41$ J."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Ước lượng mốt của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Tại một giải nhảy xa học sinh, ban trọng tài ghi nhận kết quả của $110$ lượt nhảy hợp lệ. Các nhóm thành tích (cm) là $[300;320),[320;340),[340;360),[360;380),[380;400)$ với số lượt tương ứng là $9,24,39,29,9$. Hãy dùng công thức nội suy để ước lượng mốt của mẫu thành tích ghép nhóm, theo đơn vị xentimét.",
+      "options": [],
+      "answer": "352",
+      "solution": "Nhóm $[340;360)$ có tần số lớn nhất là $39$ và độ dài $20$ cm. Hai nhóm liền trước và liền sau có tần số lần lượt là $24$ và $29$. Chênh lệch tần số tương ứng là $39-24=15$ và $39-29=10$. Áp dụng công thức nội suy, ta được $M_o=340+\\dfrac{15}{15+10}\\cdot20=352$ cm."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Tính tổng cấp số cộng trong tình huống thực tế",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một vận động viên bơi lội thực hiện kế hoạch tập luyện gồm $18$ buổi. Trong buổi đầu, vận động viên bơi $1000$ m. Ở mỗi buổi tiếp theo, quãng đường bơi tăng đúng $100$ m so với buổi liền trước. Tính tổng quãng đường vận động viên đã bơi trong cả kế hoạch, theo đơn vị kilômét.",
+      "options": [],
+      "answer": "33,3",
+      "solution": "Quãng đường bơi trong các buổi tập tạo thành cấp số cộng với $u_1=1000$ m và $d=100$ m. Buổi cuối, vận động viên bơi $u_{18}=1000+17\\cdot100=2700$ m. Tổng quãng đường là $S_{18}=\\dfrac{18}{2}(1000+2700)=33300$ m. Đổi sang kilômét được $33{,}3$ km."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định tham số từ nghiệm tổng quát của phương trình tang",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Biết toàn bộ nghiệm của phương trình $\\tan x=-1$ có thể viết dưới dạng $x=-\\dfrac{\\pi}{a}+km\\pi$, với $k\\in\\mathbb Z$ và $a,m$ là các số nguyên dương. Tính $P=4a-9m$.",
+      "options": [],
+      "answer": "7",
+      "solution": "Điều kiện xác định là $x\\ne\\dfrac\\pi2+k\\pi$ với mọi $k\\in\\mathbb Z$. Vì $\\tan\\left(-\\dfrac\\pi4\\right)=-1$ nên phương trình có nghiệm tổng quát $x=-\\dfrac\\pi4+k\\pi$, $k\\in\\mathbb Z$. Các nghiệm này đều thỏa mãn điều kiện xác định. Hai nghiệm liên tiếp cách nhau $\\pi$ nên $m=1$. Với $a$ nguyên dương, $-\\pi\\le-\\dfrac\\pi a<0$. Nghiệm duy nhất thuộc nửa khoảng $[-\\pi;0)$ là $-\\dfrac\\pi4$, suy ra $a=4$. Vậy $P=4\\cdot4-9\\cdot1=7$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Cho $S=5-\\dfrac56+\\dfrac5{36}-\\dfrac5{216}+\\cdots$, trong đó số hạng thứ $n$ là $5\\left(-\\dfrac16\\right)^{n-1}$ với $n\\ge1$. Tính $7S$.",
+      "options": [],
+      "answer": "30",
+      "solution": "Các số hạng tạo thành cấp số nhân có số hạng đầu $u_1=5$ và công bội $q=-\\dfrac16$. Vì $|q|=\\dfrac16<1$ nên tổng vô hạn bằng $S=\\dfrac{5}{1-(-1/6)}=\\dfrac{30}{7}$. Suy ra $7S=30$."
+    },
+    {
+      "code": "rl6c6s",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Tính độ dài đoạn thẳng bằng giao tuyến và đường trung bình trong lăng trụ",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một khung tập phản xạ có dạng hình lăng trụ bát giác đều $ABCDEFGH.A'B'C'D'E'F'G'H'$, trong đó các đỉnh của mỗi đáy được ghi theo thứ tự quanh đáy và $AA'=140$ cm. Trên các cạnh $AA',EE',CC',GG'$ lần lượt gắn các móc $U,V,P,Q$. Hai dây căng thẳng $UV$ và $PQ$ đều song song với mặt phẳng đáy $(ABCDEFGH)$ và gặp nhau tại $J$. Gọi $O$ là tâm của đáy $ABCDEFGH$. Một tấm lưới phẳng đi qua $A,P,Q$ cắt cạnh $EE'$ tại $K$. Biết $A'U=\\dfrac52AU$. Tính chiều dài đoạn $E'K$ theo đơn vị xentimét.",
+      "options": [],
+      "answer": "60",
+      "solution": "Từ $AU+A'U=140$ và $A'U=\\dfrac52AU$, suy ra $\\dfrac72AU=140$, nên $AU=40$ cm. Trong bát giác đều, hai đường chéo $AE,CG$ nối các cặp đỉnh đối diện và gặp nhau tại tâm $O$. Do đó $O$ là trung điểm của $AE$. Hai mặt phẳng $(AEE'A')$ và $(CGG'C')$ có giao tuyến $OJ$ song song với các cạnh bên của lăng trụ. Vì $UV$ nằm trong $(AEE'A')$ và song song với mặt phẳng đáy nên $UV\\parallel AE$. Suy ra $AUJO$ là hình bình hành, do đó $OJ=AU=40$ cm. Mặt phẳng $(APQ)$ chứa $A,J$ và giao với $(AEE'A')$ theo đường thẳng $AJ$. Vì $K$ thuộc cả hai mặt phẳng này nên $A,J,K$ thẳng hàng. Trong tam giác $AEK$, điểm $O$ là trung điểm của $AE$ và $OJ\\parallel EK$ nên $OJ$ là đường trung bình. Suy ra $EK=2OJ=80$ cm. Vì $80<140$, vị trí của $K$ thuộc đoạn $EE'$. Vậy $E'K=140-80=60$ cm."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Xác định giá trị đại diện của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Một vườn ươm phân loại $85$ cây giống theo chiều cao (cm). Các nhóm chiều cao $[20;26),[26;32),[32;38),[38;44),[44;50)$ có số cây lần lượt là $11,19,27,18,10$. Giá trị đại diện của nhóm $[38;44)$ bằng bao nhiêu xentimét?",
+      "options": [
+        "$38$",
+        "$44$",
+        "$41$",
+        "$6$"
+      ],
+      "answer": "C",
+      "solution": "Lấy trung bình cộng của hai đầu mút của nhóm $[38;44)$, ta được giá trị đại diện là $\\dfrac{38+44}{2}=41$ cm."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tìm tập xác định của hàm số cô tang",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Tìm tập xác định của hàm số $y=5-2\\cot\\left(x+\\dfrac{\\pi}{6}\\right)$.",
+      "options": [
+        "$\\mathbb R\\setminus\\left\\{-\\dfrac{\\pi}{6}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{6}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{3}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\{k\\pi\\mid k\\in\\mathbb Z\\}$"
+      ],
+      "answer": "A",
+      "solution": "Hàm số có nghĩa khi $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\ne0$. Điều này tương đương với $x+\\dfrac{\\pi}{6}\\ne k\\pi$ với mọi $k\\in\\mathbb Z$. Vậy tập xác định là $\\mathbb R\\setminus\\left\\{-\\dfrac{\\pi}{6}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Xác định giao tuyến của hai mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Một khung che cây có dạng tứ diện $PQRS$. Hai điểm $U,V$ lần lượt là trung điểm của các cạnh $PQ,PR$. Đường thẳng nào là giao tuyến của hai mặt phẳng $(SUV)$ và $(PQR)$?",
+      "options": [
+        "$SU$",
+        "$PR$",
+        "$QR$",
+        "$UV$"
+      ],
+      "answer": "D",
+      "solution": "Hai điểm phân biệt $U,V$ đều thuộc mặt phẳng $(PQR)$ và mặt phẳng $(SUV)$. Vì $S\\notin(PQR)$ nên hai mặt phẳng này phân biệt. Do đó giao tuyến của chúng là $UV$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Tính độ dài của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Một hợp tác xã thống kê năng suất lúa (tạ/ha) trên $160$ thửa ruộng. Các nhóm năng suất $[45;50),[50;55),[55;60),[60;65),[65;70)$ có số thửa ruộng tương ứng là $16,34,58,37,15$. Độ dài của mỗi nhóm bằng bao nhiêu tạ/ha?",
+      "options": [
+        "$10$",
+        "$5$",
+        "$25$",
+        "$45$"
+      ],
+      "answer": "B",
+      "solution": "Hiệu giữa hai đầu mút của nhóm đầu tiên là $50-45=5$. Các nhóm tiếp theo cũng có hiệu giữa hai đầu mút bằng $5$. Vậy độ dài chung của các nhóm là $5$ tạ/ha."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Nhận biết giới hạn cơ bản của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Dãy số $(w_n)$ có số hạng tổng quát $w_n=\\dfrac{12}{n^6}$ với $n$ nguyên dương. Tìm $\\displaystyle\\lim_{n\\to+\\infty}w_n$.",
+      "options": [
+        "$12$",
+        "$+\\infty$",
+        "$0$",
+        "$\\dfrac16$"
+      ],
+      "answer": "C",
+      "solution": "Vì $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{1}{n^6}=0$ nên $\\displaystyle\\lim_{n\\to+\\infty}w_n=12\\cdot0=0$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Tìm công sai từ tổng các số hạng đầu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một tổ sản xuất trồng cây trên $14$ luống. Số cây trên các luống theo thứ tự tạo thành một cấp số cộng, trong đó luống đầu tiên có $24$ cây. Biết cả $14$ luống có tổng cộng $882$ cây. Số cây trên mỗi luống sau nhiều hơn luống ngay trước đó bao nhiêu cây?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$7$",
+        "$6$"
+      ],
+      "answer": "D",
+      "solution": "Gọi $d$ là công sai của cấp số cộng biểu thị số cây trên các luống. Theo công thức tổng, $882=\\dfrac{14}{2}[2\\cdot24+13d]$. Suy ra $48+13d=126$, do đó $d=6$. Vậy mỗi luống sau có nhiều hơn luống liền trước $6$ cây."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Áp dụng quy tắc giới hạn của tổng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/function-limits",
+      "prompt": "Giả sử $\\displaystyle\\lim_{t\\to4}A(t)=9$ và $\\displaystyle\\lim_{t\\to4}B(t)=-12$. Khi $t$ tiến tới $4$, tổng $A(t)+B(t)$ có giới hạn bằng bao nhiêu?",
+      "options": [
+        "$-3$",
+        "$21$",
+        "$-21$",
+        "$-108$"
+      ],
+      "answer": "A",
+      "solution": "Do cả hai giới hạn đều hữu hạn, giới hạn của tổng bằng tổng các giới hạn. Ta được $\\displaystyle\\lim_{t\\to4}[A(t)+B(t)]=9+(-12)=-3$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Đổi số đo góc từ độ sang radian",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/angle-trig-values",
+      "prompt": "Đầu phun của một thiết bị tưới tự động quay theo chiều dương một góc $105^\\circ$. Góc quay này có số đo bằng bao nhiêu radian?",
+      "options": [
+        "$\\dfrac{5\\pi}{12}$",
+        "$\\dfrac{7\\pi}{12}$",
+        "$\\dfrac{7\\pi}{6}$",
+        "$\\dfrac{3\\pi}{4}$"
+      ],
+      "answer": "B",
+      "solution": "Áp dụng quy tắc đổi từ độ sang radian, ta có $105^\\circ=105\\cdot\\dfrac{\\pi}{180}=\\dfrac{7\\pi}{12}$ rad."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tính số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Trong một kế hoạch nhân giống cây bằng cách giâm cành, số cành được chuẩn bị ở các đợt liên tiếp tạo thành cấp số nhân $(c_n)$ với $c_1=6$ và công bội $q=3$. Đợt thứ năm cần chuẩn bị bao nhiêu cành?",
+      "options": [
+        "$162$",
+        "$90$",
+        "$1458$",
+        "$486$"
+      ],
+      "answer": "D",
+      "solution": "Số cành ở đợt thứ $n$ là $c_n=6\\cdot3^{n-1}$. Vì vậy, đợt thứ năm cần chuẩn bị $c_5=6\\cdot3^4=486$ cành."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Chứng minh đường thẳng song song với mặt phẳng bằng đường trung bình",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Mái của một nhà ươm có dạng hình chóp $P.EFGH$ với đáy $EFGH$ là hình vuông. Hai điểm $U,V$ lần lượt là trung điểm của các cạnh $PG,PH$. Đường thẳng $UV$ song song với mặt phẳng nào sau đây?",
+      "options": [
+        "$(PGH)$",
+        "$(PEG)$",
+        "$(PEF)$",
+        "$(PFH)$"
+      ],
+      "answer": "C",
+      "solution": "Trong tam giác $PGH$, đường trung bình $UV$ song song với $GH$. Do $GH\\parallel EF$ nên $UV\\parallel EF$. Hai mặt phẳng $(PGH)$ và $(PEF)$ cắt nhau theo đường thẳng đi qua $P$ và song song với $GH$. Đường thẳng này song song và phân biệt với $UV$, vì $P\\notin UV$. Suy ra $UV\\parallel(PEF)$. Mặt khác, $UV$ nằm trong $(PGH)$, cắt $(PEG)$ tại $U$ và cắt $(PFH)$ tại $V$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết hai mặt phẳng đối diện của hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một thùng chứa hạt giống có dạng hình hộp chữ nhật $KLMN.RSTU$, với các cạnh bên $KR,LS,MT,NU$. Mặt phẳng nào dưới đây song song với mặt phẳng $(KLSR)$?",
+      "options": [
+        "$(NMTU)$",
+        "$(KLMN)$",
+        "$(RSTU)$",
+        "$(L M T S)$"
+      ],
+      "answer": "A",
+      "solution": "Hai mặt $KLSR$ và $NMTU$ đối diện nhau trong hình hộp chữ nhật nên $(KLSR)\\parallel(NMTU)$. Ba mặt phẳng còn lại lần lượt cắt $(KLSR)$ theo các đường thẳng $KL,RS,LS$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tính số hạng từ công thức tổng quát",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Một hệ thống tưới được lập trình để cấp cho một luống rau lượng nước $v_n=6n+11$ (lít) vào ngày thứ $n$, với $n$ nguyên dương. Lượng nước cấp cho luống rau vào ngày thứ chín là bao nhiêu lít?",
+      "options": [
+        "$54$",
+        "$65$",
+        "$59$",
+        "$71$"
+      ],
+      "answer": "B",
+      "solution": "Thay $n=9$ vào biểu thức của $v_n$, ta có $v_9=6\\cdot9+11=65$ lít."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra giới hạn của dãy số và hàm số",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/function-limits",
+      "prompt": "Với $n$ nguyên dương, đặt $r_n=\\dfrac{15n-4}{5n+7}$ và $s_n=\\dfrac{4\\cdot6^n+3^n}{7\\cdot6^n-2\\cdot5^n}$. Cho hai hàm số $F(x)=\\dfrac{x^2-5x+8}{x+5}$ và $G(x)=\\dfrac{\\sqrt{8x+1}-7}{x^2-36}$. Hãy xét tính đúng sai của từng khẳng định.",
+      "options": [
+        "$\\displaystyle\\lim_{n\\to+\\infty}r_n=5$.",
+        "$\\displaystyle\\lim_{n\\to+\\infty}s_n=\\dfrac47$.",
+        "$\\displaystyle\\lim_{x\\to2}F(x)=\\dfrac27$.",
+        "$\\displaystyle\\lim_{x\\to6}G(x)=\\dfrac{2}{21}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Chia cả tử và mẫu cho $n$, ta có $r_n=\\dfrac{15-4/n}{5+7/n}$. Do đó giới hạn của dãy là $15/5=3$.\nb) Đúng. Mẫu số dương vì $7\\cdot6^n>2\\cdot5^n$ với $n\\ge1$. Chia tử và mẫu cho $6^n$, ta được $s_n=\\dfrac{4+(1/2)^n}{7-2(5/6)^n}$. Hai lũy thừa trong biểu thức đều tiến về $0$, nên giới hạn là $\\dfrac47$.\nc) Đúng. Hàm số $F$ xác định khi $x\\ne-5$. Thay $x=2$ vào biểu thức, ta được $\\displaystyle\\lim_{x\\to2}F(x)=\\dfrac{4-10+8}{2+5}=\\dfrac27$.\nd) Sai. Điều kiện xác định của $G$ là $x\\ge-\\dfrac18$ và $x\\ne6$. Nhân tử và mẫu với $\\sqrt{8x+1}+7$, rồi rút gọn thừa số $x-6$, ta có $G(x)=\\dfrac{8}{(x+6)(\\sqrt{8x+1}+7)}$. Vì vậy $\\displaystyle\\lim_{x\\to6}G(x)=\\dfrac{8}{12\\cdot14}=\\dfrac1{21}$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Xét tập xác định, giá trị và phương trình của hàm số sin",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Trong mô hình tưới nước của một nhà kính, lưu lượng nước tại thời điểm có góc pha $x$ được biểu diễn bởi $Q(x)=8+4\\sin x$ (lít/phút), trong đó $x$ là số thực tính bằng radian. Xác định tính đúng sai của các nhận định sau.",
+      "options": [
+        "Hàm số $Q$ có tập xác định là $\\mathbb R$.",
+        "Khi $x=\\dfrac{7\\pi}{6}$, lưu lượng nước bằng $10$ lít/phút.",
+        "Các nghiệm của phương trình $Q(x)=8+2\\sqrt2$ là $x=\\dfrac{\\pi}{4}+2k\\pi$ hoặc $x=\\dfrac{3\\pi}{4}+2k\\pi$, với $k\\in\\mathbb Z$.",
+        "Trên đoạn $[0;24\\pi]$, có đúng $12$ giá trị của $x$ để lưu lượng nước bằng $13$ lít/phút."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Biểu thức $8+4\\sin x$ có nghĩa với mọi $x\\in\\mathbb R$.\nb) Sai. Vì $\\sin\\dfrac{7\\pi}{6}=-\\dfrac12$ nên $Q\\left(\\dfrac{7\\pi}{6}\\right)=8-2=6$ lít/phút.\nc) Đúng. Phương trình tương đương với $\\sin x=\\dfrac{\\sqrt2}{2}$. Suy ra $x=\\dfrac{\\pi}{4}+2k\\pi$ hoặc $x=\\dfrac{3\\pi}{4}+2k\\pi$, với $k\\in\\mathbb Z$.\nd) Sai. Từ $-1\\le\\sin x\\le1$ suy ra $4\\le Q(x)\\le12$. Vì vậy phương trình $Q(x)=13$ vô nghiệm trên đoạn đã cho."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính cỡ mẫu, tần số tích lũy, số trung bình và tứ phân vị",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một cơ sở trồng rau cân khối lượng phần ăn được của từng cây cải sau khi thu hoạch. Các nhóm khối lượng (gam) $[20;30),[30;40),[40;50),[50;60),[60;70)$ có số cây lần lượt là $12,24,36,36,12$. Hãy xét các phát biểu sau. Tứ phân vị được ước lượng bằng nội suy tuyến tính từ mẫu số liệu ghép nhóm.",
+      "options": [
+        "Cơ sở đã cân $120$ cây cải.",
+        "Có $72$ cây cải có khối lượng dưới $40$ gam.",
+        "Số trung bình của mẫu số liệu ghép nhóm bằng $46$ gam.",
+        "Tứ phân vị thứ ba của mẫu số liệu ghép nhóm bằng $56$ gam."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Tổng số cây là $n=12+24+36+36+12=120$.\nb) Sai. Tần số tích lũy đến hết nhóm $[30;40)$ là $12+24=36$. Vậy có $36$ cây có khối lượng dưới $40$ gam.\nc) Đúng. Các giá trị đại diện lần lượt là $25,35,45,55,65$. Ta được $\\bar x=\\dfrac{12\\cdot25+24\\cdot35+36\\cdot45+36\\cdot55+12\\cdot65}{120}=\\dfrac{5520}{120}=46$ gam.\nd) Sai. Ta có $3n/4=90$. Tần số tích lũy trước nhóm $[50;60)$ là $72$ và đến hết nhóm này là $108$. Nội suy trong nhóm $[50;60)$, ta được $Q_3=50+\\dfrac{90-72}{36}\\cdot10=55$ gam."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Xác định giao tuyến, quan hệ song song và tỉ số đoạn thẳng trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một mô hình mái che có dạng hình chóp $W.RSTU$ với đáy là hình thang lồi $RSTU$, trong đó $RS\\parallel TU$ và $RS=\\dfrac32TU$. Hai đường chéo $RT,SU$ cắt nhau tại $J$. Trên các cạnh $WR,WS$ lấy hai điểm $A,B$ sao cho $WA=\\dfrac35WR$ và $WB=\\dfrac35WS$. Xét tính đúng sai của từng mệnh đề sau.",
+      "options": [
+        "Giao tuyến của $(WRT)$ và $(WSU)$ là $WJ$.",
+        "Hai đường thẳng $AB$ và $TU$ song song với nhau.",
+        "Đường thẳng $RS$ nằm trong mặt phẳng $(AJB)$.",
+        "Mặt phẳng $(\\beta)$ qua $J$ và song song với $(WRS)$ cắt cạnh $WT$ tại $K$. Khi đó $\\dfrac{WK}{WT}=\\dfrac25$."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng. Vì $J\\in RT$ và $J\\in SU$ nên hai mặt phẳng phân biệt $(WRT)$ và $(WSU)$ cùng chứa $W,J$. Giao tuyến của chúng là $WJ$.\nb) Đúng. Trong tam giác $WRS$, ta có $\\dfrac{WA}{WR}=\\dfrac{WB}{WS}=\\dfrac35$. Theo định lí Thalès đảo, $AB\\parallel RS$. Kết hợp với $RS\\parallel TU$, suy ra $AB\\parallel TU$ vì $AB$ và $TU$ phân biệt.\nc) Sai. Nếu $(AJB)$ chứa $RS$ thì do $J$ thuộc mặt phẳng đáy và $J\\notin RS$, mặt phẳng $(AJB)$ phải trùng với mặt phẳng đáy. Điều này mâu thuẫn với $A\\notin(RSTU)$. Thực tế, $RS\\parallel(AJB)$ vì $RS\\parallel AB$ và $AB\\subset(AJB)$.\nd) Sai. Hai tam giác $JRS$ và $JTU$ đồng dạng nên $\\dfrac{RJ}{JT}=\\dfrac{RS}{TU}=\\dfrac32$. Suy ra $\\dfrac{TJ}{TR}=\\dfrac25$. Mặt phẳng $(WRT)$ cắt hai mặt phẳng song song $(\\beta)$ và $(WRS)$ theo hai đường thẳng $JK$ và $WR$, nên $JK\\parallel WR$. Trong tam giác $TWR$, ta có $\\dfrac{TK}{TW}=\\dfrac{TJ}{TR}=\\dfrac25$. Do đó $\\dfrac{WK}{WT}=1-\\dfrac25=\\dfrac35$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Mô hình hóa quá trình biến đổi tuần hoàn bằng cấp số nhân",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một kho chứa thức ăn chăn nuôi dạng hạt có sức chứa $100$ tấn và ban đầu có $70$ tấn thức ăn. Mỗi tuần, kho xuất cho hai trang trại lượng thức ăn lần lượt bằng $6\\%$ và $4\\%$ khối lượng tồn kho ở đầu tuần. Cả hai lượng xuất đều được tính theo cùng khối lượng đầu tuần. Sau khi xuất hàng, cuối tuần kho nhập thêm đúng $2$ tấn thức ăn. Bỏ qua hao hụt trong quá trình bảo quản. Sau khi hoàn tất việc nhập hàng ở tuần thứ $12$, kho còn bao nhiêu tấn thức ăn? Chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.",
+      "options": [],
+      "answer": "34,12",
+      "solution": "Gọi $u_n$ là khối lượng thức ăn trong kho, tính bằng tấn, sau khi nhập hàng ở cuối tuần thứ $n$, với $u_0=70$. Mỗi tuần kho xuất tổng cộng $6\\%+4\\%=10\\%$ khối lượng đầu tuần. Vì vậy $u_{n+1}=0{,}9u_n+2$. Viết lại thành $u_{n+1}-20=0{,}9(u_n-20)$. Dãy $v_n=u_n-20$ là cấp số nhân với $v_0=50$ và công bội $0{,}9$. Suy ra $u_n=20+50(0{,}9)^n$. Các giá trị này đều nằm trong khoảng từ $20$ đến $70$ tấn, phù hợp với sức chứa của kho. Sau $12$ tuần, $u_{12}=20+50(0{,}9)^{12}=34{,}12147682405$ tấn. Làm tròn đến hàng phần trăm được $34{,}12$ tấn."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Ước lượng mốt của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một nông trại đo chiều dài của $150$ quả dưa chuột vừa thu hoạch. Các nhóm chiều dài (cm) $[12;15),[15;18),[18;21),[21;24),[24;27)$ có số quả lần lượt là $15,32,52,42,9$. Dùng công thức nội suy để ước lượng mốt của mẫu số liệu ghép nhóm theo đơn vị xentimét.",
+      "options": [],
+      "answer": "20",
+      "solution": "Nhóm $[18;21)$ có tần số lớn nhất là $52$. Hai nhóm kề trước và kề sau có tần số tương ứng là $32$ và $42$. Độ dài nhóm bằng $3$ cm. Áp dụng công thức nội suy, ta được $M_o=18+\\dfrac{52-32}{(52-32)+(52-42)}\\cdot3=18+\\dfrac{20}{30}\\cdot3=20$ cm."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Tính tổng cấp số cộng trong tình huống thực tế",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Trong một đợt thu hoạch kéo dài $24$ ngày, một trang trại thu được $850$ kg cà chua vào ngày đầu tiên. Từ ngày thứ hai, khối lượng cà chua thu được mỗi ngày nhiều hơn ngày liền trước đúng $150$ kg. Tính tổng khối lượng cà chua thu hoạch trong cả đợt theo đơn vị tấn.",
+      "options": [],
+      "answer": "61,8",
+      "solution": "Khối lượng cà chua thu hoạch mỗi ngày tạo thành cấp số cộng có $u_1=850$ và $d=150$, tính bằng kilôgam. Ngày cuối cùng thu được $u_{24}=850+23\\cdot150=4300$ kg. Tổng khối lượng thu hoạch là $S_{24}=\\dfrac{24}{2}(850+4300)=61800$ kg. Vì $1$ tấn bằng $1000$ kg nên cả đợt thu được $61{,}8$ tấn."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định tham số từ nghiệm tổng quát của phương trình tang",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Toàn bộ nghiệm thực của phương trình $\\tan x=-\\sqrt3$ được biểu diễn dưới dạng $x=-\\dfrac{\\pi}{b}+kp\\pi$, với $k\\in\\mathbb Z$ và $b,p$ là các số nguyên dương. Tính $C=5b-11p$.",
+      "options": [],
+      "answer": "4",
+      "solution": "Điều kiện xác định là $x\\ne\\dfrac{\\pi}{2}+k\\pi$, với $k\\in\\mathbb Z$. Vì $\\tan\\left(-\\dfrac{\\pi}{3}\\right)=-\\sqrt3$ nên phương trình có nghiệm $x=-\\dfrac{\\pi}{3}+k\\pi$, với $k\\in\\mathbb Z$. Các nghiệm này đều thỏa mãn điều kiện xác định. Khoảng cách giữa hai nghiệm liên tiếp là $\\pi$ nên $p=1$. Vì $b$ nguyên dương nên $-\\pi\\le-\\dfrac{\\pi}{b}<0$. Nghiệm duy nhất trong khoảng $[-\\pi;0)$ là $-\\dfrac{\\pi}{3}$, suy ra $b=3$. Vậy $C=5\\cdot3-11\\cdot1=4$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Xét tổng $T=4-\\dfrac47+\\dfrac4{49}-\\dfrac4{343}+\\cdots$, trong đó số hạng thứ $n$ là $4\\left(-\\dfrac17\\right)^{n-1}$ với $n\\ge1$. Giá trị của $12T$ bằng bao nhiêu?",
+      "options": [],
+      "answer": "42",
+      "solution": "Đây là tổng của một cấp số nhân có số hạng đầu $u_1=4$ và công bội $q=-\\dfrac17$. Do $|q|=\\dfrac17<1$ nên tổng vô hạn hội tụ. Ta có $T=\\dfrac{4}{1-(-1/7)}=\\dfrac72$. Suy ra $12T=12\\cdot\\dfrac72=42$."
+    },
+    {
+      "code": "rsc4wv",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Tính độ dài đoạn thẳng bằng giao tuyến và đường trung bình trong lăng trụ",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một giàn đỡ cây leo có dạng hình lăng trụ lục giác đều $RSTUVW.R'S'T'U'V'W'$, với các đỉnh mỗi đáy được ghi theo thứ tự quanh đáy. Các cột bên có chiều cao $RR'=180$ cm. Trên các cột $RR',UU',SS',VV'$ lần lượt gắn các chốt $A,B,C,D$. Hai thanh giằng $AB$ và $CD$ đều song song với mặt phẳng đáy $(RSTUVW)$ và giao nhau tại $J$. Gọi $I$ là tâm của đáy $RSTUVW$. Một tấm lưới phẳng căng qua ba điểm $R,C,D$ cắt cột $UU'$ tại $H$. Biết $R'A=\\dfrac72RA$. Tính khoảng cách từ chốt $H$ đến đầu trên $U'$ của cột $UU'$ theo đơn vị xentimét.",
+      "options": [],
+      "answer": "100",
+      "solution": "Từ $R'A=\\dfrac72RA$ và $RA+R'A=180$, suy ra $RA=40$ cm. Trong lục giác đều $RSTUVW$, hai đường chéo $RU$ và $SV$ cắt nhau tại tâm $I$, đồng thời $I$ là trung điểm của $RU$. Hai mặt phẳng $(RUU'R')$ và $(SVV'S')$ cùng chứa $I,J$ và đều chứa phương của các cạnh bên, nên giao tuyến $IJ$ song song với $RR'$. Vì $AB$ nằm trong $(RUU'R')$ và song song với mặt phẳng đáy nên $AB\\parallel RU$. Do đó tứ giác $RAJI$ là hình bình hành, suy ra $IJ=RA=40$ cm. Mặt phẳng $(RCD)$ chứa $R,J$ và cắt mặt phẳng $(RUU'R')$ theo đường thẳng $RJ$. Vì $H$ thuộc cả hai mặt phẳng nên $R,J,H$ thẳng hàng. Trong tam giác $RUH$, điểm $I$ là trung điểm của $RU$ và $IJ\\parallel UH$. Theo định lí đường trung bình, $UH=2IJ=80$ cm. Vì $80<180$ nên $H$ nằm trên đoạn $UU'$. Vậy $U'H=180-80=100$ cm."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "skill": "Xác định giá trị đại diện của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Một trạm kiểm soát ghi nhận tốc độ của $90$ ô tô đi qua trạm. Các nhóm tốc độ (km/h) là $[30;40),[40;50),[50;60),[60;70),[70;80)$ với số ô tô tương ứng là $9,21,32,18,10$. Giá trị đại diện của nhóm $[50;60)$ bằng bao nhiêu km/h?",
+      "options": [
+        "$50$",
+        "$60$",
+        "$55$",
+        "$10$"
+      ],
+      "answer": "C",
+      "solution": "Lấy trung bình cộng hai đầu mút của nhóm $[50;60)$, ta được giá trị đại diện là $\\dfrac{50+60}{2}=55$ km/h."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "skill": "Tìm tập xác định của hàm số cô tang",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Hàm số $y=2\\cot(3x)-1$ có tập xác định là tập hợp nào dưới đây?",
+      "options": [
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{k\\pi}{3}\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\left\\{\\dfrac{\\pi}{6}+\\dfrac{k\\pi}{3}\\mid k\\in\\mathbb Z\\right\\}$",
+        "$\\mathbb R\\setminus\\{3k\\pi\\mid k\\in\\mathbb Z\\}$",
+        "$\\mathbb R$"
+      ],
+      "answer": "A",
+      "solution": "Biểu thức $\\cot(3x)$ có nghĩa khi $\\sin(3x)\\ne0$. Điều kiện này tương đương với $3x\\ne k\\pi$, tức là $x\\ne\\dfrac{k\\pi}{3}$ với mọi $k\\in\\mathbb Z$. Vậy tập xác định là $\\mathbb R\\setminus\\left\\{\\dfrac{k\\pi}{3}\\mid k\\in\\mathbb Z\\right\\}$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "skill": "Xác định giao tuyến của hai mặt phẳng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/lines-planes-space",
+      "prompt": "Một khung biển báo có dạng hình chóp $V.ABCD$ với đáy $ABCD$ là hình chữ nhật. Hai đường chéo $AC$ và $BD$ gặp nhau tại $I$. Giao tuyến của hai mặt phẳng $(VAC)$ và $(VBD)$ là đường thẳng nào?",
+      "options": [
+        "$AC$",
+        "$BD$",
+        "$VA$",
+        "$VI$"
+      ],
+      "answer": "D",
+      "solution": "Điểm $I$ thuộc cả $AC$ và $BD$ nên nằm trong hai mặt phẳng đã cho. Hai mặt phẳng này còn có điểm chung $V$. Vì chúng phân biệt và $V\\ne I$ nên giao tuyến là $VI$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "skill": "Tính độ dài của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/grouped-data",
+      "prompt": "Thời gian chờ đèn đỏ của $180$ lượt xe tại một nút giao được thống kê theo các nhóm (giây) $[0;12),[12;24),[24;36),[36;48),[48;60)$ với tần số lần lượt là $26,38,52,40,24$. Độ dài của mỗi nhóm thời gian bằng bao nhiêu giây?",
+      "options": [
+        "$24$",
+        "$6$",
+        "$60$",
+        "$12$"
+      ],
+      "answer": "D",
+      "solution": "Xét nhóm $[12;24)$, hiệu giữa hai đầu mút là $24-12=12$ giây. Các nhóm khác cũng có hiệu giữa hai đầu mút bằng $12$ giây."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "skill": "Nhận biết giới hạn cơ bản của dãy số",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Giới hạn $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{3}{\\sqrt n}$ bằng bao nhiêu?",
+      "options": [
+        "$0$",
+        "$3$",
+        "$+\\infty$",
+        "$1$"
+      ],
+      "answer": "A",
+      "solution": "Với $n$ nguyên dương, ta có $\\sqrt n>0$ và $\\sqrt n\\to+\\infty$ khi $n\\to+\\infty$. Do đó $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{3}{\\sqrt n}=0$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "skill": "Tìm công sai từ tổng các số hạng đầu",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Một bãi đỗ xe có $18$ hàng. Số chỗ đỗ trên các hàng theo thứ tự từ hàng đầu đến hàng cuối tạo thành một cấp số cộng. Hàng đầu có $16$ chỗ và toàn bộ bãi có $594$ chỗ. Mỗi hàng sau nhiều hơn hàng liền trước bao nhiêu chỗ đỗ?",
+      "options": [
+        "$1$",
+        "$3$",
+        "$2$",
+        "$4$"
+      ],
+      "answer": "C",
+      "solution": "Gọi $d$ là công sai của cấp số cộng biểu diễn số chỗ đỗ trên từng hàng. Theo công thức tính tổng, $594=\\dfrac{18}{2}(2\\cdot16+17d)$. Suy ra $32+17d=66$, nên $d=2$. Vậy mỗi hàng sau có thêm $2$ chỗ đỗ."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "skill": "Áp dụng quy tắc giới hạn của tổng",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/function-limits",
+      "prompt": "Biết hai hàm số $F$ và $G$ thỏa mãn $\\displaystyle\\lim_{x\\to-3}F(x)=11$ và $\\displaystyle\\lim_{x\\to-3}G(x)=-5$. Tìm giới hạn của $F(x)+G(x)$ khi $x\\to-3$.",
+      "options": [
+        "$16$",
+        "$6$",
+        "$-6$",
+        "$-55$"
+      ],
+      "answer": "B",
+      "solution": "Cả hai giới hạn thành phần đều hữu hạn. Theo quy tắc giới hạn của tổng, $\\displaystyle\\lim_{x\\to-3}[F(x)+G(x)]=11+(-5)=6$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "skill": "Đổi số đo góc từ độ sang radian",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/angle-trig-values",
+      "prompt": "Trên một mô hình giao thông, vô lăng được quay theo chiều dương một góc $210^\\circ$. Góc quay đó bằng bao nhiêu radian?",
+      "options": [
+        "$\\dfrac{5\\pi}{6}$",
+        "$\\dfrac{4\\pi}{3}$",
+        "$\\dfrac{7\\pi}{12}$",
+        "$\\dfrac{7\\pi}{6}$"
+      ],
+      "answer": "D",
+      "solution": "Đổi từ độ sang radian bằng cách nhân số đo theo độ với $\\dfrac{\\pi}{180}$. Ta được $210^\\circ=210\\cdot\\dfrac{\\pi}{180}=\\dfrac{7\\pi}{6}$ rad."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "skill": "Tính số hạng của cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Trong một mô hình thử nghiệm phanh xe, vận tốc của xe tại các thời điểm đo liên tiếp tạo thành cấp số nhân $(v_n)$ với $v_1=81$ km/h và công bội $q=\\dfrac23$. Vận tốc ở lần đo thứ tư bằng bao nhiêu km/h?",
+      "options": [
+        "$24$",
+        "$36$",
+        "$16$",
+        "$54$"
+      ],
+      "answer": "A",
+      "solution": "Áp dụng $v_n=v_1q^{n-1}$, ta được $v_4=81\\left(\\dfrac23\\right)^3=81\\cdot\\dfrac8{27}=24$ km/h."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "skill": "Chứng minh đường thẳng song song với mặt phẳng bằng đường trung bình",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/line-plane-parallel",
+      "prompt": "Mái che một trạm chờ xe có dạng hình chóp $S.MNPQ$ với đáy $MNPQ$ là hình bình hành. Gọi $X,Y$ lần lượt là trung điểm của $SN,SQ$. Đường thẳng $XY$ song song với mặt phẳng nào sau đây?",
+      "options": [
+        "$(SNQ)$",
+        "$(MNPQ)$",
+        "$(SMN)$",
+        "$(SPQ)$"
+      ],
+      "answer": "B",
+      "solution": "Trong tam giác $SNQ$, đoạn $XY$ là đường trung bình nên $XY\\parallel NQ$. Hai mặt phẳng $(SNQ)$ và $(MNPQ)$ có giao tuyến là $NQ$. Vì $XY$ nằm trong $(SNQ)$ và song song với $NQ$ nên $XY\\parallel(MNPQ)$. Đường thẳng $XY$ nằm trong $(SNQ)$, cắt $(SMN)$ tại $X$ và cắt $(SPQ)$ tại $Y$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "skill": "Nhận biết hai mặt phẳng đối diện của hình hộp",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một thùng hàng trên xe tải có dạng hình hộp chữ nhật $ABCD.EFGH$, trong đó $AE,BF,CG,DH$ là các cạnh bên. Mặt phẳng chứa mặt $BCGF$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        "$(ABFE)$",
+        "$(EFGH)$",
+        "$(CDHG)$",
+        "$(ADHE)$"
+      ],
+      "answer": "D",
+      "solution": "Hai mặt $BCGF$ và $ADHE$ nằm đối diện nhau trong hình hộp chữ nhật nên $(BCGF)\\parallel(ADHE)$. Ba mặt phẳng còn lại lần lượt cắt $(BCGF)$ theo các đường thẳng $BF,FG,CG$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "skill": "Tính số hạng từ công thức tổng quát",
+      "levels": [
+        "NB"
+      ],
+      "variant": false,
+      "type": "mc",
+      "lesson": "g11/sequences-intro",
+      "prompt": "Trên một tuyến đường, khoảng cách từ điểm xuất phát đến biển chỉ dẫn thứ $n$ được tính bởi $s_n=150n-40$ (m), với $n$ nguyên dương. Biển chỉ dẫn thứ $7$ cách điểm xuất phát bao nhiêu mét?",
+      "options": [
+        "$1050$",
+        "$1010$",
+        "$1090$",
+        "$860$"
+      ],
+      "answer": "B",
+      "solution": "Thay $n=7$ vào biểu thức khoảng cách, ta có $s_7=150\\cdot7-40=1050-40=1010$ m."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "skill": "Kiểm tra giới hạn của dãy số và hàm số",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/function-limits",
+      "prompt": "Cho hai dãy số $u_n=\\dfrac{12n+5}{3n-2}$ và $v_n=\\dfrac{2\\cdot10^n+7^n}{5\\cdot10^n-3^n}$ với $n$ nguyên dương. Xét thêm hai hàm số $f(x)=\\dfrac{x^2+4x-3}{x+6}$ và $g(x)=\\dfrac{\\sqrt{7x+2}-4}{x^2-4}$. Hãy đánh giá tính đúng sai của từng nhận định sau.",
+      "options": [
+        "$\\displaystyle\\lim_{n\\to+\\infty}u_n=3$.",
+        "$\\displaystyle\\lim_{n\\to+\\infty}v_n=\\dfrac25$.",
+        "$\\displaystyle\\lim_{x\\to2}f(x)=\\dfrac98$.",
+        "$\\displaystyle\\lim_{x\\to2}g(x)=\\dfrac7{16}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Với $n\\ge1$, ta có $3n-2>0$. Chia tử và mẫu cho $n$, được $u_n=\\dfrac{12+5/n}{3-2/n}$. Do đó $\\displaystyle\\lim_{n\\to+\\infty}u_n=\\dfrac{12}{3}=4$.\nb) Đúng. Mẫu số dương với mọi $n\\ge1$. Chia tử và mẫu cho $10^n$, được $v_n=\\dfrac{2+(7/10)^n}{5-(3/10)^n}$. Hai lũy thừa trong biểu thức đều tiến về $0$ nên giới hạn bằng $\\dfrac25$.\nc) Đúng. Hàm số xác định khi $x\\ne-6$. Thay $x=2$ vào biểu thức, ta được giới hạn bằng $\\dfrac{4+8-3}{2+6}=\\dfrac98$.\nd) Sai. Điều kiện xác định là $x\\ge-\\dfrac27$ và $x\\ne2$. Nhân cả tử và mẫu với $\\sqrt{7x+2}+4$, rồi rút gọn nhân tử $x-2$, ta được $g(x)=\\dfrac7{(x+2)(\\sqrt{7x+2}+4)}$. Vì thế $\\displaystyle\\lim_{x\\to2}g(x)=\\dfrac7{4\\cdot8}=\\dfrac7{32}$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "skill": "Xét tập xác định, giá trị và phương trình của hàm số sin",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/trig-function-graphs",
+      "prompt": "Một điểm đánh dấu trên vành bánh xe có độ cao so với mặt đường được mô hình hóa bởi $h(x)=30+30\\sin x$ (cm), trong đó $x\\in\\mathbb R$ là góc quay tính bằng radian. Xét tính đúng sai của các phát biểu sau.",
+      "options": [
+        "Hàm số $h$ có tập xác định là $\\mathbb R$.",
+        "Khi $x=\\dfrac{7\\pi}{6}$, điểm đánh dấu cách mặt đường $45$ cm.",
+        "Phương trình $h(x)=45$ có nghiệm tổng quát là $x=\\dfrac\\pi6+2k\\pi$ hoặc $x=\\dfrac{5\\pi}6+2k\\pi$, với $k\\in\\mathbb Z$.",
+        "Trên đoạn $[0;12\\pi]$, phương trình $h(x)=60$ có đúng $12$ nghiệm."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Biểu thức $30+30\\sin x$ xác định với mọi $x\\in\\mathbb R$.\nb) Sai. Vì $\\sin\\dfrac{7\\pi}{6}=-\\dfrac12$ nên $h\\left(\\dfrac{7\\pi}{6}\\right)=30-15=15$ cm.\nc) Đúng. Phương trình $30+30\\sin x=45$ tương đương với $\\sin x=\\dfrac12$. Suy ra $x=\\dfrac\\pi6+2k\\pi$ hoặc $x=\\dfrac{5\\pi}6+2k\\pi$, với $k\\in\\mathbb Z$.\nd) Sai. Ta có $h(x)=60\\Leftrightarrow\\sin x=1\\Leftrightarrow x=\\dfrac\\pi2+2k\\pi$, với $k\\in\\mathbb Z$. Điều kiện $0\\le\\dfrac\\pi2+2k\\pi\\le12\\pi$ cho $k\\in\\{0,1,2,3,4,5\\}$. Vậy phương trình có đúng $6$ nghiệm trên đoạn đã cho."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "skill": "Tính cỡ mẫu, tần số tích lũy, số trung bình và tứ phân vị",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một đơn vị vận tải khảo sát thời gian hành khách chờ xe buýt tại một nhà ga. Các nhóm thời gian (phút) là $[0;4),[4;8),[8;12),[12;16),[16;20)$ với số hành khách tương ứng là $14,26,40,30,10$. Hãy xác định tính đúng sai của từng phát biểu dưới đây. Tứ phân vị được ước lượng bằng nội suy tuyến tính từ số liệu ghép nhóm.",
+      "options": [
+        "Cuộc khảo sát có $120$ hành khách tham gia.",
+        "Có $54$ hành khách chờ xe dưới $8$ phút.",
+        "Số trung bình của mẫu số liệu ghép nhóm bằng đúng $10$ phút.",
+        "Tứ phân vị thứ ba của mẫu số liệu ghép nhóm, làm tròn đến hàng phần trăm, bằng $13{,}33$ phút."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Tổng số hành khách là $n=14+26+40+30+10=120$.\nb) Sai. Số hành khách chờ dưới $8$ phút là tổng tần số của hai nhóm đầu, bằng $14+26=40$.\nc) Sai. Giá trị đại diện của năm nhóm lần lượt là $2,6,10,14,18$. Do đó $\\bar x=\\dfrac{14\\cdot2+26\\cdot6+40\\cdot10+30\\cdot14+10\\cdot18}{120}=\\dfrac{1184}{120}=\\dfrac{148}{15}$ phút, khác $10$ phút.\nd) Đúng. Ta có $\\dfrac{3n}{4}=90$. Tần số tích lũy đến hết nhóm thứ ba là $80$ và đến hết nhóm thứ tư là $110$. Nội suy trong nhóm $[12;16)$, được $Q_3=12+\\dfrac{90-80}{30}\\cdot4=\\dfrac{40}{3}\\approx13{,}33$ phút."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "skill": "Xác định giao tuyến, quan hệ song song và tỉ số đoạn thẳng trong hình chóp",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "variant": false,
+      "type": "tf",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một khung mái tại bến xe được mô hình hóa bằng hình chóp $V.KLMN$ có đáy là hình thang lồi $KLMN$, trong đó $KN\\parallel LM$ và $KN=\\dfrac52LM$. Hai đường chéo $KM,LN$ cắt nhau tại $O$. Lấy $E\\in VK$ và $F\\in VN$ sao cho $VE=\\dfrac34VK$, $VF=\\dfrac34VN$. Xét tính đúng sai của các nhận định sau.",
+      "options": [
+        "Hai mặt phẳng $(VKM)$ và $(VLN)$ có giao tuyến là $VO$.",
+        "Đường thẳng $EF$ song song với đường thẳng $LM$.",
+        "Đường thẳng $LM$ nằm trong mặt phẳng $(OEF)$.",
+        "Mặt phẳng $(\\beta)$ đi qua $O$ và song song với $(VKN)$ cắt cạnh $VM$ tại $J$. Khi đó $\\dfrac{VJ}{VM}=\\dfrac57$."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Hai mặt phẳng phân biệt $(VKM)$ và $(VLN)$ cùng chứa $V$ và giao điểm $O$ của hai đường chéo đáy nên giao tuyến là $VO$.\nb) Đúng. Trong tam giác $VKN$, vì $\\dfrac{VE}{VK}=\\dfrac{VF}{VN}=\\dfrac34$ nên $EF\\parallel KN$. Kết hợp với $KN\\parallel LM$, suy ra $EF\\parallel LM$.\nc) Sai. Nếu $(OEF)$ chứa $LM$ thì do $O\\notin LM$, mặt phẳng $(OEF)$ phải trùng với mặt phẳng đáy. Điều này vô lí vì $E$ nằm ngoài mặt phẳng đáy. Mặt khác, $LM\\parallel EF$ và $EF\\subset(OEF)$ nên $LM\\parallel(OEF)$.\nd) Đúng. Từ $(\\beta)\\parallel(VKN)$, xét các giao tuyến với $(VKM)$, ta có $OJ\\parallel VK$. Hai tam giác $OKN$ và $OML$ đồng dạng nên $\\dfrac{OK}{OM}=\\dfrac{KN}{LM}=\\dfrac52$. Suy ra $\\dfrac{MO}{MK}=\\dfrac27$. Trong tam giác $MVK$, định lí Thalès cho $\\dfrac{MJ}{MV}=\\dfrac{MO}{MK}=\\dfrac27$. Vậy $\\dfrac{VJ}{VM}=1-\\dfrac27=\\dfrac57$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "skill": "Mô hình hóa quá trình biến đổi tuần hoàn bằng cấp số nhân",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/geometric-progressions",
+      "prompt": "Một xe buýt điện có bộ pin dung lượng $120$ kWh, ban đầu tích trữ $90$ kWh điện năng. Trong mỗi chặng chạy, động cơ sử dụng lượng điện bằng $11\\%$ và các thiết bị phụ trợ sử dụng lượng điện bằng $4\\%$ điện năng tích trữ ở đầu chặng. Hai lượng điện tiêu thụ được tính riêng theo cùng mức điện năng đầu chặng. Cuối mỗi chặng, xe được sạc bổ sung đúng $6$ kWh. Bỏ qua các hao hụt khác. Ngay sau khi sạc ở cuối chặng thứ $8$, bộ pin còn bao nhiêu kWh điện năng? Không làm tròn trong quá trình tính và làm tròn kết quả cuối cùng đến hàng phần trăm.",
+      "options": [],
+      "answer": "53,62",
+      "solution": "Gọi $u_n$ là điện năng tích trữ trong pin sau khi sạc ở cuối chặng thứ $n$, tính bằng kWh, với $u_0=90$. Tổng tỉ lệ điện năng tiêu thụ trong mỗi chặng là $11\\%+4\\%=15\\%$. Vì vậy $u_{n+1}=0{,}85u_n+6$. Ta có $u_{n+1}-40=0{,}85(u_n-40)$. Đặt $v_n=u_n-40$, khi đó $(v_n)$ là cấp số nhân với $v_0=50$ và công bội $0{,}85$. Suy ra $u_n=40+50(0{,}85)^n$. Các giá trị này đều nằm trong khoảng từ $40$ đến $90$ kWh, phù hợp với dung lượng pin. Sau chặng thứ $8$, ta được $u_8=40+50(0{,}85)^8=53{,}624526251953125$ kWh. Làm tròn đến hàng phần trăm được $53{,}62$ kWh."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "skill": "Ước lượng mốt của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/grouped-central-tendency",
+      "prompt": "Một camera giao thông ghi nhận thời gian để $130$ ô tô đi qua một đoạn đường hầm. Các nhóm thời gian (giây) $[40;55),[55;70),[70;85),[85;100),[100;115)$ có số ô tô lần lượt là $12,30,46,32,10$. Hãy ước lượng mốt của mẫu số liệu ghép nhóm bằng phương pháp nội suy, theo đơn vị giây.",
+      "options": [],
+      "answer": "78",
+      "solution": "Các nhóm có cùng độ dài $15$ giây. Nhóm $[70;85)$ có tần số lớn nhất là $46$, hai nhóm liền trước và liền sau có tần số tương ứng là $30$ và $32$. Áp dụng công thức nội suy mốt, ta được $M_o=70+\\dfrac{46-30}{(46-30)+(46-32)}\\cdot15=70+\\dfrac{16}{30}\\cdot15=78$ giây."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "skill": "Tính tổng cấp số cộng trong tình huống thực tế",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/arithmetic-progressions",
+      "prompt": "Trong $22$ ngày đầu khai thác một tuyến xe buýt mới, ngày đầu tiên tuyến xe phục vụ $1600$ lượt hành khách. Số lượt hành khách mỗi ngày tiếp theo tăng đúng $120$ lượt so với ngày liền trước. Trong cả $22$ ngày, tuyến xe đã phục vụ tổng cộng bao nhiêu nghìn lượt hành khách?",
+      "options": [],
+      "answer": "62,92",
+      "solution": "Số lượt hành khách mỗi ngày tạo thành cấp số cộng có $u_1=1600$ và $d=120$. Ngày thứ $22$ có $u_{22}=1600+21\\cdot120=4120$ lượt. Tổng số lượt hành khách là $S_{22}=\\dfrac{22}{2}(1600+4120)=62920$ lượt. Đổi sang đơn vị nghìn lượt, ta được $\\dfrac{62920}{1000}=62{,}92$ nghìn lượt hành khách."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "skill": "Xác định tham số từ nghiệm tổng quát của phương trình tang",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/basic-trig-equations",
+      "prompt": "Phương trình $\\tan x=-\\dfrac{\\sqrt3}{3}$ có toàn bộ nghiệm thực được viết dưới dạng $x=-\\dfrac{\\pi}{a}+km\\pi$, với $k\\in\\mathbb Z$ và $a,m$ là các số nguyên dương. Tìm giá trị của biểu thức $P=3a-13m$.",
+      "options": [],
+      "answer": "5",
+      "solution": "Điều kiện xác định là $x\\ne\\dfrac\\pi2+k\\pi$, với $k\\in\\mathbb Z$. Vì $\\tan\\left(-\\dfrac\\pi6\\right)=-\\dfrac{\\sqrt3}{3}$ nên nghiệm tổng quát là $x=-\\dfrac\\pi6+k\\pi$, với $k\\in\\mathbb Z$. Các nghiệm này đều thỏa mãn điều kiện xác định. Khoảng cách giữa hai nghiệm liên tiếp bằng $\\pi$ nên $m=1$. Vì $-\\pi\\le-\\dfrac\\pi a<0$ và trong khoảng $[-\\pi;0)$ chỉ có nghiệm $-\\dfrac\\pi6$ nên $a=6$. Vậy $P=3\\cdot6-13\\cdot1=5$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "skill": "Tính tổng của cấp số nhân lùi vô hạn",
+      "levels": [
+        "TH"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/sequence-limits",
+      "prompt": "Cho tổng vô hạn $S=6-\\dfrac{12}{5}+\\dfrac{24}{25}-\\dfrac{48}{125}+\\cdots$, trong đó số hạng thứ $n$ là $6\\left(-\\dfrac25\\right)^{n-1}$ với $n\\ge1$. Tính $7S$.",
+      "options": [],
+      "answer": "30",
+      "solution": "Dãy các số hạng là cấp số nhân có số hạng đầu $u_1=6$ và công bội $q=-\\dfrac25$. Vì $|q|=\\dfrac25<1$ nên $S=\\dfrac{u_1}{1-q}=\\dfrac6{1+2/5}=\\dfrac{30}{7}$. Suy ra $7S=30$."
+    },
+    {
+      "code": "r3fpsj",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "skill": "Tính độ dài đoạn thẳng bằng giao tuyến và đường trung bình trong lăng trụ",
+      "levels": [
+        "VD"
+      ],
+      "variant": false,
+      "type": "sa",
+      "lesson": "g11/parallel-planes",
+      "prompt": "Một cột đèn trang trí tại vòng xuyến có khung hình lăng trụ lục giác đều $ABCDEF.A'B'C'D'E'F'$, các đỉnh mỗi đáy được ghi theo thứ tự quanh đáy. Đáy dưới là $ABCDEF$ có tâm $O$, các cạnh bên dài $168$ cm. Trên các cạnh $BB',EE',CC',FF'$ lần lượt gắn các chốt $P,Q,U,V$. Hai thanh giằng $PQ$ và $UV$ đều song song với mặt phẳng đáy dưới và cắt nhau tại $I$. Một tấm phản quang phẳng đi qua $B,U,V$ cắt cạnh $EE'$ tại $H$. Biết $B'P=\\dfrac{11}{3}BP$. Tính chiều dài đoạn $E'H$ theo đơn vị xentimét.",
+      "options": [],
+      "answer": "96",
+      "solution": "Từ $BP+B'P=168$ và $B'P=\\dfrac{11}{3}BP$, suy ra $BP=168\\cdot\\dfrac3{14}=36$ cm. Trong lục giác đều $ABCDEF$, hai đường chéo $BE,CF$ cắt nhau tại tâm $O$ và $O$ là trung điểm của $BE$. Hai mặt phẳng $(BEE'B')$ và $(CFF'C')$ có hai điểm chung $O,I$ và cùng chứa phương của các cạnh bên nên giao tuyến của chúng là $OI\\parallel BB'$. Vì $PQ$ nằm trong $(BEE'B')$ và song song với mặt phẳng đáy dưới nên $PQ\\parallel BE$. Do đó $BPIO$ là hình bình hành, suy ra $OI=BP=36$ cm. Mặt phẳng $(BUV)$ chứa $B,I$ và cắt $(BEE'B')$ theo đường thẳng $BI$. Vì $H$ thuộc cả hai mặt phẳng này nên $B,I,H$ thẳng hàng. Trong tam giác $BEH$, điểm $O$ là trung điểm của $BE$ và $OI\\parallel EH$ nên $OI$ là đường trung bình. Suy ra $EH=2OI=72$ cm. Vì $72<168$, điểm $H$ nằm trên cạnh $EE'$. Vậy $E'H=168-72=96$ cm."
     }
   ]
 }
