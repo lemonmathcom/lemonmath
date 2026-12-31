@@ -5,13 +5,15 @@ description: Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, in
 
 ## Chọn câu cho phiếu
 
-Trong **Ngân hàng đề**, chọn **Theo bài học** nếu bạn đã biết lớp và bài cần ôn. Chọn **Theo dạng bài** nếu bạn muốn luyện riêng một dạng. Chọn số câu rồi xem trước phiếu.
+Trong **Ngân hàng đề**, chọn **Theo bài học** nếu bạn đã biết lớp và bài cần ôn. Chọn **Chọn từng câu** nếu muốn tự xem và chọn từng câu. Chọn **Theo dạng bài** nếu bạn muốn luyện riêng một dạng. Chọn số câu rồi xem trước phiếu.
 
 Với **Theo bài học**:
 1. Chọn **lớp** (hoặc lộ trình ôn thi). Cây **chương, bài** hiện ra: tích cả chương hay từng bài, số trong ngoặc là số câu đang có.
 2. Gõ **số câu mỗi dạng**: trắc nghiệm nhiều lựa chọn, đúng sai, trả lời ngắn, tự luận. Cạnh mỗi dạng có số câu đang có trong các bài đã chọn. Bỏ tích những **mức độ** (nhận biết, thông hiểu, vận dụng, vận dụng cao) không muốn dùng.
 3. Phiếu chia thành các phần như đề kiểm tra. Câu trả lời ngắn và tự luận có chỗ trống để làm bài (chọn rộng hẹp ở ô **Chỗ trống để làm bài**).
 4. Tích **Đáp án kèm lời giải** để xem cách giải từng câu.
+
+Với **Chọn từng câu**, chọn lớp và bài như trên. Bên cạnh (trên điện thoại là ngay bên dưới) hiện danh sách câu hỏi của các bài đã chọn. Bấm vào một câu để chọn hoặc bỏ, bấm ▸ để xem đáp án và lời giải trước khi chọn. Lọc theo phần, theo mức độ hoặc gõ vài chữ để tìm nhanh. Ngại chọn thì bấm **Chọn giúp 5 câu**. Chọn xong, bấm **Xem phiếu** để in hoặc **Làm phiếu trực tuyến**. Cách này hợp khi bố mẹ muốn chọn đúng những câu con cần ôn, hay khi bạn muốn tự soạn một phiếu riêng cho mình.
 
 Với **Theo dạng bài**, chọn lớp, chủ đề, dạng bài, mức độ, số câu và số cột. Một số dạng cho phép đặt giới hạn của các số trong bài.
 

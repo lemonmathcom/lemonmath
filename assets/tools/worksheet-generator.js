@@ -88,7 +88,19 @@
     if (it.y === 'sa' && it.k) return String(it.k).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
     return it.a || '';
   }
-  return { LV: LV, KINDS: KINDS, lvOf: lvOf, merge: merge, pool: pool, counts: counts, pick: pick, shuffled: shuffled, answerOf: answerOf };
+  /**
+   * the questions ticked one by one ("Chọn từng câu", 01/01/2027): those of the chosen lessons whose id (lmPick.id) is in
+   * ids, kind by kind, in the bank's order (lesson by lesson, easy to hard). A ticked question of a lesson that was then
+   * unticked waits, and comes back when the lesson is ticked again.
+   */
+  function chosen(g, lessons, ids) {
+    var on = {}, want = {}, out = { mc: [], tf: [], sa: [], tl: [] };
+    (lessons || []).forEach(function (l) { on[l] = 1; });
+    (ids || []).forEach(function (id) { want[id] = 1; });
+    ((g && g.items) || []).forEach(function (it) { if (on[it.l] && want[P.id(it)] && out[it.y]) out[it.y].push(it); });
+    return out;
+  }
+  return { LV: LV, KINDS: KINDS, lvOf: lvOf, merge: merge, pool: pool, counts: counts, pick: pick, shuffled: shuffled, answerOf: answerOf, chosen: chosen, MAX_HAND: 120 };
 });
 
 function wsUI(root, B) {
@@ -111,7 +123,17 @@ function wsUI(root, B) {
       empty: 'Chọn lớp và bài để tạo phiếu.', study: 'Làm phiếu trực tuyến', share: 'Sao chép liên kết phiếu',
       link: 'Liên kết để gửi cho bạn bè', copied: 'Đã sao chép liên kết phiếu.', copyHelp: 'Hãy sao chép liên kết trong ô bên dưới.',
       edit: 'Về phần tạo phiếu', print: 'Xem bản in', newSheet: 'Tạo phiếu mới',
-      badLink: 'Không mở được phiếu. Hãy kiểm tra lại liên kết.', missing: 'Bộ câu trong liên kết này đã thay đổi. Hãy xin bạn gửi lại phiếu.'
+      badLink: 'Không mở được phiếu. Hãy kiểm tra lại liên kết.', missing: 'Bộ câu trong liên kết này đã thay đổi. Hãy xin bạn gửi lại phiếu.',
+      srcHand: 'Chọn từng câu', hH: 'Chọn từng câu cho phiếu', hLead: 'Bấm vào một câu để chọn hoặc bỏ. Bấm ▸ để xem đáp án và lời giải.',
+      fType: 'Phần', fLevel: 'Mức', fAll: 'Tất cả', find: 'Tìm trong câu hỏi…', yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' },
+      pickedN: function (n) { return 'Đã chọn ' + n + ' câu'; }, help5: '🎲 Chọn giúp 5 câu', clearPick: 'Bỏ chọn hết', only: 'Chỉ hiện câu đã chọn',
+      see: function (n) { return 'Xem phiếu (' + n + ' câu)'; }, sure: function (n) { return 'Bỏ ' + n + ' câu đã chọn khỏi phiếu?'; },
+      noLesson: 'Chọn lớp và bài ở phần Tuỳ chỉnh phiếu. Câu hỏi của các bài đó sẽ hiện ở đây.', none: 'Không có câu nào khớp bộ lọc.', noneOnly: 'Chưa chọn câu nào.',
+      shown: function (n, all) { return n === all ? n + ' câu.' : n + ' / ' + all + ' câu khớp bộ lọc.'; }, more: 'Hiện thêm câu', left: function (n) { return 'còn ' + n; },
+      famN: function (n) { return '+' + n + ' câu cùng dạng, chỉ khác số'; }, famT: 'Bấm để hiện các câu này', usedTag: 'đã dùng', usedT: 'Câu này đã có trong một phiếu trước',
+      expand: 'Xem đáp án và lời giải', key2: 'Đáp án', sol: 'Lời giải', lesson: 'Bài', lvl2: 'Mức', src2: 'Nguồn', fig: 'có hình', tab: 'có bảng',
+      added: function (n) { return n ? 'Đã chọn giúp thêm ' + n + ' câu, có dấu ✓ trong danh sách.' : 'Không còn câu nào để chọn thêm trong bộ lọc này.'; },
+      max: function (n) { return 'Mỗi phiếu có tối đa ' + n + ' câu.'; }, needPick: 'Chọn câu trong danh sách để tạo phiếu.', pickTip: 'Chọn câu trong danh sách'
     } : {
       grade: 'Grade', all: 'All grades', topic: 'Topic', kind: 'Question type', level: 'Level', levels: ['Easy', 'Medium', 'Hard'], count: 'Questions', range: 'Numbers up to', cols: 'Columns', space: 'Working space',
       spaces: ['None', 'A little', 'Some', 'Lots'], nice: 'Only nice answers (whole numbers, terminating decimals)', key: 'Add an answer page', lang: 'Worksheet language', title: 'Title', info: 'Name, class and date line',
@@ -127,7 +149,17 @@ function wsUI(root, B) {
       empty: 'Choose a grade and some lessons to make a worksheet.', study: 'Do this worksheet online', share: 'Copy worksheet link',
       link: 'Link to send to friends', copied: 'Worksheet link copied.', copyHelp: 'Copy the link from the field below.',
       edit: 'Back to worksheet settings', print: 'See printable version', newSheet: 'Make a new worksheet',
-      badLink: 'Could not open the worksheet. Check the link and try again.', missing: 'The questions in this link have changed. Ask your friend to send the worksheet again.'
+      badLink: 'Could not open the worksheet. Check the link and try again.', missing: 'The questions in this link have changed. Ask your friend to send the worksheet again.',
+      srcHand: 'Pick each question', hH: 'Pick the questions for your worksheet', hLead: 'Click a question to tick or untick it. Press ▸ to see its answer and explanation.',
+      fType: 'Part', fLevel: 'Level', fAll: 'All', find: 'Search the questions…', yShort: { mc: 'I', tf: 'II', sa: 'III', tl: 'IV' },
+      pickedN: function (n) { return n + (n === 1 ? ' question' : ' questions') + ' picked'; }, help5: '🎲 Pick 5 for me', clearPick: 'Untick all', only: 'Show picked only',
+      see: function (n) { return 'See the worksheet (' + n + ')'; }, sure: function (n) { return 'Remove the ' + n + ' picked questions from the worksheet?'; },
+      noLesson: 'Choose a grade and lessons in Worksheet settings. Their questions will appear here.', none: 'No question matches the filters.', noneOnly: 'No question picked yet.',
+      shown: function (n, all) { return n === all ? n + ' questions.' : n + ' of ' + all + ' questions match.'; }, more: 'Show more', left: function (n) { return n + ' left'; },
+      famN: function (n) { return '+' + n + ' more of this pattern, only the numbers change'; }, famT: 'Press to show these questions', usedTag: 'used', usedT: 'An earlier worksheet had this question',
+      expand: 'See the answer and explanation', key2: 'Answer', sol: 'Explanation', lesson: 'Lesson', lvl2: 'Level', src2: 'Source', fig: 'has a figure', tab: 'has a table',
+      added: function (n) { return n ? n + ' more ' + (n === 1 ? 'question' : 'questions') + ' ticked for you (marked ✓ in the list).' : 'There is nothing left to add with these filters.'; },
+      max: function (n) { return 'A worksheet holds at most ' + n + ' questions.'; }, needPick: 'Tick questions in the list to make the worksheet.', pickTip: 'Pick questions in the list'
     };
     var P = {
       vi: { name: 'Họ và tên', cls: 'Lớp', date: 'Ngày', key: 'Đáp án', levels: ['Dễ', 'Vừa', 'Khó'], ver: 'Mã đề', part: 'Phần', q: 'Câu', T: 'Đúng', F: 'Sai', ans: 'Đáp số', keyOf: 'Đáp án mã đề', from: 'Bài học', fromNh: 'Câu hỏi trích từ', mx: 'Mức độ',
@@ -142,21 +174,23 @@ function wsUI(root, B) {
     var gradeParam = new URLSearchParams(root.location.search).get('grade');
     var freshGrade = bankUrl && !shared && /^g(?:[1-9]|1[0-2])$/.test(gradeParam);
     var o = Object.assign({ src: bankUrl ? 'bank' : 'gen', grade: 0, topic: 'add', kind: 'mix', level: 1, count: 20, max: 20, cols: 3, space: 0, nice: true, key: true, lang: vi ? 'vi' : 'en', title: '', info: true, versions: 1, seed: 0,
-      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false }, shared || (freshGrade ? { bg: gradeParam } : store.get('opts', {})) || {});
+      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false, way: 'auto', pick: [] }, shared || (freshGrade ? { bg: gradeParam } : store.get('opts', {})) || {});
     if (!bankUrl) o.src = 'gen';
     if (!o.seed) o.seed = 1000 + L.randInt(900000);
     if (!o.n || typeof o.n !== 'object') o.n = { mc: 10, tf: 0, sa: 0, tl: 0 };
     if (!Array.isArray(o.ls)) o.ls = [];
+    if (!Array.isArray(o.pick)) o.pick = [];
+    if (o.way !== 'hand' || shared) o.way = 'auto';
     if (!Array.isArray(o.lv) || !o.lv.length) o.lv = B.LV.slice();
     function opt(v, t, on) { return '<option value="' + esc(v) + '"' + (on ? ' selected' : '') + '>' + esc(t) + '</option>'; }
     app.innerHTML = '<div class="ws-wrap"><form class="tl-panel ws-set" novalidate><h2>' + esc(S.settings) + '</h2>' +
       '<p id="ws-tip" class="tool-mini" hidden></p><button type="button" class="tool-link" id="ws-preview" hidden>' + (vi ? 'Xem phiếu và in' : 'Preview and print') + '</button><div class="ws-grid">' +
-      (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div></div>' : '') +
+      (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="hand">' + esc(S.srcHand) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div></div>' : '') +
       // the question bank: grade → chapter → lesson, how many of each kind, which levels
       '<div class="ws-f ws-wide ws-bank"><label class="ws-f">' + esc(S.bgrade) + '<select id="ws-bg"><option value="">' + esc(S.pickGrade) + '</option></select></label></div>' +
       '<fieldset class="ws-f ws-wide ws-bank ws-lessons" id="ws-lessons" hidden><legend>' + esc(S.lessons) + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="ws-lall">' + esc(S.allL) + '</button> · <button type="button" class="tool-link" id="ws-lnone">' + esc(S.noneL) + '</button></p><div class="ws-tree" id="ws-tree"></div></fieldset>' +
-      '<div class="ws-f ws-wide ws-bank"><span>' + esc(S.perKind) + '</span><div class="ws-kinds">' + B.KINDS.map(function (k) { return '<label class="ws-kn"><span>' + esc(S.kinds[k]) + ' <small id="ws-h-' + k + '"></small></span><input type="number" min="0" max="60" inputmode="numeric" id="ws-n-' + k + '" value="' + (+o.n[k] || 0) + '"></label>'; }).join('') + '</div><p class="tool-mini" id="ws-mem" hidden><span></span> <button type="button" class="tool-link">' + esc(S.memClear) + '</button></p></div>' +
-      '<div class="ws-f ws-wide ws-bank"><span>' + esc(S.lvl) + '</span><div class="ws-lv">' + B.LV.map(function (l) { return '<label class="tl-check" title="' + esc(S.lvN[l]) + '"><input type="checkbox" data-lv="' + l + '"' + (o.lv.indexOf(l) >= 0 ? ' checked' : '') + '> ' + l + ' <small>' + esc(S.lvN[l]) + '</small></label>'; }).join('') + '</div></div>' +
+      '<div class="ws-f ws-wide ws-bank ws-auto"><span>' + esc(S.perKind) + '</span><div class="ws-kinds">' + B.KINDS.map(function (k) { return '<label class="ws-kn"><span>' + esc(S.kinds[k]) + ' <small id="ws-h-' + k + '"></small></span><input type="number" min="0" max="60" inputmode="numeric" id="ws-n-' + k + '" value="' + (+o.n[k] || 0) + '"></label>'; }).join('') + '</div><p class="tool-mini" id="ws-mem" hidden><span></span> <button type="button" class="tool-link">' + esc(S.memClear) + '</button></p></div>' +
+      '<div class="ws-f ws-wide ws-bank ws-auto"><span>' + esc(S.lvl) + '</span><div class="ws-lv">' + B.LV.map(function (l) { return '<label class="tl-check" title="' + esc(S.lvN[l]) + '"><input type="checkbox" data-lv="' + l + '"' + (o.lv.indexOf(l) >= 0 ? ' checked' : '') + '> ' + l + ' <small>' + esc(S.lvN[l]) + '</small></label>'; }).join('') + '</div></div>' +
       // generated practice
       '<label class="ws-f ws-gen">' + esc(S.grade) + '<select id="ws-grade">' + opt(0, S.all, !o.grade) + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (g) { return opt(g, (vi ? 'Lớp ' : 'Grade ') + g, o.grade === g); }).join('') + '</select></label>' +
       '<label class="ws-f ws-gen">' + esc(S.topic) + '<select id="ws-topic"></select></label>' +
@@ -172,7 +206,7 @@ function wsUI(root, B) {
       '<label class="ws-f ws-wide">' + esc(S.title) + '<input type="text" id="ws-title" maxlength="80" placeholder="' + esc(S.defTitle) + '"></label>' +
       '<div class="ws-f ws-wide ws-checks"><label class="tl-check"><input type="checkbox" id="ws-info"' + (o.info ? ' checked' : '') + '> ' + esc(S.info) + '</label><label class="tl-check"><input type="checkbox" id="ws-key"' + (o.key ? ' checked' : '') + '> ' + esc(S.key) + '</label>' +
       '<label class="tl-check ws-bank"><input type="checkbox" id="ws-expl"' + (o.expl ? ' checked' : '') + '> ' + esc(S.expl) + '</label><label class="tl-check ws-gen"><input type="checkbox" id="ws-nice"' + (o.nice ? ' checked' : '') + '> ' + esc(S.nice) + '</label></div>' +
-      '<div class="ws-f ws-wide"><span>' + esc(S.seed) + '</span><span class="ws-seed"><input type="number" id="ws-seed" min="1" max="999999999" value="' + o.seed + '"><button type="button" class="btn btn-outline btn-sm" id="ws-again">' + esc(S.again) + '</button></span><small class="tl-help" id="ws-seedhelp">' + esc(S.seedHelp) + '</small></div>' +
+      '<div class="ws-f ws-wide ws-auto ws-seedf"><span>' + esc(S.seed) + '</span><span class="ws-seed"><input type="number" id="ws-seed" min="1" max="999999999" value="' + o.seed + '"><button type="button" class="btn btn-outline btn-sm" id="ws-again">' + esc(S.again) + '</button></span><small class="tl-help" id="ws-seedhelp">' + esc(S.seedHelp) + '</small></div>' +
       '</div><p class="tl-msg" id="ws-msg" role="status"></p></form>' +
       '<section class="ws-view" aria-label="' + esc(S.preview) + '">' +
       '<div id="ws-saved" class="ws-saved"></div>' +
@@ -183,6 +217,16 @@ function wsUI(root, B) {
       '<a class="btn btn-outline" id="ws-new" hidden>' + esc(S.newSheet) + '</a></div>' +
       '<p class="tl-msg" id="ws-share-msg" role="status" hidden></p>' +
       '<label class="ws-f ws-share-link" id="ws-link-field" hidden>' + esc(S.link) + '<input type="url" id="ws-link" readonly></label>' +
+      // "Chọn từng câu" (01/01/2027, owner: the picker of "Giao bài" in a worksheet option for students and parents)
+      '<section class="tl-panel ws-hand" id="ws-hand" aria-labelledby="ws-hh" hidden><h2 id="ws-hh">' + esc(S.hH) + '</h2><p class="tool-mini">' + esc(S.hLead) + '</p>' +
+      '<div class="tq-filt"><div class="tq-fg"><span class="tq-fl">' + esc(S.fType) + '</span><div class="tq-chips" id="ws-fy"></div></div>' +
+      '<div class="tq-fg"><span class="tq-fl">' + esc(S.fLevel) + '</span><div class="tq-chips" id="ws-fv"></div></div>' +
+      '<label class="tq-find"><span class="sr">' + esc(S.find) + '</span><input type="search" id="ws-hq" placeholder="' + esc(S.find) + '" autocomplete="off"></label></div>' +
+      '<div class="tq-pbar"><b id="ws-hc"></b><span class="tq-pp" id="ws-hp"></span><span class="tq-pbtns"><label class="tool-check"><input type="checkbox" id="ws-honly"> ' + esc(S.only) + '</label>' +
+      '<button type="button" class="tool-link" id="ws-hclear">' + esc(S.clearPick) + '</button><button type="button" class="btn btn-outline" id="ws-h5">' + esc(S.help5) + '</button>' +
+      '<button type="button" class="btn" id="ws-hsee">' + esc(S.see(0)) + '</button></span><p class="tq-pmsg" id="ws-hmsg" aria-live="polite"></p></div>' +
+      '<p class="tool-mini tq-pinfo" id="ws-hinfo" role="status"></p><div class="tq-plist" id="ws-hlist"></div>' +
+      '<p class="tq-morep"><button type="button" class="btn btn-ghost" id="ws-hmore" hidden>' + esc(S.more) + '</button></p></section>' +
       '<section class="tl-panel ws-study" id="ws-study" aria-labelledby="ws-study-title" hidden></section><div id="ws-paper"></div></section></div>';
     var $ = function (id) { return d.getElementById(id); };
     $('ws-title').value = o.title || '';
@@ -324,6 +368,11 @@ function wsUI(root, B) {
         var exact = shared.ids.map(function (id) { return byId.get(id); });
         if (exact.some(function (it) { return !it; })) return { docs: [], note: S.missing };
         picked = Object.fromEntries(B.KINDS.map(function (k) { return [k, exact.filter(function (it) { return it.y === k; })]; }));
+      } else if (isHand()) {
+        picked = B.chosen(g, o.ls, o.pick);
+        var mine = B.KINDS.flatMap(function (k) { return picked[k].map(P0.id); });
+        o.set = { k: U.fingerprint(['hand', o.bg, mine]), ids: mine };
+        if (!mine.length) return { docs: [], note: S.needPick };
       } else {
         var list = B.pool(g, o.ls, o.lv), have = B.counts(list), stats = {}, mem = P0.memory(o.bg), keep = [];
         // The code alone does not fix the questions any more (used ones are avoided), so the worksheet keeps its own list:
@@ -407,13 +456,212 @@ function wsUI(root, B) {
         }); })) };
     }
 
+    /* ---------- "Chọn từng câu": tick the questions one by one (01/01/2027) ----------
+       The same list as the picker of "Giao bài" and "Tạo đề" (assets/teacher.js, the .tq-* look of style.css): filters by
+       part and level, a search, one row per pattern behind a "+N" button, ▸ for the answer and the explanation. The ticked
+       questions are kept as lmPick ids in o.pick, so the worksheet, "My worksheets" and a shared link keep exactly them. */
+    var HF = { y: [], v: [], q: '', only: false }, hShown = [], hDrawn = 0, HB = 60, hQ = 0, hIn = 0, hMatch = 0;
+    function isHand() { return o.src === 'bank' && o.way === 'hand' && !shared; }
+    function pickSet() { var m = {}; o.pick.forEach(function (id) { m[id] = 1; }); return m; }
+    function isOn(it) { return o.pick.indexOf(P0.id(it)) >= 0; }
+    function drawTex(box, inline) {
+      if (!root.katex) return;
+      box.querySelectorAll('.tex').forEach(function (x) {
+        try { root.katex.render(x.textContent, x, { displayMode: !inline && x.hasAttribute('data-d'), throwOnError: false, strict: 'ignore' }); x.classList.remove('tex'); } catch (e) { /* left as text */ }
+      });
+    }
+    function hay(it) {
+      if (it.$hay == null) {
+        var t = d.createElement('div'); t.innerHTML = [it.t || '', it.q || '', (it.o || []).join(' '), it.sk || ''].join(' ');
+        it.$hay = (t.textContent || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+      }
+      return it.$hay;
+    }
+    function inLessons(g) { var on = {}; o.ls.forEach(function (l) { on[l] = 1; }); return g.items.filter(function (it) { return on[it.l]; }); }
+    function hCounts(g) {
+      var c = { mc: 0, tf: 0, sa: 0, tl: 0 }, n = 0, ids = pickSet();
+      if (g) inLessons(g).forEach(function (it) { if (ids[P0.id(it)]) { c[it.y]++; n++; } });
+      return { c: c, n: n };
+    }
+    function syncHand() {
+      var box = $('ws-hand'); if (!box) return;
+      box.hidden = !isHand() || mode !== 'edit';
+      if (box.hidden) return;
+      var g = cache[o.bg], k = hCounts(g);
+      $('ws-hc').textContent = S.pickedN(k.n);
+      $('ws-hp').innerHTML = B.KINDS.filter(function (y) { return k.c[y]; }).map(function (y) { return '<span title="' + esc(S.kinds[y]) + '">' + S.yShort[y] + ' <b>' + k.c[y] + '</b></span>'; }).join('');
+      $('ws-hsee').textContent = S.see(k.n);
+      $('ws-hsee').disabled = !k.n;
+    }
+    function chips() {
+      var g = cache[o.bg], list = g ? inLessons(g) : [], ny = {}, nv = {};
+      list.forEach(function (it) { ny[it.y] = (ny[it.y] || 0) + 1; var l = B.lvOf(it); if (l) nv[l] = (nv[l] || 0) + 1; });
+      function chip(gr, v, label, n) {
+        var on = v ? HF[gr].indexOf(v) >= 0 : !HF[gr].length;
+        return '<button type="button" class="cr-chip' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-g="' + gr + '" data-v="' + v + '">' + label + (n != null ? ' <small>' + n + '</small>' : '') + '</button>';
+      }
+      $('ws-fy').innerHTML = chip('y', '', S.fAll) + B.KINDS.filter(function (y) { return ny[y]; }).map(function (y) { return chip('y', y, esc(S.yShort[y]) + ' · ' + esc(S.kinds[y]), ny[y]); }).join('');
+      $('ws-fv').innerHTML = chip('v', '', S.fAll) + B.LV.filter(function (l) { return nv[l]; }).map(function (l) { return chip('v', l, '<span class="tq-lvd v-' + l + '" title="' + esc(S.lvN[l]) + '">' + l + '</span>', nv[l]); }).join('');
+    }
+    function hFiltered(g) {
+      var ids = pickSet(), mem = P0.memory(o.bg), words = HF.q.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase().split(/\s+/).filter(Boolean);
+      var all = inLessons(g); hIn = all.length;
+      var out = all.filter(function (it) {
+        if (HF.only) return !!ids[P0.id(it)];
+        if (HF.y.length && HF.y.indexOf(it.y) < 0) return false;
+        if (HF.v.length && HF.v.indexOf(B.lvOf(it)) < 0) return false;
+        for (var i = 0; i < words.length; i++) if (hay(it).indexOf(words[i]) < 0) return false;
+        return true;
+      });
+      hMatch = out.length;
+      out.forEach(function (it) { it.$rest = null; });
+      if (HF.only) return out;
+      // one row per pattern (questions that only change the numbers): the ticked ones if any, else one not used yet
+      var fams = {}, rows = {};
+      out.forEach(function (it) { var f = P0.fam(it); if (f) (fams[f] = fams[f] || []).push(it); });
+      Object.keys(fams).forEach(function (f) {
+        var on = fams[f].filter(function (it) { return ids[P0.id(it)]; });
+        rows[f] = on.length ? on : [fams[f].filter(function (it) { return !mem.has(it); })[0] || fams[f][0]];
+        var rest = fams[f].filter(function (it) { return rows[f].indexOf(it) < 0; });
+        if (rest.length) rows[f][rows[f].length - 1].$rest = rest;
+      });
+      return out.filter(function (it) { var f = P0.fam(it); return !f || rows[f].indexOf(it) >= 0; });
+    }
+    function hRow(it, i, mem) {
+      var lv = B.lvOf(it), on = isOn(it), r = d.createElement('div');
+      r.className = 'tq-r' + (on ? ' on' : '') + (mem.has(it) ? ' used' : '');
+      r.setAttribute('data-i', i);
+      var plain = d.createElement('div'); plain.innerHTML = it.t || it.q;
+      var ic = (/<img\b/.test(it.q) ? '<span class="tq-ic" title="' + esc(S.fig) + '">🖼</span>' : '') + (/<table\b/.test(it.q) ? '<span class="tq-ic" title="' + esc(S.tab) + '">▦</span>' : '');
+      r.innerHTML = '<input type="checkbox"' + (on ? ' checked' : '') + ' aria-label="' + esc((plain.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 90)) + '">' +
+        '<span class="tq-bd"><b title="' + esc(S.kinds[it.y]) + '">' + S.yShort[it.y] + '</b>' + (lv ? '<i class="v-' + lv + '" title="' + esc(S.lvN[lv]) + '">' + lv + '</i>' : '') + '</span>' +
+        '<div class="tq-rc"><small class="tq-used" title="' + esc(S.usedT) + '">' + esc(S.usedTag) + '</small><div class="tq-rq">' + ic + (it.t ? '<b class="tq-rt">' + esc(it.t) + '.</b> ' : '') + it.q + '</div>' +
+        (it.$rest ? '<button type="button" class="tq-fam" title="' + esc(S.famT) + '">' + esc(S.famN(it.$rest.length)) + '</button>' : '') + '</div>' +
+        '<button type="button" class="tq-rx" aria-expanded="false" aria-label="' + esc(S.expand) + '" title="' + esc(S.expand) + '">▸</button>';
+      return r;
+    }
+    function hMore() {
+      var g = cache[o.bg], list = $('ws-hlist'), mem = P0.memory(o.bg), end = Math.min(hShown.length, hDrawn + HB), frag = d.createDocumentFragment(), add = [];
+      var prev = hDrawn ? hShown[hDrawn - 1].l : -1;
+      for (var i = hDrawn; i < end; i++) {
+        var it = hShown[i];
+        if (it.l !== prev) { var h = d.createElement('h4'); h.className = 'tq-plh'; h.textContent = g.lt[it.l] || ''; frag.appendChild(h); prev = it.l; }
+        var r = hRow(it, i, mem); frag.appendChild(r); add.push(r);
+      }
+      list.appendChild(frag);
+      add.forEach(function (r) { drawTex(r, true); });
+      hDrawn = end;
+      var btn = $('ws-hmore'), left = hShown.slice(hDrawn).reduce(function (n, x) { return n + 1 + (x.$rest ? x.$rest.length : 0); }, 0);
+      btn.hidden = hDrawn >= hShown.length;
+      if (!btn.hidden) btn.textContent = S.more + ' (' + S.left(fmtN(left)) + ')';
+    }
+    function drawHand() {
+      syncHand();
+      if (!isHand() || $('ws-hand').hidden) return;
+      var g = cache[o.bg], list = $('ws-hlist');
+      list.replaceChildren(); hShown = []; hDrawn = 0; $('ws-hmore').hidden = true;
+      $('ws-hq').disabled = HF.only;
+      if (!g || !o.ls.length) { $('ws-fy').innerHTML = $('ws-fv').innerHTML = ''; $('ws-hinfo').textContent = ''; list.innerHTML = '<p class="tq-none">' + esc(S.noLesson) + '</p>'; return; }
+      chips();
+      app.querySelectorAll('#ws-fy button, #ws-fv button').forEach(function (b) { b.disabled = HF.only; });
+      hShown = hFiltered(g);
+      if (!hShown.length) list.innerHTML = '<p class="tq-none">' + esc(HF.only ? S.noneOnly : S.none) + '</p>';
+      $('ws-hinfo').textContent = hShown.length && !HF.only ? S.shown(fmtN(hMatch), fmtN(hIn)) : '';
+      hMore();
+    }
+    function tick(it, on) {
+      var id = P0.id(it), at = o.pick.indexOf(id);
+      if (on && at < 0) {
+        if (hCounts(cache[o.bg]).n >= B.MAX_HAND) { $('ws-hmsg').textContent = S.max(B.MAX_HAND); return false; }
+        o.pick.push(id);
+      } else if (!on && at >= 0) o.pick.splice(at, 1);
+      return true;
+    }
+    function picked() { syncHand(); soon(); }
+    $('ws-hlist').addEventListener('click', function (e) {
+      var t = e.target, r = t.closest ? t.closest('.tq-r') : null;
+      if (!r) return;
+      var i = +r.getAttribute('data-i'), it = hShown[i];
+      if (t.closest('.tq-fam')) {   // the other questions of this pattern, as rows of their own right after this one
+        var rest = it.$rest, mem = P0.memory(o.bg), frag = d.createDocumentFragment();
+        it.$rest = null; t.closest('.tq-fam').remove();
+        $('ws-hlist').querySelectorAll('.tq-r').forEach(function (x) { var j = +x.getAttribute('data-i'); if (j > i) x.setAttribute('data-i', j + rest.length); });
+        hShown.splice.apply(hShown, [i + 1, 0].concat(rest)); hDrawn += rest.length;
+        var added = rest.map(function (x, k) { var row = hRow(x, i + 1 + k, mem); frag.appendChild(row); return row; });
+        var after = r.nextElementSibling && r.nextElementSibling.classList.contains('tq-rd') ? r.nextElementSibling : r;
+        r.parentNode.insertBefore(frag, after.nextSibling);
+        added.forEach(function (x) { drawTex(x, true); });
+        added[0].querySelector('input').focus({ preventScroll: true });
+        return;
+      }
+      if (t.closest('.tq-rx')) {
+        var nx = r.nextElementSibling, x = r.querySelector('.tq-rx');
+        if (nx && nx.classList.contains('tq-rd')) { nx.remove(); x.setAttribute('aria-expanded', 'false'); x.textContent = '▸'; r.classList.remove('open'); return; }
+        var g = cache[o.bg], lv = B.lvOf(it), body = '<div class="tq-stem">' + it.q + '</div>';
+        if (it.y === 'mc') body += '<div class="tq-opts c' + (it.c || 1) + '">' + (it.o || []).map(function (op, k) { return '<span' + ('ABCD'[k] === it.k ? ' class="ok"' : '') + '><b>' + 'ABCD'[k] + '.</b> ' + op + '</span>'; }).join('') + '</div>';
+        else if (it.y === 'tf') body += '<ol class="tq-rdtf">' + (it.o || []).map(function (op, k) { return '<li><b>' + 'abcd'[k] + ')</b> ' + op + ' <em>' + (String(it.k).charAt(k) === 'T' ? P[vi ? 'vi' : 'en'].T : P[vi ? 'vi' : 'en'].F) + '</em></li>'; }).join('') + '</ol>';
+        body += '<div class="tq-rda"><b>' + esc(S.key2) + ':</b> ' + B.answerOf(it, null, P[vi ? 'vi' : 'en']) + '</div>';
+        if (it.e) body += '<details class="tq-rde"><summary>' + esc(S.sol) + '</summary>' + it.e + '</details>';
+        var m = [esc(S.lesson) + ': ' + esc(g.lt[it.l] || '')];
+        if (lv) m.push(esc(S.lvl2) + ': ' + esc(S.lvN[lv]));
+        if (it.nh && !it.m && g.src[it.s]) m.push(esc(S.src2) + ': ' + esc(g.src[it.s]));
+        var dv = d.createElement('div'); dv.className = 'tq-rd'; dv.innerHTML = body + '<p class="tq-rdm">' + m.join(' · ') + '</p>';
+        r.parentNode.insertBefore(dv, r.nextSibling); drawTex(dv);
+        x.setAttribute('aria-expanded', 'true'); x.textContent = '▾'; r.classList.add('open');
+        return;
+      }
+      if (t.closest('a')) return;
+      var cb = r.querySelector('input');
+      if (t !== cb) cb.checked = !cb.checked;
+      $('ws-hmsg').textContent = '';
+      if (!tick(it, cb.checked)) cb.checked = false;
+      r.classList.toggle('on', cb.checked);
+      if (HF.only && !cb.checked) drawHand();
+      picked();
+    });
+    $('ws-hand').addEventListener('click', function (e) {
+      var c = e.target.closest ? e.target.closest('.tq-chips .cr-chip') : null;
+      if (!c) return;
+      var gr = c.getAttribute('data-g'), v = c.getAttribute('data-v');
+      if (!v) HF[gr] = []; else { var i = HF[gr].indexOf(v); if (i < 0) HF[gr].push(v); else HF[gr].splice(i, 1); }
+      drawHand();
+      var again = app.querySelector('#ws-hand [data-g="' + gr + '"][data-v="' + v + '"]'); if (again) again.focus({ preventScroll: true });
+    });
+    $('ws-hq').addEventListener('input', function () { clearTimeout(hQ); hQ = setTimeout(function () { HF.q = $('ws-hq').value; drawHand(); }, 250); });
+    $('ws-honly').addEventListener('change', function () { HF.only = this.checked; drawHand(); });
+    $('ws-hmore').addEventListener('click', hMore);
+    $('ws-hclear').addEventListener('click', function () {
+      var n = hCounts(cache[o.bg]).n;
+      if (!n || !root.confirm(S.sure(n))) return;
+      var off = {}; inLessons(cache[o.bg]).forEach(function (it) { off[P0.id(it)] = 1; });
+      o.pick = o.pick.filter(function (id) { return !off[id]; });
+      $('ws-hmsg').textContent = ''; drawHand(); picked();
+    });
+    /* five more at random from what the filters show: new patterns and questions not used yet first (lmPick.take) */
+    $('ws-h5').addEventListener('click', function () {
+      var g = cache[o.bg]; if (!g || !o.ls.length) { $('ws-hmsg').textContent = S.needLesson; return; }
+      var ids = pickSet(), used = {}, pool = [];
+      inLessons(g).forEach(function (it) { if (ids[P0.id(it)] && P0.fam(it)) used[P0.fam(it)] = 1; });
+      var was = HF.only; HF.only = false;
+      hFiltered(g).forEach(function (it) { [it].concat(it.$rest || []).forEach(function (x) { if (!ids[P0.id(x)]) pool.push(x); }); });
+      HF.only = was;
+      var room = Math.max(0, B.MAX_HAND - hCounts(g).n), add = P0.take(pool, Math.min(5, room), { memory: P0.memory(o.bg), used: used });
+      add.forEach(function (it) { tick(it, true); });
+      drawHand();
+      $('ws-hmsg').textContent = !room ? S.max(B.MAX_HAND) : S.added(add.length);
+      picked();
+    });
+    $('ws-hsee').addEventListener('click', function () { $('ws-preview').onclick(); });
+
     /* ---------- one place for both ---------- */
     function syncSrc() {
-      var bank = o.src === 'bank';
+      var bank = o.src === 'bank', hand = isHand(), on = hand ? 'hand' : o.src;
       app.querySelectorAll('.ws-bank').forEach(function (x) { x.hidden = !bank; });
       app.querySelectorAll('.ws-gen').forEach(function (x) { x.hidden = bank; });
+      app.querySelectorAll('.ws-auto').forEach(function (x) { x.hidden = hand || (!bank && x.classList.contains('ws-bank')); });
       if (bank && !cache[o.bg]) $('ws-lessons').hidden = true;
-      app.querySelectorAll('#ws-src button').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-s') === o.src ? 'true' : 'false'); });
+      app.querySelectorAll('#ws-src button').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-s') === on ? 'true' : 'false'); });
+      syncHand();
       $('ws-seedhelp').textContent = bank ? S.seedBank : S.seedHelp;
       fillTopic();
       syncMemory();
@@ -450,6 +698,8 @@ function wsUI(root, B) {
       $('ws-new').hidden = !shared;
       $('ws-paper').hidden = mode === 'study';
       $('ws-study').hidden = !current || mode !== 'study';
+      var wasHidden = $('ws-hand').hidden; syncHand();
+      if (wasHidden && !$('ws-hand').hidden) drawHand();
       if (!current) return;
       if (mode === 'study') {
         if (!$('ws-study').firstChild) U.show($('ws-study'), current, vi, o.src === 'bank' ? bankPage : null);
@@ -464,7 +714,7 @@ function wsUI(root, B) {
       var label = vi ? 'Xem phiếu và in' : 'Preview and print';
       if (sheet && sheet.ids) {
         var actual = sheet.ids.length;
-        var target = shared ? actual : B.KINDS.reduce(function (n, k) { return n + o.n[k]; }, 0);
+        var target = shared || isHand() ? actual : B.KINDS.reduce(function (n, k) { return n + o.n[k]; }, 0);
         label += ' · ' + actual + (target > actual ? '/' + target : '') +
           (vi ? ' câu' : target === 1 ? ' question' : ' questions');
       }
@@ -494,9 +744,9 @@ function wsUI(root, B) {
         link.type = 'button';
         link.className = 'tool-link';
         link.textContent = !o.ls.length ? (vi ? 'Chọn bài để tạo phiếu' : 'Choose lessons for your worksheet')
-          : (vi ? 'Kiểm tra số câu và mức độ' : 'Check counts and difficulty');
+          : isHand() ? S.pickTip : (vi ? 'Kiểm tra số câu và mức độ' : 'Check counts and difficulty');
         link.onclick = function () {
-          var field = !o.ls.length ? $('ws-tree').querySelector('input[data-ch]') : $('ws-n-' + B.KINDS[0]);
+          var field = !o.ls.length ? $('ws-tree').querySelector('input[data-ch]') : isHand() ? $('ws-hq') : $('ws-n-' + B.KINDS[0]);
           if (field) { field.focus(); field.scrollIntoView({ block: 'center' }); }
         };
         tip.appendChild(link);
@@ -504,21 +754,21 @@ function wsUI(root, B) {
       $('ws-msg').textContent = r.note || '';
       shareStatus(invalid ? S.badLink : '', true);
       setSheet(r.docs.length ? r : null);
-      if (!current) $('ws-paper').innerHTML = '<p class="tl-panel ws-empty">' + esc(S.empty) + '</p>';
+      if (!current) $('ws-paper').innerHTML = '<p class="tl-panel ws-empty">' + esc(isHand() && o.ls.length ? S.needPick : S.empty) + '</p>';
     }
     function soon() { clearTimeout(timer); timer = setTimeout(build, 350); }
     function openGrade(id, keepLessons) {
       clearTimeout(timer);
       timer = 0;
       o.bg = id;
-      if (!keepLessons) o.ls = [];
+      if (!keepLessons) { o.ls = []; o.pick = []; }
       syncMemory();
       setSheet(null);
       $('ws-lessons').hidden = true;
       $('ws-tip').hidden = true;
       if (!id) { soon(); return; }
       $('ws-msg').textContent = S.loading;
-      loadGrade(id).then(function (g) { if (o.bg !== id || o.src !== 'bank') return; drawTree(g); build(); }).catch(function () {
+      loadGrade(id).then(function (g) { if (o.bg !== id || o.src !== 'bank') return; drawTree(g); build(); drawHand(); }).catch(function () {
         if (o.bg === id && o.src === 'bank') $('ws-msg').textContent = S.loadErr;
       });
     }
@@ -578,6 +828,7 @@ function wsUI(root, B) {
         chapter.indeterminate = !chapter.checked && all.some(function (x) { return x.checked; });
         readTree();
       }
+      if (t.hasAttribute('data-ch') || t.hasAttribute('data-c')) drawHand();
       soon();
     });
     form.addEventListener('input', function (e) { if (e.target.matches('input[type=text], input[type=number]')) soon(); });
@@ -586,14 +837,16 @@ function wsUI(root, B) {
     $('ws-paper').addEventListener('click', function (e) { if (e.target.closest('[data-lp]')) commit(); }, true);
     $('ws-mem').querySelector('button').onclick = function () { P0.memory(o.bg).clear(); syncMemory(); };
     $('ws-again').onclick = function () { if (timer) build(); commit(); $('ws-seed').value = String(1000 + L.randInt(900000)); build(); };
-    $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readTree(); soon(); };
-    $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readTree(); soon(); };
+    $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readTree(); drawHand(); soon(); };
+    $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readTree(); drawHand(); soon(); };
     if ($('ws-src')) $('ws-src').onclick = function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      o.src = b.getAttribute('data-s'); syncSrc();
+      var s2 = b.getAttribute('data-s');
+      o.src = s2 === 'gen' ? 'gen' : 'bank'; if (s2 !== 'gen') o.way = s2 === 'hand' ? 'hand' : 'auto';
+      syncSrc();
       if (o.src === 'bank') {
-        build();
-        loadIndex().then(function () { if (o.src !== 'bank') return; if (o.bg) openGrade(o.bg, true); else build(); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
+        build(); drawHand();
+        loadIndex().then(function () { if (o.src !== 'bank') return; if (o.bg && !cache[o.bg]) openGrade(o.bg, true); else { build(); drawHand(); } }).catch(function () { $('ws-msg').textContent = S.loadErr; });
       }
       else build();
     };
@@ -610,7 +863,7 @@ function wsUI(root, B) {
         }).catch(function () { shareStatus(S.loadErr, true); });
       }
     } else if (o.src === 'bank') {
-      build();
+      build(); drawHand();
       loadIndex().then(function () { if (o.src === 'bank' && o.bg) openGrade(o.bg, true); }).catch(function () { $('ws-msg').textContent = S.loadErr; });
     } else build();
   });
