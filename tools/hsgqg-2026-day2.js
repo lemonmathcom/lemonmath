@@ -15,7 +15,7 @@ const paper = {
   tep_pdf:files+'de-va-loi-giai-'+slug+'.pdf',word:files+'de-va-loi-giai-'+slug+'.docx',
   description:'Đề Toán ngày 31/12/2026, lời giải và hướng dẫn chấm đề xuất, 5 bài bình luận và 5 đề luyện có lời giải. Đọc trực tiếp hoặc tải Word, PDF.'
 };
-function pages(katex) {
+function renderers(katex) {
   const text=s=>s.split('$').map((z,i)=>i%2?katex.renderToString(z,{strict:'error',throwOnError:true,trust:false}):esc(z)).join('');
   const line=s=>s.startsWith('>')?'<div class="hs-eq">'+katex.renderToString(s.slice(2,-1),{displayMode:true,strict:'error',throwOnError:true,trust:false})+'</div>':'<p>'+text(s)+'</p>';
   const lines=arr=>arr.map(line).join('');
@@ -38,12 +38,16 @@ function pages(katex) {
     return q.parts.map(p=>(p.label?'<h4>Ý '+esc(p.label)+' ('+score(p.points)+')</h4>':'')+(q===doc.paper.questions[1]&&p.label==='b'?chord:'')+p.steps.map(([n,...v])=>'<div class="hs-step"><div>'+lines(v)+'</div><strong class="hs-mark">'+score(n)+'</strong></div>').join('')).join('')+
       (q.notes?.length?'<aside class="hs-note"><strong>Lưu ý khi chấm</strong>'+lines(q.notes)+'</aside>':'');
   }
+  return {query, answers, line, chord, lines, nav, row, src, pair, notice, crumb, anchor, header, link, roles};
+}
+function pages(katex) {
+  const {query, answers, line, chord, lines, nav, row, src, pair, notice, crumb, anchor, header, link, roles} = renderers(katex);
   const choices=(test,extras=[])=>nav('Chọn câu',[...test.questions.map(q=>['#'+anchor(q),'Câu '+q.no]),...extras]);
   const linklist=(items,path)=>'<div class="hs-index">'+items.map((a,i)=>'<a href="'+home+path+'-'+id(i+1)+'/"><small>'+(path==='de-luyen'?'Đề ':'Bài ')+id(i+1)+'</small><strong>'+esc(a.title)+'</strong></a>').join('')+'</div>';
   const original=doc.paper;
   const top='<nav class="crumbs" aria-label="Đường dẫn"><a href="/vi/tai-lieu/">Thư viện</a> › <a href="'+prev+'">Đề ngày 1</a></nav>'+
     '<header><p class="eyebrow">Ngày thi thứ hai · 31/12/2026</p><h1>'+paper.tieu_de+'</h1><p class="lead">'+doc.minutes+' phút · '+original.questions.length+' câu tự luận · '+score(original.points)+'</p></header>'+
-    nav('Nội dung tài liệu',[['#de-thi','Đề thi'],['#loi-giai','Lời giải và hướng dẫn chấm'],['#binh-luan','5 bài bình luận'],['#de-luyen','5 đề luyện'],['#tai-pdf','Tải Word, PDF']])+
+    nav('Nội dung tài liệu',[['/vi/tai-lieu/toan-hsgqg-2026-2027/','Tổng hợp cả hai ngày thi'],['#de-thi','Đề thi'],['#loi-giai','Lời giải và hướng dẫn chấm'],['#binh-luan','5 bài bình luận'],['#de-luyen','5 đề luyện'],['#tai-pdf','Tải Word, PDF']])+
     '<section class="hs-read" aria-labelledby="de-thi"><h2 id="de-thi">Đề thi</h2>'+src+
     original.questions.map(q=>'<section class="hs-answer"><h3>Câu '+q.no+' ('+score(q.points)+')</h3>'+query(q,false)+'</section>').join('')+
     '<div class="box no-print"><h2 id="tai-pdf">Tải đề và lời giải</h2>'+row(files+'de-thi-'+slug,'Đề thi')+row(files+'loi-giai-de-xuat-'+slug,'Lời giải và hướng dẫn chấm đề xuất')+row(files+'de-va-loi-giai-'+slug,'Đề và lời giải')+
@@ -73,4 +77,4 @@ function pages(katex) {
   }));
   return [{dir:paper.dir,title:paper.tieu_de,description:paper.description,body:top},...articles,...tests];
 }
-module.exports={paper,pages};
+module.exports={paper,pages,renderers};

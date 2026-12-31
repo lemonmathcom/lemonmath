@@ -3675,6 +3675,14 @@ async function main() {
           math: true, styles: ['assets/hsgqg-2026.css']
         }), '2026-12-30');
       }
+      const bothDays = require('./hsgqg-2026-hub');
+      put(lang, bothDays.paper.dir, null, shell({
+        lang, dir: bothDays.paper.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+        title: seoTitle(bothDays.paper.tieu_de), description: bothDays.paper.description,
+        body: bothDays.body(katex), math: true,
+        styles: ['assets/hsgqg-2026.css', 'assets/hsgqg-2026-hub.css'],
+        scripts: ['assets/hsgqg-2026-hub.js']
+      }), bothDays.paper.ngay_dang);
       const dayTwo = require('./hsgqg-2026-day2');
       for (const item of dayTwo.pages(katex)) {
         put(lang, item.dir, null, shell({

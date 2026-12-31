@@ -16,8 +16,9 @@ const replacedPdfs = new Set(originalDocuments.map(row => row.thay_the_pdf).filt
 const webPapers = require('../data/library-web-papers.json').filter(row => !replacedPdfs.has(row.storage?.key)).map((row) => ({ ...row, loai: row.loai ?? 'de-thi' }));
 const { paper: hsgqg } = require('./hsgqg-2026');
 const { paper: hsgqg2 } = require('./hsgqg-2026-day2');
-const documents = [hsgqg2, hsgqg, ...originalDocuments, ...printWorksheets, ...webPapers];
-const pastPapers = [hsgqg2, hsgqg, ...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
+const { paper: hsgqgBoth } = require('./hsgqg-2026-hub');
+const documents = [hsgqgBoth, hsgqg2, hsgqg, ...originalDocuments, ...printWorksheets, ...webPapers];
+const pastPapers = [hsgqgBoth, hsgqg2, hsgqg, ...webPapers, ...originalDocuments.filter((row) => row.loai === 'de-thi')];
 const pastPapersText = {
   en: {
     lead: 'Find Vietnamese maths papers for grades 6–12, grade 10 entrance exams and high school graduation. Preview PDFs or open the source page.',
@@ -270,14 +271,14 @@ function libraryCard(row, lang, period, titles) {
   const title = lang === 'en' && titles?.[row.ma] || row.tieu_de;
   const titleLang = lang === 'en' && titles?.[row.ma] ? 'en' : 'vi';
   const titleId = 'library-' + row.ma;
-  if (row === hsgqg || row === hsgqg2) {
+  if (row === hsgqg || row === hsgqg2 || row === hsgqgBoth) {
     const vi = lang === 'vi';
     return renderLibraryCard(row, lang, {
       titleId, period, grade: vi ? 'THPT' : 'High school', href: documentHref(row, lang),
       preview: ' data-formats="PDF Word"',
       actions: `<a href="${esc(row.word)}" download aria-describedby="${titleId}">${vi ? 'Tải Word' : 'Download Word'}</a>
         <a href="${esc(row.tep_pdf)}" download aria-describedby="${titleId}">${vi ? 'Tải PDF' : 'Download PDF'}</a>`,
-      details: `<p class="library-description">${vi ? 'Đề thi kèm lời giải và hướng dẫn chấm đề xuất.' : 'Exam with suggested solutions and marking guide.'}</p>`
+      details: `<p class="library-description">${row === hsgqgBoth ? (vi ? 'Đề và lời giải cả hai ngày, 10 bài bình luận và 10 đề luyện có hướng dẫn chấm.' : 'Both days, suggested solutions, 10 commentaries and 10 practice papers with marking guides.') : vi ? 'Đề thi kèm lời giải và hướng dẫn chấm đề xuất.' : 'Exam with suggested solutions and marking guide.'}</p>`
     });
   }
   if (row.wordOnly) {
@@ -389,7 +390,7 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders, ti
 /* The newest documents for the home page's "Mới bổ sung" box (20/12/2026): date, title and where the title link of the
  * library card goes (the same address as in libraryCard and webPaperCard). */
 function documentHref(row, lang) {
-  if (row === hsgqg || row === hsgqg2) return '/' + row.dir + '/';
+  if (row === hsgqg || row === hsgqg2 || row === hsgqgBoth) return '/' + row.dir + '/';
   if (row.url) {
     const source = row.storage?.key, revised = source && footerVersions[source];
     const key = revised ? source.slice(0, -4) + '-qr7.pdf' : source;

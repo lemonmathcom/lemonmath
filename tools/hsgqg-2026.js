@@ -22,6 +22,7 @@ function body(katex) {
       <p class="lead">180 phút · 4 câu tự luận · 5 điểm mỗi câu</p>
     </header>
     <nav class="hs-nav no-print" aria-label="Nội dung tài liệu">
+      <a href="/vi/tai-lieu/toan-hsgqg-2026-2027/">Tổng hợp cả hai ngày thi</a>
       <a href="#de-thi">Xem đề thi</a>
       <a href="#loi-giai">Đọc lời giải và hướng dẫn chấm</a>
       <a href="#binh-luan">5 bài bình luận</a>
