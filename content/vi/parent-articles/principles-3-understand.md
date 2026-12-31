@@ -7,7 +7,7 @@ order: 7.13
 date: 2026-12-30
 ---
 
-*Tầng thân · Bài 3/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng thân · Bài 3 trong 7 bài của loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Điều con thật sự hiểu thì sẽ ở lại rất lâu và dùng được ngay cả trong những bài toán lạ. Ngược lại, điều con chỉ thuộc lòng bằng miệng rất dễ rơi rụng chỉ cần đề bài đổi đi một chút.
 

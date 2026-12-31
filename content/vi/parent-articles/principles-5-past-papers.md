@@ -7,7 +7,7 @@ order: 7.15
 date: 2026-12-30
 ---
 
-*Tầng quả · Bài 5/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng quả · Bài 5 trong 7 bài của loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Giá trị thật sự của một đề thi không nằm ở giây phút con viết xong đáp số cuối cùng. Điều làm con tiến bộ chính là những quy luật con lặng lẽ rút ra sau khi đặt bút xuống.
 

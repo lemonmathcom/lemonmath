@@ -7,7 +7,7 @@ order: 7.12
 date: 2026-12-30
 ---
 
-*Tầng rễ · Bài 2/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng rễ · Bài 2 trong 7 bài của loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Thứ thật sự làm nên sự tiến bộ không phải số giờ con ngồi lặng bên bàn học mỗi tối. Điều tạo nên khác biệt chính là số phút đầu óc con thật sự ở trọn vẹn cùng bài toán.
 
