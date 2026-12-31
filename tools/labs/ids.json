@@ -19,7 +19,8 @@
     "add-2-digit-numbers",
     "subtract-1-digit-from-2-digit",
     "subtract-2-digit-numbers",
-    "time-to-the-hour"
+    "time-to-the-hour",
+    "combining-shapes"
   ],
   [
     "number-line-before-after",
@@ -129,7 +130,10 @@
     "g4-comparing-fractions",
     "g4-adding-fractions",
     "multiplying-fractions",
-    "fraction-of-an-amount"
+    "fraction-of-an-amount",
+    "line-plots-fractions",
+    "number-shape-patterns",
+    "us-customary-units"
   ],
   [
     "review-natural-numbers",
@@ -232,7 +236,10 @@
     "triangle-inequality",
     "medians-angle-bisectors",
     "perpendicular-bisectors-altitudes",
-    "g7-cuboids-and-cubes"
+    "g7-cuboids-and-cubes",
+    "cross-sections-of-solids",
+    "random-samples",
+    "standard-form"
   ],
   [
     "monomials",
@@ -266,7 +273,9 @@
     "pythagoras-theorem",
     "right-triangle-similarity",
     "similar-shapes",
-    "regular-triangular-pyramids"
+    "regular-triangular-pyramids",
+    "coordinate-transformations",
+    "scatter-plots-two-way-tables"
   ],
   [
     "simultaneous-equations-intro",

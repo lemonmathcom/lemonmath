@@ -7011,12 +7011,12 @@
       "Tuần thứ năm Lan có 17 nghìn đồng: dãy 5, 8, 11, 14, 17."
     ],
     "en": [
-      "Lan has 5 dollars in week 1 and saves 3 more dollars every week. How many dollars does she have in week 5?",
-      "How many times do you add 3 between week 1 and week 5?",
-      "Week 1: 5 dollars.",
-      "From week 1 to week 5 there are 4 steps, each adding 3 dollars.",
+      "Lan has 5 dollars in the first week and saves 3 more dollars every week. How many dollars does she have in the fifth week?",
+      "How many times do you add 3 between the first week and the fifth week?",
+      "First week: 5 dollars.",
+      "From the first week to the fifth week there are 4 steps, each adding 3 dollars.",
       "5 + 4 × 3 = 5 + 12 = 17.",
-      "In week 5 Lan has 17 dollars: the pattern goes 5, 8, 11, 14, 17."
+      "In the fifth week Lan has 17 dollars: the pattern goes 5, 8, 11, 14, 17."
     ]
   },
   "us-customary-units": {

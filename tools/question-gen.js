@@ -663,7 +663,10 @@ const primaryLessons = {
   'g5/g5-review-motion-word-problems': [['speed', {}], ['meet', {}], ['sumRatio', {}], ['sumDiff', {}]]
 };
 const LESSONS = { ...primaryLessons, ...secondaryLessons };
-const primaryCoverage = require('./question-gen-primary-coverage.js')({ G, ri, pick, N, fr, round });
+const primaryCoverage = {
+  ...require('./question-gen-primary-coverage.js')({ G, ri, pick, N, fr, round }),
+  ...require('./question-gen-extension-coverage.js')({ ri, pick, N })
+};
 
 // ---------------------------------------------------------------- tạo câu
 const LETTERS = 'ABCD';

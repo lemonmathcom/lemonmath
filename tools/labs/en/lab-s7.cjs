@@ -541,4 +541,60 @@ module.exports = {
       ]
     }),
   ],
+  "cross-sections-of-solids": () => [
+    C("Slicing a loaf", "A loaf shaped like a cuboid is 10 cm long, 6 cm wide and 4 cm high. You cut it parallel to the base at a height you choose. What is the area of the cut face, in square centimetres?", "Height of the cut", [1,2,3], (x,i) => {
+      return [`${f(x)} cm`, H(10,6,x),
+        `The piece under the cut is ${f(x)} cm high. Its top face is the cross-section.`,
+        `The cut is parallel to the base, so the cross-section has the same shape and size as the base.`,
+        `The cross-section is a 10 cm × 6 cm rectangle. Area = 10 × 6 = 60 cm².`,
+        `The cut face is always 60 cm², whether you cut at ${f(x)} cm or anywhere else. The 4 cm height is not needed.`
+      ]
+    }),
+    C("Slicing a pyramid model", "A model square pyramid has a 12 cm base edge and is 12 cm high. You cut it parallel to the base at a height you choose. The cut face is a square. What is its area?", "Height of the cut", [3,6,9], (x,i) => {
+      return [`${f(x)} cm`, S([0,0,12,0],[12,0,6,12],[6,12,0,0],[x/2,x,12-x/2,x]),
+        `From the side the pyramid looks like an isosceles triangle. The flat segment at ${f(x)} cm is the cut.`,
+        `From base to apex the edge of the cut shrinks evenly from 12 cm to 0. For each centimetre up, it loses 1 cm.`,
+        `At ${f(x)} cm the edge of the cut is 12 − ${f(x)} = ${f(12-x)} cm.`,
+        `Area of the cut: ${f(12-x)} × ${f(12-x)} = ${f((12-x)**2)} cm². The higher the cut, the smaller the face.`
+      ]
+    }),
+  ],
+  "random-samples": () => [
+    C("Walking to school", "A school has 800 pupils. You ask a random sample of 50 whether they walk to school. Using the number who say yes, estimate how many pupils in the school walk.", "Walkers in the sample", [10,15,20], (x,i) => {
+      return [`${f(x)} pupils`, D(x,50-x),
+        `The sample has 50 pupils: ${f(x)} teal dots walk and ${f(50-x)} orange dots travel another way.`,
+        `The sample is random, so its fraction is close to the fraction for the whole school.`,
+        `Fraction in the sample: ${f(x)} ÷ 50 = ${f(x/50)}.`,
+        `Estimate: ${f(x/50)} × 800 = ${f(16*x)} pupils walk. This is an estimate, not a count.`
+      ]
+    }),
+    C("Checking a batch of pens", "A workshop has just made 2,000 pens. An inspector tests a random sample of 100. Using the number of faulty pens found, estimate how many in the batch are faulty.", "Faulty pens in the sample", [2,5,8], (x,i) => {
+      return [`${f(x)} pens`, G(10,10,x),
+        `The 100 squares are the 100 pens tested. ${f(x)} shaded squares are faulty pens.`,
+        `In a random sample every pen in the batch has the same chance of being picked.`,
+        `Faulty fraction in the sample: ${f(x)} ÷ 100 = ${f(x/100)}.`,
+        `The batch has about ${f(x/100)} × 2,000 = ${f(20*x)} faulty pens.`
+      ]
+    }),
+  ],
+  "standard-form": () => [
+    C("Very long distances", "Very large numbers with many zeros are written in standard form a × 10^n. With the number of zeros you choose after the digit 3, what is the power n?", "Number of zeros", [5,8,11], (x,i) => {
+      const big = ('3'+'0'.repeat(x)).replace(/\B(?=(\d{3})+(?!\d))/g,',')
+      return [`${f(x)} zeros`, F(big,'3 × 10^'+x),
+        `The diagram goes from the full number ${big} to standard form.`,
+        `Standard form needs 1 ≤ a < 10. Here a = 3.`,
+        `To get from 3 to ${big} you multiply by 10 a total of ${f(x)} times.`,
+        `${big} = 3 × 10^${x}. The power n = ${f(x)}, the same as the number of zeros.`
+      ]
+    }),
+    C("Very small things", "The sizes of some tiny things are measured in metres. Write the size you choose in standard form a × 10^n with 1 ≤ a < 10.", "Size (metres)", [4,5,6], (x,i) => {
+      const a = [5,2,7.1][i], small = '0.'+'0'.repeat(x-1)+String(a).replace('.','')
+      return [small, F(small,'move the point '+x+' places',f(a)+' × 10^(−'+x+')'),
+        `The diagram moves the decimal point in ${small} to the right until one non-zero digit is in front.`,
+        `Move the point ${f(x)} places to the right to get a = ${f(a)}.`,
+        `The number is less than 1, so the power is negative: n = −${f(x)}.`,
+        `${small} = ${f(a)} × 10^(−${x}). Writing 10^${x} would give a huge number, which is wrong.`
+      ]
+    }),
+  ],
 }

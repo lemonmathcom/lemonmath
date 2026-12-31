@@ -7,13 +7,13 @@ const { generateLesson, generateAdvancedLesson, primaryCoverage } = require('../
 const { publicationBatches } = require('../question-gen-publication.js');
 const { BATCH, PER_FAMILY } = require('../question-gen-true-false.js');
 
-test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 328 bài đã có', () => {
+test('ngân hàng có đúng 100 câu ở mỗi bài mới (68 bài) và 27.936 câu ở 328 bài đã có', () => {
   const bank = publicationBatches(grades);
   const totals = { covered: 0, existing: 0, targeted: 0, tf: 0 };
   const previousPrompts = new Set();
   const addedPrompts = [];
   let coveredLessons = 0;
-  assert.equal(bank.size, 387);
+  assert.equal(bank.size, 396);
   function previousQuestions(id) {
     const advanced = [
       [undefined, ''],
@@ -66,8 +66,8 @@ test('ngân hàng có đúng 100 câu ở mỗi bài mới và 27.936 câu ở 3
   for (const prefix of ['tu-sinh-luyen-tap-vdc', 'tu-sinh-luyen-tap-2-vd', 'tu-sinh-luyen-tap-2-vdc', 'tu-sinh-luyen-tap-3-vd', 'tu-sinh-luyen-tap-3-vdc', 'tu-sinh-luyen-tap-4-vd', 'tu-sinh-luyen-tap-4-vdc', 'tu-sinh-luyen-tap-5-vd', 'tu-sinh-luyen-tap-5-vdc']) {
     assert.equal(combinatorics.find(([name]) => name === prefix)?.[2].length, 12, prefix);
   }
-  assert.equal(coveredLessons, 59);
-  assert.deepEqual(totals, { covered: 5900, existing: 27936, targeted: 1584, tf: 240 });
+  assert.equal(coveredLessons, 68);
+  assert.deepEqual(totals, { covered: 6800, existing: 27936, targeted: 1584, tf: 240 });
   assert.equal(new Set(addedPrompts).size, addedPrompts.length);
   assert.ok(addedPrompts.every((prompt) => !previousPrompts.has(prompt)));
 });
