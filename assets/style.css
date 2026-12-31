@@ -896,6 +896,8 @@ body.menu-open .install-bar { display: none; }
   .online-worksheet .worksheet-choice-list { margin: .35em 0 .1em; }
   /* a stacked fraction inside a line (\dfrac in "a) … nhỏ hơn 43/10 triệu đồng") overlapped the line below: room above and below */
   .paper-prose [data-question-type] .katex:not(.katex-display > .katex):has(.mfrac) { vertical-align: middle; padding: .25em 0; }
+  /* the worked solutions on the Ôn thi 2027 pages put each step on its own line: same room for their fractions */
+  .steps-prose .katex:not(.katex-display > .katex) > .katex-html > .katex-base:has(.mfrac) { padding: .2em 0; }
 }
 @media screen and (max-width: 600px) {
   .online-worksheet { font-size: 1.04rem; }

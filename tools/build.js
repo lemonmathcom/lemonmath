@@ -1384,7 +1384,7 @@ function newBox(lang, d, latestCount, totalCount) {
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
-    add(updated('data/nbv12-cd01.md'), '147 câu về tính đơn điệu của hàm số · Toán 12 + đáp án', root + 'tinh-don-dieu/');
+    require('./on-thi-2027').topics.forEach((t) => add(updated('data/nbv12-cd' + t.file + '.md'), t.count + ' câu về ' + t.name[0].toLowerCase() + t.name.slice(1) + ' · Toán 12 + đáp án', root + t.key + '/'));
   }
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
