@@ -36032,6 +36032,5487 @@
         "key": "$\\dfrac{5}{6}$",
         "expl": "$n(\\Omega)=C_{10}^{3}=120$. Biến cố đối “cả $3$ bi đều đỏ” có $C_6^{3}=20$ kết quả.\n\n$P=1-\\dfrac{20}{120}=\\dfrac{5}{6}$."
       }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 1,
+      "dang": "Tính đơn điệu và cực trị của hàm số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ có đạo hàm $f'(x)=x^{2}(x-1)(x+2)^{3}$. Số điểm cực trị của $f(x)$ là",
+        "opts": [
+          "$1$",
+          "$3$",
+          "$4$",
+          "$2$"
+        ],
+        "key": "D",
+        "expl": "$f'(x)$ đổi dấu khi $x$ đi qua $1$ và $-2$ (luỹ thừa bậc lẻ), không đổi dấu qua $0$ (luỹ thừa bậc chẵn). Có $2$ điểm cực trị."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 2,
+      "dang": "Tính đơn điệu và cực trị của hàm số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Doanh thu của một cửa hàng sau $t$ tháng là $R(t)=-t^{3}+12t^{2}+60t$ (triệu đồng), $0\\le t\\le12$. Trên đoạn $[0;12]$, doanh thu tăng trong khoảng",
+        "opts": [
+          "$(10;12)$",
+          "$(0;10)$",
+          "$(0;12)$",
+          "$(0;4)$"
+        ],
+        "key": "B",
+        "expl": "$R'(t)=-3t^{2}+24t+60=-3(t-10)(t+2)$, dương khi $0<t<10$ và âm khi $10<t<12$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 3,
+      "dang": "Tính đơn điệu và cực trị của hàm số",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm các khoảng đơn điệu và cực trị của hàm số $y=x^{3}-3x^{2}-9x+2$.",
+        "opts": [],
+        "key": "Đồng biến trên $(-\\infty;-1)$ và $(3;+\\infty)$, nghịch biến trên $(-1;3)$; cực đại $y(-1)=7$, cực tiểu $y(3)=-25$.",
+        "expl": "$y'=3x^{2}-6x-9=3(x+1)(x-3)$.\n\n$y'>0$ khi $x<-1$ hoặc $x>3$, $y'<0$ khi $-1<x<3$.\n\nHàm số đạt cực đại tại $x=-1$, $y_{\\text{CĐ}}=7$; đạt cực tiểu tại $x=3$, $y_{\\text{CT}}=-25$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/monotonicity-extrema",
+      "no": 4,
+      "dang": "Tính đơn điệu và cực trị của hàm số",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm cực trị của hàm số $y=\\dfrac{x^{2}+4}{x}$.",
+        "opts": [],
+        "key": "Cực đại $y(-2)=-4$, cực tiểu $y(2)=4$.",
+        "expl": "Tập xác định $\\mathbb{R}\\setminus\\{0\\}$, $y=x+\\dfrac{4}{x}$, $y'=1-\\dfrac{4}{x^{2}}=\\dfrac{x^{2}-4}{x^{2}}$.\n\n$y'=0\\Leftrightarrow x=\\pm2$. $y'>0$ khi $|x|>2$, $y'<0$ khi $0<|x|<2$.\n\nCực đại tại $x=-2$: $y=-4$; cực tiểu tại $x=2$: $y=4$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/max-min-values",
+      "no": 5,
+      "dang": "Giá trị lớn nhất, giá trị nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=x\\sqrt{4-x^{2}}$ trên đoạn $[0;2]$ là",
+        "opts": [
+          "$2$",
+          "$\\sqrt{2}$",
+          "$4$",
+          "$2\\sqrt{2}$"
+        ],
+        "key": "A",
+        "expl": "$y'=\\dfrac{4-2x^{2}}{\\sqrt{4-x^{2}}}=0\\Leftrightarrow x=\\sqrt{2}$. $y(0)=y(2)=0$, $y(\\sqrt{2})=2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/max-min-values",
+      "no": 6,
+      "dang": "Giá trị lớn nhất, giá trị nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị nhỏ nhất của hàm số $y=x^{2}+\\dfrac{16}{x}$ trên khoảng $(0;+\\infty)$ là",
+        "opts": [
+          "$10$",
+          "$16$",
+          "$12$",
+          "$8$"
+        ],
+        "key": "C",
+        "expl": "$y'=2x-\\dfrac{16}{x^{2}}=0\\Leftrightarrow x^{3}=8\\Leftrightarrow x=2$; $y'<0$ trên $(0;2)$, $y'>0$ trên $(2;+\\infty)$. Nhỏ nhất $y(2)=12$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/max-min-values",
+      "no": 7,
+      "dang": "Giá trị lớn nhất, giá trị nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $y=\\dfrac{x+1}{x^{2}+3}$ trên $\\mathbb{R}$ là",
+        "opts": [
+          "$1$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "C",
+        "expl": "$y'=\\dfrac{-x^{2}-2x+3}{(x^{2}+3)^{2}}=0\\Leftrightarrow x=1$ hoặc $x=-3$. $y(1)=\\dfrac{1}{2}$, $y(-3)=-\\dfrac{1}{6}$, và $y\\to0$ khi $x\\to\\pm\\infty$. Lớn nhất $\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/asymptotes",
+      "no": 8,
+      "dang": "Đường tiệm cận đứng, ngang, xiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x^{2}-1}{x^{2}-3x+2}$ là",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$4$"
+        ],
+        "key": "B",
+        "expl": "$y=\\dfrac{(x-1)(x+1)}{(x-1)(x-2)}=\\dfrac{x+1}{x-2}$ với $x\\ne1$. Tiệm cận đứng $x=2$ ($x=1$ không là tiệm cận vì giới hạn hữu hạn), tiệm cận ngang $y=1$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/asymptotes",
+      "no": 9,
+      "dang": "Đường tiệm cận đứng, ngang, xiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{x^{2}+x+2}{x-1}$ là",
+        "opts": [
+          "$y=x+2$",
+          "$y=x+1$",
+          "$y=x-2$",
+          "$y=x$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{x^{2}+x+2}{x-1}=x+2+\\dfrac{4}{x-1}$, mà $\\dfrac{4}{x-1}\\to0$ khi $x\\to\\pm\\infty$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/asymptotes",
+      "no": 10,
+      "dang": "Đường tiệm cận đứng, ngang, xiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số đường tiệm cận của đồ thị hàm số $y=\\dfrac{\\sqrt{x^{2}+1}}{x}$ là",
+        "opts": [
+          "$4$",
+          "$2$",
+          "$1$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "$\\lim\\limits_{x\\to+\\infty}y=1$, $\\lim\\limits_{x\\to-\\infty}y=-1$: hai tiệm cận ngang $y=1$, $y=-1$. $\\lim\\limits_{x\\to0^{+}}y=+\\infty$: tiệm cận đứng $x=0$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/asymptotes",
+      "no": 11,
+      "dang": "Đường tiệm cận đứng, ngang, xiên",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm các đường tiệm cận của đồ thị hàm số $y=\\dfrac{3x-1}{x+2}$.",
+        "opts": [],
+        "key": "Tiệm cận đứng $x=-2$, tiệm cận ngang $y=3$.",
+        "expl": "$\\lim\\limits_{x\\to-2^{+}}y=-\\infty$ (tử dần về $-7$), nên $x=-2$ là tiệm cận đứng.\n\n$\\lim\\limits_{x\\to\\pm\\infty}y=3$, nên $y=3$ là tiệm cận ngang."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/asymptotes",
+      "no": 12,
+      "dang": "Đường tiệm cận đứng, ngang, xiên",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm các đường tiệm cận của đồ thị hàm số $y=\\dfrac{2x^{2}-x+3}{x+1}$.",
+        "opts": [],
+        "key": "Tiệm cận đứng $x=-1$, tiệm cận xiên $y=2x-3$.",
+        "expl": "Chia đa thức: $2x^{2}-x+3=(x+1)(2x-3)+6$, nên $y=2x-3+\\dfrac{6}{x+1}$.\n\n$\\lim\\limits_{x\\to-1^{\\pm}}y=\\pm\\infty$: tiệm cận đứng $x=-1$.\n\n$y-(2x-3)=\\dfrac{6}{x+1}\\to0$ khi $x\\to\\pm\\infty$: tiệm cận xiên $y=2x-3$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 13,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm thực của phương trình $x^{3}-3x+1=0$ là",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "Xét $f(x)=x^{3}-3x$: cực đại $f(-1)=2$, cực tiểu $f(1)=-2$. Phương trình là $f(x)=-1$ với $-2<-1<2$, nên đường thẳng $y=-1$ cắt đồ thị tại $3$ điểm."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 14,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tâm đối xứng của đồ thị hàm số $y=\\dfrac{2x+1}{x-1}$ là điểm",
+        "opts": [
+          "$(-1;2)$",
+          "$(1;2)$",
+          "$(1;-2)$",
+          "$(2;1)$"
+        ],
+        "key": "B",
+        "expl": "Đồ thị hàm phân thức bậc nhất trên bậc nhất nhận giao điểm hai tiệm cận làm tâm đối xứng: tiệm cận đứng $x=1$, tiệm cận ngang $y=2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 15,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số giao điểm của đồ thị hàm số $y=x^{3}-3x^{2}+2$ và đường thẳng $y=-2$ là",
+        "opts": [
+          "$2$",
+          "$0$",
+          "$1$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$x^{3}-3x^{2}+4=0\\Leftrightarrow(x+1)(x-2)^{2}=0$, có hai nghiệm phân biệt $x=-1$, $x=2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 16,
+      "dang": "Khảo sát và vẽ đồ thị",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm giá trị cực đại của hàm số $y=x^{3}-3x^{2}+4$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$y'=3x^{2}-6x=3x(x-2)$, đổi dấu từ dương sang âm tại $x=0$. Giá trị cực đại $y(0)=4$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 17,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=x^{3}-4x$ cắt trục hoành tại bao nhiêu điểm?",
+        "opts": [],
+        "key": "3",
+        "expl": "$x^{3}-4x=x(x-2)(x+2)=0$, có ba nghiệm $0$, $2$, $-2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 18,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính tổng hoành độ các giao điểm của đồ thị $y=x^{3}-3x$ và đường thẳng $y=x$.",
+        "opts": [],
+        "key": "0",
+        "expl": "$x^{3}-4x=0$, nghiệm $0$, $2$, $-2$; tổng bằng $0$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 19,
+      "dang": "Khảo sát và vẽ đồ thị",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đồ thị hàm số $y=\\dfrac{x+3}{x-1}$ cắt trục tung tại điểm có tung độ bằng bao nhiêu?",
+        "opts": [],
+        "key": "-3",
+        "expl": "Thay $x=0$: $y=\\dfrac{3}{-1}=-3$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 20,
+      "dang": "Khảo sát và vẽ đồ thị",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính khoảng cách giữa hai điểm cực trị của đồ thị hàm số $y=x^{3}-3x$ (làm tròn đến hàng phần trăm).",
+        "opts": [],
+        "key": "4,47",
+        "expl": "Hai điểm cực trị $(-1;2)$ và $(1;-2)$. Khoảng cách $\\sqrt{2^{2}+4^{2}}=\\sqrt{20}\\approx4{,}47$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 21,
+      "dang": "Khảo sát và vẽ đồ thị",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm giá trị cực tiểu của hàm số $y=\\dfrac{x^{2}-2x+2}{x-1}$.",
+        "opts": [],
+        "key": "2",
+        "expl": "$y=x-1+\\dfrac{1}{x-1}$, $y'=1-\\dfrac{1}{(x-1)^{2}}=0\\Leftrightarrow x=0$ hoặc $x=2$. $y'$ đổi dấu từ âm sang dương tại $x=2$: giá trị cực tiểu $y(2)=2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 22,
+      "dang": "Khảo sát và vẽ đồ thị",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lập bảng biến thiên của hàm số $y=-x^{3}+3x^{2}-2$ và tìm toạ độ tâm đối xứng của đồ thị.",
+        "opts": [],
+        "key": "Nghịch biến trên $(-\\infty;0)$ và $(2;+\\infty)$, đồng biến trên $(0;2)$; cực tiểu $(0;-2)$, cực đại $(2;2)$; tâm đối xứng $(1;0)$.",
+        "expl": "$y'=-3x^{2}+6x=-3x(x-2)$: $y'<0$ khi $x<0$ hoặc $x>2$, $y'>0$ khi $0<x<2$.\n\nCực tiểu $y(0)=-2$, cực đại $y(2)=2$; $\\lim\\limits_{x\\to-\\infty}y=+\\infty$, $\\lim\\limits_{x\\to+\\infty}y=-\\infty$.\n\n$y''=-6x+6=0\\Leftrightarrow x=1$, $y(1)=0$. Đồ thị hàm bậc ba nhận điểm $(1;0)$ làm tâm đối xứng."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 23,
+      "dang": "Khảo sát và vẽ đồ thị",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Khảo sát sự biến thiên của hàm số $y=\\dfrac{x-2}{x+1}$: tìm tiệm cận, chiều biến thiên và giao điểm của đồ thị với hai trục toạ độ.",
+        "opts": [],
+        "key": "Tiệm cận đứng $x=-1$, tiệm cận ngang $y=1$; đồng biến trên $(-\\infty;-1)$ và $(-1;+\\infty)$; cắt $Ox$ tại $(2;0)$, cắt $Oy$ tại $(0;-2)$.",
+        "expl": "Tập xác định $\\mathbb{R}\\setminus\\{-1\\}$, $y'=\\dfrac{3}{(x+1)^{2}}>0$ nên hàm số đồng biến trên mỗi khoảng xác định.\n\nTiệm cận đứng $x=-1$, tiệm cận ngang $y=1$.\n\n$y=0\\Leftrightarrow x=2$; $x=0$ cho $y=-2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/graphing-functions",
+      "no": 24,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm toạ độ các giao điểm của đồ thị hàm số $y=\\dfrac{2x-1}{x+1}$ và đường thẳng $y=x-1$.",
+        "opts": [],
+        "key": "$(0;-1)$ và $(2;1)$",
+        "expl": "Phương trình hoành độ giao điểm ($x\\ne-1$): $2x-1=(x-1)(x+1)=x^{2}-1\\Leftrightarrow x^{2}-2x=0$.\n\n$x=0$ cho $y=-1$; $x=2$ cho $y=1$. Hai nghiệm đều khác $-1$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 25,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động thẳng có quãng đường $s(t)$ là hàm số của thời gian $t$. Vận tốc tức thời của vật tại thời điểm $t$ là",
+        "opts": [
+          "$v(t)=\\dfrac{s(t)}{t}$",
+          "$v(t)=s(t)\\cdot t$",
+          "$v(t)=s''(t)$",
+          "$v(t)=s'(t)$"
+        ],
+        "key": "D",
+        "expl": "Vận tốc tức thời là đạo hàm của quãng đường theo thời gian."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 26,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động với quãng đường $s(t)=t^{2}+2t$ (m), $t$ tính bằng giây. Vận tốc của vật tại $t=3$ là",
+        "opts": [
+          "$8$ m/s",
+          "$15$ m/s",
+          "$11$ m/s",
+          "$6$ m/s"
+        ],
+        "key": "A",
+        "expl": "$v(t)=s'(t)=2t+2$, $v(3)=8$ m/s."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 27,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Nếu $v(t)$ là vận tốc của vật tại thời điểm $t$ thì gia tốc của vật là",
+        "opts": [
+          "$a(t)=v''(t)$",
+          "$a(t)=\\dfrac{v(t)}{t}$",
+          "$a(t)=v(t)^{2}$",
+          "$a(t)=v'(t)$"
+        ],
+        "key": "D",
+        "expl": "Gia tốc tức thời là đạo hàm của vận tốc theo thời gian."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 28,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Gọi $C(x)$ là chi phí sản xuất $x$ sản phẩm. Chi phí biên tại mức sản xuất $x$ là",
+        "opts": [
+          "$C(x)-x$",
+          "$C(x+1)$",
+          "$C'(x)$",
+          "$\\dfrac{C(x)}{x}$"
+        ],
+        "key": "C",
+        "expl": "Chi phí biên là đạo hàm của hàm chi phí, cho biết chi phí tăng thêm khi làm thêm một sản phẩm (xấp xỉ)."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 29,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hàm số $f(x)$ liên tục trên đoạn $[a;b]$. Giá trị lớn nhất của $f(x)$ trên đoạn này đạt tại",
+        "opts": [
+          "luôn tại $x=a$",
+          "một điểm trong $(a;b)$ mà $f'(x)=0$ hoặc không có đạo hàm, hoặc tại $a$ hay $b$",
+          "luôn tại $x=b$",
+          "chỉ tại điểm có $f'(x)=0$"
+        ],
+        "key": "B",
+        "expl": "Để tìm giá trị lớn nhất trên đoạn, ta so sánh giá trị tại các điểm tới hạn trong khoảng và tại hai đầu mút."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 30,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Nhiệt độ của một phòng sau $t$ phút là $T(t)$ (°C). Tốc độ thay đổi nhiệt độ của phòng tại thời điểm $t$ là",
+        "opts": [
+          "$T'(t)$",
+          "$\\dfrac{T(t)}{t}$",
+          "$T(t)-T(0)$",
+          "$T''(t)$"
+        ],
+        "key": "A",
+        "expl": "Tốc độ thay đổi tức thời của một đại lượng theo thời gian là đạo hàm của nó."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 31,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một ô tô đang chạy thì hãm phanh, vận tốc sau đó là $v(t)=10-2t$ (m/s). Ô tô dừng lại sau",
+        "opts": [
+          "$2$ giây",
+          "$10$ giây",
+          "$20$ giây",
+          "$5$ giây"
+        ],
+        "key": "D",
+        "expl": "Ô tô dừng khi $v(t)=0$: $10-2t=0$, $t=5$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 32,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Dân số một thị trấn sau $t$ năm là $P(t)=100+2t$ (nghìn người). Tốc độ tăng dân số là",
+        "opts": [
+          "$0{,}02$ nghìn người/năm",
+          "$100$ nghìn người/năm",
+          "$2$ nghìn người/năm",
+          "$102$ nghìn người/năm"
+        ],
+        "key": "C",
+        "expl": "$P'(t)=2$ (nghìn người mỗi năm)."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 33,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động với quãng đường $s(t)=-t^{3}+6t^{2}$ (m). Gia tốc của vật tại $t=1$ là",
+        "opts": [
+          "$3$ m/s$^{2}$",
+          "$6$ m/s$^{2}$",
+          "$9$ m/s$^{2}$",
+          "$12$ m/s$^{2}$"
+        ],
+        "key": "B",
+        "expl": "$v(t)=-3t^{2}+12t$, $a(t)=-6t+12$, $a(1)=6$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 34,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Chi phí sản xuất $x$ sản phẩm là $C(x)=x^{2}+10x+500$ (nghìn đồng). Chi phí biên tại $x=50$ là",
+        "opts": [
+          "$3500$ nghìn đồng/sản phẩm",
+          "$100$ nghìn đồng/sản phẩm",
+          "$70$ nghìn đồng/sản phẩm",
+          "$110$ nghìn đồng/sản phẩm"
+        ],
+        "key": "D",
+        "expl": "$C'(x)=2x+10$, $C'(50)=110$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 35,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một quả bóng được ném lên, độ cao sau $t$ giây là $h(t)=-5t^{2}+20t+1$ (m). Độ cao lớn nhất của quả bóng là",
+        "opts": [
+          "$41$ m",
+          "$20$ m",
+          "$21$ m",
+          "$16$ m"
+        ],
+        "key": "C",
+        "expl": "$h'(t)=-10t+20=0\\Leftrightarrow t=2$, $h(2)=21$ m."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 36,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một vật được ném thẳng đứng lên trên với vận tốc $v(t)=20-10t$ (m/s). Vật lên đến điểm cao nhất sau",
+        "opts": [
+          "$2$ giây",
+          "$4$ giây",
+          "$1$ giây",
+          "$10$ giây"
+        ],
+        "key": "A",
+        "expl": "Tại điểm cao nhất vận tốc bằng $0$: $20-10t=0$, $t=2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 37,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lợi nhuận khi bán $x$ sản phẩm là $P(x)=-x^{2}+40x-100$ (triệu đồng). Lợi nhuận lớn nhất là",
+        "opts": [
+          "$400$ triệu đồng",
+          "$300$ triệu đồng",
+          "$20$ triệu đồng",
+          "$200$ triệu đồng"
+        ],
+        "key": "B",
+        "expl": "$P'(x)=-2x+40=0\\Leftrightarrow x=20$, $P(20)=300$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 38,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong các hình chữ nhật có chu vi $24$ cm, hình có diện tích lớn nhất có diện tích bằng",
+        "opts": [
+          "$144$ cm$^{2}$",
+          "$35$ cm$^{2}$",
+          "$32$ cm$^{2}$",
+          "$36$ cm$^{2}$"
+        ],
+        "key": "D",
+        "expl": "Cạnh $x$, cạnh kia $12-x$: $S=x(12-x)$, $S'=12-2x=0\\Leftrightarrow x=6$. Hình vuông cạnh $6$, $S=36$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 39,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Mực nước một hồ chứa sau $t$ giờ là $h(t)=\\dfrac{t^{3}}{3}-2t^{2}+3t+5$ (m), $0\\le t\\le5$. Mực nước giảm trong khoảng thời gian",
+        "opts": [
+          "$(1;3)$",
+          "$(3;5)$",
+          "$(0;1)$",
+          "$(0;3)$"
+        ],
+        "key": "A",
+        "expl": "$h'(t)=t^{2}-4t+3=(t-1)(t-3)<0\\Leftrightarrow1<t<3$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 40,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Nồng độ một loại thuốc trong máu sau $t$ giờ là $C(t)=\\dfrac{t}{t^{2}+1}$ (mg/l). Nồng độ lớn nhất là",
+        "opts": [
+          "$\\dfrac{1}{4}$ mg/l",
+          "$2$ mg/l",
+          "$\\dfrac{1}{2}$ mg/l",
+          "$1$ mg/l"
+        ],
+        "key": "C",
+        "expl": "$C'(t)=\\dfrac{1-t^{2}}{(t^{2}+1)^{2}}=0\\Leftrightarrow t=1$ (với $t>0$), $C(1)=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 41,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Từ một tấm bìa hình vuông cạnh $12$ cm, người ta cắt ở bốn góc bốn hình vuông cạnh $x$ cm rồi gập lại thành một chiếc hộp không nắp. Thể tích lớn nhất của hộp là",
+        "opts": [
+          "$144$ cm$^{3}$",
+          "$128$ cm$^{3}$",
+          "$108$ cm$^{3}$",
+          "$64$ cm$^{3}$"
+        ],
+        "key": "B",
+        "expl": "$V(x)=x(12-2x)^{2}$, $0<x<6$. $V'(x)=(12-2x)(12-6x)=0\\Leftrightarrow x=2$. $V(2)=2\\cdot64=128$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 42,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Người ta làm một lon hình trụ có nắp với thể tích cho trước sao cho tốn ít vật liệu nhất. Khi đó tỉ số giữa chiều cao $h$ và bán kính đáy $r$ là",
+        "opts": [
+          "$3$",
+          "$1$",
+          "$2$",
+          "$\\dfrac{1}{2}$"
+        ],
+        "key": "C",
+        "expl": "$V=\\pi r^{2}h$ nên $h=\\dfrac{V}{\\pi r^{2}}$. Diện tích toàn phần $S=2\\pi r^{2}+\\dfrac{2V}{r}$, $S'=4\\pi r-\\dfrac{2V}{r^{2}}=0\\Leftrightarrow V=2\\pi r^{3}$, tức $h=2r$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 43,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một người ở điểm $A$ trên biển, cách bờ $3$ km ($H$ là hình chiếu của $A$ trên bờ), muốn đến điểm $B$ trên bờ với $HB=8$ km. Người đó chèo thuyền với vận tốc $3$ km/h đến điểm $M$ trên đoạn $HB$ rồi đi bộ với vận tốc $5$ km/h đến $B$. Để thời gian ít nhất thì $HM$ bằng",
+        "opts": [
+          "$4$ km",
+          "$2{,}25$ km",
+          "$1{,}5$ km",
+          "$3$ km"
+        ],
+        "key": "B",
+        "expl": "$T(x)=\\dfrac{\\sqrt{x^{2}+9}}{3}+\\dfrac{8-x}{5}$. $T'(x)=\\dfrac{x}{3\\sqrt{x^{2}+9}}-\\dfrac{1}{5}=0\\Leftrightarrow5x=3\\sqrt{x^{2}+9}\\Leftrightarrow x=\\dfrac{9}{4}$; $T'$ đổi dấu từ âm sang dương tại đó."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 44,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Người ta rào một mảnh đất hình chữ nhật có diện tích $800$ m$^{2}$, một cạnh nằm dọc bờ sông nên không cần rào. Độ dài hàng rào ngắn nhất là",
+        "opts": [
+          "$80$ m",
+          "$120$ m",
+          "$100$ m",
+          "$60$ m"
+        ],
+        "key": "A",
+        "expl": "Gọi $x$ là cạnh vuông góc với bờ sông, cạnh kia $\\dfrac{800}{x}$. $L(x)=2x+\\dfrac{800}{x}$, $L'=2-\\dfrac{800}{x^{2}}=0\\Leftrightarrow x=20$. $L(20)=80$ m."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/derivative-real-problems",
+      "no": 45,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một rạp bán vé giá $40$ nghìn đồng thì có $1000$ khán giả. Cứ giảm giá vé $2$ nghìn đồng thì có thêm $100$ khán giả. Để doanh thu lớn nhất, giá vé nên là",
+        "opts": [
+          "$25$ nghìn đồng",
+          "$40$ nghìn đồng",
+          "$35$ nghìn đồng",
+          "$30$ nghìn đồng"
+        ],
+        "key": "D",
+        "expl": "Giảm $n$ lần: doanh thu $(40-2n)(1000+100n)=40000+2000n-200n^{2}$ (nghìn đồng), lớn nhất khi $n=5$: giá $30$ nghìn đồng, doanh thu $45$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-functions-derivatives",
+      "no": 46,
+      "dang": "Giá trị lớn nhất, giá trị nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $f(x)=x^{3}-6x^{2}+9x+1$ trên đoạn $[0;4]$ là",
+        "opts": [
+          "$1$",
+          "$9$",
+          "$4$",
+          "$5$"
+        ],
+        "key": "D",
+        "expl": "$f'(x)=3(x-1)(x-3)$. $f(0)=1$, $f(1)=5$, $f(3)=1$, $f(4)=5$. Lớn nhất bằng $5$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-functions-derivatives",
+      "no": 47,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Phương trình tiếp tuyến của đồ thị hàm số $y=x^{3}-3x$ tại điểm có hoành độ $x=2$ là",
+        "opts": [
+          "$y=9x-18$",
+          "$y=9x+2$",
+          "$y=9x-16$",
+          "$y=2x-2$"
+        ],
+        "key": "C",
+        "expl": "$y(2)=2$, $y'=3x^{2}-3$, $y'(2)=9$. Tiếp tuyến $y=9(x-2)+2=9x-16$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-functions-derivatives",
+      "no": 48,
+      "dang": "Đồ thị hàm số và sự tương giao",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số tiếp tuyến của đồ thị hàm số $y=\\dfrac{x+1}{x-1}$ song song với đường thẳng $y=-2x$ là",
+        "opts": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$0$"
+        ],
+        "key": "B",
+        "expl": "$y'=\\dfrac{-2}{(x-1)^{2}}=-2\\Leftrightarrow x=0$ hoặc $x=2$. Hai tiếp tuyến $y=-2x-1$ và $y=-2x+7$ đều khác đường thẳng $y=-2x$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-functions-derivatives",
+      "no": 49,
+      "dang": "Tính đơn điệu và cực trị của hàm số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Khẳng định nào sau đây đúng về hàm số $y=x^{3}-3x^{2}+3x-1$?",
+        "opts": [
+          "Hàm số đồng biến trên $\\mathbb{R}$ và không có cực trị",
+          "Hàm số nghịch biến trên $(0;1)$",
+          "Hàm số có một cực đại và một cực tiểu",
+          "Hàm số đạt cực tiểu tại $x=1$"
+        ],
+        "key": "A",
+        "expl": "$y'=3x^{2}-6x+3=3(x-1)^{2}\\ge0$, chỉ bằng $0$ tại $x=1$, nên hàm số đồng biến trên $\\mathbb{R}$ và $y'$ không đổi dấu: không có cực trị."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 50,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Để tìm giá trị lớn nhất của một hàm số liên tục trên đoạn $[a;b]$, ta so sánh giá trị của hàm số tại",
+        "opts": [
+          "chỉ tại các điểm có đạo hàm bằng $0$",
+          "mọi điểm nguyên trong đoạn",
+          "chỉ tại $a$ và $b$",
+          "các điểm tới hạn trong khoảng $(a;b)$ và tại $a$, $b$"
+        ],
+        "key": "D",
+        "expl": "Giá trị lớn nhất trên đoạn đạt tại một điểm tới hạn trong khoảng hoặc tại một đầu mút."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 51,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Doanh thu $R(x)$ và chi phí $C(x)$ khi bán $x$ sản phẩm. Lợi nhuận là",
+        "opts": [
+          "$P(x)=\\dfrac{R(x)}{C(x)}$",
+          "$P(x)=C(x)-R(x)$",
+          "$P(x)=R(x)-C(x)$",
+          "$P(x)=R(x)+C(x)$"
+        ],
+        "key": "C",
+        "expl": "Lợi nhuận bằng doanh thu trừ chi phí."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 52,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một sản phẩm được bán với giá $50$ nghìn đồng. Doanh thu khi bán $x$ sản phẩm là",
+        "opts": [
+          "$R(x)=x^{50}$ (nghìn đồng)",
+          "$R(x)=50x$ (nghìn đồng)",
+          "$R(x)=\\dfrac{50}{x}$ (nghìn đồng)",
+          "$R(x)=50+x$ (nghìn đồng)"
+        ],
+        "key": "B",
+        "expl": "Doanh thu bằng giá bán nhân số lượng."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 53,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Chi phí sản xuất $x$ sản phẩm là $C(x)$. Chi phí trung bình cho mỗi sản phẩm là",
+        "opts": [
+          "$\\dfrac{C(x)}{x}$",
+          "$x\\cdot C(x)$",
+          "$C'(x)$",
+          "$C(x)-x$"
+        ],
+        "key": "A",
+        "expl": "Chi phí trung bình bằng tổng chi phí chia cho số sản phẩm."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 54,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động với quãng đường $s(t)=4t^{2}$ (m). Vận tốc của vật tại $t=2$ s là",
+        "opts": [
+          "$16$ m/s",
+          "$32$ m/s",
+          "$4$ m/s",
+          "$8$ m/s"
+        ],
+        "key": "A",
+        "expl": "$v(t)=8t$, $v(2)=16$ m/s."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 55,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một chiếc hộp hình hộp chữ nhật có đáy là hình vuông cạnh $x$ và chiều cao $h$. Thể tích của hộp là",
+        "opts": [
+          "$V=xh$",
+          "$V=4xh$",
+          "$V=x^{2}+4xh$",
+          "$V=x^{2}h$"
+        ],
+        "key": "D",
+        "expl": "Thể tích bằng diện tích đáy $x^{2}$ nhân chiều cao $h$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 56,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Một hình chữ nhật có chu vi $20$ cm và một cạnh dài $x$ cm. Diện tích của hình chữ nhật là",
+        "opts": [
+          "$S=x(10+x)$",
+          "$S=x(20-x)$",
+          "$S=x(10-x)$",
+          "$S=2x+10$"
+        ],
+        "key": "C",
+        "expl": "Nửa chu vi bằng $10$ nên cạnh kia dài $10-x$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 57,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Giá trị lớn nhất của hàm số $f(x)=-x^{2}+6x$ là",
+        "opts": [
+          "$6$",
+          "$9$",
+          "$36$",
+          "$3$"
+        ],
+        "key": "B",
+        "expl": "$f'(x)=-2x+6=0\\Leftrightarrow x=3$, $f(3)=9$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 58,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chi phí sản xuất $x$ sản phẩm là $C(x)=x^{2}+100$ (nghìn đồng). Chi phí trung bình nhỏ nhất cho mỗi sản phẩm là",
+        "opts": [
+          "$200$ nghìn đồng",
+          "$10$ nghìn đồng",
+          "$20$ nghìn đồng",
+          "$110$ nghìn đồng"
+        ],
+        "key": "C",
+        "expl": "$\\overline{C}(x)=x+\\dfrac{100}{x}$, đạo hàm $1-\\dfrac{100}{x^{2}}=0\\Leftrightarrow x=10$; $\\overline{C}(10)=20$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 59,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hình chữ nhật nội tiếp nửa đường tròn bán kính $2$ (một cạnh nằm trên đường kính). Diện tích lớn nhất của hình chữ nhật là",
+        "opts": [
+          "$4$",
+          "$2$",
+          "$2\\sqrt{2}$",
+          "$8$"
+        ],
+        "key": "A",
+        "expl": "Nửa cạnh trên đường kính là $x$, cạnh kia $\\sqrt{4-x^{2}}$: $S=2x\\sqrt{4-x^{2}}$, lớn nhất khi $x=\\sqrt{2}$, $S=4$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 60,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chiếc hộp không nắp có đáy hình vuông và thể tích $32$ dm$^{3}$. Diện tích vật liệu ít nhất để làm hộp là",
+        "opts": [
+          "$56$ dm$^{2}$",
+          "$48$ dm$^{2}$",
+          "$64$ dm$^{2}$",
+          "$32$ dm$^{2}$"
+        ],
+        "key": "B",
+        "expl": "Cạnh đáy $x$, chiều cao $\\dfrac{32}{x^{2}}$: $S=x^{2}+\\dfrac{128}{x}$, $S'=2x-\\dfrac{128}{x^{2}}=0\\Leftrightarrow x=4$, $S(4)=48$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 61,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động với quãng đường $s(t)=t^{3}-6t^{2}+9t$ (m), $t\\ge0$. Lần đầu tiên vật đổi chiều chuyển động tại thời điểm",
+        "opts": [
+          "$t=2$ s",
+          "$t=3$ s",
+          "$t=0$ s",
+          "$t=1$ s"
+        ],
+        "key": "D",
+        "expl": "$v(t)=3t^{2}-12t+9=3(t-1)(t-3)$ đổi dấu tại $t=1$ (từ dương sang âm) và tại $t=3$. Lần đầu là $t=1$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 62,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số vi khuẩn sau $t$ giờ là $N(t)=1000+30t^{2}-t^{3}$, $0\\le t\\le30$. Tốc độ tăng số vi khuẩn lớn nhất tại thời điểm",
+        "opts": [
+          "$t=10$",
+          "$t=15$",
+          "$t=30$",
+          "$t=20$"
+        ],
+        "key": "A",
+        "expl": "Tốc độ tăng $N'(t)=60t-3t^{2}$, đạt lớn nhất khi $N''(t)=60-6t=0$, tức $t=10$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 63,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Doanh thu và chi phí khi bán $x$ sản phẩm lần lượt là $R(x)=200x-x^{2}$ và $C(x)=40x+1000$ (nghìn đồng). Lợi nhuận lớn nhất khi bán số sản phẩm là",
+        "opts": [
+          "$100$",
+          "$40$",
+          "$160$",
+          "$80$"
+        ],
+        "key": "D",
+        "expl": "$P(x)=-x^{2}+160x-1000$, $P'(x)=-2x+160=0\\Leftrightarrow x=80$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 64,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cần đặt đường ống từ điểm $A$ trên bờ biển đến một giàn khoan $B$ cách bờ $4$ km ($H$ là hình chiếu của $B$ trên bờ, $AH=10$ km). Chi phí đặt ống trên bờ là $3$ tỉ đồng/km, dưới nước là $5$ tỉ đồng/km. Chi phí nhỏ nhất là",
+        "opts": [
+          "$54$ tỉ đồng",
+          "$46$ tỉ đồng",
+          "$42$ tỉ đồng",
+          "$50$ tỉ đồng"
+        ],
+        "key": "B",
+        "expl": "Đặt ống trên bờ từ $A$ đến $M$ với $HM=x$, rồi dưới nước từ $M$ đến $B$: $C(x)=3(10-x)+5\\sqrt{x^{2}+16}$. $C'(x)=-3+\\dfrac{5x}{\\sqrt{x^{2}+16}}=0\\Leftrightarrow x=3$. $C(3)=21+25=46$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 65,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một tấm tôn hình chữ nhật có chiều rộng $30$ cm. Người ta gập hai mép dọc theo chiều dài lên vuông góc, mỗi mép rộng $x$ cm, để được một máng nước có tiết diện hình chữ nhật. Để tiết diện lớn nhất thì $x$ bằng",
+        "opts": [
+          "$10$ cm",
+          "$15$ cm",
+          "$7{,}5$ cm",
+          "$5$ cm"
+        ],
+        "key": "C",
+        "expl": "Tiết diện $S(x)=x(30-2x)$, $S'(x)=30-4x=0\\Leftrightarrow x=7{,}5$, khi đó $S=112{,}5$ cm$^{2}$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 66,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Lợi nhuận một tháng khi bán $x$ sản phẩm là $P(x)=-x^{2}+100x-1600$ (triệu đồng), $0\\le x\\le100$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$P(20)=0$.",
+          "Lợi nhuận lớn nhất khi bán $50$ sản phẩm.",
+          "Lợi nhuận lớn nhất là $900$ triệu đồng.",
+          "Cửa hàng có lãi khi và chỉ khi $20<x<90$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng: $P'(x)=-2x+100=0\\Leftrightarrow x=50$. c) Đúng: $P(50)=900$. d) Sai: $P(x)>0\\Leftrightarrow20<x<80$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 67,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động với quãng đường $s(t)=t^{3}-3t^{2}$ (m), $t\\ge0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$v(t)=3t^{2}-6t$.",
+          "$v(1)=-3$ m/s.",
+          "Gia tốc tại $t=2$ là $12$ m/s$^{2}$.",
+          "Vật dừng tức thời tại $t=1$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng. b) Đúng. c) Sai: $a(t)=6t-6$, $a(2)=6$. d) Sai: $v(t)=0$ khi $t=0$ hoặc $t=2$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 68,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Từ tấm bìa hình vuông cạnh $18$ cm, cắt ở bốn góc bốn hình vuông cạnh $x$ cm rồi gập thành hộp không nắp. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$0<x<9$.",
+          "Thể tích hộp là $V(x)=4x^{3}-72x^{2}+324x$.",
+          "Thể tích lớn nhất khi $x=3$.",
+          "Thể tích lớn nhất bằng $486$ cm$^{3}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$V(x)=x(18-2x)^{2}$. a) Đúng. b) Đúng. c) Đúng: $V'(x)=12(x-3)(x-9)$. d) Sai: $V(3)=3\\cdot144=432$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 69,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Chi phí sản xuất $x$ sản phẩm là $C(x)=x^{2}+20x+400$ (nghìn đồng). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$C(10)=700$.",
+          "Chi phí biên tại mức $x$ là $2x+20$.",
+          "Chi phí trung bình nhỏ nhất khi $x=40$.",
+          "Chi phí trung bình nhỏ nhất bằng $60$ nghìn đồng."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng. b) Đúng: $C'(x)=2x+20$. c) Sai: $\\overline{C}(x)=x+20+\\dfrac{400}{x}$ nhỏ nhất khi $x=20$. d) Đúng: $\\overline{C}(20)=60$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 70,
+      "dang": "Đạo hàm trong vận tốc, chi phí, tốc độ thay đổi",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Nhiệt độ ngoài trời sau $t$ giờ kể từ $6$ giờ sáng là $T(t)=-t^{2}+8t+20$ (°C), $0\\le t\\le10$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lúc $6$ giờ sáng nhiệt độ là $28$°C.",
+          "Nhiệt độ cao nhất đạt lúc $10$ giờ sáng.",
+          "Nhiệt độ cao nhất là $36$°C.",
+          "Từ $10$ giờ sáng đến $16$ giờ nhiệt độ giảm dần."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $T(0)=20$. b) Đúng: $T'(t)=-2t+8=0\\Leftrightarrow t=4$. c) Đúng: $T(4)=36$. d) Đúng: $T'(t)<0$ khi $4<t\\le10$."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 71,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Rào một mảnh vườn hình chữ nhật diện tích $200$ m$^{2}$ dựa vào một bức tường (không rào cạnh sát tường). Gọi $x$ (m) là cạnh vuông góc với tường. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Độ dài hàng rào là $L(x)=2x+\\dfrac{200}{x}$.",
+          "$L'(x)=2-\\dfrac{200}{x^{2}}$.",
+          "$L(x)$ nhỏ nhất khi $x=10$.",
+          "Độ dài hàng rào ngắn nhất là $30$ m."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng. c) Đúng: $L'(x)=0\\Leftrightarrow x=10$. d) Sai: $L(10)=40$ m."
+      }
+    },
+    {
+      "pack": "lm12-hs",
+      "lesson": "g12/review-optimisation-real-life",
+      "no": 72,
+      "dang": "Bài toán tối ưu trong thực tế",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Khi bán một mặt hàng với giá $p$ (nghìn đồng), cửa hàng bán được $120-2p$ sản phẩm mỗi ngày ($0<p<60$). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Doanh thu là $R(p)=p(120-2p)$.",
+          "Doanh thu lớn nhất khi $p=30$.",
+          "Doanh thu lớn nhất là $1800$ nghìn đồng.",
+          "Bán với giá $50$ nghìn đồng thì doanh thu là $1500$ nghìn đồng."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng: $R'(p)=120-4p=0\\Leftrightarrow p=30$. c) Đúng: $R(30)=1800$. d) Sai: $R(50)=50\\cdot20=1000$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 1,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$, $G$ là trọng tâm tam giác $BCD$. Biết $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}=k\\,\\overrightarrow{AG}$. Giá trị của $k$ là",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$2$",
+          "$\\dfrac{1}{3}$"
+        ],
+        "key": "B",
+        "expl": "$\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}=3\\overrightarrow{AG}+(\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD})=3\\overrightarrow{AG}$ vì $G$ là trọng tâm tam giác $BCD$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 2,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$ cạnh $a$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{CD}$ bằng",
+        "opts": [
+          "$0$",
+          "$-\\dfrac{a^{2}}{2}$",
+          "$\\dfrac{a^{2}}{2}$",
+          "$a^{2}$"
+        ],
+        "key": "A",
+        "expl": "$\\overrightarrow{AB}\\cdot\\overrightarrow{CD}=\\overrightarrow{AB}\\cdot(\\overrightarrow{AD}-\\overrightarrow{AC})=a^{2}\\cos60^\\circ-a^{2}\\cos60^\\circ=0$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 3,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Tích vô hướng $\\overrightarrow{AC}\\cdot\\overrightarrow{A'D'}$ bằng",
+        "opts": [
+          "$\\dfrac{a^{2}}{2}$",
+          "$0$",
+          "$a^{2}\\sqrt{2}$",
+          "$a^{2}$"
+        ],
+        "key": "D",
+        "expl": "$\\overrightarrow{A'D'}=\\overrightarrow{AD}$. Góc giữa $\\overrightarrow{AC}$ và $\\overrightarrow{AD}$ là $45^\\circ$, nên tích bằng $a\\sqrt{2}\\cdot a\\cdot\\dfrac{\\sqrt{2}}{2}=a^{2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 4,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai vectơ $\\overrightarrow{AB'}$ và $\\overrightarrow{BC'}$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Chọn hệ trục với $A$ là gốc, cạnh bằng $1$: $\\overrightarrow{AB'}=(1;0;1)$, $\\overrightarrow{BC'}=(0;1;1)$. $\\cos=\\dfrac{1}{\\sqrt{2}\\cdot\\sqrt{2}}=\\dfrac{1}{2}$, góc $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 5,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$, $M$ và $N$ lần lượt là trung điểm của $AB$ và $CD$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$\\overrightarrow{MN}=\\dfrac{1}{2}(\\overrightarrow{AD}-\\overrightarrow{BC})$",
+          "$\\overrightarrow{MN}=\\dfrac{1}{2}(\\overrightarrow{AD}+\\overrightarrow{BC})$",
+          "$\\overrightarrow{MN}=\\dfrac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{CD})$",
+          "$\\overrightarrow{MN}=\\overrightarrow{AD}+\\overrightarrow{BC}$"
+        ],
+        "key": "B",
+        "expl": "$\\overrightarrow{MN}=\\overrightarrow{MA}+\\overrightarrow{AD}+\\overrightarrow{DN}$ và $\\overrightarrow{MN}=\\overrightarrow{MB}+\\overrightarrow{BC}+\\overrightarrow{CN}$. Cộng lại, vì $\\overrightarrow{MA}+\\overrightarrow{MB}=\\vec{0}$, $\\overrightarrow{DN}+\\overrightarrow{CN}=\\vec{0}$, ta được $2\\overrightarrow{MN}=\\overrightarrow{AD}+\\overrightarrow{BC}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 6,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc và $OA=OB=OC=1$. Gọi $M$ là trung điểm của $BC$. Tích vô hướng $\\overrightarrow{OM}\\cdot\\overrightarrow{AB}$ bằng",
+        "opts": [
+          "$1$",
+          "$-\\dfrac{1}{2}$",
+          "$\\dfrac{1}{2}$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "Đặt $O$ là gốc, $A(1;0;0)$, $B(0;1;0)$, $C(0;0;1)$. $\\overrightarrow{OM}=\\left(0;\\tfrac12;\\tfrac12\\right)$, $\\overrightarrow{AB}=(-1;1;0)$, tích bằng $\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 7,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh rằng $\\overrightarrow{AC'}+\\overrightarrow{BD'}+\\overrightarrow{CA'}+\\overrightarrow{DB'}=4\\overrightarrow{AA'}$.",
+        "opts": [],
+        "key": "Đẳng thức đúng.",
+        "expl": "Đặt $\\vec a=\\overrightarrow{AB}$, $\\vec b=\\overrightarrow{AD}$, $\\vec c=\\overrightarrow{AA'}$. Theo quy tắc hình hộp:\n\n$\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c$, $\\overrightarrow{BD'}=-\\vec a+\\vec b+\\vec c$, $\\overrightarrow{CA'}=-\\vec a-\\vec b+\\vec c$, $\\overrightarrow{DB'}=\\vec a-\\vec b+\\vec c$.\n\nCộng bốn đẳng thức được $4\\vec c=4\\overrightarrow{AA'}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 8,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $ABCD$ có $G$ là trọng tâm, tức là $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec 0$. Chứng minh rằng với mọi điểm $M$ ta có $\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}+\\overrightarrow{MD}=4\\overrightarrow{MG}$.",
+        "opts": [],
+        "key": "Đẳng thức đúng.",
+        "expl": "Chèn điểm $G$ vào từng vectơ: $\\overrightarrow{MA}=\\overrightarrow{MG}+\\overrightarrow{GA}$, tương tự cho $B$, $C$, $D$.\n\nCộng lại: $\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}+\\overrightarrow{MD}=4\\overrightarrow{MG}+(\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD})=4\\overrightarrow{MG}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 9,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Tính $\\overrightarrow{AB}\\cdot\\overrightarrow{AC'}$ và côsin góc giữa hai vectơ $\\overrightarrow{AB}$, $\\overrightarrow{AC'}$.",
+        "opts": [],
+        "key": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC'}=a^{2}$, côsin bằng $\\dfrac{\\sqrt{3}}{3}$.",
+        "expl": "$\\overrightarrow{AC'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}$, mà $\\overrightarrow{AB}\\perp\\overrightarrow{AD}$, $\\overrightarrow{AB}\\perp\\overrightarrow{AA'}$, nên $\\overrightarrow{AB}\\cdot\\overrightarrow{AC'}=AB^{2}=a^{2}$.\n\n$AC'=a\\sqrt{3}$, nên $\\cos=\\dfrac{a^{2}}{a\\cdot a\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vectors-in-space",
+      "no": 10,
+      "dang": "Vectơ và các phép toán trong không gian",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho tứ diện đều $ABCD$ cạnh $a$. Dùng tích vô hướng, chứng minh rằng $AB\\perp CD$.",
+        "opts": [],
+        "key": "$\\overrightarrow{AB}\\cdot\\overrightarrow{CD}=0$ nên $AB\\perp CD$.",
+        "expl": "$\\overrightarrow{AB}\\cdot\\overrightarrow{CD}=\\overrightarrow{AB}\\cdot(\\overrightarrow{AD}-\\overrightarrow{AC})=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}-\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$.\n\nCác mặt là tam giác đều nên $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=a^{2}\\cos60^\\circ=\\dfrac{a^{2}}{2}$.\n\nVậy tích bằng $0$, hai đường thẳng $AB$ và $CD$ vuông góc."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 11,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;0;2)$, $B(2;1;0)$, $C(0;3;1)$. Toạ độ điểm $D$ để $ABCD$ là hình bình hành là",
+        "opts": [
+          "$(3;-2;1)$",
+          "$(1;4;-1)$",
+          "$(1;2;1)$",
+          "$(-1;2;3)$"
+        ],
+        "key": "D",
+        "expl": "$ABCD$ là hình bình hành khi $\\overrightarrow{AD}=\\overrightarrow{BC}$, tức $D=A+C-B=(-1;2;3)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 12,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho tam giác $ABC$ với $A(1;2;-1)$, $B(2;-1;3)$, $C(-3;5;1)$. Trọng tâm của tam giác là",
+        "opts": [
+          "$(0;2;1)$",
+          "$(1;2;1)$",
+          "$(0;1;2)$",
+          "$(0;6;3)$"
+        ],
+        "key": "A",
+        "expl": "Trọng tâm có mỗi toạ độ bằng trung bình cộng: $\\left(\\tfrac{0}{3};\\tfrac{6}{3};\\tfrac{3}{3}\\right)=(0;2;1)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 13,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, điểm đối xứng với $M(2;-3;5)$ qua trục $Ox$ là",
+        "opts": [
+          "$(2;-3;-5)$",
+          "$(-2;3;-5)$",
+          "$(-2;-3;5)$",
+          "$(2;3;-5)$"
+        ],
+        "key": "D",
+        "expl": "Đối xứng qua trục $Ox$ giữ nguyên hoành độ và đổi dấu tung độ, cao độ."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 14,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;-2;3)$ và $B(3;0;2)$. Độ dài đoạn $AB$ là",
+        "opts": [
+          "$\\sqrt{17}$",
+          "$\\sqrt{5}$",
+          "$3$",
+          "$9$"
+        ],
+        "key": "C",
+        "expl": "$AB=\\sqrt{2^{2}+2^{2}+(-1)^{2}}=\\sqrt{9}=3$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 15,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(2;1;-1)$ và $B(3;3;1)$. Điểm $M$ thuộc trục $Oz$ và cách đều $A$, $B$ có toạ độ là",
+        "opts": [
+          "$\\left(0;0;\\dfrac{4}{13}\\right)$",
+          "$\\left(0;0;\\dfrac{13}{4}\\right)$",
+          "$(0;0;3)$",
+          "$\\left(0;0;-\\dfrac{13}{4}\\right)$"
+        ],
+        "key": "B",
+        "expl": "$M(0;0;z)$: $4+1+(z+1)^{2}=9+9+(z-1)^{2}\\Leftrightarrow 4z=13\\Leftrightarrow z=\\dfrac{13}{4}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 16,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho hình hộp chữ nhật $OABC.O'A'B'C'$ với $O$ là gốc toạ độ, $A(3;0;0)$, $C(0;4;0)$, $O'(0;0;2)$. Toạ độ điểm $B'$ là",
+        "opts": [
+          "$(3;4;2)$",
+          "$(0;4;2)$",
+          "$(3;0;2)$",
+          "$(3;4;0)$"
+        ],
+        "key": "A",
+        "expl": "$B=(3;4;0)$ và $\\overrightarrow{BB'}=\\overrightarrow{OO'}=(0;0;2)$, nên $B'(3;4;2)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 17,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;2;1)$ và $B(3;-1;3)$. Đường thẳng $AB$ cắt mặt phẳng $(Oxy)$ tại điểm",
+        "opts": [
+          "$\\left(0;\\dfrac{7}{2};0\\right)$",
+          "$\\left(2;\\dfrac{1}{2};0\\right)$",
+          "$(1;2;0)$",
+          "$\\left(0;-\\dfrac{7}{2};0\\right)$"
+        ],
+        "key": "A",
+        "expl": "Điểm trên $AB$: $(1+2t;\\,2-3t;\\,1+2t)$. Cao độ bằng $0$ khi $t=-\\dfrac12$, ta được $\\left(0;\\tfrac72;0\\right)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 18,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(2;0;0)$, $B(0;2;0)$, $C(0;0;2)$. Diện tích tam giác $ABC$ là",
+        "opts": [
+          "$4$",
+          "$4\\sqrt{3}$",
+          "$2\\sqrt{3}$",
+          "$\\sqrt{3}$"
+        ],
+        "key": "C",
+        "expl": "$AB=BC=CA=2\\sqrt{2}$, tam giác đều, diện tích $\\dfrac{\\sqrt3}{4}\\cdot8=2\\sqrt3$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 19,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;1;1)$ và $B(2;3;4)$. Điểm $M$ thuộc trục $Ox$ sao cho $MA^{2}+MB^{2}$ nhỏ nhất có toạ độ là",
+        "opts": [
+          "$(3;0;0)$",
+          "$(2;0;0)$",
+          "$(1;0;0)$",
+          "$\\left(\\dfrac{3}{2};0;0\\right)$"
+        ],
+        "key": "D",
+        "expl": "$M(x;0;0)$: $MA^{2}+MB^{2}=(x-1)^{2}+2+(x-2)^{2}+25=2x^{2}-6x+32$, nhỏ nhất khi $x=\\dfrac32$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/coordinate-system-space",
+      "no": 20,
+      "dang": "Hệ trục toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $2$, đặt trong hệ trục $Oxyz$ với $A$ là gốc, $B$ thuộc tia $Ox$, $D$ thuộc tia $Oy$, $A'$ thuộc tia $Oz$. Toạ độ tâm của mặt $BCC'B'$ là",
+        "opts": [
+          "$(1;2;1)$",
+          "$(2;1;1)$",
+          "$(1;1;2)$",
+          "$(2;2;1)$"
+        ],
+        "key": "B",
+        "expl": "$B(2;0;0)$, $C'(2;2;2)$. Tâm mặt $BCC'B'$ là trung điểm $BC'$: $(2;1;1)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vector-coordinate-operations",
+      "no": 21,
+      "dang": "Biểu thức toạ độ của các phép toán vectơ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $\\vec a=(1;2;-1)$, $\\vec b=(2;-1;3)$. Độ dài vectơ $2\\vec a-\\vec b$ là",
+        "opts": [
+          "$5$",
+          "$5\\sqrt{2}$",
+          "$10$",
+          "$\\sqrt{10}$"
+        ],
+        "key": "B",
+        "expl": "$2\\vec a-\\vec b=(0;5;-5)$, độ dài $\\sqrt{50}=5\\sqrt2$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vector-coordinate-operations",
+      "no": 22,
+      "dang": "Biểu thức toạ độ của các phép toán vectơ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, góc giữa hai vectơ $\\vec a=(1;1;0)$ và $\\vec b=(1;0;1)$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$\\cos=\\dfrac{1}{\\sqrt2\\cdot\\sqrt2}=\\dfrac12$, góc $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vector-coordinate-operations",
+      "no": 23,
+      "dang": "Biểu thức toạ độ của các phép toán vectơ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $\\vec a=(1;2;3)$, $\\vec b=(2;1;0)$. Tích có hướng $[\\vec a,\\vec b]$ là",
+        "opts": [
+          "$(-3;6;-3)$",
+          "$(3;-6;3)$",
+          "$(2;2;0)$",
+          "$(-3;-6;-3)$"
+        ],
+        "key": "A",
+        "expl": "$[\\vec a,\\vec b]=(2\\cdot0-3\\cdot1;\\;3\\cdot2-1\\cdot0;\\;1\\cdot1-2\\cdot2)=(-3;6;-3)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/vector-coordinate-operations",
+      "no": 24,
+      "dang": "Biểu thức toạ độ của các phép toán vectơ",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;0;1)$, $B(2;1;3)$, $C(0;2;1)$. Diện tích tam giác $ABC$ là",
+        "opts": [
+          "$\\sqrt{29}$",
+          "$\\dfrac{\\sqrt{21}}{2}$",
+          "$\\dfrac{\\sqrt{29}}{2}$",
+          "$\\dfrac{29}{2}$"
+        ],
+        "key": "C",
+        "expl": "$\\overrightarrow{AB}=(1;1;2)$, $\\overrightarrow{AC}=(-1;2;0)$, $[\\overrightarrow{AB},\\overrightarrow{AC}]=(-4;-2;3)$ có độ dài $\\sqrt{29}$. Diện tích bằng $\\dfrac{\\sqrt{29}}{2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/plane-equation",
+      "no": 25,
+      "dang": "Phương trình mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, mặt phẳng chứa trục $Ox$ và đi qua điểm $M(1;2;-3)$ có phương trình là",
+        "opts": [
+          "$2y+3z=0$",
+          "$3y+2z=0$",
+          "$3x+2z=0$",
+          "$y-z=0$"
+        ],
+        "key": "B",
+        "expl": "Mặt phẳng chứa $Ox$ có dạng $by+cz=0$. Thay $M$: $2b-3c=0$, chọn $b=3$, $c=2$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/plane-equation",
+      "no": 26,
+      "dang": "Phương trình mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, khoảng cách giữa hai mặt phẳng $(P):x+2y-2z+1=0$ và $(Q):x+2y-2z-8=0$ bằng",
+        "opts": [
+          "$1$",
+          "$9$",
+          "$\\dfrac{7}{3}$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "Hai mặt phẳng song song. Lấy $A(-1;0;0)\\in(P)$: $d(A,(Q))=\\dfrac{|-1-8|}{3}=3$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/plane-equation",
+      "no": 27,
+      "dang": "Phương trình mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(2;0;0)$, $B(0;3;0)$, $C(0;0;6)$. Khoảng cách từ gốc toạ độ $O$ đến mặt phẳng $(ABC)$ bằng",
+        "opts": [
+          "$\\dfrac{6}{7}$",
+          "$1$",
+          "$\\dfrac{3\\sqrt{14}}{7}$",
+          "$\\sqrt{14}$"
+        ],
+        "key": "C",
+        "expl": "$(ABC):\\dfrac{x}{2}+\\dfrac{y}{3}+\\dfrac{z}{6}=1\\Leftrightarrow3x+2y+z-6=0$. $d=\\dfrac{6}{\\sqrt{14}}=\\dfrac{3\\sqrt{14}}{7}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/plane-equation",
+      "no": 28,
+      "dang": "Phương trình mặt phẳng",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, viết phương trình mặt phẳng đi qua ba điểm $A(1;0;-1)$, $B(2;1;1)$, $C(0;2;1)$.",
+        "opts": [],
+        "key": "$2x+4y-3z-5=0$",
+        "expl": "$\\overrightarrow{AB}=(1;1;2)$, $\\overrightarrow{AC}=(-1;2;2)$, $[\\overrightarrow{AB},\\overrightarrow{AC}]=(-2;-4;3)$, chọn vectơ pháp tuyến $(2;4;-3)$.\n\nMặt phẳng qua $A$: $2(x-1)+4y-3(z+1)=0\\Leftrightarrow2x+4y-3z-5=0$.\n\nThử lại với $B$: $4+4-3-5=0$; với $C$: $0+8-3-5=0$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/line-equation-space",
+      "no": 29,
+      "dang": "Phương trình đường thẳng trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, giao điểm của đường thẳng $d:\\begin{cases}x=1+t\\\\y=2-t\\\\z=3+2t\\end{cases}$ và mặt phẳng $(P):x+y+z-9=0$ là",
+        "opts": [
+          "$\\left(\\dfrac52;\\dfrac12;6\\right)$",
+          "$\\left(\\dfrac32;\\dfrac52;4\\right)$",
+          "$(2;1;5)$",
+          "$(4;-1;9)$"
+        ],
+        "key": "A",
+        "expl": "Thay vào $(P)$: $(1+t)+(2-t)+(3+2t)-9=0\\Leftrightarrow t=\\dfrac32$. Giao điểm $\\left(\\tfrac52;\\tfrac12;6\\right)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/line-equation-space",
+      "no": 30,
+      "dang": "Phương trình đường thẳng trong không gian",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, viết phương trình tham số của đường thẳng đi qua hai điểm $A(1;-2;3)$ và $B(3;0;-1)$.",
+        "opts": [],
+        "key": "$x=1+t,\\ y=-2+t,\\ z=3-2t$",
+        "expl": "$\\overrightarrow{AB}=(2;2;-4)$ cùng phương với $\\vec u=(1;1;-2)$.\n\nĐường thẳng qua $A$ nhận $\\vec u$ làm vectơ chỉ phương: $x=1+t$, $y=-2+t$, $z=3-2t$ ($t\\in\\mathbb R$)."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/line-equation-space",
+      "no": 31,
+      "dang": "Phương trình đường thẳng trong không gian",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho điểm $M(2;-1;1)$ và mặt phẳng $(P):2x-y+3z-1=0$. Viết phương trình đường thẳng qua $M$ vuông góc với $(P)$ rồi tìm hình chiếu vuông góc $H$ của $M$ trên $(P)$.",
+        "opts": [],
+        "key": "$x=2+2t,\\ y=-1-t,\\ z=1+3t$; $H\\left(1;-\\dfrac12;-\\dfrac12\\right)$",
+        "expl": "Đường thẳng nhận vectơ pháp tuyến $(2;-1;3)$ của $(P)$ làm vectơ chỉ phương: $x=2+2t$, $y=-1-t$, $z=1+3t$.\n\nThay vào $(P)$: $2(2+2t)+(1+t)+3(1+3t)-1=0\\Leftrightarrow14t+7=0\\Leftrightarrow t=-\\dfrac12$.\n\n$H\\left(1;-\\tfrac12;-\\tfrac12\\right)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/line-equation-space",
+      "no": 32,
+      "dang": "Phương trình đường thẳng trong không gian",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, xét vị trí tương đối của hai đường thẳng $d_1:\\begin{cases}x=1+t\\\\y=2t\\\\z=3-t\\end{cases}$ và $d_2:\\begin{cases}x=1+s\\\\y=2\\\\z=1+s\\end{cases}$.",
+        "opts": [],
+        "key": "Hai đường thẳng cắt nhau tại $(2;2;2)$.",
+        "expl": "Vectơ chỉ phương $(1;2;-1)$ và $(1;0;1)$ không cùng phương, nên hai đường thẳng cắt nhau hoặc chéo nhau.\n\nGiải hệ $1+t=1+s$, $2t=2$, $3-t=1+s$: từ hai phương trình đầu $t=s=1$, thay vào phương trình thứ ba được $2=2$, thoả mãn.\n\nVậy $d_1$ và $d_2$ cắt nhau tại $(2;2;2)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 33,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hai đường thẳng $d_1$, $d_2$ có vectơ chỉ phương lần lượt là $\\vec u$, $\\vec v$. Côsin góc $\\varphi$ giữa $d_1$ và $d_2$ được tính bởi",
+        "opts": [
+          "$\\cos\\varphi=\\dfrac{|\\vec u\\cdot\\vec v|}{|\\vec u|\\cdot|\\vec v|}$",
+          "$\\cos\\varphi=\\dfrac{|\\vec u|\\cdot|\\vec v|}{\\vec u\\cdot\\vec v}$",
+          "$\\cos\\varphi=|\\vec u|\\cdot|\\vec v|$",
+          "$\\cos\\varphi=\\dfrac{\\vec u\\cdot\\vec v}{|\\vec u|+|\\vec v|}$"
+        ],
+        "key": "A",
+        "expl": "Góc giữa hai đường thẳng không vượt quá $90^\\circ$ nên lấy giá trị tuyệt đối của tích vô hướng."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 34,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đường thẳng $d$ có vectơ chỉ phương $\\vec u$, mặt phẳng $(P)$ có vectơ pháp tuyến $\\vec n$. Góc $\\varphi$ giữa $d$ và $(P)$ thoả mãn",
+        "opts": [
+          "$\\cos\\varphi=\\dfrac{|\\vec u\\cdot\\vec n|}{|\\vec u|\\cdot|\\vec n|}$",
+          "$\\sin\\varphi=|\\vec u\\cdot\\vec n|$",
+          "$\\tan\\varphi=\\dfrac{|\\vec u\\cdot\\vec n|}{|\\vec u|\\cdot|\\vec n|}$",
+          "$\\sin\\varphi=\\dfrac{|\\vec u\\cdot\\vec n|}{|\\vec u|\\cdot|\\vec n|}$"
+        ],
+        "key": "D",
+        "expl": "Góc giữa $d$ và $(P)$ phụ với góc giữa $d$ và đường thẳng có vectơ chỉ phương $\\vec n$, nên công thức dùng sin."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 35,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Hai mặt phẳng có vectơ pháp tuyến $\\vec{n_1}$, $\\vec{n_2}$. Côsin góc $\\varphi$ giữa hai mặt phẳng là",
+        "opts": [
+          "$\\sin\\varphi=\\dfrac{|\\vec{n_1}\\cdot\\vec{n_2}|}{|\\vec{n_1}|\\cdot|\\vec{n_2}|}$",
+          "$\\cos\\varphi=\\vec{n_1}\\cdot\\vec{n_2}$",
+          "$\\cos\\varphi=\\dfrac{|\\vec{n_1}\\cdot\\vec{n_2}|}{|\\vec{n_1}|\\cdot|\\vec{n_2}|}$",
+          "$\\cos\\varphi=\\dfrac{|\\vec{n_1}|\\cdot|\\vec{n_2}|}{|\\vec{n_1}\\cdot\\vec{n_2}|}$"
+        ],
+        "key": "C",
+        "expl": "Góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng lần lượt vuông góc với chúng, tức góc giữa hai giá của vectơ pháp tuyến."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 36,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc giữa hai đường thẳng trong không gian nhận giá trị trong đoạn nào?",
+        "opts": [
+          "$[90^\\circ;180^\\circ]$",
+          "$[0^\\circ;90^\\circ]$",
+          "$(0^\\circ;90^\\circ)$",
+          "$[0^\\circ;180^\\circ]$"
+        ],
+        "key": "B",
+        "expl": "Theo định nghĩa, góc giữa hai đường thẳng không vượt quá $90^\\circ$ và bằng $0^\\circ$ khi chúng song song hoặc trùng nhau."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 37,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc giữa hai mặt phẳng $(Oyz)$ và $(Oxz)$ bằng",
+        "opts": [
+          "$0^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Hai vectơ pháp tuyến $(1;0;0)$ và $(0;1;0)$ vuông góc với nhau."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 38,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Góc giữa hai đường thẳng có vectơ chỉ phương $\\vec u=(1;1;0)$ và $\\vec v=(0;1;1)$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$\\cos\\varphi=\\dfrac{1}{\\sqrt2\\cdot\\sqrt2}=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 39,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Góc giữa mặt phẳng $(P):x-z=0$ và mặt phẳng $(Oxy)$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "C",
+        "expl": "$\\vec n_P=(1;0;-1)$, $\\vec n=(0;0;1)$: $\\cos\\varphi=\\dfrac{1}{\\sqrt2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 40,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Góc giữa đường thẳng có vectơ chỉ phương $\\vec u=(1;0;1)$ và mặt phẳng $(Oxy)$ bằng",
+        "opts": [
+          "$0^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$\\sin\\varphi=\\dfrac{|1|}{\\sqrt2\\cdot1}=\\dfrac{\\sqrt2}{2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 41,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai đường thẳng có vectơ chỉ phương $\\vec u=(1;2;2)$ và $\\vec v=(2;-2;1)$. Góc giữa chúng bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$45^\\circ$",
+          "$0^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "D",
+        "expl": "$\\vec u\\cdot\\vec v=2-4+2=0$, hai đường thẳng vuông góc."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 42,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đường thẳng $d$ có vectơ chỉ phương $\\vec u=(1;2;2)$ và mặt phẳng $(P):2x+y+2z-1=0$. Sin góc giữa $d$ và $(P)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt{17}}{9}$",
+          "$\\dfrac{8}{9}$",
+          "$\\dfrac{4}{9}$",
+          "$\\dfrac{2}{3}$"
+        ],
+        "key": "B",
+        "expl": "$\\vec u\\cdot\\vec n=2+2+4=8$, $|\\vec u|=|\\vec n|=3$, nên $\\sin\\varphi=\\dfrac89$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 43,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Côsin góc giữa hai mặt phẳng $(P):x+2y+2z-1=0$ và $(Q):2x-y+2z+3=0$ bằng",
+        "opts": [
+          "$\\dfrac{8}{9}$",
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{4}{9}$",
+          "$0$"
+        ],
+        "key": "C",
+        "expl": "$\\vec{n_1}\\cdot\\vec{n_2}=2-2+4=4$, hai vectơ đều có độ dài $3$: $\\cos\\varphi=\\dfrac49$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 44,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Góc giữa hai đường thẳng $d_1:\\begin{cases}x=1+t\\\\y=2-t\\\\z=3\\end{cases}$ và $d_2:\\begin{cases}x=2\\\\y=1+s\\\\z=s\\end{cases}$ bằng",
+        "opts": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$\\vec{u_1}=(1;-1;0)$, $\\vec{u_2}=(0;1;1)$: $\\cos\\varphi=\\dfrac{|-1|}{\\sqrt2\\cdot\\sqrt2}=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 45,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Sin góc giữa đường thẳng $AC'$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac12$",
+          "$\\dfrac{\\sqrt6}{3}$",
+          "$\\dfrac{\\sqrt2}{2}$",
+          "$\\dfrac{\\sqrt3}{3}$"
+        ],
+        "key": "D",
+        "expl": "Hình chiếu của $AC'$ trên đáy là $AC$. Với cạnh $1$: $CC'=1$, $AC'=\\sqrt3$, $\\sin\\varphi=\\dfrac{CC'}{AC'}=\\dfrac{\\sqrt3}{3}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 46,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Côsin góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt2}{2}$",
+          "$\\dfrac{\\sqrt3}{3}$",
+          "$\\dfrac13$",
+          "$\\dfrac{\\sqrt6}{3}$"
+        ],
+        "key": "B",
+        "expl": "Chọn $A$ làm gốc, cạnh $1$: $(A'BD):x+y+z-1=0$ có vectơ pháp tuyến $(1;1;1)$, đáy có $(0;0;1)$. $\\cos\\varphi=\\dfrac{1}{\\sqrt3}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 47,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Sin góc giữa trục $Oz$ và mặt phẳng $(P):2x+2y+z=0$ bằng",
+        "opts": [
+          "$\\dfrac13$",
+          "$\\dfrac23$",
+          "$1$",
+          "$\\dfrac{2\\sqrt2}{3}$"
+        ],
+        "key": "A",
+        "expl": "$\\vec u=(0;0;1)$, $\\vec n=(2;2;1)$, $|\\vec n|=3$: $\\sin\\varphi=\\dfrac13$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 48,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Góc giữa hai mặt phẳng $(P):x-y+1=0$ và $(Q):y-z+2=0$ bằng",
+        "opts": [
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$",
+          "$30^\\circ$"
+        ],
+        "key": "C",
+        "expl": "$\\vec{n_1}=(1;-1;0)$, $\\vec{n_2}=(0;1;-1)$: $\\cos\\varphi=\\dfrac{|-1|}{2}=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 49,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho $A(1;0;0)$, $B(0;1;0)$. Góc giữa đường thẳng $AB$ và mặt phẳng $(Oxz)$ bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "C",
+        "expl": "$\\overrightarrow{AB}=(-1;1;0)$, $(Oxz)$ có vectơ pháp tuyến $(0;1;0)$: $\\sin\\varphi=\\dfrac{1}{\\sqrt2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 50,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mái nhà nằm trên mặt phẳng $(P):x+z-3=0$, mặt đất là mặt phẳng $(Oxy)$. Góc nghiêng của mái so với mặt đất bằng",
+        "opts": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "B",
+        "expl": "$\\vec n_P=(1;0;1)$, $\\vec n=(0;0;1)$: $\\cos\\varphi=\\dfrac{1}{\\sqrt2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 51,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA\\perp(ABCD)$ và $SA=1$. Tang của góc giữa $SC$ và mặt phẳng $(ABCD)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt3}{3}$",
+          "$\\sqrt2$",
+          "$1$",
+          "$\\dfrac{\\sqrt2}{2}$"
+        ],
+        "key": "D",
+        "expl": "Hình chiếu của $SC$ trên đáy là $AC=\\sqrt2$. Góc cần tìm là $\\widehat{SCA}$, $\\tan=\\dfrac{SA}{AC}=\\dfrac{1}{\\sqrt2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 52,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $1$, $SA\\perp(ABCD)$ và $SA=1$. Tang của góc giữa hai mặt phẳng $(SBD)$ và $(ABCD)$ bằng",
+        "opts": [
+          "$\\sqrt2$",
+          "$\\dfrac{\\sqrt2}{2}$",
+          "$1$",
+          "$\\sqrt3$"
+        ],
+        "key": "A",
+        "expl": "Gọi $O$ là tâm đáy, $AO\\perp BD$ và $SO\\perp BD$, nên góc cần tìm là $\\widehat{SOA}$. $AO=\\dfrac{\\sqrt2}{2}$, $\\tan=\\dfrac{SA}{AO}=\\sqrt2$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 53,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc, $OA=1$, $OB=OC=2$. Côsin góc giữa hai mặt phẳng $(ABC)$ và $(OBC)$ bằng",
+        "opts": [
+          "$\\dfrac{\\sqrt3}{3}$",
+          "$\\dfrac{\\sqrt6}{3}$",
+          "$\\dfrac{\\sqrt2}{2}$",
+          "$\\dfrac13$"
+        ],
+        "key": "B",
+        "expl": "Đặt $O$ là gốc, $A(1;0;0)$, $B(0;2;0)$, $C(0;0;2)$. $(ABC):2x+y+z-2=0$, $(OBC):x=0$. $\\cos\\varphi=\\dfrac{2}{\\sqrt6}=\\dfrac{\\sqrt6}{3}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 54,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $A'B$ và $B'D'$ bằng",
+        "opts": [
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$90^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "D",
+        "expl": "Chọn $A$ làm gốc, cạnh $1$: $\\overrightarrow{A'B}=(1;0;-1)$, $\\overrightarrow{B'D'}=(-1;1;0)$. $\\cos\\varphi=\\dfrac{|-1|}{2}=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 55,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong không gian $Oxyz$, cho đường thẳng $d:\\begin{cases}x=1+t\\\\y=2+2t\\\\z=-t\\end{cases}$ và mặt phẳng $(P):x+y+3z-1=0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$d$ có một vectơ chỉ phương là $(1;2;-1)$.",
+          "$(P)$ có một vectơ pháp tuyến là $(1;1;3)$.",
+          "Góc giữa $d$ và $(P)$ bằng $0^\\circ$.",
+          "$d$ nằm trong $(P)$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a), b) Đúng. c) Đúng: $\\vec u\\cdot\\vec n=1+2-3=0$ nên $\\sin\\varphi=0$. d) Sai: điểm $(1;2;0)\\in d$ cho $1+2+0-1=2\\ne0$, nên $d$ song song với $(P)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 56,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai mặt phẳng $(P):x+2y+2z-5=0$ và $(Q):2x+y-2z+1=0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(P)$ có vectơ pháp tuyến $(1;2;2)$.",
+          "Tích vô hướng hai vectơ pháp tuyến bằng $2$.",
+          "$(P)$ vuông góc với $(Q)$.",
+          "Côsin góc giữa $(P)$ và $(Q)$ bằng $\\dfrac12$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng. b) Sai: $2+2-4=0$. c) Đúng. d) Sai: côsin bằng $0$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 57,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai đường thẳng $d_1$, $d_2$ có vectơ chỉ phương lần lượt là $\\vec{u_1}=(1;0;1)$, $\\vec{u_2}=(1;1;0)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$|\\vec{u_1}|=\\sqrt2$.",
+          "$\\vec{u_1}\\cdot\\vec{u_2}=1$.",
+          "Côsin góc giữa $d_1$ và $d_2$ bằng $\\dfrac{\\sqrt3}{2}$.",
+          "Góc giữa $d_1$ và $d_2$ bằng $60^\\circ$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a), b) Đúng. c) Sai: $\\cos\\varphi=\\dfrac{1}{2}$. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 58,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $1$ trong hệ trục $Oxyz$ với $A$ là gốc, $B(1;0;0)$, $D(0;1;0)$, $A'(0;0;1)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$C'(1;1;0)$.",
+          "$\\overrightarrow{AC'}=(1;1;1)$.",
+          "Sin góc giữa $AC'$ và $(ABCD)$ bằng $\\dfrac{\\sqrt3}{3}$.",
+          "$AC'$ vuông góc với $BD$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $C'(1;1;1)$. b) Đúng. c) Đúng. d) Đúng: $\\overrightarrow{BD}=(-1;1;0)$, tích vô hướng với $(1;1;1)$ bằng $0$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 59,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho mặt phẳng $(P):2x-y+2z-3=0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Vectơ pháp tuyến $(2;-1;2)$ của $(P)$ có độ dài $3$.",
+          "Mặt phẳng $(Oxy)$ có vectơ pháp tuyến $(1;1;0)$.",
+          "Côsin góc giữa $(P)$ và $(Oxy)$ bằng $\\dfrac23$.",
+          "Góc giữa $(P)$ và $(Oxy)$ lớn hơn $60^\\circ$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng. b) Sai: $(Oxy)$ có vectơ pháp tuyến $(0;0;1)$. c) Đúng. d) Sai: $\\cos\\varphi=\\dfrac23>\\dfrac12=\\cos60^\\circ$ nên góc nhỏ hơn $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 60,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho đường thẳng $d:\\dfrac{x-1}{1}=\\dfrac{y+1}{2}=\\dfrac{z}{2}$ và mặt phẳng $(P):2x+2y-z+4=0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$d$ có vectơ chỉ phương $(1;-1;0)$.",
+          "$d$ đi qua điểm $(1;-1;0)$.",
+          "Sin góc giữa $d$ và $(P)$ bằng $\\dfrac49$.",
+          "Côsin góc giữa $d$ và $(P)$ bằng $\\dfrac49$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: vectơ chỉ phương $(1;2;2)$. b) Đúng. c) Đúng: $\\dfrac{|2+4-2|}{3\\cdot3}=\\dfrac49$. d) Sai: côsin bằng $\\dfrac{\\sqrt{65}}{9}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 61,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABCD$ trong hệ trục $Oxyz$ với $A(0;0;0)$, $B(2;0;0)$, $D(0;2;0)$, $S(0;0;2)$, đáy là hình vuông. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$C(2;2;0)$.",
+          "$\\overrightarrow{SC}=(2;2;-2)$.",
+          "Sin góc giữa $SC$ và đáy bằng $\\dfrac{\\sqrt3}{3}$.",
+          "Góc giữa $SB$ và đáy bằng $45^\\circ$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "a), b) Đúng. c) Đúng: $\\dfrac{2}{\\sqrt{12}}=\\dfrac{\\sqrt3}{3}$. d) Đúng: $\\overrightarrow{SB}=(2;0;-2)$, $\\sin\\varphi=\\dfrac{2}{2\\sqrt2}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 62,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai mặt phẳng $(P):x-y+z=0$ và $(Q):x+y+z-2=0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(P)$ đi qua gốc toạ độ.",
+          "Tích vô hướng hai vectơ pháp tuyến bằng $1$.",
+          "Côsin góc giữa $(P)$ và $(Q)$ bằng $\\dfrac{\\sqrt3}{3}$.",
+          "$(P)$ song song với $(Q)$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a), b) Đúng. c) Sai: $\\cos\\varphi=\\dfrac{1}{\\sqrt3\\cdot\\sqrt3}=\\dfrac13$. d) Sai: hai vectơ pháp tuyến không cùng phương."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 63,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính côsin góc giữa hai mặt phẳng $(P):2x+y+2z=0$ và $(Q):2x-2y+z=0$ (làm tròn đến hàng phần trăm).",
+        "opts": [],
+        "key": "0,44",
+        "expl": "$\\vec{n_1}\\cdot\\vec{n_2}=4-2+2=4$, hai vectơ đều có độ dài $3$: $\\cos\\varphi=\\dfrac49\\approx0{,}44$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 64,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính góc (đơn vị độ) giữa hai đường thẳng có vectơ chỉ phương $(1;0;-1)$ và $(0;1;-1)$.",
+        "opts": [],
+        "key": "60",
+        "expl": "$\\cos\\varphi=\\dfrac{1}{\\sqrt2\\cdot\\sqrt2}=\\dfrac12$, góc $60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 65,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Tính góc (đơn vị độ, làm tròn đến hàng đơn vị) giữa đường thẳng $AC'$ và mặt phẳng $(ABCD)$.",
+        "opts": [],
+        "key": "35",
+        "expl": "$\\sin\\varphi=\\dfrac{1}{\\sqrt3}$, nên $\\varphi\\approx35{,}26^\\circ\\approx35^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 66,
+      "dang": "Góc giữa hai đường thẳng",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính góc giữa hai đường thẳng $d_1:\\begin{cases}x=1+t\\\\y=-t\\\\z=2\\end{cases}$ và $d_2:\\dfrac{x-3}{2}=\\dfrac{y-1}{1}=\\dfrac{z}{2}$.",
+        "opts": [],
+        "key": "$\\cos\\varphi=\\dfrac{\\sqrt2}{6}$, $\\varphi\\approx76{,}4^\\circ$",
+        "expl": "$\\vec{u_1}=(1;-1;0)$, $\\vec{u_2}=(2;1;2)$, $\\vec{u_1}\\cdot\\vec{u_2}=1$.\n\n$\\cos\\varphi=\\dfrac{1}{\\sqrt2\\cdot3}=\\dfrac{\\sqrt2}{6}\\approx0{,}236$, nên $\\varphi\\approx76{,}4^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 67,
+      "dang": "Góc giữa đường thẳng và mặt phẳng",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính góc giữa đường thẳng $d$ có vectơ chỉ phương $\\vec u=(1;-1;2)$ và mặt phẳng $(P):x+y+z-1=0$.",
+        "opts": [],
+        "key": "$\\sin\\varphi=\\dfrac{\\sqrt2}{3}$, $\\varphi\\approx28{,}1^\\circ$",
+        "expl": "$\\vec n=(1;1;1)$, $\\vec u\\cdot\\vec n=2$, $|\\vec u|=\\sqrt6$, $|\\vec n|=\\sqrt3$.\n\n$\\sin\\varphi=\\dfrac{2}{\\sqrt{18}}=\\dfrac{\\sqrt2}{3}\\approx0{,}471$, nên $\\varphi\\approx28{,}1^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 68,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính góc giữa hai mặt phẳng $(P):x+y-2=0$ và $(Q):x-z+1=0$.",
+        "opts": [],
+        "key": "$60^\\circ$",
+        "expl": "$\\vec{n_1}=(1;1;0)$, $\\vec{n_2}=(1;0;-1)$, $\\vec{n_1}\\cdot\\vec{n_2}=1$, mỗi vectơ có độ dài $\\sqrt2$.\n\n$\\cos\\varphi=\\dfrac12$, nên $\\varphi=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/angle-formulas-space",
+      "no": 69,
+      "dang": "Góc giữa hai mặt phẳng",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình chóp $S.ABC$ có $SA\\perp(ABC)$, tam giác $ABC$ vuông tại $B$, $AB=BC=1$, $SA=1$. Tính góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$.",
+        "opts": [],
+        "key": "$45^\\circ$",
+        "expl": "$BC\\perp AB$ và $BC\\perp SA$ nên $BC\\perp(SAB)$, suy ra $BC\\perp SB$.\n\nHai mặt phẳng cắt nhau theo $BC$, có $AB\\perp BC$ và $SB\\perp BC$, nên góc cần tìm là $\\widehat{SBA}$.\n\n$\\tan\\widehat{SBA}=\\dfrac{SA}{AB}=1$, góc bằng $45^\\circ$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/sphere-equation",
+      "no": 70,
+      "dang": "Phương trình mặt cầu",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Mặt cầu tâm $I(1;2;-1)$ tiếp xúc với mặt phẳng $(P):2x-y+2z-7=0$ có phương trình là",
+        "opts": [
+          "$(x+1)^{2}+(y+2)^{2}+(z-1)^{2}=9$",
+          "$(x-1)^{2}+(y-2)^{2}+(z+1)^{2}=3$",
+          "$(x-1)^{2}+(y-2)^{2}+(z+1)^{2}=9$",
+          "$(x-1)^{2}+(y-2)^{2}+(z+1)^{2}=81$"
+        ],
+        "key": "C",
+        "expl": "Bán kính bằng $d(I,(P))=\\dfrac{|2-2-2-7|}{3}=3$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/sphere-equation",
+      "no": 71,
+      "dang": "Phương trình mặt cầu",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Mặt cầu $(S):(x-1)^{2}+y^{2}+(z+2)^{2}=25$ cắt mặt phẳng $(P):x+2y+2z+12=0$ theo một đường tròn có bán kính bằng",
+        "opts": [
+          "$4$",
+          "$\\sqrt{34}$",
+          "$3$",
+          "$5$"
+        ],
+        "key": "A",
+        "expl": "Tâm $I(1;0;-2)$, $d(I,(P))=\\dfrac{|1+0-4+12|}{3}=3$. Bán kính đường tròn $\\sqrt{25-9}=4$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/sphere-equation",
+      "no": 72,
+      "dang": "Phương trình mặt cầu",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết phương trình mặt cầu có đường kính $AB$ với $A(1;2;3)$ và $B(3;0;-1)$.",
+        "opts": [],
+        "key": "$(x-2)^{2}+(y-1)^{2}+(z-1)^{2}=6$",
+        "expl": "Tâm là trung điểm $I(2;1;1)$ của $AB$.\n\n$AB=\\sqrt{4+4+16}=2\\sqrt6$, bán kính $\\sqrt6$.\n\nPhương trình $(x-2)^{2}+(y-1)^{2}+(z-1)^{2}=6$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-space-geometry",
+      "no": 73,
+      "dang": "hình học không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Khoảng cách từ $A$ đến mặt phẳng $(A'BD)$ bằng",
+        "opts": [
+          "$\\dfrac{a}{2}$",
+          "$\\dfrac{a\\sqrt3}{3}$",
+          "$a\\sqrt3$",
+          "$\\dfrac{a\\sqrt2}{2}$"
+        ],
+        "key": "B",
+        "expl": "Tứ diện $AA'BD$ có ba cạnh $AA'$, $AB$, $AD$ đôi một vuông góc, bằng $a$. Đặt $A$ là gốc: $(A'BD):x+y+z-a=0$, khoảng cách $\\dfrac{a}{\\sqrt3}$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-space-geometry",
+      "no": 74,
+      "dang": "hình học không gian",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $2$, chiều cao $SO=1$ ($O$ là tâm đáy). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$SO\\perp(ABCD)$.",
+          "$AC=4$.",
+          "$SA=\\sqrt3$.",
+          "Góc giữa $SA$ và mặt đáy bằng $45^\\circ$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng. b) Sai: $AC=2\\sqrt2$. c) Đúng: $SA^{2}=1+2=3$. d) Sai: $\\tan\\widehat{SAO}=\\dfrac{1}{\\sqrt2}\\ne1$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-space-geometry",
+      "no": 75,
+      "dang": "hình học không gian",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $2$ và $AA'=3$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AA'\\perp(ABC)$.",
+          "Thể tích khối lăng trụ bằng $3\\sqrt3$.",
+          "$BC'=\\sqrt{13}$.",
+          "Diện tích xung quanh của lăng trụ bằng $12$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng: $\\dfrac{\\sqrt3}{4}\\cdot4\\cdot3=3\\sqrt3$. c) Đúng: $BC'^{2}=4+9$. d) Sai: $3\\cdot2\\cdot3=18$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-space-geometry",
+      "no": 76,
+      "dang": "hình học không gian",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình hộp chữ nhật có ba kích thước $1$, $2$, $2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Đường chéo của hình hộp dài $3$.",
+          "Thể tích khối hộp bằng $4$.",
+          "Diện tích toàn phần bằng $8$.",
+          "Mặt cầu đi qua tám đỉnh của hình hộp có bán kính $\\dfrac32$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $\\sqrt{1+4+4}=3$. b) Đúng. c) Sai: $2(2+2+4)=16$. d) Đúng: bán kính bằng nửa đường chéo."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-coordinates-space",
+      "no": 77,
+      "dang": "phương pháp toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Mặt phẳng $(P):2x-3y+z-1=0$ có một vectơ pháp tuyến là",
+        "opts": [
+          "$(2;-3;-1)$",
+          "$(-3;1;-1)$",
+          "$(2;-3;1)$",
+          "$(2;3;1)$"
+        ],
+        "key": "C",
+        "expl": "Các hệ số của $x$, $y$, $z$ cho vectơ pháp tuyến."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-coordinates-space",
+      "no": 78,
+      "dang": "phương pháp toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hình chiếu vuông góc của điểm $A(1;2;3)$ trên mặt phẳng $(P):x+y+z-3=0$ là",
+        "opts": [
+          "$(1;1;1)$",
+          "$(-1;0;1)$",
+          "$(2;3;4)$",
+          "$(0;1;2)$"
+        ],
+        "key": "D",
+        "expl": "Điểm $(1+t;2+t;3+t)$ thuộc $(P)$ khi $6+3t-3=0$, tức $t=-1$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-coordinates-space",
+      "no": 79,
+      "dang": "phương pháp toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Điểm đối xứng với $A(1;2;3)$ qua mặt phẳng $(P):x+y+z-3=0$ là",
+        "opts": [
+          "$(-1;0;1)$",
+          "$(0;1;2)$",
+          "$(1;0;-1)$",
+          "$(3;4;5)$"
+        ],
+        "key": "A",
+        "expl": "Hình chiếu của $A$ trên $(P)$ là $H(0;1;2)$, điểm đối xứng là $2H-A=(-1;0;1)$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-coordinates-space",
+      "no": 80,
+      "dang": "phương pháp toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Khoảng cách từ điểm $M(1;1;1)$ đến trục $Ox$ bằng",
+        "opts": [
+          "$1$",
+          "$\\sqrt2$",
+          "$2$",
+          "$\\sqrt3$"
+        ],
+        "key": "B",
+        "expl": "Hình chiếu của $M$ trên $Ox$ là $(1;0;0)$, khoảng cách $\\sqrt{1+1}=\\sqrt2$."
+      }
+    },
+    {
+      "pack": "lm12-kg",
+      "lesson": "g12/review-coordinates-space",
+      "no": 81,
+      "dang": "phương pháp toạ độ trong không gian",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $A(1;2;3)$ và $B(3;4;-1)$. Mặt phẳng trung trực của đoạn $AB$ có phương trình là",
+        "opts": [
+          "$x+y-2z+3=0$",
+          "$2x+3y+z-14=0$",
+          "$x+y+2z-7=0$",
+          "$x+y-2z-3=0$"
+        ],
+        "key": "D",
+        "expl": "Trung điểm $I(2;3;1)$, vectơ pháp tuyến $\\overrightarrow{AB}=(2;2;-4)$ cùng phương với $(1;1;-2)$: $(x-2)+(y-3)-2(z-1)=0$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 1,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nKhoảng biến thiên của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$50$ phút",
+          "$40$ phút",
+          "$45$ phút",
+          "$15$ phút"
+        ],
+        "key": "A",
+        "expl": "Khoảng biến thiên bằng đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu: $50-0=50$ phút."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 2,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nTứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$13{,}33$",
+          "$12{,}50$",
+          "$14{,}17$",
+          "$15{,}00$"
+        ],
+        "key": "C",
+        "expl": "Tứ phân vị thứ nhất được tính theo công thức $Q_1=u_m+\\dfrac{\\frac{n}{4}-C}{n_m}(u_{m+1}-u_m)$, với $[u_m;u_{m+1})$ là nhóm chứa $Q_1$, $n_m$ là tần số nhóm đó và $C$ là tổng tần số các nhóm trước nó. $\\frac{n}{4}=10$, nhóm chứa $Q_1$ là $[10;20)$ với $C=5$: $Q_1=10+\\dfrac{10-5}{12}\\cdot10\\approx14{,}17$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 3,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nTứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$25{,}00$",
+          "$28{,}67$",
+          "$30{,}00$",
+          "$26{,}67$"
+        ],
+        "key": "B",
+        "expl": "$\\frac{3n}{4}=30$, nhóm chứa $Q_3$ là $[20;30)$, trước nó có $17$ học sinh: $Q_3=20+\\dfrac{30-17}{15}\\cdot10\\approx28{,}67$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 4,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nTứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$157{,}5$",
+          "$155$",
+          "$160$",
+          "$158$"
+        ],
+        "key": "D",
+        "expl": "$\\frac{n}{4}=10$, nhóm chứa $Q_1$ là $[155;160)$, trước nó có $4$ học sinh: $Q_1=155+\\dfrac{10-4}{10}\\cdot5=158$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 5,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nTứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$166{,}25$",
+          "$168{,}75$",
+          "$165$",
+          "$167{,}5$"
+        ],
+        "key": "A",
+        "expl": "$\\frac{3n}{4}=30$, nhóm chứa $Q_3$ là $[165;170)$, trước nó có $28$ học sinh: $Q_3=165+\\dfrac{30-28}{8}\\cdot5=166{,}25$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 6,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nKhoảng tứ phân vị của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$7{,}75$",
+          "$9{,}5$",
+          "$8{,}25$",
+          "$25$"
+        ],
+        "key": "C",
+        "expl": "$Q_1=158$, $Q_3=166{,}25$, nên $\\Delta_Q=8{,}25$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 7,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Doanh thu trong $20$ ngày của một cửa hàng được cho trong bảng sau.\n\n| Doanh thu (triệu đồng) | $[5;7)$ | $[7;9)$ | $[9;11)$ | $[11;13)$ | $[13;15)$ |\n|---|---|---|---|---|---|\n| Số ngày | $2$ | $7$ | $7$ | $3$ | $1$ |\n\nKhoảng biến thiên của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$6$ triệu đồng",
+          "$8$ triệu đồng",
+          "$15$ triệu đồng",
+          "$10$ triệu đồng"
+        ],
+        "key": "D",
+        "expl": "$R=15-5=10$ (triệu đồng)."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 8,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số giờ dùng điện thoại trong một tuần của $40$ học sinh được cho trong bảng sau.\n\n| Số giờ | $[0;4)$ | $[4;8)$ | $[8;12)$ | $[12;16)$ | $[16;20)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $8$ | $12$ | $10$ | $6$ |\n\nTứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$15{,}2$",
+          "$14{,}4$",
+          "$12{,}8$",
+          "$14$"
+        ],
+        "key": "B",
+        "expl": "$\\frac{3n}{4}=30$, nhóm chứa $Q_3$ là $[12;16)$, trước nó có $24$ học sinh: $Q_3=12+\\dfrac{30-24}{10}\\cdot4=14{,}4$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 9,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số giờ dùng điện thoại trong một tuần của $40$ học sinh được cho trong bảng sau.\n\n| Số giờ | $[0;4)$ | $[4;8)$ | $[8;12)$ | $[12;16)$ | $[16;20)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $8$ | $12$ | $10$ | $6$ |\n\nKhoảng tứ phân vị của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$20$",
+          "$7{,}4$",
+          "$6{,}6$",
+          "$8$"
+        ],
+        "key": "B",
+        "expl": "$Q_1=4+\\dfrac{10-4}{8}\\cdot4=7$, $Q_3=12+\\dfrac{30-24}{10}\\cdot4=14{,}4$, nên $\\Delta_Q=7{,}4$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 10,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cân nặng của $50$ học sinh được cho trong bảng sau.\n\n| Cân nặng (kg) | $[40;45)$ | $[45;50)$ | $[50;55)$ | $[55;60)$ | $[60;65)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $6$ | $10$ | $16$ | $12$ | $6$ |\n\nKhoảng tứ phân vị của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$9{,}04$",
+          "$10{,}00$",
+          "$25{,}00$",
+          "$8{,}75$"
+        ],
+        "key": "A",
+        "expl": "$Q_1=45+\\dfrac{12{,}5-6}{10}\\cdot5=48{,}25$, $Q_3=55+\\dfrac{37{,}5-32}{12}\\cdot5\\approx57{,}29$. $\\Delta_Q\\approx9{,}04$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 11,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nMột giá trị $x$ được xem là ngoại lệ nếu $x<Q_1-1{,}5\\Delta_Q$ hoặc $x>Q_3+1{,}5\\Delta_Q$. Chiều cao nào sau đây là giá trị ngoại lệ?",
+        "opts": [
+          "$175$ cm",
+          "$152$ cm",
+          "$180$ cm",
+          "$146$ cm"
+        ],
+        "key": "C",
+        "expl": "$Q_1=158$, $Q_3=166{,}25$, $\\Delta_Q=8{,}25$. Hai ngưỡng là $158-12{,}375=145{,}625$ và $166{,}25+12{,}375=178{,}625$. Chỉ $180$ vượt ngưỡng."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 12,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nỞ một trường khác, thời gian đi đến trường của $20$ học sinh có khoảng tứ phân vị là $13{,}75$ phút. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "Hai nhóm có khoảng tứ phân vị bằng nhau",
+          "Nhóm $40$ học sinh trên có khoảng tứ phân vị nhỏ hơn",
+          "Không so sánh được vì cỡ mẫu khác nhau",
+          "Nhóm $40$ học sinh trên có khoảng tứ phân vị lớn hơn, nên phân tán hơn ở nửa giữa"
+        ],
+        "key": "D",
+        "expl": "Nhóm trên có $Q_1\\approx14{,}17$, $Q_3\\approx28{,}67$, $\\Delta_Q=14{,}5>13{,}75$. Khoảng tứ phân vị so sánh được dù cỡ mẫu khác nhau."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 13,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Cỡ mẫu là $40$.",
+          "Khoảng biến thiên của mẫu là $50$ phút.",
+          "Nhóm chứa tứ phân vị thứ nhất là $[10;20)$.",
+          "$Q_1=15$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a), b) Đúng. c) Đúng: $\\frac{n}{4}=10$ và $5<10\\le17$. d) Sai: $Q_1=10+\\dfrac{5}{12}\\cdot10\\approx14{,}17$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 14,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nhóm chứa tứ phân vị thứ ba là $[165;170)$.",
+          "$Q_1=158$.",
+          "$Q_3=167$.",
+          "Khoảng tứ phân vị lớn hơn $8$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng: $\\frac{3n}{4}=30$ và $28<30\\le36$. b) Đúng. c) Sai: $Q_3=166{,}25$. d) Đúng: $\\Delta_Q=8{,}25$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 15,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Doanh thu trong $20$ ngày của một cửa hàng được cho trong bảng sau.\n\n| Doanh thu (triệu đồng) | $[5;7)$ | $[7;9)$ | $[9;11)$ | $[11;13)$ | $[13;15)$ |\n|---|---|---|---|---|---|\n| Số ngày | $2$ | $7$ | $7$ | $3$ | $1$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khoảng biến thiên là $8$ triệu đồng.",
+          "$Q_1\\approx7{,}86$.",
+          "$Q_3\\approx10{,}71$.",
+          "Khoảng tứ phân vị xấp xỉ $3{,}5$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: $R=15-5=10$. b) Đúng: $Q_1=7+\\dfrac{5-2}{7}\\cdot2\\approx7{,}86$. c) Đúng: $Q_3=9+\\dfrac{15-9}{7}\\cdot2\\approx10{,}71$. d) Sai: $\\Delta_Q\\approx2{,}86$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 16,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Số giờ dùng điện thoại trong một tuần của $40$ học sinh được cho trong bảng sau.\n\n| Số giờ | $[0;4)$ | $[4;8)$ | $[8;12)$ | $[12;16)$ | $[16;20)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $8$ | $12$ | $10$ | $6$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khoảng biến thiên là $20$ giờ.",
+          "$Q_1=7$.",
+          "$Q_3=14{,}4$.",
+          "Khoảng tứ phân vị là $7{,}4$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "a) Đúng. b) Đúng: $4+\\dfrac{10-4}{8}\\cdot4=7$. c) Đúng: $12+\\dfrac{30-24}{10}\\cdot4=14{,}4$. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 17,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cân nặng của $50$ học sinh được cho trong bảng sau.\n\n| Cân nặng (kg) | $[40;45)$ | $[45;50)$ | $[50;55)$ | $[55;60)$ | $[60;65)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $6$ | $10$ | $16$ | $12$ | $6$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khoảng biến thiên là $25$ kg.",
+          "$Q_1=47{,}5$.",
+          "Trung vị thuộc nhóm $[50;55)$.",
+          "$Q_3\\approx57{,}29$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai: $Q_1=45+\\dfrac{12{,}5-6}{10}\\cdot5=48{,}25$. c) Đúng: $\\frac{n}{2}=25$ và $16<25\\le32$. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 18,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Khối lượng (gam) của $20$ gói hàng do máy $X$ đóng được cho trong bảng sau.\n\n| Khối lượng (gam) | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|\n| Số gói | $2$ | $6$ | $8$ | $4$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khoảng biến thiên là $40$ gam.",
+          "$Q_1=25$.",
+          "$Q_3=40$.",
+          "Khoảng tứ phân vị là $15$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng. b) Đúng: $20+\\dfrac{5-2}{6}\\cdot10=25$. c) Sai: $Q_3=30+\\dfrac{15-8}{8}\\cdot10=38{,}75$. d) Sai: $\\Delta_Q=13{,}75$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 19,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Tuổi của $20$ người tham gia một lớp học được cho trong bảng sau.\n\n| Tuổi | $[20;30)$ | $[30;40)$ | $[40;50)$ | $[50;60)$ |\n|---|---|---|---|---|\n| Số người | $0$ | $8$ | $12$ | $0$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khoảng biến thiên là $40$ tuổi.",
+          "Khoảng biến thiên là $20$ tuổi.",
+          "$Q_1=36{,}25$.",
+          "$Q_3\\approx45{,}83$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai, b) Đúng: hai nhóm đầu và cuối không có ai, nên $R=50-30=20$. c) Đúng: $30+\\dfrac{5}{8}\\cdot10$. d) Đúng: $40+\\dfrac{15-8}{12}\\cdot10$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 20,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (giây) chạy $100$ m của hai nhóm, mỗi nhóm $20$ học sinh, được cho trong bảng sau.\n\n| Thời gian (giây) | $[8;10)$ | $[10;12)$ | $[12;14)$ | $[14;16)$ |\n|---|---|---|---|---|\n| Nhóm A | $4$ | $8$ | $6$ | $2$ |\n| Nhóm B | $2$ | $6$ | $8$ | $4$ |\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khoảng tứ phân vị của nhóm A là $2{,}75$.",
+          "Khoảng tứ phân vị của nhóm B là $2{,}75$.",
+          "Hai nhóm có cùng khoảng biến thiên.",
+          "Theo khoảng tứ phân vị, nhóm A phân tán hơn nhóm B."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Nhóm A: $Q_1=10{,}25$, $Q_3=13$. Nhóm B: $Q_1=11$, $Q_3=13{,}75$. a), b), c) Đúng. d) Sai: hai khoảng tứ phân vị bằng nhau."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 21,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nTính các tứ phân vị $Q_1$, $Q_3$ và khoảng tứ phân vị của mẫu số liệu.",
+        "opts": [],
+        "key": "$Q_1\\approx14{,}17$; $Q_3\\approx28{,}67$; $\\Delta_Q=14{,}5$",
+        "expl": "$\\frac{n}{4}=10$ thuộc nhóm $[10;20)$: $Q_1=10+\\dfrac{10-5}{12}\\cdot10\\approx14{,}17$.\n\n$\\frac{3n}{4}=30$ thuộc nhóm $[20;30)$: $Q_3=20+\\dfrac{30-17}{15}\\cdot10\\approx28{,}67$.\n\n$\\Delta_Q=Q_3-Q_1=14{,}5$ phút."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 22,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nTính khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu.",
+        "opts": [],
+        "key": "$R=25$ cm; $\\Delta_Q=8{,}25$ cm",
+        "expl": "$R=175-150=25$ cm.\n\n$Q_1=155+\\dfrac{10-4}{10}\\cdot5=158$, $Q_3=165+\\dfrac{30-28}{8}\\cdot5=166{,}25$.\n\n$\\Delta_Q=8{,}25$ cm."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 23,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số giờ dùng điện thoại trong một tuần của $40$ học sinh được cho trong bảng sau.\n\n| Số giờ | $[0;4)$ | $[4;8)$ | $[8;12)$ | $[12;16)$ | $[16;20)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $8$ | $12$ | $10$ | $6$ |\n\nTính khoảng tứ phân vị. Một học sinh dùng điện thoại $26$ giờ trong tuần đó. Giá trị này có phải là giá trị ngoại lệ không?",
+        "opts": [],
+        "key": "$\\Delta_Q=7{,}4$; $26$ là giá trị ngoại lệ.",
+        "expl": "$Q_1=7$, $Q_3=14{,}4$, $\\Delta_Q=7{,}4$.\n\nNgưỡng trên $Q_3+1{,}5\\Delta_Q=14{,}4+11{,}1=25{,}5$.\n\nVì $26>25{,}5$ nên $26$ giờ là giá trị ngoại lệ."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 24,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian tự học mỗi ngày của $20$ học sinh được cho trong bảng sau.\n\n| Thời gian (giờ) | $[0;2)$ | $[2;4)$ | $[4;6)$ | $[6;8)$ |\n|---|---|---|---|---|\n| Số học sinh | $3$ | $5$ | $8$ | $4$ |\n\nTính khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu.",
+        "opts": [],
+        "key": "$R=8$ giờ; $\\Delta_Q=2{,}95$ giờ",
+        "expl": "$R=8-0=8$.\n\n$Q_1=2+\\dfrac{5-3}{5}\\cdot2=2{,}8$, $Q_3=4+\\dfrac{15-8}{8}\\cdot2=5{,}75$.\n\n$\\Delta_Q=2{,}95$ giờ."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-range-iqr",
+      "no": 25,
+      "dang": "Khoảng biến thiên và khoảng tứ phân vị",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian (giây) chạy $100$ m của hai nhóm, mỗi nhóm $20$ học sinh, được cho trong bảng sau.\n\n| Thời gian (giây) | $[8;10)$ | $[10;12)$ | $[12;14)$ | $[14;16)$ |\n|---|---|---|---|---|\n| Nhóm A | $4$ | $8$ | $6$ | $2$ |\n| Nhóm B | $2$ | $6$ | $8$ | $4$ |\n\nDùng khoảng biến thiên và khoảng tứ phân vị, so sánh độ phân tán của hai nhóm. Nhóm nào chạy nhanh hơn ở nửa giữa?",
+        "opts": [],
+        "key": "Hai nhóm phân tán như nhau ($R=8$, $\\Delta_Q=2{,}75$); nhóm A chạy nhanh hơn.",
+        "expl": "Cả hai nhóm có $R=16-8=8$.\n\nNhóm A: $Q_1=10+\\dfrac{5-4}{8}\\cdot2=10{,}25$, $Q_3=12+\\dfrac{15-12}{6}\\cdot2=13$. Nhóm B: $Q_1=10+\\dfrac{5-2}{6}\\cdot2=11$, $Q_3=12+\\dfrac{15-8}{8}\\cdot2=13{,}75$.\n\nHai khoảng tứ phân vị cùng bằng $2{,}75$, nên độ phân tán như nhau. Các tứ phân vị của nhóm A nhỏ hơn, tức thời gian ngắn hơn: nhóm A chạy nhanh hơn."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 26,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Độ lệch chuẩn của một mẫu số liệu bằng",
+        "opts": [
+          "bình phương của phương sai",
+          "căn bậc hai số học của phương sai",
+          "hiệu của $Q_3$ và $Q_1$",
+          "một nửa phương sai"
+        ],
+        "key": "B",
+        "expl": "Theo định nghĩa, $s=\\sqrt{s^{2}}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 27,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian tự học mỗi ngày của $20$ học sinh được cho trong bảng sau.\n\n| Thời gian (giờ) | $[0;2)$ | $[2;4)$ | $[4;6)$ | $[6;8)$ |\n|---|---|---|---|---|\n| Số học sinh | $3$ | $5$ | $8$ | $4$ |\n\nSố trung bình của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$4{,}5$",
+          "$4$",
+          "$4{,}3$",
+          "$3{,}8$"
+        ],
+        "key": "C",
+        "expl": "Giá trị đại diện là $1;3;5;7$. $\\bar x=\\dfrac{3+15+40+28}{20}=4{,}3$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 28,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian tự học mỗi ngày của $20$ học sinh được cho trong bảng sau.\n\n| Thời gian (giờ) | $[0;2)$ | $[2;4)$ | $[4;6)$ | $[6;8)$ |\n|---|---|---|---|---|\n| Số học sinh | $3$ | $5$ | $8$ | $4$ |\n\nPhương sai của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$1{,}93$",
+          "$18{,}49$",
+          "$22{,}2$",
+          "$3{,}71$"
+        ],
+        "key": "D",
+        "expl": "$\\bar x=4{,}3$, $\\dfrac{3\\cdot1+5\\cdot9+8\\cdot25+4\\cdot49}{20}=22{,}2$. $s^{2}=22{,}2-4{,}3^{2}=3{,}71$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 29,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian tự học mỗi ngày của $20$ học sinh được cho trong bảng sau.\n\n| Thời gian (giờ) | $[0;2)$ | $[2;4)$ | $[4;6)$ | $[6;8)$ |\n|---|---|---|---|---|\n| Số học sinh | $3$ | $5$ | $8$ | $4$ |\n\nĐộ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$1{,}93$",
+          "$1{,}71$",
+          "$2{,}15$",
+          "$3{,}71$"
+        ],
+        "key": "A",
+        "expl": "$s^{2}=3{,}71$, $s=\\sqrt{3{,}71}\\approx1{,}93$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 30,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Khối lượng (gam) của $20$ gói hàng do máy $X$ đóng được cho trong bảng sau.\n\n| Khối lượng (gam) | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|\n| Số gói | $2$ | $6$ | $8$ | $4$ |\n\nPhương sai của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$81$",
+          "$1105$",
+          "$32$",
+          "$9$"
+        ],
+        "key": "A",
+        "expl": "Giá trị đại diện $15;25;35;45$. $\\bar x=\\dfrac{30+150+280+180}{20}=32$. $\\dfrac{2\\cdot225+6\\cdot625+8\\cdot1225+4\\cdot2025}{20}=1105$. $s^{2}=1105-1024=81$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 31,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Khối lượng (gam) của $20$ gói hàng do máy $X$ đóng được cho trong bảng sau.\n\n| Khối lượng (gam) | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|\n| Số gói | $2$ | $6$ | $8$ | $4$ |\n\nĐộ lệch chuẩn của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$3$",
+          "$81$",
+          "$6{,}5$",
+          "$9$"
+        ],
+        "key": "D",
+        "expl": "$\\bar x=32$, $s^{2}=81$, nên $s=9$ gam."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 32,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tuổi của $20$ người tham gia một lớp học được cho trong bảng sau.\n\n| Tuổi | $[20;30)$ | $[30;40)$ | $[40;50)$ | $[50;60)$ |\n|---|---|---|---|---|\n| Số người | $0$ | $8$ | $12$ | $0$ |\n\nĐộ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$4{,}10$",
+          "$5{,}50$",
+          "$4{,}90$",
+          "$24{,}00$"
+        ],
+        "key": "C",
+        "expl": "Chỉ hai nhóm có người: giá trị đại diện $35$ ($8$ người) và $45$ ($12$ người). $\\bar x=41$, $s^{2}=\\dfrac{8\\cdot36+12\\cdot16}{20}=24$, $s\\approx4{,}90$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 33,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Doanh thu trong $20$ ngày của một cửa hàng được cho trong bảng sau.\n\n| Doanh thu (triệu đồng) | $[5;7)$ | $[7;9)$ | $[9;11)$ | $[11;13)$ | $[13;15)$ |\n|---|---|---|---|---|---|\n| Số ngày | $2$ | $7$ | $7$ | $3$ | $1$ |\n\nPhương sai của mẫu số liệu ghép nhóm trên là",
+        "opts": [
+          "$2{,}01$",
+          "$4{,}04$",
+          "$92{,}4$",
+          "$9{,}4$"
+        ],
+        "key": "B",
+        "expl": "Giá trị đại diện $6;8;10;12;14$. $\\bar x=\\dfrac{12+56+70+36+14}{20}=9{,}4$. $\\dfrac{72+448+700+432+196}{20}=92{,}4$. $s^{2}=92{,}4-88{,}36=4{,}04$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 34,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Thời gian (giây) chạy $100$ m của hai nhóm, mỗi nhóm $20$ học sinh, được cho trong bảng sau.\n\n| Thời gian (giây) | $[8;10)$ | $[10;12)$ | $[12;14)$ | $[14;16)$ |\n|---|---|---|---|---|\n| Nhóm A | $4$ | $8$ | $6$ | $2$ |\n| Nhóm B | $2$ | $6$ | $8$ | $4$ |\n\nĐộ lệch chuẩn của thời gian chạy ở nhóm A là",
+        "opts": [
+          "$3{,}24$",
+          "$2{,}75$",
+          "$11{,}6$",
+          "$1{,}8$"
+        ],
+        "key": "D",
+        "expl": "Giá trị đại diện $9;11;13;15$. $\\bar x=\\dfrac{36+88+78+30}{20}=11{,}6$, $s^{2}=\\dfrac{4\\cdot6{,}76+8\\cdot0{,}36+6\\cdot1{,}96+2\\cdot11{,}56}{20}=3{,}24$, $s=1{,}8$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 35,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian (giây) chạy $100$ m của hai nhóm, mỗi nhóm $20$ học sinh, được cho trong bảng sau.\n\n| Thời gian (giây) | $[8;10)$ | $[10;12)$ | $[12;14)$ | $[14;16)$ |\n|---|---|---|---|---|\n| Nhóm A | $4$ | $8$ | $6$ | $2$ |\n| Nhóm B | $2$ | $6$ | $8$ | $4$ |\n\nKhẳng định nào sau đây đúng?",
+        "opts": [
+          "Nhóm B có độ lệch chuẩn lớn hơn nhóm A",
+          "Hai nhóm có cùng độ lệch chuẩn $1{,}8$ giây",
+          "Hai nhóm có cùng số trung bình",
+          "Nhóm A có độ lệch chuẩn lớn hơn nhóm B"
+        ],
+        "key": "B",
+        "expl": "Nhóm A: $\\bar x=11{,}6$, $s=1{,}8$. Nhóm B: $\\bar x=12{,}4$, $s^{2}=\\dfrac{2\\cdot11{,}56+6\\cdot1{,}96+8\\cdot0{,}36+4\\cdot6{,}76}{20}=3{,}24$, $s=1{,}8$. Số trung bình khác nhau, độ lệch chuẩn bằng nhau."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 36,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Thời gian đi từ nhà đến trường của $40$ học sinh được cho trong bảng sau.\n\n| Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nĐộ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần mười) là",
+        "opts": [
+          "$10{,}3$",
+          "$14{,}5$",
+          "$9{,}1$",
+          "$106{,}0$"
+        ],
+        "key": "A",
+        "expl": "Giá trị đại diện $5;15;25;35;45$. $\\bar x=\\dfrac{25+180+375+210+90}{40}=22$. $\\dfrac{125+2700+9375+7350+4050}{40}=590$, $s^{2}=590-484=106$, $s\\approx10{,}3$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 37,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chiều cao của $40$ học sinh lớp $12A$ được cho trong bảng sau.\n\n| Chiều cao (cm) | $[150;155)$ | $[155;160)$ | $[160;165)$ | $[165;170)$ | $[170;175)$ |\n|---|---|---|---|---|---|\n| Số học sinh | $4$ | $10$ | $14$ | $8$ | $4$ |\n\nĐộ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$31{,}19$",
+          "$8{,}25$",
+          "$5{,}58$",
+          "$4{,}92$"
+        ],
+        "key": "C",
+        "expl": "Giá trị đại diện $152{,}5;\\ 157{,}5;\\ 162{,}5;\\ 167{,}5;\\ 172{,}5$. $\\bar x=162{,}25$, $s^{2}\\approx31{,}19$, $s\\approx5{,}58$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/grouped-variance-sd",
+      "no": 38,
+      "dang": "Phương sai và độ lệch chuẩn",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Khối lượng (gam) của $20$ gói hàng do máy $X$ đóng được cho trong bảng sau.\n\n| Khối lượng (gam) | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |\n|---|---|---|---|---|\n| Số gói | $2$ | $6$ | $8$ | $4$ |\n\nMáy $Y$ cũng đóng $20$ gói với số gói trong bốn nhóm trên lần lượt là $1;9;9;1$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "Máy $Y$ ổn định hơn vì số trung bình lớn hơn",
+          "Hai máy ổn định như nhau vì cùng cỡ mẫu",
+          "Máy $X$ ổn định hơn vì độ lệch chuẩn nhỏ hơn",
+          "Máy $Y$ đóng gói ổn định hơn vì độ lệch chuẩn khoảng $6{,}7$ gam, nhỏ hơn $9$ gam của máy $X$"
+        ],
+        "key": "D",
+        "expl": "Máy $Y$: $\\bar x=30$, $s^{2}=\\dfrac{225+9\\cdot625+9\\cdot1225+2025}{20}-900=45$, $s\\approx6{,}7$. Máy $X$: $s=9$. Độ lệch chuẩn nhỏ hơn nghĩa là khối lượng ít phân tán hơn."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/antiderivatives",
+      "no": 39,
+      "dang": "Tìm nguyên hàm của hàm số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $F(x)$ là một nguyên hàm của $f(x)=3x^{2}+2x$ và $F(1)=4$. Giá trị $F(2)$ là",
+        "opts": [
+          "$16$",
+          "$14$",
+          "$12$",
+          "$10$"
+        ],
+        "key": "B",
+        "expl": "$F(x)=x^{3}+x^{2}+C$, $F(1)=2+C=4$ nên $C=2$. $F(2)=8+4+2=14$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/antiderivatives",
+      "no": 40,
+      "dang": "Tìm nguyên hàm của hàm số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biết $F(x)$ là nguyên hàm của $f(x)=e^{x}+2x$ thoả mãn $F(0)=3$. Tính $F(1)$ (làm tròn đến hàng phần trăm).",
+        "opts": [],
+        "key": "5,72",
+        "expl": "$F(x)=e^{x}+x^{2}+C$, $F(0)=1+C=3$ nên $C=2$. $F(1)=e+3\\approx5{,}72$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/antiderivatives",
+      "no": 41,
+      "dang": "Tìm nguyên hàm của hàm số",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm nguyên hàm $\\displaystyle\\int(2x-1)^{2}\\,dx$.",
+        "opts": [],
+        "key": "$\\dfrac{4x^{3}}{3}-2x^{2}+x+C$",
+        "expl": "Khai triển $(2x-1)^{2}=4x^{2}-4x+1$.\n\n$\\displaystyle\\int(4x^{2}-4x+1)\\,dx=\\dfrac{4x^{3}}{3}-2x^{2}+x+C$.\n\nCũng có thể viết $\\dfrac{(2x-1)^{3}}{6}+C$, hai kết quả chỉ khác nhau một hằng số."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/antiderivatives",
+      "no": 42,
+      "dang": "Tìm nguyên hàm của hàm số",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm nguyên hàm $F(x)$ của hàm số $f(x)=\\dfrac{x^{2}+1}{x}$ trên khoảng $(0;+\\infty)$, biết $F(1)=1$.",
+        "opts": [],
+        "key": "$F(x)=\\dfrac{x^{2}}{2}+\\ln x+\\dfrac12$",
+        "expl": "$f(x)=x+\\dfrac1x$, nên $F(x)=\\dfrac{x^{2}}{2}+\\ln x+C$ với $x>0$.\n\n$F(1)=\\dfrac12+C=1$ nên $C=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/definite-integrals",
+      "no": 43,
+      "dang": "Tính tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\displaystyle\\int_0^2(2x+1)\\,dx=4$.",
+          "$\\displaystyle\\int_0^1x^{2}\\,dx=\\dfrac13$.",
+          "$\\displaystyle\\int_0^{\\pi}\\sin x\\,dx=0$.",
+          "$\\displaystyle\\int_1^{e}\\dfrac1x\\,dx=1$."
+        ],
+        "key": "SĐSĐ",
+        "expl": "a) Sai: $\\left[x^{2}+x\\right]_0^2=6$. b) Đúng. c) Sai: $\\left[-\\cos x\\right]_0^{\\pi}=2$. d) Đúng: $\\ln e-\\ln1=1$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/definite-integrals",
+      "no": 44,
+      "dang": "Tính tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $\\displaystyle\\int_0^3f(x)\\,dx=5$ và $\\displaystyle\\int_0^3g(x)\\,dx=2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\displaystyle\\int_0^3[f(x)+g(x)]\\,dx=7$.",
+          "$\\displaystyle\\int_0^32f(x)\\,dx=10$.",
+          "$\\displaystyle\\int_3^0f(x)\\,dx=5$.",
+          "$\\displaystyle\\int_0^3[f(x)-3g(x)]\\,dx=-1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a), b) Đúng. c) Sai: đổi cận thì đổi dấu, bằng $-5$. d) Đúng: $5-6=-1$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/definite-integrals",
+      "no": 45,
+      "dang": "Tính tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\displaystyle\\int_0^1e^{x}\\,dx=e-1$.",
+          "$\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx=1$.",
+          "$\\displaystyle\\int_{-1}^1x^{3}\\,dx=0$.",
+          "$\\displaystyle\\int_1^2\\dfrac{1}{x^{2}}\\,dx=1$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a), b) Đúng. c) Đúng: hàm lẻ trên đoạn đối xứng. d) Sai: $\\left[-\\dfrac1x\\right]_1^2=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/definite-integrals",
+      "no": 46,
+      "dang": "Tính tích phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hàm số $f(x)=|x-1|$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\displaystyle\\int_0^1f(x)\\,dx=\\dfrac12$.",
+          "$\\displaystyle\\int_1^2f(x)\\,dx=\\dfrac12$.",
+          "$\\displaystyle\\int_0^2f(x)\\,dx=0$.",
+          "$\\displaystyle\\int_0^2(x-1)\\,dx=1$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng: $\\int_0^1(1-x)\\,dx=\\dfrac12$. b) Đúng: $\\int_1^2(x-1)\\,dx=\\dfrac12$. c) Sai: tổng bằng $1$. d) Sai: $\\left[\\dfrac{x^{2}}{2}-x\\right]_0^2=0$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/integral-applications",
+      "no": 47,
+      "dang": "Ứng dụng tích phân vào hình học và thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi đồ thị $y=x^{2}$, trục hoành và hai đường thẳng $x=0$, $x=3$ là",
+        "opts": [
+          "$27$",
+          "$3$",
+          "$9$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "$S=\\displaystyle\\int_0^3x^{2}\\,dx=\\left[\\dfrac{x^{3}}{3}\\right]_0^3=9$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/integral-applications",
+      "no": 48,
+      "dang": "Ứng dụng tích phân vào hình học và thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi hai đồ thị $y=x^{2}$ và $y=x$ là",
+        "opts": [
+          "$\\dfrac16$",
+          "$\\dfrac13$",
+          "$\\dfrac12$",
+          "$\\dfrac56$"
+        ],
+        "key": "A",
+        "expl": "Hai đồ thị cắt nhau tại $x=0$, $x=1$, và $x\\ge x^{2}$ trên $[0;1]$: $S=\\displaystyle\\int_0^1(x-x^{2})\\,dx=\\dfrac12-\\dfrac13=\\dfrac16$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/integral-applications",
+      "no": 49,
+      "dang": "Ứng dụng tích phân vào hình học và thực tế",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động với vận tốc $v(t)=3t^{2}+1$ (m/s). Quãng đường vật đi được từ $t=0$ đến $t=2$ giây là",
+        "opts": [
+          "$13$ m",
+          "$10$ m",
+          "$12$ m",
+          "$8$ m"
+        ],
+        "key": "B",
+        "expl": "$s=\\displaystyle\\int_0^2(3t^{2}+1)\\,dt=\\left[t^{3}+t\\right]_0^2=10$ m."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/integral-applications",
+      "no": 50,
+      "dang": "Ứng dụng tích phân vào hình học và thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hình phẳng giới hạn bởi $y=\\sqrt x$, trục hoành và đường thẳng $x=4$. Thể tích khối tròn xoay tạo thành khi quay hình phẳng này quanh trục $Ox$ là",
+        "opts": [
+          "$4\\pi$",
+          "$\\dfrac{16\\pi}{3}$",
+          "$16\\pi$",
+          "$8\\pi$"
+        ],
+        "key": "D",
+        "expl": "$V=\\pi\\displaystyle\\int_0^4x\\,dx=\\pi\\cdot8=8\\pi$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/integral-applications",
+      "no": 51,
+      "dang": "Ứng dụng tích phân vào hình học và thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi hai đồ thị $y=x^{2}-2x$ và $y=x$ là",
+        "opts": [
+          "$\\dfrac92$",
+          "$\\dfrac{27}{2}$",
+          "$\\dfrac94$",
+          "$9$"
+        ],
+        "key": "A",
+        "expl": "$x^{2}-2x=x\\Leftrightarrow x=0$ hoặc $x=3$. Trên $[0;3]$: $x\\ge x^{2}-2x$, $S=\\displaystyle\\int_0^3(3x-x^{2})\\,dx=\\dfrac{27}{2}-9=\\dfrac92$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/integral-applications",
+      "no": 52,
+      "dang": "Ứng dụng tích phân vào hình học và thực tế",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một ô tô đang chạy với vận tốc $20$ m/s thì hãm phanh, từ đó vận tốc là $v(t)=20-5t$ (m/s). Quãng đường ô tô đi thêm từ lúc hãm phanh đến khi dừng là",
+        "opts": [
+          "$20$ m",
+          "$60$ m",
+          "$40$ m",
+          "$80$ m"
+        ],
+        "key": "C",
+        "expl": "Ô tô dừng khi $t=4$. $s=\\displaystyle\\int_0^4(20-5t)\\,dt=80-40=40$ m."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 53,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo hai con xúc xắc cân đối. Biết con thứ nhất xuất hiện mặt $3$ chấm, xác suất để tổng số chấm bằng $8$ là",
+        "opts": [
+          "$\\dfrac{5}{36}$",
+          "$\\dfrac16$",
+          "$\\dfrac13$",
+          "$\\dfrac{1}{36}$"
+        ],
+        "key": "B",
+        "expl": "Khi con thứ nhất ra $3$, tổng bằng $8$ khi con thứ hai ra $5$: xác suất $\\dfrac16$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 54,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $P(A)=0{,}5$ và $P(A\\cap B)=0{,}2$. Xác suất $P(B\\mid A)$ bằng",
+        "opts": [
+          "$0{,}4$",
+          "$2{,}5$",
+          "$0{,}1$",
+          "$0{,}7$"
+        ],
+        "key": "A",
+        "expl": "$P(B\\mid A)=\\dfrac{P(A\\cap B)}{P(A)}=\\dfrac{0{,}2}{0{,}5}=0{,}4$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 55,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lớp $12B$ có $25$ nam và $15$ nữ; trong đó có $10$ bạn nam và $9$ bạn nữ thích bóng đá. Chọn ngẫu nhiên một bạn thích bóng đá. Xác suất bạn đó là nữ là",
+        "opts": [
+          "$\\dfrac{10}{19}$",
+          "$\\dfrac{9}{15}$",
+          "$\\dfrac{9}{40}$",
+          "$\\dfrac{9}{19}$"
+        ],
+        "key": "D",
+        "expl": "Có $19$ bạn thích bóng đá, trong đó $9$ bạn nữ: $P=\\dfrac{9}{19}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 56,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hộp có $5$ bi đỏ và $3$ bi xanh. Lấy lần lượt hai viên không hoàn lại. Biết viên thứ nhất màu đỏ, xác suất viên thứ hai màu đỏ là",
+        "opts": [
+          "$\\dfrac58$",
+          "$\\dfrac37$",
+          "$\\dfrac47$",
+          "$\\dfrac{5}{14}$"
+        ],
+        "key": "C",
+        "expl": "Sau khi lấy một bi đỏ, hộp còn $4$ đỏ và $3$ xanh: $P=\\dfrac47$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 57,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $P(A)=0{,}6$, $P(B)=0{,}5$ và $P(A\\cup B)=0{,}8$. Xác suất $P(A\\mid B)$ bằng",
+        "opts": [
+          "$0{,}8$",
+          "$0{,}6$",
+          "$0{,}3$",
+          "$0{,}5$"
+        ],
+        "key": "B",
+        "expl": "$P(A\\cap B)=0{,}6+0{,}5-0{,}8=0{,}3$, $P(A\\mid B)=\\dfrac{0{,}3}{0{,}5}=0{,}6$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 58,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một đồng xu cân đối ba lần. Biết có ít nhất hai lần xuất hiện mặt ngửa, xác suất cả ba lần đều ngửa là",
+        "opts": [
+          "$\\dfrac13$",
+          "$\\dfrac12$",
+          "$\\dfrac18$",
+          "$\\dfrac14$"
+        ],
+        "key": "D",
+        "expl": "Có $4$ kết quả có ít nhất hai mặt ngửa (NNS, NSN, SNN, NNN), trong đó $1$ kết quả ba mặt ngửa: $P=\\dfrac14$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 59,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $P(A)=0{,}4$ và $P(B\\mid A)=0{,}3$. Xác suất $P(A\\cap B)$ bằng",
+        "opts": [
+          "$0{,}12$",
+          "$0{,}7$",
+          "$0{,}1$",
+          "$0{,}75$"
+        ],
+        "key": "A",
+        "expl": "$P(A\\cap B)=P(A)\\cdot P(B\\mid A)=0{,}12$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 60,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong $100$ người, có $60$ người đã tiêm vắc xin. Trong số người đã tiêm có $6$ người mắc bệnh, trong số chưa tiêm có $12$ người mắc bệnh. Chọn ngẫu nhiên một người chưa tiêm, xác suất người đó mắc bệnh là",
+        "opts": [
+          "$0{,}18$",
+          "$0{,}1$",
+          "$0{,}3$",
+          "$0{,}12$"
+        ],
+        "key": "C",
+        "expl": "Có $40$ người chưa tiêm, $12$ người trong số đó mắc bệnh: $\\dfrac{12}{40}=0{,}3$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 61,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một gia đình có hai con, mỗi con là trai hay gái với khả năng như nhau. Biết gia đình có ít nhất một con gái, xác suất cả hai con đều là gái là",
+        "opts": [
+          "$\\dfrac14$",
+          "$\\dfrac13$",
+          "$\\dfrac23$",
+          "$\\dfrac12$"
+        ],
+        "key": "B",
+        "expl": "Ba khả năng có ít nhất một con gái: GT, TG, GG. Chỉ một khả năng cả hai là gái: $\\dfrac13$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 62,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Rút lần lượt hai lá bài không hoàn lại từ bộ bài $52$ lá. Biết lá thứ nhất là át, xác suất lá thứ hai cũng là át là",
+        "opts": [
+          "$\\dfrac{1}{13}$",
+          "$\\dfrac{1}{221}$",
+          "$\\dfrac{1}{17}$",
+          "$\\dfrac{4}{51}$"
+        ],
+        "key": "C",
+        "expl": "Còn $51$ lá, trong đó $3$ lá át: $\\dfrac{3}{51}=\\dfrac{1}{17}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 63,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố độc lập $A$, $B$ với $P(A)=0{,}3$, $P(B)=0{,}4$. Xác suất $P(A\\mid A\\cup B)$ bằng",
+        "opts": [
+          "$\\dfrac{3}{7}$",
+          "$\\dfrac{6}{29}$",
+          "$0{,}3$",
+          "$\\dfrac{15}{29}$"
+        ],
+        "key": "D",
+        "expl": "$P(A\\cup B)=0{,}3+0{,}4-0{,}12=0{,}58$. Vì $A\\subset A\\cup B$ nên $P(A\\mid A\\cup B)=\\dfrac{0{,}3}{0{,}58}=\\dfrac{15}{29}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 64,
+      "dang": "Xác suất có điều kiện",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo hai con xúc xắc cân đối. Biết có ít nhất một con xuất hiện mặt $6$ chấm, xác suất tổng số chấm không nhỏ hơn $10$ là",
+        "opts": [
+          "$\\dfrac{5}{11}$",
+          "$\\dfrac{6}{11}$",
+          "$\\dfrac16$",
+          "$\\dfrac{5}{36}$"
+        ],
+        "key": "A",
+        "expl": "Có $11$ kết quả có ít nhất một mặt $6$. Trong đó tổng từ $10$ trở lên: $(6;4)$, $(6;5)$, $(6;6)$, $(4;6)$, $(5;6)$, gồm $5$ kết quả."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 65,
+      "dang": "Xác suất có điều kiện",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $P(A)=0{,}4$, $P(B)=0{,}5$, $P(A\\cap B)=0{,}2$. Tính $P(A\\mid B)$, $P(B\\mid A)$ và cho biết $A$, $B$ có độc lập không.",
+        "opts": [],
+        "key": "$P(A\\mid B)=0{,}4$; $P(B\\mid A)=0{,}5$; $A$, $B$ độc lập.",
+        "expl": "$P(A\\mid B)=\\dfrac{0{,}2}{0{,}5}=0{,}4$, $P(B\\mid A)=\\dfrac{0{,}2}{0{,}4}=0{,}5$.\n\nVì $P(A\\mid B)=P(A)$ (tương đương $P(A\\cap B)=P(A)P(B)$) nên $A$ và $B$ độc lập."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 66,
+      "dang": "Xác suất có điều kiện",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hộp có $6$ bi đỏ và $4$ bi trắng. Lấy lần lượt hai viên không hoàn lại. Tính xác suất cả hai viên đều đỏ.",
+        "opts": [],
+        "key": "$\\dfrac13$",
+        "expl": "Gọi $A$: viên thứ nhất đỏ, $B$: viên thứ hai đỏ. $P(A)=\\dfrac{6}{10}$, $P(B\\mid A)=\\dfrac59$.\n\n$P(A\\cap B)=\\dfrac{6}{10}\\cdot\\dfrac59=\\dfrac13$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/conditional-probability-intro",
+      "no": 67,
+      "dang": "Xác suất có điều kiện",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Lớp có $30$ học sinh, $18$ bạn học tiếng Anh, $12$ bạn học tiếng Pháp, $6$ bạn học cả hai. Chọn ngẫu nhiên một học sinh. Tính xác suất bạn đó học tiếng Pháp, biết bạn đó học tiếng Anh; và xác suất bạn đó học tiếng Anh, biết bạn đó học tiếng Pháp.",
+        "opts": [],
+        "key": "$\\dfrac13$ và $\\dfrac12$",
+        "expl": "Gọi $A$: học tiếng Anh, $F$: học tiếng Pháp. $P(A)=\\dfrac{18}{30}$, $P(F)=\\dfrac{12}{30}$, $P(A\\cap F)=\\dfrac{6}{30}$.\n\n$P(F\\mid A)=\\dfrac{6}{18}=\\dfrac13$, $P(A\\mid F)=\\dfrac{6}{12}=\\dfrac12$.\n\nHai xác suất khác nhau: đổi chiều điều kiện thì mẫu số thay đổi."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 68,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho hai biến cố $A$, $B$ với $0<P(B)<1$. Công thức xác suất toàn phần là",
+        "opts": [
+          "$P(A)=P(A\\mid B)\\cdot P(A\\mid\\overline B)$",
+          "$P(A)=P(B)+P(\\overline B)$",
+          "$P(A)=P(B)P(A\\mid B)+P(\\overline B)P(A\\mid\\overline B)$",
+          "$P(A)=P(A\\mid B)+P(A\\mid\\overline B)$"
+        ],
+        "key": "C",
+        "expl": "$A=(A\\cap B)\\cup(A\\cap\\overline B)$, hai phần xung khắc, và $P(A\\cap B)=P(B)P(A\\mid B)$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 69,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $P(A)>0$, $P(B)>0$, công thức Bayes là",
+        "opts": [
+          "$P(B\\mid A)=\\dfrac{P(B)\\,P(A\\mid B)}{P(A)}$",
+          "$P(B\\mid A)=\\dfrac{P(A)}{P(B)}$",
+          "$P(B\\mid A)=P(A\\mid B)$",
+          "$P(B\\mid A)=P(A)\\,P(B)$"
+        ],
+        "key": "A",
+        "expl": "$P(B\\mid A)=\\dfrac{P(A\\cap B)}{P(A)}$ và $P(A\\cap B)=P(B)P(A\\mid B)$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 70,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $P(B)=0{,}4$. Xác suất $P(\\overline B)$ bằng",
+        "opts": [
+          "$1{,}4$",
+          "$0{,}4$",
+          "$0{,}16$",
+          "$0{,}6$"
+        ],
+        "key": "D",
+        "expl": "$P(\\overline B)=1-P(B)=0{,}6$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 71,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $P(B)>0$, tổng $P(A\\mid B)+P(\\overline A\\mid B)$ bằng",
+        "opts": [
+          "$P(B)$",
+          "$1$",
+          "$0$",
+          "$2P(A)$"
+        ],
+        "key": "B",
+        "expl": "Khi biết $B$ xảy ra, $A$ và $\\overline A$ vẫn là hai biến cố đối nhau."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 72,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Trong công thức xác suất toàn phần, hai biến cố $B$ và $\\overline B$ có tính chất nào sau đây?",
+        "opts": [
+          "Xung khắc và hợp của chúng là không gian mẫu",
+          "Luôn có xác suất bằng $0{,}5$",
+          "Độc lập với nhau",
+          "Có cùng xác suất"
+        ],
+        "key": "A",
+        "expl": "$B$ và $\\overline B$ không đồng thời xảy ra, và luôn có đúng một trong hai xảy ra."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 73,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $P(B)=0{,}5$ và $P(A\\mid B)=0{,}2$. Xác suất $P(A\\cap B)$ bằng",
+        "opts": [
+          "$0{,}4$",
+          "$0{,}25$",
+          "$0{,}1$",
+          "$0{,}7$"
+        ],
+        "key": "C",
+        "expl": "$P(A\\cap B)=P(B)P(A\\mid B)=0{,}1$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 74,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $P(B)=0{,}3$, $P(A\\mid B)=0{,}5$, $P(A\\mid\\overline B)=0{,}2$. Xác suất $P(A)$ bằng",
+        "opts": [
+          "$0{,}7$",
+          "$0{,}29$",
+          "$0{,}15$",
+          "$0{,}35$"
+        ],
+        "key": "B",
+        "expl": "$P(A)=0{,}3\\cdot0{,}5+0{,}7\\cdot0{,}2=0{,}15+0{,}14=0{,}29$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 75,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Máy I làm ra $60\\%$ số sản phẩm với tỉ lệ lỗi $2\\%$, máy II làm ra $40\\%$ số sản phẩm với tỉ lệ lỗi $3\\%$. Lấy ngẫu nhiên một sản phẩm, xác suất sản phẩm đó bị lỗi là",
+        "opts": [
+          "$0{,}012$",
+          "$0{,}025$",
+          "$0{,}05$",
+          "$0{,}024$"
+        ],
+        "key": "D",
+        "expl": "$P=0{,}6\\cdot0{,}02+0{,}4\\cdot0{,}03=0{,}012+0{,}012=0{,}024$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 76,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $P(B)=0{,}5$, $P(A\\mid B)=0{,}4$ và $P(A)=0{,}3$. Xác suất $P(B\\mid A)$ bằng",
+        "opts": [
+          "$\\dfrac23$",
+          "$0{,}2$",
+          "$\\dfrac34$",
+          "$0{,}6$"
+        ],
+        "key": "A",
+        "expl": "$P(B\\mid A)=\\dfrac{0{,}5\\cdot0{,}4}{0{,}3}=\\dfrac{0{,}2}{0{,}3}=\\dfrac23$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 77,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Máy I làm ra $60\\%$ số sản phẩm với tỉ lệ lỗi $2\\%$, máy II làm ra $40\\%$ số sản phẩm với tỉ lệ lỗi $3\\%$. Lấy ngẫu nhiên một sản phẩm thấy bị lỗi. Xác suất sản phẩm đó do máy I làm ra là",
+        "opts": [
+          "$0{,}4$",
+          "$0{,}5$",
+          "$0{,}012$",
+          "$0{,}6$"
+        ],
+        "key": "B",
+        "expl": "$P(\\text{lỗi})=0{,}024$. $P(\\text{I}\\mid\\text{lỗi})=\\dfrac{0{,}012}{0{,}024}=0{,}5$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 78,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một bệnh có tỉ lệ mắc $1\\%$. Xét nghiệm cho kết quả dương tính ở $90\\%$ người mắc bệnh và ở $5\\%$ người không mắc bệnh. Xác suất một người được xét nghiệm có kết quả dương tính là",
+        "opts": [
+          "$0{,}95$",
+          "$0{,}009$",
+          "$0{,}0495$",
+          "$0{,}0585$"
+        ],
+        "key": "D",
+        "expl": "$P=0{,}01\\cdot0{,}9+0{,}99\\cdot0{,}05=0{,}009+0{,}0495=0{,}0585$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 79,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một bệnh có tỉ lệ mắc $1\\%$. Xét nghiệm cho kết quả dương tính ở $90\\%$ người mắc bệnh và ở $5\\%$ người không mắc bệnh. Một người có kết quả dương tính; xác suất người đó thật sự mắc bệnh (làm tròn đến hàng phần trăm) là",
+        "opts": [
+          "$0{,}50$",
+          "$0{,}01$",
+          "$0{,}15$",
+          "$0{,}90$"
+        ],
+        "key": "C",
+        "expl": "$P=\\dfrac{0{,}009}{0{,}0585}\\approx0{,}154$. Vì bệnh hiếm, phần lớn kết quả dương tính đến từ người không mắc."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 80,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hộp I có $3$ bi đỏ và $2$ bi xanh, hộp II có $1$ bi đỏ và $4$ bi xanh. Chọn ngẫu nhiên một hộp rồi lấy ngẫu nhiên một viên bi. Xác suất lấy được bi đỏ là",
+        "opts": [
+          "$\\dfrac{3}{10}$",
+          "$\\dfrac25$",
+          "$\\dfrac35$",
+          "$\\dfrac45$"
+        ],
+        "key": "B",
+        "expl": "$P=\\dfrac12\\cdot\\dfrac35+\\dfrac12\\cdot\\dfrac15=\\dfrac25$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 81,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hộp I có $3$ bi đỏ và $2$ bi xanh, hộp II có $1$ bi đỏ và $4$ bi xanh. Chọn ngẫu nhiên một hộp rồi lấy ngẫu nhiên một viên bi thì được bi đỏ. Xác suất viên bi đó lấy từ hộp I là",
+        "opts": [
+          "$\\dfrac35$",
+          "$\\dfrac12$",
+          "$\\dfrac34$",
+          "$\\dfrac14$"
+        ],
+        "key": "C",
+        "expl": "$P(\\text{đỏ})=\\dfrac25$. $P(\\text{I}\\mid\\text{đỏ})=\\dfrac{\\frac12\\cdot\\frac35}{\\frac25}=\\dfrac34$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 82,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Xác suất trời mưa là $0{,}3$. Nếu trời mưa, An đi học muộn với xác suất $0{,}4$; nếu không mưa, xác suất này là $0{,}1$. Xác suất An đi học muộn là",
+        "opts": [
+          "$0{,}19$",
+          "$0{,}5$",
+          "$0{,}12$",
+          "$0{,}25$"
+        ],
+        "key": "A",
+        "expl": "$P=0{,}3\\cdot0{,}4+0{,}7\\cdot0{,}1=0{,}12+0{,}07=0{,}19$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 83,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Xác suất trời mưa là $0{,}3$. Nếu trời mưa, An đi học muộn với xác suất $0{,}4$; nếu không mưa, xác suất này là $0{,}1$. Biết hôm nay An đi học muộn, xác suất hôm nay trời mưa là",
+        "opts": [
+          "$0{,}3$",
+          "$0{,}4$",
+          "$\\dfrac{7}{19}$",
+          "$\\dfrac{12}{19}$"
+        ],
+        "key": "D",
+        "expl": "$P(\\text{mưa}\\mid\\text{muộn})=\\dfrac{0{,}12}{0{,}19}=\\dfrac{12}{19}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 84,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một câu trắc nghiệm có $4$ phương án. Bình biết đáp án với xác suất $0{,}6$; nếu không biết, Bình chọn ngẫu nhiên một phương án. Xác suất Bình trả lời đúng là",
+        "opts": [
+          "$0{,}85$",
+          "$0{,}7$",
+          "$0{,}6$",
+          "$0{,}65$"
+        ],
+        "key": "B",
+        "expl": "$P=0{,}6\\cdot1+0{,}4\\cdot0{,}25=0{,}7$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 85,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một câu trắc nghiệm có $4$ phương án. Bình biết đáp án với xác suất $0{,}6$; nếu không biết, Bình chọn ngẫu nhiên. Biết Bình trả lời đúng, xác suất Bình thật sự biết đáp án là",
+        "opts": [
+          "$\\dfrac67$",
+          "$\\dfrac34$",
+          "$0{,}6$",
+          "$\\dfrac17$"
+        ],
+        "key": "A",
+        "expl": "$P(\\text{đúng})=0{,}7$. $P(\\text{biết}\\mid\\text{đúng})=\\dfrac{0{,}6}{0{,}7}=\\dfrac67$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 86,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Ba nhà cung cấp chiếm lần lượt $50\\%$, $30\\%$, $20\\%$ số linh kiện, với tỉ lệ lỗi $1\\%$, $2\\%$, $3\\%$. Một linh kiện bị lỗi; xác suất nó đến từ nhà cung cấp thứ ba là",
+        "opts": [
+          "$\\dfrac{5}{17}$",
+          "$0{,}2$",
+          "$0{,}03$",
+          "$\\dfrac{6}{17}$"
+        ],
+        "key": "D",
+        "expl": "$P(\\text{lỗi})=0{,}005+0{,}006+0{,}006=0{,}017$. $P(\\text{thứ ba}\\mid\\text{lỗi})=\\dfrac{0{,}006}{0{,}017}=\\dfrac{6}{17}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 87,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một bệnh có tỉ lệ mắc $2\\%$. Xét nghiệm dương tính ở $95\\%$ người mắc và ở $10\\%$ người không mắc. Một người có kết quả dương tính; xác suất người đó mắc bệnh xấp xỉ là",
+        "opts": [
+          "$0{,}02$",
+          "$0{,}95$",
+          "$0{,}16$",
+          "$0{,}12$"
+        ],
+        "key": "C",
+        "expl": "$P(\\text{dương})=0{,}02\\cdot0{,}95+0{,}98\\cdot0{,}1=0{,}019+0{,}098=0{,}117$. $P=\\dfrac{0{,}019}{0{,}117}\\approx0{,}16$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 88,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hộp I có $4$ bi đỏ và $2$ bi xanh, hộp II có $3$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên một viên từ hộp I bỏ sang hộp II, rồi lấy ngẫu nhiên một viên từ hộp II. Xác suất viên lấy ra lần sau màu đỏ là",
+        "opts": [
+          "$\\dfrac{11}{21}$",
+          "$\\dfrac12$",
+          "$\\dfrac47$",
+          "$\\dfrac{10}{21}$"
+        ],
+        "key": "A",
+        "expl": "Nếu chuyển bi đỏ (xác suất $\\frac23$), hộp II có $4$ đỏ trên $7$; nếu chuyển bi xanh (xác suất $\\frac13$), hộp II có $3$ đỏ trên $7$. $P=\\dfrac23\\cdot\\dfrac47+\\dfrac13\\cdot\\dfrac37=\\dfrac{11}{21}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 89,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "tl",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân xưởng A làm ra $70\\%$ số sản phẩm với tỉ lệ lỗi $5\\%$, phân xưởng B làm ra $30\\%$ với tỉ lệ lỗi $10\\%$. Lấy ngẫu nhiên một sản phẩm. Tính xác suất sản phẩm bị lỗi. Nếu sản phẩm bị lỗi, tính xác suất nó do phân xưởng B làm ra.",
+        "opts": [],
+        "key": "$0{,}065$ và $\\dfrac{6}{13}$",
+        "expl": "Theo công thức xác suất toàn phần: $P(\\text{lỗi})=0{,}7\\cdot0{,}05+0{,}3\\cdot0{,}1=0{,}035+0{,}03=0{,}065$.\n\nTheo công thức Bayes: $P(\\text{B}\\mid\\text{lỗi})=\\dfrac{0{,}03}{0{,}065}=\\dfrac{6}{13}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/total-probability-bayes",
+      "no": 90,
+      "dang": "Công thức xác suất toàn phần và công thức Bayes",
+      "type": "tl",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một bệnh có tỉ lệ mắc $0{,}5\\%$. Xét nghiệm dương tính ở $98\\%$ người mắc và ở $3\\%$ người không mắc. Một người có kết quả dương tính; tính xác suất người đó thật sự mắc bệnh và nêu ý nghĩa của kết quả.",
+        "opts": [],
+        "key": "Khoảng $0{,}14$",
+        "expl": "$P(\\text{dương})=0{,}005\\cdot0{,}98+0{,}995\\cdot0{,}03=0{,}0049+0{,}02985=0{,}03475$.\n\n$P(\\text{mắc}\\mid\\text{dương})=\\dfrac{0{,}0049}{0{,}03475}\\approx0{,}14$.\n\nDù xét nghiệm khá chính xác, bệnh rất hiếm nên chỉ khoảng $14\\%$ người dương tính thật sự mắc; cần xét nghiệm lại để khẳng định."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 91,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "$\\displaystyle\\int x\\,dx$ bằng",
+        "opts": [
+          "$2x+C$",
+          "$x^{2}+C$",
+          "$1+C$",
+          "$\\dfrac{x^{2}}{2}+C$"
+        ],
+        "key": "D",
+        "expl": "Đạo hàm của $\\dfrac{x^{2}}{2}$ bằng $x$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 92,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "$\\displaystyle\\int e^{x}\\,dx$ bằng",
+        "opts": [
+          "$e^{x}\\ln x+C$",
+          "$\\dfrac{e^{x+1}}{x+1}+C$",
+          "$e^{x}+C$",
+          "$xe^{x-1}+C$"
+        ],
+        "key": "C",
+        "expl": "Đạo hàm của $e^{x}$ bằng chính nó."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 93,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $f$ liên tục trên $\\mathbb R$ và số thực $a$, tích phân $\\displaystyle\\int_a^af(x)\\,dx$ bằng",
+        "opts": [
+          "$a$",
+          "$0$",
+          "$f(a)$",
+          "$2f(a)$"
+        ],
+        "key": "B",
+        "expl": "Hai cận bằng nhau thì tích phân bằng $0$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 94,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "$\\displaystyle\\int\\cos x\\,dx$ bằng",
+        "opts": [
+          "$\\cos x+C$",
+          "$-\\sin x+C$",
+          "$-\\cos x+C$",
+          "$\\sin x+C$"
+        ],
+        "key": "D",
+        "expl": "Đạo hàm của $\\sin x$ là $\\cos x$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 95,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tích phân $\\displaystyle\\int_0^1(3x^{2}+1)\\,dx$ bằng",
+        "opts": [
+          "$2$",
+          "$3$",
+          "$1$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "$\\left[x^{3}+x\\right]_0^1=2$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 96,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tích phân $\\displaystyle\\int_0^1xe^{x}\\,dx$ bằng",
+        "opts": [
+          "$2e-1$",
+          "$1$",
+          "$e-1$",
+          "$e$"
+        ],
+        "key": "B",
+        "expl": "Từng phần với $u=x$, $dv=e^{x}dx$: $\\left[xe^{x}\\right]_0^1-\\displaystyle\\int_0^1e^{x}dx=e-(e-1)=1$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 97,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tích phân $\\displaystyle\\int_0^{\\pi/2}\\sin x\\cos x\\,dx$ bằng",
+        "opts": [
+          "$0$",
+          "$1$",
+          "$\\dfrac12$",
+          "$\\dfrac14$"
+        ],
+        "key": "C",
+        "expl": "$\\sin x\\cos x=\\dfrac12\\sin2x$, $\\displaystyle\\int_0^{\\pi/2}\\dfrac12\\sin2x\\,dx=\\left[-\\dfrac14\\cos2x\\right]_0^{\\pi/2}=\\dfrac12$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 98,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $\\displaystyle\\int_0^2f(x)\\,dx=3$. Tích phân $\\displaystyle\\int_0^1f(2x)\\,dx$ bằng",
+        "opts": [
+          "$\\dfrac32$",
+          "$3$",
+          "$\\dfrac34$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "Đặt $t=2x$, $dx=\\dfrac{dt}{2}$, cận từ $0$ đến $2$: tích phân bằng $\\dfrac12\\cdot3=\\dfrac32$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 99,
+      "dang": "nguyên hàm và tích phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Diện tích hình phẳng giới hạn bởi $y=e^{x}$, trục hoành và hai đường thẳng $x=0$, $x=\\ln3$ là",
+        "opts": [
+          "$3$",
+          "$\\ln3$",
+          "$2$",
+          "$e^{3}-1$"
+        ],
+        "key": "C",
+        "expl": "$S=\\displaystyle\\int_0^{\\ln3}e^{x}\\,dx=e^{\\ln3}-1=2$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 100,
+      "dang": "nguyên hàm và tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$F(x)=x^{3}$ là một nguyên hàm của $f(x)=3x^{2}$.",
+          "$\\displaystyle\\int_1^23x^{2}\\,dx=8$.",
+          "$\\displaystyle\\int\\dfrac1x\\,dx=\\ln|x|+C$ trên mỗi khoảng không chứa $0$.",
+          "$\\displaystyle\\int\\sin x\\,dx=\\cos x+C$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "a) Đúng. b) Sai: $2^{3}-1^{3}=7$. c) Đúng. d) Sai: $\\displaystyle\\int\\sin x\\,dx=-\\cos x+C$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 101,
+      "dang": "nguyên hàm và tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Một vật chuyển động chậm dần với vận tốc $v(t)=10-2t$ (m/s). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Vật dừng lại tại thời điểm $t=5$ giây.",
+          "Quãng đường từ $t=0$ đến lúc dừng là $25$ m.",
+          "Quãng đường trong $2$ giây đầu là $20$ m.",
+          "Gia tốc của vật là $2$ m/s$^{2}$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a) Đúng. b) Đúng: $\\left[10t-t^{2}\\right]_0^5=25$. c) Sai: $20-4=16$ m. d) Sai: $a(t)=v'(t)=-2$ m/s$^{2}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 102,
+      "dang": "nguyên hàm và tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho hình phẳng $(H)$ giới hạn bởi $y=x^{2}$ và $y=4$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hai đồ thị cắt nhau tại $x=-2$ và $x=2$.",
+          "Diện tích của $(H)$ bằng $16$.",
+          "Diện tích của $(H)$ bằng $\\dfrac{32}{3}$.",
+          "Quay phần đồ thị $y=x^{2}$, $0\\le x\\le2$ cùng trục hoành quanh $Ox$ được khối có thể tích $\\dfrac{32\\pi}{5}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai, c) Đúng: $\\displaystyle\\int_{-2}^2(4-x^{2})\\,dx=16-\\dfrac{16}{3}=\\dfrac{32}{3}$. d) Đúng: $\\pi\\displaystyle\\int_0^2x^{4}dx=\\dfrac{32\\pi}{5}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 103,
+      "dang": "nguyên hàm và tích phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\displaystyle\\int_0^{\\pi}\\sin x\\,dx=2$.",
+          "$\\displaystyle\\int_0^{2\\pi}\\sin x\\,dx=0$.",
+          "Diện tích hình phẳng giới hạn bởi $y=\\sin x$, trục hoành, $x=0$, $x=2\\pi$ bằng $0$.",
+          "$\\displaystyle\\int_0^12x\\,dx=1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a), b) Đúng. c) Sai: diện tích là $\\displaystyle\\int_0^{2\\pi}|\\sin x|\\,dx=4$. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-integrals",
+      "no": 104,
+      "dang": "nguyên hàm và tích phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $F(x)$ là nguyên hàm của $f(x)=2x+1$ thoả mãn $F(0)=1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$F(x)=x^{2}+x+1$.",
+          "$F(1)=3$.",
+          "$\\displaystyle\\int_0^1f(x)\\,dx=2$.",
+          "$F(2)=6$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a) Đúng. b) Đúng. c) Đúng: $F(1)-F(0)=2$. d) Sai: $F(2)=7$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "no": 105,
+      "dang": "lượng giác, mũ – lôgarit, cấp số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Nghiệm của phương trình $\\log_2x+\\log_2(x-2)=3$ là",
+        "opts": [
+          "$x=-2$",
+          "$x=4$",
+          "$x=6$",
+          "$x=4$ và $x=-2$"
+        ],
+        "key": "B",
+        "expl": "Điều kiện $x>2$. Phương trình thành $x(x-2)=8\\Leftrightarrow x=4$ hoặc $x=-2$; chỉ $x=4$ thoả điều kiện."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "no": 106,
+      "dang": "lượng giác, mũ – lôgarit, cấp số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cấp số nhân có $u_1=3$, công bội $q=2$. Tổng $6$ số hạng đầu là",
+        "opts": [
+          "$96$",
+          "$192$",
+          "$63$",
+          "$189$"
+        ],
+        "key": "D",
+        "expl": "$S_6=3\\cdot\\dfrac{2^{6}-1}{2-1}=189$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "no": 107,
+      "dang": "lượng giác, mũ – lôgarit, cấp số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gửi $100$ triệu đồng với lãi suất $6\\%$/năm theo thể thức lãi kép. Sau ít nhất bao nhiêu năm số tiền cả gốc lẫn lãi đạt từ $150$ triệu đồng trở lên?",
+        "opts": [
+          "$7$ năm",
+          "$9$ năm",
+          "$8$ năm",
+          "$6$ năm"
+        ],
+        "key": "A",
+        "expl": "$100\\cdot1{,}06^{n}\\ge150\\Leftrightarrow n\\ge\\dfrac{\\ln1{,}5}{\\ln1{,}06}\\approx6{,}96$. Vậy cần $7$ năm."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "no": 108,
+      "dang": "lượng giác, mũ – lôgarit, cấp số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghiệm của phương trình $\\sin2x=\\cos x$ trên đoạn $[0;\\pi]$ là",
+        "opts": [
+          "$2$",
+          "$4$",
+          "$3$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "$\\cos x(2\\sin x-1)=0$. Trên $[0;\\pi]$: $\\cos x=0$ cho $x=\\dfrac{\\pi}{2}$; $\\sin x=\\dfrac12$ cho $x=\\dfrac{\\pi}{6}$, $x=\\dfrac{5\\pi}{6}$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-statistics-probability",
+      "no": 109,
+      "dang": "thống kê và xác suất",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Khoảng tứ phân vị của một mẫu số liệu được tính bởi",
+        "opts": [
+          "$\\Delta_Q=\\dfrac{Q_1+Q_3}{2}$",
+          "$\\Delta_Q=Q_3+Q_1$",
+          "$\\Delta_Q=Q_2-Q_1$",
+          "$\\Delta_Q=Q_3-Q_1$"
+        ],
+        "key": "D",
+        "expl": "Khoảng tứ phân vị là hiệu giữa tứ phân vị thứ ba và thứ nhất."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-statistics-probability",
+      "no": 110,
+      "dang": "thống kê và xác suất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên $3$ học sinh từ nhóm gồm $5$ nam và $4$ nữ. Xác suất để $3$ bạn được chọn có cả nam và nữ là",
+        "opts": [
+          "$\\dfrac16$",
+          "$\\dfrac56$",
+          "$\\dfrac{5}{42}$",
+          "$\\dfrac{2}{3}$"
+        ],
+        "key": "B",
+        "expl": "$1-\\dfrac{C_5^3+C_4^3}{C_9^3}=1-\\dfrac{10+4}{84}=\\dfrac56$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-statistics-probability",
+      "no": 111,
+      "dang": "thống kê và xác suất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hai xạ thủ bắn độc lập, mỗi người một viên, xác suất bắn trúng lần lượt là $0{,}8$ và $0{,}7$. Xác suất có đúng một người bắn trúng là",
+        "opts": [
+          "$0{,}94$",
+          "$0{,}56$",
+          "$0{,}38$",
+          "$0{,}5$"
+        ],
+        "key": "C",
+        "expl": "$0{,}8\\cdot0{,}3+0{,}2\\cdot0{,}7=0{,}24+0{,}14=0{,}38$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-statistics-probability",
+      "no": 112,
+      "dang": "thống kê và xác suất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chọn ngẫu nhiên $2$ số khác nhau từ các số $1,2,\\ldots,10$. Xác suất để tích hai số là số chẵn là",
+        "opts": [
+          "$\\dfrac59$",
+          "$\\dfrac29$",
+          "$\\dfrac12$",
+          "$\\dfrac79$"
+        ],
+        "key": "D",
+        "expl": "Tích lẻ khi cả hai số lẻ: $\\dfrac{C_5^2}{C_{10}^2}=\\dfrac{10}{45}=\\dfrac29$. Tích chẵn: $1-\\dfrac29=\\dfrac79$."
+      }
+    },
+    {
+      "pack": "lm12-tx",
+      "lesson": "g12/review-statistics-probability",
+      "no": 113,
+      "dang": "thống kê và xác suất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo ba đồng xu cân đối. Biết có ít nhất một đồng xuất hiện mặt sấp, xác suất có đúng hai đồng sấp là",
+        "opts": [
+          "$\\dfrac12$",
+          "$\\dfrac37$",
+          "$\\dfrac38$",
+          "$\\dfrac27$"
+        ],
+        "key": "B",
+        "expl": "Có $7$ kết quả có ít nhất một mặt sấp, trong đó $3$ kết quả có đúng hai mặt sấp."
+      }
     }
   ]
 }
