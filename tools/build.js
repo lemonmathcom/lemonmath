@@ -1523,10 +1523,23 @@ function pastPapersPage(lang, g) {
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const title = g[lang], lead = pastPapersText[lang].lead;
   const interactive = g.chapters.filter((ch) => ch.lessons.length > 0);
+  const internationalDir = px.join(d, 'toan-tuyen-sinh-2025');
+  if (lang === 'vi') {
+    const heading = 'Đề Toán tuyển sinh đại học 2025 của 7 nước';
+    const content = fs.readFileSync(path.join(ROOT, 'tools', 'toan-tuyen-sinh-2025.html'), 'utf8');
+    const back = '<nav class="crumbs" aria-label="Điều hướng"><a href="../">' + esc(title) + '</a></nav>';
+    put(lang, internationalDir, null, shell({
+      lang, dir: internationalDir, altDir: alt, noHreflang: true, title: seoTitle(heading),
+      description: 'Tra cứu 10 đề gốc và đáp án. Tải 6 đề luyện Toán tiếng Việt có lời giải và hướng dẫn chấm theo thang 10 điểm, bản Word và PDF.',
+      body: back + content, level: 'exam', wide: true, styles: ['assets/toan-tuyen-sinh-2025.css'],
+      jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: title, url: abs(d) }, { name: heading, url: abs(internationalDir) }])]
+    }), isoDay(gitDate('tools/toan-tuyen-sinh-2025.html')));
+  }
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' +
     '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a></nav>\n' +
     '<header class="gradehead library-head"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(lead) + '</p></div>' +
     mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' +
+    (lang === 'vi' ? '<p><a class="btn btn-ghost" href="toan-tuyen-sinh-2025/">Đề Toán tuyển sinh đại học 2025 của 7 nước, có bản luyện tiếng Việt</a></p>' : '') +
     renderDropboxCollections(lang, d, 'exam') + renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
