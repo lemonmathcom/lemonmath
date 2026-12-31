@@ -1,13 +1,13 @@
 ---
-title: A hundred practice papers later, why is your child's score still stuck?
-seotitle: A hundred practice papers later, why is your child's score still stuck? | Lemonmath
+title: One paper done, one lesson learnt
+seotitle: One paper done, one lesson learnt | Lemonmath
 description: The real value of a practice paper isn't the moment your child writes the final answer. What helps them improve is the patterns they quietly draw out after they put the pen down.
 slug: practice-papers-to-find-patterns
 order: 7.15
 date: 2026-12-30
 ---
 
-*The fruit · Principle 5: Practice papers are for finding patterns, not for chasing numbers. Part 5 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The fruit · Part 5 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 The real value of a practice paper isn't the moment your child writes the final answer. What helps them improve is the patterns they quietly draw out after they put the pen down.
 

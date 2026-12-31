@@ -1,13 +1,13 @@
 ---
-title: Con ngồi bàn đến 11 giờ đêm, sao điểm không lên?
-seotitle: Con ngồi bàn đến 11 giờ đêm, sao điểm không lên? | Lemonmath
+title: Học tập trung một lúc, hơn ngồi lâu cả tối
+seotitle: Học tập trung một lúc, hơn ngồi lâu cả tối | Lemonmath
 description: Thứ thật sự làm nên sự tiến bộ không phải số giờ con ngồi lặng bên bàn học mỗi tối. Điều tạo nên khác biệt chính là số phút đầu óc con thật sự ở trọn vẹn cùng bài toán.
 slug: tap-trung-sau-khong-phai-ngoi-lau
 order: 7.12
 date: 2026-12-30
 ---
 
-*Tầng rễ · Nguyên lý 2: Thời gian là sự tập trung sâu, không phải ngồi thật lâu. Bài 2/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng rễ · Bài 2/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Thứ thật sự làm nên sự tiến bộ không phải số giờ con ngồi lặng bên bàn học mỗi tối. Điều tạo nên khác biệt chính là số phút đầu óc con thật sự ở trọn vẹn cùng bài toán.
 

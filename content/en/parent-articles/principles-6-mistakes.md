@@ -1,13 +1,13 @@
 ---
-title: Your child gets it wrong, copies out the solution… then gets it wrong again
-seotitle: Your child gets it wrong, copies out the solution… then gets it wrong again | Lemonmath
+title: When you get it wrong, find out why
+seotitle: When you get it wrong, find out why | Lemonmath
 description: Copying out the correct solution only wipes the mistake off the page. Only when your child truly understands why they went wrong is the mistake wiped clean from their mind.
 slug: learn-from-every-mistake
 order: 7.16
 date: 2026-12-30
 ---
 
-*The fruit · Principle 6: A mistake is a chance to work out what went wrong, not something to copy out and forget. Part 6 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The fruit · Part 6 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 Copying out the correct solution only wipes the mistake off the page. Only when your child truly understands why they went wrong is the mistake wiped clean from their mind.
 

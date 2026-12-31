@@ -1,13 +1,13 @@
 ---
-title: Why does maths suddenly feel so much harder when your child moves up a year?
-seotitle: Why does maths suddenly feel so much harder when your child moves up a year? | Lemonmath
+title: Link each new lesson to an old one
+seotitle: Link each new lesson to an old one | Lemonmath
 description: Maths is built up year on year, like a house with many floors. When your child learns to join the pieces together, each new lesson stops feeling like a strange, distant mountain.
 slug: connect-what-you-learn-in-maths
 order: 7.14
 date: 2026-12-30
 ---
 
-*The trunk · Principle 4: Knowledge needs to be organised into a connected whole, not left in scattered pieces. Part 4 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The trunk · Part 4 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 Maths is built up year on year, like a house with many floors. When your child learns to join the pieces together, each new lesson stops feeling like a strange, distant mountain.
 

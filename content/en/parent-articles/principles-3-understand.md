@@ -1,13 +1,13 @@
 ---
-title: Every formula learnt by heart, so why does it all vanish on an unfamiliar question?
-seotitle: Every formula learnt by heart, so why does it all vanish on an unfamiliar question? | Lemonmath
+title: Understand why, then learn it by heart
+seotitle: Understand why, then learn it by heart | Lemonmath
 description: What your child truly understands stays for a long time and can be used even in unfamiliar problems. What they have only learnt by heart slips away as soon as the question changes a little.
 slug: understand-first-then-remember
 order: 7.13
 date: 2026-12-30
 ---
 
-*The trunk · Principle 3: Memory starts with understanding, not learning by rote. Part 3 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The trunk · Part 3 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 What your child truly understands stays for a long time and can be used even in unfamiliar problems. What they have only learnt by heart slips away as soon as the question changes a little.
 

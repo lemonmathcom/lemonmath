@@ -1,13 +1,13 @@
 ---
-title: Thuộc công thức làu làu, sao đến bài lạ lại quên sạch?
-seotitle: Thuộc công thức làu làu, sao đến bài lạ lại quên sạch? | Lemonmath
+title: Hiểu vì sao rồi hãy học thuộc
+seotitle: Hiểu vì sao rồi hãy học thuộc | Lemonmath
 description: Điều con thật sự hiểu thì sẽ ở lại rất lâu và dùng được ngay cả trong những bài toán lạ. Ngược lại, điều con chỉ thuộc lòng bằng miệng rất dễ rơi rụng chỉ cần đề bài đổi đi một chút.
 slug: hieu-ban-chat-truoc-ghi-nho-sau
 order: 7.13
 date: 2026-12-30
 ---
 
-*Tầng thân · Nguyên lý 3: Ghi nhớ bắt đầu từ hiểu bản chất, không phải học vẹt. Bài 3/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng thân · Bài 3/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Điều con thật sự hiểu thì sẽ ở lại rất lâu và dùng được ngay cả trong những bài toán lạ. Ngược lại, điều con chỉ thuộc lòng bằng miệng rất dễ rơi rụng chỉ cần đề bài đổi đi một chút.
 

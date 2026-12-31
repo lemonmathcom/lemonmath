@@ -1,13 +1,13 @@
 ---
-title: Làm cả trăm đề, vì sao điểm vẫn dậm chân?
-seotitle: Làm cả trăm đề, vì sao điểm vẫn dậm chân? | Lemonmath
+title: Làm xong một đề, rút ra một điều
+seotitle: Làm xong một đề, rút ra một điều | Lemonmath
 description: Giá trị thật sự của một đề thi không nằm ở giây phút con viết xong đáp số cuối cùng. Điều làm con tiến bộ chính là những quy luật con lặng lẽ rút ra sau khi đặt bút xuống.
 slug: luyen-de-de-duc-ket-quy-luat
 order: 7.15
 date: 2026-12-30
 ---
 
-*Tầng quả · Nguyên lý 5: Luyện đề là để đúc kết quy luật, không phải chạy theo số lượng. Bài 5/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng quả · Bài 5/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Giá trị thật sự của một đề thi không nằm ở giây phút con viết xong đáp số cuối cùng. Điều làm con tiến bộ chính là những quy luật con lặng lẽ rút ra sau khi đặt bút xuống.
 

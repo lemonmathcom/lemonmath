@@ -14,17 +14,17 @@ In truth, doing well in maths does not come from sitting for more hours or doing
 To make the picture easier to hold, Lemonmath borrows the image of a growing lemon tree to tell this story. The seven principles do not stand apart from one another. They join together like roots, trunk and fruit.
 
 **The roots: the learner and their time**
-- [Part 1. Learning means learning on your own, not piling on extra classes](/parents/learning-means-learning-on-your-own/)
-- [Part 2. Time means deep focus, not sitting for hours](/parents/deep-focus-not-long-hours/)
+- [Part 1. Think it through yourself first, then ask](/parents/learning-means-learning-on-your-own/)
+- [Part 2. A short, focused stretch beats a long evening at the desk](/parents/deep-focus-not-long-hours/)
 
 **The trunk: understanding and connecting**
-- [Part 3. Memory starts with understanding, not learning by rote](/parents/understand-first-then-remember/)
-- [Part 4. Knowledge needs to be organised into a connected whole, not left in scattered pieces](/parents/connect-what-you-learn-in-maths/)
+- [Part 3. Understand why, then learn it by heart](/parents/understand-first-then-remember/)
+- [Part 4. Link each new lesson to an old one](/parents/connect-what-you-learn-in-maths/)
 
 **The fruit: practice and exams**
-- [Part 5. Practice papers are for finding patterns, not for chasing numbers](/parents/practice-papers-to-find-patterns/)
-- [Part 6. A mistake is a chance to work out what went wrong, not something to copy out and forget](/parents/learn-from-every-mistake/)
-- [Part 7. Exams stand on foundations, not on tricks](/parents/exams-rest-on-foundations/)
+- [Part 5. One paper done, one lesson learnt](/parents/practice-papers-to-find-patterns/)
+- [Part 6. When you get it wrong, find out why](/parents/learn-from-every-mistake/)
+- [Part 7. Build strong basics, don't just learn tricks](/parents/exams-rest-on-foundations/)
 
 A tree without deep roots will struggle to grow green, however much water you give it. In the same way, while your child is not yet used to learning alone or focusing, even the best tips slip through their fingers. When the trunk is strong, nourishment flows evenly from the roots up to the branches and feeds every young leaf. That is, when your child understands the ideas and can connect them, knowledge can reach the exercises. And a lemon is only fragrant and sweet at harvest when both the roots and the trunk were healthy long before. Finally, the seventh article brings us full circle, back to the first, where the habit of thinking for yourself begins.
 
