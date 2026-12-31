@@ -1,13 +1,13 @@
 ---
-title: Con sai, con chép lại lời giải… rồi lần sau lại sai
-seotitle: Con sai, con chép lại lời giải… rồi lần sau lại sai | Lemonmath
+title: Làm sai thì tìm xem vì sao sai
+seotitle: Làm sai thì tìm xem vì sao sai | Lemonmath
 description: Việc chép lại lời giải đúng chỉ xóa đi vết sai trên mặt giấy trắng. Chỉ khi con thật sự hiểu vì sao mình sai, vết sai ấy mới được xóa sạch ở trong đầu.
 slug: phan-tich-loi-sai
 order: 7.16
 date: 2026-12-30
 ---
 
-*Tầng quả · Nguyên lý 6: Làm sai thì tìm xem vì sao sai. Bài 6/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng quả · Bài 6/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Việc chép lại lời giải đúng chỉ xóa đi vết sai trên mặt giấy trắng. Chỉ khi con thật sự hiểu vì sao mình sai, vết sai ấy mới được xóa sạch ở trong đầu.
 

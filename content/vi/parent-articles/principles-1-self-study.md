@@ -1,13 +1,13 @@
 ---
-title: Con đi học thêm khắp nơi, sao vẫn chưa vững?
-seotitle: Con đi học thêm khắp nơi, sao vẫn chưa vững? | Lemonmath
+title: Tự mình nghĩ trước, rồi mới hỏi
+seotitle: Tự mình nghĩ trước, rồi mới hỏi | Lemonmath
 description: Lịch học thêm kín đặc cả tuần không hề bảo đảm rằng con sẽ thật sự hiểu bài. Thứ quyết định bước tiến của con chính là những phút con ngồi một mình với bài toán và tự nghĩ.
 slug: hoc-la-tu-hoc
 order: 7.11
 date: 2026-12-30
 ---
 
-*Tầng rễ · Nguyên lý 1: Tự mình nghĩ trước, rồi mới hỏi. Bài 1/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng rễ · Bài 1/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Lịch học thêm kín đặc cả tuần không hề bảo đảm rằng con sẽ thật sự hiểu bài. Thứ quyết định bước tiến của con chính là những phút con ngồi một mình với bài toán và tự nghĩ.
 

@@ -1,13 +1,13 @@
 ---
-title: At the desk until 11 every night, so why aren't the marks going up?
-seotitle: At the desk until 11 every night, so why aren't the marks going up? | Lemonmath
+title: A short, focused stretch beats a long evening at the desk
+seotitle: A short, focused stretch beats a long evening at the desk | Lemonmath
 description: Real progress does not come from the hours your child sits quietly at the desk each evening. What makes the difference is the minutes their mind is fully with the problem.
 slug: deep-focus-not-long-hours
 order: 7.12
 date: 2026-12-30
 ---
 
-*The roots · Principle 2: A short, focused stretch beats a long evening at the desk. Part 2 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
+*The roots · Part 2 of 7 in the series [7 learning principles](/parents/7-learning-principles/).*
 
 Real progress does not come from the hours your child sits quietly at the desk each evening. What makes the difference is the minutes their mind is fully with the problem.
 
