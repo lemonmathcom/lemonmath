@@ -1530,7 +1530,7 @@ function pastPapersPage(lang, g) {
     const back = '<nav class="crumbs" aria-label="Điều hướng"><a href="../">' + esc(title) + '</a></nav>';
     put(lang, internationalDir, null, shell({
       lang, dir: internationalDir, altDir: alt, noHreflang: true, title: seoTitle(heading),
-      description: 'Tra cứu 10 đề gốc và đáp án. Tải 6 đề luyện Toán tiếng Việt có lời giải và hướng dẫn chấm theo thang 10 điểm, bản Word và PDF.',
+      description: 'Tải 8 đề Toán dịch đầy đủ, 2 phiếu học tập và lời giải chi tiết 10 đề tuyển sinh năm 2025 của 7 nước. Có bản Word, PDF và thang điểm 10.',
       body: back + content, level: 'exam', wide: true, styles: ['assets/toan-tuyen-sinh-2025.css'],
       jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: title, url: abs(d) }, { name: heading, url: abs(internationalDir) }])]
     }), isoDay(gitDate('tools/toan-tuyen-sinh-2025.html')));
@@ -1539,7 +1539,7 @@ function pastPapersPage(lang, g) {
     '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a></nav>\n' +
     '<header class="gradehead library-head"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(lead) + '</p></div>' +
     mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' +
-    (lang === 'vi' ? '<p><a class="btn btn-ghost" href="toan-tuyen-sinh-2025/">Đề Toán tuyển sinh đại học 2025 của 7 nước, có bản luyện tiếng Việt</a></p>' : '') +
+    (lang === 'vi' ? '<p><a class="btn btn-ghost" href="toan-tuyen-sinh-2025/">Đề Toán tuyển sinh đại học 2025 của 7 nước, có 8 bản dịch đầy đủ và lời giải 10 đề</a></p>' : '') +
     renderDropboxCollections(lang, d, 'exam') + renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
@@ -3674,6 +3674,22 @@ async function main() {
           title: seoTitle(item.title), description: item.description, body: item.body,
           math: true, styles: ['assets/hsgqg-2026.css']
         }), '2026-12-30');
+      }
+      const bothDays = require('./hsgqg-2026-hub');
+      put(lang, bothDays.paper.dir, null, shell({
+        lang, dir: bothDays.paper.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+        title: seoTitle(bothDays.paper.tieu_de), description: bothDays.paper.description,
+        body: bothDays.body(katex), math: true,
+        styles: ['assets/hsgqg-2026.css', 'assets/hsgqg-2026-hub.css'],
+        scripts: ['assets/hsgqg-2026-hub.js']
+      }), bothDays.paper.ngay_dang);
+      const dayTwo = require('./hsgqg-2026-day2');
+      for (const item of dayTwo.pages(katex)) {
+        put(lang, item.dir, null, shell({
+          lang, dir: item.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+          title: seoTitle(item.title), description: item.description, body: item.body,
+          math: true, styles: ['assets/hsgqg-2026.css']
+        }), dayTwo.paper.ngay_dang);
       }
     }
     dropboxLibraryPages(lang);

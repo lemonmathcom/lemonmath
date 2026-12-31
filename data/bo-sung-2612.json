@@ -3975,6 +3975,174 @@
      }
     }
    }
+  },
+  "nhblda": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Vectơ và số liệu",
+   "href": "/vi/tai-lieu/phieu-toan-10-3112-chieu/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhbldb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Dãy số và lượng giác",
+   "href": "/vi/tai-lieu/phieu-toan-11-3112-chieu/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhbldc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Hàm số và không gian",
+   "href": "/vi/tai-lieu/phieu-toan-12-3112-chieu/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -26425,6 +26593,486 @@
    "options": [],
    "answer": "85",
    "solution": "Tổng phần thêm là $18/(1-2/5)=30$ vì công bội có trị tuyệt đối nhỏ hơn một. Diện tích giới hạn là $55+30=85$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Điểm chia đoạn",
+   "skill": "Điểm chia đoạn",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A(-7;4), B(8;9)$. Điểm $M$ nằm trên đoạn $AB$ và $AM=4MB$. Tìm hoành độ $M$.",
+   "options": [],
+   "answer": "5",
+   "solution": "Từ $AM/AB=4/5$ suy ra $x_M=-7+15\\cdot4/5=5$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Góc tù",
+   "skill": "Góc tù",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Góc tù $x$ có $\\sin x=12/13$. Tính $13\\cos x$.",
+   "options": [],
+   "answer": "-5",
+   "solution": "Vì góc tù có cosin âm nên $\\cos x=-\\sqrt{1-144/169}=-5/13$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Khối lượng còn thiếu",
+   "skill": "Khối lượng còn thiếu",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sáu gói trà nặng trung bình $82$ g. Năm gói đầu nặng tổng cộng $397$ g. Gói cuối nặng bao nhiêu gam?",
+   "options": [],
+   "answer": "95",
+   "solution": "Khối lượng còn lại là $6\\cdot82-397=95$ g.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Hiệu hai tập",
+   "skill": "Hiệu hai tập",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tổng các số nguyên thuộc $[-6;8)$ nhưng không thuộc $(-4;5]$.",
+   "options": [],
+   "answer": "-2",
+   "solution": "Các số còn lại có tổng $-6-5-4+6+7=-2$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khoảng tứ phân vị",
+   "skill": "Khoảng tứ phân vị",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm khoảng tứ phân vị của dãy $13, 4, 21, 9, 12, 18, 6, 25$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Sau khi sắp tăng, $Q_1=(6+9)/2$ và $Q_3=(18+21)/2$. Hiệu bằng $12$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Hai hướng vuông góc",
+   "skill": "Hai hướng vuông góc",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai vectơ $(m-2;7)$ và $(3;-6)$ vuông góc. Tìm $m$.",
+   "options": [],
+   "answer": "16",
+   "solution": "Tích vô hướng bằng không nên $3(m-2)-42=0$, suy ra $m=16$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Góc giữa hai lối đi",
+   "skill": "Góc giữa hai lối đi",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai lối thẳng dài $7$ m và $9$ m chung điểm đầu, tạo góc $60^\\circ$. Tính bình phương khoảng cách giữa hai đầu kia theo mét vuông.",
+   "options": [],
+   "answer": "67",
+   "solution": "Định lí cosin cho $49+81-2\\cdot7\\cdot9\\cdot(1/2)=67$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Trung vị sau khi thêm số",
+   "skill": "Trung vị sau khi thêm số",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thêm $x$ vào mẫu $2, 6, 15, 22, 24$ để trung vị bằng $13$. Tìm $x$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Trung vị yêu cầu buộc $6<x<15$. Do đó $(x+15)/2=13$, suy ra $x=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Đỉnh hình bình hành",
+   "skill": "Đỉnh hình bình hành",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình bình hành $ABCD$ có $A(1;8), B(5;-3), C(8;2)$. Tính tung độ $D$.",
+   "options": [],
+   "answer": "13",
+   "solution": "Hai đường chéo có chung trung điểm nên $y_D=8+2-(-3)=13$.",
+   "variant": false
+  },
+  {
+   "code": "nhblda",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tỉ số lượng giác",
+   "skill": "Tỉ số lượng giác",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $0^\\circ<x<90^\\circ$ và $\\tan x=2$. Tính $15\\sin x\\cos x$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Ta có $\\sin x\\cos x=\\tan x/(1+\\tan^2 x)=2/5$. Nhân với $15$ được $6$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Giá trị đại diện",
+   "skill": "Giá trị đại diện",
+   "lesson": "g11/grouped-data",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một lớp ghép nhóm có đầu trái $34$ và giá trị đại diện $43$. Tìm đầu phải.",
+   "options": [],
+   "answer": "52",
+   "solution": "Trung điểm cách mỗi đầu $43-34=9$ nên đầu phải là $43+9=52$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Giới hạn lũy thừa",
+   "skill": "Giới hạn lũy thừa",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giới hạn của $u_n=17-6(-3/4)^n$ khi $n$ tăng vô hạn.",
+   "options": [],
+   "answer": "17",
+   "solution": "Vì $3/4<1$ nên $(-3/4)^n$ tiến tới $0$. Giới hạn là $17$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đoạn nối trung điểm",
+   "skill": "Đoạn nối trung điểm",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, trung điểm của $AB$ và $AC$ cách nhau $14$ cm. Tính độ dài $BC$ theo cm.",
+   "options": [],
+   "answer": "28",
+   "solution": "Đường trung bình của tam giác $ABC$ bằng nửa cạnh đáy nên $BC=2\\cdot14=28$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Hệ số chưa biết",
+   "skill": "Hệ số chưa biết",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dãy $u_n=(an^2+7)/(4n^2+n)$ có giới hạn $-3$. Tìm $a$.",
+   "options": [],
+   "answer": "-12",
+   "solution": "Chia cả tử và mẫu cho $n^2$ được giới hạn $a/4=-3$, nên $a=-12$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khoảng cách giữa các hàng",
+   "skill": "Khoảng cách giữa các hàng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các hàng cây cách đều. Hàng thứ $4$ cách cổng $26$ m, hàng thứ $9$ cách cổng $61$ m trên cùng một tia. Hàng thứ $15$ cách cổng bao nhiêu mét?",
+   "options": [],
+   "answer": "103",
+   "solution": "Khoảng cách liên tiếp là $(61-26)/5=7$ m. Vị trí cần tìm là $61+6\\cdot7=103$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Góc đôi",
+   "skill": "Góc đôi",
+   "lesson": "g11/trig-formulas",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\cos x=3/5$. Tính $25\\cos(2x)$.",
+   "options": [],
+   "answer": "-7",
+   "solution": "Dùng công thức góc đôi được $25(2\\cdot9/25-1)=-7$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tổng hai số hạng",
+   "skill": "Tổng hai số hạng",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cấp số nhân có $u_3=54$ và $u_4=-162$. Tính $u_1+u_2$.",
+   "options": [],
+   "answer": "-12",
+   "solution": "Công bội là $-3$ nên $u_2=-18$, $u_1=6$. Tổng bằng $-12$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Đếm nghiệm phân biệt",
+   "skill": "Đếm nghiệm phân biệt",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình $\\cos(2x)+\\cos x=0$ có bao nhiêu nghiệm trong $[0;4\\pi)$?",
+   "options": [],
+   "answer": "6",
+   "solution": "Phân tích được $(2\\cos x-1)(\\cos x+1)=0$. Mỗi chu kỳ có $2+1=3$ nghiệm, hai chu kỳ có $6$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Vòng quay",
+   "skill": "Vòng quay",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một kim quay ngược chiều kim đồng hồ một góc $17\\pi/6$ rad. Sau khi trừ đi một vòng tròn, góc còn lại bằng bao nhiêu độ?",
+   "options": [],
+   "answer": "150",
+   "solution": "Góc dư bằng $17\\pi/6-2\\pi=5\\pi/6$, tức $150^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Giới hạn tổ hợp",
+   "skill": "Giới hạn tổ hợp",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $3u_n-8$ tiến tới $19$. Tìm giới hạn của $4-u_n^2$.",
+   "options": [],
+   "answer": "-77",
+   "solution": "Dãy $u_n$ tiến tới $(19+8)/3=9$, nên giới hạn cần tìm là $4-81=-77$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Ảnh qua mặt phẳng",
+   "skill": "Ảnh qua mặt phẳng",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $N$ là ảnh của $M(7;-8;11)$ qua mặt phẳng $Oxz$. Tính tổng ba tọa độ của $N$.",
+   "options": [],
+   "answer": "26",
+   "solution": "Đổi dấu tung độ được $N(7;8;11)$, tổng là $26$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Độ dài vectơ tổng",
+   "skill": "Độ dài vectơ tổng",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính độ dài tổng của hai vectơ $(5;-2;8)$ và $(-2;6;4)$.",
+   "options": [],
+   "answer": "13",
+   "solution": "Tổng là $(3;4;12)$, có độ dài $\\sqrt{9+16+144}=13$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Biên trên của mẫu",
+   "skill": "Biên trên của mẫu",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các nhóm thời gian chờ đều có dữ liệu. Nhóm đầu là $[12;18)$ phút. Khoảng biến thiên ghép nhóm là $42$ phút. Tìm đầu phải của nhóm cuối theo phút.",
+   "options": [],
+   "answer": "54",
+   "solution": "Lấy đầu trái nhóm đầu cộng khoảng biến thiên được $12+42=54$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Phương sai ghép nhóm",
+   "skill": "Phương sai ghép nhóm",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai nhóm $[2;6)$ và $[6;10)$ có tần số lần lượt là $6$ và $18$. Tính phương sai mẫu ghép nhóm theo công thức chia cho cỡ mẫu.",
+   "options": [],
+   "answer": "3",
+   "solution": "Trung bình là $(6\\cdot4+18\\cdot8)/24=7$. Phương sai là $(6\\cdot9+18)/24=3$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Hoành độ cực đại",
+   "skill": "Hoành độ cực đại",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm hoành độ điểm cực đại của đồ thị $y=x^3-6x^2-15x+7$.",
+   "options": [],
+   "answer": "-1",
+   "solution": "Đạo hàm $3(x+1)(x-5)$ đổi dấu từ dương sang âm tại $x=-1$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Độ chênh giá trị",
+   "skill": "Độ chênh giá trị",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính hiệu giữa giá trị lớn nhất và nhỏ nhất của $f(x)=x^3-12x$ trên $[-1;3]$.",
+   "options": [],
+   "answer": "27",
+   "solution": "Đạo hàm $3x^2-12$ chỉ triệt tiêu tại $2$ trong đoạn. Ba giá trị là $11,-16,-9$, hiệu cần tìm là $27$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Góc giữa hai lực",
+   "skill": "Góc giữa hai lực",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai lực cùng điểm đặt có độ lớn $8$ N và $15$ N. Hợp lực có độ lớn $17$ N. Góc giữa hai lực bằng bao nhiêu độ?",
+   "options": [],
+   "answer": "90",
+   "solution": "Vì $17^2=8^2+15^2$ nên tích vô hướng bằng không. Hai lực tạo góc $90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Khoảng cách đến trục",
+   "skill": "Khoảng cách đến trục",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm khoảng cách từ $P(-9;24;10)$ đến trục $Ox$.",
+   "options": [],
+   "answer": "26",
+   "solution": "Hình chiếu là $(-9;0;0)$. Khoảng cách bằng $\\sqrt{24^2+10^2}=26$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tổng nghiệm theo độ",
+   "skill": "Tổng nghiệm theo độ",
+   "lesson": "g12/review-trig-exp-log-sequences",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tổng các nghiệm tính theo độ của $\\sin(3x)=0$ trong khoảng $(30^\\circ;250^\\circ)$.",
+   "options": [],
+   "answer": "600",
+   "solution": "Các nghiệm là bội của $60^\\circ$. Tổng số đo là $60+120+180+240=600$.",
+   "variant": false
+  },
+  {
+   "code": "nhbldc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Giao điểm với đường ngang",
+   "skill": "Giao điểm với đường ngang",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường thẳng $y=9$ cắt đồ thị $y=x^3-7x^2+12x+9$ tại ba điểm. Tính tổng bình phương các hoành độ.",
+   "options": [],
+   "answer": "25",
+   "solution": "Phương trình hoành độ là $x(x-3)(x-4)=0$. Tổng cần tìm bằng $0+9+16=25$.",
    "variant": false
   }
  ]
