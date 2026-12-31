@@ -1384,7 +1384,7 @@ function newBox(lang, d, latestCount, totalCount) {
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
-    add(updated('data/nbv12-cd01.md'), '147 câu về tính đơn điệu của hàm số · Toán 12 + đáp án', root + 'tinh-don-dieu/');
+    require('./on-thi-2027').topics.forEach((t) => add(updated('data/nbv12-cd' + t.file + '.md'), t.count + ' câu về ' + t.name[0].toLowerCase() + t.name.slice(1) + ' · Toán 12 + đáp án', root + t.key + '/'));
   }
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
@@ -1530,7 +1530,7 @@ function pastPapersPage(lang, g) {
     const back = '<nav class="crumbs" aria-label="Điều hướng"><a href="../">' + esc(title) + '</a></nav>';
     put(lang, internationalDir, null, shell({
       lang, dir: internationalDir, altDir: alt, noHreflang: true, title: seoTitle(heading),
-      description: 'Tra cứu 10 đề gốc và đáp án. Tải 6 đề luyện Toán tiếng Việt có lời giải và hướng dẫn chấm theo thang 10 điểm, bản Word và PDF.',
+      description: 'Tải 8 đề Toán dịch đầy đủ, 2 phiếu học tập và lời giải chi tiết 10 đề tuyển sinh năm 2025 của 7 nước. Có bản Word, PDF và thang điểm 10.',
       body: back + content, level: 'exam', wide: true, styles: ['assets/toan-tuyen-sinh-2025.css'],
       jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: title, url: abs(d) }, { name: heading, url: abs(internationalDir) }])]
     }), isoDay(gitDate('tools/toan-tuyen-sinh-2025.html')));
@@ -1539,7 +1539,7 @@ function pastPapersPage(lang, g) {
     '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a></nav>\n' +
     '<header class="gradehead library-head"><div><h1>' + esc(title) + '</h1><p class="lead">' + esc(lead) + '</p></div>' +
     mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' +
-    (lang === 'vi' ? '<p><a class="btn btn-ghost" href="toan-tuyen-sinh-2025/">Đề Toán tuyển sinh đại học 2025 của 7 nước, có bản luyện tiếng Việt</a></p>' : '') +
+    (lang === 'vi' ? '<p><a class="btn btn-ghost" href="toan-tuyen-sinh-2025/">Đề Toán tuyển sinh đại học 2025 của 7 nước, có 8 bản dịch đầy đủ và lời giải 10 đề</a></p>' : '') +
     renderDropboxCollections(lang, d, 'exam') + renderPastPapers(lang) + (interactive.length ? '\n<div class="cards">' + interactive.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div>' : '');
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(title), description: lead, body, level: 'exam', wide: true,
@@ -2815,7 +2815,7 @@ function classroomPage(lang) {
     '<p><a href="' + relDir(d, studentResultsDir(lang)) + '">' + esc(T.studentResults) + '</a></p>\n' +
     '<div id="cr-app" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-hw="' + esc(abs(homeworkDir(lang))) + '" data-sc="' + relDir(d, teachersDir(lang)) + '" hidden></div>\n' +
     '<template id="cr-qr">' + qrSvg(abs(homeworkDir(lang))) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/ink.js', 'assets/vec-arrows.js', 'assets/classroom-own.js', 'assets/question-pick.js', 'assets/classroom.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/ink.js', 'assets/vec-arrows.js', 'assets/classroom-own.js', 'assets/question-pick.js', 'assets/teacher.js', 'assets/classroom.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.teachers, url: abs(teachersDir(lang)) }, { name: T.crTitle, url: abs(d) }])] }), null);
 }
 
@@ -3675,6 +3675,22 @@ async function main() {
           math: true, styles: ['assets/hsgqg-2026.css']
         }), '2026-12-30');
       }
+      const bothDays = require('./hsgqg-2026-hub');
+      put(lang, bothDays.paper.dir, null, shell({
+        lang, dir: bothDays.paper.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+        title: seoTitle(bothDays.paper.tieu_de), description: bothDays.paper.description,
+        body: bothDays.body(katex), math: true,
+        styles: ['assets/hsgqg-2026.css', 'assets/hsgqg-2026-hub.css'],
+        scripts: ['assets/hsgqg-2026-hub.js']
+      }), bothDays.paper.ngay_dang);
+      const dayTwo = require('./hsgqg-2026-day2');
+      for (const item of dayTwo.pages(katex)) {
+        put(lang, item.dir, null, shell({
+          lang, dir: item.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+          title: seoTitle(item.title), description: item.description, body: item.body,
+          math: true, styles: ['assets/hsgqg-2026.css']
+        }), dayTwo.paper.ngay_dang);
+      }
     }
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
@@ -3739,6 +3755,9 @@ async function main() {
 
   fs.writeFileSync(path.join(OUT, '404.html'), recovery(site.name, false));
   writeDocumentLinks();
+  // variation tables and function graphs 1/3 smaller on every page and in every data file (tools/fn-figures.js, 26/12/2026)
+  const fnFigures = require('./fn-figures.js'), fnMarked = fnFigures.markDist(OUT, [], [ROOT]);
+  console.log('Bảng biến thiên, đồ thị nhỏ đi 1/3: ' + fnMarked.pages + ' trang, ' + fnMarked.data + ' tệp dữ liệu.');
   slimPages(); // before writePwa: offline packs measure and hash the pages as they will be served
   await fullTextSearch();
   writePwa();
@@ -3761,6 +3780,7 @@ async function main() {
   urls.push({lang:'vi', dir:require('./hki-downloads').buildFinal2(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildSecondMidterm(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildMidterm(OUT, ANALYTICS), altDir:null});
+  fnFigures.markDist(OUT, [], [ROOT]); // the pages written after the first pass (HK1 review, HCM, Hải Phòng, Hà Nội papers)
   for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap
   shareTagsForLatePages();
   writeSitemap();

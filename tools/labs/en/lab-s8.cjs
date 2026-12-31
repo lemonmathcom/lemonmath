@@ -604,4 +604,42 @@ module.exports = {
       ]
     }),
   ],
+  "coordinate-transformations": () => [
+    C("The image of A", "Point A(3, 2) is on the coordinate plane. Choose a reflection. What are the coordinates of the image A'?", "Reflection", ['in the x-axis','in the y-axis','through O'], (x,i) => {
+      const img = [[3,-2],[-3,2],[-3,-2]][i], m = v => f(v).replace('-','−')
+      return [x, P([3,2],img),
+        `The two dots are A(3, 2) and its image A'(${m(img[0])}, ${m(img[1])}).`,
+        [`A reflection in the x-axis keeps x and changes the sign of y.`,`A reflection in the y-axis keeps y and changes the sign of x.`,`A half turn about O changes the sign of both coordinates.`][i],
+        `From A(3, 2) we get A'(${m(img[0])}, ${m(img[1])}).`,
+        `Check: the midpoint of AA' is (${m((3+img[0])/2)}, ${m((2+img[1])/2)}), which lies on ${['the x-axis','the y-axis','O'][i]}.`
+      ]
+    }),
+    C("A robot on a grid", "A robot stands at M(2, 1). You tell it to translate by a vector. Where does it stop?", "Translation vector", ['(3, 0)','(0, −4)','(−2, 3)'], (x,i) => {
+      const [a,b] = [[3,0],[0,-4],[-2,3]][i], m = v => f(v).replace('-','−'), plus = v => v<0 ? '('+m(v)+')' : f(v)
+      return [x, S([2,1,2+a,1+b]),
+        `The arrow goes from M(2, 1) to the point where the robot stops.`,
+        `Translating by (a, b): add a to the x-coordinate and b to the y-coordinate.`,
+        `New x = 2 + ${plus(a)} = ${m(2+a)}, new y = 1 + ${plus(b)} = ${m(1+b)}.`,
+        `The robot stops at M'(${m(2+a)}, ${m(1+b)}). MM' is parallel and equal to the vector.`
+      ]
+    }),
+  ],
+  "scatter-plots-two-way-tables": () => [
+    C("Study hours and scores", "A scatter plot shows weekly study hours and test scores for five pupils. The trend line is roughly y = 2x + 15. Predict the score (out of 50) for the hours you choose.", "Study hours", [4,8,12], (x,i) => {
+      return [`${f(x)} hours`, P([2,19],[4,24],[6,26],[8,32],[10,34],[x,2*x+15]),
+        `Five dots are the data. The last dot is the prediction for ${f(x)} hours.`,
+        `The dots rise close to a straight line: more study usually goes with higher scores.`,
+        `Put x = ${f(x)} into the trend line: y = 2 × ${f(x)} + 15 = ${f(2*x+15)}.`,
+        `Predict about ${f(2*x+15)} points. It is a general trend, not a promise for each pupil.`
+      ]
+    }),
+    C("Two-way table", "A class has 25 girls. A two-way table shows how many girls like sport and how many do not. What percentage of the girls like sport?", "Girls who like sport", [12,15,20], (x,i) => {
+      return [`${f(x)} girls`, B([x,25-x],'Girls, yes','Girls, no'),
+        `The two bars are the "girls" row of the table: ${f(x)} like sport and ${f(25-x)} do not.`,
+        `A row percentage divides by the row total of 25 girls, not by the whole class.`,
+        `${f(x)} ÷ 25 = ${f(x/25)}.`,
+        `${f(x*4)}% of the girls like sport.`
+      ]
+    }),
+  ],
 }

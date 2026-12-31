@@ -43,9 +43,9 @@ for(const lang of ['vi','en']) test(lang+' worksheets contain no answer key or c
   assert.equal(packs.length,chapters.filter(c=>!c.pilot||c.name.lessons.length>1).length);
   assert.equal((body.match(/<template data-chapter/g)||[]).length,121);
   assert.equal((body.match(/<template data-index/g)||[]).length,12);
-  assert.equal((body.match(/<option value/g)||[]).length,12+121+387);
+  assert.equal((body.match(/<option value/g)||[]).length,12+121+396);
   const rendered=body+packs.join('');
-  assert.equal((rendered.match(/data-key/g)||[]).length,387*3);
+  assert.equal((rendered.match(/data-key/g)||[]).length,396*3);
   for(const item of all) {
     const parts=rendered.split('data-topic="'+item.hash+'"');
     assert.equal(parts.length,2,item.hash);
@@ -66,9 +66,9 @@ for(const lang of ['vi','en']) test(lang+' worksheets contain no answer key or c
 });
 
 test('Each lesson has its own bilingual activity and all legacy chapter targets survive',()=>{
-  assert.equal(all.length,387);
-  assert.equal(new Set(all.map(d=>d.hash)).size,387);
-  assert.equal(new Set(all.map(d=>d.lesson)).size,387);
+  assert.equal(all.length,396);
+  assert.equal(new Set(all.map(d=>d.hash)).size,396);
+  assert.equal(new Set(all.map(d=>d.lesson)).size,396);
   assert.equal(chapters.length,121);
   assert.equal(new Set(chapters.map(d=>d.hash)).size,121);
   for(const c of chapters) {
@@ -392,8 +392,18 @@ test('Additional lesson answers match the worked transfer tasks',()=>{
     "practice-paper-thpt-2": Math.hypot(0,5,12),
     "practice-paper-thpt-3": 1-(2/3)**2,
     "practice-paper-thpt-4": 2**4,
+    // Nine extension lessons (Common Core / England), added 23/12/2026.
+    "combining-shapes": 3*2,
+    "number-shape-patterns": 3+(6-1)*5,
+    "us-customary-units": 4*12,
+    "line-plots-fractions": (2+2+3)/4,
+    "standard-form": Math.floor(Math.log10(0.0036)),
+    "random-samples": 600*10/40,
+    "cross-sections-of-solids": 10*6,
+    "scatter-plots-two-way-tables": 2*12+15,
+    "coordinate-transformations": -5,
   };
-  assert.equal(rows.length,266);
+  assert.equal(rows.length,275);
   assert.equal(Object.keys(answers).length,rows.length);
   for (const d of rows){
     const options=d.answers.map(numeric), expected=answers[d.lesson];

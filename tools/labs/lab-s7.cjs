@@ -541,4 +541,60 @@ module.exports = {
       ]
     }),
   ],
+  "cross-sections-of-solids": () => [
+    C("Cắt bánh mì hộp", "Ổ bánh mì hình hộp chữ nhật dài 10 cm, rộng 6 cm, cao 4 cm. Bạn cắt một nhát song song với mặt đáy, cách mặt bàn một khoảng tuỳ chọn. Mặt cắt rộng bao nhiêu xăng-ti-mét vuông?", "Độ cao nhát cắt", [1,2,3], (x,i) => {
+      return [`${f(x)} cm`, H(10,6,x),
+        `Phần bánh bên dưới nhát cắt cao ${f(x)} cm. Mặt trên của phần này chính là mặt cắt.`,
+        `Nhát cắt song song với đáy nên mặt cắt có cùng hình dạng, cùng kích thước với mặt đáy.`,
+        `Mặt cắt là hình chữ nhật 10 cm × 6 cm. Diện tích 10 · 6 = 60 cm².`,
+        `Mặt cắt luôn rộng 60 cm², dù cắt ở độ cao ${f(x)} cm hay chỗ khác. Chiều cao 4 cm không dùng đến.`
+      ]
+    }),
+    C("Cắt mô hình kim tự tháp", "Mô hình hình chóp tứ giác đều có cạnh đáy 12 cm, cao 12 cm. Bạn cắt song song với đáy ở độ cao tuỳ chọn. Mặt cắt là hình vuông có diện tích bao nhiêu?", "Độ cao nhát cắt", [3,6,9], (x,i) => {
+      return [`${f(x)} cm`, S([0,0,12,0],[12,0,6,12],[6,12,0,0],[x/2,x,12-x/2,x]),
+        `Nhìn từ bên cạnh, hình chóp là tam giác cân. Đoạn nằm ngang ở độ cao ${f(x)} cm là vết cắt.`,
+        `Từ đáy lên đỉnh, cạnh mặt cắt giảm đều từ 12 cm về 0. Mỗi xăng-ti-mét lên cao, cạnh giảm 1 cm.`,
+        `Ở độ cao ${f(x)} cm, cạnh mặt cắt là 12 − ${f(x)} = ${f(12-x)} cm.`,
+        `Diện tích mặt cắt: ${f(12-x)} · ${f(12-x)} = ${f((12-x)**2)} cm². Cắt càng cao, mặt cắt càng nhỏ.`
+      ]
+    }),
+  ],
+  "random-samples": () => [
+    C("Đi bộ đến trường", "Trường có 800 học sinh. Bạn hỏi ngẫu nhiên 50 bạn xem ai đi bộ đến trường. Với số bạn trả lời có trong mẫu, ước lượng cả trường có bao nhiêu học sinh đi bộ?", "Số bạn đi bộ trong mẫu", [10,15,20], (x,i) => {
+      return [`${f(x)} bạn`, D(x,50-x),
+        `Mẫu gồm 50 bạn: ${f(x)} chấm xanh là bạn đi bộ, ${f(50-x)} chấm cam là bạn đi cách khác.`,
+        `Mẫu chọn ngẫu nhiên nên tỉ lệ trong mẫu gần với tỉ lệ của cả trường.`,
+        `Tỉ lệ trong mẫu: ${f(x)} : 50 = ${f(x/50)}.`,
+        `Ước lượng: ${f(x/50)} · 800 = ${f(16*x)} học sinh đi bộ. Đây là số gần đúng, không phải số đếm.`
+      ]
+    }),
+    C("Kiểm tra lô bút", "Xưởng vừa làm 2 000 chiếc bút. Người kiểm tra lấy ngẫu nhiên 100 chiếc để thử. Với số bút hỏng tìm thấy, ước lượng cả lô có bao nhiêu bút hỏng?", "Số bút hỏng trong mẫu", [2,5,8], (x,i) => {
+      return [`${f(x)} chiếc`, G(10,10,x),
+        `Lưới 100 ô là 100 chiếc bút được thử. ${f(x)} ô tô màu là bút hỏng.`,
+        `Lấy ngẫu nhiên thì mỗi chiếc bút trong lô đều có cơ hội được chọn như nhau.`,
+        `Tỉ lệ hỏng trong mẫu: ${f(x)} : 100 = ${f(x/100)}.`,
+        `Cả lô có khoảng ${f(x/100)} · 2 000 = ${f(20*x)} chiếc bút hỏng.`
+      ]
+    }),
+  ],
+  "standard-form": () => [
+    C("Khoảng cách rất xa", "Khi ghi những số rất lớn có nhiều chữ số 0, người ta dùng dạng chuẩn a · 10^n. Với số chữ số 0 bạn chọn sau chữ số 3, số mũ n bằng bao nhiêu?", "Số chữ số 0", [5,8,11], (x,i) => {
+      const big = ('3'+'0'.repeat(x)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')
+      return [`${f(x)} chữ số không`, F(big,'3 · 10^'+x),
+        `Sơ đồ đi từ số viết đầy đủ ${big} tới dạng chuẩn.`,
+        `Dạng chuẩn có 1 ≤ a < 10. Ở đây a = 3.`,
+        `Từ 3 đến ${big} phải nhân 10 tổng cộng ${f(x)} lần.`,
+        `${big} = 3 · 10^${x}. Số mũ n = ${f(x)}, đúng bằng số chữ số 0.`
+      ]
+    }),
+    C("Vật rất nhỏ", "Kích thước của một số vật rất nhỏ được đo bằng mét. Viết số đo bạn chọn ở dạng chuẩn a · 10^n với 1 ≤ a < 10.", "Số đo (mét)", [4,5,6], (x,i) => {
+      const a = [5,2,7.1][i], small = '0,'+'0'.repeat(x-1)+String(a).replace('.','')
+      return [small, F(small,'dời dấu phẩy '+x+' chữ số',f(a)+' · 10^(−'+x+')'),
+        `Sơ đồ dời dấu phẩy của ${small} sang phải cho tới khi phần nguyên có một chữ số khác 0.`,
+        `Dời dấu phẩy sang phải ${f(x)} chữ số thì được a = ${f(a)}.`,
+        `Số đã cho nhỏ hơn 1 nên số mũ âm: n = −${f(x)}.`,
+        `${small} = ${f(a)} · 10^(−${x}). Nếu viết 10^${x} thì số sẽ rất lớn, sai hẳn.`
+      ]
+    }),
+  ],
 }

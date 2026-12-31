@@ -378,3 +378,8 @@ Vectơ dán từ Word (29/12/2026, chủ dự án báo đề bài tập về nh�
 - Phiếu: vì tránh câu cũ nên riêng mã số không đủ để tạo lại phiếu. Danh sách câu nằm trong `o.set` (cài đặt, "Phiếu của tôi") và 30 phiếu gần nhất (store `sheets`).
 - Chương nào thiếu câu: giao-viec/ngan-hang/THIEU-DANG.md, sinh lại bằng `npm run build && node tools/qa/do-da-dang.js --md giao-viec/ngan-hang/THIEU-DANG.md`. Ngày 30/12/2026: lớp 10–12 gần như chương nào cũng ra được từ 5 đề trở lên; lớp 6–9 thiếu câu đúng sai; lớp 1–5 thiếu câu nhiều lựa chọn và trả lời ngắn. Soạn thêm thì theo thứ tự bảng này, viết dạng mới chứ không thêm câu chỉ đổi số.
 - Thử: `node --test tools/test/question-pick.test.js`, `python3 tools/test/no-repeat-e2e.py`.
+
+## Bảng biến thiên và đồ thị nhỏ đi 1/3 (26/12/2026, chủ dự án: "giảm kích thước của bảng biến thiên và đồ thị hàm số xuất hiện trên web xuống 25% mà vẫn đảm bảo độ sắc nét, chính xác đầy đủ"; 31/12/2026 đổi: "Nhỏ đi 33.33% thay vì 25%, bảo đảm độ sắc nét cao")
+- :::graph (tools/figures.js): khung vẽ 2/3 của 440 px cũ (ks = 2/3), chữ và số trên trục giữ nguyên cỡ; trục số không đổi.
+- tools/fn-figures.js: bảng có mũi tên ↗ ↘ được thêm lớp `lm-bbt` (style.css: chữ 67%, đệm ô nhỏ hơn, chỉ trên màn hình); ảnh hoặc SVG ngay sau chữ "bảng biến thiên", "bảng xét dấu", "đồ thị", "graph of"… được lớp `lm-fn` và biến `--lm-w` = 2/3 bề rộng (không nhỏ hơn 200 px; ảnh vốn ≤ 200 px giữ nguyên). Thuộc tính width không đổi, nên bản in giữ cỡ cũ. Trang không nạp style.css (đề HK1, Hải Phòng…) được chèn sẵn `<style id="lm-fn-css">`.
+- Chạy ở build.js (markDist trước slimPages và lần nữa sau các trang dựng muộn; chạy lại không đổi gì thêm) và ở writeQuestionBank (trước khi băm tên tệp phần ngân hàng). Kiểm thử: tools/test/fn-figures.test.js.

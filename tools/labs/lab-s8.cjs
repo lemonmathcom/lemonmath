@@ -604,4 +604,42 @@ module.exports = {
       ]
     }),
   ],
+  "coordinate-transformations": () => [
+    C("Ảnh của điểm A", "Trên mặt phẳng toạ độ có điểm A(3; 2). Bạn chọn một phép đối xứng. Ảnh A' của A có toạ độ thế nào?", "Phép đối xứng", ['qua trục Ox','qua trục Oy','qua gốc O'], (x,i) => {
+      const img = [[3,-2],[-3,2],[-3,-2]][i], m = v => f(v).replace('-','−')
+      return [x, P([3,2],img),
+        `Hai chấm là A(3; 2) và ảnh A'(${m(img[0])}; ${m(img[1])}).`,
+        [`Đối xứng qua trục Ox giữ nguyên hoành độ, đổi dấu tung độ.`,`Đối xứng qua trục Oy giữ nguyên tung độ, đổi dấu hoành độ.`,`Đối xứng qua gốc O đổi dấu cả hoành độ lẫn tung độ.`][i],
+        `Từ A(3; 2) ta được A'(${m(img[0])}; ${m(img[1])}).`,
+        `Kiểm tra: trung điểm AA' là (${m((3+img[0])/2)}; ${m((2+img[1])/2)}), ${['nằm trên trục Ox','nằm trên trục Oy','trùng với gốc O'][i]}.`
+      ]
+    }),
+    C("Robot đi trên lưới", "Robot đứng ở điểm M(2; 1). Bạn ra lệnh cho robot tịnh tiến theo một vectơ. Robot dừng ở điểm nào?", "Vectơ tịnh tiến", ['(3; 0)','(0; −4)','(−2; 3)'], (x,i) => {
+      const [a,b] = [[3,0],[0,-4],[-2,3]][i], m = v => f(v).replace('-','−'), plus = v => v<0 ? '('+m(v)+')' : f(v)
+      return [x, S([2,1,2+a,1+b]),
+        `Mũi tên đi từ M(2; 1) đến điểm robot dừng lại.`,
+        `Tịnh tiến theo vectơ (a; b): cộng a vào hoành độ, cộng b vào tung độ.`,
+        `Hoành độ mới 2 + ${plus(a)} = ${m(2+a)}, tung độ mới 1 + ${plus(b)} = ${m(1+b)}.`,
+        `Robot dừng ở M'(${m(2+a)}; ${m(1+b)}). Đoạn MM' song song và bằng vectơ đã cho.`
+      ]
+    }),
+  ],
+  "scatter-plots-two-way-tables": () => [
+    C("Giờ tự học và điểm", "Biểu đồ phân tán ghi số giờ tự học mỗi tuần và điểm kiểm tra của năm bạn. Đường xu hướng gần đúng là y = 2x + 15. Với số giờ bạn chọn, dự đoán điểm (thang 50).", "Số giờ tự học", [4,8,12], (x,i) => {
+      return [`${f(x)} giờ`, P([2,19],[4,24],[6,26],[8,32],[10,34],[x,2*x+15]),
+        `Năm chấm là dữ liệu đã có. Chấm cuối là dự đoán cho ${f(x)} giờ.`,
+        `Các chấm đi lên gần một đường thẳng: học nhiều hơn thì điểm thường cao hơn.`,
+        `Thay x = ${f(x)} vào đường xu hướng: y = 2 · ${f(x)} + 15 = ${f(2*x+15)}.`,
+        `Dự đoán khoảng ${f(2*x+15)} điểm. Đây là xu hướng chung, không chắc đúng cho từng bạn.`
+      ]
+    }),
+    C("Bảng hai chiều", "Lớp có 25 bạn nữ. Bảng hai chiều ghi số bạn nữ thích và không thích chơi thể thao. Trong các bạn nữ, tỉ lệ thích thể thao là bao nhiêu phần trăm?", "Nữ thích thể thao", [12,15,20], (x,i) => {
+      return [`${f(x)} bạn`, B([x,25-x],'Nữ thích','Nữ không thích'),
+        `Hai cột là hàng "Nữ" của bảng: ${f(x)} bạn thích, ${f(25-x)} bạn không thích.`,
+        `Tỉ lệ theo hàng: chia cho tổng của hàng "Nữ" là 25, không chia cho cả lớp.`,
+        `${f(x)} : 25 = ${f(x/25)}.`,
+        `${f(x*4)}% bạn nữ thích thể thao.`
+      ]
+    }),
+  ],
 }

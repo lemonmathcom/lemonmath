@@ -7,7 +7,7 @@ order: 7.16
 date: 2026-12-30
 ---
 
-*Tầng quả · Bài 6/7 trong loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
+*Tầng quả · Bài 6 trong 7 bài của loạt [7 nguyên lý học tập](/vi/phu-huynh/7-nguyen-ly-hoc-tap/).*
 
 Việc chép lại lời giải đúng chỉ xóa đi vết sai trên mặt giấy trắng. Chỉ khi con thật sự hiểu vì sao mình sai, vết sai ấy mới được xóa sạch ở trong đầu.
 

@@ -35,12 +35,13 @@ module.exports = ({lang,put,shell,esc})=>{
  const base=say('vi/do-video','video-puzzles'),other=say('video-puzzles','vi/do-video');
  const label=say('Lời giải câu đố video','Video puzzle solutions');
  function page(suffix,title,description,body){
-  const dir=base+suffix,altDir=other+suffix;
+  const dir=base+suffix,altDir=other+suffix.replace(/^\/(?:canh-dep|scenery)(?=\/|$)/,say('/scenery','/canh-dep'));
   put(lang,dir,altDir,shell({lang,dir,altDir,title:title+' | LemonMath',description,math:false,body:'<article class="lmv" style="max-width:42rem;margin:auto;line-height:1.75">'+body+'</article>'}));
  }
  const name=i=>vn?vi[i][0]:en[i][0];
  const card='display:block;border:1px solid #90a9ba88;padding:.8em 1em;border-radius:14px;margin:.6em 0;text-decoration:none;font-weight:650';
- page('',label,say('Đối chiếu đáp án và xem từng bước giải cho 13 video đố toán.','Check your answer to each of 13 puzzles.'),'<h1>'+label+'</h1>'+vi.map((_,i)=>'<a style="'+card+'" href="'+id(i)+'/">'+id(i)+'　'+esc(name(i))+' →</a>').join(''));
+ const scenery = require('./scenery-puzzles')({vn,page,esc});
+ page('',label,say('Đối chiếu đáp án và xem từng bước giải cho 23 video đố toán.','Check your answer to each of 23 puzzles.'),'<h1>'+label+'</h1>'+scenery+vi.map((_,i)=>'<a style="'+card+'" href="'+id(i)+'/">'+id(i)+'　'+esc(name(i))+' →</a>').join(''));
  vi.forEach(([title,q,answer,...parts],i)=>{
   const task=i<6?say('Tìm một quy luật phù hợp với mọi dòng và điền dấu hỏi. Dấu cộng là ký hiệu của câu đố.','Find a rule that fits every row. The plus sign stands for the puzzle operation.'):i===10?say('Tìm diện tích tam giác đỏ trong hình bình hành ABCD. Hình không vẽ theo tỉ lệ.','Find the red area in parallelogram ABCD. Diagram not to scale.'):i>=11?say('Hai lần đo đều tính giữa hai đỉnh đầu. Chiếc bàn cao bao nhiêu?','Both gaps are measured between the tops of the animals’ heads. Find the table height.'):say('Các hình giống nhau có cùng giá trị. Tính dòng cuối.','Identical icons have equal values. Evaluate the last row.');
   const question=q==='geo'?diagram():q==='cats'?say('🐈 trên bàn · 🐢 dưới sàn → 170 cm<br>🐢 trên bàn · 🐈 dưới sàn → 130 cm','🐈 on top · 🐢 below → 170 cm<br>🐢 on top · 🐈 below → 130 cm'):q.split('|').map(s=>'<div style="white-space:nowrap">'+(esc(s)||'<hr>')+'</div>').join('');
