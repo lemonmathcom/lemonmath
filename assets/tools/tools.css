@@ -408,6 +408,8 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .ws-hand .v-NB { background: color-mix(in srgb, #16A34A 22%, transparent); } .ws-hand .v-TH { background: color-mix(in srgb, #0284C7 22%, transparent); }
 .ws-hand .v-VD { background: color-mix(in srgb, #D97706 26%, transparent); } .ws-hand .v-VDC { background: color-mix(in srgb, #DC2626 24%, transparent); }
 .ws-hand .tq-pbtns { flex-basis: 260px; } #ws-hsee:disabled { opacity: .55; cursor: default; }
+.ws-hrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: .5em 0 0; font-size: .9rem; }
+@media (max-width: 560px) { .ws-hand .tq-pbar { gap: 4px 10px; } .ws-hand .tq-pp { display: none; } .ws-hand .tq-pbtns { flex: 1 1 100%; gap: 6px; } .ws-hand .tq-pbtns .btn { flex: 1 1 0; padding: 6px 8px; } }
 
 /* Math Practice */
 .mp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 12px; }

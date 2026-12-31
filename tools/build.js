@@ -1366,7 +1366,8 @@ function newBox(lang, d, latestCount, totalCount) {
   if (hki) add(updated('tools/hki-downloads.js'), hki + ' đề cuối học kì I Toán lớp 1–12 · Word, PDF + đáp án', '/vi/on-hk1/tai-ve/', viOnly);
   if (!vi && latestCount) {
     bankNotice = '<div class="hn-counts"><span><a class="hn-bank" href="/' + questionBankDir('en') + '/?moi=1" title="See the questions added most recently"><strong>' +
-      latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span></div>';
+      latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span>' +
+      (TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator') ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('en', TOOLS.live.find((t) => t.id === 'worksheet-generator')) + '/?chon=tung-cau" title="Make a worksheet by picking each question from the bank">✋ Pick questions for a worksheet</a></span>' : '') + '</div>';
   }
   if (vi) {
     const root = '/vi/on-thi/2027/';
@@ -1379,8 +1380,11 @@ function newBox(lang, d, latestCount, totalCount) {
     add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
     const total = totalCount.toLocaleString('vi-VN');
     const recent = latestCount ? '<span><a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong></a>.</span>' : '';
+    // "Chọn từng câu" (01/01/2027, owner: the button also after "Ngân hàng hiện có … câu"): the worksheet tool, picking by hand
+    const ws = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
     bankNotice = '<div class="hn-counts">' + recent +
-      '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
+      '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span>' +
+      (ws ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('vi', ws) + '/?chon=tung-cau" title="Tạo phiếu bằng cách tự chọn từng câu trong ngân hàng">✋ Chọn từng câu tạo phiếu</a></span>' : '') + '</div>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');

@@ -52,6 +52,16 @@ with sync_playwright() as p:
             shot('4-phieu')
             got = page.evaluate("document.getElementById('ws-preview').textContent")
             errors.append(name + ' nút xem phiếu: ' + got) if '3' not in got else None
+        # the "Chọn từng câu" link after "Ngân hàng hiện có …": the home page's "Mới bổ sung" box and the test builder's lead
+        for url, sel, part in (('/vi/', '.hn-head', '5-trang-chu'), ('/vi/giao-vien/', '#tq-app', '6-tao-de')):
+            try:
+                page.goto(base + url, wait_until='networkidle')
+                page.wait_for_timeout(800)
+                el = page.locator(sel).first
+                el.scroll_into_view_if_needed()
+                el.screenshot(path=os.path.join(out, label + '-phieu-' + name + '-' + part + '.png'))
+            except Exception as e:
+                errors.append(name + ' ' + url + ': ' + str(e)[:200])
         ctx.close()
     browser.close()
 with open(os.path.join(out, label + '-phieu-loi.txt'), 'w') as f:

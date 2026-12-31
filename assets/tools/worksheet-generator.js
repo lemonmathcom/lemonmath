@@ -180,6 +180,7 @@ function wsUI(root, B) {
     if (!o.n || typeof o.n !== 'object') o.n = { mc: 10, tf: 0, sa: 0, tl: 0 };
     if (!Array.isArray(o.ls)) o.ls = [];
     if (!Array.isArray(o.pick)) o.pick = [];
+    if (bankUrl && !shared && new URLSearchParams(root.location.search).get('chon') === 'tung-cau') { o.src = 'bank'; o.way = 'hand'; }   // "Chọn từng câu" links
     if (o.way !== 'hand' || shared) o.way = 'auto';
     if (!Array.isArray(o.lv) || !o.lv.length) o.lv = B.LV.slice();
     function opt(v, t, on) { return '<option value="' + esc(v) + '"' + (on ? ' selected' : '') + '>' + esc(t) + '</option>'; }
@@ -222,9 +223,9 @@ function wsUI(root, B) {
       '<div class="tq-filt"><div class="tq-fg"><span class="tq-fl">' + esc(S.fType) + '</span><div class="tq-chips" id="ws-fy"></div></div>' +
       '<div class="tq-fg"><span class="tq-fl">' + esc(S.fLevel) + '</span><div class="tq-chips" id="ws-fv"></div></div>' +
       '<label class="tq-find"><span class="sr">' + esc(S.find) + '</span><input type="search" id="ws-hq" placeholder="' + esc(S.find) + '" autocomplete="off"></label></div>' +
-      '<div class="tq-pbar"><b id="ws-hc"></b><span class="tq-pp" id="ws-hp"></span><span class="tq-pbtns"><label class="tool-check"><input type="checkbox" id="ws-honly"> ' + esc(S.only) + '</label>' +
-      '<button type="button" class="tool-link" id="ws-hclear">' + esc(S.clearPick) + '</button><button type="button" class="btn btn-outline" id="ws-h5">' + esc(S.help5) + '</button>' +
+      '<div class="tq-pbar"><b id="ws-hc"></b><span class="tq-pp" id="ws-hp"></span><span class="tq-pbtns"><button type="button" class="btn btn-outline" id="ws-h5">' + esc(S.help5) + '</button>' +
       '<button type="button" class="btn" id="ws-hsee">' + esc(S.see(0)) + '</button></span><p class="tq-pmsg" id="ws-hmsg" aria-live="polite"></p></div>' +
+      '<p class="ws-hrow"><label class="tool-check"><input type="checkbox" id="ws-honly"> ' + esc(S.only) + '</label><button type="button" class="tool-link" id="ws-hclear">' + esc(S.clearPick) + '</button></p>' +
       '<p class="tool-mini tq-pinfo" id="ws-hinfo" role="status"></p><div class="tq-plist" id="ws-hlist"></div>' +
       '<p class="tq-morep"><button type="button" class="btn btn-ghost" id="ws-hmore" hidden>' + esc(S.more) + '</button></p></section>' +
       '<section class="tl-panel ws-study" id="ws-study" aria-labelledby="ws-study-title" hidden></section><div id="ws-paper"></div></section></div>';
@@ -672,6 +673,7 @@ function wsUI(root, B) {
     var newUrl = new URL(root.location.href);
     newUrl.hash = '';
     newUrl.searchParams.delete('grade');
+    newUrl.searchParams.delete('chon');
     $('ws-new').href = newUrl.href;
 
     function shareStatus(message, clearLink) {
