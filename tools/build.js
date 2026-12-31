@@ -3755,6 +3755,9 @@ async function main() {
 
   fs.writeFileSync(path.join(OUT, '404.html'), recovery(site.name, false));
   writeDocumentLinks();
+  // variation tables and function graphs 1/3 smaller on every page and in every data file (tools/fn-figures.js, 26/12/2026)
+  const fnFigures = require('./fn-figures.js'), fnMarked = fnFigures.markDist(OUT, [], [ROOT]);
+  console.log('Bảng biến thiên, đồ thị nhỏ đi 1/3: ' + fnMarked.pages + ' trang, ' + fnMarked.data + ' tệp dữ liệu.');
   slimPages(); // before writePwa: offline packs measure and hash the pages as they will be served
   await fullTextSearch();
   writePwa();
@@ -3777,6 +3780,7 @@ async function main() {
   urls.push({lang:'vi', dir:require('./hki-downloads').buildFinal2(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildSecondMidterm(OUT, ANALYTICS), altDir:null});
   urls.push({lang:'vi', dir:require('./hki-downloads').buildMidterm(OUT, ANALYTICS), altDir:null});
+  fnFigures.markDist(OUT, [], [ROOT]); // the pages written after the first pass (HK1 review, HCM, Hải Phòng, Hà Nội papers)
   for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap
   shareTagsForLatePages();
   writeSitemap();
