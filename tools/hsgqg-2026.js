@@ -26,6 +26,7 @@ function body(katex) {
       <a href="#loi-giai">Đọc lời giải và hướng dẫn chấm</a>
       <a href="#binh-luan">5 bài bình luận</a>
       <a href="#de-luyen">5 đề luyện có lời giải</a>
+      <a href="/vi/tai-lieu/toan-hsgqg-2026-2027-ngay-2/">Đề và lời giải ngày 2 →</a>
     </nav>
     <section aria-labelledby="tai-pdf" class="box no-print">
       <h2 id="tai-pdf">Tải đề thi và lời giải</h2>

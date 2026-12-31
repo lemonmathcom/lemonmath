@@ -1,0 +1,1199 @@
+{
+  "date": "2026-12-31",
+  "verified": true,
+  "source": {
+    "url": "https://vnexpress.net/de-thi-hoc-sinh-gioi-quoc-gia-2026-ngay-2-5162131-p3.html",
+    "label": "Bản chụp đề Toán do VnExpress đăng ngày 31/12/2026"
+  },
+  "minutes": 180,
+  "rules": [
+    "Giữ thang 20 điểm của đề thi. Điểm từng ý và từng bước dưới đây do LemonMath đề xuất.",
+    "Chấp nhận cách giải khác đúng và đầy đủ. Cho điểm theo phần lập luận hợp lệ, không tính hai lần cùng một kết quả."
+  ],
+  "paper": {
+    "title": "Đề Toán HSG quốc gia 2026–2027, ngày 2",
+    "points": 2000,
+    "questions": [
+      {
+        "no": 5,
+        "title": "Chia hết tại vô số giá trị nguyên",
+        "points": 600,
+        "statement": [
+          "Hai đa thức $f,g$ có hệ số nguyên và đều khác hằng. Giả thiết (*) là có vô hạn số nguyên dương $n$ thỏa $g(n)\\mid f(n)$."
+        ],
+        "parts": [
+          {
+            "label": "a",
+            "points": 150,
+            "ask": [
+              "Hãy nêu một cặp $f,g$ thỏa (*) nhưng có ít nhất một số nguyên dương $m$ mà $g(m)\\nmid f(m)$."
+            ],
+            "steps": [
+              [
+                50,
+                "Chọn $g(x)=3(x+1)$ và $f(x)=x(x+1)$. Cả hai đều có hệ số nguyên, bậc lần lượt là 1 và 2."
+              ],
+              [
+                50,
+                "Với $n=3t$, $t$ nguyên dương, ta có $f(n)=t g(n)$. Có vô số chỉ số như vậy."
+              ],
+              [
+                50,
+                "Lấy $m=1$. Khi ấy $f(1)=2$ và $g(1)=6$, nên phép chia không hết."
+              ]
+            ]
+          },
+          {
+            "label": "b",
+            "points": 450,
+            "ask": [
+              "Chứng minh rằng có một cấp số cộng vô hạn $(a_k)_{k\\ge 1}$ với công sai $d>0$ sao cho $g(a_k)\\mid f(a_k)$ với mọi số nguyên dương $k$."
+            ],
+            "steps": [
+              [
+                75,
+                "Chia $f$ cho $g$ trong $\\mathbb{Q}[x]$ rồi nhân với mẫu số chung dương $D$ của các hệ số. Ta có $Df=gQ+R$, trong đó $Q,R\\in\\mathbb{Z}[x]$ và $R=0$ hoặc $\\deg R<\\deg g$."
+              ],
+              [
+                75,
+                "Giả sử $R\\ne 0$. Vì $R(n)/g(n)$ tiến tới 0 khi $n$ tiến tới vô cùng, tồn tại $N$ sao cho $|R(n)|<|g(n)|$ với mọi $n\\ge N$. Lấy $N$ đủ lớn để $g$ không còn nghiệm nguyên từ đó trở đi."
+              ],
+              [
+                75,
+                "Với mọi $n\\ge N$ thỏa (*), đẳng thức $R(n)=Df(n)-g(n)Q(n)$ cho $g(n)\\mid R(n)$. Kết hợp với cận trên suy ra $R(n)=0$. Như vậy $R$ có vô số nghiệm, trái với giả sử. Suy ra $Df=gQ$."
+              ],
+              [
+                75,
+                "Chọn một số nguyên dương $n_0$ lớn hơn mọi nghiệm nguyên của $g$ và thỏa (*). Viết $f(n_0)=t g(n_0)$ với $t$ nguyên. Rút gọn $g(n_0)\\ne0$ cho $Q(n_0)=Dt$."
+              ],
+              [
+                75,
+                "Đặt $a_k=n_0+(k-1)D$. Do $Q$ có hệ số nguyên, $Q(a_k)\\equiv Q(n_0)\\equiv0\\pmod D$."
+              ],
+              [
+                75,
+                "Khi đó $f(a_k)=g(a_k)\\cdot Q(a_k)/D$ là bội nguyên của $g(a_k)$ với mọi $k\\ge1$. Dãy vừa dựng có số hạng đầu dương và công sai $D>0$."
+              ]
+            ]
+          }
+        ],
+        "notes": [
+          "Có thể chọn mẫu chung bất kỳ. Không cần chứng minh công sai đã chọn là nhỏ nhất. Cần phân biệt phép chia đa thức trong trường hữu tỉ với phép chia hết giữa hai số nguyên."
+        ]
+      },
+      {
+        "no": 6,
+        "title": "Phép đồng dạng và quỹ tích hình chiếu",
+        "points": 700,
+        "statement": [
+          "Cho tam giác $ABC$ cố định với $\\angle BAC<90^\\circ$. Qua $A$ kẻ hai đường thẳng biến thiên $d_1\\perp d_2$. Đường $d_1$ gặp lại đường tròn tâm $B$ bán kính $BA$ ở $X$, còn $d_2$ gặp lại đường tròn tâm $C$ bán kính $CA$ ở $Y$. Nếu một đường là tiếp tuyến tại $A$, lấy giao điểm tương ứng trùng $A$."
+        ],
+        "parts": [
+          {
+            "label": "a",
+            "points": 300,
+            "ask": [
+              "Giả sử $D=BC\\cap XY$ khác cả $B,C,X,Y$. Gọi $S$ là giao điểm thứ hai, ngoài $D$, của hai đường tròn ngoại tiếp $BXD$ và $CYD$. Chứng minh $SB/SC=AB/AC$ và $\\angle BSC=180^\\circ-\\angle BAC$."
+            ],
+            "steps": [
+              [
+                50,
+                "Dùng mặt phẳng phức với $A$ là gốc, các chữ thường là tọa độ phức của điểm tương ứng. Nếu $d_1$ hợp với trục thực góc $\\theta$, đặt $u=e^{2i\\theta}$. Trung điểm $AX$ là hình chiếu của $B$ lên $d_1$. Vì thế $x$ là tổng của $b$ và ảnh đối xứng của $b$ qua $d_1$. Tương tự cho $Y$, kể cả khi tiếp xúc.",
+                ">$x=b+u\\overline b,\\qquad y=c-u\\overline c.$"
+              ],
+              [
+                50,
+                "Xét điểm cố định $S_0$ có tọa độ $s=(b\\overline c+c\\overline b)/(\\overline b+\\overline c)$. Mẫu khác 0 vì $A,B,C$ không thẳng hàng. Biến đổi được",
+                ">$b-s=\\frac{\\overline b(b-c)}{\\overline b+\\overline c},\\qquad c-s=\\frac{-\\overline c(b-c)}{\\overline b+\\overline c}.$"
+              ],
+              [
+                50,
+                "Do đó $(b-s)/(c-s)=-\\overline b/\\overline c$. Lấy môđun cho $S_0B/S_0C=AB/AC$. Hai tia sau phép liên hợp tạo góc có độ lớn $\\angle BAC$, còn dấu trừ đảo một tia. Vậy $\\angle BS_0C=180^\\circ-\\angle BAC$. Đặc biệt $S_0$ không nằm trên $BC$."
+              ],
+              [
+                50,
+                "Từ hai công thức trên,",
+                ">$\\frac{x-s}{b-s}=\\frac{y-s}{c-s}=\\frac{x-y}{b-c}=1+u\\frac{\\overline b+\\overline c}{b-c}=\\lambda.$",
+                "Vì $|b+c|^2-|b-c|^2=4\\,AB\\cdot AC\\cos\\angle BAC>0$, ta có $|\\lambda-1|>1$, nên $\\lambda\\ne0$ và $X\\ne Y$."
+              ],
+              [
+                50,
+                "Xét góc định hướng theo môđun $180^\\circ$. Đẳng thức trên cho $\\angle BS_0X=\\angle(BC,XY)=\\angle BDX$, nên $B,X,D,S_0$ cùng thuộc một đường tròn. Thật vậy, phép nhân với $\\lambda$ quay hướng $BC$ thành hướng $XY$, đồng thời quay hướng $S_0B$ thành hướng $S_0X$."
+              ],
+              [
+                50,
+                "Tương tự, $\\angle CS_0Y=\\angle CDY$, suy ra $C,Y,D,S_0$ đồng viên. Hai đường tròn khác nhau vì đường thẳng $BC$ đã chứa ba điểm phân biệt $B,C,D$. Do $S_0\\ne D$, ta có $S=S_0$. Hai kết luận ở trên áp dụng cho $S$."
+              ]
+            ]
+          },
+          {
+            "label": "b",
+            "points": 400,
+            "ask": [
+              "Xác định mọi điểm cố định $P$ trong mặt phẳng sao cho khi $d_1,d_2$ thay đổi, hình chiếu vuông góc của $P$ trên $XY$ luôn nằm trên một đường tròn cố định."
+            ],
+            "steps": [
+              [
+                50,
+                "Từ đây kí hiệu $S=S_0$ kể cả khi không dựng được $D$. Gọi $M$ là hình chiếu của $S$ lên $BC$, $H$ là hình chiếu của $S$ lên $XY$. Phép đồng dạng tâm $S$ có hệ số phức $\\lambda$ biến $B,C$ thành $X,Y$ nên biến $M$ thành $H$."
+              ],
+              [
+                50,
+                "Ta có $h-s=\\lambda(m-s)$, suy ra $h-m=u(\\overline b+\\overline c)(m-s)/(b-c)$. Khi $d_1$ quay, $u$ nhận mọi giá trị có môđun 1. Do đó $H$ chạy hết đường tròn $\\Gamma$ tâm $M$, bán kính $R=SM\\cdot |b+c|/|b-c|>SM$. Với mỗi $H$, đường $XY$ đi qua $H$ và vuông góc với $SH$."
+              ],
+              [
+                50,
+                "Chọn tùy ý một vectơ đơn vị $\\vec v$. Đường qua $S$ vuông góc với $\\vec v$ cắt $\\Gamma$ tại hai điểm phân biệt $H_1,H_2$ vì $S$ ở trong $\\Gamma$. Hai đường tương ứng của họ $XY$ có cùng phương $\\vec v$."
+              ],
+              [
+                50,
+                "Đặt $\\vec p=\\overrightarrow{SP}$ và $\\vec m=\\overrightarrow{SM}$. Hai chân chiếu $Q_i$ của $P$ thỏa $\\overrightarrow{H_iQ_i}=(\\vec p\\cdot\\vec v)\\vec v$. Đoạn $Q_1Q_2$ là ảnh của dây $H_1H_2$ qua một phép tịnh tiến dọc đường trung trực. Vì vậy hai đoạn có cùng đường trung trực, là đường qua $M$ song song $\\vec v$."
+              ],
+              [
+                50,
+                "Tâm đường tròn cố định chứa mọi $Q_i$ phải thuộc các đường trung trực ấy với mọi phương. Hai phương khác nhau đã buộc tâm là $M$. Chọn $\\vec v$ vuông góc với $\\vec p$ nếu $\\vec p\\ne\\vec0$, còn nếu $\\vec p=\\vec0$ thì chọn tùy ý. Khi đó $Q_i=H_i$, nên bán kính phải là $R$."
+              ],
+              [
+                50,
+                "Với mỗi chân chiếu $Q$ trên đường qua $H$ có phương đơn vị $\\vec v$, ta có $\\overrightarrow{MH}\\cdot\\vec v=-\\vec m\\cdot\\vec v$. Khai triển bình phương độ dài được",
+                ">$MQ^2-R^2=(\\vec p\\cdot\\vec v)((\\vec p-2\\vec m)\\cdot\\vec v).$"
+              ],
+              [
+                50,
+                "Tích này phải triệt tiêu với mọi $\\vec v$. Nếu cả $\\vec p$ và $\\vec p-2\\vec m$ đều khác vectơ không thì chọn được một phương không vuông góc với cả hai, vô lý. Vậy $\\vec p=\\vec0$ hoặc $\\vec p=2\\vec m$."
+              ],
+              [
+                50,
+                "Ngược lại, trong mỗi trường hợp tích trên luôn bằng 0, tức là $MQ=R$ với mọi vị trí. Có đúng hai điểm cần tìm, gồm $S$ và điểm đối xứng của $S$ qua $BC$."
+              ]
+            ]
+          }
+        ],
+        "notes": [
+          "Cần xét cả các vị trí không dựng được $D$. Công thức cho $X,Y$ và điểm $S_0$ cố định vẫn có hiệu lực tại những vị trí ấy. Chấp nhận cách chứng minh thuần hình học nếu đủ hai chiều."
+        ],
+        "breakBefore": true
+      },
+      {
+        "no": 7,
+        "title": "Chia nhóm với các cạnh một chiều",
+        "points": 700,
+        "statement": [
+          "Trên mặt phẳng có $N\\ge 10^7$ điểm phân biệt được đánh dấu. Giữa hai điểm có nhiều nhất một cạnh có hướng, và từ mỗi điểm có đúng ba cạnh đi ra."
+        ],
+        "parts": [
+          {
+            "label": "",
+            "points": 700,
+            "ask": [
+              "Chứng minh có thể chia các điểm thành không quá $58\\,100$ nhóm sao cho hai đầu mỗi cạnh ở hai nhóm khác nhau. Hơn nữa, giữa hai nhóm bất kỳ, các cạnh nối chúng nếu có phải cùng hướng từ nhóm này sang nhóm kia."
+            ],
+            "steps": [
+              [
+                100,
+                "Gọi mỗi điểm là một đỉnh. Lập đồ thị vô hướng đơn $G$ trên các đỉnh ấy. Nối hai đỉnh phân biệt nếu có một đường đi theo chiều mũi tên dài 1 hoặc 2 từ đỉnh này tới đỉnh kia, theo một trong hai chiều."
+              ],
+              [
+                100,
+                "Từ một đỉnh có nhiều nhất 3 đích sau một bước và $3^2=9$ đích sau hai bước. Với tập đỉnh $U$ bất kỳ, mỗi cạnh của $G$ có hai đầu trong $U$ được tính ít nhất một lần khi liệt kê các đích này từ các đỉnh của $U$. Đỉnh trung gian có thể ở ngoài $U$. Vậy đồ thị cảm sinh trên $U$ có không quá $12|U|$ cạnh."
+              ],
+              [
+                100,
+                "Nếu $U$ khác rỗng, tổng các bậc trong đồ thị cảm sinh không quá $24|U|$. Do đó có một đỉnh bậc không quá 24. Lần lượt bỏ một đỉnh như vậy khỏi phần còn lại cho đến hết."
+              ],
+              [
+                100,
+                "Đưa các đỉnh trở lại theo thứ tự ngược và tô mỗi đỉnh một màu khác màu các láng giềng đã có. Vì có nhiều nhất 24 màu bị cấm, 25 màu là đủ. Kí hiệu màu của $x$ là $c(x)$. Hai đầu của mọi đường đi có hướng dài 1 hoặc 2 khác màu, do không có cặp cạnh ngược chiều tạo đường quay lại sau hai bước."
+              ],
+              [
+                100,
+                "Đặt $T(x)=\\{c(y):x\\to y\\}$. Đây là một tập không chứa $c(x)$, có từ 1 đến 3 phần tử vì các đích có thể trùng màu. Xếp chung nhóm các đỉnh có cùng nhãn $(c(x),T(x))$. Một cạnh luôn nối hai nhóm khác nhau nhờ thành phần thứ nhất."
+              ],
+              [
+                100,
+                "Giả sử giữa hai nhóm có cả $x\\to y$ và $y'\\to x'$, trong đó $x,x'$ cùng nhóm và $y,y'$ cùng nhóm. Vì $T(y)=T(y')$ chứa $c(x')=c(x)$, tồn tại cạnh $y\\to z$ với $c(z)=c(x)$. Ta có $z\\ne x$ do cấm hai cạnh đối nhau. Đường $x\\to y\\to z$ mâu thuẫn với cách tô màu."
+              ],
+              [
+                100,
+                "Với mỗi màu đầu, tập màu đích là một tập con có 1, 2 hoặc 3 phần tử trong 24 màu còn lại. Số nhóm không vượt quá",
+                ">$25\\left(\\binom{24}{1}+\\binom{24}{2}+\\binom{24}{3}\\right)=25(24+276+2024)=58\\,100.$"
+              ]
+            ]
+          }
+        ],
+        "notes": [
+          "Không cần giả thiết $N\\ge10^7$ trong lập luận. Không được thay cận bậc trung bình bằng khẳng định mọi đỉnh đều có bậc không quá 24. Khi đếm nhãn, nhớ xét cả trường hợp các đích trùng màu."
+        ],
+        "breakBefore": true
+      }
+    ]
+  },
+  "tests": [
+    {
+      "title": "Nhận ra chu kỳ và điểm đối xứng",
+      "points": 1000,
+      "questions": [
+        {
+          "no": 5,
+          "title": "Công sai nhỏ nhất",
+          "points": 300,
+          "statement": [
+            "Đặt $f(x)=(x+2)(x^2-1)$ và $g(x)=12(x+2)$. Gọi $E$ là tập số nguyên dương $n$ sao cho $g(n)\\mid f(n)$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Xác định $E$ và đếm số phần tử của $E$ không vượt quá 2027."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Do $n+2\\ne0$, ta cần $12\\mid n^2-1$. Hai điều kiện tương đương là $n^2\\equiv1\\pmod4$ và $n^2\\equiv1\\pmod3$."
+                ],
+                [
+                  50,
+                  "Bình phương một số lẻ dư 1 theo môđun 4, còn bình phương số chẵn dư 0. Theo môđun 3, điều kiện đúng khi $3\\nmid n$. Vậy $E$ gồm các số dư 1 hoặc 5 khi chia cho 6."
+                ],
+                [
+                  50,
+                  "Có $2027=6\\cdot337+5$. Mỗi khối đủ sáu số có hai số thuộc $E$, phần cuối thêm hai số nữa. Kết quả là $676$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 150,
+              "ask": [
+                "Tìm tất cả các cặp số nguyên dương $(a,d)$ để $a+kd\\in E$ với mọi số nguyên $k\\ge0$. Tìm công sai nhỏ nhất."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Phải có $a\\in E$. Nếu $d$ lẻ thì $a+d$ chẵn, mâu thuẫn. Vậy $2\\mid d$."
+                ],
+                [
+                  50,
+                  "Nếu $3\\nmid d$, ba số $a,a+d,a+2d$ có đủ ba số dư theo môđun 3, cũng mâu thuẫn. Do đó $6\\mid d$."
+                ],
+                [
+                  50,
+                  "Ngược lại mọi $a\\equiv1,5\\pmod6$ và mọi $d$ dương chia hết cho 6 đều thỏa vì phần dư không đổi. Công sai nhỏ nhất là 6."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 6,
+          "title": "Hai đường song song sinh từ một dây",
+          "points": 350,
+          "statement": [
+            "Cho đường tròn $\\Gamma$ tâm $M$, bán kính $R$ và điểm $S$ ở trong đường tròn, $S\\ne M$. Với $H\\in\\Gamma$, kẻ đường $\\ell_H$ qua $H$ vuông góc với $SH$. Điểm $Q_H$ là hình chiếu của điểm cố định $P$ lên $\\ell_H$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Một đường qua $S$ cắt $\\Gamma$ tại $U,V$. Chứng minh $Q_UQ_V=UV$ và trung điểm của $Q_UQ_V$ là hình chiếu của $P$ trên đường trung trực của $UV$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Gọi $I$ là trung điểm $UV$. Hai đường $\\ell_U,\\ell_V$ song song và cùng vuông góc với $UV$. Các đoạn chiếu lên chúng từ $P$ nằm trên đường qua $P$ song song $UV$."
+                ],
+                [
+                  50,
+                  "Tịnh tiến $UV$ theo hướng vuông góc với nó đến đường qua $P$ vừa dựng. Hai đầu biến thành $Q_U,Q_V$, nên $Q_UQ_V=UV$."
+                ],
+                [
+                  50,
+                  "Ảnh của $I$ vừa nằm trên trung trực $UV$ vừa thuộc đường qua $P$ vuông góc với trung trực ấy. Ảnh này chính là trung điểm cần tìm."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Tìm mọi $P$ để $MQ_H$ không đổi. Với các điểm $P$ ấy, xác định quỹ tích đầy đủ của $Q_H$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Gọi $J$ là trung điểm $Q_UQ_V$. Theo ý a, $M,I,J$ thẳng hàng. Định lý Pythagore cho $MQ_U^2-R^2=MJ^2-MI^2$."
+                ],
+                [
+                  50,
+                  "Chọn $UV$ đi qua $P$ nếu $P\\ne S$, khi đó $J=I$ và hằng số cần tìm phải là $R$. Với $P=S$ ta luôn có $Q_H=H$."
+                ],
+                [
+                  50,
+                  "Vì $MJ=MI$ trên mọi trung trực, hoặc $J=I$ hoặc $J$ đối xứng với $I$ qua $M$. Gọi $S'$ đối xứng với $S$ qua $M$. Do $I,J$ là hình chiếu của $S,P$ lên trung trực nên $P$ nằm trên đường qua $S$ hoặc qua $S'$ song song $UV$. Nếu $P$ khác cả hai điểm, chọn phương $UV$ khác phương $SP,S'P$ sẽ mâu thuẫn."
+                ],
+                [
+                  50,
+                  "Cả $S$ và $S'$ đều thỏa. Với $P=S'$, khi $H=U$ ta có $Q_U$ đối xứng với $V$ qua $M$ vì trung điểm của $U,V$ và trung điểm của $Q_U,Q_V$ đối xứng qua $M$, còn hai đoạn là ảnh tịnh tiến của nhau. Khi $U$ chạy hết đường tròn thì $V$ cũng vậy. Trong cả hai trường hợp quỹ tích là trọn $\\Gamma$."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 7,
+          "title": "Hai mũi tên đi ra",
+          "points": 350,
+          "statement": [
+            "Một đồ thị hữu hạn không có khuyên. Mỗi cặp đỉnh có nhiều nhất một cạnh và mỗi cạnh được định hướng. Từ mỗi đỉnh có đúng hai cạnh đi ra."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh dùng được nhiều nhất 13 màu để hai đầu mọi đường đi có hướng dài một hoặc hai cạnh khác màu."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Tạo đồ thị vô hướng, ghép hai đỉnh nếu chúng là hai đầu của một trong các đường đi đã nêu. Từ mỗi đỉnh có nhiều nhất $2+4=6$ đích."
+                ],
+                [
+                  50,
+                  "Trong mọi tập $k>0$ đỉnh có nhiều nhất $6k$ cạnh của đồ thị mới. Tổng bậc không quá $12k$, nên có đỉnh bậc không quá 12."
+                ],
+                [
+                  50,
+                  "Xóa lần lượt các đỉnh bậc nhỏ như trên. Tô theo thứ tự ngược, mỗi lần chỉ phải tránh nhiều nhất 12 màu. Như vậy 13 màu đủ."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Chứng minh có cách chia thành không quá 1014 nhóm độc lập để mọi cạnh giữa mỗi cặp nhóm đều cùng chiều. Nhóm độc lập là nhóm không có cạnh nội bộ."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Gọi $c(x)$ là màu ở ý a và $T(x)$ là tập màu của hai đích trực tiếp của $x$. Ghép các đỉnh cùng cặp $(c(x),T(x))$ thành một nhóm."
+                ],
+                [
+                  50,
+                  "Mỗi nhóm độc lập vì hai đỉnh kề khác màu. Nếu có cạnh $x\\to y$ thì $c(x)\\notin T(y)$ vì một đường đi dài hai cạnh không thể trở về màu đầu."
+                ],
+                [
+                  50,
+                  "Nếu có cạnh ngược giữa hai nhóm, xuất phát từ $y'$ cùng nhóm với $y$ và đến $x'$ cùng nhóm với $x$, ta lại có $c(x)=c(x')\\in T(y')=T(y)$, vô lý."
+                ],
+                [
+                  50,
+                  "Hai đích có thể cùng hoặc khác màu, đều tránh màu gốc. Số nhãn không quá $13(12+\\binom{12}{2})=1014$."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "title": "Khi nào số nghiệm là hữu hạn?",
+      "points": 1000,
+      "questions": [
+        {
+          "no": 5,
+          "title": "Phần dư và số ước",
+          "points": 300,
+          "statement": [
+            "Với $a,b$ nguyên, đặt $f(x)=x^3+ax+b$ và $g(x)=2x+1$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh luôn có hữu hạn số nguyên dương $n$ thỏa $g(n)\\mid f(n)$. Tìm công thức đếm số nghiệm theo $a,b$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Tính theo môđun $2n+1$, ta có $2n\\equiv-1$, nên $8f(n)\\equiv-1-4a+8b$. Do $2n+1$ lẻ, nhân với 8 không làm đổi điều kiện chia hết."
+                ],
+                [
+                  50,
+                  "Số $K=8b-4a-1$ lẻ nên khác 0. Mỗi nghiệm cho một ước dương $2n+1>1$ của $|K|$."
+                ],
+                [
+                  50,
+                  "Ngược lại, mọi ước dương $d>1$ của $|K|$ đều lẻ và cho nghiệm $n=(d-1)/2$. Số nghiệm là $\\tau(|K|)-1$, với $\\tau(m)$ là số ước dương của $m$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 150,
+              "ask": [
+                "Với $a=1$, tìm số nguyên dương $b$ nhỏ nhất để có đúng 11 nghiệm nguyên dương $n$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Cần $K=8b-5>0$, $K\\equiv3\\pmod8$ và $\\tau(K)=12$. Các kiểu số mũ trong phân tích thừa số nguyên tố là $(11),(5,1),(3,2),(2,1,1)$."
+                ],
+                [
+                  50,
+                  "Với các số nguyên tố lẻ, ba kiểu đầu có giá trị nhỏ nhất lần lượt là $3^{11},3^5\\cdot5,3^3\\cdot5^2$, đều lớn hơn 315. Kiểu cuối ít nhất $3^2\\cdot5\\cdot7=315$ vì nên đặt số mũ lớn nhất ở thừa số nhỏ nhất."
+                ],
+                [
+                  50,
+                  "Số 315 dư 3 theo môđun 8 và có $(2+1)(1+1)(1+1)=12$ ước. Vậy $b=(315+5)/8=40$ là giá trị nhỏ nhất."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 6,
+          "title": "Tâm nhìn từ bên ngoài",
+          "points": 350,
+          "statement": [
+            "Cho đường tròn tâm $M$, bán kính $R$ và điểm $S$ với $SM=a>R$. Mỗi điểm $H$ trên đường tròn xác định đường thẳng $\\ell_H$ qua $H$ vuông góc $SH$. Gọi $Q_H$ là hình chiếu của điểm cố định $P$ lên $\\ell_H$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Nếu mọi $Q_H$ cùng thuộc một đường tròn, chứng minh tâm đường tròn ấy là $M$ và bán kính bằng $R$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Với mỗi cát tuyến $SH_1H_2$, các điểm $Q_{H_1},Q_{H_2}$ là ảnh của $H_1,H_2$ qua cùng một phép tịnh tiến vuông góc cát tuyến. Hai đoạn có chung trung trực. Chọn hai cát tuyến khác phương, suy ra tâm cần tìm là $M$."
+                ],
+                [
+                  50,
+                  "Chọn hệ trục với $S=(0,0)$, $M=(a,0)$, $P=(p,q)$. Gọi $\\vec v=(\\cos t,\\sin t)$ là vectơ đơn vị dọc $\\ell_H$. Ta có $\\overrightarrow{HQ_H}=(p\\cos t+q\\sin t)\\vec v$ và $\\overrightarrow{MH}\\cdot\\vec v=-a\\cos t$."
+                ],
+                [
+                  50,
+                  "Do đó $MQ_H^2-R^2=(p\\cos t+q\\sin t)((p-2a)\\cos t+q\\sin t)$. Khi cát tuyến thay đổi, $t$ chạy trên một khoảng mở. Chia cho $\\sin^2 t$ gần $t=\\pi/2$ và đặt $x=\\cot t$. Nếu hiệu trên là hằng số $K$ thì $(px+q)((p-2a)x+q)=K(1+x^2)$ với vô số $x$, nên là đồng nhất thức. Hai nhân tử thực bậc nhất hoặc hằng không thể cho một tam thức bậc hai vô nghiệm thực. Vậy $K=0$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Tìm mọi điểm $P$ thỏa điều kiện trên và xác định khi nào hai điểm $H$ khác nhau cho cùng một chân chiếu với mỗi $P$ tìm được."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Từ đồng nhất thức có tích bằng 0, một nhân tử phải là đa thức không. Suy ra $P=S$ hoặc $P=S'=(2a,0)$. Thay lại công thức khoảng cách cho thấy cả hai đều thỏa."
+                ],
+                [
+                  50,
+                  "Với $P=S$, ta có $Q_H=H$, nên không có hai điểm khác nhau cùng chân chiếu."
+                ],
+                [
+                  50,
+                  "Với $P=S'$, gọi $K_H$ là giao điểm còn lại của $SH$ với đường tròn, kể cả $K_H=H$ nếu tiếp xúc. Đặt $Q=2M-K_H$ theo kí hiệu vectơ vị trí. Khi đó $\\overrightarrow{S'Q}=-\\overrightarrow{SK_H}$ và $\\overrightarrow{HQ}$ bằng hai lần vectơ từ trung điểm $HK_H$ tới $M$, vuông góc $SH$. Vậy $Q_H=Q$."
+                ],
+                [
+                  50,
+                  "Phép $H\\mapsto K_H$ là một đối hợp, nghĩa là thực hiện hai lần sẽ trở lại điểm đầu. Đối xứng qua $M$ cũng là song ánh. Hợp của chúng là song ánh trên đường tròn, nên trường hợp này cũng không có hai điểm khác nhau cùng chân chiếu."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 7,
+          "title": "Năm nhóm có đủ cho mọi chu trình?",
+          "points": 350,
+          "statement": [
+            "Một đồ thị hữu hạn có hướng không có khuyên, không có hai cạnh ngược nhau và mỗi đỉnh có đúng một cạnh đi ra. Một cách chia hợp lệ không có cạnh nội bộ nhóm và giữa hai nhóm chỉ có cạnh theo một chiều."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh tồn tại một đồ thị loại này buộc phải dùng ít nhất năm nhóm."
+              ],
+              "steps": [
+                [
+                  75,
+                  "Hai đỉnh kề không thể chung nhóm. Hai đầu đường đi có hướng dài hai cũng không thể chung nhóm vì khi đó hai cạnh có chiều ngược nhau giữa cùng hai nhóm."
+                ],
+                [
+                  75,
+                  "Lấy chu trình có hướng dài 5. Giữa hai đỉnh bất kỳ có một chiều đi theo chu trình dài 1 hoặc 2. Bởi vậy cả năm đỉnh phải khác nhóm."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Chứng minh năm nhóm luôn đủ, không phụ thuộc số đỉnh."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Dùng năm nhãn $0,1,2,3,4$. Cho phép các bước $0\\to1\\to2\\to3\\to4\\to0$ cùng hai bước $2\\to0$ và $3\\to0$. Không có hai bước đối nhau. Có các vòng dài 3, 4, 5 cùng xuất phát ở 0."
+                ],
+                [
+                  50,
+                  "Mọi số nguyên $n\\ge3$ là tổng các số 3, 4, 5, vì đúng với ba số đầu và có thể trừ 3 khi $n\\ge6$. Nối các vòng tương ứng tại 0 cho một hành trình kín dài $n$, dùng để gán nhãn cho mỗi chu trình có hướng dài $n$."
+                ],
+                [
+                  50,
+                  "Từ mỗi đỉnh, lần theo cạnh đi ra duy nhất cuối cùng phải lặp đỉnh và đi vào một chu trình dài ít nhất 3. Các chu trình khác nhau không chung đỉnh vì mỗi đỉnh chỉ có một bước kế tiếp."
+                ],
+                [
+                  50,
+                  "Sau khi gán nhãn các chu trình, xử lý đỉnh ngoài theo khoảng cách tăng dần tới chu trình. Khi đích đã có nhãn $j$, gán cho nguồn nhãn $j-1$ theo môđun 5. Mọi cạnh đều thuộc các bước cho phép, nên gom theo nhãn cho cách chia hợp lệ."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "title": "Từ điều kiện cục bộ đến quy luật chung",
+      "points": 1000,
+      "questions": [
+        {
+          "no": 5,
+          "title": "Ba số liên tiếp",
+          "points": 300,
+          "statement": [
+            "Cho $f,g\\in\\mathbb Z[x]$ khác hằng, $\\deg f\\le\\deg g+2$ và $g(n)\\ne0$ với mọi số nguyên dương $n$. Đặt $E=\\{n\\in\\mathbb Z_{>0}:g(n)\\mid f(n)\\}$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Giả sử $E$ vô hạn. Chứng minh có một đa thức hữu tỉ $Q$ bậc không quá 2 sao cho $f=gQ$. Nếu $E$ chứa ba số nguyên liên tiếp, chứng minh $E$ chứa mọi số nguyên dương."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Viết $Df=gA+B$ với $D$ nguyên dương, $A,B$ có hệ số nguyên và $B$ bằng 0 hoặc có bậc nhỏ hơn $g$. Với mọi $n\\in E$ đủ lớn, $g(n)\\mid B(n)$ và $|B(n)|<|g(n)|$. Vậy $B$ có vô số nghiệm, suy ra $B=0$. Chọn $Q=A/D$."
+                ],
+                [
+                  50,
+                  "Có $\\deg Q\\le2$. Nếu $r,r+1,r+2\\in E$, đặt $u=Q(r)$, $v=Q(r+1)-Q(r)$, $w=Q(r+2)-2Q(r+1)+Q(r)$. Cả ba đều nguyên."
+                ],
+                [
+                  50,
+                  "Với mọi $t$, ta có $Q(r+t)=u+vt+w\\,t(t-1)/2$, vì hai vế bậc không quá 2 và trùng tại $0,1,2$. Khi $t$ nguyên, kể cả âm, tích $t(t-1)$ chẵn. Suy ra $Q(n)$ nguyên với mọi $n$ nguyên dương."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 150,
+              "ask": [
+                "Giả sử $E$ vô hạn nhưng không chứa mọi số nguyên dương. Chứng minh trong $3m$ số nguyên dương liên tiếp có nhiều nhất $2m$ phần tử thuộc $E$. Dựng một cặp $f,g$ đạt dấu bằng với mọi $m\\ge1$ và mọi điểm bắt đầu."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Chia dãy đã cho thành $m$ khối, mỗi khối ba số liên tiếp. Theo ý a, mỗi khối có ít nhất một số không thuộc $E$, nên tổng số phần tử của $E$ không vượt quá $2m$."
+                ],
+                [
+                  50,
+                  "Lấy $f(x)=x(x-1)(x+1)$ và $g(x)=3(x+1)$. Điều kiện chia hết tương đương $3\\mid n(n-1)$."
+                ],
+                [
+                  50,
+                  "Hai lớp dư 0, 1 theo môđun 3 thỏa mãn, lớp dư 2 không thỏa. Do đó $E$ vô hạn, không chứa mọi số nguyên dương và mỗi khối ba số có đúng hai số thuộc $E$."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 6,
+          "title": "Hai đường tròn và một phép quay",
+          "points": 350,
+          "statement": [
+            "Trong mặt phẳng phức, cho $A$ là gốc và hai điểm $B,C$ có tọa độ phức $b,c$ sao cho $\\angle BAC>90^\\circ$ và $A,B,C$ không thẳng hàng. Qua $A$ kẻ hai đường vuông góc có góc phương lần lượt là $\\theta,\\theta+90^\\circ$. Lấy $X,Y$ sao cho trung điểm của $AX,AY$ lần lượt là hình chiếu của $B,C$ lên hai đường vừa kẻ."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh có một điểm cố định $S$ sao cho phép đồng dạng thuận biến $B,C$ lần lượt thành $X,Y$ luôn có tâm $S$. Tính $SB/SC$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Đặt $u=e^{2i\\theta}$. Dùng đối xứng qua mỗi đường, ta có $x=b+u\\overline b$, $y=c-u\\overline c$. Suy ra hệ số phức $\\lambda=(x-y)/(b-c)=1+u(\\overline b+\\overline c)/(b-c)$."
+                ],
+                [
+                  50,
+                  "Do góc tù, $0<|b+c|<|b-c|$, nên $\\lambda\\ne0,1$. Giải $x-s=\\lambda(b-s)$ cho $s=(b\\overline c+c\\overline b)/(\\overline b+\\overline c)$. Giá trị này cố định và thỏa cả $y-s=\\lambda(c-s)$."
+                ],
+                [
+                  50,
+                  "Trừ $s$ khỏi $b,c$ cho $(b-s)/(c-s)=-\\overline b/\\overline c$. Lấy môđun thu được $SB/SC=AB/AC$. Thương không thực nên $S$ không thuộc $BC$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Gọi $M$ là hình chiếu của $S$ lên $BC$. Tìm giá trị nhỏ nhất, lớn nhất của khoảng cách từ $S$ đến $XY$. Xác định số đường thẳng khác nhau trong họ $XY$ song song hoặc trùng với một đường thẳng cho trước."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Chân chiếu $H$ của $S$ lên $XY$ là ảnh của $M$ qua phép đồng dạng. Vì $h-m=(\\lambda-1)(m-s)$, điểm $H$ chạy hết đường tròn tâm $M$ bán kính $R=SM\\cdot |b+c|/|b-c|$."
+                ],
+                [
+                  50,
+                  "Ta có $R<SM$. Khoảng cách cần tìm là $SH$, nhỏ nhất $SM-R$, lớn nhất $SM+R$, đạt tại hai giao điểm của $SM$ với đường tròn."
+                ],
+                [
+                  50,
+                  "Qua $S$ kẻ đường $d$ vuông góc với phương cho trước. Mỗi đường cần đếm có chân chiếu $H$ trên $d$. Ngược lại mỗi giao điểm của $d$ với đường tròn sinh đúng một đường qua $H$ vuông góc với $d$."
+                ],
+                [
+                  50,
+                  "Gọi $t$ là khoảng cách từ $M$ tới $d$. Số đường lần lượt là $2,1,0$ khi $t<R$, $t=R$, $t>R$. Hai giao điểm khác nhau không thể cho cùng đường do chân chiếu là duy nhất."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 7,
+          "title": "Ngăn chu trình ba nhóm",
+          "points": 350,
+          "statement": [
+            "Một đồ thị có hướng hữu hạn không khuyên, không có hai cạnh đối nhau và không có chu trình có hướng dài 3. Từ mỗi đỉnh có đúng hai cạnh đi ra."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh có thể tô bằng 29 màu sao cho hai đầu mọi hành trình có hướng dài 1, 2 hoặc 3 cạnh đều khác màu."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Không có hành trình khép kín dài từ 1 đến 3 theo giả thiết. Ghép vô hướng các cặp đầu cuối của tất cả hành trình như vậy."
+                ],
+                [
+                  50,
+                  "Từ mỗi đỉnh có nhiều nhất $2+4+8=14$ đích. Mọi tập $k>0$ đỉnh có không quá $14k$ cạnh trong đồ thị mới nên có đỉnh bậc không quá 28."
+                ],
+                [
+                  50,
+                  "Xóa lần lượt các đỉnh bậc không quá 28 trong phần còn lại rồi tô ngược thứ tự. Mỗi đỉnh tránh tối đa 28 màu, nên dùng 29 màu là đủ."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Đặt $B_r=\\sum_{j=1}^r\\binom{28}{j}$. Chứng minh chia được thành không quá $29B_2B_4$ nhóm độc lập sao cho các cạnh giữa hai nhóm luôn cùng chiều và không có ba nhóm phân biệt $U,V,W$ có các cạnh $U\\to V,V\\to W,W\\to U$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Với đỉnh $x$, ghi nhãn $(c(x),T_1(x),T_2(x))$, trong đó $T_j(x)$ là tập màu đạt được sau đúng $j$ bước. Cả hai tập đều tránh $c(x)$ và có kích thước lần lượt từ 1 đến 2 và từ 1 đến 4. Vì thế số nhãn không quá $29B_2B_4$."
+                ],
+                [
+                  50,
+                  "Gom theo nhãn cho nhóm độc lập. Nếu có cạnh $U\\to V$ thì màu của $V$ thuộc $T_1$ của mọi đỉnh nhóm $U$. Hai chiều giữa một cặp nhóm sẽ sinh hành trình dài hai trở về màu đầu, trái ý a."
+                ],
+                [
+                  50,
+                  "Giả sử có chu trình ba nhóm như đề. Từ cạnh $v\\to w$ giữa $V,W$ và việc mọi đỉnh $W$ có màu của $U$ trong tập $T_1$, suy ra $T_2(v)$ chứa màu của $U$."
+                ],
+                [
+                  50,
+                  "Mọi đỉnh nhóm $V$ có cùng tập $T_2$. Chọn cạnh $u\\to v'$ từ $U$ sang $V$, rồi đi hai bước từ $v'$ tới màu của $U$. Hành trình dài ba có hai đầu cùng màu, vô lý."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "title": "Những trường hợp biên",
+      "points": 1000,
+      "questions": [
+        {
+          "no": 5,
+          "title": "Mẫu số là lũy thừa của 2",
+          "points": 300,
+          "statement": [
+            "Cho số nguyên $r\\ge3$, $f(x)=(x+3)x(x-1)$ và $g(x)=2^r(x+3)$. Xét $E_r=\\{n\\ge1:g(n)\\mid f(n),\\ n\\in\\mathbb Z\\}$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 100,
+              "ask": [
+                "Mô tả các lớp dư của $E_r$ theo môđun $2^r$. Đếm các phần tử trong đoạn $[1;2^{2r}+1]$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Cần và đủ $2^r\\mid n(n-1)$. Hai số liên tiếp có đúng một số chẵn, nên toàn bộ thừa số $2^r$ phải nằm trong số chẵn đó. Vậy $n\\equiv0$ hoặc $1\\pmod{2^r}$."
+                ],
+                [
+                  50,
+                  "Có $2^r$ khối đủ độ dài $2^r$, mỗi khối cho hai số. Số cuối dư 1. Đáp số là $2^{r+1}+1$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Với số nguyên dương $d$ không chia hết cho $2^r$, tìm số hạng nhiều nhất thuộc $E_r$ trong $2^r$ số liên tiếp của một cấp số cộng số nguyên dương có công sai $d$. Khi nào đạt được? Nếu được chọn cả $d$, tìm giá trị lớn nhất và điều kiện đạt được."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Viết $d=2^s u$ với $u$ lẻ, $0\\le s<r$. Từ số đầu $a$, các số dư lặp sau đúng $2^{r-s}$ bước vì $2^r\\mid kd$ tương đương $2^{r-s}\\mid k$."
+                ],
+                [
+                  50,
+                  "Trong một chu kỳ ta gặp mỗi lớp dư đồng dư với $a$ theo môđun $2^s$ đúng một lần. Đoạn đang xét gồm $2^s$ chu kỳ."
+                ],
+                [
+                  50,
+                  "Nếu $s=0$, mọi $a$ đều cho đúng 2 số. Nếu $s\\ge1$, hai lớp dư 0, 1 theo môđun $2^r$ không thể cùng xuất hiện. Tối đa là $2^s$ số, đạt được khi và chỉ khi $a\\equiv0$ hoặc $1\\pmod{2^s}$."
+                ],
+                [
+                  50,
+                  "Khi cho phép thay đổi cả $d$, giá trị lớn nhất là $2^{r-1}$ vì $r\\ge3$. Dấu bằng đúng khi $d$ là bội lẻ của $2^{r-1}$ và $a\\equiv0$ hoặc $1\\pmod{2^{r-1}}$."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 6,
+          "title": "Khi góc ở đỉnh là góc vuông",
+          "points": 350,
+          "statement": [
+            "Tam giác $ABC$ vuông tại $A$. Hai đường biến thiên $d_1,d_2$ qua $A$ vuông góc với nhau. Lấy $X,Y$ để trung điểm của $AX,AY$ lần lượt là hình chiếu của $B,C$ lên $d_1,d_2$. Loại vị trí $X=Y=A$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Gọi $T$ là điểm đối xứng với $A$ qua $BC$. Chứng minh mọi đường $XY$ đều đi qua $T$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Chọn $A=(0,0)$, $B=(b,0)$, $C=(0,c)$ với $b,c>0$. Lấy $\\vec u=(\\cos t,\\sin t)$ và $\\vec v=(-\\sin t,\\cos t)$ là hai vectơ đơn vị chỉ phương của $d_1,d_2$."
+                ],
+                [
+                  50,
+                  "Khi đó $X=2b\\cos t\\,\\vec u$, $Y=2c\\cos t\\,\\vec v$. Trường hợp loại bỏ đúng là $\\cos t=0$. Với điểm $Z=(x,y)$, viết phương trình đoạn chắn theo hai trục $\\vec u,\\vec v$ rồi chia cho $\\cos t$ được",
+                  ">$\\frac{x}{b}+\\frac{y}{c}-2+\\tan t\\left(\\frac{y}{b}-\\frac{x}{c}\\right)=0.$"
+                ],
+                [
+                  50,
+                  "Trung điểm $AT$ thuộc $BC$ nên tọa độ $T$ thỏa $x/b+y/c=2$. Vì $AT$ vuông góc $BC$, ta có $y/b-x/c=0$ tại $T$. Hai đẳng thức cho thấy mọi đường $XY$ đều đi qua $T$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Với điểm cố định $P$ bất kỳ, xác định quỹ tích chân chiếu của $P$ trên các đường $XY$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Hai phương trình $x/b+y/c-2=0$ và $y/b-x/c=0$ xác định hai đường phân biệt cắt nhau tại $T$, đường thứ hai là $AT$. Vì $\\tan t$ nhận mọi số thực, họ $XY$ gồm tất cả các đường qua $T$ trừ $AT$."
+                ],
+                [
+                  50,
+                  "Nếu $P=T$ thì quỹ tích chỉ có $T$. Giả sử $P\\ne T$. Với toàn bộ chùm đường qua $T$, chân chiếu $Q$ thỏa $\\overrightarrow{QP}\\cdot\\overrightarrow{QT}=0$, tức nằm trên đường tròn đường kính $PT$."
+                ],
+                [
+                  50,
+                  "Ngược lại, mỗi $Q\\ne T$ trên đường tròn nhận được từ duy nhất đường $TQ$, kể cả $Q=P$. Điểm $T$ nhận được từ duy nhất đường qua $T$ vuông góc với $PT$."
+                ],
+                [
+                  50,
+                  "Vì thiếu đúng đường $AT$, phải bỏ đúng một điểm trên đường tròn, đó là hình chiếu vuông góc của $P$ lên $AT$. Điều này vẫn đúng nếu điểm bị bỏ là $P$ hoặc $T$."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 7,
+          "title": "Ba trạm kiểm soát",
+          "points": 350,
+          "statement": [
+            "Đồ thị hữu hạn có hướng, không khuyên và giữa hai đỉnh có nhiều nhất một cạnh. Có ba đỉnh phân biệt $A,B,C$ sao cho mỗi cạnh đều có ít nhất một đầu thuộc $\\{A,B,C\\}$. Một cách chia hợp lệ không có cạnh trong nhóm và giữa mỗi cặp nhóm các cạnh đều cùng chiều."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh luôn chia hợp lệ được thành không quá 11 nhóm."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Tách $A,B,C$ thành ba nhóm đơn. Các đỉnh còn lại không có cạnh nối với nhau theo giả thiết."
+                ],
+                [
+                  50,
+                  "Với mỗi đỉnh còn lại ghi một bộ ba số 0, 1. Ở vị trí tương ứng với trạm $T$, ghi 1 nếu cạnh đi từ đỉnh ấy tới $T$, ghi 0 nếu cạnh đi từ $T$ tới đỉnh ấy. Nếu không có cạnh, tùy ý ghi 0."
+                ],
+                [
+                  50,
+                  "Gom theo bộ ba. Mỗi nhóm mới độc lập và mọi cạnh giữa nhóm đó với mỗi trạm có cùng chiều. Các trạm đơn không gây xung đột. Tổng cộng nhiều nhất $3+2^3=11$ nhóm."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 200,
+              "ask": [
+                "Chứng minh có ví dụ cần đủ 11 nhóm ngay cả khi $A,B,C$ đôi một không nối với nhau. Mở rộng kết quả cho $k\\ge2$ trạm."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Thêm 8 đỉnh, mỗi đỉnh ứng với một bộ nhị phân dài 3 và nối với cả ba trạm đúng theo quy tắc ở ý a. Không thêm cạnh khác."
+                ],
+                [
+                  50,
+                  "Hai bộ khác nhau khác ở một trạm, tạo một đường đi có hướng dài hai giữa hai đỉnh tương ứng. Nếu gộp hai đỉnh này, giữa nhóm vừa gộp và nhóm trạm sẽ có hai chiều. Vậy 8 đỉnh phải tách biệt."
+                ],
+                [
+                  50,
+                  "Hai trạm bất kỳ cũng được nối bằng một đường đi có hướng dài hai nhờ một bộ có hai bit tương ứng khác nhau. Mỗi trạm lại kề mọi đỉnh mang bộ, nên cần đủ 11 nhóm."
+                ],
+                [
+                  50,
+                  "Thay ba trạm bằng $k$ trạm. Cách gán bộ cho cận $k+2^k$. Lấy đủ $2^k$ bộ và nối như trên, mọi cặp khác loại kề nhau và mọi cặp cùng loại có đường đi dài hai theo một chiều. Do đó cận là sắc."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "title": "Tối ưu công sai, bán kính và số màu",
+      "points": 1000,
+      "questions": [
+        {
+          "no": 5,
+          "title": "Đa thức nhận giá trị nguyên trên một cấp số cộng",
+          "points": 300,
+          "statement": [
+            "Cho $f,g\\in\\mathbb Z[x]$ khác hằng, $g(n)\\ne0$ với mọi số nguyên dương $n$. Giả sử có vô số số nguyên dương $n$ để $g(n)\\mid f(n)$. Đặt $r=\\deg f-\\deg g$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 150,
+              "ask": [
+                "Chứng minh $r\\ge0$ và $Q=f/g$ là đa thức hữu tỉ. Giả sử $a,d$ là hai số nguyên dương. Chứng minh chỉ cần kiểm tra $g(a+kd)\\mid f(a+kd)$ tại $k=0,1,\\ldots,r$ để kết luận cho mọi số nguyên $k\\ge0$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Khử mẫu phép chia có dư được $Df=gU+V$ với $D>0$ nguyên, $U,V$ có hệ số nguyên và $V=0$ hoặc $\\deg V<\\deg g$. Ở vô số $n$ đủ lớn có $g(n)\\mid V(n)$ và $|V(n)|<|g(n)|$, nên $V=0$. Vậy $Q=U/D$ là đa thức khác không và $r=\\deg Q\\ge0$."
+                ],
+                [
+                  50,
+                  "Đặt $F(t)=Q(a+td)$. Phép sai phân $\\Delta F(t)=F(t+1)-F(t)$ hạ bậc của đa thức khác hằng và triệt tiêu hằng số. Vì thế $\\Delta^{r+1}F=0$."
+                ],
+                [
+                  50,
+                  "Khai triển sai phân bằng quy nạp theo công thức Pascal được $\\sum_{j=0}^{r+1}(-1)^{r+1-j}\\binom{r+1}{j}F(t+j)=0$. Hệ số của giá trị cuối là 1. Nếu $r+1$ giá trị đầu nguyên thì lần lượt mọi giá trị sau cũng nguyên, cho kết luận."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 150,
+              "ask": [
+                "Với mỗi $r\\ge1$, dựng một ví dụ thỏa giả thiết trong đó $r$ phép thử đầu đều đúng nhưng phép thử tiếp theo sai. Tìm công sai nhỏ nhất của cấp số cộng vô hạn các số nguyên dương thỏa điều kiện chia hết trong ví dụ ấy."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Chọn số nguyên tố $p>r$, lấy $g(x)=p(x+1)$ và $f(x)=(x+1)\\prod_{j=1}^{r}(x-j)$. Hiệu bậc là $r$. Điều kiện đúng khi và chỉ khi $n$ đồng dư với một trong $1,\\ldots,r$ theo môđun $p$."
+                ],
+                [
+                  50,
+                  "Có vô số nghiệm. Với $a=d=1$, các phép thử tại $n=1,\\ldots,r$ đều đúng. Tại $n=r+1$, tích là $r!$, không chia hết cho $p$."
+                ],
+                [
+                  50,
+                  "Nếu công sai không chia hết cho $p$ thì $p$ số hạng liên tiếp đi qua mọi lớp dư, trong đó có lớp 0 không thỏa. Công sai phải là bội của $p$, và $1,1+p,1+2p,\\ldots$ cho giá trị nhỏ nhất $p$."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 6,
+          "title": "Đĩa tròn nhỏ nhất chứa các chân chiếu",
+          "points": 350,
+          "statement": [
+            "Cho đường tròn $\\Gamma$ tâm $M$, bán kính $R$ và điểm $S$ với $0<SM<R$. Với mỗi $H\\in\\Gamma$, gọi $Q_H$ là hình chiếu của điểm cố định $P$ trên đường qua $H$ vuông góc với $SH$. Kí hiệu $\\rho(P)$ là bán kính nhỏ nhất của một đĩa tròn đóng chứa mọi $Q_H$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 100,
+              "ask": [
+                "Chứng minh $\\rho(P)\\ge R$ và mô tả tâm bắt buộc nếu có dấu bằng."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Đường $SM$ cắt $\\Gamma$ theo một đường kính. Hai chân chiếu ứng với hai đầu đường kính nằm trên đường qua $P$ song song với $SM$ và cách nhau $2R$. Vì vậy $\\rho(P)\\ge R$."
+                ],
+                [
+                  50,
+                  "Nếu có dấu bằng, hai chân ấy phải là hai đầu một đường kính của đĩa. Tâm duy nhất có thể là trung điểm của chúng, tức hình chiếu của $P$ lên đường qua $M$ vuông góc $SM$."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 250,
+              "ask": [
+                "Tìm tất cả điểm $P$ thỏa $\\rho(P)=R$."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Chọn $S=(0,0)$, $M=(a,0)$, $P=(p,q)$. Tâm bắt buộc là $K=(a,q)$. Đặt $\\vec n=(\\cos t,\\sin t)$ và $\\vec v=(-\\sin t,\\cos t)$. Đường qua $S$ theo hướng $\\vec n$ cắt $\\Gamma$ tại $H_\\pm=r_\\pm\\vec n$."
+                ],
+                [
+                  50,
+                  "Thế vào phương trình đường tròn được $r_\\pm=a\\cos t\\pm\\sqrt{R^2-a^2\\sin^2 t}$. Với $Q_\\pm=Q_{H_\\pm}$, thành phần theo $\\vec n$ bằng $r_\\pm$, còn thành phần theo $\\vec v$ bằng $-p\\sin t+q\\cos t$."
+                ],
+                [
+                  50,
+                  "Viết $z=\\sin t$ và $L=\\sqrt{R^2-a^2z^2}$. Lấy hiệu hai tọa độ với $K$ trong cơ sở trên, ta thu được",
+                  ">$KQ_\\pm^2=(\\pm L-qz)^2+(p-a)^2z^2.$"
+                ],
+                [
+                  50,
+                  "Để cả hai số không vượt $R^2$, cần $2L|qz|+(q^2+(p-a)^2-a^2)z^2\\le0$. Chia cho $|z|$ với $z\\ne0$ rồi cho $z$ tiến tới 0 được $2R|q|\\le0$. Vậy $q=0$."
+                ],
+                [
+                  50,
+                  "Khi đó điều kiện tương đương $|p-a|\\le a$, tức $0\\le p\\le2a$. Với mỗi điểm như vậy, đĩa tâm $M$ bán kính $R$ chứa mọi chân chiếu và cận ở ý a đạt được. Tập cần tìm là đoạn từ $S$ đến điểm đối xứng của $S$ qua $M$, kể cả hai đầu."
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        },
+        {
+          "no": 7,
+          "title": "Khi mọi đường đều có thể dẫn về một đích",
+          "points": 350,
+          "statement": [
+            "Xét một đồ thị có hướng hữu hạn, không khuyên, mỗi cặp đỉnh có nhiều nhất một cạnh. Mỗi đỉnh có tối đa ba cạnh đi ra. Có một đỉnh $z$ không có cạnh đi ra và từ mọi đỉnh khác đều có đường đi theo chiều mũi tên tới $z$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "points": 200,
+              "ask": [
+                "Chứng minh có thể tô bằng 24 màu để hai đầu mọi đường đi có hướng dài 1 hoặc 2 cạnh khác màu."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Nối vô hướng các đỉnh là hai đầu của một đường đi có hướng dài 1 hoặc 2 trong đồ thị ban đầu. Từ mỗi nguồn có không quá $3+9=12$ đích."
+                ],
+                [
+                  50,
+                  "Lấy tập $U$ có $k>0$ đỉnh. Nếu $z\\in U$, riêng $z$ không đóng góp đích nào. Nếu $z\\notin U$, đi từ một đỉnh của $U$ tới $z$, ta gặp cạnh đầu tiên đi ra ngoài $U$. Nguồn của cạnh ấy có tối đa 11 đích thuộc $U$."
+                ],
+                [
+                  50,
+                  "Như vậy số cạnh cảm sinh trên $U$ luôn nhỏ hơn $12k$, dù có đường đi hai bước qua ngoài $U$. Bậc trung bình nhỏ hơn 24 nên tồn tại đỉnh bậc không quá 23."
+                ],
+                [
+                  50,
+                  "Xóa một đỉnh bậc không quá 23 ở mỗi lượt. Khi tô lại theo thứ tự ngược, còn ít nhất một trong 24 màu sử dụng được ở mỗi bước."
+                ]
+              ]
+            },
+            {
+              "label": "b",
+              "points": 150,
+              "ask": [
+                "Chứng minh chia được thành không quá $49\\,152$ nhóm không có cạnh nội bộ và giữa hai nhóm bất kỳ các cạnh luôn cùng chiều."
+              ],
+              "steps": [
+                [
+                  50,
+                  "Ghi ở mỗi đỉnh màu riêng cùng tập màu của các đỉnh mà nó trỏ tới. Các đỉnh trùng nhãn tạo thành một nhóm độc lập do hai đầu một cạnh khác màu."
+                ],
+                [
+                  50,
+                  "Nếu có hai chiều giữa hai nhóm, đi theo một cạnh từ nhóm đầu sang nhóm sau. Tại đỉnh vừa tới, tập màu đích chứa màu của nhóm đầu do có cạnh ngược ở một đỉnh cùng nhãn. Ta đi thêm một bước trở về màu gốc, mâu thuẫn với ý a."
+                ],
+                [
+                  50,
+                  "Với 24 cách chọn màu đầu, tập màu đích có thể rỗng hoặc có tối đa ba phần tử trong 23 màu khác. Số nhãn tối đa là",
+                  ">$24\\left(1+23+\\binom{23}{2}+\\binom{23}{3}\\right)=24(1+23+253+1771)=49\\,152.$"
+                ]
+              ]
+            }
+          ],
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ba câu hỏi về điều giữ nguyên khi dữ liệu thay đổi",
+      "lead": "Một phép chia, một cặp đường quay và một mạng mũi tên có điểm chung gì? Thử đọc lại ba câu qua điều cần giữ lại ở mỗi bước.",
+      "question": null,
+      "content": [
+        "Đọc lướt đề ngày thứ hai, ta dễ bị hút vào hai con số ở câu cuối, mười triệu điểm và 58.100 nhóm. Nhưng nếu bắt đầu làm bài bằng việc tìm cách chia ngay hàng triệu điểm, ta rất dễ mắc kẹt. Lời giải thực ra chỉ cần đếm những gì xảy ra cách một điểm nhiều nhất hai bước. Hai câu trước cũng có một thời điểm mà ta cần đổi cách nhìn như vậy.",
+        "@Câu 5. Có nên đoán ngay công sai?",
+        "Một thử nghiệm hợp lý là chọn $f(x)=x(x+1)$ và $g(x)=3(x+1)$. Các chỉ số tốt chia hết cho 3, khiến ta muốn lấy ngay một chỉ số tốt làm công sai. Đổi tử số thành $(x-1)(x+1)$, các chỉ số tốt chuyển sang lớp dư 1 theo môđun 3. Số 1 thỏa yêu cầu chia hết, nhưng dãy bắt đầu từ 1 với công sai 1 hỏng ngay ở số hạng thứ hai.",
+        "Điểm đáng ghi lại từ hai ví dụ là mẫu số 3 của thương sau khi rút gọn. Giải bài tổng quát đòi hỏi chứng minh phép rút gọn ấy luôn cho một đa thức hữu tỉ. Đó là nơi giả thiết có vô số chỉ số tốt được sử dụng một cách quyết định.",
+        "@Câu 6. Điểm nào thật sự chuyển động?",
+        "Ở ý a, hai đường tròn dùng để dựng $S$ cùng phụ thuộc vào giao điểm $D$. Nhìn vào hình vẽ, ta có lý do để tin rằng $S$ cũng di chuyển. Tuy nhiên, đẳng thức về tỉ số và góc báo hiệu một tam giác có hình dạng xác định trên đáy $BC$ cố định.",
+        "Câu hỏi tiếp theo là chọn được đúng phía nào của $BC$. Khi viết phép đồng dạng biến $B,C$ thành $X,Y$, tâm của nó xuất hiện dưới dạng biểu thức chỉ chứa tọa độ $B,C$. Nhờ thế, ngay cả khi $XY$ song song với $BC$ và cách dựng bằng $D$ mất tác dụng, ta vẫn còn một điểm cố định để theo dõi.",
+        "@Câu 7. Vì sao phải nhìn xa hai bước?",
+        "Giả sử hai đầu đường đi $u\\to v\\to w$ được xếp cùng nhóm. Nhóm của $v$ sẽ vừa nhận vừa gửi cạnh tới nhóm đó. Đây là trở ngại nhỏ nhất có thể phát hiện bằng ba đỉnh. Từ đó, con số 12 xuất hiện tự nhiên dưới dạng $3+3^2$.",
+        "Điều thú vị là loại hết những đường đi như thế vẫn chưa đủ. Hai cạnh ở hai nơi rời nhau cũng có thể tạo hai chiều giữa hai nhóm. Phần việc cuối cùng là gắn thêm cho từng đỉnh một tập màu để kéo hai cạnh xa nhau về cùng một đường đi dài hai.",
+        "@Ba câu để tự kiểm tra bản nháp",
+        "Ở câu 5, hãy chỉ vào dòng bảo đảm giá trị của $g$ tại mọi số hạng của cấp số cộng đều khác 0. Ở câu 6, thử quay hai đường tới vị trí mà $D$ biến mất. Ở câu 7, thử cho ba đỉnh đích mang cùng màu. Nếu lời giải vẫn chạy được qua cả ba phép thử, những trường hợp dễ bị bỏ quên nhất đã được xét."
+      ]
+    },
+    {
+      "title": "Câu 5. Công sai lấy từ đâu và có nhỏ nhất không?",
+      "lead": "Sau phép chia đa thức, một mẫu số chung cho ngay một công sai. Xét kỹ các lớp dư còn cho biết khi nào có thể rút ngắn công sai ấy.",
+      "question": 5,
+      "content": [
+        "Với $g(n)=2n$, hai tử số $n^2$ và $n(n-1)$ đều cho vô số phép chia hết. Tử số thứ nhất đòi hỏi $n$ chẵn. Tử số thứ hai đòi hỏi $n$ lẻ. Cùng một mẫu số sau khi rút gọn, ta được hai cấp số cộng có cùng công sai và khác điểm bắt đầu.",
+        "@Một số dư nhỏ buộc phải bằng không",
+        "Khi chia hai đa thức hệ số nguyên, số dư chưa chắc có hệ số nguyên. Chẳng hạn chia $x$ cho $2x+1$ cho số dư $-1/2$. Bởi vậy, trước khi nói tới chia hết giữa các giá trị của đa thức dư, cần nhân tất cả với một số nguyên dương thích hợp.",
+        "Viết $Df=gQ+R$ với hệ số nguyên và $\\deg R<\\deg g$ khi $R\\ne0$. Tại chỉ số tốt, $R(n)$ là bội của $g(n)$. Trong khi đó, với mọi $n$ đủ lớn, ta có $|R(n)|<|g(n)|$. Chỉ có một bội nằm giữa hai giới hạn nghiêm ngặt ấy. Mỗi chỉ số tốt đủ lớn phải là một nghiệm của $R$, buộc $R$ đồng nhất bằng 0.",
+        "@Thật ra ta tìm được cả tập nghiệm",
+        "Với $g(n)\\ne0$, đẳng thức $Df=gQ$ cho tương đương",
+        ">$g(n)\\mid f(n)\\quad\\Longleftrightarrow\\quad Q(n)\\equiv0\\pmod D.$",
+        "Vế phải phụ thuộc hoàn toàn vào lớp dư của $n$ theo môđun $D$. Ta chỉ cần thử $D$ lớp dư rồi loại các chỉ số làm mẫu bằng 0. Với các chỉ số đủ lớn để mẫu luôn khác 0, tập chỉ số tốt là hợp của một số cấp số cộng. Đề chỉ yêu cầu tìm một cấp số cộng trong hợp ấy.",
+        "@Mẫu số nhỏ nhất vẫn có thể cho công sai quá lớn",
+        "Chọn $g(x)=12(x+2)$ và $f(x)=(x+2)(x^2-1)$. Thương là $(x^2-1)/12$. Vì hệ số đầu là $1/12$, không thể khử mẫu của toàn đa thức bằng số nguyên dương nào nhỏ hơn 12.",
+        "Tuy vậy, $n^2-1$ chia hết cho 12 khi và chỉ khi $n$ lẻ và không chia hết cho 3. Các lớp tốt là 1 và 5 theo môđun 6. Ta có thể đi với công sai 6, nhỏ bằng một nửa mẫu số vừa chọn.",
+        "@Chứng minh một công sai là tối ưu",
+        "Nếu công sai lẻ, tính chẵn lẻ luân phiên và dãy sớm gặp một số chẵn. Nếu công sai không chia hết cho 3, ba số hạng đầu đã quét đủ ba lớp dư theo môđun 3. Vậy mọi công sai hợp lệ trong ví dụ phải chia hết cho 6.",
+        "Sự khác biệt nằm ở hai yêu cầu. Khử mẫu là hỏi khi nào tất cả các hệ số trở thành số nguyên. Tìm công sai là hỏi khi nào giá trị ở một dãy đối số cụ thể luôn nguyên. Nhầm hai câu hỏi sẽ dẫn đến một kết luận về tính nhỏ nhất mà đề gốc không hề cần."
+      ]
+    },
+    {
+      "title": "Câu 6a. Giao điểm của hai đường tròn có đứng yên?",
+      "lead": "Dựng tâm của phép đồng dạng trước khi dựng giao điểm D giúp nhìn thấy tỉ số, góc và cả trường hợp hai đường thẳng song song.",
+      "question": 6,
+      "content": [
+        "Giữ $A,B,C$ trên giấy và xoay êke đặt tại $A$. Hai điểm $X,Y$ chuyển động trên hai đường tròn khác nhau, nhưng các vectơ $\\overrightarrow{BX}$ và $\\overrightarrow{CY}$ lại quay cùng tốc độ. Quan sát này giúp tách chuyển động ra khỏi phần cố định của hình.",
+        "@Từ dây cung tới phép đối xứng",
+        "Gọi $U$ là trung điểm $AX$. Đường nối tâm $B$ với trung điểm của dây $AX$ vuông góc với dây, nên $U$ là hình chiếu của $B$ lên $d_1$. Nếu $B'$ đối xứng với $B$ qua $d_1$ thì $U$ cũng là trung điểm $BB'$. Do đó $\\overrightarrow{BX}=\\overrightarrow{AB'}$. Đẳng thức vẫn đúng khi $d_1$ là tiếp tuyến tại $A$.",
+        "Với $A$ làm gốc phức, ảnh đối xứng của $b$ qua đường có góc phương $\\theta$ là $e^{2i\\theta}\\overline b$. Ta có thể tự kiểm tra bằng cách quay đường về trục thực, lấy liên hợp rồi quay trở lại. Đổi góc phương thêm $90^\\circ$ làm thừa số quay đổi dấu. Đó là nguồn gốc của dấu trừ trong $y-c=-u\\overline c$ khi $u=e^{2i\\theta}$.",
+        "@Tìm tâm bằng một phương trình ngắn",
+        "Muốn có một phép đồng dạng thuận tâm $S$ biến $B,C$ thành $X,Y$, hai tỉ số $(x-s)/(b-s)$ và $(y-s)/(c-s)$ phải bằng nhau. Trừ 1 ở cả hai vế rồi rút gọn $u$, ta được",
+        ">$\\frac{\\overline b}{b-s}=-\\frac{\\overline c}{c-s}.$",
+        "Đây là lúc tham số quay biến mất. Có thể giải ra $s$, nhưng cũng có thể đọc ngay tỉ số và góc cần chứng minh từ $(b-s)/(c-s)=-\\overline b/\\overline c$. Phép liên hợp đổi hướng góc, còn dấu trừ đảo một tia, nên góc thông thường tại $S$ là góc bù của góc tại $A$.",
+        "@Vì sao đúng là giao điểm trong đề?",
+        "Phép đồng dạng này quay $SB$ đến $SX$ cùng một góc với góc quay đưa $BC$ đến $XY$. Khi có $D$, góc sau chính là góc định hướng $BDX$ theo môđun $180^\\circ$. Ta thu được tứ giác nội tiếp thứ nhất. Thay $B,X$ bằng $C,Y$ cho tứ giác thứ hai.",
+        "Điểm cố định tìm được không thuộc $BC$, nên không thể là $D$. Điều đó nhận diện đúng giao điểm còn lại. Nếu bắt đầu bằng các tứ giác nội tiếp, hãy chú ý thứ tự các tia khi chuyển từ góc định hướng sang góc thông thường. Hai góc bù nhau có thể bị đánh tráo ở đúng bước này.",
+        "@Thử đặt hai đường song song",
+        "Khi hệ số đồng dạng là một số thực khác 0 và 1, $XY$ song song với $BC$ vì tâm $S$ nằm ngoài đường thẳng $BC$. Công thức của $S$ vẫn nguyên vẹn. Đây là lợi thế khi chuyển sang ý b, nơi yêu cầu xét mọi vị trí chứ không chỉ những vị trí dựng được $D$."
+      ]
+    },
+    {
+      "title": "Câu 6b. Một dây cung tìm ra tâm của quỹ tích",
+      "lead": "Hai vị trí song song của đường XY buộc tâm đường tròn cần tìm nằm trên một đường thẳng. Đổi hướng dây cung sẽ xác định được tâm ấy.",
+      "question": 6,
+      "content": [
+        "Giả sử đã tìm được một điểm $S$ có chân chiếu $H$ trên $XY$ chạy khắp đường tròn tâm $M$, bán kính $R$. Trong bài gốc, $M$ là hình chiếu của $S$ lên $BC$. Trước khi đi tìm điểm thứ hai, ta cần biết tại sao có thể chọn tùy ý hai đầu một dây đi qua $S$.",
+        "@Mỗi điểm trên đường tròn đều dùng được",
+        "Đặt gốc phức tại $A$. Phép đồng dạng tâm $S$ biến $BC$ thành $XY$ đưa $M$ tới $H$. Hệ số của nó có dạng $1+u(\\overline b+\\overline c)/(b-c)$, với $u$ chạy khắp đường tròn đơn vị. Vì thế $H$ đi hết đường tròn có bán kính $R=SM\\cdot|b+c|/|b-c|$.",
+        "Góc $BAC$ nhọn cho $|b+c|>|b-c|$, nên $S$ ở trong đường tròn. Mỗi đường qua $S$ cho một dây có hai đầu phân biệt. Ở mỗi đầu dây, đường chuyển động vuông góc với dây và được xác định duy nhất.",
+        "@Tịnh tiến một dây cung",
+        "Xét một dây $H_1H_2$ qua $S$. Gọi $Q_1,Q_2$ là hai hình chiếu của $P$ trên hai đường chuyển động tương ứng. Hai điểm $Q_1,Q_2$ nằm trên đường qua $P$ song song với dây. Muốn đưa $H_1H_2$ tới $Q_1Q_2$, chỉ cần tịnh tiến dọc hướng vuông góc với dây.",
+        "Tịnh tiến một đoạn thẳng theo hướng trung trực của nó giữ nguyên đường trung trực. Vậy tâm đường tròn chứa hai chân chiếu nằm trên trung trực của dây ban đầu. Đổi sang một dây khác phương, hai trung trực cắt nhau tại $M$. Chọn thêm dây qua $P,S$ nếu $P\\ne S$ cho thấy bán kính phải bằng $R$.",
+        "@Một lời giải không cần khai triển bình phương",
+        "Gọi $I,J$ lần lượt là trung điểm của hai đoạn trên. Chúng là hình chiếu của $S,P$ lên cùng đường trung trực. Nếu hai đoạn là hai dây bằng nhau của cùng đường tròn, chúng cách tâm như nhau, nên $MI=MJ$.",
+        "Trên một đường thẳng qua $M$, điều này chỉ cho hai khả năng. Hoặc $I=J$, hoặc $I,J$ đối xứng qua $M$. Gọi $S'$ là ảnh của $S$ qua $M$. Khả năng đầu đặt $P$ trên đường qua $S$ song song với dây. Khả năng sau đặt $P$ trên đường qua $S'$ song song với dây.",
+        "@Không cần chọn cùng một khả năng cho mọi dây",
+        "Một chỗ dễ lướt qua là với dây này ta có thể rơi vào trường hợp thứ nhất, với dây khác lại rơi vào trường hợp thứ hai. Để kết luận chặt chẽ, giả sử $P$ khác cả $S$ lẫn $S'$. Chọn phương dây khác hai phương $SP,S'P$. Khi ấy cả hai khả năng cùng bị loại.",
+        "Ngược lại, nếu $P=S'$ thì hai trung điểm luôn đối xứng qua $M$, nên $Q_1$ là ảnh đối xứng của $H_2$ qua $M$ và ngược lại. Ta có ngay chiều đủ. Do $M$ là chân chiếu của $S$ lên $BC$, điểm $S'$ cũng chính là ảnh của $S$ qua $BC$."
+      ]
+    },
+    {
+      "title": "Câu 7. Lần ngược con số 58.100",
+      "lead": "Từ một đường đi dài hai đến phép đếm các tập màu, bài toán cho thấy cách xử lý một mạng có rất nhiều đỉnh mà mỗi đỉnh chỉ có ba mũi tên đi ra.",
+      "question": 7,
+      "content": [
+        "Thử phân tích con số cuối đề theo một cách có chủ đích. Nếu một đỉnh được gắn một trong 25 màu và ghi thêm ba màu khác nhau trong 24 màu còn lại, ta có $25\\binom{24}{3}=50\\,600$ nhãn. Còn thiếu 7.500. Con số này vừa đúng bằng $25(\\binom{24}{2}+24)$. Vì sao một đỉnh có ba cạnh đi ra lại có lúc chỉ cần ghi một hoặc hai màu?",
+        "@Ba đích phân biệt vẫn có thể trùng màu",
+        "Đầu mỗi mũi tên cần khác màu với đuôi của nó. Hai đầu của đường $x\\to y\\to z$ cũng cần khác màu, nếu không nhóm giữa sẽ có hai chiều với một nhóm khác. Nhưng ba đỉnh nhận mũi tên từ cùng một nguồn chưa chắc nối với nhau bằng đường đi dài một hoặc hai.",
+        "Do đó tập màu nhận được khi đi một bước có thể có 1, 2 hoặc 3 phần tử. Ghi một tập thay vì một bộ có thứ tự tiết kiệm rất nhiều nhãn. Điều cần biết sau cùng chỉ là một màu có xuất hiện trong các đích hay không.",
+        "@Tại sao lại có 25 màu đầu?",
+        "Từ một đỉnh, đi một bước có 3 đích. Đi thêm một bước có nhiều nhất 9 đích nữa. Nếu ghép hai đầu các đường này bằng cạnh vô hướng, ta có thể đếm mỗi cạnh từ ít nhất một đầu nguồn.",
+        "Trong một tập $k$ đỉnh có nhiều nhất $12k$ cạnh như thế. Số cạnh đi vào một đỉnh cụ thể vẫn có thể rất lớn, nên không thể nói mỗi đỉnh có tối đa 24 láng giềng. Ta chỉ cần bậc trung bình không vượt 24. Điều đó cho phép bỏ một đỉnh bậc nhỏ, rồi lặp lại trên tập đỉnh còn lại. Khi đưa trở về theo thứ tự ngược, 25 màu đủ dùng.",
+        "@Một ví dụ cho thấy màu đầu chưa đủ",
+        "Hãy nhìn riêng hai cạnh rời nhau $a\\to b$ và $c\\to d$. Tô $a,d$ đỏ và $b,c$ xanh. Trong hình nhỏ này không có đường đi dài hai, nhưng hai nhóm đỏ, xanh đã trao đổi cạnh theo cả hai chiều. Ví dụ cục bộ cho thấy khoảng trống trong một lời giải chỉ dừng ở bước tô màu.",
+        "Bây giờ cho mỗi đỉnh mang thêm tập màu đích. Nếu $b,c$ còn cùng nhóm thì $b$ cũng phải có một cạnh đi tới một đỉnh đỏ vì $c$ đã có cạnh như thế. Ghép với $a\\to b$ cho đường đi hai bước từ đỏ về đỏ. Đây chính là điều đã bị cấm.",
+        "@Thử đổi ba cạnh thành hai",
+        "Nếu mỗi đỉnh phát đúng hai cạnh, số đích trong hai bước giảm còn $2+4=6$. Bậc trung bình ở đồ thị phụ không vượt 12, nên 13 màu ban đầu đủ dùng. Ghi thêm tập một hoặc hai màu đích cho cận $13(12+\\binom{12}{2})=1\\,014$.",
+        "Ở cả hai phiên bản, không có bước nào cần đến số lượng điểm tối thiểu. Điều này giải thích vì sao giả thiết mười triệu điểm có thể làm ta phân tâm. Lời giải cho một cận trên thống nhất, còn câu hỏi cận nhỏ nhất là bao nhiêu vẫn là một bài toán khác."
+      ]
+    }
+  ]
+}

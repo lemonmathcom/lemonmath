@@ -3675,6 +3675,14 @@ async function main() {
           math: true, styles: ['assets/hsgqg-2026.css']
         }), '2026-12-30');
       }
+      const dayTwo = require('./hsgqg-2026-day2');
+      for (const item of dayTwo.pages(katex)) {
+        put(lang, item.dir, null, shell({
+          lang, dir: item.dir, altDir: libraryDir('en'), noHreflang: true, level: 'exam',
+          title: seoTitle(item.title), description: item.description, body: item.body,
+          math: true, styles: ['assets/hsgqg-2026.css']
+        }), dayTwo.paper.ngay_dang);
+      }
     }
     dropboxLibraryPages(lang);
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
