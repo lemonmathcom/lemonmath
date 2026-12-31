@@ -54,6 +54,7 @@ Cập nhật 30/12/2026 (phiên 11h10). Các tệp dưới đây CHƯA khoá tro
 7. `outputs/danh-gia-nang-luc-2712/`: trang kiểm tra năng lực vào 10 (một tệp html, 76 câu). Điền `skillLinks` tới /vi/on-thi/2027/v10-NN…/, để `reportUrl: null`.
 
 ĐÃ CÓ QUYẾT ĐỊNH (chủ dự án, sáng 30/12): "Phép thử nào chưa đạt, bạn phải chỉnh sửa trau chuốt rồi mới đăng chứ, để lại sau 23h làm tiếp nha". Phiên đã làm lô 4 tự chạy lại lúc 23h05 ngày 30/12 để sửa 11 phép thử, rồi gộp và đăng nhánh `on-thi-2027-lo3` (42 đề), sửa luôn dòng "a/b" ở ba đề Quảng Trị 01–03. Phiên khác KHÔNG làm các việc này, không đăng nhánh khi phép thử còn chưa đạt.
+(31/12 7h40) Tới 7h40 sáng 31/12 chưa thấy phiên 23h05 đẩy gì lên, 11 phép thử vẫn chưa đạt. Phiên "Hãy đăng các tài liệu lên web" (chủ dự án vừa nhắn "kiểm tra xem thư mục có gì mới thì đăng tiếp và dọn luôn") NHẬN việc này từ bây giờ: sửa đúng nội dung 11 phép thử ở nhánh `sua-11-phep-thu` (thêm thí nghiệm, câu tự sinh cho 9 bài mở rộng, sửa hdh2hq-008-16 và number-shape-patterns), rồi gộp `on-thi-2027-lo3`, `on-thi-2027-muc-tieu`, `on-thi-2027-toan12-02-03`, `on-thi-2027-toan12-06-07`. Phiên khác đừng làm trùng; nhánh 04-05 và 08-10 vẫn của phiên đã khoá.
 
 Chờ chủ dự án:
 - `Nguồn 1/TongOn_HinhHoc_Vao10.pdf` (giữ lại, không rõ của ai).
