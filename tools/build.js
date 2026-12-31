@@ -2815,7 +2815,7 @@ function classroomPage(lang) {
     '<p><a href="' + relDir(d, studentResultsDir(lang)) + '">' + esc(T.studentResults) + '</a></p>\n' +
     '<div id="cr-app" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-hw="' + esc(abs(homeworkDir(lang))) + '" data-sc="' + relDir(d, teachersDir(lang)) + '" hidden></div>\n' +
     '<template id="cr-qr">' + qrSvg(abs(homeworkDir(lang))) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/ink.js', 'assets/vec-arrows.js', 'assets/classroom-own.js', 'assets/question-pick.js', 'assets/classroom.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.crTitle + ' | ' + site.name, description: T.crDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/student-report.js', 'assets/ink.js', 'assets/vec-arrows.js', 'assets/classroom-own.js', 'assets/question-pick.js', 'assets/teacher.js', 'assets/classroom.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.teachers, url: abs(teachersDir(lang)) }, { name: T.crTitle, url: abs(d) }])] }), null);
 }
 
