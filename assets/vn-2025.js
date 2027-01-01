@@ -81,7 +81,7 @@
         const odd=n%2===1,collision=n===15;
         [[200,28,11,'A'],[60,220,n,'B'],[340,220,19,'C'],[130,124,(11+n)/2,'M'],[200,220,(n+19)/2,'N'],[270,124,15,'P']].forEach(([x,y,v,k],i)=>{
           const bad=(!odd&&(i===3||i===4))||(collision&&(i===1||i===5));
-          s+=point(x,y,bad?orange:i<3?green:'#43635e',22)+text(x,y+5,f(v),'white')+text(x+(i===1||i===3?-33:33),y+4,k);
+          s+=point(x,y,bad?orange:i<3?green:'#43635e',22)+text(x,y+5,f(v),'white')+text(x+(i===1||i===3?-33:33),i===4?y-11:y+4,k);
         });
         desc=collision?'B và P đều bằng 15. Không được dùng một số hai lần.':odd?'Hợp lệ. Sáu số nguyên khác nhau và ba cạnh đều tạo cấp số cộng.':'M và N không nguyên vì B chẵn, còn A và C lẻ.';break;
       }
