@@ -5151,6 +5151,174 @@
      }
     }
    }
+  },
+  "nhdtga": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Góc bù và phép toán vectơ",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdtg/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtgb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Hàm lượng giác, hình học và số liệu ghép nhóm",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdtg/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtgc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Vectơ, xác suất và ứng dụng tích phân",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdtg/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -30961,6 +31129,486 @@
    "options": [],
    "answer": "35",
    "solution": "Cộng bình phương ba tọa độ ta được $OM^2=6t^2-14t+14$. Nhân với sáu và hoàn thành bình phương cho $6OM^2=(6t-7)^2+35$. Giá trị nhỏ nhất là $35$, đạt khi $t=7/6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Góc tù và góc bù",
+   "skill": "Góc tù và góc bù",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Góc tù $\\alpha$ có $\\sin\\alpha=12/13$. Gọi $\\beta$ là góc bù với $\\alpha$. Tính $13(\\sin\\beta-\\cos\\beta)$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Góc bù là góc nhọn nên $\\sin\\beta=12/13$ và $\\cos\\beta=5/13$ theo hệ thức cơ bản. Giá trị cần tìm là $12-5=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Rút gọn tổng các côsin",
+   "skill": "Rút gọn tổng các côsin",
+   "lesson": "g10/trig-ratios-0-180",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $S$ là tổng các giá trị $\\cos k^\\circ$ với $k$ nguyên từ $1$ đến $179$, bỏ qua hai giá trị $k=60$ và $k=90$. Tính $-2S$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Hai góc bù nhau có côsin đối nhau nên tổng đầy đủ bằng $0$. Hai số hạng bị bỏ có tổng $1/2+0=1/2$. Vì vậy $S=-1/2$ và $-2S=1$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đếm vectơ khác nhau trên một đường thẳng",
+   "skill": "Đếm vectơ khác nhau trên một đường thẳng",
+   "lesson": "g10/vector-basics",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên một đường thẳng, lấy năm điểm liên tiếp cách đều nhau. Lập các vectơ có điểm đầu và điểm cuối là hai điểm khác nhau trong năm điểm ấy. Có bao nhiêu vectơ phân biệt nếu các vectơ bằng nhau chỉ tính một lần?",
+   "options": [],
+   "answer": "8",
+   "solution": "Lấy khoảng cách giữa hai điểm liên tiếp làm đơn vị. Độ dài có thể là $1,2,3,4$. Mỗi độ dài ứng với hai hướng ngược nhau, nên có $4\\cdot2=8$ vectơ phân biệt.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Các cách biểu diễn cùng một vectơ",
+   "skill": "Các cách biểu diễn cùng một vectơ",
+   "lesson": "g10/vector-basics",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một lưới chữ nhật gồm $6$ cột và $5$ hàng điểm, khoảng cách giữa hai điểm kề nhau là một đơn vị. Có bao nhiêu cặp điểm đầu và cuối trên lưới biểu diễn vectơ dịch sang phải $3$ đơn vị và lên trên $1$ đơn vị?",
+   "options": [],
+   "answer": "12",
+   "solution": "Điểm đầu có thể nằm ở một trong $6-3=3$ cột bên trái và một trong $5-1=4$ hàng dưới. Mỗi điểm đầu xác định đúng một điểm cuối, nên có $3\\cdot4=12$ cặp.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tổng hai vectơ trong hình chữ nhật",
+   "skill": "Tổng hai vectơ trong hình chữ nhật",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chữ nhật $ABCD$ có $AB=10$ cm, $AD=24$ cm. Điểm $I$ là giao điểm hai đường chéo. Tính độ dài của vectơ $\\overrightarrow{AI}+\\overrightarrow{DI}$ theo xentimét.",
+   "options": [],
+   "answer": "10",
+   "solution": "Vì $I$ là trung điểm của $DB$ nên $\\overrightarrow{DI}=\\overrightarrow{IB}$. Theo quy tắc ba điểm, tổng đã cho là $\\overrightarrow{AB}$. Độ dài cần tìm là $10$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tổng vectơ đi qua hai trung điểm",
+   "skill": "Tổng vectơ đi qua hai trung điểm",
+   "lesson": "g10/vector-sum-difference",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác $ABC$ có $BC=42$ cm. Gọi $M,N$ lần lượt là trung điểm của $AB,AC$. Tính độ dài của $\\overrightarrow{BM}+\\overrightarrow{NC}$ theo xentimét.",
+   "options": [],
+   "answer": "21",
+   "solution": "Hai vectơ trong tổng lần lượt bằng một nửa $\\overrightarrow{BA}$ và một nửa $\\overrightarrow{AC}$. Vậy tổng là một nửa $\\overrightarrow{BC}$ và có độ dài $42/2=21$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Độ dài trung tuyến từ đoạn nối trọng tâm",
+   "skill": "Độ dài trung tuyến từ đoạn nối trọng tâm",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $ABC$, hai trung tuyến $AM,BN$ cắt nhau tại $G$. Biết $GM=4$ cm và $BN$ dài hơn $AG$ một đoạn $7$ cm. Tính $GN$ theo xentimét.",
+   "options": [],
+   "answer": "5",
+   "solution": "Trọng tâm chia mỗi trung tuyến theo tỉ số $2:1$ kể từ đỉnh. Do đó $AG=2\\cdot4=8$ cm, $BN=8+7=15$ cm và $GN=15/3=5$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Điểm cân bằng trên một thanh thẳng",
+   "skill": "Điểm cân bằng trên một thanh thẳng",
+   "lesson": "g10/scalar-multiplication",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thanh nhẹ $AB$ dài $90$ cm có hai vật ở hai đầu. Điểm tựa $P$ nằm giữa hai đầu và thỏa mãn $2\\overrightarrow{PA}+3\\overrightarrow{PB}=\\vec 0$. Tính $PB$ theo xentimét.",
+   "options": [],
+   "answer": "36",
+   "solution": "Hai vectơ ngược hướng nên $2PA=3PB$. Vì $PA+PB=90$, ta có $5PB=180$. Suy ra $PB=36$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Công của hai lực không đổi",
+   "skill": "Công của hai lực không đổi",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vật dịch chuyển thẳng $6$ m. Lực kéo không đổi có độ lớn $40$ N tạo góc $60^\\circ$ với hướng dịch chuyển. Lực cản không đổi có độ lớn $5$ N ngược hướng dịch chuyển. Tính tổng công của hai lực theo jun.",
+   "options": [],
+   "answer": "90",
+   "solution": "Thành phần của lực kéo theo hướng dịch chuyển là $40\\cos60^\\circ=20$ N. Trừ lực cản còn $20-5=15$ N. Tổng công là $15\\cdot6=90$ J.",
+   "variant": false
+  },
+  {
+   "code": "nhdtga",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Diện tích tam giác theo góc xen giữa",
+   "skill": "Diện tích tam giác theo góc xen giữa",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tam giác $ABC$ có $AB=10$ cm, $AC=12$ cm và $\\cos A=-3/5$. Gọi $S$ là diện tích tam giác tính bằng xentimét vuông. Tính $S/2$.",
+   "options": [],
+   "answer": "24",
+   "solution": "Góc trong tam giác có sin dương nên $\\sin A=4/5$. Công thức diện tích cho $S=10\\cdot12\\cdot(4/5)/2=48$. Do đó $S/2=24$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm chu kì của một tín hiệu",
+   "skill": "Đếm chu kì của một tín hiệu",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cảm biến ghi lưu lượng khí theo mô hình $v(t)=2\\sin(4\\pi t/9)$ lít mỗi giây, với $t$ tính bằng giây. Tín hiệu hoàn thành bao nhiêu chu kì trong $90$ giây?",
+   "options": [],
+   "answer": "20",
+   "solution": "Mỗi chu kì ứng với góc tăng thêm $2\\pi$. Chu kì là $2\\pi/(4\\pi/9)=9/2$ giây. Số chu kì là $90/(9/2)=20$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tìm tổng các giá trị tại hai điểm đối xứng",
+   "skill": "Tìm tổng các giá trị tại hai điểm đối xứng",
+   "lesson": "g11/trig-function-graphs",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đặt $f(x)=7+5\\sin(3x)$. Biết $f(a)=11$. Tính $f(-a)+f(a+2\\pi)$.",
+   "options": [],
+   "answer": "14",
+   "solution": "Vì hàm sin lẻ nên $f(-a)=14-f(a)=3$. Do tính tuần hoàn của sin, $f(a+2\\pi)=f(a)=11$. Tổng bằng $3+11=14$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Số cạnh của hình chóp từ số mặt",
+   "skill": "Số cạnh của hình chóp từ số mặt",
+   "lesson": "g11/lines-planes-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình chóp có tổng cộng $8$ mặt kể cả đáy. Hình chóp này có tất cả bao nhiêu cạnh?",
+   "options": [],
+   "answer": "14",
+   "solution": "Có $8-1=7$ mặt bên nên đáy là hình bảy cạnh. Hình chóp có $7$ cạnh đáy và $7$ cạnh bên, tổng cộng $14$ cạnh.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Số mặt phẳng qua các đỉnh của hình chóp",
+   "skill": "Số mặt phẳng qua các đỉnh của hình chóp",
+   "lesson": "g11/lines-planes-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình chóp có đáy là lục giác lồi với sáu đỉnh, không có ba đỉnh đáy nào thẳng hàng. Có bao nhiêu mặt phẳng phân biệt đi qua ít nhất ba đỉnh của hình chóp?",
+   "options": [],
+   "answer": "16",
+   "solution": "Ba đỉnh đáy bất kì xác định cùng một mặt phẳng. Qua đỉnh chóp và hai đỉnh đáy có $\\binom62=15$ mặt phẳng khác nhau vì mỗi mặt phẳng cắt đáy theo một đường thẳng chứa đúng hai đỉnh đáy. Tổng là $1+15=16$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Nối hai trung điểm trong một hình chóp",
+   "skill": "Nối hai trung điểm trong một hình chóp",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có $SC=26$ cm. Gọi $M,N$ lần lượt là trung điểm của $SA,AC$. Tính độ dài $MN$ theo xentimét.",
+   "options": [],
+   "answer": "13",
+   "solution": "Trong tam giác $SAC$, đoạn nối hai trung điểm song song với $SC$ và dài bằng nửa cạnh này. Do đó $MN=26/2=13$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Diện tích tứ giác trung điểm của tứ diện",
+   "skill": "Diện tích tứ giác trung điểm của tứ diện",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tứ diện $ABCD$ có $AC=14$ cm, $BD=20$ cm và góc giữa hai đường thẳng này bằng $60^\\circ$. Nối lần lượt các trung điểm của $AB,BC,CD,DA$ thành một tứ giác. Gọi $S$ là diện tích tứ giác tính bằng xentimét vuông. Tính $S^2$.",
+   "options": [],
+   "answer": "3675",
+   "solution": "Theo định lí đường trung bình, tứ giác là hình bình hành có hai cạnh kề dài $7$ cm và $10$ cm, lần lượt song song với $AC$ và $BD$. Góc xen giữa có sin bằng $\\sin60^\\circ$. Suy ra $S^2=70^2\\cdot3/4=3675$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Điểm đúng ở ranh giới hai nhóm",
+   "skill": "Điểm đúng ở ranh giới hai nhóm",
+   "lesson": "g11/grouped-data",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm của mười học sinh là $5,8,10,10,12$ và $14,15,16,18,19$. Chia thành ba nhóm $[5,10)$, $[10,15)$ và $[15,20)$. Tổng tần số của hai nhóm cuối bằng bao nhiêu?",
+   "options": [],
+   "answer": "8",
+   "solution": "Hai nhóm cuối chứa tất cả điểm từ $10$ trở lên, kể cả hai điểm đúng bằng cận trái. Chỉ có hai điểm nhỏ hơn cận này nên tổng tần số là $10-2=8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Số nhóm cần dùng khi biết độ rộng",
+   "skill": "Số nhóm cần dùng khi biết độ rộng",
+   "lesson": "g11/grouped-data",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mẫu số liệu có giá trị nhỏ nhất là $17$ và lớn nhất là $47$. Các nhóm liên tiếp có độ rộng $5$, đều chứa đầu mút trái và không chứa đầu mút phải. Nhóm đầu là $[17,22)$. Cần ít nhất bao nhiêu nhóm để chứa toàn bộ mẫu?",
+   "options": [],
+   "answer": "7",
+   "solution": "Sáu nhóm đầu chỉ phủ $[17,47)$ nên bỏ sót giá trị lớn nhất. Nhóm tiếp theo là $[47,52)$, chứa giá trị đó. Vì vậy cần $7$ nhóm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Điểm trung bình ước tính từ các nhóm",
+   "skill": "Điểm trung bình ước tính từ các nhóm",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm thi được chia thành ba nhóm $[50,60)$, $[60,70)$ và $[70,80)$ với tần số lần lượt là $2,5,13$. Dùng trung điểm mỗi nhóm làm giá trị đại diện. Hai lần điểm trung bình ước tính bằng bao nhiêu?",
+   "options": [],
+   "answer": "141",
+   "solution": "Các trung điểm là $55,65,75$. Tổng điểm ước tính là $110+325+975=1410$. Có $20$ bài nên hai lần điểm trung bình ước tính là $2\\cdot1410/20=141$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Nội suy trung vị từ tần số tích lũy",
+   "skill": "Nội suy trung vị từ tần số tích lũy",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thời gian chờ tính bằng phút được chia thành ba nhóm $[0,10)$, $[10,20)$ và $[20,30)$ có tần số lần lượt là $4,10,6$. Theo công thức nội suy cho mẫu số liệu ghép nhóm, trung vị ước tính là bao nhiêu phút?",
+   "options": [],
+   "answer": "16",
+   "solution": "Cỡ mẫu là $20$, một nửa là $10$. Tần số tích lũy trước nhóm chứa trung vị là $4$, còn tần số của nhóm này là $10$. Từ cận trái cộng thêm phần nội suy, ta được $10+10(10-4)/10=16$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hiệu hai vectơ trong hình hộp chữ nhật",
+   "skill": "Hiệu hai vectơ trong hình hộp chữ nhật",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=3$, $AD=4$ và $AA'=12$. Tính bình phương độ dài của $\\overrightarrow{AC}-\\overrightarrow{AA'}$.",
+   "options": [],
+   "answer": "169",
+   "solution": "Hiệu đã cho bằng $\\overrightarrow{A'C}$. Vì cạnh bên vuông góc với đáy nên bình phương độ dài đường chéo không gian là $3^2+4^2+12^2=169$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tổng ba đường chéo mặt cùng gốc",
+   "skill": "Tổng ba đường chéo mặt cùng gốc",
+   "lesson": "g12/vectors-in-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong hình lập phương $ABCD.A'B'C'D'$ cạnh $3$, đặt $\\vec u=\\overrightarrow{AC}+\\overrightarrow{AB'}$ và $\\vec v=\\vec u+\\overrightarrow{AD'}$. Tính $\\vec v\\cdot\\vec v$.",
+   "options": [],
+   "answer": "108",
+   "solution": "Mỗi vectơ đường chéo mặt là tổng của hai vectơ cạnh xuất phát từ $A$. Mỗi vectơ cạnh xuất hiện hai lần nên $\\vec v=2\\overrightarrow{AC'}$. Bình phương đường chéo không gian bằng $27$, do đó tích vô hướng cần tìm là $4\\cdot27=108$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Xác suất chọn thêm một lớp cùng khối",
+   "skill": "Xác suất chọn thêm một lớp cùng khối",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một trường có $8$ lớp khối mười, $8$ lớp khối mười một và $7$ lớp khối mười hai. Hai lớp được chọn lần lượt, không hoàn lại, mỗi lần các lớp còn lại đều có cơ hội như nhau. Biết lớp đầu thuộc khối mười hai, xác suất để lớp sau cùng khối là $a/b$ ở dạng tối giản. Tính $a+b$.",
+   "options": [],
+   "answer": "14",
+   "solution": "Sau lần chọn đầu, còn $22$ lớp và có $6$ lớp khối mười hai. Xác suất có điều kiện là $6/22=3/11$. Do đó $a+b=14$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Chọn một kĩ thuật viên trong nhóm còn lại",
+   "skill": "Chọn một kĩ thuật viên trong nhóm còn lại",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng có $4$ kĩ sư, $3$ kĩ thuật viên và $13$ công nhân. Mỗi người chỉ thuộc một nhóm. Chọn ngẫu nhiên một người với cơ hội như nhau. Biết người này không phải công nhân, xác suất người đó là kĩ thuật viên bằng $a/b$ tối giản. Tính $10a+b$.",
+   "options": [],
+   "answer": "37",
+   "solution": "Điều kiện đã cho giới hạn lựa chọn trong $4+3=7$ người. Xác suất là $3/7$ nên $10a+b=30+7=37$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "So sánh hai cách tính khoảng biến thiên",
+   "skill": "So sánh hai cách tính khoảng biến thiên",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian làm bài ngắn nhất là $27$ phút và dài nhất là $43$ phút. Sau khi ghép nhóm, nhóm đầu là $[25,30)$ và nhóm cuối là $[40,45)$. Khoảng biến thiên tính theo hai đầu mút ngoài của các nhóm lớn hơn khoảng biến thiên ban đầu bao nhiêu phút?",
+   "options": [],
+   "answer": "4",
+   "solution": "Khoảng biến thiên của mẫu gốc là $43-27=16$ phút. Dùng các đầu mút ngoài được $45-25=20$ phút. Chênh lệch là $20-16=4$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tổng quãng đường phản ứng và phanh",
+   "skill": "Tổng quãng đường phản ứng và phanh",
+   "lesson": "g12/review-integrals",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một ô tô chạy đều với tốc độ $18$ m/s trong $1$ giây phản ứng. Kể từ khi bắt đầu phanh, tốc độ sau $t$ giây là $18-3t$ m/s cho đến khi xe dừng. Tính tổng quãng đường theo mét từ khi bắt đầu phản ứng đến khi xe dừng.",
+   "options": [],
+   "answer": "72",
+   "solution": "Trong thời gian phản ứng xe đi được $18$ m. Thời gian phanh là $6$ giây. Diện tích tam giác dưới đồ thị tốc độ trong lúc phanh là $18\\cdot6/2=54$ m. Tổng quãng đường là $18+54=72$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Quãng đường khi chất điểm đổi chiều",
+   "skill": "Quãng đường khi chất điểm đổi chiều",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một chất điểm chuyển động trên trục số có vận tốc $v(t)=3t^2-12t$ m/s. Tính tổng quãng đường theo mét từ $t=0$ đến $t=6$ giây.",
+   "options": [],
+   "answer": "64",
+   "solution": "Vận tốc âm trước thời điểm $4$ giây và dương sau đó trong khoảng xét. Độ dời tính từ lúc đầu là $s(t)=t^3-6t^2$. Vì $s(4)=-32$ và $s(6)=0$, tổng quãng đường là $32+32=64$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Vận tốc khi đuổi kịp",
+   "skill": "Vận tốc khi đuổi kịp",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai chất điểm khởi hành cùng lúc từ một vị trí và chuyển động cùng chiều trên một đường thẳng. Vận tốc của chúng sau $t$ giây lần lượt là $8$ m/s và $2t$ m/s. Khi gặp lại nhau lần đầu, chất điểm thứ hai có vận tốc bao nhiêu mét mỗi giây?",
+   "options": [],
+   "answer": "16",
+   "solution": "Lấy tích phân vận tốc từ lúc xuất phát, hai quãng đường là $8t$ và $t^2$. Nghiệm dương của $8t=t^2$ là $t=8$. Khi đó vận tốc của chất điểm thứ hai là $2\\cdot8=16$ m/s.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tham số từ diện tích giữa hai đường",
+   "skill": "Tham số từ diện tích giữa hai đường",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $a>0$, đường thẳng $y=ax$ và parabol $y=x^2$ giới hạn một miền có diện tích $36$. Tìm $a$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Hai giao điểm có hoành độ $0$ và $a$. Giữa hai điểm này đường thẳng nằm trên parabol. Tích phân của $ax-x^2$ từ $0$ đến $a$ bằng $a^3/6$. Do đó $a^3=216$ và $a=6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtgc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Hai miền có diện tích bằng nhau",
+   "skill": "Hai miền có diện tích bằng nhau",
+   "lesson": "g12/review-integrals",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đồ thị $y=x^2-4$ cắt trục hoành tại điểm có hoành độ dương $2$. Chọn $b>2$ sao cho diện tích giữa đồ thị và trục hoành trên đoạn $[2,b]$ bằng diện tích giữa chúng trên đoạn $[0,2]$. Tính $b^2$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Hàm số đổi dấu tại $x=2$. Hai diện tích bằng nhau khi và chỉ khi tích phân từ $0$ đến $b$ bằng không, tức $b^3/3-4b=0$. Vì $b>2$ nên chia hai vế cho $b$ được $b^2=12$.",
    "variant": false
   }
  ]
