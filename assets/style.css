@@ -2544,6 +2544,38 @@ body:has(.print-lesson) .foot-print { display: none; }
 .home-simple .home-audiences { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
 .home-simple .home-audiences a { justify-content: center; min-height: 64px; padding: 10px 8px; font-size: 1.3rem; text-align: center; }
 .home-simple .home-audiences b { display: none; }
+/* Direct access to the two-day competition from both home pages. */
+.home-simple .home-olympiad {
+  display:flex; align-items:center; gap:16px; margin:0 0 20px; padding:16px 20px;
+  background:#124B40; color:#FFFDF1; text-decoration:none; text-align:left;
+  border:2px solid #10372F; border-radius:20px; box-shadow:0 3px 0 #10372F;
+}
+.home-olympiad .ho-cup { flex:none; width:78px; height:auto; }
+.home-olympiad .ho-copy { display:grid; gap:4px; min-width:0; flex:1; }
+.home-olympiad .ho-kicker { font-size:.76rem; font-weight:800; letter-spacing:.065em; line-height:1.4; text-transform:uppercase; color:#FFE37C; }
+.home-olympiad strong { color:inherit; font-size:clamp(1.12rem,2.85vw,1.42rem); font-weight:800; line-height:1.3; letter-spacing:-.02em; }
+.home-olympiad strong span { white-space:nowrap; }
+.home-olympiad .ho-info { font-size:.875rem; line-height:1.55; color:#E3F5EC; text-wrap:pretty; }
+.home-olympiad .ho-cta { display:inline-flex; gap:8px; flex:none; align-items:center; justify-content:center; padding:10px 15px; min-height:44px; border-radius:14px; font-size:.92rem; font-weight:800; color:#25332D; background:#FFD43B; }
+.home-simple .home-olympiad:is(:hover,:focus-visible) { background:#0A4036; text-decoration:none; }
+.home-olympiad:is(:hover,:focus-visible) .ho-cta { background:#FFEB91; }
+.home-simple .home-olympiad:focus-visible { outline:3px solid var(--ink); outline-offset:5px; }
+@media (max-width:740px) {
+  .home-simple .home-olympiad { padding:13px 15px; gap:12px; margin-bottom:16px; border-radius:16px; }
+  .home-olympiad .ho-cup { width:57px; }
+  .home-olympiad .ho-cta { padding:0; width:38px; height:38px; min-height:0; border-radius:50%; }
+  .home-olympiad .ho-cta span { display:none; }
+  .home-olympiad .ho-info { font-size:.83rem; }
+}
+@media (max-width:545px) {
+  .home-simple .home-olympiad { gap:8px; padding:12px 13px; }
+  .home-olympiad .ho-cup { display:none; }
+  .home-olympiad .ho-kicker { font-size:.71rem; }
+  .home-olympiad .ho-copy { gap:3px; }
+  .home-olympiad strong { font-size:1.09rem; text-wrap:balance; }
+  .home-olympiad .ho-info { font-size:.8rem; text-wrap:balance; }
+}
+@media print { .home-simple .home-olympiad { display:none; } }
 .home-simple .home-grades h2 { text-align: center; }
 .home-simple .gbadge { display: none; }
 /* "Học tiếp": a plain underlined text link under "Học sinh" (column 1, row 2), only on a device that has opened a lesson
@@ -2564,6 +2596,8 @@ body:has(.print-lesson) .foot-print { display: none; }
 .hn-head .hn-bank { color: inherit; font-size: inherit; text-decoration: none; }
 .hn-counts strong { color: var(--link); font-weight: 700; font-variant-numeric: tabular-nums; }
 .hn-head .hn-bank:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+.hn-head .hn-pick { color: var(--link); font-weight: 700; }   /* "Tạo phiếu" after "Ngân hàng hiện có …" (01/01/2027) */
+#tq-intro .tq-wsh { margin: .35em 0 0; }
 .home-new h2 { margin: 0; font-size: .9rem; color: var(--muted); letter-spacing: .02em; }
 /* "Mới bổ sung": the whole title shows, wrapping onto a second line when needed (28/12/2026, chủ dự án:
    "làm sao hiển thị để người dùng sớm có đủ thông tin file"). "+ đáp án" never splits across lines. */

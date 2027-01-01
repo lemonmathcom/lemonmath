@@ -768,8 +768,8 @@
         "vi": "Tạo phiếu bài tập"
       },
       "short": {
-        "en": "Build a maths worksheet from the question bank. Work online, share a link or download a PDF.",
-        "vi": "Soạn phiếu bài Toán từ ngân hàng đề để làm trực tuyến, gửi liên kết hoặc tải PDF. Thầy cô giao bài nhẹ nhàng, học sinh mở ra làm được ngay."
+        "en": "Build a maths worksheet from the question bank: let the computer choose, or pick each question yourself. Work online, share a link or download a PDF.",
+        "vi": "Soạn phiếu Toán từ ngân hàng đề, để máy chọn hoặc tự chọn từng câu. Học sinh, phụ huynh và thầy cô đều làm trực tuyến, gửi liên kết hay tải PDF được ngay."
       },
       "added": "2026-12-01",
       "slug": {

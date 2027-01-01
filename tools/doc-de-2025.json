@@ -1,0 +1,767 @@
+[
+  {
+    "slug": "chon-bai-va-tinh-diem",
+    "topic": "Chiến lược làm bài",
+    "title": "Ba bài được tính điểm, nhưng ai là người chọn?",
+    "lead": "Khi chỉ còn mười phút, nên soát lại ba bài đã làm hay thử nốt bài thứ tư? Cùng ghi “tính ba bài”, hai đề của Nhật Bản và Bồ Đào Nha lại gợi hai lời khuyên khác nhau.",
+    "sources": [
+      {
+        "id": "jp2",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test II/B/C",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/04-nhat-ban-2bc-giao-vien.pdf",
+        "items": [
+          [
+            "4.1",
+            5
+          ],
+          [
+            "5.1",
+            6
+          ],
+          [
+            "6.1",
+            8
+          ],
+          [
+            "7.1",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "pt",
+        "country": "Bồ Đào Nha",
+        "name": "Bồ Đào Nha · Toán A, mã 635 đợt 1",
+        "url": "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/08-bo-dao-nha-635-giao-vien.pdf",
+        "items": [
+          [
+            "4",
+            2
+          ],
+          [
+            "7",
+            3
+          ],
+          [
+            "9",
+            4
+          ],
+          [
+            "12.1",
+            6
+          ],
+          [
+            "12.2",
+            6
+          ],
+          [
+            "14",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "23",
+            6
+          ],
+          [
+            "30",
+            8
+          ]
+        ]
+      },
+      {
+        "id": "in",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 1",
+        "url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/05-an-do-jee-1-giao-vien.pdf",
+        "items": [
+          [
+            "5",
+            2
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Giả sử em vừa phát hiện bài thứ ba của mình có một phép tính đáng ngờ. Sửa từ đầu thì ngại, trong khi bài thứ tư trông khá quen. Em định làm cả bốn, rồi nhờ người chấm lấy ba bài cao điểm nhất. Trước khi lật trang, thử xem người chấm có được phép làm thế không.",
+      "##Ở Nhật, em phải tự chọn",
+      "Đề Common Test Toán II/B/C có ba bài đầu bắt buộc, lần lượt 15, 15 và 22 điểm. Bốn bài cuối cùng có giá trị 16 điểm mỗi bài. Thí sinh chọn ba trong bốn bài cuối. Phép cộng $15+15+22+3\\times16=100$ cho thấy gần một nửa số điểm gắn với lựa chọn ấy.",
+      "Bốn hướng là đếm điểm nguyên, thống kê về khối lượng chanh, vectơ trong không gian và số phức. Có thể một em nhận ra ngay công thức khoảng tin cậy ở bài chanh, nhưng ngại phần kiểm định cuối. Em khác đọc thấy “mặt cầu” đã định bỏ qua, dù hai ý đầu cung cấp tọa độ cụ thể để thử trước khi đi đến điều kiện tổng quát.",
+      "“Em làm được khoảng 10 điểm.” Nếu 10 điểm ấy đến từ hai ý đầu bài 5, mỗi ý 4 và 6 điểm, người nghe còn có thể hỏi em định tính thế nào. Nếu chỉ vì vừa trông thấy hai chữ “phân phối chuẩn” quen mắt, có lẽ nên đọc nốt ý cuối rồi hãy quyết.",
+      "##Bồ Đào Nha giữ lại ba kết quả cao nhất",
+      "Ở Toán A mã 635 đợt 1, 12 mục luôn được tính, tổng 158 điểm gốc. Sáu mục còn lại là 4, 7, 9, 12.1, 12.2 và 14. Mỗi mục tối đa 14 điểm. Ba kết quả tốt nhất trong nhóm này đóng góp tối đa 42 điểm vào tổng 200. Hai ý 12.1 và 12.2 được xét riêng, dù dùng chung một hàm số.",
+      "=Quy tắc|Nhật Bản II/B/C|Bồ Đào Nha 635",
+      "=Nhóm được lựa chọn|3 trong 4 bài|3 điểm cao nhất trong 6 mục",
+      "=Điểm tối đa của nhóm|48 trên 100|42 trên 200",
+      "=Việc cần kiểm tra|Đánh dấu bài đã chọn|Đủ 12 mục luôn tính",
+      "Hãy tạm đóng vai người chấm. Đây là điểm giả định của một thí sinh Bồ Đào Nha. Thử thay đổi kết quả ở mục 14, rồi xem lúc nào tổng bắt đầu tăng.",
+      "%pick",
+      "Giả sử ba điểm đang được tính là 14, 11 và 8. Thêm một bài đạt 7 điểm không làm thay đổi tổng. Nếu đạt 12 điểm, tổng tăng 4 vì 12 thay cho 8. Trong cùng thời gian ấy, nếu sửa được một lỗi có giá trị 5 điểm ở phần bắt buộc, phương án sửa lỗi có lợi hơn. Ví dụ này dùng số điểm đã biết để phân tích sau buổi thi. Khi đang làm bài, học sinh chỉ có thể ước lượng.",
+      "##“Tự chọn” còn có hai nghĩa khác",
+      "Ở Suneung Hàn Quốc, bản đang xét gồm 22 câu chung và tám câu thuộc nhánh Xác suất và thống kê. Chọn nhánh nghĩa là chấp nhận làm việc với cả một nhóm kiến thức. Không có phép nhặt từng câu dễ từ nhiều nhánh để tạo ra tám câu mới. Vì vậy, kết quả từ câu 23 đến 30 ở bản này chỉ mô tả một lựa chọn cụ thể của kỳ thi tuyển sinh 2025, tổ chức ngày 14/11/2024.",
+      "Trong phần nhiều đáp án của JEE Advanced 1 ở Ấn Độ, đơn vị lựa chọn lại thu nhỏ đến từng phương án. Câu 5 có hai đáp án đúng A và C. Chọn riêng A được 1 điểm gốc, chọn đủ được 4, thêm một phương án sai có thể đưa kết quả xuống âm 2. Nếu còn nghi ngờ phương án C, việc đáng làm là kiểm chứng chính mệnh đề hình học ấy. Đọc lướt một bài khác chưa chắc đem lại mức thay đổi tương đương.",
+      "##Dành mười phút cuối vào đâu?",
+      "Quay lại chỗ sai ở bài thứ ba. Trên phiếu II/B/C, muốn chuyển sang bài thứ tư, em phải quyết định sẽ giữ bài nào. Với Toán A, nếu có thể kiếm thêm vài điểm ở mục mới, cứ thử. Kết quả cũ vẫn còn đó để so sánh. Tất nhiên, sửa một phép tính trong nhóm luôn được tính điểm có khi lại lợi hơn cả hai cách.",
+      "Các con số trong bài dùng thang điểm gốc của từng kỳ thi. Khi luyện trên thang 10 của LemonMath, hãy giữ tờ hướng dẫn gốc bên cạnh. Một con số 8 ghi ở đầu bài làm không kể được em đã bỏ qua những gì để có nó.",
+      "?Ở đề Bồ Đào Nha, ba kết quả đang giữ là 13, 10 và 6. Hai mục làm thêm cùng được 9. Nhóm này tăng bao nhiêu điểm?",
+      "!Chọn ba số lớn nhất trong 13, 10, 6, 9, 9. Tổng mới 32 so với 29 trước đó, tăng 3 điểm gốc. Chỉ một trong hai điểm 9 được tính."
+    ]
+  },
+  {
+    "slug": "xac-suat-co-dieu-kien",
+    "topic": "Xác suất có điều kiện",
+    "title": "Khi đảo điều kiện mà vẫn ra đúng 90%",
+    "lead": "Trong câu 15 Cao khảo, đọc nhầm hàng thành cột vẫn ra 90%. Thử đem cách đọc ấy sang bài bóng đèn của Ấn Độ, ta sẽ thấy ngay chỗ sai.",
+    "sources": [
+      {
+        "id": "cn",
+        "country": "Trung Quốc",
+        "name": "Trung Quốc · Cao khảo toàn quốc I",
+        "url": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_2.shtml",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/01-trung-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "15",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "in2",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 2",
+        "url": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/06-an-do-jee-2-giao-vien.pdf",
+        "items": [
+          [
+            "11",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "pt",
+        "country": "Bồ Đào Nha",
+        "name": "Bồ Đào Nha · Toán A, mã 635 đợt 1",
+        "url": "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/08-bo-dao-nha-635-giao-vien.pdf",
+        "items": [
+          [
+            "4",
+            2
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Một học sinh viết “Trong số những người mắc bệnh, 90% có kết quả siêu âm bất thường”. Bạn bên cạnh viết “Trong số những người có kết quả siêu âm bất thường, 90% mắc bệnh”. Cả hai đọc đúng bảng số liệu của câu 15 Cao khảo toàn quốc I. Chỉ câu thứ hai trả lời điều đề hỏi.",
+      "Hai lời giải đều có thể kết thúc bằng một dòng y hệt nhau, $180/200=0{,}9$. Nếu chỉ được xem dòng cuối, bạn chấm thế nào? Thử chuyển vài người trong bảng sang cột bên cạnh, giữ nguyên cách lập luận của mỗi em.",
+      "##Hai nhóm 200 người chỉ trùng nhau một phần",
+      "=Tình trạng|Bình thường|Bất thường|Tổng",
+      "=Có bệnh|20|180|200",
+      "=Không bệnh|780|20|800",
+      "=Tổng|800|200|1 000",
+      "Gọi $D$ là biến cố có bệnh, $A$ là kết quả bất thường. Nếu đã biết kết quả bất thường, ta chỉ nhìn cột chứa 180 và 20. Ước lượng $P(D\\mid A)$ bằng $180/200=0{,}9$. Nếu biết người đó có bệnh, ta nhìn hàng đầu và cũng được $P(A\\mid D)=180/200$. Tử số là phần giao. Hai mẫu số bằng nhau vì hàng và cột tình cờ có cùng tổng.",
+      "%bayes",
+      "Giữ nguyên 200 người mắc bệnh. Nếu chuyển 30 người không bệnh từ cột bình thường sang bất thường, cột bất thường tăng lên 230. Tỉ lệ có bệnh trong nhóm này giảm còn khoảng 78,26%, trong khi tỉ lệ bất thường ở người mắc bệnh vẫn là 90%. Đây là phép thay dữ liệu để học toán, không phải kết quả của một khảo sát khác.",
+      "Một chi tiết đáng đọc tiếp là phần kiểm định độc lập. Nếu hai biến độc lập, số người dự kiến ở ô vừa mắc bệnh vừa có kết quả bất thường sẽ là $200\\times200/1000=40$. Số quan sát là 180. Khoảng cách này giải thích vì sao thống kê $\\chi^2=765{,}625$ vượt xa ngưỡng 10,828 ở mức ý nghĩa 0,001. Kết luận nói về mối liên hệ trong dữ liệu. Nó không chứng minh quan hệ nhân quả, cũng không cho phép dùng con số 90% cho một quần thể khác.",
+      "##Hai phần năm số bóng nào?",
+      "Ở JEE Advanced 2, câu 11 cho ba phân xưởng sản xuất theo tỉ lệ 2, 2, 1. Toàn nhà máy có 20% bóng lỗi. Phân xưởng thứ nhất có 15% sản phẩm bị lỗi. Trong số bóng đã biết là lỗi, xác suất bóng thuộc phân xưởng thứ hai bằng $2/5$.",
+      "Hãy tưởng tượng một lô quy ước 500 bóng phản ánh đúng các tỉ lệ đã cho. Ba xưởng đóng góp 200, 200 và 100 bóng. Có 100 bóng lỗi trong cả lô. Xưởng thứ nhất góp $200\\times0{,}15=30$ bóng lỗi. Xưởng thứ hai góp $100\\times2/5=40$. Vậy xưởng thứ ba góp 30 bóng lỗi trong 100 bóng của mình, cho tỉ lệ 30%.",
+      "Nếu đọc $2/5$ là tỉ lệ lỗi bên trong xưởng thứ hai, ta sẽ ghi 80 bóng lỗi. Cộng với 30 bóng ở xưởng thứ nhất đã vượt cả 100 bóng lỗi của nhà máy. Cùng một lỗi đảo điều kiện từng lọt qua câu Cao khảo nay dẫn tới một số lượng âm. Đây là lý do nên cho học sinh làm hai bài liền nhau trước khi tổng kết công thức Bayes.",
+      "##Bồ Đào Nha đổi câu hỏi sang nhóm còn lại",
+      "Câu 4 Toán A cho 60% học viên học ba lê, 25% chỉ học múa đương đại và một nửa người học đương đại có học ba lê. Nhóm chỉ học đương đại chính là nửa còn lại của nhóm đương đại. Vì vậy trên 100 học viên quy ước có 50 người học đương đại, trong đó 25 người học cả hai môn.",
+      "Đề hỏi về người không học đương đại. Trong nhóm 50 người ấy, số học ba lê là $60-25=35$. Tỉ lệ cần tìm là $35/50=70\\%$. Cả đề Ấn Độ và đề Bồ Đào Nha đều có thể giải bằng cách đếm người hoặc đồ vật. Bước khó nhất là nhận ra thời điểm phải chuyển từ cả mẫu sang một nhóm con.",
+      "##Một dòng nên viết trước phân số",
+      "Thử che hai số 200 trong bảng rồi hỏi “Em đang đếm trong số những ai?”. Câu trả lời “những người có kết quả siêu âm bất thường” đáng giá hơn việc viết thêm hai chữ số thập phân. Nó cho biết học sinh có thể làm lại bài toán khi hai nhóm không còn bằng nhau.",
+      "?Trở lại bảng ban đầu. Nếu chọn ngẫu nhiên một người có kết quả bình thường, xác suất ước lượng người đó mắc bệnh có phải 10% không?",
+      "!Có 20 người mắc bệnh trong 800 người có kết quả bình thường, tức 2,5%. Con số 10% xuất hiện khi lấy 20 chia cho 200 người mắc bệnh. Đó là điều kiện ngược lại."
+    ]
+  },
+  {
+    "slug": "do-rong-khoang-tin-cay",
+    "topic": "Thống kê",
+    "title": "Vì sao phải cân quả chanh thứ 385?",
+    "lead": "Cân 384 quả, máy tính báo khoảng tin cậy rộng 4,00 gam. Cân thêm một quả, máy vẫn báo 4,00 gam. Vậy vì sao đề Nhật Bản đòi đến quả thứ 385?",
+    "sources": [
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "25",
+            7
+          ]
+        ]
+      },
+      {
+        "id": "jp2",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test II/B/C",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/04-nhat-ban-2bc-giao-vien.pdf",
+        "items": [
+          [
+            "5.2",
+            7
+          ],
+          [
+            "5.3",
+            7
+          ]
+        ]
+      },
+      {
+        "id": "br",
+        "country": "Brazil",
+        "name": "Brazil · ENEM, quyển 7",
+        "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=26",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/07-brazil-enem-giao-vien.pdf",
+        "items": [
+          [
+            "165",
+            14
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Đến quả chanh thứ 384, cứ nhìn hai chữ số sau dấu phẩy thì có thể cất cân được rồi. Bài 5 Toán II/B/C yêu cầu khoảng tin cậy 95% rộng nhiều nhất 4 gam. Màn hình hiện đúng con số ấy. Chỉ có điều, ta vừa làm tròn trước khi đem so.",
+      "Tạm gác giỏ chanh lại. Câu 25 của Hàn Quốc cho sẵn số lần quan sát, nhờ thế ta có thể nhìn kỹ hai đầu của khoảng đang đo.",
+      "##Từ giữa ra mép mới đi được nửa đường",
+      "Câu 25 Suneung thuộc nhánh Xác suất và thống kê. Tổng thể chuẩn có độ lệch chuẩn bằng 2. Mẫu gồm 256 quan sát. Độ lệch chuẩn của trung bình mẫu là $2/\\sqrt{256}=0{,}125$. Với mốc chuẩn 1,96 do đề cho, đi từ trung bình mẫu sang mỗi bên một đoạn $1{,}96\\times0{,}125=0{,}245$.",
+      "Câu hỏi yêu cầu hiệu hai đầu mút. Đi từ mép trái sang mép phải phải đi qua cả hai đoạn. Độ rộng bằng 0,49. Ta có thể tính nó mà chưa biết trung bình quan sát được. Nếu toàn bộ dữ liệu cùng tăng thêm 3 đơn vị, cả hai đầu mút cũng tăng 3 và độ rộng giữ nguyên.",
+      ">Chiều rộng phụ thuộc vào mức tin cậy, độ phân tán và cỡ mẫu. Vị trí của khoảng lại phụ thuộc vào giá trị trung bình vừa đo.",
+      "##Quay lại chiếc cân",
+      "Bài chanh giả sử độ lệch chuẩn quần thể vẫn là 20 g. Với mẫu ngẫu nhiên đủ lớn, đề dùng xấp xỉ chuẩn cho trung bình mẫu. Để chiều rộng không quá 4 g, điều kiện là",
+      "$3{,}92\\times20/\\sqrt n\\le4.$",
+      "Suy ra $\\sqrt n\\ge19{,}6$, tương đương $n\\ge384{,}16$. Số nguyên nhỏ nhất thỏa mãn là 385. Ở đây việc chọn số nguyên xuất phát từ chiều bất đẳng thức. Một quy tắc làm tròn đến số gần nhất sẽ làm hỏng cam kết về độ chính xác.",
+      "%width",
+      "Muốn khoảng hẹp còn 2 g thì cân gấp đôi có đủ không? Vì $n$ nằm dưới dấu căn, cỡ mẫu tính theo công thức phải tăng gấp bốn. Đến đây lại có một chuyện nhỏ về làm tròn. Lấy $385\\times4$ được 1.540 quả. Tính từ đầu, $n\\ge1536{,}64$ nên 1.537 quả đã đủ. Ba quả chanh dư ra là do ta nhân cả phần đã làm tròn lên.",
+      "##Cùng 400 quả, hai câu hỏi có thể dẫn tới hai kết luận",
+      "Ý tiếp theo ở Nhật cho trung bình mẫu 108,2 g trên 400 quả. Mức cũ là 110 g. Sai số chuẩn lúc này bằng 1 g. Với câu hỏi đã định trước là chanh có nhẹ đi hay không, thống kê chuẩn hóa bằng $-1{,}8$, xác suất đuôi trái xấp xỉ 0,0359. Ở mức 5%, dữ liệu đủ để bác bỏ giả thuyết trung bình vẫn bằng 110 theo hướng giảm.",
+      "Nếu thay câu hỏi bằng “khối lượng có thay đổi theo bất kỳ hướng nào không?”, xác suất hai đuôi xấp xỉ 0,0718. Khoảng tin cậy hai phía 95% từ 106,24 g đến 110,16 g cũng chứa 110. Hai cách nhìn này nhất quán. Chúng dành ngưỡng sai lầm cho hai vùng khác nhau. Chọn hướng sau khi nhìn thấy dữ liệu sẽ làm mất ý nghĩa của phép so sánh.",
+      "##Brazil dùng độ lệch chuẩn để bảo đảm điều gì?",
+      "Câu 165 ENEM hỏi về nhóm 11 người có đa số trong độ tuổi từ 20 đến 30. Ở nhóm 4, trung bình bằng 25 và độ lệch chuẩn bằng 1. Nếu dùng mẫu số 11 để tính phương sai, tổng bình phương độ lệch chỉ là 11. Một người lệch tới 5 tuổi đã đóng góp 25. Nếu dùng mẫu số 10, kết luận càng rõ. Cả nhóm nằm trong khoảng cần xét.",
+      "Mười một người ấy đều đã có tên trong bảng. Ta vừa dùng một giới hạn cho tổng bình phương độ lệch để nói về từng người, chẳng cần giả thiết tuổi có phân phối chuẩn. Với giỏ chanh thì khác. Cân thêm một quả là để ước lượng sát hơn khối lượng trung bình của cả lô, kể cả những quả chưa hề đặt lên cân.",
+      "?Với độ lệch chuẩn 20 g và 100 quả, một bạn báo “sai số mỗi phía là 3,92 g”. Khoảng có đạt yêu cầu rộng tối đa 4 g không?",
+      "!Không. Bề rộng là 7,84 g. Yêu cầu 4 g cho cả khoảng chỉ cho phép đi tối đa 2 g về mỗi phía."
+    ]
+  },
+  {
+    "slug": "mo-hinh-tang-truong",
+    "topic": "Mô hình toán học",
+    "title": "Vì sao phải xem áp suất ở giờ thứ chín khi máy chạy mười giờ?",
+    "lead": "Áp suất lúc tắt máy nằm trong giới hạn. Người trực ca có thể yên tâm ký vào sổ không? Thử xem lại đồng hồ một giờ trước đó.",
+    "sources": [
+      {
+        "id": "jp2",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test II/B/C",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/04-nhat-ban-2bc-giao-vien.pdf",
+        "items": [
+          [
+            "2.1",
+            2
+          ],
+          [
+            "2.2",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "pt",
+        "country": "Bồ Đào Nha",
+        "name": "Bồ Đào Nha · Toán A, mã 635 đợt 1",
+        "url": "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/08-bo-dao-nha-635-giao-vien.pdf",
+        "items": [
+          [
+            "11",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "br",
+        "country": "Brazil",
+        "name": "Brazil · ENEM, quyển 7",
+        "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=29",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/07-brazil-enem-giao-vien.pdf",
+        "items": [
+          [
+            "172",
+            18
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Đặt hai chiếc đồng hồ cạnh nhau. Một chiếc đếm mười giờ vận hành máy trong câu 172 ENEM. Chiếc kia đếm mười bốn ngày giữa hai lần vớt cây trên mặt ao ở đề Nhật Bản. Nếu chỉ được xem số đo vào phút cuối, ta có thể kết luận điều gì về cả quãng thời gian vừa qua?",
+      "Ở ao cá, chừng ấy thông tin là đủ khi chấp nhận quy luật tăng trưởng của đề. Trong nhà máy, ta đã bỏ lỡ chính lúc áp suất lên cao nhất.",
+      "##Nhật Bản cho một tỉ số ổn định qua ba ngày",
+      "Bài 2 Toán II/B/C theo dõi độ phủ mặt ao vào buổi trưa. Các lần cách nhau ba ngày cho 17,2%, 22,7%, 30,0% và 39,6%. Mức tăng tuyệt đối lần lượt là 5,5, 7,3 và 9,6 điểm phần trăm. Nếu chia số sau cho số trước, cả ba tỉ số làm tròn đến hai chữ số đều bằng 1,32. Đề chủ động chọn mô hình nhân cho khoảng thời gian đang xét.",
+      "Gọi $r$ là hệ số tăng một ngày. Vì $r^3=1{,}32$, hệ số trong 14 ngày là $1{,}32^{14/3}$. Muốn độ phủ không bao giờ vượt 60% trước lần vớt kế tiếp, có thể kiểm tra riêng ngày 14. Lý do là $r>1$ nên mỗi ngày sau đều có độ phủ lớn hơn ngày trước.",
+      "Mức ban đầu tối đa xấp xỉ $60/1{,}32^{14/3}\\approx16{,}42$ phần trăm. Nếu chỉ giữ lại một số phần trăm nguyên, chọn 16. Cách kiểm tra nhanh là thế hai mức 16 và 17 vào mô hình. Một mức còn dưới 60%, mức kia đã vượt. Giả thiết nhân đều chỉ phục vụ khoảng dự báo này. Kéo dài nó tùy ý rồi dự báo mặt ao bị phủ quá 100% sẽ vượt giới hạn vật lý của bài toán.",
+      "##Brazil đặt đỉnh áp suất trước lúc tắt máy",
+      "Trong bài máy móc, áp suất sau $t$ giờ phụ thuộc vào lôgarit thập phân của tích giữa tham số dương $K$ và một biểu thức bậc hai. Viết lại phần biến thiên theo thời gian, ta có",
+      "$(t+1)(19-t)=100-(t-9)^2.$",
+      "Lôgarit đồng biến nên chỉ cần đi tìm lúc biểu thức này lớn nhất. Trên đoạn từ 0 đến 10, giá trị lớn nhất 100 xuất hiện ở giờ 9. Khi tắt máy, con số đã lùi về 99.",
+      "%peak",
+      "Giới hạn áp suất 10 atm yêu cầu $4\\log_{10}(100K)\\le10$, tức $K\\le\\sqrt{10}$. Nếu kiểm tra ở giờ 10, ta sẽ cho phép tới $10^{2{,}5}/99$. Con số này xuất hiện ngay trong các phương án của đề. Nó chẩn đoán được một lỗi rất cụ thể ở người làm, ngay cả khi người ấy biến đổi lôgarit hoàn toàn đúng.",
+      "##Bốn tuần tính từ ngày nào?",
+      "Ở câu 11 Toán A, số triệu con châu chấu sau $x$ tuần được mô hình hóa bằng $G(x)=0{,}9e^{-0{,}6x}(x+0{,}5)^3$. Hãy tìm thời điểm sao cho đúng bốn tuần sau đó, số lượng chỉ còn một nửa. Có học sinh nhập $G(x)=G(0)/2$. Phương trình ấy cố định mốc đầu tại ngày phát hiện đàn. Trong đề, cả hai mốc cùng di chuyển.",
+      "Hai đồ thị cần so là $G(x+4)$ và $G(x)/2$. Chúng cắt nhau gần điểm $(4{,}72\\,;\\,3{,}77)$. Hoành độ cho khoảng 33 ngày, tính từ ngày phát hiện đến đầu giai đoạn bốn tuần. Nếu báo 61 ngày, người làm đã tính tới cuối giai đoạn.",
+      "Đề yêu cầu trình bày cả phương trình, đồ thị và giao điểm khi dùng máy. Sau khi hoàn tất những việc ấy, ta có thể kiểm tra tính duy nhất bằng cách chia cho $G(x)>0$. Tỉ số $G(x+4)/G(x)$ bằng $e^{-2{,}4}(1+4/(x+0{,}5))^3$, giảm nghiêm ngặt khi $x$ tăng. Dù bản thân đàn châu chấu trải qua cả tăng lẫn giảm, tỉ số dùng để trả lời câu hỏi chỉ đi một chiều.",
+      "##Ba cách đánh dấu lên trục thời gian",
+      "Với ao cá, khoanh ngày thứ 14. Với ca máy, lùi từ giờ thứ mười về giờ thứ chín. Đến đàn châu chấu, thử đặt hai ngón tay cách nhau bốn tuần rồi dịch cả hai cùng lúc. Chính động tác ấy giải thích vì sao phương trình cuối có cả $G(x)$ lẫn $G(x+4)$.",
+      "?Nếu ca máy của Brazil chỉ kéo dài tám giờ từ lúc khởi động, có thể dùng riêng số đo cuối ca để xét áp suất cực đại theo mô hình không?",
+      "!Có. Trên đoạn từ 0 đến 8, khoảng cách tới 9 giảm liên tục nên biểu thức bậc hai tăng. Giá trị lớn nhất khi ấy là 99 tại giờ thứ tám."
+    ]
+  },
+  {
+    "slug": "duong-tron-va-khoang-cach",
+    "topic": "Hình học tọa độ",
+    "title": "Ba điểm trên đường tròn cùng cách một đường thẳng một đơn vị, có thể không?",
+    "lead": "Ở một giá trị của bán kính ta đếm được ba điểm. Tăng bán kính thêm một chút, điểm thứ tư xuất hiện. Câu 7 Cao khảo là dịp tốt để xem ta đã vẽ đủ những đường cần vẽ chưa.",
+    "sources": [
+      {
+        "id": "cn",
+        "country": "Trung Quốc",
+        "name": "Trung Quốc · Cao khảo toàn quốc I",
+        "url": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_1.shtml",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/01-trung-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "7",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "tr",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · AYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=35",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/10-tho-nhi-ky-ayt-giao-vien.pdf",
+        "items": [
+          [
+            "37",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "in",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 1",
+        "url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/05-an-do-jee-1-giao-vien.pdf",
+        "items": [
+          [
+            "7",
+            3
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "“Một đường thẳng cắt đường tròn nhiều nhất tại hai điểm cơ mà?” Thắc mắc ấy hoàn toàn có lý. Nếu đếm được ba điểm trong câu 7 của Trung Quốc, hãy giữ nguyên hình vừa vẽ và đọc lại xem đề có yêu cầu cả ba nằm trên một đường thẳng hay không.",
+      "Đề này yêu cầu đếm điểm cách một đường thẳng đúng một đơn vị. Chữ “cách” làm xuất hiện hai đường thẳng song song, mỗi đường nằm về một phía. Chỉ cần bỏ sót một phía, người giải có thể đi đúng mọi bước tính toán còn lại mà vẫn chọn sai khoảng bán kính.",
+      "##Vẽ thêm một đường ở phía bên kia",
+      "Đường tròn tâm $I(0,-2)$ có bán kính $r$ thay đổi. Khoảng cách từ tâm đến đường $y=\\sqrt3x+2$ bằng $4/\\sqrt{3+1}=2$. Dịch đường đã cho một đơn vị theo hai chiều ngược nhau của phương vuông góc, ta được hai đường cách tâm 1 và 3 đơn vị.",
+      "Hãy hình dung ta xoay cả hệ trục để hai đường ấy thẳng đứng. Phép xoay bảo toàn khoảng cách và số giao điểm. Trong hình dưới, đường đứt nét nằm ở giữa là đường gốc. Hai đường liền mới là nơi cần đếm điểm.",
+      "%circle",
+      "Khi $r<1$ chưa có điểm. Tới $r=1$ xuất hiện một tiếp điểm. Khi $1<r<3$, đường gần cắt tại hai điểm, đường xa chưa chạm. Đúng lúc $r=3$, đường xa góp thêm một tiếp điểm, tạo ra ba điểm. Vượt qua mốc ấy sẽ có bốn. Đáp án cần tìm là khoảng mở $(1,3)$.",
+      "Điều đáng lưu ý khi chữa bài là hai dấu bằng bị loại vì hai lý do khác nhau. Ở đầu trái thiếu một điểm, ở đầu phải thừa một điểm. Lời giải nói gọn “tiếp xúc nên loại” có thể bỏ qua việc kiểm tra đường còn lại.",
+      "##Thổ Nhĩ Kỳ cho số giao điểm, giấu vị trí tâm",
+      "Ở câu 37 AYT, ba đường thẳng song song lần lượt đóng vai trò tiếp tuyến, cát tuyến và đường ngoài. Đo theo phương vuông góc từ tiếp tuyến, hai đường kia nằm cùng phía ở khoảng cách 24 và 27. Đường tròn phải nằm về phía cát tuyến. Nếu vẽ nó ở nửa mặt phẳng còn lại, điều kiện có hai giao điểm lập tức thất bại.",
+      "Từ tiếp tuyến đến điểm xa nhất trên đường tròn là cả đường kính. Vì thế muốn cắt đường cách 24 mà chưa chạm đường cách 27 cần $24<2r<27$. Suy ra $12<r<13{,}5$. Trong các phương án, 13 là bán kính phù hợp. Một học sinh quen so khoảng cách với bán kính dễ quên rằng các khoảng vừa tính bắt đầu từ tiếp tuyến.",
+      "Cũng có thể đặt tâm ở tọa độ $r$ trên trục vuông góc, với tiếp tuyến ở 0. Đường thứ hai cách tâm $|24-r|$, nên $|24-r|<r$. Cách viết này cho cùng kết luận và giải thích vì sao ta có quyền dùng đường kính.",
+      "##Ấn Độ giấu đường tròn trong một tỉ số",
+      "Câu 7 JEE Advanced 1 dùng số phức. Gọi $A=(1,2)$, $B=(0,3)$ và $M=(x,y)$. Khi đọc môđun như độ dài, điều kiện trở thành $MA=2MB$. Bây giờ cả tâm lẫn bán kính đều chưa có sẵn.",
+      "Bình phương rồi chuyển vế cho $3x^2+3y^2+2x-20y+31=0$. Hoàn thành bình phương thu được",
+      "$(x+1/3)^2+(y-10/3)^2=8/9.$",
+      "Tâm là $(-1/3,10/3)$, bán kính $2\\sqrt2/3$. Kiểm tra hình học cho một cách phát hiện lỗi dấu rất nhanh. Vì $MA$ lớn gấp đôi $MB$, mọi điểm của quỹ tích đều gần B hơn A. Tâm vừa tìm nằm trên đường AB, vượt qua B về phía xa A. Một tâm nằm gần A đáng được kiểm tra lại ngay.",
+      "##Từ ba chấm trên hình đến một phương trình môđun",
+      "Có thể bắt đầu tiết học bằng cách giấu phương trình, chỉ để lộ hình xoay. Dừng đúng lúc có ba chấm. Chấm nào sắp tách làm hai khi bán kính tăng lên? Trả lời được câu ấy, học sinh đã dùng đến tiếp tuyến và cát tuyến của bài AYT. Bây giờ mới thử cất hình đi, xem các em có vẽ lại được đường tròn ẩn trong tỉ số của đề Ấn Độ không.",
+      "?Trong bài Ấn Độ, nếu đổi hệ số 2 thành 1 thì tâm và bán kính mới bằng bao nhiêu?",
+      "!Không còn đường tròn hữu hạn. Điều kiện $MA=MB$ cho đường trung trực của AB. Khi khai triển, hai hạng tử bậc hai triệt tiêu, còn $x-y+2=0$."
+    ]
+  },
+  {
+    "slug": "cuc-tri-va-pha",
+    "topic": "Lượng giác",
+    "title": "Dịch pha có hạ được đỉnh sóng?",
+    "lead": "Ta được chỉnh pha một lần. Sau đó người khác được tùy ý chọn vị trí đo độ cao. Câu cuối Cao khảo khó ở hai chữ “sau đó”.",
+    "sources": [
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "10",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "cn",
+        "country": "Trung Quốc",
+        "name": "Trung Quốc · Cao khảo toàn quốc I",
+        "url": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_3.shtml",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/01-trung-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "19",
+            6
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Hình dung có một núm xoay chỉnh pha. Bạn được xoay một lần rồi phải buông tay. Đến lượt tôi đi dọc đồ thị tìm chỗ cao nhất. Bạn sẽ đặt núm xoay ở đâu để dù tôi chọn điểm nào, độ cao ấy cũng nhỏ hết mức có thể? Đó là cách đọc ý cuối câu 19 Cao khảo toàn quốc I năm 2025.",
+      "Đổi thứ tự một chút, cho người đo chọn chỗ trước rồi mới chỉnh pha, bài toán dễ đi hẳn. Muốn thấy lợi thế khi biết trước một vị trí, hãy nhìn vào câu 10 Suneung.",
+      "##Chưa cần thay π/3",
+      "Hàm $a\\cos(bx)+3$ với $a,b$ nguyên dương đạt giá trị lớn nhất 13 tại $x=\\pi/3$ trên đoạn từ 0 đến $2\\pi$. Tại 0, cosin đã bằng 1. Không điểm nào cho giá trị lớn hơn $a+3$. Bởi vậy $a=10$ mà chưa cần thay điểm $\\pi/3$ vào.",
+      "Để đỉnh xuất hiện lại tại $\\pi/3$, ta cần $b\\pi/3=2k\\pi$. Các giá trị dương của $b$ là 6, 12, 18 và tiếp tục như thế. Tổng nhỏ nhất bằng 16. Cụm “đạt tại” chỉ xác nhận một điểm đạt đỉnh. Nếu hiểu thành “chỉ đạt tại”, người giải sẽ thấy mâu thuẫn với chính điểm 0.",
+      "##Trung Quốc để người giải chọn pha trước",
+      "Đặt $F_\\varphi(x)=5\\cos x-\\cos(5x+\\varphi)$. Với mỗi pha cố định, hãy xét giá trị lớn nhất theo $x$. Sau đó mới chọn pha làm cho giá trị lớn nhất ấy nhỏ nhất. Viết gọn, mục tiêu là $\\min_\\varphi\\max_x F_\\varphi(x)$.",
+      "Nếu tùy từng $x$ ta lại chỉnh pha để cosin thứ hai bằng 1 thì kết quả lớn nhất chỉ là 4. Cách làm ấy giải một bài khác vì nó thay đổi pha theo vị trí. Để thấy điều phải chứng minh, thử chỉnh thanh trượt dưới đây rồi tìm một điểm vẫn giữ được độ cao ít nhất $3\\sqrt3$.",
+      "%phase",
+      "##Chọn x sau khi đã biết pha",
+      "Đề gốc hướng học sinh qua một bổ đề về cosin trên đoạn. Có một đường đi ngắn riêng cho biểu thức có tần số 5 này. Ta tìm cách làm cho hai số hạng cùng góp phần đẩy giá trị lên. Chỉ cần góc thứ hai bằng $\\pi-x$ theo môđun $2\\pi$, vì khi ấy $\\cos(5x+\\varphi)=-\\cos x$.",
+      "Điều kiện ấy tương đương $6x=\\pi-\\varphi+2k\\pi$. Luôn chọn được số nguyên $k$ để vế phải nằm giữa $-\\pi$ và $\\pi$. Điểm tìm được thỏa $|x|\\le\\pi/6$. Tại đó,",
+      "$F_\\varphi(x)=6\\cos x\\ge3\\sqrt3.$",
+      "Điểm này có thể thay đổi theo pha. Nó cũng không cần là điểm cao nhất. Chỉ cần nó tồn tại là mọi phương án ép toàn bộ đồ thị xuống dưới $3\\sqrt3$ đều thất bại. Đây là phần mà việc thử vài pha đẹp không thể thay thế.",
+      "##Vì sao pha 0 thật sự đạt cận?",
+      "Còn phải chỉ ra một pha mà không có điểm nào cao hơn cận vừa tìm. Chọn $\\varphi=0$. Do tính chẵn và chu kỳ, chỉ cần xét từ 0 tới $\\pi$. Trên đoạn đầu tới $\\pi/4$, đạo hàm bằng $10\\cos3x\\sin2x$, đổi dấu từ dương sang âm tại $\\pi/6$. Giá trị tại đây đúng bằng $3\\sqrt3$.",
+      "Trên phần còn lại đến $\\pi$, ta có $5\\cos x-\\cos5x\\le5\\sqrt2/2+1$, nhỏ hơn $3\\sqrt3$. Vậy cận dưới đạt được. Thậm chí, nếu pha khác 0 theo môđun $2\\pi$, ta có thể chọn vế phải ở bước trước nằm hẳn trong khoảng $(-\\pi,\\pi)$. Khi ấy $6\\cos x>3\\sqrt3$. Suy ra chỉ pha 0 và những pha tương đương mới tối ưu.",
+      "Bây giờ có thể trả chiếc núm chỉnh pha về vị trí 0. Ta biết đỉnh thấp nhất có thể đạt tới ở mức nào, và biết cả lý do mọi cách xoay khác đều không thể làm tốt hơn. Ở câu Hàn Quốc, cứ đứng tại 0 là đọc được biên độ. Sang bài này, chính quyền được dời chỗ sau khi biết pha đã giúp ta chứng minh cận dưới.",
+      "?Với $\\varphi=\\pi$, có cần khảo sát đạo hàm để tìm giá trị lớn nhất không?",
+      "!Không. Tại $x=0$ ta được $5-\\cos\\pi=6$. Vì $5\\cos x\\le5$ và $-\\cos(5x+\\pi)\\le1$, không điểm nào cao hơn 6."
+    ]
+  },
+  {
+    "slug": "day-so-va-phep-triet-tieu",
+    "topic": "Dãy số",
+    "title": "Hai dòng gần giống nhau nên trừ hay chia?",
+    "lead": "Viết thêm một dòng gần hệt dòng vừa có, phần dài nhất của bài toán bỗng biến mất. Chỗ cần giữ lại thường nằm sát hai đầu dòng.",
+    "sources": [
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "12",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "tr",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · AYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=29",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/10-tho-nhi-ky-ayt-giao-vien.pdf",
+        "items": [
+          [
+            "13",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "cn",
+        "country": "Trung Quốc",
+        "name": "Trung Quốc · Cao khảo toàn quốc I",
+        "url": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_2.shtml",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/01-trung-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "16",
+            5
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Với câu 12 Suneung, bạn thử lấy tay che phân số cuối của tổng. Phần còn lại có tên riêng, và đề đã cho ta cả công thức tính nó. Có lẽ chưa cần viết lần lượt năm sáu số hạng đầu để đoán quy luật của dãy.",
+      "##Hàn Quốc cho tổng để tìm số hạng",
+      "Gọi $S_n$ là tổng các phân số $a_k/b_{k+1}$ từ $k=1$ đến $n$. Đề cho $S_n=n^2/2$, $a_1=b_1=2$ và $(b_n)$ là cấp số cộng. Trước khi trừ hai tổng, ta cần biết mẫu số. Tại $n=1$, có $2/b_2=1/2$, nên $b_2=4$. Hai số hạng đầu đủ xác định $b_n=2n$.",
+      "Viết $S_n$ ở dòng trên, $S_{n-1}$ ở dòng dưới, sao cho các dấu cộng thẳng cột. Trừ hai dòng, chỉ còn phân số ở ngoài cùng bên phải. Cụ thể,",
+      "$\\dfrac{a_n}{b_{n+1}}=S_n-S_{n-1}=\\dfrac{2n-1}{2}.$",
+      "Thay $b_{n+1}=2(n+1)$ được $a_n=(2n-1)(n+1)$. Năm số đầu là 2, 9, 20, 35, 54, tổng bằng 120. Đặt $S_0=0$ giúp công thức hiệu đúng ngay từ chỉ số 1. Đây là một kiểm tra rẻ vì đề đã cho sẵn $a_1$.",
+      "##Thổ Nhĩ Kỳ cho hai tích trượt trên cùng một dãy",
+      "Câu 13 AYT dùng một cấp số cộng với hai tích ba số hạng liên tiếp bằng 2 và 14. Tích sau bỏ số thứ nhất và thêm số thứ tư. Phép trừ sẽ để lại thừa số chung chưa biết. Phép chia loại được ngay hai số đứng giữa. Cả hai tích khác 0 nên phép chia hợp lệ.",
+      "Ta được $a_4/a_1=7$. Trong cấp số cộng, ba bước từ $a_1$ tới $7a_1$ cho công sai $2a_1$. Năm số hạng đầu vì thế tỉ lệ với 1, 3, 5, 7, 9. Tích thứ ba thay số hạng thứ hai bằng số hạng thứ năm, tức tăng gấp $9/3=3$ lần so với tích 14. Kết quả 42.",
+      "Có thể giải tiếp để tìm $a_1$ từ phương trình $15a_1^3=2$. Nhưng việc đưa căn bậc ba vào rồi triệt tiêu nó sau vài dòng sẽ che mất điều đẹp nhất của bài, đó là tỉ số cần tìm đã đủ thông tin. Khi chữa, tôi thường dừng ở dãy 1, 3, 5, 7, 9 và hỏi học sinh liệu đây có phải năm số thật. Nếu thay vào cho tích đầu 15, các em sẽ nhận ra vai trò của hệ số tỉ lệ.",
+      "##Trung Quốc để học sinh tự tạo dòng thứ hai",
+      "Ở Cao khảo, nhân hai vế của hệ thức truy hồi với $n(n+1)$ thu được $(n+1)a_{n+1}=na_n+1$. Khi $a_1=3$, dãy mới $na_n$ bằng $n+2$. Đến đây có thể chia cho $n$ để tìm $a_n$. Tuy nhiên, ý sau yêu cầu tính đạo hàm của đa thức có hệ số $a_n$, nên giữ nguyên tích $na_n$ sẽ tiện hơn.",
+      "Viết $T=f'(x)=3+4x+\\cdots+(m+2)x^{m-1}$. Đề chưa hề cho tổng thứ hai để trừ. Ta tạo nó bằng cách nhân cả dòng với $x$. Với $m=4$ có thể nhìn rõ những gì biến mất.",
+      "=Biểu thức|Hằng số|x|x²|x³|x⁴",
+      "=T|3|4|5|6|0",
+      "=xT|0|3|4|5|6",
+      "=T − xT|3|1|1|1|−6",
+      "Các hệ số giữa trở thành 1 vì chúng cách nhau đúng một đơn vị. Hệ số cuối $-6$ đứng ở bậc 4, bên ngoài bậc cao nhất của $T$. Đây là vị trí dễ mất khi nhẩm. Với $m$ tổng quát, tiếp tục nhân hiệu với $1-x$ để triệt tiêu dãy hệ số 1. Kết quả là",
+      "$(1-x)^2T=3-2x-(m+3)x^m+(m+2)x^{m+1}.$",
+      "Thay $x=-2$, được $f'(-2)=[7-(3m+7)(-2)^m]/9$. Với $m=4$, tính trực tiếp từ dòng đầu bảng cho $3-8+20-48=-33$, đúng bằng công thức.",
+      "%series",
+      "##Khoan gạch số hạng đầu và cuối",
+      "Khi chữa ba câu này, tôi sẽ để nguyên hai dòng trên bảng, kể cả sau khi tính xong. Hai tổng có phần đầu giống nhau thì trừ. Muốn chia hai tích thì phải biết mẫu khác 0. Với đa thức, ta phải nhân thêm một lũy thừa của biến mới xếp được các bậc thẳng hàng. Bước cuối đáng làm bằng tay là khoanh những số hạng không có bạn ở dòng kia. Rất dễ bỏ quên chúng khi mải gạch phần giữa.",
+      "?Trong ví dụ AYT, nếu chỉ biết tích đầu bằng 0, có được chia hai tích và suy ra tỉ số giữa hai số hạng ngoài cùng không?",
+      "!Không. Tích đầu bằng 0 có thể vì một trong hai thừa số chung bằng 0. Khi đó cả hai tích cùng triệt tiêu và phép chia không xác định. Phải xét riêng vị trí số 0."
+    ]
+  },
+  {
+    "slug": "xac-suat-va-luat-choi",
+    "topic": "Trò chơi xác suất",
+    "title": "Ai được phần khi hòa, ai trả tiền lượt cuối?",
+    "lead": "Artur được gieo hai viên xúc xắc và giữ số lớn hơn. João chỉ có một viên, bù lại được xử thắng khi hòa. Bạn muốn đứng về bên nào?",
+    "sources": [
+      {
+        "id": "br",
+        "country": "Brazil",
+        "name": "Brazil · ENEM, quyển 7",
+        "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=31",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/07-brazil-enem-giao-vien.pdf",
+        "items": [
+          [
+            "178",
+            20
+          ]
+        ]
+      },
+      {
+        "id": "jp",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test I/A",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005956.pdf&n=2025_op_26_sugaku1A.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/03-nhat-ban-1a-giao-vien.pdf",
+        "items": [
+          [
+            "4.1",
+            9
+          ],
+          [
+            "4.2",
+            9
+          ],
+          [
+            "4.3",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "tr2",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · TYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=28",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/09-tho-nhi-ky-tyt-giao-vien.pdf",
+        "items": [
+          [
+            "18",
+            3
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Nếu chọn Artur vì nghĩ “tôi giữ hai trong ba viên, hẳn tôi thắng hai phần ba số lần”, bạn đã chọn được vai có lợi trong câu 178 ENEM. Còn con số hai phần ba thì hơi hào phóng với Artur. Thử gieo ra 6, 6 và 6 xem ai mang phần thưởng về.",
+      "##João được bao nhiêu nhờ luật hòa?",
+      "Gọi $j$ là kết quả của João. Muốn João thắng, cả hai viên của Artur đều phải không vượt quá $j$. Với mỗi $j$ có $j^2$ cặp có thứ tự. Hai viên của Artur phân biệt được trong phép đếm dù khi thi đấu ta chỉ dùng số lớn hơn.",
+      "=Mặt của João|Cặp giúp João thắng hoặc hòa|Cặp giúp João thắng hẳn",
+      "=1|1|0",
+      "=2|4|1",
+      "=3|9|4",
+      "=4|16|9",
+      "=5|25|16",
+      "=6|36|25",
+      "=Tổng|91|55",
+      "Trong 216 bộ đồng khả năng, João thắng theo luật đề ở 91 bộ. Artur thắng 125 bộ, xác suất xấp xỉ 57,87%. Khoảng cách giữa hai cột trong bảng là 36 bộ hòa, chiếm đúng một phần sáu số lần chơi.",
+      "Nếu đổi thành hòa thì gieo lại từ đầu, trong những lượt phân thắng bại Artur chiếm $125/(125+55)=25/36$, xấp xỉ 69,44%. Đây là biến thể của bài viết. Hai xác suất khác nhau dù chưa động đến số mặt, số viên hay cách gieo. Người tổ chức đã thay đổi những kết quả nào được coi là kết thúc.",
+      "##Nhật Bản thu phí theo số lần còn được rút",
+      "Trong bài 4 Toán I/A, người chơi dừng ngay khi trúng quà. Xác suất trúng lần đầu, trúng ở lần hai sau khi trượt lần đầu, và trúng ở lần ba sau hai lần trượt lần lượt là $3/16$, $2/16$ và $1/16$. Các con số này mô tả cả đường đi tới lúc trúng. Nhân mỗi số với xác suất trượt thêm một lần nữa sẽ đếm điều kiện hai lần.",
+      "Xác suất nhận quà là $6/16$. Quà trị giá 1 200 yên nên chi phí kỳ vọng bằng 450 yên mỗi người. Thu gọn 500 yên từ đầu sẽ cao hơn chi phí kỳ vọng 50 yên. Nhưng mô hình thu 170 yên trước mỗi lượt nhìn qua còn hấp dẫn hơn, bởi $3\\times170=510$.",
+      "Hãy tưởng tượng 16 người chơi với số lượt tính theo kỳ vọng. Cả 16 người mua lượt đầu. Có 13 người mua lượt hai và 11 người mua lượt ba. Tổng cộng 40 lượt, trung bình 2,5 lượt mỗi người. Việc người chơi cuối cùng trúng hay trượt không làm thay đổi khoản thu lượt thứ ba, vì tiền đã được nộp trước khi rút.",
+      "%fee",
+      "Ở mức 170 yên, khoản thu kỳ vọng chỉ là 425 yên, thiếu 25. Với 180 yên, kỳ vọng thu đúng bằng chi. Tiêu chí mà đề đặt ra đòi hỏi thu cao hơn chi. Nếu tính theo đơn vị yên nguyên, mức tối thiểu là 181. Ngay cả mức này cũng chỉ bảo đảm một bất đẳng thức về trung bình, không bảo đảm có lãi trong từng buổi.",
+      "##Thổ Nhĩ Kỳ nhìn lại từng thời điểm đã qua",
+      "Câu 18 TYT về các lần ném bóng rổ cho một kết quả cuối và một ràng buộc về tỉ lệ trúng cao nhất tính đến từng lần ném. Hai người cùng trúng bốn trong sáu lần có thể có lịch sử rất khác nhau. Chỉ cần trúng ngay lần đầu, tỉ lệ tích lũy đã từng chạm 100%.",
+      "Với đỉnh đúng bằng $3/4$, trong sáu mốc chỉ lần thứ tư có mẫu số là bội của 4. Lần đầu phải trượt, ba lần tiếp theo trúng. Trúng thêm ở lần năm sẽ đưa tỉ lệ lên $4/5$, vượt đỉnh, nên lần này phải trượt. Lần cuối trúng để đủ bốn. Dãy thời điểm khôi phục được nhờ một thông tin mà tỉ lệ cuối $4/6$ không lưu lại.",
+      "##Kể lại một ván trước khi đếm",
+      "Thử kể một ván cho người chưa đọc luật. Ba viên đều ra 6 thì João thắng. Một người đã nhận quà ở lượt đầu tại Nhật sẽ chẳng mua vé lượt hai. Còn một chuỗi tỉ số có kết thúc hợp lệ ở đề Thổ Nhĩ Kỳ vẫn có thể sai ở giữa trận. Đếm cả ván chỉ từ dòng kết quả cuối dễ bỏ sót những chuyện như thế.",
+      "?Nếu trong biến thể ENEM, mỗi lần hòa được xử bằng một đồng xu công bằng, Artur thắng với xác suất bao nhiêu?",
+      "!Artur có 125 bộ thắng hẳn và được hưởng trung bình một nửa của 36 bộ hòa. Xác suất là $143/216$, khoảng 66,20%. Nó gần $2/3$ nhưng vẫn thiếu đúng $1/216$."
+    ]
+  },
+  {
+    "slug": "doc-bieu-do-va-du-lieu",
+    "topic": "Đọc dữ liệu",
+    "title": "Vụ mùa năng suất cao nhất lại thu được ít hơn",
+    "lead": "Vụ trước được 45 bao đậu mỗi hecta, vụ sau được 50. Đường biểu diễn đi lên hay đi xuống còn tùy người vẽ ghi gì ở trục đứng.",
+    "sources": [
+      {
+        "id": "br",
+        "country": "Brazil",
+        "name": "Brazil · ENEM, quyển 7",
+        "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=28",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/07-brazil-enem-giao-vien.pdf",
+        "items": [
+          [
+            "169",
+            16
+          ]
+        ]
+      },
+      {
+        "id": "jp",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test I/A",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005956.pdf&n=2025_op_26_sugaku1A.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/03-nhat-ban-1a-giao-vien.pdf",
+        "items": [
+          [
+            "2.2",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "pt",
+        "country": "Bồ Đào Nha",
+        "name": "Bồ Đào Nha · Toán A, mã 635 đợt 1",
+        "url": "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/08-bo-dao-nha-635-giao-vien.pdf",
+        "items": [
+          [
+            "5",
+            2
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Ở câu 169 ENEM, nếu chỉ nhìn hai số cuối của hàng năng suất, hẳn ta đã kịp vẽ một đoạn chếch lên. Khoan nối hai điểm. Vụ cuối, người trồng đậu bớt hẳn 50 hecta đất canh tác.",
+      "##Brazil yêu cầu tự tạo hàng dữ liệu còn thiếu",
+      "Đề cho diện tích trồng và năng suất bình quân của năm niên vụ. Mỗi bao có khối lượng 50 kg. Muốn vẽ sản lượng tính theo tấn, ta phải ghép cả hai hàng số và đổi đơn vị. Có thể viết phép tính sao cho đơn vị tự nhắc thứ tự thao tác. Lấy hecta nhân với số bao trên hecta, ta có số bao. Mỗi bao đóng góp 0,05 tấn.",
+      "=Niên vụ|Diện tích (ha)|Bao/ha|Sản lượng (tấn)",
+      "=2011–12|200|40|400",
+      "=2012–13|220|30|330",
+      "=2013–14|250|45|562,5",
+      "=2014–15|250|45|562,5",
+      "=2015–16|200|50|500",
+      "%crop",
+      "Giữa hai vụ cuối, diện tích còn $200/250=0{,}8$ lần và năng suất gấp $50/45=10/9$ lần. Sản lượng vì thế chỉ còn $8/9$, giảm khoảng 11,11%. Cách tính bằng tỉ số còn trả lời một câu khác. Để giữ nguyên sản lượng khi diện tích giảm 20%, năng suất phải tăng 25%. Mức tăng thật khoảng 11,11% chưa đáp ứng được.",
+      "Trước khi nhìn năm phương án, hãy phác riêng đoạn nối hai vụ cuối rồi ghi đơn vị bên cạnh. Một đường đi qua đúng các số 45 và 50 trông rất đáng tin, cho tới khi ta nhận ra trên trục đứng có chữ “tấn”.",
+      "##Một địa phương xuất hiện trên hai biểu đồ",
+      "Ở bài 2 Toán I/A, dữ liệu lưu trú của 47 địa phương được sắp theo lượt khách trong nước. Tám dấu sao đánh dấu các địa phương có lượng khách nước ngoài thuộc diện ngoại lệ. Câu hỏi cần số địa phương ngoại lệ ở cả hai nhóm khách.",
+      "Bỏ vị trí trung vị thứ 24, ta lấy trung vị của hai nửa, được $Q_1=351$ và $Q_3=1251$. Khoảng tứ phân vị là 900. Theo quy ước của đề, ngưỡng dưới bằng $351-1{,}5\\times900=-999$ và ngưỡng trên bằng $1251+1{,}5\\times900=2601$. Các con số ở đây tính theo đơn vị vạn lượt.",
+      "Ba giá trị 2 831, 2 839 và 5 226 vượt ngưỡng trên. Chúng đều mang dấu sao. Vậy có ba địa phương đồng thời thỏa hai tiêu chí. Nếu chỉ đếm dấu sao, kết quả tám trả lời một câu khác. Nếu chỉ đếm số vượt ngưỡng, lần này cũng ra ba, nhưng chưa có bước kiểm tra điều kiện về khách nước ngoài.",
+      "Đặt cạnh ENEM, sự khác biệt rất rõ. Brazil ghép hai đại lượng bằng phép nhân. Nhật Bản ghép hai danh sách bằng phép giao. Cả hai đều đòi hỏi đọc đúng ý nghĩa của một hàng trước khi đếm.",
+      "##Bồ Đào Nha đi từ điểm đã đo đến điểm dự báo",
+      "Ở câu 5 Toán A, mỗi dòng ghép đường kính lưỡng đỉnh đo ở tuần thai 34 với chu vi vòng đầu khi sinh của cùng một trẻ. Với tám cặp số đo, hệ số tương quan tuyến tính làm tròn bằng 0,94. Dù tương quan dương khá lớn, khi số đo thứ nhất tăng từ 8,66 lên 8,76 cm thì số đo thứ hai lại giảm từ 35,51 xuống 34,86 cm.",
+      "Chỉ hai hàng này đủ bác bỏ cách đọc “cứ tăng là tăng”. Hệ số tương quan mô tả xu hướng tuyến tính chung. Đường hồi quy ước lượng theo yêu cầu làm tròn của đề là $\\hat y=3{,}536x+4{,}480$. Tại $x=8{,}50$ cm, ta có $\\hat y=34{,}536$ cm, chọn 34,54 cm. Trong bảng không có em nào mang đúng cặp số vừa tính. Kết quả là một ước lượng dựa trên giả thiết mô hình phù hợp.",
+      "##Điểm nào đã đo, điểm nào do ta tính?",
+      "Bên dưới con số 500 ở Brazil có thể ghi hẳn phép nhân tạo ra nó. Với một địa phương được đánh dấu ở Nhật, cần tìm xem nó có thỏa tiêu chí ở cả hai hình. Còn bên cạnh kết quả hồi quy của Bồ Đào Nha, tôi sẽ viết bằng bút chì hai chữ “dự báo”. Giá trị quan sát được ở lần đo tới vẫn có thể nằm ngoài đường thẳng ấy.",
+      "?Nếu vụ cuối vẫn trồng 200 ha và muốn thu đúng 562,5 tấn, năng suất bình quân cần đạt bao nhiêu bao 50 kg trên mỗi hecta?",
+      "!Lấy $562{,}5/(200\\times0{,}05)=56{,}25$ bao/ha. Năng suất là số trung bình nên không bắt buộc nguyên. So với 45 bao/ha của vụ liền trước, mức tăng cần thiết là 25%."
+    ]
+  },
+  {
+    "slug": "dien-tich-va-tich-phan",
+    "topic": "Giải tích",
+    "title": "Tích phân bằng 0, phần tô màu đi đâu?",
+    "lead": "Trên giấy vẫn còn hai miền tô đậm. Trong phép tính, chúng vừa triệt tiêu nhau. Sự khác biệt nằm ở câu hỏi đặt trước dấu tích phân.",
+    "sources": [
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "9",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "tr",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · AYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=32",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/10-tho-nhi-ky-ayt-giao-vien.pdf",
+        "items": [
+          [
+            "26",
+            5
+          ]
+        ]
+      },
+      {
+        "id": "in2",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 2",
+        "url": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/06-an-do-jee-2-giao-vien.pdf",
+        "items": [
+          [
+            "6",
+            2
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      "Có thể tô kín một miền bằng bút chì rồi tính ra 0 mà cả hình vẽ lẫn phép tính đều đúng. Câu 9 Suneung là một ví dụ đẹp. Đoạn đồ thị phía trên trục hoành còn ngắn hơn đoạn nằm dưới, vậy mà hai phần vừa khéo bù nhau.",
+      "Bắt đầu từ hình ấy, ta thử thay dấu của phần nằm dưới trục như đề Thổ Nhĩ Kỳ, rồi xoay hướng cắt trong bài của Ấn Độ.",
+      "##Hàn Quốc cho hai tích phân có chung điểm đầu",
+      "Ở câu 9 Suneung, $f(x)=3x^2-16x-20$. Hai tích phân cùng bắt đầu từ $-2$, một tích phân kết thúc tại $a>0$, tích phân kia dừng ở 0. Khi hai giá trị bằng nhau, phần chung từ $-2$ đến 0 biến mất. Điều kiện còn lại là",
+      "$\\displaystyle\\int_0^a f(x)\\,dx=a(a-10)(a+2)=0.$",
+      "Nghiệm dương duy nhất là 10. Thế nhưng $f(0)=-20$, $f(10)=120$. Đồ thị rõ ràng có những đoạn ở xa trục hoành. Giá trị 0 xuất hiện vì hai phần có dấu trái nhau và độ lớn bằng nhau.",
+      "%balance",
+      "Nghiệm dương của $f(x)=0$ là $(8+2\\sqrt{31})/3$, khoảng 6,38. Miền âm trải dài trên trục hoành hơn miền dương. Sự cân bằng diện tích không đòi hỏi hai miền cùng chiều rộng. Cuối đoạn, đồ thị đi lên đủ cao để phần dương bù lại phần âm.",
+      "Một câu hỏi chữa bài rất hiệu quả là tìm thời điểm tích phân tích lũy ngừng giảm. Đáp số khoảng 6,38 khác hẳn 10. Một số là nơi hàm dưới dấu tích phân đổi dấu, số kia là nơi tổng tích lũy trở lại mức ban đầu.",
+      "##Thổ Nhĩ Kỳ hỏi tác dụng của dấu giá trị tuyệt đối",
+      "Ở câu 26 AYT, gọi diện tích thực của bốn miền từ trái sang phải là $A,B,C,D$. Hai miền giữa nằm dưới trục, hai miền ngoài nằm trên trục. Gốc tọa độ chia B và C. Tích phân thường cho $A-B-C+D$. Tích phân của trị tuyệt đối cho $A+B+C+D$.",
+      "Lấy kết quả thứ hai trừ kết quả thứ nhất, mỗi miền dưới trục đóng góp gấp đôi diện tích của mình. Lý do là nó đi từ số âm sang số dương cùng độ lớn. Theo quan hệ của đề, phần chênh này cũng bằng hai lần tích phân trên nửa bên phải. Ta có $2(B+C)=2(D-C)$, nên $D=B+2C$. Thế vào tổng có dấu được $A+C$.",
+      "Đến đây vẫn chưa biết công thức của hàm. Cũng chẳng còn cần đến nó. Toàn bộ phép tính nằm ở chỗ một miền diện tích $B$ chuyển từ $-B$ thành $B$, nghĩa là tăng tới $2B$.",
+      "##Ấn Độ giữ nguyên diện tích khi dây cung trượt",
+      "Trong câu 6 JEE Advanced 2, một dây của parabol $x=y^2$ cùng cung tương ứng bao lấy diện tích $4/3$. Đề hỏi về quỹ tích trung điểm của những dây ấy. Nếu quen lấy lát cắt thẳng đứng, người giải phải cân nhắc cả hai nhánh căn. Ở đây hai đầu dây đã có thể gọi tên bằng tung độ $a<b$. Lấy lát cắt ngang tiện hơn.",
+      "Đường thẳng chứa dây qua $(a^2,a)$ và $(b^2,b)$ có phương trình $x=(a+b)y-ab$. Tại độ cao $y$, chiều dài lát cắt là $(a+b)y-ab-y^2=(y-a)(b-y)$. Hai thừa số đều không âm giữa hai đầu dây. Tích phân theo hướng vừa chọn đã tính đúng diện tích.",
+      "Đặt $h=b-a$ và $t=y-a$. Diện tích trở thành $\\int_0^h t(h-t)\\,dt=h^3/6$. Toàn bộ thông tin về vị trí ban đầu đã biến mất. Điều kiện $h^3/6=4/3$ cho $h=2$. Dây có thể trượt, nhưng chênh lệch tung độ hai đầu luôn bằng 2.",
+      "Gọi tung độ trung điểm là $u$. Hai đầu có tung độ $u-1$ và $u+1$, nên hoành độ trung điểm là trung bình hai bình phương, bằng $u^2+1$. Quỹ tích là parabol dịch sang phải một đơn vị. Với mọi $u$ ta đều dựng được hai đầu dây như trên, vì thế lập luận bao phủ cả chiều ngược lại.",
+      "Ở phần diện tích tiếp theo của cùng câu, đề chặn miền trong góc phần tư thứ nhất bằng $x=1$ và $x=4$. Lúc này đổi về lát cắt đứng lại có lợi. Chiều cao bằng $\\sqrt x-\\sqrt{x-1}$, tích phân từ 1 đến 4 cho $14/3-2\\sqrt3$.",
+      "##Đọc thành lời một lát cắt",
+      "Đặt đầu bút vào một lát cắt rồi nói xem nó đóng góp bao nhiêu. Trong bài Hàn Quốc, phần ấy có thể mang dấu âm. Ở AYT, lật nó qua trục làm thay đổi kết quả tới hai lần diện tích vừa lật. Đến JEE, phải đo chiều dài dây theo đúng hướng đã chọn. Lúc ấy mới nên viết cận tích phân.",
+      "?Giữ nguyên parabol của đề Ấn Độ, nếu chênh lệch tung độ hai đầu dây tăng từ 2 lên 4 thì diện tích tăng mấy lần?",
+      "!Từ $h^3/6$, ta thấy tăng $h$ gấp đôi làm diện tích tăng tám lần, từ $4/3$ lên $32/3$. Vị trí trung điểm theo chiều dọc vẫn không ảnh hưởng đến kết quả."
+    ]
+  }
+]

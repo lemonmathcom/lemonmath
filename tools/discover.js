@@ -14,6 +14,8 @@ const path = require('path');
 const areaLab = require('../assets/discover-area.js');
 const checkLab = require('../assets/discover-checks.js');
 
+const trialLab = require('../assets/discover-trials.js');
+
 const DIR = { vi: 'kham-pha', en: 'discover' };
 const TEXT = {
   vi: { nav: 'Khám phá Toán học', grade: (n) => 'Lớp ' + n, mins: (n) => n + ' phút', more: 'Bài khám phá khác', all: 'Tất cả bài khám phá',
@@ -82,6 +84,15 @@ function make(ctx) {
     return '<nav id="area" class="area-route" aria-label="' + title + '"><b>' + title + '</b><div>' + links.join('') + '</div></nav>';
   }
 
+  function trialRoute(lang, dir) {
+    const entries = ITEMS[lang].filter(it => it.meta.trial);
+    if (!entries.length) return '';
+    const title = lang === 'vi' ? 'Thử sức với Toán lớp 6–8' : 'Hands-on maths for grades 6–8';
+    const links = entries.map(it => '<a href="' + relDir(dir, itemDir(lang, it)) + '" title="' + esc(it.meta.title) + '">' +
+      esc(TEXT[lang].grade(it.grade.n) + ' · ' + it.meta.short) + '</a>');
+    return '<nav id="trials" class="area-route" aria-label="' + title + '"><b>' + title + '</b><div>' + links.join('') + '</div></nav>';
+  }
+
   function checkRoute(lang, dir) {
     const entries = ITEMS[lang].filter(it => it.meta.check);
     if (!entries.length) return '';
@@ -101,7 +112,7 @@ function make(ctx) {
     const page = hub[lang];
     if (!page) return;
     const T = UI[lang], d = hubDir(lang), alt = hubDir(other(lang));
-    const html = resolveLinks(page.rendered.html, d, lang, 'discover').replace('<p>[[discover-list]]</p>', () => checkRoute(lang, d) + areaRoute(lang, d) + list(lang, d));
+    const html = resolveLinks(page.rendered.html, d, lang, 'discover').replace('<p>[[discover-list]]</p>', () => trialRoute(lang, d) + checkRoute(lang, d) + areaRoute(lang, d) + list(lang, d));
     const body = '<article class="lesson about dc-hub"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
       '<h1>' + esc(page.meta.title) + '</h1>\n<div class="prose">\n' + html + '\n</div></article>';
     put(lang, d, alt, shell({ lang, dir: d, altDir: alt, styles: ['assets/discover-area.css'], title: page.meta.seotitle || seoTitle(page.meta.title), description: page.meta.description || clip(page.meta.title, 160), body,
@@ -112,17 +123,20 @@ function make(ctx) {
   function itemPage(lang, it) {
     const T = UI[lang], X = TEXT[lang], d = itemDir(lang, it), alt = itemDir(other(lang), it.pair[other(lang)]), hd = hubDir(lang);
     const title = hub[lang] ? hub[lang].meta.title : X.nav;
-    const area = it.meta.area, check = it.meta.check;
-    const asset = area ? 'assets/discover-area' : check ? 'assets/discover-checks' : '';
+    const labs = [
+      ['area', areaLab, 'area', 'area', 'Xem các bài khác về diện tích', 'Explore more area diagrams'],
+      ['check', checkLab, 'checks', 'predict', 'Thử các bài dự đoán khác', 'Try more predictions'],
+      ['trial', trialLab, 'trials', 'trials', 'Thử các bài khác cho lớp 6–8', 'Try more activities for grades 6–8']
+    ].filter(([key]) => it.meta[key]);
+    let asset = '';
     let article = resolveLinks(it.rendered.html, d, lang, it.rel);
-    if (asset) {
-      const marker = area ? '<p>[[area-lab]]</p>' : '<p>[[check-lab]]</p>';
-      if (article.split(marker).length !== 2 || (area && check)) fail(it.rel + ': expected a single interactive diagram');
-      article = article.replace(marker, () => area ? areaLab.html(area, lang) : checkLab.html(check, lang));
-      const label = area ? ['Xem các bài khác về diện tích', 'Explore more area diagrams'] :
-        ['Thử các bài dự đoán khác', 'Try more predictions'];
-      article += '<p><a href="' + relDir(d, hd) + (area ? '#area' : '#predict') + '">' +
-        label[lang === 'vi' ? 0 : 1] + '</a></p>';
+    if (labs.length) {
+      const [key, lab, name, route, vi, en] = labs[0];
+      asset = 'assets/discover-' + name;
+      const marker = '<p>[[' + key + '-lab]]</p>';
+      if (article.split(marker).length !== 2 || labs.length !== 1) fail(it.rel + ': expected a single interactive diagram');
+      article = article.replace(marker, () => lab.html(it.meta[key], lang));
+      article += '<p><a href="' + relDir(d, hd) + '#' + route + '">' + (lang === 'vi' ? vi : en) + '</a></p>';
     }
     const body = '<article class="lesson about dc-item-page"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, hd) + '">' + esc(title) + '</a></nav>\n' +
       '<h1>' + esc(it.meta.title) + '</h1>\n<p class="meta">' + esc(X.grade(it.grade.n) + (it.minutes ? ' · ' + X.mins(it.minutes) : '')) + '</p>\n' + pageActions(lang, d) +

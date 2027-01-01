@@ -1366,7 +1366,8 @@ function newBox(lang, d, latestCount, totalCount) {
   if (hki) add(updated('tools/hki-downloads.js'), hki + ' đề cuối học kì I Toán lớp 1–12 · Word, PDF + đáp án', '/vi/on-hk1/tai-ve/', viOnly);
   if (!vi && latestCount) {
     bankNotice = '<div class="hn-counts"><span><a class="hn-bank" href="/' + questionBankDir('en') + '/?moi=1" title="See the questions added most recently"><strong>' +
-      latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span></div>';
+      latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span>' +
+      (TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator') ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('en', TOOLS.live.find((t) => t.id === 'worksheet-generator')) + '/?chon=tung-cau" title="Make a worksheet by picking each question from the bank">Make a worksheet</a></span>' : '') + '</div>';
   }
   if (vi) {
     const root = '/vi/on-thi/2027/';
@@ -1379,8 +1380,11 @@ function newBox(lang, d, latestCount, totalCount) {
     add(updated('data/de-vao-10-2027.json'), exams.length + ' đề Toán vào lớp 10 năm 2025 và 2026 · Bản cập nhật', root + 'de-cu/');
     const total = totalCount.toLocaleString('vi-VN');
     const recent = latestCount ? '<span><a class="hn-bank" href="/vi/ngan-hang-cau-hoi/?moi=1" title="Xem các câu vừa bổ sung">Mới có thêm <strong>' + count + '&nbsp;câu</strong></a>.</span>' : '';
+    // "Chọn từng câu" (01/01/2027, owner: the button also after "Ngân hàng hiện có … câu"): the worksheet tool, picking by hand
+    const ws = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
     bankNotice = '<div class="hn-counts">' + recent +
-      '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span></div>';
+      '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span>' +
+      (ws ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('vi', ws) + '/?chon=tung-cau" title="Tạo phiếu bằng cách tự chọn từng câu trong ngân hàng">Tạo phiếu</a></span>' : '') + '</div>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
@@ -1401,6 +1405,28 @@ function newBox(lang, d, latestCount, totalCount) {
     list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + itemTitle(x.title) + '</a></li>').join('') +
     '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
 }
+function homeMathOlympiad(lang) {
+  const dir = require('./hsgqg-2026-hub').paper.dir;
+  const vi = lang === 'vi';
+  const label = vi ? 'THPT · Cả hai ngày thi' : 'Both days · In Vietnamese';
+  const title = vi ? 'Đề Toán HSG quốc gia' : 'Vietnam Mathematical Olympiad';
+  const info = vi ? 'Lời giải và hướng dẫn chấm · 10 bài bình luận · 10 đề luyện' : 'Solutions and marking guides · 10 articles · 10 practice papers';
+  return '<a class="home-olympiad" href="/' + dir + '/" hreflang="vi">' +
+    '<svg class="ho-cup" aria-hidden="true" viewBox="0 0 84 80" fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M24 19H10q1 23 24 23m25-23h15q-1 23-24 23" stroke="#FFD74D" stroke-width="4.5"/>' +
+      '<path d="M38 43h8v14l8 6H30l8-6z" fill="#F6AA22"/>' +
+      '<path d="M22 12h40c0 20-5 38-20 38S22 32 22 12" fill="#FFD74D"/>' +
+      '<path d="M27 19q.6 11 4 16" stroke="#FFF6BC" stroke-width="3"/>' +
+      '<path d="M42 20l3.1 6.3 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-4.9 7-1z" fill="#9A510C"/>' +
+      '<path d="M21 12h42" stroke="#FFF3A5" stroke-width="5"/>' +
+      '<rect x="25" y="62" width="34" height="9" rx="3" fill="#FFF9DD"/>' +
+      '<path d="M10 2v9M5.5 6.5h9M67 54v10M62 59h10M11 46v5M8.5 48.5h5" stroke="#86DDBD" stroke-width="2.5"/>' +
+    '</svg><span class="ho-copy"><span class="ho-kicker">' + esc(label) + '</span>' +
+      '<strong>' + esc(title) + ' <span>2026–2027</span></strong><span class="ho-info">' + esc(info) + '</span></span>' +
+    '<span class="ho-cta"><span>' + (vi ? 'Xem ngay' : 'View') + '</span>' +
+    '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></a>';
+}
+
 function homePage(lang, latestCount, totalCount) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
@@ -1496,6 +1522,7 @@ function homePage(lang, latestCount, totalCount) {
     '<a class="home-continue" href="#grades" hidden><span class="hc-leaf" aria-hidden="true">🍋</span>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + ' <span class="hc-arrow" aria-hidden="true">➜</span></a>' +
     '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var a=document.currentScript.previousElementSibling;a.setAttribute("href",l.u);if(l.t)a.setAttribute("title",l.t);a.hidden=false;}catch(e){}})();</script>' +
     '</nav>' +
+    homeMathOlympiad(lang) +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
@@ -3747,7 +3774,13 @@ async function main() {
     world.build(lang, { examBankDir, ROOT, UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, modified: isoDay(gitDate('data/world.json')) });
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
-    const worldFeature = lang === 'vi' ? require('./world-exams')({ shell, esc, put, abs }) : '';
+    const worldFeature = lang === 'vi'
+      ? require('./doc-de-2025')({ shell, esc, put, abs, katex, whole: true, date: isoDay(gitDate('tools/toan-de-2025.json')), firstDate: isoDay(gitAdded('tools/toan-de-2025.json')), essayDate: isoDay(gitDate('tools/bai-hoc-2025.json')) }) +
+        require('./doc-de-2025')({ shell, esc, put, abs, katex, partOne: true, date: isoDay(gitDate('tools/phan-i-2025.json')), firstDate: isoDay(gitAdded('tools/phan-i-2025.json')) }) +
+        require('./doc-de-2025')({ shell, esc, put, abs, katex, vietnam: true, date: isoDay(gitDate('tools/vn-2025.json')), firstDate: isoDay(gitAdded('tools/vn-2025.json')) }) +
+        require('./doc-de-2025')({ shell, esc, put, abs, katex, date: isoDay(gitDate('tools/doc-de-2025.json')), firstDate: isoDay(gitAdded('tools/doc-de-2025.json')) }) +
+        require('./world-exams')({ shell, esc, put, abs })
+      : '';
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs, worldFeature });
     homePage(lang, lang === 'vi' ? latestCount : latestCountEn, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);

@@ -1,0 +1,56 @@
+.trial {
+  margin: 1.2rem 0;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  break-inside: avoid;
+}
+.tr-view { background: #fff; padding: .35rem; }
+.tr-view svg { display: block; width: 100%; max-width: 29rem; height: auto; margin: 0 auto; }
+.tr-tools { padding: .75rem 1rem 1rem; font-size: .94rem; }
+.tr-ranges label {
+  display: grid;
+  grid-template-columns: minmax(6.4em, 25%) minmax(0, 1fr) minmax(4.4em, auto);
+  align-items: center;
+  gap: .4rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.tr-ranges b { text-align: right; white-space: nowrap; color: var(--lvl-ink); }
+.tr-ranges input[type="range"] {
+  min-width: 0; width: 100%; height: 44px; margin: 0; padding: 0; accent-color: var(--lvl); cursor: pointer;
+}
+.tr-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.trial button {
+  background: var(--surface2);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.35;
+  font-weight: 650;
+  min-height: 44px;
+  padding: .45rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  cursor: pointer;
+}
+.trial [data-hint] { color: var(--link); }
+.trial [data-reset] { background: var(--surface); margin-left: auto; }
+.trial [data-pick] { flex: 1 1 auto; }
+.trial button:hover { border-color: var(--link); }
+.trial :focus-visible { outline: 3px solid var(--lvl); outline-offset: 2px; }
+.trial [data-mark="yes"] { background: #d2f5e6; color: #09513a; border-color: #238365; }
+.trial [data-mark="no"] { background: #ffebed; color: #903050; border-color: #b04d67; }
+.tr-question { margin: .9rem 0 .6rem; border-top: 1px solid var(--line); padding-top: .8rem; font-weight: 700; }
+.tr-response:not(:empty) { margin-top: .75rem; border-left: .22rem solid var(--lvl); padding: .25rem .8rem; }
+@media (max-width: 460px) {
+  .tr-tools { padding: .55rem .65rem .8rem; font-size: .9rem; }
+  .trial button { padding: .4rem .6rem; }
+  .tr-ranges label { grid-template-columns: 6.1em minmax(0, 1fr) auto; font-size: .95em; }
+  .trial[data-trial="centres"] [data-pick] { flex-basis: 100%; }
+}
+@media print {
+  .tr-tools { display: none; }
+  .tr-view svg { max-height: 65mm; print-color-adjust: exact; }
+}
