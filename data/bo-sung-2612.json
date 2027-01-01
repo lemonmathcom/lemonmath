@@ -5487,6 +5487,174 @@
      }
     }
    }
+  },
+  "nhdtia": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Phương trình, hàm số, mệnh đề và thống kê",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdti/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtib": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Đạo hàm, giới hạn và hình học không gian",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdti/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtic": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Tối ưu, góc trong không gian và luyện thi",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdti/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -32257,6 +32425,486 @@
    "options": [],
    "answer": "301",
    "solution": "Lần gửi đầu sinh lãi hai tháng, lần thứ hai một tháng, lần thứ ba chưa sinh lãi. Tháng thứ hai có $10000$ đồng lãi. Tháng thứ ba có $2010000/100=20100$ đồng lãi. Tổng tiền lãi tính theo đơn vị yêu cầu là $30100/100=301$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hai xe cùng đi về giao lộ",
+   "skill": "Hai xe cùng đi về giao lộ",
+   "lesson": "g10/equations-reducible-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai xe cách giao lộ $O$ lần lượt $8$ km và $7$ km trên hai đường vuông góc. Hai xe cùng xuất phát về $O$, mỗi xe chạy đều $40$ km/h. Sau bao nhiêu phút hai xe lần đầu cách nhau $5$ km?",
+   "options": [],
+   "answer": "6",
+   "solution": "Gọi $x$ là số kilômét mỗi xe đã đi. Trước khi xe nào tới giao lộ, ta có $(8-x)^2+(7-x)^2=25$. Rút gọn được $(x-4)(x-11)=0$. Chỉ $x=4$ thỏa $0\\le x\\le7$. Thời gian là $60\\cdot4/40=6$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tổng bình phương nghiệm của phương trình chứa căn",
+   "skill": "Tổng bình phương nghiệm của phương trình chứa căn",
+   "lesson": "g10/equations-reducible-quadratic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tổng bình phương tất cả các nghiệm thực của phương trình $\\sqrt{2x+7}=\\sqrt{x^2-2x+2}$.",
+   "options": [],
+   "answer": "26",
+   "solution": "Vì $x^2-2x+2=(x-1)^2+1$ luôn dương, chỉ cần cho hai biểu thức dưới căn bằng nhau. Ta được $x^2-4x-5=0$ có hai nghiệm $-1$ và $5$. Tổng cần tìm là $1+25=26$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hai nghiệm phân biệt kể cả nghiệm ở biên",
+   "skill": "Hai nghiệm phân biệt kể cả nghiệm ở biên",
+   "lesson": "g10/equations-reducible-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên $m$ để phương trình $\\sqrt{12x-24}=x-m$ có đúng hai nghiệm thực phân biệt?",
+   "options": [],
+   "answer": "3",
+   "solution": "Đặt $t=x-m\\ge0$. Bình phương được $t^2-12t+24-12m=0$. Hai nghiệm phân biệt khi $m>-1$. Tổng nghiệm bằng $12$ nên cả hai không âm khi tích $24-12m\\ge0$. Vậy $-1<m\\le2$, có $3$ số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tìm độ chính xác cần có khi đo cạnh",
+   "skill": "Tìm độ chính xác cần có khi đo cạnh",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai cạnh của một tấm kính hình chữ nhật đo được là $20$ cm và $30$ cm. Sai số tuyệt đối của cạnh thứ nhất không vượt quá $1$ cm, của cạnh thứ hai không vượt quá $d$ mm. Các sai số có thể xảy ra đồng thời theo cả hai chiều. Tìm số nguyên $d$ lớn nhất bảo đảm sai số diện tích không quá $54$ cm² khi dùng tích hai số đo.",
+   "options": [],
+   "answer": "11",
+   "solution": "Đặt $e=d/10$ theo cm. Sai số lớn nhất xảy ra khi cả hai cạnh thực đều lớn nhất, vì số hạng tích hai sai số làm tăng độ lệch phía trên. Độ lệch này là $21(30+e)-600$, tức $30+21e$. Điều kiện $30+21e\\le54$ cho $d\\le240/21$. Vậy $d=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Làm tròn một lần và hai lần",
+   "skill": "Làm tròn một lần và hai lần",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một số nguyên dương làm tròn đến hàng trăm được $2400$. Nếu làm tròn đến hàng chục rồi mới làm tròn đến hàng trăm thì được $2500$. Ở mỗi bước, nếu cách đều thì làm tròn lên. Tính tổng các chữ số hàng đơn vị của mọi số thỏa mãn.",
+   "options": [],
+   "answer": "35",
+   "solution": "Làm tròn trực tiếp cho các số từ $2350$ đến $2449$. Để lần làm tròn thứ hai cho kết quả lớn hơn, lần đầu phải được $2450$. Trong khoảng trên, chỉ các số từ $2445$ đến $2449$ thỏa mãn. Tổng là $5+6+7+8+9=35$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tổng các đối số nguyên thuộc tập xác định",
+   "skill": "Tổng các đối số nguyên thuộc tập xác định",
+   "lesson": "g10/functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đặt $f(x)=\\sqrt{36-x^2}$ và $g(x)=f(x)/(x-2)$. Tính tổng các giá trị tuyệt đối của mọi số nguyên thuộc tập xác định của $g$.",
+   "options": [],
+   "answer": "40",
+   "solution": "Căn thức có nghĩa khi $-6\\le x\\le6$. Mẫu số khác không nên loại $2$. Các cặp số đối nhau trước khi loại cho tổng giá trị tuyệt đối $2\\cdot21=42$. Tổng còn lại là $42-2=40$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Quãng đường đi riêng trong một khoảng thời gian",
+   "skill": "Quãng đường đi riêng trong một khoảng thời gian",
+   "lesson": "g10/functions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vật đi được $s(t)=kt^2$ mét sau $t$ giây, với $k$ không đổi. Trong $3$ giây đầu vật đi được $45$ m. Tính quãng đường vật đi được từ thời điểm $t=1$ đến $t=4$, theo mét.",
+   "options": [],
+   "answer": "75",
+   "solution": "Ta có $9k=45$ nên $k=5$. Hiệu hai quãng đường tính từ lúc bắt đầu là $s(4)-s(1)=5(16-1)=75$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Hai mệnh đề kéo theo về tính chia hết",
+   "skill": "Hai mệnh đề kéo theo về tính chia hết",
+   "lesson": "g10/statements",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $m$ nguyên dương, xét hai mệnh đề cho mọi số nguyên $n$. Nếu $n$ chia hết cho $18$ thì $n$ chia hết cho $m$. Nếu $n$ chia hết cho $m$ thì $n$ chia hết cho $3$. Tính tổng các giá trị $m$ làm cả hai mệnh đề đúng.",
+   "options": [],
+   "answer": "36",
+   "solution": "Lấy $n=18$ trong mệnh đề thứ nhất và $n=m$ trong mệnh đề thứ hai. Ta cần $m$ là ước của $18$ và là bội của $3$. Hai điều kiện cũng đủ do tính bắc cầu của phép chia hết. Tổng là $3+6+9+18=36$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Sản lượng cần có để tăng trung bình",
+   "skill": "Sản lượng cần có để tăng trung bình",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Năm thửa ruộng thu được lần lượt $20,21,22,23,24$ tạ lúa. Muốn khi tính cả thửa thứ sáu, sản lượng trung bình mỗi thửa tăng thêm $2$ tạ thì thửa thứ sáu phải thu được bao nhiêu tạ?",
+   "options": [],
+   "answer": "34",
+   "solution": "Tổng ban đầu là $110$ tạ, trung bình là $22$ tạ. Sáu thửa cần đạt tổng $6(22+2)=144$ tạ. Thửa thứ sáu phải cho $144-110=34$ tạ.",
+   "variant": false
+  },
+  {
+   "code": "nhdtia",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Sửa một số liệu rồi tìm trung vị",
+   "skill": "Sửa một số liệu rồi tìm trung vị",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số sách mỗi bạn đọc được trong một tháng được ghi là $4,6,7,10$ và $13,15,18,20$. Sau đó phát hiện số $20$ phải sửa thành $8$. Tìm trung vị của mẫu đã sửa.",
+   "options": [],
+   "answer": "9",
+   "solution": "Sau khi sửa, nửa dưới là $4,6,7,8$ và nửa trên là $10,13,15,18$. Hai số ở giữa là $8$ và $10$, nên trung vị là $(8+10)/2=9$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hai số gia khác nhau tại cùng một điểm",
+   "skill": "Hai số gia khác nhau tại cùng một điểm",
+   "lesson": "g11/derivative-definition",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $f'(4)=7$. Đặt $D(h)=f(4+3h)-f(4-2h)$. Tính giới hạn của $D(h)/h$ khi $h$ tiến tới $0$.",
+   "options": [],
+   "answer": "35",
+   "solution": "Trừ rồi cộng $f(4)$ trong hiệu. Với số gia $3h$, thương sai phân theo định nghĩa đạo hàm được nhân với $3$. Với số gia $-2h$, dấu trừ phía trước làm hệ số thành $2$. Giới hạn là $(3+2)f'(4)=35$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "So sánh đạo hàm cấp hai tại hai điểm",
+   "skill": "So sánh đạo hàm cấp hai tại hai điểm",
+   "lesson": "g11/second-derivative",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $f(x)=x^4+ax^2+bx+c$, với $a,b,c$ là các hằng số thực. Biết $f''(2)=24$. Tính $f''(3)$.",
+   "options": [],
+   "answer": "84",
+   "solution": "Lấy đạo hàm hai lần được $f''(x)=12x^2+2a$. Khi lấy hiệu, số hạng không đổi bị triệt tiêu. Do đó $f''(3)-f''(2)=12(9-4)=60$. Vậy $f''(3)=24+60=84$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tỉ số hai hiệu chứa căn",
+   "skill": "Tỉ số hai hiệu chứa căn",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đặt $u(x)=\\sqrt{9+6x}-3$ và $v(x)=\\sqrt{16+x}-4$. Tính giới hạn của $u(x)/v(x)$ khi $x$ tiến tới $0$.",
+   "options": [],
+   "answer": "8",
+   "solution": "Với $x\\ne0$ gần gốc, nhân với biểu thức liên hợp cho $u(x)/x=6/(\\sqrt{9+6x}+3)$ và $v(x)/x=1/(\\sqrt{16+x}+4)$. Hai giới hạn lần lượt là $1$ và $1/8$. Chia hai kết quả được $8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Hai trọng tâm và một đường song song qua trọng tâm",
+   "skill": "Hai trọng tâm và một đường song song qua trọng tâm",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, gọi $G,H$ là trọng tâm hai tam giác $ABC,ABD$. Qua $G$ kẻ đường thẳng song song với $AB$, cắt $AC,BC$ lần lượt tại $P,Q$. Biết $GH=9$ cm và $AB+CD=78$ cm. Tính $PQ$ theo xentimét.",
+   "options": [],
+   "answer": "34",
+   "solution": "Gọi $M$ là trung điểm của $AB$. Vì $MG/MC=MH/MD=1/3$ nên $GH=CD/3$. Suy ra $CD=27$ cm và $AB=51$ cm. Trong tam giác $CAB$, do $PQ$ song song với $AB$ nên $PQ/AB=CG/CM=2/3$. Vậy $PQ=34$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Từ hiệu hai đoạn chắn đến độ dài cát tuyến",
+   "skill": "Từ hiệu hai đoạn chắn đến độ dài cát tuyến",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba mặt phẳng song song cắt một đường thẳng tại $A,B,C$ theo thứ tự đó, cắt đường thẳng khác tại $D,E,F$ theo cùng thứ tự. Biết $AB=8$ cm, $BC=20$ cm và $EF-DE=18$ cm. Tính $DF$ theo xentimét.",
+   "options": [],
+   "answer": "42",
+   "solution": "Theo định lí Thalès trong không gian, $DE/EF=8/20=2/5$. Hiệu hai đoạn ứng với $5-2=3$ phần, mỗi phần dài $18/3=6$ cm. Do đó $DF=7\\cdot6=42$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Diện tích qua ảnh của trọng tâm",
+   "skill": "Diện tích qua ảnh của trọng tâm",
+   "lesson": "g11/parallel-projection",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một phép chiếu song song biến tam giác $ABC$ thành tam giác $PQR$ và trọng tâm của tam giác ban đầu thành $G$. Tam giác $PGQ$ có diện tích $18$ cm². Tính diện tích tam giác $PQR$ theo xentimét vuông.",
+   "options": [],
+   "answer": "54",
+   "solution": "Phép chiếu song song bảo toàn trung điểm nên biến các trung tuyến thành trung tuyến. Vì thế $G$ là trọng tâm tam giác $PQR$. Nối trọng tâm với ba đỉnh được ba tam giác có diện tích bằng nhau. Diện tích cần tìm là $3\\cdot18=54$ cm².",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hai đường trung bình vuông góc trong tứ diện",
+   "skill": "Hai đường trung bình vuông góc trong tứ diện",
+   "lesson": "g11/perpendicular-lines-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, các điểm $M,N,P$ lần lượt là trung điểm của $AB,AC,AD$. Biết $MN\\perp MP$, $MN=5$ cm và $MP=12$ cm. Tính độ dài $CD$ theo xentimét.",
+   "options": [],
+   "answer": "26",
+   "solution": "Hai đường trung bình $MN,MP$ lần lượt song song với $BC,BD$ nên $BC\\perp BD$. Tam giác vuông $MNP$ có $NP=\\sqrt{5^2+12^2}=13$ cm. Trong tam giác $ACD$, ta có $CD=2NP=26$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Khôi phục diện tích đáy từ chiều cao",
+   "skill": "Khôi phục diện tích đáy từ chiều cao",
+   "lesson": "g11/line-perpendicular-plane",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình chữ nhật với $AB=6$ cm. Bốn cạnh bên đều dài $13$ cm, chiều cao của hình chóp bằng $12$ cm. Tính diện tích đáy theo xentimét vuông.",
+   "options": [],
+   "answer": "48",
+   "solution": "Gọi $O$ là tâm đáy. Hai tam giác cân $SAC,SBD$ cho $SO\\perp AC$ và $SO\\perp BD$, nên $SO$ là đường cao. Ta có $OA=\\sqrt{13^2-12^2}=5$ cm. Đường chéo đáy dài $10$ cm, do đó $BC=\\sqrt{100-36}=8$ cm. Diện tích là $6\\cdot8=48$ cm².",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Dời điểm neo để tăng góc nghiêng",
+   "skill": "Dời điểm neo để tăng góc nghiêng",
+   "lesson": "g11/orthogonal-projection-angle",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ đỉnh cột thẳng đứng cao $9\\sqrt3$ m, một dây neo được kéo căng tới sân ngang. Người ta dời điểm neo thẳng về phía chân cột và điều chỉnh chiều dài dây để góc giữa dây và sân tăng từ $30^\\circ$ lên $60^\\circ$. Điểm neo dịch chuyển bao nhiêu mét?",
+   "options": [],
+   "answer": "18",
+   "solution": "Gọi $d$ là độ dài hình chiếu của dây lên sân. Với góc nghiêng $\\alpha$, ta có $d=9\\sqrt3/\\tan\\alpha$. Ban đầu $d=27$ m, sau đó $d=9$ m. Điểm neo dịch chuyển $27-9=18$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtib",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Cạnh bên và hai mặt phẳng vuông góc",
+   "skill": "Cạnh bên và hai mặt phẳng vuông góc",
+   "lesson": "g11/perpendicular-planes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $8$ cm. Tam giác $SAB$ đều và mặt phẳng $(SAB)$ vuông góc với đáy. Tính $SC^2$ theo xentimét vuông.",
+   "options": [],
+   "answer": "128",
+   "solution": "Gọi $H$ là trung điểm của $AB$. Vì $SH\\perp AB$ trong mặt bên vuông góc với đáy, $SH$ là đường cao của hình chóp. Ta có $SH^2=64-16=48$ và $HC^2=16+64=80$. Suy ra $SC^2=48+80=128$ cm².",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Cực trị của biểu thức bên trong dấu giá trị tuyệt đối",
+   "skill": "Cực trị của biểu thức bên trong dấu giá trị tuyệt đối",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đặt $g(x)=x+36/x$ trên đoạn $[3,18]$ và $f(x)=|g(x)-14|$. Tính hai lần hiệu giữa giá trị lớn nhất và giá trị nhỏ nhất của $f$ trên đoạn đã cho.",
+   "options": [],
+   "answer": "12",
+   "solution": "Ta có $g'(x)=1-36/x^2$, chỉ bằng không ở $6$ trên đoạn. So sánh các giá trị $15,12,20$ tại hai đầu mút và điểm tới hạn theo thứ tự tăng của đối số. Do hàm liên tục, miền giá trị là $[12,20]$. Khoảng cách đến $14$ nhỏ nhất là $0$, lớn nhất là $6$. Kết quả là $2(6-0)=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Góc của đường thẳng với mặt phẳng qua vectơ",
+   "skill": "Góc của đường thẳng với mặt phẳng qua vectơ",
+   "lesson": "g12/angle-formulas-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, đường thẳng có vectơ chỉ phương $(1,2,2)$ tạo với mặt phẳng $2x+2y+z=7$ một góc $\\alpha$. Tính $9\\sin\\alpha$.",
+   "options": [],
+   "answer": "8",
+   "solution": "Vectơ pháp tuyến là $(2,2,1)$. Hai vectơ đều có độ dài $3$ và tích vô hướng bằng $2+4+2=8$. Vì thế $\\sin\\alpha=8/9$, suy ra $9\\sin\\alpha=8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hai mặt phẳng tạo góc cho trước",
+   "skill": "Hai mặt phẳng tạo góc cho trước",
+   "lesson": "g12/angle-formulas-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, hai mặt phẳng $x+y=1$ và $x+mz=4$ tạo với nhau một góc có côsin bằng $1/\\sqrt{20}$. Tính tổng bình phương mọi giá trị thực của $m$.",
+   "options": [],
+   "answer": "18",
+   "solution": "Hai vectơ pháp tuyến $(1,1,0)$ và $(1,0,m)$ có tích vô hướng bằng $1$. Bình phương công thức côsin cho $2(1+m^2)=20$. Do đó $m=3$ hoặc $m=-3$. Tổng bình phương là $9+9=18$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Chỉ đạt một trong hai phần thi hát",
+   "skill": "Chỉ đạt một trong hai phần thi hát",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong số $50$ thí sinh, có $32$ người đạt phần dân ca, $24$ người đạt phần nhạc nhẹ và $10$ người không đạt phần nào. Chọn ngẫu nhiên một người trong số những người đạt ít nhất một phần. Xác suất người đó chỉ đạt một phần bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "60",
+   "solution": "Số người đạt ít nhất một phần là $50-10=40$. Số người đạt cả hai phần là $32+24-40=16$. Vậy có $40-16=24$ người chỉ đạt một phần. Xác suất là $24/40=60\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khoảng cách từ đỉnh hộp đến mặt phẳng cắt ba cạnh",
+   "skill": "Khoảng cách từ đỉnh hộp đến mặt phẳng cắt ba cạnh",
+   "lesson": "g12/practice-paper-thpt-1",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hình hộp chữ nhật có đỉnh $O$ tại gốc tọa độ và ba cạnh theo chiều dương của các trục. Một mặt phẳng cắt ba cạnh ấy tại ba điểm cách $O$ lần lượt $6,9,18$ cm. Gọi $d$ là khoảng cách từ $O$ đến mặt phẳng, tính theo cm. Tính $14d^2$.",
+   "options": [],
+   "answer": "324",
+   "solution": "Phương trình theo đoạn chắn là $x/6+y/9+z/18=1$, tức $3x+2y+z=18$. Từ công thức khoảng cách, $d=18/\\sqrt{14}$. Do đó $14d^2=18^2=324$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Giá vé tối ưu khi rạp có giới hạn chỗ ngồi",
+   "skill": "Giá vé tối ưu khi rạp có giới hạn chỗ ngồi",
+   "lesson": "g12/practice-paper-thpt-2",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Rạp có $210$ ghế. Khi vé giá $100$ nghìn đồng, có $300$ người muốn mua. Mỗi lần tăng giá $10$ nghìn đồng thì nhu cầu giảm $15$ người. Mỗi người mua vé còn chi thêm $20$ nghìn đồng tại rạp. Rạp bán tối đa theo nhu cầu và số ghế. Với số lần tăng nguyên từ $0$ đến $20$, giá vé nào tối đa hóa tổng thu, tính theo nghìn đồng?",
+   "options": [],
+   "answer": "160",
+   "solution": "Gọi $k$ là số lần tăng giá. Đến $k=6$ rạp vẫn bán hết vé nên tổng thu tăng. Từ đó tổng thu tính theo nghìn đồng là $(120+10k)(300-15k)$. Đây là parabol quay xuống có đỉnh tại $k=4$ nên giảm khi $k\\ge6$. Giá tối ưu là $100+10\\cdot6=160$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tỉ lệ thể tích nước trong cốc có tiết diện parabol",
+   "skill": "Tỉ lệ thể tích nước trong cốc có tiết diện parabol",
+   "lesson": "g12/practice-paper-thpt-2",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lòng cốc có dạng khối tròn xoay. Ở độ cao $h$ cm tính từ đáy, tiết diện ngang là hình tròn bán kính $\\sqrt{3h}$ cm. Cốc cao $10$ cm, mực nước cao $8$ cm. Nước chiếm bao nhiêu phần trăm dung tích cốc?",
+   "options": [],
+   "answer": "64",
+   "solution": "Diện tích tiết diện ngang là $3\\pi h$. Tích phân từ $0$ đến $H$ cho thể tích $3\\pi H^2/2$. Tỉ lệ thể tích nước so với dung tích là $(8/10)^2=64\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Ba màu bi khi đã biết số bi vàng",
+   "skill": "Ba màu bi khi đã biết số bi vàng",
+   "lesson": "g12/practice-paper-thpt-3",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hộp có $4$ bi xanh, $3$ bi đỏ và $2$ bi vàng. Rút đồng thời ba viên ngẫu nhiên, biết trong đó có đúng một bi vàng. Xác suất rút được đủ ba màu là $a/b$ tối giản với tử và mẫu dương. Tính $ab$.",
+   "options": [],
+   "answer": "28",
+   "solution": "Sau khi cố định viên vàng, hai viên còn lại là một cặp ngẫu nhiên trong $7$ viên không vàng. Có $21$ cặp, trong đó $4\\cdot3=12$ cặp gồm một xanh và một đỏ. Vậy $a/b=12/21=4/7$ và $ab=28$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Bồn hoa giới hạn bởi hai parabol",
+   "skill": "Bồn hoa giới hạn bởi hai parabol",
+   "lesson": "g12/practice-paper-thpt-3",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một bồn hoa là miền kín giữa hai parabol $y=9-x^2$ và $y=x^2-9$. Mỗi đơn vị trên hai trục ứng với một mét. Chừa $1/4$ diện tích bồn để lát đá. Diện tích còn lại để trồng hoa bằng bao nhiêu mét vuông?",
+   "options": [],
+   "answer": "54",
+   "solution": "Hai đồ thị cắt nhau tại các hoành độ $\\pm3$. Do đối xứng, diện tích bồn là $2\\int_0^3(18-2x^2)\\,dx$, bằng $2(54-18)=72$ m². Diện tích trồng hoa là $72\\cdot3/4=54$ m².",
+   "variant": false
+  },
+  {
+   "code": "nhdtic",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Khối tròn xoay có phần rỗng kết thúc giữa chừng",
+   "skill": "Khối tròn xoay có phần rỗng kết thúc giữa chừng",
+   "lesson": "g12/practice-paper-thpt-4",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xét miền phẳng thỏa mãn $9\\le x^2+y^2\\le25$, $0\\le x\\le4$ và $y\\ge0$. Quay miền đó quanh trục hoành được khối có thể tích $V$. Tính $3V/\\pi$.",
+   "options": [],
+   "answer": "182",
+   "solution": "Khối ngoài có bình phương bán kính $25-x^2$ đến $x=4$. Khoang rỗng chỉ kéo dài đến $x=3$ với bình phương bán kính $9-x^2$. Chia thể tích cho $\\pi$, tích phân thứ nhất cho $100-64/3=236/3$, tích phân phần rỗng cho $27-9=18$. Vậy $3V/\\pi=236-54=182$.",
    "variant": false
   }
  ]
