@@ -4983,6 +4983,174 @@
      }
     }
    }
+  },
+  "nhdtfa": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Bất phương trình và nhị thức Newton",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdtf/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtfb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Lượng giác, giới hạn và tính liên tục",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdtf/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtfc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Đường thẳng và mặt phẳng trong không gian",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdtf/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -30313,6 +30481,486 @@
    "options": [],
    "answer": "160",
    "solution": "Gọi $x$ là khoảng cách từ điểm gần nhất trên bờ đối diện đến điểm cập bờ theo kilômét. Thời gian tính bằng giờ là $T=\\frac{\\sqrt{16+x^2}}3+\\frac{8-x}5$. Đạo hàm $T'=\\frac{x}{3\\sqrt{16+x^2}}-\\frac15$ đổi dấu từ âm sang dương tại $x=3$ trên đoạn $[0,8]$. Thời gian ngắn nhất là $5/3+1=8/3$ giờ, tức $160$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Lượng đường còn lại cho bánh dẻo",
+   "skill": "Lượng đường còn lại cho bánh dẻo",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mỗi bánh nướng cần $50$ g đường và mỗi bánh dẻo cần $60$ g đường. Một nhóm có $5000$ g đường, dành riêng $250$ g để pha trà và đã làm $50$ bánh nướng. Nhóm còn làm được nhiều nhất bao nhiêu bánh dẻo?",
+   "options": [],
+   "answer": "37",
+   "solution": "Sau khi trừ lượng đường để pha trà và làm bánh nướng, nhóm còn $5000-250-2500=2250$ g. Vì $2250=60\\cdot37+30$ nên nhóm có thể làm thêm tối đa $37$ bánh dẻo.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Chọn số phần đậu nành",
+   "skill": "Chọn số phần đậu nành",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong một bài toán lập thực đơn, mỗi phần đậu nành chứa $165$ mg canxi và mỗi phần thịt chứa $15$ mg canxi. Cần chọn đúng $12$ phần thuộc hai loại này để có ít nhất $1300$ mg canxi. Cần ít nhất bao nhiêu phần đậu nành?",
+   "options": [],
+   "answer": "8",
+   "solution": "Gọi $x$ là số phần đậu nành. Ta cần $165x+15(12-x)\\ge1300$, tức $150x\\ge1120$. Số nguyên nhỏ nhất thỏa mãn là $8$, khi đó có $4$ phần thịt.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Phân bổ đất và ngày công",
+   "skill": "Phân bổ đất và ngày công",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một nông trại có $12$ ha đất và tối đa $42$ ngày công. Mỗi hecta đậu cần $2$ ngày công, lãi $5$ triệu đồng. Mỗi hecta cà cần $5$ ngày công, lãi $8$ triệu đồng. Nếu chỉ trồng hai loại này và có thể để đất trống, lợi nhuận lớn nhất là bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "78",
+   "solution": "Gọi $x,y$ là số hecta đậu và cà. Ta có $x+y\\le12$ và $2x+5y\\le42$. Ba lần vế trái thứ nhất cộng vế trái thứ hai chính là lợi nhuận $5x+8y$, nên lợi nhuận không vượt quá $3\\cdot12+42=78$. Trồng $6$ ha mỗi loại đạt được mức này.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Lượng hương liệu để đạt mức điểm",
+   "skill": "Lượng hương liệu để đạt mức điểm",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong cuộc thi pha chế, mỗi lít nước loại một dùng $4$ g hương liệu và được $80$ điểm. Mỗi lít loại hai dùng $1$ g và được $60$ điểm. Đội được pha tối đa $9$ lít và cần đạt ít nhất $640$ điểm. Các nguyên liệu khác đều đủ. Đội cần ít nhất bao nhiêu gam hương liệu?",
+   "options": [],
+   "answer": "24",
+   "solution": "Gọi $x,y$ là số lít hai loại theo thứ tự. Điều kiện điểm là $4x+3y\\ge32$. Vì $x+y\\le9$ nên $x\\ge5$. Mặt khác $4x+y=(4x+3y+8x)/3$, do đó cần ít nhất $(32+40)/3=24$ g. Chọn $x=5,y=4$ đạt đúng yêu cầu.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Rào ba cạnh của vườn rau",
+   "skill": "Rào ba cạnh của vườn rau",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một vườn hình chữ nhật có một cạnh sát tường và ba cạnh còn lại dùng hết $20$ m lưới. Nếu diện tích phải đạt ít nhất $42$ m² thì khoảng cách từ tường tới cạnh đối diện có thể nhận bao nhiêu giá trị nguyên theo mét?",
+   "options": [],
+   "answer": "5",
+   "solution": "Gọi khoảng cách đó là $x$ mét. Diện tích thỏa mãn $x(20-2x)\\ge42$, tức $(x-3)(x-7)\\le0$. Có $5$ giá trị nguyên từ $3$ đến $7$ và mỗi giá trị đều cho hai kích thước dương.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Bề rộng đáy máng thoát nước",
+   "skill": "Bề rộng đáy máng thoát nước",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một tấm tôn rộng $32$ cm được gấp vuông góc lên ở hai bên để tạo máng có tiết diện hình chữ nhật, hai thành cao bằng nhau. Bỏ qua độ dày của tôn. Nếu diện tích tiết diện phải lớn hơn $120$ cm², chiều rộng đáy máng lớn nhất bằng bao nhiêu xentimét biết chiều cao mỗi thành là số nguyên xentimét?",
+   "options": [],
+   "answer": "18",
+   "solution": "Với chiều cao $h$ cm, ta có $h(32-2h)>120$, tức $(h-6)(h-10)<0$. Chiều cao nguyên nhỏ nhất là $7$ cm. Khi đó đáy rộng nhất và có chiều rộng $32-2\\cdot7=18$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Các mức sản lượng có lãi",
+   "skill": "Các mức sản lượng có lãi",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tổng chi phí sản xuất $q$ sản phẩm là $q^2+70q+1600$ nghìn đồng. Mỗi sản phẩm bán được $170$ nghìn đồng. Giả sử bán hết sản phẩm, có bao nhiêu giá trị nguyên dương của $q$ để cơ sở có lãi?",
+   "options": [],
+   "answer": "59",
+   "solution": "Lãi dương khi $170q>q^2+70q+1600$. Điều này tương đương $(q-20)(q-80)<0$. Các số nguyên từ $21$ đến $79$ thỏa mãn, nên có $79-21+1=59$ mức sản lượng.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Chọn chiều rộng vườn theo ngân sách",
+   "skill": "Chọn chiều rộng vườn theo ngân sách",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một mảnh vườn hình chữ nhật dài hơn rộng $120$ m. Giá mua đất là $1$ triệu đồng mỗi mét vuông. Với ngân sách $10$ tỉ đồng và không có chi phí khác, người mua có thể chọn chiều rộng nguyên lớn nhất là bao nhiêu mét?",
+   "options": [],
+   "answer": "56",
+   "solution": "Với chiều rộng dương $x$ mét, diện tích $x(x+120)$ tăng theo chiều rộng và không được vượt quá $10000$ m². Ta có $56\\cdot176=9856$ và $57\\cdot177=10089$. Vậy chiều rộng nguyên lớn nhất là $56$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tổng hệ số ở các bậc chẵn",
+   "skill": "Tổng hệ số ở các bậc chẵn",
+   "lesson": "g10/binomial-theorem",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tổng hệ số của các lũy thừa bậc chẵn của $x$ trong khai triển $(1+x)^5$, kể cả hệ số tự do.",
+   "options": [],
+   "answer": "16",
+   "solution": "Gọi đa thức đã cho là $P$. Cộng $P(1)$ với $P(-1)$ thì các hạng tử bậc lẻ triệt tiêu, còn mỗi hệ số bậc chẵn được tính hai lần. Tổng cần tìm là $(32+0)/2=16$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfa",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Hệ số sau khi nhân hai đa thức",
+   "skill": "Hệ số sau khi nhân hai đa thức",
+   "lesson": "g10/binomial-theorem",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Khi khai triển $(1+3x)(2+x)^5$ rồi thu gọn, hệ số của $x^3$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "280",
+   "solution": "Trong khai triển $(2+x)^5$, hệ số bậc ba là $\\binom53 2^2=40$, còn hệ số bậc hai là $\\binom52 2^3=80$. Hệ số cần tìm bằng $40+3\\cdot80=280$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Góc quay của một nan hoa",
+   "skill": "Góc quay của một nan hoa",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ban đầu một nan hoa chỉ sang phải. Bánh xe quay đều theo chiều kim đồng hồ với tốc độ góc $11\\pi/6$ rad mỗi giây. Sau $7$ giây, đo góc từ tia ngang hướng sang phải đến nan hoa ngược chiều kim đồng hồ. Số đo theo độ trong khoảng $[0,360)$ là bao nhiêu?",
+   "options": [],
+   "answer": "210",
+   "solution": "Tốc độ góc tương ứng với $330^\\circ$ mỗi giây. Góc quay có hướng là $-7\\cdot330^\\circ=-2310^\\circ$. Cộng thêm $7$ vòng tròn được $-2310+2520=210$ độ.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Gấp đôi một góc thuộc góc phần tư thứ hai",
+   "skill": "Gấp đôi một góc thuộc góc phần tư thứ hai",
+   "lesson": "g11/trig-formulas",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Góc $\\alpha$ thỏa mãn $\\pi/2<\\alpha<\\pi$ và $\\cos\\alpha=-5/13$. Tính $-169\\sin(2\\alpha)$.",
+   "options": [],
+   "answer": "120",
+   "solution": "Vì góc thuộc góc phần tư thứ hai nên $\\sin\\alpha=12/13$. Công thức góc đôi cho $\\sin(2\\alpha)=2\\sin\\alpha\\cos\\alpha$, tức $-120/169$. Kết quả là $120$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hiệu hai giá trị lượng giác đặc biệt",
+   "skill": "Hiệu hai giá trị lượng giác đặc biệt",
+   "lesson": "g11/trig-formulas",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính bình phương của $2\\cos15^\\circ-2\\sin15^\\circ$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Khai triển bình phương và dùng công thức góc đôi, ta được $4(1-\\sin30^\\circ)$. Vì $\\sin30^\\circ=1/2$ nên kết quả là $2$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Thời điểm vệ tinh trở lại độ cao yêu cầu",
+   "skill": "Thời điểm vệ tinh trở lại độ cao yêu cầu",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Độ cao của một vệ tinh sau $t$ phút được mô hình hóa bởi $h(t)=520+80\\cos(\\pi t/60)$ tính bằng kilômét. Kể từ khi bắt đầu theo dõi, sau bao nhiêu phút vệ tinh đạt độ cao $480$ km lần thứ hai?",
+   "options": [],
+   "answer": "80",
+   "solution": "Điều kiện độ cao tương đương $\\cos(\\pi t/60)=-1/2$. Hai góc không âm nhỏ nhất thỏa mãn lần lượt là $2\\pi/3$ và $4\\pi/3$, tương ứng với $40$ và $80$ phút. Lần thứ hai ở phút $80$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Những ngày dài hơn mười hai giờ",
+   "skill": "Những ngày dài hơn mười hai giờ",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một mô hình, số giờ có ánh sáng ban ngày vào ngày thứ $n$ là $12+3\\sin\\theta$, với $\\theta=2\\pi(n-80)/365$. Trong $365$ ngày được đánh số từ $1$ đến $365$, có bao nhiêu ngày có hơn $12$ giờ ánh sáng?",
+   "options": [],
+   "answer": "182",
+   "solution": "Trong phạm vi này, sin dương khi $0<\\theta<\\pi$. Suy ra $0<2(n-80)<365$. Các ngày thỏa mãn là từ ngày $81$ đến ngày $262$, gồm $182$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Quãng đường còn lại sau lần chạm sàn thứ hai",
+   "skill": "Quãng đường còn lại sau lần chạm sàn thứ hai",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một quả bóng được thả thẳng đứng từ độ cao $20$ m. Sau mỗi lần chạm sàn, bóng nảy lên đến độ cao bằng $3/5$ độ cao của lần rơi ngay trước đó. Nếu tiếp tục như vậy mãi, từ lúc chạm sàn lần thứ hai trở đi, bóng đi thêm tất cả bao nhiêu mét?",
+   "options": [],
+   "answer": "36",
+   "solution": "Hai độ cao nảy lên đầu tiên là $12$ m và $36/5$ m. Kể từ lần chạm sàn thứ hai, quãng đường đi lên là tổng cấp số nhân có số hạng đầu $36/5$ và công bội $3/5$. Quãng đường đi lên là $(36/5)/(1-3/5)=18$ m. Quãng đường cả lên và xuống là $36$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tổng diện tích qua các bước vẽ",
+   "skill": "Tổng diện tích qua các bước vẽ",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bước đầu vẽ một hình tròn bán kính $8$ cm. Ở mỗi bước tiếp theo, với mỗi hình tròn của bước trước, vẽ thêm hai hình tròn mới có bán kính bằng một nửa bán kính của nó. Cộng riêng diện tích từng hình qua mọi bước, kể cả khi chúng chồng lên nhau. Nếu tổng vô hạn bằng $a\\pi$ cm², tìm $a$.",
+   "options": [],
+   "answer": "128",
+   "solution": "Mỗi bước có số hình gấp đôi nhưng diện tích mỗi hình chỉ bằng một phần tư so với bước trước. Tổng diện tích theo từng bước tạo thành cấp số nhân có công bội $1/2$ và số hạng đầu $64\\pi$. Do đó $a=64/(1-1/2)=128$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Giới hạn của mô hình tuổi thọ",
+   "skill": "Giới hạn của mô hình tuổi thọ",
+   "lesson": "g11/function-limits",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một mô hình giả định cho tuổi thọ trung bình sau $t$ năm là $L(t)=72+\\frac{12t}{t+15}$ năm. Theo mô hình này, tuổi thọ trung bình tiến đến bao nhiêu năm khi $t$ tăng vô hạn?",
+   "options": [],
+   "answer": "84",
+   "solution": "Chia cả tử và mẫu của phân thức cho $t$, ta được $12/(1+15/t)$. Phân thức tiến đến $12$ nên giới hạn cần tìm là $72+12=84$ năm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Nối liền đồ thị tại một điểm khuyết",
+   "skill": "Nối liền đồ thị tại một điểm khuyết",
+   "lesson": "g11/continuity",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne2$, đặt $g(x)=\\frac{x^3-8}{x-2}$. Tại $x=2$, đặt $g(2)=m+5$. Tìm $m$ để hàm số liên tục tại điểm này.",
+   "options": [],
+   "answer": "7",
+   "solution": "Khi $x\\ne2$, phân tích hiệu hai lập phương rồi rút gọn được $g(x)=x^2+2x+4$. Giới hạn tại $2$ là $12$. Cần có $m+5=12$, tức $m=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Số nghiệm ít nhất từ các giá trị đã biết",
+   "skill": "Số nghiệm ít nhất từ các giá trị đã biết",
+   "lesson": "g11/continuity",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hàm số $f$ liên tục trên $[0,4]$. Giá trị của hàm tại các điểm $0,1,2,3,4$ lần lượt là $2,-1,3,1,-2$. Số nghiệm phân biệt ít nhất của phương trình $f(x)=0$ trên đoạn đã cho là bao nhiêu?",
+   "options": [],
+   "answer": "3",
+   "solution": "Hàm đổi dấu giữa hai đầu mỗi khoảng $(0,1)$, $(1,2)$ và $(3,4)$ nên có ít nhất một nghiệm trong mỗi khoảng. Nối các điểm đã cho theo thứ tự bằng đoạn thẳng thì đồ thị cắt trục hoành đúng $3$ lần. Vậy số nghiệm ít nhất là $3$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Giao điểm của mặt phẳng với trục tung",
+   "skill": "Giao điểm của mặt phẳng với trục tung",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt phẳng đi qua $A(2,3,-1)$ và có vectơ pháp tuyến $\\vec n=(2,1,-3)$. Tính tung độ giao điểm của mặt phẳng với trục $Oy$.",
+   "options": [],
+   "answer": "10",
+   "solution": "Thay tọa độ điểm đã cho vào vế trái $2x+y-3z$ ta được $4+3+3=10$. Phương trình mặt phẳng là $2x+y-3z=10$. Trên trục $Oy$ có $x=z=0$, do đó $y=10$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khoảng cách giữa hai mặt phẳng song song",
+   "skill": "Khoảng cách giữa hai mặt phẳng song song",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt phẳng $P$ có phương trình $2x-2y+z=3$. Mặt phẳng $Q$ song song với $P$ và đi qua $A(6,-2,5)$. Tính khoảng cách giữa hai mặt phẳng.",
+   "options": [],
+   "answer": "6",
+   "solution": "Khoảng cách giữa hai mặt phẳng bằng khoảng cách từ điểm đã cho tới mặt phẳng thứ nhất. Độ dài vectơ pháp tuyến là $\\sqrt{4+4+1}=3$. Khoảng cách bằng $|12+4+5-3|/3=6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hai vị trí cách đều một mặt phẳng",
+   "skill": "Hai vị trí cách đều một mặt phẳng",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, điểm $M(t,2,1)$ cách mặt phẳng $x+2y+2z=15$ một khoảng bằng $2$. Tính hiệu giữa giá trị lớn nhất và nhỏ nhất của $t$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Theo công thức khoảng cách, $|t+4+2-15|/3=2$. Do đó $|t-9|=6$ và hai giá trị là $3$ và $15$. Hiệu cần tìm là $15-3=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Góc giữa hai đường thẳng qua vectơ chỉ phương",
+   "skill": "Góc giữa hai đường thẳng qua vectơ chỉ phương",
+   "lesson": "g12/angle-formulas-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, hai đường thẳng có các vectơ chỉ phương $\\vec u=(2,-1,2)$ và $\\vec v=(-1,1,-2)$. Gọi $\\alpha$ là góc giữa hai đường thẳng. Tính $3\\sqrt6\\cos\\alpha$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Tích vô hướng bằng $-2-1-4=-7$. Độ dài hai vectơ là $3$ và $\\sqrt6$. Góc giữa hai đường thẳng không vượt quá góc vuông nên lấy giá trị tuyệt đối của tích vô hướng, được $3\\sqrt6\\cos\\alpha=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Đường thẳng nối hai hình chiếu trên trục",
+   "skill": "Đường thẳng nối hai hình chiếu trên trục",
+   "lesson": "g12/line-equation-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, gọi $A,B$ lần lượt là hình chiếu vuông góc của $P(12,6,7)$ lên các trục $Ox,Oy$. Điểm $M$ trên đường thẳng $AB$ có hoành độ bằng tung độ. Tính $OM^2$.",
+   "options": [],
+   "answer": "32",
+   "solution": "Hai hình chiếu là $A(12,0,0)$ và $B(0,6,0)$. Trên đường thẳng nối hai điểm này, $x/12+y/6=1$ và $z=0$. Thay $x=y$ được $x=y=4$. Vậy $OM^2=16+16=32$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đoạn thẳng giữa hai mặt phẳng tọa độ",
+   "skill": "Đoạn thẳng giữa hai mặt phẳng tọa độ",
+   "lesson": "g12/line-equation-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, đường thẳng đi qua $A(2,3,1)$ và có vectơ chỉ phương $(1,-1,2)$ cắt các mặt phẳng $x=0$ và $y=0$ lần lượt tại $M,N$. Tính $MN^2$.",
+   "options": [],
+   "answer": "150",
+   "solution": "Trên đường thẳng, $x=2+t$, $y=3-t$ và $z=1+2t$. Hai giao điểm ứng với $t=-2$ và $t=3$. Hiệu tham số bằng $5$, còn bình phương độ dài vectơ chỉ phương bằng $6$. Vậy $MN^2=25\\cdot6=150$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hình chiếu của đường thẳng lên mặt phẳng tọa độ",
+   "skill": "Hình chiếu của đường thẳng lên mặt phẳng tọa độ",
+   "lesson": "g12/line-equation-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, đường thẳng qua $A(1,4,5)$ và $B(3,1,-2)$ được chiếu vuông góc lên mặt phẳng $Oxy$. Hình chiếu cắt trục $Oy$ tại $H$. Tính $2OH$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Hình chiếu đi qua $(1,4,0)$ và có vectơ chỉ phương $(2,-3,0)$. Trên hình chiếu, $x=1+2t$ và $y=4-3t$. Đặt $x=0$ được $t=-1/2$, nên $y=11/2$. Do đó $2OH=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Dây cung song song với một trục",
+   "skill": "Dây cung song song với một trục",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt cầu tâm $I(1,2,3)$ có bán kính $13$. Đường thẳng đi qua $A(4,6,0)$ và song song với trục $Oz$ cắt mặt cầu tại hai điểm. Tính độ dài dây cung tạo bởi hai điểm này.",
+   "options": [],
+   "answer": "24",
+   "solution": "Hình chiếu vuông góc của tâm lên đường thẳng là $H(4,6,3)$. Khi đó $IH=\\sqrt{3^2+4^2}=5$. Đường vuông góc từ tâm đến dây đi qua trung điểm của dây nên độ dài dây là $2\\sqrt{13^2-5^2}=24$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Điểm đối xứng qua một mặt phẳng",
+   "skill": "Điểm đối xứng qua một mặt phẳng",
+   "lesson": "g12/review-coordinates-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, điểm $B$ đối xứng với $A(5,2,4)$ qua mặt phẳng $2x+y+2z=11$. Tính $OB^2$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Đường vuông góc qua điểm đã cho có vectơ chỉ phương $(2,1,2)$. Trừ vectơ này khỏi vectơ vị trí của điểm đã cho được $H(3,1,2)$ thuộc mặt phẳng, nên đây là chân đường vuông góc. Vì $H$ là trung điểm đoạn nối hai điểm đối xứng, $B(1,0,0)$ và $OB^2=1$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtfc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Điểm gần gốc tọa độ nhất trên đường thẳng",
+   "skill": "Điểm gần gốc tọa độ nhất trên đường thẳng",
+   "lesson": "g12/review-coordinates-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, điểm $M$ có tọa độ $(t+1,2t-3,2-t)$ với $t$ thực. Tính giá trị nhỏ nhất của $6OM^2$.",
+   "options": [],
+   "answer": "35",
+   "solution": "Cộng bình phương ba tọa độ ta được $OM^2=6t^2-14t+14$. Nhân với sáu và hoàn thành bình phương cho $6OM^2=(6t-7)^2+35$. Giá trị nhỏ nhất là $35$, đạt khi $t=7/6$.",
    "variant": false
   }
  ]
