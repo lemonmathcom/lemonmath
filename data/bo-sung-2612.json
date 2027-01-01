@@ -4143,6 +4143,174 @@
      }
     }
    }
+  },
+  "nhctma": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Phép đếm và điều kiện ràng buộc",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhctm/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhctmb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Quy luật và xác suất",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhctm/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhctmc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Dữ liệu và tối ưu hóa",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhctm/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -27073,6 +27241,486 @@
    "options": [],
    "answer": "25",
    "solution": "Phương trình hoành độ là $x(x-3)(x-4)=0$. Tổng cần tìm bằng $0+9+16=25$.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Ghép một bộ trang phục",
+   "skill": "Ghép một bộ trang phục",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một tủ đồ có $12$ chiếc áo khác nhau và $3$ chiếc quần khác nhau. Có bao nhiêu cách chọn một bộ gồm một áo và một quần?",
+   "options": [],
+   "answer": "36",
+   "solution": "Mỗi cách chọn áo đi kèm với $3$ cách chọn quần. Theo quy tắc nhân, có $12\\cdot3=36$ bộ.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Chừa lối đi trong gian hàng",
+   "skill": "Chừa lối đi trong gian hàng",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một gian hàng rộng $60$ m² phải dành ít nhất $12$ m² làm lối đi. Mỗi ghế chiếm nửa mét vuông, mỗi bàn chiếm $\\frac65$ m². Nếu đã kê $52$ ghế thì theo giới hạn diện tích, có thể kê thêm nhiều nhất bao nhiêu bàn?",
+   "options": [],
+   "answer": "18",
+   "solution": "Gọi $x$ là số ghế và $y$ là số bàn. Ta cần $\\frac{x}{2}+\\frac65y\\le60-12$. Với $x=52$, ta có $\\frac65y\\le22$, nên $y\\le\\frac{55}{3}$. Số nguyên lớn nhất thỏa mãn là $18$.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Chọn chữ số hàng đơn vị",
+   "skill": "Chọn chữ số hàng đơn vị",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dùng các chữ số $1,2,3,4,5$ để viết các số lẻ có hai chữ số khác nhau. Viết được bao nhiêu số?",
+   "options": [],
+   "answer": "12",
+   "solution": "Hàng đơn vị phải là $1,3$ hoặc $5$. Với mỗi cách chọn đó, hàng chục còn $4$ lựa chọn. Có $3\\cdot4=12$ số.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Ba vị trí trên bục nhận giải",
+   "skill": "Ba vị trí trên bục nhận giải",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có $9$ người chạy về đích và không ai đồng hạng. Có bao nhiêu kết quả khác nhau cho ba vị trí nhất, nhì và ba?",
+   "options": [],
+   "answer": "504",
+   "solution": "Thứ tự về đích có ý nghĩa. Lần lượt có $9$, $8$ và $7$ cách chọn người cho ba vị trí. Vậy có $9\\cdot8\\cdot7=504$ kết quả.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Hai đồng xu khác mặt",
+   "skill": "Hai đồng xu khác mặt",
+   "lesson": "g10/events-classical-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tung độc lập hai đồng xu cân đối. Xác suất để một đồng ngửa và một đồng sấp bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "50",
+   "solution": "Gọi $H$ là ngửa và $T$ là sấp. Trong bốn kết quả đồng khả năng $HH,HT,TH,TT$, có hai kết quả thuận lợi là $HT,TH$. Xác suất bằng $\\frac24=50\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Giới hạn chi phí cuộc gọi",
+   "skill": "Giới hạn chi phí cuộc gọi",
+   "lesson": "g10/linear-inequality-two-variables",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cước mỗi phút gọi nội mạng là $1$ nghìn đồng, ngoại mạng là $2$ nghìn đồng. Với ngân sách $200$ nghìn đồng và $75$ phút nội mạng đã dùng, còn gọi được nhiều nhất bao nhiêu phút trọn vẹn ngoại mạng?",
+   "options": [],
+   "answer": "62",
+   "solution": "Gọi $x,y$ lần lượt là số phút nội mạng và ngoại mạng. Điều kiện là $x+2y\\le200$. Thay $x=75$ được $2y\\le125$. Vì $y$ nguyên nên giá trị lớn nhất là $62$.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Chọn nhóm theo hai điều kiện",
+   "skill": "Chọn nhóm theo hai điều kiện",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ $10$ bạn nam và $8$ bạn nữ, có bao nhiêu cách lập một nhóm gồm đúng $3$ bạn nam và $2$ bạn nữ nếu các thành viên không phân vai?",
+   "options": [],
+   "answer": "3360",
+   "solution": "Thứ tự trong mỗi nhóm không quan trọng. Có $\\binom{10}{3}=120$ cách chọn các bạn nam và $\\binom82=28$ cách chọn các bạn nữ. Ghép hai lựa chọn được $120\\cdot28=3360$ nhóm.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Loại chữ số không ở đầu",
+   "skill": "Loại chữ số không ở đầu",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ các chữ số $0,1,2,3,4,5,6$ lập được bao nhiêu số tự nhiên có năm chữ số đôi một khác nhau?",
+   "options": [],
+   "answer": "2160",
+   "solution": "Chữ số đầu có $6$ cách chọn vì không được bằng không. Vị trí thứ hai vẫn có $6$ cách chọn vì lúc này được dùng số không. Số cần tìm là $6\\cdot6\\cdot5\\cdot4\\cdot3=2160$.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Chọn thẻ có tổng lẻ",
+   "skill": "Chọn thẻ có tổng lẻ",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mỗi số nguyên từ $1$ đến $11$ được ghi trên một thẻ riêng. Có bao nhiêu cách chọn bốn thẻ sao cho tổng các số trên thẻ là số lẻ?",
+   "options": [],
+   "answer": "160",
+   "solution": "Có $6$ thẻ lẻ và $5$ thẻ chẵn. Tổng lẻ khi chọn đúng một hoặc ba thẻ lẻ. Hai trường hợp không giao nhau nên có $\\binom61\\binom53+\\binom63\\binom51=60+100=160$ cách.",
+   "variant": false
+  },
+  {
+   "code": "nhctma",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Xếp liền nhau trong hàng",
+   "skill": "Xếp liền nhau trong hàng",
+   "lesson": "g10/probability-practice",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xếp ngẫu nhiên $7$ bạn nam và $3$ bạn nữ thành một hàng, mọi thứ tự có xác suất như nhau. Xác suất để tất cả các bạn nam đứng liền nhau là $\\frac{1}{k}$. Tìm $k$.",
+   "options": [],
+   "answer": "30",
+   "solution": "Có $\\binom{10}{7}=120$ cách chọn vị trí cho các bạn nam, mỗi cách có cùng số thứ tự xếp bên trong hai nhóm. Khối bảy vị trí liền nhau có thể bắt đầu ở vị trí $1,2,3,4$. Do đó $P=\\frac4{120}=\\frac1{30}$ và $k=30$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Giá trị sau năm lần giảm",
+   "skill": "Giá trị sau năm lần giảm",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một chiếc xe lúc mới mua có giá $680$ triệu đồng. Theo một mô hình khấu hao, giá trị xe giảm đều $55$ triệu đồng sau mỗi năm. Sau $5$ năm, xe còn giá trị bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "405",
+   "solution": "Giá mua ứng với thời điểm ban đầu. Sau năm lần giảm, giá trị xe còn $680-5\\cdot55=405$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Chia hết cho ba hoặc năm",
+   "skill": "Chia hết cho ba hoặc năm",
+   "lesson": "g11/addition-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp chứa các thẻ mang số từ $1$ đến $10$, mỗi số xuất hiện đúng một lần. Rút ngẫu nhiên một thẻ, các thẻ có cùng khả năng được chọn. Xác suất rút được số chia hết cho $3$ hoặc $5$ bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "50",
+   "solution": "Các bội của ba là $3,6,9$ và các bội của năm là $5,10$. Hai tập rời nhau nên xác suất bằng $\\frac{3+2}{10}=50\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Ngày đầu đạt mục tiêu",
+   "skill": "Ngày đầu đạt mục tiêu",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ngày đầu, Minh bơi $10$ phút. Mỗi ngày sau, Minh bơi nhiều hơn hôm trước $2$ phút. Đến ngày thứ mấy Minh lần đầu bơi ít nhất $60$ phút?",
+   "options": [],
+   "answer": "26",
+   "solution": "Ngày thứ $n$ có $n-1$ lần tăng so với ngày đầu. Ta cần $10+2(n-1)\\ge60$, tức là $n\\ge26$. Ngày đầu đạt mục tiêu là ngày thứ $26$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tỉ lệ giá trị còn lại",
+   "skill": "Tỉ lệ giá trị còn lại",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cuối mỗi năm, giá trị một máy photocopy còn bằng $\\frac34$ giá trị đầu năm đó. Sau ba năm, máy còn giá trị bằng $\\frac{a}{64}$ giá mua ban đầu. Tìm $a$.",
+   "options": [],
+   "answer": "27",
+   "solution": "Mỗi năm nhân giá trị với cùng một hệ số. Sau ba năm, tỉ lệ còn lại là $\\left(\\frac34\\right)^3=\\frac{27}{64}$, nên $a=27$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Hiệu hai số chính phương liên tiếp",
+   "skill": "Hiệu hai số chính phương liên tiếp",
+   "lesson": "g11/sequences-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Dãy $u_n$ có số hạng thứ $n$ bằng hiệu $(n+1)^2-n^2$, với $n=1,2,3,\\ldots$. Tìm số hạng thứ $50$ của dãy.",
+   "options": [],
+   "answer": "101",
+   "solution": "Dùng hằng đẳng thức hiệu hai bình phương, ta có $u_n=(n+1-n)(n+1+n)=2n+1$. Do đó $u_{50}=101$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tổng tiền lương theo quý",
+   "skill": "Tổng tiền lương theo quý",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Quý đầu, một kĩ sư nhận $15$ triệu đồng. Mỗi quý tiếp theo, tiền lương tăng thêm nửa triệu đồng so với quý trước. Trong $3$ năm đầu, kĩ sư nhận tổng cộng bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "213",
+   "solution": "Có $12$ quý, nên lương quý cuối là $15+\\frac{11}{2}$ triệu đồng. Cộng cấp số cộng, ta được $S_{12}=\\frac{12}{2}\\left(15+15+\\frac{11}{2}\\right)=213$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Đếm tiếng chuông ở hai đầu khoảng",
+   "skill": "Đếm tiếng chuông ở hai đầu khoảng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một đồng hồ đánh chuông đúng bằng số giờ trên mặt đồng hồ vào mỗi giờ tròn và đánh một tiếng vào mỗi giờ rưỡi. Từ $1$ giờ sáng đến $12$ giờ trưa, tính cả hai lần chuông đầu và cuối, đồng hồ đánh bao nhiêu tiếng?",
+   "options": [],
+   "answer": "89",
+   "solution": "Các giờ tròn có $1+2+\\cdots+12=78$ tiếng. Chỉ có $11$ lần chuông giữa hai giờ tròn, từ một giờ rưỡi đến mười một giờ rưỡi. Tổng là $78+11=89$ tiếng.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Số hàng ghế tối thiểu",
+   "skill": "Số hàng ghế tối thiểu",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hàng đầu một hội trường có $15$ ghế. Mỗi hàng sau có nhiều hơn hàng ngay trước $3$ ghế. Hội trường cần ít nhất bao nhiêu hàng để có đủ $870$ chỗ ngồi?",
+   "options": [],
+   "answer": "20",
+   "solution": "Tổng số ghế trong $n$ hàng là $S_n=\\frac n2[30+3(n-1)]=\\frac{3n(n+9)}2$. Ta có $S_{19}=798$ và $S_{20}=870$. Vì thêm hàng luôn làm tăng số ghế, cần ít nhất $20$ hàng.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Quãng đường của bóng nảy",
+   "skill": "Quãng đường của bóng nảy",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thả một quả bóng từ độ cao $81$ m. Sau mỗi lần chạm đất, bóng nảy lên đến độ cao bằng $\\frac23$ độ cao của lần rơi vừa rồi. Theo mô hình này, tổng quãng đường bóng đi được qua vô hạn lần nảy là bao nhiêu mét?",
+   "options": [],
+   "answer": "405",
+   "solution": "Lần rơi đầu chỉ tính một lần. Mỗi độ cao nảy sau đó được tính hai lần, khi lên và khi xuống. Tổng các độ cao nảy là $\\frac{54}{1-2/3}=162$ m. Tổng quãng đường là $81+2\\cdot162=405$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhctmb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Hai tổng riêng bằng nhau",
+   "skill": "Hai tổng riêng bằng nhau",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cấp số cộng có số hạng đầu $78$ và công sai $-4$. Tìm số nguyên dương nhỏ nhất $n$ để tổng $n$ số hạng đầu bằng $702$.",
+   "options": [],
+   "answer": "13",
+   "solution": "Ta có $S_n=\\frac n2[156-4(n-1)]=2n(40-n)$. Phương trình $S_n=702$ tương đương $(n-13)(n-27)=0$. Cả hai nghiệm đều nguyên dương, nên giá trị nhỏ hơn là $13$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đường kính vùng phủ sóng",
+   "skill": "Đường kính vùng phủ sóng",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong mô hình không gian, một trạm thu nhận được tín hiệu từ mọi điểm cách trạm không quá $600$ km. Khoảng cách lớn nhất giữa hai điểm trong vùng thu là bao nhiêu kilômét?",
+   "options": [],
+   "answer": "1200",
+   "solution": "Hai điểm xa nhau nhất là hai đầu một đường kính của mặt cầu giới hạn vùng thu. Khoảng cách là $2\\cdot600=1200$ km.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tổng bình phương độ lệch theo nhóm",
+   "skill": "Tổng bình phương độ lệch theo nhóm",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Năm nhóm có giá trị đại diện lần lượt là $1,2,3,4,5$ và tần số tương ứng $2,3,5,3,2$. Tính tổng bình phương độ lệch của các giá trị đại diện so với số trung bình, có tính đến tần số.",
+   "options": [],
+   "answer": "22",
+   "solution": "Do các tần số đối xứng nên số trung bình là $3$. Hai nhóm ngoài cùng đóng góp $2\\cdot2^2+2\\cdot2^2=16$. Hai nhóm kế bên đóng góp $3+3=6$, còn nhóm giữa đóng góp $0$. Tổng là $22$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Độ lệch chuẩn từ tần số",
+   "skill": "Độ lệch chuẩn từ tần số",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian hoàn thành một bài tập được ghép thành năm nhóm có giá trị đại diện $2,4,6,8,10$ phút. Các tần số lần lượt là $2,7,12,7,2$. Tính độ lệch chuẩn của mẫu số liệu ghép nhóm theo phút, dùng mẫu số là tổng tần số.",
+   "options": [],
+   "answer": "2",
+   "solution": "Mẫu có $30$ quan sát và trung bình là $6$ phút do đối xứng. Phương sai là $\\frac{4\\cdot4^2+14\\cdot2^2}{30}=4$. Lấy căn bậc hai được độ lệch chuẩn $\\sqrt4=2$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Thời gian bay qua vùng quan sát",
+   "skill": "Thời gian bay qua vùng quan sát",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một máy bay bay thẳng đều với tốc độ $900$ km/h qua một vùng quan sát hình cầu bán kính $600$ km. Khoảng cách từ tâm đến đường bay là $360$ km. Từ lúc đi vào đến lúc ra khỏi vùng, máy bay mất bao nhiêu phút?",
+   "options": [],
+   "answer": "64",
+   "solution": "Đường vuông góc từ tâm chia đôi dây cung mà máy bay đi qua. Nửa dây dài $\\sqrt{600^2-360^2}=480$ km, nên cả quãng đường dài $960$ km. Thời gian là $\\frac{960}{900}\\cdot60=64$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Giá thuê tối ưu",
+   "skill": "Giá thuê tối ưu",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khu nhà có $500$ căn, cho thuê hết ở mức $2000$ nghìn đồng mỗi căn mỗi tháng. Mỗi lần tăng giá thêm $20$ nghìn đồng, số căn có người thuê giảm đúng $2$. Chỉ xét các mức tăng nguyên lần, kể cả không tăng. Giá nào cho doanh thu tháng lớn nhất, tính bằng nghìn đồng mỗi căn?",
+   "options": [],
+   "answer": "3500",
+   "solution": "Với $x$ lần tăng, $0\\le x\\le250$, doanh thu tính bằng nghìn đồng là $R(x)=(2000+20x)(500-2x)$. Đạo hàm $R'(x)=6000-80x$ đổi dấu từ dương sang âm tại $x=75$. Đây là số nguyên, nên giá tối ưu là $2000+20\\cdot75=3500$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Giá vé và dịch vụ đi kèm",
+   "skill": "Giá vé và dịch vụ đi kèm",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ở giá vé $20$ USD, một rạp dự kiến đón $1000$ khách. Cứ tăng hoặc giảm giá vé $1$ USD, lượng khách lần lượt giảm hoặc tăng $100$ người. Mỗi khách còn mang lại $2$ USD lãi dịch vụ. Bỏ qua giới hạn sức chứa và chi phí cố định. Giá vé nguyên không âm nào, tính bằng USD, làm tổng tiền vé và lãi dịch vụ lớn nhất?",
+   "options": [],
+   "answer": "14",
+   "solution": "Với giá $p$ USD, lượng khách là $1000+100(20-p)=3000-100p$. Tổng cần tối đa hóa là $F(p)=(p+2)(3000-100p)$ với $0\\le p\\le30$. Vì $F'(p)=2800-200p$ đổi dấu từ dương sang âm tại $p=14$, giá tối ưu là $14$ USD.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Số đợt đặt hàng trong năm",
+   "skill": "Số đợt đặt hàng trong năm",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cửa hàng cần đúng $2500$ máy mỗi năm, chia thành các đợt đặt hàng bằng nhau. Phí mỗi đợt là $20$ USD cộng $9$ USD mỗi máy. Chi phí lưu kho là $10$ USD mỗi máy mỗi năm, với lượng tồn trung bình bằng một nửa số máy mỗi đợt. Nên đặt bao nhiêu đợt mỗi năm để tổng chi phí thấp nhất?",
+   "options": [],
+   "answer": "25",
+   "solution": "Với $n$ đợt, chi phí mua máy không đổi. Phần chi phí còn lại là $20n+\\frac{12500}{n}$. Tích hai số hạng dương không đổi nên tổng nhỏ nhất khi $20n=\\frac{12500}{n}$, tức $n=25$. Mỗi đợt có $100$ máy nên phương án này khả thi.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Dây nối hai đỉnh cột",
+   "skill": "Dây nối hai đỉnh cột",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai cột thẳng đứng cao $1$ m và $4$ m trên nền phẳng ngang. Hai đỉnh cách nhau $5$ m. Một sợi dây nối hai đỉnh và phải chạm đất tại một điểm trên đoạn nối hai chân cột. Nếu chiều dài dây ngắn nhất là $L$ mét, tính $L^2$.",
+   "options": [],
+   "answer": "41",
+   "solution": "Khoảng cách hai chân cột là $\\sqrt{5^2-(4-1)^2}=4$ m. Phản xạ đỉnh cột thấp qua mặt đất. Đường thẳng nối ảnh này với đỉnh cột cao cắt đoạn nối hai chân cột và cho đường đi ngắn nhất theo bất đẳng thức tam giác. Vậy $L^2=4^2+(1+4)^2=41$.",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tiết diện lều lớn nhất",
+   "skill": "Tiết diện lều lớn nhất",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một tấm bạt rộng $6$ m gấp đôi dọc theo chiều dài tạo thành hai mái căng phẳng bằng nhau. Lều có dạng lăng trụ với tiết diện vuông góc với sống lều là một tam giác cân có hai cạnh bên dài $3$ m. Chiều dài lều cố định. Khi thể tích lớn nhất, diện tích tiết diện bằng bao nhiêu dm²?",
+   "options": [],
+   "answer": "450",
+   "solution": "Thể tích lớn nhất khi diện tích tiết diện lớn nhất. Gọi $\\theta$ là góc giữa hai mái trong tiết diện. Diện tích là $S=\\frac12\\cdot3^2\\sin\\theta$ m², lớn nhất khi $\\theta=90^\\circ$. Khi đó $S=\\frac92$ m², bằng $450$ dm².",
+   "variant": false
+  },
+  {
+   "code": "nhctmc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Đường ngắn nhất qua bờ sông",
+   "skill": "Đường ngắn nhất qua bờ sông",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai điểm $A,B$ cùng phía một bờ sông thẳng và cách bờ lần lượt $118$ m và $487$ m. Hai hình chiếu vuông góc của chúng trên bờ cách nhau $492$ m. Từ $A$ đi đến một điểm trên bờ rồi đến $B$, quãng đường ngắn nhất dài bao nhiêu mét? Làm tròn đến mét gần nhất.",
+   "options": [],
+   "answer": "780",
+   "solution": "Phản xạ $A$ qua đường bờ được $A'$. Mọi điểm trên bờ cách đều $A$ và $A'$. Đoạn $A'B$ cắt bờ nên cho đường đi ngắn nhất. Độ dài là $\\sqrt{492^2+(118+487)^2}=\\sqrt{608089}$ m, làm tròn được $780$ m.",
    "variant": false
   }
  ]
