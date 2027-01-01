@@ -61,7 +61,7 @@
     tqLead: function (n, nh, total) {
       return 'Ngân hàng hiện có <strong>' + fmtN(total) + ' câu hỏi</strong>. ' +
         'Chọn lớp hoặc chọn một kỳ thi riêng trong danh sách trên.' +
-        ' <a class="btn btn-outline btn-sm tq-wsh" href="/vi/tien-ich/tao-phieu-bai-tap/?chon=tung-cau">✋ Chọn từng câu tạo phiếu cho học sinh, phụ huynh</a>';
+        ' <a class="btn btn-outline btn-sm tq-wsh" href="/vi/tien-ich/tao-phieu-bai-tap/?chon=tung-cau">Tạo phiếu</a>';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
     partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
@@ -90,7 +90,7 @@
     tqLead: function (n, nh, total) {
       return 'The Grades 1–12 question bank has <strong>' + fmtN(total) + ' questions</strong> for building tests. ' +
         'Choose a grade or a separate exam collection above.' +
-        ' <a class="btn btn-outline btn-sm tq-wsh" href="/tools/worksheet-generator/?chon=tung-cau">✋ Pick questions for a worksheet for students and parents</a>';
+        ' <a class="btn btn-outline btn-sm tq-wsh" href="/tools/worksheet-generator/?chon=tung-cau">Make a worksheet</a>';
     },
     tl: 'Part IV. Written answers', partNames: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'], partWord: 'PART',
     partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.', 'Show your working on your answer paper.'],

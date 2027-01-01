@@ -2564,7 +2564,7 @@ body:has(.print-lesson) .foot-print { display: none; }
 .hn-head .hn-bank { color: inherit; font-size: inherit; text-decoration: none; }
 .hn-counts strong { color: var(--link); font-weight: 700; font-variant-numeric: tabular-nums; }
 .hn-head .hn-bank:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
-.hn-head .hn-pick { color: var(--link); font-weight: 700; }   /* "Chọn từng câu tạo phiếu" (01/01/2027) */
+.hn-head .hn-pick { color: var(--link); font-weight: 700; }   /* "Tạo phiếu" after "Ngân hàng hiện có …" (01/01/2027) */
 #tq-intro .tq-wsh { margin: .35em 0 0; }
 .home-new h2 { margin: 0; font-size: .9rem; color: var(--muted); letter-spacing: .02em; }
 /* "Mới bổ sung": the whole title shows, wrapping onto a second line when needed (28/12/2026, chủ dự án:

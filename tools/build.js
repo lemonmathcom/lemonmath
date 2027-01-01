@@ -1367,7 +1367,7 @@ function newBox(lang, d, latestCount, totalCount) {
   if (!vi && latestCount) {
     bankNotice = '<div class="hn-counts"><span><a class="hn-bank" href="/' + questionBankDir('en') + '/?moi=1" title="See the questions added most recently"><strong>' +
       latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span>' +
-      (TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator') ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('en', TOOLS.live.find((t) => t.id === 'worksheet-generator')) + '/?chon=tung-cau" title="Make a worksheet by picking each question from the bank">✋ Pick questions for a worksheet</a></span>' : '') + '</div>';
+      (TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator') ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('en', TOOLS.live.find((t) => t.id === 'worksheet-generator')) + '/?chon=tung-cau" title="Make a worksheet by picking each question from the bank">Make a worksheet</a></span>' : '') + '</div>';
   }
   if (vi) {
     const root = '/vi/on-thi/2027/';
@@ -1384,7 +1384,7 @@ function newBox(lang, d, latestCount, totalCount) {
     const ws = TOOLS && TOOLS.live.find((t) => t.id === 'worksheet-generator');
     bankNotice = '<div class="hn-counts">' + recent +
       '<span>Ngân hàng hiện có <strong>' + total + '&nbsp;câu</strong>.</span>' +
-      (ws ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('vi', ws) + '/?chon=tung-cau" title="Tạo phiếu bằng cách tự chọn từng câu trong ngân hàng">✋ Chọn từng câu tạo phiếu</a></span>' : '') + '</div>';
+      (ws ? '<span><a class="hn-bank hn-pick" href="/' + toolDir('vi', ws) + '/?chon=tung-cau" title="Tạo phiếu bằng cách tự chọn từng câu trong ngân hàng">Tạo phiếu</a></span>' : '') + '</div>';
     add(day, practice.length + ' đề luyện vào lớp 10 theo ' + provinces + ' tỉnh, thành · 2027 + đáp án', root + '#so');
     add(day, 'Ôn thi vào lớp 10 theo mốc 7–10 điểm · 2027 + đáp án', root + '#vao10');
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
