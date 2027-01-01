@@ -49048,6 +49048,2971 @@
         "key": "2",
         "expl": "Một trục đứng và một trục ngang."
       }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 1,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $x$, biết $\\dfrac{x}{12}=\\dfrac{-3}{4}$.",
+        "opts": [
+          "$9$",
+          "$-9$",
+          "$-3$",
+          "$-16$"
+        ],
+        "key": "B",
+        "expl": "$4x=-3\\cdot12=-36$, nên $x=-9$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 2,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân số nào sau đây bằng phân số $\\dfrac{-2}{5}$?",
+        "opts": [
+          "$\\dfrac{6}{-15}$",
+          "$\\dfrac{-6}{-15}$",
+          "$\\dfrac{-4}{15}$",
+          "$\\dfrac{4}{10}$"
+        ],
+        "key": "A",
+        "expl": "Nhân cả tử và mẫu của $\\dfrac{-2}{5}$ với $-3$ được $\\dfrac{6}{-15}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 3,
+      "dang": "Rút gọn phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Rút gọn phân số $\\dfrac{-36}{48}$ đến tối giản được",
+        "opts": [
+          "$\\dfrac{-6}{8}$",
+          "$\\dfrac{-9}{12}$",
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{-3}{4}$"
+        ],
+        "key": "D",
+        "expl": "Chia cả tử và mẫu cho ƯCLN$(36,48)=12$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 4,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết phân số $\\dfrac{3}{-7}$ thành phân số bằng nó có mẫu dương và bằng $28$ được",
+        "opts": [
+          "$\\dfrac{-3}{28}$",
+          "$\\dfrac{-21}{28}$",
+          "$\\dfrac{-12}{28}$",
+          "$\\dfrac{12}{28}$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{3}{-7}=\\dfrac{-3}{7}=\\dfrac{-12}{28}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 5,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cặp phân số nào sau đây bằng nhau?",
+        "opts": [
+          "$\\dfrac{3}{5}$ và $\\dfrac{5}{8}$",
+          "$\\dfrac{-1}{2}$ và $\\dfrac{1}{2}$",
+          "$\\dfrac{-4}{6}$ và $\\dfrac{6}{-9}$",
+          "$\\dfrac{2}{3}$ và $\\dfrac{3}{2}$"
+        ],
+        "key": "C",
+        "expl": "$(-4)\\cdot(-9)=36=6\\cdot6$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 6,
+      "dang": "Rút gọn phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong $1$ giờ có $60$ phút. $45$ phút bằng bao nhiêu phần của một giờ (viết dạng tối giản)?",
+        "opts": [
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{4}{5}$",
+          "$\\dfrac{9}{12}$",
+          "$\\dfrac{45}{60}$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{45}{60}=\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 7,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $y$, biết $\\dfrac{-5}{y}=\\dfrac{15}{-27}$.",
+        "opts": [
+          "$-3$",
+          "$9$",
+          "$3$",
+          "$-9$"
+        ],
+        "key": "B",
+        "expl": "$15y=(-5)\\cdot(-27)=135$, nên $y=9$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 8,
+      "dang": "Rút gọn phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân số nào sau đây là phân số tối giản?",
+        "opts": [
+          "$\\dfrac{10}{25}$",
+          "$\\dfrac{-9}{21}$",
+          "$\\dfrac{12}{18}$",
+          "$\\dfrac{-14}{15}$"
+        ],
+        "key": "D",
+        "expl": "ƯCLN$(14,15)=1$; các phân số còn lại đều rút gọn được."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 9,
+      "dang": "Rút gọn phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Rút gọn $\\dfrac{2\\cdot5\\cdot7}{4\\cdot7\\cdot15}$ được",
+        "opts": [
+          "$\\dfrac{5}{6}$",
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{2}{15}$"
+        ],
+        "key": "C",
+        "expl": "Bỏ thừa số $7$; $\\dfrac{10}{60}=\\dfrac{1}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 10,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu phân số bằng $\\dfrac{2}{3}$ có mẫu là số tự nhiên có hai chữ số nhỏ hơn $20$?",
+        "opts": [
+          "$3$",
+          "$10$",
+          "$4$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "Mẫu phải là bội của $3$ trong khoảng $10$ đến $19$: $12;15;18$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 11,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm các số nguyên $x$ sao cho $\\dfrac{x}{4}=\\dfrac{9}{x}$.",
+        "opts": [
+          "chỉ $6$",
+          "chỉ $-6$",
+          "$3$ và $-3$",
+          "$6$ và $-6$"
+        ],
+        "key": "D",
+        "expl": "$x\\cdot x=36$ nên $x=6$ hoặc $x=-6$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 12,
+      "dang": "Rút gọn phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Rút gọn phân số $\\dfrac{3\\cdot7-3\\cdot2}{9\\cdot5}$ được",
+        "opts": [
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{1}{3}$",
+          "$\\dfrac{1}{9}$",
+          "$\\dfrac{7}{15}$"
+        ],
+        "key": "B",
+        "expl": "Tử số $=3\\cdot(7-2)=15$; $\\dfrac{15}{45}=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 13,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{-3}{5}=\\dfrac{3}{-5}$.",
+          "$\\dfrac{2}{7}=\\dfrac{4}{14}$.",
+          "$\\dfrac{1}{3}=\\dfrac{3}{1}$.",
+          "$\\dfrac{-6}{-8}=\\dfrac{3}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $1\\cdot1\\ne3\\cdot3$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 14,
+      "dang": "Rút gọn phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho phân số $\\dfrac{18}{24}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "ƯCLN$(18,24)=6$.",
+          "Phân số tối giản bằng nó là $\\dfrac{3}{4}$.",
+          "$\\dfrac{18}{24}=\\dfrac{9}{16}$.",
+          "$\\dfrac{18}{24}$ chưa là phân số tối giản."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\dfrac{18}{24}=\\dfrac{3}{4}=\\dfrac{9}{12}$. c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 15,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho phân số $\\dfrac{-2}{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{-2}{3}=\\dfrac{-4}{6}$.",
+          "$\\dfrac{-2}{3}=\\dfrac{2}{-3}$.",
+          "$\\dfrac{-2}{3}=\\dfrac{2}{3}$.",
+          "Phân số bằng $\\dfrac{-2}{3}$ có mẫu $15$ là $\\dfrac{-10}{15}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: hai phân số khác dấu."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 16,
+      "dang": "Rút gọn phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{5}{7}$ là phân số tối giản.",
+          "$\\dfrac{-8}{12}$ là phân số tối giản.",
+          "$\\dfrac{11}{22}=\\dfrac{1}{2}$.",
+          "Mọi phân số có tử bằng $1$ và mẫu khác $0$ đều tối giản."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "b) Sai: $\\dfrac{-8}{12}=\\dfrac{-2}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 17,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $x$ thoả mãn $\\dfrac{x}{6}=\\dfrac{10}{15}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$15x=60$.",
+          "$x=4$.",
+          "$x=-4$.",
+          "$\\dfrac{x}{6}$ rút gọn được thành $\\dfrac{2}{3}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$x=60:15=4$; $\\dfrac{4}{6}=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 18,
+      "dang": "Rút gọn phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một lớp có $40$ học sinh, trong đó có $24$ học sinh nữ. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số học sinh nữ chiếm $\\dfrac{3}{5}$ số học sinh của lớp.",
+          "Số học sinh nam chiếm $\\dfrac{2}{5}$ số học sinh của lớp.",
+          "Lớp có $16$ học sinh nam.",
+          "Số học sinh nữ chiếm $\\dfrac{24}{16}$ số học sinh của lớp."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{24}{40}=\\dfrac{3}{5}$, $\\dfrac{16}{40}=\\dfrac{2}{5}$. d) Sai: phải chia cho cả lớp."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 19,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Với $a$, $b$, $c$, $d$ là các số nguyên, $b\\ne0$, $d\\ne0$, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nếu $\\dfrac{a}{b}=\\dfrac{c}{d}$ thì $a\\cdot d=b\\cdot c$.",
+          "$\\dfrac{a}{b}=\\dfrac{-a}{-b}$.",
+          "$\\dfrac{a}{b}=\\dfrac{a+1}{b+1}$.",
+          "$\\dfrac{a}{b}=\\dfrac{2a}{2b}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{1}{2}\\ne\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 20,
+      "dang": "Rút gọn phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho phân số $\\dfrac{-45}{60}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Rút gọn được $\\dfrac{-3}{4}$.",
+          "Có thể rút gọn bằng cách chia cả tử và mẫu cho $15$.",
+          "$\\dfrac{-45}{60}=\\dfrac{-9}{12}$.",
+          "$\\dfrac{-45}{60}$ là phân số tối giản."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "ƯCLN$(45,60)=15$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 21,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho các phân số $\\dfrac{1}{4};\\ \\dfrac{3}{12};\\ \\dfrac{-2}{-8};\\ \\dfrac{5}{16}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{1}{4}=\\dfrac{3}{12}$.",
+          "$\\dfrac{-2}{-8}=\\dfrac{1}{4}$.",
+          "$\\dfrac{5}{16}=\\dfrac{1}{4}$.",
+          "Có đúng ba phân số bằng $\\dfrac{1}{4}$ trong bốn phân số trên."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$5\\cdot4\\ne16\\cdot1$ nên c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 22,
+      "dang": "Rút gọn phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bạn Minh đọc được $120$ trang của một cuốn sách dày $200$ trang. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Minh đã đọc $\\dfrac{3}{5}$ cuốn sách.",
+          "Minh còn phải đọc $\\dfrac{2}{5}$ cuốn sách.",
+          "Số trang chưa đọc là $80$.",
+          "Minh đã đọc $\\dfrac{2}{3}$ cuốn sách."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{120}{200}=\\dfrac{3}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 23,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{0}{5}=\\dfrac{0}{-3}$.",
+          "$\\dfrac{-7}{-7}=1$.",
+          "$\\dfrac{3}{4}=\\dfrac{-3}{-4}$.",
+          "$\\dfrac{-9}{3}=3$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $\\dfrac{-9}{3}=-3$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 24,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $x$, biết $\\dfrac{x}{9}=\\dfrac{8}{12}$.",
+        "opts": [],
+        "key": "6",
+        "expl": "$12x=72$, $x=6$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 25,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $x$, biết $\\dfrac{-6}{x}=\\dfrac{3}{5}$.",
+        "opts": [],
+        "key": "-10",
+        "expl": "$3x=-30$, $x=-10$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 26,
+      "dang": "Rút gọn phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Rút gọn phân số $\\dfrac{56}{72}$ đến tối giản. Tử số của phân số tối giản là bao nhiêu?",
+        "opts": [],
+        "key": "7",
+        "expl": "ƯCLN$(56,72)=8$; $\\dfrac{56}{72}=\\dfrac{7}{9}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 27,
+      "dang": "Rút gọn phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Rút gọn phân số $\\dfrac{-75}{100}$ đến tối giản với mẫu dương. Tử số là bao nhiêu?",
+        "opts": [],
+        "key": "-3",
+        "expl": "$\\dfrac{-75}{100}=\\dfrac{-3}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 28,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Viết phân số bằng $\\dfrac{5}{8}$ có mẫu là $40$. Tử số là bao nhiêu?",
+        "opts": [],
+        "key": "25",
+        "expl": "Nhân cả tử và mẫu với $5$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 29,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $x$, biết $\\dfrac{3}{x}=\\dfrac{-12}{20}$.",
+        "opts": [],
+        "key": "-5",
+        "expl": "$-12x=60$, $x=-5$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 30,
+      "dang": "Rút gọn phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "$20$ phút bằng một phần mấy của một giờ? Viết dưới dạng phân số tối giản $\\dfrac{1}{n}$ và cho biết $n$.",
+        "opts": [],
+        "key": "3",
+        "expl": "$\\dfrac{20}{60}=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 31,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu phân số bằng $\\dfrac{3}{5}$ mà mẫu là số tự nhiên có hai chữ số?",
+        "opts": [],
+        "key": "18",
+        "expl": "Mẫu là bội của $5$ từ $10$ đến $95$: có $18$ số."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 32,
+      "dang": "Rút gọn phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Rút gọn $\\dfrac{4\\cdot9}{6\\cdot12}$ đến tối giản. Mẫu số là bao nhiêu?",
+        "opts": [],
+        "key": "2",
+        "expl": "$\\dfrac{36}{72}=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-equivalent-fractions",
+      "no": 33,
+      "dang": "Mở rộng phân số. Phân số bằng nhau",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $n$, biết $\\dfrac{n}{6}=\\dfrac{14}{21}$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$\\dfrac{14}{21}=\\dfrac{2}{3}=\\dfrac{4}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 34,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Sắp xếp các phân số $\\dfrac{2}{3};\\ \\dfrac{3}{4};\\ \\dfrac{5}{6}$ theo thứ tự tăng dần được",
+        "opts": [
+          "$\\dfrac{3}{4};\\ \\dfrac{2}{3};\\ \\dfrac{5}{6}$",
+          "$\\dfrac{5}{6};\\ \\dfrac{3}{4};\\ \\dfrac{2}{3}$",
+          "$\\dfrac{2}{3};\\ \\dfrac{5}{6};\\ \\dfrac{3}{4}$",
+          "$\\dfrac{2}{3};\\ \\dfrac{3}{4};\\ \\dfrac{5}{6}$"
+        ],
+        "key": "D",
+        "expl": "Quy đồng mẫu $12$: $\\dfrac{8}{12}<\\dfrac{9}{12}<\\dfrac{10}{12}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 35,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân số nào lớn nhất trong các phân số $\\dfrac{-1}{2};\\ \\dfrac{-2}{3};\\ \\dfrac{-3}{4};\\ \\dfrac{-5}{6}$?",
+        "opts": [
+          "$\\dfrac{-1}{2}$",
+          "$\\dfrac{-5}{6}$",
+          "$\\dfrac{-3}{4}$",
+          "$\\dfrac{-2}{3}$"
+        ],
+        "key": "A",
+        "expl": "Quy đồng mẫu $12$: $-6>-8>-9>-10$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 36,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Đổi hỗn số $3\\dfrac{2}{5}$ ra phân số được",
+        "opts": [
+          "$\\dfrac{6}{5}$",
+          "$\\dfrac{11}{5}$",
+          "$\\dfrac{17}{5}$",
+          "$\\dfrac{32}{5}$"
+        ],
+        "key": "C",
+        "expl": "$3\\cdot5+2=17$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 37,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết phân số $\\dfrac{23}{4}$ dưới dạng hỗn số được",
+        "opts": [
+          "$5\\dfrac{1}{4}$",
+          "$5\\dfrac{3}{4}$",
+          "$6\\dfrac{1}{4}$",
+          "$4\\dfrac{3}{4}$"
+        ],
+        "key": "B",
+        "expl": "$23=5\\cdot4+3$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 38,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "An ăn $\\dfrac{3}{8}$ cái bánh, Bình ăn $\\dfrac{2}{5}$ cái bánh. Khẳng định nào đúng?",
+        "opts": [
+          "An ăn nhiều hơn Bình",
+          "Không so sánh được",
+          "Bình ăn nhiều hơn An",
+          "Hai bạn ăn bằng nhau"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{3}{8}=\\dfrac{15}{40}<\\dfrac{16}{40}=\\dfrac{2}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 39,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số nguyên $x$ thoả mãn $\\dfrac{1}{3}<\\dfrac{x}{12}<\\dfrac{1}{2}$ là",
+        "opts": [
+          "$6$",
+          "$5$",
+          "$4$",
+          "$3$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{4}{12}<\\dfrac{x}{12}<\\dfrac{6}{12}$ nên $x=5$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 40,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "So sánh $2\\dfrac{3}{4}$ và $\\dfrac{13}{5}$ ta được",
+        "opts": [
+          "$2\\dfrac{3}{4}>\\dfrac{13}{5}$",
+          "$2\\dfrac{3}{4}=\\dfrac{13}{5}$",
+          "Không so sánh được",
+          "$2\\dfrac{3}{4}<\\dfrac{13}{5}$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{13}{5}=2\\dfrac{3}{5}$ và $\\dfrac{3}{4}>\\dfrac{3}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 41,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân số nào nằm giữa $\\dfrac{1}{4}$ và $\\dfrac{1}{2}$?",
+        "opts": [
+          "$\\dfrac{3}{4}$",
+          "$\\dfrac{5}{8}$",
+          "$\\dfrac{1}{8}$",
+          "$\\dfrac{3}{8}$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{2}{8}<\\dfrac{3}{8}<\\dfrac{4}{8}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 42,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên $x$ thoả mãn $\\dfrac{-5}{6}<\\dfrac{x}{12}<\\dfrac{1}{4}$?",
+        "opts": [
+          "$13$",
+          "$12$",
+          "$11$",
+          "$14$"
+        ],
+        "key": "B",
+        "expl": "$-10<x<3$: các số từ $-9$ đến $2$, có $12$ số."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 43,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "So sánh $\\dfrac{2025}{2026}$ và $\\dfrac{2026}{2027}$ ta được",
+        "opts": [
+          "hai phân số bằng nhau",
+          "không so sánh được",
+          "$\\dfrac{2025}{2026}<\\dfrac{2026}{2027}$",
+          "$\\dfrac{2025}{2026}>\\dfrac{2026}{2027}$"
+        ],
+        "key": "C",
+        "expl": "Phần bù đến $1$: $\\dfrac{1}{2026}>\\dfrac{1}{2027}$, nên phân số thứ nhất nhỏ hơn."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 44,
+      "dang": "So sánh phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Phân số nhỏ nhất trong các phân số $\\dfrac{7}{15};\\ \\dfrac{7}{13};\\ \\dfrac{7}{18};\\ \\dfrac{7}{11}$ là",
+        "opts": [
+          "$\\dfrac{7}{18}$",
+          "$\\dfrac{7}{13}$",
+          "$\\dfrac{7}{15}$",
+          "$\\dfrac{7}{11}$"
+        ],
+        "key": "A",
+        "expl": "Cùng tử dương, mẫu càng lớn thì phân số càng nhỏ."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 45,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nguyên lớn nhất nhỏ hơn $\\dfrac{47}{6}$ là",
+        "opts": [
+          "$8$",
+          "$6$",
+          "$47$",
+          "$7$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{47}{6}=7\\dfrac{5}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 46,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{3}{7}<\\dfrac{5}{7}$.",
+          "$\\dfrac{-2}{5}<0$.",
+          "$\\dfrac{4}{9}>1$.",
+          "$\\dfrac{-3}{4}<\\dfrac{-1}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: tử nhỏ hơn mẫu nên phân số nhỏ hơn $1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 47,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$1\\dfrac{1}{2}=\\dfrac{3}{2}$.",
+          "$2\\dfrac{1}{3}=\\dfrac{7}{3}$.",
+          "$\\dfrac{9}{4}=2\\dfrac{1}{2}$.",
+          "$3\\dfrac{1}{5}>3$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{9}{4}=2\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 48,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai phân số $\\dfrac{5}{6}$ và $\\dfrac{7}{9}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mẫu chung nhỏ nhất là $18$.",
+          "$\\dfrac{5}{6}=\\dfrac{15}{18}$.",
+          "$\\dfrac{7}{9}=\\dfrac{14}{18}$.",
+          "$\\dfrac{5}{6}<\\dfrac{7}{9}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{15}{18}>\\dfrac{14}{18}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 49,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Ba bạn chạy cùng một quãng đường. An chạy hết $\\dfrac{1}{4}$ giờ, Bình hết $\\dfrac{1}{5}$ giờ, Chi hết $\\dfrac{3}{10}$ giờ. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Bình chạy nhanh nhất.",
+          "Chi chạy chậm nhất.",
+          "An chạy hết $15$ phút.",
+          "Chi chạy lâu hơn An $10$ phút."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Đổi ra phút: An $15$, Bình $12$, Chi $18$. Chi lâu hơn An $3$ phút."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 50,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho phân số $\\dfrac{17}{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{17}{3}>1$.",
+          "$\\dfrac{17}{3}=5\\dfrac{2}{3}$.",
+          "$\\dfrac{17}{3}$ nằm giữa $5$ và $6$.",
+          "$\\dfrac{17}{3}=6\\dfrac{1}{3}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$17=5\\cdot3+2$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 51,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho các phân số $\\dfrac{-3}{5};\\ \\dfrac{1}{5};\\ \\dfrac{-4}{5};\\ 0$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số lớn nhất là $\\dfrac{1}{5}$.",
+          "Số nhỏ nhất là $\\dfrac{-4}{5}$.",
+          "$\\dfrac{-3}{5}>0$.",
+          "Thứ tự tăng dần là $\\dfrac{-4}{5};\\ \\dfrac{-3}{5};\\ 0;\\ \\dfrac{1}{5}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: phân số âm nhỏ hơn $0$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 52,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{5}{8}>\\dfrac{5}{9}$.",
+          "$\\dfrac{2}{3}<\\dfrac{3}{4}$.",
+          "$\\dfrac{-5}{8}>\\dfrac{-5}{9}$.",
+          "$\\dfrac{11}{10}>\\dfrac{10}{11}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{5}{8}>\\dfrac{5}{9}$ nên $\\dfrac{-5}{8}<\\dfrac{-5}{9}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 53,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một bình chứa $2\\dfrac{1}{4}$ lít nước, một bình khác chứa $\\dfrac{11}{5}$ lít nước. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$2\\dfrac{1}{4}=\\dfrac{9}{4}$.",
+          "$\\dfrac{11}{5}=2\\dfrac{1}{5}$.",
+          "Cả hai bình đều chứa hơn $2$ lít.",
+          "Bình thứ hai chứa nhiều nước hơn."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{1}{4}>\\dfrac{1}{5}$ nên bình thứ nhất nhiều hơn."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 54,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét các số nguyên $x$ thoả mãn $\\dfrac{1}{2}<\\dfrac{x}{10}<1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=6$ thoả mãn.",
+          "$x=5$ thoả mãn.",
+          "$x=10$ thoả mãn.",
+          "Có $4$ giá trị của $x$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "$5<x<10$: $x\\in\\{6;7;8;9\\}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 55,
+      "dang": "So sánh phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong một cuộc khảo sát, $\\dfrac{2}{5}$ số học sinh thích bóng đá, $\\dfrac{3}{10}$ thích cầu lông, phần còn lại thích bơi. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{2}{5}>\\dfrac{3}{10}$.",
+          "Bóng đá được yêu thích hơn cầu lông.",
+          "Số học sinh thích bơi chiếm $\\dfrac{3}{10}$.",
+          "Bơi được yêu thích nhất."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Phần thích bơi $1-\\dfrac{4}{10}-\\dfrac{3}{10}=\\dfrac{3}{10}$; bóng đá nhiều nhất."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 56,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$4\\dfrac{2}{3}=\\dfrac{14}{3}$.",
+          "$\\dfrac{10}{3}=3\\dfrac{1}{3}$.",
+          "$1\\dfrac{3}{4}<1\\dfrac{2}{3}$.",
+          "$5\\dfrac{1}{2}>\\dfrac{21}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{3}{4}>\\dfrac{2}{3}$. d) $\\dfrac{21}{4}=5\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 57,
+      "dang": "So sánh phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số nguyên $x$, biết $\\dfrac{3}{8}<\\dfrac{x}{8}<\\dfrac{5}{8}$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$3<x<5$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 58,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "sa",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Đổi hỗn số $4\\dfrac{3}{7}$ ra phân số. Tử số là bao nhiêu?",
+        "opts": [],
+        "key": "31",
+        "expl": "$4\\cdot7+3=31$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 59,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Viết $\\dfrac{38}{5}$ dưới dạng hỗn số. Phần nguyên là bao nhiêu?",
+        "opts": [],
+        "key": "7",
+        "expl": "$38=7\\cdot5+3$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 60,
+      "dang": "So sánh phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên $x$ thoả mãn $\\dfrac{-1}{3}<\\dfrac{x}{6}<\\dfrac{1}{2}$?",
+        "opts": [],
+        "key": "4",
+        "expl": "$\\dfrac{-2}{6}<\\dfrac{x}{6}<\\dfrac{3}{6}$ nên $-2<x<3$: $x\\in\\{-1;0;1;2\\}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 61,
+      "dang": "So sánh phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Mẫu chung nhỏ nhất để quy đồng $\\dfrac{3}{4}$, $\\dfrac{5}{6}$ và $\\dfrac{7}{8}$ là bao nhiêu?",
+        "opts": [],
+        "key": "24",
+        "expl": "BCNN$(4,6,8)=24$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 62,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số nguyên lớn nhất nhỏ hơn $\\dfrac{29}{4}$ là bao nhiêu?",
+        "opts": [],
+        "key": "7",
+        "expl": "$\\dfrac{29}{4}=7\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 63,
+      "dang": "So sánh phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $n$ lớn nhất sao cho $\\dfrac{n}{15}<\\dfrac{2}{3}$.",
+        "opts": [],
+        "key": "9",
+        "expl": "$\\dfrac{2}{3}=\\dfrac{10}{15}$ nên $n<10$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/comparing-fractions-mixed-numbers",
+      "no": 64,
+      "dang": "So sánh phân số. Hỗn số dương",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Đổi $2\\dfrac{3}{4}$ giờ ra phút.",
+        "opts": [],
+        "key": "165",
+        "expl": "$2\\cdot60+\\dfrac{3}{4}\\cdot60=120+45=165$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 65,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $\\dfrac{3}{4}-\\dfrac{5}{6}+\\dfrac{1}{3}$ là",
+        "opts": [
+          "$\\dfrac{-1}{4}$",
+          "$\\dfrac{1}{12}$",
+          "$\\dfrac{5}{12}$",
+          "$\\dfrac{1}{4}$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{9}{12}-\\dfrac{10}{12}+\\dfrac{4}{12}=\\dfrac{3}{12}=\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 66,
+      "dang": "Tìm x",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $x-\\dfrac{2}{5}=\\dfrac{1}{2}$.",
+        "opts": [
+          "$\\dfrac{1}{10}$",
+          "$\\dfrac{9}{10}$",
+          "$\\dfrac{3}{7}$",
+          "$\\dfrac{-1}{10}$"
+        ],
+        "key": "B",
+        "expl": "$x=\\dfrac{1}{2}+\\dfrac{2}{5}=\\dfrac{9}{10}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 67,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một bể đang có nước. Vòi thứ nhất chảy được $\\dfrac{1}{3}$ bể, vòi thứ hai chảy được $\\dfrac{2}{5}$ bể. Hai vòi chảy được tất cả",
+        "opts": [
+          "$\\dfrac{11}{15}$ bể",
+          "$\\dfrac{3}{8}$ bể",
+          "$\\dfrac{2}{15}$ bể",
+          "$\\dfrac{3}{15}$ bể"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{5}{15}+\\dfrac{6}{15}=\\dfrac{11}{15}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 68,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính nhanh $\\dfrac{5}{7}+\\dfrac{-3}{8}+\\dfrac{2}{7}+\\dfrac{-5}{8}$.",
+        "opts": [
+          "$2$",
+          "$1$",
+          "$0$",
+          "$-1$"
+        ],
+        "key": "C",
+        "expl": "$\\left(\\dfrac{5}{7}+\\dfrac{2}{7}\\right)+\\left(\\dfrac{-3}{8}+\\dfrac{-5}{8}\\right)=1+(-1)=0$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 69,
+      "dang": "Tìm x",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $\\dfrac{1}{2}-\\left(x+\\dfrac{1}{3}\\right)=\\dfrac{-1}{6}$.",
+        "opts": [
+          "$\\dfrac{1}{3}$",
+          "$-\\dfrac{1}{3}$",
+          "$0$",
+          "$\\dfrac{2}{3}$"
+        ],
+        "key": "A",
+        "expl": "$x+\\dfrac{1}{3}=\\dfrac{1}{2}+\\dfrac{1}{6}=\\dfrac{2}{3}$, nên $x=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 70,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng $\\dfrac{1}{1\\cdot2}+\\dfrac{1}{2\\cdot3}+\\dfrac{1}{3\\cdot4}+\\dfrac{1}{4\\cdot5}$ bằng",
+        "opts": [
+          "$1$",
+          "$\\dfrac{4}{5}$",
+          "$\\dfrac{5}{6}$",
+          "$\\dfrac{1}{5}$"
+        ],
+        "key": "B",
+        "expl": "Mỗi số hạng $\\dfrac{1}{n(n+1)}=\\dfrac{1}{n}-\\dfrac{1}{n+1}$; tổng bằng $1-\\dfrac{1}{5}=\\dfrac{4}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 71,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{2}{7}+\\dfrac{3}{7}=\\dfrac{5}{7}$.",
+          "$\\dfrac{1}{2}+\\dfrac{1}{3}=\\dfrac{2}{5}$.",
+          "$\\dfrac{5}{9}-\\dfrac{2}{9}=\\dfrac{1}{3}$.",
+          "$\\dfrac{3}{4}-\\dfrac{5}{6}=\\dfrac{-1}{12}$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "b) Sai: $\\dfrac{1}{2}+\\dfrac{1}{3}=\\dfrac{5}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 72,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số đối của $\\dfrac{-2}{3}$ là $\\dfrac{2}{3}$.",
+          "$\\dfrac{a}{b}+\\dfrac{-a}{b}=0$ với $b\\ne0$.",
+          "Số đối của $\\dfrac{4}{-5}$ là $\\dfrac{-4}{5}$.",
+          "$\\dfrac{3}{8}-\\dfrac{3}{8}=0$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{4}{-5}=\\dfrac{-4}{5}$, số đối là $\\dfrac{4}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 73,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Bạn Lan dành $\\dfrac{1}{4}$ số tiền tiết kiệm mua sách, $\\dfrac{1}{3}$ mua đồ dùng học tập. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lan đã dùng $\\dfrac{7}{12}$ số tiền.",
+          "Số tiền còn lại là $\\dfrac{5}{12}$.",
+          "Lan dùng tiền mua sách nhiều hơn mua đồ dùng.",
+          "Nếu số tiền tiết kiệm là $240$ nghìn đồng thì còn lại $100$ nghìn đồng."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\dfrac{1}{4}<\\dfrac{1}{3}$ nên c) Sai; $\\dfrac{5}{12}\\cdot240=100$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 74,
+      "dang": "Tìm x",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $x+\\dfrac{3}{4}=\\dfrac{1}{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=\\dfrac{1}{2}-\\dfrac{3}{4}$.",
+          "$x=\\dfrac{-1}{4}$.",
+          "$x$ là số dương.",
+          "$x+1=\\dfrac{3}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$x=\\dfrac{-1}{4}<0$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 75,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $A=\\dfrac{2}{3}+\\dfrac{1}{6}-\\dfrac{1}{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mẫu chung nhỏ nhất là $6$.",
+          "$A=\\dfrac{1}{3}$.",
+          "$A>\\dfrac{1}{2}$.",
+          "$A+\\dfrac{2}{3}=1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$A=\\dfrac{4+1-3}{6}=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 76,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mảnh vườn được chia: $\\dfrac{2}{5}$ diện tích trồng rau, $\\dfrac{1}{3}$ trồng hoa, phần còn lại làm lối đi. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Rau và hoa chiếm $\\dfrac{11}{15}$ diện tích.",
+          "Lối đi chiếm $\\dfrac{4}{15}$ diện tích.",
+          "Diện tích trồng hoa nhiều hơn trồng rau.",
+          "Diện tích trồng rau hơn trồng hoa $\\dfrac{1}{15}$ mảnh vườn."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\dfrac{2}{5}-\\dfrac{1}{3}=\\dfrac{1}{15}>0$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 77,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{-1}{5}+\\dfrac{-2}{5}=\\dfrac{-3}{5}$.",
+          "$\\dfrac{1}{4}-\\dfrac{3}{4}=\\dfrac{-1}{2}$.",
+          "$\\dfrac{2}{3}-\\dfrac{-1}{3}=\\dfrac{1}{3}$.",
+          "$1-\\dfrac{5}{8}=\\dfrac{3}{8}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{2}{3}+\\dfrac{1}{3}=1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 78,
+      "dang": "Tìm x",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $\\dfrac{5}{6}-x=\\dfrac{1}{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=\\dfrac{5}{6}-\\dfrac{1}{3}$.",
+          "$x=\\dfrac{1}{2}$.",
+          "$x=\\dfrac{7}{6}$.",
+          "$2x=1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$x=\\dfrac{5}{6}-\\dfrac{2}{6}=\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 79,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một người đi bộ giờ thứ nhất được $\\dfrac{3}{10}$ quãng đường, giờ thứ hai được $\\dfrac{2}{5}$ quãng đường. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Giờ thứ hai đi được nhiều hơn giờ thứ nhất.",
+          "Sau hai giờ đi được $\\dfrac{7}{10}$ quãng đường.",
+          "Còn lại $\\dfrac{3}{10}$ quãng đường.",
+          "Sau hai giờ đã đi hết quãng đường."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{3}{10}+\\dfrac{4}{10}=\\dfrac{7}{10}<1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 80,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Với $a$, $b$, $c$ là các phân số, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a+b=b+a$.",
+          "$(a+b)+c=a+(b+c)$.",
+          "$a-b=b-a$.",
+          "$a+0=a$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{1}{2}-\\dfrac{1}{4}\\ne\\dfrac{1}{4}-\\dfrac{1}{2}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 81,
+      "dang": "Tìm x",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $x-\\dfrac{1}{6}=\\dfrac{-1}{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=\\dfrac{-1}{6}$.",
+          "$x$ là số âm.",
+          "$x=\\dfrac{1}{6}$.",
+          "$x+\\dfrac{1}{6}=0$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$x=\\dfrac{-2}{6}+\\dfrac{1}{6}=\\dfrac{-1}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 82,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{3}{5}+\\dfrac{1}{10}$ rồi viết kết quả dưới dạng số thập phân.",
+        "opts": [],
+        "key": "0,7",
+        "expl": "$\\dfrac{6}{10}+\\dfrac{1}{10}=\\dfrac{7}{10}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 83,
+      "dang": "Tìm x",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $x+\\dfrac{1}{4}=\\dfrac{3}{2}$. Viết $x$ dưới dạng số thập phân.",
+        "opts": [],
+        "key": "1,25",
+        "expl": "$x=\\dfrac{6}{4}-\\dfrac{1}{4}=\\dfrac{5}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 84,
+      "dang": "Phép cộng và phép trừ phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{7}{8}-\\dfrac{3}{8}+\\dfrac{1}{2}$.",
+        "opts": [],
+        "key": "1",
+        "expl": "$\\dfrac{4}{8}+\\dfrac{1}{2}=1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-add-subtract-fractions",
+      "no": 85,
+      "dang": "Tìm x",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $\\dfrac{x}{6}=\\dfrac{1}{2}+\\dfrac{1}{3}$.",
+        "opts": [],
+        "key": "5",
+        "expl": "$\\dfrac{1}{2}+\\dfrac{1}{3}=\\dfrac{5}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 86,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\dfrac{3}{4}\\cdot\\dfrac{8}{9}$ là",
+        "opts": [
+          "$\\dfrac{24}{13}$",
+          "$\\dfrac{11}{13}$",
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{3}{2}$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{3\\cdot8}{4\\cdot9}=\\dfrac{24}{36}=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 87,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của $\\dfrac{-5}{6}:\\dfrac{10}{3}$ là",
+        "opts": [
+          "$-4$",
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{-25}{9}$",
+          "$\\dfrac{-1}{4}$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{-5}{6}\\cdot\\dfrac{3}{10}=\\dfrac{-15}{60}=\\dfrac{-1}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 88,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $\\dfrac{2}{3}x=\\dfrac{4}{9}$.",
+        "opts": [
+          "$\\dfrac{2}{3}$",
+          "$\\dfrac{3}{2}$",
+          "$\\dfrac{4}{6}$",
+          "$\\dfrac{8}{27}$"
+        ],
+        "key": "A",
+        "expl": "$x=\\dfrac{4}{9}:\\dfrac{2}{3}=\\dfrac{4}{9}\\cdot\\dfrac{3}{2}=\\dfrac{2}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 89,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hình chữ nhật dài $\\dfrac{5}{4}$ m, rộng $\\dfrac{2}{3}$ m. Diện tích hình chữ nhật là",
+        "opts": [
+          "$\\dfrac{15}{8}$ m$^{2}$",
+          "$\\dfrac{23}{12}$ m$^{2}$",
+          "$\\dfrac{5}{6}$ m$^{2}$",
+          "$\\dfrac{7}{12}$ m$^{2}$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{5}{4}\\cdot\\dfrac{2}{3}=\\dfrac{10}{12}=\\dfrac{5}{6}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 90,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính nhanh $\\dfrac{4}{7}\\cdot\\dfrac{5}{9}+\\dfrac{4}{7}\\cdot\\dfrac{4}{9}$.",
+        "opts": [
+          "$\\dfrac{4}{9}$",
+          "$\\dfrac{4}{7}$",
+          "$\\dfrac{20}{63}$",
+          "$1$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{4}{7}\\cdot\\left(\\dfrac{5}{9}+\\dfrac{4}{9}\\right)=\\dfrac{4}{7}\\cdot1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 91,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có $\\dfrac{15}{4}$ lít nước mắm rót đều vào các chai, mỗi chai $\\dfrac{3}{4}$ lít. Số chai cần dùng là",
+        "opts": [
+          "$6$",
+          "$4$",
+          "$3$",
+          "$5$"
+        ],
+        "key": "D",
+        "expl": "$\\dfrac{15}{4}:\\dfrac{3}{4}=5$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 92,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tích $\\left(1-\\dfrac{1}{2}\\right)\\left(1-\\dfrac{1}{3}\\right)\\left(1-\\dfrac{1}{4}\\right)\\left(1-\\dfrac{1}{5}\\right)$ bằng",
+        "opts": [
+          "$\\dfrac{1}{4}$",
+          "$\\dfrac{1}{5}$",
+          "$\\dfrac{1}{120}$",
+          "$\\dfrac{4}{5}$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{1}{2}\\cdot\\dfrac{2}{3}\\cdot\\dfrac{3}{4}\\cdot\\dfrac{4}{5}=\\dfrac{1}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 93,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $\\dfrac{3}{5}:x-\\dfrac{1}{2}=\\dfrac{1}{4}$.",
+        "opts": [
+          "$\\dfrac{4}{5}$",
+          "$\\dfrac{9}{20}$",
+          "$\\dfrac{3}{20}$",
+          "$\\dfrac{5}{4}$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{3}{5}:x=\\dfrac{3}{4}$, nên $x=\\dfrac{3}{5}\\cdot\\dfrac{4}{3}=\\dfrac{4}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 94,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một ô tô đi $\\dfrac{3}{4}$ giờ được $48$ km. Với vận tốc đó, trong $\\dfrac{5}{2}$ giờ ô tô đi được",
+        "opts": [
+          "$120$ km",
+          "$90$ km",
+          "$160$ km",
+          "$180$ km"
+        ],
+        "key": "C",
+        "expl": "Vận tốc $48:\\dfrac{3}{4}=64$ km/h; $64\\cdot\\dfrac{5}{2}=160$ km."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 95,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nghịch đảo của $-1\\dfrac{2}{3}$ là",
+        "opts": [
+          "$\\dfrac{3}{5}$",
+          "$\\dfrac{-5}{3}$",
+          "$\\dfrac{5}{3}$",
+          "$\\dfrac{-3}{5}$"
+        ],
+        "key": "D",
+        "expl": "$-1\\dfrac{2}{3}=\\dfrac{-5}{3}$, số nghịch đảo là $\\dfrac{-3}{5}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 96,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{2}{5}\\cdot\\dfrac{3}{7}=\\dfrac{6}{35}$.",
+          "Số nghịch đảo của $\\dfrac{-4}{9}$ là $\\dfrac{9}{-4}$.",
+          "$\\dfrac{1}{2}:\\dfrac{1}{4}=\\dfrac{1}{8}$.",
+          "$\\dfrac{3}{4}:3=\\dfrac{1}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{1}{2}\\cdot4=2$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 97,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số $0$ không có số nghịch đảo.",
+          "Tích của một phân số khác $0$ với số nghịch đảo của nó bằng $1$.",
+          "Số nghịch đảo của $\\dfrac{1}{5}$ là $-5$.",
+          "Số nghịch đảo của $-1$ là $-1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: số nghịch đảo của $\\dfrac{1}{5}$ là $5$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 98,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $A=\\dfrac{5}{6}\\cdot\\dfrac{9}{10}$ và $B=\\dfrac{5}{6}:\\dfrac{10}{9}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A=\\dfrac{3}{4}$.",
+          "$B=\\dfrac{3}{4}$.",
+          "$A>B$.",
+          "$A\\cdot\\dfrac{4}{3}=1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$A=B=\\dfrac{3}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 99,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một tấm vải dài $\\dfrac{21}{2}$ m được cắt thành các mảnh, mỗi mảnh dài $\\dfrac{3}{4}$ m. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số mảnh vải là $\\dfrac{21}{2}:\\dfrac{3}{4}$.",
+          "Cắt được $14$ mảnh.",
+          "Cắt được $7$ mảnh.",
+          "Nếu mỗi mảnh dài $\\dfrac{3}{2}$ m thì số mảnh giảm một nửa."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\dfrac{21}{2}\\cdot\\dfrac{4}{3}=14$; $\\dfrac{21}{2}:\\dfrac{3}{2}=7$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 100,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $x\\cdot\\dfrac{3}{8}=\\dfrac{9}{16}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=\\dfrac{9}{16}:\\dfrac{3}{8}$.",
+          "$x=\\dfrac{3}{2}$.",
+          "$x=\\dfrac{27}{128}$.",
+          "$x>1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$x=\\dfrac{9}{16}\\cdot\\dfrac{8}{3}=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 101,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Với $a$, $b$, $c$ là các phân số, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a\\cdot b=b\\cdot a$.",
+          "$a\\cdot(b+c)=a\\cdot b+a\\cdot c$.",
+          "$a:b=b:a$ với $a$, $b$ khác $0$.",
+          "$a\\cdot1=a$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $2:\\dfrac{1}{2}=4$ nhưng $\\dfrac{1}{2}:2=\\dfrac{1}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 102,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\left(\\dfrac{-2}{3}\\right)\\cdot\\left(\\dfrac{-3}{2}\\right)=1$.",
+          "$\\dfrac{-4}{5}\\cdot\\dfrac{5}{8}=\\dfrac{-1}{2}$.",
+          "$\\dfrac{6}{7}:\\dfrac{-3}{14}=4$.",
+          "$\\left(\\dfrac{1}{2}\\right)^{2}=\\dfrac{1}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{6}{7}\\cdot\\dfrac{14}{-3}=-4$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 103,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mảnh đất hình chữ nhật có chiều dài $\\dfrac{15}{2}$ m và diện tích $45$ m$^{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Chiều rộng là $6$ m.",
+          "Chu vi là $27$ m.",
+          "Chiều rộng bằng $\\dfrac{4}{5}$ chiều dài.",
+          "Chu vi là $54$ m."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Chiều rộng $45:\\dfrac{15}{2}=6$; chu vi $2\\cdot\\left(\\dfrac{15}{2}+6\\right)=27$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 104,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $P=\\dfrac{2}{3}+\\dfrac{1}{3}\\cdot\\dfrac{3}{4}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Phải làm phép nhân trước phép cộng.",
+          "$\\dfrac{1}{3}\\cdot\\dfrac{3}{4}=\\dfrac{1}{4}$.",
+          "$P=\\dfrac{11}{12}$.",
+          "$P=\\dfrac{3}{4}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$P=\\dfrac{8}{12}+\\dfrac{3}{12}=\\dfrac{11}{12}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 105,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho phân số $\\dfrac{-7}{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số nghịch đảo là $\\dfrac{3}{-7}$.",
+          "Số nghịch đảo là số âm.",
+          "Tích của nó với số nghịch đảo bằng $-1$.",
+          "$\\dfrac{-7}{3}=-2\\dfrac{1}{3}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Tích của một số với số nghịch đảo luôn bằng $1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 106,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{4}{5}\\cdot\\dfrac{15}{8}$ rồi viết kết quả dưới dạng số thập phân.",
+        "opts": [],
+        "key": "1,5",
+        "expl": "$\\dfrac{60}{40}=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 107,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{9}{10}:\\dfrac{3}{5}$ rồi viết kết quả dưới dạng số thập phân.",
+        "opts": [],
+        "key": "1,5",
+        "expl": "$\\dfrac{9}{10}\\cdot\\dfrac{5}{3}=\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 108,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $x:\\dfrac{2}{3}=6$.",
+        "opts": [],
+        "key": "4",
+        "expl": "$x=6\\cdot\\dfrac{2}{3}=4$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 109,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số nghịch đảo của $\\dfrac{1}{12}$ là bao nhiêu?",
+        "opts": [],
+        "key": "12",
+        "expl": "Đảo tử và mẫu."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 110,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\left(\\dfrac{2}{3}\\right)^{2}\\cdot\\dfrac{27}{4}$.",
+        "opts": [],
+        "key": "3",
+        "expl": "$\\dfrac{4}{9}\\cdot\\dfrac{27}{4}=3$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 111,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mỗi chai chứa $\\dfrac{3}{4}$ lít nước. Cần bao nhiêu chai để chứa hết $18$ lít nước?",
+        "opts": [],
+        "key": "24",
+        "expl": "$18:\\dfrac{3}{4}=24$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 112,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{-5}{8}\\cdot\\dfrac{16}{5}$.",
+        "opts": [],
+        "key": "-2",
+        "expl": "$\\dfrac{-80}{40}=-2$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 113,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $\\dfrac{3}{4}x-\\dfrac{1}{2}=1$.",
+        "opts": [],
+        "key": "2",
+        "expl": "$\\dfrac{3}{4}x=\\dfrac{3}{2}$, $x=2$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 114,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một hình vuông có cạnh $\\dfrac{3}{2}$ m. Tính diện tích (m$^{2}$) và viết dưới dạng số thập phân.",
+        "opts": [],
+        "key": "2,25",
+        "expl": "$\\dfrac{3}{2}\\cdot\\dfrac{3}{2}=\\dfrac{9}{4}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/g6-multiply-divide-fractions",
+      "no": 115,
+      "dang": "Phép nhân và phép chia phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{7}{9}\\cdot\\dfrac{3}{5}+\\dfrac{7}{9}\\cdot\\dfrac{2}{5}+\\dfrac{2}{9}$.",
+        "opts": [],
+        "key": "1",
+        "expl": "$\\dfrac{7}{9}\\cdot1+\\dfrac{2}{9}=1$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 116,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lớp 6A có $36$ học sinh, trong đó $\\dfrac{5}{9}$ là học sinh nữ. Số học sinh nam là",
+        "opts": [
+          "$18$",
+          "$15$",
+          "$16$",
+          "$20$"
+        ],
+        "key": "C",
+        "expl": "Số nữ $36\\cdot\\dfrac{5}{9}=20$; số nam $16$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 117,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "$\\dfrac{3}{5}$ của một số bằng $24$. Số đó là",
+        "opts": [
+          "$30$",
+          "$72$",
+          "$14{,}4$",
+          "$40$"
+        ],
+        "key": "D",
+        "expl": "$24:\\dfrac{3}{5}=40$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 118,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng có $120$ kg gạo, đã bán $\\dfrac{2}{3}$ số gạo. Cửa hàng còn lại",
+        "opts": [
+          "$60$ kg",
+          "$40$ kg",
+          "$90$ kg",
+          "$80$ kg"
+        ],
+        "key": "B",
+        "expl": "Đã bán $80$ kg, còn $40$ kg."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 119,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Bạn Hà đọc được $45$ trang, bằng $\\dfrac{3}{8}$ cuốn sách. Cuốn sách có bao nhiêu trang?",
+        "opts": [
+          "$120$",
+          "$160$",
+          "$135$",
+          "$96$"
+        ],
+        "key": "A",
+        "expl": "$45:\\dfrac{3}{8}=120$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 120,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chiếc áo giá $300$ nghìn đồng, được giảm $\\dfrac{1}{5}$ giá. Giá mới của chiếc áo là",
+        "opts": [
+          "$250$ nghìn đồng",
+          "$240$ nghìn đồng",
+          "$280$ nghìn đồng",
+          "$60$ nghìn đồng"
+        ],
+        "key": "B",
+        "expl": "Giảm $60$ nghìn đồng; giá mới $240$ nghìn đồng."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 121,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một người bán $\\dfrac{1}{3}$ số trứng, sau đó bán $\\dfrac{1}{2}$ số trứng còn lại thì còn $40$ quả. Lúc đầu người đó có",
+        "opts": [
+          "$240$ quả",
+          "$60$ quả",
+          "$120$ quả",
+          "$80$ quả"
+        ],
+        "key": "C",
+        "expl": "Sau lần một còn $\\dfrac{2}{3}$; sau lần hai còn $\\dfrac{1}{2}\\cdot\\dfrac{2}{3}=\\dfrac{1}{3}$ số trứng, bằng $40$ quả."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 122,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một đội công nhân làm một con đường. Tuần đầu làm được $\\dfrac{2}{5}$ con đường, tuần sau làm được $\\dfrac{3}{4}$ phần còn lại, tuần thứ ba làm nốt $3$ km. Con đường dài",
+        "opts": [
+          "$30$ km",
+          "$12$ km",
+          "$15$ km",
+          "$20$ km"
+        ],
+        "key": "D",
+        "expl": "Sau tuần đầu còn $\\dfrac{3}{5}$; tuần thứ ba làm $\\dfrac{1}{4}\\cdot\\dfrac{3}{5}=\\dfrac{3}{20}$ con đường, bằng $3$ km."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 123,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng số học sinh hai lớp là $80$. Số học sinh lớp 6A bằng $\\dfrac{3}{5}$ số học sinh lớp 6B. Số học sinh lớp 6B là",
+        "opts": [
+          "$50$",
+          "$48$",
+          "$30$",
+          "$40$"
+        ],
+        "key": "A",
+        "expl": "Coi lớp 6B là $5$ phần, 6A là $3$ phần; $80:8\\cdot5=50$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 124,
+      "dang": "Hai bài toán về phân số",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một bể đầy nước. Lần thứ nhất lấy ra $\\dfrac{1}{4}$ lượng nước, lần thứ hai lấy ra $\\dfrac{2}{3}$ lượng nước còn lại thì trong bể còn $150$ lít. Bể chứa được",
+        "opts": [
+          "$450$ lít",
+          "$600$ lít",
+          "$200$ lít",
+          "$800$ lít"
+        ],
+        "key": "B",
+        "expl": "Còn lại $\\dfrac{1}{3}\\cdot\\dfrac{3}{4}=\\dfrac{1}{4}$ bể, bằng $150$ lít."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 125,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một lớp có $40$ học sinh. Số học sinh giỏi chiếm $\\dfrac{1}{4}$ số học sinh cả lớp, số học sinh khá chiếm $\\dfrac{1}{2}$ số học sinh cả lớp, còn lại là học sinh đạt. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lớp có $10$ học sinh giỏi.",
+          "Lớp có $20$ học sinh khá.",
+          "Lớp có $15$ học sinh đạt.",
+          "Số học sinh đạt bằng số học sinh giỏi."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Số học sinh đạt $40-10-20=10$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 126,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "$\\dfrac{2}{7}$ số tiền tiết kiệm của Nam là $60$ nghìn đồng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nam có $210$ nghìn đồng tiền tiết kiệm.",
+          "$\\dfrac{1}{7}$ số tiền là $30$ nghìn đồng.",
+          "Nam có $420$ nghìn đồng tiền tiết kiệm.",
+          "Nếu Nam tiêu $\\dfrac{2}{7}$ số tiền thì còn $150$ nghìn đồng."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$60:\\dfrac{2}{7}=210$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 127,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một tấm vải dài $48$ m. Lần đầu cắt $\\dfrac{1}{3}$ tấm vải, lần sau cắt $\\dfrac{3}{8}$ tấm vải. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lần đầu cắt $16$ m.",
+          "Lần sau cắt $18$ m.",
+          "Còn lại $14$ m.",
+          "Phần còn lại chiếm $\\dfrac{1}{3}$ tấm vải."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Còn $48-16-18=14$ m; $\\dfrac{14}{48}=\\dfrac{7}{24}$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 128,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một quyển sách giá $80$ nghìn đồng. Nhân dịp khai giảng, cửa hàng giảm $\\dfrac{1}{4}$ giá. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số tiền được giảm là $20$ nghìn đồng.",
+          "Giá sau khi giảm là $60$ nghìn đồng.",
+          "Giá sau khi giảm bằng $\\dfrac{3}{4}$ giá cũ.",
+          "Mua $2$ quyển sau khi giảm hết $100$ nghìn đồng."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$2\\cdot60=120$ nghìn đồng."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 129,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người đi quãng đường $AB$. Giờ đầu đi được $15$ km, bằng $\\dfrac{3}{10}$ quãng đường. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Quãng đường $AB$ dài $50$ km.",
+          "Sau giờ đầu còn $35$ km.",
+          "Quãng đường còn lại bằng $\\dfrac{7}{10}$ quãng đường.",
+          "Quãng đường $AB$ dài $45$ km."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$15:\\dfrac{3}{10}=50$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 130,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Muốn tìm $\\dfrac{m}{n}$ của số $b$, ta tính $b\\cdot\\dfrac{m}{n}$.",
+          "Muốn tìm một số biết $\\dfrac{m}{n}$ của nó bằng $a$, ta tính $a:\\dfrac{m}{n}$.",
+          "$\\dfrac{2}{3}$ của $18$ là $27$.",
+          "Số có $\\dfrac{3}{4}$ của nó bằng $12$ là $16$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{2}{3}$ của $18$ là $12$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 131,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một trường có $600$ học sinh. Số học sinh khối 6 chiếm $\\dfrac{3}{10}$, khối 7 chiếm $\\dfrac{1}{4}$ số học sinh toàn trường. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Khối 6 có $180$ học sinh.",
+          "Khối 7 có $150$ học sinh.",
+          "Khối 6 ít học sinh hơn khối 7.",
+          "Hai khối 6 và 7 có tổng cộng $330$ học sinh."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$180>150$ nên c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 132,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Mẹ mua $3$ kg táo. Cả nhà ăn $\\dfrac{1}{2}$ số táo vào buổi sáng và $\\dfrac{1}{3}$ số táo còn lại vào buổi tối. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Buổi sáng ăn $1{,}5$ kg.",
+          "Buổi tối ăn $0{,}5$ kg.",
+          "Buổi tối ăn $1$ kg.",
+          "Cuối ngày còn $1$ kg táo."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Còn $1{,}5$ kg sau buổi sáng; buổi tối ăn $0{,}5$ kg; còn $1$ kg."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 133,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bạn An có $24$ viên bi, bạn Bình có số bi bằng $\\dfrac{5}{6}$ số bi của An. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Bình có $20$ viên bi.",
+          "An có nhiều bi hơn Bình.",
+          "Hai bạn có tổng cộng $44$ viên bi.",
+          "Số bi của An bằng $\\dfrac{5}{6}$ số bi của Bình."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Số bi của An bằng $\\dfrac{6}{5}$ số bi của Bình."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 134,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một thùng dầu sau khi lấy ra $\\dfrac{2}{5}$ lượng dầu thì còn lại $36$ lít. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lượng dầu còn lại bằng $\\dfrac{3}{5}$ lượng dầu ban đầu.",
+          "Thùng lúc đầu có $60$ lít.",
+          "Đã lấy ra $24$ lít.",
+          "Thùng lúc đầu có $90$ lít."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$36:\\dfrac{3}{5}=60$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 135,
+      "dang": "Hai bài toán về phân số",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mảnh vườn rộng $200$ m$^{2}$. Người ta trồng rau trên $\\dfrac{3}{5}$ diện tích, phần còn lại trồng hoa. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Diện tích trồng rau là $120$ m$^{2}$.",
+          "Diện tích trồng hoa là $80$ m$^{2}$.",
+          "Diện tích trồng hoa bằng $\\dfrac{2}{5}$ diện tích mảnh vườn.",
+          "Diện tích trồng hoa bằng $\\dfrac{3}{4}$ diện tích trồng rau."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{80}{120}=\\dfrac{2}{3}$, nên d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 136,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm $\\dfrac{3}{4}$ của $60$.",
+        "opts": [],
+        "key": "45",
+        "expl": "$60\\cdot\\dfrac{3}{4}=45$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 137,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm một số, biết $\\dfrac{2}{5}$ của nó bằng $18$.",
+        "opts": [],
+        "key": "45",
+        "expl": "$18:\\dfrac{2}{5}=45$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 138,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một lớp có $45$ học sinh, trong đó $\\dfrac{2}{9}$ số học sinh thích vẽ. Có bao nhiêu học sinh thích vẽ?",
+        "opts": [],
+        "key": "10",
+        "expl": "$45\\cdot\\dfrac{2}{9}=10$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 139,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một người đi $\\dfrac{3}{7}$ quãng đường thì còn $24$ km nữa. Quãng đường dài bao nhiêu kilômét?",
+        "opts": [],
+        "key": "42",
+        "expl": "$24$ km ứng với $\\dfrac{4}{7}$ quãng đường; $24:\\dfrac{4}{7}=42$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 140,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lớp có $32$ học sinh, số học sinh nữ bằng $\\dfrac{3}{8}$ số học sinh cả lớp. Lớp có bao nhiêu học sinh nam?",
+        "opts": [],
+        "key": "20",
+        "expl": "Số nữ $12$, số nam $20$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 141,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Bình có một số tiền, đã tiêu $\\dfrac{1}{4}$ rồi tiêu thêm $\\dfrac{1}{3}$ số tiền ban đầu, còn lại $50$ nghìn đồng. Lúc đầu Bình có bao nhiêu nghìn đồng?",
+        "opts": [],
+        "key": "120",
+        "expl": "Đã tiêu $\\dfrac{7}{12}$, còn $\\dfrac{5}{12}$ ứng với $50$ nghìn đồng."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 142,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $\\dfrac{5}{6}$ của $1$ giờ (theo phút).",
+        "opts": [],
+        "key": "50",
+        "expl": "$60\\cdot\\dfrac{5}{6}=50$."
+      }
+    },
+    {
+      "pack": "lm6-ps",
+      "lesson": "g6/two-fraction-problems",
+      "no": 143,
+      "dang": "Hai bài toán về phân số",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng bán vải: ngày đầu bán $\\dfrac{1}{2}$ tấm vải, ngày thứ hai bán $\\dfrac{1}{2}$ phần còn lại thì còn $15$ m. Tấm vải dài bao nhiêu mét?",
+        "opts": [],
+        "key": "60",
+        "expl": "Còn lại $\\dfrac{1}{4}$ tấm vải ứng với $15$ m."
+      }
     }
   ]
 }
