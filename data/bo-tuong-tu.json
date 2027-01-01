@@ -349,6 +349,16 @@
     "rgdvp4": {
       "grade": 12,
       "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 5"
+    },
+    "rhdiue": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Hoàng Diệu · Bộ luyện 5",
+      "href": "/assets/toan-10-de-5-hd-ka/rhdiue/"
+    },
+    "rkyanh": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Kỳ Anh · Bộ luyện 5",
+      "href": "/assets/toan-10-de-5-hd-ka/rkyanh/"
     }
   },
   "questions": [
@@ -28972,6 +28982,830 @@
       "code": "rgdvp4",
       "anchor": "q22",
       "title": "Câu 22",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Xác định dạng tam giác bằng định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Ba trạm tạo thành một tam giác có ba cạnh dài $5$, $7$ và $10$ km. Góc lớn nhất thuộc loại nào?",
+      "options": [
+        "Góc tù",
+        "Góc vuông",
+        "Góc nhọn",
+        "Góc bẹt"
+      ],
+      "answer": "A",
+      "solution": "Góc lớn nhất đối diện cạnh dài $10$ km. Côsin của góc này bằng $(5^2+7^2-10^2)/(2\\cdot5\\cdot7)=-13/35<0$. Góc trong tam giác nhỏ hơn $180^\\circ$ nên đây là góc tù. Chọn A.",
+      "code": "rhdiue",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tính độ dài tổng hai vectơ theo quy tắc hình bình hành",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một bãi đỗ xe hình chữ nhật có bốn đỉnh $D,E,F,G$ theo thứ tự quanh bãi. Biết $DE=20$ m và $DG=21$ m. Tính độ dài của vectơ $\\overrightarrow{GD}+\\overrightarrow{GF}$ theo mét.",
+      "options": [
+        "$41$",
+        "$29$",
+        "$1$",
+        "$841$"
+      ],
+      "answer": "B",
+      "solution": "Theo quy tắc hình bình hành, $\\overrightarrow{GD}+\\overrightarrow{GF}=\\overrightarrow{GE}$. Tam giác $GDE$ vuông tại $D$ nên $GE=\\sqrt{GD^2+DE^2}=\\sqrt{21^2+20^2}=29$ m. Chọn B.",
+      "code": "rhdiue",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Kiểm tra một điểm thuộc miền nghiệm của hệ bất phương trình",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên sơ đồ tọa độ của một bến xe, vị trí đặt biển chỉ dẫn phải có tọa độ thỏa mãn hệ $\\begin{cases}x+3y\\leq11\\\\2x-y>3\\end{cases}$. Điểm nào dưới đây đáp ứng yêu cầu?",
+      "options": [
+        "$H(2;1)$",
+        "$K(4;3)$",
+        "$L(1;2)$",
+        "$T(5;2)$"
+      ],
+      "answer": "D",
+      "solution": "Tính lần lượt hai biểu thức $x+3y$ và $2x-y$ tại từng điểm. Với $H(2;1)$, ta được $5$ và $3$, không thỏa mãn bất phương trình thứ hai. Với $K(4;3)$, ta được $13$ và $5$, không thỏa mãn bất phương trình thứ nhất. Với $L(1;2)$, ta được $7$ và $0$, không thỏa mãn bất phương trình thứ hai. Với $T(5;2)$, ta được $11\\leq11$ và $8>3$, thỏa mãn cả hệ. Chọn D.",
+      "code": "rhdiue",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Xác định tứ phân vị thứ hai",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Thời gian chờ xe buýt của một hành khách trong $9$ lần đi xe, tính bằng phút, lần lượt là $8;5;12;7;9;6;8;11;10$. Tứ phân vị thứ hai $Q_2$ của mẫu thời gian chờ bằng bao nhiêu phút?",
+      "options": [
+        "$7$",
+        "$8{,}5$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": "C",
+      "solution": "Sắp xếp các thời gian chờ theo thứ tự không giảm được $5;6;7;8;8;9;10;11;12$. Mẫu gồm $9$ giá trị nên trung vị là giá trị ở vị trí thứ $5$. Do đó $Q_2=8$ phút. Chọn C.",
+      "code": "rhdiue",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Nhận biết hệ thức vectơ liên quan đến trung điểm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một cây cầu thẳng có hai đầu cầu tại $P$ và $R$, cách nhau $180$ m. Cột mốc $M$ nằm trên cầu, cách đầu $P$ một khoảng $90$ m. Hệ thức vectơ nào sau đây sai?",
+      "options": [
+        "$\\overrightarrow{PM}=\\overrightarrow{MR}$",
+        "$\\overrightarrow{RP}=2\\overrightarrow{MP}$",
+        "$\\overrightarrow{MR}=-\\dfrac12\\overrightarrow{PR}$",
+        "$\\overrightarrow{MP}+\\overrightarrow{MR}=\\vec0$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $MR=180-90=90$ m nên $M$ là trung điểm của $PR$. Vì thế $\\overrightarrow{PM}=\\overrightarrow{MR}=\\dfrac12\\overrightarrow{PR}$ và $\\overrightarrow{MP}=\\dfrac12\\overrightarrow{RP}$. Hai vectơ $\\overrightarrow{MP}$ và $\\overrightarrow{MR}$ đối nhau nên tổng của chúng bằng $\\vec0$. Các hệ thức A, B, D đều đúng. Hệ thức C sai vì $\\overrightarrow{MR}$ cùng hướng với $\\overrightarrow{PR}$. Chọn C.",
+      "code": "rhdiue",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Phủ định mệnh đề chứa lượng từ tồn tại",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Kí hiệu $D$ là tập hợp các chuyến tàu khởi hành trong ngày và $v(x)$ là vận tốc trung bình của chuyến tàu $x$, tính bằng km/h. Xét mệnh đề $A$ là “$\\exists x\\in D,\\ v(x)>80$”. Phủ định của $A$ được viết như thế nào?",
+      "options": [
+        "$\\forall x\\in D,\\ v(x)\\leq80$",
+        "$\\exists x\\in D,\\ v(x)\\leq80$",
+        "$\\forall x\\in D,\\ v(x)<80$",
+        "$\\forall x\\in D,\\ v(x)>80$"
+      ],
+      "answer": "A",
+      "solution": "Khi phủ định mệnh đề chứa lượng từ tồn tại, ta thay $\\exists$ bằng $\\forall$ và phủ định điều kiện đi kèm. Điều kiện phủ định của $v(x)>80$ là $v(x)\\leq80$. Vậy $\\overline A$ là “$\\forall x\\in D,\\ v(x)\\leq80$”. Chọn A.",
+      "code": "rhdiue",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/approximations-errors",
+      "skill": "Quy tròn số gần đúng theo độ chính xác",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Khi khảo sát một tuyến đường sắt, kĩ sư thu được chiều dài gần đúng $a=73{,}4682$ km với độ chính xác $d=0{,}004$ km. Theo quy tắc quy tròn căn cứ vào độ chính xác, chiều dài tuyến đường được ghi là bao nhiêu kilômét?",
+      "options": [
+        "$73{,}468$",
+        "$73{,}47$",
+        "$73{,}46$",
+        "$73{,}5$"
+      ],
+      "answer": "B",
+      "solution": "Độ chính xác $d=0{,}004$ có chữ số khác $0$ ở hàng phần nghìn nên ta quy tròn $a$ đến hàng phần trăm. Chữ số hàng phần nghìn của $73{,}4682$ là $8$ nên tăng chữ số hàng phần trăm từ $6$ lên $7$. Kết quả là $73{,}47$ km. Chọn B.",
+      "code": "rhdiue",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Nhận biết giá trị lượng giác của hai góc bù nhau",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tại một nút giao, một nhánh đường tạo với hai tia đối nhau của đường chính các góc lần lượt bằng $73^\\circ$ và $107^\\circ$. Đẳng thức nào dưới đây đúng?",
+      "options": [
+        "$\\sin107^\\circ=-\\sin73^\\circ$",
+        "$\\tan107^\\circ=\\tan73^\\circ$",
+        "$\\cot107^\\circ=\\cot73^\\circ$",
+        "$\\cos107^\\circ=-\\cos73^\\circ$"
+      ],
+      "answer": "D",
+      "solution": "Vì $107^\\circ=180^\\circ-73^\\circ$ nên hai góc đã cho bù nhau. Do đó $\\sin107^\\circ=\\sin73^\\circ$, $\\cos107^\\circ=-\\cos73^\\circ$, $\\tan107^\\circ=-\\tan73^\\circ$ và $\\cot107^\\circ=-\\cot73^\\circ$. Các giá trị lượng giác trên đều xác định và khác $0$. Chọn D.",
+      "code": "rhdiue",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận dạng bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một đơn vị vận tải dùng hai biến $x,y$ để mô tả khối lượng hàng hóa của hai loại hàng. Trong các điều kiện sau, điều kiện nào là bất phương trình bậc nhất hai ẩn $x,y$?",
+      "options": [
+        "$3xy+2y\\leq48$",
+        "$x^2+5y\\leq48$",
+        "$3x+5y\\leq48$",
+        "$\\dfrac{3}{x}+5y\\leq48$"
+      ],
+      "answer": "C",
+      "solution": "Bất phương trình bậc nhất hai ẩn có thể viết dưới dạng $ax+by+c\\leq0$ hoặc dạng tương ứng với các dấu bất đẳng thức khác, trong đó $a,b$ không đồng thời bằng $0$. Phương án A chứa tích $xy$, B chứa $x^2$, D chứa $1/x$ với điều kiện $x\\ne0$. Phương án C viết được thành $3x+5y-48\\leq0$, đúng dạng yêu cầu. Chọn C.",
+      "code": "rhdiue",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm hợp của hai khoảng trên trục số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên một tuyến cao tốc, vị trí được xác định bằng số kilômét tính từ đầu tuyến. Hai đội tuần tra phụ trách các đoạn tương ứng với các tập số $I=[12;28]$ và $J=(23;41)$. Tập hợp các vị trí thuộc phạm vi phụ trách của ít nhất một đội là tập nào?",
+      "options": [
+        "$[12;41)$",
+        "$(23;28]$",
+        "$[12;41]$",
+        "$[12;23]$"
+      ],
+      "answer": "A",
+      "solution": "Hai đội cùng phụ trách các vị trí thuộc $(23;28]$ nên phạm vi kết hợp của hai đội kéo dài liên tục từ kilômét $12$ đến kilômét $41$. Vì $12\\in I$, còn $41$ không thuộc tập nào nên $I\\cup J=[12;41)$. Chọn A.",
+      "code": "rhdiue",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-basics",
+      "skill": "Đếm vectơ khác không",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên một đường thẳng có ba điểm phân biệt $A,B,C$ theo thứ tự đó, với $AB=BC=4$ m. Có bao nhiêu vectơ khác vectơ không phân biệt về hướng hoặc độ dài có điểm đầu và điểm cuối thuộc ba điểm này?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "answer": "B",
+      "solution": "Có hai độ dài là $4$ m và $8$ m. Mỗi độ dài có hai hướng ngược nhau. Các vectơ cùng hướng và cùng độ dài được tính một lần, nên có $2\\cdot2=4$ vectơ. Chọn B.",
+      "code": "rhdiue",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tổng vectơ đối nhau",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một xe chạy theo hành trình khép kín $S,H,F,S$ với ba địa điểm không thẳng hàng. Tính $\\overrightarrow{SH}+\\overrightarrow{FS}+\\overrightarrow{HF}$.",
+      "options": [
+        "$\\overrightarrow{FS}$",
+        "$\\overrightarrow{HS}$",
+        "$\\vec 0$",
+        "$\\overrightarrow{SF}$"
+      ],
+      "answer": "C",
+      "solution": "Đổi thứ tự cộng để ghép hai chặng đầu, được $\\overrightarrow{SF}+\\overrightarrow{FS}=\\vec 0$. Chọn C.",
+      "code": "rhdiue",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Xác định tọa độ vectơ, trung điểm, khoảng cách và điểm thẳng hàng",
+      "levels": [
+        "VD",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Trên bản đồ giao thông có hệ tọa độ trực chuẩn $Oxy$, ba trạm dừng được biểu diễn bởi các điểm $D(-4;3)$, $E(4;9)$ và $F(6;-2)$. Mỗi đơn vị tọa độ ứng với $1$ km. Xét tính đúng sai của các phát biểu sau.",
+      "options": [
+        "Đường thẳng đi qua hai trạm $D,E$ cắt trục tung tại điểm có tung độ bằng $5$.",
+        "Khoảng cách theo đường thẳng giữa hai trạm $D,E$ là $10$ km.",
+        "Vectơ $\\overrightarrow{DF}$ có tọa độ $(10;-5)$.",
+        "Điểm nằm chính giữa hai trạm $D,E$ trên đoạn thẳng $DE$ có tọa độ $(0;6)$."
+      ],
+      "answer": "FTTT",
+      "solution": "a) Sai. Gọi giao điểm của đường thẳng $DE$ với trục tung là $N(0;t)$. Ta có $\\overrightarrow{DE}=(8;6)$ và $\\overrightarrow{DN}=(4;t-3)$. Điều kiện hai vectơ cùng phương là $8(t-3)=6\\cdot4$, suy ra $t=6$. Vì $x_D\\ne x_E$ nên giao điểm này là duy nhất.\nb) Đúng. Ta có $DE=\\sqrt{8^2+6^2}=10$ km.\nc) Đúng. Ta tính được $\\overrightarrow{DF}=(6-(-4);-2-3)=(10;-5)$.\nd) Đúng. Trung điểm của $DE$ có tọa độ $\\left(\\dfrac{-4+4}{2};\\dfrac{3+9}{2}\\right)=(0;6)$.",
+      "code": "rhdiue",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính mốt, số trung bình, phương sai và so sánh mức độ phân tán",
+      "levels": [
+        "VD",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Thời gian di chuyển của $11$ chuyến xe trên tuyến thứ nhất, tính bằng phút, được ghi nhận là $31;34;36;38;38;40;41;43;44;47;48$. Hãy xác định tính đúng sai của từng nhận định dưới đây.",
+      "options": [
+        "Thời gian di chuyển của sáu chuyến xe trên tuyến thứ hai, tính bằng phút, là $35;37;39;41;43;45$. So sánh phương sai cho thấy thời gian di chuyển trên tuyến thứ hai đồng đều hơn tuyến thứ nhất.",
+        "Mốt của mẫu thời gian di chuyển trên tuyến thứ nhất là $38$ phút.",
+        "Thời gian di chuyển trung bình trên tuyến thứ nhất là $41$ phút.",
+        "Phương sai của mẫu thời gian di chuyển trên tuyến thứ nhất là $\\dfrac{280}{11}$ phút vuông."
+      ],
+      "answer": "TTFT",
+      "solution": "Tổng thời gian của $11$ chuyến xe trên tuyến thứ nhất là $440$ phút nên $\\overline{x}=\\dfrac{440}{11}=40$ phút. Các độ lệch so với số trung bình lần lượt là $-9;-6;-4;-2;-2;0;1;3;4;7;8$. Tổng bình phương các độ lệch là $81+36+16+4+4+0+1+9+16+49+64=280$. Do đó $s_1^2=\\dfrac{280}{11}$ phút vuông.\na) Đúng. Tuyến thứ hai có thời gian trung bình $\\overline{y}=\\dfrac{240}{6}=40$ phút. Phương sai là $s_2^2=\\dfrac{25+9+1+1+9+25}{6}=\\dfrac{35}{3}$ phút vuông. Vì $\\dfrac{35}{3}<\\dfrac{280}{11}$ nên thời gian di chuyển trên tuyến thứ hai đồng đều hơn.\nb) Đúng. Giá trị $38$ xuất hiện hai lần, các giá trị khác chỉ xuất hiện một lần nên mốt là $38$ phút.\nc) Sai. Thời gian trung bình trên tuyến thứ nhất là $40$ phút.\nd) Đúng. Phương sai của mẫu thứ nhất bằng $\\dfrac{280}{11}$ phút vuông.",
+      "code": "rhdiue",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tối ưu hóa lợi nhuận bằng hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một doanh nghiệp vận tải bố trí các chuyến xe chở hàng trên hai tuyến nội thành và liên tỉnh. Mỗi chuyến nội thành cần $2$ giờ sử dụng xe và $10$ lít nhiên liệu. Mỗi chuyến liên tỉnh cần $5$ giờ sử dụng xe và $20$ lít nhiên liệu. Trong một ngày, doanh nghiệp có tổng cộng tối đa $50$ giờ sử dụng xe, $220$ lít nhiên liệu và chỉ được bố trí tối đa $8$ chuyến liên tỉnh. Mỗi chuyến nội thành đem lại lợi nhuận $3$ trăm nghìn đồng, mỗi chuyến liên tỉnh đem lại lợi nhuận $7$ trăm nghìn đồng. Giả sử nhu cầu vận chuyển luôn đủ và các chuyến xe chỉ chịu những giới hạn trên. Lợi nhuận lớn nhất trong ngày bằng bao nhiêu trăm nghìn đồng?",
+      "options": [],
+      "answer": "72",
+      "solution": "Gọi $x,y$ lần lượt là số chuyến nội thành và liên tỉnh, với $x,y$ là các số nguyên không âm. Các điều kiện là $2x+5y\\leq50$, $10x+20y\\leq220$ và $y\\leq8$. Rút gọn điều kiện nhiên liệu được $x+2y\\leq22$. Hàm lợi nhuận là $F=3x+7y$, tính bằng trăm nghìn đồng. Xét miền nghiệm thực của hệ bất phương trình, ta có các đỉnh $(0;0)$, $(22;0)$, $(10;6)$, $(5;8)$, $(0;8)$. Trong đó $(10;6)$ là giao điểm của hai đường thẳng $2x+5y=50$ và $x+2y=22$. Giá trị của $F$ tại các đỉnh lần lượt là $0;66;72;71;56$. Giá trị lớn nhất là $72$, đạt tại $(10;6)$. Phương án này gồm số nguyên chuyến xe, sử dụng đúng $50$ giờ và $220$ lít nhiên liệu, với $6\\leq8$ chuyến liên tỉnh. Vậy lợi nhuận lớn nhất là $72$ trăm nghìn đồng.",
+      "code": "rhdiue",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính phương sai của mẫu số liệu không ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Trong năm khoảng thời gian liên tiếp, mỗi khoảng dài $10$ phút, số xe tải đi qua một trạm thu phí lần lượt là $16;18;19;21;26$. Tính phương sai $S^2$ của mẫu số liệu về số xe tải.",
+      "options": [],
+      "answer": "11,6",
+      "solution": "Số xe tải trung bình trong mỗi khoảng thời gian là $\\overline{x}=\\dfrac{16+18+19+21+26}{5}=20$. Các độ lệch so với số trung bình lần lượt là $-4;-2;-1;1;6$. Phương sai của mẫu số liệu là $S^2=\\dfrac{16+4+1+1+36}{5}=\\dfrac{58}{5}=11{,}6$.",
+      "code": "rhdiue",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tính tích vô hướng từ độ dài ba cạnh tam giác",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Trên bản đồ phẳng, ba bến xe $D,H,T$ tạo thành một tam giác. Khoảng cách theo đường thẳng giữa các bến là $DH=10$ km, $HT=13$ km và $DT=17$ km. Tính $\\overrightarrow{DH}\\cdot\\overrightarrow{TH}$ theo đơn vị kilômét vuông.",
+      "options": [],
+      "answer": "-10",
+      "solution": "Theo quy tắc hiệu hai vectơ, $\\overrightarrow{DH}-\\overrightarrow{TH}=\\overrightarrow{DT}$. Suy ra $DT^2=DH^2+TH^2-2\\overrightarrow{DH}\\cdot\\overrightarrow{TH}$. Do đó $\\overrightarrow{DH}\\cdot\\overrightarrow{TH}=\\dfrac{DH^2+TH^2-DT^2}{2}$. Thay số, ta được $\\dfrac{10^2+13^2-17^2}{2}=-10$ km².",
+      "code": "rhdiue",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Đo chiều cao bằng hai góc nâng",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một trụ đỡ biển báo giao thông có chân $C$ và đỉnh $T$ nằm thẳng đứng phía trên $C$. Trên mặt đường nằm ngang, người ta chọn hai điểm quan sát $P,Q$ sao cho $P,Q,C$ thẳng hàng theo thứ tự đó và $PQ=30$ m. Từ $P$ và $Q$ nhìn lên đỉnh $T$, các góc nâng so với phương ngang lần lượt là $20^\\circ$ và $70^\\circ$. Bỏ qua chiều cao của dụng cụ quan sát. Tính chiều cao trụ đỡ theo mét, không làm tròn các bước trung gian và làm tròn kết quả cuối cùng đến hàng phần mười.",
+      "options": [],
+      "answer": "12,6",
+      "solution": "Đặt $QC=x>0$ và $CT=h>0$, tính bằng mét. Khi đó $PC=x+30$. Xét hai tam giác vuông $PCT$ và $QCT$, ta có $\\tan20^\\circ=\\dfrac{h}{x+30}$ và $\\tan70^\\circ=\\dfrac{h}{x}$. Suy ra $h(\\cot20^\\circ-\\cot70^\\circ)=30$. Vì $\\cot70^\\circ=\\tan20^\\circ$ và $\\cot20^\\circ-\\tan20^\\circ=2\\cot40^\\circ$ nên $h=15\\tan40^\\circ$. Tính trực tiếp biểu thức này được $h\\approx12{,}5865$ m. Làm tròn đến hàng phần mười, chiều cao trụ đỡ là $12{,}6$ m.",
+      "code": "rhdiue",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm giao, hiệu hai tập hợp và tính số trung bình, trung vị từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "a) Trên một tuyến đường, hai đoạn cần kiểm tra được biểu diễn bởi các tập số thực $X=(2;15]$ và $Y=(9;22]$, trong đó mỗi số chỉ vị trí tính theo kilômét từ đầu tuyến. Xác định $X\\cap Y$ và $X\\setminus Y$.\nb) Một bến xe thống kê số hành khách lên xe trong $16$ lượt đón khách. Các mức số hành khách là $10;11;12;13;14$, với số lượt tương ứng lần lượt là $2;4;4;4;2$. Tính số hành khách trung bình mỗi lượt và trung vị của mẫu số liệu.",
+      "options": [],
+      "answer": "a) $X\\cap Y=(9;15]$, $X\\setminus Y=(2;9]$. b) Số trung bình là $12$ hành khách mỗi lượt, trung vị là $12$ hành khách.",
+      "solution": "a) Một số thực thuộc cả $X$ và $Y$ khi thỏa mãn $9<x\\leq15$. Vậy $X\\cap Y=(9;15]$. Một số thuộc $X$ nhưng không thuộc $Y$ khi $2<x\\leq9$. Vì $9\\notin Y$ nên lấy đầu mút $9$. Do đó $X\\setminus Y=(2;9]$.\nb) Tổng số lượt đón khách là $n=2+4+4+4+2=16$. Tổng số hành khách là $10\\cdot2+11\\cdot4+12\\cdot4+13\\cdot4+14\\cdot2=192$. Số hành khách trung bình mỗi lượt là $\\overline{x}=\\dfrac{192}{16}=12$. Trong dãy số liệu đã sắp xếp không giảm, giá trị $10$ chiếm hai vị trí đầu, giá trị $11$ chiếm các vị trí từ $3$ đến $6$, giá trị $12$ chiếm các vị trí từ $7$ đến $10$. Hai giá trị ở vị trí thứ $8$ và thứ $9$ đều bằng $12$. Vậy trung vị là $M_e=\\dfrac{12+12}{2}=12$ hành khách.",
+      "code": "rhdiue",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ trung điểm, trọng tâm và tích vô hướng",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Trên sơ đồ giao thông sử dụng hệ tọa độ trực chuẩn $Oxy$, ba bến tàu $H,K,L$ tạo thành một tam giác. Biết $K(6;5)$, $L(4;-3)$ và $\\overrightarrow{OH}=-\\vec i+4\\vec j$.\na) Xác định tọa độ trung điểm $N$ của đoạn thẳng nối hai bến $K,L$.\nb) Gọi $G$ là trọng tâm tam giác $HKL$. Tính $\\overrightarrow{HK}\\cdot\\overrightarrow{HG}$.",
+      "options": [],
+      "answer": "a) $N(5;1)$. b) $\\overrightarrow{HK}\\cdot\\overrightarrow{HG}=26$.",
+      "solution": "a) Áp dụng công thức tọa độ trung điểm, ta có $x_N=\\dfrac{6+4}{2}=5$ và $y_N=\\dfrac{5+(-3)}{2}=1$. Vậy $N(5;1)$.\nb) Từ $\\overrightarrow{OH}=-\\vec i+4\\vec j$ suy ra $H(-1;4)$. Tọa độ trọng tâm tam giác $HKL$ thỏa mãn $x_G=\\dfrac{-1+6+4}{3}=3$ và $y_G=\\dfrac{4+5-3}{3}=2$. Vậy $G(3;2)$. Ta có $\\overrightarrow{HK}=(7;1)$ và $\\overrightarrow{HG}=(4;-2)$. Do đó $\\overrightarrow{HK}\\cdot\\overrightarrow{HG}=7\\cdot4+1\\cdot(-2)=26$.",
+      "code": "rhdiue",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính bán kính đường tròn ngoại tiếp bằng công thức Hê-rông",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Ba biển chỉ hướng được đặt tại các điểm $D,E,H$ trên đường tròn giới hạn một đảo giao thông. Khoảng cách theo đường thẳng giữa các vị trí đặt biển là $DE=15$ m, $EH=26$ m và $HD=37$ m. Dùng công thức Hê-rông để tính chính xác bán kính của đảo giao thông hình tròn này.",
+      "options": [],
+      "answer": "$R=\\dfrac{185}{8}$ m.",
+      "solution": "Vì $15+26>37$ nên ba độ dài đã cho tạo thành một tam giác. Nửa chu vi tam giác $DEH$ là $p=\\dfrac{15+26+37}{2}=39$ m. Theo công thức Hê-rông, diện tích tam giác là $S=\\sqrt{p(p-DE)(p-EH)(p-HD)}$. Thay số, ta được $S=\\sqrt{39\\cdot24\\cdot13\\cdot2}=156$ m². Đường tròn giới hạn đảo giao thông là đường tròn ngoại tiếp tam giác $DEH$. Từ công thức $S=\\dfrac{DE\\cdot EH\\cdot HD}{4R}$, suy ra $R=\\dfrac{15\\cdot26\\cdot37}{4\\cdot156}=\\dfrac{185}{8}$ m. Vậy bán kính đảo giao thông là $\\dfrac{185}{8}$ m.",
+      "code": "rhdiue",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên bản đồ giao thông có hệ trục $Oxy$, hai chặng đường được biểu diễn bằng các vectơ dịch chuyển $\\vec a=(-3;2)$ và $\\vec b=(5;1)$. Tọa độ của vectơ $\\vec d=2\\vec a+3\\vec b$ là bao nhiêu?",
+      "options": [
+        "$\\vec d=(9;7)$",
+        "$\\vec d=(21;7)$",
+        "$\\vec d=(9;5)$",
+        "$\\vec d=(-21;1)$"
+      ],
+      "answer": "A",
+      "solution": "Ta tính được $2\\vec a=(-6;4)$ và $3\\vec b=(15;3)$. Do đó $\\vec d=(-6+15;4+3)=(9;7)$. Chọn A.",
+      "code": "rkyanh",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Sử dụng hệ thức giữa tang và côtang",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên bản vẽ một nút giao thông, hai tia biểu diễn hai nhánh đường tạo thành góc $\\varphi$ có $\\tan\\varphi=-\\dfrac{3}{8}$. Tính $\\cot\\varphi$.",
+      "options": [
+        "$\\dfrac{8}{3}$",
+        "$-\\dfrac{3}{8}$",
+        "$-\\dfrac{8}{3}$",
+        "$\\dfrac{3}{8}$"
+      ],
+      "answer": "C",
+      "solution": "Do $\\tan\\varphi$ xác định và khác $0$ nên $\\cot\\varphi$ cũng xác định. Từ $\\tan\\varphi\\cdot\\cot\\varphi=1$, suy ra $\\cot\\varphi=\\dfrac{1}{-3/8}=-\\dfrac{8}{3}$. Chọn C.",
+      "code": "rkyanh",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tại một bến xe buýt, người ta ghi nhận thời gian chờ xe của $32$ hành khách. Các mức thời gian chờ (phút) là $8;10;12;14;16$, tương ứng với số hành khách là $4;7;10;8;3$. Thời gian chờ trung bình của mỗi hành khách bằng bao nhiêu phút, làm tròn đến hàng phần trăm?",
+      "options": [
+        "$12{,}00$",
+        "$11{,}93$",
+        "$12{,}06$",
+        "$11{,}94$"
+      ],
+      "answer": "D",
+      "solution": "Tổng số hành khách là $4+7+10+8+3=32$. Tổng thời gian chờ là $8\\cdot4+10\\cdot7+12\\cdot10+14\\cdot8+16\\cdot3=382$ phút. Suy ra $\\overline{x}=\\dfrac{382}{32}=11{,}9375$ phút. Làm tròn đến hàng phần trăm được $11{,}94$ phút. Chọn D.",
+      "code": "rkyanh",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm giao của hai khoảng trên trục số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên một tuyến đường, vị trí của xe được xác định bằng số kilômét tính từ đầu tuyến. Hai camera lần lượt quan sát được các vị trí thuộc tập $I=(12;20]$ và $J=[16;25)$. Tập hợp các vị trí mà cả hai camera đều quan sát được là tập nào?",
+      "options": [
+        "$(12;25)$",
+        "$[16;20]$",
+        "$(16;20]$",
+        "$[16;20)$"
+      ],
+      "answer": "B",
+      "solution": "Một vị trí $x$ thuộc vùng quan sát chung khi $12<x\\le20$ và $16\\le x<25$. Kết hợp hai điều kiện được $16\\le x\\le20$. Vậy $I\\cap J=[16;20]$. Chọn B.",
+      "code": "rkyanh",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Quãng đường di chuyển trong một chuyến của $10$ xe taxi, tính bằng kilômét, lần lượt là $8{,}4;12{,}6;9{,}3;15{,}2;7{,}8;11{,}5;13{,}7;10{,}2;14{,}1;9{,}8$. Khoảng biến thiên của mẫu số liệu này bằng bao nhiêu kilômét?",
+      "options": [
+        "$6{,}8$",
+        "$7{,}4$",
+        "$7{,}8$",
+        "$8{,}4$"
+      ],
+      "answer": "B",
+      "solution": "Quãng đường dài nhất là $15{,}2$ km và quãng đường ngắn nhất là $7{,}8$ km. Do đó khoảng biến thiên là $R=15{,}2-7{,}8=7{,}4$ km. Chọn B.",
+      "code": "rkyanh",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Xác định dấu của giá trị lượng giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một thanh chắn tại trạm thu phí được nâng lên, tạo với mặt đường nằm ngang một góc $\\alpha$ thỏa mãn $15^\\circ<\\alpha<75^\\circ$. Trong các khẳng định sau, khẳng định nào đúng?",
+      "options": [
+        "$\\tan\\alpha>0$",
+        "$\\sin\\alpha<0$",
+        "$\\cos\\alpha<0$",
+        "$\\cot\\alpha<0$"
+      ],
+      "answer": "A",
+      "solution": "Góc $\\alpha$ là góc nhọn nên $\\sin\\alpha>0$ và $\\cos\\alpha>0$. Vì vậy $\\tan\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}>0$ và $\\cot\\alpha>0$. Chọn A.",
+      "code": "rkyanh",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tổng vectơ qua trung điểm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên bản đồ, $I$ là trung điểm đoạn $DE$. Bến xe $O$ ở ngoài đường thẳng $DE$ và $OI=7$ km. Tính độ dài của $\\overrightarrow{OD}+\\overrightarrow{OE}$ theo kilômét.",
+      "options": [
+        "$0$",
+        "$7$",
+        "$14$",
+        "$21$"
+      ],
+      "answer": "C",
+      "solution": "Tách mỗi vectơ qua $I$. Vì $\\overrightarrow{ID}+\\overrightarrow{IE}=\\vec 0$ nên tổng bằng $2\\overrightarrow{OI}$, có độ dài $2\\cdot7=14$ km. Chọn C.",
+      "code": "rkyanh",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Nhận biết hệ quả của định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Hai tuyến đường thẳng từ nút giao $O$ đến hai trạm $P,Q$ tạo với nhau góc $150^\\circ$. Biết $OP=a$, $OQ=b$ và $PQ=c$. Hệ thức nào liên hệ đúng ba khoảng cách này?",
+      "options": [
+        "$c^2=a^2+b^2-\\sqrt3ab$",
+        "$c^2=a^2+b^2+ab$",
+        "$c^2=a^2+b^2+2ab$",
+        "$c^2=a^2+b^2+\\sqrt3ab$"
+      ],
+      "answer": "D",
+      "solution": "Áp dụng định lí côsin cho tam giác $OPQ$, ta được $c^2=a^2+b^2-2ab\\cos150^\\circ$. Vì $\\cos150^\\circ=-\\dfrac{\\sqrt3}{2}$ nên $c^2=a^2+b^2+\\sqrt3ab$. Chọn D.",
+      "code": "rkyanh",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính diện tích tam giác bằng công thức Heron",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một đảo giao thông có dạng tam giác với ba cạnh dài $8$ m, $9$ m và $13$ m. Diện tích mặt đảo bằng bao nhiêu mét vuông?",
+      "options": [
+        "$6\\sqrt{35}$",
+        "$12\\sqrt{10}$",
+        "$36$",
+        "$15\\sqrt7$"
+      ],
+      "answer": "A",
+      "solution": "Ba cạnh thỏa mãn bất đẳng thức tam giác vì $8+9>13$. Nửa chu vi là $p=\\dfrac{8+9+13}{2}=15$ m. Theo công thức Heron, diện tích mặt đảo là $S=\\sqrt{15\\cdot7\\cdot6\\cdot2}=\\sqrt{1260}=6\\sqrt{35}$ m². Chọn A.",
+      "code": "rkyanh",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Kiểm tra nghiệm của hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một bãi đỗ xe quy định số xe khách $x$ và số xe con $y$ được tiếp nhận đồng thời phải thỏa mãn hệ $\\begin{cases}4x+y\\le26\\\\x+y\\ge11.\\end{cases}$ Phương án $(x;y)$ nào dưới đây đáp ứng quy định?",
+      "options": [
+        "$(6;5)$",
+        "$(3;6)$",
+        "$(4;8)$",
+        "$(5;4)$"
+      ],
+      "answer": "C",
+      "solution": "Với $(6;5)$, ta có $4x+y=29>26$. Với $(3;6)$, ta có $x+y=9<11$. Với $(4;8)$, ta được $4x+y=24\\le26$ và $x+y=12\\ge11$. Với $(5;4)$, ta có $x+y=9<11$. Chỉ phương án C thỏa mãn cả hai điều kiện.",
+      "code": "rkyanh",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Nhận biết mệnh đề toán học",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một nhóm học sinh tìm hiểu các con số trên biển báo giao thông. Trong những câu dưới đây, câu nào là mệnh đề toán học?",
+      "options": [
+        "Biển báo này dễ nhìn quá!",
+        "Số $60$ chia hết cho $12$.",
+        "Hãy tìm các ước của $60$.",
+        "Số nào được ghi trên biển báo?"
+      ],
+      "answer": "B",
+      "solution": "Câu B là một khẳng định toán học có giá trị chân lí xác định. Khẳng định này đúng vì $60=12\\cdot5$. Câu A biểu thị cảm xúc, câu C đưa ra yêu cầu và câu D dùng để hỏi. Chọn B.",
+      "code": "rkyanh",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận dạng bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khi mô hình hóa thời gian di chuyển trên hai chặng đường bằng hai biến thực $x,y$, một học sinh đề xuất bốn bất phương trình sau. Bất phương trình nào không thuộc loại bậc nhất hai ẩn?",
+      "options": [
+        "$5x+4y\\le90$",
+        "$\\dfrac{x}{2}-\\dfrac{y}{5}>3$",
+        "$7y-2x\\ge15$",
+        "$xy+3x<48$"
+      ],
+      "answer": "D",
+      "solution": "Sau khi chuyển các hạng tử sang một vế, các phương án A, B, C đều có biểu thức dạng $ax+by+c$ với $a,b$ không đồng thời bằng $0$. Phương án D chứa tích $xy$ có bậc hai nên không phải là bất phương trình bậc nhất hai ẩn. Chọn D.",
+      "code": "rkyanh",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng tính chất vectơ trong hình bình hành và hình vuông",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trên sơ đồ một bãi đỗ xe, bốn cột đèn $A,B,E,F$ nằm tại các đỉnh liên tiếp của hình bình hành $ABEF$. Hai đường chéo $AE$ và $BF$ gặp nhau tại $H$. Xác định tính đúng sai của từng nhận định sau.",
+      "options": [
+        "$\\overrightarrow{AF}=\\overrightarrow{BE}$.",
+        "Nếu $ABEF$ là hình vuông cạnh $10$ m thì độ dài vectơ $\\overrightarrow{AB}+\\overrightarrow{AF}$ bằng $20$ m.",
+        "$\\overrightarrow{HB}=\\overrightarrow{HF}$.",
+        "$\\overrightarrow{BA}+\\overrightarrow{BE}=\\overrightarrow{BF}$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Hai cạnh đối $AF$ và $BE$ bằng nhau, đồng thời các vectơ $\\overrightarrow{AF}$ và $\\overrightarrow{BE}$ cùng hướng.\nb) Sai. Quy tắc hình bình hành cho $\\overrightarrow{AB}+\\overrightarrow{AF}=\\overrightarrow{AE}$. Nếu hình vuông có cạnh $10$ m thì $AE=\\sqrt{10^2+10^2}=10\\sqrt2$ m, khác $20$ m.\nc) Sai. Vì $H$ là trung điểm của $BF$ nên $\\overrightarrow{HB}=-\\overrightarrow{HF}$.\nd) Đúng. Từ $\\overrightarrow{BE}=\\overrightarrow{AF}$, suy ra $\\overrightarrow{BA}+\\overrightarrow{BE}=\\overrightarrow{BA}+\\overrightarrow{AF}=\\overrightarrow{BF}$.",
+      "code": "rkyanh",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Xác định giao, hợp và hiệu của hai tập hợp hữu hạn",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Các tuyến xe buýt đi qua trạm thứ nhất có số hiệu thuộc tập $U=\\{10;13;17;22;25\\}$. Các tuyến đi qua trạm thứ hai có số hiệu thuộc tập $V=\\{13;19;22;28\\}$. Hãy đánh giá tính đúng sai của từng đẳng thức.",
+      "options": [
+        "$U\\cap V=\\{13;17;22\\}$.",
+        "$V\\setminus U=\\{19;28\\}$.",
+        "$U\\cup V=\\{10;13;17;19;22;25;28\\}$.",
+        "$U\\setminus V=\\{10;25\\}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Chỉ có hai tuyến mang số hiệu $13$ và $22$ đi qua cả hai trạm nên $U\\cap V=\\{13;22\\}$.\nb) Đúng. Hai phần tử thuộc $V$ và không thuộc $U$ là $19$ và $28$.\nc) Đúng. Liệt kê các số hiệu xuất hiện ở ít nhất một trạm, ta được $U\\cup V=\\{10;13;17;19;22;25;28\\}$.\nd) Sai. Tuyến số $17$ cũng thuộc $U$ và không thuộc $V$. Vì thế $U\\setminus V=\\{10;17;25\\}$.",
+      "code": "rkyanh",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Áp dụng công thức cộng số phần tử của hai tập hợp",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Khảo sát $85$ người về việc sử dụng phương tiện công cộng trong tuần qua, người ta ghi nhận $46$ người đã đi xe buýt, $35$ người đã đi tàu điện và $17$ người đã sử dụng cả hai phương tiện. Có bao nhiêu người trong số được khảo sát không sử dụng phương tiện nào trong hai phương tiện trên trong tuần qua?",
+      "options": [],
+      "answer": "21",
+      "solution": "Gọi $A$ là tập những người đã đi xe buýt và $B$ là tập những người đã đi tàu điện. Số người sử dụng ít nhất một trong hai phương tiện là $|A\\cup B|=46+35-17=64$. Vậy số người không sử dụng phương tiện nào trong hai phương tiện trên là $85-64=21$ người.",
+      "code": "rkyanh",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính khoảng cách thực tế bằng định lí côsin",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Hai nhánh đường thẳng xuất phát từ một nút giao $I$ và tạo với nhau góc $45^\\circ$. Trên hai nhánh đường đó lần lượt có hai biển chỉ dẫn $M,N$ cách $I$ tương ứng $100$ m và $160$ m. Tính khoảng cách theo đường thẳng giữa hai biển chỉ dẫn, làm tròn đến mét. Coi mặt đường là một mặt phẳng.",
+      "options": [],
+      "answer": "114",
+      "solution": "Trong tam giác $IMN$, ta có $IM=100$ m, $IN=160$ m và $\\widehat{MIN}=45^\\circ$. Theo định lí côsin, $MN^2=100^2+160^2-2\\cdot100\\cdot160\\cos45^\\circ=35600-16000\\sqrt2$. Vì $MN>0$ nên $MN=\\sqrt{35600-16000\\sqrt2}\\approx113{,}90$ m. Làm tròn đến mét được $114$ m.",
+      "code": "rkyanh",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tối ưu số lượng nguyên dưới ràng buộc ngân sách",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một đoàn khách dành $380$ nghìn đồng để mua vé xe buýt và vé tàu điện. Giá một vé xe buýt là $8$ nghìn đồng, giá một vé tàu điện là $17$ nghìn đồng. Đoàn cần mua ít nhất $12$ vé tàu điện. Với ngân sách đã cho, đoàn có thể mua nhiều nhất bao nhiêu vé xe buýt?",
+      "options": [],
+      "answer": "22",
+      "solution": "Gọi $x,y$ lần lượt là số vé xe buýt và số vé tàu điện. Khi đó $x,y\\in\\mathbb Z_{\\ge0}$, $y\\ge12$ và $8x+17y\\le380$, với chi phí tính bằng nghìn đồng. Suy ra $8x\\le380-17\\cdot12=176$, nên $x\\le22$. Khi mua $22$ vé xe buýt và $12$ vé tàu điện, tổng chi phí là $8\\cdot22+17\\cdot12=380$ nghìn đồng. Vậy số vé xe buýt tối đa là $22$.",
+      "code": "rkyanh",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình cộng của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "sa",
+      "prompt": "Số hành khách lên xe tại một trạm trong $10$ lượt xe buýt liên tiếp được ghi nhận là $16;23;19;28;15;21;24;18;26;22$. Trung bình mỗi lượt xe có bao nhiêu hành khách lên xe tại trạm này?",
+      "options": [],
+      "answer": "21,2",
+      "solution": "Tổng số hành khách lên xe trong $10$ lượt là $16+23+19+28+15+21+24+18+26+22=212$. Số hành khách trung bình mỗi lượt xe là $\\overline{x}=\\dfrac{212}{10}=21{,}2$ hành khách.",
+      "code": "rkyanh",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Thực hiện phép toán tập hợp và liệt kê các tập hợp trung gian",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Một trung tâm điều hành giao thông quản lí các nút giao bằng mã số. Tập mã các nút giao cần sửa đèn tín hiệu là $A=\\{20;23;27;31\\}$, còn tập mã các nút giao cần sơn lại vạch đường là $B=\\{23;31;35\\}$.\na) Tính $A\\cap B$, $A\\cup B$ và $A\\setminus B$.\nb) Trong đợt kiểm tra đầu tiên, trung tâm phải kiểm tra tất cả các nút giao cần sơn lại vạch đường và có thể chọn thêm các nút giao cần sửa đèn. Liệt kê mọi tập mã $X$ thỏa mãn $B\\subseteq X\\subseteq A\\cup B$.",
+      "options": [],
+      "answer": "a) $A\\cap B=\\{23;31\\}$, $A\\cup B=\\{20;23;27;31;35\\}$, $A\\setminus B=\\{20;27\\}$. b) $X\\in\\{\\{23;31;35\\},\\{20;23;31;35\\},\\{23;27;31;35\\},\\{20;23;27;31;35\\}\\}$.",
+      "solution": "a) Hai mã xuất hiện trong cả hai danh sách là $23$ và $31$, do đó $A\\cap B=\\{23;31\\}$. Tập hợp tất cả các mã xuất hiện trong hai danh sách là $A\\cup B=\\{20;23;27;31;35\\}$. Hai mã chỉ thuộc danh sách sửa đèn là $20$ và $27$, nên $A\\setminus B=\\{20;27\\}$.\nb) Điều kiện $B\\subseteq X$ buộc $X$ chứa các mã $23;31;35$. Vì $X\\subseteq A\\cup B$ nên các mã có thể bổ sung là $20$ và $27$. Đặt $X=B\\cup Y$ với $Y\\subseteq\\{20;27\\}$. Có bốn cách chọn $Y$ là $\\varnothing$, $\\{20\\}$, $\\{27\\}$ và $\\{20;27\\}$. Tương ứng, các tập $X$ là $\\{23;31;35\\}$, $\\{20;23;31;35\\}$, $\\{23;27;31;35\\}$ và $\\{20;23;27;31;35\\}$.",
+      "code": "rkyanh",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tìm trọng tâm và cực tiểu độ dài tổ hợp vectơ bằng tọa độ",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Trên bản đồ giao thông gắn với hệ tọa độ $Oxy$, ba trạm trung chuyển được biểu diễn bởi các điểm $A(-2;4)$, $B(4;7)$ và $C(7;1)$.\na) Xác định tọa độ trọng tâm $G$ của tam giác $ABC$.\nb) Một điểm điều phối $D$ được đặt trên tuyến đường trùng với trục $Oy$. Tìm tọa độ $D$ để biểu thức $\\left|\\overrightarrow{DA}+2\\overrightarrow{DB}+2\\overrightarrow{DC}\\right|$ đạt giá trị nhỏ nhất và tính giá trị nhỏ nhất đó.",
+      "options": [],
+      "answer": "a) $G(3;4)$. b) $D(0;4)$, giá trị nhỏ nhất bằng $20$.",
+      "solution": "a) Ta có $\\overrightarrow{AB}=(6;3)$ và $\\overrightarrow{AC}=(9;-3)$. Hai vectơ này không cùng phương nên $A,B,C$ tạo thành một tam giác. Tọa độ trọng tâm được tính bởi $x_G=\\dfrac{-2+4+7}{3}=3$ và $y_G=\\dfrac{4+7+1}{3}=4$. Vậy $G(3;4)$.\nb) Đặt $D(0;t)$ với $t\\in\\mathbb R$. Khi đó $\\overrightarrow{DA}=(-2;4-t)$, $\\overrightarrow{DB}=(4;7-t)$ và $\\overrightarrow{DC}=(7;1-t)$. Gọi $\\vec v=\\overrightarrow{DA}+2\\overrightarrow{DB}+2\\overrightarrow{DC}$. Suy ra $\\vec v=(-2+2\\cdot4+2\\cdot7;4-t+2(7-t)+2(1-t))=(20;20-5t)$. Vì vậy $|\\vec v|=\\sqrt{400+(20-5t)^2}\\ge20$. Dấu bằng xảy ra khi và chỉ khi $20-5t=0$, tương đương với $t=4$. Vậy $D(0;4)$ và giá trị nhỏ nhất của biểu thức bằng $20$.",
+      "code": "rkyanh",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Phối hợp định lí sin và côsin để tính thời gian di chuyển",
+      "levels": [
+        "VDC"
+      ],
+      "type": "tl",
+      "prompt": "Trong một khu cảng container có mặt sân bằng phẳng, ba cột chỉ dẫn $M,N,P$ và một cổng ra $Q$ nằm trên cùng một đường thẳng theo thứ tự $M,N,P,Q$. Biết $MN=200$ m, $NP=300$ m và $PQ=70$ m. Một xe vận chuyển hàng đang ở vị trí $S$ ngoài đường thẳng đó. Từ $S$, người điều khiển xe đo được $\\widehat{MSN}=60^\\circ$ và $\\widehat{NSP}=60^\\circ$. Xe di chuyển thẳng từ $S$ đến $Q$ với tốc độ không đổi $5$ m/s. Tính thời gian xe đến cổng ra theo giây, làm tròn đến hàng đơn vị. Giả sử đường đi thông thoáng và các vị trí đều nằm trên cùng một mặt phẳng.",
+      "options": [],
+      "answer": "Xe đến cổng ra sau khoảng $82$ giây.",
+      "solution": "Do $M,N,P,Q$ thẳng hàng theo thứ tự đã cho nên $MP=500$ m và $MQ=570$ m. Tia $SN$ nằm giữa hai tia $SM,SP$, suy ra $\\widehat{MSP}=120^\\circ$.\nÁp dụng định lí sin trong các tam giác $SMN$ và $SNP$, ta được $\\dfrac{SM}{\\sin\\widehat{SNM}}=\\dfrac{200}{\\sin60^\\circ}$ và $\\dfrac{SP}{\\sin\\widehat{SNP}}=\\dfrac{300}{\\sin60^\\circ}$. Hai góc $\\widehat{SNM}$ và $\\widehat{SNP}$ bù nhau nên có sin bằng nhau. Do đó $\\dfrac{SM}{SP}=\\dfrac{2}{3}$.\nĐặt $SM=2k$, $SP=3k$ với $k>0$, các độ dài tính bằng mét. Áp dụng định lí côsin trong tam giác $SMP$, ta có $500^2=4k^2+9k^2-12k^2\\cos120^\\circ=19k^2$. Suy ra $k=\\dfrac{500}{\\sqrt{19}}$, nên $SM=\\dfrac{1000}{\\sqrt{19}}$ và $SP=\\dfrac{1500}{\\sqrt{19}}$.\nTheo định lí côsin trong tam giác $SMP$, $\\cos\\widehat{SMP}=\\dfrac{SM^2+MP^2-SP^2}{2SM\\cdot MP}=\\dfrac{7}{2\\sqrt{19}}$. Vì hai tia $MP,MQ$ trùng nhau nên $\\widehat{SMQ}=\\widehat{SMP}$.\nTrong tam giác $SMQ$, ta có $SQ^2=SM^2+MQ^2-2SM\\cdot MQ\\cos\\widehat{SMQ}$. Thay số, được $SQ^2=\\dfrac{1000000}{19}+570^2-2\\cdot\\dfrac{1000}{\\sqrt{19}}\\cdot570\\cdot\\dfrac{7}{2\\sqrt{19}}=\\dfrac{3183100}{19}$. Suy ra $SQ\\approx409{,}31$ m.\nThời gian xe di chuyển là $t=\\dfrac{SQ}{5}\\approx81{,}86$ giây. Làm tròn đến hàng đơn vị, xe cần khoảng $82$ giây để đến cổng ra.",
+      "code": "rkyanh",
+      "anchor": "q21",
+      "title": "Câu 21",
       "variant": false
     }
   ]
