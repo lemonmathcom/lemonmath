@@ -1,0 +1,101 @@
+'use strict';
+const posts = require('./doc-de-2025.json');
+const demo = require('../assets/doc-de-2025.js');
+const root = 'vi/news/doc-de-toan-2025';
+const bank = '/vi/on-thi/kho-de-thi/toan-tuyen-sinh-2025/';
+const title = 'Đọc đề Toán 2025 của 7 nước';
+const lead = '10 bài bình luận và so sánh các câu thi từ 7 quốc gia. Đọc lời giải, thử thay dữ kiện và xem cách một giả thiết làm thay đổi kết luận.';
+const no = i => (i + 1).toString().padStart(2, '0');
+const countries = a => Array.from(new Set(a.sources.map(x => x.country)));
+const duration = a => Math.max(3, Math.ceil(a.lines.join(' ').split(/\s+/).length / 200));
+module.exports = function publish({ shell, esc, put, abs, katex, date }) {
+  if (posts.length !== 10 || new Set(posts.map(x => x.slug)).size !== 10) throw Error('doc-de-2025: ten distinct articles required');
+  const link = (href, label) => '<a href="'+esc(href)+'">'+esc(label)+'</a>';
+  const series = abs(root);
+  function page(a, body) {
+    const dir = a ? root + '/' + a.slug : root;
+    const description = a ? a.lead : lead, heading = a ? a.title : title;
+    const url = abs(dir);
+    const schema = { '@context':'https://schema.org', '@type':a?'Article':'CollectionPage', inLanguage:'vi', url,
+      headline:heading, name:heading, description, author:{'@type':'Organization',name:'LemonMath'} };
+    if (date) schema.datePublished = date;
+    if (a) {
+      schema.isPartOf = {'@type':'CollectionPage',name:title,url:series};
+      schema.citation = a.sources.map(x => x.url);
+    } else {
+      schema.mainEntity = {'@type':'ItemList',itemListElement:posts.map((x,i) => ({
+        '@type':'ListItem',position:i+1,url:abs(root+'/'+x.slug),name:x.title
+      }))};
+    }
+    const path = [link(a?'../../':'../','News')];
+    if(a) path.push(link('../','Đọc đề Toán 2025'));
+    path.push(link(bank,'Kho đề và lời giải'));
+    const container = a ? 'article' : 'div';
+    const markup = '<'+container+' class="dd25 '+(a?'dd-story':'dd-index')+'" data-pagefind-body>'+
+      '<nav class="crumbs" aria-label="Điều hướng">'+path.join(' <span aria-hidden="true">›</span> ')+'</nav>'+body+'</'+container+'>';
+    put('vi', dir, null, shell({lang:'vi',dir,altDir:'news',noHreflang:true,body:markup,wide:true,level:'exam',
+      title:heading+' | LemonMath',description,math:!!a,styles:['assets/doc-de-2025.css'],scripts:['assets/doc-de-2025.js'],
+      ogType:a?'article':'website',jsonld:[schema]}),date);
+  }
+  const cover = '<svg viewBox="0 0 292 208" class="dd-cover" aria-hidden="true"><defs><pattern id="ddgrid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#327f75" opacity=".19" fill="none"/></pattern></defs>'+
+    '<rect width="292" height="208" rx="18" fill="url(#ddgrid)"/><path d="M20 160H277M58 13V188" stroke="#28665c" stroke-width="1.5"/>'+
+    '<circle cx="167" cy="104" r="79" fill="#f8d465" fill-opacity=".6" stroke="#bb671e" stroke-width="2.5"/>'+
+    '<path d="M16 29Q147 322 278 29" stroke="#075b50" stroke-width="4" fill="none"/>'+
+    '<g fill="#093e3b"><circle cx="58" cy="108" r="5"/><circle cx="147" cy="175.5" r="5"/><circle cx="245" cy="94" r="5"/></g>'+
+    '<text x="170" y="111" font-weight="800" font-size="27" text-anchor="middle" fill="#133f37">2025</text></svg>';
+  const all = Array.from(new Set(posts.flatMap(countries)));
+  const filters = '<div class="dd-filter" hidden data-pagefind-ignore><span>Lọc theo quốc gia</span>'+
+    ['Tất cả',...all].map((s,i) => '<button type="button" data-nation="'+(i?esc(s):'')+'" aria-pressed="'+(!i)+'">'+esc(s)+'</button>').join('')+
+    '<output aria-live="polite">10 bài</output></div>';
+  const cards = posts.map((a,i) => '<li data-places="'+esc(countries(a).join('|'))+'"><a href="'+a.slug+'/">'+
+    '<span class="dd-no">'+no(i)+'</span><div><small>'+esc(a.topic)+' · '+duration(a)+' phút đọc</small><h2>'+esc(a.title)+'</h2>'+
+    '<p>'+esc(a.lead)+'</p><span class="dd-places">'+esc(countries(a).join('  ·  '))+'</span></div><span aria-hidden="true" class="dd-go">↗</span></a></li>').join('');
+  page(null,'<header class="dd-intro"><div><div class="dd-label">Bình luận đề thi &nbsp; / &nbsp; 10 bài</div><h1>'+title+'</h1><p>'+esc(lead)+'</p>'+
+    '<a href="'+posts[0].slug+'/" class="dd-start">Đọc bài đầu tiên →</a></div>'+cover+'</header>'+
+    filters+'<ol class="dd-list">'+cards+'</ol><aside class="dd-end"><h2>Phạm vi đối chiếu</h2>'+
+    '<p>Loạt bài dùng 10 đề trong '+link(bank,'kho đề Toán tuyển sinh 2025')+' của LemonMath. Suneung thuộc kỳ tuyển sinh 2025, tổ chức ngày 14/11/2024. Các nhận xét gắn với câu và mã đề cụ thể. Muốn xếp hạng độ khó giữa các nước còn cần dữ liệu thí sinh và cách chuẩn hóa điểm.</p>'+
+    '<p>Mỗi bài ghi số câu, nguồn gốc và liên kết đến trang lời giải tiếng Việt. Các tình huống thay số dùng để luyện suy luận.</p></aside>');
+  function rich(t) {
+    const inline = t.split('$');
+    if (inline.length % 2 !== 1) throw Error('TeX delimiter: '+t);
+    return inline.map((s,j) => j%2 ? '<span class="dd-math">'+katex.renderToString(s,{displayMode:false,throwOnError:true,strict:'ignore',trust:false})+'</span>' : esc(s)).join('');
+  }
+  function render(lines) {
+    let out='', h=0;
+    for(let i=0; i<lines.length; i++){
+      const line=lines[i];
+      if(!line)continue;
+      if(line.startsWith('##'))out+='<h2 id="muc-'+(++h)+'">'+rich(line.slice(2))+'</h2>';
+      else if(line.startsWith('=')){
+        const row = (s,header) => '<tr>'+s.slice(1).split('|').map((v,j) => header?'<th scope="col">'+rich(v)+'</th>':j?'<td>'+rich(v)+'</td>':'<th scope="row">'+rich(v)+'</th>').join('')+'</tr>';
+        out+='<div class="dd-scroll" tabindex="0" role="region" aria-label="Bảng số liệu"><table><thead>'+row(line,true)+'</thead><tbody>';
+        while(i+1<lines.length && lines[i+1].startsWith('='))out+=row(lines[++i],false);
+        out+='</tbody></table></div>';
+      }else if(line.startsWith('%'))out+=demo(line.slice(1));
+      else if(line.startsWith('>'))out+='<blockquote>'+rich(line.slice(1))+'</blockquote>';
+      else if(line.startsWith('?')){
+        if(!lines[i+1].startsWith('!'))throw Error('Answer expected');
+        out+='<section class="dd-try"><div class="dd-label">Thử sức</div><p>'+rich(line.slice(1))+'</p><details><summary>Xem cách giải</summary><p>'+rich(lines[++i].slice(1))+'</p></details></section>';
+      }else if(/^\$[^$]+\$$/.test(line))out+='<div class="dd-eq">'+rich(line)+'</div>';
+      else out+='<p>'+rich(line)+'</p>';
+    }
+    return out;
+  }
+  posts.forEach((a,i) => {
+    const reserve = s => {
+      if(s.id === 'pt')return ' · '+link('https://mat.absolutamente.net/exames/mat_a/25_f1.pdf','Bản dự phòng')+' · '+link('https://mat.absolutamente.net/exames/mat_a/25_f1_c.pdf','Hướng dẫn chấm');
+      if(s.id === 'br')return ' · '+link('https://professorulysses.com.br/wp-content/uploads/provas-anteriores/enem/completa/enem-2025-dia2-prova.pdf'+s.url.slice(s.url.indexOf('#')),'Bản dự phòng');
+      return '';
+    };
+    const src = a.sources.map(s => '<li><strong>'+esc(s.name)+'</strong><div>'+link(s.url,'Đề gốc')+reserve(s)+' &nbsp;·&nbsp; Lời giải PDF '+
+      s.items.map(([id,p])=>link(s.pdf+'#page='+p,'câu '+id)).join(', ')+'</div></li>').join('');
+    const prev=i?link('../'+posts[i-1].slug+'/', '← '+posts[i-1].title):link('../','← Mục lục');
+    const next=i+1<posts.length?link('../'+posts[i+1].slug+'/',posts[i+1].title+' →'):link('../','Xem cả 10 bài →');
+    const heading='<header class="dd-head"><div class="dd-label">Bài '+no(i)+' / 10 &nbsp; · &nbsp; '+esc(a.topic)+'</div>'+
+      '<h1>'+esc(a.title)+'</h1><p class="dd-lead">'+esc(a.lead)+'</p><div class="dd-meta">LemonMath &nbsp; · &nbsp; '+duration(a)+' phút đọc &nbsp; · &nbsp; '+link('#nguon','Xem câu gốc và lời giải')+'</div></header>';
+    page(a,heading+'<div class="dd-text">'+render(a.lines)+'</div>'+
+      '<section id="nguon" class="dd-refs"><h2>Đề thi đối chiếu</h2><ul>'+src+'</ul>'+
+      '<p>'+link(bank,'Tải đề và lời giải Word, PDF')+'</p></section><nav class="dd-more" aria-label="Đọc tiếp" data-pagefind-ignore>'+prev+next+'</nav>');
+  });
+  return '<aside><h2>'+link('doc-de-toan-2025/',title)+'</h2><p>'+esc(lead)+'</p><p>'+link('doc-de-toan-2025/'+posts[0].slug+'/',posts[0].title)+'</p></aside>';
+};

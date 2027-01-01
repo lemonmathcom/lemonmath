@@ -1,0 +1,81 @@
+.dd25{--dd-green:#075d51;--dd-deep:#132f33;--dd-rust:#99401b;--dd-line:#ccdcd5;--dd-sage:#e9f4ef;color:var(--dd-deep);max-width:62rem;margin:1.6rem auto 4rem;font-size:1rem;line-height:1.72}
+.dd25 *{box-sizing:border-box}
+.dd25 a{color:var(--dd-green);text-underline-offset:.19em;text-decoration-thickness:1px}
+.dd25 a:hover,.dd25 summary:hover{color:var(--dd-rust)}
+.dd25 :is(a,button,summary,input,div[tabindex]):focus-visible{outline:3px solid #de7324;outline-offset:4px}
+.dd25 [hidden]{display:none!important}
+.dd25 .crumbs{font-size:.9rem;display:flex;flex-wrap:wrap;gap:.4em .6em;align-items:center;margin-bottom:1.45rem}
+.dd25 h1,.dd25 h2{letter-spacing:-.026em;line-height:1.25;text-wrap:balance;color:inherit}
+.dd25 h1{font-size:clamp(1.8rem,3.8vw,2.85rem);font-weight:800;margin:.4em 0}
+.dd25 h2{font-size:clamp(1.35rem,2.1vw,1.7rem);margin:1.9em 0 .65em;font-weight:750}
+.dd25 p{line-height:inherit;margin:0 0 1em}
+.dd-label,.dd25 small{font-size:.78rem;font-weight:750;letter-spacing:.075em;text-transform:uppercase;color:var(--dd-rust)}
+.dd-intro{display:grid;grid-template-columns:minmax(0,1fr) 32%;padding:clamp(1rem,4vw,2.5rem);align-items:center;gap:1.25rem;background:var(--dd-sage);border-radius:1.25rem}
+.dd-intro p{font-size:1.07rem;max-width:56ch}
+.dd-intro a.dd-start{display:inline-block;background:var(--dd-green);color:#fff;text-decoration:none;padding:.63em 1em;border-radius:.58rem;font-weight:650}
+.dd-intro a.dd-start:hover{background:#06443b}
+.dd-cover{width:100%;height:auto}
+.dd-filter{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;padding:1.65rem 0}
+.dd-filter span{font-size:.9rem;font-weight:700;flex-basis:100%}
+.dd-filter button{background:transparent;border:1px solid #8ba8a0;color:var(--dd-green);font:inherit;font-size:.9rem;padding:.42em .8em;cursor:pointer;border-radius:1.4rem;min-height:40px}
+.dd-filter button[aria-pressed=true]{color:#fff;background:var(--dd-green);border-color:var(--dd-green)}
+.dd-filter button:hover{box-shadow:0 0 0 2px #8cafa7}
+.dd-filter output{font-size:.9rem;color:#485f60;margin-left:auto}
+.dd-list{list-style:none;padding:0;margin:0;counter-reset:none}
+.dd-list>li{display:block;margin:0;padding:0;border-top:1px solid var(--dd-line)}
+.dd-list>li>a{display:grid;grid-template-columns:4rem 1fr 1.7rem;align-items:start;gap:1.35rem;text-decoration:none;color:inherit;padding:1.8rem .6rem}
+.dd-list h2{margin:.25em 0 .4em;font-size:clamp(1.25rem,2vw,1.6rem)}
+.dd-list>li>a:hover h2{color:var(--dd-green);text-decoration:underline}
+.dd-list p{max-width:76ch;margin:0 0 .65em;color:#34484e}
+.dd-no{font-variant-numeric:tabular-nums;font-weight:800;font-size:2.65rem;letter-spacing:-.06em;line-height:1.15;color:var(--dd-green)}
+.dd-go{font-size:1.6rem;color:var(--dd-green)}
+.dd-places{font-size:.88rem;color:var(--dd-green);font-weight:650}
+.dd-end{padding:1.4rem clamp(1rem,3vw,2rem);background:#f6efda;border-radius:1rem}
+.dd-end h2{margin-top:0}
+.dd-end p:last-child,.dd-story p:last-child{margin-bottom:0}
+.dd-story{max-width:45rem}
+.dd-head{border-bottom:1px solid var(--dd-line);padding:.75rem 0 1.5rem;margin-bottom:1.7rem}
+.dd-head .dd-lead{font-size:clamp(1.09rem,2.1vw,1.24rem);line-height:1.58;color:#364d50}
+.dd-meta{font-size:.9rem;color:#526562}
+.dd-text{font-size:clamp(1.025rem,1.55vw,1.125rem);line-height:1.85;overflow-wrap:break-word}
+.dd-text .dd-math{display:inline-block;vertical-align:middle;max-width:100%;overflow:auto hidden;padding:.12em 0;line-height:1.45}
+.dd-math .katex{font-size:1.07em}
+.dd-eq{text-align:center;margin:1em 0}
+.dd-eq .dd-math{padding:.48em}
+.dd-text blockquote{font-size:1.16em;font-weight:550;color:var(--dd-green);padding:.25em 0 .25em 1.05em;margin:1.45em 0;border-left:4px solid #e6b93f}
+.dd-scroll{overflow:auto;max-width:100%;margin:1.3rem 0;border:1px solid var(--dd-line);border-radius:.6rem}
+.dd-scroll table{width:100%;font-size:.94rem;line-height:1.45;border-collapse:collapse;background:#fff;margin:0;color:var(--dd-deep)}
+.dd-scroll th,.dd-scroll td{padding:.65em .9em;text-align:left;vertical-align:middle;border:none;border-bottom:1px solid #dfebe5}
+.dd-scroll thead th{background:var(--dd-green);color:white}
+.dd-scroll tbody tr:nth-child(even){background:#f2f8f6}
+.dd-scroll tr:last-child>*{border-bottom:0}
+.dd-lab{max-width:100%;margin:1.65rem 0;padding:clamp(1rem,3vw,1.5rem);background:#f2f9f6;border:1px solid #bfdad1;border-radius:1rem;font-size:1rem;line-height:1.65;break-inside:avoid}
+.dd-lab figcaption{text-align:left;font-size:.98em;color:#36544f;line-height:1.6;font-style:normal;margin:0 0 1rem}
+.dd-lab label{display:flex;align-items:center;gap:1rem;justify-content:space-between;font-weight:650}
+.dd-lab b{font-size:1.12em;min-width:3.5rem;text-align:center;background:white;color:var(--dd-green);border-radius:.4rem;font-variant-numeric:tabular-nums}
+.dd-lab input[type=range]{display:block;cursor:pointer;accent-color:var(--dd-green);height:40px;width:100%;padding:0;margin:.4em 0}
+.dd-view svg{width:min(100%,31rem);max-height:20rem;margin:0 auto .7rem;display:block;height:auto}
+.dd-lab .dd-result{padding-top:.75em;border-top:1px solid #bad7ce;color:var(--dd-green);font-weight:600;font-variant-numeric:tabular-nums}
+.dd-try{background:#fff2c9;padding:1.3rem clamp(1rem,3vw,1.6rem);border-radius:1rem;margin:2.3rem 0}
+.dd-try .dd-label{margin-bottom:.5em}
+.dd-try summary{cursor:pointer;color:var(--dd-green);font-weight:700}
+.dd-try details p{margin-top:.7em}
+.dd-refs{scroll-margin-top:6rem;border-top:1px solid var(--dd-line)}
+.dd-refs h2{font-size:1.4rem;margin:1.4rem 0 1rem}
+.dd-refs ul{list-style:none;padding:0;margin:0 0 1.2em}
+.dd-refs li{font-size:.94rem;padding:.66rem 0;border-bottom:1px solid var(--dd-line)}
+.dd-refs a{display:inline-block;padding:.18rem 0}
+.dd-more{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2rem 0}
+.dd-more a{font-weight:650}
+.dd-more a:last-child{text-align:right}
+@media(max-width:660px){
+.dd25{margin-top:1rem}.dd-intro{display:block}.dd-cover,.dd-go{display:none}
+.dd-list>li>a{grid-template-columns:2rem 1fr;gap:.7rem;padding:1.25rem 0}
+.dd-no{font-size:1.55rem}.dd25 small{font-size:.71rem;letter-spacing:.04em}
+.dd-scroll th,.dd-scroll td{padding:.55em}.dd-scroll table{font-size:.87rem}
+.dd-more{display:flex;flex-direction:column}.dd-more a:last-child{text-align:left}
+.dd-story .crumbs{font-size:.83rem}
+}
+@media print{.dd-filter,.dd-more,.dd25 .crumbs,.dd-start,.dd-lab input{display:none!important}.dd25{margin:0;max-width:none}.dd25 h2{break-after:avoid}.dd-scroll,.dd-try,.dd-list li{break-inside:avoid}.dd-text{font-size:11pt}.dd-scroll thead th{color:#142525}}
+
+@media(max-width:445px){.dd-eq .dd-math{font-size:clamp(.72rem,3.65vw,1rem);padding:.5em 0}}
