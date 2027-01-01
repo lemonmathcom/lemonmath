@@ -3771,10 +3771,10 @@ async function main() {
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
     const worldFeature = lang === 'vi'
-      ? require('./doc-de-2025')({ shell, esc, put, abs, katex, whole: true, date: isoDay(gitDate('tools/toan-de-2025.json')) }) +
-        require('./doc-de-2025')({ shell, esc, put, abs, katex, partOne: true, date: isoDay(gitDate('tools/phan-i-2025.json')) }) +
-        require('./doc-de-2025')({ shell, esc, put, abs, katex, vietnam: true, date: isoDay(gitDate('tools/vn-2025.json')) }) +
-        require('./doc-de-2025')({ shell, esc, put, abs, katex, date: isoDay(gitDate('tools/doc-de-2025.json')) }) +
+      ? require('./doc-de-2025')({ shell, esc, put, abs, katex, whole: true, date: isoDay(gitDate('tools/toan-de-2025.json')), firstDate: isoDay(gitAdded('tools/toan-de-2025.json')), essayDate: isoDay(gitDate('tools/bai-hoc-2025.json')) }) +
+        require('./doc-de-2025')({ shell, esc, put, abs, katex, partOne: true, date: isoDay(gitDate('tools/phan-i-2025.json')), firstDate: isoDay(gitAdded('tools/phan-i-2025.json')) }) +
+        require('./doc-de-2025')({ shell, esc, put, abs, katex, vietnam: true, date: isoDay(gitDate('tools/vn-2025.json')), firstDate: isoDay(gitAdded('tools/vn-2025.json')) }) +
+        require('./doc-de-2025')({ shell, esc, put, abs, katex, date: isoDay(gitDate('tools/doc-de-2025.json')), firstDate: isoDay(gitAdded('tools/doc-de-2025.json')) }) +
         require('./world-exams')({ shell, esc, put, abs })
       : '';
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs, worldFeature });

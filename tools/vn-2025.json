@@ -2,8 +2,8 @@
   {
     "slug": "cuc-dai-cua-ham-bac-ba",
     "topic": "Cực trị",
-    "title": "Số 24 đến từ đâu trong bài hàm bậc ba?",
-    "lead": "Cùng một đồ thị bậc ba, đề Việt Nam yêu cầu kiểm tra bốn nhận định, Hàn Quốc giấu một hệ số, còn Bồ Đào Nha yêu cầu chứng minh tính đối xứng. Có thể dùng một phép thử để đọc cả ba.",
+    "title": "Bảng biến thiên có số −24, sao giá trị lớn nhất lại là 8?",
+    "lead": "Cộng thử hai tung độ ứng với hai hoành độ đối nhau. Với hàm số ở câu II.1, phép cộng ấy bắt được cả lỗi quên nghiệm lẫn lỗi nhìn nhầm dấu.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần II, câu 1",
       "id": "II.1",
@@ -39,8 +39,8 @@
       }
     ],
     "lines": [
-      "Nếu học sinh khoanh đúng ý a rồi ghi 24 vào bảng biến thiên, hãy đề nghị em đánh dấu hai điểm cách đều trục tung. Chỉ cần cộng hai tung độ, ta đã có cách phát hiện một số lỗi trước khi tính lại đạo hàm.",
-      "##Một con số mang hai dấu",
+      "Ghi đúng cả 8 và $-24$ vào bảng biến thiên rồi, sao vẫn nhầm giá trị lớn nhất? Nếu con số 24 làm em phân vân, cứ để nó trên giấy. Vẽ thêm đường ngang $y=-8$ rồi nhìn xem hai điểm cực trị nằm cách đường ấy bao xa.",
+      "##Hai cực trị ở hai phía của đường y = −8",
       "Ở phần II câu 1 của mã 0101, xét $f(x)=x^3-12x-8$. Đạo hàm $3x^2-12$ phân tích được thành $3(x-2)(x+2)$. Nghiệm âm dễ mất nếu sau bước $x^2=4$ ta chỉ lấy căn bậc hai số học. Mất nghiệm ấy cũng có nghĩa là bỏ sót đúng điểm cho giá trị lớn nhất trên đoạn đang xét.",
       "=Vị trí|Vai trò trên đoạn $[-3,3]$|Giá trị",
       "=$-3$|Đầu trái|$1$",
@@ -59,8 +59,8 @@
       "$x(ax^2+b-m)=0.$",
       "Hai hoành độ còn lại là hai căn đối nhau của $x^2=(m-b)/a$. Giả thiết có thêm hai giao điểm bảo đảm vế phải dương. Nếu bỏ giả thiết đó, đường thẳng có thể chỉ gặp đồ thị ở tâm đối xứng với nghiệm bội ba khi $m=b$.",
       "Thử nối hai điểm cực trị của bài Việt Nam. Đường thẳng qua chúng có hệ số góc $-8$ và đi qua $(0,-8)$. Phương trình giao điểm rút về $x(x^2-4)=0$. Ta vừa kiểm tra lại cả hai hoành độ bằng lập luận của đề Bồ Đào Nha.",
-      "##Khi đầu mút giành phần thắng",
-      "Trên đoạn đối xứng $[-r,r]$ với $r>2$, đối thủ của mức cực đại 8 là đầu mút phải. Hiệu $f(r)-8=(r-4)(r+2)^2$ cho thấy hai vị trí hòa nhau khi $r=4$. Kéo thanh trượt qua 4 để thấy vì sao một bảng biến thiên đúng vẫn có thể dẫn đến câu trả lời sai nếu quên so sánh biên.",
+      "##Kéo đầu phải của đoạn qua 4",
+      "Thử nới đoạn $[-3,3]$ thành $[-r,r]$ với $r>2$. Lúc nào đầu mút phải đuổi kịp mức 8 ở điểm cực đại? Ta có $f(r)-8=(r-4)(r+2)^2$. Khi $r=4$, cả $-2$ lẫn 4 đều cho 8. Kéo thanh trượt thêm một chút, điểm cực đại vẫn ở chỗ cũ nhưng giá trị lớn nhất trên đoạn đã thuộc về đầu mút.",
       "?Giữ nguyên hàm của Việt Nam và đổi đoạn thành $[-5,5]$. Giá trị lớn nhất và nhỏ nhất có tổng bằng bao nhiêu?",
       "!Đầu phải cho 57, đầu trái cho $-73$. Hai giá trị ở điểm dừng nằm giữa chúng. Tổng bằng $-16$, đúng như dự đoán từ tính đối xứng qua $(0,-8)$."
     ]
@@ -69,7 +69,7 @@
     "slug": "sau-ngay-va-sau-chi-so",
     "topic": "Hàm mũ",
     "title": "Sáu ngày trong đề Việt Nam, sáu bước trong đề Ấn Độ",
-    "lead": "Nồng độ giảm một nửa sau sáu ngày. Một dãy số lại tăng 64 lần sau sáu bước. Hai câu hỏi tưởng cách xa nhau cùng dẫn đến phép chia giúp loại một ẩn.",
+    "lead": "Chỉ có số đo ở ngày 6 và ngày 12, dựa vào đâu ta nói được chuyện ngày 25? Thử gạch đi một dòng trong giả thiết trước khi giải.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần II, câu 2",
       "id": "II.2",
@@ -92,7 +92,7 @@
       }
     ],
     "lines": [
-      "Có thật chỉ cần hai lần đo là dự báo được nồng độ vào ngày thứ 25? Một đường thẳng và vô số đường cong đều có thể đi qua hai điểm đo. Phần quan trọng nhất của câu 2 phần II mã 0101 nằm ở giả thiết về tốc độ thay đổi.",
+      "Lấy hai chấm trên giấy kẻ ô làm hai lần đo nồng độ. Nối bằng thước thẳng thì chỉ có một cách. Vẽ bằng tay, ta tha hồ uốn đường cong sau chấm thứ hai. Vậy điều gì trong câu II.2 của mã 0101 khiến người ra đề dám hỏi cả nồng độ gần hai tuần sau?",
       "##Dữ kiện nào cho phép đi từ ngày 12 tới ngày 25?",
       "Gọi $y$ là nồng độ, tính bằng mg/lít, và $t$ là số ngày. Trong mô hình của đề, $y>0$ và $y'=ky$, với $k$ không đổi. Chia cho $y$ cho ta đạo hàm của $\\ln y$. Vì vậy hàm $g$ trong cách viết $y=e^{g(t)}$ có dạng $g(t)=kt+C$. Ý a đúng.",
       "Tại hai ngày 6 và 12, nồng độ lần lượt bằng 2 và 1. Lấy tỉ số để khử $e^C$ được $e^{6k}=1/2$. Suy ra $k=-\\ln 2/6$. Dấu âm có thể dự đoán từ chiều giảm. Thế $t=12$ vào $12k+C=\\ln 1$ cho $C=2\\ln 2$. Ý b sai và c đúng.",
@@ -106,9 +106,9 @@
       "$u_{i+1}=f(a_i+d)=u_i f(d).$",
       "Mỗi lần tăng chỉ số, ta nhân với cùng một số $q=f(d)$. Khoảng từ chỉ số 25 tới 31 có sáu bước nên $q^6=64$. Vì mọi giá trị hàm đều dương, $q=2$. Không cần tìm công thức của $f$ trên toàn bộ trục số để biết điều gì xảy ra trên dãy đã cho.",
       "Phép dịch này còn đúng cho cả một tổng. Gọi tổng 25 số hạng đầu là $T$. Nửa sau gồm đúng 25 số tương ứng, mỗi số lớn gấp $2^{25}$ lần. Theo tổng đề cho, $(1+2^{25})T=3(2^{25}+1)$ nên $T=3$. Đoạn từ chỉ số 6 tới 30 là đoạn đầu dịch năm bước. Tổng cần tìm bằng $2^5T=96$.",
-      "##Phần nào có thể chuyển từ bài này sang bài kia?",
+      "##Nếu bỏ phương trình vi phân",
       "Trong đề Việt Nam, nghiệm của phương trình vi phân cho phép tính tỉ số $y(t+h)/y(t)=e^{kh}$ với mọi khoảng thời gian hợp lệ. Ở câu Ấn Độ, quan hệ nhân cho phép so sánh hai khối chỉ số cách nhau một số nguyên bước. Đó là lý do có thể lấy nguyên một tổng nhân với 32.",
-      "Thử xóa giả thiết $y'=ky$. Công thức $4\\cdot2^{-t/6}$ và công thức $4\\cdot2^{-t/6}+0{,}01(t-6)^2(t-12)^2$ đều dương và trùng nhau ở hai ngày đo. Sang ngày 25, chúng dẫn đến hai kết luận trái ngược về ngưỡng. Ví dụ thứ hai chỉ là phản ví dụ toán học. Nó cho thấy dữ liệu và giả thiết mô hình đóng hai vai trò riêng.",
+      "Chẳng hạn, lấy $4\\cdot2^{-t/6}$ cộng thêm $0{,}01(t-6)^2(t-12)^2$. Số hạng vừa thêm bằng 0 vào cả ngày 6 lẫn ngày 12. Cả hai lần đo đều khớp, thế mà đến ngày 25, hai hàm cho kết luận trái ngược về ngưỡng. Đường cong thứ hai chỉ dùng làm phản ví dụ. Muốn gạt nó đi, ta cần đúng dòng $y'=ky$ vừa thử xóa.",
       "?Theo mô hình Việt Nam, tổng nồng độ đo ở các ngày 3, 8 và 11 bằng $S$. Tổng ở các ngày 15, 20 và 23 bằng bao nhiêu?",
       "!Mỗi thời điểm được dịch thêm 12 ngày. Có hai chu kỳ giảm một nửa, nên cả ba số hạng cùng nhân với $1/4$. Tổng mới bằng $S/4$ dù ba ngày đo ban đầu cách nhau không đều."
     ]
@@ -116,8 +116,8 @@
   {
     "slug": "toc-do-va-huong-chuyen-dong",
     "topic": "Vectơ và chuyển động",
-    "title": "Đi được 1.525 mét, vì sao hoành độ vẫn dưới 768?",
-    "lead": "Đề Việt Nam cho tốc độ và hướng, đề Trung Quốc cho hai vectơ vận tốc, còn đề Hàn Quốc cho tọa độ theo thời gian. Đọc nhầm một trong ba đại lượng có thể làm sai cả phép tính tiếp theo.",
+    "title": "Đi 1.525 mét, vì sao hoành độ vẫn chưa tới 768?",
+    "lead": "Ở giây thứ năm, chỉ nửa mét quyết định ý d đúng hay sai. Làm tròn hoành độ ngay lúc đó thì rất dễ gật đầu với con số 768.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần II, câu 3",
       "id": "II.3",
@@ -153,8 +153,8 @@
       }
     ],
     "lines": [
-      "Ở giây thứ năm, vật trong câu 3 phần II chỉ còn thiếu nửa mét theo phương ngang để đạt mốc mà đề đưa ra. Sai số tưởng nhỏ ấy quyết định đáp án. Ta hãy tách bài thành hai việc, xác định hướng rồi mới tính độ dài đi theo hướng ấy.",
-      "##Từ ba góc tới một mét đường đi",
+      "Trên quãng đường dài 1.525 mét, thiếu nửa mét có vẻ chẳng đáng kể. Nhưng trước khi bàn chuyện làm tròn ở câu II.3, còn một thắc mắc lớn hơn. Vì sao đi xa đến thế mà hoành độ của vật chỉ tăng hơn 760 mét?",
+      "##Đi một mét, hoành độ tăng bao nhiêu?",
       "Vật xuất phát tại $A(5,5,0)$. Vectơ đơn vị cùng hướng chuyển động có các tọa độ bằng cosin của ba góc với các trục dương. Với hai góc $60^\\circ$ và một góc $45^\\circ$, ta được",
       "$\\vec u=(1/2,1/2,\\sqrt2/2).$",
       "Tổng bình phương ba tọa độ bằng 1. Đây là phép kiểm cần thiết nếu ta sắp dùng từng tọa độ để chia quãng đường thành các thành phần. Nhân cả ba tọa độ với 2 cho một vectơ chỉ phương $(1,1,\\sqrt2)$. Phương trình ở ý b lại dùng $(1,1,2)$. Hai vectơ có hai thành phần đầu bằng nhau nên muốn cùng phương, thành phần cuối cũng phải bằng nhau. Ý a đúng và b sai.",
@@ -165,9 +165,9 @@
       "Câu 6 Cao khảo toàn quốc I đặt người đọc vào hệ quy chiếu của một thuyền đang chạy. Gọi vectơ gió thật là $\\vec w$ và vận tốc thuyền là $\\vec b$. Gió biểu kiến đo được trên thuyền là $\\vec w-\\vec b$. Để tìm lại $\\vec w$, phải cộng vận tốc thuyền vào số đo.",
       "Từ các mũi tên trên hình, $\\vec b=(1,3)$ và gió biểu kiến là $(-3,-1)$. Tổng bằng $(-2,2)$ nên tốc độ gió thật là $2\\sqrt2$ m/s, thuộc cấp 2 theo bảng của câu hỏi.",
       "Có một chi tiết rất đáng dùng để dạy học. Hai vectơ đem cộng có cùng độ dài $\\sqrt{10}$. Lấy hiệu hai độ dài sẽ ra 0, lấy tổng sẽ ra $2\\sqrt{10}$. Cả hai phép đều bỏ mất góc giữa các hướng. Trong bài Việt Nam, lỗi tương tự xuất hiện khi lấy toàn bộ 1.525 m cộng vào hoành độ.",
-      "##Đến lúc tốc độ bằng 0",
+      "##Khi vật dừng rồi đi ngược lại",
       "Câu 11 Suneung cho tọa độ $x(t)=t^3-1{,}5t^2-6t$. Đạo hàm là vận tốc có dấu $3(t-2)(t+1)$. Trong miền $t\\ge0$, dấu đổi từ âm sang dương qua 2. Đạo hàm lần nữa cho gia tốc $6t-3$, tại đó bằng 9.",
-      "Nếu muốn tính quãng đường từ giây 0 tới giây 3 trong bài này, hãy đánh dấu $x(0)=0$, $x(2)=-10$ và $x(3)=-4{,}5$. Vật đi 10 đơn vị rồi quay lại 5,5 đơn vị. Tổng quãng đường là 15,5, còn độ dời bằng $-4{,}5$. Đó là lý do ở bài Việt Nam ta phải kiểm tra hướng được giữ cố định trước khi viết vị trí dưới dạng $A+s(t)\\vec u$.",
+      "Đánh dấu ba vị trí $x(0)=0$, $x(2)=-10$ và $x(3)=-4{,}5$ trên một đường thẳng. Từ 0 đi sang trái 10 đơn vị, rồi quay lại 5,5. Chân đã đi 15,5 đơn vị, còn vị trí cuối chỉ lệch $-4{,}5$ so với ban đầu. Nhìn lại bài Việt Nam sẽ thấy giả thiết giữ nguyên hướng quan trọng đến đâu. Nhờ nó, ta mới có thể đặt toàn bộ quãng đường vào một biểu thức $A+s(t)\\vec u$.",
       "?Một vật khác trên trục số có vận tốc $(t-2)^2$. Vật có đổi chiều ở giây thứ hai như trong câu Hàn Quốc không?",
       "!Không. Vận tốc bằng 0 tại đúng thời điểm đó nhưng dương cả trước và sau. Dấu của vận tốc ở hai phía mới quyết định sự đổi chiều."
     ]
@@ -176,7 +176,7 @@
     "slug": "xac-suat-bo-loc-tin-nhan",
     "topic": "Xác suất có điều kiện",
     "title": "Bộ lọc tin nhắn và hai cách hiểu con số 95%",
-    "lead": "Đề Việt Nam đổi nhóm tin nhắn đang xét giữa hai ý. Câu tự chọn của Hàn Quốc cho biết một xác suất giữ nguyên khi thêm điều kiện. Bảng bốn ô giúp nhìn ra cả hai tình huống.",
+    "lead": "Người dùng mở hộp thư và thấy 5% tin quảng cáo. Người viết bộ lọc lại lo vì gần một phần tư số quảng cáo đã lọt qua. Cả hai đều tính đúng.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần II, câu 4",
       "id": "II.4",
@@ -199,8 +199,8 @@
       }
     ],
     "lines": [
-      "Một bạn đọc ý b của câu 4 phần II rồi kết luận ngay ý d sai. Lý do nghe có vẻ thuyết phục. “Đã là 95% thì làm sao lớn hơn 95%?” Ta thử viết rõ những tin nhắn được phép nằm ở mẫu số trong từng câu.",
-      "##Dựng một hộp thư vừa đủ lớn",
+      "“Đã là 95% thì làm sao lớn hơn 95% được?” Nếu đọc thật nhanh từ ý b sang ý d của câu II.4, hẳn ta cũng muốn hỏi như vậy. Cứ giữ nguyên con số 323 ở tử, rồi thử xem hai ý có cho phép chia cho cùng một số hay không.",
+      "##Nếu hộp thư có 400 tin",
       "Gọi $U$ là biến cố tin nhắn không bị đánh dấu, $N$ là biến cố tin nhắn không quảng cáo. Ta dựng một hộp thư giả định có 400 tin để các phần trăm của đề quy thành số nguyên. Đây là cách biểu diễn tỉ lệ, không phải cỡ mẫu mà đề đã khảo sát.",
       "Có 15% bị đánh dấu, tức 60 tin. Trong nhóm này, 10% là tin thường, được 6 tin. Còn 340 tin không bị đánh dấu, trong đó 5% là quảng cáo, được 17 tin. Điền phần còn lại bằng phép trừ.",
       "=Trạng thái|Tin thường|Quảng cáo|Tổng",
@@ -216,8 +216,8 @@
       "##Câu Hàn Quốc làm rõ sự độc lập",
       "Ở câu 24 nhánh Xác suất và thống kê của Suneung, $P(A\\mid B)=P(A)=1/2$ và $P(A\\cap B)=1/5$. Từ đây $P(B)=(1/5)/(1/2)=2/5$. Áp dụng công thức cộng cho $P(A\\cup B)=7/10$.",
       "Đặt cạnh hộp thư, ta có một đối chứng thú vị. Hai biến cố Hàn Quốc độc lập vì biết $B$ vẫn cho xác suất của $A$ bằng một nửa. Thế nhưng $P(B\\mid A)=2/5$, khác $P(A\\mid B)$. Chính hai bài cho ta ví dụ theo cả hai chiều, đủ để bác bỏ việc đồng nhất tính độc lập với sự đối xứng của xác suất điều kiện.",
-      "##Dùng bảng để đọc chất lượng bộ lọc",
-      "Nếu người nhận muốn tìm quảng cáo lọt qua, họ có thể hỏi “trong số quảng cáo, phần nào đã lọt?” Đáp số là $17/71$, gần 24%. Câu “trong số tin lọt qua, phần nào là quảng cáo?” cho $17/340$, chỉ 5%. Một con số giúp đánh giá khả năng phát hiện của phần mềm, con số kia mô tả hộp thư mà người dùng nhìn thấy.",
+      "##Người nhận và người viết phần mềm nhìn hai cột khác nhau",
+      "Giờ thử đứng về phía người viết phần mềm. Có 71 tin quảng cáo mà để lọt 17, tức $17/71$, gần 24%. Người nhận mở hộp thư lại chỉ thấy 17 tin quảng cáo giữa 340 tin, vừa đúng 5%. Muốn biết bộ lọc bỏ sót bao nhiêu, hỏi người thứ nhất. Muốn biết mình phải đọc lẫn bao nhiêu tin quảng cáo, hỏi người thứ hai.",
       "?Giữ nguyên 340 tin được cho qua như bảng. Trong 60 tin bị đánh dấu cần có bao nhiêu tin thường để $U$ và $N$ độc lập?",
       "!Tỉ lệ tin thường trong cả hai nhóm phải cùng bằng 95%. Vậy cần $60\\cdot0{,}95=57$ tin thường bị đánh dấu. Kiểm tra lại, $(323+57)/400=0{,}95$."
     ]
@@ -226,7 +226,7 @@
     "slug": "mat-thu-tam-giac-va-ma-the",
     "topic": "Tổ hợp và xác suất",
     "title": "Mật thư tam giác và mã thẻ có số 0",
-    "lead": "Đề Việt Nam giấu ba cấp số cộng trong một tam giác. Đề Bồ Đào Nha giấu điều kiện chẵn lẻ trong mã bốn chữ số. Cách chọn những vị trí đầu tiên quyết định số trường hợp còn phải đếm.",
+    "lead": "Điền ba số lẻ vào ba đỉnh, các trung bình cộng đều nguyên. Tưởng đã qua được chỗ khó, đến lúc viết số 15 lần thứ hai mới thấy vướng.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần III, câu 1",
       "id": "III.1",
@@ -249,12 +249,12 @@
       }
     ],
     "lines": [
-      "Thử đặt 11, 15, 19 vào ba đỉnh của tam giác trong câu 1 phần III mã 0101. Ba số cùng lẻ, nên lấy trung bình từng cặp đều cho số nguyên. Vậy mà cách đặt này vẫn thất bại. Trung điểm cạnh nối 11 với 19 đòi điền 15, một số đã nằm trên đỉnh.",
-      "##Ba chỗ có quyền chọn, ba chỗ bị buộc",
+      "Đặt 11, 15 và 19 lên ba đỉnh của mật thư. Trên cạnh nối 11 với 15 ta điền 13, cạnh tiếp theo điền 17. Còn cạnh nối 19 với 11? Trung bình cộng lại là 15. Chỗ trống cuối cùng đòi đúng tấm thẻ đã dùng ở một đỉnh.",
+      "##Cứ chọn ba đỉnh trước",
       "Tập số từ 11 đến 19 có chín phần tử. Mỗi kết quả ngẫu nhiên gồm sáu số khác nhau gắn vào sáu vị trí có tên. Số kết quả đồng khả năng là $9\\cdot8\\cdot7\\cdot6\\cdot5\\cdot4=60\\,480$. Nếu chỉ lấy $\\binom96$, ta sẽ gộp cả cách xếp đúng và cách xếp sai của cùng một bộ số.",
       "Khi ba đỉnh đã nhận các giá trị $a,b,c$, các vị trí còn lại phải nhận $(a+b)/2$, $(b+c)/2$ và $(c+a)/2$. Muốn cả ba trung bình là số nguyên, ba đỉnh phải cùng chẵn hoặc cùng lẻ. Việc lấy trung bình cũng bảo đảm các số mới vẫn thuộc khoảng từ 11 tới 19.",
       "Ba trung bình đôi một khác nhau vì ba đỉnh khác nhau. Một trung bình luôn nằm giữa hai đầu mút của chính nó. Do vậy, với $a<b<c$, nguy cơ trùng duy nhất là $(a+c)/2=b$. Ta phải loại chính những bộ ba đỉnh lập cấp số cộng.",
-      "##Một bảng nhỏ thay cho việc liệt kê hàng nghìn cách",
+      "##Những bộ ba nào lấy mất thẻ ở giữa?",
       "=Nhóm đỉnh|Số bộ ba|Bộ bị loại|Bộ còn lại",
       "=5 số lẻ|10|4|6",
       "=4 số chẵn|4|2|2",
@@ -265,7 +265,7 @@
       "Sau khi giữ lại 0, ba chữ số khác có thể gồm một lẻ và hai chẵn khác 0, hoặc cả ba đều lẻ. Số bộ là $5\\binom42+\\binom53=40$. Mọi thứ tự đều hợp lệ nên có $40\\cdot4!=960$ mã. Xác suất bằng $12/125$.",
       "##Vì sao một bài nhân 6, một bài nhân 24?",
       "Đổi chỗ hai chữ số trong mã thẻ giữ nguyên cả tổng lẫn tập chữ số. Đổi chỗ một đỉnh và một số giữa cạnh thường phá hỏng điều kiện của tam giác. Chẳng hạn từ ba đỉnh 11, 13, 17, các số giữa lần lượt là 12, 15, 14. Hoán đổi 11 và 12 làm hai đầu của cạnh đầu tiên khác tính chẵn lẻ.",
-      "Một cách tự kiểm là ghi cạnh mỗi thừa số giai thừa những vị trí ta thực sự có quyền hoán đổi. Nếu chưa giải thích được việc đổi chỗ giữ điều kiện ra sao, rất có thể ta đã tính cả những kết quả không thuận lợi.",
+      "Thử chỉ vào thừa số $3!$ và nói tên ba thứ được đổi chỗ. Ở mật thư, đó là ba thẻ trên đỉnh. Ba thẻ giữa các cạnh phải chạy theo, chẳng thể đem xáo thêm lần nữa. Làm tương tự với $4!$ của mã thẻ, ta sẽ thấy vì sao hai bài cùng xét tính chẵn lẻ mà số cách hoán đổi lại khác nhau.",
       "?Nếu chỉ cho phép các số từ 11 đến 18, vẫn chọn và xếp sáu số như cũ thì nghịch đảo xác suất bằng bao nhiêu?",
       "!Mỗi nhóm chẵn hoặc lẻ có bốn phần tử và còn hai bộ ba hợp lệ. Có $4\\cdot6=24$ cách thuận lợi trên $8!/2!=20\\,160$ kết quả. Nghịch đảo là 840."
     ]
@@ -274,7 +274,7 @@
     "slug": "loi-nhuan-va-nguong-san-luong",
     "topic": "Mô hình kinh tế",
     "title": "Sản phẩm thứ 1.536 quyết định điều gì?",
-    "lead": "Một nhà máy trong đề Việt Nam muốn lãi hơn 100 triệu đồng. Bãi xe và xưởng nhựa trong đề Brazil cũng có mục tiêu tài chính. Ba cách diễn đạt dẫn đến ba phép kiểm tra đáp số khác nhau.",
+    "lead": "Màn hình hiện 100,0 triệu đồng. Doanh nghiệp đã vượt mục tiêu 100 triệu chưa? Câu trả lời nằm trong mấy chữ số ta vừa cho máy làm tròn.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần III, câu 2",
       "id": "III.2",
@@ -301,8 +301,8 @@
       }
     ],
     "lines": [
-      "Ở mức 1.535 sản phẩm, chỉ còn thiếu 62.250 đồng. Làm thêm một sản phẩm, lợi nhuận vượt mục tiêu đúng 7.040 đồng. Nếu làm tròn cả hai số tiền tới một chữ số thập phân theo đơn vị triệu đồng ở bước cuối, bạn sẽ thấy hai mức 99,9 và 100,0. Con số 100,0 rất dễ khiến ta loại mất đáp án.",
-      "##Đưa chi phí về cùng đơn vị với doanh thu",
+      "Thử đứng ở vị trí người quyết định có sản xuất thêm một chiếc hay dừng ở 1.535. Dừng ở đây thì thiếu 62.250 đồng. Làm thêm một chiếc lại dư đúng 7.040 đồng so với mục tiêu. Nếu kế toán báo lãi theo triệu đồng và chỉ đọc một chữ số sau dấu phẩy, số tiền vừa vượt qua ngưỡng sẽ biến mất.",
+      "##Đề cho chi phí của một sản phẩm hay của cả tháng?",
       "Câu 2 phần III mã 0101 cho doanh thu cả tháng và chi phí bình quân một sản phẩm. Dùng đơn vị nghìn đồng, tổng chi phí ở sản lượng $x$ bằng",
       "$x(30\\,000/x+200)=30\\,000+200x.$",
       "Khoản 30.000 là chi phí cố định của cả tháng. Khi sản lượng tăng gấp đôi, phần chi phí này phân bổ cho từng sản phẩm giảm một nửa. Trừ trực tiếp chi phí bình quân khỏi doanh thu sẽ làm biến mất tác động của quy mô.",
@@ -317,9 +317,9 @@
       "##Brazil giữ số chỗ và thay mức phí",
       "Ở câu 158 ENEM quyển 7, bãi xe đã kín 120 chỗ. Chi phí bảo hiểm mới mỗi chỗ là $36\\cdot1{,}2=43{,}2$ real. Bảo trì cả bãi và mức lợi nhuận mong muốn cộng thành $14\\,240+10\\,000=24\\,240$ real. Chia đều cho 120 rồi cộng bảo hiểm cho mức phí $202+43{,}2=245{,}20$ real.",
       "Ở đây số lượng đã cố định. Phép chia cho 120 đưa cả hai khoản cố định về mỗi chỗ. Bài Việt Nam đi theo chiều ngược lại, nhân chi phí mỗi sản phẩm với số lượng chưa biết để xét lãi của cả tháng. Hai cách đều đúng vì mỗi phép cộng trừ cuối cùng đều dùng chung một đơn vị.",
-      "##Nếu đúng bằng ngưỡng thì sao?",
+      "##“Ít nhất” có cho phép bằng?",
       "Câu 162 ENEM cho một ví dụ mà dấu bằng quyết định kết quả. Một tấn nhựa tái chế giá 500 real, bằng 5% chi phí làm từ dầu mỏ. Vậy giá tương ứng từ dầu mỏ là 10.000 real. Sản lượng cũ gồm 110 tấn từ dầu mỏ và 80 tấn tái chế, tổng chi phí 1.140.000 real.",
-      "Giữ 190 tấn và gọi $x$ là lượng tái chế mới. Để tiết kiệm ít nhất một nửa, ta cần $1\\,900\\,000-9\\,500x\\le570\\,000$. Nghiệm nhỏ nhất là 140 tấn, đạt đúng mức tiết kiệm. Thêm một tấn vì thói quen “vượt ngưỡng” sẽ làm sai yêu cầu tối thiểu.",
+      "Giữ tổng 190 tấn, gọi $x$ là lượng tái chế mới. Muốn tiết kiệm ít nhất một nửa thì $1\\,900\\,000-9\\,500x\\le570\\,000$. Ở 140 tấn, hai vế vừa bằng nhau. Xưởng có thể dừng ngay tại đó. Thêm một tấn cho chắc, như cách vừa phải vượt mốc 100 triệu ở Việt Nam, lại khiến ta trả lời sai chữ “ít nhất”.",
       "?Nếu doanh nghiệp Việt Nam muốn lãi cao hơn đúng mức lợi nhuận ở 1.536 sản phẩm, sản lượng nhỏ nhất là bao nhiêu?",
       "!Vì $L$ tăng trên toàn miền cho phép và bất đẳng thức là nghiêm ngặt, phải chọn 1.537 sản phẩm. Lợi nhuận tăng thêm 69.270 đồng, đạt 100.076.310 đồng."
     ]
@@ -327,8 +327,8 @@
   {
     "slug": "thuc-don-va-diem-nguyen",
     "topic": "Quy hoạch tuyến tính",
-    "title": "Bán bao nhiêu suất để thu hết giá trị của 165 cốc nước?",
-    "lead": "Bài toán gây quỹ của Việt Nam có một lời giải chỉ cần cộng hai bất đẳng thức. Đặt cạnh bài đếm điểm nguyên của Nhật Bản, ta còn thấy khi nào cách vẽ miền nghiệm có thể dẫn tới một phương án không bán được.",
+    "title": "Quầy gây quỹ còn 15 cốc nước chanh, làm sao thu thêm 150.000 đồng?",
+    "lead": "Cứ bán suất đắt nhất, quầy gây quỹ thu được 2,5 triệu đồng. Muốn kiếm thêm 150.000 đồng, các bạn phải bớt bán chính loại suất ấy.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần III, câu 3",
       "id": "III.3",
@@ -351,8 +351,8 @@
       }
     ],
     "lines": [
-      "Nếu chỉ nhìn giá bán, thực đơn 50 nghìn đồng có vẻ hấp dẫn hơn thực đơn 30 nghìn đồng. Nhưng bán riêng loại đắt tiền chỉ được 50 suất vì hết khoai, trong khi còn 15 cốc nước. Số tiền 2,5 triệu đồng có thể cải thiện bằng cách bán thêm loại rẻ hơn, miễn là ta chịu đổi bớt vài suất đắt.",
-      "##Mỗi lần đổi thu thêm bao nhiêu?",
+      "Cứ hình dung quầy vừa bán một lượt 50 suất loại 50 nghìn đồng. Khoai đã hết, trên bàn còn 15 cốc nước chanh. Không còn gì để ghép thêm dù chỉ một suất loại rẻ. Nếu được bán lại từ đầu, ta nên đổi bớt bao nhiêu suất?",
+      "##Giữ hai túi khoai, thêm một cốc nước",
       "Gọi $x,y$ lần lượt là số suất loại 30 và 50 nghìn đồng. Câu 3 phần III mã 0101 cho hai giới hạn $2x+3y\\le165$ và $x+2y\\le100$, ứng với nước chanh và khoai chiên. Hai biến là số nguyên không âm.",
       "Đổi một suất loại hai lấy hai suất loại một. Số túi khoai vẫn là hai. Số cốc nước tăng từ ba lên bốn. Tiền thu tăng từ 50 lên 60 nghìn đồng. Mười lăm cốc còn dư vừa đủ cho 15 lần đổi. Khi đó ta bán 30 suất loại một và 35 suất loại hai.",
       "=Phương án|Cốc nước|Túi khoai|Nghìn đồng",
@@ -360,7 +360,7 @@
       "=30 và 35|165|100|2.650",
       "=82 và 0|164|82|2.460",
       "Lập luận đổi suất đã tìm được một phương án tốt. Để chứng minh tối ưu, ta còn phải loại mọi phương án khác, kể cả những phương án chấp nhận thừa khoai.",
-      "##Một phép cộng chặn mọi phương án",
+      "##Làm sao biết quầy không thể thu thêm?",
       "Hãy thử định giá mỗi cốc nước và mỗi túi khoai cùng ở mức 10 nghìn đồng. Sau khi cộng theo thành phần, một suất loại một có giá 30, một suất loại hai có giá 50, khớp chính xác cả hai giá bán. Ta đã tìm thấy đẳng thức",
       "$30x+50y=10(2x+3y)+10(x+2y).$",
       "Vế phải tối đa $10(165+100)=2650$. Phương án $(30,35)$ đạt cận này nên ô trả lời ghi 2650. Mỗi tài nguyên thừa một đơn vị làm hụt đúng 10 nghìn đồng. Vì thế muốn hòa với phương án trên thì phải dùng hết cả hai loại, mà hệ hai phương trình có nghiệm duy nhất.",
@@ -371,7 +371,7 @@
       "$x_{\\max}=\\min\\left(\\left\\lfloor\\frac{165-3y}{2}\\right\\rfloor,100-2y\\right).$",
       "Giảm từ 35 xuống 34 suất loại hai sẽ giải phóng ba cốc nước. Chỉ làm thêm được một suất loại một. Với $x=31$, tiền thu giảm xuống 2.630 nghìn đồng. Nếu lấy 31,5 suất từ hình vẽ, ta đã tính luôn một nửa suất mà câu lạc bộ không bán.",
       "##Điểm nguyên đáng chú ý nhất ở đâu?",
-      "Trong bài Nhật, từng điểm đóng góp như nhau vào tổng. Bài Việt Nam gán một số tiền cho từng điểm. Vì hệ số của $x$ dương, chỉ cần xét điểm ngoài cùng bên phải mỗi hàng. Đây là một cách giảm số phương án phải thử ngay cả khi hai biên không giao nhau tại điểm nguyên.",
+      "Trong bài Nhật, mỗi điểm nguyên thêm vào là thêm một đơn vị phải đếm. Ở quầy nước chanh, hai điểm trên cùng một hàng lại thu về hai số tiền khác nhau. Đã giữ nguyên $y$, cứ dịch sang phải một ô là thu thêm 30 nghìn đồng nếu còn đủ hàng. Vì thế, mỗi hàng chỉ cần giữ điểm ngoài cùng bên phải. Cách này vẫn dùng được khi hai đường biên cắt nhau ở tọa độ lẻ.",
       "?Nếu chỉ có 149 cốc nước và vẫn có 100 túi khoai, liệu có thể thu 2.490 nghìn đồng theo cận cộng hai nguồn lực?",
       "!Muốn đạt cận phải dùng hết cả hai, dẫn đến $x=-2,y=51$, vô lý. Dùng nước làm giới hạn, $y\\le49$ và $30x+50y=15(2x+3y)+5y\\le2480$. Chọn $x=1,y=49$ dùng 149 cốc và 99 túi, đạt 2.480 nghìn đồng."
     ]
@@ -380,7 +380,7 @@
     "slug": "duong-vuong-goc-chung",
     "topic": "Hình học không gian",
     "title": "Khoảng cách giữa hai đường chéo nhau qua một lát cắt",
-    "lead": "Câu hình chóp của Việt Nam có thể giải bằng diện tích tam giác. Tâm mặt cầu trong đề Trung Quốc và hình chiếu trong đề Ấn Độ gợi hai cách kiểm tra xem ta đã chọn đúng đoạn vuông góc hay chưa.",
+    "lead": "Đường cao của hình chóp được vẽ sẵn, còn đoạn cần tính phải tự dựng. Đổi cách nhìn một chút, câu III.4 thu về chuyện chọn đáy cho một tam giác.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần III, câu 4",
       "id": "III.4",
@@ -416,8 +416,8 @@
       }
     ],
     "lines": [
-      "Trong câu 4 phần III mã 0101, có một đoạn trông rất thuận tiện là đường cao $SH$ của hình chóp. Nó vuông góc với đáy và vì thế cũng vuông góc với phương của $AC$. Nhưng $H$ không nằm trên $AC$, còn $SH$ tạo với $SD$ một góc nhọn. Muốn nối hai đường bằng đoạn ngắn nhất, ta cần một hình khác ngay bên trong hình chóp.",
-      "##Vẽ lại đáy theo hai đường chéo",
+      "Nhìn hình chóp, đoạn dễ nghĩ đến nhất là $SH$. Nó vuông góc với đáy, lại có sẵn độ dài. Tiếc rằng chân $H$ nằm lệch khỏi $AC$, còn ở đầu kia $SH$ gặp $SD$ dưới một góc nhọn. Thử xoay hình để nhìn dọc theo $AC$. Bây giờ ta chỉ còn thấy đường ấy như một chấm.",
+      "##Chấm ấy nằm ở đâu trên BD?",
       "Gọi $O$ là giao điểm hai đường chéo của hình thoi cạnh 2. Góc $ABC$ bằng $60^\\circ$ nên tam giác $ABC$ đều. Do đó $AC=2$ và $BO=DO=\\sqrt3$. Trọng tâm $H$ nằm trên $BO$ với $OH=\\sqrt3/3$. Thứ tự bốn điểm trên đường này là $B,H,O,D$.",
       "Đường $AC$ vuông góc với $BD$ và vuông góc với phương thẳng đứng $SH$. Hai đường $BD,SH$ cắt nhau và nằm trong mặt phẳng $(SBD)$, do đó $AC$ vuông góc với mặt phẳng ấy tại $O$.",
       "Hạ $OK$ vuông góc $SD$ trong lát cắt $SBD$. Vì $OK$ nằm trong lát cắt và đi qua $O$, nó cũng vuông góc với $AC$. Hai đầu $O,K$ nằm trên đúng hai đường đề hỏi. Đoạn vuông góc chung đã xuất hiện.",
@@ -430,9 +430,9 @@
       "Câu 17 Cao khảo toàn quốc I cũng có một hình chóp. Ba cạnh đôi một vuông góc tại $A$ cho phép lấy trục theo $AD,AB,AP$. Đặt $h=\\sqrt2$. Khi đó có thể viết $B(0,h,0)$, $C(2,h,0)$, $D(1+\\sqrt3,0,0)$ và $P(0,0,h)$.",
       "Gọi tâm mặt cầu đi qua bốn điểm ấy là $I(u,v,w)$. Điều kiện $IB=IC$ cho $u=1$. Từ $IB=IP$ có $v=w$. So sánh $IB^2=1+(v-h)^2+w^2$ với $ID^2=3+v^2+w^2$ ta được $v=0$, nên tâm nằm ngay trên đáy. Khi ấy hai vectơ theo $AC$ và $PI$ lần lượt là $(2,h,0)$ và $(1,0,-h)$. Cosin góc giữa hai đường bằng $2/(\\sqrt6\\sqrt3)=\\sqrt2/3$.",
       "Cả hai câu đều giảm số chiều cần xét. Ở Việt Nam, sự vuông góc của hai đường chéo gợi lát cắt ngay từ đầu. Ở Trung Quốc, ta phải khai thác các khoảng cách bằng nhau để chứng minh tọa độ cao của tâm bằng 0.",
-      "##Độ dài nào thực sự là khoảng cách?",
+      "##Đoạn nối đã là đoạn ngắn nhất chưa?",
       "Câu 5 JEE Advanced bài 1 cho một phép kiểm khác. Đường qua $P(2,-1,3)$ có hướng $(1,-1,1)$ cắt mặt phẳng $2x+y-2z=6$ ở $Q$. Thay tọa độ tham số vào được $-3-t=6$, nên $PQ=9\\sqrt3$. Chiếu theo pháp tuyến lại cho $PR=9/3=3$. Tam giác vuông $PRQ$ có $QR=\\sqrt{234}$ và diện tích $3\\sqrt{234}/2$.",
-      "Hai đường đi cùng xuất phát ở $P$ và đều đến mặt phẳng, nhưng chỉ $PR$ đo khoảng cách. Đây cũng là phép kiểm cho lời giải Việt Nam. Chỉ ra đoạn nối hai đường mới hoàn thành một nửa công việc. Còn phải giải thích vì sao cả hai phương đều vuông góc với nó.",
+      "Cùng đi từ $P$ đến mặt phẳng, chỉ có $PR$ đo được khoảng cách. Quay lại hình chóp, ta cũng có thể tự chấm lời giải của mình bằng hai nét bút. Đánh dấu góc vuông ở cả hai đầu đoạn vừa dựng. Nếu mới giải thích được một dấu, lời giải vẫn còn thiếu.",
       "?Nếu tăng $SH$ lên rất lớn, giữ đáy và $H$ cố định, khoảng cách hai đường tiến gần số nào?",
       "!Gọi chiều cao mới là $t$. Khi đó $OK=OD\\cdot t/\\sqrt{t^2+HD^2}$. Chia cả tử và mẫu cho $t$ cho thấy giới hạn bằng $OD=\\sqrt3$."
     ]
@@ -441,7 +441,7 @@
     "slug": "xep-sach-va-lich-xem-phim",
     "topic": "Phép đếm",
     "title": "Ba lần gặp số 20 khi xếp sách và lên lịch",
-    "lead": "Xếp sách ở Việt Nam, chọn lịch xem phim ở Thổ Nhĩ Kỳ và chia quà ở Brazil cùng đòi hỏi nhận ra lúc nào đổi thứ tự tạo ra một kết quả mới.",
+    "lead": "Giữ nguyên thứ tự bảy cuốn sách, ta có 20 cách đặt ba vạch chia ngăn. Lên lịch xem phim cũng gặp số 20, dù có những bộ phim tuyệt đối không được đảo thứ tự.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần III, câu 5",
       "id": "III.5",
@@ -490,8 +490,8 @@
       }
     ],
     "lines": [
-      "Viết bảy chữ cái đại diện cho bảy cuốn sách theo một hàng. Đặt ba vạch ngăn vào các khe giữa chúng. Nếu vạch thứ hai dịch sang phải một khe, những cuốn nào đổi ngăn? Câu hỏi nhỏ đó giúp giải thích tại sao đáp án câu 5 phần III mã 0101 có cả giai thừa lẫn tổ hợp.",
-      "##Mỗi giá sách tạo ra một hàng duy nhất",
+      "Viết thử ABC | DE | F | G. Dời vạch thứ nhất sang trái một chỗ, cuốn C đổi ngăn. Giữ nguyên cả ba vạch rồi đổi A và B, chẳng cuốn nào đổi ngăn nhưng ta vẫn có một giá sách mới. Hai động tác nhỏ ấy giải thích vì sao câu III.5 có cả tổ hợp lẫn giai thừa.",
+      "##Tháo các vách ngăn, giữ nguyên thứ tự sách",
       "Đọc lần lượt bốn ngăn theo số thứ tự, trong mỗi ngăn đọc từ trái sang phải. Chép lại tên sách và đánh dấu ranh giới giữa hai ngăn. Ví dụ $AB\\,/\\,C\\,/\\,DEF\\,/\\,G$ cho hàng $ABCDEFG$ với vạch sau vị trí 2, 3 và 6. Khi biết hàng và ba vị trí ấy, ta dựng lại được đúng giá sách ban đầu.",
       "Mỗi hàng gồm bảy sách khác nhau có sáu khe bên trong. Không được đặt vạch ở hai đầu vì sẽ có ngăn rỗng. Không được đặt hai vạch cùng một khe vì ngăn ở giữa cũng sẽ rỗng. Chọn ba trong sáu khe cho $\\binom63=20$ cách.",
       "Có $7!$ hàng, nên $T=7!\\cdot20=100\\,800$. Đề hỏi $T/100$, tức 1008. Nhân thêm $4!$ sẽ đếm lặp vì phần trước vạch đầu đã thuộc ngăn số 1. Còn nếu chỉ tính 20, ta đã đồng nhất mọi cách sắp các tên sách trong cùng một mẫu chia.",
@@ -503,12 +503,12 @@
       "Câu 175 ENEM quyển 7 chia tám món quà khác nhau cho ba người con. Con lớn nhận ba món, trong đó có đúng một trong hai món đặc biệt. Chọn món ấy có hai cách và chọn thêm hai món thường có $\\binom62$ cách. Chọn ba trong năm món còn lại cho con út, phần của con giữa tự xác định.",
       "$2\\binom62\\binom53=300.$",
       "Thử tráo thứ tự hai món đã thuộc về cùng một người. Danh sách quà của mỗi người vẫn giữ nguyên. Ngược lại, tráo hai cuốn liền kề trong một ngăn đã tạo ra giá sách khác. Nếu cố giải câu Brazil bằng cách xếp hàng và cắt thành ba đoạn dài 3, 2, 3, mỗi cách chia hợp lệ sẽ xuất hiện $3!2!3!=72$ lần.",
-      "##Một phép thử trước khi dùng giai thừa",
+      "##Đổi chỗ hai thứ, thử xem có gì khác",
       "=Động tác|Điều xảy ra",
       "=Đổi hai sách trong một ngăn|Có thêm một cách xếp",
       "=Đảo hai phần cùng loạt phim|Vi phạm thứ tự",
       "=Đổi hai món của cùng người|Vẫn cùng cách chia",
-      "Cả ba phép thử đều có thể làm trước khi viết công thức. Chúng giải thích vì sao thông tin về thứ tự lúc thì tạo thêm kết quả, lúc thì bị ràng buộc, lúc lại được bỏ qua.",
+      "Gặp một giai thừa trong lời giải đếm, cứ thử đổi chỗ đúng hai món trước. Nếu cả hai món quà vẫn về tay cùng một người, người nhận chẳng thấy có gì thay đổi. Còn bạn đọc muốn tìm cuốn A trên giá thì thấy ngay. Phép đổi chỗ ấy có khi dễ giải thích hơn cả công thức.",
       "?Nếu cho phép ngăn trống, vẫn giữ thứ tự ngăn và thứ tự sách, có bao nhiêu giá sách?",
       "!Ghép bảy tên sách và ba vạch giống nhau thành một hàng dài 10. Vạch được đứng cạnh nhau hoặc ở đầu hàng. Chọn ba vị trí cho vạch rồi hoán vị sách, được $\\binom{10}3\\,7!=604\\,800$ cách."
     ]
@@ -517,7 +517,7 @@
     "slug": "chan-de-go-va-huy-chuong",
     "topic": "Thể tích",
     "title": "Khoét gỗ ở Việt Nam, đúc huy chương ở Brazil",
-    "lead": "Hai vật thể cùng có một phần bị lấy đi. Một đề cho phép nhân trực tiếp diện tích với bề dày. Đề kia buộc người giải theo dõi sự thay đổi của từng lát cắt, tới tận con số làm tròn cuối cùng.",
+    "lead": "Chênh chưa tới một phần tư milimét ở chiều sâu, kết quả đã lệch gần một xentimét khối. Câu cuối mã 0101 phạt khá nặng thói quen làm tròn giữa chừng.",
     "vn": {
       "name": "Việt Nam · mã 0101 · phần III, câu 6",
       "id": "III.6",
@@ -540,12 +540,12 @@
       }
     ],
     "lines": [
-      "Một phép thử nhanh cho câu cuối mã 0101 là tưởng tượng đặt chồng các lát gỗ mỏng. Ở đáy lớn, mỗi lát vuông có cạnh tới 10,4 cm. Gần mặt trên, cạnh chỉ còn 7,4 cm. Phần khoét cũng thay đổi từ một điểm đến một hình tròn. Sẽ có hai nguồn sai số nếu dùng một diện tích đại diện rồi nhân với bề dày.",
+      "Nếu cưa ngang chiếc chân đế thành những lát mỏng, lát dưới cùng có cạnh 10,4 cm, lát trên cùng chỉ còn 7,4 cm. Đến chỗ lõm, giữa lát gỗ lại thiếu một khoanh tròn. Muốn lấy diện tích nhân với chiều dày như lúc tính thể tích một tấm ván, ta sẽ chọn diện tích ở đâu?",
       "##Khối gỗ trước khi khoét",
       "Đặt $z$ là độ cao tính từ đáy lớn. Cạnh hình vuông giảm đều 3 cm trên chiều cao 1,5 cm nên tại độ cao $z$, cạnh là $10{,}4-2z$. Diện tích mỗi lát bằng bình phương cạnh. Lấy tích phân hoặc dùng công thức thể tích chóp cụt đều cho",
       "$V_0=\\frac{1{,}5}{3}(10{,}4^2+10{,}4\\cdot7{,}4+7{,}4^2).$",
       "Kết quả là $119{,}94$ cm³. Vì sao không lấy trung bình hai diện tích đáy? Cạnh thay đổi tuyến tính, nên bình phương cạnh có đồ thị cong. Lấy trung bình hai diện tích rồi nhân chiều cao sẽ cho $122{,}19$ cm³, thừa $2{,}25$ cm³.",
-      "##Bán kính miệng khoét khác chiều sâu",
+      "##Đo được miệng khoét, còn phải tìm đáy",
       "Trong mặt cắt qua tâm cầu, bán kính cầu $R=5{,}8$ cm là cạnh huyền. Một cạnh góc vuông bằng bán kính miệng $r=3{,}5$ cm. Cạnh kia bằng $d=\\sqrt{R^2-r^2}$. Hình chỉ phần chỏm nhỏ, nên chiều sâu là",
       "$h=R-d=5{,}8-\\sqrt{21{,}39}.$",
       "Ta được khoảng 1,1751 cm, nhỏ hơn bề dày gỗ. Đường kính miệng bằng 7 cm cũng nhỏ hơn cạnh đáy bé. Hai phép so sánh này giúp loại ngay cách hiểu lấy 3,5 cm làm chiều sâu.",
@@ -556,8 +556,8 @@
       "##Huy chương Brazil có gì khác?",
       "Câu 177 ENEM quyển 7 cho phần vàng nằm giữa một đường tròn và hình vuông nội tiếp. Hình này giữ nguyên suốt chiều dày. Đường kính 6 cm cũng là đường chéo hình vuông nên diện tích vuông bằng $6^2/2=18$ cm². Dùng giá trị $\\pi\\approx3{,}1$ theo yêu cầu của chính câu Brazil, diện tích phần vàng là $3{,}1\\cdot9-18=9{,}9$ cm².",
       "Đổi 3 mm thành 0,3 cm. Mỗi chiếc cần $9{,}9\\cdot0{,}3=2{,}97$ cm³ vàng. Một trăm chiếc cần 297 cm³. Nếu mang quy ước làm tròn số pi của bài này sang bài Việt Nam, kết quả sẽ lệch ngay ở chữ số phải ghi.",
-      "##Kiểm tra bằng một khối trụ bao ngoài",
-      "Chỏm cầu nằm trong khối trụ cùng bán kính miệng và chiều cao. Thể tích trụ xấp xỉ 45,22 cm³, đủ để bác bỏ kết quả khoét mất hơn nửa khối gỗ. Với huy chương, các lát cắt bằng nhau cho phép dùng phép nhân diện tích với chiều cao một cách chính xác. Với chỏm cầu, chính phép nhân ấy cho ta một cận trên hữu ích.",
+      "##Một phép nhân sai chỗ này lại hữu ích chỗ khác",
+      "Bọc phần chỏm vừa khoét bằng một khối trụ có cùng chiều cao và bán kính miệng. Khối trụ ấy chỉ chiếm khoảng 45,22 cm³. Nếu tính ra lượng gỗ khoét mất quá nửa khối ban đầu, ta có thể dừng để tìm lỗi. Phép nhân diện tích với chiều cao cho đúng thể tích huy chương ở bài Brazil. Mang về chiếc chân đế, nó lại giúp ta biết đáp số không thể lớn đến đâu.",
       "?Nếu giữ mặt huy chương như cũ và tăng bề dày thêm 1 mm, cần thêm bao nhiêu vàng cho 100 chiếc theo quy ước của bài Brazil?",
       "!Bề dày tăng 0,1 cm, tiết diện vàng vẫn bằng 9,9 cm². Thể tích tăng $100\\cdot9{,}9\\cdot0{,}1=99$ cm³."
     ]

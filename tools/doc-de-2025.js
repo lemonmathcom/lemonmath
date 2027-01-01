@@ -3,12 +3,16 @@ const bank = '/vi/on-thi/kho-de-thi/toan-tuyen-sinh-2025/';
 const no = i => (i + 1).toString().padStart(2, '0');
 const countries = a => Array.from(new Set(a.sources.map(x => x.country)));
 const duration = a => Math.max(3, Math.ceil(a.lines.join(' ').split(/\s+/).length / 200));
-module.exports = function publish({ shell, esc, put, abs, katex, date, whole = false, partOne = false, vietnam = partOne || whole }) {
+module.exports = function publish({ shell, esc, put, abs, katex, date, firstDate = date, essayDate = date, whole = false, partOne = false, vietnam = partOne || whole }) {
   const posts = whole ? require('./toan-de-2025.json') : partOne ? require('./phan-i-2025.json') : vietnam ? require('./vn-2025.json') : require('./doc-de-2025.json');
   const asset = whole ? 'toan-de-2025' : partOne ? 'phan-i-2025' : vietnam ? 'vn-2025' : 'doc-de-2025';
   const demo = require('../assets/'+asset+'.js');
   const slug = whole ? 'so-sanh-toan-de-2025' : partOne ? 'trac-nghiem-toan-2025' : vietnam ? 'viet-nam-va-7-nuoc-2025' : 'doc-de-toan-2025';
   const root = 'vi/news/'+slug;
+  const essay = require('./bai-hoc-2025.json');
+  const essayPath = 'so-sanh-toan-de-2025/'+essay.slug+'/';
+  const readEssay = '<p class="dd-section-link dd-cross" data-pagefind-ignore>'+
+    '<a href="/vi/news/'+essayPath+'">Bài tổng hợp · '+esc(essay.title)+'</a></p>';
   const title = whole ? 'So sánh toàn đề Toán 2025 của Việt Nam với từng nước' : partOne ? '12 câu trắc nghiệm Toán 2025 của Việt Nam qua đề thi 7 nước' : vietnam ? 'So sánh đề Toán tốt nghiệp THPT 2025 của Việt Nam với 7 nước' : 'Đọc đề Toán 2025 của 7 nước';
   const lead = whole ? 'Bảy bài, mỗi bài đặt mã đề 0101 cạnh một kỳ thi khác. Đọc từ câu mở đầu đến câu cuối, đối chiếu thời lượng, cách ra đề và cách tính điểm. Thử thay dữ kiện trên hình rồi tra lời giải theo số câu.' : partOne
     ? 'Đọc từng câu phần I đề tốt nghiệp THPT 2025, mã 0101. Thử thay dữ kiện trên hình, phân tích từng lựa chọn và so sánh cách đặt câu hỏi của Việt Nam với bảy nước.'
@@ -32,7 +36,12 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, whole = f
     const url = abs(dir);
     const schema = { '@context':'https://schema.org', '@type':a?'Article':'CollectionPage', inLanguage:'vi', url,
       headline:heading, name:heading, description, author:{'@type':'Organization',name:'LemonMath'} };
-    if (date) schema.datePublished = date;
+    const isEssay = a && whole && a.slug===essay.slug;
+    const day = isEssay ? essayDate : date;
+    if (day) {
+      schema.datePublished = isEssay ? day : firstDate || day;
+      schema.dateModified = day;
+    }
     if (a) {
       schema.isPartOf = {'@type':'CollectionPage',name:title,url:series};
       schema.citation = a.sources.flatMap(x => x.originals || [x.url]);
@@ -51,7 +60,7 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, whole = f
       '<nav class="crumbs" aria-label="Điều hướng">'+path.join(' <span aria-hidden="true">›</span> ')+'</nav>'+body+'</'+container+'>';
     put('vi', dir, null, shell({lang:'vi',dir,altDir:'news',noHreflang:true,body:markup,wide:true,level:'exam',
       title:heading+' | LemonMath',description,math:!!a,styles:['assets/doc-de-2025.css'],scripts:['assets/'+asset+'.js'],
-      ogType:a?'article':'website',jsonld:[schema]}),date);
+      ogType:a?'article':'website',jsonld:[schema]}),day);
   }
   const cover = whole ?
     '<svg viewBox="0 0 292 208" class="dd-cover" aria-hidden="true">'+
@@ -87,6 +96,7 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, whole = f
     '<p>'+esc(a.lead)+'</p><span class="dd-places">'+esc(countries(a).join('  ·  '))+'</span></div><span aria-hidden="true" class="dd-go">↗</span></a></li>').join('');
   page(null,'<header class="dd-intro"><div><div class="dd-label">Bình luận đề thi &nbsp; / &nbsp; '+count+' bài</div><h1>'+title+'</h1><p>'+esc(lead)+'</p>'+
     '<a href="'+posts[0].slug+'/" class="dd-start">Đọc bài đầu tiên →</a></div>'+cover+'</header>'+
+    readEssay+
     (partOne ? '<p class="dd-section-link">'+link('../viet-nam-va-7-nuoc-2025/','Đọc phần II và III của mã 0101 →')+'</p>' :
       '<p class="dd-section-link">'+link('../trac-nghiem-toan-2025/','Đọc 12 câu phần I của mã 0101 →')+'</p>')+
     '<p class="dd-section-link">'+(whole ? link('../viet-nam-va-7-nuoc-2025/','Đọc 10 câu phần II và III của mã 0101 →') :
@@ -150,9 +160,30 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, whole = f
       '<h1>'+esc(a.title)+'</h1><p class="dd-lead">'+esc(a.lead)+'</p><div class="dd-meta">LemonMath &nbsp; · &nbsp; '+duration(a)+' phút đọc &nbsp; · &nbsp; '+link('#nguon','Xem câu gốc và lời giải')+'</div></header>';
     page(a,heading+'<div class="dd-text">'+render(a.lines)+'</div>'+
       (partOne ? '<aside class="dd-end"><strong>Mã 0101 · câu '+esc(a.vn.id)+' · Đáp án '+esc(a.vn.answer)+'</strong><p>'+link('../','Mục lục 12 câu phần I')+' · '+link('../../viet-nam-va-7-nuoc-2025/','Phần II và III')+'</p></aside>' : '')+
+      readEssay+
       '<section id="nguon" class="dd-refs"><h2>Đề thi đối chiếu</h2><ul>'+src+'</ul>'+
       (whole?'<h2>Đọc thêm từ nguồn gốc</h2><p>'+a.refs.map(([label,url])=>link(url,label)).join(' · ')+'</p>':'')+
       '<p>'+link(bank,vietnam?'Tải đề và lời giải quốc tế Word, PDF':'Tải đề và lời giải Word, PDF')+'</p></section><nav class="dd-more" aria-label="Đọc tiếp" data-pagefind-ignore>'+prev+next+'</nav>');
   });
-  return '<aside><h2>'+link(slug+'/',title)+'</h2><p>'+esc(lead)+'</p><p>'+link(slug+'/'+posts[0].slug+'/',posts[0].title)+'</p></aside>';
+  if(whole){
+    const vn=posts[0].vn, sources=posts.flatMap(a=>a.sources);
+    const refs=Array.from(new Map(posts.flatMap(a=>a.refs).map(r=>[r[1],r])).values());
+    const countryLinks=posts.map(a=>{
+      const papers=a.sources.map(s=>link(s.url,s.name.split(' · ').pop())+' · '+link(s.pdf,'Lời giải tiếng Việt')).join('<br>');
+      return '<li><strong>'+link('../'+a.slug+'/',a.title)+'</strong><div>'+papers+'</div></li>';
+    }).join('');
+    const localLinks=lookup('Đọc tiếp từng câu của mã đề 0101',vIndex,'dd-vmap');
+    const toc=essay.lines.filter(l=>l.startsWith('##')).map((l,i)=>link('#muc-'+(i+1),l.slice(2))).join('');
+    page({...essay,vn,sources,refs},
+      '<header class="dd-head"><div class="dd-label">Bình luận · Đề Toán 2025</div><h1>'+esc(essay.title)+'</h1>'+
+      '<p class="dd-lead">'+esc(essay.lead)+'</p><div class="dd-meta">LemonMath · '+duration(essay)+' phút đọc · '+link('#nguon','Đề gốc và 7 bài đối chiếu')+'</div></header>'+
+      '<details class="dd-map dd-toc" data-pagefind-ignore><summary>Trong bài này</summary><div>'+toc+'</div></details>'+
+      '<div class="dd-text">'+render(essay.lines)+'</div>'+
+      '<section id="nguon" class="dd-refs"><h2>Đề gốc và các bài đọc tiếp</h2>'+
+      '<p>'+link(vn.url,'Đề Việt Nam · mã 0101')+' · '+link(vn.key,'Đáp án của Bộ GDĐT')+'</p>'+localLinks+
+      '<ul>'+countryLinks+'</ul>'+lookup('Đối chiếu thời lượng, cách chấm và các nguồn bổ sung',refs.map(([t,u])=>link(u,t)).join(''),'dd-toc')+
+      '<p>'+link(bank,'Kho đề và lời giải quốc tế')+' · '+link('../','Bảy bài so sánh theo từng nước')+'</p></section>');
+  }
+  return (whole?'<aside><h2>'+link(essayPath,essay.title)+'</h2><p>'+esc(essay.lead)+'</p></aside>':'')+
+    '<aside><h2>'+link(slug+'/',title)+'</h2><p>'+esc(lead)+'</p><p>'+link(slug+'/'+posts[0].slug+'/',posts[0].title)+'</p></aside>';
 };

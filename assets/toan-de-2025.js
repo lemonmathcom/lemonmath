@@ -78,7 +78,25 @@
     return (s?'<svg viewBox="0 0 400 '+height+'" aria-hidden="true" focusable="false">'+s+'</svg>':'')+
       '<p class="dd-result">'+desc+'</p>';
   }
+  const points=[0,10,25,50,100];
+  const presets=[[2,2,2,2],[4,4,0,0],[3,3,1,1]];
+  function scoreLine(ns){
+    const correct=ns.reduce((a,b)=>a+b,0);
+    const score=ns.reduce((a,b)=>a+points[b],0);
+    return correct+' ý đúng. Theo biểu điểm năm 2025, bạn được '+f(score/100)+' trên 4 điểm. Nếu mỗi ý được 0,25 điểm, tổng sẽ là '+f(correct/4)+' điểm.';
+  }
+  function scoreBoard(){
+    const row=(n,i)=>'<div><label for="dd-n'+i+'">Câu '+(i+1)+'</label>'+
+      '<select id="dd-n'+i+'" disabled>'+points.map((v,k)=>'<option value="'+k+'"'+(n===k?' selected':'')+'>'+k+' ý đúng</option>').join('')+'</select>'+
+      '<meter min="0" max="100" value="'+points[n]+'" aria-hidden="true"></meter><span>'+f(points[n]/100)+'</span></div>';
+    return '<figure class="dd-lab dd-scores" data-example="diem" id="dd-control">'+
+      '<figcaption>Chọn số ý đúng trong mỗi câu. Ba nút bên dưới cho ba bài làm đều đúng tám ý.</figcaption>'+
+      '<div class="dd-score-rows">'+presets[0].map(row).join('')+'</div>'+
+      '<div class="dd-presets">'+presets.map((ns,i)=>'<button type="button" disabled aria-pressed="'+(!i)+'">'+ns.join(' · ')+'</button>').join('')+'</div>'+
+      '<p class="dd-result" aria-live="polite">'+scoreLine(presets[0])+'</p></figure>';
+  }
   function figure(key){
+    if(key==='diem')return scoreBoard();
     const [name,min,max,step,v,note]=defs[key];
     return '<figure class="dd-lab" data-example="'+key+'"><figcaption>'+note+'</figcaption>'+
       '<label for="dd-control"><span>'+name+'</span><b>'+f(v)+'</b></label>'+
@@ -98,7 +116,25 @@
     }));
   }
   const fig=document.querySelector('.dd-lab');
-  if(fig){
+  if(fig && fig.dataset.example==='diem'){
+    const selects=Array.from(fig.querySelectorAll('select'));
+    const buttons=Array.from(fig.querySelectorAll('button'));
+    function update(){
+      const ns=selects.map(s=>Number(s.value));
+      selects.forEach((el,i)=>{
+        el.parentNode.querySelector('meter').value=points[ns[i]];
+        el.parentNode.querySelector('span').textContent=f(points[ns[i]]/100);
+      });
+      buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(presets[i].every((v,j)=>v===ns[j]))));
+      fig.querySelector('.dd-result').textContent=scoreLine(ns);
+    }
+    selects.forEach(s=>{s.disabled=false;s.addEventListener('change',update);});
+    buttons.forEach((b,i)=>{
+      b.disabled=false;
+      b.addEventListener('click',()=>{selects.forEach((s,j)=>s.value=presets[i][j]);update();});
+    });
+    update();
+  } else if(fig){
     const input=fig.querySelector('input');
     const change=()=>{
       const n=Number(input.value);
