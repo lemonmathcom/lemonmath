@@ -41513,6 +41513,4703 @@
         "key": "B",
         "expl": "Có $7$ kết quả có ít nhất một mặt sấp, trong đó $3$ kết quả có đúng hai mặt sấp."
       }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 1,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số phần tử của tập hợp $A=\\{x\\in\\mathbb{N}\\mid 3<x\\le9\\}$ là",
+        "opts": [
+          "$9$",
+          "$7$",
+          "$6$",
+          "$5$"
+        ],
+        "key": "C",
+        "expl": "$A=\\{4;5;6;7;8;9\\}$ có $6$ phần tử."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 2,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các số tự nhiên chẵn có hai chữ số có bao nhiêu phần tử?",
+        "opts": [
+          "$50$",
+          "$90$",
+          "$44$",
+          "$45$"
+        ],
+        "key": "D",
+        "expl": "Các số đó là $10;12;\\ldots;98$, có $(98-10):2+1=45$ số."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 3,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp $B=\\{x\\in\\mathbb{N}^*\\mid x<6\\}$ được viết bằng cách liệt kê là",
+        "opts": [
+          "$\\{0;1;2;3;4;5\\}$",
+          "$\\{1;2;3;4;5\\}$",
+          "$\\{1;2;3;4;5;6\\}$",
+          "$\\{0;1;2;3;4;5;6\\}$"
+        ],
+        "key": "B",
+        "expl": "$\\mathbb{N}^*$ không chứa số $0$, và $x<6$ nên không lấy $6$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 4,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số phần tử của tập hợp các chữ cái trong cụm từ “SONG SONG” là",
+        "opts": [
+          "$4$",
+          "$8$",
+          "$3$",
+          "$5$"
+        ],
+        "key": "A",
+        "expl": "Các chữ cái khác nhau là S, O, N, G. Mỗi phần tử chỉ được kể một lần."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 5,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số phần tử của tập hợp $C=\\{x\\in\\mathbb{N}\\mid x \\text{ chia hết cho } 5,\\ x<30\\}$ là",
+        "opts": [
+          "$7$",
+          "$6$",
+          "$5$",
+          "$30$"
+        ],
+        "key": "B",
+        "expl": "$C=\\{0;5;10;15;20;25\\}$ có $6$ phần tử."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 6,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp $D=\\{2;5;8;\\ldots;50\\}$ (mỗi số hơn số trước $3$ đơn vị) có bao nhiêu phần tử?",
+        "opts": [
+          "$16$",
+          "$48$",
+          "$17$",
+          "$18$"
+        ],
+        "key": "C",
+        "expl": "Số phần tử là $(50-2):3+1=17$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 7,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các số tự nhiên có hai chữ số mà chữ số hàng đơn vị là $7$ có bao nhiêu phần tử?",
+        "opts": [
+          "$10$",
+          "$7$",
+          "$8$",
+          "$9$"
+        ],
+        "key": "D",
+        "expl": "Các số đó là $17;27;\\ldots;97$, gồm $9$ số."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 8,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp $\\{0;3;6;9;12\\}$ được viết bằng cách chỉ ra tính chất đặc trưng là",
+        "opts": [
+          "$\\{x\\in\\mathbb{N}\\mid x \\text{ chia hết cho } 3,\\ x<15\\}$",
+          "$\\{x\\in\\mathbb{N}\\mid x \\text{ chia hết cho } 3,\\ x\\le15\\}$",
+          "$\\{x\\in\\mathbb{N}^*\\mid x \\text{ chia hết cho } 3,\\ x<15\\}$",
+          "$\\{x\\in\\mathbb{N}\\mid x \\text{ chia hết cho } 3,\\ x<12\\}$"
+        ],
+        "key": "A",
+        "expl": "Cần lấy cả $0$ và không lấy $15$, nên dùng $x\\in\\mathbb{N}$ và $x<15$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 9,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số phần tử của tập hợp $E=\\{x\\in\\mathbb{N}\\mid 2x+1\\le11\\}$ là",
+        "opts": [
+          "$10$",
+          "$11$",
+          "$6$",
+          "$5$"
+        ],
+        "key": "C",
+        "expl": "$2x+1\\le11$ khi $x\\le5$, nên $E=\\{0;1;2;3;4;5\\}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 10,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các số tự nhiên có ba chữ số có bao nhiêu phần tử?",
+        "opts": [
+          "$1000$",
+          "$999$",
+          "$899$",
+          "$900$"
+        ],
+        "key": "D",
+        "expl": "Các số từ $100$ đến $999$: $999-100+1=900$ số."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 11,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tập hợp các số tự nhiên có hai chữ số mà tổng hai chữ số bằng $5$ có bao nhiêu phần tử?",
+        "opts": [
+          "$4$",
+          "$5$",
+          "$10$",
+          "$6$"
+        ],
+        "key": "B",
+        "expl": "Các số đó là $14;23;32;41;50$. Chữ số hàng chục phải khác $0$, nên không có $05$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 12,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tập hợp các số tự nhiên có hai chữ số, trong đó chữ số hàng chục lớn hơn chữ số hàng đơn vị $3$ đơn vị, có bao nhiêu phần tử?",
+        "opts": [
+          "$7$",
+          "$9$",
+          "$10$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "Các số đó là $30;41;52;63;74;85;96$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 13,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số phần tử của tập hợp $P=\\{1;5;9;13;\\ldots\\}$ gồm các số chia cho $4$ dư $1$ và nhỏ hơn $50$ là",
+        "opts": [
+          "$13$",
+          "$12$",
+          "$14$",
+          "$49$"
+        ],
+        "key": "A",
+        "expl": "Số lớn nhất là $49$, số phần tử $(49-1):4+1=13$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 14,
+      "dang": "Tập hợp",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $A=\\{x\\in\\mathbb{N}\\mid x<10\\}$ và $B$ là tập hợp các số chẵn thuộc $A$. Số phần tử của $A$ không thuộc $B$ là",
+        "opts": [
+          "$6$",
+          "$10$",
+          "$4$",
+          "$5$"
+        ],
+        "key": "D",
+        "expl": "$B=\\{0;2;4;6;8\\}$. Các phần tử còn lại của $A$ là $1;3;5;7;9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 15,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $A=\\{2;4;6;8\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$4\\in A$.",
+          "$5\\notin A$.",
+          "$A$ có $4$ phần tử.",
+          "$A=\\{x\\in\\mathbb{N}\\mid x \\text{ chẵn},\\ x<10\\}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a), b), c) Đúng. d) Sai: tập hợp bên phải còn chứa số $0$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 16,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $B=\\{x\\in\\mathbb{N}\\mid 5\\le x<10\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$B=\\{5;6;7;8;9\\}$.",
+          "$10\\in B$.",
+          "$B$ có $5$ phần tử.",
+          "$5\\in B$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "a) Đúng. b) Sai: $x<10$. c) Đúng. d) Đúng: $5\\le x$ cho phép $x=5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 17,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Gọi $C$ là tập hợp các chữ cái trong từ “BANANA”. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$C=\\{B;A;N\\}$.",
+          "$C$ có $6$ phần tử.",
+          "$A\\notin C$.",
+          "$C$ có $3$ phần tử."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "a) Đúng. b) Sai, d) Đúng: mỗi chữ cái chỉ kể một lần. c) Sai: chữ A có trong từ."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 18,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét hai tập hợp $\\mathbb{N}$ và $\\mathbb{N}^*$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$0\\in\\mathbb{N}$.",
+          "$0\\in\\mathbb{N}^*$.",
+          "Mọi phần tử của $\\mathbb{N}^*$ đều thuộc $\\mathbb{N}$.",
+          "Số nhỏ nhất trong $\\mathbb{N}^*$ là $1$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$\\mathbb{N}^*$ là tập hợp các số tự nhiên khác $0$. a), c), d) Đúng. b) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 19,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $D=\\{x\\in\\mathbb{N}^*\\mid x\\le4\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$D=\\{0;1;2;3;4\\}$.",
+          "$0\\notin D$.",
+          "$D$ có $4$ phần tử.",
+          "$D=\\{x\\in\\mathbb{N}\\mid 0<x<5\\}$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "$D=\\{1;2;3;4\\}$. a) Sai. b), c), d) Đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 20,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $E=\\{10;12;14;\\ldots;30\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$20\\in E$.",
+          "$25\\in E$.",
+          "$E$ có $10$ phần tử.",
+          "$E=\\{x\\in\\mathbb{N}\\mid x \\text{ chẵn},\\ 10\\le x\\le30\\}$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "a) Đúng. b) Sai: $25$ lẻ. c) Sai: $(30-10):2+1=11$. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 21,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Gọi $T$ là tập hợp các tháng có $31$ ngày trong năm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$T$ có $7$ phần tử.",
+          "Tháng $2$ thuộc $T$.",
+          "Tháng $8$ thuộc $T$.",
+          "Tháng $9$ thuộc $T$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "$T$ gồm các tháng $1;3;5;7;8;10;12$. a), c) Đúng. b), d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 22,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $M=\\{x\\in\\mathbb{N}\\mid x+3<8\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$M$ có $4$ phần tử.",
+          "$5\\in M$.",
+          "$0\\in M$.",
+          "$M=\\{0;1;2;3;4\\}$."
+        ],
+        "key": "SSĐĐ",
+        "expl": "$x+3<8$ khi $x<5$, nên $M=\\{0;1;2;3;4\\}$ có $5$ phần tử. a), b) Sai. c), d) Đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 23,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Gọi $P$ là tập hợp các số tự nhiên có một chữ số. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$P$ có $10$ phần tử.",
+          "$10\\notin P$.",
+          "$0\\in P$.",
+          "$P=\\{x\\in\\mathbb{N}\\mid x<10\\}$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "$P=\\{0;1;2;\\ldots;9\\}$. Cả bốn khẳng định đều đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 24,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $Q=\\{1;3;5;7;9;11\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$Q=\\{x\\in\\mathbb{N}\\mid x \\text{ lẻ},\\ x<12\\}$.",
+          "$Q=\\{x\\in\\mathbb{N}\\mid x \\text{ lẻ},\\ x\\le11\\}$.",
+          "$13\\in Q$.",
+          "$Q$ có $5$ phần tử."
+        ],
+        "key": "ĐĐSS",
+        "expl": "a), b) Đúng: hai cách viết cùng chỉ các số lẻ từ $1$ đến $11$. c) Sai. d) Sai: $Q$ có $6$ phần tử."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 25,
+      "dang": "Tập hợp",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Bình viết tập hợp $K=\\{1;2;2;3\\}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mỗi phần tử của một tập hợp chỉ được liệt kê một lần.",
+          "Nên viết lại $K=\\{1;2;3\\}$.",
+          "$K$ có $4$ phần tử.",
+          "$3\\in K$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a), b) Đúng. c) Sai: $K$ có $3$ phần tử. d) Đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 26,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tập hợp $A=\\{x\\in\\mathbb{N}\\mid 12\\le x\\le35\\}$ có bao nhiêu phần tử?",
+        "opts": [],
+        "key": "24",
+        "expl": "$35-12+1=24$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 27,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tập hợp $\\{0;5;10;\\ldots;100\\}$ có bao nhiêu phần tử?",
+        "opts": [],
+        "key": "21",
+        "expl": "$(100-0):5+1=21$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 28,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tập hợp các số tự nhiên lẻ có hai chữ số có bao nhiêu phần tử?",
+        "opts": [],
+        "key": "45",
+        "expl": "Các số $11;13;\\ldots;99$: $(99-11):2+1=45$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 29,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính tổng các phần tử của tập hợp $\\{x\\in\\mathbb{N}\\mid x<7\\}$.",
+        "opts": [],
+        "key": "21",
+        "expl": "$0+1+2+3+4+5+6=21$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 30,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp $B=\\{x\\in\\mathbb{N}^*\\mid 3x<20\\}$ có bao nhiêu phần tử?",
+        "opts": [],
+        "key": "6",
+        "expl": "$3x<20$ khi $x\\le6$; $x\\ne0$, nên $B=\\{1;2;3;4;5;6\\}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 31,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp $\\{3;7;11;\\ldots;99\\}$ (mỗi số hơn số trước $4$ đơn vị) có bao nhiêu phần tử?",
+        "opts": [],
+        "key": "25",
+        "expl": "$(99-3):4+1=25$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 32,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính tổng các phần tử của tập hợp $C=\\{x\\in\\mathbb{N}\\mid 4<x\\le8\\}$.",
+        "opts": [],
+        "key": "26",
+        "expl": "$C=\\{5;6;7;8\\}$, tổng bằng $26$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 33,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số tự nhiên có hai chữ số lớn hơn $57$?",
+        "opts": [],
+        "key": "42",
+        "expl": "Các số từ $58$ đến $99$: $99-58+1=42$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 34,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tập hợp các chữ số của số $2025$ có bao nhiêu phần tử?",
+        "opts": [],
+        "key": "3",
+        "expl": "Các chữ số khác nhau là $2;0;5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/intro-to-sets",
+      "no": 35,
+      "dang": "Tập hợp",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm phần tử lớn nhất của tập hợp $D=\\{x\\in\\mathbb{N}\\mid 5x\\le47\\}$.",
+        "opts": [],
+        "key": "9",
+        "expl": "$5\\cdot9=45\\le47$, $5\\cdot10=50>47$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 36,
+      "dang": "Số La Mã",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số La Mã $\\mathrm{XIV}$ có giá trị là",
+        "opts": [
+          "$9$",
+          "$15$",
+          "$14$",
+          "$16$"
+        ],
+        "key": "C",
+        "expl": "$\\mathrm{X}=10$, $\\mathrm{IV}=4$, nên $\\mathrm{XIV}=14$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 37,
+      "dang": "Số La Mã",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số $29$ viết bằng chữ số La Mã là",
+        "opts": [
+          "$\\mathrm{IXXX}$",
+          "$\\mathrm{XXIX}$",
+          "$\\mathrm{XXVIIII}$",
+          "$\\mathrm{XIXX}$"
+        ],
+        "key": "B",
+        "expl": "$29=20+9=\\mathrm{XX}+\\mathrm{IX}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 38,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số lớn nhất có bốn chữ số khác nhau là",
+        "opts": [
+          "$9876$",
+          "$9867$",
+          "$9870$",
+          "$9999$"
+        ],
+        "key": "A",
+        "expl": "Chọn các chữ số lớn nhất khác nhau theo thứ tự giảm dần: $9;8;7;6$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 39,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số nhỏ nhất có năm chữ số khác nhau là",
+        "opts": [
+          "$01234$",
+          "$10234$",
+          "$12345$",
+          "$10000$"
+        ],
+        "key": "B",
+        "expl": "Chữ số đầu nhỏ nhất khác $0$ là $1$, các chữ số sau là $0;2;3;4$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 40,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong số $3475$, giá trị của chữ số $4$ là",
+        "opts": [
+          "$40$",
+          "$4$",
+          "$4000$",
+          "$400$"
+        ],
+        "key": "D",
+        "expl": "Chữ số $4$ ở hàng trăm."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 41,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số liền trước số nhỏ nhất có bốn chữ số là",
+        "opts": [
+          "$1001$",
+          "$1000$",
+          "$999$",
+          "$9999$"
+        ],
+        "key": "C",
+        "expl": "Số nhỏ nhất có bốn chữ số là $1000$, số liền trước là $999$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 42,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số tự nhiên $x$ thoả mãn $125<x<140$?",
+        "opts": [
+          "$16$",
+          "$15$",
+          "$13$",
+          "$14$"
+        ],
+        "key": "D",
+        "expl": "Các số từ $126$ đến $139$: $139-126+1=14$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 43,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số gồm $3$ chục nghìn, $5$ trăm và $7$ đơn vị là",
+        "opts": [
+          "$3507$",
+          "$30570$",
+          "$30507$",
+          "$35007$"
+        ],
+        "key": "C",
+        "expl": "$30000+500+7=30507$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 44,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Dùng các chữ số $1$, $0$, $5$ viết được bao nhiêu số có hai chữ số khác nhau?",
+        "opts": [
+          "$4$",
+          "$6$",
+          "$3$",
+          "$5$"
+        ],
+        "key": "A",
+        "expl": "Các số đó là $10;15;50;51$. Chữ số hàng chục không được là $0$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 45,
+      "dang": "Số La Mã",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số $24$ viết bằng chữ số La Mã là",
+        "opts": [
+          "$\\mathrm{XIVX}$",
+          "$\\mathrm{XXIV}$",
+          "$\\mathrm{IVXX}$",
+          "$\\mathrm{XXIIII}$"
+        ],
+        "key": "B",
+        "expl": "$24=20+4=\\mathrm{XX}+\\mathrm{IV}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 46,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Để đánh số trang một cuốn sách từ trang $1$ đến trang $100$ cần dùng bao nhiêu chữ số?",
+        "opts": [
+          "$200$",
+          "$192$",
+          "$190$",
+          "$300$"
+        ],
+        "key": "B",
+        "expl": "Trang $1$–$9$: $9$ chữ số; trang $10$–$99$: $90\\cdot2=180$; trang $100$: $3$. Tổng $192$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 47,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số có ba chữ số mà chữ số hàng trăm là $5$?",
+        "opts": [
+          "$10$",
+          "$90$",
+          "$99$",
+          "$100$"
+        ],
+        "key": "D",
+        "expl": "Các số từ $500$ đến $599$: $100$ số."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 48,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Dùng ba chữ số $0$, $3$, $7$ viết được bao nhiêu số có ba chữ số khác nhau?",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$6$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "Các số đó là $307;370;703;730$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 49,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Viết thêm chữ số $0$ vào bên phải số $45$ thì được số mới lớn hơn số cũ bao nhiêu đơn vị?",
+        "opts": [
+          "$450$",
+          "$10$",
+          "$405$",
+          "$45$"
+        ],
+        "key": "C",
+        "expl": "Số mới là $450$, hơn số cũ $450-45=405$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 50,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho số $4052$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Chữ số hàng trăm là $0$.",
+          "Giá trị của chữ số $4$ là $4000$.",
+          "Số này có bốn chữ số.",
+          "Số chục của số này là $5$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a), b), c) Đúng. d) Sai: số chục là $405$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 51,
+      "dang": "Số La Mã",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét các số La Mã sau. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\mathrm{XII}=12$.",
+          "$\\mathrm{IX}=11$.",
+          "$19=\\mathrm{XIX}$.",
+          "$\\mathrm{XXVI}=26$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "b) Sai: $\\mathrm{IX}=9$, còn $11=\\mathrm{XI}$. Các khẳng định khác đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 52,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số liền sau của $999$ là $1000$.",
+          "Số liền trước của $1000$ là $990$.",
+          "$0$ là số tự nhiên nhỏ nhất.",
+          "Có số tự nhiên lớn nhất."
+        ],
+        "key": "ĐSĐS",
+        "expl": "b) Sai: số liền trước của $1000$ là $999$. d) Sai: thêm $1$ vào số nào cũng được số lớn hơn."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 53,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho ba số tự nhiên $a$, $b$, $c$ với $a<b$ và $b<c$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a<c$.",
+          "$a\\le c$.",
+          "$c<a$.",
+          "Giữa $7$ và $10$ có đúng hai số tự nhiên."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "a) Đúng theo tính chất bắc cầu, nên b) cũng đúng. c) Sai. d) Đúng: đó là $8$ và $9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 54,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho số $123456$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số này có sáu chữ số.",
+          "Chữ số hàng nghìn là $3$.",
+          "Số trăm của số này là $1234$.",
+          "Giá trị của chữ số $2$ là $2000$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "a), b), c) Đúng. d) Sai: chữ số $2$ ở hàng chục nghìn, giá trị $20000$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 55,
+      "dang": "Số La Mã",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét các số La Mã sau. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\mathrm{IV}=4$.",
+          "$\\mathrm{VI}=4$.",
+          "$\\mathrm{XX}<\\mathrm{XIX}$.",
+          "$\\mathrm{XXX}=30$."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "b) Sai: $\\mathrm{VI}=6$. c) Sai: $20>19$. a), d) Đúng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 56,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét các số tự nhiên chẵn $x$ thoả mãn $10<x<20$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=12$ thoả mãn.",
+          "$x=20$ thoả mãn.",
+          "Có $4$ số $x$ thoả mãn.",
+          "Số lớn nhất thoả mãn là $18$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "Các số thoả mãn là $12;14;16;18$. b) Sai vì $x<20$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 57,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số nhỏ nhất có ba chữ số là $100$.",
+          "Số lớn nhất có ba chữ số khác nhau là $987$.",
+          "Số chẵn lớn nhất có hai chữ số là $98$.",
+          "Số lẻ nhỏ nhất có hai chữ số là $10$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $10$ là số chẵn; số lẻ nhỏ nhất có hai chữ số là $11$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 58,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho số $7080$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số này đọc là “bảy nghìn không trăm tám mươi”.",
+          "Chữ số hàng nghìn là $7$.",
+          "Chữ số hàng trăm là $8$.",
+          "Chữ số hàng đơn vị là $8$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "Chữ số hàng trăm là $0$, hàng chục là $8$, hàng đơn vị là $0$. c), d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 59,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "So sánh các số sau. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$10000>9999$.",
+          "$3456<3465$.",
+          "$70809>70890$.",
+          "$5001<5010$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: hai số giống nhau đến hàng trăm, hàng chục $0<9$, nên $70809<70890$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 60,
+      "dang": "Số La Mã",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho số La Mã $\\mathrm{XIV}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\mathrm{XIV}=14$.",
+          "Số này được viết bởi ba kí tự.",
+          "$\\mathrm{XV}$ lớn hơn $\\mathrm{XIV}$.",
+          "$\\mathrm{XIV}=16$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\mathrm{XIV}=10+4=14$, $\\mathrm{XV}=15$. d) Sai: $16=\\mathrm{XVI}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 61,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số lớn nhất có ba chữ số khác nhau là số nào?",
+        "opts": [],
+        "key": "987",
+        "expl": "Chọn $9;8;7$ theo thứ tự giảm dần."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 62,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số tự nhiên từ $15$ đến $84$ (kể cả hai số này)?",
+        "opts": [],
+        "key": "70",
+        "expl": "$84-15+1=70$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 63,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "sa",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Số nhỏ nhất có bốn chữ số là số nào?",
+        "opts": [],
+        "key": "1000",
+        "expl": "Số $1000$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 64,
+      "dang": "Số La Mã",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số La Mã $\\mathrm{XXVII}$ có giá trị là bao nhiêu?",
+        "opts": [],
+        "key": "27",
+        "expl": "$\\mathrm{XX}+\\mathrm{VII}=20+7=27$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 65,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cần bao nhiêu chữ số để viết các số tự nhiên từ $1$ đến $50$?",
+        "opts": [],
+        "key": "91",
+        "expl": "Từ $1$ đến $9$: $9$ chữ số; từ $10$ đến $50$: $41\\cdot2=82$. Tổng $91$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 66,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Dùng ba chữ số $1$, $2$, $3$ viết được bao nhiêu số có ba chữ số khác nhau?",
+        "opts": [],
+        "key": "6",
+        "expl": "Các số $123;132;213;231;312;321$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/writing-natural-numbers",
+      "no": 67,
+      "dang": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong số $2548$, chữ số $5$ có giá trị là bao nhiêu?",
+        "opts": [],
+        "key": "500",
+        "expl": "Chữ số $5$ ở hàng trăm."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 68,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính nhanh $37+58+63$ được kết quả là",
+        "opts": [
+          "$168$",
+          "$148$",
+          "$157$",
+          "$158$"
+        ],
+        "key": "D",
+        "expl": "$(37+63)+58=100+58=158$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 69,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $x-125=348$.",
+        "opts": [
+          "$223$",
+          "$373$",
+          "$473$",
+          "$463$"
+        ],
+        "key": "C",
+        "expl": "$x=348+125=473$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 70,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $512-x=187$.",
+        "opts": [
+          "$699$",
+          "$325$",
+          "$315$",
+          "$335$"
+        ],
+        "key": "B",
+        "expl": "$x=512-187=325$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 71,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tổng $1+2+3+\\ldots+20$ bằng",
+        "opts": [
+          "$210$",
+          "$200$",
+          "$190$",
+          "$220$"
+        ],
+        "key": "A",
+        "expl": "Ghép thành $10$ cặp, mỗi cặp bằng $21$: $10\\cdot21=210$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 72,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng buổi sáng bán được $245$ kg gạo, buổi chiều bán nhiều hơn buổi sáng $38$ kg. Cả ngày cửa hàng bán được",
+        "opts": [
+          "$490$ kg",
+          "$283$ kg",
+          "$452$ kg",
+          "$528$ kg"
+        ],
+        "key": "D",
+        "expl": "Buổi chiều bán $245+38=283$ kg. Cả ngày $245+283=528$ kg."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 73,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng các số tự nhiên lẻ từ $1$ đến $99$ bằng",
+        "opts": [
+          "$2500$",
+          "$5000$",
+          "$2450$",
+          "$4950$"
+        ],
+        "key": "A",
+        "expl": "Có $50$ số lẻ, ghép thành $25$ cặp, mỗi cặp bằng $100$: $2500$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 74,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tổng $2+5+8+\\ldots+50$ (mỗi số hạng hơn số trước $3$ đơn vị) bằng",
+        "opts": [
+          "$884$",
+          "$468$",
+          "$442$",
+          "$416$"
+        ],
+        "key": "C",
+        "expl": "Có $(50-2):3+1=17$ số hạng. Tổng $=(2+50)\\cdot17:2=442$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 75,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a$, $b$, $c$ là các số tự nhiên, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a+b=b+a$.",
+          "$(a+b)+c=a+(b+c)$.",
+          "$a-b=b-a$.",
+          "$a+0=a$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Phép cộng có tính giao hoán và kết hợp; phép trừ không có tính giao hoán. c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 76,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tổng $135+78+65$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tổng bằng $278$.",
+          "$135+65=200$.",
+          "Có thể tính nhanh nhờ tính chất kết hợp và giao hoán.",
+          "Tổng bằng $268$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$(135+65)+78=278$. d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 77,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $x+45=120$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=75$.",
+          "$x=165$.",
+          "$x$ là số lẻ.",
+          "$x>70$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$x=120-45=75$. b) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 78,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a$, $b$ là các số tự nhiên, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hiệu $a-b$ là số tự nhiên khi $a\\ge b$.",
+          "$7-9$ là một số tự nhiên.",
+          "$0-0=0$.",
+          "$a-0=0$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "b) Sai vì $7<9$. d) Sai: $a-0=a$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 79,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "vi": {
+        "q": "Lan có $125$ nghìn đồng, mua vở hết $48$ nghìn đồng và mua bút hết $27$ nghìn đồng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lan đã tiêu $75$ nghìn đồng.",
+          "Lan còn lại $50$ nghìn đồng.",
+          "Nếu mua thêm thước giá $15$ nghìn đồng thì Lan còn $35$ nghìn đồng.",
+          "Tiền mua vở nhiều hơn tiền mua bút $20$ nghìn đồng."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$48+27=75$, $125-75=50$, $50-15=35$. d) Sai: $48-27=21$ nghìn đồng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 80,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$1+2+\\ldots+10=50$.",
+          "$11+12+\\ldots+20=155$.",
+          "$1+2+\\ldots+20=210$.",
+          "Tổng của $10$ số tự nhiên lẻ đầu tiên bằng $90$."
+        ],
+        "key": "SĐĐS",
+        "expl": "a) Sai: bằng $55$. b) Đúng. c) Đúng: $55+155$. d) Sai: $1+3+\\ldots+19=100$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 81,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$999+1=1000$.",
+          "$1000-1=999$.",
+          "$456-199=267$.",
+          "$456+199=645$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "c) Sai: $456-199=456-200+1=257$. d) Sai: $456+199=655$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 82,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $x-38=62$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=24$.",
+          "$x=100$.",
+          "$x$ là số tròn trăm.",
+          "$x<90$."
+        ],
+        "key": "SĐĐS",
+        "expl": "$x=62+38=100$. a), d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/add-subtract-natural-numbers",
+      "no": 83,
+      "dang": "Phép cộng và phép trừ số tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một xe khách có $45$ hành khách. Đến bến thứ nhất có $12$ người xuống và $7$ người lên. Đến bến thứ hai có $9$ người xuống và $15$ người lên. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau bến thứ nhất xe có $40$ hành khách.",
+          "Sau bến thứ hai xe có $46$ hành khách.",
+          "Có tất cả $21$ người xuống xe.",
+          "Sau hai bến, số hành khách tăng $2$ người."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$45-12+7=40$, $40-9+15=46$, $12+9=21$. d) Sai: tăng $46-45=1$ người."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 84,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $x$, biết $2^{x}=64$.",
+        "opts": [
+          "$5$",
+          "$6$",
+          "$32$",
+          "$8$"
+        ],
+        "key": "B",
+        "expl": "$2^{6}=64$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 85,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Kết quả của phép tính $3^{4}\\cdot3^{5}:3^{6}$ viết dưới dạng một luỹ thừa là",
+        "opts": [
+          "$3^{9}$",
+          "$3^{3}$",
+          "$3^{20}$",
+          "$3^{15}$"
+        ],
+        "key": "B",
+        "expl": "$3^{4+5-6}=3^{3}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 86,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "So sánh $2^{5}$ và $5^{2}$.",
+        "opts": [
+          "$2^{5}=5^{2}$",
+          "Không so sánh được",
+          "$2^{5}<5^{2}$",
+          "$2^{5}>5^{2}$"
+        ],
+        "key": "D",
+        "expl": "$2^{5}=32$, $5^{2}=25$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 87,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $x$, biết $x^{3}=125$.",
+        "opts": [
+          "$5$",
+          "$15$",
+          "$25$",
+          "$3$"
+        ],
+        "key": "A",
+        "expl": "$5^{3}=5\\cdot5\\cdot5=125$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 88,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số $10^{6}$ viết trong hệ thập phân có bao nhiêu chữ số $0$?",
+        "opts": [
+          "$5$",
+          "$7$",
+          "$6$",
+          "$10$"
+        ],
+        "key": "C",
+        "expl": "$10^{6}=1000000$: chữ số $1$ và $6$ chữ số $0$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 89,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $2^{3}+3^{2}$ là",
+        "opts": [
+          "$13$",
+          "$12$",
+          "$17$",
+          "$15$"
+        ],
+        "key": "C",
+        "expl": "$8+9=17$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 90,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Kết quả của phép tính $5^{10}:5^{8}$ là",
+        "opts": [
+          "$25$",
+          "$10$",
+          "$5^{18}$",
+          "$1$"
+        ],
+        "key": "A",
+        "expl": "$5^{10-8}=5^{2}=25$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 91,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $n$, biết $3^{n}=81$.",
+        "opts": [
+          "$9$",
+          "$3$",
+          "$27$",
+          "$4$"
+        ],
+        "key": "D",
+        "expl": "$3^{4}=81$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 92,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số $4^{3}$ viết dưới dạng luỹ thừa của $2$ là",
+        "opts": [
+          "$2^{7}$",
+          "$2^{6}$",
+          "$2^{5}$",
+          "$2^{12}$"
+        ],
+        "key": "B",
+        "expl": "$4^{3}=2^{2}\\cdot2^{2}\\cdot2^{2}=2^{6}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 93,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chữ số tận cùng của $7^{4}$ là",
+        "opts": [
+          "$9$",
+          "$7$",
+          "$3$",
+          "$1$"
+        ],
+        "key": "D",
+        "expl": "$7^{4}=2401$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 94,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét luỹ thừa $2^{4}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$2^{4}=16$.",
+          "Cơ số là $2$.",
+          "Số mũ là $4$.",
+          "$2^{4}=8$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$2^{4}=2\\cdot2\\cdot2\\cdot2=16$, không phải $2\\cdot4$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 95,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Với $a\\ne0$ và $m\\ge n$, xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a^{m}\\cdot a^{n}=a^{m+n}$.",
+          "$a^{m}:a^{n}=a^{m-n}$.",
+          "$2^{3}\\cdot2^{2}=2^{6}$.",
+          "$a^{1}=a$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $2^{3}\\cdot2^{2}=2^{5}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 96,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$3^{2}=6$.",
+          "$10^{3}=1000$.",
+          "$1^{100}=1$.",
+          "$0^{5}=0$."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $3^{2}=9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 97,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$5^{0}=1$.",
+          "$2^{5}>5^{2}$.",
+          "$2^{3}=3^{2}$.",
+          "$3^{4}=81$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $8\\ne9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 98,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho số tự nhiên $x$ thoả mãn $x^{2}=49$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=7$.",
+          "$x=49:2$.",
+          "$x$ là số lẻ.",
+          "$x^{3}=343$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$x=7$ vì $7^{2}=49$. b) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 99,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét phép tính $7^{8}:7^{6}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Kết quả là $7^{2}$.",
+          "Kết quả là $49$.",
+          "Kết quả là $7^{14}$.",
+          "Kết quả là $14$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "$7^{8-6}=7^{2}=49$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 100,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Số chính phương là số bằng bình phương của một số tự nhiên. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$36$ là số chính phương.",
+          "$50$ là số chính phương.",
+          "$0$ là số chính phương.",
+          "$2^{2}\\cdot3^{2}$ là số chính phương."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$36=6^{2}$, $0=0^{2}$, $2^{2}\\cdot3^{2}=36=6^{2}$. $50$ nằm giữa $7^{2}$ và $8^{2}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 101,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$100=10^{2}$.",
+          "$8=2^{3}$.",
+          "$27=3^{3}$.",
+          "$64$ chỉ viết được dưới một dạng luỹ thừa."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $64=8^{2}=4^{3}=2^{6}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 102,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$2^{10}=1024$.",
+          "$2^{10}>10^{3}$.",
+          "$3^{5}=243$.",
+          "$3^{5}<2^{8}$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "$1024>1000$; $2^{8}=256>243$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 103,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho số tự nhiên $n$ thoả mãn $2^{n}=32$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$n=5$.",
+          "$n=16$.",
+          "$2^{n+1}=64$.",
+          "$n^{2}=25$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$2^{5}=32$ nên $n=5$. b) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 104,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Tính $2^{6}$.",
+        "opts": [],
+        "key": "64",
+        "expl": "$2^{6}=64$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 105,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $3^{4}-2^{4}$.",
+        "opts": [],
+        "key": "65",
+        "expl": "$81-16=65$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 106,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $x$, biết $2^{x}=128$.",
+        "opts": [],
+        "key": "7",
+        "expl": "$2^{7}=128$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 107,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $10^{2}+10^{1}+10^{0}$.",
+        "opts": [],
+        "key": "111",
+        "expl": "$100+10+1=111$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 108,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $5^{3}:5$.",
+        "opts": [],
+        "key": "25",
+        "expl": "$5^{3-1}=5^{2}=25$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 109,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $6^{2}-5^{2}$.",
+        "opts": [],
+        "key": "11",
+        "expl": "$36-25=11$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 110,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $x$, biết $3^{x}=243$.",
+        "opts": [],
+        "key": "5",
+        "expl": "$3^{5}=243$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 111,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số chính phương nhỏ hơn $50$ (kể cả số $0$)?",
+        "opts": [],
+        "key": "8",
+        "expl": "$0;1;4;9;16;25;36;49$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/powers-natural-exponents",
+      "no": 112,
+      "dang": "Lũy thừa với số mũ tự nhiên",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chữ số tận cùng của $2^{10}$ là bao nhiêu?",
+        "opts": [],
+        "key": "4",
+        "expl": "$2^{10}=1024$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 113,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $5\\cdot2^{3}-18:3^{2}$ là",
+        "opts": [
+          "$78$",
+          "$38$",
+          "$34$",
+          "$42$"
+        ],
+        "key": "B",
+        "expl": "$5\\cdot8-18:9=40-2=38$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 114,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $100-[60-(9-4)^{2}]$ là",
+        "opts": [
+          "$65$",
+          "$35$",
+          "$15$",
+          "$85$"
+        ],
+        "key": "A",
+        "expl": "$(9-4)^{2}=25$, $60-25=35$, $100-35=65$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 115,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $2\\cdot(15+3^{2})-8$ là",
+        "opts": [
+          "$28$",
+          "$34$",
+          "$40$",
+          "$48$"
+        ],
+        "key": "C",
+        "expl": "$15+9=24$, $2\\cdot24-8=40$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 116,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $80-3\\cdot4^{2}+20$ là",
+        "opts": [
+          "$1316$",
+          "$52$",
+          "$12$",
+          "$92$"
+        ],
+        "key": "B",
+        "expl": "$4^{2}=16$, $3\\cdot16=48$, $80-48+20=52$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 117,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $2x+15=47$.",
+        "opts": [
+          "$16$",
+          "$62$",
+          "$31$",
+          "$32$"
+        ],
+        "key": "A",
+        "expl": "$2x=32$, $x=16$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 118,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $3(x-4)=27$.",
+        "opts": [
+          "$9$",
+          "$5$",
+          "$13$",
+          "$31$"
+        ],
+        "key": "C",
+        "expl": "$x-4=9$, $x=13$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 119,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $[(12+8):4+5]\\cdot2$ là",
+        "opts": [
+          "$30$",
+          "$15$",
+          "$10$",
+          "$20$"
+        ],
+        "key": "D",
+        "expl": "$(12+8):4=5$, $5+5=10$, $10\\cdot2=20$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 120,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $36:(2\\cdot3^{2})+5$ là",
+        "opts": [
+          "$6$",
+          "$7$",
+          "$23$",
+          "$11$"
+        ],
+        "key": "B",
+        "expl": "$2\\cdot9=18$, $36:18=2$, $2+5=7$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 121,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $x$, biết $2^{x}+7=39$.",
+        "opts": [
+          "$4$",
+          "$16$",
+          "$6$",
+          "$5$"
+        ],
+        "key": "D",
+        "expl": "$2^{x}=32=2^{5}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 122,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tính nhanh $25\\cdot37\\cdot4$.",
+        "opts": [
+          "$3700$",
+          "$370$",
+          "$925$",
+          "$3600$"
+        ],
+        "key": "A",
+        "expl": "$(25\\cdot4)\\cdot37=100\\cdot37=3700$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 123,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm số tự nhiên $x$, biết $(x+3)^{2}=64$.",
+        "opts": [
+          "$11$",
+          "$29$",
+          "$5$",
+          "$8$"
+        ],
+        "key": "C",
+        "expl": "$x+3=8$ (vì $8^{2}=64$), nên $x=5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 124,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $5^{2}\\cdot4-[3\\cdot(2^{3}-5)^{2}+10]$ là",
+        "opts": [
+          "$63$",
+          "$81$",
+          "$73$",
+          "$53$"
+        ],
+        "key": "A",
+        "expl": "$2^{3}-5=3$, $3^{2}=9$, $3\\cdot9+10=37$, $100-37=63$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 125,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $3+4\\cdot5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Giá trị biểu thức là $23$.",
+          "Giá trị biểu thức là $35$.",
+          "Phải thực hiện phép nhân trước phép cộng.",
+          "$(3+4)\\cdot5=35$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$4\\cdot5=20$, $3+20=23$. b) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 126,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $2^{3}\\cdot5-10$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Giá trị biểu thức là $30$.",
+          "Phải tính luỹ thừa trước.",
+          "Giá trị biểu thức là $990$.",
+          "$2^{3}=2\\cdot3$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "$8\\cdot5-10=30$. d) Sai: $2^{3}=2\\cdot2\\cdot2$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 127,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $60:5\\cdot2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Giá trị biểu thức là $24$.",
+          "Giá trị biểu thức là $6$.",
+          "Với phép nhân và chia, ta thực hiện từ trái sang phải.",
+          "$60:(5\\cdot2)=6$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$60:5=12$, $12\\cdot2=24$. b) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 128,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $45-3\\cdot(2+1)^{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(2+1)^{2}=9$.",
+          "Giá trị biểu thức là $18$.",
+          "Giá trị biểu thức là $378$.",
+          "Phải tính trong ngoặc trước."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$3\\cdot9=27$, $45-27=18$. c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 129,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $5x-12=48$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$5x=60$.",
+          "$x=12$.",
+          "$x=7$.",
+          "$x$ là số lẻ."
+        ],
+        "key": "ĐĐSS",
+        "expl": "$5x=60$, $x=12$. c), d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 130,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tích $4\\cdot25\\cdot7$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tích bằng $700$.",
+          "$4\\cdot25=100$.",
+          "Tích bằng $4\\cdot175$.",
+          "Tích bằng $725$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$100\\cdot7=700$; $25\\cdot7=175$. d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 131,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $7\\cdot13+7\\cdot87$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Biểu thức bằng $7\\cdot(13+87)$.",
+          "Biểu thức bằng $700$.",
+          "Biểu thức bằng $14\\cdot100$.",
+          "Biểu thức bằng $91+609$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$7\\cdot100=700=91+609$. c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 132,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $2^{4}-2^{3}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Giá trị là $8$.",
+          "Giá trị là $2^{1}$.",
+          "Giá trị là $2^{3}$.",
+          "Biểu thức bằng $16-8$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$16-8=8=2^{3}$. b) Sai: hiệu hai luỹ thừa không trừ số mũ."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 133,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét biểu thức $[50-(3+2)\\cdot4]:6$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$(3+2)\\cdot4=20$.",
+          "$50-20=30$.",
+          "Giá trị biểu thức là $5$.",
+          "Giá trị biểu thức là $45$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$30:6=5$. d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/order-of-operations",
+      "no": 134,
+      "dang": "Thứ tự thực hiện phép tính",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "An mua $3$ quyển vở giá $12$ nghìn đồng một quyển và $2$ cây bút giá $8$ nghìn đồng một cây, rồi đưa người bán $100$ nghìn đồng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tiền mua vở là $36$ nghìn đồng.",
+          "An phải trả tất cả $52$ nghìn đồng.",
+          "An được trả lại $58$ nghìn đồng.",
+          "Số tiền được trả lại bằng $100-3\\cdot12+2\\cdot8$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "$36+16=52$, tiền trả lại $100-52=48$ nghìn đồng $=100-(3\\cdot12+2\\cdot8)$. c), d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 135,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Các chữ số thay cho dấu * để số $\\overline{4{*}5}$ chia hết cho $9$ là",
+        "opts": [
+          "chỉ $0$",
+          "$0$ và $9$",
+          "$3$ và $6$",
+          "chỉ $9$"
+        ],
+        "key": "B",
+        "expl": "Tổng các chữ số $4+{*}+5=9+{*}$ chia hết cho $9$ khi ${*}=0$ hoặc ${*}=9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 136,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Chữ số thay cho dấu * để số $\\overline{23{*}}$ chia hết cho cả $2$ và $5$ là",
+        "opts": [
+          "$0$ hoặc $5$",
+          "$5$",
+          "$2$",
+          "$0$"
+        ],
+        "key": "D",
+        "expl": "Số chia hết cho cả $2$ và $5$ khi có chữ số tận cùng là $0$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 137,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các ước của $12$ là",
+        "opts": [
+          "$\\{2;3;4;6\\}$",
+          "$\\{0;12;24;36\\}$",
+          "$\\{1;2;3;4;6;12\\}$",
+          "$\\{1;2;3;4;6\\}$"
+        ],
+        "key": "C",
+        "expl": "$12=1\\cdot12=2\\cdot6=3\\cdot4$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 138,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu bội của $7$ nhỏ hơn $50$?",
+        "opts": [
+          "$9$",
+          "$8$",
+          "$7$",
+          "$6$"
+        ],
+        "key": "B",
+        "expl": "Các bội đó là $0;7;14;21;28;35;42;49$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 139,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số có dạng $\\overline{7a4b}$ chia hết cho cả $2$, $3$, $5$ và $9$ là",
+        "opts": [
+          "$7140$",
+          "$7740$ hoặc $7245$",
+          "$7740$",
+          "$7245$"
+        ],
+        "key": "C",
+        "expl": "Chia hết cho $2$ và $5$ nên $b=0$. Tổng chữ số $11+a$ chia hết cho $9$ nên $a=7$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 140,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét số $135$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$135$ chia hết cho $5$.",
+          "$135$ chia hết cho $9$.",
+          "$135$ chia hết cho $2$.",
+          "$135$ chia hết cho $3$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Chữ số tận cùng $5$; tổng chữ số $9$. c) Sai vì $135$ lẻ."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 141,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nếu $a$ và $b$ cùng chia hết cho $3$ thì $a+b$ chia hết cho $3$.",
+          "Nếu $a$ chia hết cho $3$ còn $b$ không chia hết cho $3$ thì $a+b$ chia hết cho $3$.",
+          "$15+21$ chia hết cho $3$.",
+          "$15+22$ chia hết cho $3$."
+        ],
+        "key": "ĐSĐS",
+        "expl": "b) Sai: tổng đó không chia hết cho $3$. d) Sai: $22$ không chia hết cho $3$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 142,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$6\\in$ Ư$(18)$.",
+          "Ư$(18)$ có $6$ phần tử.",
+          "$36\\in$ Ư$(18)$.",
+          "$18\\in$ B$(6)$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Ư$(18)=\\{1;2;3;6;9;18\\}$. c) Sai: $36$ là bội của $18$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 143,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét số $2340$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số này chia hết cho $2$.",
+          "Số này chia hết cho $5$.",
+          "Số này chia hết cho $9$.",
+          "Số này chia hết cho $10$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "Chữ số tận cùng $0$; tổng chữ số $2+3+4+0=9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 144,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số chia hết cho $9$ thì chia hết cho $3$.",
+          "Số chia hết cho $3$ thì chia hết cho $9$.",
+          "Số có chữ số tận cùng là $0$ thì chia hết cho cả $2$ và $5$.",
+          "$1$ là ước của mọi số tự nhiên khác $0$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "b) Sai: ví dụ $6$ chia hết cho $3$ nhưng không chia hết cho $9$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 145,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tập hợp các bội của $8$ nhỏ hơn $40$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$0$ thuộc tập hợp này.",
+          "$32$ thuộc tập hợp này.",
+          "Tập hợp này có $5$ phần tử.",
+          "$36$ thuộc tập hợp này."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Các bội là $0;8;16;24;32$. d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 146,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Thay dấu * trong $\\overline{56{*}}$ bởi một chữ số để được số chia hết cho $3$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "${*}=0$ thoả mãn.",
+          "${*}=4$ thoả mãn.",
+          "${*}=7$ thoả mãn.",
+          "${*}=2$ thoả mãn."
+        ],
+        "key": "SĐĐS",
+        "expl": "Cần $11+{*}$ chia hết cho $3$: ${*}\\in\\{1;4;7\\}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 147,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số $24$ có bao nhiêu ước?",
+        "opts": [],
+        "key": "8",
+        "expl": "Ư$(24)=\\{1;2;3;4;6;8;12;24\\}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 148,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm chữ số * để số $\\overline{3{*}8}$ chia hết cho $9$.",
+        "opts": [],
+        "key": "7",
+        "expl": "$3+{*}+8=11+{*}$ chia hết cho $9$ khi ${*}=7$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 149,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu bội của $6$ trong các số từ $1$ đến $100$?",
+        "opts": [],
+        "key": "16",
+        "expl": "$6;12;\\ldots;96$: $96:6=16$ số."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 150,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số có hai chữ số chia hết cho cả $2$ và $5$?",
+        "opts": [],
+        "key": "9",
+        "expl": "$10;20;\\ldots;90$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 151,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm số dư khi chia $2024$ cho $9$.",
+        "opts": [],
+        "key": "8",
+        "expl": "Tổng các chữ số là $8$, nên $2024$ chia cho $9$ dư $8$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 152,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm số dư khi chia $1237$ cho $5$.",
+        "opts": [],
+        "key": "2",
+        "expl": "$1237=1235+2$, và $1235$ chia hết cho $5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/divisibility-and-properties",
+      "no": 153,
+      "dang": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính tổng các ước của $10$.",
+        "opts": [],
+        "key": "18",
+        "expl": "$1+2+5+10=18$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 154,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân tích số $60$ ra thừa số nguyên tố được",
+        "opts": [
+          "$4\\cdot15$",
+          "$2\\cdot3\\cdot10$",
+          "$2\\cdot30$",
+          "$2^{2}\\cdot3\\cdot5$"
+        ],
+        "key": "D",
+        "expl": "$60=2\\cdot2\\cdot3\\cdot5$, các thừa số đều là số nguyên tố."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 155,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân tích số $84$ ra thừa số nguyên tố được",
+        "opts": [
+          "$2^{2}\\cdot3\\cdot7$",
+          "$4\\cdot21$",
+          "$2\\cdot42$",
+          "$2^{3}\\cdot7$"
+        ],
+        "key": "A",
+        "expl": "$84=2\\cdot42=2\\cdot2\\cdot21=2^{2}\\cdot3\\cdot7$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 156,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số nguyên tố lớn nhất có hai chữ số là",
+        "opts": [
+          "$89$",
+          "$97$",
+          "$99$",
+          "$91$"
+        ],
+        "key": "B",
+        "expl": "$99=9\\cdot11$, $98$ chẵn; $97$ không chia hết cho $2;3;5;7$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 157,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên tố nhỏ hơn $20$?",
+        "opts": [
+          "$8$",
+          "$10$",
+          "$9$",
+          "$7$"
+        ],
+        "key": "A",
+        "expl": "$2;3;5;7;11;13;17;19$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 158,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai số nguyên tố có tổng bằng $15$ là",
+        "opts": [
+          "$3$ và $12$",
+          "$5$ và $10$",
+          "$7$ và $8$",
+          "$2$ và $13$"
+        ],
+        "key": "D",
+        "expl": "Tổng lẻ nên một số phải là $2$, số kia là $13$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 159,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số $91$ là",
+        "opts": [
+          "số nguyên tố",
+          "không phải số nguyên tố cũng không phải hợp số",
+          "hợp số, vì $91=7\\cdot13$",
+          "hợp số, vì $91$ chia hết cho $3$"
+        ],
+        "key": "C",
+        "expl": "$91=7\\cdot13$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 160,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Phân tích số $180$ ra thừa số nguyên tố được",
+        "opts": [
+          "$2^{2}\\cdot3^{2}\\cdot5$",
+          "$2\\cdot3^{2}\\cdot10$",
+          "$2^{3}\\cdot3\\cdot5$",
+          "$2^{2}\\cdot45$"
+        ],
+        "key": "A",
+        "expl": "$180=4\\cdot45=2^{2}\\cdot3^{2}\\cdot5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 161,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các ước nguyên tố của $90$ là",
+        "opts": [
+          "$\\{2;5;9\\}$",
+          "$\\{2;3;5\\}$",
+          "$\\{2;3;5;9\\}$",
+          "$\\{1;2;3;5\\}$"
+        ],
+        "key": "B",
+        "expl": "$90=2\\cdot3^{2}\\cdot5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 162,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số nguyên tố $p$ sao cho $p+2$ và $p+4$ cũng là số nguyên tố là",
+        "opts": [
+          "$7$",
+          "$5$",
+          "$3$",
+          "$2$"
+        ],
+        "key": "C",
+        "expl": "Với $p=3$: $5$ và $7$ đều nguyên tố. Với $p>3$, một trong ba số $p$, $p+2$, $p+4$ chia hết cho $3$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 163,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tích của ba số nguyên tố nhỏ nhất là",
+        "opts": [
+          "$105$",
+          "$15$",
+          "$6$",
+          "$30$"
+        ],
+        "key": "D",
+        "expl": "$2\\cdot3\\cdot5=30$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 164,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Phân tích số $1000$ ra thừa số nguyên tố được",
+        "opts": [
+          "$2\\cdot5^{3}\\cdot4$",
+          "$2^{2}\\cdot5^{2}\\cdot10$",
+          "$10^{3}$",
+          "$2^{3}\\cdot5^{3}$"
+        ],
+        "key": "D",
+        "expl": "$1000=10^{3}=(2\\cdot5)^{3}=2^{3}\\cdot5^{3}$; $10$ không phải số nguyên tố."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 165,
+      "dang": "Số nguyên tố",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số $60=2^{2}\\cdot3\\cdot5$ có bao nhiêu ước?",
+        "opts": [
+          "$12$",
+          "$6$",
+          "$8$",
+          "$10$"
+        ],
+        "key": "A",
+        "expl": "Ư$(60)=\\{1;2;3;4;5;6;10;12;15;20;30;60\\}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 166,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$2$ là số nguyên tố chẵn duy nhất.",
+          "$1$ là số nguyên tố.",
+          "$0$ là hợp số.",
+          "Mọi số nguyên tố lớn hơn $2$ đều là số lẻ."
+        ],
+        "key": "ĐSSĐ",
+        "expl": "$0$ và $1$ không là số nguyên tố, cũng không là hợp số."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 167,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét số $72$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$72=2^{3}\\cdot3^{2}$.",
+          "$72$ là hợp số.",
+          "Các ước nguyên tố của $72$ là $2$ và $3$.",
+          "Viết $72=8\\cdot9$ là phân tích $72$ ra thừa số nguyên tố."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $8$ và $9$ không phải số nguyên tố."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 168,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$29$ là số nguyên tố.",
+          "$51$ là số nguyên tố.",
+          "$57$ là hợp số.",
+          "$97$ là số nguyên tố."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$51=3\\cdot17$, $57=3\\cdot19$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 169,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tích của hai số nguyên tố luôn là hợp số.",
+          "Tổng của hai số nguyên tố luôn là hợp số.",
+          "Có vô số số nguyên tố.",
+          "Số nguyên tố có đúng ba ước."
+        ],
+        "key": "ĐSĐS",
+        "expl": "b) Sai: $2+3=5$. d) Sai: số nguyên tố có đúng hai ước."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 170,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Biết $150=2\\cdot3\\cdot5^{2}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Đây là phân tích $150$ ra thừa số nguyên tố.",
+          "Ước nguyên tố nhỏ nhất của $150$ là $2$.",
+          "$150$ có ba ước nguyên tố.",
+          "$150$ chia hết cho $7$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Các ước nguyên tố là $2;3;5$. d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 171,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét các số nguyên tố lớn hơn $30$ và nhỏ hơn $50$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$31$ là một số như vậy.",
+          "$39$ là một số như vậy.",
+          "Có $5$ số như vậy.",
+          "$49$ là một số như vậy."
+        ],
+        "key": "ĐSĐS",
+        "expl": "Các số đó là $31;37;41;43;47$. $39=3\\cdot13$, $49=7^{2}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 172,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$2\\cdot3\\cdot4$ là phân tích $24$ ra thừa số nguyên tố.",
+          "$24=2^{3}\\cdot3$.",
+          "$24$ có các ước nguyên tố là $2$ và $3$.",
+          "$24$ có $8$ ước."
+        ],
+        "key": "SĐĐĐ",
+        "expl": "a) Sai: $4$ không phải số nguyên tố. Ư$(24)$ có $8$ phần tử."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 173,
+      "dang": "Số nguyên tố",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $a=2\\cdot3\\cdot5+1$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$a=31$.",
+          "$a$ là số nguyên tố.",
+          "$a$ chia hết cho $2$.",
+          "$a$ chia cho $5$ dư $1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$a=31$ là số nguyên tố, là số lẻ."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 174,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Số nguyên tố nhỏ nhất có hai chữ số là số nào?",
+        "opts": [],
+        "key": "11",
+        "expl": "$10$ là hợp số, $11$ là số nguyên tố."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 175,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên tố nhỏ hơn $30$?",
+        "opts": [],
+        "key": "10",
+        "expl": "$2;3;5;7;11;13;17;19;23;29$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 176,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính tổng các ước nguyên tố của $60$.",
+        "opts": [],
+        "key": "10",
+        "expl": "$60=2^{2}\\cdot3\\cdot5$, tổng $2+3+5=10$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 177,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $2^{3}\\cdot3^{2}$.",
+        "opts": [],
+        "key": "72",
+        "expl": "$8\\cdot9=72$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 178,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số $210$ có bao nhiêu ước nguyên tố?",
+        "opts": [],
+        "key": "4",
+        "expl": "$210=2\\cdot3\\cdot5\\cdot7$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 179,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Khi phân tích $96$ ra thừa số nguyên tố, số mũ của $2$ là bao nhiêu?",
+        "opts": [],
+        "key": "5",
+        "expl": "$96=2^{5}\\cdot3$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 180,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính tích các ước nguyên tố của $90$.",
+        "opts": [],
+        "key": "30",
+        "expl": "$90=2\\cdot3^{2}\\cdot5$, tích $2\\cdot3\\cdot5=30$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/prime-numbers",
+      "no": 181,
+      "dang": "Số nguyên tố",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu hợp số nhỏ hơn $20$?",
+        "opts": [],
+        "key": "10",
+        "expl": "$4;6;8;9;10;12;14;15;16;18$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 182,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "ƯCLN$(48,72)$ bằng",
+        "opts": [
+          "$8$",
+          "$24$",
+          "$144$",
+          "$12$"
+        ],
+        "key": "B",
+        "expl": "$48=2^{4}\\cdot3$, $72=2^{3}\\cdot3^{2}$, ƯCLN $=2^{3}\\cdot3=24$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 183,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "ƯCLN$(36,60,84)$ bằng",
+        "opts": [
+          "$4$",
+          "$36$",
+          "$12$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "$36=2^{2}\\cdot3^{2}$, $60=2^{2}\\cdot3\\cdot5$, $84=2^{2}\\cdot3\\cdot7$. ƯCLN $=2^{2}\\cdot3=12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 184,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp ƯC$(12,18)$ là",
+        "opts": [
+          "$\\{1;2;3;4;6\\}$",
+          "$\\{6;12;18\\}$",
+          "$\\{2;3;6\\}$",
+          "$\\{1;2;3;6\\}$"
+        ],
+        "key": "D",
+        "expl": "ƯCLN$(12,18)=6$, nên ƯC là các ước của $6$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 185,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Rút gọn phân số $\\dfrac{24}{36}$ về phân số tối giản được",
+        "opts": [
+          "$\\dfrac34$",
+          "$\\dfrac23$",
+          "$\\dfrac46$",
+          "$\\dfrac{12}{18}$"
+        ],
+        "key": "B",
+        "expl": "Chia cả tử và mẫu cho ƯCLN$(24,36)=12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 186,
+      "dang": "Bài toán thực tế về ƯCLN",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cô giáo muốn chia $24$ bút và $36$ quyển vở thành các phần thưởng như nhau, không thừa. Số phần thưởng nhiều nhất là",
+        "opts": [
+          "$6$",
+          "$72$",
+          "$12$",
+          "$24$"
+        ],
+        "key": "C",
+        "expl": "Số phần là ƯCLN$(24,36)=12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 187,
+      "dang": "Bài toán thực tế về ƯCLN",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một tấm bìa hình chữ nhật kích thước $60$ cm và $96$ cm được cắt thành các hình vuông bằng nhau không thừa. Cạnh hình vuông lớn nhất là",
+        "opts": [
+          "$12$ cm",
+          "$6$ cm",
+          "$24$ cm",
+          "$48$ cm"
+        ],
+        "key": "A",
+        "expl": "Cạnh là ƯCLN$(60,96)=12$ cm."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 188,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "ƯCLN$(15,28)$ bằng",
+        "opts": [
+          "$7$",
+          "$3$",
+          "$5$",
+          "$1$"
+        ],
+        "key": "D",
+        "expl": "$15=3\\cdot5$, $28=2^{2}\\cdot7$ không có thừa số nguyên tố chung."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 189,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a=2^{3}\\cdot3\\cdot5$ và $b=2^{2}\\cdot3^{2}\\cdot7$. ƯCLN$(a,b)$ bằng",
+        "opts": [
+          "$12$",
+          "$2520$",
+          "$24$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "Lấy các thừa số chung với số mũ nhỏ nhất: $2^{2}\\cdot3=12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 190,
+      "dang": "Bài toán thực tế về ƯCLN",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một đội có $48$ bạn nam và $60$ bạn nữ được chia thành nhiều nhóm nhất sao cho số nam và số nữ ở các nhóm như nhau. Mỗi nhóm có bao nhiêu bạn nam?",
+        "opts": [
+          "$5$",
+          "$9$",
+          "$4$",
+          "$12$"
+        ],
+        "key": "C",
+        "expl": "Số nhóm là ƯCLN$(48,60)=12$; mỗi nhóm có $48:12=4$ nam."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 191,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số tự nhiên $x$ lớn nhất sao cho $120$ và $180$ đều chia hết cho $x$ là",
+        "opts": [
+          "$30$",
+          "$60$",
+          "$20$",
+          "$360$"
+        ],
+        "key": "B",
+        "expl": "$x=$ ƯCLN$(120,180)=60$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 192,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số tự nhiên $a$ lớn nhất sao cho $85$ chia cho $a$ dư $1$ và $125$ chia cho $a$ dư $5$ là",
+        "opts": [
+          "$12$",
+          "$6$",
+          "$24$",
+          "$4$"
+        ],
+        "key": "A",
+        "expl": "$84$ và $120$ chia hết cho $a$, $a>5$. ƯCLN$(84,120)=12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 193,
+      "dang": "Ước chung lớn nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hai số $90$ và $126$ có bao nhiêu ước chung?",
+        "opts": [
+          "$4$",
+          "$3$",
+          "$6$",
+          "$18$"
+        ],
+        "key": "C",
+        "expl": "ƯCLN$(90,126)=18$, có các ước $1;2;3;6;9;18$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 194,
+      "dang": "Bài toán thực tế về ƯCLN",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Người ta trồng cây quanh một mảnh vườn hình chữ nhật $105$ m $\\times$ $75$ m, mỗi góc có một cây, khoảng cách giữa hai cây liên tiếp bằng nhau và lớn nhất có thể. Số cây cần trồng là",
+        "opts": [
+          "$15$",
+          "$48$",
+          "$12$",
+          "$24$"
+        ],
+        "key": "D",
+        "expl": "Khoảng cách là ƯCLN$(105,75)=15$ m. Chu vi $360$ m, số cây $360:15=24$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 195,
+      "dang": "Ước chung lớn nhất",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét hai số $24$ và $40$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "ƯCLN$(24,40)=8$.",
+          "ƯC$(24,40)=\\{1;2;4;8\\}$.",
+          "$24$ và $40$ là hai số nguyên tố cùng nhau.",
+          "$5\\in$ ƯC$(24,40)$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "ƯCLN bằng $8\\ne1$, nên c) Sai. d) Sai: $24$ không chia hết cho $5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 196,
+      "dang": "Ước chung lớn nhất",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hai số nguyên tố cùng nhau có ƯCLN bằng $1$.",
+          "$8$ và $9$ là hai số nguyên tố cùng nhau.",
+          "ƯCLN$(a,1)=1$ với mọi số tự nhiên $a$ khác $0$.",
+          "ƯCLN$(12,36)=36$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $36$ chia hết cho $12$ nên ƯCLN$(12,36)=12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 197,
+      "dang": "Bài toán thực tế về ƯCLN",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Chia $30$ cái kẹo và $45$ cái bánh vào các túi như nhau, không thừa, sao cho số túi nhiều nhất. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $15$ túi.",
+          "Mỗi túi có $2$ cái kẹo.",
+          "Mỗi túi có $5$ cái bánh.",
+          "Cũng có thể chia đều vào $5$ túi."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "ƯCLN$(30,45)=15$ túi, mỗi túi $2$ kẹo và $3$ bánh. $5$ là một ước chung nên cũng chia được $5$ túi."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 198,
+      "dang": "Ước chung lớn nhất",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho $a=2^{2}\\cdot3^{3}$ và $b=2^{3}\\cdot3\\cdot5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "ƯCLN$(a,b)=12$.",
+          "$5$ là ước chung của $a$ và $b$.",
+          "ƯCLN$(a,b)$ chia hết cho $4$.",
+          "$a=108$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "ƯCLN $=2^{2}\\cdot3=12$. b) Sai: $a$ không chia hết cho $5$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 199,
+      "dang": "Ước chung lớn nhất",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét phân số $\\dfrac{42}{56}$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "ƯCLN$(42,56)=14$.",
+          "Phân số tối giản bằng nó là $\\dfrac34$.",
+          "$\\dfrac{42}{56}$ là phân số tối giản.",
+          "$\\dfrac{42}{56}=\\dfrac68$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Chia tử và mẫu cho $14$ được $\\dfrac34$; chia cho $7$ được $\\dfrac68$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 200,
+      "dang": "Ước chung lớn nhất",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm ƯCLN$(56,140)$.",
+        "opts": [],
+        "key": "28",
+        "expl": "$56=2^{3}\\cdot7$, $140=2^{2}\\cdot5\\cdot7$, ƯCLN $=2^{2}\\cdot7=28$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 201,
+      "dang": "Ước chung lớn nhất",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm ƯCLN$(144,192)$.",
+        "opts": [],
+        "key": "48",
+        "expl": "$144=2^{4}\\cdot3^{2}$, $192=2^{6}\\cdot3$, ƯCLN $=2^{4}\\cdot3=48$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 202,
+      "dang": "Ước chung lớn nhất",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai số $24$ và $36$ có bao nhiêu ước chung?",
+        "opts": [],
+        "key": "6",
+        "expl": "ƯCLN $=12$, có các ước $1;2;3;4;6;12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/highest-common-factor",
+      "no": 203,
+      "dang": "Bài toán thực tế về ƯCLN",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai sợi dây dài $84$ m và $120$ m được cắt thành các đoạn bằng nhau, dài nhất có thể, không thừa. Cắt được tất cả bao nhiêu đoạn?",
+        "opts": [],
+        "key": "17",
+        "expl": "Mỗi đoạn dài ƯCLN$(84,120)=12$ m. Số đoạn $7+10=17$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 204,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Bội chung nhỏ nhất của hai số $a$, $b$ là",
+        "opts": [
+          "số lớn nhất trong tập hợp các ước chung của $a$ và $b$",
+          "số nhỏ nhất khác $0$ trong tập hợp các bội chung của $a$ và $b$",
+          "tích $a\\cdot b$",
+          "số $0$"
+        ],
+        "key": "B",
+        "expl": "Theo định nghĩa, BCNN là số nhỏ nhất khác $0$ trong các bội chung."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 205,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Nếu $a$ chia hết cho $b$ thì BCNN$(a,b)$ bằng",
+        "opts": [
+          "$a\\cdot b$",
+          "$1$",
+          "$b$",
+          "$a$"
+        ],
+        "key": "D",
+        "expl": "$a$ là bội của $b$ và của chính nó, và là bội nhỏ nhất khác $0$ của $a$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 206,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "BCNN$(12,18)$ bằng",
+        "opts": [
+          "$6$",
+          "$36$",
+          "$216$",
+          "$72$"
+        ],
+        "key": "B",
+        "expl": "$12=2^{2}\\cdot3$, $18=2\\cdot3^{2}$, BCNN $=2^{2}\\cdot3^{2}=36$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 207,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "BCNN$(8,12,15)$ bằng",
+        "opts": [
+          "$60$",
+          "$1440$",
+          "$120$",
+          "$240$"
+        ],
+        "key": "C",
+        "expl": "$2^{3}\\cdot3\\cdot5=120$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 208,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tập hợp các bội chung của $4$ và $6$ nhỏ hơn $40$ là",
+        "opts": [
+          "$\\{0;12;24;36\\}$",
+          "$\\{0;12;24;36;48\\}$",
+          "$\\{12;24;36\\}$",
+          "$\\{0;24\\}$"
+        ],
+        "key": "A",
+        "expl": "BCNN$(4,6)=12$; các bội chung là bội của $12$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 209,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Hai tuyến xe buýt cứ $10$ phút và $15$ phút lại có một chuyến. Lúc $6$ giờ hai tuyến cùng xuất phát. Lần tiếp theo hai tuyến cùng xuất phát là lúc",
+        "opts": [
+          "$6$ giờ $15$ phút",
+          "$6$ giờ $30$ phút",
+          "$6$ giờ $25$ phút",
+          "$7$ giờ $30$ phút"
+        ],
+        "key": "B",
+        "expl": "BCNN$(10,15)=30$ phút."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 210,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số học sinh của một khối xếp hàng $3$, hàng $4$, hàng $5$ đều vừa đủ, và có từ $100$ đến $150$ em. Số học sinh là",
+        "opts": [
+          "$60$",
+          "$150$",
+          "$120$",
+          "$140$"
+        ],
+        "key": "C",
+        "expl": "Số học sinh là bội của BCNN$(3,4,5)=60$, trong khoảng đã cho chỉ có $120$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 211,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "BCNN$(2^{2}\\cdot3,\\ 2\\cdot3^{2}\\cdot5)$ bằng",
+        "opts": [
+          "$90$",
+          "$6$",
+          "$360$",
+          "$180$"
+        ],
+        "key": "D",
+        "expl": "Lấy mọi thừa số với số mũ lớn nhất: $2^{2}\\cdot3^{2}\\cdot5=180$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 212,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mẫu số chung nhỏ nhất khi quy đồng hai phân số $\\dfrac{5}{12}$ và $\\dfrac{7}{18}$ là",
+        "opts": [
+          "$36$",
+          "$72$",
+          "$216$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "BCNN$(12,18)=36$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 213,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "BCNN$(9,10)$ bằng",
+        "opts": [
+          "$180$",
+          "$19$",
+          "$90$",
+          "$1$"
+        ],
+        "key": "C",
+        "expl": "$9$ và $10$ nguyên tố cùng nhau nên BCNN bằng tích $90$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 214,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số tự nhiên nhỏ nhất khác $1$ chia cho $2$, $3$, $4$, $5$, $6$ đều dư $1$ là",
+        "opts": [
+          "$60$",
+          "$121$",
+          "$31$",
+          "$61$"
+        ],
+        "key": "D",
+        "expl": "Số đó trừ $1$ là bội chung khác $0$ nhỏ nhất của $2;3;4;5;6$, bằng $60$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 215,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số học sinh một trường có từ $200$ đến $300$ em. Xếp hàng $10$, hàng $12$, hàng $15$ đều thừa $3$ em. Số học sinh là",
+        "opts": [
+          "$303$",
+          "$243$",
+          "$240$",
+          "$183$"
+        ],
+        "key": "B",
+        "expl": "Số học sinh trừ $3$ là bội của BCNN$(10,12,15)=60$; trong khoảng $197$–$297$ có $240$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 216,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Hai bánh răng ăn khớp nhau, bánh nhỏ có $24$ răng, bánh lớn có $36$ răng. Bánh nhỏ phải quay ít nhất bao nhiêu vòng thì hai bánh cùng trở về vị trí ban đầu?",
+        "opts": [
+          "$3$ vòng",
+          "$2$ vòng",
+          "$12$ vòng",
+          "$72$ vòng"
+        ],
+        "key": "A",
+        "expl": "Số răng đi qua là BCNN$(24,36)=72$; bánh nhỏ quay $72:24=3$ vòng."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 217,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số tự nhiên $a$ nhỏ nhất khác $0$ sao cho $a$ chia hết cho $14$, $21$ và $35$ là",
+        "opts": [
+          "$105$",
+          "$420$",
+          "$210$",
+          "$70$"
+        ],
+        "key": "C",
+        "expl": "$14=2\\cdot7$, $21=3\\cdot7$, $35=5\\cdot7$; BCNN $=2\\cdot3\\cdot5\\cdot7=210$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 218,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét hai số $6$ và $8$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "BCNN$(6,8)=24$.",
+          "$48\\in$ BC$(6,8)$.",
+          "BCNN$(6,8)=48$.",
+          "BC$(6,8)$ là tập hợp các bội của $24$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $24$ là bội chung khác $0$ nhỏ nhất."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 219,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "BCNN$(a,1)=a$ với $a$ khác $0$.",
+          "BCNN$(7,11)=77$.",
+          "BCNN$(4,6)=24$.",
+          "BCNN$(5,10)=50$."
+        ],
+        "key": "ĐĐSS",
+        "expl": "c) Sai: BCNN$(4,6)=12$. d) Sai: BCNN$(5,10)=10$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 220,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một đèn xanh cứ $6$ giây nháy một lần, một đèn đỏ cứ $9$ giây nháy một lần. Hai đèn cùng nháy lúc bắt đầu. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau $18$ giây hai đèn lại cùng nháy.",
+          "Trong $1$ phút tiếp theo hai đèn cùng nháy $3$ lần.",
+          "Hai đèn cùng nháy ở giây thứ $54$.",
+          "Hai đèn cùng nháy ở giây thứ $27$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Các lần cùng nháy cách nhau BCNN$(6,9)=18$ giây: $18;36;54$. d) Sai: $27$ không chia hết cho $6$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 221,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $a=2^{3}\\cdot3$ và $b=2\\cdot3^{2}\\cdot5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "BCNN$(a,b)=360$.",
+          "ƯCLN$(a,b)=6$.",
+          "BCNN$(a,b)=2\\cdot3$.",
+          "ƯCLN$(a,b)\\cdot$BCNN$(a,b)=a\\cdot b$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "BCNN $=2^{3}\\cdot3^{2}\\cdot5=360$, ƯCLN $=2\\cdot3=6$. $6\\cdot360=2160=24\\cdot90$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 222,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Quy đồng mẫu hai phân số $\\dfrac38$ và $\\dfrac{5}{12}$ với mẫu chung nhỏ nhất. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mẫu chung nhỏ nhất là $24$.",
+          "$\\dfrac38=\\dfrac{9}{24}$.",
+          "$\\dfrac{5}{12}=\\dfrac{10}{24}$.",
+          "$\\dfrac{5}{12}=\\dfrac{15}{24}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "BCNN$(8,12)=24$; $\\dfrac{5}{12}=\\dfrac{5\\cdot2}{24}$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 223,
+      "dang": "Bội chung nhỏ nhất",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm BCNN$(15,20,30)$.",
+        "opts": [],
+        "key": "60",
+        "expl": "$15=3\\cdot5$, $20=2^{2}\\cdot5$, $30=2\\cdot3\\cdot5$; BCNN $=2^{2}\\cdot3\\cdot5=60$."
+      }
+    },
+    {
+      "pack": "lm6-st",
+      "lesson": "g6/lowest-common-multiple",
+      "no": 224,
+      "dang": "Bài toán thực tế về bội chung",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số học sinh một lớp có từ $35$ đến $45$ em. Xếp hàng $4$ hay hàng $6$ đều thừa $1$ em. Lớp có bao nhiêu học sinh?",
+        "opts": [],
+        "key": "37",
+        "expl": "Số học sinh trừ $1$ là bội của $12$; trong khoảng $34$–$44$ chỉ có $36$."
+      }
     }
   ]
 }
