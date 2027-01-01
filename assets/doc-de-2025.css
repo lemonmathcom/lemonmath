@@ -79,3 +79,4 @@
 @media print{.dd-filter,.dd-more,.dd25 .crumbs,.dd-start,.dd-lab input{display:none!important}.dd25{margin:0;max-width:none}.dd25 h2{break-after:avoid}.dd-scroll,.dd-try,.dd-list li{break-inside:avoid}.dd-text{font-size:11pt}.dd-scroll thead th{color:#142525}}
 
 @media(max-width:445px){.dd-eq .dd-math{font-size:clamp(.72rem,3.65vw,1rem);padding:.5em 0}}
+.dd25 .dd-section-link{font-weight:650;margin:1.3rem 0 0}.dd-text+.dd-end{margin-bottom:1.6rem}

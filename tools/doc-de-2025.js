@@ -3,20 +3,25 @@ const bank = '/vi/on-thi/kho-de-thi/toan-tuyen-sinh-2025/';
 const no = i => (i + 1).toString().padStart(2, '0');
 const countries = a => Array.from(new Set(a.sources.map(x => x.country)));
 const duration = a => Math.max(3, Math.ceil(a.lines.join(' ').split(/\s+/).length / 200));
-module.exports = function publish({ shell, esc, put, abs, katex, date, vietnam = false }) {
-  const posts = vietnam ? require('./vn-2025.json') : require('./doc-de-2025.json');
-  const asset = vietnam ? 'vn-2025' : 'doc-de-2025';
+module.exports = function publish({ shell, esc, put, abs, katex, date, partOne = false, vietnam = partOne }) {
+  const posts = partOne ? require('./phan-i-2025.json') : vietnam ? require('./vn-2025.json') : require('./doc-de-2025.json');
+  const asset = partOne ? 'phan-i-2025' : vietnam ? 'vn-2025' : 'doc-de-2025';
   const demo = require('../assets/'+asset+'.js');
-  const slug = vietnam ? 'viet-nam-va-7-nuoc-2025' : 'doc-de-toan-2025';
+  const slug = partOne ? 'trac-nghiem-toan-2025' : vietnam ? 'viet-nam-va-7-nuoc-2025' : 'doc-de-toan-2025';
   const root = 'vi/news/'+slug;
-  const title = vietnam ? 'So sánh đề Toán tốt nghiệp THPT 2025 của Việt Nam với 7 nước' : 'Đọc đề Toán 2025 của 7 nước';
-  const lead = vietnam
+  const title = partOne ? '12 câu trắc nghiệm Toán 2025 của Việt Nam qua đề thi 7 nước' : vietnam ? 'So sánh đề Toán tốt nghiệp THPT 2025 của Việt Nam với 7 nước' : 'Đọc đề Toán 2025 của 7 nước';
+  const lead = partOne
+    ? 'Đọc từng câu phần I đề tốt nghiệp THPT 2025, mã 0101. Thử thay dữ kiện trên hình, phân tích từng lựa chọn và so sánh cách đặt câu hỏi của Việt Nam với bảy nước.'
+    : vietnam
     ? 'Từ hàm bậc ba đến chân đế gỗ, đọc trọn 4 câu đúng sai và 6 câu trả lời ngắn của mã đề 0101. Mỗi bài đặt một câu của Việt Nam bên cạnh những cách hỏi khác trên thế giới.'
     : '10 bài bình luận và so sánh các câu thi từ 7 quốc gia. Đọc lời giải, thử thay dữ kiện và xem cách một giả thiết làm thay đổi kết luận.';
   const topic = a => a.vn ? a.vn.id+' · '+a.topic : a.topic;
-  if (vietnam && (posts.map(a => a.vn.id).join(' ') !== 'II.1 II.2 II.3 II.4 III.1 III.2 III.3 III.4 III.5 III.6' ||
+  const count = partOne ? 12 : 10;
+  const order = partOne ? Array.from({length:count},(_,i) => 'I.'+(i+1)).join(' ') : 'II.1 II.2 II.3 II.4 III.1 III.2 III.3 III.4 III.5 III.6';
+  if (vietnam && (posts.map(a => a.vn.id).join(' ') !== order ||
       new Set(posts.flatMap(countries)).size !== 7)) throw Error('Incomplete comparisons for 0101');
-  if (posts.length !== 10 || new Set(posts.map(x => x.slug)).size !== 10) throw Error('doc-de-2025: ten distinct articles required');
+  if (posts.length !== count || new Set(posts.map(x => x.slug)).size !== count) throw Error('Invalid series length or duplicate slug');
+  if (partOne && posts.map(a => a.vn.answer).join('') !== 'CCCDACDBACBD') throw Error('Check 0101 answer key');
   const link = (href, label) => '<a href="'+esc(href)+'">'+esc(label)+'</a>';
   const series = abs(root);
   function page(a, body) {
@@ -28,7 +33,7 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, vietnam =
     if (date) schema.datePublished = date;
     if (a) {
       schema.isPartOf = {'@type':'CollectionPage',name:title,url:series};
-      schema.citation = a.sources.map(x => x.url);
+      schema.citation = a.sources.flatMap(x => x.originals || [x.url]);
       if(a.vn) schema.citation.unshift(a.vn.url,a.vn.key);
     } else {
       schema.mainEntity = {'@type':'ItemList',itemListElement:posts.map((x,i) => ({
@@ -36,7 +41,7 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, vietnam =
       }))};
     }
     const path = [link(a?'../../':'../','News')];
-    if(a) path.push(link('../',vietnam?'Việt Nam và 7 nước':'Đọc đề Toán 2025'));
+    if(a) path.push(link('../',partOne?'Phần I · mã 0101':vietnam?'Việt Nam và 7 nước':'Đọc đề Toán 2025'));
     path.push(link(bank,'Kho đề và lời giải'));
     const container = a ? 'article' : 'div';
     const markup = '<'+container+' class="dd25 '+(a?'dd-story':'dd-index')+'" data-pagefind-body>'+
@@ -45,7 +50,15 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, vietnam =
       title:heading+' | LemonMath',description,math:!!a,styles:['assets/doc-de-2025.css'],scripts:['assets/'+asset+'.js'],
       ogType:a?'article':'website',jsonld:[schema]}),date);
   }
-  const cover = vietnam ?
+  const cover = partOne ?
+    '<svg viewBox="0 0 292 208" class="dd-cover" aria-hidden="true">'+
+    '<path d="M36 165L146 104H36Z" fill="#fac977"/><path d="M146 104L256 43V104Z" fill="#87d6bb"/>'+
+    '<path d="M12 104H280" stroke="#496c65" stroke-width="1.5"/>'+
+    '<path d="M36 165V104M256 43V104" stroke="#375e55" stroke-width="2" stroke-dasharray="4 4"/>'+
+    '<path d="M10 179.4L282 28.6" stroke="#085e53" stroke-width="3.4"/>'+
+    '<g fill="#85441a"><circle cx="36" cy="165" r="4"/><circle cx="256" cy="43" r="4"/><circle cx="146" cy="104" r="4"/></g>'+
+    '<g font-size="18" font-weight="700" text-anchor="middle" fill="#184e48"><text x="36" y="94">1</text><text x="146" y="130">1,5</text><text x="256" y="130">2</text></g>'+
+    '<text x="59" y="47" fill="#184e48" font-weight="800" font-size="23">y = 2x − 3</text></svg>' : vietnam ?
     '<svg viewBox="0 0 292 208" class="dd-cover" aria-hidden="true"><path d="M146 21L43 184H249Z" stroke="#09685d" stroke-width="4" fill="#fff7d9"/>'+
     [[146,21,11],[43,184,13],[249,184,17],[94.5,102.5,12],[146,184,15],[197.5,102.5,14]].map(([x,y,v],i)=>
       '<circle cx="'+x+'" cy="'+y+'" r="20" fill="'+(i<3?'#09685d':'#f5cf62')+'"/><text text-anchor="middle" x="'+x+'" y="'+(y+6)+'" font-size="18" font-weight="700" fill="'+(i<3?'white':'#163a30')+'">'+v+'</text>').join('')+
@@ -59,14 +72,16 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, vietnam =
   const all = Array.from(new Set(posts.flatMap(countries)));
   const filters = '<div class="dd-filter" hidden data-pagefind-ignore><span>Lọc theo quốc gia</span>'+
     ['Tất cả',...all].map((s,i) => '<button type="button" data-nation="'+(i?esc(s):'')+'" aria-pressed="'+(!i)+'">'+esc(s)+'</button>').join('')+
-    '<output aria-live="polite">10 bài</output></div>';
+    '<output aria-live="polite">'+count+' bài</output></div>';
   const cards = posts.map((a,i) => '<li data-places="'+esc(countries(a).join('|'))+'"><a href="'+a.slug+'/">'+
     '<span class="dd-no">'+no(i)+'</span><div><small>'+esc(topic(a))+' · '+duration(a)+' phút đọc</small><h2>'+esc(a.title)+'</h2>'+
     '<p>'+esc(a.lead)+'</p><span class="dd-places">'+esc(countries(a).join('  ·  '))+'</span></div><span aria-hidden="true" class="dd-go">↗</span></a></li>').join('');
-  page(null,'<header class="dd-intro"><div><div class="dd-label">Bình luận đề thi &nbsp; / &nbsp; 10 bài</div><h1>'+title+'</h1><p>'+esc(lead)+'</p>'+
+  page(null,'<header class="dd-intro"><div><div class="dd-label">Bình luận đề thi &nbsp; / &nbsp; '+count+' bài</div><h1>'+title+'</h1><p>'+esc(lead)+'</p>'+
     '<a href="'+posts[0].slug+'/" class="dd-start">Đọc bài đầu tiên →</a></div>'+cover+'</header>'+
+    (partOne ? '<p class="dd-section-link">'+link('../viet-nam-va-7-nuoc-2025/','Đọc phần II và III của mã 0101 →')+'</p>' :
+      '<p class="dd-section-link">'+link('../trac-nghiem-toan-2025/','Đọc 12 câu phần I của mã 0101 →')+'</p>')+
     filters+'<ol class="dd-list">'+cards+'</ol><aside class="dd-end"><h2>Phạm vi đối chiếu</h2>'+
-    (vietnam ? '<p>Đề Việt Nam theo chương trình 2018, mã 0101. Các ký hiệu II.1 đến III.6 chỉ phần và số câu. Các câu đối chiếu được chọn từ ' : '<p>Loạt bài dùng 10 đề trong ')+link(bank,'kho đề Toán tuyển sinh 2025')+' của LemonMath. Suneung thuộc kỳ tuyển sinh 2025, tổ chức ngày 14/11/2024. Các nhận xét gắn với câu và mã đề cụ thể. Muốn xếp hạng độ khó giữa các nước còn cần dữ liệu thí sinh và cách chuẩn hóa điểm.</p>'+
+    (vietnam ? '<p>Đề Việt Nam theo chương trình 2018, mã 0101. Các ký hiệu '+(partOne?'I.1 đến I.12':'II.1 đến III.6')+' chỉ phần và số câu. Các câu đối chiếu được chọn từ ' : '<p>Loạt bài dùng 10 đề trong ')+link(bank,'kho đề Toán tuyển sinh 2025')+' của LemonMath. Suneung thuộc kỳ tuyển sinh 2025, tổ chức ngày 14/11/2024. Các nhận xét gắn với câu và mã đề cụ thể. Muốn xếp hạng độ khó giữa các nước còn cần dữ liệu thí sinh và cách chuẩn hóa điểm.</p>'+
     '<p>Mỗi bài ghi số câu, nguồn gốc và liên kết đến trang lời giải tiếng Việt. Các tình huống thay số dùng để luyện suy luận.</p><p>'+
     (vietnam ? link('../doc-de-toan-2025/','Đọc thêm 10 bài so sánh đề quốc tế') : link('../viet-nam-va-7-nuoc-2025/','Đọc tiếp 10 bài so sánh đề Việt Nam với 7 nước'))+'</p></aside>');
   function rich(t) {
@@ -105,13 +120,14 @@ module.exports = function publish({ shell, esc, put, abs, katex, date, vietnam =
     };
     const vietnamSource = a.vn ? '<li><strong>'+esc(a.vn.name)+'</strong><div>'+link(a.vn.url,'Đề thi · bản lưu PDF')+
       ' · '+link(a.vn.key,'Đáp án của Bộ GDĐT · chọn chương trình 2018')+'</div></li>' : '';
-    const src = vietnamSource + a.sources.map(s => '<li><strong>'+esc(s.name)+'</strong><div>'+link(s.url,a.vn ? 'Đề gốc · '+s.items.map(x=>'câu '+x[0]).join(', ') : 'Đề gốc')+reserve(s)+' &nbsp;·&nbsp; Lời giải PDF '+
+    const src = vietnamSource + a.sources.map(s => '<li><strong>'+esc(s.name)+'</strong><div>'+(s.originals ? s.originals.map((u,j)=>link(u,'Đề gốc · câu '+s.items[j][0])).join(' · ') : link(s.url,a.vn ? 'Đề gốc · '+s.items.map(x=>'câu '+x[0]).join(', ') : 'Đề gốc'))+reserve(s)+' &nbsp;·&nbsp; Lời giải PDF '+
       s.items.map(([id,p])=>link(s.pdf+'#page='+p,'câu '+id)).join(', ')+'</div></li>').join('');
     const prev=i?link('../'+posts[i-1].slug+'/', '← '+posts[i-1].title):link('../','← Mục lục');
-    const next=i+1<posts.length?link('../'+posts[i+1].slug+'/',posts[i+1].title+' →'):link('../','Xem cả 10 bài →');
-    const heading='<header class="dd-head"><div class="dd-label">Bài '+no(i)+' / 10 &nbsp; · &nbsp; '+esc(topic(a))+(a.vn?' · Mã 0101':'')+'</div>'+
+    const next=i+1<posts.length?link('../'+posts[i+1].slug+'/',posts[i+1].title+' →'):(partOne?link('../../viet-nam-va-7-nuoc-2025/','Sang phần II và III →'):link('../','Xem cả 10 bài →'));
+    const heading='<header class="dd-head"><div class="dd-label">Bài '+no(i)+' / '+count+' &nbsp; · &nbsp; '+esc(topic(a))+(a.vn?' · Mã 0101':'')+'</div>'+
       '<h1>'+esc(a.title)+'</h1><p class="dd-lead">'+esc(a.lead)+'</p><div class="dd-meta">LemonMath &nbsp; · &nbsp; '+duration(a)+' phút đọc &nbsp; · &nbsp; '+link('#nguon','Xem câu gốc và lời giải')+'</div></header>';
     page(a,heading+'<div class="dd-text">'+render(a.lines)+'</div>'+
+      (partOne ? '<aside class="dd-end"><strong>Mã 0101 · câu '+esc(a.vn.id)+' · Đáp án '+esc(a.vn.answer)+'</strong><p>'+link('../','Mục lục 12 câu phần I')+' · '+link('../../viet-nam-va-7-nuoc-2025/','Phần II và III')+'</p></aside>' : '')+
       '<section id="nguon" class="dd-refs"><h2>Đề thi đối chiếu</h2><ul>'+src+'</ul>'+
       '<p>'+link(bank,vietnam?'Tải đề và lời giải quốc tế Word, PDF':'Tải đề và lời giải Word, PDF')+'</p></section><nav class="dd-more" aria-label="Đọc tiếp" data-pagefind-ignore>'+prev+next+'</nav>');
   });

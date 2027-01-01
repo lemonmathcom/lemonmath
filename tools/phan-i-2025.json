@@ -1,0 +1,737 @@
+[
+  {
+    "slug": "cong-vecto-lang-tru",
+    "topic": "Vectơ",
+    "title": "Đổi đáy lăng trụ, tổng hai vectơ đi về đâu?",
+    "lead": "Một mũi tên ở đáy trên và một mũi tên ở đáy dưới có thể nối thành một đường đi. Câu 9 của JEE Advanced 1 đẩy ý tưởng ấy xa hơn, đến một tỉ số không phụ thuộc hình dạng tam giác.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 1",
+      "id": "I.1",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=1",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "C"
+    },
+    "sources": [
+      {
+        "id": "in",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 1",
+        "url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=5",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/05-an-do-jee-1-giao-vien.pdf",
+        "items": [
+          [
+            "9",
+            3
+          ]
+        ],
+        "originals": [
+          "https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=5"
+        ]
+      }
+    ],
+    "lines": [
+      "Hãy nghiêng lăng trụ thật nhiều về bên phải. Nếu kết quả của phép cộng cũng nghiêng theo cạnh bên, ta đã vô tình đưa vào một chuyển động mà đề không yêu cầu. Phép thử này giúp đọc câu mở đầu mã 0101 ngay cả khi hình vẽ khiến hai đáy trông khác nhau.",
+      "##Điểm đặt thay đổi, mũi tên giữ nguyên",
+      "Trong lăng trụ, phép tịnh tiến biến $A$ thành $A'$ cũng biến $C$ thành $C'$. Vì vậy $\\overrightarrow{A'C'}=\\overrightarrow{AC}$. Đưa mũi tên thứ hai về đáy dưới, ta được hành trình từ $B$ đến $A$, rồi từ $A$ đến $C$.",
+      "$\\overrightarrow{BA}+\\overrightarrow{A'C'}=\\overrightarrow{BC}.$",
+      "Chọn C. Lập luận chỉ dùng tính chất của lăng trụ. Cạnh bên có vuông góc với đáy hay không đều không ảnh hưởng.",
+      "Một cách kiểm tra nữa là gọi vectơ tịnh tiến là $\\vec{t}\\,$. Khi trừ tọa độ hai đầu, ta có $(C+\\vec t)-(A+\\vec t)=C-A$. Hai phần dịch chuyển triệt tiêu. Đây là lý do có thể trượt một vectơ đi nơi khác để thuận tiện cho phép cộng.",
+      "%prism",
+      "##Ba phương án sai cho ba đường đi khác",
+      "=Phương án|Điểm cần kiểm tra",
+      "=A|Đi từ $B$ tới $C'$ sẽ cộng thêm một lần dịch chuyển sang đáy trên.",
+      "=B|Từ $C'$ tới $B'$ tương ứng với từ $C$ tới $B$, ngược hướng kết quả.",
+      "=D|Từ $A'$ về $A$ là chuyển động dọc cạnh bên, trong khi tổng vừa tìm có phương thuộc đáy.",
+      "Đặc biệt, so sánh độ dài không loại được B. Hai vectơ đối nhau luôn dài bằng nhau. Câu hỏi “điểm cuối là điểm nào?” làm rõ điều mà một phép đo bằng thước bỏ sót.",
+      "##Ấn Độ dựng lại hai mũi tên từ một đẳng thức",
+      "Trong câu 9 bài thi 1, lấy $R$ làm gốc và gọi $\\vec p,\\vec q,\\vec s$ là các vectơ vị trí của $P,Q,S$. Điều kiện cân bằng ba vectơ xuất phát từ $S$ với trọng số 1, 5, 6 cho",
+      "$(\\vec p-\\vec s)+5(\\vec q-\\vec s)-6\\vec s=\\vec0.$",
+      "Vậy $\\vec s=(\\vec p+5\\vec q)/12$. Hai trung điểm $E,F$ của $PR,QR$ có vectơ vị trí lần lượt bằng $\\vec p/2$ và $\\vec q/2$. Lấy hiệu như ở bài lăng trụ, ta thu được",
+      "$\\overrightarrow{ES}=\\frac5{12}(\\vec q-\\vec p),$",
+      "$\\overrightarrow{EF}=\\frac12(\\vec q-\\vec p).$",
+      "Cả hai cùng hướng từ $P$ tới $Q$. Điểm $S$ nằm trên đoạn $EF$, cách $E$ một phần bằng $5/6$ độ dài đoạn. Đề hỏi theo thứ tự ngược lại nên $EF/ES=6/5$.",
+      "##Vì sao ba trọng số lại là 1, 5, 6?",
+      "Điểm đáng chú ý là $1+5=6$. Gộp hai trọng số đầu thành một điểm trên $PQ$, điểm ấy có tổng trọng số bằng trọng số của $R$. Vì vậy $S$ là trung điểm của đoạn nối $R$ với điểm vừa gộp. Đường trung bình $EF$ xuất hiện một cách tự nhiên. Ở Việt Nam, hai vectơ bằng nhau đã hiện trên hình. Ở Ấn Độ, người giải phải làm lộ ra phương chung bằng phép trừ.",
+      "?Giữ hai trọng số đầu là 1 và 5 nhưng đổi trọng số ở $R$ thành 3. Điểm $S$ còn thuộc $EF$ không?",
+      "!Không. Khi lấy $R$ làm gốc, tổng hai hệ số của $\\vec p,\\vec q$ trong $\\vec s$ bằng $6/9=2/3$. Mọi điểm trên đường thẳng $EF$ đều có tổng hai hệ số bằng $1/2$. Hai đường song song này khác nhau."
+    ]
+  },
+  {
+    "slug": "duong-thang-song-song-mat-phang",
+    "topic": "Hình học không gian",
+    "title": "Một đường cùng phương đã đủ để kết luận song song với mặt phẳng?",
+    "lead": "Ở câu 2 Việt Nam, chỉ cần nhìn hai đầu mút của một cạnh đã loại được ba phương án. Sang câu 9 Cao khảo Trung Quốc, cùng một mặt phẳng lại có thể dùng để kiểm tra cả song song và vuông góc.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 2",
+      "id": "I.2",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=1",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "C"
+    },
+    "sources": [
+      {
+        "id": "cn",
+        "country": "Trung Quốc",
+        "name": "Trung Quốc · Cao khảo toàn quốc I",
+        "url": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_1.shtml",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/01-trung-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "9",
+            3
+          ]
+        ],
+        "originals": [
+          "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_1.shtml"
+        ]
+      }
+    ],
+    "lines": [
+      "Đặt một chiếc bút trên mặt bàn, rồi nâng nó thẳng lên vài xentimét mà không xoay. Ở cả hai vị trí, bút đều cùng phương với một đường vẽ trên bàn. Tuy nhiên, chỉ sau khi nâng, đường thẳng chứa bút mới song song với mặt bàn theo định nghĩa hình học phổ thông.",
+      "##Bắt đầu bằng việc tìm điểm chung",
+      "Trong hình hộp của câu 2, xét đường thẳng $AB$ và bốn mặt phẳng. Hãy thử tìm ngay một điểm của đường nằm trên từng mặt. Chỉ một điểm chung cũng đủ bác bỏ kết luận song song, dù chưa biết đường ấy cắt mặt hay nằm trọn trong mặt.",
+      "=Phương án|Mặt phẳng|Điều nhìn thấy",
+      "=A|$(CC'A'A)$|Chứa $A$",
+      "=B|$(BB'C'C)$|Chứa $B$",
+      "=C|$(A'B'C'D')$|Song song với mặt đáy dưới",
+      "=D|$(AA'D'D)$|Chứa $A$",
+      "Chọn C. Ta có thể chứng minh trực tiếp vì $AB$ nằm trong mặt đáy dưới, hai mặt đáy của hình hộp song song và phân biệt. Vì thế mọi điểm trên đường thẳng $AB$, kể cả phần kéo dài, đều ở ngoài mặt đáy trên.",
+      "%parallel",
+      "##Một phép kiểm có thể dùng cả khi hình bị nghiêng",
+      "Lấy $A$ làm gốc, dùng ba vectơ theo $AB,AD,AA'$ làm cơ sở. Mỗi điểm có thể viết dưới dạng $A+x\\vec u+y\\vec v+z\\vec w$. Trong hệ này, mặt đáy trên gồm các điểm có $z=1$ còn đường $AB$ có $y=z=0$. Hai điều kiện về $z$ loại trừ nhau.",
+      "Ba trục ở đây có thể xiên. Ta đang xét sự thuộc mặt phẳng nên chưa cần công thức góc hay độ dài. Nếu chuyển sang xét vuông góc, dùng tích vô hướng như với hệ trục trực chuẩn sẽ cần thêm điều kiện.",
+      "##Vì sao Cao khảo cần một lăng trụ đều?",
+      "Ở câu 9 đề toàn quốc I, $D$ là trung điểm của $BC$ trong đáy tam giác đều. Gọi $\\Pi=(AA_1D)$. Giao tuyến của $\\Pi$ với mặt đáy là $AD$. Do $C$ không thuộc $AD$, đường $CC_1$ có một điểm ngoài $\\Pi$. Thêm $CC_1\\parallel AA_1$ là đủ kết luận $CC_1\\parallel\\Pi$.",
+      "Muốn kiểm tra $BC\\perp\\Pi$, ta cần hai phương cắt nhau trong $\\Pi$. Trung tuyến $AD$ cũng là đường cao của tam giác đều. Cạnh bên $AA_1$ vuông góc mặt đáy vì lăng trụ đứng. Vậy $BC$ vuông góc với cả hai phương ấy. Hai nhận định B và D cùng đúng trong câu nhiều lựa chọn của Trung Quốc.",
+      "Hai nhận định kia cũng đáng kiểm tra. Hình chiếu của $A_1C$ lên đáy là $AC$, tạo với $AD$ góc $30^\\circ$, nên $AD$ không vuông góc $A_1C$. Còn $A_1B_1$ cùng phương $AB$, khác phương $AD$.",
+      "##Thử bỏ bớt một giả thiết",
+      "Nghiêng cạnh bên của lăng trụ Trung Quốc về phía $BC$, giữ hai đáy là tam giác đều và là ảnh tịnh tiến của nhau. Kết luận song song vẫn đứng vững. Quan hệ vuông góc có thể mất vì cạnh bên đã có thành phần theo $BC$. Phép thử này tách rõ hai vai trò của giả thiết “đều” trong cùng một hình.",
+      "?Một đường đi qua $A'$ và song song với $AB$ có song song với mặt đáy trên của hình hộp không?",
+      "!Đường ấy chính là $A'B'$. Nó nằm trọn trong mặt đáy trên. Có chung phương với $AB$ nhưng điều kiện không có điểm chung với mặt đáy trên đã bị phá vỡ."
+    ]
+  },
+  {
+    "slug": "tu-phan-vi-va-tan-so-tich-luy",
+    "topic": "Thống kê",
+    "title": "Vì sao tứ phân vị là 135 giây dù có thể chẳng cuộc gọi nào dài như thế?",
+    "lead": "Việt Nam yêu cầu nội suy từ một bảng ghép nhóm. Ấn Độ đi ngược từ trung vị để tìm tần số. Bảng thời gian của một vận động viên Brazil gợi cách nhận ra dòng nào đang cộng dồn.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 3",
+      "id": "I.3",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=1",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "C"
+    },
+    "sources": [
+      {
+        "id": "in",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 1",
+        "url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=7",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/05-an-do-jee-1-giao-vien.pdf",
+        "items": [
+          [
+            "14",
+            4
+          ]
+        ],
+        "originals": [
+          "https://jeeadv.ac.in/past_qps/2025_1_English.pdf#page=7"
+        ]
+      },
+      {
+        "id": "br",
+        "country": "Brazil",
+        "name": "Brazil · ENEM, quyển 7",
+        "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=26",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/07-brazil-enem-giao-vien.pdf",
+        "items": [
+          [
+            "166",
+            15
+          ]
+        ],
+        "originals": [
+          "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=26"
+        ]
+      }
+    ],
+    "lines": [
+      "Giả sử cả tám cuộc gọi trong nhóm từ 120 đến dưới 160 giây đều kéo dài 121 giây. Thay cả tám bằng những cuộc gọi dài 159 giây. Hai tuần nghe điện thoại rất khác nhau lại cho cùng đáp án ở câu 3 mã 0101. Bảng ghép nhóm đã giữ lại thông tin nào?",
+      "##Tìm đúng nhóm trước khi tính số giây",
+      "Cộng các tần số được 40 cuộc gọi. Tứ phân vị thứ ba ứng với mốc $3n/4=30$ trên thang tần số tích lũy. Đến hết ba nhóm đầu, ta mới có $11+10+6=27$ cuộc. Hết nhóm kế tiếp, con số lên 35. Vì $27<30\\le35$, nhóm cần dùng là $[120,160)$.",
+      "=Mốc thời lượng|Số cuộc ngắn hơn mốc",
+      "=80 giây|21",
+      "=120 giây|27",
+      "=160 giây|35",
+      "=240 giây|40",
+      "Để đi từ 27 đến 30 trên đoạn dài tám đơn vị tần số, ta đã đi $3/8$ đoạn. Công thức nội suy tuyến tính lấy đúng phần ấy của bề rộng 40 giây.",
+      "$Q_3=120+\\frac{30-27}{8}\\cdot40=135.$",
+      "Chọn C. Nếu dùng trung điểm lớp, ta nhận 140 ở phương án B. Hai đáp án 130 và 145 lần lượt ứng với việc đi hai và năm bước, mỗi bước năm giây. Chỉ có ba bước mới khớp mốc 30.",
+      "%quantile",
+      "##Ước lượng nằm ở chỗ nào?",
+      "Ta biết chắc 27 cuộc nằm dưới 120 giây. Ta cũng biết 35 cuộc nằm dưới 160 giây. Còn số cuộc dưới 135 giây chưa xác định. Trong hai ví dụ đầu bài, con số đó có thể là 35 hoặc 27. Nối thẳng hai mốc trên đồ thị tích lũy là một quy ước nội suy giúp đưa ra một giá trị từ dữ liệu đã ghép.",
+      "Đây cũng là lý do không nên lôi quy tắc lấy trung bình hai số đứng giữa của dãy thô vào ngay công thức này. Ta không còn các số đứng ở từng vị trí để thực hiện phép tính đó.",
+      "##Ấn Độ cho trung vị rồi hỏi bảng",
+      "Câu 14 JEE Advanced 1 có 19 quan sát rời rạc, trung vị 6 và đúng một quan sát bằng 6. Sau khi sắp tăng, số 6 phải đứng thứ 10. Có đúng chín số nhỏ hơn 6. Trong đó đã có năm số 4, vậy số 5 xuất hiện bốn lần. Hai tần số chưa biết cộng thành 7 nên số 8 xuất hiện ba lần.",
+      "Đi tiếp, tổng dữ liệu bằng 133, trung bình bằng 7. Tổng độ lệch tuyệt đối quanh 6 là 47, quanh 7 là 48. Có thể dự đoán chênh lệch một đơn vị mà chưa cần cộng lại. Dịch mốc từ 6 lên 7 làm mười giá trị bên trái hoặc bằng 6 xa thêm một đơn vị và chín giá trị bên phải gần hơn một đơn vị.",
+      "##Một phép trừ từ đường chạy Brazil",
+      "Câu 166 ENEM có hai kiểu thời gian. Sau 4 km đồng hồ chỉ 1.132 giây, riêng kilômét thứ tư mất 288 giây. Muốn bình quân 281 giây/km sau 5 km, vận động viên còn $5\\cdot281-1132=273$ giây cho chặng cuối. Phải chạy nhanh hơn chặng trước 15 giây.",
+      "Trong bài Việt Nam, $30-27$ cũng là thao tác lấy phần còn thiếu sau một mốc tích lũy. Khác biệt nằm ở bước kế tiếp. Đồng hồ cho số giây trực tiếp, còn tần số đếm cuộc gọi nên phải đổi ba cuộc thành một phần của khoảng thời gian.",
+      "?Nếu chuyển hai cuộc từ nhóm đầu sang nhóm cuối, giữ tám cuộc của nhóm $[120,160)$, tứ phân vị mới bằng bao nhiêu?",
+      "!Tổng vẫn bằng 40. Trước nhóm đang xét còn 25 cuộc, hết nhóm có 33 cuộc. Mốc 30 vẫn thuộc nhóm này. Nội suy cho $120+(30-25)\\cdot40/8=145$ giây."
+    ]
+  },
+  {
+    "slug": "diem-va-vecto-chi-phuong",
+    "topic": "Đường thẳng trong không gian",
+    "title": "Bộ ba nào là điểm, bộ ba nào chỉ hướng?",
+    "lead": "Câu 4 của Việt Nam và câu 10.1 của Bồ Đào Nha cùng đặt hai bộ ba số cạnh nhau. Muốn phân biệt chúng, hãy cho tham số tăng đúng một đơn vị và quan sát tọa độ thay đổi ra sao.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 4",
+      "id": "I.4",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=1",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "D"
+    },
+    "sources": [
+      {
+        "id": "pt",
+        "country": "Bồ Đào Nha",
+        "name": "Bồ Đào Nha · Toán A, mã 635 đợt 1",
+        "url": "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf#page=6",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/08-bo-dao-nha-635-giao-vien.pdf",
+        "items": [
+          [
+            "10.1",
+            5
+          ]
+        ],
+        "originals": [
+          "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf#page=6"
+        ]
+      }
+    ],
+    "lines": [
+      "Hai người cùng đi trên một đường thẳng. Một người ghi lại tọa độ nơi xuất phát, người kia ghi độ thay đổi tọa độ sau một bước. Cả hai cùng đưa ra ba con số. Bộ nào dùng được để mô tả phương của đường?",
+      "##Một dấu cộng, hai dấu âm",
+      "Ở câu 4 mã 0101, đặt ba phân thức trong phương trình chính tắc bằng $t$. Viết lại từng tọa độ, ta có",
+      "$x=3+4t,\\quad y=-2-5t,\\quad z=1+2t.$",
+      "Tại $t=0$, ta ở điểm $P(3,-2,1)$. Tại $t=1$, ta tới $Q(7,-7,3)$. Lấy tọa độ cuối trừ tọa độ đầu được $\\overrightarrow{PQ}=(4,-5,2)$. Chọn D.",
+      "Dấu cộng trong $y+2$ đến từ phép trừ $y-(-2)$. Nó cho biết tung độ của điểm mốc. Dấu âm ở mẫu $-5$ cho biết khi tham số tăng một đơn vị thì tung độ giảm năm đơn vị. Hai dấu này thực hiện hai công việc khác nhau.",
+      "=Phương án|Lý do giữ hay loại",
+      "=A|Đổi riêng $-5$ thành 5 làm đảo chiều chuyển động theo một trục.",
+      "=B|Bộ $(3,-2,1)$ ghi điểm ứng với $t=0$. Nó không tỉ lệ với vectơ bước đi.",
+      "=C|Bộ $(3,2,1)$ lấy các số trên tử và còn làm mất dấu của tung độ điểm mốc.",
+      "=D|Hiệu tọa độ tại hai giá trị tham số liên tiếp.",
+      "%step",
+      "##Một đường có bao nhiêu cách đi?",
+      "Nếu giảm tham số một đơn vị, vectơ bước đi là $(-4,5,-2)$. Nó vẫn chỉ phương cho đường cũ. Nếu tăng hai đơn vị, ta thu được $(8,-10,4)$. Mọi bội khác 0 của vectơ gốc đều dùng được.",
+      "Phép thử bằng tỉ số phát hiện ngay lỗi của A. Tọa độ đầu và cuối giữ nguyên buộc hệ số nhân phải là 1. Tọa độ giữa lại đòi hệ số $-1$. Không có một hệ số chung nào thỏa mãn cả ba yêu cầu.",
+      "##Bồ Đào Nha đặt thêm điều kiện đi qua điểm",
+      "Trong câu 10.1 đề Toán A, cần chọn đường qua $A(4,2,0)$ có phương vuông góc với phương $(1,1,-5)$ của $DF$. Bốn phương án chỉ dùng hai loại vectơ bước đi. Ta có thể kiểm tra theo nhóm.",
+      "$(5,0,-1)\\cdot(1,1,-5)=10,$",
+      "$(0,5,1)\\cdot(1,1,-5)=0.$",
+      "Còn lại B và D với cùng hướng thứ hai. Ở B, đi từ $(4,-3,-1)$ một bước $(0,5,1)$ tới đúng $A$. Ở D, từ $(4,8,-2)$ muốn đạt cao độ 0 phải đi hai bước. Tung độ khi đó là 18, khác 2. Chọn B.",
+      "Điểm viết sẵn trong phương trình tham số của đáp án đúng lại khác điểm $A$ đề yêu cầu. Đây là chi tiết đáng chú ý khi luyện trắc nghiệm. Gạch bỏ một đường chỉ vì chưa thấy tọa độ điểm quen thuộc có thể làm mất đáp án ngay từ đầu.",
+      "##Một thứ tự kiểm tra tiết kiệm",
+      "Nếu nhiều lựa chọn dùng chung hướng, hãy thử tích vô hướng trước rồi kiểm tra điểm. Nếu mọi đường cùng đi qua điểm đã cho, chỉ cần xét phương. Câu Việt Nam tập trung vào phép đọc hệ số, còn câu Bồ Đào Nha buộc ta phân biệt hai đường song song khác nhau sau khi đã đọc đúng hệ số.",
+      "?Đường qua $(7,-7,3)$ có vectơ chỉ phương $(-8,10,-4)$ có trùng đường của câu Việt Nam không?",
+      "!Có. Điểm đã cho ứng với $t=1$ và vectơ mới bằng $-2$ lần vectơ cũ. Một điểm chung cùng một phương đủ để xác định hai đường trùng nhau."
+    ]
+  },
+  {
+    "slug": "nguyen-ham-va-hang-so",
+    "topic": "Nguyên hàm",
+    "title": "Khi nào được bỏ hằng số C?",
+    "lead": "Câu 5 của Việt Nam hỏi cả một họ nguyên hàm. Hai câu Suneung Hàn Quốc lần lượt cho một tích phân có cận và một giá trị ban đầu. Ba cách ra đề cho thấy hằng số tích phân được xác định như thế nào.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 5",
+      "id": "I.5",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=1",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "A"
+    },
+    "sources": [
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf#page=2",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "7",
+            2
+          ],
+          [
+            "17",
+            5
+          ]
+        ],
+        "originals": [
+          "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf#page=2",
+          "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf#page=6"
+        ]
+      }
+    ],
+    "lines": [
+      "Bốn phương án trong câu 5 mã 0101 đều kết thúc bằng $+C$. Nếu chỉ nhớ rằng lấy nguyên hàm phải thêm hằng số, ta vẫn chưa loại được đáp án nào. Chi tiết quyết định nằm ở hệ số đứng trước $x^3$.",
+      "##Đọc ngược từ đáp án",
+      "Đặt $F(x)=ax^3+C$. Muốn $F$ là nguyên hàm của $x^2$ trên trục số, ta cần $3ax^2=x^2$ với mọi $x$. Thử riêng $x=1$ đã buộc $3a=1$. Kiểm tra lại bằng đạo hàm cho thấy $a=1/3$ thỏa với mọi $x$. Chọn A.",
+      "=Hệ số của $x^3$|Hệ số của $x^2$ sau khi đạo hàm",
+      "=A · $1/3$|1",
+      "=B · $2$|6",
+      "=C · $3$|9",
+      "=D · $1/2$|$3/2$",
+      "Thử tại $x=0$ là một phép kiểm vô ích ở câu này. Cả bốn đạo hàm đều bằng 0 tại đó. Một điểm thử khéo chọn có thể loại nhiều phương án, còn một giá trị trùng hợp đơn lẻ chưa chứng minh được đẳng thức hàm số.",
+      "##Dịch đồ thị thì cái gì còn nguyên?",
+      "Nếu $F$ và $G$ đều có đạo hàm bằng $x^2$ trên $\\mathbb R$, hiệu $F-G$ có đạo hàm bằng 0 trên cả trục số. Theo định lý giá trị trung bình, hiệu ấy là hằng số. Do đó $x^3/3+C$ mô tả đủ mọi nguyên hàm.",
+      "%primitive",
+      "Ở hình trên, khi hai mốc $x=1$ và $x=2$ được giữ cố định, độ chênh tung độ luôn bằng $8/3-1/3=7/3$. Hai tiếp tuyến tại cùng một hoành độ trên hai đồ thị dịch nhau cũng có cùng hệ số góc. Một điều kiện về độ chênh không thể cho biết đồ thị đang nằm cao bao nhiêu.",
+      "##Hàn Quốc cho cận dưới để cố định mốc",
+      "Câu 7 Suneung cho biết hàm tích lũy $H(x)=\\int_0^x f(t)\\,dt$ bằng $3x^3+2x$. Đạo hàm hai vế cho $f(x)=9x^2+2$, do đó $f(1)=11$. Nếu thế 1 vào đa thức ban đầu, ta nhận 5, là giá trị tích lũy đến 1.",
+      "Cận dưới 0 đã kéo theo $H(0)=0$. Nếu có người thêm 7 vào đa thức ở vế phải, đạo hàm vẫn như cũ nhưng đẳng thức tích phân sẽ sai ngay khi thay $x=0$. Đây là một cách phân biệt dữ kiện thừa với điều kiện bắt buộc.",
+      "##Câu 17 cho phép đi hai đường",
+      "Khi biết $f'(x)=9x^2+4x$ và $f(1)=6$, ta có $f(x)=3x^3+2x^2+C$. Thay 1 được $C=1$, rồi $f(2)=33$.",
+      "Cũng có thể tính thẳng phần tăng từ 1 tới 2 bằng $3(8-1)+2(4-1)=27$. Cộng với 6 vẫn ra 33. Cách này không cần tính riêng $C$ vì giá trị ban đầu đã được mang vào phép cộng cuối.",
+      "Câu Việt Nam cần mô tả tất cả đồ thị có cùng đạo hàm. Câu 7 chọn một đồ thị tích lũy bằng cận dưới. Câu 17 chọn một đồ thị bằng một điểm đi qua. Hãy xem dữ kiện nào đang cố định độ cao trước khi quyết định viết $C$ ở đâu.",
+      "?Có nguyên hàm nào của $x^2$ thỏa đồng thời $F(1)=2$ và $F(2)=4$ không?",
+      "!Không. Hai giá trị đã cho chênh nhau 2 trong khi mọi nguyên hàm đều phải có $F(2)-F(1)=7/3$. Thay đổi hằng số không sửa được độ chênh."
+    ]
+  },
+  {
+    "slug": "bon-buoc-cap-so-cong",
+    "topic": "Dãy số",
+    "title": "Từ số hạng thứ nhất đến thứ năm có mấy bước?",
+    "lead": "Một phép đếm khoảng cách nối câu cấp số cộng của Việt Nam với trục số trong đề Thổ Nhĩ Kỳ và hai tổng cấp số nhân ở Cao khảo Trung Quốc. Dấu của bước nhảy có vai trò khác nhau trong ba bài.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 6",
+      "id": "I.6",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=1",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "C"
+    },
+    "sources": [
+      {
+        "id": "tr",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · AYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=26",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/10-tho-nhi-ky-ayt-giao-vien.pdf",
+        "items": [
+          [
+            "3",
+            1
+          ]
+        ],
+        "originals": [
+          "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=26"
+        ]
+      },
+      {
+        "id": "cn",
+        "country": "Trung Quốc",
+        "name": "Trung Quốc · Cao khảo toàn quốc I",
+        "url": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_2.shtml",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/01-trung-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "13",
+            4
+          ]
+        ],
+        "originals": [
+          "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303_2.shtml"
+        ]
+      }
+    ],
+    "lines": [
+      "Viết năm ô trống rồi chỉ vẽ mũi tên nối hai ô liền kề. Có năm ô và bốn mũi tên. Một hình nhỏ như thế đủ giải thích vì sao đáp án $-11$ ở câu 6 mã 0101 rất gần với một lời giải đúng.",
+      "##Ô đầu đã có số",
+      "Cấp số cộng bắt đầu ở 4, mỗi lần chuyển sang ô tiếp theo cộng $-3$. Lần lượt ta có",
+      "=Chỉ số|1|2|3|4|5|6",
+      "=Số bước từ đầu|0|1|2|3|4|5",
+      "=Giá trị|4|1|$-2$|$-5$|$-8$|$-11$",
+      "Số hạng thứ năm bằng $4+4(-3)=-8$, chọn C. Bốn phương án tạo thành một bảng kiểm tra hai quyết định độc lập. Ta đi bốn hay năm bước? Mỗi bước tăng hay giảm?",
+      "Bốn bước tăng cho 16, tức A. Năm bước tăng cho 19, tức B. Năm bước giảm cho $-11$, tức D. Nếu một học sinh chọn D, em đã giữ đúng dấu và chỉ cần xem lại cách tính số khoảng.",
+      "%progression",
+      "Từ số hạng bất kỳ $u_m$, muốn tới $u_n$ ta dùng $u_n-u_m=(n-m)d$. Công thức này còn đúng khi đi lùi. Đi từ ô 5 về ô 2 có $n-m=-3$, nhân với công sai âm cho mức tăng 9. Từ $-8$ ta trở lại 1.",
+      "##Thổ Nhĩ Kỳ cho khoảng cách nhưng giấu hướng",
+      "Câu 3 AYT dùng bốn điểm cách đều trên trục số, theo thứ tự $x,A,y,B$. Trong lời giải, điều kiện khoảng cách cho hai ứng viên của $y$ là $-2$ và 4. Với $y=-2$, điều kiện còn lại buộc $x=0$, trái thứ tự $x<y$. Với $y=4$, ta có $|x|=6$ nên phải lấy $x=-6$.",
+      "Từ $-6$ đến 4 có hai khoảng bằng nhau, mỗi khoảng dài 5. Suy ra $A=-1$ và $B=9$. Nếu chỉ cần tổng, có thể dừng sớm ngay khi biết $y=4$. Vì $y$ là trung điểm của $A$ và $B$, tổng cần tìm là $2y=8$.",
+      "Ở bài Việt Nam, dấu âm đã được ghi trong công sai. Ở bài Thổ Nhĩ Kỳ, khoảng cách cho độ dài, còn chiều tăng trên trục giúp loại nghiệm. Viết bốn điểm theo đúng thứ tự làm lộ ra cả hai thông tin.",
+      "##Trung Quốc chuyển từ cộng sang nhân",
+      "Câu 13 Cao khảo toàn quốc I cho tổng bốn số hạng đầu bằng 4 và tổng tám số hạng đầu bằng 68. Với công bội $q$, số hạng thứ năm cách số hạng thứ nhất bốn bước nhân. Tương tự, số thứ sáu cách số thứ hai bốn bước. Vì thế cả khối thứ hai bằng khối thứ nhất nhân $q^4$.",
+      "$68-4=4q^4,\\qquad q^4=16.$",
+      "Phải giữ cả $q=2$ lẫn $q=-2$. Thử lại, tổng bốn hệ số $1+q+q^2+q^3$ tương ứng là 15 và $-5$. Chọn số đầu bằng $4/15$ hoặc $-4/5$ đều tạo được tổng 4.",
+      "Số bước chẵn đã xóa thông tin về dấu của công bội. Trong cấp số cộng, bốn bước vẫn giữ thông tin ấy vì tổng thay đổi bằng $4d$. Nhìn lại năm ô ban đầu, ta thấy cùng một cách đếm nhưng phép toán khác nhau dẫn tới số nghiệm khác nhau.",
+      "?Nếu một cấp số cộng có $u_5=-8$ và $u_9=-20$, có thể xác định duy nhất $u_1$ không?",
+      "!Có. Từ ô 5 đến ô 9 có bốn bước, nên $d=(-20+8)/4=-3$. Đi ngược bốn bước nữa được $u_1=-8-4(-3)=4$."
+    ]
+  },
+  {
+    "slug": "nghiem-sin-va-duong-tron",
+    "topic": "Lượng giác",
+    "title": "Vì sao sin có chu kỳ 2π mà hai nghiệm liên tiếp chỉ cách nhau π?",
+    "lead": "Hai đầu đường kính nằm ngang giải thích bốn lựa chọn của Việt Nam. Khi Nhật Bản thay số 0 bằng một giá trị sin khác, ta phải theo dõi hai điểm cùng lúc trên đường tròn.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 7",
+      "id": "I.7",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=2",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "D"
+    },
+    "sources": [
+      {
+        "id": "jp2",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test II/B/C",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf#page=2",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/04-nhat-ban-2bc-giao-vien.pdf",
+        "items": [
+          [
+            "1.1",
+            1
+          ]
+        ],
+        "originals": [
+          "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf#page=2"
+        ]
+      }
+    ],
+    "lines": [
+      "Hãy che tất cả công thức lượng giác và đánh dấu điểm có góc 0 trên đường tròn đơn vị. Đi nửa vòng, ta tới một điểm khác hẳn nhưng độ cao vẫn bằng 0. Đây là nghiệm khiến đáp án B của câu 7 mã 0101 bị loại.",
+      "##Chu kỳ của hàm và khoảng cách giữa các nghiệm",
+      "Điểm biểu diễn góc $x$ có tọa độ $(\\cos x,\\sin x)$. Điều kiện $\\sin x=0$ đặt điểm ấy trên trục hoành. Hai giao điểm là $(1,0)$ và $(-1,0)$. Điểm thứ nhất cho các góc $2k\\pi$, điểm thứ hai cho $\\pi+2k\\pi$. Gộp hai họ được $x=k\\pi$ với $k$ nguyên. Chọn D.",
+      "Kiểm tra một phương án mô tả tập nghiệm cần hai chiều. Tất cả số nó sinh ra có thỏa phương trình không? Mọi nghiệm có được nó sinh ra không?",
+      "=Phương án|Một phép thử đủ để phân biệt",
+      "=A|Cho $k=0$ được $\\pi/2$, có sin bằng 1.",
+      "=B|Mọi số đều thỏa, nhưng thiếu $\\pi$.",
+      "=C|Cho $k=0$ cũng được $\\pi/2$.",
+      "=D|Gồm đủ cả bội chẵn và bội lẻ của $\\pi$.",
+      "Công thức $\\sin(x+\\pi)=-\\sin x$ giải thích toàn bộ. Dịch nửa vòng làm đảo dấu hầu hết các giá trị, riêng số 0 vẫn giữ nguyên. Do đó $\\pi$ là một bước lặp của tập nghiệm này dù không phải chu kỳ của hàm sin.",
+      "%sine",
+      "##Nhật Bản cho hai điểm chuyển động",
+      "Ở câu 1 mục đầu của Common Test II/B/C, đặt $\\alpha=\\theta+\\pi/6$ và $\\beta=2\\theta$. Ta tìm các $\\theta$ trong $[0,\\pi)$ để hai điểm cùng tung độ. Nếu chỉ giải $\\alpha=\\beta$, ta tìm được $\\theta=\\pi/6$ rồi bỏ lỡ hai nghiệm.",
+      "Hai điểm trên đường tròn cùng tung độ có thể trùng nhau hoặc đối xứng qua trục tung. Trường hợp thứ nhất cho $\\alpha-\\beta=2k\\pi$. Hiệu $\\pi/6-\\theta$ nằm giữa $-5\\pi/6$ và $\\pi/6$, có kể đầu phải. Bội duy nhất của $2\\pi$ trong đó là 0.",
+      "Ở trường hợp thứ hai, tổng $\\alpha+\\beta=3\\theta+\\pi/6$ phải bằng một bội lẻ của $\\pi$. Tổng chạy trong $[\\pi/6,19\\pi/6)$, nên chỉ cần xét $\\pi$ và $3\\pi$. Hai giá trị tương ứng là $5\\pi/18$ và $17\\pi/18$. Cả ba nghiệm đều thuộc miền đã cho.",
+      "##Cách phát hiện nghiệm cuối bị bỏ quên",
+      "Nghiệm $17\\pi/18$ ứng với góc $\\theta$ bằng $170^\\circ$. Khi ấy hai góc đem so là $200^\\circ$ và $340^\\circ$. Chúng nằm dưới trục hoành và có tổng $540^\\circ$, vẫn cùng tung độ. Nếu chỉ nhớ “hai góc bù nhau có cùng sin”, người giải dễ dừng ở tổng $180^\\circ$.",
+      "Câu Việt Nam kiểm tra khả năng gom hai họ nghiệm thành một công thức ngắn. Câu Nhật Bản bắt đầu từ phép so sánh hai góc, rồi buộc ta tách thành hai quan hệ hình học. Trong cả hai bài, cách kiểm tra cuối là đếm điểm trên đường tròn trước khi đếm giá trị của tham số.",
+      "?Trong $[0,2\\pi)$, các nghiệm của $\\sin x=1/2$ có còn cách đều nhau nếu tính cả khoảng qua đầu vòng không?",
+      "!Hai nghiệm là $\\pi/6$ và $5\\pi/6$. Khoảng thứ nhất bằng $2\\pi/3$, khoảng còn lại bằng $4\\pi/3$. Chúng cùng tung độ nhưng không nằm ở hai đầu một đường kính."
+    ]
+  },
+  {
+    "slug": "dien-tich-va-gia-tri-tuyet-doi",
+    "topic": "Tích phân",
+    "title": "Hai tam giác bằng nhau, vì sao tích phân lại bằng 0?",
+    "lead": "Vị trí dấu giá trị tuyệt đối quyết định đáp án câu 8 Việt Nam. Trong JEE Advanced 2 của Ấn Độ, người giải còn phải nhận ra lúc nào hai đường thẳng đổi vai trò làm biên trên.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 8",
+      "id": "I.8",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=2",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "B"
+    },
+    "sources": [
+      {
+        "id": "in2",
+        "country": "Ấn Độ",
+        "name": "Ấn Độ · JEE Advanced 2",
+        "url": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf#page=1",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/06-an-do-jee-2-giao-vien.pdf",
+        "items": [
+          [
+            "2",
+            1
+          ]
+        ],
+        "originals": [
+          "https://jeeadv.ac.in/past_qps/2025_2_English.pdf#page=1"
+        ]
+      }
+    ],
+    "lines": [
+      "Một học sinh tính được tích phân bằng 0 rồi cẩn thận lấy giá trị tuyệt đối. Kết quả vẫn bằng 0. Trên giấy, hai tam giác do đường thẳng cắt trục hoành lại hiện rõ. Diện tích đã biến mất ở bước nào?",
+      "##Hai phép tính trông gần giống nhau",
+      "Trong câu 8 mã 0101, đường $y=2x-3$ cắt trục hoành tại $x=3/2$, đúng giữa 1 và 2. Ở hai đầu, tung độ lần lượt bằng $-1$ và 1. Mỗi tam giác có đáy dài $1/2$ và cao 1, nên diện tích mỗi phần bằng $1/4$.",
+      "Tích phân có dấu ghi nhận phần bên trái là $-1/4$, phần bên phải là $1/4$. Khi cộng hai phần này, thông tin về từng độ lớn đã mất. Muốn tính diện tích phải lấy chiều cao không âm ở từng vị trí.",
+      "$S=\\int_1^2|2x-3|\\,dx=\\frac12.$",
+      "Chọn B. Đặt dấu giá trị tuyệt đối bên ngoài như D cho 0. Phương án A nhân thêm $\\pi$ dù đang xét hình phẳng. Phương án C bình phương bán kính rồi nhân $\\pi$ trước khi tích phân, phù hợp với cách tính thể tích khi quay miền quanh trục hoành.",
+      "%area",
+      "##Đo mức sai bằng phần nhỏ hơn",
+      "Gọi $P$ là diện tích phía trên trục, $N$ là diện tích phía dưới. Hai cách tính lần lượt cho $P+N$ và $|P-N|$. Hiệu của chúng là $2\\min(P,N)$. Chỉ khi một trong hai diện tích bằng 0 thì hai công thức mới trùng nhau.",
+      "Ở đề Việt Nam, hai phần bằng nhau nên cách đặt dấu bên ngoài làm mất toàn bộ diện tích. Thử kéo giao điểm về gần một đầu đoạn. Sai số sẽ nhỏ dần dù công thức ở D vẫn sai khi đường thẳng còn cắt bên trong.",
+      "##Ấn Độ yêu cầu tìm chiều cao trước",
+      "Câu 2 bài thi 2 JEE Advanced mô tả miền bằng bốn bất đẳng thức. Với $x>0$, đáy của một lát dọc là $1/x$. Đỉnh phải ở dưới cả hai đường $u=(5x-1)/4$ và $v=17/4-x$, nên đường thấp hơn quyết định độ cao được phép.",
+      "Hai đường gặp nhau ở $x=2$. Về bên trái, $u$ thấp hơn và $u>1/x$ tương đương $(5x+4)(x-1)>0$. Ta chỉ giữ $1<x\\le2$. Về bên phải, $v>1/x$ tương đương $(4x-1)(x-4)<0$. Kết hợp $x>2$ cho $2<x<4$.",
+      "=Khoảng xét|Biên trên|Chiều cao",
+      "=Từ 1 đến 2|$u$|$u-1/x$",
+      "=Từ 2 đến 4|$v$|$v-1/x$",
+      "Tính phần dưới hai đoạn thẳng bằng hai hình thang. Các độ cao tại 1, 2, 4 là $1,9/4,1/4$. Tổng diện tích hình thang là $13/8+5/2=33/8$. Trừ phần dưới hypebol, diện tích cần tìm bằng $33/8-\\ln4$. Việc loại biên theo dấu bất đẳng thức nghiêm ngặt không thay đổi diện tích.",
+      "##Nên chia khoảng ở đâu?",
+      "Ở Việt Nam, hai đường đổi vị trí trên dưới tại giao điểm với trục hoành. Ở Ấn Độ, hai ứng viên làm biên trên đổi thứ tự tại $x=2$. Vẽ một đoạn thẳng đứng nhỏ ở mỗi phía của điểm nghi ngờ rồi gọi tên đầu trên và đầu dưới là đủ để quyết định có cần đổi công thức hay không.",
+      "?Giữ $y=2x-3$ nhưng mở rộng đoạn thành $[1,3]$. Lấy giá trị tuyệt đối sau khi tích phân sẽ hụt bao nhiêu diện tích?",
+      "!Phần dưới vẫn bằng $1/4$. Phần trên là tam giác có đáy $3/2$, cao 3 nên bằng $9/4$. Diện tích thật bằng $5/2$, còn độ lớn tích phân bằng 2. Phần hụt là $1/2$."
+    ]
+  },
+  {
+    "slug": "phap-tuyen-va-mat-cau",
+    "topic": "Phương trình mặt phẳng",
+    "title": "Qua đúng điểm vẫn có thể chọn sai mặt phẳng",
+    "lead": "Đề Việt Nam cho một điểm và một pháp tuyến. Đề Nhật Bản giấu hai mặt phẳng trong điều kiện về tam giác đều trên mặt cầu. Cùng một tích vô hướng dẫn người đọc từ kiểm tra đáp án đến đếm số vị trí có thể có.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 9",
+      "id": "I.9",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=2",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "A"
+    },
+    "sources": [
+      {
+        "id": "jp2",
+        "country": "Nhật Bản",
+        "name": "Nhật Bản · Common Test II/B/C",
+        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf#page=28",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/04-nhat-ban-2bc-giao-vien.pdf",
+        "items": [
+          [
+            "6.1",
+            8
+          ],
+          [
+            "6.3",
+            9
+          ]
+        ],
+        "originals": [
+          "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf#page=28",
+          "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf&n=2025_op_30_sugaku2BC.pdf#page=31"
+        ]
+      }
+    ],
+    "lines": [
+      "Nếu thay tọa độ điểm $A$ vào bốn phương trình rồi dừng lại ngay khi gặp số 0, ta đã gặp may ở câu 9 mã 0101. Thao tác đó chỉ kiểm tra được một trong hai điều kiện xác định mặt phẳng. Có vô số mặt phẳng đi qua cùng một điểm.",
+      "##Một phương trình ghi hai thông tin",
+      "Điểm cho trước là $A(2,1,-4)$, pháp tuyến là $\\vec n=(3,2,-1)$. Với $M(x,y,z)$ trên mặt phẳng, $\\overrightarrow{AM}$ phải vuông góc với $\\vec n$. Do đó",
+      "$3(x-2)+2(y-1)-(z+4)=0.$",
+      "Chọn A. Dấu cộng trong $z+4$ xuất hiện vì ta trừ tọa độ $-4$. Dấu trừ trước ngoặc lại đến từ tọa độ cuối của pháp tuyến. Khai triển cho $3x+2y-z=12$.",
+      "##Hai lượt kiểm tra độc lập",
+      "Trước hết đọc ba hệ số của $x,y,z$. Bộ $(2,1,-4)$ trong B và D không tỉ lệ với $(3,2,-1)$ nên hai mặt ấy có hướng khác với mặt cần tìm. Phương án C dùng đúng pháp tuyến nhưng đi qua điểm đối của $A$ qua gốc tọa độ.",
+      "=Phương trình|Thay $A$ vào vế trái",
+      "=$3x+2y-z=12$|12, khớp",
+      "=$3x+2y-z=-12$|12, không khớp",
+      "Hai mặt trên song song. Nếu chỉ nhìn hệ số, rất dễ coi chúng là cùng một mặt. Khoảng cách giữa chúng bằng $24/\\sqrt{14}$. Có thể kiểm tra bằng cách lấy hiệu hai hằng số rồi chia cho độ dài pháp tuyến chung.",
+      "%normal",
+      "##Nhật Bản tìm hai mặt phẳng từ ba dây cung",
+      "Ở phần tự chọn số 6 Common Test II/B/C, xét mặt cầu đơn vị tâm $O$, hai điểm $A=(1,0,0)$ và $B=(a,\\sqrt{1-a^2},0)$ với $-1<a<1$. Ta muốn tìm $C=(x,y,z)$ trên cầu để tam giác $ABC$ đều.",
+      "Vì các bán kính bằng 1, ta có $AC^2=2-2\\overrightarrow{OA}\\cdot\\overrightarrow{OC}$. Áp dụng cùng phép tính cho hai cạnh kia, điều kiện ba cạnh bằng nhau trở thành hai phương trình",
+      "$x=a,\\qquad ax+\\sqrt{1-a^2}\\,y=a.$",
+      "Đây là hai mặt phẳng có pháp tuyến lần lượt là $\\overrightarrow{OA}$ và $\\overrightarrow{OB}$. Giao tuyến song song trục $Oz$ vì hai phương trình đều không chứa $z$ và hai pháp tuyến không cùng phương.",
+      "##Khi giao tuyến vừa chạm mặt cầu",
+      "Thay $x=a$ được $y=a(1-a)/\\sqrt{1-a^2}$. Dùng phương trình mặt cầu để tìm tọa độ cuối,",
+      "$z^2=\\frac{(1-a)(1+2a)}{1+a}.$",
+      "Trong miền đã cho, $1-a$ và $1+a$ đều dương. Nếu $a<-1/2$ thì không có điểm $C$. Khi $a=-1/2$, chỉ có một điểm vì $z=0$. Nếu $-1/2<a<1$, có hai điểm đối xứng qua mặt phẳng $Oxy$.",
+      "Ở đề Việt Nam, pháp tuyến đi thẳng vào phương trình. Trong câu Nhật Bản, bình phương độ dài dây cung làm lộ ra hai pháp tuyến. Từ đó bài kiểm tra sự tồn tại của tam giác trở thành bài xét xem một đường có chạm mặt cầu hay không.",
+      "?Nếu đồng thời đổi dấu cả ba hệ số trong phương trình Việt Nam mà giữ nguyên vế phải là 12 thì điểm $A$ còn thuộc mặt mới không?",
+      "!Không. Ta thu được $3x+2y-z=-12$, chính là mặt song song đi qua điểm đối của $A$. Muốn viết lại cùng một mặt phẳng, phải nhân cả hai vế với cùng một số khác 0."
+    ]
+  },
+  {
+    "slug": "logarit-va-nghiem-ngoai-lai",
+    "topic": "Logarit",
+    "title": "Một phương trình logarit, hai lần phải nhìn lại điều kiện",
+    "lead": "Ở Việt Nam, cả bốn lựa chọn đều nằm trong miền xác định. Sang câu 16 Suneung, chính miền xác định lại giúp loại một nghiệm có vẻ hoàn toàn hợp lý sau phép biến đổi.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 10",
+      "id": "I.10",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=2",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "C"
+    },
+    "sources": [
+      {
+        "id": "kr",
+        "country": "Hàn Quốc",
+        "name": "Hàn Quốc · Suneung, mã chẵn",
+        "url": "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf#page=6",
+        "pdf": "/assets/toan-tuyen-sinh-2025-day-du/02-han-quoc-giao-vien.pdf",
+        "items": [
+          [
+            "16",
+            5
+          ]
+        ],
+        "originals": [
+          "https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/mathA_2_mun_58RVB9RC.pdf#page=6"
+        ]
+      }
+    ],
+    "lines": [
+      "Nếu chỉ có vài giây nhìn vào câu 10 mã 0101, hãy tự hỏi số nào có logarit cơ số 3 bằng 2. Câu trả lời là 9. Đó là giá trị của cả biểu thức nằm trong logarit. Còn ô cần chọn lại hỏi giá trị của $x$.",
+      "##Đổi vai giữa số mũ và đối số",
+      "Với $\\log_3(2x-1)=2$, điều kiện là $x>1/2$. Dùng định nghĩa, ta có $2x-1=3^2=9$, suy ra $2x=10$ và $x=5$. Chọn C. Thay ngược lại, $\\log_3 9=2$ xác nhận kết quả.",
+      "=Phương án|Đối số $2x-1$|So với $3^2$",
+      "=A · $7/2$|6|Nhỏ hơn",
+      "=B · $5/2$|4|Nhỏ hơn",
+      "=C · 5|9|Bằng",
+      "=D · 4|7|Nhỏ hơn",
+      "Số 6 ở dòng đầu có thể xuất hiện khi nhầm $3^2$ với $3\\cdot2$. Số 4 ở dòng thứ hai dễ đến từ việc lấy chính số mũ làm cơ số. Còn $x=4$ xuất hiện nếu từ $2x-1=9$ ta viết $2x=9-1$. Mỗi phép thế ngược chỉ tốn một dòng và định vị được bước cần sửa.",
+      "##Tại sao chỉ có một nghiệm?",
+      "Trên $x>1/2$, biểu thức $2x-1$ tăng và hàm logarit cơ số 3 cũng tăng. Vì vậy đồ thị chỉ cắt đường ngang ở mức 2 nhiều nhất một lần. Đây là cách kiểm tra tính duy nhất độc lập với các phương án đã cho.",
+      "%logarithm",
+      "##Hàn Quốc đặt hai cơ số ở hai vế",
+      "Câu 16 Suneung dùng $\\log_2(x-3)=\\log_4(3x-5)$. Hai điều kiện $x-3>0$ và $3x-5>0$ cùng rút về $x>3$. Ghi điều kiện vào đầu dòng giúp ta biết tới cuối bài phải giữ phần nào của trục số.",
+      "Vì $4=2^2$, đổi vế phải về cơ số 2 rồi nhân hai vế với 2 cho",
+      "$2\\log_2(x-3)=\\log_2(3x-5).$",
+      "Trên miền đang xét, vế trái bằng $\\log_2((x-3)^2)$. Hai logarit cùng cơ số bằng nhau khi hai đối số bằng nhau. Ta được $(x-3)^2=3x-5$, hay $(x-2)(x-7)=0$. Trong hai ứng viên, chỉ $x=7$ lớn hơn 3. Thế vào đề, hai vế cùng bằng 2.",
+      "##Nghiệm 2 lọt vào từ đâu?",
+      "Tại $x=2$, biểu thức $x-3$ bằng $-1$. Sau khi bình phương nó thành 1, bằng đúng $3x-5$. Phương trình đại số chấp nhận 2 nếu ta giải nó trên toàn trục số. Trong phương trình logarit ban đầu, $\\log_2(-1)$ không xác định trên tập số thực.",
+      "Vì thế gọi phép đưa hệ số lên số mũ là nguyên nhân gây sai vẫn chưa chính xác. Trên miền $x>3$, mọi bước đều tương đương. Sai sót xảy ra khi ta âm thầm mở rộng miền sau khi bỏ ký hiệu logarit. Câu Việt Nam cho thấy điều kiện có lúc không loại phương án nào. Câu Hàn Quốc cho thấy không thể vì thế mà bỏ qua nó.",
+      "?Nếu đổi đối số vế trái của phương trình Hàn Quốc thành $|x-3|$, giữ vế phải, tập nghiệm thay đổi thế nào?",
+      "!Miền mới là $x>5/3$ và $x\\ne3$. Bình phương giá trị tuyệt đối vẫn cho $(x-3)^2$, nên hai ứng viên là 2 và 7. Lần này cả hai đều hợp lệ. Tại 2, hai vế cùng bằng 0."
+    ]
+  },
+  {
+    "slug": "tiem-can-dung-va-lo-hong",
+    "topic": "Giới hạn",
+    "title": "Mẫu bằng 0, đồ thị có nhất thiết dựng đứng?",
+    "lead": "Đường thẳng x = −1 trên hình của Việt Nam báo hiệu một tiệm cận. Hai câu hỏi từ Thổ Nhĩ Kỳ và Bồ Đào Nha cho thấy một mẫu số tiến về 0 đôi khi lại dẫn tới giới hạn hữu hạn.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 11",
+      "id": "I.11",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=2",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "B"
+    },
+    "sources": [
+      {
+        "id": "tr",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · AYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=31",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/10-tho-nhi-ky-ayt-giao-vien.pdf",
+        "items": [
+          [
+            "19",
+            4
+          ]
+        ],
+        "originals": [
+          "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf#page=31"
+        ]
+      },
+      {
+        "id": "pt",
+        "country": "Bồ Đào Nha",
+        "name": "Bồ Đào Nha · Toán A, mã 635 đợt 1",
+        "url": "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf#page=3",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/08-bo-dao-nha-635-giao-vien.pdf",
+        "items": [
+          [
+            "2.1",
+            1
+          ]
+        ],
+        "originals": [
+          "https://iave.pt/wp-content/uploads/2025/06/EX-MatA635-F1-2025_net-1.pdf#page=3"
+        ]
+      }
+    ],
+    "lines": [
+      "Đặt đầu bút vào con số 2 trên hình câu 11 mã 0101. Kẻ đường ngang qua đó, ta được một tiệm cận thật. Tuy nhiên, câu hỏi yêu cầu đường đứng. Chỉ một từ cuối câu đủ đổi đáp án.",
+      "##Đọc trục trước khi đọc nhánh",
+      "Đường thẳng đứng gồm các điểm có cùng hoành độ. Trên hình, hai nhánh tiến sát một đường như thế khi $x$ tiến đến $-1$. Một nhánh đi lên không bị chặn, nhánh kia đi xuống không bị chặn. Tiệm cận đứng là $x=-1$, chọn B.",
+      "Phương án A ghi $y=2$, đúng là tiệm cận ngang của hình. Phương án C dùng đúng số $-1$ nhưng đặt nó làm tung độ cố định. Phương án D có dạng đường đứng, song $x=2$ đi qua một điểm bình thường của đồ thị.",
+      "##Giả thiết nhỏ bảo vệ kết luận",
+      "Đề còn cho cấu trúc $f(x)=(ax+b)/(cx+d)$ với $ac\\ne0$ và $ad-bc\\ne0$. Nghiệm của mẫu là $x_0=-d/c$. Thay vào tử, ta được $(bc-ad)/c$, khác 0. Vì vậy không thể khử nhân tử làm mẫu triệt tiêu. Đây là lý do tiệm cận đứng thực sự tồn tại trong họ hàm đang xét.",
+      "Từ hai tiệm cận trên hình có thể viết hàm dưới dạng $2+k/(x+1)$ với $k\\ne0$. Nhánh bên phải nằm dưới mức 2 nên $k<0$. Hai tiệm cận chưa cho biết chính xác độ lớn của $k$.",
+      "%asymptote",
+      "##Thổ Nhĩ Kỳ chủ động tìm trường hợp triệt tiêu",
+      "Trong câu 19 AYT, với hàm bậc nhất $f(x)=ax+b$, $a\\ne0$, hàm ngược có dạng $(x-b)/a$. Tỉ số giữa hàm và hàm ngược tại $x\\ne b$ có thể tách thành",
+      "$\\frac{f(x)}{f^{-1}(x)}=a^2+\\frac{ab(a+1)}{x-b}.$",
+      "Để giới hạn tại $b$ hữu hạn, phải có $b=0$ hoặc $a=-1$. Dùng điều kiện $a+b=3$ lần lượt được $(a,b)=(3,0)$ và $(-1,4)$. Giới hạn bằng $a^2$, nên hai giá trị phân biệt cộng lại bằng $9+1=10$.",
+      "Thử đối chiếu với hình Việt Nam. Hệ số của phần phân thức phải khác 0 để có đường tiệm cận đứng. Trong câu Thổ Nhĩ Kỳ, chính hệ số tương ứng phải bằng 0 để thỏa yêu cầu giới hạn hữu hạn.",
+      "##Bồ Đào Nha lấp điểm khuyết bằng một nhánh khác",
+      "Câu 2.1 đề Toán A xét tính liên tục tại 0. Nhánh bên trái là $\\sin x/(1-\\sqrt{1-x})$. Nhân với liên hợp của mẫu, ta đưa nó về",
+      "$\\frac{\\sin x}{x}(1+\\sqrt{1-x}).$",
+      "Khi $x$ tiến tới 0 từ bên trái, hai thừa số lần lượt tiến tới 1 và 2. Giới hạn trái bằng 2. Nhánh bên phải $2\\sin^2x-\\sqrt3x+2$ liên tục và nhận giá trị 2 tại 0. Hai phía khớp nhau nên hàm liên tục ở đó.",
+      "Ba câu cho ba việc cần kiểm tra theo thứ tự. Tìm vị trí mẫu triệt tiêu, xét độ lớn của thương khi tiến sát vị trí ấy, rồi mới hỏi giá trị hàm tại chính điểm đó. Chỉ bước thứ hai quyết định có tiệm cận đứng hay không.",
+      "?Đồ thị $y=(2x+2)/(x+1)$ có tiệm cận đứng tại $x=-1$ không?",
+      "!Không. Với mọi $x\\ne-1$, thương bằng 2. Đồ thị là đường ngang khuyết một điểm $(-1,2)$. Giới hạn ở đó vẫn bằng 2. Hàm này vi phạm giả thiết $ad-bc\\ne0$ của câu Việt Nam."
+    ]
+  },
+  {
+    "slug": "the-tich-khoi-chop-va-lang-tru",
+    "topic": "Hình khối",
+    "title": "Bốn đáp án 10, 20, 30, 60 cùng đến từ một hình chóp",
+    "lead": "Đáy tam giác và đỉnh nhọn tạo ra hai hệ số dễ quên trong đề Việt Nam. Đề Thổ Nhĩ Kỳ yêu cầu khôi phục kích thước từ tổng cạnh, còn Brazil đặt giới hạn cho phần thể tích được phép chiếm chỗ.",
+    "vn": {
+      "name": "Việt Nam · mã 0101 · phần I, câu 12",
+      "id": "I.12",
+      "url": "https://hs.edu.vn/uploads/thi-thu-2025/e-thi-tn-thpt-toan-2025.pdf#page=2",
+      "key": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html",
+      "answer": "D"
+    },
+    "sources": [
+      {
+        "id": "tr2",
+        "country": "Thổ Nhĩ Kỳ",
+        "name": "Thổ Nhĩ Kỳ · TYT",
+        "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=35",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/09-tho-nhi-ky-tyt-giao-vien.pdf",
+        "items": [
+          [
+            "40",
+            7
+          ]
+        ],
+        "originals": [
+          "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf#page=35"
+        ]
+      },
+      {
+        "id": "br",
+        "country": "Brazil",
+        "name": "Brazil · ENEM, quyển 7",
+        "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=29",
+        "pdf": "/assets/toan-tuyen-sinh-2025-tiep-theo/07-brazil-enem-giao-vien.pdf",
+        "items": [
+          [
+            "170",
+            17
+          ]
+        ],
+        "originals": [
+          "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf#page=29"
+        ]
+      }
+    ],
+    "lines": [
+      "Lấy ba số 3, 4, 5 nhân với nhau được 60. Chia đôi còn 30. Chia ba từ 60 được 20. Chia cho cả 2 và 3 được 10. Cả bốn kết quả đều xuất hiện ở câu cuối phần I mã 0101. Mỗi phép chia kể một câu chuyện hình học riêng.",
+      "##Sáu mươi là thể tích của vật nào?",
+      "Trong hình chóp $S.ABC$, hai cạnh $AB=4$, $AC=5$ vuông góc tại $A$. Đoạn $SA=3$ vuông góc với đáy. Ba đoạn đôi một vuông góc này có thể làm ba cạnh của một hình hộp chữ nhật xuất phát từ $A$. Thể tích hình hộp đó đúng bằng 60.",
+      "Đáy $ABC$ chỉ chiếm một nửa hình chữ nhật $4\\times5$. Diện tích tam giác là 10. Nếu giữ nguyên mặt cắt ấy suốt chiều cao 3, ta được lăng trụ thể tích 30. Thu về một đỉnh thành hình chóp sẽ lấy một phần ba thể tích lăng trụ, còn 10. Chọn D.",
+      "=Phương án|Hình tương ứng với kết quả",
+      "=A · 30|Lăng trụ đáy tam giác",
+      "=B · 20|Hình chóp đáy chữ nhật",
+      "=C · 60|Hình hộp chữ nhật",
+      "=D · 10|Hình chóp đáy tam giác",
+      "##Vì sao thu về một đỉnh lại chia ba?",
+      "Cắt hình chóp bằng mặt phẳng song song với đáy, ở độ cao bằng tỉ lệ $t$ của chiều cao toàn khối tính từ đáy. Nhờ đồng dạng, mỗi cạnh của thiết diện bằng $1-t$ lần cạnh tương ứng ở đáy. Diện tích vì thế bằng $10(1-t)^2$.",
+      "%pyramid",
+      "Ở nửa chiều cao, thiết diện chỉ còn một phần tư diện tích đáy. Đó là lý do không thể lấy trung bình đơn giản của diện tích đáy và số 0. Tích phân các lớp mỏng cho $30\\int_0^1(1-t)^2\\,dt=10$, giải thích hệ số $1/3$.",
+      "##Thổ Nhĩ Kỳ giấu kích thước trong số cạnh",
+      "Câu 40 TYT xét lăng trụ đứng đáy vuông. Gọi cạnh đáy là $a$, chiều cao là $h$. Tám cạnh ở hai đáy và bốn cạnh bên có tổng 76, do đó $2a+h=19$. Một cặp cạnh có tổng 24. Vì cả $2a$ và $a+h$ đều nhỏ hơn 19, cặp ấy chỉ có thể gồm hai cạnh cao.",
+      "Suy ra $h=12$ và $a=7/2$. Thể tích bằng $a^2h=147$. Chia thêm cho 3 vì quen tay với bài hình chóp sẽ phá hỏng kết quả. Các thiết diện song song với đáy của lăng trụ có cùng diện tích ở mọi độ cao.",
+      "##Brazil cần phần còn trống trong két nước",
+      "Câu 170 ENEM cho đáy két hình chữ nhật kích thước 2,5 dm và 1,5 dm. Nước dâng tới 2 dm thì phao đóng, nên thể tích tới mực ấy là 7,5 lít. Muốn giữ ít nhất 5 lít nước, các chai ngập trong két được chiếm tối đa 2,5 lít.",
+      "Mỗi chai chiếm 0,3 lít theo mô hình đề. Tám chai để lại 5,1 lít, chín chai chỉ còn 4,8 lít. Vì số chai nguyên nên chọn tám. Trong bài này, xác định đúng thể tích hình hộp mới cho một giới hạn, còn phải chuyển giới hạn ấy thành số vật có thể đặt vào.",
+      "Bài Việt Nam đã cho đủ ba độ dài nhưng cần xác định đúng khối. Bài Thổ Nhĩ Kỳ cho biết khối và yêu cầu suy lại độ dài. Bài Brazil đi thêm một bước từ thể tích sang quyết định nguyên. Trước khi bấm máy, hãy gọi tên cả vật đang đo lẫn đơn vị của kết quả cuối cùng.",
+      "?Cắt song song với đáy tại nửa chiều cao của hình chóp Việt Nam. Thể tích phần chóp nhỏ phía trên bằng bao nhiêu?",
+      "!Mọi độ dài của phần chóp nhỏ bằng một nửa độ dài tương ứng. Thể tích giảm theo lập phương tỉ số, còn $10(1/2)^3=1{,}25$ đơn vị khối."
+    ]
+  }
+]
