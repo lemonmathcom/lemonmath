@@ -313,6 +313,26 @@
     "r7zyj6": {
       "grade": 11,
       "title": "LemonMath · Toán 11 · Bùi Thị Xuân · Bộ luyện 1"
+    },
+    "rti4r6": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Kỳ Anh · Bộ luyện 1"
+    },
+    "rke5dm": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Kỳ Anh · Bộ luyện 2"
+    },
+    "rvdiyp": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Kỳ Anh · Bộ luyện 3"
+    },
+    "rlbw2n": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Kỳ Anh · Bộ luyện 4"
+    },
+    "rkecbi": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 1"
     }
   },
   "questions": [
@@ -25068,6 +25088,2098 @@
       "code": "r7zyj6",
       "anchor": "q18",
       "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên mặt phẳng $Oxy$, biết $\\vec p=(3;-2)$ và $\\vec q=(1;5)$. Vectơ $\\vec v=2\\vec p-\\vec q$ có tọa độ nào sau đây?",
+      "options": [
+        "$(5;-9)$",
+        "$(7;1)$",
+        "$(2;-7)$",
+        "$(5;1)$"
+      ],
+      "answer": "A",
+      "solution": "Nhân từng tọa độ của $\\vec p$ với $2$, ta được $2\\vec p=(6;-4)$. Do đó $\\vec v=(6-1;-4-5)=(5;-9)$. Chọn A.",
+      "code": "rti4r6",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Sử dụng hệ thức giữa tang và côtang",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một góc $\\beta$ thỏa mãn $\\tan\\beta=-\\dfrac{5}{2}$. Giá trị của $\\cot\\beta$ bằng bao nhiêu?",
+      "options": [
+        "$\\dfrac{2}{5}$",
+        "$-\\dfrac{5}{2}$",
+        "$-\\dfrac{2}{5}$",
+        "$\\dfrac{5}{2}$"
+      ],
+      "answer": "C",
+      "solution": "Do $\\tan\\beta$ xác định và khác $0$ nên cả tang và côtang của $\\beta$ đều xác định. Ta có $\\cot\\beta=\\dfrac{1}{\\tan\\beta}=-\\dfrac{2}{5}$. Chọn C.",
+      "code": "rti4r6",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Khảo sát thời gian hoàn thành một bài tập của 18 học sinh, người ta ghi nhận các mức thời gian (phút) $10;12;14;16;18$ với số học sinh tương ứng là $2;5;6;4;1$. Thời gian trung bình bằng bao nhiêu phút, làm tròn đến hàng phần trăm?",
+      "options": [
+        "$14$",
+        "$13{,}66$",
+        "$13{,}7$",
+        "$13{,}67$"
+      ],
+      "answer": "D",
+      "solution": "Số học sinh được khảo sát là $2+5+6+4+1=18$. Tổng thời gian là $10\\cdot2+12\\cdot5+14\\cdot6+16\\cdot4+18\\cdot1=246$ phút. Số trung bình bằng $\\dfrac{246}{18}=13{,}666\\ldots$ phút. Vì chữ số hàng phần nghìn là $6$ nên kết quả làm tròn đến hàng phần trăm là $13{,}67$ phút. Chọn D.",
+      "code": "rti4r6",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm giao của hai khoảng trên trục số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Xét $M=(-\\infty;5]$ và $N=(-2;8)$. Tập hợp gồm tất cả các số thực đồng thời thuộc $M$ và $N$ là",
+      "options": [
+        "$(-2;5]$",
+        "$[-2;5]$",
+        "$(-2;5)$",
+        "$(-\\infty;8)$"
+      ],
+      "answer": "A",
+      "solution": "Một số $x$ thuộc cả hai tập khi $x\\le5$ và $-2\\lt x\\lt8$. Suy ra $-2\\lt x\\le5$. Đầu mút $-2$ bị loại, còn $5$ được nhận. Vậy $M\\cap N=(-2;5]$. Chọn A.",
+      "code": "rti4r6",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khối lượng (kg) của 10 kiện hàng được ghi lại như sau: $12{,}5;14;11{,}8;13{,}6;15{,}2;12;14{,}5;13;11{,}5;14{,}8$. Khoảng biến thiên của mẫu số liệu bằng bao nhiêu kilôgam?",
+      "options": [
+        "$3{,}4$",
+        "$3{,}5$",
+        "$3{,}7$",
+        "$4{,}2$"
+      ],
+      "answer": "C",
+      "solution": "So sánh các số liệu, ta thấy khối lượng lớn nhất là $15{,}2$ kg và nhỏ nhất là $11{,}5$ kg. Vì vậy $R=15{,}2-11{,}5=3{,}7$ kg. Chọn C.",
+      "code": "rti4r6",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Xác định dấu của giá trị lượng giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Biết $90^\\circ\\lt\\beta\\lt180^\\circ$. Trong các bất đẳng thức sau, bất đẳng thức nào đúng?",
+      "options": [
+        "$\\sin\\beta\\lt0$",
+        "$\\cos\\beta\\lt0$",
+        "$\\tan\\beta>0$",
+        "$\\cot\\beta>0$"
+      ],
+      "answer": "B",
+      "solution": "Góc $\\beta$ là góc tù nên $\\sin\\beta>0$ và $\\cos\\beta\\lt0$. Hai giá trị này đều khác $0$ và trái dấu, do đó $\\tan\\beta\\lt0$ và $\\cot\\beta\\lt0$. Chỉ phương án B đúng.",
+      "code": "rti4r6",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng quy tắc hiệu hai vectơ chung điểm cuối",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Với ba điểm tùy ý $M,N,P$, biểu thức $\\overrightarrow{MP}-\\overrightarrow{NP}$ luôn bằng vectơ nào?",
+      "options": [
+        "$\\overrightarrow{PN}$",
+        "$\\overrightarrow{NM}$",
+        "$\\overrightarrow{MN}$",
+        "$\\overrightarrow{PM}$"
+      ],
+      "answer": "C",
+      "solution": "Vectơ đối của $\\overrightarrow{NP}$ là $\\overrightarrow{PN}$. Vì vậy $\\overrightarrow{MP}-\\overrightarrow{NP}=\\overrightarrow{MP}+\\overrightarrow{PN}$. Áp dụng quy tắc ba điểm, tổng này bằng $\\overrightarrow{MN}$. Chọn C.",
+      "code": "rti4r6",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Nhận biết hệ quả của định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong tam giác $MNP$, đặt $m=NP$, $n=MP$, $p=MN$. Biết $\\widehat N=120^\\circ$. Hệ thức nào sau đây đúng?",
+      "options": [
+        "$n^2=m^2+p^2-mp$",
+        "$n^2=m^2+p^2+mp$",
+        "$n^2=m^2+p^2+2mp$",
+        "$n^2=m^2+p^2-2mp$"
+      ],
+      "answer": "B",
+      "solution": "Áp dụng định lí côsin tại góc $N$, ta có $n^2=m^2+p^2-2mp\\cos120^\\circ$. Thay $\\cos120^\\circ=-\\dfrac12$, thu được $n^2=m^2+p^2+mp$. Chọn B.",
+      "code": "rti4r6",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính diện tích tam giác bằng công thức Heron",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một tấm bìa hình tam giác có ba cạnh dài $5$ cm, $6$ cm và $7$ cm. Diện tích của tấm bìa bằng bao nhiêu?",
+      "options": [
+        "$6\\sqrt6\\ \\mathrm{cm}^2$",
+        "$12\\ \\mathrm{cm}^2$",
+        "$6\\sqrt5\\ \\mathrm{cm}^2$",
+        "$15\\ \\mathrm{cm}^2$"
+      ],
+      "answer": "A",
+      "solution": "Vì $5+6>7$ nên ba cạnh đã cho lập thành một tam giác. Nửa chu vi là $p=\\dfrac{5+6+7}{2}=9$ cm. Áp dụng công thức Heron, ta có $S=\\sqrt{9(9-5)(9-6)(9-7)}$. Suy ra $S=\\sqrt{216}=6\\sqrt6\\ \\mathrm{cm}^2$. Chọn A.",
+      "code": "rti4r6",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Kiểm tra nghiệm của hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Điểm nào dưới đây có tọa độ thuộc miền nghiệm của hệ $\\begin{cases}x+2y\\ge4\\\\3x-y\\lt5\\end{cases}$?",
+      "options": [
+        "$(2;1)$",
+        "$(1;2)$",
+        "$(0;1)$",
+        "$(3;2)$"
+      ],
+      "answer": "B",
+      "solution": "Tại $(2;1)$, ta có $x+2y=4$ nhưng $3x-y=5$ nên bất phương trình thứ hai không đúng. Tại $(1;2)$, ta có $5\\ge4$ và $1\\lt5$. Tại $(0;1)$, ta có $2\\lt4$ nên điều kiện thứ nhất sai. Tại $(3;2)$, ta có $3x-y=7>5$ nên điều kiện thứ hai sai. Chọn B.",
+      "code": "rti4r6",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Nhận biết mệnh đề toán học",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Phát biểu nào trong các câu sau là một mệnh đề toán học?",
+      "options": [
+        "Hãy vẽ một đường tròn bán kính $3$ cm.",
+        "Số nào lớn nhất trong các số $2;5;8$?",
+        "Tam giác đều này đẹp quá!",
+        "Số $21$ chia hết cho $4$."
+      ],
+      "answer": "D",
+      "solution": "Câu A là yêu cầu, câu B là câu hỏi và câu C là lời cảm thán nên đều không có giá trị đúng hoặc sai xác định. Câu D là một khẳng định toán học. Vì $21=4\\cdot5+1$ nên khẳng định này sai, nhưng vẫn là một mệnh đề. Chọn D.",
+      "code": "rti4r6",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận dạng bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong bốn bất phương trình sau, bất phương trình nào không có dạng bậc nhất đối với hai ẩn $u,v$?",
+      "options": [
+        "$5u-3v\\ge8$",
+        "$\\dfrac{u}{2}+2v\\lt7$",
+        "$uv+4u\\le9$",
+        "$6-2u>v$"
+      ],
+      "answer": "C",
+      "solution": "Sau khi chuyển vế, A, B và D đều có vế trái dạng $au+bv+c$, với $a,b$ không đồng thời bằng $0$ và vế phải bằng $0$. Ở C, tích $uv$ có tổng số mũ bằng $2$ nên bất phương trình này không phải là bất phương trình bậc nhất hai ẩn. Chọn C.",
+      "code": "rti4r6",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng tính chất vectơ trong hình bình hành và hình chữ nhật",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Cho hình bình hành $MNPQ$ có hai đường chéo cắt nhau tại $I$. Hãy xác định tính đúng sai của từng khẳng định.",
+      "options": [
+        "$\\overrightarrow{MN}=\\overrightarrow{QP}$.",
+        "Nếu $MNPQ$ là hình chữ nhật với $MN=6$, $MQ=8$ thì $|\\overrightarrow{MN}+\\overrightarrow{MQ}|=14$.",
+        "$\\overrightarrow{IN}-\\overrightarrow{IQ}=\\vec0$.",
+        "$\\overrightarrow{NM}+\\overrightarrow{NP}=\\overrightarrow{NQ}$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Hai cạnh đối $MN$ và $QP$ có cùng độ dài, đồng thời các vectơ $\\overrightarrow{MN}$ và $\\overrightarrow{QP}$ cùng hướng.\nb) Sai. Quy tắc hình bình hành cho $\\overrightarrow{MN}+\\overrightarrow{MQ}=\\overrightarrow{MP}$. Với hình chữ nhật đã cho, $MP=\\sqrt{6^2+8^2}=10$, khác $14$.\nc) Sai. Vì $I$ là trung điểm của $NQ$ nên $\\overrightarrow{IQ}=-\\overrightarrow{IN}$. Suy ra $\\overrightarrow{IN}-\\overrightarrow{IQ}=2\\overrightarrow{IN}\\ne\\vec0$.\nd) Đúng. Ta có $\\overrightarrow{NP}=\\overrightarrow{MQ}$. Do đó $\\overrightarrow{NM}+\\overrightarrow{NP}=\\overrightarrow{NM}+\\overrightarrow{MQ}=\\overrightarrow{NQ}$.",
+      "code": "rti4r6",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Xác định giao, hợp và hiệu của hai tập hợp hữu hạn",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Xét hai tập số nguyên $M=\\{-5;-2;1;4;6\\}$ và $N=\\{-2;0;4;7\\}$. Xác định tính đúng sai của mỗi đẳng thức sau.",
+      "options": [
+        "$M\\cap N=\\{-2;1;4\\}$.",
+        "$N\\setminus M=\\{0;7\\}$.",
+        "$M\\cup N=\\{-5;-2;0;1;4;6;7\\}$.",
+        "$M\\setminus N=\\{-5;6\\}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Các phần tử chung của $M$ và $N$ là $-2$ và $4$. Phần tử $1$ không thuộc $N$ nên $M\\cap N=\\{-2;4\\}$.\nb) Đúng. Từ $N$, loại hai phần tử chung là $-2$ và $4$, còn lại $N\\setminus M=\\{0;7\\}$.\nc) Đúng. Gộp các phần tử của hai tập và chỉ viết mỗi phần tử một lần, ta được $M\\cup N=\\{-5;-2;0;1;4;6;7\\}$.\nd) Sai. Các phần tử thuộc $M$ nhưng không thuộc $N$ là $-5$, $1$ và $6$. Vì vậy $M\\setminus N=\\{-5;1;6\\}$. Mệnh đề thiếu phần tử $1$.",
+      "code": "rti4r6",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Áp dụng công thức cộng số phần tử của hai tập hợp",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Trong một nhóm 48 người tham gia ngày hội đọc sách, có 27 người chọn đọc truyện lịch sử, 23 người chọn đọc truyện khoa học và 11 người chọn cả hai thể loại. Có bao nhiêu người trong nhóm không chọn thể loại nào trong hai thể loại này?",
+      "options": [],
+      "answer": "9",
+      "solution": "Gọi $H$ là tập người chọn truyện lịch sử, $K$ là tập người chọn truyện khoa học. Khi cộng $27$ với $23$, nhóm $11$ người chọn cả hai thể loại bị đếm hai lần. Vì vậy $|H\\cup K|=27+23-11=39$. Số người không chọn thể loại nào là $48-39=9$ người.",
+      "code": "rti4r6",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính khoảng cách thực tế bằng định lí côsin",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Từ một đài quan sát $O$, người ta ngắm hai cột mốc $M,N$ trên một khu đất bằng phẳng. Ba điểm được xét trong cùng một mặt phẳng, với $OM=120$ m, $ON=180$ m và $\\widehat{MON}=65^\\circ$. Khoảng cách giữa hai cột mốc bằng bao nhiêu mét, làm tròn đến hàng đơn vị?",
+      "options": [],
+      "answer": "169",
+      "solution": "Áp dụng định lí côsin trong tam giác $OMN$, ta được $MN^2=OM^2+ON^2-2OM\\cdot ON\\cos65^\\circ$. Thay số, ta có $MN^2=46800-43200\\cos65^\\circ$. Lấy căn bậc hai dương, được $MN\\approx168{,}95$ m. Làm tròn đến hàng đơn vị được $169$ m.",
+      "code": "rti4r6",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tối ưu số lượng nguyên dưới ràng buộc ngân sách",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một nhóm có 250 nghìn đồng để mua chai nước và hộp bánh cho chuyến đi. Mỗi chai nước giá 8 nghìn đồng, mỗi hộp bánh giá 15 nghìn đồng. Nhóm phải mua ít nhất 9 hộp bánh. Với số tiền trên, nhóm mua được tối đa bao nhiêu chai nước?",
+      "options": [],
+      "answer": "14",
+      "solution": "Gọi $x,y$ lần lượt là số chai nước và số hộp bánh. Ta có $x,y\\in\\mathbb Z_{\\ge0}$, $y\\ge9$ và $8x+15y\\le250$. Vì $y\\ge9$ nên $8x\\le250-15\\cdot9=115$. Suy ra $x\\le14{,}375$. Do $x$ là số nguyên nên $x\\le14$. Với $x=14$, $y=9$, tổng tiền là $8\\cdot14+15\\cdot9=247$ nghìn đồng, không vượt quá ngân sách. Vậy số chai nước tối đa là $14$.",
+      "code": "rti4r6",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình cộng của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "sa",
+      "prompt": "Số trang sách một học sinh đọc được trong 10 ngày liên tiếp lần lượt là $18;24;16;32;20;28;22;26;14;30$. Trung bình mỗi ngày học sinh đó đọc được bao nhiêu trang sách?",
+      "options": [],
+      "answer": "23",
+      "solution": "Cộng số trang đọc được trong 10 ngày, ta có $18+24+16+32+20+28+22+26+14+30=230$ trang. Số trang trung bình mỗi ngày là $\\overline{x}=\\dfrac{230}{10}=23$ trang.",
+      "code": "rti4r6",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Thực hiện phép toán tập hợp và liệt kê các tập hợp trung gian",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Xét $M=\\{-4;0;2;8\\}$ và $N=\\{0;2;5\\}$.\na) Xác định giao, hợp của $M,N$ và hiệu $M\\setminus N$.\nb) Liệt kê mọi tập hợp $Y$ thỏa mãn $N\\subseteq Y\\subseteq M\\cup N$.",
+      "options": [],
+      "answer": "a) $M\\cap N=\\{0;2\\}$, $M\\cup N=\\{-4;0;2;5;8\\}$, $M\\setminus N=\\{-4;8\\}$.\nb) Có bốn tập hợp $Y$ là $\\{0;2;5\\}$, $\\{-4;0;2;5\\}$, $\\{0;2;5;8\\}$ và $\\{-4;0;2;5;8\\}$.",
+      "solution": "a) Hai phần tử xuất hiện trong cả hai tập là $0$ và $2$, do đó $M\\cap N=\\{0;2\\}$. Tất cả các phần tử thuộc ít nhất một tập tạo thành $M\\cup N=\\{-4;0;2;5;8\\}$. Loại các phần tử chung khỏi $M$, ta được $M\\setminus N=\\{-4;8\\}$.\nb) Điều kiện $N\\subseteq Y$ buộc $Y$ chứa $0;2;5$. Điều kiện $Y\\subseteq M\\cup N$ cho phép bổ sung các phần tử thuộc $(M\\cup N)\\setminus N=\\{-4;8\\}$. Có bốn cách lựa chọn là không thêm phần tử nào, chỉ thêm $-4$, chỉ thêm $8$ hoặc thêm cả hai. Tương ứng, các tập $Y$ là $\\{0;2;5\\}$, $\\{-4;0;2;5\\}$, $\\{0;2;5;8\\}$ và $\\{-4;0;2;5;8\\}$.",
+      "code": "rti4r6",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tìm trọng tâm và cực tiểu độ dài tổ hợp vectơ bằng tọa độ",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Cho tam giác $PQR$ trong hệ trục $Oxy$ với $P(1;5)$, $Q(4;-1)$, $R(-2;2)$.\na) Xác định tọa độ trọng tâm $H$ của tam giác.\nb) Điểm $T$ di chuyển trên trục $Oy$. Tìm vị trí của $T$ để độ dài vectơ $2\\overrightarrow{TP}+\\overrightarrow{TQ}+\\overrightarrow{TR}$ đạt giá trị nhỏ nhất.",
+      "options": [],
+      "answer": "a) $H(1;2)$.\nb) $T\\left(0;\\dfrac{11}{4}\\right)$, giá trị nhỏ nhất bằng $4$.",
+      "solution": "a) Ta có $\\overrightarrow{PQ}=(3;-6)$ và $\\overrightarrow{PR}=(-3;-3)$. Hai vectơ này không cùng phương nên $P,Q,R$ tạo thành một tam giác. Tọa độ trọng tâm là $x_H=\\dfrac{1+4-2}{3}=1$, $y_H=\\dfrac{5-1+2}{3}=2$. Vậy $H(1;2)$.\nb) Đặt $T(0;t)$ với $t\\in\\mathbb R$ vì $T\\in Oy$. Khi đó $\\overrightarrow{TP}=(1;5-t)$, $\\overrightarrow{TQ}=(4;-1-t)$, $\\overrightarrow{TR}=(-2;2-t)$. Đặt $\\vec v=2\\overrightarrow{TP}+\\overrightarrow{TQ}+\\overrightarrow{TR}$. Cộng các tọa độ tương ứng, ta được $\\vec v=(4;11-4t)$. Vì $(11-4t)^2\\ge0$ nên $|\\vec v|=\\sqrt{16+(11-4t)^2}\\ge4$. Dấu bằng xảy ra khi và chỉ khi $11-4t=0$, tức $t=\\dfrac{11}{4}$. Vậy $T\\left(0;\\dfrac{11}{4}\\right)$ và độ dài nhỏ nhất bằng $4$.",
+      "code": "rti4r6",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Phối hợp định lí sin và côsin để tính thời gian di chuyển",
+      "levels": [
+        "VDC"
+      ],
+      "type": "tl",
+      "prompt": "Một thiết bị bay ở vị trí $S$ đang khảo sát một khu vực bằng phẳng. Trên một tuyến đường thẳng có ba trạm đo $K,L,M$ và một điểm tiếp nhận $D$ nằm theo thứ tự $K,L,M,D$, với $KL=LM=7$ km, $MD=4$ km. Các khoảng cách và góc được xét trong cùng một mặt phẳng chứa bốn điểm trên đường và vị trí $S$. Từ $S$, góc giữa hai hướng ngắm đến $K,L$ bằng $45^\\circ$, còn góc giữa hai hướng ngắm đến $L,M$ bằng $90^\\circ$. Thiết bị bay thẳng từ $S$ đến $D$ với tốc độ không đổi $24$ km/h. Tính thời gian bay theo phút.",
+      "options": [],
+      "answer": "Thời gian bay là $25$ phút.",
+      "solution": "Ta có $KM=KL+LM=14$ km. Vì $L$ nằm giữa $K$ và $M$ nên tia $SL$ nằm giữa hai tia $SK,SM$. Do đó $\\widehat{KSM}=45^\\circ+90^\\circ=135^\\circ$.\nÁp dụng định lí sin trong các tam giác $SKL$ và $SLM$, ta được $\\dfrac{SK}{\\sin\\widehat{SLK}}=\\dfrac{KL}{\\sin45^\\circ}$ và $\\dfrac{SM}{\\sin\\widehat{SLM}}=\\dfrac{LM}{\\sin90^\\circ}$. Vì $KL=LM$ và hai góc $\\widehat{SLK},\\widehat{SLM}$ bù nhau nên $SK\\sin45^\\circ=SM\\sin90^\\circ$. Suy ra $SK=\\sqrt2SM$.\nTrong tam giác $SKM$, áp dụng định lí côsin, ta có $KM^2=SK^2+SM^2-2SK\\cdot SM\\cos135^\\circ$. Thay số, được $196=2SM^2+SM^2+2SM^2=5SM^2$. Vì $SM>0$ nên $SM=\\dfrac{14}{\\sqrt5}$ km.\nTam giác $SLM$ vuông tại $S$ nên $\\cos\\widehat{SML}=\\dfrac{SM}{LM}=\\dfrac2{\\sqrt5}$. Hai tia $ML,MD$ đối nhau nên $\\cos\\widehat{SMD}=-\\dfrac2{\\sqrt5}$. Theo định lí côsin trong tam giác $SMD$, ta có $SD^2=SM^2+MD^2-2SM\\cdot MD\\cos\\widehat{SMD}$. Thay số, được $SD^2=\\dfrac{196}{5}+16+\\dfrac{224}{5}=100$. Suy ra $SD=10$ km.\nĐổi thời gian bay từ giờ sang phút, ta được $t=\\dfrac{10}{24}\\cdot60=25$ phút.",
+      "code": "rti4r6",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trong hệ tọa độ $Oxy$, hai vectơ dịch chuyển của một rô-bốt là $\\vec a=(-2;3)$ và $\\vec b=(4;-1)$. Tính tọa độ của vectơ $\\vec w=3\\vec a+\\vec b$.",
+      "options": [
+        "$\\vec w=(-2;8)$",
+        "$\\vec w=(2;2)$",
+        "$\\vec w=(-10;10)$",
+        "$\\vec w=(10;0)$"
+      ],
+      "answer": "A",
+      "solution": "Nhân từng tọa độ của $\\vec a$ với $3$, ta được $3\\vec a=(-6;9)$. Do đó $\\vec w=(-6+4;9-1)=(-2;8)$. Chọn A.",
+      "code": "rke5dm",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Sử dụng hệ thức giữa tang và côtang",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Góc $\\theta$ có $\\cot\\theta=-\\dfrac{4}{7}$. Giá trị của $\\tan\\theta$ là bao nhiêu?",
+      "options": [
+        "$\\dfrac{7}{4}$",
+        "$-\\dfrac{4}{7}$",
+        "$\\dfrac{4}{7}$",
+        "$-\\dfrac{7}{4}$"
+      ],
+      "answer": "D",
+      "solution": "Do $\\cot\\theta$ xác định và khác $0$ nên cả $\\sin\\theta$ và $\\cos\\theta$ đều khác $0$. Từ hệ thức $\\tan\\theta\\cdot\\cot\\theta=1$, suy ra $\\tan\\theta=-\\dfrac{7}{4}$. Chọn D.",
+      "code": "rke5dm",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một cảm biến ghi nhận nhiệt độ trong nhà kính ở $24$ thời điểm. Các mức nhiệt độ (đơn vị $^\\circ\\mathrm C$) là $20;22;24;26;28$ với số lần xuất hiện tương ứng là $3;4;8;6;3$. Nhiệt độ trung bình của các lần đo bằng bao nhiêu độ C, làm tròn đến hàng phần trăm?",
+      "options": [
+        "$24{,}00$",
+        "$24{,}16$",
+        "$24{,}17$",
+        "$24{,}20$"
+      ],
+      "answer": "C",
+      "solution": "Có tất cả $3+4+8+6+3=24$ lần đo. Tổng các giá trị nhiệt độ là $20\\cdot3+22\\cdot4+24\\cdot8+26\\cdot6+28\\cdot3=580$. Số trung bình là $\\overline{x}=\\dfrac{580}{24}=24{,}1666\\ldots$. Làm tròn đến hàng phần trăm được $24{,}17\\,^\\circ\\mathrm C$. Chọn C.",
+      "code": "rke5dm",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm giao của hai khoảng trên trục số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một đại lượng thực $x$ đồng thời thuộc hai tập $E=(-6;3]$ và $F=[-1;+\\infty)$. Tập hợp tất cả các giá trị có thể có của $x$ là tập nào?",
+      "options": [
+        "$(-6;+\\infty)$",
+        "$[-1;3]$",
+        "$(-1;3]$",
+        "$[-1;3)$"
+      ],
+      "answer": "B",
+      "solution": "Từ $x\\in E$ suy ra $-6<x\\le3$. Từ $x\\in F$ suy ra $x\\ge-1$. Hai điều kiện cùng được thỏa mãn khi $-1\\le x\\le3$. Vậy $E\\cap F=[-1;3]$. Chọn B.",
+      "code": "rke5dm",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Độ dài (mm) của $10$ tinh thể được đo trong một thí nghiệm lần lượt là $6{,}2;7{,}5;5{,}8;8{,}4;6{,}9;7{,}1;5{,}3;8{,}7;6{,}5;7{,}8$. Khoảng biến thiên của các số đo này bằng bao nhiêu milimét?",
+      "options": [
+        "$2{,}9$",
+        "$3{,}1$",
+        "$3{,}4$",
+        "$3{,}9$"
+      ],
+      "answer": "C",
+      "solution": "Tinh thể dài nhất có độ dài $8{,}7$ mm và tinh thể ngắn nhất có độ dài $5{,}3$ mm. Do đó khoảng biến thiên là $R=8{,}7-5{,}3=3{,}4$ mm. Chọn C.",
+      "code": "rke5dm",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Xác định dấu của giá trị lượng giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một tia sáng tạo với chiều dương của trục $Ox$ một góc $\\varphi$ thỏa mãn $100^\\circ<\\varphi<150^\\circ$. Giá trị lượng giác nào dưới đây mang dấu dương?",
+      "options": [
+        "$\\sin\\varphi$",
+        "$\\cos\\varphi$",
+        "$\\tan\\varphi$",
+        "$\\cot\\varphi$"
+      ],
+      "answer": "A",
+      "solution": "Vì $90^\\circ<\\varphi<180^\\circ$ nên $\\sin\\varphi>0$ và $\\cos\\varphi<0$. Hai thương $\\tan\\varphi=\\dfrac{\\sin\\varphi}{\\cos\\varphi}$ và $\\cot\\varphi=\\dfrac{\\cos\\varphi}{\\sin\\varphi}$ đều âm. Chọn A.",
+      "code": "rke5dm",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng quy tắc hiệu hai vectơ chung điểm đầu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Ba trạm quan trắc $H,K,L$ nằm tại ba điểm không thẳng hàng. Hiệu hai vectơ $\\overrightarrow{HL}-\\overrightarrow{HK}$ bằng vectơ nào?",
+      "options": [
+        "$\\overrightarrow{LK}$",
+        "$\\overrightarrow{KL}$",
+        "$\\overrightarrow{KH}$",
+        "$\\overrightarrow{LH}$"
+      ],
+      "answer": "B",
+      "solution": "Thay phép trừ bằng phép cộng với vectơ đối, ta có $\\overrightarrow{HL}-\\overrightarrow{HK}=\\overrightarrow{KH}+\\overrightarrow{HL}=\\overrightarrow{KL}$. Chọn B.",
+      "code": "rke5dm",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Nhận biết hệ quả của định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Ba điểm khảo sát $D,E,F$ tạo thành một tam giác có $\\widehat{DEF}=45^\\circ$. Kí hiệu $DE=u$, $EF=v$ và $DF=w$. Công thức nào biểu diễn đúng $w^2$ theo $u,v$?",
+      "options": [
+        "$w^2=u^2+v^2+\\sqrt{2}uv$",
+        "$w^2=u^2+v^2-uv$",
+        "$w^2=u^2+v^2-2uv$",
+        "$w^2=u^2+v^2-\\sqrt{2}uv$"
+      ],
+      "answer": "D",
+      "solution": "Áp dụng định lí côsin tại đỉnh $E$, ta có $w^2=u^2+v^2-2uv\\cos45^\\circ$. Vì $\\cos45^\\circ=\\dfrac{\\sqrt{2}}{2}$ nên $w^2=u^2+v^2-\\sqrt{2}uv$. Chọn D.",
+      "code": "rke5dm",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính diện tích tam giác bằng công thức Heron",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một khu vực lấy mẫu đất có dạng tam giác với ba cạnh dài $7$ m, $8$ m và $9$ m. Diện tích khu vực này bằng bao nhiêu mét vuông?",
+      "options": [
+        "$12\\sqrt{5}$",
+        "$24$",
+        "$6\\sqrt{15}$",
+        "$12\\sqrt{6}$"
+      ],
+      "answer": "A",
+      "solution": "Ba độ dài đã cho thỏa mãn bất đẳng thức tam giác vì $7+8>9$. Nửa chu vi là $p=\\dfrac{7+8+9}{2}=12$ m. Theo công thức Heron, $S=\\sqrt{12\\cdot5\\cdot4\\cdot3}=\\sqrt{720}=12\\sqrt{5}$ m². Chọn A.",
+      "code": "rke5dm",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Kiểm tra nghiệm của hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Hai tham số $x,y$ của một mô hình phải thỏa mãn hệ $\\begin{cases}3x-y\\le5\\\\x+2y>3\\end{cases}$. Cặp giá trị nào dưới đây đáp ứng cả hai điều kiện?",
+      "options": [
+        "$(2;0)$",
+        "$(1;1)$",
+        "$(3;2)$",
+        "$(2;2)$"
+      ],
+      "answer": "D",
+      "solution": "Với $(2;0)$, ta có $3x-y=6>5$, nên loại A. Với $(1;1)$, ta có $x+2y=3$, nên loại B do bất phương trình thứ hai có dấu lớn hơn nghiêm ngặt. Với $(3;2)$, ta có $3x-y=7>5$, nên loại C. Với $(2;2)$, ta có $3x-y=4\\le5$ và $x+2y=6>3$. Chọn D.",
+      "code": "rke5dm",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Nhận biết mệnh đề toán học",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong các câu ghi trên phiếu sinh hoạt của một câu lạc bộ toán học, câu nào là mệnh đề toán học?",
+      "options": [
+        "Hãy vẽ một đường tròn có bán kính $3$ cm.",
+        "Số $21$ chia hết cho $7$.",
+        "Có bao nhiêu số nguyên tố nhỏ hơn $20$?",
+        "Mô hình hình học này thật đẹp!"
+      ],
+      "answer": "B",
+      "solution": "Câu B là một khẳng định toán học có giá trị đúng xác định vì $21=7\\cdot3$. Câu A là yêu cầu thực hiện một thao tác, câu C là câu hỏi và câu D biểu thị cảm xúc. Chọn B.",
+      "code": "rke5dm",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận dạng bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khi lập mô hình với hai biến thực $s,t$, người ta viết các điều kiện dưới đây. Điều kiện nào không phải là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "$5s-3t\\ge8$",
+        "$\\dfrac{s}{2}+\\dfrac{t}{5}<4$",
+        "$st+2s\\le9$",
+        "$7-4s>2t$"
+      ],
+      "answer": "C",
+      "solution": "Sau khi chuyển các hạng tử về cùng một vế, các phương án A, B, D đều có biểu thức dạng $as+bt+c$ với $a,b$ không đồng thời bằng $0$. Phương án C chứa tích $st$ có bậc hai nên không phải là bất phương trình bậc nhất hai ẩn. Chọn C.",
+      "code": "rke5dm",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng tính chất vectơ trong hình bình hành và hình vuông",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Bốn cảm biến đặt tại các đỉnh $E,F,G,H$ theo thứ tự liên tiếp của một hình bình hành. Hai đường chéo $EG$ và $FH$ gặp nhau tại $K$. Xét tính đúng sai của từng phát biểu dưới đây.",
+      "options": [
+        "$\\overrightarrow{EH}=\\overrightarrow{FG}$.",
+        "Nếu bốn cảm biến tạo thành hình vuông cạnh $6$ m thì $\\left|\\overrightarrow{EF}-\\overrightarrow{EH}\\right|=12$ m.",
+        "$\\overrightarrow{KF}+\\overrightarrow{KH}=\\vec{0}$.",
+        "$\\overrightarrow{FE}+\\overrightarrow{FG}=\\overrightarrow{HF}$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Hai cạnh đối $EH$ và $FG$ song song, bằng nhau và hai vectơ $\\overrightarrow{EH},\\overrightarrow{FG}$ cùng hướng.\nb) Sai. Theo quy tắc hiệu hai vectơ chung điểm đầu, $\\overrightarrow{EF}-\\overrightarrow{EH}=\\overrightarrow{HF}$. Trong hình vuông cạnh $6$ m, độ dài đường chéo là $HF=\\sqrt{6^2+6^2}=6\\sqrt{2}$ m, khác $12$ m.\nc) Đúng. Hai đường chéo của hình bình hành cắt nhau tại trung điểm của mỗi đường. Vì $K$ là trung điểm của $FH$ nên $\\overrightarrow{KF}=-\\overrightarrow{KH}$.\nd) Sai. Áp dụng quy tắc hình bình hành tại đỉnh $F$, ta được $\\overrightarrow{FE}+\\overrightarrow{FG}=\\overrightarrow{FH}$. Vectơ $\\overrightarrow{FH}$ là vectơ đối của $\\overrightarrow{HF}$.",
+      "code": "rke5dm",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Xác định giao, hợp và hiệu của hai tập hợp hữu hạn",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Tập mã tín hiệu do thiết bị thứ nhất ghi nhận là $P=\\{2;4;7;9\\}$ và tập mã tín hiệu do thiết bị thứ hai ghi nhận là $Q=\\{2;5;7;8\\}$. Đánh giá tính đúng sai của các đẳng thức sau.",
+      "options": [
+        "$P\\cap Q=\\{2;4;7\\}$.",
+        "$Q\\setminus P=\\{5;8\\}$.",
+        "$P\\cup Q=\\{2;4;5;7;8;9\\}$.",
+        "$P\\setminus Q=\\{4;7;9\\}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Chỉ có hai mã $2$ và $7$ xuất hiện ở cả hai thiết bị nên $P\\cap Q=\\{2;7\\}$.\nb) Đúng. Bỏ các mã chung $2$ và $7$ khỏi $Q$, ta còn $Q\\setminus P=\\{5;8\\}$.\nc) Đúng. Tập hợp các mã được ít nhất một thiết bị ghi nhận là $\\{2;4;5;7;8;9\\}$.\nd) Sai. Vì $7\\in Q$ nên $7\\notin P\\setminus Q$. Hiệu đúng là $P\\setminus Q=\\{4;9\\}$.",
+      "code": "rke5dm",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Áp dụng công thức cộng số phần tử của hai tập hợp",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Trong $60$ mẫu đá được khảo sát, có $32$ mẫu chứa thạch anh, $24$ mẫu chứa mica và $9$ mẫu chứa cả hai khoáng vật này. Có bao nhiêu mẫu đá không chứa thạch anh cũng không chứa mica?",
+      "options": [],
+      "answer": "13",
+      "solution": "Gọi $A$ là tập các mẫu chứa thạch anh và $B$ là tập các mẫu chứa mica. Số mẫu có ít nhất một trong hai khoáng vật là $|A\\cup B|=32+24-9=47$. Vậy số mẫu không chứa khoáng vật nào trong hai loại đã xét là $60-47=13$.",
+      "code": "rke5dm",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính khoảng cách thực tế bằng định lí côsin",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một máy đo laser đặt tại $S$ xác định được khoảng cách đến hai điểm $U,V$ trên vách núi lần lượt là $150$ m và $200$ m. Góc giữa hai tia laser $SU$ và $SV$ bằng $60^\\circ$. Tính khoảng cách thẳng giữa $U$ và $V$ theo mét, làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "180",
+      "solution": "Áp dụng định lí côsin trong tam giác $SUV$, ta được $UV^2=SU^2+SV^2-2SU\\cdot SV\\cos60^\\circ$. Thay số, $UV^2=150^2+200^2-2\\cdot150\\cdot200\\cdot\\dfrac12=32500$. Suy ra $UV=50\\sqrt{13}\\approx180{,}28$ m. Làm tròn đến hàng đơn vị được $180$ m.",
+      "code": "rke5dm",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tối ưu số lượng nguyên dưới ràng buộc ngân sách",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một phòng thực hành dành $320$ nghìn đồng để mua ống nghiệm và phễu thủy tinh. Mỗi ống nghiệm giá $9$ nghìn đồng, mỗi phễu giá $22$ nghìn đồng. Phòng thực hành cần mua ít nhất $8$ phễu. Hỏi có thể mua nhiều nhất bao nhiêu ống nghiệm mà vẫn bảo đảm yêu cầu và không vượt ngân sách?",
+      "options": [],
+      "answer": "16",
+      "solution": "Gọi $x,y$ lần lượt là số ống nghiệm và số phễu được mua. Khi đó $x,y\\in\\mathbb Z_{\\ge0}$, $y\\ge8$ và $9x+22y\\le320$, với chi phí tính bằng nghìn đồng. Suy ra $9x\\le320-22y\\le320-22\\cdot8=144$, nên $x\\le16$. Khi mua $16$ ống nghiệm và $8$ phễu, tổng chi phí là $9\\cdot16+22\\cdot8=320$ nghìn đồng. Vậy số ống nghiệm tối đa là $16$.",
+      "code": "rke5dm",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình cộng của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "sa",
+      "prompt": "Trong $10$ lần thử, thời gian (giây) để một cảm biến phản hồi tín hiệu lần lượt là $12;15;14;11;16;13;17;12;14;11$. Tính thời gian phản hồi trung bình của cảm biến theo giây.",
+      "options": [],
+      "answer": "13,5",
+      "solution": "Tổng thời gian phản hồi của $10$ lần thử là $12+15+14+11+16+13+17+12+14+11=135$ giây. Thời gian phản hồi trung bình là $\\overline{x}=\\dfrac{135}{10}=13{,}5$ giây.",
+      "code": "rke5dm",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Thực hiện phép toán tập hợp và liệt kê các tập hợp trung gian",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Hai nhóm nghiên cứu chọn các mẫu khoáng vật theo mã số. Nhóm thứ nhất chọn tập mã $P=\\{2;4;8;10\\}$, nhóm thứ hai chọn tập mã $Q=\\{4;8;12\\}$.\na) Xác định các tập $P\\cap Q$, $P\\cup Q$ và $P\\setminus Q$.\nb) Một danh sách mã $T$ phải bao gồm mọi mã của nhóm thứ hai và chỉ được lấy mã từ hai nhóm đã cho. Liệt kê tất cả các tập $T$ thỏa mãn $Q\\subseteq T\\subseteq P\\cup Q$.",
+      "options": [],
+      "answer": "a) $P\\cap Q=\\{4;8\\}$, $P\\cup Q=\\{2;4;8;10;12\\}$, $P\\setminus Q=\\{2;10\\}$.\nb) Các tập $T$ là $\\{4;8;12\\}$, $\\{2;4;8;12\\}$, $\\{4;8;10;12\\}$ và $\\{2;4;8;10;12\\}$.",
+      "solution": "a) Hai nhóm cùng chọn các mã $4$ và $8$, do đó $P\\cap Q=\\{4;8\\}$. Các mã xuất hiện trong ít nhất một nhóm lập thành tập $P\\cup Q=\\{2;4;8;10;12\\}$. Hai mã chỉ có trong nhóm thứ nhất là $2$ và $10$, nên $P\\setminus Q=\\{2;10\\}$.\nb) Điều kiện $Q\\subseteq T$ buộc $T$ chứa các phần tử $4;8;12$. Vì $T\\subseteq P\\cup Q$ nên ngoài ba phần tử này, $T$ chỉ có thể chứa thêm các phần tử của $\\{2;10\\}$. Viết $T=Q\\cup U$ với $U\\subseteq\\{2;10\\}$. Có bốn cách chọn $U$, lần lượt là $\\varnothing$, $\\{2\\}$, $\\{10\\}$ và $\\{2;10\\}$. Suy ra bốn tập cần tìm là $\\{4;8;12\\}$, $\\{2;4;8;12\\}$, $\\{4;8;10;12\\}$ và $\\{2;4;8;10;12\\}$.",
+      "code": "rke5dm",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tìm trọng tâm và cực tiểu độ dài tổ hợp vectơ bằng tọa độ",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Trên bản đồ tọa độ $Oxy$ của một khu khảo sát, ba thiết bị được đặt tại $D(-3;2)$, $E(3;5)$ và $F(6;-1)$.\na) Tính tọa độ trọng tâm $G$ của tam giác $DEF$.\nb) Một trạm thu tín hiệu $K$ được bố trí trên trục $Ox$. Xác định tọa độ $K$ để $\\left|2\\overrightarrow{KD}+3\\overrightarrow{KE}+\\overrightarrow{KF}\\right|$ đạt giá trị nhỏ nhất và tính giá trị nhỏ nhất đó.",
+      "options": [],
+      "answer": "a) $G(2;2)$.\nb) $K\\left(\\dfrac32;0\\right)$, giá trị nhỏ nhất bằng $18$.",
+      "solution": "a) Ta có $\\overrightarrow{DE}=(6;3)$ và $\\overrightarrow{DF}=(9;-3)$. Hai vectơ này không cùng phương nên $D,E,F$ tạo thành một tam giác. Tọa độ trọng tâm thỏa mãn $x_G=\\dfrac{-3+3+6}{3}=2$ và $y_G=\\dfrac{2+5-1}{3}=2$. Vậy $G(2;2)$.\nb) Đặt $K(k;0)$ với $k\\in\\mathbb R$. Khi đó $\\overrightarrow{KD}=(-3-k;2)$, $\\overrightarrow{KE}=(3-k;5)$ và $\\overrightarrow{KF}=(6-k;-1)$.\nĐặt $\\vec v=2\\overrightarrow{KD}+3\\overrightarrow{KE}+\\overrightarrow{KF}$. Hoành độ của $\\vec v$ là $2(-3-k)+3(3-k)+6-k=9-6k$. Tung độ của $\\vec v$ là $2\\cdot2+3\\cdot5-1=18$. Do đó $\\vec v=(9-6k;18)$.\nVì $(9-6k)^2\\ge0$ nên $|\\vec v|=\\sqrt{(9-6k)^2+324}\\ge18$. Dấu bằng xảy ra duy nhất khi $9-6k=0$, tức $k=\\dfrac32$. Vậy $K\\left(\\dfrac32;0\\right)$ và giá trị nhỏ nhất là $18$.",
+      "code": "rke5dm",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Phối hợp định lí sin và côsin để tính thời gian di chuyển",
+      "levels": [
+        "VDC"
+      ],
+      "type": "tl",
+      "prompt": "Một xe tự hành nghiên cứu địa chất đang ở vị trí $R$ trên một vùng đất bằng phẳng. Dọc theo một tuyến đường thẳng có ba cột mốc $A,B,C$ và một trạm sạc $D$ nằm theo thứ tự $A,B,C,D$. Biết $AB=BC=6$ km và $CD=4$ km. Từ vị trí $R$ nằm ngoài tuyến đường, hệ thống định vị đo được $\\widehat{ARB}=60^\\circ$ và $\\widehat{BRC}=30^\\circ$. Xe đi theo đoạn thẳng $RD$ với tốc độ không đổi $20$ km/h. Hỏi xe cần bao nhiêu phút để đến trạm sạc? Coi các vị trí trên cùng thuộc một mặt phẳng và đường đi không có chướng ngại vật.",
+      "options": [],
+      "answer": "Xe cần $42$ phút để đến trạm sạc.",
+      "solution": "Theo thứ tự các cột mốc trên tuyến đường, ta có $AC=12$ km và $AD=16$ km. Vì $B$ nằm giữa $A$ và $C$ nên tia $RB$ nằm trong góc $ARC$. Do đó $\\widehat{ARC}=60^\\circ+30^\\circ=90^\\circ$.\nÁp dụng định lí sin trong các tam giác $RAB$ và $RBC$, ta được $RA=\\dfrac{AB\\sin\\widehat{RBA}}{\\sin60^\\circ}$ và $RC=\\dfrac{BC\\sin\\widehat{RBC}}{\\sin30^\\circ}$. Hai góc $\\widehat{RBA}$ và $\\widehat{RBC}$ bù nhau nên có sin bằng nhau. Kết hợp với $AB=BC$, suy ra $\\dfrac{RC}{RA}=\\dfrac{\\sin60^\\circ}{\\sin30^\\circ}=\\sqrt{3}$. Vậy $RC=\\sqrt{3}RA$.\nTam giác $RAC$ vuông tại $R$ nên $AC^2=RA^2+RC^2=4RA^2$. Suy ra $RA=6$ km. Trong tam giác vuông này, $\\cos\\widehat{RAC}=\\dfrac{RA}{AC}=\\dfrac12$. Do hai tia $AC$ và $AD$ trùng nhau nên $\\cos\\widehat{RAD}=\\dfrac12$.\nÁp dụng định lí côsin trong tam giác $RAD$, ta có $RD^2=RA^2+AD^2-2RA\\cdot AD\\cos\\widehat{RAD}$. Thay số, $RD^2=6^2+16^2-2\\cdot6\\cdot16\\cdot\\dfrac12=196$. Vậy $RD=14$ km.\nThời gian xe di chuyển đến trạm sạc là $t=\\dfrac{14}{20}\\cdot60=42$ phút.",
+      "code": "rke5dm",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên sơ đồ sân tập có hệ trục tọa độ $Oxy$, hai vectơ dịch chuyển được biểu diễn bởi $\\vec p=(2;-3)$ và $\\vec q=(-1;4)$. Xác định tọa độ của vectơ $\\vec d=2\\vec p-3\\vec q$.",
+      "options": [
+        "$\\vec d=(1;6)$",
+        "$\\vec d=(7;-18)$",
+        "$\\vec d=(7;6)$",
+        "$\\vec d=(1;-18)$"
+      ],
+      "answer": "B",
+      "solution": "Ta tính được $2\\vec p=(4;-6)$ và $3\\vec q=(-3;12)$. Do đó $\\vec d=(4-(-3);-6-12)=(7;-18)$. Chọn B.",
+      "code": "rvdiyp",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Sử dụng hệ thức giữa tang và côtang",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một đường chạy dốc tạo với phương ngang một góc nhọn $\\gamma$ có $\\tan\\gamma=\\dfrac{3}{5}$. Tính $\\cot\\gamma$.",
+      "options": [
+        "$\\dfrac{3}{5}$",
+        "$-\\dfrac{5}{3}$",
+        "$\\dfrac{9}{25}$",
+        "$\\dfrac{5}{3}$"
+      ],
+      "answer": "D",
+      "solution": "Góc $\\gamma$ là góc nhọn nên tang và côtang của góc này đều xác định và khác $0$. Từ $\\tan\\gamma\\cdot\\cot\\gamma=1$, suy ra $\\cot\\gamma=\\dfrac{1}{\\tan\\gamma}=\\dfrac{5}{3}$. Chọn D.",
+      "code": "rvdiyp",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trong một buổi tập ném bóng rổ, mỗi vận động viên thực hiện $10$ lần ném phạt. Số lần ném trúng của $21$ vận động viên nhận các giá trị $6;7;8;9;10$ với tần số tương ứng là $2;3;7;5;4$. Trung bình mỗi vận động viên ném trúng bao nhiêu lần, làm tròn đến hàng phần trăm?",
+      "options": [
+        "$8{,}29$",
+        "$8{,}28$",
+        "$8{,}00$",
+        "$8{,}38$"
+      ],
+      "answer": "A",
+      "solution": "Số vận động viên là $2+3+7+5+4=21$. Tổng số lần ném trúng bằng $6\\cdot2+7\\cdot3+8\\cdot7+9\\cdot5+10\\cdot4=174$. Số lần ném trúng trung bình là $\\overline{x}=\\dfrac{174}{21}=8{,}285714\\ldots$. Làm tròn đến hàng phần trăm được $8{,}29$ lần. Chọn A.",
+      "code": "rvdiyp",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm giao của hai tập hợp trên trục số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho $U=(-8;4)$ và $V=[-3;7]$. Tập hợp nào dưới đây biểu diễn đúng tập $U\\cap V$?",
+      "options": [
+        "$(-8;7]$",
+        "$(-3;4)$",
+        "$[-3;4)$",
+        "$[-3;4]$"
+      ],
+      "answer": "C",
+      "solution": "Một số thực $x$ thuộc giao của hai tập khi đồng thời thỏa mãn $-8<x<4$ và $-3\\le x\\le7$. Suy ra $-3\\le x<4$. Đầu mút $-3$ thuộc cả hai tập, còn $4$ không thuộc $U$. Vậy $U\\cap V=[-3;4)$. Chọn C.",
+      "code": "rvdiyp",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Thành tích nhảy xa (đơn vị mét) của $10$ vận động viên trong một lượt thi là $4{,}8;5{,}2;4{,}6;5{,}7;5{,}1;4{,}9;5{,}4;4{,}3;5{,}6;5{,}0$. Khoảng biến thiên của thành tích nhảy xa bằng bao nhiêu mét?",
+      "options": [
+        "$1{,}1$",
+        "$1{,}4$",
+        "$1{,}3$",
+        "$1{,}6$"
+      ],
+      "answer": "B",
+      "solution": "Thành tích cao nhất là $5{,}7$ m và thành tích thấp nhất là $4{,}3$ m. Vì vậy khoảng biến thiên của mẫu số liệu là $R=5{,}7-4{,}3=1{,}4$ m. Chọn B.",
+      "code": "rvdiyp",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Xác định dấu của giá trị lượng giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một vận động viên đẩy tạ theo hướng hợp với phương ngang một góc $\\theta$ thỏa mãn $30^\\circ<\\theta<50^\\circ$. Khẳng định nào dưới đây sai?",
+      "options": [
+        "$\\sin\\theta>0$",
+        "$\\tan\\theta>0$",
+        "$\\cos\\theta<0$",
+        "$\\cot\\theta>0$"
+      ],
+      "answer": "C",
+      "solution": "Từ $30^\\circ<\\theta<50^\\circ$ suy ra $\\theta$ là góc nhọn. Khi đó $\\sin\\theta$ và $\\cos\\theta$ đều dương nên $\\tan\\theta$ và $\\cot\\theta$ cũng dương. Khẳng định $\\cos\\theta<0$ sai. Chọn C.",
+      "code": "rvdiyp",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng quy tắc hiệu hai vectơ chung điểm đầu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên sân bóng, ba cầu thủ đứng tại ba vị trí không thẳng hàng $R,S,T$. Để biểu diễn vectơ $\\overrightarrow{ST}$ bằng hiệu hai vectơ có điểm đầu là $R$, ta sử dụng biểu thức nào?",
+      "options": [
+        "$\\overrightarrow{RT}-\\overrightarrow{RS}$",
+        "$\\overrightarrow{RS}-\\overrightarrow{RT}$",
+        "$\\overrightarrow{RT}+\\overrightarrow{RS}$",
+        "$\\overrightarrow{SR}-\\overrightarrow{RT}$"
+      ],
+      "answer": "A",
+      "solution": "Theo quy tắc hiệu hai vectơ chung điểm đầu, $\\overrightarrow{RT}-\\overrightarrow{RS}=\\overrightarrow{SR}+\\overrightarrow{RT}=\\overrightarrow{ST}$. Phương án B cho vectơ $\\overrightarrow{TS}$, còn các biểu thức C và D không bằng $\\overrightarrow{ST}$ với ba vị trí đã cho. Chọn A.",
+      "code": "rvdiyp",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Nhận biết hệ quả của định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Ba cọc tiêu $R,S,T$ trên sân tập tạo thành một tam giác với $\\widehat{SRT}=30^\\circ$. Đặt $RS=x$, $RT=y$, $ST=z$. Hệ thức nào sau đây đúng?",
+      "options": [
+        "$z^2=x^2+y^2+\\sqrt3xy$",
+        "$z^2=x^2+y^2-xy$",
+        "$z^2=x^2+y^2-\\dfrac{\\sqrt3}{2}xy$",
+        "$z^2=x^2+y^2-\\sqrt3xy$"
+      ],
+      "answer": "D",
+      "solution": "Áp dụng định lí côsin cho cạnh $ST$, ta được $z^2=x^2+y^2-2xy\\cos30^\\circ$. Thay $\\cos30^\\circ=\\dfrac{\\sqrt3}{2}$ vào công thức, suy ra $z^2=x^2+y^2-\\sqrt3xy$. Chọn D.",
+      "code": "rvdiyp",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính diện tích tam giác bằng công thức Heron",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Ban tổ chức căng dây tạo thành một khu vực tập luyện hình tam giác có độ dài ba cạnh lần lượt là $6$ m, $8$ m và $12$ m. Diện tích khu vực tập luyện bằng bao nhiêu mét vuông?",
+      "options": [
+        "$\\sqrt{390}$",
+        "$\\sqrt{455}$",
+        "$24$",
+        "$\\sqrt{420}$"
+      ],
+      "answer": "B",
+      "solution": "Vì $6+8>12$ nên ba độ dài đã cho tạo thành một tam giác. Nửa chu vi của tam giác là $p=\\dfrac{6+8+12}{2}=13$ m. Sử dụng công thức Heron, ta có $S=\\sqrt{13(13-6)(13-8)(13-12)}$. Do đó $S=\\sqrt{13\\cdot7\\cdot5\\cdot1}=\\sqrt{455}$ m$^2$. Chọn B.",
+      "code": "rvdiyp",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Kiểm tra nghiệm của hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên sơ đồ một bài tập di chuyển, tọa độ $(x;y)$ của điểm dừng phải thỏa mãn hệ $\\begin{cases}2x+3y\\le12\\\\x-y\\ge1.\\end{cases}$ Điểm dừng nào sau đây đáp ứng yêu cầu?",
+      "options": [
+        "$(2;2)$",
+        "$(4;2)$",
+        "$(1;3)$",
+        "$(3;2)$"
+      ],
+      "answer": "D",
+      "solution": "Với $(2;2)$, ta có $x-y=0<1$. Với $(4;2)$, ta có $2x+3y=14>12$. Với $(1;3)$, ta có $x-y=-2<1$. Với $(3;2)$, ta có $2x+3y=12\\le12$ và $x-y=1\\ge1$. Chỉ cặp số ở phương án D thỏa mãn đồng thời hai bất phương trình. Chọn D.",
+      "code": "rvdiyp",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Nhận biết mệnh đề toán học",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong các câu được ghi trên bảng của đội tuyển thể thao, câu nào là một mệnh đề toán học?",
+      "options": [
+        "Hãy chạy thêm hai vòng sân!",
+        "Đội nào sẽ giành huy chương vàng?",
+        "Số $36$ chia hết cho $9$.",
+        "Pha ghi bàn vừa rồi tuyệt vời quá!"
+      ],
+      "answer": "C",
+      "solution": "Câu C đưa ra một khẳng định toán học có giá trị chân lí xác định. Khẳng định này đúng vì $36=9\\cdot4$. Câu A là lời yêu cầu, câu B là câu hỏi và câu D là câu cảm thán. Chọn C.",
+      "code": "rvdiyp",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận dạng bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khi xây dựng kế hoạch tập luyện với hai biến thực $x,y$, huấn luyện viên xét bốn điều kiện sau. Điều kiện nào không phải là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "$xy+2x\\le18$",
+        "$5x-3y\\ge12$",
+        "$\\dfrac{x}{2}+\\dfrac{y}{5}<6$",
+        "$4-7x+y>0$"
+      ],
+      "answer": "A",
+      "solution": "Sau khi chuyển các hạng tử về một vế, các bất phương trình B, C và D đều có biểu thức dạng $ax+by+c$ với $a,b$ không đồng thời bằng $0$. Phương án A chứa tích $xy$ có bậc hai nên không phải là bất phương trình bậc nhất hai ẩn. Chọn A.",
+      "code": "rvdiyp",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng tính chất vectơ trong hình bình hành và hình vuông",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trên sân tập, bốn cọc tiêu $R,S,T,U$ lần lượt là các đỉnh của một hình bình hành. Hai đường chéo $RT$ và $SU$ cắt nhau tại $J$. Hãy xác định mỗi phát biểu dưới đây là đúng hay sai.",
+      "options": [
+        "$\\overrightarrow{RS}=\\overrightarrow{UT}$.",
+        "Nếu $RSTU$ là hình vuông cạnh $6$ m thì độ dài của vectơ $\\overrightarrow{RS}-\\overrightarrow{RU}$ bằng $12$ m.",
+        "$\\overrightarrow{JS}=\\overrightarrow{JU}$.",
+        "$\\overrightarrow{SR}+\\overrightarrow{ST}=\\overrightarrow{SU}$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Hai cạnh đối $RS$ và $UT$ có cùng độ dài, đồng thời các vectơ $\\overrightarrow{RS}$ và $\\overrightarrow{UT}$ cùng hướng nên chúng bằng nhau.\nb) Sai. Ta có $\\overrightarrow{RS}-\\overrightarrow{RU}=\\overrightarrow{US}$. Khi $RSTU$ là hình vuông cạnh $6$ m, đường chéo $US$ dài $\\sqrt{6^2+6^2}=6\\sqrt2$ m, khác $12$ m.\nc) Sai. Vì $J$ là trung điểm của $SU$ nên $\\overrightarrow{JS}=-\\overrightarrow{JU}$. Hai vectơ này khác vectơ không và ngược hướng.\nd) Đúng. Áp dụng quy tắc hình bình hành tại đỉnh $S$, ta được $\\overrightarrow{SR}+\\overrightarrow{ST}=\\overrightarrow{SU}$.",
+      "code": "rvdiyp",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Xác định giao, hợp và hiệu của hai tập hợp hữu hạn",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trong một giải thể thao, tập số áo của những người đăng kí chạy tiếp sức là $C=\\{3;6;9;12;15\\}$, tập số áo của những người đăng kí nhảy cao là $D=\\{6;8;12;14\\}$. Xét tính đúng sai của các kết quả sau.",
+      "options": [
+        "$C\\cap D=\\{6;9;12\\}$.",
+        "$D\\setminus C=\\{8;14\\}$.",
+        "$C\\cup D=\\{3;6;8;9;12;14;15\\}$.",
+        "$C\\setminus D=\\{3;15\\}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Chỉ có hai số áo $6$ và $12$ xuất hiện trong cả hai danh sách nên $C\\cap D=\\{6;12\\}$.\nb) Đúng. Các số áo thuộc $D$ nhưng không thuộc $C$ là $8$ và $14$. Do đó $D\\setminus C=\\{8;14\\}$.\nc) Đúng. Gộp hai danh sách và chỉ ghi mỗi số áo một lần, ta được $C\\cup D=\\{3;6;8;9;12;14;15\\}$.\nd) Sai. Khi loại $6$ và $12$ khỏi $C$, ta còn $C\\setminus D=\\{3;9;15\\}$. Tập hợp trong phát biểu thiếu số áo $9$.",
+      "code": "rvdiyp",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Áp dụng công thức cộng số phần tử của hai tập hợp",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Một câu lạc bộ có $52$ thành viên. Trong đợt đăng kí thi đấu, $29$ thành viên đăng kí bơi tự do, $26$ thành viên đăng kí bơi ếch và $12$ thành viên đăng kí cả hai nội dung. Có bao nhiêu thành viên không đăng kí nội dung nào trong hai nội dung này?",
+      "options": [],
+      "answer": "9",
+      "solution": "Gọi $U$ là tập thành viên đăng kí bơi tự do và $V$ là tập thành viên đăng kí bơi ếch. Số thành viên đăng kí ít nhất một nội dung là $|U\\cup V|=29+26-12=43$. Vậy số thành viên không đăng kí nội dung nào trong hai nội dung đã nêu là $52-43=9$.",
+      "code": "rvdiyp",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính khoảng cách thực tế bằng định lí côsin",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Trên một sân tập bằng phẳng, huấn luyện viên đứng tại $H$ quan sát hai vận động viên ở các vị trí $P$ và $Q$. Biết $HP=40$ m, $HQ=70$ m và góc giữa hai hướng quan sát $HP$, $HQ$ bằng $75^\\circ$. Hai vận động viên cách nhau bao nhiêu mét theo đường thẳng? Làm tròn kết quả đến hàng đơn vị.",
+      "options": [],
+      "answer": "71",
+      "solution": "Áp dụng định lí côsin trong tam giác $HPQ$, ta có $PQ^2=HP^2+HQ^2-2HP\\cdot HQ\\cos\\widehat{PHQ}$. Thay các số đo đã cho, được $PQ^2=40^2+70^2-2\\cdot40\\cdot70\\cos75^\\circ$. Suy ra $PQ^2=6500-5600\\cos75^\\circ$. Lấy căn bậc hai dương, ta được $PQ\\approx71{,}07$ m. Làm tròn đến hàng đơn vị, khoảng cách cần tìm là $71$ m.",
+      "code": "rvdiyp",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tối ưu số lượng nguyên dưới ràng buộc ngân sách",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Đội điền kinh được cấp $450$ nghìn đồng để mua dây nhảy và cọc tiêu. Một dây nhảy giá $25$ nghìn đồng, một cọc tiêu giá $18$ nghìn đồng. Đội cần mua ít nhất $9$ cọc tiêu. Hỏi đội có thể mua tối đa bao nhiêu dây nhảy mà không vượt quá số tiền được cấp?",
+      "options": [],
+      "answer": "11",
+      "solution": "Gọi $x,y$ lần lượt là số dây nhảy và số cọc tiêu. Ta có $x,y\\in\\mathbb Z_{\\ge0}$, $y\\ge9$ và $25x+18y\\le450$, với chi phí tính bằng nghìn đồng. Suy ra $25x\\le450-18\\cdot9=288$, tức $x\\le11{,}52$. Vì $x$ nguyên nên $x\\le11$. Khi mua $11$ dây nhảy và $9$ cọc tiêu, tổng chi phí là $25\\cdot11+18\\cdot9=437$ nghìn đồng, không vượt ngân sách. Vậy đội mua được tối đa $11$ dây nhảy.",
+      "code": "rvdiyp",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình cộng của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "sa",
+      "prompt": "Số điểm một cầu thủ bóng rổ ghi được trong $10$ trận đấu liên tiếp lần lượt là $14;18;21;16;25;19;12;23;20;17$. Tính số điểm trung bình mỗi trận của cầu thủ này.",
+      "options": [],
+      "answer": "18,5",
+      "solution": "Tổng số điểm cầu thủ ghi được trong $10$ trận là $14+18+21+16+25+19+12+23+20+17=185$. Số điểm trung bình mỗi trận bằng $\\overline{x}=\\dfrac{185}{10}=18{,}5$ điểm.",
+      "code": "rvdiyp",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Thực hiện phép toán tập hợp và liệt kê các tập hợp trung gian",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Các vị trí tập luyện trên sân được đánh số. Nhóm chạy tốc độ sử dụng các vị trí thuộc tập $C=\\{5;9;11;14\\}$, nhóm chạy bền sử dụng các vị trí thuộc tập $D=\\{9;11;16\\}$.\na) Tìm $C\\cap D$, $C\\cup D$ và $C\\setminus D$.\nb) Huấn luyện viên chọn một tập vị trí $Z$ để đặt biển hướng dẫn sao cho $D\\subseteq Z\\subseteq C\\cup D$. Liệt kê tất cả các tập $Z$ có thể chọn.",
+      "options": [],
+      "answer": "a) $C\\cap D=\\{9;11\\}$, $C\\cup D=\\{5;9;11;14;16\\}$, $C\\setminus D=\\{5;14\\}$.\nb) Có bốn tập $Z$ là $\\{9;11;16\\}$, $\\{5;9;11;16\\}$, $\\{9;11;14;16\\}$ và $\\{5;9;11;14;16\\}$.",
+      "solution": "a) Hai nhóm cùng sử dụng các vị trí $9$ và $11$, do đó $C\\cap D=\\{9;11\\}$. Tập tất cả các vị trí được ít nhất một nhóm sử dụng là $C\\cup D=\\{5;9;11;14;16\\}$. Hai vị trí chỉ nhóm chạy tốc độ sử dụng là $5$ và $14$, nên $C\\setminus D=\\{5;14\\}$.\nb) Điều kiện $D\\subseteq Z$ buộc $Z$ phải chứa các phần tử $9;11;16$. Do $Z\\subseteq C\\cup D$, những phần tử có thể bổ sung vào $D$ chỉ là $5$ và $14$. Mỗi phần tử này có hai khả năng được chọn hoặc không được chọn. Vì vậy có $2^2=4$ tập thỏa mãn, gồm $\\{9;11;16\\}$, $\\{5;9;11;16\\}$, $\\{9;11;14;16\\}$ và $\\{5;9;11;14;16\\}$.",
+      "code": "rvdiyp",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tìm trọng tâm và cực tiểu độ dài tổ hợp vectơ bằng tọa độ",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Trên sơ đồ tọa độ $Oxy$ của sân tập, ba cọc tiêu được đặt tại $R(5;2)$, $S(-1;6)$ và $T(2;-2)$.\na) Tìm tọa độ trọng tâm $G$ của tam giác $RST$.\nb) Một điểm xuất phát $K$ được chọn trên trục $Ox$. Tìm tọa độ $K$ để độ dài vectơ $3\\overrightarrow{KR}+\\overrightarrow{KS}+2\\overrightarrow{KT}$ nhỏ nhất và xác định giá trị nhỏ nhất đó.",
+      "options": [],
+      "answer": "a) $G(2;2)$.\nb) $K(3;0)$, giá trị nhỏ nhất bằng $8$.",
+      "solution": "a) Ta có $\\overrightarrow{RS}=(-6;4)$ và $\\overrightarrow{RT}=(-3;-4)$. Hai vectơ này không cùng phương nên $R,S,T$ tạo thành một tam giác. Tọa độ trọng tâm của tam giác là $x_G=\\dfrac{5-1+2}{3}=2$ và $y_G=\\dfrac{2+6-2}{3}=2$. Vậy $G(2;2)$.\nb) Đặt $K(k;0)$ với $k\\in\\mathbb R$. Khi đó $\\overrightarrow{KR}=(5-k;2)$, $\\overrightarrow{KS}=(-1-k;6)$ và $\\overrightarrow{KT}=(2-k;-2)$. Gọi $\\vec v=3\\overrightarrow{KR}+\\overrightarrow{KS}+2\\overrightarrow{KT}$. Hoành độ của $\\vec v$ là $3(5-k)-1-k+2(2-k)=18-6k$. Tung độ của $\\vec v$ là $3\\cdot2+6-4=8$. Do đó $\\vec v=(18-6k;8)$. Suy ra $|\\vec v|=\\sqrt{(18-6k)^2+64}\\ge8$. Dấu bằng xảy ra khi và chỉ khi $18-6k=0$, tương đương $k=3$. Vậy điểm xuất phát cần chọn là $K(3;0)$ và giá trị nhỏ nhất của độ dài vectơ bằng $8$.",
+      "code": "rvdiyp",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Phối hợp định lí sin và côsin để tính thời gian di chuyển",
+      "levels": [
+        "VDC"
+      ],
+      "type": "tl",
+      "prompt": "Trong một cuộc thi chèo thuyền, vận động viên đang ở vị trí $P$ trên mặt hồ. Ba cột cờ $E,F,G$ và điểm đích $H$ nằm trên một đoạn bờ thẳng theo thứ tự $E,F,G,H$, với $EF=FG=300$ m và $GH=100$ m. Từ vị trí $P$ ngoài đường thẳng chứa bờ hồ, vận động viên quan sát được $\\widehat{EPF}=30^\\circ$ và $\\widehat{FPG}=60^\\circ$. Vận động viên chèo thuyền theo đoạn thẳng $PH$ với tốc độ không đổi $2$ m/s. Tính thời gian từ lúc thuyền ở $P$ đến khi về đích theo giây, làm tròn đến hàng đơn vị. Coi các vị trí cùng nằm trong một mặt phẳng và đường đi của thuyền không có vật cản.",
+      "options": [],
+      "answer": "Thời gian về đích là $50\\sqrt{13}$ giây, xấp xỉ $180$ giây.",
+      "solution": "Do $E,F,G,H$ thẳng hàng theo thứ tự đã cho, ta có $EG=600$ m và $EH=700$ m. Vì $F$ nằm giữa $E$ và $G$ nên tia $PF$ nằm trong góc $EPG$. Suy ra $\\widehat{EPG}=30^\\circ+60^\\circ=90^\\circ$.\nÁp dụng định lí sin trong tam giác $PEF$ và tam giác $PFG$, ta được $\\dfrac{PE}{\\sin\\widehat{PFE}}=\\dfrac{EF}{\\sin30^\\circ}$ và $\\dfrac{PG}{\\sin\\widehat{PFG}}=\\dfrac{FG}{\\sin60^\\circ}$. Vì $\\widehat{PFE}$ và $\\widehat{PFG}$ là hai góc bù nhau nên chúng có cùng giá trị sin. Kết hợp với $EF=FG$, suy ra $PE\\sin30^\\circ=PG\\sin60^\\circ$. Do đó $PE=\\sqrt3PG$.\nTam giác $EPG$ vuông tại $P$ nên $EG^2=PE^2+PG^2=4PG^2$. Từ $EG=600$ m suy ra $PG=300$ m và $PE=300\\sqrt3$ m.\nHai tia $EG$ và $EH$ trùng nhau nên $\\cos\\widehat{PEH}=\\cos\\widehat{PEG}=\\dfrac{PE}{EG}=\\dfrac{\\sqrt3}{2}$. Áp dụng định lí côsin trong tam giác $PEH$, ta có $PH^2=PE^2+EH^2-2PE\\cdot EH\\cos\\widehat{PEH}$. Thay số, được $PH^2=270000+490000-630000=130000$. Vậy $PH=100\\sqrt{13}$ m.\nThời gian chèo thuyền về đích là $t=\\dfrac{100\\sqrt{13}}{2}=50\\sqrt{13}\\approx180{,}28$ giây. Làm tròn đến hàng đơn vị được $180$ giây.",
+      "code": "rvdiyp",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên bản đồ tọa độ $Oxy$ của một trang trại, hai vectơ dịch chuyển có tọa độ $\\vec u=(4;-2)$ và $\\vec v=(-3;5)$. Tìm tọa độ của vectơ $\\vec s=\\vec u-2\\vec v$.",
+      "options": [
+        "$\\vec s=(-2;8)$",
+        "$\\vec s=(10;-12)$",
+        "$\\vec s=(7;-7)$",
+        "$\\vec s=(10;8)$"
+      ],
+      "answer": "B",
+      "solution": "Ta tính được $2\\vec v=(-6;10)$. Trừ các tọa độ tương ứng, ta có $\\vec s=(4-(-6);-2-10)=(10;-12)$. Chọn B.",
+      "code": "rlbw2n",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Sử dụng hệ thức giữa tang và côtang",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Mái của một nhà ươm tạo với mặt đất nằm ngang một góc nhọn $\\alpha$ thỏa mãn $\\cot\\alpha=\\dfrac{5}{2}$. Tìm giá trị của $\\tan\\alpha$.",
+      "options": [
+        "$\\dfrac{5}{2}$",
+        "$-\\dfrac{2}{5}$",
+        "$\\dfrac{25}{4}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "answer": "D",
+      "solution": "Do $\\alpha$ là góc nhọn nên cả $\\tan\\alpha$ và $\\cot\\alpha$ đều xác định và khác $0$. Từ hệ thức $\\tan\\alpha\\cdot\\cot\\alpha=1$, suy ra $\\tan\\alpha=\\dfrac{1}{\\cot\\alpha}=\\dfrac{2}{5}$. Chọn D.",
+      "code": "rlbw2n",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một vườn ươm đo chiều cao của $27$ cây giống. Các mức chiều cao tính bằng xentimét là $12;14;16;18;20$, tương ứng với số cây là $3;6;9;5;4$. Chiều cao trung bình của các cây giống bằng bao nhiêu xentimét, làm tròn đến hàng phần trăm?",
+      "options": [
+        "$16{,}07$",
+        "$16{,}00$",
+        "$16{,}70$",
+        "$16{,}15$"
+      ],
+      "answer": "A",
+      "solution": "Tổng số cây là $3+6+9+5+4=27$. Tổng chiều cao của các cây là $12\\cdot3+14\\cdot6+16\\cdot9+18\\cdot5+20\\cdot4=434$ cm. Suy ra $\\overline{x}=\\dfrac{434}{27}=16{,}074\\ldots$ cm. Làm tròn đến hàng phần trăm được $16{,}07$ cm. Chọn A.",
+      "code": "rlbw2n",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm giao của hai khoảng trên trục số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Độ pH của đất phù hợp với hai giống cây lần lượt thuộc các tập $P=[5;7]$ và $Q=(6;8]$. Khoảng giá trị độ pH phù hợp với cả hai giống cây được biểu diễn bởi tập nào?",
+      "options": [
+        "$[5;8]$",
+        "$[6;7]$",
+        "$(6;7]$",
+        "$(6;7)$"
+      ],
+      "answer": "C",
+      "solution": "Gọi $x$ là độ pH của đất. Để phù hợp với cả hai giống cây, $x$ phải thỏa mãn đồng thời $5\\le x\\le7$ và $6<x\\le8$. Suy ra $6<x\\le7$. Vậy $P\\cap Q=(6;7]$. Chọn C.",
+      "code": "rlbw2n",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khối lượng của $10$ quả dưa hấu trong một đợt thu hoạch, tính bằng kilôgam, lần lượt là $2{,}8;3{,}5;4{,}1;3{,}2;2{,}6;4{,}5;3{,}8;2{,}9;4{,}2;3{,}6$. Tính khoảng biến thiên của khối lượng các quả dưa theo kilôgam.",
+      "options": [
+        "$1{,}7$",
+        "$1{,}9$",
+        "$2{,}1$",
+        "$2{,}6$"
+      ],
+      "answer": "B",
+      "solution": "Quả dưa nặng nhất có khối lượng $4{,}5$ kg, quả nhẹ nhất có khối lượng $2{,}6$ kg. Vì vậy khoảng biến thiên là $R=4{,}5-2{,}6=1{,}9$ kg. Chọn B.",
+      "code": "rlbw2n",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/trig-ratios-0-180",
+      "skill": "Xác định dấu của giá trị lượng giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên sơ đồ một hệ thống dẫn nước, hai tia biểu diễn hai nhánh ống tạo thành góc $\\beta$ có số đo lớn hơn $110^\\circ$ và nhỏ hơn $160^\\circ$. Khẳng định nào dưới đây đúng?",
+      "options": [
+        "$\\tan\\beta<0$",
+        "$\\sin\\beta<0$",
+        "$\\cos\\beta>0$",
+        "$\\cot\\beta>0$"
+      ],
+      "answer": "A",
+      "solution": "Vì $90^\\circ<\\beta<180^\\circ$ nên $\\sin\\beta>0$ và $\\cos\\beta<0$. Do đó $\\tan\\beta=\\dfrac{\\sin\\beta}{\\cos\\beta}<0$ và $\\cot\\beta=\\dfrac{\\cos\\beta}{\\sin\\beta}<0$. Chọn A.",
+      "code": "rlbw2n",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng quy tắc hiệu hai vectơ chung điểm đầu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trên bản đồ nông trại, nhà kho $K$ và hai giếng nước $U,V$ nằm tại ba điểm không thẳng hàng. Vectơ nào bằng $\\overrightarrow{KU}-\\overrightarrow{KV}$?",
+      "options": [
+        "$\\overrightarrow{UV}$",
+        "$\\overrightarrow{UK}$",
+        "$\\overrightarrow{VU}$",
+        "$\\overrightarrow{VK}$"
+      ],
+      "answer": "C",
+      "solution": "Thay vectơ bị trừ đi bằng cách cộng vectơ đối, ta được $\\overrightarrow{KU}-\\overrightarrow{KV}=\\overrightarrow{VK}+\\overrightarrow{KU}=\\overrightarrow{VU}$. Chọn C.",
+      "code": "rlbw2n",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Nhận biết hệ quả của định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Hai bờ thẳng của một thửa ruộng hình tam giác $XYZ$ gặp nhau tại $Y$ và tạo thành góc $135^\\circ$. Gọi $XY=m$, $YZ=n$, $XZ=p$. Biểu thức nào sau đây bằng $p^2$?",
+      "options": [
+        "$m^2+n^2-\\sqrt2mn$",
+        "$m^2+n^2+2mn$",
+        "$m^2+n^2-mn$",
+        "$m^2+n^2+\\sqrt2mn$"
+      ],
+      "answer": "D",
+      "solution": "Áp dụng định lí côsin tại đỉnh $Y$, ta có $p^2=m^2+n^2-2mn\\cos135^\\circ$. Vì $\\cos135^\\circ=-\\dfrac{\\sqrt2}{2}$ nên $p^2=m^2+n^2+\\sqrt2mn$. Chọn D.",
+      "code": "rlbw2n",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính diện tích tam giác bằng công thức Heron",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một luống hoa có dạng tam giác với các cạnh dài $9$ m, $10$ m và $11$ m. Tính diện tích luống hoa theo mét vuông.",
+      "options": [
+        "$30\\sqrt2$",
+        "$45$",
+        "$15\\sqrt6$",
+        "$60$"
+      ],
+      "answer": "A",
+      "solution": "Ba độ dài thỏa mãn bất đẳng thức tam giác vì $9+10>11$. Nửa chu vi luống hoa là $p=\\dfrac{9+10+11}{2}=15$ m. Theo công thức Heron, diện tích là $S=\\sqrt{15(15-9)(15-10)(15-11)}=\\sqrt{1800}=30\\sqrt2$ m². Chọn A.",
+      "code": "rlbw2n",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Kiểm tra nghiệm của hệ bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Số luống rau cải $x$ và số luống rau muống $y$ trong một khu vườn phải thỏa mãn hệ $\\begin{cases}3x+2y\\le18\\\\x+y\\ge7.\\end{cases}$ Phương án bố trí $(x;y)$ nào sau đây phù hợp?",
+      "options": [
+        "$(2;4)$",
+        "$(3;4)$",
+        "$(5;2)$",
+        "$(4;4)$"
+      ],
+      "answer": "B",
+      "solution": "Với $(2;4)$, ta có $x+y=6<7$. Với $(3;4)$, ta có $3x+2y=17\\le18$ và $x+y=7\\ge7$. Với $(5;2)$, ta có $3x+2y=19>18$. Với $(4;4)$, ta có $3x+2y=20>18$. Chỉ phương án B thỏa mãn đồng thời hai bất phương trình. Chọn B.",
+      "code": "rlbw2n",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Nhận biết mệnh đề toán học",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khi tìm hiểu cách sắp xếp cây giống thành các hàng đều nhau, một nhóm học sinh đưa ra bốn câu dưới đây. Câu nào là mệnh đề toán học?",
+      "options": [
+        "Có bao nhiêu cây giống trong vườn?",
+        "Hãy xếp cây thành từng hàng!",
+        "Số $84$ chia hết cho $7$.",
+        "Những hàng cây này đẹp quá!"
+      ],
+      "answer": "C",
+      "solution": "Câu C là một khẳng định toán học có giá trị chân lí xác định. Khẳng định này đúng vì $84=7\\cdot12$. Câu A là câu hỏi, câu B là câu cầu khiến và câu D là câu cảm thán. Chọn C.",
+      "code": "rlbw2n",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Nhận dạng bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một hộ trồng rau dùng hai biến thực $a,b$ để mô tả diện tích gieo trồng hai loại rau. Trong các ràng buộc sau, ràng buộc nào không phải là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "$4a+5b\\le60$",
+        "$a-2b\\ge3$",
+        "$\\dfrac{a}{2}+\\dfrac{b}{5}<8$",
+        "$ab+3a\\le40$"
+      ],
+      "answer": "D",
+      "solution": "Sau khi chuyển các hạng tử sang một vế, các phương án A, B, C đều có biểu thức dạng $ma+nb+c$ với $m,n$ không đồng thời bằng $0$. Phương án D chứa tích $ab$ là hạng tử bậc hai nên không phải là bất phương trình bậc nhất hai ẩn. Chọn D.",
+      "code": "rlbw2n",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Vận dụng tính chất vectơ trong hình bình hành và hình vuông",
+      "levels": [
+        "NB",
+        "TH",
+        "NB",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Một khu trồng cây có dạng hình bình hành $KLMN$, trong đó các đỉnh được ghi theo thứ tự quanh khu đất. Hai đường chéo $KM$ và $LN$ giao nhau tại $I$. Hãy xét tính đúng sai của các mệnh đề sau.",
+      "options": [
+        "$\\overrightarrow{KN}=\\overrightarrow{LM}$.",
+        "Nếu khu đất là hình vuông cạnh $6$ m thì $\\left|\\overrightarrow{KL}-\\overrightarrow{KN}\\right|=12$ m.",
+        "$\\overrightarrow{IL}=\\overrightarrow{IN}$.",
+        "$\\overrightarrow{LK}+\\overrightarrow{LM}=\\overrightarrow{LN}$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Hai cạnh đối $KN$ và $LM$ có cùng độ dài, đồng thời các vectơ $\\overrightarrow{KN}$ và $\\overrightarrow{LM}$ cùng hướng.\nb) Sai. Theo quy tắc hiệu hai vectơ, $\\overrightarrow{KL}-\\overrightarrow{KN}=\\overrightarrow{NL}$. Nếu khu đất là hình vuông cạnh $6$ m thì $NL=\\sqrt{6^2+6^2}=6\\sqrt2$ m, khác $12$ m.\nc) Sai. Vì $I$ là trung điểm của $LN$ nên $\\overrightarrow{IL}=-\\overrightarrow{IN}$. Hai vectơ này khác vectơ không và ngược hướng.\nd) Đúng. Ta có $\\overrightarrow{LM}=\\overrightarrow{KN}$, suy ra $\\overrightarrow{LK}+\\overrightarrow{LM}=\\overrightarrow{LK}+\\overrightarrow{KN}=\\overrightarrow{LN}$.",
+      "code": "rlbw2n",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Xác định giao, hợp và hiệu của hai tập hợp hữu hạn",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Các thửa ruộng được đánh số để theo dõi việc chăm sóc. Tập số hiệu các thửa được bón phân là $E=\\{1;4;6;8;11\\}$, còn tập số hiệu các thửa được làm cỏ là $F=\\{4;5;8;10\\}$. Xác định tính đúng sai của từng mệnh đề.",
+      "options": [
+        "$E\\cap F=\\{4;6;8\\}$.",
+        "$F\\setminus E=\\{5;10\\}$.",
+        "$E\\cup F=\\{1;4;5;6;8;10;11\\}$.",
+        "$E\\setminus F=\\{1;6\\}$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Chỉ có $4$ và $8$ cùng thuộc hai tập nên $E\\cap F=\\{4;8\\}$.\nb) Đúng. Bỏ hai phần tử chung $4$ và $8$ khỏi $F$, ta được $F\\setminus E=\\{5;10\\}$.\nc) Đúng. Các số hiệu xuất hiện trong ít nhất một trong hai tập là $1;4;5;6;8;10;11$. Do đó $E\\cup F=\\{1;4;5;6;8;10;11\\}$.\nd) Sai. Những phần tử thuộc $E$ và không thuộc $F$ là $1;6;11$. Vậy $E\\setminus F=\\{1;6;11\\}$.",
+      "code": "rlbw2n",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Áp dụng công thức cộng số phần tử của hai tập hợp",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Một hợp tác xã có $75$ hộ sản xuất nông nghiệp. Trong đó, $41$ hộ trồng lúa, $36$ hộ trồng ngô và $14$ hộ trồng cả lúa lẫn ngô. Có bao nhiêu hộ trong hợp tác xã không trồng lúa cũng không trồng ngô?",
+      "options": [],
+      "answer": "12",
+      "solution": "Gọi $L$ là tập các hộ trồng lúa và $N$ là tập các hộ trồng ngô. Số hộ trồng ít nhất một trong hai loại cây là $|L\\cup N|=|L|+|N|-|L\\cap N|=41+36-14=63$. Vậy số hộ không trồng loại nào trong hai loại cây trên là $75-63=12$ hộ.",
+      "code": "rlbw2n",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Tính khoảng cách thực tế bằng định lí côsin",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một trang trại dự định lắp đường ống thẳng nối hai bể chứa nước $D$ và $E$. Trên mặt đất bằng phẳng, từ vị trí máy bơm $K$ đến hai bể lần lượt là $80$ m và $110$ m. Góc giữa hai hướng $KD$ và $KE$ bằng $120^\\circ$. Tính độ dài đoạn ống cần lắp theo mét, làm tròn đến hàng đơn vị và bỏ qua phần ống dùng cho các mối nối.",
+      "options": [],
+      "answer": "165",
+      "solution": "Áp dụng định lí côsin trong tam giác $DKE$, ta có $DE^2=KD^2+KE^2-2KD\\cdot KE\\cos120^\\circ$. Thay số và sử dụng $\\cos120^\\circ=-\\dfrac12$, ta được $DE^2=80^2+110^2+80\\cdot110=27300$. Vì $DE>0$ nên $DE=\\sqrt{27300}\\approx165{,}23$ m. Làm tròn đến hàng đơn vị, độ dài đoạn ống là $165$ m.",
+      "code": "rlbw2n",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Tối ưu số lượng nguyên dưới ràng buộc ngân sách",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một chủ vườn dành $500$ nghìn đồng để mua cây giống và bao đất trồng. Mỗi cây giống giá $14$ nghìn đồng, mỗi bao đất giá $35$ nghìn đồng. Biết chủ vườn phải mua ít nhất $6$ bao đất, hỏi người đó mua được nhiều nhất bao nhiêu cây giống?",
+      "options": [],
+      "answer": "20",
+      "solution": "Gọi $x,y$ lần lượt là số cây giống và số bao đất mua được, với $x,y\\in\\mathbb Z_{\\ge0}$. Các điều kiện là $14x+35y\\le500$ và $y\\ge6$. Suy ra $14x\\le500-35\\cdot6=290$, tức $x\\le\\dfrac{145}{7}$. Do $x$ nguyên nên $x\\le20$. Khi mua $20$ cây giống và $6$ bao đất, tổng chi phí là $14\\cdot20+35\\cdot6=490$ nghìn đồng, không vượt ngân sách. Vậy số cây giống lớn nhất có thể mua là $20$.",
+      "code": "rlbw2n",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình cộng của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "sa",
+      "prompt": "Trong $10$ ngày liên tiếp, một trang trại thu được số trứng gà mỗi ngày lần lượt là $42;38;45;41;39;44;40;43;37;46$. Trung bình mỗi ngày trang trại thu được bao nhiêu quả trứng?",
+      "options": [],
+      "answer": "41,5",
+      "solution": "Tổng số trứng thu được trong $10$ ngày là $42+38+45+41+39+44+40+43+37+46=415$ quả. Số trứng trung bình mỗi ngày là $\\overline{x}=\\dfrac{415}{10}=41{,}5$ quả.",
+      "code": "rlbw2n",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Thực hiện phép toán tập hợp và liệt kê các tập hợp trung gian",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Một cơ sở sản xuất hạt giống quản lí các lô hàng bằng số hiệu. Các lô cần kiểm tra độ ẩm có số hiệu thuộc tập $H=\\{12;15;18;21\\}$, các lô cần kiểm tra khả năng nảy mầm có số hiệu thuộc tập $N=\\{15;18;24\\}$.\na) Xác định $H\\cap N$, $H\\cup N$ và $H\\setminus N$.\nb) Cơ sở chọn một tập số hiệu $S$ để kiểm tra bổ sung sao cho $N\\subseteq S\\subseteq H\\cup N$. Liệt kê tất cả các tập $S$ thỏa mãn.",
+      "options": [],
+      "answer": "a) $H\\cap N=\\{15;18\\}$, $H\\cup N=\\{12;15;18;21;24\\}$, $H\\setminus N=\\{12;21\\}$. b) $S$ có thể là $\\{15;18;24\\}$, $\\{12;15;18;24\\}$, $\\{15;18;21;24\\}$ hoặc $\\{12;15;18;21;24\\}$.",
+      "solution": "a) Hai số hiệu xuất hiện trong cả hai tập là $15$ và $18$, nên $H\\cap N=\\{15;18\\}$. Tập gồm toàn bộ số hiệu xuất hiện trong hai danh sách là $H\\cup N=\\{12;15;18;21;24\\}$. Chỉ có $12$ và $21$ thuộc $H$ mà không thuộc $N$, do đó $H\\setminus N=\\{12;21\\}$.\nb) Điều kiện $N\\subseteq S$ yêu cầu $S$ chứa ba phần tử $15;18;24$. Vì $S\\subseteq H\\cup N$ nên ngoài ba phần tử này, $S$ chỉ có thể chứa thêm các phần tử của $\\{12;21\\}$. Đặt $S=N\\cup T$ với $T\\subseteq\\{12;21\\}$. Bốn khả năng của $T$ là $\\varnothing$, $\\{12\\}$, $\\{21\\}$ và $\\{12;21\\}$. Tương ứng, các tập $S$ cần tìm là $\\{15;18;24\\}$, $\\{12;15;18;24\\}$, $\\{15;18;21;24\\}$ và $\\{12;15;18;21;24\\}$.",
+      "code": "rlbw2n",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tìm trọng tâm và cực tiểu độ dài tổ hợp vectơ bằng tọa độ",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Trên sơ đồ tọa độ $Oxy$ của một vùng sản xuất nông nghiệp, ba điểm tập kết nông sản có vị trí $U(0;3)$, $V(3;6)$ và $W(6;0)$.\na) Tìm tọa độ trọng tâm $G$ của tam giác $UVW$.\nb) Một điểm thu gom $M$ được bố trí trên trục $Ox$. Xác định tọa độ $M$ để biểu thức $\\left|\\overrightarrow{MU}+3\\overrightarrow{MV}+2\\overrightarrow{MW}\\right|$ đạt giá trị nhỏ nhất và tìm giá trị nhỏ nhất đó.",
+      "options": [],
+      "answer": "a) $G(3;3)$. b) $M\\left(\\dfrac72;0\\right)$, giá trị nhỏ nhất bằng $21$.",
+      "solution": "a) Ta có $\\overrightarrow{UV}=(3;3)$ và $\\overrightarrow{UW}=(6;-3)$. Hai vectơ này không cùng phương nên $U,V,W$ tạo thành một tam giác. Theo công thức tọa độ trọng tâm, $x_G=\\dfrac{0+3+6}{3}=3$ và $y_G=\\dfrac{3+6+0}{3}=3$. Vậy $G(3;3)$.\nb) Đặt $M(t;0)$ với $t\\in\\mathbb R$. Khi đó $\\overrightarrow{MU}=(-t;3)$, $\\overrightarrow{MV}=(3-t;6)$ và $\\overrightarrow{MW}=(6-t;0)$. Gọi $\\vec a=\\overrightarrow{MU}+3\\overrightarrow{MV}+2\\overrightarrow{MW}$. Cộng các tọa độ tương ứng, ta được $\\vec a=(-t+3(3-t)+2(6-t);3+3\\cdot6)=(21-6t;21)$. Do đó $|\\vec a|=\\sqrt{(21-6t)^2+441}\\ge21$. Dấu bằng xảy ra khi và chỉ khi $21-6t=0$, tức $t=\\dfrac72$. Vậy điểm cần tìm là $M\\left(\\dfrac72;0\\right)$ và giá trị nhỏ nhất bằng $21$.",
+      "code": "rlbw2n",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Phối hợp định lí sin và côsin để tính thời gian di chuyển",
+      "levels": [
+        "VDC"
+      ],
+      "type": "tl",
+      "prompt": "Một máy kéo đang ở vị trí $T$ trên cánh đồng bằng phẳng. Dọc theo một con đường thẳng ven cánh đồng có ba trụ tưới $A,B,C$ và một kho nông sản $K$ nằm theo thứ tự $A,B,C,K$. Biết $AB=300$ m, $BC=400$ m và $CK=182$ m. Vị trí $T$ nằm ngoài đường thẳng chứa các trụ tưới. Từ $T$, người lái máy đo được $\\widehat{ATB}=45^\\circ$ và $\\widehat{BTC}=45^\\circ$. Máy kéo đi thẳng từ $T$ đến $K$ với tốc độ không đổi $1{,}7$ m/s. Hỏi máy kéo mất bao nhiêu phút để đến kho? Coi đường đi không có vật cản và tất cả các vị trí cùng nằm trong một mặt phẳng.",
+      "options": [],
+      "answer": "Máy kéo đến kho sau $7$ phút.",
+      "solution": "Vì $B$ nằm giữa $A$ và $C$ nên tia $TB$ nằm giữa hai tia $TA$ và $TC$. Suy ra $\\widehat{ATC}=45^\\circ+45^\\circ=90^\\circ$. Ta có $AC=300+400=700$ m và $AK=700+182=882$ m.\nÁp dụng định lí sin trong hai tam giác $TAB$ và $TBC$, ta được $\\dfrac{TA}{\\sin\\widehat{TBA}}=\\dfrac{300}{\\sin45^\\circ}$ và $\\dfrac{TC}{\\sin\\widehat{TBC}}=\\dfrac{400}{\\sin45^\\circ}$. Vì $\\widehat{TBA}$ và $\\widehat{TBC}$ bù nhau nên sin của chúng bằng nhau. Do đó $\\dfrac{TA}{TC}=\\dfrac{300}{400}=\\dfrac34$.\nĐặt $TA=3x$, $TC=4x$ với $x>0$, các độ dài tính bằng mét. Tam giác $ATC$ vuông tại $T$ nên $9x^2+16x^2=700^2$. Suy ra $x=140$, do đó $TA=420$ m và $TC=560$ m.\nHai tia $AK$ và $AC$ trùng nhau nên $\\cos\\widehat{TAK}=\\cos\\widehat{TAC}=\\dfrac{TA}{AC}=\\dfrac35$. Theo định lí côsin trong tam giác $TAK$, ta có $TK^2=TA^2+AK^2-2TA\\cdot AK\\cos\\widehat{TAK}$. Thay số, được $TK^2=420^2+882^2-2\\cdot420\\cdot882\\cdot\\dfrac35=509796$. Suy ra $TK=714$ m.\nThời gian máy kéo đi đến kho là $t=\\dfrac{714}{1{,}7}=420$ giây, tức $7$ phút.",
+      "code": "rlbw2n",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Giải phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tìm tất cả các nghiệm thực của phương trình $\\cos x=0$.",
+      "options": [
+        "$x=2k\\pi$, $k\\in\\mathbb Z$",
+        "$x=\\pi+2k\\pi$, $k\\in\\mathbb Z$",
+        "$x=\\dfrac{\\pi}{2}+k\\pi$, $k\\in\\mathbb Z$",
+        "$x=k\\pi$, $k\\in\\mathbb Z$"
+      ],
+      "answer": "C",
+      "solution": "Trên đường tròn lượng giác, các điểm có hoành độ bằng $0$ ứng với hai họ góc $\\dfrac{\\pi}{2}+2k\\pi$ và $-\\dfrac{\\pi}{2}+2k\\pi$. Gộp hai họ nghiệm được $x=\\dfrac{\\pi}{2}+k\\pi$, $k\\in\\mathbb Z$. Chọn C.",
+      "code": "rkecbi",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Ước lượng khoảng tứ phân vị bằng nội suy",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một thư viện ghi nhận thời gian đọc sách trong một lượt của $40$ bạn đọc. Các khoảng thời gian tính bằng phút là $[10;15)$, $[15;20)$, $[20;25)$, $[25;30)$, $[30;35)$, có số lượt tương ứng là $4$, $12$, $16$, $6$, $2$. Hãy ước lượng khoảng tứ phân vị của mẫu ghép nhóm bằng phương pháp nội suy, tính bằng phút và làm tròn đến hàng phần trăm.",
+      "options": [
+        "$6{,}88$",
+        "$7{,}50$",
+        "$6{,}25$",
+        "$8{,}13$"
+      ],
+      "answer": "A",
+      "solution": "Tần số tích lũy lần lượt là $4$, $16$, $32$, $38$, $40$. Vị trí tứ phân vị thứ nhất là $40/4=10$, thuộc nhóm $[15;20)$. Nội suy được $Q_1=15+\\dfrac{10-4}{12}\\cdot5=17{,}5$. Vị trí tứ phân vị thứ ba là $3\\cdot40/4=30$, thuộc nhóm $[20;25)$. Nội suy được $Q_3=20+\\dfrac{30-16}{16}\\cdot5=24{,}375$. Suy ra $\\Delta_Q=24{,}375-17{,}5=6{,}875$. Làm tròn đến hàng phần trăm được $6{,}88$ phút. Chọn A.",
+      "code": "rkecbi",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g12/coordinate-system-space",
+      "skill": "Đọc tọa độ vectơ theo các vectơ đơn vị",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hệ tọa độ vuông góc $Oxyz$. Xác định tọa độ của vectơ $\\vec u=-5\\vec i+3\\vec j-6\\vec k$.",
+      "options": [
+        "$(5;3;6)$",
+        "$(-5;-6;3)$",
+        "$(5;-3;6)$",
+        "$(-5;3;-6)$"
+      ],
+      "answer": "D",
+      "solution": "Ba tọa độ của $\\vec u$ lần lượt là các hệ số trong biểu diễn theo cơ sở $\\vec i,\\vec j,\\vec k$. Các hệ số đó là $-5$, $3$, $-6$. Vậy $\\vec u=(-5;3;-6)$. Chọn D.",
+      "code": "rkecbi",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Xác định góc giữa đường thẳng và mặt phẳng",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đáy của hình chóp $P.EFGH$ là hình chữ nhật có $EF=3$, $FG=4$. Biết $PF\\perp(EFGH)$ và $PF=6$. Góc giữa cạnh $PH$ và mặt phẳng đáy được biểu diễn bởi góc nào sau đây?",
+      "options": [
+        "$\\widehat{HPF}$",
+        "$\\widehat{PHF}$",
+        "$\\widehat{PHE}$",
+        "$\\widehat{PHG}$"
+      ],
+      "answer": "B",
+      "solution": "Do $PF\\perp(EFGH)$ nên $F$ là hình chiếu vuông góc của $P$ trên đáy. Hình chiếu của đoạn $PH$ trên đáy là $FH$. Vì vậy góc cần tìm là $\\widehat{PHF}$. Ta có $FH=\\sqrt{3^2+4^2}=5$ và $\\tan\\widehat{PHF}=6/5$, nên góc này khác góc phụ $\\widehat{HPF}$. Chọn B.",
+      "code": "rkecbi",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Tính khoảng biến thiên của mẫu ghép nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khối lượng các túi hạt giống được thống kê theo các khoảng $[45;48)$, $[48;51)$, $[51;54)$, $[54;57)$, $[57;60)$, đơn vị gam. Số túi trong từng khoảng lần lượt là $7$, $15$, $26$, $10$, $2$. Tìm khoảng biến thiên của mẫu ghép nhóm này.",
+      "options": [
+        "$3$ gam",
+        "$12$ gam",
+        "$15$ gam",
+        "$26$ gam"
+      ],
+      "answer": "C",
+      "solution": "Các nhóm đầu và cuối đều có tần số dương. Lấy đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu, ta được $R=60-45=15$ gam. Chọn C.",
+      "code": "rkecbi",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Đếm nghiệm bằng giao điểm với đường thẳng ngang",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đồ thị của hàm đa thức bậc ba $y=g(x)$ có điểm cực đại $(-2;5)$ và điểm cực tiểu $(2;-3)$. Hàm số đồng biến trên $(-\\infty;-2)$ và $(2;+\\infty)$, nghịch biến trên $(-2;2)$. Phương trình $3g(x)-15=0$ có bao nhiêu nghiệm thực phân biệt?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$0$"
+      ],
+      "answer": "B",
+      "solution": "Phương trình tương đương $g(x)=5$. Trên $(-\\infty;-2)$, hàm số đồng biến và $g(-2)=5$ nên $g(x)<5$ với mọi $x<-2$. Tại $x=-2$, phương trình có một nghiệm. Trên $(-2;2)$, hàm số giảm từ $5$ xuống $-3$ nên không có nghiệm. Tại $x=2$, ta có $g(2)=-3\\ne5$. Trên $(2;+\\infty)$, hàm số liên tục và tăng từ $-3$ đến $+\\infty$ nên có đúng một nghiệm. Tổng cộng có $2$ nghiệm thực phân biệt. Chọn B.",
+      "code": "rkecbi",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong hệ tọa độ $Oxyz$, đặt $\\vec p=(3;-2;5)$ và $\\vec q=(-1;4;2)$. Tìm tọa độ của $2\\vec p-\\vec q$.",
+      "options": [
+        "$(7;-8;8)$",
+        "$(5;0;12)$",
+        "$(7;0;8)$",
+        "$(5;-8;12)$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $2\\vec p=(6;-4;10)$. Trừ từng tọa độ tương ứng của $\\vec q$ được $2\\vec p-\\vec q=(6-(-1);-4-4;10-2)=(7;-8;8)$. Chọn A.",
+      "code": "rkecbi",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g12/max-min-values",
+      "skill": "Tìm tổng giá trị lớn nhất và nhỏ nhất trên đoạn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $f(x)=x+\\dfrac{16}{x}$ trên $[2;8]$. Tính $M+m$.",
+      "options": [
+        "$16$",
+        "$20$",
+        "$18$",
+        "$24$"
+      ],
+      "answer": "C",
+      "solution": "Hàm số liên tục trên $[2;8]$ vì đoạn này không chứa $0$. Ta có $f'(x)=1-\\dfrac{16}{x^2}$. Trong $(2;8)$, $f'(x)=0\\Leftrightarrow x=4$. Giá trị tại các điểm cần xét là $f(2)=10$, $f(4)=8$, $f(8)=10$. Suy ra $M=10$, $m=8$ và $M+m=18$. Chọn C.",
+      "code": "rkecbi",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g12/asymptotes",
+      "skill": "Xác định phương trình tiệm cận xiên từ đồ thị",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một hàm phân thức có tử bậc hai và mẫu bậc nhất. Trên hệ trục tọa độ, đồ thị có tiệm cận đứng $x=-1$ và tiệm cận xiên cắt trục tung tại $(0;6)$, cắt trục hoành tại $(3;0)$. Hãy xác định phương trình tiệm cận xiên.",
+      "options": [
+        "$y=2x+6$",
+        "$y=-2x+6$",
+        "$y=-3x+6$",
+        "$y=-2x-6$"
+      ],
+      "answer": "B",
+      "solution": "Hệ số góc của đường thẳng qua $(0;6)$ và $(3;0)$ là $p=\\dfrac{0-6}{3-0}=-2$. Tung độ giao điểm với trục tung bằng $6$ nên hệ số tự do là $6$. Do đó đường tiệm cận xiên có phương trình $y=-2x+6$. Chọn B.",
+      "code": "rkecbi",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Tính số hạng của cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Dãy số $(v_n)$ là một cấp số cộng có số hạng đầu bằng $-8$ và công sai bằng $5$. Số hạng thứ chín của dãy là số nào?",
+      "options": [
+        "$32$",
+        "$37$",
+        "$-48$",
+        "$27$"
+      ],
+      "answer": "A",
+      "solution": "Từ số hạng thứ nhất đến số hạng thứ chín có $8$ lần cộng công sai. Vì vậy $v_9=v_1+8d=-8+8\\cdot5=32$. Chọn A.",
+      "code": "rkecbi",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Tính thể tích khối lăng trụ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một bể chứa có dạng khối lăng trụ đứng với diện tích đáy $8t^2$ và khoảng cách giữa hai mặt đáy bằng $5t$, trong đó $t>0$. Thể tích của bể là",
+      "options": [
+        "$13t^3$",
+        "$20t^3$",
+        "$\\dfrac{40}{3}t^3$",
+        "$40t^3$"
+      ],
+      "answer": "D",
+      "solution": "Khoảng cách giữa hai mặt đáy chính là chiều cao của khối lăng trụ. Áp dụng $V=Bh$, ta được $V=8t^2\\cdot5t=40t^3$. Chọn D.",
+      "code": "rkecbi",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vectors-in-space",
+      "skill": "Áp dụng quy tắc hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Xét hình hộp $EFGH.E'F'G'H'$ có các cạnh bên $EE'$, $FF'$, $GG'$, $HH'$. Gọi $M$ là trung điểm của $GG'$. Rút gọn tổng $\\vec w=\\overrightarrow{GF}+\\overrightarrow{GH}+2\\overrightarrow{GM}$.",
+      "options": [
+        "$\\overrightarrow{EG'}$",
+        "$\\overrightarrow{GE}$",
+        "$\\overrightarrow{GE'}$",
+        "$\\overrightarrow{E'G}$"
+      ],
+      "answer": "C",
+      "solution": "Vì $EFGH$ là hình bình hành nên $\\overrightarrow{GF}+\\overrightarrow{GH}=\\overrightarrow{GE}$. Do $M$ là trung điểm của $GG'$ nên $2\\overrightarrow{GM}=\\overrightarrow{GG'}=\\overrightarrow{EE'}$. Theo quy tắc cộng vectơ, $\\vec w=\\overrightarrow{GE}+\\overrightarrow{EE'}=\\overrightarrow{GE'}$. Chọn C.",
+      "code": "rkecbi",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-functions-derivatives",
+      "skill": "Khảo sát hàm lôgarit và tính diện tích tam giác từ giao điểm",
+      "levels": [
+        "NB",
+        "VD",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Xét đường cong $(G)$ biểu diễn hàm số $f(x)=\\log_2(x^2+4x+6)$. Đánh giá từng khẳng định dưới đây.",
+      "options": [
+        "Miền xác định của $f$ là $(-2;+\\infty)$.",
+        "Trên $(G)$ có đúng $7$ điểm có hoành độ nguyên và tung độ nhỏ hơn $4$.",
+        "Đường thẳng $y=3$ cắt $(G)$ tại $P,Q$. Nếu $K$ là điểm cực trị của $(G)$ thì $S_{KPQ}=2\\sqrt6$.",
+        "Hàm số đạt cực đại tại $x=-2$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Ta có $x^2+4x+6=(x+2)^2+2\\ge2>0$ với mọi số thực $x$. Vì vậy miền xác định là $\\mathbb R$.\nb) Đúng. Do $2>1$, bất phương trình $f(x)<4$ tương đương $(x+2)^2<14$. Vì $3<\\sqrt{14}<4$ nên $x+2$ nhận các giá trị nguyên từ $-3$ đến $3$. Có đúng $7$ hoành độ nguyên thỏa mãn.\nc) Đúng. Từ $f(x)=3$ suy ra $(x+2)^2+2=8$, tức $x=-2\\pm\\sqrt6$. Vậy $PQ=2\\sqrt6$. Hàm số đạt giá trị nhỏ nhất bằng $1$ tại $x=-2$ nên điểm cực trị là $K(-2;1)$. Khoảng cách từ $K$ đến $PQ$ bằng $2$. Suy ra $S_{KPQ}=\\dfrac12\\cdot2\\sqrt6\\cdot2=2\\sqrt6$.\nd) Sai. Đạo hàm $f'(x)=\\dfrac{2x+4}{((x+2)^2+2)\\ln2}$ đổi dấu từ âm sang dương khi qua $x=-2$. Vì thế hàm số đạt cực tiểu tại $x=-2$.",
+      "code": "rkecbi",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Lập hàm chi phí và tối ưu chi phí trung bình",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Một cơ sở đóng chai nước trái cây có thể hoàn thành tối đa $120$ nghìn chai mỗi ngày. Với sản lượng $x$ nghìn chai mỗi ngày, chi phí cố định là $16$ triệu đồng, chi phí nguyên liệu là $0{,}6$ triệu đồng cho mỗi nghìn chai và chi phí vận hành thiết bị là $0{,}0025x^2$ triệu đồng. Ký hiệu $F(x)$ là tổng chi phí tính bằng triệu đồng và $A(x)$ là chi phí trung bình tính bằng triệu đồng/nghìn chai. Xét mô hình chi phí liên tục theo $x$ và các nhận định sau.",
+      "options": [
+        "Ở mức sản lượng tối đa, cơ sở phải chi $120$ triệu đồng mỗi ngày.",
+        "Với $0<x\\le120$, ta có $A(x)=0{,}0025x+0{,}6+\\dfrac{16}{x}$.",
+        "Chi phí biên được mô tả bởi $F'(x)=0{,}005x+0{,}6$.",
+        "Sản lượng $80\\,000$ chai mỗi ngày giúp chi phí trung bình trên mỗi nghìn chai đạt giá trị nhỏ nhất."
+      ],
+      "answer": "FTTT",
+      "solution": "Cộng các khoản chi phí được $F(x)=16+0{,}6x+0{,}0025x^2$ với $0\\le x\\le120$. Số chai thực tế là $1000x$ và phải là số nguyên.\na) Sai. Chi phí khi sản xuất $120$ nghìn chai là $F(120)=16+72+36=124$ triệu đồng.\nb) Đúng. Khi có sản phẩm, $x>0$. Khi đó $A(x)=F(x)/x=0{,}0025x+0{,}6+16/x$, đơn vị triệu đồng/nghìn chai.\nc) Đúng. Đạo hàm của hàm tổng chi phí là $F'(x)=0{,}6+2\\cdot0{,}0025x=0{,}005x+0{,}6$.\nd) Đúng. Xét mô hình liên tục trên $(0;120]$. Ta có $A'(x)=0{,}0025-16/x^2$. Giải $A'(x)=0$ với $x>0$ được $x=80$. Đạo hàm âm trên $(0;80)$ và dương trên $(80;120)$ nên chi phí trung bình nhỏ nhất tại $x=80$. Sản lượng tương ứng là $80\\,000$ chai, là số nguyên và nằm trong công suất cho phép.",
+      "code": "rkecbi",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Khảo sát hàm phân thức và vận dụng hình học tọa độ",
+      "levels": [
+        "TH",
+        "VDC",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Xét đồ thị $(K)$ của hàm số $g(x)=\\dfrac{x^2-x+7}{x-2}$ và đường tròn $(T):(x-2)^2+(y-2)^2=2$ có tâm $J$. Đường thẳng qua hai điểm cực trị của $(K)$ được ký hiệu là $d$. Hãy xét tính đúng sai của từng phát biểu.",
+      "options": [
+        "Hàm số nghịch biến trên cả hai khoảng $(-\\infty;-1)$ và $(5;+\\infty)$.",
+        "Đường thẳng $d$ cắt $(T)$ tại hai điểm phân biệt $U,V$. Với $W\\in(T)$ khác $U,V$, diện tích lớn nhất của tam giác $WUV$ là $\\dfrac{3(\\sqrt{10}+1)}5$.",
+        "Trên đoạn $[3;8]$, hàm số có giá trị nhỏ nhất bằng $8$.",
+        "Tâm $J$ nằm trên đường tiệm cận đứng của $(K)$."
+      ],
+      "answer": "FTFT",
+      "solution": "Hàm số xác định khi $x\\ne2$. Chia đa thức được $g(x)=x+1+\\dfrac9{x-2}$. Suy ra $g'(x)=\\dfrac{(x+1)(x-5)}{(x-2)^2}$.\na) Sai. Trên $(-\\infty;-1)$ và $(5;+\\infty)$, đạo hàm dương nên hàm số đồng biến.\nb) Đúng. Đạo hàm đổi dấu khi qua $x=-1$ và $x=5$. Hai điểm cực trị là $(-1;-3)$ và $(5;9)$ nên $d:2x-y-1=0$. Tâm $J(2;2)$ cách $d$ một khoảng $h=\\dfrac{|4-2-1|}{\\sqrt5}=\\dfrac1{\\sqrt5}<\\sqrt2$. Vì vậy $d$ cắt đường tròn tại hai điểm phân biệt. Ta có $UV=2\\sqrt{2-1/5}=6/\\sqrt5$. Chiều cao lớn nhất từ $W$ đến $UV$ bằng $\\sqrt2+1/\\sqrt5$, đạt được tại đầu mút xa $d$ hơn của đường kính vuông góc với $d$. Suy ra $\\max S_{WUV}=\\dfrac3{\\sqrt5}\\left(\\sqrt2+\\dfrac1{\\sqrt5}\\right)=\\dfrac{3(\\sqrt{10}+1)}5$.\nc) Sai. Hàm số giảm trên $(3;5)$ và tăng trên $(5;8)$ nên giá trị nhỏ nhất trên $[3;8]$ là $g(5)=9$.\nd) Đúng. Từ biểu thức $g(x)=x+1+\\dfrac9{x-2}$, ta có $\\lim_{x\\to2^-}g(x)=-\\infty$ và $\\lim_{x\\to2^+}g(x)=+\\infty$. Do đó tiệm cận đứng là $x=2$. Điểm $J(2;2)$ thuộc đường thẳng này.",
+      "code": "rkecbi",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tối ưu tổng bình phương khoảng cách và tính góc giữa hai vectơ",
+      "levels": [
+        "VD",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trong hệ tọa độ $Oxyz$, xét các điểm $P(2;1;-1)$, $Q(3;3;1)$ và $R(4;0;0)$. Xác định tính đúng sai của các nhận định dưới đây.",
+      "options": [
+        "Khi $X$ di chuyển trên trục $Oy$, biểu thức $F=2XP^2-XQ^2+XR^2$ nhỏ nhất tại điểm có tung độ $\\dfrac12$.",
+        "Hai vectơ $\\overrightarrow{PQ}$ và $\\overrightarrow{PR}$ có tích vô hướng bằng $2$.",
+        "Ta có $\\cos\\widehat{QPR}=\\dfrac{\\sqrt6}{9}$.",
+        "Tam giác $PQR$ có góc tại $P$ là góc tù."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Đặt $X(0;t;0)$, $t\\in\\mathbb R$. Khi đó $XP^2=t^2-2t+6$, $XQ^2=t^2-6t+19$, $XR^2=t^2+16$. Suy ra $F=2t^2+2t+9=2(t+1/2)^2+17/2$. Giá trị nhỏ nhất đạt tại $t=-1/2$.\nb) Đúng. Ta có $\\overrightarrow{PQ}=(1;2;2)$, $\\overrightarrow{PR}=(2;-1;1)$. Tích vô hướng là $1\\cdot2+2\\cdot(-1)+2\\cdot1=2$.\nc) Đúng. Vì $PQ=3$ và $PR=\\sqrt6$ nên $\\cos\\widehat{QPR}=\\dfrac2{3\\sqrt6}=\\dfrac{\\sqrt6}{9}$.\nd) Sai. Tích vô hướng dương và hai vectơ không cùng phương nên $\\widehat{QPR}$ là góc nhọn.",
+      "code": "rkecbi",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Tính khoảng cách từ điểm đến mặt phẳng bằng góc nhị diện",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một khối lăng trụ đứng $EFGH.E'F'G'H'$ có đáy là hình thang cân với $EH\\parallel FG$, $EF=FG=GH=8\\sqrt3$ và $EH=16\\sqrt3$. Hai mặt phẳng $(E'GH)$ và $(EFGH)$ tạo với nhau góc $30^\\circ$. Tính khoảng cách từ đỉnh $F$ đến mặt phẳng $(E'GH)$.",
+      "options": [],
+      "answer": "6",
+      "solution": "Gọi $J$ là giao điểm của hai đường thẳng $EF$ và $GH$. Do $FG\\parallel EH$ và $FG/EH=1/2$, hai tam giác $JFG$ và $JEH$ đồng dạng theo tỉ số $1/2$. Suy ra $F,G$ là trung điểm của $JE,JH$. Khi đó $JE=JH=EH=16\\sqrt3$, nên tam giác $JEH$ đều. Trung tuyến $EG$ vuông góc với $GH$ và có độ dài $EG=\\dfrac{\\sqrt3}{2}\\cdot16\\sqrt3=24$. Do $EE'\\perp(EFGH)$ nên $GH\\perp(EE'G)$. Góc giữa hai mặt phẳng đã cho bằng $\\widehat{E'GE}=30^\\circ$. Trong mặt phẳng $(EE'G)$, hạ $EK\\perp E'G$ với $K\\in E'G$. Khi đó $EK$ cũng vuông góc với $GH$, nên $EK\\perp(E'GH)$. Ta có $EK=EG\\sin30^\\circ=12$. Vì $J\\in(E'GH)$ và $F$ là trung điểm của $JE$, khoảng cách từ $F$ đến $(E'GH)$ bằng một nửa khoảng cách từ $E$ đến mặt phẳng này. Vậy khoảng cách cần tìm bằng $12/2=6$.",
+      "code": "rkecbi",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-statistics-probability",
+      "skill": "Đếm chỉnh hợp thỏa mãn đồng thời hai điều kiện cấp số cộng",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một trò chơi sử dụng tám thẻ mang tám số nguyên từ $1$ đến $8$. Người chơi rút ngẫu nhiên lần lượt năm thẻ không hoàn lại rồi đặt theo thứ tự vào năm vị trí phân biệt $P,Q,R,S,T$. Người chơi thắng nếu các số tại $P,Q,R$ theo thứ tự đó và các số tại $R,S,T$ theo thứ tự đó đều tạo thành cấp số cộng. Viết xác suất thắng dưới dạng phân số tối giản $\\dfrac{m}{n}$ với $m,n$ nguyên dương. Tính $m+n$.",
+      "options": [],
+      "answer": "211",
+      "solution": "Có $A_8^5=8\\cdot7\\cdot6\\cdot5\\cdot4=6720$ kết quả đồng khả năng. Gọi $p,q,r,s,t$ là các số tại năm vị trí tương ứng. Hai điều kiện cấp số cộng tương đương với $q=(p+r)/2$ và $s=(r+t)/2$. Do đó $p,r,t$ phải cùng tính chẵn lẻ.\nXét trường hợp $p,r,t$ đều lẻ. Có $A_4^3=24$ bộ có thứ tự gồm ba số phân biệt thuộc $\\{1;3;5;7\\}$. Với mỗi bộ, $q,s$ được xác định duy nhất và đều thuộc $\\{1;2;\\ldots;8\\}$. Vì $p,r,t$ phân biệt nên $q\\ne s$, $q\\notin\\{p;r\\}$ và $s\\notin\\{r;t\\}$. Chỉ cần loại các trường hợp $q=t$ hoặc $s=p$.\nNếu $q=t$ thì $t$ là trung bình cộng của $p,r$. Các cặp không thứ tự $\\{p;r\\}$ thỏa mãn là $\\{1;5\\}$ và $\\{3;7\\}$. Mỗi cặp có hai thứ tự nên có $4$ bộ bị loại. Tương tự, điều kiện $s=p$ loại $4$ bộ. Hai điều kiện này không thể đồng thời xảy ra vì khi đó $2t=p+r$ và $2p=r+t$, suy ra $p=t$. Vậy có $24-4-4=16$ bộ hợp lệ.\nCộng $1$ vào từng số của một kết quả có $p,r,t$ đều lẻ cho một kết quả có $p,r,t$ đều chẵn và ngược lại bằng cách trừ $1$. Phép tương ứng này bảo toàn tính phân biệt và hai điều kiện cấp số cộng. Vì vậy trường hợp $p,r,t$ đều chẵn cũng có $16$ bộ hợp lệ.\nXác suất thắng là $\\dfrac{32}{6720}=\\dfrac1{210}$. Phân số đã tối giản nên $m+n=1+210=211$.",
+      "code": "rkecbi",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu thời gian di chuyển bằng đạo hàm",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một nhân viên cứu hộ dùng thuyền từ điểm $P$ trên hồ đến điểm $X$ trên bờ thẳng rồi chạy dọc bờ đến trạm $Q$. Gọi $H$ là hình chiếu vuông góc của $P$ trên bờ, biết $PH=180$ m, $HQ=600$ m và $X$ thuộc đoạn $HQ$. Thuyền di chuyển theo đoạn thẳng $PX$ với vận tốc $3$ m/s, nhân viên chạy với vận tốc $6$ m/s. Để tổng thời gian di chuyển ngắn nhất, thuyền phải đi bao nhiêu mét? Làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "208",
+      "solution": "Đặt $HX=x$ m với $0\\le x\\le600$. Theo định lý Pythagore, $PX=\\sqrt{x^2+32400}$ m, còn $XQ=600-x$ m. Tổng thời gian tính bằng giây là $T(x)=\\dfrac{\\sqrt{x^2+32400}}3+\\dfrac{600-x}6$. Ta có $T'(x)=\\dfrac{x}{3\\sqrt{x^2+32400}}-\\dfrac16$. Vì $x\\ge0$, phương trình $T'(x)=0$ tương đương $2x=\\sqrt{x^2+32400}$, tức $3x^2=32400$. Suy ra $x=60\\sqrt3\\in[0;600]$. Đạo hàm âm trên $(0;60\\sqrt3)$ và dương trên $(60\\sqrt3;600)$ nên thời gian nhỏ nhất tại $x=60\\sqrt3$. Quãng đường đi thuyền là $PX=2x=120\\sqrt3\\approx207{,}846$ m. Làm tròn đến mét được $208$ m.",
+      "code": "rkecbi",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu lợi nhuận dưới điều kiện ràng buộc về phí",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một doanh nghiệp cung cấp dầu thực vật cho thị trường nước ngoài. Khi chi phí chế biến là $x$ nghìn đồng mỗi lít, lượng dầu tiêu thụ trong một tháng được mô hình hóa bởi $Q(x)=400-(x-40)^2$ nghìn lít, với $20<x<60$. Giá bán cố định là $75$ nghìn đồng mỗi lít. Ngoài chi phí chế biến, doanh nghiệp chỉ phải trả phí phân phối $a$ nghìn đồng mỗi lít. Hợp đồng quy định lợi nhuận của doanh nghiệp bằng ba lần tổng phí phân phối. Xác định mức phí $a$ để lợi nhuận lớn nhất, tính bằng nghìn đồng mỗi lít và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "9,9",
+      "solution": "Với $20<x<60$, ta có $Q(x)>0$. Lợi nhuận và tổng phí, cùng tính bằng triệu đồng, lần lượt là $(75-x-a)Q(x)$ và $aQ(x)$. Điều kiện hợp đồng cho $75-x-a=3a$, suy ra $a=(75-x)/4>0$. Đặt $u=40-x$ thì $-20<u<20$, $a=(35+u)/4$ và $Q=400-u^2$. Lợi nhuận là $P(u)=\\dfrac34(35+u)(400-u^2)$. Ta có $P'(u)=\\dfrac34(400-70u-3u^2)$. Giải $P'(u)=0$ được $u=\\dfrac{-35\\pm5\\sqrt{97}}3$. Nghiệm có dấu trừ nhỏ hơn $-20$ nên loại. Nghiệm còn lại $u_0=\\dfrac{-35+5\\sqrt{97}}3\\approx4{,}748$ thuộc khoảng xét. Đạo hàm dương trên $(-20;u_0)$ và âm trên $(u_0;20)$ nên lợi nhuận lớn nhất tại $u_0$. Mức phí tương ứng là $a=\\dfrac{70+5\\sqrt{97}}{12}\\approx9{,}937$ nghìn đồng mỗi lít. Làm tròn đến hàng phần mười được $9{,}9$.",
+      "code": "rkecbi",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-coordinates-space",
+      "skill": "Tìm giá trị nhỏ nhất bằng trọng tâm có trọng số và bất đẳng thức tam giác",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Trong hệ tọa độ $Oxyz$, hai điểm cố định là $P(1;-1;2)$ và $Q(1;3;2)$. Với điểm $X$ tùy ý trong không gian, tìm giá trị nhỏ nhất của $F=XP^2+3XQ^2+16XO$, trong đó các độ dài được tính theo cùng một đơn vị và được dùng dưới dạng số đo.",
+      "options": [],
+      "answer": "44",
+      "solution": "Chọn $K$ sao cho $\\overrightarrow{KP}+3\\overrightarrow{KQ}=\\vec0$. Từ $\\overrightarrow{OK}=\\dfrac14(\\overrightarrow{OP}+3\\overrightarrow{OQ})$ ta được $K(1;2;2)$. Khi đó $OK=3$, $KP^2=9$, $KQ^2=1$. Khai triển các bình phương khoảng cách qua điểm $K$, các số hạng chứa tích vô hướng với $\\overrightarrow{XK}$ triệt tiêu vì $\\overrightarrow{KP}+3\\overrightarrow{KQ}=\\vec0$. Do đó $XP^2+3XQ^2=4XK^2+12$. Suy ra $F=4XK^2+12+16XO$. Do $XO+XK\\ge OK=3$ nên $F\\ge4XK^2+12+16(3-XK)$. Hoàn thành bình phương được $F\\ge4(XK-2)^2+44\\ge44$. Dấu bằng xảy ra khi $X$ thuộc đoạn $OK$ và $XK=2$, tức $OX=1$. Điểm $X(1/3;2/3;2/3)$ đáp ứng các điều kiện đó. Vậy $\\min F=44$.",
+      "code": "rkecbi",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Tính côsin góc giữa hai mặt phẳng bằng thiết diện vuông góc",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một hình chóp $V.EFGH$ có đáy $EFGH$ là hình chữ nhật với $EF=6$, $EH=10$. Các cạnh bên thỏa mãn $VE=VF$ và $VG=VH$. Hai mặt bên $(VEF)$, $(VGH)$ vuông góc với nhau, tổng diện tích của hai tam giác $VEF$ và $VGH$ bằng $42$. Gọi $\\alpha$ là góc giữa $(VEH)$ và $(VFG)$. Viết $\\cos\\alpha=\\dfrac mn$ dưới dạng phân số tối giản với $m,n$ nguyên dương. Tính $m+n$.",
+      "options": [],
+      "answer": "128",
+      "solution": "Gọi $U,W$ lần lượt là trung điểm của $EF,GH$, $J$ là hình chiếu vuông góc của $V$ trên đáy. Do hai tam giác $VEF,VGH$ cân tại $V$, ta có $VU\\perp EF$, $VW\\perp GH$. Vì $EF\\perp UW$ nên $EF\\perp(VUW)$. Suy ra $(VUW)\\perp(EFGH)$ theo giao tuyến $UW$, do đó $J$ thuộc đường thẳng $UW$ và $VJ\\perp UW$. Giao tuyến của hai mặt phẳng $(VEF)$ và $(VGH)$ đi qua $V$ và song song với $EF$. Hai đường $VU,VW$ cùng vuông góc với giao tuyến đó. Từ giả thiết hai mặt phẳng vuông góc, suy ra tam giác $VUW$ vuông tại $V$ và $J$ nằm trên đoạn $UW$.\nTổng diện tích hai tam giác cho $3VU+3VW=42$, nên $VU+VW=14$. Đồng thời $VU^2+VW^2=UW^2=100$. Suy ra $VU\\cdot VW=(14^2-100)/2=48$. Hai độ dài $VU,VW$ là $6$ và $8$, phù hợp với tam giác vuông có cạnh huyền $10$. Đường cao $VJ=48/10=24/5$.\nQua $J$ kẻ đường thẳng song song với $EF$, cắt $EH,FG$ lần lượt tại $Y,Z$. Khi đó $JY=JZ=3$ và $YZ=6$. Do $EH\\perp YZ$ và $EH\\perp VJ$ nên $EH\\perp(VYZ)$. Giao tuyến của $(VEH)$ và $(VFG)$ đi qua $V$ và song song với $EH$, vì thế góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng $VY,VZ$. Trong hai tam giác vuông tại $J$, ta có $VY^2=VZ^2=(24/5)^2+3^2=801/25$. Áp dụng định lý côsin được $\\cos\\widehat{YVZ}=\\dfrac{2\\cdot801/25-36}{2\\cdot801/25}=\\dfrac{39}{89}>0$. Do đó $\\cos\\alpha=39/89$ và $m+n=39+89=128$.",
+      "code": "rkecbi",
+      "anchor": "q22",
+      "title": "Câu 22",
       "variant": false
     }
   ]
