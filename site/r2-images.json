@@ -9,5 +9,15 @@
     "assets/img/ngan-hang/",
     "assets/question-bank-figures/"
   ],
-  "direct": ["assets/img/library/"]
+  "direct": [
+    "assets/img/library/"
+  ],
+  "documents": {
+    "prefix": "tep-web/",
+    "types": [
+      "pdf",
+      "docx",
+      "zip"
+    ]
+  }
 }

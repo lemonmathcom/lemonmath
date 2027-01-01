@@ -54,7 +54,8 @@ test('The Worker serves the picture folders from R2 at their old address and lea
   for (const p of ['assets/img/ngan-hang/khong-co.png', LESSON, 'vi/lop-1/', 'hinh-web/' + PNG, 'assets/img/ngan-hang/%2e%2e/x.png', 'assets/img/ngan-hang/bi-mat.pdf']) {
     assert.equal((await worker.fetch(ask(p), env)).status, 404, p);
   }
-  assert.deepEqual(store.calls.map(([, key]) => key), [config.prefix + 'assets/img/ngan-hang/khong-co.png']);
+  // (a PDF is looked up among the downloads, 01/01/2027)
+  assert.deepEqual(store.calls.map(([, key]) => key), [config.prefix + 'assets/img/ngan-hang/khong-co.png', config.documents.prefix + 'assets/img/ngan-hang/bi-mat.pdf']);
 });
 
 test('wrangler.jsonc sends every folder of r2-images.json to the Worker', () => {
@@ -75,7 +76,7 @@ function dist(t) {
 }
 const fakeStore = (broken) => {
   const kept = new Map(), sent = [];
-  return { kept, sent, list: async () => new Map(kept), put: async (row) => { sent.push(row.name); if (!broken) kept.set(config.prefix + row.name, row.md5); } };
+  return { kept, sent, list: async () => new Map(kept), put: async (row) => { sent.push(row.name); if (!broken) kept.set(row.key, row.md5); } };
 };
 
 test('Only new or changed pictures are sent, and a picture that did not arrive stops the publish', async (t) => {
@@ -101,4 +102,100 @@ test('Published pages point library covers at the store; other picture addresses
   assert.ok(html.includes(`src="/${PNG}"`) && html.includes(`src="/${LESSON}"`) && html.includes('src="/assets/img/library/mat.jpg"'));
   assert.ok(!fs.existsSync(path.join(root, PNG)) && !fs.existsSync(path.join(root, COVER)) && fs.existsSync(path.join(root, LESSON)));
   assert.equal(pointAtStore('<a href="/' + COVER + '">', new Map([[COVER, 'x']])), '<a href="/' + COVER + '">');
+});
+
+// ---- downloads (PDF, Word, ZIP) in R2, 01/01/2027
+const DOC = 'vi/cuoi-hk2/tai-ve/ck2-10/ck2-10-de-01.pdf';
+const DOC_KEY = config.documents.prefix + DOC;
+
+function rangedBucket(objects) {
+  const calls = [];
+  const info = (key) => objects[key] && { httpEtag: '"' + objects[key].etag + '"', size: objects[key].body.length };
+  return {
+    calls,
+    async head(key) { calls.push(['head', key]); return info(key) || null; },
+    async get(key, options = {}) {
+      calls.push(['get', key, options]);
+      const o = objects[key];
+      if (!o) return null;
+      if (options.onlyIf?.etagDoesNotMatch === o.etag) return info(key);
+      const r = options.range;
+      if (!r) return { ...info(key), body: o.body };
+      const start = 'suffix' in r ? Math.max(0, o.body.length - r.suffix) : r.offset;
+      if (start >= o.body.length) throw new Error('range not satisfiable');
+      const end = 'length' in r ? Math.min(o.body.length, start + r.length) : o.body.length;
+      return { ...info(key), body: o.body.slice(start, end) };
+    }
+  };
+}
+
+test('The Worker serves downloads from R2 at their old address, with byte ranges for the PDF viewer', async () => {
+  const worker = (await import('../../site/dropbox-preview-worker.mjs')).default;
+  const store = rangedBucket({ [DOC_KEY]: { etag: 'd1', body: '0123456789' } });
+  const ASSETS = site();
+  const env = { ASSETS, LIBRARY_PDFS: store };
+
+  const full = await worker.fetch(ask(DOC), env);
+  assert.equal(full.status, 200);
+  assert.equal(full.headers.get('Content-Type'), 'application/pdf');
+  assert.equal(full.headers.get('Accept-Ranges'), 'bytes');
+  assert.equal(full.headers.get('Content-Disposition'), null);   // opens in the browser; <a download> saves it
+  assert.equal(await full.text(), '0123456789');
+
+  const part = await worker.fetch(ask(DOC, { headers: { Range: 'bytes=2-5' } }), env);
+  assert.equal(part.status, 206);
+  assert.equal(part.headers.get('Content-Range'), 'bytes 2-5/10');
+  assert.equal(part.headers.get('Content-Length'), '4');
+  assert.equal(await part.text(), '2345');
+  const tail = await worker.fetch(ask(DOC, { headers: { Range: 'bytes=-3' } }), env);
+  assert.equal(tail.headers.get('Content-Range'), 'bytes 7-9/10');
+  assert.equal(await tail.text(), '789');
+  const open = await worker.fetch(ask(DOC, { headers: { Range: 'bytes=8-' } }), env);
+  assert.equal(await open.text(), '89');
+  assert.equal((await worker.fetch(ask(DOC, { headers: { Range: 'bytes=20-30' } }), env)).status, 416);
+  const stale = await worker.fetch(ask(DOC, { headers: { Range: 'bytes=2-5', 'If-Range': '"old"' } }), env);
+  assert.equal(stale.status, 200);
+  assert.equal(await stale.text(), '0123456789');
+  assert.equal((await worker.fetch(ask(DOC, { headers: { Range: 'bytes=2-5', 'If-Range': '"d1"' } }), env)).status, 206);
+  assert.equal((await worker.fetch(ask(DOC, { headers: { 'If-None-Match': '"d1"' } }), env)).status, 304);
+  const head = await worker.fetch(ask(DOC, { method: 'HEAD' }), env);
+  assert.equal(head.headers.get('Content-Length'), '10');
+  const word = rangedBucket({ [config.documents.prefix + 'assets/de-kiem-tra/a/De-01.docx']: { etag: 'w', body: 'PK' } });
+  assert.equal((await worker.fetch(ask('assets/de-kiem-tra/a/De-01.docx'), { ASSETS, LIBRARY_PDFS: word })).headers.get('Content-Type'),
+    'application/vnd.openxmlformats-officedocument.wordprocessingml.document');
+  assert.deepEqual(ASSETS.calls, []);
+
+  // not in the store, not a download, or a path trick: the site's own file or its 404 page
+  for (const p of ['vi/khong-co.pdf', 'vi/lop-1/', 'assets/site.js', 'vi/%2e%2e/x.pdf', 'tep-web/' + DOC]) {
+    assert.equal((await worker.fetch(ask(p), env)).status, 404, p);
+  }
+});
+
+test('wrangler.jsonc sends every download type to the Worker', () => {
+  const text = fs.readFileSync(path.join(__dirname, '../../site/wrangler.jsonc'), 'utf8');
+  const list = /"run_worker_first":\s*\[([^\]]+)\]/.exec(text)[1];
+  for (const type of config.documents.types) assert.ok(list.includes('"/*.' + type + '"'), type);
+});
+
+test('publish takes the downloads out of the built site only after they are in the store', async (t) => {
+  const { documents } = require('../r2-images');
+  const root = dist(t);
+  for (const name of [DOC, 'assets/de-kiem-tra/a/De-01.docx', 'vi/on-hk1/tai-ve/qn-9/de-pdf.zip']) {
+    fs.mkdirSync(path.dirname(path.join(root, name)), { recursive: true });
+    fs.writeFileSync(path.join(root, name), name);
+  }
+  assert.deepEqual(documents(root).map((row) => row.key).sort(),
+    [DOC, 'assets/de-kiem-tra/a/De-01.docx', 'vi/on-hk1/tai-ve/qn-9/de-pdf.zip'].map((n) => config.documents.prefix + n).sort());
+  // "upload" on the repository leaves downloads alone
+  const repoStore = fakeStore();
+  await upload(root, repoStore);
+  assert.ok(repoStore.sent.every((name) => !/\.(pdf|docx|zip)$/.test(name)));
+  // a download that did not arrive stops the publish, and nothing leaves the site
+  await assert.rejects(upload(root, fakeStore(true), true), /chưa đúng trên kho/);
+  assert.ok(fs.existsSync(path.join(root, DOC)));
+  const store = fakeStore();
+  const rows = await upload(root, store, true);
+  assert.equal(store.sent.length, 5);
+  takeOut(root, rows);
+  assert.ok(!fs.existsSync(path.join(root, DOC)) && fs.existsSync(path.join(root, 'vi/index.html')));
 });
