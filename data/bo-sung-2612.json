@@ -4311,6 +4311,174 @@
      }
     }
    }
+  },
+  "nhdtba": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Hàm số và tam giác",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdtb/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtbb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Góc, dãy số và tính liên tục",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdtb/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtbc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Tọa độ, cực trị và tích phân",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdtb/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -27721,6 +27889,486 @@
    "options": [],
    "answer": "780",
    "solution": "Phản xạ $A$ qua đường bờ được $A'$. Mọi điểm trên bờ cách đều $A$ và $A'$. Đoạn $A'B$ cắt bờ nên cho đường đi ngắn nhất. Độ dài là $\\sqrt{492^2+(118+487)^2}=\\sqrt{608089}$ m, làm tròn được $780$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Khoảng cách giữa hai nghiệm",
+   "skill": "Khoảng cách giữa hai nghiệm",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị của một hàm số bậc hai có đỉnh $I(3,-4)$ và đi qua $A(0,5)$. Hai giao điểm của đồ thị với trục hoành cách nhau bao nhiêu đơn vị?",
+   "options": [],
+   "answer": "4",
+   "solution": "Viết $y=a(x-3)^2-4$. Thay tọa độ điểm đã cho được $5=9a-4$, suy ra $a=1$. Cho $y=0$ thì $x=1$ hoặc $x=5$. Khoảng cách cần tìm là $5-1=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tìm tung độ từ đỉnh và một nghiệm",
+   "skill": "Tìm tung độ từ đỉnh và một nghiệm",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một parabol $y=f(x)$ có trục đối xứng thẳng đứng, đỉnh $I(6,-12)$ và đi qua $A(8,0)$. Tính $f(10)$.",
+   "options": [],
+   "answer": "36",
+   "solution": "Từ dạng đỉnh $f(x)=a(x-6)^2-12$ và điều kiện $f(8)=0$, ta có $4a=12$. Do đó $a=3$ và $f(10)=3\\cdot16-12=36$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Chênh lệch tung độ tại hai giao điểm",
+   "skill": "Chênh lệch tung độ tại hai giao điểm",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường thẳng $y=2x-1$ cắt parabol $y=x^2+x-3$ tại hai điểm. Tung độ lớn hơn vượt tung độ nhỏ hơn bao nhiêu đơn vị?",
+   "options": [],
+   "answer": "6",
+   "solution": "Phương trình hoành độ giao điểm là $x^2-x-2=0$, tức $(x-2)(x+1)=0$. Với $x=2$ và $x=-1$, đường thẳng cho các tung độ $3$ và $-3$. Hiệu là $3-(-3)=6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tham số để đỉnh nằm trên đường thẳng",
+   "skill": "Tham số để đỉnh nằm trên đường thẳng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $m$ để đỉnh của parabol $y=x^2+2x+m$ nằm trên đường thẳng $y=2x+1$.",
+   "options": [],
+   "answer": "0",
+   "solution": "Ta có $x^2+2x+m=(x+1)^2+m-1$ nên đỉnh là $(-1,m-1)$. Tại hoành độ $-1$, đường thẳng có tung độ $-1$. Vậy $m-1=-1$, suy ra $m=0$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khôi phục hàm số từ hai nghiệm",
+   "skill": "Khôi phục hàm số từ hai nghiệm",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số $f(x)=ax^2+bx+2$ có hai nghiệm $1$ và $2$. Tính $f(-2)$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Phân tích theo nghiệm được $f(x)=a(x-1)(x-2)$. Thay $x=0$ cho $2=2a$ nên $a=1$. Do đó $f(-2)=(-3)(-4)=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Bình phương diện tích theo ba cạnh",
+   "skill": "Bình phương diện tích theo ba cạnh",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một tam giác có ba cạnh dài $12$, $15$ và $13$ đơn vị. Gọi $S$ là diện tích tam giác. Tính $S^2$.",
+   "options": [],
+   "answer": "5600",
+   "solution": "Nửa chu vi là $p=(12+15+13)/2=20$. Theo công thức Heron, $S^2=p(p-12)(p-15)(p-13)=20\\cdot8\\cdot5\\cdot7=5600$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Đường trung tuyến ứng với cạnh dài nhất",
+   "skill": "Đường trung tuyến ứng với cạnh dài nhất",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $AB=8$, $AC=10$, $BC=13$. Điểm $M$ là trung điểm của $BC$. Tính $4AM^2$.",
+   "options": [],
+   "answer": "159",
+   "solution": "Theo công thức độ dài đường trung tuyến, $AM^2=\\frac{AB^2+AC^2}{2}-\\frac{BC^2}{4}$. Suy ra $4AM^2=2(64+100)-169=159$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Chiều dài dây tăng thêm khi đi vòng",
+   "skill": "Chiều dài dây tăng thêm khi đi vòng",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Để tránh núi, người ta kéo dây từ $A$ qua $C$ đến $B$ theo hai đoạn thẳng dài lần lượt $10$ km và $8$ km. Biết $\\angle ACB=75^\\circ$. So với nối thẳng hai đầu, cần thêm bao nhiêu mét dây? Làm tròn đến mét gần nhất.",
+   "options": [],
+   "answer": "6928",
+   "solution": "Theo định lí côsin, $AB=\\sqrt{10^2+8^2-2\\cdot10\\cdot8\\cos75^\\circ}$ km. Đường vòng dài $18$ km. Độ dài tăng thêm tính bằng mét là $1000(18-\\sqrt{164-160\\cos75^\\circ})\\approx6928$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Khi nào xe tiết kiệm xăng có lợi hơn?",
+   "skill": "Khi nào xe tiết kiệm xăng có lợi hơn?",
+   "lesson": "g10/functions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai xe máy có giá lần lượt $30$ và $40$ triệu đồng, đi được tương ứng $50$ và $60$ km mỗi lít xăng. Giá xăng cố định $24000$ đồng mỗi lít. Nếu mỗi năm đi $9000$ km, đến cuối năm thứ mấy thì tổng tiền mua xe và tiền xăng của xe thứ hai lần đầu thấp hơn xe thứ nhất?",
+   "options": [],
+   "answer": "14",
+   "solution": "Mỗi năm xe thứ hai tiết kiệm $9000/50-9000/60=30$ lít xăng, tức $720000$ đồng. Để bù hơn phần chênh lệch giá mua, cần $720000n>10000000$. Sau $13$ năm mới tiết kiệm $9360000$ đồng, còn sau $14$ năm tiết kiệm $10080000$ đồng. Vậy đáp số là $14$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtba",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Thời điểm quả bóng chạm đất",
+   "skill": "Thời điểm quả bóng chạm đất",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Độ cao của một quả bóng là hàm bậc hai theo thời gian. Tại các thời điểm $0$, $1$, $2$ giây kể từ lúc đá, độ cao lần lượt là $1.2$, $8.5$, $6$ mét. Sau bao nhiêu mili giây kể từ lúc đá thì bóng chạm đất? Làm tròn đến mili giây gần nhất.",
+   "options": [],
+   "answer": "2585",
+   "solution": "Viết $h(t)=at^2+bt+1.2$ với thời gian tính bằng giây. Ta có $a+b=7.3$ và $4a+2b=4.8$, nên $a=-4.9$ và $b=12.2$. Khi $h(t)=0$, nghiệm dương là $t=\\frac{12.2+\\sqrt{12.2^2+4\\cdot4.9\\cdot1.2}}{9.8}$. Đổi ra mili giây được $1000t\\approx2585$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Phần trăm một vòng quay",
+   "skill": "Phần trăm một vòng quay",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một bánh xe quay một góc $108^\\circ$. Góc quay này chiếm bao nhiêu phần trăm một vòng tròn?",
+   "options": [],
+   "answer": "30",
+   "solution": "Một vòng tròn ứng với $360^\\circ$. Tỉ lệ cần tìm là $\\frac{108}{360}\\cdot100\\%=30\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đổi đơn vị cho góc âm",
+   "skill": "Đổi đơn vị cho góc âm",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đổi góc $-\\frac{7\\pi}{4}$ radian sang độ. Giữ nguyên chiều quay và không cộng thêm vòng nào.",
+   "options": [],
+   "answer": "-315",
+   "solution": "Vì $\\pi$ radian bằng $180^\\circ$, số đo theo độ là $-\\frac{7\\pi}{4}\\cdot\\frac{180^\\circ}{\\pi}=-315^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Nghiệm dương đầu tiên của phương trình sin",
+   "skill": "Nghiệm dương đầu tiên của phương trình sin",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm nghiệm dương nhỏ nhất của $\\sin(x-\\frac{\\pi}{3})=1$ với $x$ tính bằng radian. Viết đáp số theo độ.",
+   "options": [],
+   "answer": "150",
+   "solution": "Ta có $x-\\frac{\\pi}{3}=\\frac{\\pi}{2}+2k\\pi$, với $k\\in\\mathbb Z$. Do đó $x=\\frac{5\\pi}{6}+2k\\pi$. Nghiệm dương nhỏ nhất ứng với $k=0$ và bằng $150^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Tổng các nghiệm trên một đoạn dài",
+   "skill": "Tổng các nghiệm trên một đoạn dài",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng tất cả các nghiệm của $\\sin\\frac{x}{2}=1$ trên đoạn $[0,10\\pi]$ bằng $m\\pi$. Tìm $m$.",
+   "options": [],
+   "answer": "15",
+   "solution": "Từ $\\frac{x}{2}=\\frac{\\pi}{2}+2k\\pi$ với $k\\in\\mathbb Z$, suy ra $x=(1+4k)\\pi$. Chỉ có $k=0,1,2$ thỏa mãn điều kiện. Vậy $m=1+5+9=15$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Dãy số tạo bởi phép bình phương",
+   "skill": "Dãy số tạo bởi phép bình phương",
+   "lesson": "g11/sequences-intro",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho dãy số có $u_1=2$ và $u_{n+1}=u_n^2$ với mọi số nguyên $n\\ge1$. Tính $u_4$.",
+   "options": [],
+   "answer": "256",
+   "solution": "Bình phương từng số hạng để được số hạng kế tiếp. Ta có $u_2=4$, $u_3=16$, rồi $u_4=16^2=256$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Công bội của dãy lũy thừa bậc lẻ",
+   "skill": "Công bội của dãy lũy thừa bậc lẻ",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $n=1,2,\\ldots$, cho $u_n=(-3)^{2n+1}$. Tìm công bội của cấp số nhân này.",
+   "options": [],
+   "answer": "9",
+   "solution": "Khi chỉ số tăng một đơn vị, số mũ tăng hai đơn vị. Vì vậy $\\frac{u_{n+1}}{u_n}=(-3)^{2n+3-(2n+1)}=(-3)^2=9$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Số hạng dương nằm giữa hai số âm",
+   "skill": "Số hạng dương nằm giữa hai số âm",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ba số $-\\frac15$, $a$, $-\\frac1{125}$ theo thứ tự là ba số hạng liên tiếp của một cấp số nhân. Biết $a>0$. Tính $\\frac1a$.",
+   "options": [],
+   "answer": "25",
+   "solution": "Bình phương số hạng giữa bằng tích hai số hạng kề nó, nên $a^2=(-\\frac15)(-\\frac1{125})=\\frac1{625}$. Do $a>0$ nên $a=\\frac1{25}$, suy ra $\\frac1a=25$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Thay cơ số bằng một lũy thừa",
+   "skill": "Thay cơ số bằng một lũy thừa",
+   "lesson": "g11/logarithms",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a>0$, $a\\ne1$ và $b>0$. Biết $\\log_a b=35$. Tính $\\log_{a^5}b$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Theo công thức đổi cơ số, $\\log_{a^5}b=\\frac{\\log_a b}{\\log_a(a^5)}=\\frac{35}{5}=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Bổ sung giá trị để hàm số liên tục",
+   "skill": "Bổ sung giá trị để hàm số liên tục",
+   "lesson": "g11/continuity",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $f(x)=\\frac{x^2-x-2}{x-2}$ khi $x\\ne2$ và $f(2)=m$. Giá trị nào của $m$ làm hàm số liên tục trên toàn bộ trục số?",
+   "options": [],
+   "answer": "3",
+   "solution": "Với $x\\ne2$, ta có $f(x)=\\frac{(x-2)(x+1)}{x-2}=x+1$. Hàm số đã liên tục ngoài điểm đang xét. Tại điểm đó cần $m=\\lim_{x\\to2}(x+1)=3$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Đếm nghiệm bằng dấu của đa thức",
+   "skill": "Đếm nghiệm bằng dấu của đa thức",
+   "lesson": "g11/continuity",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Phương trình $2x^4-5x^2+x+1=0$ có bao nhiêu nghiệm thực phân biệt trong khoảng $(-2,2)$?",
+   "options": [],
+   "answer": "4",
+   "solution": "Gọi vế trái là $P(x)$. Tại các điểm $-2,-1,0,1,2$, giá trị của đa thức lần lượt là $11,-3,1,-1,15$. Do liên tục và đổi dấu giữa mỗi cặp điểm liên tiếp, đa thức có ít nhất một nghiệm trong mỗi khoảng đó. Đa thức bậc bốn có nhiều nhất $4$ nghiệm phân biệt nên có đúng $4$ nghiệm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hình chiếu lên mặt phẳng tọa độ",
+   "skill": "Hình chiếu lên mặt phẳng tọa độ",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, gọi $H$ là hình chiếu vuông góc của $M(-5,4,2)$ lên mặt phẳng $(Oxz)$. Tính tổng ba tọa độ của $H$.",
+   "options": [],
+   "answer": "-3",
+   "solution": "Phép chiếu lên $(Oxz)$ giữ nguyên hoành độ và cao độ, đưa tung độ về $0$. Vậy $H(-5,0,2)$ và tổng cần tìm là $-5+0+2=-3$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đối xứng qua một điểm trong không gian",
+   "skill": "Đối xứng qua một điểm trong không gian",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, điểm $K'$ đối xứng với $K(-6,10,-8)$ qua $I(4,2,-2)$. Tính tổng các tọa độ của $K'$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Vì $I$ là trung điểm của $KK'$, ta có $K'=(2\\cdot4+6,2\\cdot2-10,2\\cdot(-2)+8)=(14,-6,4)$. Tổng là $14-6+4=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Bán kính từ hai đầu đường kính",
+   "skill": "Bán kính từ hai đầu đường kính",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, một mặt cầu có đường kính $AB$ với $A(1,2,-2)$ và $B(-3,2,6)$. Tính bình phương bán kính của mặt cầu.",
+   "options": [],
+   "answer": "20",
+   "solution": "Ta có $AB^2=(-3-1)^2+(2-2)^2+(6+2)^2=80$. Bán kính bằng nửa đường kính nên $R^2=AB^2/4=20$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Giá trị nhỏ nhất của hàm bậc ba trên đoạn",
+   "skill": "Giá trị nhỏ nhất của hàm bậc ba trên đoạn",
+   "lesson": "g12/max-min-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giá trị nhỏ nhất của $f(x)=x^3-3x+3$ trên đoạn $[0,2]$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có $f'(x)=3(x-1)(x+1)$. Trong khoảng đã cho, đạo hàm chỉ bằng không tại $x=1$. So sánh $f(0)=3$, $f(1)=1$, $f(2)=5$, ta được giá trị nhỏ nhất là $1$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Độ chênh giữa hai giá trị cực trị",
+   "skill": "Độ chênh giữa hai giá trị cực trị",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $f(x)=2x^3-3x^2-12x+10$. Giá trị cực đại của hàm số lớn hơn giá trị cực tiểu bao nhiêu đơn vị?",
+   "options": [],
+   "answer": "27",
+   "solution": "Đạo hàm $f'(x)=6(x+1)(x-2)$ đổi dấu từ dương sang âm tại $-1$ và từ âm sang dương tại $2$. Giá trị cực đại là $f(-1)=17$, giá trị cực tiểu là $f(2)=-10$. Hiệu là $17-(-10)=27$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Diện tích toàn phần nhỏ nhất của lăng trụ",
+   "skill": "Diện tích toàn phần nhỏ nhất của lăng trụ",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một lăng trụ đứng đáy vuông có thể tích $27$ dm³. Diện tích toàn phần nhỏ nhất của lăng trụ, tính cả hai đáy, là bao nhiêu dm²?",
+   "options": [],
+   "answer": "54",
+   "solution": "Gọi cạnh đáy là $x>0$ dm. Chiều cao là $27/x^2$ dm, nên diện tích toàn phần là $S(x)=2x^2+108/x$. Đạo hàm $S'(x)=4(x^3-27)/x^2$ đổi dấu từ âm sang dương tại $x=3$. Do đó diện tích nhỏ nhất là $S(3)=18+36=54$ dm².",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Xác định nguyên hàm từ một giá trị đã biết",
+   "skill": "Xác định nguyên hàm từ một giá trị đã biết",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên khoảng $x>0$, hàm số $F$ thỏa mãn $F'(x)=\\frac{2}{\\sqrt{x}}+\\frac{6}{\\sqrt[3]{x}}$ và $F(1)=0$. Tính $F(64)$.",
+   "options": [],
+   "answer": "163",
+   "solution": "Lấy nguyên hàm từng số hạng được $F(x)=4\\sqrt{x}+9x^{2/3}+C$. Điều kiện $F(1)=0$ cho $C=-13$. Vì vậy $F(64)=4\\cdot8+9\\cdot16-13=163$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Thêm một hàm bậc nhất dưới dấu tích phân",
+   "skill": "Thêm một hàm bậc nhất dưới dấu tích phân",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số $f$ liên tục trên $[1,3]$ và $\\int_1^3 f(x)\\,dx=2$. Tính $\\int_1^3[f(x)+2x]\\,dx$.",
+   "options": [],
+   "answer": "10",
+   "solution": "Tách tích phân thành hai phần. Phần thứ nhất bằng $2$, phần thứ hai là $\\int_1^3 2x\\,dx=3^2-1^2=8$. Tổng là $2+8=10$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Ghép hai khoảng rồi đảo cận",
+   "skill": "Ghép hai khoảng rồi đảo cận",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $f$ liên tục trên $[-1,5]$. Biết $\\int_{-1}^2 f(x)\\,dx=2$ và $\\int_2^5 f(x)\\,dx=-5$. Tính $\\int_5^{-1} f(x)\\,dx$.",
+   "options": [],
+   "answer": "3",
+   "solution": "Ghép hai khoảng được $\\int_{-1}^5 f(x)\\,dx=2+(-5)=-3$. Đảo cận làm đổi dấu nên $\\int_5^{-1} f(x)\\,dx=3$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtbc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tích phân của tổ hợp tuyến tính",
+   "skill": "Tích phân của tổ hợp tuyến tính",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai hàm số $f,g$ liên tục trên $[2,5]$ và thỏa mãn $\\int_2^5 f(x)\\,dx=3$, $\\int_2^5 g(x)\\,dx=-2$. Tính $\\int_2^5[3f(x)-5g(x)]\\,dx$.",
+   "options": [],
+   "answer": "19",
+   "solution": "Theo tính tuyến tính của tích phân, kết quả là $3\\int_2^5 f(x)\\,dx-5\\int_2^5 g(x)\\,dx=3\\cdot3-5\\cdot(-2)=19$.",
    "variant": false
   }
  ]
