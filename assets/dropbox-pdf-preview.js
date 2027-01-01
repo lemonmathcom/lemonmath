@@ -45,10 +45,12 @@
   function bind(row) {
     if (bound.has(row)) return;
     bound.add(row);
-    const hoverLink = row.querySelector('[data-preview-hover]') || row.querySelector('a');
+    // a single link can be its own row (download buttons all over the site, assets/doc-open.js, 01/01/2027)
+    const self = row.matches('a') ? row : null;
+    const hoverLink = self || row.querySelector('[data-preview-hover]') || row.querySelector('a');
     if (!hoverLink) return;
-    const openLinks = [...row.querySelectorAll('[data-preview-open]')];
-    const fileLink = row.querySelector('[data-preview-download]') || openLinks[0] || hoverLink;
+    const openLinks = self ? [self] : [...row.querySelectorAll('[data-preview-open]')];
+    const fileLink = self || row.querySelector('[data-preview-download]') || openLinks[0] || hoverLink;
     const kind = row.dataset.previewKind || 'PDF';
     const id = row.dataset.dropboxPreview;
     const href = new URL(row.dataset.previewUrl || fileLink.href, document.baseURI);
@@ -57,9 +59,10 @@
       title: row.dataset.previewTitle || hoverLink.textContent.trim(),
       url: downloadUrl(row, fileLink, id, kind),
       name: decodeURIComponent(href.pathname.split('/').pop() || ''),
-      version: fileLink.dataset.previewVersion || href.searchParams.get('v')
+      version: fileLink.dataset.previewVersion || href.searchParams.get('v'),
+      online: row.dataset.previewOnline || ''
     };
-    for (const target of new Set([hoverLink, fileLink, ...openLinks])) {
+    if (!('previewNoHover' in row.dataset)) for (const target of new Set([hoverLink, fileLink, ...openLinks])) {
       target.addEventListener('pointerenter', (event) => {
         if (hoverBlockedAt && Math.hypot(event.clientX - hoverBlockedAt.x, event.clientY - hoverBlockedAt.y) > 6) hoverBlockedAt = undefined;
         if (event.pointerType !== 'mouse' || active?.mode === 'full' || hoverBlockedAt) return;
@@ -116,7 +119,25 @@
     next.disabled = number === total;
   }
 
+  const online = panel.querySelector('.dropbox-preview-online');
+  online?.addEventListener('click', (event) => {
+    const target = online.getAttribute('href') || '';
+    if (!target.startsWith('#')) return;
+    event.preventDefault();
+    dismiss();
+    const place = document.querySelector(target);
+    if (place) {
+      if (place.tagName === 'DETAILS') place.open = true;
+      place.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      place.querySelector('summary, button, a')?.focus({ preventScroll: true });
+    }
+  });
+
   function setDownload(entry) {
+    if (online) {
+      online.hidden = !entry.online;
+      if (entry.online) online.href = entry.online; else online.removeAttribute('href');
+    }
     download.href = entry.url;
     if (entry.name) download.setAttribute('download', entry.name);
     else download.removeAttribute('download');

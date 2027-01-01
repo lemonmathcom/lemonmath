@@ -38,10 +38,13 @@
 .dd-head .dd-lead{font-size:clamp(1.09rem,2.1vw,1.24rem);line-height:1.58;color:#364d50}
 .dd-meta{font-size:.9rem;color:#526562}
 .dd-text{font-size:clamp(1.025rem,1.55vw,1.125rem);line-height:1.85;overflow-wrap:break-word}
-.dd-text .dd-math{display:inline-block;vertical-align:middle;max-width:100%;overflow:auto hidden;padding:.12em 0;line-height:1.45}
-.dd-math .katex{font-size:1.07em}
+/* Công thức trong câu (01/01/2027, chủ dự án: "phần chữ và số trong công thức toán đang bị nhỏ và lệch dòng một chút so với
+   câu chữ thường"): nằm trên cùng dòng chữ, chân chữ thẳng với chữ thường, cỡ chữ KaTeX ngang cỡ chữ Be Vietnam Pro. Công thức
+   dài tự xuống dòng ở dấu bằng, dấu cộng như chữ thường. */
+.dd-text .dd-math{display:inline;vertical-align:baseline}
+.dd-math .katex{font-size:1.2em;line-height:1}
 .dd-eq{text-align:center;margin:1em 0}
-.dd-eq .dd-math{padding:.48em}
+.dd-eq .dd-math,.dd-text .dd-eq .dd-math{display:inline-block;max-width:100%;overflow:auto hidden;vertical-align:middle;padding:.48em}
 .dd-text blockquote{font-size:1.16em;font-weight:550;color:var(--dd-green);padding:.25em 0 .25em 1.05em;margin:1.45em 0;border-left:4px solid #e6b93f}
 .dd-scroll{overflow:auto;max-width:100%;margin:1.3rem 0;border:1px solid var(--dd-line);border-radius:.6rem}
 .dd-scroll table{width:100%;font-size:.94rem;line-height:1.45;border-collapse:collapse;background:#fff;margin:0;color:var(--dd-deep)}

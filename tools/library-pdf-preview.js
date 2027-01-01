@@ -44,6 +44,7 @@ function renderPreviewPanel(lang) {
         <button type="button" data-zoom="-1" aria-label="${vi ? 'Thu nhỏ' : 'Zoom out'}">−</button>
         <button type="button" data-zoom="1" aria-label="${vi ? 'Phóng to' : 'Zoom in'}">+</button>
       </div>
+      <a class="dropbox-preview-online" hidden>${vi ? '✍ Làm bài trên web' : '✍ Do it on the web'}</a>
       <a class="dropbox-preview-download" rel="noopener"></a>
     </div>
   </section>`;

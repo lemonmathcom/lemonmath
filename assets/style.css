@@ -251,7 +251,7 @@ a.card:hover { transform: translateY(-3px); }
 .ct-ic svg { width: 26px; height: 26px; }
 .prose blockquote { margin: 1em 0; padding: 4px 18px; border-left: 5px solid var(--lemon); background: var(--surface); border-radius: 0 12px 12px 0; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
-.katex { font-size: 1.1em; }
+.katex { font-size: 1.16em; }   /* 01/01/2027: 1.1 → 1.16, chữ số trong công thức ngang cỡ chữ thường của Be Vietnam Pro */
 /* a formula the browser has not drawn yet (assets/math.js); its TeX only stays visible when scripts are off */
 .lm-m { color: var(--muted); white-space: normal; overflow-wrap: anywhere; }
 .lm-d { display: block; text-align: center; margin: 1em 0; }
@@ -2627,3 +2627,6 @@ body:has(.print-lesson) .foot-print { display: none; }
 .ow-head > h2 { margin-bottom: .4em; }
 .paper-live-open { padding: .35em 1em; font-size: .95rem; }
 @media print { .paper-live, .paper-live-open { display: none !important; } }
+/* Khung tải đề tối giản (01/01/2027, chủ dự án: "tối giản nhất có thể"): một nút tải, dưới là một dòng chữ nhỏ */
+.paper-downloads > p.paper-more { display: block; margin: .6rem 0 0; font-size: .875rem; line-height: 1.7; color: var(--muted); }
+.paper-downloads > p.paper-more a { font-weight: 600; }

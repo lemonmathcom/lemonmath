@@ -122,6 +122,24 @@ html.lm-viewer-open { overflow: hidden; }
   white-space: nowrap;
 }
 .dropbox-preview .dropbox-preview-download:hover { filter: brightness(1.05); }
+/* "Làm bài trên web" beside the download (01/01/2027): the paper of this page can be done online */
+.dropbox-preview .dropbox-preview-online {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 2px solid var(--lemon-ink, #5a4a00);
+  color: var(--lemon-ink, #5a4a00);
+  font-size: .95rem;
+  font-weight: 800;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.dropbox-preview .dropbox-preview-online[hidden] { display: none; }
+.dropbox-preview .dropbox-preview-online:not([hidden]) + .dropbox-preview-download { margin-left: 0; }
+.dropbox-preview[data-mode="hover"] .dropbox-preview-online { display: none; }
 
 .dropbox-preview-body {
   position: relative;

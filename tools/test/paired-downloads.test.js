@@ -17,7 +17,10 @@ test('one PDF or Word per public paper, preserving both originals and the full p
   fs.mkdirSync(dest, { recursive: true });
   const original = ['HS-02.docx', 'HS-02.pdf', 'GV-02.docx', 'GV-02.pdf'];
   for (const name of original) fs.copyFileSync(path.join(src, name), path.join(dest, name));
-  const pack = '<details><summary>Tải trọn bộ</summary></details></section>';
+  const pack = '<details><summary>Tải trọn bộ 3 đề · Word, PDF và ZIP</summary><h3>Bản tổng hợp</h3><p>' +
+    '<a class="btn btn-ghost" href="' + dir + 'HS-Tong-hop.pdf" download>Học sinh · PDF</a> <a class="btn btn-ghost" href="' + dir + 'GV-Tong-hop.pdf" download>Giáo viên · PDF</a> ' +
+    '<a class="btn btn-ghost" href="' + dir + 'GV-Tong-hop.docx" download>Giáo viên · Word</a></p><h3>Tệp ZIP</h3><p><a class="btn btn-ghost" href="' + dir + 'GV-pdf.zip" download>Giáo viên · PDF (.zip)</a></p></details>' +
+    '<p><a class="btn btn-ghost" href="/vi/tai-lieu/de-01/">Đề 01 · Lớp 10</a> <a class="btn btn-ghost" href="/vi/tai-lieu/de-02/">Đề 02 · Lớp 11</a></p></section>';
   const html = '<section id="tai-de"><h2>Tải đề 02</h2><p>' +
     original.map(name => '<a href="' + dir + name + '" download>Word hoặc PDF</a>').join('') + '</p>' + pack;
   const result = await prepare(out, { public: {}, other: {} }, { public: html, hidden: html.replaceAll('02', '03') });
@@ -25,7 +28,9 @@ test('one PDF or Word per public paper, preserving both originals and the full p
   assert.match(result.public, /value="pdf" checked/);
   assert.match(result.public, /De-02-Dap-an\.pdf/);
   assert.match(result.public, /De-02-Dap-an\.docx/);
-  assert.ok(result.public.endsWith(pack));
+  // one quiet line under the button: the whole set with answers, and the other papers of the set (no ZIP, no student pack)
+  assert.match(result.public, /<p class="paper-more">Cả bộ 3 đề kèm đáp án: <a download href="[^"]*GV-Tong-hop\.pdf">PDF<\/a> · <a download href="[^"]*GV-Tong-hop\.docx">Word<\/a><br>Cùng bộ: <a href="\/vi\/tai-lieu\/de-01\/">Đề 01 · Lớp 10<\/a><\/p><\/section>$/);
+  assert.doesNotMatch(result.public, /\.zip|HS-Tong-hop|<details/);
   assert.doesNotMatch(result.public, /<h2>|HS-02|GV-02/);
   const read = name => fs.readFileSync(path.join(dest, name));
   const pages = async name => (await PDFDocument.load(read(name))).getPageCount();

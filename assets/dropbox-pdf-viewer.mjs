@@ -31,7 +31,9 @@ export function openPdf(container, filename, version, update) {
   });
   resize.observe(container);
 
-  const url = new URL('/api/dropbox-preview/' + filename.split('/').map(encodeURIComponent).join('/'), import.meta.url);
+  // a file of the site itself (starts with "/", 01/01/2027): open it where it is
+  const url = filename.startsWith('/') ? new URL(filename, location.href)
+    : new URL('/api/dropbox-preview/' + filename.split('/').map(encodeURIComponent).join('/'), import.meta.url);
   if (version) url.searchParams.set('v', version);
   const task = pdfjs.getDocument({
     url: url.href,

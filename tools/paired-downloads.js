@@ -73,6 +73,26 @@ function controls(base, number) {
     choice('pdf', 'PDF', true) + choice('docx', 'Word', false) + '</div>';
 }
 
+// Below the one download button, one quiet line only (01/01/2027, chủ dự án gửi ảnh khung "Tải trọn bộ 3 đề · Word, PDF và
+// ZIP" mở ra mười mấy nút: "đừng để rối mắt thế này, chỉ tập trung tính năng chính, tối giản nhất có thể"): the whole set
+// with its answers as one PDF or one Word file, and the other papers of the set as plain links. No ZIP, no student-only pack.
+function packLine(rest, base) {
+  const href = (re) => (rest.match(re) || [])[1];
+  const size = +(rest.match(/Tải trọn bộ (\d+) (?:đề|phiếu)/) || [])[1] || 0;
+  const kind = /Tải trọn bộ \d+ phiếu/.test(rest) ? 'phiếu' : 'đề';
+  const pdf = href(/href="([^"]*GV-Tong-hop\.pdf)"/), word = href(/href="([^"]*GV-Tong-hop\.docx)"/);
+  const self = base.replace(/-Dap-an$/, '');
+  const siblings = [...rest.matchAll(/<a class="btn btn-ghost" href="(\/vi\/[^"]+)">([^<]+)<\/a>/g)]
+    .filter(([, url]) => !/\.(?:pdf|docx|zip)$/.test(url)).map(([, url, label]) => ({ url, label }));
+  const number = self.match(/De-(\d+)$/)?.[1];
+  const others = siblings.filter(x => !number || !new RegExp('^(?:Đề|Phiếu) ' + number + '\\b').test(x.label));
+  const parts = [];
+  if (size > 1 && (pdf || word)) parts.push('Cả bộ ' + size + ' ' + kind + ' kèm đáp án: ' +
+    [pdf && '<a download href="' + pdf + '">PDF</a>', word && '<a download href="' + word + '">Word</a>'].filter(Boolean).join(' · '));
+  if (others.length) parts.push('Cùng bộ: ' + others.map(x => '<a href="' + x.url + '">' + x.label + '</a>').join(' · '));
+  return parts.length ? '<p class="paper-more">' + parts.join('<br>') + '</p>' : '';
+}
+
 // Read only the individual files already copied to the public site. Keep the
 // original pack downloads and sibling links supplied by the publishing scripts.
 async function prepare(out, documents, downloads) {
@@ -94,7 +114,7 @@ async function prepare(out, documents, downloads) {
       fs.writeFileSync(path.join(out, base + '.' + ext), await merge(...sources));
     }
     result[code] = '<section class="box no-print paper-downloads" id="tai-de" aria-label="Tải tài liệu">' +
-      controls(base, number) + html.slice(first.length);
+      controls(base, number) + packLine(html.slice(first.length), base) + '</section>';
   }
   return result;
 }

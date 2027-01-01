@@ -34,7 +34,7 @@ const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit, worksheetDownload,
   pastPaperCount, pastPapersText, renderPastPapers, latestDocuments, documentByCode } = require('./library.js');
-const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
+const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT, renderPreviewPanel } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, prepareQuestionBank, translationSource, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const { missingFigure, CHECKED_FILE, checkedImagesFile } = require('./figure-rules.js');
@@ -598,7 +598,21 @@ function reportHref(lang, url, title) {
 // search snippet. The wrapper uses display: contents (.ns in style.css), so the layout does not change.
 const NOSNIP = (html) => '<div class="ns" data-nosnippet>' + html + '</div>';
 
+// Every page with a link to one of the site's PDF or Word files gets the document viewer (01/01/2027, chủ dự án: "click vào
+// pdf hay word thì cần mở ra một link xem đề và có lựa chọn làm đề trực tiếp trên web"): assets/doc-open.js.
+const DOC_LINK = /href="(?![a-z]+:)[^"]+\.(?:pdf|docx)"/i;
+function withDocViewer(o) {
+  if (!o.body || !DOC_LINK.test(o.body)) return o;
+  const scripts = (o.scripts || []).slice(), styles = (o.styles || []).slice();
+  let body = o.body;
+  if (!body.includes('id="dropbox-preview"')) body += renderPreviewPanel(o.lang);
+  if (!scripts.includes(PDF_PREVIEW_SCRIPT)) scripts.push(PDF_PREVIEW_SCRIPT);
+  scripts.push('assets/doc-open.js');
+  PDF_PREVIEW_STYLES.forEach((f) => { if (!styles.includes(f)) styles.push(f); });
+  return Object.assign({}, o, { body, scripts, styles });
+}
 function shell(o) {
+  o = withDocViewer(o);
   const lang = o.lang, d = o.dir, T = UI[lang], L = LANG[lang];
   const A = (f) => relFile(d, f);
   const canonical = abs(d);
@@ -1390,10 +1404,30 @@ function newBox(lang, d, latestCount, totalCount) {
     add(day, 'Ôn thi tốt nghiệp THPT theo mốc 7–10 điểm · 2027 + đáp án', root + '#thpt');
     require('./on-thi-2027').topics.forEach((t) => add(updated('data/nbv12-cd' + t.file + '.md'), t.count + ' câu về ' + t.name[0].toLowerCase() + t.name.slice(1) + ' · Toán 12 + đáp án', root + t.key + '/'));
   }
+  // Series and pages that live outside the library (01/01/2027, chủ dự án: "mục này không thấy update được các bài mới
+  // nhất ở mọi nội dung của web"). Pages added from now on come in by themselves through freshPages() at the end of the build.
+  if (vi) {
+    const addedDay = (file) => isoDay(gitAdded(file));
+    add(addedDay('tools/doc-de-2025.json'), '10 bài đọc đề Toán tuyển sinh 2025 của 7 nước', '/vi/news/doc-de-toan-2025/');
+    add(addedDay('tools/vn-2025.json'), 'So sánh đề Toán tốt nghiệp THPT 2025 với 7 nước · 10 bài', '/vi/news/viet-nam-va-7-nuoc-2025/');
+    add(addedDay('tools/phan-i-2025.json'), '12 câu trắc nghiệm Toán 2025 qua đề thi 7 nước', '/vi/news/trac-nghiem-toan-2025/');
+    add(addedDay('tools/toan-de-2025.json'), 'So sánh toàn đề Toán 2025 với từng nước · 7 bài', '/vi/news/so-sanh-toan-de-2025/');
+    add(addedDay('assets/toan-tuyen-sinh-2025-tiep-theo/05-an-do-jee-1-hoc-sinh.pdf'), 'Đề Toán tuyển sinh đại học 2025 của 7 nước · 10 bản dịch + đáp án', '/vi/on-thi/kho-de-thi/toan-tuyen-sinh-2025/');
+    add(addedDay('tools/goi-luyen/hinh_vao10.py'), 'Chuyên đề hình học ôn thi vào lớp 10 · 123 bài + đáp án', '/vi/on-thi/hinh-vao-10/');
+    add(addedDay('content/vi/discover/trial-sale.md'), 'Khám phá Toán học · 6 bài mới cho lớp 6–8', '/vi/kham-pha/');
+    add(addedDay('tools/scenery-puzzles.js'), 'Câu đố video · 10 bài mới có gợi ý và lời giải', '/vi/do-video/');
+  }
   PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
   HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
   latestDocuments(lang, 40).forEach((x) => add(x.date, x.title, x.href, lang === x.titleLang ? '' : x.titleLang));
   if (!items.length) return '';
+  NEW_ITEMS[lang] = items;
+  return '<section class="home-new" aria-labelledby="new-h"><div class="hn-head"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2>' + bankNotice + '</div>' + newList(lang, items) +
+    '<p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
+}
+const NEW_ITEMS = {};
+function newList(lang, items) {
+  const vi = lang === 'vi';
   const seen = new Set();
   const list = items.map((x, i) => ({ x, i })).sort((a, b) => b.x.date.localeCompare(a.x.date) || a.i - b.i).map(({ x }) => x)
     .filter((x) => !seen.has(x.href) && seen.add(x.href)).slice(0, 40);
@@ -1401,9 +1435,65 @@ function newBox(lang, d, latestCount, totalCount) {
     ? '<span class="hn-title">' + esc(title.slice(0, -' + đáp án'.length)) + '</span> <span class="hn-answer">+ đáp án</span>'
     : esc(title);
   const day = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
-  return '<section class="home-new" aria-labelledby="new-h"><div class="hn-head"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2>' + bankNotice + '</div><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
+  return '<ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
     list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + itemTitle(x.title) + '</a></li>').join('') +
-    '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
+    '</ul>';
+}
+
+/* Every new page of the site in "Mới bổ sung" by itself (01/01/2027, chủ dự án: "mục này không thấy update được các bài mới
+ * nhất ở mọi nội dung của web"). The site keeps a list of its pages with the day each one first went live
+ * (/ngay-dang-trang.json). Each build reads the live list, gives today's date (Vietnam) to the pages that are not on it,
+ * writes the new list, and puts the pages of the last 60 days into the home page's box. Many new pages under one parent on
+ * the same day show as one line: the parent page with the count. No live list (first run, offline build): nothing is new. */
+const FIRST_SEEN = 'ngay-dang-trang.json';
+async function freshPages() {
+  const today = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
+  let old = null;
+  if (process.env.LM_FIRST_SEEN !== '0') {
+    try {
+      const r = await fetch(site.url + '/' + FIRST_SEEN, { signal: AbortSignal.timeout(20000) });
+      if (r.ok) { const j = await r.json(); if (j && j.pages && typeof j.pages === 'object') old = j.pages; }
+    } catch (e) { /* offline build: nothing counts as new */ }
+  }
+  const pages = {};
+  for (const u of urls) {
+    const dir = u.dir || '';
+    if (dir in pages) continue;
+    pages[dir] = old ? (Object.prototype.hasOwnProperty.call(old, dir) ? old[dir] : today) : '2000-01-01';   // first run: every page counts as old
+  }
+  // pages that left the site keep no date; pages on the old list that this point of the build does not see keep theirs
+  if (old) for (const [dir, day] of Object.entries(old)) if (!(dir in pages)) pages[dir] = day;
+  fs.writeFileSync(path.join(OUT, FIRST_SEEN), JSON.stringify({ updated: today, pages }));
+  const since = new Date(Date.parse(today) - 60 * 86400000).toISOString().slice(0, 10);
+  const title = (dir) => ((PAGE_INFO[dir] || {}).title || '').replace(/\s*\|\s*(LemonMath|Lemonmath)\s*$/i, '').trim();
+  let added = 0;
+  for (const lang of LANGS) {
+    const base = NEW_ITEMS[lang];
+    if (!base) continue;
+    const home = homeDir(lang);
+    const fresh = urls.filter((u) => u.lang === lang && pages[u.dir || ''] && pages[u.dir || ''] >= since && (u.dir || '') !== home && title(u.dir));
+    const groups = new Map();
+    for (const u of fresh) {
+      const parent = px.dirname(u.dir) === '.' ? '' : px.dirname(u.dir), key = pages[u.dir] + ' ' + parent;
+      if (!groups.has(key)) groups.set(key, { date: pages[u.dir], parent, dirs: [] });
+      groups.get(key).dirs.push(u.dir);
+    }
+    const vi = lang === 'vi', extra = [];
+    for (const g of groups.values()) {
+      if (g.dirs.length > 3 && g.parent && title(g.parent) && g.parent !== home) {
+        extra.push({ date: g.date, title: title(g.parent) + (vi ? ' · ' + g.dirs.length + ' trang mới' : ' · ' + g.dirs.length + ' new pages'), href: '/' + g.parent + '/' });
+      } else g.dirs.forEach((dir) => extra.push({ date: g.date, title: title(dir), href: '/' + dir + '/' }));
+    }
+    const known = new Set(base.map((x) => x.href));
+    const more = extra.filter((x) => !known.has(x.href));
+    added += more.length;
+    const file = path.join(OUT, home ? home + '/index.html' : 'index.html');
+    if (!more.length || !fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf8');
+    const next = html.replace(/<ul class="hn-list"[\s\S]*?<\/ul>/, () => newList(lang, base.concat(more)));
+    fs.writeFileSync(file, next);
+  }
+  console.log('Mới bổ sung: ' + (old ? added + ' trang mới trong 60 ngày' : 'chưa có danh sách ngày đăng trên trang thật, lần này không thêm trang nào') + '.');
 }
 function homeMathOlympiad(lang) {
   const dir = require('./hsgqg-2026-hub').paper.dir;
@@ -3785,6 +3875,7 @@ async function main() {
     homePage(lang, lang === 'vi' ? latestCount : latestCountEn, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
+  await freshPages();
 
   fs.writeFileSync(path.join(OUT, '404.html'), recovery(site.name, false));
   writeDocumentLinks();
