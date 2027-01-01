@@ -4815,6 +4815,174 @@
      }
     }
    }
+  },
+  "nhdtea": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Phản ví dụ, phép đếm và xác suất",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdte/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdteb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Phép chiếu, góc và khoảng cách trong không gian",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdte/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtec": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Cực trị, vectơ và tối ưu hóa",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdte/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -29665,6 +29833,486 @@
    "options": [],
    "answer": "21",
    "solution": "Chọn tâm đáy làm gốc, đáy nằm trên mặt phẳng ngang và $S(0,-3,3\\sqrt3)$. Tâm mặt cầu nằm trên trục của đáy nên có dạng $I(0,0,t)$. Từ điều kiện cách đều đỉnh đáy và đỉnh chóp, $18+t^2=9+(3\\sqrt3-t)^2$. Suy ra $t=\\sqrt3$, nên $R^2=18+3=21$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đếm phản ví dụ cho mệnh đề đảo",
+   "skill": "Đếm phản ví dụ cho mệnh đề đảo",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Xét các số nguyên $n$ từ $1$ đến $300$. Có bao nhiêu giá trị của $n$ là phản ví dụ cho mệnh đề “Nếu $n$ chia hết cho $8$ thì $n$ chia hết cho $16$”?",
+   "options": [],
+   "answer": "19",
+   "solution": "Phản ví dụ phải chia hết cho $8$ nhưng không chia hết cho $16$. Có $37$ bội của số thứ nhất và $18$ bội của số thứ hai. Vì tập sau nằm trong tập trước nên có $37-18=19$ phản ví dụ.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tổng các ước có điều kiện",
+   "skill": "Tổng các ước có điều kiện",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính tổng các ước nguyên dương của $10125$ chia hết cho $15$ nhưng không chia hết cho $45$.",
+   "options": [],
+   "answer": "465",
+   "solution": "Vì $10125=3^4\\cdot5^3$, mỗi ước cần tìm phải có đúng một thừa số $3$ và ít nhất một thừa số $5$ trong phân tích ra thừa số nguyên tố. Các ước đó là $15,75,375$, có tổng bằng $465$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đoạn thẳng có hướng trong thập giác",
+   "skill": "Đoạn thẳng có hướng trong thập giác",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn một đỉnh làm điểm đầu và một đỉnh khác làm điểm cuối trong một thập giác đều. Hai đỉnh không được kề nhau và cũng không được đối diện nhau qua tâm. Có bao nhiêu cặp có thứ tự như vậy?",
+   "options": [],
+   "answer": "60",
+   "solution": "Có $10$ cách chọn điểm đầu. Từ $9$ đỉnh còn lại, loại hai đỉnh kề và một đỉnh đối diện, còn $9-2-1=6$ cách chọn điểm cuối. Vậy có $10\\cdot6=60$ cặp.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Chọn đề có hai câu không thể đi cùng nhau",
+   "skill": "Chọn đề có hai câu không thể đi cùng nhau",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một ngân hàng có $4$ câu lí thuyết và $6$ bài tập, tất cả đều khác nhau. Chọn $3$ câu, không kể thứ tự, sao cho có cả hai loại. Một câu lí thuyết và một bài tập đã được chỉ định không được cùng xuất hiện. Có bao nhiêu cách chọn?",
+   "options": [],
+   "answer": "88",
+   "solution": "Nếu chỉ yêu cầu đủ hai loại thì có $\\binom{10}{3}-\\binom43-\\binom63=96$ cách. Mỗi bộ chứa cả hai câu bị cấm đi cùng nhau có $8$ cách chọn câu còn lại. Vậy còn $96-8=88$ cách.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Giữ lại sách của mỗi chuyên ngành",
+   "skill": "Giữ lại sách của mỗi chuyên ngành",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một kệ có $3$ sách Đại số, $4$ sách Giải tích và $3$ sách Hình học, tất cả khác nhau. Có bao nhiêu cách lấy ra $5$ cuốn sao cho trên kệ còn ít nhất một cuốn mỗi môn? Không xét thứ tự lấy.",
+   "options": [],
+   "answer": "204",
+   "solution": "Có tất cả $\\binom{10}{5}=252$ cách. Lấy hết sách Đại số hoặc hết sách Hình học cho $2\\binom72=42$ cách. Lấy hết sách Giải tích cho $6$ cách. Không thể lấy hết hai môn với chỉ năm cuốn. Kết quả là $252-42-6=204$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Chọn thú bông theo cặp chỉ định",
+   "skill": "Chọn thú bông theo cặp chỉ định",
+   "lesson": "g10/events-classical-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "An có năm con thú bông khác nhau gồm vịt, chó, mèo, gấu và voi. An chọn ngẫu nhiên ba con, mỗi bộ ba có cơ hội như nhau. Xác suất để trong hai con vịt và voi có đúng một con được chọn là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "60",
+   "solution": "Có $\\binom53=10$ bộ ba. Chọn một trong hai con chỉ định rồi chọn thêm hai trong ba con còn lại, được $2\\binom32=6$ bộ. Xác suất là $6/10=60\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Trùng môn tự chọn và mã đề",
+   "skill": "Trùng môn tự chọn và mã đề",
+   "lesson": "g10/probability-practice",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mỗi bạn trong hai bạn An và Bình chọn ngẫu nhiên $2$ trong $5$ môn tự chọn. Mỗi môn có $4$ mã đề. Mỗi bạn nhận ngẫu nhiên một mã cho mỗi môn đã chọn. Mọi cặp môn đồng khả năng, các mã đồng khả năng và các lần chọn độc lập. Xác suất hai bạn có đúng một môn chung và cùng mã đề ở môn đó là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "15",
+   "solution": "Cố định hai môn của An. Trong $\\binom52=10$ cặp môn của Bình, có $2\\cdot3=6$ cặp trùng đúng một môn. Với mỗi cặp đó, một trong bốn mã ở môn chung khớp với mã của An. Xác suất là $\\frac6{10}\\cdot\\frac14=15\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Tổng điểm là số nguyên tố",
+   "skill": "Tổng điểm là số nguyên tố",
+   "lesson": "g10/events-classical-probability",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gieo một xúc xắc cân đối có các mặt ghi số từ $1$ đến $6$ và tung một đồng xu cân đối hai lần. Các phép thử độc lập. Điểm bằng số chấm trên xúc xắc cộng với số lần xuất hiện mặt ngửa. Xác suất để điểm là số nguyên tố bằng phân số tối giản $a/b$. Tính $a+b$.",
+   "options": [],
+   "answer": "19",
+   "solution": "Có $6\\cdot4=24$ kết quả đồng khả năng. Khi số mặt ngửa là $0,1,2$, số mặt xúc xắc thuận lợi lần lượt là $3,4,3$. Vì có hai thứ tự cho đúng một mặt ngửa, số kết quả thuận lợi là $3+2\\cdot4+3=14$. Từ $14/24=7/12$ được $a+b=19$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Đếm các cặp giờ đến điểm hẹn",
+   "skill": "Đếm các cặp giờ đến điểm hẹn",
+   "lesson": "g10/counting-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai bạn hẹn gặp nhau. Mỗi bạn đến vào một trong $11$ thời điểm cách đều nhau $5$ phút. Người đến trước đợi tối đa $10$ phút, kể cả đúng hạn. Có bao nhiêu cặp thời điểm đến cho phép hai bạn gặp nhau? Phân biệt thời điểm của từng bạn.",
+   "options": [],
+   "answer": "49",
+   "solution": "Có $11$ cặp đến cùng lúc. Nếu lệch một hoặc hai khoảng thời gian thì có lần lượt $10$ và $9$ cách chọn thời điểm sớm hơn. Mỗi cách có hai lựa chọn người đến trước. Tổng là $11+2(10+9)=49$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtea",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Gặp nhau trên bờ biển",
+   "skill": "Gặp nhau trên bờ biển",
+   "lesson": "g10/equations-reducible-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hải đăng $A$ cách bờ biển thẳng $4$ km, với $B$ là điểm trên bờ gần nhất. Điểm $C$ trên bờ cách $B$ một đoạn $9$ km. Cùng lúc, một người chèo thuyền thẳng từ $A$ với tốc độ $5$ km/h và một người đi dọc bờ từ $C$ về phía $B$ với tốc độ $6$ km/h. Họ đến điểm $M$ trên đoạn $BC$ cùng lúc. Tính $BM$ theo mét.",
+   "options": [],
+   "answer": "3000",
+   "solution": "Đặt $x=BM$ theo kilômét. Hai thời gian bằng nhau nên $\\frac{\\sqrt{16+x^2}}5=\\frac{9-x}6$. Trên $[0,9]$, vế trái tăng và vế phải giảm. Thay $x=3$ thì cả hai vế đều bằng $1$, nên nghiệm này là duy nhất. Vậy $BM=3000$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Bóng của hai thanh song song",
+   "skill": "Bóng của hai thanh song song",
+   "lesson": "g11/parallel-projection",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai thanh thẳng song song dài $48$ cm và $80$ cm. Dưới cùng một chùm sáng song song, bóng của thanh ngắn trên một bức tường phẳng dài $36$ cm. Bóng của thanh dài trên cùng bức tường dài bao nhiêu xentimét?",
+   "options": [],
+   "answer": "60",
+   "solution": "Phép chiếu song song bảo toàn tỉ số độ dài của hai đoạn thẳng song song có hình chiếu không suy biến. Hệ số thay đổi độ dài theo phương hai thanh là $36/48=3/4$. Bóng cần tìm dài $80\\cdot3/4=60$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Thiết diện song song với hai cạnh đối",
+   "skill": "Thiết diện song song với hai cạnh đối",
+   "lesson": "g11/line-plane-parallel",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tứ diện $ABCD$ có $AB=14$ cm và $CD=22$ cm. Điểm $M$ trên cạnh $AC$ thỏa mãn $AM/AC=3/4$. Mặt phẳng qua $M$ song song với cả $AB$ và $CD$ cắt tứ diện theo một tứ giác. Tính chu vi tứ giác theo xentimét.",
+   "options": [],
+   "answer": "40",
+   "solution": "Các cạnh đối của thiết diện lần lượt song song với hai cạnh đã cho nên thiết diện là hình bình hành. Trong tam giác $ABC$, cạnh qua điểm đã cho dài $14\\cdot CM/CA=14/4$ cm. Trong tam giác $ACD$, cạnh còn lại qua điểm ấy dài $22\\cdot AM/AC=66/4$ cm. Chu vi là $2(14/4+66/4)=40$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Nối một đỉnh với trọng tâm đáy kia",
+   "skill": "Nối một đỉnh với trọng tâm đáy kia",
+   "lesson": "g11/parallel-planes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lăng trụ đứng $ABC.A'B'C'$ có chiều cao $15$ cm. Trung tuyến từ $A$ của tam giác $ABC$ dài $12$ cm. Gọi $G'$ là trọng tâm tam giác $A'B'C'$. Tính độ dài $AG'$ theo xentimét.",
+   "options": [],
+   "answer": "17",
+   "solution": "Gọi $G$ là trọng tâm đáy dưới. Phép tịnh tiến từ đáy dưới lên đáy trên biến $G$ thành $G'$, nên $GG'=15$ cm và đoạn này vuông góc với đáy. Ta có $AG=12\\cdot2/3=8$ cm. Do đó $AG'=\\sqrt{8^2+15^2}=17$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Chia một đường chéo mặt của hình lập phương",
+   "skill": "Chia một đường chéo mặt của hình lập phương",
+   "lesson": "g11/perpendicular-lines-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong hình lập phương $ABCD.A'B'C'D'$, điểm $M$ trên đoạn $B'C$ thỏa mãn $B'M=MC/2$. Gọi $\\alpha$ là góc giữa hai đường thẳng $AM$ và $AC$. Tính $7\\cos^2\\alpha$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Chọn đơn vị để $AC=3$. Tam giác $ACB'$ đều vì ba cạnh là các đường chéo mặt. Ta có $CM=2$. Theo định lí côsin, $AM^2=13-12\\cos60^\\circ=7$. Do đó $\\cos\\alpha=\\frac{7+9-4}{6\\sqrt7}=\\frac2{\\sqrt7}$ và $7\\cos^2\\alpha=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khoảng cách từ đỉnh đến đường chéo đáy",
+   "skill": "Khoảng cách từ đỉnh đến đường chéo đáy",
+   "lesson": "g11/line-perpendicular-plane",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=15$ cm, $AD=20$ cm, $SA=5$ cm và $SA\\perp(ABCD)$. Tính khoảng cách từ $S$ đến đường thẳng $BD$ theo xentimét.",
+   "options": [],
+   "answer": "13",
+   "solution": "Gọi $H$ là chân đường vuông góc từ $A$ đến $BD$. Vì $BD$ vuông góc với cả $SA$ và $AH$ nên $SH$ là đoạn vuông góc cần tìm. Tam giác vuông ở đáy có $BD=25$ cm, nên $AH=15\\cdot20/25=12$ cm. Vậy $SH=\\sqrt{5^2+12^2}=13$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Góc nghiêng của cạnh bên với đáy",
+   "skill": "Góc nghiêng của cạnh bên với đáy",
+   "lesson": "g11/orthogonal-projection-angle",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $5\\sqrt2$ cm, $SA=24$ cm và $SA\\perp(ABCD)$. Gọi $\\alpha$ là góc giữa $SC$ và mặt đáy. Tính $13\\sin\\alpha$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Hình chiếu của cạnh bên đã cho lên đáy là $AC$, dài $10$ cm. Tam giác $SAC$ vuông tại $A$, nên $SC=\\sqrt{24^2+10^2}=26$ cm. Suy ra $13\\sin\\alpha=13\\cdot24/26=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Khoảng cách từ đỉnh đáy đến mặt bên",
+   "skill": "Khoảng cách từ đỉnh đáy đến mặt bên",
+   "lesson": "g11/distances-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $20$ cm, $SA=15$ cm và $SA\\perp(ABCD)$. Khoảng cách từ $A$ đến mặt phẳng $(SCD)$ bằng bao nhiêu xentimét?",
+   "options": [],
+   "answer": "12",
+   "solution": "Kẻ $AH\\perp SD$ tại $H$. Vì $CD\\perp(SAD)$ nên $CD\\perp AH$. Do đó $AH\\perp(SCD)$. Tam giác vuông $SAD$ có $SD=25$ cm. Từ hai cách tính diện tích, $AH=15\\cdot20/25=12$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Khoảng cách từ một điểm chia cạnh đến cạnh đối",
+   "skill": "Khoảng cách từ một điểm chia cạnh đến cạnh đối",
+   "lesson": "g11/distances-space",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tứ diện đều $ABCD$ có cạnh $8\\sqrt2$ cm. Điểm $P$ thuộc đoạn $CD$ và $CP=CD/4$. Gọi $d$ là khoảng cách tính bằng xentimét từ $P$ đến đường thẳng $AB$. Tính $d^2$.",
+   "options": [],
+   "answer": "72",
+   "solution": "Gọi $M,N$ lần lượt là trung điểm của $AB,CD$. Vì $MC,MD$ cùng vuông góc với $AB$ nên $AB\\perp(MCD)$ và $d=MP$. Ta có $MC^2=128-32=96$. Vì $MC=MD$ nên $MN\\perp CD$. Do đó $MN^2=96-32=64$, $NP^2=8$ và $d^2=64+8=72$.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Góc giữa mặt bên và đáy của hình chóp đều",
+   "skill": "Góc giữa mặt bên và đáy của hình chóp đều",
+   "lesson": "g11/perpendicular-planes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình chóp tứ giác đều $S.ABCD$ có cạnh đáy dài $10$ cm và chiều cao $5\\sqrt3$ cm. Tính góc giữa hai mặt phẳng $(SAB)$ và $(ABCD)$ theo độ.",
+   "options": [],
+   "answer": "60",
+   "solution": "Gọi $O$ là tâm đáy và $M$ là trung điểm của $AB$. Vì $OM$ và $SM$ cùng vuông góc với cạnh chung, góc cần tìm là $\\angle SMO$. Ta có $OM=5$ cm và $\\tan\\angle SMO=5\\sqrt3/5=\\sqrt3$. Vậy góc bằng $60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "nhdteb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Thể tích đất đào cho một hố vuông",
+   "skill": "Thể tích đất đào cho một hố vuông",
+   "lesson": "g11/volumes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hố có dạng hình chóp cụt tứ giác đều. Miệng hố và đáy hố là hai hình vuông có cạnh tương ứng $14$ m và $6$ m. Góc nhọn giữa mặt bên và mặt phẳng đáy có tang bằng $3/2$. Tính thể tích đất đào theo mét khối, bỏ qua sự thay đổi thể tích của đất.",
+   "options": [],
+   "answer": "632",
+   "solution": "Cắt qua trục và vuông góc với một cạnh đáy. Trong thiết diện, độ lệch ngang mỗi bên là $(14-6)/2=4$ m nên độ sâu là $4\\cdot3/2=6$ m. Theo công thức thể tích khối chóp cụt, $V=\\frac63(14^2+14\\cdot6+6^2)=632$ m³.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Cực trị sau khi đổi biến",
+   "skill": "Cực trị sau khi đổi biến",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với mọi số thực $x$, đạo hàm $f'(x)$ bằng tích của $(x+4)(x-1)^2$ và $(x-2)^3(x-7)$. Tính tổng bình phương các hoành độ cực trị của đồ thị $y=f(3-x)$.",
+   "options": [],
+   "answer": "66",
+   "solution": "Đạo hàm $y'=-f'(3-x)$ chỉ đổi dấu khi $3-x$ đi qua các nghiệm bội lẻ $-4,2,7$ của đạo hàm ban đầu. Nghiệm bội chẵn $1$ không làm đổi dấu. Các hoành độ cần xét là $7,1,-4$. Tổng bình phương là $49+1+16=66$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điều kiện về hai hoành độ cực trị",
+   "skill": "Điều kiện về hai hoành độ cực trị",
+   "lesson": "g12/monotonicity-extrema",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm tổng các số nguyên $m$ để đồ thị $y=x^3-3mx^2+48x+5$ có hai điểm cực trị với hoành độ $0<x_1<x_2$ và $x_2-x_1\\le18$.",
+   "options": [],
+   "answer": "35",
+   "solution": "Đạo hàm $y'=3(x^2-2mx+16)$ có hai nghiệm phân biệt khi $m^2>16$. Tích hai nghiệm là $16$, tổng là $2m$ nên để có hai nghiệm dương phân biệt cần và đủ $m>4$. Hiệu hai nghiệm phải thỏa mãn $2\\sqrt{m^2-16}\\le18$, tức $m^2\\le97$. Tổng cần tìm là $5+6+7+8+9=35$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tung độ gốc của đường thẳng qua hai điểm cực trị",
+   "skill": "Tung độ gốc của đường thẳng qua hai điểm cực trị",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường thẳng qua hai điểm cực trị của đồ thị $y=x^3-6x^2+9x+2$ cắt trục tung tại điểm có tung độ bằng bao nhiêu?",
+   "options": [],
+   "answer": "8",
+   "solution": "Đạo hàm $y'=3(x-1)(x-3)$ đổi dấu tại cả hai nghiệm. Hai điểm cực trị là $(1,6)$ và $(3,2)$. Đường thẳng qua chúng có hệ số góc $(2-6)/(3-1)=-2$ nên có phương trình $y=-2x+8$. Tung độ gốc là $8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Khoảng cách giữa hai giao điểm",
+   "skill": "Khoảng cách giữa hai giao điểm",
+   "lesson": "g12/graphing-functions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đường thẳng $y=x+2$ cắt đồ thị $y=\\frac{x+11}{x-2}$ tại hai điểm phân biệt $A,B$. Tính $AB^2$.",
+   "options": [],
+   "answer": "122",
+   "solution": "Hoành độ giao điểm thỏa mãn $x^2-x-15=0$, không có nghiệm nào bằng $2$. Theo Viète, $(x_1-x_2)^2=1^2-4(-15)=61$. Vì đường thẳng có hệ số góc $1$, hiệu tung độ bằng hiệu hoành độ. Do đó $AB^2=2\\cdot61=122$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tìm đỉnh tam giác từ trọng tâm",
+   "skill": "Tìm đỉnh tam giác từ trọng tâm",
+   "lesson": "g12/coordinate-system-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, tam giác $ABC$ có $A(4,-2,1)$, $B(-3,5,2)$ và trọng tâm $G(1,2,-1)$. Tính $OC^2$.",
+   "options": [],
+   "answer": "49",
+   "solution": "Theo công thức trọng tâm, $\\overrightarrow{OC}=3\\overrightarrow{OG}-\\overrightarrow{OA}-\\overrightarrow{OB}$. Từ đó $C(2,3,-6)$, suy ra $OC^2=2^2+3^2+(-6)^2=49$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Giá trị nhỏ nhất của tích vô hướng",
+   "skill": "Giá trị nhỏ nhất của tích vô hướng",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho $\\vec u=(m,2,-3)$ và $\\vec v=(m-4,5,1)$. Khi $m$ thay đổi trên tập số thực, tích vô hướng $\\vec u\\cdot\\vec v$ nhỏ nhất bằng bao nhiêu?",
+   "options": [],
+   "answer": "3",
+   "solution": "Nhân các tọa độ tương ứng rồi cộng lại được $m(m-4)+10-3$. Rút gọn thành $m^2-4m+7$ rồi hoàn thành bình phương được $(m-2)^2+3$. Giá trị nhỏ nhất là $3$, đạt tại $m=2$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Bình phương diện tích hình bình hành",
+   "skill": "Bình phương diện tích hình bình hành",
+   "lesson": "g12/vector-coordinate-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong không gian $Oxyz$, hình bình hành $ABCD$ có $A(1,1,-1)$, $B(2,3,1)$ và $D(3,0,1)$. Gọi $S$ là diện tích hình bình hành. Tính $S^2$.",
+   "options": [],
+   "answer": "65",
+   "solution": "Hai vectơ cạnh là $\\vec u=(1,2,2)$ và $\\vec v=(2,-1,2)$. Bình phương độ dài mỗi vectơ bằng $9$ và tích vô hướng bằng $4$. Từ công thức diện tích theo sin của góc xen giữa, $S^2=9\\cdot9-4^2=65$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Gấp hộp có giới hạn diện tích đáy",
+   "skill": "Gấp hộp có giới hạn diện tích đáy",
+   "lesson": "g12/derivative-real-problems",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ tấm nhôm vuông cạnh $42$ cm, người ta cắt bốn hình vuông bằng nhau ở bốn góc rồi gấp thành hộp không nắp. Diện tích đáy hộp không được vượt quá $576$ cm². Bỏ qua độ dày của nhôm. Thể tích lớn nhất của hộp là bao nhiêu xentimét khối?",
+   "options": [],
+   "answer": "5184",
+   "solution": "Gọi cạnh mỗi hình vuông cắt đi là $x$ cm. Vì $0<42-2x\\le24$ nên $9\\le x<21$. Thể tích $V=x(42-2x)^2$ có đạo hàm $V'=(42-2x)(42-6x)<0$ trên khoảng xét. Vậy thể tích lớn nhất đạt tại $x=9$ và bằng $9\\cdot24^2=5184$ cm³.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Chiều cao bể trụ có chi phí thấp nhất",
+   "skill": "Chiều cao bể trụ có chi phí thấp nhất",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một bể hình trụ kín có thể tích $108\\pi$ m³. Chi phí mỗi mét vuông của thành bên, đáy và nắp lần lượt là $1$, $3$, $1$ triệu đồng. Bỏ qua độ dày và các chi phí khác. Để tổng chi phí thấp nhất, bể phải cao bao nhiêu mét?",
+   "options": [],
+   "answer": "12",
+   "solution": "Với bán kính $r>0$, chiều cao là $h=108/r^2$. Chi phí tính bằng triệu đồng là $C=4\\pi r^2+216\\pi/r$. Đạo hàm $C'=8\\pi(r^3-27)/r^2$ đổi dấu từ âm sang dương tại $r=3$. Vậy $h=108/9=12$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtec",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Chọn điểm cập bờ để đến đích sớm nhất",
+   "skill": "Chọn điểm cập bờ để đến đích sớm nhất",
+   "lesson": "g12/review-optimisation-real-life",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một con sông rộng $4$ km có hai bờ thẳng song song, nước đứng yên. Từ điểm xuất phát, điểm đối diện gần nhất là $B$. Đích $C$ cách $B$ một đoạn $8$ km dọc bờ bên kia. Một người chèo thuyền thẳng đến một điểm trên đoạn $BC$ với tốc độ $3$ km/h rồi chạy đến đích với tốc độ $5$ km/h. Thời gian ngắn nhất là bao nhiêu phút?",
+   "options": [],
+   "answer": "160",
+   "solution": "Gọi $x$ là khoảng cách từ điểm gần nhất trên bờ đối diện đến điểm cập bờ theo kilômét. Thời gian tính bằng giờ là $T=\\frac{\\sqrt{16+x^2}}3+\\frac{8-x}5$. Đạo hàm $T'=\\frac{x}{3\\sqrt{16+x^2}}-\\frac15$ đổi dấu từ âm sang dương tại $x=3$ trên đoạn $[0,8]$. Thời gian ngắn nhất là $5/3+1=8/3$ giờ, tức $160$ phút.",
    "variant": false
   }
  ]
