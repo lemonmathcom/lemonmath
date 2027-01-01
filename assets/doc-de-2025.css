@@ -80,3 +80,10 @@
 
 @media(max-width:445px){.dd-eq .dd-math{font-size:clamp(.72rem,3.65vw,1rem);padding:.5em 0}}
 .dd25 .dd-section-link{font-weight:650;margin:1.3rem 0 0}.dd-text+.dd-end{margin-bottom:1.6rem}
+.dd-map{margin:.55rem 0;padding:.6rem .85rem;background:var(--dd-sage);border-radius:.65rem}
+.dd-map summary{cursor:pointer;font-weight:650;color:var(--dd-green)}
+.dd-map div{display:flex;flex-wrap:wrap;gap:.4rem;padding:.75rem 0 .25rem}
+.dd-map div a{background:#fff;border:1px solid var(--dd-line);border-radius:.5rem;min-width:2.65rem;text-align:center;padding:.48rem .68rem;font-weight:600}
+.dd-map div a:hover{border-color:currentColor}
+.dd-vmap div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr))}
+.dd-vmap div a{text-align:left;font-weight:500}
