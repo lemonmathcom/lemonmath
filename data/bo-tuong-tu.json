@@ -359,6 +359,46 @@
       "grade": 10,
       "title": "LemonMath · Toán 10 · Kỳ Anh · Bộ luyện 5",
       "href": "/assets/toan-10-de-5-hd-ka/rkyanh/"
+    },
+    "rldtkb": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Đức Trí · Đề luyện 2",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/dt/de-2.html"
+    },
+    "rldtkc": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Đức Trí · Đề luyện 3",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/dt/de-3.html"
+    },
+    "rldtkd": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Đức Trí · Đề luyện 4",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/dt/de-4.html"
+    },
+    "rldtke": {
+      "grade": 10,
+      "title": "LemonMath · Toán 10 · Đức Trí · Đề luyện 5",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/dt/de-5.html"
+    },
+    "rlbxkb": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Bùi Thị Xuân · Đề luyện 2",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/bx/de-2.html"
+    },
+    "rlbxkc": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Bùi Thị Xuân · Đề luyện 3",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/bx/de-3.html"
+    },
+    "rlbxkd": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Bùi Thị Xuân · Đề luyện 4",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/bx/de-4.html"
+    },
+    "rlbxke": {
+      "grade": 11,
+      "title": "LemonMath · Toán 11 · Bùi Thị Xuân · Đề luyện 5",
+      "href": "/assets/duc-tri-bui-thi-xuan-2027/bx/de-5.html"
     }
   },
   "questions": [
@@ -29806,6 +29846,3174 @@
       "code": "rkyanh",
       "anchor": "q21",
       "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-basics",
+      "skill": "Nhận biết hai vectơ đối nhau trong hình bình hành",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Bốn cảm biến $E,F,G,H$ được đặt tại bốn đỉnh liên tiếp của một hình bình hành có $EF=10$ m, $EH=6$ m. Hai đường chéo cắt nhau tại $K$. Cặp vectơ nào dưới đây là hai vectơ đối nhau?",
+      "options": [
+        "$\\overrightarrow{EF}$ và $\\overrightarrow{HG}$.",
+        "$\\overrightarrow{KE}$ và $\\overrightarrow{GK}$.",
+        "$\\overrightarrow{KF}$ và $\\overrightarrow{KH}$.",
+        "$\\overrightarrow{EH}$ và $\\overrightarrow{FE}$."
+      ],
+      "answer": "C",
+      "solution": "Hai đường chéo của hình bình hành chia đôi nhau nên $K$ là trung điểm của $FH$. Suy ra $\\overrightarrow{KF}=-\\overrightarrow{KH}$. Hai vectơ ở phương án A bằng nhau, hai vectơ ở phương án B cũng bằng nhau. Hai vectơ ở phương án D có độ dài lần lượt là $6$ m và $10$ m nên không thể đối nhau.",
+      "code": "rldtkb",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Trắc nghiệm · Đức Trí · Đề 2",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một mô hình thí nghiệm yêu cầu hai thông số $x,y$ thỏa mãn đồng thời các điều kiện $\\begin{cases}3x-y\\le 9\\\\x+2y\\ge 6\\\\2x+y\\le 11\\end{cases}$. Bộ thông số nào dưới đây không đáp ứng yêu cầu?",
+      "options": [
+        "$(2;3)$.",
+        "$(4;2)$.",
+        "$(3;4)$.",
+        "$(1;5)$."
+      ],
+      "answer": "B",
+      "solution": "Tính lần lượt $3x-y$, $x+2y$ và $2x+y$ tại mỗi cặp số. Với $(2;3)$, ba giá trị là $3;8;7$, đều phù hợp. Với $(4;2)$, ta được $10;8;10$, trong đó $10>9$ nên điều kiện đầu tiên bị vi phạm. Với $(3;4)$, các giá trị là $5;11;10$. Với $(1;5)$, các giá trị là $-2;11;7$. Hai cặp cuối đều thỏa mãn hệ.",
+      "code": "rldtkb",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tính tích vô hướng bằng định nghĩa",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Hai lực được biểu diễn bởi các vectơ $\\vec F_1,\\vec F_2$ có độ lớn tương ứng là $4$ N và $7$ N. Góc giữa hai lực bằng $135^\\circ$. Tích vô hướng $\\vec F_1\\cdot\\vec F_2$ bằng bao nhiêu theo đơn vị $\\mathrm{N}^2$?",
+      "options": [
+        "$14\\sqrt2$.",
+        "$-28$.",
+        "$28\\sqrt2$.",
+        "$-14\\sqrt2$."
+      ],
+      "answer": "D",
+      "solution": "Áp dụng định nghĩa tích vô hướng và sử dụng $\\cos135^\\circ=-\\dfrac{\\sqrt2}{2}$, ta có $\\vec F_1\\cdot\\vec F_2=4\\cdot7\\cdot\\left(-\\dfrac{\\sqrt2}{2}\\right)=-14\\sqrt2\\,\\mathrm{N}^2$.",
+      "code": "rldtkb",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Nhận biết đẳng thức vectơ theo quy tắc ba điểm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Ba trạm thu tín hiệu $U,V,W$ nằm tại ba vị trí không thẳng hàng. Chọn đẳng thức vectơ sai trong các đẳng thức dưới đây.",
+      "options": [
+        "$\\overrightarrow{UV}-\\overrightarrow{WV}=\\overrightarrow{WU}$.",
+        "$\\overrightarrow{WU}+\\overrightarrow{UV}=\\overrightarrow{WV}$.",
+        "$\\overrightarrow{VW}-\\overrightarrow{VU}=\\overrightarrow{UW}$.",
+        "$\\overrightarrow{UW}+\\overrightarrow{WV}=\\overrightarrow{UV}$."
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\overrightarrow{UV}-\\overrightarrow{WV}=\\overrightarrow{UV}+\\overrightarrow{VW}=\\overrightarrow{UW}$. Vì $U\\ne W$ nên $\\overrightarrow{UW}\\ne\\overrightarrow{WU}$, do đó A sai. Các đẳng thức B và D đúng theo quy tắc ba điểm. Đẳng thức C đúng vì $\\overrightarrow{VW}-\\overrightarrow{VU}=\\overrightarrow{UV}+\\overrightarrow{VW}=\\overrightarrow{UW}$.",
+      "code": "rldtkb",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tính số trung bình cộng từ bảng tần số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Phòng nghiên cứu đo chiều dài của $40$ tinh thể. Bảng thống kê có hàng chiều dài (mm) gồm $12;12{,}5;13;13{,}5;14$ và hàng số tinh thể tương ứng gồm $4;8;14;8;6$. Chiều dài trung bình của các tinh thể bằng bao nhiêu milimét?",
+      "options": [
+        "$13$.",
+        "$13{,}1$.",
+        "$13{,}05$.",
+        "$12{,}95$."
+      ],
+      "answer": "C",
+      "solution": "Tổng số tinh thể là $4+8+14+8+6=40$. Tổng chiều dài tính theo milimét bằng $12\\cdot4+12{,}5\\cdot8+13\\cdot14+13{,}5\\cdot8+14\\cdot6=522$. Vì vậy chiều dài trung bình là $\\overline{x}=\\dfrac{522}{40}=13{,}05$ mm.",
+      "code": "rldtkb",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Trắc nghiệm · Đức Trí · Đề 2",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong một mô phỏng chuyển động, vectơ vận tốc $\\vec v$ có độ dài $15$ m/s. Sau khi điều chỉnh, vectơ vận tốc trở thành $\\vec w=-\\dfrac25\\vec v$. Vectơ $\\vec w$ có đặc điểm nào?",
+      "options": [
+        "Cùng hướng với $\\vec v$ và có độ dài $6$ m/s.",
+        "Ngược hướng với $\\vec v$ và có độ dài $37{,}5$ m/s.",
+        "Cùng hướng với $\\vec v$ và có độ dài $37{,}5$ m/s.",
+        "Ngược hướng với $\\vec v$ và có độ dài $6$ m/s."
+      ],
+      "answer": "D",
+      "solution": "Hệ số $-\\dfrac25$ âm và $\\vec v\\ne\\vec0$ nên $\\vec w$ ngược hướng với $\\vec v$. Độ dài của vectơ mới là $|\\vec w|=\\left|-\\dfrac25\\right|\\cdot15=6$ m/s.",
+      "code": "rldtkb",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Trắc nghiệm · Đức Trí · Đề 2",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trên màn hình mô phỏng, vùng được phép đặt đầu dò gồm các điểm có tọa độ $(x;y)$ thỏa mãn $4x-3y\\lt-2$. Vị trí nào sau đây nằm trong vùng được phép?",
+      "options": [
+        "$(1;2)$.",
+        "$(-2;0)$.",
+        "$(0;-2)$.",
+        "$(2;3)$."
+      ],
+      "answer": "B",
+      "solution": "Giá trị của $4x-3y$ tại bốn vị trí lần lượt là $4-6=-2$, $-8-0=-8$, $0+6=6$ và $8-9=-1$. Chỉ có $-8\\lt-2$. Điểm $(1;2)$ nằm trên đường biên nên không thỏa mãn bất phương trình nghiêm ngặt.",
+      "code": "rldtkb",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tìm hiệu của hai tập hợp hữu hạn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Hai kính thiên văn ghi nhận các thiên thể có mã số thuộc hai tập $S=\\{11;13;16;18;21;24\\}$ và $T=\\{12;13;18;20;24\\}$. Tập mã số các thiên thể được kính thứ nhất ghi nhận nhưng kính thứ hai không ghi nhận là tập nào?",
+      "options": [
+        "$\\{13;18;24\\}$.",
+        "$\\{12;20\\}$.",
+        "$\\{11;12;16;20;21\\}$.",
+        "$\\{11;16;21\\}$."
+      ],
+      "answer": "D",
+      "solution": "Các mã số xuất hiện trong cả hai tập là $13;18;24$. Bỏ các mã số này khỏi $S$ thu được $S\\setminus T=\\{11;16;21\\}$. Đây là tập mã số cần tìm.",
+      "code": "rldtkb",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Tính tọa độ tổng hai vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong cùng một hệ trục tọa độ, hai lực tác dụng lên một hạt có các vectơ biểu diễn là $\\vec F_1=(7;-6)$ và $\\vec F_2=(-9;2)$, với mỗi thành phần tính bằng niutơn. Tọa độ của hợp lực $\\vec F_1+\\vec F_2$ là gì?",
+      "options": [
+        "$(-2;-4)$.",
+        "$(16;-8)$.",
+        "$(-2;4)$.",
+        "$(2;-4)$."
+      ],
+      "answer": "A",
+      "solution": "Thành phần theo trục hoành của hợp lực bằng $7+(-9)=-2$. Thành phần theo trục tung bằng $-6+2=-4$. Do đó $\\vec F_1+\\vec F_2=(-2;-4)$.",
+      "code": "rldtkb",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Nhận biết công thức định lí côsin",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Ba điểm khảo sát $X,Y,Z$ tạo thành một tam giác có $YZ=u$, $ZX=v$, $XY=w$. Đặt $\\beta=\\widehat{XYZ}$. Hệ thức nào dưới đây biểu diễn đúng định lí côsin đối với góc $\\beta$?",
+      "options": [
+        "$v^2=u^2+w^2+2uw\\cos\\beta$.",
+        "$v^2=u^2+w^2-2uw\\cos\\beta$.",
+        "$u^2=v^2+w^2-2vw\\cos\\beta$.",
+        "$v^2=u^2+w^2-2uw\\sin\\beta$."
+      ],
+      "answer": "B",
+      "solution": "Góc $\\beta$ có hai cạnh kề dài $u$ và $w$, còn cạnh đối diện dài $v$. Định lí côsin cho $v^2=u^2+w^2-2uw\\cos\\beta$. Phương án A sai dấu của số hạng chứa côsin, C chọn sai cạnh đối diện và D dùng hàm sin.",
+      "code": "rldtkb",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Phủ định mệnh đề chứa lượng từ với mọi",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Xét mệnh đề $P$ phát biểu rằng $\\forall t\\in\\mathbb R,\\ 3t^2-12t+10\\ge0$. Viết mệnh đề phủ định của $P$.",
+      "options": [
+        "$\\exists t\\in\\mathbb R,\\ 3t^2-12t+10\\lt0$.",
+        "$\\forall t\\in\\mathbb R,\\ 3t^2-12t+10\\lt0$.",
+        "$\\exists t\\in\\mathbb R,\\ 3t^2-12t+10\\le0$.",
+        "$\\exists t\\in\\mathbb R,\\ 3t^2-12t+10>0$."
+      ],
+      "answer": "A",
+      "solution": "Khi phủ định mệnh đề có lượng từ $\\forall$, ta thay lượng từ này bằng $\\exists$ và phủ định điều kiện đi kèm. Phủ định của điều kiện $3t^2-12t+10\\ge0$ là $3t^2-12t+10\\lt0$. Vậy phủ định của $P$ là $\\exists t\\in\\mathbb R,\\ 3t^2-12t+10\\lt0$.",
+      "code": "rldtkb",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Tính khoảng biến thiên của mẫu số liệu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một máy đo ghi lại mức cường độ âm trong sáu lần thử với các kết quả $42;56;39;48;61;53$ dB. Khoảng biến thiên của mẫu số liệu này bằng bao nhiêu đềxiben?",
+      "options": [
+        "$19$.",
+        "$14$.",
+        "$22$.",
+        "$61$."
+      ],
+      "answer": "C",
+      "solution": "Trong sáu kết quả đo, giá trị nhỏ nhất là $39$ dB và giá trị lớn nhất là $61$ dB. Khoảng biến thiên bằng $R=61-39=22$ dB.",
+      "code": "rldtkb",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Đúng sai · Đức Trí · Đề 2",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Trên mặt phẳng tọa độ $Oxy$ của một thiết bị định vị, ba đầu dò được đặt tại $D(-3;1)$, $E(1;-5)$ và $F(5;3)$. Xác định mỗi nhận định sau là đúng hay sai.",
+      "options": [
+        "Tích vô hướng $\\overrightarrow{DE}\\cdot\\overrightarrow{DF}$ bằng $44$.",
+        "Vectơ $\\overrightarrow{DE}$ có tọa độ $(4;-6)$.",
+        "Trung điểm của đoạn nối hai đầu dò $E,F$ là điểm $J(3;-1)$.",
+        "Ta có $2\\overrightarrow{DF}-3\\overrightarrow{DE}=(4;22)$."
+      ],
+      "answer": "FTTT",
+      "solution": "Từ tọa độ ba điểm, tính được $\\overrightarrow{DE}=(1+3;-5-1)=(4;-6)$ và $\\overrightarrow{DF}=(5+3;3-1)=(8;2)$. a) Sai. Tích vô hướng bằng $4\\cdot8+(-6)\\cdot2=20$. b) Đúng. Tọa độ của $\\overrightarrow{DE}$ là $(4;-6)$. c) Đúng. Trung điểm của $EF$ có tọa độ $\\left(\\dfrac{1+5}{2};\\dfrac{-5+3}{2}\\right)=(3;-1)$. d) Đúng. Ta có $2\\overrightarrow{DF}-3\\overrightarrow{DE}=(16;4)-(12;-18)=(4;22)$.",
+      "code": "rldtkb",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Đúng sai · Đức Trí · Đề 2",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Hai thông số của một thiết bị được giới hạn bởi hệ $(L)\\colon\\begin{cases}3x+2y\\le18\\\\x+y\\ge5\\\\x\\ge0\\\\y\\ge0\\end{cases}$. Trên mặt phẳng $Oxy$, đường thẳng $d\\colon3x+2y=18$ đi qua $(6;0)$ và $(0;9)$. Người ta gạch chéo nửa mặt phẳng chứa gốc tọa độ, để trắng đường thẳng $d$ và nửa mặt phẳng còn lại. Hãy xét tính đúng, sai của từng phát biểu.",
+      "options": [
+        "Bộ thông số $(5;2)$ thỏa mãn hệ $(L)$.",
+        "Điểm $R(2;3)$ thuộc miền nghiệm của bất phương trình $x+y\\ge5$.",
+        "Cả bốn điều kiện trong $(L)$ đều là bất phương trình bậc nhất hai ẩn.",
+        "Vùng để trắng, bao gồm cả $d$, biểu diễn miền nghiệm của $3x+2y\\le18$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Với $(5;2)$, ta có $3\\cdot5+2\\cdot2=19>18$ nên điều kiện thứ nhất không thỏa mãn. b) Đúng. Tại $R$, ta có $2+3=5\\ge5$. c) Đúng. Mỗi bất phương trình đều có hai hệ số của $x,y$ không đồng thời bằng $0$ và các ẩn chỉ xuất hiện ở bậc nhất. d) Sai. Gốc tọa độ thỏa mãn $3\\cdot0+2\\cdot0\\le18$. Miền nghiệm phải gồm nửa mặt phẳng bị gạch chéo cùng đường biên $d$. Vùng để trắng kể cả $d$ ứng với $3x+2y\\ge18$.",
+      "code": "rldtkb",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 2",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một cơ sở sản xuất hai loại bộ dụng cụ thí nghiệm quang học. Mỗi bộ loại I cần $1$ hộp đựng, $4$ thấu kính và $1$ gương phẳng. Mỗi bộ loại II cần $1$ hộp đựng, $1$ thấu kính và $2$ gương phẳng. Trong một ngày, cơ sở có thể sử dụng tối đa $12$ hộp đựng, $33$ thấu kính và $19$ gương phẳng. Giá bán một bộ loại I là $450$ nghìn đồng, một bộ loại II là $350$ nghìn đồng. Biết mọi bộ dụng cụ hoàn chỉnh đều bán được và số bộ mỗi loại là số nguyên không âm. Tính doanh thu lớn nhất trong ngày theo đơn vị triệu đồng, làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "4,9",
+      "solution": "Gọi $x,y$ là số bộ dụng cụ loại I và loại II được sản xuất, với $x,y\\in\\mathbb Z_{\\ge0}$. Các điều kiện về vật tư là $\\begin{cases}x+y\\le12\\\\4x+y\\le33\\\\x+2y\\le19\\end{cases}$. Doanh thu tính theo nghìn đồng là $F=450x+350y$. Nhân bất phương trình $x+y\\le12$ với $950$, cộng với bất phương trình $4x+y\\le33$ đã nhân với $100$, ta được $1350x+1050y\\le14700$. Suy ra $3F\\le14700$, hay $F\\le4900$. Giải hệ $x+y=12$, $4x+y=33$ được $x=7$, $y=5$. Khi đó $x+2y=17\\le19$ và cả hai số đều nguyên không âm. Phương án này cho doanh thu $450\\cdot7+350\\cdot5=4900$ nghìn đồng, đạt đúng giới hạn trên. Vậy doanh thu lớn nhất là $4{,}9$ triệu đồng.",
+      "code": "rldtkb",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 2",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Trong một đợt nghiên cứu khí quyển, trạm rađa $T$ xác định được hai khinh khí cầu tại các vị trí $U$ và $V$. Khoảng cách từ trạm đến từng khinh khí cầu lần lượt là $90$ m và $130$ m. Hai tia ngắm $TU$ và $TV$ tạo với nhau góc $135^\\circ$. Tính khoảng cách giữa hai khinh khí cầu theo mét, làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "204",
+      "solution": "Áp dụng định lí côsin trong tam giác $TUV$, ta được $UV^2=TU^2+TV^2-2TU\\cdot TV\\cos135^\\circ$. Thay các số đo và sử dụng $\\cos135^\\circ=-\\dfrac{\\sqrt2}{2}$, suy ra $UV^2=90^2+130^2+90\\cdot130\\sqrt2=25000+11700\\sqrt2$. Do độ dài dương nên $UV=\\sqrt{25000+11700\\sqrt2}\\approx203{,}83$ m. Làm tròn đến mét được $204$ m.",
+      "code": "rldtkb",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 2",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Ba mốc định vị $D,E,F$ tạo thành một tam giác. Một cảm biến $K$ nằm trên đoạn $DE$ và thỏa mãn $DK=4KE$. Cảm biến $L$ được đặt chính giữa hai mốc $E$ và $F$. Cho $\\overrightarrow{KL}=p\\overrightarrow{DE}+q\\overrightarrow{DF}$. Tính $10p+12q$.",
+      "options": [],
+      "answer": "3",
+      "solution": "Từ $DK=4KE$ và $K$ thuộc đoạn $DE$ suy ra $\\overrightarrow{DK}=\\dfrac45\\overrightarrow{DE}$. Vì $L$ là trung điểm của $EF$ nên $\\overrightarrow{DL}=\\dfrac12\\overrightarrow{DE}+\\dfrac12\\overrightarrow{DF}$. Lấy hiệu hai vectơ cùng gốc $D$, ta có $\\overrightarrow{KL}=\\overrightarrow{DL}-\\overrightarrow{DK}$. Suy ra $\\overrightarrow{KL}=-\\dfrac3{10}\\overrightarrow{DE}+\\dfrac12\\overrightarrow{DF}$. Hai vectơ $\\overrightarrow{DE}$ và $\\overrightarrow{DF}$ không cùng phương nên $p=-\\dfrac3{10}$ và $q=\\dfrac12$. Do đó $10p+12q=-3+6=3$.",
+      "code": "rldtkb",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 2",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Một nhà nghiên cứu đo thời gian phát sáng của tám mẫu vật liệu sau khi ngừng chiếu sáng. Kết quả theo giây là $36;21;45;28;39;24;32;42$. Hãy xác định tứ phân vị thứ ba $Q_3$ của thời gian phát sáng theo giây.",
+      "options": [],
+      "answer": "40,5",
+      "solution": "Xếp các số đo từ nhỏ đến lớn được $21;24;28;32;36;39;42;45$. Bốn số thuộc nửa trên là $36;39;42;45$. Trung vị của nửa trên là trung bình cộng của $39$ và $42$. Vậy $Q_3=\\dfrac{39+42}{2}=40{,}5$ giây.",
+      "code": "rldtkb",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tự luận · Đức Trí · Đề 2",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "a) Hai thiết bị ghi nhận các mức nhiệt độ theo độ C thuộc hai tập $S=\\{-8;-5;-2;1;3;7\\}$ và $T=\\{-6;-5;1;5;7\\}$. Xác định tập $S\\cup T$ gồm các mức nhiệt độ được ít nhất một thiết bị ghi nhận. b) Hai cảm biến có khoảng nhiệt độ hoạt động theo độ C lần lượt là $I=(-9;4)$ và $J=[-2;10]$. Tìm $I\\cap J$.",
+      "options": [],
+      "answer": "a) $S\\cup T=\\{-8;-6;-5;-2;1;3;5;7\\}$. b) $I\\cap J=[-2;4)$.",
+      "solution": "a) Các phần tử của $T$ chưa xuất hiện trong $S$ là $-6$ và $5$. Ghép thêm hai phần tử này vào $S$ và sắp xếp theo thứ tự tăng dần, ta được $S\\cup T=\\{-8;-6;-5;-2;1;3;5;7\\}$. b) Một số thực $t$ thuộc cả hai tập khi $-9\\lt t\\lt4$ và $-2\\le t\\le10$. Kết hợp các điều kiện được $-2\\le t\\lt4$. Đầu mút $-2$ thuộc cả hai tập, còn $4$ không thuộc $I$. Vậy $I\\cap J=[-2;4)$.",
+      "code": "rldtkb",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tự luận · Đức Trí · Đề 2",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "a) Cho bốn điểm $E,F,G,H$ tùy ý. Chứng minh $\\overrightarrow{EF}+2\\overrightarrow{FG}+\\overrightarrow{GH}=\\overrightarrow{EH}+\\overrightarrow{FG}$. b) Bốn mốc khảo sát tạo thành tứ giác $KLMN$. Gọi $J$ là trung điểm của cạnh $KL$. Chứng minh $\\overrightarrow{NM}+\\overrightarrow{MK}+\\overrightarrow{NL}=2\\overrightarrow{NJ}$.",
+      "options": [],
+      "answer": "a) Theo quy tắc ba điểm, $\\overrightarrow{EF}+\\overrightarrow{FG}=\\overrightarrow{EG}$ và $\\overrightarrow{EG}+\\overrightarrow{GH}=\\overrightarrow{EH}$. Tách $2\\overrightarrow{FG}$ thành hai vectơ bằng nhau rồi nhóm các số hạng, vế trái trở thành $(\\overrightarrow{EG}+\\overrightarrow{GH})+\\overrightarrow{FG}=\\overrightarrow{EH}+\\overrightarrow{FG}$, bằng vế phải. b) Theo quy tắc ba điểm, $\\overrightarrow{NM}+\\overrightarrow{MK}=\\overrightarrow{NK}$. Vậy vế trái bằng $\\overrightarrow{NK}+\\overrightarrow{NL}$. Do $J$ là trung điểm của $KL$ nên $\\overrightarrow{JK}+\\overrightarrow{JL}=\\vec0$. Suy ra $\\overrightarrow{NK}+\\overrightarrow{NL}=2\\overrightarrow{NJ}+\\overrightarrow{JK}+\\overrightarrow{JL}=2\\overrightarrow{NJ}$, bằng vế phải.",
+      "solution": "a) Tách $2\\overrightarrow{FG}=\\overrightarrow{FG}+\\overrightarrow{FG}$. Dùng tính chất giao hoán và kết hợp của phép cộng vectơ, ta viết vế trái thành $(\\overrightarrow{EF}+\\overrightarrow{FG}+\\overrightarrow{GH})+\\overrightarrow{FG}$. Theo quy tắc ba điểm, $\\overrightarrow{EF}+\\overrightarrow{FG}=\\overrightarrow{EG}$. Lại có $\\overrightarrow{EG}+\\overrightarrow{GH}=\\overrightarrow{EH}$. Thay vào biểu thức trên, ta được $\\overrightarrow{EH}+\\overrightarrow{FG}$, đúng bằng vế phải. Vậy đẳng thức ở ý a được chứng minh. b) Theo quy tắc ba điểm, $\\overrightarrow{NM}+\\overrightarrow{MK}=\\overrightarrow{NK}$. Do đó vế trái bằng $\\overrightarrow{NK}+\\overrightarrow{NL}$. Chèn điểm $J$, ta có $\\overrightarrow{NK}=\\overrightarrow{NJ}+\\overrightarrow{JK}$ và $\\overrightarrow{NL}=\\overrightarrow{NJ}+\\overrightarrow{JL}$. Cộng hai đẳng thức này, ta được $\\overrightarrow{NK}+\\overrightarrow{NL}=2\\overrightarrow{NJ}+\\overrightarrow{JK}+\\overrightarrow{JL}$. Vì $J$ là trung điểm của $KL$ nên $\\overrightarrow{JK}=-\\overrightarrow{JL}$. Hai vectơ này có tổng bằng $\\vec0$. Suy ra vế trái bằng $2\\overrightarrow{NJ}$, đúng bằng vế phải. Vậy đẳng thức ở ý b được chứng minh.",
+      "code": "rldtkb",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tự luận · Đức Trí · Đề 2",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Bề mặt của một môđun cảm biến là hình vuông $EFGH$ cạnh $10$ cm. Các đỉnh $E,F,G,H$ được ghi theo thứ tự quanh hình vuông. Hai đường chéo là $EG$ và $FH$. Sử dụng định nghĩa tích vô hướng để tính a) $\\overrightarrow{FE}\\cdot\\overrightarrow{EG}$, b) $\\overrightarrow{HG}\\cdot\\overrightarrow{GF}$.",
+      "options": [],
+      "answer": "a) $-100\\,\\mathrm{cm}^2$. b) $0\\,\\mathrm{cm}^2$.",
+      "solution": "a) Theo định lí Pythagore, đường chéo $EG$ dài $\\sqrt{10^2+10^2}=10\\sqrt2$ cm. Đường chéo $EG$ chia đôi góc vuông tại $E$ nên góc giữa $\\overrightarrow{EF}$ và $\\overrightarrow{EG}$ bằng $45^\\circ$. Vì $\\overrightarrow{FE}=-\\overrightarrow{EF}$ nên góc giữa $\\overrightarrow{FE}$ và $\\overrightarrow{EG}$ bằng $135^\\circ$. Theo định nghĩa, $\\overrightarrow{FE}\\cdot\\overrightarrow{EG}=10\\cdot10\\sqrt2\\cos135^\\circ=-100\\,\\mathrm{cm}^2$. b) Hai cạnh $HG$ và $GF$ vuông góc với nhau nên góc giữa hai vectơ tương ứng bằng $90^\\circ$. Vì vậy $\\overrightarrow{HG}\\cdot\\overrightarrow{GF}=10\\cdot10\\cos90^\\circ=0\\,\\mathrm{cm}^2$.",
+      "code": "rldtkb",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-basics",
+      "skill": "Trắc nghiệm · Đức Trí · Đề 3",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Từ bốn điểm phân biệt $A,B,C,D$ chọn một điểm đầu và một điểm cuối khác nó để viết một vectơ. Có bao nhiêu cặp điểm có thứ tự như vậy?",
+      "options": [
+        "$6$",
+        "$8$",
+        "$10$",
+        "$12$"
+      ],
+      "answer": "D",
+      "solution": "Có $4$ cách chọn điểm đầu, mỗi cách có $3$ cách chọn điểm cuối. Theo quy tắc nhân có $4\\cdot3=12$ cặp. Chọn D.",
+      "code": "rldtkc",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x + y \\le 2 \\\\ x - y \\ge m \\end{cases}$. Tìm tất cả các giá trị thực của tham số $m$ để điểm $M(1; 0)$ thuộc miền nghiệm của hệ.",
+      "options": [
+        "$m \\le 1$",
+        "$m \\ge 1$",
+        "$m \\le -1$",
+        "$m \\ge -1$"
+      ],
+      "answer": "A",
+      "solution": "Để điểm $M(1; 0)$ thuộc miền nghiệm của hệ, tọa độ của $M$ phải thỏa mãn cả hai bất phương trình trong hệ. Thay $x=1, y=0$ vào hệ ta được: $\\begin{cases} 1 + 0 \\le 2 \\\\ 1 - 0 \\ge m \\end{cases} \\iff \\begin{cases} 1 \\le 2 \\text{ (luôn đúng)} \\\\ 1 \\ge m \\end{cases}$. Vậy $m \\le 1$.",
+      "code": "rldtkc",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hai vectơ $\\vec{a}$ và $\\vec{b}$ có độ dài lần lượt là $2$ và $3$, biết tích vô hướng $\\vec{a} \\cdot \\vec{b} = -3$. Góc giữa hai vectơ $\\vec{a}$ và $\\vec{b}$ là bao nhiêu?",
+      "options": [
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$120^\\circ$",
+        "$150^\\circ$"
+      ],
+      "answer": "C",
+      "solution": "Ta có công thức $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|}$. Thay số vào: $\\cos(\\vec{a}, \\vec{b}) = \\frac{-3}{2 \\cdot 3} = \\frac{-3}{6} = -\\frac{1}{2}$. Suy ra góc giữa hai vectơ là $120^\\circ$.",
+      "code": "rldtkc",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tổng vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho tam giác $ABC$. Gọi $M, N, P$ lần lượt là trung điểm của các cạnh $AB, BC, CA$. Khẳng định nào sau đây là đúng?",
+      "options": [
+        "$\\vec{AM} + \\vec{BN} + \\vec{CP} = \\vec{0}$",
+        "$\\vec{AM} + \\vec{BN} + \\vec{CP} = \\vec{MN}$",
+        "$\\vec{AM} + \\vec{BN} + \\vec{CP} = \\vec{BC}$",
+        "$\\vec{AM} + \\vec{BN} + \\vec{CP} = \\vec{AB}$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\vec{AM} = \\frac{1}{2}\\vec{AB}$, $\\vec{BN} = \\frac{1}{2}\\vec{BC}$, $\\vec{CP} = \\frac{1}{2}\\vec{CA}$.\nSuy ra $\\vec{AM} + \\vec{BN} + \\vec{CP} = \\frac{1}{2}(\\vec{AB} + \\vec{BC} + \\vec{CA})$.\nTheo quy tắc cộng vectơ, $\\vec{AB} + \\vec{BC} + \\vec{CA} = \\vec{AA} = \\vec{0}$.\nVậy $\\vec{AM} + \\vec{BN} + \\vec{CP} = \\vec{0}$.",
+      "code": "rldtkc",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Trung vị",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Số cây trồng được của $10$ bạn nhận các giá trị $2;3;4;5$ với tần số lần lượt là $2;3;4;1$. Tìm trung vị.",
+      "options": [
+        "$3$",
+        "$3,5$",
+        "$4$",
+        "$2,5$"
+      ],
+      "answer": "B",
+      "solution": "Sắp xếp mẫu số liệu theo thứ tự không giảm: 2, 2, 3, 3, 3, 4, 4, 4, 4, 5.\nVì cỡ mẫu $n=10$ (số chẵn) nên trung vị là trung bình cộng của giá trị thứ 5 và thứ 6.\nGiá trị thứ 5 là 3, giá trị thứ 6 là 4.\nTrung vị $M_e = \\frac{3+4}{2} = 3,5$.",
+      "code": "rldtkc",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Tích vectơ với số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong mặt phẳng tọa độ, cho hai vectơ $\\vec{a} = (2; -3)$ và $\\vec{b} = (-4; 6)$. Tìm số thực $k$ sao cho $\\vec{a} = k\\vec{b}$.",
+      "options": [
+        "$k = 2$",
+        "$k = -2$",
+        "$k = -0,5$",
+        "$k = 0,5$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $\\vec{a} = k\\vec{b} \\iff (2; -3) = k(-4; 6)$.\nSuy ra hệ phương trình:\n$2 = -4k \\implies k = -0,5$\n$-3 = 6k \\implies k = -0,5$\nVậy $k = -0,5$.",
+      "code": "rldtkc",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trong các bất phương trình sau, bất phương trình nào biểu diễn miền nghiệm là nửa mặt phẳng chứa điểm $O(0;0)$?",
+      "options": [
+        "$x + 2y - 1 \\lt 0$",
+        "$x + y - 3 \\gt 0$",
+        "$2x + y - 5 \\gt 0$",
+        "$x - y - 2 \\gt 0$"
+      ],
+      "answer": "A",
+      "solution": "Xét bất phương trình $x + 2y - 1 \\lt 0$. Thay tọa độ $O(0;0)$ vào vế trái ta được $0 + 2(0) - 1 = -1 \\lt 0$ (đúng). Vậy miền nghiệm chứa gốc tọa độ. Các phương án còn lại: B) $0+0-3 \\gt 0$ (sai); C) $0+0-5 \\gt 0$ (sai); D) $0+0-2 \\gt 0$ (sai).",
+      "code": "rldtkc",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tập hợp và các phép toán",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho tập hợp $A = \\{1; 2; 3\\}$. Số tập hợp con của $A$ có chứa phần tử $1$ là bao nhiêu?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$8$"
+      ],
+      "answer": "B",
+      "solution": "Tập hợp $A$ có 3 phần tử. Các tập hợp con của $A$ chứa phần tử $1$ sẽ có dạng $\\{1\\} \\cup X$, trong đó $X$ là tập con của tập $\\{2; 3\\}$. Tập $\\{2; 3\\}$ có $2^2 = 4$ tập con là $\\emptyset, \\{2\\}, \\{3\\}, \\{2; 3\\}$. Do đó có 4 tập hợp con của $A$ chứa phần tử $1$ là $\\{1\\}, \\{1; 2\\}, \\{1; 3\\}, \\{1; 2; 3\\}$.",
+      "code": "rldtkc",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Vectơ trong mặt phẳng tọa độ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(1; 3)$ và $B(5; -1)$. Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là:",
+      "options": [
+        "$(2; 1)$",
+        "$(4; 2)$",
+        "$(3; 1)$",
+        "$(6; 2)$"
+      ],
+      "answer": "C",
+      "solution": "Công thức tọa độ trung điểm $I(x_I; y_I)$ của đoạn thẳng $AB$ với $A(x_A; y_A)$ và $B(x_B; y_B)$ là $x_I = \\frac{x_A + x_B}{2}$ và $y_I = \\frac{y_A + y_B}{2}$. Thay số: $x_I = \\frac{1 + 5}{2} = 3$ và $y_I = \\frac{3 + (-1)}{2} = 1$. Vậy $I(3; 1)$.",
+      "code": "rldtkc",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Bán kính ngoại tiếp qua cạnh và góc đối",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong tam giác $ABC$, cạnh $BC=9$ và $\\widehat{BAC}=30^\\circ$. Bán kính đường tròn ngoại tiếp là bao nhiêu?",
+      "options": [
+        "$18$",
+        "$9$",
+        "$3$",
+        "$\\dfrac92$"
+      ],
+      "answer": "B",
+      "solution": "Theo định lí sin, $2R=BC/\\sin A=9/(1/2)=18$, nên $R=9$. Chọn B.",
+      "code": "rldtkc",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Mệnh đề đảo",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Đâu là mệnh đề đảo của phát biểu “Nếu một số nguyên chia hết cho $12$ thì số đó chia hết cho $4$”?",
+      "options": [
+        "Nếu chia hết cho $4$ thì chia hết cho $12$.",
+        "Nếu không chia hết cho $4$ thì không chia hết cho $12$.",
+        "Nếu chia hết cho $12$ thì chia hết cho $4$.",
+        "Nếu không chia hết cho $12$ thì không chia hết cho $4$."
+      ],
+      "answer": "A",
+      "solution": "Mệnh đề đảo hoán đổi giả thiết và kết luận, giữ nguyên từng điều kiện. Mệnh đề đảo này sai vì có phản ví dụ $8$, nhưng vẫn là mệnh đề đảo cần tìm. Chọn A.",
+      "code": "rldtkc",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Phương sai 5 số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính phương sai của mẫu $3;5;7;9;11$ (chia cho cỡ mẫu).",
+      "options": [
+        "$10$",
+        "$6$",
+        "$4$",
+        "$8$"
+      ],
+      "answer": "D",
+      "solution": "Trung bình bằng $7$. Tổng bình phương độ lệch là $16+4+0+4+16=40$, chia cho $5$ được $8$. Chọn D.",
+      "code": "rldtkc",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Đúng sai · Đức Trí · Đề 3",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Trong $Oxy$ cho hình bình hành $ABCD$ có $A(-1;2),B(3;1),C(5;5)$.",
+      "options": [
+        "$D(1;6)$.",
+        "Tâm là $I(2;3)$.",
+        "Hai cạnh $AB,BC$ vuông góc.",
+        "Diện tích bằng $18$."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Từ $D=A+C-B$ theo tọa độ được $(1;6)$.\nb) Sai. Trung điểm của $AC$ là $(2;7/2)$.\nc) Sai. Hai vectơ $(4;-1),(2;4)$ có tích vô hướng bằng $4$ khác không.\nd) Đúng. Bình phương diện tích bằng $AB^2 BC^2-(\\overrightarrow{AB}\\cdot\\overrightarrow{BC})^2=17\\cdot20-16=324$ theo công thức diện tích dùng sin. Suy ra diện tích bằng $18$.",
+      "code": "rldtkc",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Đúng sai · Đức Trí · Đề 3",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho miền $D$ xác định bởi $y\\ge0,\\ x+y\\le6,\\ y-x\\le2$.",
+      "options": [
+        "Điểm $(0;3)$ thuộc $D$.",
+        "Miền $D$ là một tam giác cân.",
+        "Diện tích $D$ bằng $16$.",
+        "Giá trị lớn nhất của $2x+y$ trên $D$ bằng $10$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Tại điểm đó $y-x=3>2$.\nb) Đúng. Ba đỉnh là $(-2;0),(6;0),(2;4)$ do giao từng cặp đường biên. Hai cạnh bên đều dài $4\\sqrt2$.\nc) Đúng. Đáy dài $8$ và chiều cao bằng $4$ nên diện tích bằng $16$.\nd) Sai. Tại ba đỉnh, giá trị lần lượt là $-4,12,8$. Giá trị lớn nhất là $12$.",
+      "code": "rldtkc",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 3",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một xưởng cần ít nhất $16$ kg chất A và $14$ kg chất B. Mỗi bao loại I có $3$ kg A và $1$ kg B, giá $5$ trăm nghìn đồng. Mỗi bao loại II có $1$ kg A và $2$ kg B, giá $4$ trăm nghìn đồng. Mua nguyên bao với chi phí ít nhất bao nhiêu trăm nghìn đồng?",
+      "options": [],
+      "answer": "40",
+      "solution": "Gọi $x,y$ là số bao loại I, II. Các bất đẳng thức $3x+y\\ge16$ và $x+2y\\ge14$ khi nhân lần lượt với $6/5,7/5$ rồi cộng cho $5x+4y\\ge(96+98)/5=38{,}8$. Vì chi phí nguyên nên ít nhất $39$. Với $x=4,y=5$ có $17$ kg A, $14$ kg B và chi phí $40$. Chi phí $39$ đòi hỏi $5x+4y=39$ nên $x\\equiv3\\pmod{4}$ và $0\\le x\\le7$. Hai khả năng $(3;6),(7;1)$ lần lượt thiếu A và thiếu B. Vậy chi phí nhỏ nhất là $40$ trăm nghìn đồng.",
+      "code": "rldtkc",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 3",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Trên một bờ sông lấy $A,B$ cách nhau $60$ m. Cột mốc $C$ ở bờ kia thỏa $\\widehat{CAB}=45^\\circ$, $\\widehat{CBA}=75^\\circ$. Tính $BC$ theo mét, làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "49",
+      "solution": "Góc tại $C$ bằng $60^\\circ$. Theo định lí sin, $BC=60\\sin45^\\circ/\\sin60^\\circ=20\\sqrt6\\approx48{,}99$ m. Làm tròn được $49$ m.",
+      "code": "rldtkc",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 3",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Trong tam giác $ABC$, $M$ là trung điểm $BC$, $G$ là trọng tâm, $P$ đối xứng với $A$ qua $M$. Nếu $\\overrightarrow{GP}=k\\overrightarrow{AG}$ thì $k$ bằng bao nhiêu?",
+      "options": [],
+      "answer": "2",
+      "solution": "Các điểm theo thứ tự $A,G,M,P$. Vì $AG=2AM/3$ và $AP=2AM$ nên $GP=4AM/3=2AG$. Hai vectơ cùng hướng nên $k=2$.",
+      "code": "rldtkc",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 3",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Trung bình khối lượng của $9$ kiện hàng là $23$ kg. Tám kiện đầu có trung bình $21{,}5$ kg. Kiện cuối nặng bao nhiêu kilôgam?",
+      "options": [],
+      "answer": "35",
+      "solution": "Tổng khối lượng là $9\\cdot23=207$ kg. Tám kiện đầu nặng $8\\cdot21{,}5=172$ kg nên kiện cuối nặng $207-172=35$ kg.",
+      "code": "rldtkc",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tự luận · Đức Trí · Đề 3",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "a) Tìm giao của $[-8;4)$ và $(-3;9]$.\nb) Trong $40$ bạn có $18$ bạn học vẽ, $17$ bạn học đàn và $15$ bạn học múa. Số bạn học cả vẽ và đàn, cả đàn và múa, cả múa và vẽ lần lượt là $7,6,5$, trong đó $3$ bạn học cả ba môn. Có bao nhiêu bạn không học môn nào trong ba môn?",
+      "options": [],
+      "answer": "a) $(-3;4)$. b) $5$ bạn.",
+      "solution": "a) Hai điều kiện đồng thời cho $-3<x<4$, nên giao là $(-3;4)$.\nb) Cộng ba sĩ số rồi trừ ba số giao đôi, cần cộng lại số học cả ba vì nhóm này đã bị trừ hết. Số bạn học ít nhất một môn là $18+17+15-7-6-5+3=35$. Còn $40-35=5$ bạn.",
+      "code": "rldtkc",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tự luận · Đức Trí · Đề 3",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "a) Cho $I$ là trung điểm $AB$. Chứng minh với mọi $M$ ta có $\\overrightarrow{MA}+\\overrightarrow{MB}=2\\overrightarrow{MI}$.\nb) Nếu $M(-2;1), A(3;5), B(-1;5)$ thì độ dài tổng hai vectơ trên bằng bao nhiêu?",
+      "options": [],
+      "answer": "a) $2\\overrightarrow{MI}$. b) $10$.",
+      "solution": "a) Tách mỗi vectơ qua $I$. Tổng thu được là $2\\overrightarrow{MI}+\\overrightarrow{IA}+\\overrightarrow{IB}=2\\overrightarrow{MI}$ vì hai vectơ cuối đối nhau.\nb) Ta có $I(1;5)$ nên $\\overrightarrow{MI}=(3;4)$. Độ dài cần tìm là $2\\sqrt{3^2+4^2}=10$.",
+      "code": "rldtkc",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tự luận · Đức Trí · Đề 3",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Tam giác $ABC$ vuông tại $A$, $AB=8$, $AC=15$. Gọi $M$ là trung điểm $BC$. Tính $\\overrightarrow{MB}\\cdot\\overrightarrow{MA}$ và cho biết góc $BMA$ nhọn hay tù.",
+      "options": [],
+      "answer": "$161/4$, góc nhọn.",
+      "solution": "Trung tuyến ứng với cạnh huyền cho $MA=MB=BC/2=17/2$. Từ $\\overrightarrow{MB}-\\overrightarrow{MA}=\\overrightarrow{AB}$ suy ra tích vô hướng bằng $(MB^2+MA^2-AB^2)/2=(289/2-64)/2=161/4$. Tích dương và ba điểm không thẳng hàng nên góc nhọn.",
+      "code": "rldtkc",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-basics",
+      "skill": "Vectơ cùng hướng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho ba điểm phân biệt $A, B, C$ thẳng hàng. Điều kiện cần và đủ để vectơ $\\vec{AB}$ và $\\vec{AC}$ cùng hướng là gì?",
+      "options": [
+        "Điểm $A$ nằm giữa $B$ và $C$.",
+        "Điểm $B$ nằm giữa $A$ và $C$.",
+        "Hai điểm $B,C$ cùng phía đối với $A$.",
+        "Hai vectơ có độ dài bằng nhau."
+      ],
+      "answer": "C",
+      "solution": "Hai vectơ chung gốc $A$ cùng hướng đúng khi $B,C$ cùng phía đối với $A$. Vị trí $B$ nằm giữa $A,C$ chỉ là một trong hai khả năng, không phải điều kiện cần. Chọn C.",
+      "code": "rldtkd",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Hệ bất phương trình",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho hệ bất phương trình $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 2 \\end{cases}$. Số các cặp số nguyên $(x, y)$ thỏa mãn hệ là bao nhiêu?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$7$"
+      ],
+      "answer": "C",
+      "solution": "Các cặp số nguyên $(x, y)$ thỏa mãn $x \\ge 0, y \\ge 0$ và $x + y \\le 2$ là: \n- Với $x = 0$: $y \\le 2 \\Rightarrow y \\in \\{0, 1, 2\\}$ (3 cặp: $(0,0), (0,1), (0,2)$)\n- Với $x = 1$: $y \\le 1 \\Rightarrow y \\in \\{0, 1\\}$ (2 cặp: $(1,0), (1,1)$)\n- Với $x = 2$: $y \\le 0 \\Rightarrow y = 0$ (1 cặp: $(2,0)$)\nTổng cộng có $3 + 2 + 1 = 6$ cặp.",
+      "code": "rldtkd",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho tam giác $ABC$ đều cạnh bằng $2$. Giá trị của biểu thức $P = |\\vec{AB} - \\vec{AC}|^2$ là bao nhiêu?",
+      "options": [
+        "$2$",
+        "$4$",
+        "$6$",
+        "$8$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $P = |\\vec{AB} - \\vec{AC}|^2 = |\\vec{CB}|^2 = CB^2$. Vì tam giác $ABC$ đều cạnh bằng $2$ nên $CB = 2$. Vậy $P = 2^2 = 4$.",
+      "code": "rldtkd",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tổng vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$. Khẳng định nào sau đây là đúng?",
+      "options": [
+        "$\\vec{AB} + \\vec{AD} = \\vec{AC}$",
+        "$\\vec{AB} + \\vec{AD} = \\vec{BD}$",
+        "$\\vec{AB} + \\vec{AD} = \\vec{AO}$",
+        "$\\vec{AB} + \\vec{AD} = \\vec{CB}$"
+      ],
+      "answer": "A",
+      "solution": "Theo quy tắc hình bình hành, với hình bình hành $ABCD$, ta có $\\vec{AB} + \\vec{AD} = \\vec{AC}$. Các phương án còn lại không đúng theo quy tắc này.",
+      "code": "rldtkd",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Mốt của mẫu số liệu",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tìm mốt của mẫu số liệu $2;3;3;4;5;5;5;6;7$.",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "answer": "C",
+      "solution": "Mốt của mẫu số liệu là giá trị xuất hiện với tần số lớn nhất. Trong mẫu số liệu trên, giá trị 5 xuất hiện 3 lần (nhiều nhất), các giá trị khác xuất hiện ít hơn. Vậy mốt là 5.",
+      "code": "rldtkd",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Tích vectơ với số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho đoạn thẳng $AB$. Điểm $M$ thỏa mãn $\\vec{AM} = -2\\vec{AB}$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "$M$ nằm giữa $A$ và $B$",
+        "$M$ trùng với $A$",
+        "$M$ nằm ngoài đoạn $AB$ về phía $A$",
+        "$M$ nằm ngoài đoạn $AB$ về phía $B$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $\\vec{AM} = -2\\vec{AB}$. Vì $-2 < 0$ nên hai vectơ $\\vec{AM}$ và $\\vec{AB}$ ngược hướng. Độ dài $AM = |-2| \\cdot AB = 2AB$. Vì $M$ nằm trên đường thẳng $AB$, ngược hướng với $\\vec{AB}$ và $AM > AB$ nên $M$ nằm ngoài đoạn $AB$ về phía điểm $A$.",
+      "code": "rldtkd",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một cửa hàng cần nhập hai loại máy tính A và B. Giá nhập mỗi máy A là 5 triệu đồng, máy B là 8 triệu đồng. Cửa hàng chỉ có tối đa 120 triệu đồng để nhập hàng. Gọi $x$ và $y$ lần lượt là số máy tính loại A và B cần nhập ($x, y \\in \\mathbb{N}$). Bất phương trình biểu thị ràng buộc về chi phí nhập hàng là:",
+      "options": [
+        "$5x + 8y \\lt 120$",
+        "$5x + 8y \\le 120$",
+        "$8x + 5y \\le 120$",
+        "$5x + 8y \\ge 120$"
+      ],
+      "answer": "B",
+      "solution": "Giá nhập của $x$ máy loại A là $5x$ (triệu đồng). Giá nhập của $y$ máy loại B là $8y$ (triệu đồng). Tổng chi phí nhập hàng là $5x + 8y$ (triệu đồng). Vì cửa hàng chỉ có tối đa 120 triệu đồng nên tổng chi phí phải nhỏ hơn hoặc bằng 120. Vậy bất phương trình là $5x + 8y \\le 120$.",
+      "code": "rldtkd",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tập hợp và các phép toán",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho tập hợp $A = \\{1; 2; 3; 4; 5; 6\\}$ và tập hợp con $B = \\{2; 4; 6\\}$. Tập hợp phần bù của $B$ trong $A$, ký hiệu là $C_A B$, là:",
+      "options": [
+        "$\\{1; 3; 5\\}$",
+        "$\\{2; 4; 6\\}$",
+        "$\\{1; 2; 3; 4; 5; 6\\}$",
+        "$\\emptyset$"
+      ],
+      "answer": "A",
+      "solution": "Phần bù của $B$ trong $A$ là tập hợp các phần tử thuộc $A$ nhưng không thuộc $B$. Ta có $A \\setminus B = \\{x \\in A | x \\notin B\\}$. Các phần tử thuộc $A$ mà không thuộc $B$ là 1, 3, 5. Vậy $C_A B = \\{1; 3; 5\\}$.",
+      "code": "rldtkd",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Vectơ trong mặt phẳng tọa độ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho điểm $A(1; -3)$ và điểm $I(2; 1)$. Tìm tọa độ điểm $A'$ sao cho $I$ là trung điểm của đoạn thẳng $AA'$.",
+      "options": [
+        "$A'(3; 5)$",
+        "$A'(1; 4)$",
+        "$A'(3; -1)$",
+        "$A'(1{,}5;-1)$"
+      ],
+      "answer": "A",
+      "solution": "Gọi $A'(x'; y')$. Vì $I$ là trung điểm của $AA'$ nên ta có công thức: $x_I = \\frac{x_A + x_{A'}}{2}$ và $y_I = \\frac{y_A + y_{A'}}{2}$. Thay số vào: $2 = \\frac{1 + x'}{2} \\Rightarrow 1 + x' = 4 \\Rightarrow x' = 3$. Và $1 = \\frac{-3 + y'}{2} \\Rightarrow -3 + y' = 2 \\Rightarrow y' = 5$. Vậy $A'(3; 5)$.",
+      "code": "rldtkd",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Diện tích tam giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho tam giác $ABC$ có $AB = 6$, $AC = 8$ và góc $A = 60^\\circ$. Diện tích của tam giác $ABC$ là bao nhiêu?",
+      "options": [
+        "$12\\sqrt{3}$",
+        "$24$",
+        "$12$",
+        "$24\\sqrt{3}$"
+      ],
+      "answer": "A",
+      "solution": "Công thức tính diện tích tam giác khi biết hai cạnh và góc xen giữa là $S = \\frac{1}{2}bc \\sin A$. Thay số vào ta có $S = \\frac{1}{2} \\cdot 6 \\cdot 8 \\cdot \\sin 60^\\circ = 24 \\cdot \\frac{\\sqrt{3}}{2} = 12\\sqrt{3}$. Vậy đáp án đúng là $12\\sqrt{3}$.",
+      "code": "rldtkd",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Mệnh đề phủ định",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho mệnh đề $P: \"\\forall x \\in \\mathbb{R}, x^2 + 1 \\gt 0\"$. Mệnh đề phủ định của $P$ là gì?",
+      "options": [
+        "$\\forall x \\in \\mathbb{R}, x^2 + 1 \\le 0$",
+        "$\\exists x \\in \\mathbb{R}, x^2 + 1 \\le 0$",
+        "$\\exists x \\in \\mathbb{R}, x^2 + 1 \\lt 0$",
+        "$\\forall x \\in \\mathbb{R}, x^2 + 1 \\lt 0$"
+      ],
+      "answer": "B",
+      "solution": "Phủ định của mệnh đề với mọi ($\\forall$) là mệnh đề tồn tại ($\\exists$) và phủ định của dấu bất đẳng thức. Phủ định của \"$\\forall x \\in \\mathbb{R}, x^2 + 1 \\gt 0$\" là \"$\\exists x \\in \\mathbb{R}, x^2 + 1 \\le 0$\".",
+      "code": "rldtkd",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Khoảng tứ phân vị",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính khoảng tứ phân vị của mẫu $2;4;5;7;8;10;12$.",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$8$"
+      ],
+      "answer": "C",
+      "solution": "Sắp xếp mẫu số liệu theo thứ tự không giảm: $2, 4, 5, 7, 8, 10, 12$. Mẫu có $n=7$ giá trị. Trung vị $Q_2$ là giá trị thứ 4: $Q_2 = 7$. Tứ phân vị thứ nhất $Q_1$ là trung vị của nửa dãy bên trái $Q_2$ (gồm $2, 4, 5$): $Q_1 = 4$. Tứ phân vị thứ ba $Q_3$ là trung vị của nửa dãy bên phải $Q_2$ (gồm $8, 10, 12$): $Q_3 = 10$. Khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1 = 10 - 4 = 6$.",
+      "code": "rldtkd",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Đúng sai · Đức Trí · Đề 4",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Trong $Oxy$ cho $A(1;5),B(0;0),C(6;0)$.",
+      "options": [
+        "$\\overrightarrow{AB}=(-1;-5)$.",
+        "Chân đường cao từ $A$ là $(1;1)$.",
+        "Trực tâm là $H(1;1)$.",
+        "Diện tích tam giác bằng $30$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Lấy tọa độ $B$ trừ tọa độ $A$ được $(-1;-5)$.\nb) Sai. Vì $BC$ nằm trên trục hoành nên chân đường cao là $(1;0)$.\nc) Đúng. Đường cao từ $A$ có hoành độ $1$. Với $H(1;1)$ ta có $\\overrightarrow{BH}\\cdot\\overrightarrow{AC}=5-5=0$. Vì vậy $H$ còn nằm trên đường cao từ $B$, là trực tâm.\nd) Sai. Đáy dài $6$, chiều cao $5$ nên diện tích bằng $15$.",
+      "code": "rldtkd",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Đúng sai · Đức Trí · Đề 4",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Một rạp có $200$ chỗ, có thể bố trí mỗi chỗ thành ghế thường hoặc VIP. Vé tương ứng giá $50$ và $80$ nghìn đồng. Rạp cần bán ít nhất $120$ vé thường và $30$ vé VIP. Gọi số vé bán được từng loại lần lượt là $x,y$.",
+      "options": [
+        "$x+y\\le200$.",
+        "Có thể bán $110$ vé thường và $80$ vé VIP.",
+        "Khi bán $130$ vé thường, có thể bán tối đa $70$ vé VIP.",
+        "Doanh thu lớn nhất là $13$ triệu đồng."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Mỗi vé chiếm một chỗ, tổng không quá $200$.\nb) Sai. Số vé thường ít hơn mức tối thiểu $120$.\nc) Đúng. Điều kiện cho $30\\le y\\le70$, đạt được $70$.\nd) Sai. Doanh thu theo nghìn đồng là $80(x+y)-30x\\le16000-3600=12400$, đạt khi $x=120,y=80$. Tối đa là $12{,}4$ triệu đồng.",
+      "code": "rldtkd",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 4",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một đơn vị được thuê tối đa $10$ xe, tùy chọn xe nhỏ chở tối đa $10$ tấn và xe lớn chở tối đa $20$ tấn. Mỗi xe đi một chuyến. Để chở đủ $140$ tấn, có thể dùng nhiều nhất bao nhiêu xe nhỏ?",
+      "options": [],
+      "answer": "6",
+      "solution": "Với $x$ xe nhỏ, sức chở tối đa là $10x+20(10-x)=200-10x$. Do đó $200-10x\\ge140$, tức $x\\le6$. Sáu xe nhỏ và bốn xe lớn vừa chở đủ $140$ tấn.",
+      "code": "rldtkd",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 4",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Trong tam giác $ABC$ có $AB=6$, $AC=8$, $BC=10$, tính độ dài trung tuyến xuất phát từ $A$.",
+      "options": [],
+      "answer": "5",
+      "solution": "Vì $6^2+8^2=10^2$, tam giác vuông tại $A$. Trung tuyến ứng với cạnh huyền dài bằng nửa cạnh huyền, tức $10/2=5$.",
+      "code": "rldtkd",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 4",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Trong tam giác $ABC$, $M$ là trung điểm $AB$ và $N$ thuộc $AC$ sao cho $AN=AC/3$. Biết $\\overrightarrow{MN}=x\\overrightarrow{AB}+y\\overrightarrow{AC}$. Tính $12(x+y)$.",
+      "options": [],
+      "answer": "-2",
+      "solution": "Từ $\\overrightarrow{MN}=\\overrightarrow{AN}-\\overrightarrow{AM}$ có $x=-1/2,y=1/3$ vì hai vectơ cạnh không cùng phương. Vậy $12(x+y)=-6+4=-2$.",
+      "code": "rldtkd",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 4",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Năm lần đo có kết quả $6;7;8;9;10$. Loại số đo nhỏ nhất. Tìm trung bình các số còn lại.",
+      "options": [],
+      "answer": "8,5",
+      "solution": "Sau khi loại $6$, tổng bốn số còn lại là $7+8+9+10=34$. Trung bình bằng $34/4=8{,}5$.",
+      "code": "rldtkd",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tự luận · Đức Trí · Đề 4",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "a) Tìm $[-2;9)\\setminus(1;6]$.\nb) Với $m$ thực, tìm điều kiện để $[m;m+4]\\subseteq(-3;8]$.",
+      "options": [],
+      "answer": "a) $[-2;1]\\cup(6;9)$. b) $-3<m\\le4$.",
+      "solution": "a) Giữ điểm $1$ và loại điểm $6$ khi bỏ $(1;6]$. Phần còn lại là $[-2;1]\\cup(6;9)$.\nb) Hai đầu mút phải thỏa $m>-3$ và $m+4\\le8$. Hai điều kiện cũng đủ, nên $-3<m\\le4$.",
+      "code": "rldtkd",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tự luận · Đức Trí · Đề 4",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Cho hình bình hành $ABCD$ tâm $O$.\na) Chứng minh với mọi điểm $X$, tổng bốn vectơ từ $X$ đến bốn đỉnh bằng $4\\overrightarrow{XO}$.\nb) Nếu $XA=5$, $XB=12$ và $XA\\perp XB$, tính độ dài $\\overrightarrow{XA}-\\overrightarrow{XB}$.",
+      "options": [],
+      "answer": "a) $4\\overrightarrow{XO}$. b) $13$.",
+      "solution": "a) Vì $O$ là trung điểm của $AC$ và $BD$, mỗi cặp vectơ từ $X$ đến hai đỉnh đối diện có tổng $2\\overrightarrow{XO}$. Cộng lại được $4\\overrightarrow{XO}$.\nb) Hiệu bằng $\\overrightarrow{BA}$. Định lí Pythagore cho $BA=\\sqrt{5^2+12^2}=13$.",
+      "code": "rldtkd",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tự luận · Đức Trí · Đề 4",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Hai vectơ vận tốc $\\vec u,\\vec v$ có độ dài $4$ và $6$ m/s, tạo góc $120^\\circ$. Tính $(2\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)$.",
+      "options": [],
+      "answer": "$8$ m²/s².",
+      "solution": "Ta có $\\vec u\\cdot\\vec v=4\\cdot6\\cos120^\\circ=-12$. Khai triển được $2|\\vec u|^2-\\vec u\\cdot\\vec v-|\\vec v|^2=32+12-36=8$ m²/s².",
+      "code": "rldtkd",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-basics",
+      "skill": "Vectơ đối của vectơ trong hình bình hành",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hình bình hành $ABCD$. Vectơ nào đối với $\\overrightarrow{BC}$?",
+      "options": [
+        "$\\overrightarrow{AD}$",
+        "$\\overrightarrow{DA}$",
+        "$\\overrightarrow{AB}$",
+        "$\\overrightarrow{DC}$"
+      ],
+      "answer": "B",
+      "solution": "Vì $\\overrightarrow{BC}=\\overrightarrow{AD}$ nên vectơ đối là $\\overrightarrow{DA}$. Chọn B.",
+      "code": "rldtke",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Chọn hệ từ mô tả miền",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Hệ nào có miền nghiệm là tam giác kể cả biên với ba đỉnh $(0;0),(3;0),(0;6)$?",
+      "options": [
+        "$x,y\\ge0,\\ 2x+y\\ge6$",
+        "$x,y\\ge0,\\ x+2y\\le6$",
+        "$x,y\\le0,\\ 2x+y\\le6$",
+        "$x,y\\ge0,\\ 2x+y\\le6$"
+      ],
+      "answer": "D",
+      "solution": "Tam giác nằm trong góc phần tư thứ nhất kể cả biên. Đường qua hai đỉnh khác gốc có phương trình $2x+y=6$. Nửa mặt phẳng chứa gốc ứng với $2x+y\\le6$. Chọn D.",
+      "code": "rldtke",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hai vectơ $\\vec{a} = (1; 2)$ và $\\vec{b} = (m; -2)$. Tìm giá trị của $m$ để $\\vec{a} \\perp \\vec{b}$.",
+      "options": [
+        "$m = 1$",
+        "$m = 2$",
+        "$m = 4$",
+        "$m = -4$"
+      ],
+      "answer": "C",
+      "solution": "Hai vectơ $\\vec{a} = (x_1; y_1)$ và $\\vec{b} = (x_2; y_2)$ vuông góc với nhau khi và chỉ khi tích vô hướng của chúng bằng 0, tức là $x_1x_2 + y_1y_2 = 0$. Áp dụng vào bài toán: $1 \\cdot m + 2 \\cdot (-2) = 0 \\Leftrightarrow m - 4 = 0 \\Leftrightarrow m = 4$. Vậy giá trị cần tìm là $m=4$.",
+      "code": "rldtke",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Rút gọn biểu thức vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho bốn điểm phân biệt $A,B,C,D$. Rút gọn $(\\overrightarrow{AB}+\\overrightarrow{BC})-(\\overrightarrow{AD}+\\overrightarrow{DC})$.",
+      "options": [
+        "$\\vec{0}$",
+        "$\\vec{AC}$",
+        "$\\vec{BD}$",
+        "$\\vec{CA}$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\vec{AB} + \\vec{BC} = \\vec{AC}$ theo quy tắc cộng. Tương tự, $\\vec{AD} + \\vec{DC} = \\vec{AC}$ theo quy tắc cộng. Vậy $\\vec{v} = \\vec{AC} - \\vec{AC} = \\vec{0}$.",
+      "code": "rldtke",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho mẫu số liệu sau: $2, 5, 8, 10, 12, 15, 18, 20$. Tứ phân vị thứ ba $Q_3$ của mẫu số liệu này là bao nhiêu?",
+      "options": [
+        "$15$",
+        "$16$",
+        "$16,5$",
+        "$18$"
+      ],
+      "answer": "C",
+      "solution": "Mẫu số liệu đã sắp xếp: $2, 5, 8, 10, 12, 15, 18, 20$ ($n=8$). Trung vị $Q_2$ là trung bình cộng của số thứ 4 và 5: $(10+12)/2 = 11$. Nửa bên phải là $12, 15, 18, 20$. Tứ phân vị thứ ba $Q_3$ là trung vị của nửa bên phải, tức là $(15+18)/2 = 16,5$.",
+      "code": "rldtke",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Độ dài vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho đoạn thẳng $AB$ có độ dài bằng $6$. Gọi $\\vec{u} = -3\\vec{AB}$. Độ dài của vectơ $\\vec{u}$ là bao nhiêu?",
+      "options": [
+        "$6$",
+        "$9$",
+        "$12$",
+        "$18$"
+      ],
+      "answer": "D",
+      "solution": "Ta có $|\\vec{u}| = |-3\\vec{AB}| = |-3| \\cdot |\\vec{AB}|$. Vì $|\\vec{AB}| = 6$ nên $|\\vec{u}| = 3 \\cdot 6 = 18$.",
+      "code": "rldtke",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g10/linear-inequality-two-variables",
+      "skill": "Bất phương trình bậc nhất hai ẩn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Miền nghiệm của bất phương trình nào chứa điểm $M(0;1)$ và có đường biên qua $A(0;2),B(2;0)$?",
+      "options": [
+        "$x + y - 2 \\le 0$",
+        "$x + y - 2 \\ge 0$",
+        "$x - y - 2 \\le 0$",
+        "$x + y + 2 \\le 0$"
+      ],
+      "answer": "A",
+      "solution": "Đường biên có phương trình $x+y=2$. Tại $M$, $x+y=1<2$, nên chọn nửa mặt phẳng $x+y-2\\le0$ trong các phương án. Chọn A.",
+      "code": "rldtke",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Phép toán tập hợp",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hai tập hợp $A = (-3; 2]$ và $B = [0; 5)$. Tập hợp $A \\cup B$ là tập hợp nào sau đây?",
+      "options": [
+        "$[0; 2]$",
+        "$(-3; 0)$",
+        "$(-3; 5)$",
+        "$[2; 5)$"
+      ],
+      "answer": "C",
+      "solution": "Tập hợp $A = \\{x \\in \\mathbb{R} | -3 < x \\le 2\\}$ và $B = \\{x \\in \\mathbb{R} | 0 \\le x < 5\\}$. Hợp của hai tập hợp là tập hợp các phần tử thuộc $A$ hoặc thuộc $B$. Ta có $A \\cup B = (-3; 2] \\cup [0; 5) = (-3; 5)$.",
+      "code": "rldtke",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Vectơ trong mặt phẳng tọa độ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A(1; 2)$, $B(3; 0)$ và $C(-2; 1)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là:",
+      "options": [
+        "$(2; 1)$",
+        "$(\\frac{2}{3}; 1)$",
+        "$(1; \\frac{2}{3})$",
+        "$(0; 1)$"
+      ],
+      "answer": "B",
+      "solution": "Trọng tâm $G(x_G; y_G)$ của tam giác $ABC$ được tính bằng công thức $x_G = \\frac{x_A + x_B + x_C}{3}$ và $y_G = \\frac{y_A + y_B + y_C}{3}$. Thay số vào ta có $x_G = \\frac{1 + 3 - 2}{3} = \\frac{2}{3}$ và $y_G = \\frac{2 + 0 + 1}{3} = \\frac{3}{3} = 1$. Vậy $G(\\frac{2}{3}; 1)$.",
+      "code": "rldtke",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Hệ thức lượng trong tam giác",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho tam giác $ABC$ có độ dài ba cạnh là $AB = 5$, $AC = 7$, $BC = 8$. Tính giá trị của $\\cos A$.",
+      "options": [
+        "$1/7$",
+        "$1/2$",
+        "$1/5$",
+        "$3/7$"
+      ],
+      "answer": "A",
+      "solution": "Áp dụng định lí côsin trong tam giác $ABC$: $BC^2 = AB^2 + AC^2 - 2 \\cdot AB \\cdot AC \\cdot \\cos A$. Thay số: $8^2 = 5^2 + 7^2 - 2 \\cdot 5 \\cdot 7 \\cdot \\cos A$. Suy ra $64 = 25 + 49 - 70 \\cdot \\cos A$, hay $64 = 74 - 70 \\cdot \\cos A$. Vậy $70 \\cdot \\cos A = 10$, dẫn đến $\\cos A = \\frac{10}{70} = \\frac{1}{7}$.",
+      "code": "rldtke",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g10/statements",
+      "skill": "Mệnh đề và lượng từ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Xét các mệnh đề sau về tập hợp số thực $\\mathbb{R}$. Hãy chọn khẳng định đúng:",
+      "options": [
+        "Với mọi $x \\in \\mathbb{R}$, $x^2 > 0$",
+        "Tồn tại $x \\in \\mathbb{R}$ sao cho $x^2 < 0$",
+        "Với mọi $x \\in \\mathbb{R}$, $x^2 + 1 > 0$",
+        "Tồn tại $x\\in\\mathbb R$ sao cho $x^2+1=0$."
+      ],
+      "answer": "C",
+      "solution": "Tại $x=0$, phương án A sai. Vì $x^2\\ge0$ với mọi số thực nên B và D sai, còn $x^2+1\\ge1>0$. Chọn C.",
+      "code": "rldtke",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dispersion",
+      "skill": "Độ lệch chuẩn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tìm độ lệch chuẩn của mẫu $1;4;7;10;13$ với phương sai tính theo cỡ mẫu.",
+      "options": [
+        "$18$",
+        "$\\sqrt{10}$",
+        "$3\\sqrt{2}$",
+        "$6$"
+      ],
+      "answer": "C",
+      "solution": "Trung bình là $7$. Phương sai là $(36+9+0+9+36)/5=18$. Lấy căn bậc hai được $3\\sqrt2$. Chọn C.",
+      "code": "rldtke",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vectors-in-coordinates",
+      "skill": "Đúng sai · Đức Trí · Đề 5",
+      "levels": [
+        "TH",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho $A(0;0),B(8;0),C(0;6)$ trong hệ $Oxy$.",
+      "options": [
+        "Điểm $M$ thuộc $AB$ với $AM=3MB$ có tọa độ $(2;0)$.",
+        "Tam giác $ABC$ vuông tại $A$.",
+        "Tâm đường tròn ngoại tiếp là $(4;3)$.",
+        "Bán kính đường tròn ngoại tiếp bằng $10$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Ta có $AM=3AB/4=6$, nên $M(6;0)$.\nb) Đúng. Hai cạnh nằm trên hai trục vuông góc.\nc) Đúng. Tâm là trung điểm cạnh huyền $BC$, tức $(4;3)$.\nd) Sai. Đường kính $BC=\\sqrt{64+36}=10$, nên bán kính là $5$.",
+      "code": "rldtke",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Đúng sai · Đức Trí · Đề 5",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Xét miền $D$ thỏa $x\\ge0$, $0\\le y\\le3$ và $x+y\\le7$.",
+      "options": [
+        "$(5;3)$ thuộc $D$.",
+        "Miền $D$ là hình thang có hai đáy dài $7$ và $4$.",
+        "Diện tích bằng $33$.",
+        "Giá trị lớn nhất của $x+2y$ trên $D$ là $10$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Tổng $5+3=8>7$.\nb) Đúng. Từ các đường biên suy ra bốn đỉnh $(0;0),(7;0),(4;3),(0;3)$. Hai cạnh nằm ngang dài $7,4$.\nc) Sai. Diện tích là $(7+4)\\cdot3/2=16{,}5$.\nd) Đúng. Ta có $x+2y\\le7+3=10$, dấu bằng tại $(4;3)$.",
+      "code": "rldtke",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g10/systems-linear-inequalities",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 5",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một vườn có $18$ ha và tối đa $44$ đơn vị nước. Mỗi ha trồng rau cần $3$ đơn vị nước, cho $5$ tấn. Mỗi ha trồng củ cần $2$ đơn vị nước, cho $4$ tấn. Có thể chia nhỏ diện tích. Sản lượng tối đa là bao nhiêu tấn?",
+      "options": [],
+      "answer": "80",
+      "solution": "Gọi diện tích rau, củ là $x,y$ ha không âm. Cộng $2(x+y)\\le36$ với $3x+2y\\le44$ được $5x+4y\\le80$. Chọn $x=8,y=10$ thì dùng đủ đất và nước, đạt $80$ tấn.",
+      "code": "rldtke",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g10/triangle-relations",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 5",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Mảnh đất là tứ giác lồi $ABCD$ có $AC=20$ m, $AB=12$ m, $AD=15$ m, $\\widehat{BAC}=30^\\circ$, $\\widehat{CAD}=60^\\circ$. Tính diện tích theo mét vuông, làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "190",
+      "solution": "Đường chéo chia đất thành hai tam giác. Tổng diện tích bằng $20(12\\sin30^\\circ+15\\sin60^\\circ)/2=60+75\\sqrt3\\approx189{,}90$ m², làm tròn được $190$ m².",
+      "code": "rldtke",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g10/scalar-multiplication",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 5",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Cho $AB=18$ cm, $M$ thuộc đoạn $AB$ với $AM=6$ cm. Tìm $k$ để $2\\overrightarrow{MA}+k\\overrightarrow{MB}=\\vec0$.",
+      "options": [],
+      "answer": "1",
+      "solution": "Hai vectơ ngược hướng và $MB=12$ cm nên $\\overrightarrow{MB}=-2\\overrightarrow{MA}$. Suy ra $2-2k=0$, hay $k=1$.",
+      "code": "rldtke",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g10/central-tendency",
+      "skill": "Trả lời ngắn · Đức Trí · Đề 5",
+      "levels": [
+        "TH"
+      ],
+      "type": "sa",
+      "prompt": "Một nhóm có năm số đo $9;12;15;21;24$. Bổ sung số đo $14$. Tìm trung vị mới.",
+      "options": [],
+      "answer": "14,5",
+      "solution": "Dãy tăng là $9;12;14;15;21;24$. Trung bình hai giá trị giữa là $(14+15)/2=14{,}5$.",
+      "code": "rldtke",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g10/sets-and-set-operations",
+      "skill": "Tự luận · Đức Trí · Đề 5",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "a) Liệt kê $A=\\{x\\in\\mathbb Z:-2<x\\le4\\}$.\nb) Có bao nhiêu tập con của $A$ chứa cả $0$ và $2$ nhưng không chứa $3$?",
+      "options": [],
+      "answer": "a) $\\{-1;0;1;2;3;4\\}$. b) $8$.",
+      "solution": "a) Các số nguyên từ $-1$ đến $4$ cho $A=\\{-1;0;1;2;3;4\\}$.\nb) Sau khi chọn $0,2$ và loại $3$ còn ba phần tử $-1,1,4$. Mỗi phần tử có hai cách chọn hoặc bỏ, nên có $2^3=8$ tập.",
+      "code": "rldtke",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g10/vector-sum-difference",
+      "skill": "Tự luận · Đức Trí · Đề 5",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Trong tam giác $ABC$, gọi $M,N$ là trung điểm $AB,AC$.\na) Chứng minh $2\\overrightarrow{MN}=\\overrightarrow{BC}$.\nb) Biết $AB=16, AC=30$ và $AB\\perp AC$. Tính độ dài $\\overrightarrow{AM}+\\overrightarrow{AN}$.",
+      "options": [],
+      "answer": "a) $\\overrightarrow{BC}$. b) $17$.",
+      "solution": "a) Ta có $2\\overrightarrow{MN}=2\\overrightarrow{AN}-2\\overrightarrow{AM}=\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{BC}$.\nb) Hai vectơ vuông góc có độ dài lần lượt là $8,15$. Bình phương độ dài tổng là $8^2+15^2=289$, nên độ dài bằng $17$.",
+      "code": "rldtke",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g10/dot-product",
+      "skill": "Tự luận · Đức Trí · Đề 5",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Trong tam giác $ABC$ có $AB=10$, $AC=8$, $\\widehat{BAC}=60^\\circ$. Tìm điểm $M$ trên đoạn $AB$ sao cho $\\overrightarrow{CM}\\cdot\\overrightarrow{AB}=20$.",
+      "options": [],
+      "answer": "$AM=6$.",
+      "solution": "Đặt $AM=x$ với $0\\le x\\le10$. Vì $\\overrightarrow{CM}=\\overrightarrow{AM}-\\overrightarrow{AC}$ nên tích cần xét là $10x-8\\cdot10\\cos60^\\circ=10x-40$. Giải $10x-40=20$ cho $x=6$, thuộc đoạn cho phép và xác định duy nhất $M$.",
+      "code": "rldtke",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Nhận biết hàm số liên tục trên tập số thực",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong các hàm số sau đây, hàm số nào liên tục trên toàn bộ tập số thực $\\mathbb{R}$?",
+      "options": [
+        "$y=\\tan x$",
+        "$y=\\dfrac{x^2}{x^2+2}$",
+        "$y=\\sqrt{4-x}$",
+        "$y=\\dfrac{2x}{x-3}$"
+      ],
+      "answer": "B",
+      "solution": "Hàm số $y=\\tan x$ không xác định tại $x=\\dfrac{\\pi}{2}+k\\pi$. Hàm số $y=\\sqrt{4-x}$ có tập xác định $(-\\infty;4]$. Hàm số $y=\\dfrac{2x}{x-3}$ gián đoạn tại $x=3$. Hàm số $y=\\dfrac{x^2}{x^2+2}$ có mẫu số $x^2+2\\ge 2>0$ với mọi $x\\in\\mathbb{R}$ nên có tập xác định $\\mathbb{R}$ và liên tục trên $\\mathbb{R}$. Chọn B.",
+      "code": "rlbxkb",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Tính số hạng của cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một cấp số cộng $(u_n)$ có số hạng đầu $u_1=5$ và công sai $d=4$. Xác định số hạng thứ $5$ của cấp số cộng này.",
+      "options": [
+        "$u_5=21$",
+        "$u_5=25$",
+        "$u_5=17$",
+        "$u_5=13$"
+      ],
+      "answer": "A",
+      "solution": "Số hạng tổng quát của cấp số cộng là $u_n=u_1+(n-1)d$. Với $n=5$, ta có $u_5=5+(5-1)\\cdot 4=5+16=21$. Chọn A.",
+      "code": "rlbxkb",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Đọc tần số của một nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khảo sát thời gian tự học ở nhà (đơn vị: giờ) của $50$ học sinh được chia thành các nhóm $[0;2)$, $[2;4)$, $[4;6)$, $[6;8)$, $[8;10)$ với số lượng học sinh tương ứng là $5$, $12$, $18$, $10$, $5$. Tần số của nhóm $[4;6)$ bằng bao nhiêu?",
+      "options": [
+        "$12$",
+        "$5$",
+        "$18$",
+        "$10$"
+      ],
+      "answer": "C",
+      "solution": "Tần số của nhóm $[4;6)$ là số học sinh thuộc nhóm đó, bằng $18$. Chọn C.",
+      "code": "rlbxkb",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Xác định giá trị đại diện của nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khảo sát nhiệt độ không khí ngày trong một tháng được chia thành các nhóm, trong đó có nhóm $[22;28)$. Giá trị đại diện của nhóm $[22;28)$ là bao nhiêu?",
+      "options": [
+        "$25$",
+        "$26$",
+        "$24$",
+        "$3$"
+      ],
+      "answer": "A",
+      "solution": "Giá trị đại diện của nhóm $[a;b)$ là $\\dfrac{a+b}{2}$. Với nhóm $[22;28)$, giá trị đại diện là $\\dfrac{22+28}{2}=25$. Chọn A.",
+      "code": "rlbxkb",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Tính tổng cấp số nhân lùi vô hạn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính tổng $S$ của cấp số nhân lùi vô hạn có số hạng đầu $u_1=8$ và công bội $q=-\\dfrac{1}{3}$.",
+      "options": [
+        "$S=12$",
+        "$S=4$",
+        "$S=6$",
+        "$S=8$"
+      ],
+      "answer": "C",
+      "solution": "Vì $|q|=\\left|-\\dfrac{1}{3}\\right|=\\dfrac{1}{3}<1$, áp dụng công thức tổng cấp số nhân lùi vô hạn: $S=\\dfrac{u_1}{1-q}=\\dfrac{8}{1-\\left(-\\frac{1}{3}\\right)}=\\dfrac{8}{\\frac{4}{3}}=6$. Chọn C.",
+      "code": "rlbxkb",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Xác định công sai từ số hạng tổng quát",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho dãy số $(x_n)$ có số hạng tổng quát cho bởi công thức $x_n=5n-2$ với $n\\ge 1$. Tìm công sai $d$ của cấp số cộng $(x_n)$.",
+      "options": [
+        "$d=2$",
+        "$d=-5$",
+        "$d=-2$",
+        "$d=5$"
+      ],
+      "answer": "D",
+      "solution": "Công sai của cấp số cộng là $d=x_{n+1}-x_n=[5(n+1)-2]-(5n-2)=5$. Chọn D.",
+      "code": "rlbxkb",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Tính giới hạn vô cực của dãy đa thức",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $\\displaystyle\\lim_{n\\to+\\infty}\\left(3n^4-2n^2+n-5\\right)$.",
+      "options": [
+        "$+\\infty$",
+        "$3$",
+        "$0$",
+        "$-\\infty$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\displaystyle\\lim_{n\\to+\\infty}\\left(3n^4-2n^2+n-5\\right)=\\lim_{n\\to+\\infty}n^4\\left(3-\\dfrac{2}{n^2}+\\dfrac{1}{n^3}-\\dfrac{5}{n^4}\\right)=+\\infty$ vì $\\lim n^4=+\\infty$ và $\\lim\\left(3-\\dfrac{2}{n^2}+\\dots\\right)=3>0$. Chọn A.",
+      "code": "rlbxkb",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Ước lượng trung vị của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Khảo sát thời gian hoàn thành bài tập (phút) của $40$ học sinh ghi nhận được các nhóm $[10;20)$, $[20;30)$, $[30;40)$, $[40;50)$, $[50;60)$ với tần số tương ứng là $4$, $10$, $16$, $7$, $3$. Xác định trung vị ước lượng bằng nội suy của mẫu số liệu ghép nhóm trên.",
+      "options": [
+        "$M_e=33{,}75$",
+        "$M_e=32{,}50$",
+        "$M_e=35{,}00$",
+        "$M_e=31{,}25$"
+      ],
+      "answer": "A",
+      "solution": "Cỡ mẫu $n=40$, $\\dfrac{n}{2}=20$. Tần số tích lũy: $cf_1=4$, $cf_2=14$, $cf_3=30$. Nhóm chứa trung vị là $[30;40)$ với $L=30$, $cf_{k-1}=14$, $n_k=16$, độ rộng $h=10$. Trung vị $M_e=30+\\dfrac{20-14}{16}\\cdot 10=30+\\dfrac{60}{16}=33{,}75$. Chọn A.",
+      "code": "rlbxkb",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Tính giới hạn của dãy phân thức cùng bậc",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{4n^2+n-3}{2n^2-5n+1}$.",
+      "options": [
+        "$1$",
+        "$2$",
+        "$-3$",
+        "$4$"
+      ],
+      "answer": "B",
+      "solution": "Chia cả tử và mẫu cho $n^2$, ta được $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{4+\\dfrac{1}{n}-\\dfrac{3}{n^2}}{2-\\dfrac{5}{n}+\\dfrac{1}{n^2}}=\\dfrac{4}{2}=2$. Chọn B.",
+      "code": "rlbxkb",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Tính giới hạn một phía có giá trị tuyệt đối",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $\\displaystyle\\lim_{x\\to 2^+}\\dfrac{3x^2-5x-2}{x-2}$.",
+      "options": [
+        "$5$",
+        "$9$",
+        "$7$",
+        "$3$"
+      ],
+      "answer": "C",
+      "solution": "Khi $x\\to 2^+$, ta có $3x^2-5x-2=(x-2)(3x+1)$. Do đó $\\displaystyle\\lim_{x\\to 2^+}\\dfrac{(x-2)(3x+1)}{x-2}=\\lim_{x\\to 2^+}(3x+1)=3(2)+1=7$. Chọn C.",
+      "code": "rlbxkb",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Ước lượng mốt của mẫu số liệu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một khảo sát về lượng mưa tháng (mm) tại một trạm khí tượng trong $50$ tháng thu được kết quả ghép nhóm $[100;150)$, $[150;200)$, $[200;250)$, $[250;300)$, $[300;350)$ với tần số tương ứng là $5$, $15$, $20$, $7$, $3$. Ước lượng mốt của mẫu số liệu ghép nhóm bằng phương pháp nội suy (làm tròn đến hàng phần trăm).",
+      "options": [
+        "$M_0\\approx 221{,}43$",
+        "$M_0\\approx213{,}89$",
+        "$M_0\\approx 225{,}00$",
+        "$M_0\\approx 218{,}50$"
+      ],
+      "answer": "B",
+      "solution": "Nhóm $[200;250)$ có tần số lớn nhất là $20$. Hai nhóm kề có tần số $15$ và $7$. Nội suy cho $M_0=200+50\\cdot\\dfrac{20-15}{(20-15)+(20-7)}=200+\\dfrac{250}{18}\\approx213{,}89$ mm. Chọn B.",
+      "code": "rlbxkb",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Khử dạng vô định bằng biểu thức liên hợp",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tìm giới hạn $\\displaystyle\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+4x+1}-x\\right)$.",
+      "options": [
+        "$1$",
+        "$4$",
+        "$2$",
+        "$+\\infty$"
+      ],
+      "answer": "C",
+      "solution": "Nhân liên hợp: $\\sqrt{x^2+4x+1}-x=\\dfrac{4x+1}{\\sqrt{x^2+4x+1}+x}$. Chia cả tử và mẫu cho $x$, ta được $\\dfrac{4+\\dfrac{1}{x}}{\\sqrt{1+\\dfrac{4}{x}+\\dfrac{1}{x^2}}+1}$. Khi $x\\to+\\infty$, giới hạn là $\\dfrac{4}{1+1}=2$. Chọn C.",
+      "code": "rlbxkb",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g11/geometric-progressions",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 2",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Một quả bóng được thả từ độ cao $16$ m. Sau mỗi lần chạm đất, bóng nảy lên đến độ cao bằng $\\dfrac34$ độ cao trước đó. Gọi $h_n$ là độ cao cực đại sau lần chạm đất thứ $n$ ($n\\ge1$).",
+      "options": [
+        "$h_1=12$ m.",
+        "Hiệu $h_{n+1}-h_n$ không đổi.",
+        "Bóng nảy lên cao hơn $5$ m sau lần chạm đất thứ tư.",
+        "Tổng quãng đường bóng đi tính từ khi thả đến hết lần chạm đất thứ ba là $37$ m."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Sau lần chạm đầu, bóng đạt $16\\cdot3/4=12$ m.\nb) Sai. Từ $h_{n+1}=3h_n/4$ có $h_2=9$, $h_3=6{,}75$. Hai hiệu $-3$ và $-2{,}25$ khác nhau.\nc) Đúng. Ta có $h_4=16(3/4)^4=81/16>5$ m.\nd) Sai. Sau lần rơi đầu, bóng đi lên và xuống hai lượt trước lần chạm thứ ba. Tổng quãng đường là $16+2(12+9)=58$ m.",
+      "code": "rlbxkb",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g11/line-plane-parallel",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 2",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ và $N$ lần lượt là trung điểm của các cạnh $SB$ và $SC$. Xét tính đúng sai của các mệnh đề sau:",
+      "options": [
+        "Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$.",
+        "Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AB$.",
+        "Đường thẳng $AM$ song song với mặt phẳng $(SCD)$.",
+        "Gọi $K$ là giao điểm của đường thẳng $SO$ và mặt phẳng $(AMN)$. Khi đó $SK=\\dfrac{2}{3}SO$."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Trong tam giác $SBC$, đường trung bình $MN$ song song $BC$. Vì $M$ không thuộc đáy nên $MN$ song song mặt phẳng đáy.\nb) Đúng. Đường thẳng qua $S$ song song $AB$ cũng song song $CD$. Nó thuộc cả hai mặt phẳng phân biệt nên là giao tuyến.\nc) Sai. Trong $(SAB)$, giao tuyến trên đi qua $S$ và song song $AB$. Vì $AM$ cắt $AB$ và khác $AB$ nên $AM$ cắt giao tuyến, do đó cắt $(SCD)$.\nd) Đúng. Hai mặt phẳng $(AMN)$ và $(SAC)$ cắt nhau theo $AN$ vì $M$ không thuộc $(SAC)$. Trong tam giác $SAC$, $AN$ và $SO$ là hai trung tuyến. Giao điểm $K$ là trọng tâm nên $SK=2SO/3$.",
+      "code": "rlbxkb",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 2",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho hàm số $f(x)=\\begin{cases}mx+3 & x<1 \\\\ 2n-1 & x=1 \\\\ \\dfrac{\\sqrt{3x+1}-2}{x^2-x} & x>1 \\end{cases}$ với $m,n$ là các tham số thực. Xét tính đúng sai của các mệnh đề sau:",
+      "options": [
+        "Giá trị của hàm số tại điểm $x=1$ là $f(1)=2n-1$.",
+        "Giới hạn bên phải tại $1$ bằng $\\dfrac32$.",
+        "Giới hạn bên trái $\\displaystyle\\lim_{x\\to 1^-}f(x)=m+3$.",
+        "Hàm số liên tục tại điểm $x_0=1$ khi và chỉ khi $m=-\\dfrac{9}{4}$ và $n=\\dfrac{7}{8}$."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Nhánh giữa cho $f(1)=2n-1$.\nb) Sai. Với $x>1$, nhân liên hợp và rút gọn được $f(x)=3/[x(\\sqrt{3x+1}+2)]$. Giới hạn bên phải là $3/4$.\nc) Đúng. Nhánh bên trái là đa thức nên giới hạn bằng $m+3$.\nd) Đúng. Điều kiện cần và đủ là $m+3=2n-1=3/4$. Giải ra $m=-9/4$, $n=7/8$.",
+      "code": "rlbxkb",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 2",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Thống kê chiều cao (cm) của $50$ cây keo giống trong một vườn ươm được phân nhóm: $[100;110)$, $[110;120)$, $[120;130)$, $[130;140)$, $[140;150)$ với số lượng cây tương ứng là $5$, $15$, $20$, $8$, $2$. Xét tính đúng sai của các khẳng định sau:",
+      "options": [
+        "Cỡ mẫu khảo sát là $n=50$.",
+        "Chiều cao trung bình của mẫu ghép nhóm là $124{,}4\\text{ cm}$.",
+        "Tứ phân vị thứ nhất $Q_1$ của mẫu ghép nhóm ước lượng bằng nội suy là $115{,}0\\text{ cm}$.",
+        "Tứ phân vị thứ ba $Q_3$ của mẫu ghép nhóm ước lượng bằng nội suy là $132{,}5\\text{ cm}$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Tổng tần số là $5+15+20+8+2=50$.\nb) Sai. Lấy trung điểm mỗi lớp làm giá trị đại diện, chiều cao trung bình bằng $(5\\cdot105+15\\cdot115+20\\cdot125+8\\cdot135+2\\cdot145)/50=122{,}4$ cm.\nc) Đúng. Tần số tích lũy là $5,20,40,48,50$. Nội suy tại vị trí $12{,}5$ được $Q_1=110+10(12{,}5-5)/15=115$ cm.\nd) Sai. Vị trí $37{,}5$ thuộc lớp thứ ba. Nội suy được $Q_3=120+10(37{,}5-20)/20=128{,}75$ cm.",
+      "code": "rlbxkb",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 2",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Xét tính liên tục của hàm số $f(x)=\\begin{cases} \\dfrac{x^2-x-6}{x-3} & x>3 \\\\ 2x+1 & x\\le 3 \\end{cases}$ tại điểm $x_0=3$.",
+      "options": [],
+      "answer": "Hàm số gián đoạn tại $x=3$.",
+      "solution": "Với $x\\le3$, ta có $f(x)=2x+1$, nên $f(3)=7$ và giới hạn bên trái bằng $7$.\nVới $x>3$, ta có $f(x)=(x-3)(x+2)/(x-3)=x+2$. Giới hạn bên phải bằng $5$.\nHai giới hạn một phía khác nhau nên hàm số không liên tục tại $3$.",
+      "code": "rlbxkb",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g11/parallel-planes",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 2",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M,N,P$ lần lượt là trung điểm của $AB,BC,SC$.\na) Chứng minh $NP\\parallel(SAB)$.\nb) Gọi $G$ là trọng tâm tam giác $SAB$. Xác định giao điểm của $MG$ với $(SAD)$ và tính tỉ số $MG/MS$.",
+      "options": [],
+      "answer": "a) $NP\\parallel(SAB)$. b) Giao điểm là $S$, $MG/MS=1/3$.",
+      "solution": "a) Trong tam giác $SBC$, đường trung bình $NP$ song song $SB$. Vì $N$ thuộc $BC$ và không thuộc $AB$ là giao tuyến của đáy với $(SAB)$ nên $N$ không thuộc $(SAB)$. Do đó $NP\\parallel(SAB)$.\nb) Trong tam giác $SAB$, $SM$ là trung tuyến. Trọng tâm $G$ thuộc $SM$ và $SG=2SM/3$, nên $MG/MS=1/3$. Vì $M$ thuộc $AB$ và khác $A$ nên không thuộc $(SAD)$, mặt phẳng cắt đáy theo $AD$. Đường thẳng $MG$ trùng $MS$, cắt $(SAD)$ tại $S$.",
+      "code": "rlbxkb",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Tìm điểm gián đoạn của hàm số hữu tỉ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Với $f(x)=(x^2-4)/(x^2-3x+2)$, tập các số thực mà tại đó công thức đã cho không xác định là tập nào?",
+      "options": [
+        "$\\{1; 2\\}$",
+        "$\\{1\\}$",
+        "$\\{2\\}$",
+        "$\\{-1; -2\\}$"
+      ],
+      "answer": "A",
+      "solution": "Vì $x^2-3x+2=(x-1)(x-2)$ nên phải loại cả $1$ và $2$, dù nhân tử $x-2$ rút gọn được với tử khi $x\\ne2$. Chọn A.",
+      "code": "rlbxkc",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Tìm công sai của cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho cấp số cộng $(u_n)$ có $u_3 = 5$ và $u_7 = 13$. Công sai $d$ của cấp số cộng này là:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": "B",
+      "solution": "Công thức số hạng tổng quát của cấp số cộng là $u_n = u_1 + (n-1)d$. Ta có hệ phương trình: $\\begin{cases} u_1 + 2d = 5 \\\\ u_1 + 6d = 13 \\end{cases}$. Trừ vế theo vế hai phương trình ta được: $(u_1 + 6d) - (u_1 + 2d) = 13 - 5 \\Leftrightarrow 4d = 8 \\Leftrightarrow d = 2$.",
+      "code": "rlbxkc",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Tính cỡ mẫu của mẫu số liệu ghép nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Chiều cao (cm) được chia thành các lớp $[150;155),[155;160),[160;165),[165;170)$ có tần số lần lượt $5,15,12,8$. Tìm cỡ mẫu.",
+      "options": [
+        "$32$",
+        "$35$",
+        "$40$",
+        "$45$"
+      ],
+      "answer": "C",
+      "solution": "Cỡ mẫu $n$ là tổng số lượng các giá trị trong mẫu số liệu. Theo đề bài, ta cộng các tần số của các nhóm lại: $n = 5 + 15 + 12 + 8 = 40$.",
+      "code": "rlbxkc",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Xác định lớp chứa trung vị",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho bảng tần số ghép nhóm về thời gian (phút) hoàn thành bài tập của 40 học sinh như sau: [0; 10) có 5 học sinh, [10; 20) có 12 học sinh, [20; 30) có 15 học sinh, [30; 40) có 8 học sinh. Lớp chứa trung vị của mẫu số liệu ghép nhóm này là lớp nào?",
+      "options": [
+        "$[0; 10)$",
+        "$[10; 20)$",
+        "$[20; 30)$",
+        "$[30; 40)$"
+      ],
+      "answer": "C",
+      "solution": "Tổng số học sinh là $n = 5 + 12 + 15 + 8 = 40$. Trung vị nằm ở vị trí thứ $n/2 = 20$. Tần số tích lũy: nhóm [0; 10) là 5, nhóm [10; 20) là 5+12=17, nhóm [20; 30) là 17+15=32. Vì $17 < 20 \\le 32$ nên trung vị thuộc nhóm [20; 30).",
+      "code": "rlbxkc",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn dãy số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $L = \\lim_{n \\to +\\infty} (\\sqrt{n^2 + 2n} - n)$.",
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$+\\infty$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $L = \\lim_{n \\to +\\infty} \\frac{(\\sqrt{n^2 + 2n} - n)(\\sqrt{n^2 + 2n} + n)}{\\sqrt{n^2 + 2n} + n} = \\lim_{n \\to +\\infty} \\frac{n^2 + 2n - n^2}{\\sqrt{n^2 + 2n} + n} = \\lim_{n \\to +\\infty} \\frac{2n}{n(\\sqrt{1 + 2/n} + 1)} = \\lim_{n \\to +\\infty} \\frac{2}{\\sqrt{1 + 2/n} + 1} = \\frac{2}{1+1} = 1$.",
+      "code": "rlbxkc",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 2$. Tổng của 10 số hạng đầu tiên của cấp số cộng này là bao nhiêu?",
+      "options": [
+        "$110$",
+        "$120$",
+        "$130$",
+        "$140$"
+      ],
+      "answer": "B",
+      "solution": "Công thức tổng $n$ số hạng đầu là $S_n = \\frac{n}{2}[2u_1 + (n-1)d]$. Với $n=10, u_1=3, d=2$, ta có $S_{10} = \\frac{10}{2}[2(3) + (10-1)2] = 5[6 + 18] = 5 \\times 24 = 120$.",
+      "code": "rlbxkc",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn tổng lũy thừa chia số mũ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính $\\lim_{n\\to+\\infty}\\dfrac{n+5}{n^2+4}$.",
+      "options": [
+        "$1$",
+        "$+\\infty$",
+        "$0$",
+        "$5/4$"
+      ],
+      "answer": "C",
+      "solution": "Chia tử và mẫu cho $n^2$ được $(1/n+5/n^2)/(1+4/n^2)$ có giới hạn $0$. Chọn C.",
+      "code": "rlbxkc",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Tính mốt ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Thời gian chạy (giây) được ghép thành các lớp $[20;24),[24;28),[28;32),[32;36)$ có tần số $6,18,14,2$. Ước lượng mốt bằng nội suy.",
+      "options": [
+        "$24$",
+        "$25$",
+        "$26$",
+        "$27$"
+      ],
+      "answer": "D",
+      "solution": "Lớp có tần số cao nhất là $[24;28)$. Mốt bằng $24+4(18-6)/[(18-6)+(18-14)]=27$ giây. Chọn D.",
+      "code": "rlbxkc",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn chứa lũy thừa khác cơ số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Giới hạn của $u_n=(5^{n+1}-3^n)/(2\\cdot5^n+1)$ khi $n\\to+\\infty$ bằng bao nhiêu?",
+      "options": [
+        "$5/2$",
+        "$1$",
+        "$0$",
+        "$5$"
+      ],
+      "answer": "A",
+      "solution": "Chia tử và mẫu cho $5^n$ được $[5-(3/5)^n]/[2+(1/5)^n]$. Hai lũy thừa đều tiến đến $0$, nên giới hạn bằng $5/2$. Chọn A.",
+      "code": "rlbxkc",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Khử nhân tử tại giới hạn hữu hạn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính $\\lim_{x\\to-2}\\dfrac{x^3+8}{x+2}$.",
+      "options": [
+        "$4$",
+        "$-4$",
+        "$12$",
+        "$-12$"
+      ],
+      "answer": "C",
+      "solution": "Với $x\\ne-2$, biểu thức bằng $x^2-2x+4$. Thế $x=-2$ vào đa thức được $12$. Chọn C.",
+      "code": "rlbxkc",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Tính q1 ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Khối lượng (kg) được chia thành ba lớp $[1;3),[3;5),[5;7)$ có tần số $4,12,12$. Nội suy tứ phân vị thứ nhất.",
+      "options": [
+        "$3$",
+        "$4$",
+        "$2$",
+        "$3{,}5$"
+      ],
+      "answer": "D",
+      "solution": "Vị trí $28/4=7$ thuộc nhóm thứ hai. Ta có $Q_1=3+2(7-4)/12=3{,}5$ kg. Chọn D.",
+      "code": "rlbxkc",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Giới hạn căn khi x tiến tới dương vô cực",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính $\\lim_{x\\to+\\infty}\\dfrac{\\sqrt{9x^2+2}}{2x+1}$.",
+      "options": [
+        "$3$",
+        "$3/2$",
+        "$-3/2$",
+        "$0$"
+      ],
+      "answer": "B",
+      "solution": "Với $x>0$, chia tử và mẫu cho $x$ được $\\sqrt{9+2/x^2}/(2+1/x)$ có giới hạn $3/2$. Chọn B.",
+      "code": "rlbxkc",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g11/geometric-progressions",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 3",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Một máy có giá ban đầu $500$ triệu đồng. Sau mỗi năm, giá trị còn lại giảm $20\\%$ so với đầu năm. Gọi $V_n$ là giá trị sau $n$ năm, tính bằng triệu đồng, $V_0=500$.",
+      "options": [
+        "$V_1=480$.",
+        "Dãy là cấp số nhân công bội $0{,}8$.",
+        "Sau ba năm giá trị còn $256$ triệu đồng.",
+        "Lần đầu giá trị xuống dưới $200$ triệu đồng là cuối năm thứ tư."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Giá trị còn $500\\cdot0{,}8=400$.\nb) Đúng. Vì $V_{n+1}=0{,}8V_n$ nên công bội là $0{,}8$.\nc) Đúng. Tính $500(0{,}8)^3=256$.\nd) Sai. Cuối năm thứ tư còn $204{,}8$, cuối năm thứ năm còn $163{,}84$. Dãy giảm nên năm thứ năm mới dưới ngưỡng.",
+      "code": "rlbxkc",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g11/line-plane-parallel",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 3",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho tứ diện $SABC$. Lấy $M,N$ lần lượt là trung điểm $SA,SB$, $I$ là trung điểm $AB$.",
+      "options": [
+        "$MN\\parallel AB$.",
+        "$MN$ cắt $(ABC)$.",
+        "Giao tuyến của $(CMN)$ và $(ABC)$ đi qua $C$ và song song $AB$.",
+        "$SI$ cắt $(CMN)$ tại trung điểm của $SI$."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Đây là đường trung bình của tam giác $SAB$.\nb) Sai. Vì $MN\\parallel AB$ và $M$ không thuộc mặt đáy nên $MN$ song song mặt đáy.\nc) Đúng. Hai mặt phẳng phân biệt cùng chứa đường thẳng qua $C$ song song $MN$ và $AB$.\nd) Đúng. Trong $(SAB)$, $MN$ cắt $SI$ tại trung điểm của $SI$ theo định lí Thalès. Đó là giao điểm cần tìm vì $(SAB)\\cap(CMN)=MN$.",
+      "code": "rlbxkc",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 3",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho $f(x)=\\begin{cases}x+2&x<2\\\\a&x=2\\\\(x^2-4)/(x-2)&x>2.\\end{cases}$",
+      "options": [
+        "$f(2)=4$ với mọi $a$.",
+        "Giới hạn trái tại $2$ bằng $4$.",
+        "Giới hạn phải tại $2$ bằng $0$.",
+        "Hàm liên tục trên $\\mathbb R$ khi và chỉ khi $a=4$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Nhánh giữa cho $f(2)=a$.\nb) Đúng. Khi $x\\to2^-$, $x+2\\to4$.\nc) Sai. Với $x>2$ rút gọn được $x+2$, nên giới hạn phải cũng bằng $4$.\nd) Đúng. Hai giới hạn cùng bằng $4$ nên cần và đủ $a=4$. Ngoài $2$, hàm trùng đa thức $x+2$.",
+      "code": "rlbxkc",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 3",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cự li chạy (km) được chia thành ba nhóm $[0;2),[2;4),[4;6)$ với tần số tương ứng $4,10,6$. Dùng trung điểm lớp và nội suy.",
+      "options": [
+        "Cỡ mẫu bằng $20$.",
+        "Trung bình bằng $3$ km.",
+        "Trung vị bằng $3{,}2$ km.",
+        "Tứ phân vị trên bằng $5$ km."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Tổng tần số $4+10+6=20$.\nb) Sai. Trung bình bằng $(4+30+30)/20=3{,}2$ km.\nc) Đúng. Vị trí thứ $10$ thuộc nhóm giữa nên $M_e=2+2(10-4)/10=3{,}2$ km.\nd) Sai. Vị trí $15$ thuộc nhóm cuối nên $Q_3=4+2(15-14)/6=13/3$ km.",
+      "code": "rlbxkc",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 3",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "a) Cho $h(x)=(\\sqrt{x+5}-3)/(x-4)$ khi $x\\ge-5,x\\ne4$ và $h(4)=m$. Tìm $m$ để $h$ liên tục tại $4$.\nb) Chứng minh phương trình $x^3+x-5=0$ có nghiệm trong $(1;2)$.",
+      "options": [],
+      "answer": "a) $m=1/6$. b) Có ít nhất một nghiệm.",
+      "solution": "a) Nhân liên hợp, với $x\\ne4$ trong miền xác định ta có $h(x)=1/(\\sqrt{x+5}+3)$. Giới hạn khi $x\\to4$ bằng $1/6$. Vậy cần và đủ $m=1/6$.\nb) Đa thức $p(x)=x^3+x-5$ liên tục trên $[1;2]$ và $p(1)=-3<0<p(2)=5$. Theo định lí giá trị trung gian, tồn tại $c\\in(1;2)$ với $p(c)=0$.",
+      "code": "rlbxkc",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g11/parallel-planes",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 3",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Cho lăng trụ tam giác $ABC.A'B'C'$. Gọi $M,N,P$ là trung điểm của $AA',BB',CC'$.\na) Chứng minh $(MNP)\\parallel(ABC)$.\nb) Tìm giao điểm $K$ của $AC'$ với $(MNP)$ và tính $AK/KC'$.",
+      "options": [],
+      "answer": "a) Hai mặt phẳng song song. b) $K$ là trung điểm $AC'$, tỉ số bằng $1$.",
+      "solution": "a) Trong các mặt bên hình bình hành, $MN\\parallel AB$ và $MP\\parallel AC$. Hai đường cắt nhau $MN,MP$ tương ứng song song hai đường cắt nhau $AB,AC$. Hai mặt phẳng phân biệt vì $M$ không ở đáy, do đó song song.\nb) Trong mặt bên $ACC'A'$, đường thẳng $MP$ cắt $AC'$ tại $K$. Trong tam giác $AA'C'$, $M$ là trung điểm $AA'$ và $MK\\parallel A'C'$ nên $K$ là trung điểm $AC'$. Vì $A$ không thuộc $(MNP)$, đây là giao điểm duy nhất và $AK/KC'=1$.",
+      "code": "rlbxkc",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Tính liên tục của hàm số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hàm số $f(x) = \\sqrt{x-2} + \\sqrt{4-x}$. Tập xác định của hàm số là tập hợp nào sau đây?",
+      "options": [
+        "$(2; 4)$",
+        "$[2; 4]$",
+        "$(-\\infty; 2] \\cup [4; +\\infty)$",
+        "$[2; 4)$"
+      ],
+      "answer": "B",
+      "solution": "Điều kiện xác định của hàm số là $\\begin{cases} x-2 \\ge 0 \\\\ 4-x \\ge 0 \\end{cases} \\iff \\begin{cases} x \\ge 2 \\\\ x \\le 4 \\end{cases} \\iff 2 \\le x \\le 4$. Vậy tập xác định là đoạn $[2; 4]$.",
+      "code": "rlbxkd",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho một cấp số cộng $(u_n)$ có công sai $d = 3$ và tổng của 10 số hạng đầu tiên là $S_{10} = 155$. Tìm số hạng đầu $u_1$.",
+      "options": [
+        "$1$",
+        "$1,5$",
+        "$2$",
+        "$2,5$"
+      ],
+      "answer": "C",
+      "solution": "Công thức tổng $n$ số hạng đầu của cấp số cộng là $S_n = \\frac{n}{2}[2u_1 + (n-1)d]$. Với $n=10, d=3, S_{10}=155$, ta có: $155 = \\frac{10}{2}[2u_1 + (10-1)3] \\iff 155 = 5[2u_1 + 27] \\iff 31 = 2u_1 + 27 \\iff 2u_1 = 4 \\iff u_1 = 2$.",
+      "code": "rlbxkd",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Thống kê mô tả",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong bảng tần số ghép nhóm, một nhóm có giá trị đại diện là $15$ và độ dài nhóm là $4$. Hỏi nhóm đó là nhóm nào dưới đây?",
+      "options": [
+        "$[13; 17)$",
+        "$[14; 18)$",
+        "$[12; 16)$",
+        "$[15; 19)$"
+      ],
+      "answer": "A",
+      "solution": "Gọi nhóm là $[a; b)$. Giá trị đại diện của nhóm là trung điểm của hai đầu mút, tức là $\\frac{a+b}{2} = 15 \\iff a+b = 30$. Độ dài nhóm là $b-a = 4$. Giải hệ phương trình: $b+a=30$ và $b-a=4$, ta được $2b=34 \\implies b=17$ và $a=13$. Vậy nhóm là $[13; 17)$.",
+      "code": "rlbxkd",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Tần số tích lũy",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho bảng tần số ghép nhóm về chiều cao của 20 học sinh (đơn vị: cm): [150; 155) có 4 học sinh, [155; 160) có 8 học sinh, [160; 165) có 5 học sinh, [165; 170) có 3 học sinh. Tần số tích lũy của nhóm [160; 165) là bao nhiêu?",
+      "options": [
+        "$17$",
+        "$12$",
+        "$15$",
+        "$20$"
+      ],
+      "answer": "A",
+      "solution": "Tần số tích lũy của một nhóm là tổng tần số của nhóm đó và tất cả các nhóm đứng trước nó. Tần số tích lũy của nhóm [160; 165) = (tần số nhóm [150; 155)) + (tần số nhóm [155; 160)) + (tần số nhóm [160; 165)) = 4 + 8 + 5 = 17. Vậy đáp án là 17.",
+      "code": "rlbxkd",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn tổng cấp số nhân lùi vô hạn",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính tổng $8+8/5+8/25+\\cdots$ của cấp số nhân lùi vô hạn.",
+      "options": [
+        "$12$",
+        "$10$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": "B",
+      "solution": "Công bội $q=1/5$ có trị tuyệt đối nhỏ hơn $1$, do đó $S=8/(1-1/5)=10$. Chọn B.",
+      "code": "rlbxkd",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một rạp hát có 20 hàng ghế. Hàng thứ nhất có 15 ghế, hàng thứ hai có 18 ghế, hàng thứ ba có 21 ghế, ... Biết rằng số ghế mỗi hàng sau nhiều hơn hàng trước 3 ghế. Tổng số ghế của rạp hát là bao nhiêu?",
+      "options": [
+        "$850$",
+        "$860$",
+        "$870$",
+        "$880$"
+      ],
+      "answer": "C",
+      "solution": "Số ghế mỗi hàng lập thành một cấp số cộng $(u_n)$ với số hạng đầu $u_1 = 15$ và công sai $d = 3$. Số hàng ghế là $n = 20$. Tổng số ghế của rạp là tổng của 20 số hạng đầu của cấp số cộng: $S_{20} = \\frac{n}{2}[2u_1 + (n-1)d] = \\frac{20}{2}[2(15) + (20-1)3] = 10[30 + 57] = 10[87] = 870$.",
+      "code": "rlbxkd",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn dãy phân thức bậc tử thấp hơn mẫu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính $\\lim_{n\\to+\\infty}(-1)^n/(3n+1)$.",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$0$",
+        "$+\\infty$"
+      ],
+      "answer": "C",
+      "solution": "Giá trị tuyệt đối của số hạng bằng $1/(3n+1)$ tiến đến $0$, nên giới hạn bằng $0$. Chọn C.",
+      "code": "rlbxkd",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Thống kê ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho bảng tần số ghép nhóm của một mẫu số liệu với các nhóm $[0; 10), [10; 20), [20; 30)$ có tần số lần lượt là $5, x, 6$. Biết số trung bình cộng của mẫu ghép nhóm là $15{,}5$. Tìm giá trị của $x$.",
+      "options": [
+        "$7$",
+        "$8$",
+        "$9$",
+        "$10$"
+      ],
+      "answer": "C",
+      "solution": "Trung điểm các nhóm là $5,15,25$. Ta có $(175+15x)/(11+x)=15{,}5$, suy ra $0{,}5x=4{,}5$, tức $x=9$.",
+      "code": "rlbxkd",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn dãy căn chia n",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính $\\lim_{n\\to+\\infty}\\sqrt{16n^2+3n}/n$.",
+      "options": [
+        "$4$",
+        "$16$",
+        "$0$",
+        "$8$"
+      ],
+      "answer": "A",
+      "solution": "Với $n>0$ biểu thức bằng $\\sqrt{16+3/n}$ nên giới hạn là $\\sqrt{16}=4$. Chọn A.",
+      "code": "rlbxkd",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Giới hạn một phía",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $L = \\lim_{x \\to 2^+} \\frac{|x-2|}{x^2-4}$.",
+      "options": [
+        "$1/4$",
+        "$-1/4$",
+        "$1/2$",
+        "$0$"
+      ],
+      "answer": "A",
+      "solution": "Khi $x \\to 2^+$, ta có $x > 2$, do đó $x-2 > 0$, suy ra $|x-2| = x-2$. Khi đó biểu thức trở thành $\\frac{x-2}{(x-2)(x+2)} = \\frac{1}{x+2}$. Vậy $L = \\lim_{x \\to 2^+} \\frac{1}{x+2} = \\frac{1}{2+2} = \\frac{1}{4}$.",
+      "code": "rlbxkd",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Trung vị ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho mẫu số liệu ghép nhóm về thời gian tự học (giờ/ngày) của 40 học sinh: [0; 2) có 5 bạn, [2; 4) có 15 bạn, [4; 6) có 12 bạn, [6; 8) có 8 bạn. Trung vị của mẫu số liệu này là bao nhiêu?",
+      "options": [
+        "$3,5$",
+        "$4$",
+        "$4,5$",
+        "$5$"
+      ],
+      "answer": "B",
+      "solution": "Tổng tần số là $40$, tần số tích lũy sau hai nhóm là $20$. Hai vị trí giữa thuộc hai lớp kề nhau nên trung vị ghép nhóm là đầu mút chung bằng $4$ giờ/ngày.",
+      "code": "rlbxkd",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Giới hạn tại vô cực",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $L = \\lim_{x \\to -\\infty} (x^3 + 2x^2 - 1)$.",
+      "options": [
+        "$+\\infty$",
+        "$1$",
+        "$-\\infty$",
+        "$-1$"
+      ],
+      "answer": "C",
+      "solution": "Ta có $L = \\lim_{x \\to -\\infty} x^3(1 + \\frac{2}{x} - \\frac{1}{x^3})$. Vì $\\lim_{x \\to -\\infty} x^3 = -\\infty$ và $\\lim_{x \\to -\\infty} (1 + \\frac{2}{x} - \\frac{1}{x^3}) = 1 > 0$, nên tích của chúng bằng $-\\infty$.",
+      "code": "rlbxkd",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g11/geometric-progressions",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 4",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cấp số nhân $(u_n)$ có $u_1=6$, công bội $q=-2$.",
+      "options": [
+        "$u_2=-12$.",
+        "$u_5=-96$.",
+        "Tổng bốn số hạng đầu bằng $-30$.",
+        "Dãy giảm."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. $u_2=6(-2)=-12$.\nb) Sai. Ta có $u_5=6(-2)^4=96$.\nc) Đúng. Cộng được $6-12+24-48=-30$.\nd) Sai. Vì $u_3=24>u_2$ nên dãy không giảm đơn điệu.",
+      "code": "rlbxkd",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g11/line-plane-parallel",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 4",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Hình chóp $S.ABCD$ có đáy là hình thang với $AB\\parallel CD$, $AB=2CD$. Gọi $I=AD\\cap BC$ và $M$ là trung điểm $SA$.",
+      "options": [
+        "$AB\\parallel(SCD)$.",
+        "$I$ nằm giữa $A,D$.",
+        "Hai mặt phẳng $(SAD),(SBC)$ cắt nhau theo $SI$.",
+        "$MI$ song song với mặt phẳng đáy."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. $AB$ song song $CD$ và nằm trong đáy có giao tuyến với $(SCD)$ là $CD$, nên không cắt $(SCD)$.\nb) Sai. Hai đáy song song của hình thang lồi có các cạnh bên kéo dài gặp nhau ngoài hình thang, phía đáy nhỏ nên $D$ nằm giữa $I,A$.\nc) Đúng. Hai mặt phẳng phân biệt đều chứa $S$ và $I$, do đó có giao tuyến $SI$.\nd) Sai. $M$ ở ngoài đáy còn $I$ thuộc đáy nên $MI$ cắt đáy tại $I$.",
+      "code": "rlbxkd",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 4",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho $f(x)=(\\sqrt{2x+5}-3)/(x-2)$ khi $x\\ge-5/2,x\\ne2$ và $f(2)=a$.",
+      "options": [
+        "$f(0)=0$.",
+        "Với $x>2$, $f(x)=2/(\\sqrt{2x+5}+3)$.",
+        "Giới hạn tại $2$ bằng $1/6$.",
+        "Hàm liên tục tại $2$ khi $a=1/3$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. $f(0)=(3-\\sqrt5)/2>0$.\nb) Đúng. Nhân liên hợp cho tử mới $2(x-2)$ rồi rút gọn.\nc) Sai. Công thức rút gọn đúng cả bên trái gần $2$ nên giới hạn bằng $2/(3+3)=1/3$.\nd) Đúng. Khi đó giá trị tại $2$ bằng giới hạn hai phía.",
+      "code": "rlbxkd",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 4",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Ba lớp $[0;5),[5;10),[10;15)$ có tần số $6,k,8$, cỡ mẫu $32$. Dùng nội suy cho các đặc trưng ghép nhóm.",
+      "options": [
+        "$k=18$.",
+        "Lớp cuối chứa mốt.",
+        "$Q_1=50/9$.",
+        "Mốt bằng $7{,}5$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. $k=32-6-8=18$.\nb) Sai. Tần số lớn nhất là $18$ của lớp giữa.\nc) Đúng. Vị trí $8$ ở lớp giữa, $Q_1=5+5(8-6)/18=50/9$.\nd) Sai. Mốt bằng $5+5(18-6)/(18-6+18-8)=85/11$.",
+      "code": "rlbxkd",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 4",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Cho $f(x)=\\begin{cases}2x+a&x<0\\\\x^2+1&0\\le x\\le2\\\\bx-1&x>2.\\end{cases}$ a) Tìm $a,b$ để hàm liên tục ở cả hai điểm nối. b) Xét tính liên tục trên $\\mathbb R$ với các giá trị vừa tìm.",
+      "options": [],
+      "answer": "$a=1,b=3$. Hàm liên tục trên toàn trục số.",
+      "solution": "a) Tại $0$, giới hạn trái là $a$, giới hạn phải và giá trị hàm là $1$, nên cần và đủ $a=1$. Tại $2$, giá trị hàm và giới hạn trái bằng $5$, giới hạn phải bằng $2b-1$, nên $2b-1=5$ hay $b=3$. b) Trên mỗi khoảng giữa các điểm nối và hai khoảng ngoài, hàm là đa thức nên liên tục. Kết hợp với phần a), hàm liên tục trên $\\mathbb R$.",
+      "code": "rlbxkd",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g11/parallel-planes",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 4",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. a) Chứng minh $(A'BD)\\parallel(CB'D')$. b) Hai mặt phẳng này lần lượt cắt $AC'$ tại $M,N$. Tính $AM:MN:NC'$.",
+      "options": [],
+      "answer": "a) Hai mặt phẳng song song. b) $1:1:1$.",
+      "solution": "a) Các tứ giác $A'BCD'$ và $A'DCB'$ là hình bình hành do mỗi tứ giác có một cặp cạnh đối song song và bằng nhau. Do đó $A'B\\parallel D'C$, $A'D\\parallel B'C$. Hai cặp đường cắt nhau tương ứng song song và hai mặt phẳng phân biệt vì mặt thứ nhất cắt đáy theo $BD$ còn điểm $C$ thuộc mặt phẳng thứ hai nhưng không thuộc mặt thứ nhất. b) Gọi $O,O'$ là tâm hai đáy. Trong hình bình hành $ACC'A'$, $A'O$ và $CO'$ lần lượt thuộc hai mặt phẳng đã cho. Trong tam giác $AA'C$, $M$ là giao hai trung tuyến $A'O$ và đường từ $A$ qua trung điểm $A'C$ (tâm hình bình hành). Vậy $AM$ bằng hai phần ba nửa đường chéo $AC'$, tức $AC'/3$. Đối xứng tâm hình hộp cho $C'N=AM$, nên ba đoạn bằng nhau.",
+      "code": "rlbxkd",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Hàm số liên tục",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho hàm số $f(x) = \\begin{cases} \\frac{\\sqrt{x+1}-1}{x} & \\text{khi } x \\neq 0 \\\\ m & \\text{khi } x = 0 \\end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục tại $x=0$.",
+      "options": [
+        "$1/2$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\lim_{x \\to 0} f(x) = \\lim_{x \\to 0} \\frac{\\sqrt{x+1}-1}{x} = \\lim_{x \\to 0} \\frac{(\\sqrt{x+1}-1)(\\sqrt{x+1}+1)}{x(\\sqrt{x+1}+1)} = \\lim_{x \\to 0} \\frac{x}{x(\\sqrt{x+1}+1)} = \\lim_{x \\to 0} \\frac{1}{\\sqrt{x+1}+1} = \\frac{1}{2}$. Để hàm số liên tục tại $x=0$ thì $f(0) = \\lim_{x \\to 0} f(x) \\Rightarrow m = 1/2$.",
+      "code": "rlbxke",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tìm $x$ để ba số $x-1, x+2, 3x-2$ theo thứ tự đó lập thành một cấp số cộng.",
+      "options": [
+        "$3$",
+        "$3,5$",
+        "$4$",
+        "$4,5$"
+      ],
+      "answer": "B",
+      "solution": "Ba số $a, b, c$ lập thành cấp số cộng khi $2b = a + c$. Thay vào ta có: $2(x+2) = (x-1) + (3x-2) \\Leftrightarrow 2x + 4 = 4x - 3 \\Leftrightarrow 2x = 7 \\Leftrightarrow x = 3,5$.",
+      "code": "rlbxke",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Dữ liệu ghép nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong mẫu số liệu ghép nhóm, giá trị đại diện của nhóm $[10; 20)$ là bao nhiêu?",
+      "options": [
+        "$10$",
+        "$12$",
+        "$15$",
+        "$20$"
+      ],
+      "answer": "C",
+      "solution": "Giá trị đại diện của nhóm $[a; b)$ được tính bằng công thức $x = (a+b)/2$. Với nhóm $[10; 20)$, giá trị đại diện là $(10+20)/2 = 15$.",
+      "code": "rlbxke",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-data",
+      "skill": "Dữ liệu ghép nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho bảng tần số ghép nhóm: $[0;5)$ có tần số $3$, $[5;10)$ có tần số $8$, $[10;15)$ có tần số $12$, $[15;20)$ có tần số $5$. Nhóm nào là nhóm chứa mốt?",
+      "options": [
+        "$[0;5)$",
+        "$[5;10)$",
+        "$[15;20)$",
+        "$[10;15)$"
+      ],
+      "answer": "D",
+      "solution": "Mốt của mẫu số liệu ghép nhóm thuộc vào nhóm có tần số lớn nhất. Trong bảng trên, tần số lớn nhất là $12$, tương ứng với nhóm $[10;15)$.",
+      "code": "rlbxke",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn dãy số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn của dãy số $u_n = \\frac{1}{n^2+1}$.",
+      "options": [
+        "$1$",
+        "$0$",
+        "$+\\infty$",
+        "$-1$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $0 \\lt \\frac{1}{n^2+1} \\lt \\frac{1}{n^2}$. Vì $\\lim \\frac{1}{n^2} = 0$ nên theo nguyên lý kẹp, $\\lim \\frac{1}{n^2+1} = 0$.",
+      "code": "rlbxke",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g11/arithmetic-progressions",
+      "skill": "Cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 4$. Biết $u_n = 35$, tìm $n$.",
+      "options": [
+        "$9$",
+        "$8$",
+        "$10$",
+        "$11$"
+      ],
+      "answer": "A",
+      "solution": "Công thức số hạng tổng quát của cấp số cộng là $u_n = u_1 + (n-1)d$. Thay số: $35 = 3 + (n-1)4 \\Leftrightarrow 32 = 4(n-1) \\Leftrightarrow 8 = n-1 \\Leftrightarrow n = 9$.",
+      "code": "rlbxke",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn dãy số",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $L = \\lim \\frac{1+2+3+...+n}{n^2+3}$.",
+      "options": [
+        "$1$",
+        "$1/2$",
+        "$0$",
+        "$2$"
+      ],
+      "answer": "B",
+      "solution": "Sử dụng công thức tổng của $n$ số hạng đầu của cấp số cộng: $1+2+...+n = \\frac{n(n+1)}{2}$. Khi đó $L = \\lim \\frac{n^2+n}{2(n^2+3)} = \\lim \\frac{n^2(1+1/n)}{n^2(2+6/n^2)} = \\frac{1}{2}$.",
+      "code": "rlbxke",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Số đặc trưng mẫu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho bảng tần số ghép nhóm: $[0;10)$ có $2$ học sinh, $[10;20)$ có $3$ học sinh, $[20;30)$ có $5$ học sinh, $[30;40)$ có $10$ học sinh. Tính tứ phân vị thứ ba $Q_3$.",
+      "options": [
+        "$32$",
+        "$34$",
+        "$35$",
+        "$36$"
+      ],
+      "answer": "C",
+      "solution": "Tổng số học sinh là $n = 20$. Vị trí của $Q_3$ là $0,75 \\times 20 = 15$. Nhóm chứa $Q_3$ là $[30;40)$ vì tần số tích lũy đến nhóm trước là $10$ và nhóm này là $20$. Ta có $L=30, cf=10, f=10, w=10$. Áp dụng công thức: $Q_3 = 30 + \\frac{15-10}{10} \\cdot 10 = 35$.",
+      "code": "rlbxke",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g11/sequence-limits",
+      "skill": "Giới hạn dãy căn trừ tuyến tính",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính $\\lim_{n\\to+\\infty}(2^n+3^n)/4^n$.",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$0$"
+      ],
+      "answer": "D",
+      "solution": "Tách thành $(1/2)^n+(3/4)^n$. Cả hai cơ số đều thuộc $(0;1)$ nên tổng tiến tới $0$. Chọn D.",
+      "code": "rlbxke",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Giới hạn hàm số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $L = \\lim_{x \\to -\\infty} \\frac{2x-1}{\\sqrt{x^2+1}}$.",
+      "options": [
+        "$2$",
+        "$-2$",
+        "$0$",
+        "$1$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $L = \\lim_{x \\to -\\infty} \\frac{x(2-1/x)}{|x|\\sqrt{1+1/x^2}}$. Vì $x \\to -\\infty$ nên $|x| = -x$. Do đó $L = \\lim_{x \\to -\\infty} \\frac{x(2-1/x)}{-x\\sqrt{1+1/x^2}} = \\lim_{x \\to -\\infty} \\frac{2-1/x}{-\\sqrt{1+1/x^2}} = \\frac{2}{-1} = -2$.",
+      "code": "rlbxke",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Số đặc trưng mẫu ghép nhóm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho bảng tần số ghép nhóm: $[0;2)$ có tần số $1$, $[2;4)$ có tần số $4$. Số trung bình của mẫu số liệu ghép nhóm này là bao nhiêu?",
+      "options": [
+        "$2,4$",
+        "$2,5$",
+        "$2,6$",
+        "$2,8$"
+      ],
+      "answer": "C",
+      "solution": "Giá trị đại diện của nhóm $[0;2)$ là $x_1 = 1$. Giá trị đại diện của nhóm $[2;4)$ là $x_2 = 3$. Số trung bình là $\\bar{x} = \\frac{1 \\cdot 1 + 4 \\cdot 3}{1+4} = \\frac{13}{5} = 2,6$.",
+      "code": "rlbxke",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g11/function-limits",
+      "skill": "Giới hạn hàm số",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tính giới hạn $L = \\lim_{x \\to 2} \\frac{\\sqrt{x+2}-2}{x-2}$.",
+      "options": [
+        "$0,5$",
+        "$1$",
+        "$0$",
+        "$0,25$"
+      ],
+      "answer": "D",
+      "solution": "Nhân liên hợp: $L = \\lim_{x \\to 2} \\frac{x+2-4}{(x-2)(\\sqrt{x+2}+2)} = \\lim_{x \\to 2} \\frac{x-2}{(x-2)(\\sqrt{x+2}+2)} = \\lim_{x \\to 2} \\frac{1}{\\sqrt{x+2}+2} = \\frac{1}{\\sqrt{4}+2} = 0,25$.",
+      "code": "rlbxke",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g11/geometric-progressions",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 5",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Một quần thể có $12$ tế bào ở thời điểm ban đầu. Cứ sau một giờ mỗi tế bào phân đôi một lần, không có tế bào chết. Gọi $u_n$ là số tế bào sau $n$ giờ nguyên.",
+      "options": [
+        "$u_n=12\\cdot 2^n$.",
+        "Sau bốn giờ có $96$ tế bào.",
+        "$u_1+u_2+u_3=168$.",
+        "Lần đầu vượt $500$ tế bào là sau năm giờ."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Mỗi giờ số lượng gấp đôi nên $u_n=u_0\\cdot2^n$.\nb) Sai. Ta có $u_4=12\\cdot16=192$.\nc) Đúng. Cộng số đếm ở ba thời điểm được $24+48+96=168$.\nd) Sai. Dãy tăng với $u_5=384<500$ và $u_6=768>500$, nên phải sau sáu giờ.",
+      "code": "rlbxke",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g11/line-plane-parallel",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 5",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho lăng trụ $ABC.A'B'C'$. Gọi $I$ là trung điểm của $BC$.",
+      "options": [
+        "$AA'$ song song với $(BCC')$.",
+        "$AB'$ song song với $(A'B'C')$.",
+        "Giao tuyến của $(AA'I)$ và $(BCC')$ qua $I$ và song song với $BB'$.",
+        "$AC$ và $B'C'$ đồng phẳng."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. $AA'$ song song $BB'$ và $A$ nằm ngoài $(BCC')$ vì không thuộc $BC$.\nb) Sai. Đường này cắt mặt phẳng trên tại $B'$.\nc) Đúng. Hai mặt phẳng phân biệt đều chứa đường qua $I$ song song các cạnh bên.\nd) Sai. Hai đường nằm trên hai đáy song song nên không cắt nhau. Chúng không song song vì $B'C'\\parallel BC$ và $AC$ cắt $BC$, do đó chéo nhau.",
+      "code": "rlbxke",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 5",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Cho $f(x)=|x-1|/(x-1)$ với $x\\ne1$ và $f(1)=-1$.",
+      "options": [
+        "Khi $x<1$ thì $f(x)=1$.",
+        "Hàm liên tục bên trái tại $1$.",
+        "Giới hạn phải tại $1$ bằng $1$.",
+        "Hàm có giới hạn hai phía tại $1$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Khi $x<1$, tử bằng $1-x$ nên thương bằng $-1$.\nb) Đúng. Giới hạn trái bằng $-1=f(1)$.\nc) Đúng. Khi $x>1$ thì thương luôn bằng $1$.\nd) Sai. Hai giới hạn một phía là $-1$ và $1$, khác nhau.",
+      "code": "rlbxke",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g11/grouped-central-tendency",
+      "skill": "Đúng sai · Bùi Thị Xuân · Đề 5",
+      "levels": [
+        "NB",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Hai mẫu A, B cùng chia thành các lớp $[0;10),[10;20),[20;30)$. Tần số của A lần lượt là $4,12,4$, của B là $2,10,8$. Dùng trung điểm lớp để tính trung bình và nội suy trung vị.",
+      "options": [
+        "Hai mẫu cùng có $20$ quan sát.",
+        "Trung bình mẫu A lớn hơn mẫu B.",
+        "Trung vị mẫu A là $15$.",
+        "Trung vị mẫu B bằng trung bình mẫu B."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. $4+12+4=2+10+8=20$.\nb) Sai. Trung bình A là $(20+180+100)/20=15$, nhỏ hơn trung bình B là $(10+150+200)/20=18$.\nc) Đúng. Vị trí $10$ nằm ở lớp giữa nên trung vị A là $10+10(10-4)/12=15$.\nd) Đúng. Vị trí $10$ thuộc lớp giữa, trung vị B là $10+10(10-2)/10=18$, đúng bằng trung bình B.",
+      "code": "rlbxke",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g11/continuity",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 5",
+      "levels": [
+        "TH"
+      ],
+      "type": "tl",
+      "prompt": "Cho $f(x)=(x^3-8)/(x-2)$ khi $x\\ne2$ và $f(2)=m$. a) Tìm $m$ để hàm liên tục tại $2$. b) Với $m$ đó, chứng minh $f(x)=9$ có nghiệm trong $(1;2)$.",
+      "options": [],
+      "answer": "a) $m=12$. b) Có nghiệm trong $(1;2)$.",
+      "solution": "a) Phân tích $x^3-8=(x-2)(x^2+2x+4)$ nên khi $x\\ne2$ ta có $f(x)=x^2+2x+4$. Giới hạn tại $2$ bằng $12$, do đó cần và đủ $m=12$. b) Khi đó $g(x)=f(x)-9=x^2+2x-5$ liên tục trên $[1;2]$. Vì $g(1)=-2<0<3=g(2)$, theo định lí giá trị trung gian có $c\\in(1;2)$ sao cho $g(c)=0$, tức $f(c)=9$.",
+      "code": "rlbxke",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g11/parallel-planes",
+      "skill": "Tự luận · Bùi Thị Xuân · Đề 5",
+      "levels": [
+        "VD"
+      ],
+      "type": "tl",
+      "prompt": "Cho tứ diện $ABCD$. Trên $AB,AC,AD$ lần lượt lấy $M,N,P$ sao cho $AM/AB=AN/AC=AP/AD=3/5$. a) Chứng minh $(MNP)\\parallel(BCD)$. b) Tính tỉ số diện tích tam giác $MNP$ và tam giác $BCD$.",
+      "options": [],
+      "answer": "a) Hai mặt phẳng song song. b) $9/25$.",
+      "solution": "a) Theo định lí Thalès đảo trong các tam giác $ABC,ABD$, ta có $MN\\parallel BC$, $MP\\parallel BD$. Hai mặt phẳng phân biệt vì $M$ nằm trong đoạn $AB$ và khác $B$. Chúng chứa hai cặp đường cắt nhau tương ứng song song nên song song. b) Theo Thalès trong ba mặt qua $A$, $MN/BC=MP/BD=NP/CD=3/5$. Hai tam giác đồng dạng theo ba cạnh, nên tỉ số diện tích bằng $(3/5)^2=9/25$.",
+      "code": "rlbxke",
+      "anchor": "q18",
+      "title": "Câu 18",
       "variant": false
     }
   ]
