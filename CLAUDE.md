@@ -1,5 +1,7 @@
 # Lemonmath – ghi chú cho tài khoản Pro (điều phối)
 
+Skill cho việc hay làm (01/01/2027, chủ dự án: "hãy căn chỉnh và cập nhật các skill đó và cài đặt để sử dụng hiệu quả nhé"): .claude/skills/ có 6 skill: lemonmath-dang-len-trang (mọi thay đổi lên trang), lemonmath-ngan-hang-cau-hoi, lemonmath-van-phong, lemonmath-dang-tai-lieu, lemonmath-giao-viec-gemini-chatgpt, lemonmath-cau-do-tuan. Đọc SKILL.md hợp việc trước khi làm; sửa quy trình thì sửa cả skill.
+
 Vai trò: tài khoản Pro chỉ ĐIỀU PHỐI và KIỂM TRA, không tự viết bài (để tiết kiệm hạn mức). Bài do 11 tài khoản Claude Free viết theo file giao việc.
 
 - Bài nộp về: Dropbox\Lemonmath.com\viec da lam (đọc qua công cụ remote-devices, stage vào /mnt/user-data/uploads/...).
