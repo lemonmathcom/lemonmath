@@ -5655,7 +5655,63 @@
      }
     }
    }
+  },
+ "m3vgta": {
+  "grade": 10,
+  "title": "Phiếu luyện Toán 10 · Mô hình bậc hai có hình minh họa",
+  "href": "/vi/tai-lieu/toan-10-mo-hinh-bac-hai-hinh-m3/",
+  "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+  "parts": [
+   [
+    "Trả lời ngắn (10 điểm)",
+    10
+   ]
+  ],
+  "scoring": {
+   "marks": {
+    "sa1": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa2": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa3": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa4": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa5": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa6": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa7": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa8": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa9": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    },
+    "sa10": {
+     "points": "1",
+     "guide": "Đáp số đúng được 1 điểm."
+    }
+   }
   }
+ }
  },
  "questions": [
   {
@@ -32906,6 +32962,166 @@
    "answer": "182",
    "solution": "Khối ngoài có bình phương bán kính $25-x^2$ đến $x=4$. Khoang rỗng chỉ kéo dài đến $x=3$ với bình phương bán kính $9-x^2$. Chia thể tích cho $\\pi$, tích phân thứ nhất cho $100-64/3=236/3$, tích phân phần rỗng cho $27-9=18$. Vậy $3V/\\pi=236-54=182$.",
    "variant": false
-  }
+  },
+ {
+  "code": "m3vgta",
+  "anchor": "sa1",
+  "type": "sa",
+  "title": "Bề rộng mặt đường",
+  "skill": "Bề rộng mặt đường",
+  "lesson": "g10/sign-of-quadratic",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Mặt đường đối xứng qua tim đường, có mặt cắt $y=-0{,}006x^2$ với đơn vị mét. Tim đường cao hơn mỗi lề nhiều nhất $15$ cm. Bề rộng lớn nhất của đường là bao nhiêu mét?\n\n<img src=\"/assets/img/ngan-hang/math3-vg-1.svg\" alt=\"1\" width=\"360\">",
+  "options": [],
+  "answer": "10",
+  "solution": "Gọi nửa bề rộng là $x$. Từ $0{,}006x^2\\le 0{,}15$ suy ra $x\\le 5$. Bề rộng tối đa là $2\\cdot 5=10$ m.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa2",
+  "type": "sa",
+  "title": "Hình chữ nhật trong nửa đường tròn",
+  "skill": "Hình chữ nhật trong nửa đường tròn",
+  "lesson": "g10/equations-reducible-quadratic",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Nửa đường tròn tâm $I$ có bán kính $5$. Hình chữ nhật $ABCD$ có cạnh $AD$ trên đường kính, hai đỉnh $B,C$ trên cung và chu vi $22$. Tìm giá trị nhỏ hơn trong hai giá trị có thể của $IA$.\n\n<img src=\"/assets/img/ngan-hang/math3-vg-2.svg\" alt=\"2\" width=\"360\">",
+  "options": [],
+  "answer": "4",
+  "solution": "Đặt $IA=x$. Do tính đối xứng, $AD=2x$ và $AB=11-2x$. Định lý Pythagore cho $x^2+(11-2x)^2=25$. Hai nghiệm $4$ và $4{,}8$ đều thỏa mãn. Chọn $4$.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa3",
+  "type": "sa",
+  "title": "Chốt neo giữa hai cọc",
+  "skill": "Chốt neo giữa hai cọc",
+  "lesson": "g10/triangle-relations",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Hai cọc thẳng đứng $AC,BD$ cao lần lượt $10$ m và $30$ m, hai chân cách nhau $24$ m trên nền ngang. Chọn $M$ trên đoạn $AB$ sao cho $CM+MD$ nhỏ nhất. Tính $AM$ theo mét.\n\n<img src=\"/assets/img/ngan-hang/math3-vg-3.svg\" alt=\"3\" width=\"360\">",
+  "options": [],
+  "answer": "6",
+  "solution": "Lấy $E$ đối xứng với $C$ qua mặt đất. Khi đó $CM+MD=EM+MD\\ge ED$, dấu bằng khi ba điểm thẳng hàng. Theo tam giác đồng dạng, $AM=24\\cdot 10/(10+30)=6$ m.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa4",
+  "type": "sa",
+  "title": "Hai xe về giao lộ",
+  "skill": "Hai xe về giao lộ",
+  "lesson": "g10/equations-reducible-quadratic",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Hai xe cùng lúc đi từ $A,B$ về giao lộ $O$ trên hai đường vuông góc với cùng tốc độ $50$ km/h. Ban đầu $OA=10$ km và $OB=8$ km. Sau bao nhiêu phút hai xe lần đầu cách nhau $3$ km? Làm tròn đến hàng phần mười.\n\n<img src=\"/assets/img/ngan-hang/math3-vg-4.svg\" alt=\"4\" width=\"360\">",
+  "options": [],
+  "answer": "8,6",
+  "solution": "Gọi $s$ là quãng đường mỗi xe đi được theo km. Từ $(10-s)^2+(8-s)^2=9$ với $0\\le s\\le 8$ suy ra $s=9-\\sqrt{14}/2$. Thời gian là $60s/50\\approx 8{,}6$ phút.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa5",
+  "type": "sa",
+  "title": "Độ cao trên vòm cổng",
+  "skill": "Độ cao trên vòm cổng",
+  "lesson": "g10/quadratic-function",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Một cổng parabol có trục thẳng đứng, rộng $10$ m ở mặt đất và cao $14$ m. Điểm $X$ trên vòm cách trục đối xứng $4$ m. Điểm này cao bao nhiêu mét so với mặt đất?\n\n<img src=\"/assets/img/ngan-hang/math3-vg-5.svg\" alt=\"5\" width=\"360\">",
+  "options": [],
+  "answer": "5,04",
+  "solution": "Lấy gốc tại trung điểm hai chân cổng. Vòm có phương trình $y=14+ax^2$. Thay $x=5$ và $y=0$ được $a=-14/25$. Độ cao cần tìm là $14-14\\cdot16/25=5{,}04$ m.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa6",
+  "type": "sa",
+  "title": "Các thanh treo cầu",
+  "skill": "Các thanh treo cầu",
+  "lesson": "g10/quadratic-function",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Cáp parabol đối xứng có hai đầu cao $50$ m so với mặt cầu ngang, cách nhau $240$ m. Điểm thấp nhất cao $10$ m. Tính tổng chiều dài theo mét của $9$ thanh thẳng đứng từ mặt cầu đến cáp, cách đều nhau và gồm cả hai thanh ở hai đầu.\n\n<img src=\"/assets/img/ngan-hang/math3-vg-6.svg\" alt=\"6\" width=\"360\">",
+  "options": [],
+  "answer": "240",
+  "solution": "Tính từ giữa cầu, độ cao là $h(x)=10+x^2/360$ vì $h(120)=50$. Khoảng cách hai thanh kề nhau là $30$ m. Tổng bằng $9\\cdot10+2\\cdot(30^2/360)(1+4+9+16)=240$ m.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa7",
+  "type": "sa",
+  "title": "Tấm kim loại cắt góc",
+  "skill": "Tấm kim loại cắt góc",
+  "lesson": "g10/sign-of-quadratic",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Tấm kim loại hình chữ nhật có chu vi $96$ cm. Cắt khỏi mỗi góc một hình vuông cạnh $4$ cm. Nếu diện tích còn lại ít nhất $448$ cm² thì cạnh dài nhất của tấm ban đầu có thể dài tối đa bao nhiêu cm?\n\n<img src=\"/assets/img/ngan-hang/math3-vg-7.svg\" alt=\"7\" width=\"360\">",
+  "options": [],
+  "answer": "32",
+  "solution": "Gọi cạnh dài là $x$ thì cạnh kia bằng $48-x$. Điều kiện $x(48-x)-64\\ge448$ tương đương $(x-16)(x-32)\\le0$. Kết hợp $x\\ge24$ được giá trị lớn nhất $32$ cm.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa8",
+  "type": "sa",
+  "title": "Gấp máng nước",
+  "skill": "Gấp máng nước",
+  "lesson": "g10/sign-of-quadratic",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Tấm tôn rộng $40$ cm được gấp hai mép lên vuông góc với đáy, cùng chiều cao $x$ cm. Để diện tích mặt cắt của máng ít nhất $150$ cm², chiều cao lớn nhất và nhỏ nhất chênh nhau bao nhiêu cm?\n\n<img src=\"/assets/img/ngan-hang/math3-vg-8.svg\" alt=\"8\" width=\"360\">",
+  "options": [],
+  "answer": "10",
+  "solution": "Đáy rộng $40-2x$. Điều kiện $x(40-2x)\\ge150$ tương đương $(x-5)(x-15)\\le0$. Chênh lệch là $15-5=10$ cm.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa9",
+  "type": "sa",
+  "title": "Cắt biển từ bìa tam giác",
+  "skill": "Cắt biển từ bìa tam giác",
+  "lesson": "g10/quadratic-function",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Tam giác đều $ABC$ cạnh $16$ cm có hình chữ nhật nội tiếp $MNPQ$ với $M,N$ trên đáy $BC$ và $P,Q$ lần lượt thuộc $AC,AB$. Đặt $BM=CN=x$. Tìm giá trị của $x$ theo cm để diện tích hình chữ nhật lớn nhất.\n\n<img src=\"/assets/img/ngan-hang/math3-vg-9.svg\" alt=\"9\" width=\"360\">",
+  "options": [],
+  "answer": "4",
+  "solution": "Chiều cao là $x\\sqrt{3}$ và chiều rộng là $16-2x$. Diện tích bằng $\\sqrt{3}(32-2(x-4)^2)$, đạt lớn nhất khi $x=4$.",
+  "variant": false
+ },
+ {
+  "code": "m3vgta",
+  "anchor": "sa10",
+  "type": "sa",
+  "title": "Lối đi quanh nhà",
+  "skill": "Lối đi quanh nhà",
+  "lesson": "g10/sign-of-quadratic",
+  "levels": [
+   "VD"
+  ],
+  "prompt": "Lô đất hình chữ nhật rộng $14$ m, sâu $12$ m. Nhà sát cạnh sau, chừa lối đi rộng đều $x$ mét ở bên trái, bên phải và phía trước. Để diện tích nhà ít nhất $132$ m² thì lối đi rộng tối đa bao nhiêu mét?\n\n<img src=\"/assets/img/ngan-hang/math3-vg-10.svg\" alt=\"10\" width=\"360\">",
+  "options": [],
+  "answer": "1",
+  "solution": "Diện tích nhà là $(14-2x)(12-x)$. Với $0\\le x<7$, bất phương trình $2x^2-38x+36\\ge0$ cho $x\\le1$. Bề rộng tối đa là $1$ m.",
+  "variant": false
+ }
  ]
 }
