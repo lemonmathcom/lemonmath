@@ -52013,6 +52013,3388 @@
         "key": "60",
         "expl": "Còn lại $\\dfrac{1}{4}$ tấm vải ứng với $15$ m."
       }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 1,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $12{,}5-3{,}75+0{,}25$ là",
+        "opts": [
+          "$8{,}5$",
+          "$16{,}5$",
+          "$9{,}5$",
+          "$9$"
+        ],
+        "key": "D",
+        "expl": "$12{,}5-3{,}75=8{,}75$; $8{,}75+0{,}25=9$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 2,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tích $(-2{,}5)\\cdot4{,}8\\cdot0{,}4$ bằng",
+        "opts": [
+          "$-48$",
+          "$4{,}8$",
+          "$-4{,}8$",
+          "$-0{,}48$"
+        ],
+        "key": "C",
+        "expl": "$(-2{,}5)\\cdot0{,}4=-1$; $-1\\cdot4{,}8=-4{,}8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 3,
+      "dang": "So sánh số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Sắp xếp các số $-1{,}5;\\ 0{,}8;\\ -1{,}05;\\ 0{,}75$ theo thứ tự tăng dần được",
+        "opts": [
+          "$-1{,}05;\\ -1{,}5;\\ 0{,}75;\\ 0{,}8$",
+          "$-1{,}5;\\ -1{,}05;\\ 0{,}75;\\ 0{,}8$",
+          "$0{,}8;\\ 0{,}75;\\ -1{,}05;\\ -1{,}5$",
+          "$-1{,}5;\\ -1{,}05;\\ 0{,}8;\\ 0{,}75$"
+        ],
+        "key": "B",
+        "expl": "$-1{,}5<-1{,}05<0<0{,}75<0{,}8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 4,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $x+2{,}35=-1{,}4$.",
+        "opts": [
+          "$-3{,}75$",
+          "$-0{,}95$",
+          "$3{,}75$",
+          "$0{,}95$"
+        ],
+        "key": "A",
+        "expl": "$x=-1{,}4-2{,}35=-3{,}75$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 5,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một sợi dây dài $12{,}6$ m được cắt thành $9$ đoạn bằng nhau. Mỗi đoạn dài",
+        "opts": [
+          "$1{,}2$ m",
+          "$1{,}4$ m",
+          "$0{,}14$ m",
+          "$14$ m"
+        ],
+        "key": "B",
+        "expl": "$12{,}6:9=1{,}4$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 6,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Viết phân số $\\dfrac{-7}{20}$ dưới dạng số thập phân được",
+        "opts": [
+          "$-0{,}35$",
+          "$-0{,}035$",
+          "$-3{,}5$",
+          "$-0{,}7$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{-7}{20}=\\dfrac{-35}{100}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 7,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mẹ mua $2{,}5$ kg thịt, giá $180$ nghìn đồng mỗi kilôgam. Số tiền mẹ phải trả là",
+        "opts": [
+          "$360$ nghìn đồng",
+          "$405$ nghìn đồng",
+          "$450$ nghìn đồng",
+          "$182{,}5$ nghìn đồng"
+        ],
+        "key": "C",
+        "expl": "$2{,}5\\cdot180=450$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 8,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tính nhanh $3{,}7\\cdot6{,}5+3{,}7\\cdot3{,}5$.",
+        "opts": [
+          "$370$",
+          "$3{,}7$",
+          "$10$",
+          "$37$"
+        ],
+        "key": "D",
+        "expl": "$3{,}7\\cdot(6{,}5+3{,}5)=3{,}7\\cdot10$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 9,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $2{,}4x-1{,}2=6$.",
+        "opts": [
+          "$2{,}5$",
+          "$3$",
+          "$7{,}2$",
+          "$2$"
+        ],
+        "key": "B",
+        "expl": "$2{,}4x=7{,}2$, $x=3$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 10,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Nhiệt độ ở một thành phố lúc $6$ giờ là $-3{,}5^\\circ$C, lúc $14$ giờ là $4{,}2^\\circ$C. Nhiệt độ đã tăng",
+        "opts": [
+          "$-7{,}7^\\circ$C",
+          "$0{,}7^\\circ$C",
+          "$7{,}2^\\circ$C",
+          "$7{,}7^\\circ$C"
+        ],
+        "key": "D",
+        "expl": "$4{,}2-(-3{,}5)=7{,}7$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 11,
+      "dang": "So sánh số thập phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có bao nhiêu số nguyên $x$ thoả mãn $-2{,}7<x<3{,}1$?",
+        "opts": [
+          "$6$",
+          "$4$",
+          "$7$",
+          "$5$"
+        ],
+        "key": "A",
+        "expl": "$x\\in\\{-2;-1;0;1;2;3\\}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 12,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá trị của biểu thức $(0{,}5-1{,}25)\\cdot(-4)+0{,}2:0{,}1$ là",
+        "opts": [
+          "$-5$",
+          "$1$",
+          "$5$",
+          "$-1$"
+        ],
+        "key": "C",
+        "expl": "$(-0{,}75)\\cdot(-4)=3$; $0{,}2:0{,}1=2$; tổng $5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 13,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$0{,}25=\\dfrac{1}{4}$.",
+          "$-1{,}2=\\dfrac{-6}{5}$.",
+          "$0{,}3=\\dfrac{1}{3}$.",
+          "$2{,}75=\\dfrac{11}{4}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $0{,}3=\\dfrac{3}{10}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 14,
+      "dang": "So sánh số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$3{,}05<3{,}5$.",
+          "$-0{,}9<-0{,}85$.",
+          "$-2{,}1>-2{,}01$.",
+          "$0{,}099<0{,}1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $2{,}1>2{,}01$ nên $-2{,}1<-2{,}01$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 15,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số đối của $-4{,}7$ là $4{,}7$.",
+          "$1{,}5+(-1{,}5)=0$.",
+          "$0{,}2\\cdot0{,}3=0{,}6$.",
+          "$7{,}2:0{,}9=8$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $0{,}2\\cdot0{,}3=0{,}06$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 16,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Bạn Hoa có $50$ nghìn đồng, mua $3$ quyển vở giá $8{,}5$ nghìn đồng mỗi quyển và một cây bút giá $12{,}5$ nghìn đồng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tiền mua vở là $25{,}5$ nghìn đồng.",
+          "Tổng số tiền phải trả là $38$ nghìn đồng.",
+          "Hoa còn lại $12$ nghìn đồng.",
+          "Hoa còn đủ tiền mua thêm hai quyển vở như thế."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$2\\cdot8{,}5=17>12$, nên d) Sai."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 17,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $x-1{,}8=-0{,}6$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x=1{,}2$.",
+          "$x=-2{,}4$.",
+          "$x$ là số dương.",
+          "$x\\cdot5=6$."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "$x=-0{,}6+1{,}8=1{,}2$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 18,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$1{,}25\\cdot100=125$.",
+          "$47{,}5:10=4{,}75$.",
+          "$0{,}36\\cdot10=36$.",
+          "$0{,}5\\cdot0{,}5=0{,}25$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $0{,}36\\cdot10=3{,}6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 19,
+      "dang": "So sánh số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bảng ghi thời gian chạy $100$ m của bốn bạn (giây): An $14{,}25$; Bình $13{,}9$; Chi $14{,}2$; Dũng $13{,}95$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Bình chạy nhanh nhất.",
+          "An chạy chậm nhất.",
+          "Chi chạy nhanh hơn Dũng.",
+          "Dũng chạy chậm hơn Bình $0{,}05$ giây."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$13{,}9<13{,}95<14{,}2<14{,}25$; Chi chậm hơn Dũng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 20,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hình chữ nhật dài $6{,}4$ m, rộng $3{,}5$ m. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Chu vi là $19{,}8$ m.",
+          "Diện tích là $22{,}4$ m$^{2}$.",
+          "Diện tích là $9{,}9$ m$^{2}$.",
+          "Nếu tăng chiều rộng thêm $0{,}5$ m thì diện tích tăng $3{,}2$ m$^{2}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$2\\cdot(6{,}4+3{,}5)=19{,}8$; $6{,}4\\cdot3{,}5=22{,}4$; $6{,}4\\cdot0{,}5=3{,}2$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 21,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $A=(-1{,}2)\\cdot(-0{,}5)$ và $B=-1{,}2+(-0{,}5)$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A=0{,}6$.",
+          "$B=-1{,}7$.",
+          "$A<B$.",
+          "$A-B=2{,}3$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$A>0>B$; $0{,}6+1{,}7=2{,}3$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 22,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một xe chở $3$ chuyến hàng: chuyến đầu $2{,}75$ tấn, chuyến hai $3{,}4$ tấn, chuyến ba $2{,}85$ tấn. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tổng cộng xe chở $9$ tấn.",
+          "Chuyến hai chở nhiều nhất.",
+          "Chuyến đầu chở ít hơn chuyến ba.",
+          "Trung bình mỗi chuyến chở $3{,}1$ tấn."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$9:3=3$ tấn."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 23,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\dfrac{3}{8}=0{,}375$.",
+          "$-\\dfrac{9}{4}=-2{,}25$.",
+          "$1\\dfrac{1}{5}=1{,}5$.",
+          "$\\dfrac{13}{25}=0{,}52$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $1\\dfrac{1}{5}=1{,}2$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 24,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $4{,}5\\cdot(-1{,}2)$.",
+        "opts": [],
+        "key": "-5,4",
+        "expl": "$4{,}5\\cdot1{,}2=5{,}4$; tích mang dấu âm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 25,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $-3{,}6:0{,}12$.",
+        "opts": [],
+        "key": "-30",
+        "expl": "$3{,}6:0{,}12=30$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 26,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $x-4{,}25=-1{,}5$.",
+        "opts": [],
+        "key": "2,75",
+        "expl": "$x=-1{,}5+4{,}25$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 27,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Viết $\\dfrac{17}{20}$ dưới dạng số thập phân.",
+        "opts": [],
+        "key": "0,85",
+        "expl": "$\\dfrac{85}{100}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 28,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một bình có $5{,}4$ lít nước được rót đều vào các cốc, mỗi cốc $0{,}3$ lít. Rót được bao nhiêu cốc?",
+        "opts": [],
+        "key": "18",
+        "expl": "$5{,}4:0{,}3=18$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 29,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tính $2{,}5\\cdot7{,}3\\cdot4$.",
+        "opts": [],
+        "key": "73",
+        "expl": "$2{,}5\\cdot4=10$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/decimal-numbers",
+      "no": 30,
+      "dang": "Số thập phân. Tính toán với số thập phân",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tìm $x$, biết $0{,}5x+1{,}5=4$.",
+        "opts": [],
+        "key": "5",
+        "expl": "$0{,}5x=2{,}5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 31,
+      "dang": "Làm tròn số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Làm tròn số $7{,}4851$ đến hàng phần trăm được",
+        "opts": [
+          "$7{,}485$",
+          "$7{,}49$",
+          "$7{,}48$",
+          "$7{,}5$"
+        ],
+        "key": "B",
+        "expl": "Chữ số hàng phần nghìn là $5$ nên làm tròn lên: $7{,}49$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 32,
+      "dang": "Làm tròn số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Làm tròn số $-3{,}64$ đến hàng phần mười được",
+        "opts": [
+          "$-3{,}6$",
+          "$-3{,}7$",
+          "$-3{,}65$",
+          "$-4$"
+        ],
+        "key": "A",
+        "expl": "Chữ số hàng phần trăm là $4<5$ nên giữ nguyên: $-3{,}6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 33,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Làm tròn số $128\\,465$ đến hàng nghìn được",
+        "opts": [
+          "$129\\,000$",
+          "$128\\,500$",
+          "$128\\,000$",
+          "$130\\,000$"
+        ],
+        "key": "C",
+        "expl": "Chữ số hàng trăm là $4<5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 34,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ước lượng tích $4{,}87\\cdot20{,}3$ bằng cách làm tròn mỗi thừa số đến hàng đơn vị, ta được khoảng",
+        "opts": [
+          "$1000$",
+          "$80$",
+          "$120$",
+          "$100$"
+        ],
+        "key": "D",
+        "expl": "$5\\cdot20=100$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 35,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một lớp có $38$ học sinh, mỗi bạn góp $19{,}5$ nghìn đồng. Ước lượng tổng số tiền (làm tròn mỗi số đến hàng chục) là khoảng",
+        "opts": [
+          "$600$ nghìn đồng",
+          "$1000$ nghìn đồng",
+          "$400$ nghìn đồng",
+          "$800$ nghìn đồng"
+        ],
+        "key": "D",
+        "expl": "$40\\cdot20=800$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 36,
+      "dang": "Làm tròn số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Làm tròn $\\dfrac{2}{3}$ đến hàng phần trăm được",
+        "opts": [
+          "$0{,}7$",
+          "$0{,}6$",
+          "$0{,}67$",
+          "$0{,}66$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{2}{3}=0{,}666\\ldots\\approx0{,}67$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 37,
+      "dang": "Làm tròn số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số nào sau đây khi làm tròn đến hàng phần mười thì được $2{,}5$?",
+        "opts": [
+          "$2{,}46$",
+          "$2{,}44$",
+          "$2{,}55$",
+          "$2{,}56$"
+        ],
+        "key": "A",
+        "expl": "$2{,}46\\approx2{,}5$; $2{,}44\\approx2{,}4$; $2{,}56\\approx2{,}6$; $2{,}55\\approx2{,}6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 38,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Quãng đường từ nhà Nam đến trường là $2{,}73$ km. Làm tròn đến hàng phần mười, quãng đường khoảng",
+        "opts": [
+          "$2{,}73$ km",
+          "$2{,}7$ km",
+          "$2{,}8$ km",
+          "$3$ km"
+        ],
+        "key": "B",
+        "expl": "Chữ số hàng phần trăm là $3<5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 39,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Bác An mua $3$ món hàng giá $48{,}9$ nghìn đồng, $31{,}2$ nghìn đồng và $19{,}8$ nghìn đồng. Làm tròn mỗi giá đến hàng đơn vị rồi ước lượng tổng, bác An cần mang khoảng",
+        "opts": [
+          "$120$ nghìn đồng",
+          "$100$ nghìn đồng",
+          "$110$ nghìn đồng",
+          "$90$ nghìn đồng"
+        ],
+        "key": "B",
+        "expl": "$49+31+20=100$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 40,
+      "dang": "Làm tròn số thập phân",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Làm tròn số $15{,}996$ đến hàng phần trăm được",
+        "opts": [
+          "$15{,}9$",
+          "$16{,}1$",
+          "$15{,}99$",
+          "$16{,}00$"
+        ],
+        "key": "D",
+        "expl": "Chữ số hàng phần nghìn là $6$ nên làm tròn lên: $15{,}99+0{,}01=16{,}00$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 41,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một số thập phân khi làm tròn đến hàng phần mười được $4{,}3$. Số đó có thể là",
+        "opts": [
+          "$4{,}25$",
+          "$4{,}35$",
+          "$4{,}24$",
+          "$4{,}4$"
+        ],
+        "key": "A",
+        "expl": "Số cần tìm lớn hơn hoặc bằng $4{,}25$ và nhỏ hơn $4{,}35$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 42,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Ước lượng thương $59{,}7:2{,}96$ bằng cách làm tròn số bị chia đến hàng chục và số chia đến hàng đơn vị, ta được khoảng",
+        "opts": [
+          "$2$",
+          "$200$",
+          "$20$",
+          "$30$"
+        ],
+        "key": "C",
+        "expl": "$60:3=20$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 43,
+      "dang": "Làm tròn số thập phân",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Chu vi một hình tròn có đường kính $5$ cm được tính bằng $3{,}14\\cdot5$. Làm tròn kết quả đến hàng đơn vị được",
+        "opts": [
+          "$17$ cm",
+          "$15$ cm",
+          "$15{,}7$ cm",
+          "$16$ cm"
+        ],
+        "key": "D",
+        "expl": "$3{,}14\\cdot5=15{,}7\\approx16$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 44,
+      "dang": "Làm tròn và ước lượng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Số học sinh toàn trường làm tròn đến hàng trăm là $1\\,200$. Số học sinh thật sự có thể là",
+        "opts": [
+          "$1\\,164$",
+          "$1\\,260$",
+          "$1\\,149$",
+          "$1\\,250$"
+        ],
+        "key": "A",
+        "expl": "Số đó từ $1\\,150$ đến $1\\,249$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 45,
+      "dang": "Làm tròn số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn $3{,}47$ đến hàng phần mười được $3{,}5$.",
+          "Làm tròn $12{,}349$ đến hàng phần trăm được $12{,}35$.",
+          "Làm tròn $0{,}851$ đến hàng đơn vị được $0$.",
+          "Làm tròn $-5{,}62$ đến hàng đơn vị được $-6$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $0{,}851\\approx1$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 46,
+      "dang": "Làm tròn số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "vi": {
+        "q": "Cho số $a=27{,}4538$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn $a$ đến hàng phần mười được $27{,}5$.",
+          "Làm tròn $a$ đến hàng phần trăm được $27{,}45$.",
+          "Làm tròn $a$ đến hàng chục được $30$.",
+          "Chữ số hàng phần nghìn của $a$ là $3$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "$27{,}45\\approx27{,}5$; $27{,}4538\\approx27{,}45$; $27\\approx30$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 47,
+      "dang": "Làm tròn và ước lượng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng bán $4$ món: $29{,}5$ nghìn đồng, $61{,}2$ nghìn đồng, $18{,}9$ nghìn đồng và $40{,}4$ nghìn đồng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn mỗi giá đến hàng đơn vị rồi cộng được $150$ nghìn đồng.",
+          "Tổng số tiền thật là $150$ nghìn đồng.",
+          "Món đắt nhất giá khoảng $61$ nghìn đồng.",
+          "Nếu mang $140$ nghìn đồng thì đủ tiền mua cả $4$ món."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$30+61+19+40=150$; tổng thật $150$ nghìn đồng, lớn hơn $140$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 48,
+      "dang": "Làm tròn số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho phân số $\\dfrac{5}{7}=0{,}714285\\ldots$ Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn đến hàng phần mười được $0{,}7$.",
+          "Làm tròn đến hàng phần trăm được $0{,}71$.",
+          "Làm tròn đến hàng phần nghìn được $0{,}715$.",
+          "Làm tròn đến hàng đơn vị được $1$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: chữ số hàng phần vạn là $2<5$ nên được $0{,}714$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 49,
+      "dang": "Làm tròn và ước lượng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Dân số một xã là $12\\,846$ người. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn đến hàng nghìn được $13\\,000$.",
+          "Làm tròn đến hàng trăm được $12\\,800$.",
+          "Làm tròn đến hàng chục được $12\\,850$.",
+          "Làm tròn đến hàng chục nghìn được $10\\,000$."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "Xét chữ số ngay sau hàng cần làm tròn."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 50,
+      "dang": "Làm tròn và ước lượng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bạn Lan ước lượng tích $9{,}8\\cdot5{,}1$ bằng cách làm tròn mỗi thừa số đến hàng đơn vị. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$9{,}8\\approx10$.",
+          "$5{,}1\\approx5$.",
+          "Kết quả ước lượng là $50$.",
+          "Tích thật nhỏ hơn $49$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$9{,}8\\cdot5{,}1=49{,}98>49$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 51,
+      "dang": "Làm tròn số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một số thập phân $x$ khi làm tròn đến hàng phần mười được $6{,}2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$x$ có thể là $6{,}18$.",
+          "$x$ có thể là $6{,}24$.",
+          "$x$ có thể là $6{,}25$.",
+          "$x$ có thể là $6{,}15$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$6{,}15\\le x<6{,}25$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 52,
+      "dang": "Làm tròn và ước lượng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mảnh vườn hình chữ nhật dài $19{,}6$ m, rộng $10{,}2$ m. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn chiều dài đến hàng đơn vị được $20$ m.",
+          "Làm tròn chiều rộng đến hàng đơn vị được $10$ m.",
+          "Diện tích ước lượng khoảng $200$ m$^{2}$.",
+          "Diện tích thật lớn hơn $205$ m$^{2}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$19{,}6\\cdot10{,}2=199{,}92$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 53,
+      "dang": "Làm tròn số thập phân",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn $9{,}96$ đến hàng phần mười được $10{,}0$.",
+          "Làm tròn $4{,}5$ đến hàng đơn vị được $5$.",
+          "Làm tròn $-2{,}45$ đến hàng phần mười được $-2{,}4$.",
+          "Làm tròn $0{,}0049$ đến hàng phần trăm được $0{,}00$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $2{,}45\\approx2{,}5$ nên $-2{,}45\\approx-2{,}5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 54,
+      "dang": "Làm tròn và ước lượng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một ô tô đi $3$ giờ, mỗi giờ khoảng $58{,}7$ km. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn $58{,}7$ đến hàng chục được $60$.",
+          "Quãng đường ước lượng khoảng $180$ km.",
+          "Quãng đường thật là $176{,}1$ km.",
+          "Quãng đường thật lớn hơn quãng đường ước lượng."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$176{,}1<180$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 55,
+      "dang": "Làm tròn số thập phân",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho số $b=0{,}3849$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Làm tròn đến hàng phần mười được $0{,}4$.",
+          "Làm tròn đến hàng phần trăm được $0{,}38$.",
+          "Làm tròn đến hàng phần nghìn được $0{,}385$.",
+          "Làm tròn đến hàng đơn vị được $1$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $0{,}3849\\approx0$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 56,
+      "dang": "Làm tròn số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Làm tròn số $5{,}678$ đến hàng phần mười.",
+        "opts": [],
+        "key": "5,7",
+        "expl": "Chữ số hàng phần trăm là $7\\ge5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 57,
+      "dang": "Làm tròn số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Làm tròn số $2{,}345$ đến hàng phần trăm.",
+        "opts": [],
+        "key": "2,35",
+        "expl": "Chữ số hàng phần nghìn là $5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 58,
+      "dang": "Làm tròn và ước lượng",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Làm tròn số $3\\,482$ đến hàng trăm.",
+        "opts": [],
+        "key": "3500",
+        "expl": "Chữ số hàng chục là $8\\ge5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 59,
+      "dang": "Làm tròn số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Làm tròn $\\dfrac{1}{6}$ đến hàng phần trăm.",
+        "opts": [],
+        "key": "0,17",
+        "expl": "$\\dfrac{1}{6}=0{,}1666\\ldots$"
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 60,
+      "dang": "Làm tròn và ước lượng",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Ước lượng $19{,}8\\cdot5{,}02$ bằng cách làm tròn mỗi thừa số đến hàng đơn vị.",
+        "opts": [],
+        "key": "100",
+        "expl": "$20\\cdot5=100$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 61,
+      "dang": "Làm tròn số thập phân",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Làm tròn số $-8{,}96$ đến hàng phần mười.",
+        "opts": [],
+        "key": "-9",
+        "expl": "$-8{,}96\\approx-9{,}0$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/rounding-and-estimating",
+      "no": 62,
+      "dang": "Làm tròn và ước lượng",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mỗi hộp bánh giá $38{,}5$ nghìn đồng. Làm tròn giá đến hàng chục rồi ước lượng số tiền mua $5$ hộp (nghìn đồng).",
+        "opts": [],
+        "key": "200",
+        "expl": "$40\\cdot5=200$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 63,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Giá một chiếc xe đạp là $2\\,000$ nghìn đồng. Cửa hàng tăng giá $10\\%$ rồi sau đó giảm $10\\%$ giá mới. Giá cuối cùng là",
+        "opts": [
+          "$1\\,800$ nghìn đồng",
+          "$1\\,980$ nghìn đồng",
+          "$2\\,000$ nghìn đồng",
+          "$2\\,020$ nghìn đồng"
+        ],
+        "key": "B",
+        "expl": "$2\\,000\\cdot1{,}1=2\\,200$; $2\\,200\\cdot0{,}9=1\\,980$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 64,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Lớp 6A có $40$ học sinh, trong đó $45\\%$ là học sinh nam. Tỉ số giữa số học sinh nam và số học sinh nữ là",
+        "opts": [
+          "$\\dfrac{11}{9}$",
+          "$\\dfrac{18}{40}$",
+          "$\\dfrac{9}{11}$",
+          "$\\dfrac{9}{20}$"
+        ],
+        "key": "C",
+        "expl": "Nam $18$, nữ $22$; $\\dfrac{18}{22}=\\dfrac{9}{11}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 65,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một người gửi tiết kiệm $10$ triệu đồng với lãi suất $6\\%$ một năm. Sau một năm, người đó có cả gốc và lãi là",
+        "opts": [
+          "$10{,}6$ triệu đồng",
+          "$16$ triệu đồng",
+          "$0{,}6$ triệu đồng",
+          "$10{,}06$ triệu đồng"
+        ],
+        "key": "A",
+        "expl": "Lãi $10\\cdot6\\%=0{,}6$ triệu đồng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 66,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trên bản đồ tỉ lệ $1:500\\,000$, khoảng cách giữa hai thành phố là $8$ cm. Khoảng cách thật là",
+        "opts": [
+          "$4$ km",
+          "$400$ km",
+          "$40$ km",
+          "$62{,}5$ km"
+        ],
+        "key": "C",
+        "expl": "$8\\cdot500\\,000=4\\,000\\,000$ cm $=40$ km."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 67,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một lớp có $20$ học sinh nam và $25$ học sinh nữ. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tỉ số giữa số nam và số nữ là $\\dfrac{4}{5}$.",
+          "Lớp có $45$ học sinh.",
+          "Số học sinh nam chiếm $40\\%$ số học sinh cả lớp.",
+          "Tỉ số phần trăm của số học sinh nữ so với số học sinh nam là $125\\%$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\dfrac{20}{45}\\approx44{,}4\\%$ nên c) Sai; $\\dfrac{25}{20}=125\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 68,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một chiếc áo giá $250$ nghìn đồng được giảm giá $20\\%$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số tiền được giảm là $50$ nghìn đồng.",
+          "Giá sau khi giảm là $200$ nghìn đồng.",
+          "Giá sau khi giảm bằng $80\\%$ giá ban đầu.",
+          "Mua $2$ chiếc áo sau giảm giá hết $450$ nghìn đồng."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$2\\cdot200=400$ nghìn đồng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 69,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$25\\%=\\dfrac{1}{4}$.",
+          "$0{,}6=60\\%$.",
+          "$\\dfrac{3}{5}=35\\%$.",
+          "$120\\%$ của $50$ là $60$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $\\dfrac{3}{5}=60\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 70,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong kì kiểm tra, lớp 6B có $36$ học sinh, trong đó $9$ học sinh đạt điểm giỏi. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tỉ số phần trăm học sinh giỏi là $25\\%$.",
+          "Số học sinh chưa đạt giỏi chiếm $75\\%$.",
+          "Tỉ số giữa số học sinh giỏi và số học sinh chưa đạt giỏi là $\\dfrac{1}{4}$.",
+          "Nếu thêm $3$ học sinh đạt giỏi thì tỉ lệ giỏi là $\\dfrac{1}{3}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$9:27=\\dfrac{1}{3}$ nên c) Sai; $12:36=\\dfrac{1}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 71,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "VD",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng nhập một lô hàng với giá $800$ nghìn đồng và bán được $1\\,000$ nghìn đồng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tiền lãi là $200$ nghìn đồng.",
+          "Tiền lãi bằng $25\\%$ giá nhập.",
+          "Tiền lãi bằng $20\\%$ giá bán.",
+          "Tiền lãi bằng $25\\%$ giá bán."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$\\dfrac{200}{800}=25\\%$; $\\dfrac{200}{1\\,000}=20\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 72,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Nước biển chứa khoảng $3{,}5\\%$ muối. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$100$ kg nước biển chứa khoảng $3{,}5$ kg muối.",
+          "$20$ kg nước biển chứa khoảng $0{,}7$ kg muối.",
+          "Muốn có $7$ kg muối cần khoảng $200$ kg nước biển.",
+          "$1$ kg nước biển chứa khoảng $35$ g muối và $1$ kg muối."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $1$ kg nước biển chỉ chứa khoảng $35$ g muối."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 73,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Tỉ số giữa chiều rộng và chiều dài của một hình chữ nhật là $\\dfrac{3}{5}$, chiều dài là $15$ cm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Chiều rộng là $9$ cm.",
+          "Chu vi là $48$ cm.",
+          "Diện tích là $135$ cm$^{2}$.",
+          "Chiều rộng bằng $60\\%$ chiều dài, nên chiều rộng là $6$ cm."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$60\\%$ của $15$ là $9$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 74,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bản đồ có tỉ lệ $1:1\\,000$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$1$ cm trên bản đồ ứng với $10$ m ngoài thực tế.",
+          "$5$ cm trên bản đồ ứng với $50$ m.",
+          "Một đoạn đường thật dài $200$ m được vẽ dài $2$ cm.",
+          "Một đoạn đường thật dài $1$ km được vẽ dài $100$ cm."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$200$ m $=20\\,000$ cm; $20\\,000:1\\,000=20$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 75,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Lượng mưa tháng $7$ là $300$ mm, tháng $8$ tăng $20\\%$ so với tháng $7$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lượng mưa tháng $8$ là $360$ mm.",
+          "Lượng mưa tháng $8$ tăng $60$ mm so với tháng $7$.",
+          "Lượng mưa tháng $7$ bằng $80\\%$ lượng mưa tháng $8$.",
+          "Tổng lượng mưa hai tháng là $660$ mm."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\dfrac{300}{360}\\approx83{,}3\\%$ nên c) Sai."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 76,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một mảnh vườn có diện tích $400$ m$^{2}$, trong đó $35\\%$ trồng rau, $25\\%$ trồng cây ăn quả, phần còn lại trồng hoa. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Diện tích trồng rau là $140$ m$^{2}$.",
+          "Diện tích trồng cây ăn quả là $100$ m$^{2}$.",
+          "Diện tích trồng hoa chiếm $40\\%$.",
+          "Tỉ số giữa diện tích trồng rau và diện tích trồng hoa là $\\dfrac{8}{7}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Hoa $160$ m$^{2}$; $\\dfrac{140}{160}=\\dfrac{7}{8}$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/ratio-percentage-problems",
+      "no": 77,
+      "dang": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một trường có $500$ học sinh, trong đó $38\\%$ học sinh đi học bằng xe đạp, $22\\%$ đi bộ, còn lại được đưa đón. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $190$ học sinh đi xe đạp.",
+          "Có $110$ học sinh đi bộ.",
+          "Số học sinh được đưa đón chiếm $40\\%$.",
+          "Số học sinh được đưa đón ít hơn số học sinh đi xe đạp."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Số học sinh được đưa đón là $200>190$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 78,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $4$ điểm, trong đó không có ba điểm nào thẳng hàng. Số đường thẳng đi qua hai trong bốn điểm đó là",
+        "opts": [
+          "$4$",
+          "$6$",
+          "$12$",
+          "$8$"
+        ],
+        "key": "B",
+        "expl": "Mỗi điểm nối với $3$ điểm còn lại: $4\\cdot3:2=6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 79,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho ba điểm $A$, $B$, $C$ thẳng hàng, $B$ nằm giữa $A$ và $C$. Hai tia nào sau đây đối nhau?",
+        "opts": [
+          "$AB$ và $AC$",
+          "$AB$ và $BC$",
+          "$CA$ và $CB$",
+          "$BA$ và $BC$"
+        ],
+        "key": "D",
+        "expl": "Hai tia chung gốc $B$, nằm trên cùng một đường thẳng và ngược hướng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 80,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho ba điểm $M$, $N$, $P$ thẳng hàng, $N$ nằm giữa $M$ và $P$. Hai tia nào sau đây trùng nhau?",
+        "opts": [
+          "$PM$ và $NM$",
+          "$MN$ và $NP$",
+          "$MN$ và $MP$",
+          "$NM$ và $NP$"
+        ],
+        "key": "C",
+        "expl": "Cùng gốc $M$ và cùng hướng về phía $N$, $P$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 81,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Qua hai điểm phân biệt có bao nhiêu đường thẳng?",
+        "opts": [
+          "Hai",
+          "Đúng một",
+          "Vô số",
+          "Không có"
+        ],
+        "key": "B",
+        "expl": "Có một và chỉ một đường thẳng đi qua hai điểm phân biệt."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 82,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $5$ điểm, trong đó không có ba điểm nào thẳng hàng. Số đường thẳng đi qua hai trong năm điểm đó là",
+        "opts": [
+          "$25$",
+          "$5$",
+          "$20$",
+          "$10$"
+        ],
+        "key": "D",
+        "expl": "$5\\cdot4:2=10$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 83,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $6$ điểm, trong đó có đúng $3$ điểm thẳng hàng, ngoài ra không có ba điểm nào thẳng hàng. Số đường thẳng đi qua hai trong sáu điểm là",
+        "opts": [
+          "$13$",
+          "$12$",
+          "$14$",
+          "$15$"
+        ],
+        "key": "A",
+        "expl": "Nếu không có ba điểm thẳng hàng thì có $15$ đường; ba điểm thẳng hàng chỉ tạo $1$ đường thay vì $3$, nên có $15-2=13$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 84,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Vẽ $n$ điểm, không có ba điểm nào thẳng hàng, rồi vẽ các đường thẳng đi qua từng cặp điểm thì được $21$ đường thẳng. Giá trị của $n$ là",
+        "opts": [
+          "$8$",
+          "$7$",
+          "$21$",
+          "$6$"
+        ],
+        "key": "B",
+        "expl": "$n(n-1):2=21$ nên $n(n-1)=42=7\\cdot6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 85,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trên đường thẳng $xy$ lấy $4$ điểm phân biệt. Số tia có gốc là một trong bốn điểm đó và nằm trên đường thẳng $xy$ là",
+        "opts": [
+          "$8$",
+          "$4$",
+          "$12$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "Mỗi điểm là gốc của hai tia đối nhau: $4\\cdot2=8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 86,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Qua hai điểm phân biệt có đúng một đường thẳng.",
+          "Hai đường thẳng phân biệt có thể có hai điểm chung.",
+          "Ba điểm cùng thuộc một đường thẳng là ba điểm thẳng hàng.",
+          "Hai đường thẳng phân biệt không có điểm chung thì song song."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "b) Sai: hai đường thẳng phân biệt có nhiều nhất một điểm chung."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 87,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho ba điểm $A$, $B$, $C$ thẳng hàng, $B$ nằm giữa $A$ và $C$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A$ và $C$ nằm khác phía đối với $B$.",
+          "$A$ và $B$ nằm cùng phía đối với $C$.",
+          "Tia $BA$ và tia $BC$ là hai tia đối nhau.",
+          "Tia $AB$ và tia $AC$ là hai tia đối nhau."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: hai tia này trùng nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 88,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tia $Ox$ là hình gồm điểm $O$ và một phần đường thẳng bị chia ra bởi $O$.",
+          "Tia $AB$ và tia $BA$ là cùng một tia.",
+          "Hai tia chung gốc tạo thành một đường thẳng thì gọi là hai tia đối nhau.",
+          "Mỗi điểm trên một đường thẳng là gốc chung của hai tia đối nhau."
+        ],
+        "key": "ĐSĐĐ",
+        "expl": "b) Sai: hai tia có gốc khác nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 89,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $4$ điểm $A$, $B$, $C$, $D$, trong đó không có ba điểm nào thẳng hàng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có thể vẽ được $6$ đường thẳng đi qua hai trong bốn điểm.",
+          "Đường thẳng $AB$ không đi qua $C$.",
+          "Có thể vẽ được $4$ đường thẳng đi qua hai trong bốn điểm.",
+          "Nếu thêm điểm $E$ (vẫn không có ba điểm nào thẳng hàng) thì có thêm $4$ đường thẳng."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Điểm $E$ nối với $4$ điểm cũ tạo thêm $4$ đường thẳng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 90,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho ba điểm $M$, $N$, $P$ thẳng hàng, $M$ nằm giữa $N$ và $P$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$N$ và $P$ nằm khác phía đối với $M$.",
+          "Tia $MN$ và tia $MP$ đối nhau.",
+          "Tia $NM$ và tia $NP$ trùng nhau.",
+          "Điểm $N$ nằm giữa $M$ và $P$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: $M$ nằm giữa $N$ và $P$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 91,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho đường thẳng $a$ và điểm $A$ thuộc $a$, điểm $B$ không thuộc $a$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$A\\in a$.",
+          "$B\\notin a$.",
+          "Đường thẳng $AB$ trùng với đường thẳng $a$.",
+          "Đường thẳng $AB$ và đường thẳng $a$ cắt nhau tại $A$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $B$ thuộc $AB$ nhưng không thuộc $a$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 92,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trên một đường thẳng lấy ba điểm $A$, $B$, $C$ theo thứ tự đó. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Điểm $B$ nằm giữa $A$ và $C$.",
+          "Tia $BA$ và tia $BC$ đối nhau.",
+          "Tia $CA$ và tia $CB$ trùng nhau.",
+          "Tia $AB$ và tia $CB$ trùng nhau."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Hai tia $AB$ và $CB$ có gốc khác nhau nên không trùng nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 93,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Hai đường thẳng cắt nhau có đúng một điểm chung.",
+          "Hai đường thẳng trùng nhau có vô số điểm chung.",
+          "Hai tia đối nhau thì có chung gốc.",
+          "Hai tia chung gốc luôn là hai tia đối nhau."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "d) Sai: hai tia chung gốc có thể trùng nhau hoặc không cùng nằm trên một đường thẳng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 94,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $5$ điểm, không có ba điểm nào thẳng hàng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mỗi điểm nằm trên $4$ đường thẳng đi qua hai trong năm điểm.",
+          "Có tất cả $10$ đường thẳng.",
+          "Có tất cả $20$ đường thẳng.",
+          "Có $10$ đoạn thẳng có hai đầu mút là hai trong năm điểm."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$5\\cdot4:2=10$ đường thẳng và cũng $10$ đoạn thẳng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 95,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho hai tia $Ox$ và $Oy$ đối nhau, điểm $A$ thuộc tia $Ox$, điểm $B$ thuộc tia $Oy$ ($A$, $B$ khác $O$). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Ba điểm $A$, $O$, $B$ thẳng hàng.",
+          "Điểm $O$ nằm giữa $A$ và $B$.",
+          "Tia $OA$ và tia $Ox$ trùng nhau.",
+          "Tia $OA$ và tia $OB$ trùng nhau."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Tia $OA$ trùng $Ox$, tia $OB$ trùng $Oy$, nên $OA$ và $OB$ đối nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 96,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho ba điểm $A$, $B$, $C$ không thẳng hàng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Điểm $C$ không thuộc đường thẳng $AB$.",
+          "Vẽ được đúng $3$ đường thẳng đi qua hai trong ba điểm.",
+          "Đường thẳng $AB$ và $AC$ trùng nhau.",
+          "Không có điểm nào nằm giữa hai điểm còn lại."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $C\\notin AB$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 97,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $6$ điểm, không có ba điểm nào thẳng hàng. Có bao nhiêu đường thẳng đi qua hai trong sáu điểm?",
+        "opts": [],
+        "key": "15",
+        "expl": "$6\\cdot5:2=15$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 98,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $4$ điểm, không có ba điểm nào thẳng hàng. Có bao nhiêu đường thẳng đi qua hai trong bốn điểm?",
+        "opts": [],
+        "key": "6",
+        "expl": "$4\\cdot3:2=6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 99,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trên một đường thẳng lấy $3$ điểm phân biệt. Có bao nhiêu tia có gốc là một trong ba điểm đó và nằm trên đường thẳng?",
+        "opts": [],
+        "key": "6",
+        "expl": "Mỗi điểm là gốc của $2$ tia."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 100,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Qua $3$ điểm thẳng hàng vẽ được bao nhiêu đường thẳng đi qua ít nhất hai điểm?",
+        "opts": [],
+        "key": "1",
+        "expl": "Ba điểm thẳng hàng cùng nằm trên một đường thẳng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 101,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $n$ điểm, không có ba điểm nào thẳng hàng, vẽ được $28$ đường thẳng đi qua từng cặp điểm. Tìm $n$.",
+        "opts": [],
+        "key": "8",
+        "expl": "$n(n-1)=56=8\\cdot7$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 102,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trên một đường thẳng lấy $5$ điểm phân biệt. Có bao nhiêu cặp tia đối nhau có gốc là một trong năm điểm đó?",
+        "opts": [],
+        "key": "5",
+        "expl": "Mỗi điểm cho đúng một cặp tia đối nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/points-and-lines",
+      "no": 103,
+      "dang": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $5$ điểm, trong đó có đúng $3$ điểm thẳng hàng, ngoài ra không có ba điểm nào thẳng hàng. Có bao nhiêu đường thẳng đi qua hai trong năm điểm?",
+        "opts": [],
+        "key": "8",
+        "expl": "$10-3+1=8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 104,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm $M$ là trung điểm của đoạn thẳng $AB$, $AM=4{,}5$ cm. Độ dài đoạn thẳng $AB$ là",
+        "opts": [
+          "$2{,}25$ cm",
+          "$4{,}5$ cm",
+          "$9$ cm",
+          "$13{,}5$ cm"
+        ],
+        "key": "C",
+        "expl": "$AB=2AM$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 105,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm $C$ nằm giữa hai điểm $A$ và $B$, $AC=3$ cm, $AB=8$ cm. Độ dài đoạn $CB$ là",
+        "opts": [
+          "$3$ cm",
+          "$11$ cm",
+          "$4$ cm",
+          "$5$ cm"
+        ],
+        "key": "D",
+        "expl": "$CB=AB-AC$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 106,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trên tia $Ox$ lấy hai điểm $A$, $B$ sao cho $OA=2$ cm, $OB=6$ cm. Gọi $M$ là trung điểm của $AB$. Độ dài $OM$ là",
+        "opts": [
+          "$3$ cm",
+          "$8$ cm",
+          "$4$ cm",
+          "$2$ cm"
+        ],
+        "key": "C",
+        "expl": "$AB=4$ cm, $AM=2$ cm, $OM=OA+AM=4$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 107,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho $4$ điểm, không có ba điểm nào thẳng hàng. Số đoạn thẳng có hai đầu mút là hai trong bốn điểm đó là",
+        "opts": [
+          "$12$",
+          "$6$",
+          "$8$",
+          "$4$"
+        ],
+        "key": "B",
+        "expl": "$4\\cdot3:2=6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 108,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm $I$ là trung điểm của đoạn thẳng $PQ$. Khẳng định nào sau đây đúng?",
+        "opts": [
+          "$IP+IQ=2PQ$",
+          "$IP=PQ$",
+          "$IP=2PQ$",
+          "$IP=IQ=\\dfrac{PQ}{2}$"
+        ],
+        "key": "D",
+        "expl": "Trung điểm nằm giữa và cách đều hai đầu mút."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 109,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trên tia $Ox$ lấy hai điểm $M$, $N$ sao cho $OM=3$ cm, $ON=7$ cm. Độ dài $MN$ là",
+        "opts": [
+          "$4$ cm",
+          "$10$ cm",
+          "$3$ cm",
+          "$7$ cm"
+        ],
+        "key": "A",
+        "expl": "$M$ nằm giữa $O$ và $N$ vì $OM<ON$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 110,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một thanh gỗ dài $1{,}2$ m được cưa đôi tại trung điểm. Mỗi phần dài",
+        "opts": [
+          "$2{,}4$ m",
+          "$0{,}5$ m",
+          "$1{,}2$ m",
+          "$0{,}6$ m"
+        ],
+        "key": "D",
+        "expl": "$1{,}2:2=0{,}6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 111,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trên đường thẳng lấy ba điểm $A$, $B$, $C$ theo thứ tự đó, $AB=4$ cm, $BC=6$ cm. Gọi $M$, $N$ lần lượt là trung điểm của $AB$ và $BC$. Độ dài $MN$ là",
+        "opts": [
+          "$5$ cm",
+          "$2$ cm",
+          "$10$ cm",
+          "$3$ cm"
+        ],
+        "key": "A",
+        "expl": "$MB=2$, $BN=3$, $MN=5$ cm, bằng nửa $AC$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 112,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho hai tia đối nhau $Ox$ và $Oy$. Trên $Ox$ lấy $A$ với $OA=3$ cm, trên $Oy$ lấy $B$ với $OB=5$ cm. Gọi $I$ là trung điểm của $AB$. Độ dài $OI$ là",
+        "opts": [
+          "$2$ cm",
+          "$1$ cm",
+          "$4$ cm",
+          "$8$ cm"
+        ],
+        "key": "B",
+        "expl": "$AB=8$, $AI=4$; $I$ nằm trên tia $Oy$ và $OI=AI-OA=1$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 113,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Điểm $B$ nằm giữa $A$ và $C$; $AC=10$ cm, $AB$ gấp $4$ lần $BC$. Độ dài $AB$ là",
+        "opts": [
+          "$2$ cm",
+          "$7{,}5$ cm",
+          "$8$ cm",
+          "$6$ cm"
+        ],
+        "key": "C",
+        "expl": "$AB+BC=10$, $AB=4BC$ nên $BC=2$, $AB=8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 114,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "$M$ là trung điểm của $AB$, $N$ là trung điểm của $AM$. Biết $AB=12$ cm, độ dài $NB$ là",
+        "opts": [
+          "$3$ cm",
+          "$6$ cm",
+          "$10$ cm",
+          "$9$ cm"
+        ],
+        "key": "D",
+        "expl": "$AM=6$, $AN=3$, $NB=12-3=9$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 115,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho đoạn thẳng $AB=10$ cm và $M$ là trung điểm của $AB$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$MA=MB$.",
+          "$MA=5$ cm.",
+          "$M$ không nằm giữa $A$ và $B$.",
+          "$MA+MB=AB$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Trung điểm luôn nằm giữa hai đầu mút."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 116,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trên tia $Ox$ lấy hai điểm $A$ và $B$ sao cho $OA=4$ cm, $OB=8$ cm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Điểm $A$ nằm giữa $O$ và $B$.",
+          "$AB=4$ cm.",
+          "$A$ là trung điểm của $OB$.",
+          "$OA+OB=AB$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$OA+AB=OB$, không phải $OA+OB=AB$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 117,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $MA=MB=3$ cm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Nếu $AB=6$ cm thì $M$ là trung điểm của $AB$.",
+          "Nếu $AB=5$ cm thì $M$ không là trung điểm của $AB$.",
+          "Chỉ cần $MA=MB$ là đủ để $M$ là trung điểm của $AB$.",
+          "$M$ là trung điểm của $AB$ khi $M$ nằm giữa $A$ và $B$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "c) Sai: $M$ còn phải nằm giữa $A$ và $B$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 118,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm $C$ nằm giữa hai điểm $A$ và $B$, $AC=2{,}5$ cm, $CB=3{,}5$ cm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AB=6$ cm.",
+          "$AC<CB$.",
+          "$C$ là trung điểm của $AB$.",
+          "Trung điểm của $AB$ cách $C$ là $0{,}5$ cm."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Trung điểm $M$ có $AM=3$ cm nên $CM=0{,}5$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 119,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Trên đường thẳng $xy$ lấy $A$, $B$, $C$ theo thứ tự đó, $AB=6$ cm, $AC=10$ cm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$BC=4$ cm.",
+          "Trung điểm $M$ của $AB$ cách $A$ là $3$ cm.",
+          "Trung điểm $N$ của $BC$ cách $A$ là $8$ cm.",
+          "$MN=4$ cm."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$MN=AN-AM=8-3=5$ cm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 120,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mỗi đoạn thẳng có một độ dài là một số dương.",
+          "Đoạn thẳng $AB$ và đoạn thẳng $BA$ là một.",
+          "Đoạn thẳng có vô số trung điểm.",
+          "Nếu $C$ nằm giữa $A$ và $B$ thì $AC+CB=AB$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Mỗi đoạn thẳng có đúng một trung điểm."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 121,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho đoạn thẳng $AB=16$ cm. $M$ là trung điểm của $AB$, $N$ là trung điểm của $MB$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$AM=8$ cm.",
+          "$MN=4$ cm.",
+          "$AN=12$ cm.",
+          "$N$ là trung điểm của $AB$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$AN=12\\ne8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 122,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bạn Nam đo chiếc bàn học dài $1{,}2$ m và chiếc thước dài $30$ cm. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Chiếc bàn dài $120$ cm.",
+          "Chiếc bàn dài gấp $4$ lần chiếc thước.",
+          "Đặt liên tiếp $3$ chiếc thước thì vừa bằng chiều dài bàn.",
+          "Chiếc bàn dài hơn chiếc thước $90$ cm."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Cần $4$ chiếc thước."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 123,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một sợi dây dài $2{,}4$ m được gấp đôi, rồi gấp đôi thêm một lần nữa (các lần gấp đều khớp hai đầu). Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sau lần gấp thứ nhất, nếp gấp nằm ở trung điểm sợi dây.",
+          "Sau lần gấp thứ nhất, mỗi đoạn dài $1{,}2$ m.",
+          "Sau lần gấp thứ hai, mỗi đoạn dài $0{,}6$ m.",
+          "Sau lần gấp thứ hai, mỗi đoạn dài $0{,}8$ m."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Mỗi lần gấp chia độ dài làm đôi: $2{,}4:4=0{,}6$ m."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 124,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "$M$ là trung điểm của $AB$ và $AB=15$ cm. Tính $MA$ (cm).",
+        "opts": [],
+        "key": "7,5",
+        "expl": "$15:2=7{,}5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 125,
+      "dang": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm $K$ nằm giữa $P$ và $Q$, $PK=4{,}2$ cm, $KQ=3{,}8$ cm. Tính $PQ$ (cm).",
+        "opts": [],
+        "key": "8",
+        "expl": "$4{,}2+3{,}8=8$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/line-segments",
+      "no": 126,
+      "dang": "Trung điểm đoạn thẳng",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trên tia $Ox$ lấy $A$, $B$ với $OA=3$ cm, $OB=11$ cm. $M$ là trung điểm của $AB$. Tính $OM$ (cm).",
+        "opts": [],
+        "key": "7",
+        "expl": "$AB=8$, $AM=4$, $OM=7$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 127,
+      "dang": "Phân loại góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Góc có số đo $120^\\circ$ là",
+        "opts": [
+          "góc tù",
+          "góc nhọn",
+          "góc vuông",
+          "góc bẹt"
+        ],
+        "key": "A",
+        "expl": "Góc tù có số đo lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 128,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lúc $3$ giờ đúng, kim giờ và kim phút của đồng hồ tạo thành góc",
+        "opts": [
+          "$120^\\circ$",
+          "$90^\\circ$",
+          "$180^\\circ$",
+          "$60^\\circ$"
+        ],
+        "key": "B",
+        "expl": "Mỗi khoảng giữa hai số liền nhau ứng với $30^\\circ$; $3\\cdot30^\\circ=90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 129,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lúc $6$ giờ đúng, kim giờ và kim phút tạo thành",
+        "opts": [
+          "góc tù",
+          "góc vuông",
+          "góc bẹt",
+          "góc nhọn"
+        ],
+        "key": "C",
+        "expl": "Hai kim chỉ vào số $12$ và số $6$, nằm trên một đường thẳng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 130,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho ba tia chung gốc $Ox$, $Oy$, $Oz$ không có hai tia nào trùng nhau. Số góc đỉnh $O$ tạo bởi hai trong ba tia đó là",
+        "opts": [
+          "$1$",
+          "$6$",
+          "$2$",
+          "$3$"
+        ],
+        "key": "D",
+        "expl": "Các góc $xOy$, $yOz$, $xOz$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 131,
+      "dang": "Phân loại góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong các số đo $35^\\circ$, $90^\\circ$, $145^\\circ$, $180^\\circ$, số đo nào là của góc nhọn?",
+        "opts": [
+          "$180^\\circ$",
+          "$90^\\circ$",
+          "$35^\\circ$",
+          "$145^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Góc nhọn lớn hơn $0^\\circ$ và nhỏ hơn $90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 132,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Góc $xOy$ có số đo $180^\\circ$ thì hai tia $Ox$ và $Oy$",
+        "opts": [
+          "vuông góc với nhau",
+          "là hai tia đối nhau",
+          "trùng nhau",
+          "tạo thành góc nhọn"
+        ],
+        "key": "B",
+        "expl": "Góc bẹt có hai cạnh là hai tia đối nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 133,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Lúc $2$ giờ đúng, góc tạo bởi kim giờ và kim phút là",
+        "opts": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$120^\\circ$",
+          "$90^\\circ$"
+        ],
+        "key": "A",
+        "expl": "$2\\cdot30^\\circ=60^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 134,
+      "dang": "Phân loại góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số góc vuông trong một hình chữ nhật là",
+        "opts": [
+          "$4$",
+          "$1$",
+          "$0$",
+          "$2$"
+        ],
+        "key": "A",
+        "expl": "Hình chữ nhật có bốn góc vuông."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 135,
+      "dang": "Phân loại góc",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Mỗi góc của tam giác đều là",
+        "opts": [
+          "góc bẹt",
+          "góc vuông",
+          "góc tù",
+          "góc nhọn"
+        ],
+        "key": "D",
+        "expl": "Mỗi góc bằng $60^\\circ<90^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 136,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Cho $4$ tia chung gốc $O$, không có hai tia nào trùng nhau. Số góc đỉnh $O$ tạo bởi hai trong bốn tia là",
+        "opts": [
+          "$8$",
+          "$6$",
+          "$4$",
+          "$12$"
+        ],
+        "key": "B",
+        "expl": "$4\\cdot3:2=6$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 137,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Lúc $4$ giờ đúng, góc tạo bởi kim giờ và kim phút là góc",
+        "opts": [
+          "vuông",
+          "nhọn, bằng $40^\\circ$",
+          "tù, bằng $120^\\circ$",
+          "bẹt"
+        ],
+        "key": "C",
+        "expl": "$4\\cdot30^\\circ=120^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 138,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Kim phút quay được bao nhiêu độ trong $20$ phút?",
+        "opts": [
+          "$60^\\circ$",
+          "$20^\\circ$",
+          "$120^\\circ$",
+          "$200^\\circ$"
+        ],
+        "key": "C",
+        "expl": "Một vòng $360^\\circ$ trong $60$ phút, mỗi phút $6^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 139,
+      "dang": "Góc. Số đo góc",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Có $n$ tia chung gốc, không có hai tia nào trùng nhau, tạo thành $10$ góc. Giá trị của $n$ là",
+        "opts": [
+          "$10$",
+          "$4$",
+          "$6$",
+          "$5$"
+        ],
+        "key": "D",
+        "expl": "$n(n-1):2=10$ nên $n=5$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 140,
+      "dang": "Phân loại góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "NB"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Góc vuông có số đo $90^\\circ$.",
+          "Góc bẹt có số đo $180^\\circ$.",
+          "Góc có số đo $89^\\circ$ là góc tù.",
+          "Góc có số đo $100^\\circ$ là góc tù."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$89^\\circ<90^\\circ$ nên là góc nhọn."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 141,
+      "dang": "Góc. Số đo góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho góc $xOy$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Điểm $O$ là đỉnh của góc.",
+          "Hai tia $Ox$, $Oy$ là hai cạnh của góc.",
+          "Góc $xOy$ và góc $yOx$ là hai góc khác nhau.",
+          "Có thể kí hiệu góc là $\\widehat{xOy}$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\widehat{xOy}$ và $\\widehat{yOx}$ là cùng một góc."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 142,
+      "dang": "Góc. Số đo góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lúc $9$ giờ đúng, hai kim đồng hồ tạo thành góc vuông.",
+          "Lúc $12$ giờ đúng, hai kim đồng hồ trùng nhau.",
+          "Lúc $1$ giờ đúng, hai kim đồng hồ tạo thành góc tù.",
+          "Lúc $5$ giờ đúng, hai kim đồng hồ tạo thành góc $150^\\circ$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Lúc $1$ giờ, góc bằng $30^\\circ$, là góc nhọn."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 143,
+      "dang": "Phân loại góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Cho $\\widehat{A}=40^\\circ$, $\\widehat{B}=90^\\circ$, $\\widehat{C}=135^\\circ$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\widehat{A}<\\widehat{B}<\\widehat{C}$.",
+          "$\\widehat{A}$ là góc nhọn.",
+          "$\\widehat{C}$ là góc bẹt.",
+          "$\\widehat{B}$ là góc vuông."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$\\widehat{C}$ là góc tù."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 144,
+      "dang": "Góc. Số đo góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Cho ba tia chung gốc $Oa$, $Ob$, $Oc$, không có hai tia nào trùng nhau. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có đúng $3$ góc đỉnh $O$ tạo bởi hai trong ba tia.",
+          "$\\widehat{aOb}$ là một trong các góc đó.",
+          "Có $6$ góc đỉnh $O$ tạo bởi hai trong ba tia.",
+          "Nếu vẽ thêm tia $Od$ thì có tất cả $6$ góc."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Với $4$ tia có $4\\cdot3:2=6$ góc."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 145,
+      "dang": "Phân loại góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mọi góc của hình vuông đều là góc vuông.",
+          "Góc nhọn nhỏ hơn góc vuông.",
+          "Góc tù lớn hơn góc bẹt.",
+          "Góc bẹt bằng hai góc vuông."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Góc tù nhỏ hơn góc bẹt."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 146,
+      "dang": "Góc. Số đo góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm $M$ nằm bên trong góc $xOy$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tia $OM$ nằm giữa hai tia $Ox$ và $Oy$.",
+          "Điểm $M$ không thuộc tia $Ox$.",
+          "Điểm $M$ thuộc cạnh $Oy$.",
+          "Điểm $M$ không trùng đỉnh $O$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Điểm trong góc không nằm trên các cạnh."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 147,
+      "dang": "Góc. Số đo góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Kim phút của đồng hồ quay một vòng trong $60$ phút. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mỗi phút kim phút quay được $6^\\circ$.",
+          "Sau $15$ phút kim phút quay được $90^\\circ$.",
+          "Sau $30$ phút kim phút quay được một góc bẹt.",
+          "Sau $45$ phút kim phút quay được $180^\\circ$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$45\\cdot6^\\circ=270^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 148,
+      "dang": "Phân loại góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét các góc của một lục giác đều. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Sáu góc bằng nhau.",
+          "Mỗi góc bằng $120^\\circ$.",
+          "Mỗi góc là góc nhọn.",
+          "Mỗi góc là góc tù."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "$120^\\circ$ là góc tù."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 149,
+      "dang": "Góc. Số đo góc",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Hai tia $Ox$, $Oy$ đối nhau, tia $Oz$ không nằm trên đường thẳng $xy$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "$\\widehat{xOy}=180^\\circ$.",
+          "Có $3$ góc đỉnh $O$ tạo bởi hai trong ba tia.",
+          "$\\widehat{xOz}$ và $\\widehat{zOy}$ đều là góc bẹt.",
+          "Nếu $\\widehat{xOz}=90^\\circ$ thì $\\widehat{zOy}=90^\\circ$."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Hai góc $xOz$, $zOy$ có tổng $180^\\circ$; không góc nào là góc bẹt."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 150,
+      "dang": "Phân loại góc",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Lúc $10$ giờ đúng. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Kim phút chỉ số $12$.",
+          "Kim giờ chỉ số $10$.",
+          "Góc giữa hai kim bằng $60^\\circ$.",
+          "Góc giữa hai kim là góc tù."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Giữa số $10$ và số $12$ có $2$ khoảng: $60^\\circ$, là góc nhọn."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 151,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lúc $5$ giờ đúng, góc tạo bởi kim giờ và kim phút bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "150",
+        "expl": "$5\\cdot30^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 152,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lúc $9$ giờ đúng, góc tạo bởi kim giờ và kim phút bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "90",
+        "expl": "Giữa số $9$ và số $12$ có $3$ khoảng."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 153,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Kim phút quay được bao nhiêu độ trong $10$ phút?",
+        "opts": [],
+        "key": "60",
+        "expl": "$10\\cdot6^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 154,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Có $5$ tia chung gốc, không có hai tia nào trùng nhau. Có bao nhiêu góc tạo bởi hai trong năm tia?",
+        "opts": [],
+        "key": "10",
+        "expl": "$5\\cdot4:2=10$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 155,
+      "dang": "Phân loại góc",
+      "type": "sa",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Góc bẹt có số đo bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "180",
+        "expl": "Hai cạnh là hai tia đối nhau."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 156,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Lúc $1$ giờ đúng, góc tạo bởi kim giờ và kim phút bằng bao nhiêu độ?",
+        "opts": [],
+        "key": "30",
+        "expl": "Một khoảng ứng với $30^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 157,
+      "dang": "Phân loại góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong các góc $30^\\circ$, $75^\\circ$, $90^\\circ$, $110^\\circ$, $150^\\circ$, $180^\\circ$ có bao nhiêu góc tù?",
+        "opts": [],
+        "key": "2",
+        "expl": "$110^\\circ$ và $150^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 158,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Kim phút quay được bao nhiêu độ trong $45$ phút?",
+        "opts": [],
+        "key": "270",
+        "expl": "$45\\cdot6^\\circ$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 159,
+      "dang": "Góc. Số đo góc",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Có $6$ tia chung gốc, không có hai tia nào trùng nhau. Có bao nhiêu góc tạo bởi hai trong sáu tia?",
+        "opts": [],
+        "key": "15",
+        "expl": "$6\\cdot5:2=15$."
+      }
+    },
+    {
+      "pack": "lm6-tp",
+      "lesson": "g6/intro-to-angles",
+      "no": 160,
+      "dang": "Phân loại góc",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong các góc $45^\\circ$, $60^\\circ$, $90^\\circ$, $95^\\circ$, $179^\\circ$ có bao nhiêu góc nhọn?",
+        "opts": [],
+        "key": "2",
+        "expl": "$45^\\circ$ và $60^\\circ$."
+      }
     }
   ]
 }
