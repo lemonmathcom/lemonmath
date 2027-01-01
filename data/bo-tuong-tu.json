@@ -337,6 +337,18 @@
     "rlmmvz": {
       "grade": 12,
       "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 2"
+    },
+    "rfidmj": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 3"
+    },
+    "ry6udl": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 4"
+    },
+    "rgdvp4": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 5"
     }
   },
   "questions": [
@@ -27626,6 +27638,1338 @@
       "answer": "225",
       "solution": "Từ $TK=TL$ và $TM=TN$ suy ra $TE\\perp KL$, $TF\\perp MN$. Vì $KL\\perp EF$ nên $KL\\perp(TEF)$. Do đó $(TEF)$ vuông góc với mặt phẳng đáy, $H$ thuộc đường thẳng $EF$ và $TH\\perp EF$.\nGiao tuyến của $(TKL)$ và $(TMN)$ là đường thẳng qua $T$ song song với $KL$. Hai đường thẳng $TE,TF$ đều vuông góc với giao tuyến này. Theo giả thiết hai mặt phẳng vuông góc, ta có $TE\\perp TF$.\nTổng diện tích hai tam giác cho $4(TE+TF)=68$, suy ra $TE+TF=17$. Mặt khác $TE^2+TF^2=EF^2=169$. Do đó $TE\\cdot TF=\\dfrac{17^2-169}{2}=60$. Đường cao trong tam giác vuông $TEF$ bằng $TH=\\dfrac{TE\\cdot TF}{EF}=\\dfrac{60}{13}$.\nQua $H$ kẻ đường thẳng song song với $KL$, cắt $KN,LM$ lần lượt tại $A,B$. Khi đó $HA=HB=4$. Vì $KN\\perp AB$ và $KN\\perp TH$ nên $KN\\perp(TAB)$. Giao tuyến của $(TKN)$ và $(TLM)$ là đường thẳng qua $T$ song song với $KN$, do đó góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng $TA,TB$.\nTa có $TA^2=TB^2=TH^2+16=\\dfrac{6304}{169}$. Suy ra $\\cos\\widehat{ATB}=\\dfrac{TH^2-16}{TH^2+16}=\\dfrac{3600-2704}{3600+2704}=\\dfrac{28}{197}\\gt0$. Vậy $\\cos\\beta=\\dfrac{28}{197}$ và $p+q=28+197=225$.",
       "code": "rlmmvz",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Giải phương trình tang",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Với $k\\in\\mathbb Z$, công thức nào cho toàn bộ nghiệm của $\\tan(2x)=1$?",
+      "options": [
+        "$\\dfrac\\pi8+k\\pi$",
+        "$\\dfrac\\pi8+\\dfrac{k\\pi}2$",
+        "$\\dfrac\\pi4+k\\pi$",
+        "$-\\dfrac\\pi8+\\dfrac{k\\pi}2$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $2x=\\dfrac\\pi4+k\\pi$, nên $x=\\dfrac\\pi8+\\dfrac{k\\pi}2$. Các giá trị này đều thỏa điều kiện $\\cos(2x)\\ne0$. Chọn B.",
+      "code": "rfidmj",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Nội suy tứ phân vị",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cự li ném bóng (m) được chia thành bốn nhóm $[10;14),[14;18),[18;22),[22;26)$ với tần số lần lượt là $6,16,12,6$. Tính khoảng tứ phân vị bằng nội suy.",
+      "options": [
+        "$6$",
+        "$8$",
+        "$\\dfrac{17}3$",
+        "$\\dfrac{20}3$"
+      ],
+      "answer": "C",
+      "solution": "Có $40$ lần ném. Tần số tích lũy là $6,22,34,40$. Ta được $Q_1=14+4(10-6)/16=15$ và $Q_3=18+4(30-22)/12=62/3$. Hiệu bằng $17/3$ m. Chọn C.",
+      "code": "rfidmj",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g12/coordinate-system-space",
+      "skill": "Tọa độ điểm từ vectơ vị trí",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong hệ $Oxyz$, điểm $A$ thỏa $\\overrightarrow{OA}=7\\vec k-2\\vec i$. Tìm tọa độ $A$.",
+      "options": [
+        "$(-2;0;7)$",
+        "$(7;-2;0)$",
+        "$(0;-2;7)$",
+        "$(2;0;-7)$"
+      ],
+      "answer": "A",
+      "solution": "Các hệ số theo thứ tự $\\vec i,\\vec j,\\vec k$ là $-2,0,7$, cũng chính là ba tọa độ của $A$. Chọn A.",
+      "code": "rfidmj",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Góc giữa đường thẳng và mặt phẳng",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho hình chóp $S.ABC$ có $SA\\perp(ABC)$, $SA=6$, $AC=6\\sqrt3$. Tính góc giữa $SC$ và đáy.",
+      "options": [
+        "$90^\\circ$",
+        "$60^\\circ$",
+        "$45^\\circ$",
+        "$30^\\circ$"
+      ],
+      "answer": "D",
+      "solution": "Hình chiếu của $SC$ trên đáy là $AC$. Trong tam giác vuông $SAC$, $\\tan\\widehat{SCA}=SA/AC=1/\\sqrt3$, nên góc cần tìm là $30^\\circ$. Chọn D.",
+      "code": "rfidmj",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Khoảng biến thiên ghép nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Vận tốc chạy được thống kê theo các lớp $[4;5),[5;6),[6;7),[7;8),[8;9)$ (m/s), với số lượt tương ứng $3,7,14,8,2$. Tìm khoảng biến thiên của mẫu ghép nhóm (m/s).",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$1$"
+      ],
+      "answer": "B",
+      "solution": "Hai nhóm ngoài cùng đều có số lượt dương. Lấy biên phải cuối trừ biên trái đầu được $9-4=5$ m/s. Chọn B.",
+      "code": "rfidmj",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Đếm giao điểm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đồ thị $y=x^3-3x+5$ cắt đường thẳng $y=7$ tại bao nhiêu điểm phân biệt?",
+      "options": [
+        "$1$",
+        "$3$",
+        "$2$",
+        "$0$"
+      ],
+      "answer": "C",
+      "solution": "Phương trình hoành độ là $x^3-3x-2=(x+1)^2(x-2)=0$. Hai nghiệm phân biệt $-1,2$ cho hai giao điểm. Chọn C.",
+      "code": "rfidmj",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tọa độ vectơ nối hai điểm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Cho $M(-3;4;2)$ và $N(1;0;-5)$ trong không gian $Oxyz$. Tìm $\\overrightarrow{NM}$.",
+      "options": [
+        "$(-4;4;7)$",
+        "$(4;-4;-7)$",
+        "$(-2;4;-3)$",
+        "$(-4;4;-3)$"
+      ],
+      "answer": "A",
+      "solution": "Trừ tọa độ điểm đầu khỏi tọa độ điểm cuối được $\\overrightarrow{NM}=(-3-1;4-0;2+5)=(-4;4;7)$. Chọn A.",
+      "code": "rfidmj",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g12/max-min-values",
+      "skill": "Độ chênh giữa hai giá trị cực biên",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tìm hiệu giữa giá trị lớn nhất và nhỏ nhất của $f(x)=x^3-12x$ trên đoạn $[-1;3]$.",
+      "options": [
+        "$32$",
+        "$7$",
+        "$19$",
+        "$27$"
+      ],
+      "answer": "D",
+      "solution": "Ta có $f'(x)=3(x^2-4)$, chỉ triệt tiêu tại $2$ trong đoạn. So sánh $f(-1)=11,f(2)=-16,f(3)=-9$ cho hiệu $11-(-16)=27$. Chọn D.",
+      "code": "rfidmj",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g12/asymptotes",
+      "skill": "Tiệm cận qua phép chia",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Tìm tiệm cận xiên của đồ thị $y=\\dfrac{3x^2-5x+9}{x-2}$.",
+      "options": [
+        "$y=3x-5$",
+        "$y=3x+1$",
+        "$y=x-2$",
+        "$y=3x-1$"
+      ],
+      "answer": "B",
+      "solution": "Chia đa thức được $y=3x+1+\\dfrac{11}{x-2}$. Phần dư chia cho mẫu tiến về $0$ khi $x\\to\\pm\\infty$, nên tiệm cận xiên là $y=3x+1$. Chọn B.",
+      "code": "rfidmj",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Tìm công sai",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Khán đài có số ghế mỗi hàng tạo thành cấp số cộng. Hàng thứ ba có $28$ ghế, hàng thứ chín có $52$ ghế. Mỗi hàng sau tăng mấy ghế?",
+      "options": [
+        "$3$",
+        "$6$",
+        "$4$",
+        "$8$"
+      ],
+      "answer": "C",
+      "solution": "Sáu lần tăng từ hàng thứ ba đến hàng thứ chín cho $6d=52-28=24$, suy ra $d=4$. Chọn C.",
+      "code": "rfidmj",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Thể tích hình chóp",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một chóp có đáy là tam giác vuông với hai cạnh góc vuông bằng $6$ cm và $8$ cm. Chiều cao chóp là $5$ cm. Tính thể tích (cm³).",
+      "options": [
+        "$40$",
+        "$80$",
+        "$120$",
+        "$240$"
+      ],
+      "answer": "A",
+      "solution": "Diện tích đáy bằng $6\\cdot8/2=24$ cm². Thể tích bằng $\\dfrac13\\cdot24\\cdot5=40$ cm³. Chọn A.",
+      "code": "rfidmj",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vectors-in-space",
+      "skill": "Cộng vectơ theo đường gấp khúc",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Trong tứ diện $ABCD$, vectơ nào bằng $\\overrightarrow{CB}+\\overrightarrow{DA}+\\overrightarrow{BD}$?",
+      "options": [
+        "$\\overrightarrow{AC}$",
+        "$\\overrightarrow{CD}$",
+        "$\\overrightarrow{BA}$",
+        "$\\overrightarrow{CA}$"
+      ],
+      "answer": "D",
+      "solution": "Đổi thứ tự hai số hạng cuối, ta được $\\overrightarrow{CB}+\\overrightarrow{BD}+\\overrightarrow{DA}=\\overrightarrow{CD}+\\overrightarrow{DA}=\\overrightarrow{CA}$. Chọn D.",
+      "code": "rfidmj",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-functions-derivatives",
+      "skill": "Khảo sát hàm lôgarit",
+      "levels": [
+        "NB",
+        "VD",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Xét hàm số $f(x)=\\log_3(9-x^2)$. Xác định tính đúng sai của mỗi nhận định.",
+      "options": [
+        "Tập xác định là $[-3;3]$.",
+        "Có đúng $3$ số nguyên $x$ sao cho $f(x)\\gt\\log_3 5$.",
+        "Đồ thị cắt trục hoành tại hai điểm cách nhau $2\\sqrt2$.",
+        "Giá trị lớn nhất của hàm số bằng $2$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Điều kiện $9-x^2\\gt0$ cho $-3\\lt x\\lt3$, loại hai đầu mút.\nb) Đúng. Cơ số lớn hơn $1$ nên cần $9-x^2\\gt5$, tức $\\lvert x\\rvert\\lt2$. Có ba số $-1,0,1$.\nc) Sai. Ta có $9-x^2=1$, nên $x=\\pm2\\sqrt2$. Khoảng cách là $4\\sqrt2$.\nd) Đúng. Vì $9-x^2\\le9$ nên $f(x)\\le2$, đạt tại $x=0$.",
+      "code": "rfidmj",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu doanh thu",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Một sân bóng bán vé với giá $x$ nghìn đồng, $20\\le x\\le80$. Theo mô hình liên tục, số vé bán được là $900-10x$. Chi phí tổ chức cố định là $12$ triệu đồng. Xét các nhận định sau.",
+      "options": [
+        "Doanh thu ở mức giá $30$ nghìn đồng là $18$ triệu đồng.",
+        "Lợi nhuận tính theo nghìn đồng là $P(x)=900x-10x^2-12$.",
+        "Tăng giá từ $50$ lên $60$ nghìn đồng làm lợi nhuận tăng.",
+        "Lợi nhuận lớn nhất là $8{,}25$ triệu đồng."
+      ],
+      "answer": "TFFT",
+      "solution": "a) Đúng. Có $600$ vé, thu $600\\cdot30=18000$ nghìn đồng.\nb) Sai. Cần trừ $12000$ nghìn đồng, nên $P(x)=900x-10x^2-12000$.\nc) Sai. Ta có $P'(x)=900-20x\\lt0$ trên $[50;60]$, nên lợi nhuận giảm.\nd) Đúng. Viết $P(x)=8250-10(x-45)^2$. Mức giá $45$ thuộc đoạn cho phép, bán được $450$ vé và lãi $8250$ nghìn đồng.",
+      "code": "rfidmj",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Cực trị và tiếp tuyến",
+      "levels": [
+        "TH",
+        "VDC",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho đồ thị $(C)$ của $y=x+\\dfrac4x$. Xét tính đúng sai của các mệnh đề.",
+      "options": [
+        "Hàm số giảm trên toàn khoảng $(-2;2)$.",
+        "Hai tiếp tuyến tại các điểm có hoành độ $1$ và $4$ cắt nhau tại điểm có hoành độ $\\dfrac85$.",
+        "Giá trị nhỏ nhất trên $[1;5]$ bằng $4$.",
+        "Hai điểm cực trị đối xứng qua gốc tọa độ."
+      ],
+      "answer": "FTTT",
+      "solution": "a) Sai. Hàm số không xác định ở $0$, nên không thể giảm trên toàn khoảng đó.\nb) Đúng. Ta có $y'=1-4/x^2$. Các tiếp tuyến là $y=-3x+8$ và $y=3x/4+2$. Giải $-3x+8=3x/4+2$ được $x=8/5$.\nc) Đúng. Với $x\\gt0$, $x+4/x-4=(x-2)^2/x\\ge0$, đạt dấu bằng tại $2$.\nd) Đúng. Đạo hàm đổi dấu ở $-2,2$. Hai điểm $(-2;-4),(2;4)$ có tọa độ đối nhau.",
+      "code": "rfidmj",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Hình học vectơ",
+      "levels": [
+        "VD",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trong $Oxyz$, cho $A(1;2;0),B(4;2;4),C(1;5;0)$. Xét các mệnh đề.",
+      "options": [
+        "Với $M$ thuộc $Oz$, tổng $MA^2+MB^2+MC^2$ nhỏ nhất tại $M(0;0;2)$.",
+        "Hai vectơ $\\overrightarrow{AB},\\overrightarrow{AC}$ vuông góc.",
+        "Diện tích tam giác $ABC$ bằng $15$.",
+        "Trung điểm của $BC$ cách $A$ một khoảng $\\sqrt{34}/2$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Đặt $M(0;0;t)$. Phần phụ thuộc $t$ của tổng là $2t^2+(t-4)^2=3(t-4/3)^2+32/3$, nhỏ nhất tại $4/3$.\nb) Đúng. Hai vectơ $(3;0;4),(0;3;0)$ có tích vô hướng bằng $0$.\nc) Sai. Hai cạnh góc vuông dài $5,3$ nên diện tích bằng $15/2$.\nd) Đúng. Trung tuyến từ góc vuông bằng nửa cạnh huyền, tức $\\sqrt{5^2+3^2}/2$.",
+      "code": "rfidmj",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Khoảng cách đến mặt phẳng chéo",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một bục hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=6$, $AD=8$, $AA'=12$ (dm). Tính khoảng cách từ $C$ đến mặt phẳng $(A'BD)$ theo dm, làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "4,5",
+      "solution": "Chọn $A$ làm gốc, các trục hướng theo $AB,AD,AA'$. Mặt phẳng qua ba giao điểm với trục có phương trình $x/6+y/8+z/12=1$, hay $4x+3y+2z-24=0$. Với $C(6;8;0)$, khoảng cách là $\\lvert24+24-24\\rvert/\\sqrt{29}=24/\\sqrt{29}\\approx4{,}46$ dm. Làm tròn được $4{,}5$ dm.",
+      "code": "rfidmj",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-statistics-probability",
+      "skill": "Đếm các cặp không kề nhau",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Chọn ngẫu nhiên đồng khả năng $4$ trong $12$ vận động viên đứng thành một hàng. Xác suất để không có hai người được chọn đứng cạnh nhau là $p/q$ tối giản với $p,q$ nguyên dương. Tính $p+q$.",
+      "options": [],
+      "answer": "69",
+      "solution": "Gọi bốn vị trí là $a_1\\lt a_2\\lt a_3\\lt a_4$. Điều kiện $a_{i+1}\\ge a_i+2$ tương đương bốn số $a_i-i+1$ tăng nghiêm ngặt từ tập $\\{1,\\ldots,9\\}$. Phép đổi này đảo ngược được nên có $\\binom94=126$ cách. Tổng số cách là $\\binom{12}4=495$. Xác suất bằng $126/495=14/55$, nên tổng là $69$.",
+      "code": "rfidmj",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu hàng rào",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Dọc một bức tường đủ dài, người ta dùng hết $96$ m lưới làm ba cạnh còn lại của sân tập hình chữ nhật và hai vách ngăn bên trong song song với cạnh vuông góc tường, chia sân thành ba ô bằng nhau. Tính diện tích lớn nhất của sân (m²).",
+      "options": [],
+      "answer": "576",
+      "solution": "Gọi $x$ là chiều vuông góc với tường. Bốn đoạn dài $x$ để lại cạnh dọc tường dài $96-4x$, với $0\\lt x\\lt24$. Diện tích $x(96-4x)=576-4(x-12)^2$ lớn nhất bằng $576$ m² khi $x=12$ m.",
+      "code": "rfidmj",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu tốc độ",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một xe đi đều trên quãng đường $180$ km. Ở vận tốc $v$ km/h, $30\\le v\\le90$, xe tiêu thụ $3+0{,}0008v^2$ lít mỗi giờ. Nhiên liệu giá $25$ nghìn đồng/lít, chi phí thời gian là $53$ nghìn đồng/giờ. Tìm vận tốc để tổng hai chi phí nhỏ nhất, tính bằng km/h.",
+      "options": [],
+      "answer": "80",
+      "solution": "Thời gian đi là $180/v$ giờ. Chi phí tính bằng nghìn đồng là $180(128/v+0{,}02v)$. Đạo hàm bằng $180(0{,}02-128/v^2)$, âm khi $v\\lt80$, dương khi $v\\gt80$ trong miền xét. Do đó chọn $80$ km/h.",
+      "code": "rfidmj",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-coordinates-space",
+      "skill": "Tối ưu bằng phép đối xứng",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Trong $Oxyz$, hai camera ở $A(1;2;3)$ và $B(7;5;3)$. Chọn điểm nối $M$ trên mặt phẳng $z=0$ để $AM+MB$ nhỏ nhất. Tính giá trị nhỏ nhất đó.",
+      "options": [],
+      "answer": "9",
+      "solution": "Phản chiếu $A$ qua mặt phẳng $z=0$ được $A'(1;2;-3)$. Khi đó $AM+MB=A'M+MB\\ge A'B=\\sqrt{36+9+36}=9$. Đoạn $A'B$ cắt mặt phẳng tại trung điểm nên dấu bằng đạt được.",
+      "code": "rfidmj",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Góc giữa hai mặt bên",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $6$, $SA=8$ và $SA\\perp(ABCD)$. Gọi $\\alpha$ là góc giữa $(SBC)$ và $(SCD)$. Viết $\\cos\\alpha=p/q$ tối giản với $p,q$ nguyên dương. Tính $p+q$.",
+      "options": [],
+      "answer": "34",
+      "solution": "Chọn $A$ làm gốc, ba trục hướng theo $AB,AD,AS$. Hai mặt phẳng có phương trình $4x+3z=24$ và $4y+3z=24$. Các pháp tuyến $(4;0;3),(0;4;3)$ có độ dài đều bằng $5$ và tích vô hướng $9$. Vậy $\\cos\\alpha=9/25$, cho $p+q=34$.",
+      "code": "rfidmj",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Nghiệm phương trình mũ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Tìm nghiệm của phương trình $5^{2x-1}=125$.",
+      "options": [
+        "$1$",
+        "$3$",
+        "$2$",
+        "$4$"
+      ],
+      "answer": "C",
+      "solution": "Vì $125=5^3$ và hàm mũ cơ số $5$ đồng biến, ta có $2x-1=3$ nên $x=2$. Chọn C.",
+      "code": "ry6udl",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Tìm tứ phân vị trên",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Năng suất lúa (tạ/ha) của $80$ thửa ruộng được ghép thành các lớp $[40;45),[45;50),[50;55),[55;60)$ với tần số tương ứng $12,28,25,15$. Nội suy tứ phân vị thứ ba cho kết quả nào?",
+      "options": [
+        "$54$",
+        "$52$",
+        "$55$",
+        "$56$"
+      ],
+      "answer": "A",
+      "solution": "Tần số tích lũy là $12,40,65,80$. Vị trí $3\\cdot80/4=60$ thuộc nhóm thứ ba. Do đó $Q_3=50+5(60-40)/25=54$ tạ/ha. Chọn A.",
+      "code": "ry6udl",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g12/coordinate-system-space",
+      "skill": "Chiếu điểm lên mặt phẳng tọa độ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong không gian $Oxyz$, tìm hình chiếu vuông góc của $P(4;-7;9)$ lên mặt phẳng $(Oxz)$.",
+      "options": [
+        "$(0;-7;9)$",
+        "$(4;-7;0)$",
+        "$(4;7;9)$",
+        "$(4;0;9)$"
+      ],
+      "answer": "D",
+      "solution": "Mặt phẳng $(Oxz)$ có phương trình $y=0$. Hình chiếu giữ nguyên hoành độ và cao độ nên có tọa độ $(4;0;9)$. Chọn D.",
+      "code": "ry6udl",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Góc nhị diện",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho hình chóp $P.ABCD$ có đáy là hình vuông cạnh $5$, $PA\\perp(ABCD)$ và $PA=5\\sqrt3$. Tính góc giữa $(PBC)$ và $(ABCD)$.",
+      "options": [
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$",
+        "$45^\\circ$"
+      ],
+      "answer": "B",
+      "solution": "Do $BC$ vuông góc với $AB$ và $PA$ nên $BC\\perp(PAB)$. Góc cần tìm là $\\widehat{PBA}$ có tang bằng $PA/AB=\\sqrt3$, nên bằng $60^\\circ$. Chọn B.",
+      "code": "ry6udl",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Khoảng biến thiên qua đổi đơn vị",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Chiều cao cây con được ghi theo các lớp $[8;10),[10;12),[12;14),[14;16)$ cm, mỗi lớp đều có cây. Khoảng biến thiên của mẫu ghép nhóm tính bằng milimét là bao nhiêu?",
+      "options": [
+        "$8$",
+        "$60$",
+        "$80$",
+        "$160$"
+      ],
+      "answer": "C",
+      "solution": "Hiệu hai biên ngoài là $16-8=8$ cm. Do $1$ cm bằng $10$ mm, kết quả là $80$ mm. Chọn C.",
+      "code": "ry6udl",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Số điểm cực trị",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Hàm số đa thức $f$ có đạo hàm $f'(x)=(x+4)(x-1)^2(x-5)^3$. Đồ thị của $f$ có bao nhiêu điểm cực trị?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$1$",
+        "$6$"
+      ],
+      "answer": "A",
+      "solution": "Đạo hàm đổi dấu khi qua nghiệm bội lẻ $-4$ và $5$ và không đổi dấu tại nghiệm bội chẵn $1$. Vậy chỉ có hai điểm cực trị. Chọn A.",
+      "code": "ry6udl",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tìm vectơ chưa biết",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong $Oxyz$, cho $\\vec a=(6;2;-8)$ và $\\vec b=(2;-4;6)$. Tìm $\\vec u$ nếu $2\\vec u+\\vec b=\\vec a$.",
+      "options": [
+        "$(4;-1;-1)$",
+        "$(4;6;-14)$",
+        "$(-2;-3;7)$",
+        "$(2;3;-7)$"
+      ],
+      "answer": "D",
+      "solution": "Từ phương trình suy ra $\\vec u=(\\vec a-\\vec b)/2=(4;6;-14)/2=(2;3;-7)$. Chọn D.",
+      "code": "ry6udl",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g12/max-min-values",
+      "skill": "Tìm giá trị lớn nhất",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Giá trị lớn nhất của $f(x)=\\dfrac{6x}{x^2+9}$ trên $[1;6]$ là bao nhiêu?",
+      "options": [
+        "$\\dfrac45$",
+        "$1$",
+        "$\\dfrac35$",
+        "$3$"
+      ],
+      "answer": "B",
+      "solution": "Vì $(x-3)^2\\ge0$ nên $6x\\le x^2+9$. Mẫu dương và dấu bằng đạt được tại $x=3$ thuộc đoạn, nên giá trị lớn nhất là $1$. Chọn B.",
+      "code": "ry6udl",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g12/asymptotes",
+      "skill": "Phân biệt điểm khuyết và tiệm cận",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đồ thị $y=\\dfrac{x^2-16}{x^2-3x-4}$ có tiệm cận đứng nào?",
+      "options": [
+        "$x=-1$",
+        "$x=4$",
+        "$x=-4$",
+        "$x=1$"
+      ],
+      "answer": "A",
+      "solution": "Với $x\\ne4,-1$, rút gọn được $y=(x+4)/(x+1)$. Tại $4$ giới hạn hữu hạn bằng $8/5$, còn khi $x\\to-1^+$ giá trị tiến tới $+\\infty$. Vì thế chỉ có $x=-1$. Chọn A.",
+      "code": "ry6udl",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Tính số hạng cấp số nhân",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Số vi khuẩn trong một mô hình tăng gấp đôi sau mỗi giờ, ban đầu có $15$ cá thể. Sau đúng $5$ giờ có bao nhiêu cá thể?",
+      "options": [
+        "$150$",
+        "$240$",
+        "$480$",
+        "$960$"
+      ],
+      "answer": "C",
+      "solution": "Qua năm lần nhân đôi, số cá thể theo mô hình là $15\\cdot2^5=480$. Chọn C.",
+      "code": "ry6udl",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Thể tích hình trụ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một thùng hình trụ tròn xoay có đường kính trong $10$ dm, chiều cao trong $12$ dm. Dung tích thùng bằng bao nhiêu lít?",
+      "options": [
+        "$1200\\pi$",
+        "$300\\pi$",
+        "$100\\pi$",
+        "$60\\pi$"
+      ],
+      "answer": "B",
+      "solution": "Bán kính là $5$ dm. Thể tích là $\\pi\\cdot5^2\\cdot12=300\\pi$ dm³, tương ứng $300\\pi$ lít. Chọn B.",
+      "code": "ry6udl",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vectors-in-space",
+      "skill": "Vectơ và trung điểm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho tứ diện $MNPQ$ và trung điểm $I$ của $PQ$. Biểu thức $\\overrightarrow{MP}+\\overrightarrow{MQ}-2\\overrightarrow{MN}$ bằng vectơ nào? ",
+      "options": [
+        "$2\\overrightarrow{IN}$",
+        "$\\overrightarrow{NI}$",
+        "$2\\overrightarrow{MI}$",
+        "$2\\overrightarrow{NI}$"
+      ],
+      "answer": "D",
+      "solution": "Theo tính chất trung điểm tổng hai vectơ đầu là $2\\overrightarrow{MI}$. Do đó kết quả là $2(\\overrightarrow{MI}-\\overrightarrow{MN})=2\\overrightarrow{NI}$. Chọn D.",
+      "code": "ry6udl",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-functions-derivatives",
+      "skill": "Hàm mũ hợp và tính đơn điệu",
+      "levels": [
+        "NB",
+        "VD",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho $f(x)=2^{x^2-6x+5}$. Xét các khẳng định sau.",
+      "options": [
+        "Hàm số xác định với mọi số thực.",
+        "Có đúng $4$ nghiệm nguyên của $f(x)\\le1$.",
+        "Phương trình $f(x)=2^5$ có hai nghiệm cách nhau $6$.",
+        "Hàm số đồng biến trên $(-\\infty;3)$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Cơ số dương và số mũ là đa thức nên miền xác định là $\\mathbb R$.\nb) Sai. Cần $(x-1)(x-5)\\le0$, tức $1\\le x\\le5$, có năm số nguyên.\nc) Đúng. Tính đơn ánh cho $x^2-6x=0$, hai nghiệm $0$ và $6$ cách nhau $6$.\nd) Sai. Ta có $f'(x)=(2x-6)\\ln2\\cdot f(x)\\lt0$ khi $x\\lt3$ nên hàm nghịch biến.",
+      "code": "ry6udl",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu diện tích trồng cây",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Một vườn hình chữ nhật chu vi $100$ m có một cạnh dài $x$ m và cạnh còn lại $50-x$ m, với $4\\lt x\\lt46$. Bên trong vườn có lối đi rộng $2$ m dọc cả bốn cạnh. Gọi $S(x)$ là diện tích đất còn lại để trồng cây (m²).",
+      "options": [
+        "Với $x=20$, diện tích trồng cây là $416$ m².",
+        "Ta có $S(x)=x(50-x)-200$.",
+        "Đạo hàm $S'(x)=50-2x$.",
+        "Khi trồng cây trên diện tích lớn nhất, lối đi chiếm $184$ m²."
+      ],
+      "answer": "TFTT",
+      "solution": "a) Đúng. Kích thước phần trồng là $x-4$ và $46-x$. Khi $x=20$ được $16\\cdot26=416$.\nb) Sai. Khai triển $(x-4)(46-x)=x(50-x)-184$, vì phải tránh trừ lặp bốn góc.\nc) Đúng. Lấy đạo hàm $-x^2+50x-184$ cho $50-2x$.\nd) Đúng. Ta có $S=441-(x-25)^2$, lớn nhất tại $25$. Lối đi chiếm $25^2-441=184$ m².",
+      "code": "ry6udl",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Khảo sát đồ thị bậc ba",
+      "levels": [
+        "TH",
+        "VDC",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Xét đồ thị $y=x^3-3x^2+2$. Xác định tính đúng sai của từng mệnh đề.",
+      "options": [
+        "Hàm số giảm trên $(0;2)$.",
+        "Có đúng hai tiếp tuyến của đồ thị song song với đường thẳng $y=9x+1$.",
+        "Giá trị lớn nhất trên $[-1;2]$ là $4$.",
+        "Điểm $(1;0)$ là tâm đối xứng của đồ thị."
+      ],
+      "answer": "TTFT",
+      "solution": "a) Đúng. Đạo hàm $3x(x-2)$ âm trong khoảng này.\nb) Đúng. Giải $3x(x-2)=9$ được $x=-1,3$. Hai tiếp tuyến là $y=9x+7$ và $y=9x-25$, phân biệt và đều song song với đường đã cho.\nc) Sai. Hàm tăng trên $[-1;0]$, giảm trên $[0;2]$, nên lớn nhất là $f(0)=2$ với $f(x)=x^3-3x^2+2$.\nd) Đúng. Với $x=1+t$ ta có $y=t^3-3t$ là hàm lẻ theo $t$, nên tâm đối xứng là $(1;0)$.",
+      "code": "ry6udl",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tọa độ và trực giao",
+      "levels": [
+        "VD",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trong $Oxyz$ cho $A(2;-1;1),B(4;1;2)$ và $C(1;1;-1)$. Xét từng nhận định.",
+      "options": [
+        "Điểm $D$ để $ABCD$ là hình bình hành có tọa độ $(-1;-1;-2)$.",
+        "Ta có $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=2$.",
+        "Khoảng cách từ $A$ đến $BC$ bằng $\\dfrac{3\\sqrt2}{2}$.",
+        "Tam giác $ABC$ đều."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Ta có $D=A+C-B=(-1;-1;-2)$ theo phép tính từng tọa độ.\nb) Sai. Hai vectơ $(2;2;1)$ và $(-1;2;-2)$ có tích vô hướng $-2+4-2=0$.\nc) Đúng. Tam giác vuông tại $A$ với $AB=AC=3$, nên $BC=3\\sqrt2$. Đường cao là $AB\\cdot AC/BC=3\\sqrt2/2$.\nd) Sai. Vì $BC=3\\sqrt2\\ne3=AB$, ba cạnh không bằng nhau.",
+      "code": "ry6udl",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Khoảng cách giữa hai đường chéo nhau",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $7$. Tìm khoảng cách giữa hai đường thẳng $AC$ và $B'D'$.",
+      "options": [],
+      "answer": "7",
+      "solution": "Gọi $O,O'$ lần lượt là tâm hai đáy $ABCD,A'B'C'D'$. Khi đó $O\\in AC$, $O'\\in B'D'$ và $OO'$ vuông góc cả hai đáy. Đoạn vuông góc chung có độ dài $OO'=AA'=7$.",
+      "code": "ry6udl",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-statistics-probability",
+      "skill": "Xác suất lấy mẫu không hoàn lại",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Có $5$ cây cam, $4$ cây bưởi và $3$ cây chanh, tất cả phân biệt. Chọn ngẫu nhiên đồng khả năng $5$ cây. Xác suất để có đủ ba loại và đúng hai cây cam được viết thành $a/b$ tối giản với $a,b$ nguyên dương. Tính $a+b$.",
+      "options": [],
+      "answer": "91",
+      "solution": "Chọn hai cây cam có $\\binom52=10$ cách. Chọn ba cây từ bảy cây còn lại, loại trường hợp cùng loại, có $\\binom73-\\binom43-\\binom33=30$ cách. Có $\\binom{12}5=792$ mẫu đều khả năng nên xác suất $300/792=25/66$. Vậy $a+b=91$.",
+      "code": "ry6udl",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu hộp không nắp",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Từ tấm bìa vuông cạnh $36$ cm, cắt ở bốn góc bốn hình vuông bằng nhau rồi gấp mép thành hộp không nắp. Bỏ qua độ dày. Khi thể tích hộp lớn nhất, chiều cao hộp bằng bao nhiêu cm?",
+      "options": [],
+      "answer": "6",
+      "solution": "Gọi cạnh cắt là $x$ cm, $0\\lt x\\lt18$. Thể tích $V=x(36-2x)^2$ có đạo hàm $V'=(36-2x)(36-6x)$. Dấu đổi từ dương sang âm tại $6$ nên chiều cao tối ưu là $6$ cm.",
+      "code": "ry6udl",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu giá bán nguyên",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một trang trại bán hết $600$ kg quả mỗi ngày khi giá là $24$ nghìn đồng/kg. Mỗi lần tăng giá thêm $1$ nghìn đồng/kg thì lượng bán giảm $17$ kg. Chi phí là $9$ nghìn đồng cho mỗi kg bán được, không có chi phí khác. Cho phép từ $0$ đến $35$ lần tăng nguyên. Tìm giá bán tối ưu để lợi nhuận ngày lớn nhất (nghìn đồng/kg).",
+      "options": [],
+      "answer": "34",
+      "solution": "Đặt $n$ là số lần tăng. Lãi theo nghìn đồng bằng $(15+n)(600-17n)=9000+345n-17n^2$. Parabol quay xuống có đỉnh tại $n=345/34\\approx10{,}15$. Số nguyên gần đỉnh nhất là $10$ trong miền xét, nên giá cần chọn là $24+10=34$.",
+      "code": "ry6udl",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-coordinates-space",
+      "skill": "Tìm điểm cách đều",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Trong $Oxyz$ cho $A(2;0;0),B(0;4;0),C(0;0;6)$. Điểm $I$ cách đều $O,A,B,C$. Tính bình phương khoảng cách từ $I$ tới mặt phẳng $x+y+z=0$.",
+      "options": [],
+      "answer": "12",
+      "solution": "Gọi $I(x;y;z)$. Từ $IO^2=IA^2$ suy ra $4x=4$. Tương tự $8y=16$ và $12z=36$, do đó $I(1;2;3)$. Khoảng cách bình phương là $(1+2+3)^2/3=12$.",
+      "code": "ry6udl",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Góc đường thẳng với mặt phẳng",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Cho lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông tại $A$, $AB=9$, $AC=12$, $AA'=8$. Gọi $\\alpha$ là góc giữa $A'B$ và $(BCC'B')$. Viết $\\sin^2\\alpha=m/n$ tối giản với $m,n$ nguyên dương. Tính $m+n$.",
+      "options": [],
+      "answer": "4921",
+      "solution": "Ta có $BC=15$. Gọi $H$ là chân đường vuông góc từ $A$ đến $BC$. Vì $AH\\perp BB'$ nên $AH\\perp(BCC'B')$. Do $AA'$ song song với mặt phẳng này, khoảng cách từ $A'$ đến nó cũng bằng $AH=9\\cdot12/15=36/5$. Đường thẳng $A'B$ cắt mặt phẳng tại $B$, nên $\\sin\\alpha=AH/A'B$ với $A'B=\\sqrt{145}$. Do đó $\\sin^2\\alpha=1296/3625$ đã tối giản, cho $m+n=4921$.",
+      "code": "ry6udl",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Giải phương trình lôgarit",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Nghiệm của $\\log_2(x+3)=4$ là số nào?",
+      "options": [
+        "$19$",
+        "$5$",
+        "$8$",
+        "$13$"
+      ],
+      "answer": "D",
+      "solution": "Điều kiện $x\\gt-3$. Ta có $x+3=2^4=16$, suy ra $x=13$ thỏa mãn. Chọn D.",
+      "code": "rgdvp4",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Nội suy tứ phân vị dưới",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Thời gian chờ xe (phút) của $48$ hành khách thuộc các nhóm $[0;5),[5;10),[10;15),[15;20)$ với số người lần lượt là $4,20,16,8$. Hãy nội suy tứ phân vị thứ nhất.",
+      "options": [
+        "$6$",
+        "$7$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": "B",
+      "solution": "Vị trí $48/4=12$ thuộc nhóm thứ hai vì $4\\lt12\\le24$. Nội suy cho $Q_1=5+5(12-4)/20=7$ phút. Chọn B.",
+      "code": "rgdvp4",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g12/coordinate-system-space",
+      "skill": "Khoảng cách đến trục tọa độ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Điểm $M(-6;8;5)$ trong $Oxyz$ cách trục $Oz$ bao nhiêu đơn vị?",
+      "options": [
+        "$5$",
+        "$8$",
+        "$10$",
+        "$11$"
+      ],
+      "answer": "C",
+      "solution": "Hình chiếu lên trục là $H(0;0;5)$. Khoảng cách $MH=\\sqrt{(-6)^2+8^2}=10$. Chọn C.",
+      "code": "rgdvp4",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Đường vuông góc với mặt phẳng",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho tứ diện $S.ABC$ với $SA\\perp(ABC)$ và tam giác $ABC$ vuông tại $B$. Đường thẳng nào vuông góc với mặt phẳng $(SAB)$?",
+      "options": [
+        "$BC$",
+        "$SC$",
+        "$AC$",
+        "$AB$"
+      ],
+      "answer": "A",
+      "solution": "Ta có $BC\\perp AB$ và $BC\\perp SA$, nên $BC\\perp(SAB)$. Qua $C$ chỉ có một đường vuông góc với mặt phẳng, còn $AB$ nằm trong mặt phẳng đó. Chọn A.",
+      "code": "rgdvp4",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Tìm biên lớp cuối",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Các lớp vận tốc liên tiếp có cùng độ rộng $3$ km/h, bắt đầu từ $[21;24)$. Nếu mẫu ghép nhóm có khoảng biến thiên $18$ km/h và mọi lớp đều có số liệu thì có bao nhiêu lớp?",
+      "options": [
+        "$3$",
+        "$9$",
+        "$7$",
+        "$6$"
+      ],
+      "answer": "D",
+      "solution": "Các lớp liên tiếp phủ một khoảng rộng bằng tổng các độ rộng lớp. Số lớp là $18/3=6$. Chọn D.",
+      "code": "rgdvp4",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Đồ thị và trục hoành",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đường cong $y=(x-2)^2(x+3)(x-5)$ có bao nhiêu điểm trên trục hoành mà tại đó đồ thị đi từ phía này sang phía kia của trục?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": "B",
+      "solution": "Đồ thị đổi dấu tại hai nghiệm đơn $-3$ và $5$. Tại nghiệm kép $2$, nhân tử bình phương không đổi dấu và hai nhân tử kia khác không nên không có sự đổi phía. Chọn B.",
+      "code": "rgdvp4",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tích vô hướng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong hệ tọa độ $Oxyz$ cho $\\vec u=(1;-3;2)$ và $\\vec v=(5;2;-4)$. Tính $\\vec u\\cdot\\vec v$.",
+      "options": [
+        "$-9$",
+        "$19$",
+        "$7$",
+        "$-1$"
+      ],
+      "answer": "A",
+      "solution": "Nhân các tọa độ tương ứng rồi cộng lại được $1\\cdot5-3\\cdot2+2(-4)=5-6-8=-9$. Chọn A.",
+      "code": "rgdvp4",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g12/max-min-values",
+      "skill": "Giá trị nhỏ nhất có căn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Giá trị nhỏ nhất của $y=\\sqrt{x^2-8x+25}$ trên $[5;9]$ bằng bao nhiêu?",
+      "options": [
+        "$3$",
+        "$5$",
+        "$\\sqrt{10}$",
+        "$\\sqrt{34}$"
+      ],
+      "answer": "C",
+      "solution": "Biểu thức trong căn là $(x-4)^2+9$, tăng trên đoạn vì $x\\ge5$. Do đó giá trị nhỏ nhất đạt tại $5$ và bằng $\\sqrt{10}$. Chọn C.",
+      "code": "rgdvp4",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g12/asymptotes",
+      "skill": "Giao điểm hai tiệm cận",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Hai đường tiệm cận của đồ thị $y=\\dfrac{8x+1}{2x-6}$ cắt nhau tại điểm nào?",
+      "options": [
+        "$(4;3)$",
+        "$(3;4)$",
+        "$(-3;4)$",
+        "$(3;8)$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $y=4+25/(2x-6)$. Tiệm cận đứng là $x=3$, tiệm cận ngang là $y=4$, nên giao điểm là $(3;4)$. Chọn B.",
+      "code": "rgdvp4",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Tổng cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một đoàn xe đi được $12$ km trong ngày đầu và mỗi ngày sau đi thêm $3$ km so với ngày trước. Tổng quãng đường trong $8$ ngày đầu bằng bao nhiêu km?",
+      "options": [
+        "$156$",
+        "$168$",
+        "$192$",
+        "$180$"
+      ],
+      "answer": "D",
+      "solution": "Ngày thứ tám đi được $12+7\\cdot3=33$ km. Tổng là $8(12+33)/2=180$ km. Chọn D.",
+      "code": "rgdvp4",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Diện tích mặt cầu",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một quả cầu có đường kính $14$ cm. Diện tích mặt cầu tính theo cm² bằng bao nhiêu?",
+      "options": [
+        "$196\\pi$",
+        "$49\\pi$",
+        "$784\\pi$",
+        "$98\\pi$"
+      ],
+      "answer": "A",
+      "solution": "Bán kính $r=7$ cm. Diện tích mặt cầu là $4\\pi r^2=196\\pi$ cm². Chọn A.",
+      "code": "rgdvp4",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vectors-in-space",
+      "skill": "Vectơ và trọng tâm",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho hình chóp $S.ABC$, gọi $G$ là trọng tâm tam giác $ABC$. Vectơ $\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}$ bằng vectơ nào?",
+      "options": [
+        "$\\overrightarrow{SG}$",
+        "$3\\overrightarrow{GS}$",
+        "$3\\overrightarrow{SG}$",
+        "$2\\overrightarrow{SG}$"
+      ],
+      "answer": "C",
+      "solution": "Tách mỗi vectơ qua $G$. Vì $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec0$, tổng đã cho bằng $3\\overrightarrow{SG}$. Chọn C.",
+      "code": "rgdvp4",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-functions-derivatives",
+      "skill": "Lôgarit và đạo hàm",
+      "levels": [
+        "NB",
+        "VD",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Xét $h(x)=\\ln(x+1)-x$. Hãy xét tính đúng sai của các mệnh đề.",
+      "options": [
+        "Miền xác định là $(-1;+\\infty)$.",
+        "Hàm số có đúng một nghiệm thực.",
+        "Tiếp tuyến tại điểm có hoành độ $1$ đi qua điểm $(0;\\ln2)$.",
+        "Hàm số tăng trên $(0;+\\infty)$."
+      ],
+      "answer": "TTFF",
+      "solution": "a) Đúng. Cần $x+1\\gt0$, tức $x\\gt-1$.\nb) Đúng. Ta có $h'(x)=-x/(x+1)$ dương trên $(-1;0)$ và âm trên $(0;+\\infty)$. Giá trị lớn nhất $h(0)=0$ chỉ đạt tại $0$.\nc) Sai. Tiếp tuyến có phương trình $y=\\ln2-1-(x-1)/2$. Khi $x=0$ được $y=\\ln2-1/2$.\nd) Sai. Đạo hàm âm trên toàn khoảng đã cho, nên hàm giảm.",
+      "code": "rgdvp4",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Vận tốc và gia tốc",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Một xe chuyển động thẳng có tọa độ $s(t)=t^3-12t^2+48t$ mét, $0\\le t\\le7$ giây. Xét các phát biểu.",
+      "options": [
+        "Vận tốc ban đầu bằng $48$ m/s.",
+        "Xe đổi chiều tại thời điểm $t=4$.",
+        "Gia tốc tại $t=6$ bằng $12$ m/s².",
+        "Quãng đường trong bảy giây là $89$ m."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Vận tốc $v=s'=3(t-4)^2$ nên $v(0)=48$ m/s.\nb) Sai. Vận tốc bằng không ở $4$ nhưng dương ở hai phía, do đó xe không đổi chiều.\nc) Đúng. Ta có $a=v'=6t-24$, cho $a(6)=12$ m/s².\nd) Sai. Vì $v\\ge0$, quãng đường là $s(7)-s(0)=343-588+336=91$ m.",
+      "code": "rgdvp4",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Đồ thị và tham số",
+      "levels": [
+        "TH",
+        "VDC",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho hàm số $f(x)=x^3-12x+1$. Đánh giá các mệnh đề.",
+      "options": [
+        "Hàm số tăng trên $(-2;2)$.",
+        "Có $31$ giá trị nguyên của $m$ để $f(x)=m$ có ba nghiệm thực phân biệt.",
+        "Điểm cực đại của đồ thị có tọa độ $(-2;17)$.",
+        "Tiếp tuyến tại điểm có hoành độ $0$ có hệ số góc $12$."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Đạo hàm $3(x^2-4)$ âm trên khoảng nên hàm giảm.\nb) Đúng. Hàm tăng trên hai khoảng ngoài, giảm ở giữa với $f(-2)=17,f(2)=-15$, giới hạn hai đầu lần lượt là $-\\infty,+\\infty$. Ba nghiệm phân biệt đòi hỏi và chỉ cần $-15\\lt m\\lt17$, tức từ $-14$ đến $16$, có $31$ số nguyên.\nc) Đúng. Đạo hàm đổi từ dương sang âm tại $-2$, và $f(-2)=17$.\nd) Sai. Hệ số góc là $f'(0)=-12$.",
+      "code": "rgdvp4",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tối ưu và tọa độ vectơ",
+      "levels": [
+        "VD",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trong không gian $Oxyz$ cho $P(2;4;-2)$ và $Q(6;0;2)$. Kiểm tra các phát biểu sau.",
+      "options": [
+        "Khi $X$ thuộc mặt phẳng $(Oxy)$, giá trị nhỏ nhất của $XP^2+XQ^2$ là $24$.",
+        "Độ dài $\\overrightarrow{PQ}$ bằng $4\\sqrt2$.",
+        "Hai vectơ $\\overrightarrow{OP},\\overrightarrow{OQ}$ tạo góc nhọn.",
+        "Trung điểm $PQ$ thuộc trục $Ox$."
+      ],
+      "answer": "TFTF",
+      "solution": "a) Đúng. Trung điểm là $I(4;2;0)$ thuộc mặt phẳng. Ta có $XP^2+XQ^2=2XI^2+PQ^2/2=2XI^2+24$, nhỏ nhất tại $I$.\nb) Sai. Ta có $\\overrightarrow{PQ}=(4;-4;4)$ nên độ dài bằng $4\\sqrt3$.\nc) Đúng. Tích vô hướng $12+0-4=8$ dương và hai vectơ không cùng phương nên góc nhọn.\nd) Sai. Tung độ của trung điểm bằng $2$ nên điểm này không thuộc $Ox$.",
+      "code": "rgdvp4",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Khoảng cách trong tứ diện",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một tứ diện $OABC$ có ba cạnh $OA,OB,OC$ đôi một vuông góc và dài lần lượt $3,4,12$ cm. Tính khoảng cách từ $O$ tới mặt phẳng $(ABC)$ theo cm, làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "2,35",
+      "solution": "Chọn ba trục theo ba cạnh từ $O$. Phương trình $(ABC)$ là $x/3+y/4+z/12=1$ hay $4x+3y+z=12$. Khoảng cách là $12/\\sqrt{26}\\approx2{,}3534$ cm, làm tròn được $2{,}35$ cm.",
+      "code": "rgdvp4",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-statistics-probability",
+      "skill": "Xác suất có điều kiện",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một đội gồm $6$ lái xe và $4$ kỹ thuật viên. Chọn ngẫu nhiên đồng khả năng $4$ người. Biết nhóm được chọn có ít nhất một kỹ thuật viên. Xác suất để có đúng hai kỹ thuật viên là $a/b$ tối giản với $a,b$ nguyên dương. Tính $a+b$.",
+      "options": [],
+      "answer": "19",
+      "solution": "Trong $\\binom{10}4=210$ nhóm, loại $\\binom64=15$ nhóm toàn lái xe. Còn $195$ nhóm đồng khả năng theo điều kiện. Có $\\binom42\\binom62=90$ nhóm thỏa yêu cầu. Do đó xác suất $90/195=6/13$, suy ra $a+b=19$.",
+      "code": "rgdvp4",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Thời gian di chuyển nhỏ nhất",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một máy bay đi thẳng từ $A$ tới $B$ cách nhau $360$ km rồi quay về ngay. Vận tốc đối với không khí là $v$ km/h với $100\\le v\\le180$. Gió dọc tuyến tốc độ $20$ km/h, lượt đi xuôi gió. Tính thời gian bay khứ hồi nhỏ nhất theo giờ, làm tròn đến hàng phần trăm.",
+      "options": [],
+      "answer": "4,05",
+      "solution": "Tổng thời gian là $360/(v+20)+360/(v-20)$. Cả hai mẫu dương và tăng theo $v$, nên tổng giảm. Chọn $v=180$ cho thời gian $360/200+360/160=4{,}05$ giờ.",
+      "code": "rgdvp4",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu chi phí điều xe",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Cần chở đúng $240$ tấn hàng bằng các xe giống nhau, mỗi xe chở tối đa $16$ tấn. Chi phí cho xe chở $x$ tấn là $144+x^2$ nghìn đồng. Mỗi xe chạy một chuyến. Có đủ xe và có thể chia hàng liên tục. Cần dùng bao nhiêu xe để chi phí thấp nhất?",
+      "options": [],
+      "answer": "20",
+      "solution": "Với $n\\ge15$ xe có tải trọng thực chở $x_i$, bất đẳng thức Cauchy cho $\\sum x_i^2\\ge240^2/n$. Chia đều khả thi vì $240/n\\le16$. Chi phí nhỏ nhất với $n$ xe là $144n+57600/n\\ge2\\sqrt{144\\cdot57600}=5760$ nghìn đồng. Dấu bằng khi $144n=57600/n$, tức $n=20$ nguyên, mỗi xe chở $12$ tấn.",
+      "code": "rgdvp4",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-coordinates-space",
+      "skill": "Đường thẳng và mặt cầu",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Trong $Oxyz$, một thiết bị chuyển động trên đường thẳng $x=1+2t,y=2-t,z=3+2t$ với $t$ thực. Vùng thu tín hiệu là khối cầu tâm $I(3;1;5)$ bán kính $7$. Tính độ dài đoạn đường nằm trong vùng thu tín hiệu.",
+      "options": [],
+      "answer": "14",
+      "solution": "Tại $t=1$ thiết bị qua $I(3;1;5)$. Đường thẳng đi qua tâm nên đoạn nằm trong khối cầu là một đường kính, dài $2\\cdot7=14$.",
+      "code": "rgdvp4",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Góc giữa hai đường chéo hình hộp",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=3$, $AD=4$, $AA'=12$. Gọi $\\beta$ là góc giữa $AC'$ và $BD'$. Viết $\\cos\\beta=p/q$ tối giản với $p,q$ nguyên dương. Tính $p+q$.",
+      "options": [],
+      "answer": "320",
+      "solution": "Chọn hệ trục theo $AB,AD,AA'$ với gốc $A$. Hai vectơ chỉ phương là $(3;4;12)$ và $(-3;4;12)$, cùng độ dài $13$. Tích vô hướng bằng $-9+16+144=151$. Vì tích này dương nên $\\cos\\beta=151/169$, phân số đã tối giản và $p+q=320$.",
+      "code": "rgdvp4",
       "anchor": "q22",
       "title": "Câu 22",
       "variant": false
