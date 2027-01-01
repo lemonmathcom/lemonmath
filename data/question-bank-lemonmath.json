@@ -55395,6 +55395,1921 @@
         "key": "2",
         "expl": "$45^\\circ$ và $60^\\circ$."
       }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 1,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nCó bao nhiêu học sinh được điểm $8$?",
+        "opts": [
+          "$6$",
+          "$5$",
+          "$7$",
+          "$8$"
+        ],
+        "key": "C",
+        "expl": "Đếm các số $8$ trong dãy: có $7$ lần."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 2,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nĐiểm nào có nhiều học sinh đạt được nhất?",
+        "opts": [
+          "$9$",
+          "$10$",
+          "$7$",
+          "$8$"
+        ],
+        "key": "D",
+        "expl": "Điểm $8$ xuất hiện $7$ lần, nhiều nhất."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 3,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số cây mỗi lớp trồng được, mỗi biểu tượng ● ứng với $5$ cây:\n\nLớp 6A: ●●●●\n\nLớp 6B: ●●●●●●\n\nLớp 6C: ●●●\n\nLớp 6D: ●●●●●\n\nLớp nào trồng được nhiều cây nhất và trồng được bao nhiêu cây?",
+        "opts": [
+          "Lớp 6D, $25$ cây",
+          "Lớp 6B, $30$ cây",
+          "Lớp 6B, $6$ cây",
+          "Lớp 6A, $20$ cây"
+        ],
+        "key": "B",
+        "expl": "Lớp 6B có $6$ biểu tượng: $6\\cdot5=30$ cây."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 4,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số cây mỗi lớp trồng được, mỗi biểu tượng ● ứng với $5$ cây:\n\nLớp 6A: ●●●●\n\nLớp 6B: ●●●●●●\n\nLớp 6C: ●●●\n\nLớp 6D: ●●●●●\n\nCả bốn lớp trồng được tất cả bao nhiêu cây?",
+        "opts": [
+          "$90$",
+          "$18$",
+          "$80$",
+          "$100$"
+        ],
+        "key": "A",
+        "expl": "Có $18$ biểu tượng: $18\\cdot5=90$ cây."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 5,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nSố học sinh đạt điểm từ $9$ trở lên chiếm bao nhiêu phần trăm số học sinh của tổ?",
+        "opts": [
+          "$30\\%$",
+          "$35\\%$",
+          "$25\\%$",
+          "$20\\%$"
+        ],
+        "key": "A",
+        "expl": "Điểm $9$: $4$ bạn, điểm $10$: $2$ bạn; $\\dfrac{6}{20}=30\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 6,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số cây mỗi lớp trồng được, mỗi biểu tượng ● ứng với $5$ cây:\n\nLớp 6A: ●●●●\n\nLớp 6B: ●●●●●●\n\nLớp 6C: ●●●\n\nLớp 6D: ●●●●●\n\nLớp 6B trồng nhiều hơn lớp 6C bao nhiêu phần trăm số cây của lớp 6C?",
+        "opts": [
+          "$15\\%$",
+          "$50\\%$",
+          "$200\\%$",
+          "$100\\%$"
+        ],
+        "key": "D",
+        "expl": "6B: $30$ cây, 6C: $15$ cây; nhiều hơn $15$ cây, bằng $100\\%$ số cây của 6C."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 7,
+      "dang": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Để biết món ăn sáng yêu thích của học sinh trong lớp, cách thu thập dữ liệu nào phù hợp nhất?",
+        "opts": [
+          "Tìm trên mạng",
+          "Phát phiếu hỏi từng bạn trong lớp",
+          "Xem thực đơn của căng tin",
+          "Hỏi riêng cô giáo chủ nhiệm"
+        ],
+        "key": "B",
+        "expl": "Phải hỏi chính những người cần khảo sát."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 8,
+      "dang": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Bạn An ghi lại chiều cao (cm) của $5$ bạn: $145;\\ 150;\\ 1{,}48;\\ 152;\\ 149$. Giá trị nào không hợp lí?",
+        "opts": [
+          "$145$",
+          "$149$",
+          "$1{,}48$",
+          "$152$"
+        ],
+        "key": "C",
+        "expl": "Chiều cao tính bằng cm của học sinh lớp 6 không thể là $1{,}48$; có lẽ bạn An ghi nhầm đơn vị mét."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 9,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $20$ giá trị trong dãy dữ liệu.",
+          "Có $2$ học sinh được điểm $10$.",
+          "Có $4$ học sinh được điểm $7$.",
+          "Điểm thấp nhất là $6$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Điểm thấp nhất là $5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 10,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số cây mỗi lớp trồng được, mỗi biểu tượng ● ứng với $5$ cây:\n\nLớp 6A: ●●●●\n\nLớp 6B: ●●●●●●\n\nLớp 6C: ●●●\n\nLớp 6D: ●●●●●\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lớp 6A trồng được $20$ cây.",
+          "Lớp 6C trồng ít cây nhất.",
+          "Lớp 6D trồng nhiều hơn lớp 6A $5$ cây.",
+          "Lớp 6B trồng gấp $3$ lần lớp 6C."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "6B: $30$ cây, 6C: $15$ cây, gấp $2$ lần."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 11,
+      "dang": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "NB",
+        "TH"
+      ],
+      "vi": {
+        "q": "Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Dữ liệu có thể là số hoặc không phải là số.",
+          "Tên các môn học là dữ liệu không phải là số.",
+          "Cân nặng của học sinh là dữ liệu số.",
+          "Màu sắc yêu thích là dữ liệu số."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Màu sắc là dữ liệu không phải là số."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 12,
+      "dang": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Để tìm hiểu thời gian tự học mỗi ngày của học sinh lớp 6A, bạn Minh hỏi $5$ bạn ngồi gần mình. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Thời gian tự học là dữ liệu số.",
+          "Kết quả có thể chưa đại diện cho cả lớp.",
+          "Để biết chính xác hơn, nên hỏi tất cả các bạn trong lớp.",
+          "Chỉ cần hỏi $5$ bạn là chắc chắn biết được thời gian tự học của cả lớp."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$5$ bạn ngồi gần nhau chưa chắc đại diện cho cả lớp."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 13,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Số anh chị em ruột của $15$ học sinh: $1;\\ 2;\\ 0;\\ 1;\\ 1;\\ 3;\\ 2;\\ 1;\\ 0;\\ 1;\\ 2;\\ 1;\\ 1;\\ 0;\\ 2$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $3$ học sinh không có anh chị em ruột.",
+          "Có $7$ học sinh có đúng $1$ anh chị em ruột.",
+          "Có $4$ học sinh có $2$ anh chị em ruột.",
+          "Số học sinh có từ $2$ anh chị em ruột trở lên nhiều hơn số học sinh có $1$ anh chị em ruột."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Từ $2$ trở lên: $4+1=5<7$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 14,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số vé xem phim bán được, mỗi biểu tượng ● ứng với $10$ vé: Thứ Sáu ●●●; Thứ Bảy ●●●●●●; Chủ nhật ●●●●●●●. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Thứ Sáu bán được $30$ vé.",
+          "Chủ nhật bán được nhiều vé nhất.",
+          "Ba ngày bán được $160$ vé.",
+          "Thứ Bảy bán gấp đôi Thứ Sáu."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "$3+6+7=16$ biểu tượng, tức $160$ vé; $60=2\\cdot30$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 15,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bảng thống kê số bạn chọn mỗi màu: Đỏ $8$; Xanh $12$; Vàng $5$; Tím $5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $30$ bạn được hỏi.",
+          "Màu xanh được chọn nhiều nhất.",
+          "Màu vàng và màu tím được chọn như nhau.",
+          "Số bạn chọn màu đỏ bằng nửa số bạn chọn màu xanh."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$8\\ne12:2=6$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 16,
+      "dang": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Để biết loại quả được ưa thích nhất, lớp trưởng ghi lại ý kiến: cam, xoài, cam, táo, xoài, cam, nho, cam, xoài, táo. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $10$ bạn được hỏi.",
+          "Cam được chọn nhiều nhất.",
+          "Xoài được $3$ bạn chọn.",
+          "Nho được chọn nhiều hơn táo."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Cam $4$, xoài $3$, táo $2$, nho $1$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 17,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $7$ học sinh được điểm $8$.",
+          "Có $4$ học sinh được điểm $9$.",
+          "Số học sinh được điểm dưới $7$ là $3$.",
+          "Hơn một nửa số học sinh được điểm từ $8$ trở lên."
+        ],
+        "key": "ĐĐĐĐ",
+        "expl": "Điểm $5$, $6$: $3$ bạn; từ $8$ trở lên: $7+4+2=13>10$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 18,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong một biểu đồ tranh, mỗi biểu tượng ● ứng với $4$ học sinh, nửa biểu tượng ứng với $2$ học sinh. Hàng của lớp 6A có $5$ biểu tượng rưỡi. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Lớp 6A có $22$ học sinh được biểu diễn.",
+          "Nếu lớp 6B có $18$ học sinh thì hàng 6B có $4$ biểu tượng rưỡi.",
+          "Nửa biểu tượng ứng với $2$ học sinh.",
+          "Lớp có $20$ học sinh được biểu diễn bằng $4$ biểu tượng."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$20:4=5$ biểu tượng."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 19,
+      "dang": "Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bảng ghi số lượt mượn sách của $4$ bạn: An $5$; Bình $-2$; Chi $7$; Dũng $4$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Giá trị $-2$ không hợp lí.",
+          "Số lượt mượn sách phải là số tự nhiên.",
+          "Chi mượn nhiều nhất.",
+          "Bình mượn ít nhất với $-2$ lượt."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Không thể có số lượt mượn âm, nên dữ liệu của Bình bị ghi sai."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 20,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nCó bao nhiêu học sinh được điểm $9$?",
+        "opts": [],
+        "key": "4",
+        "expl": "Đếm các số $9$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 21,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Điểm kiểm tra môn Toán của $20$ học sinh tổ 1 như sau:\n\n$7;\\ 8;\\ 9;\\ 6;\\ 8;\\ 10;\\ 7;\\ 8;\\ 9;\\ 5;\\ 8;\\ 7;\\ 9;\\ 8;\\ 6;\\ 10;\\ 8;\\ 7;\\ 9;\\ 8$.\n\nCó bao nhiêu học sinh được điểm dưới $8$?",
+        "opts": [],
+        "key": "7",
+        "expl": "Điểm $5$: $1$; $6$: $2$; $7$: $4$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 22,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số cây mỗi lớp trồng được, mỗi biểu tượng ● ứng với $5$ cây:\n\nLớp 6A: ●●●●\n\nLớp 6B: ●●●●●●\n\nLớp 6C: ●●●\n\nLớp 6D: ●●●●●\n\nLớp 6D trồng được bao nhiêu cây?",
+        "opts": [],
+        "key": "25",
+        "expl": "$5\\cdot5=25$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 23,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ tranh cho biết số cây mỗi lớp trồng được, mỗi biểu tượng ● ứng với $5$ cây:\n\nLớp 6A: ●●●●\n\nLớp 6B: ●●●●●●\n\nLớp 6C: ●●●\n\nLớp 6D: ●●●●●\n\nLớp 6B trồng nhiều hơn lớp 6A bao nhiêu cây?",
+        "opts": [],
+        "key": "10",
+        "expl": "$30-20=10$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 24,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số anh chị em ruột của $15$ học sinh: $1;\\ 2;\\ 0;\\ 1;\\ 1;\\ 3;\\ 2;\\ 1;\\ 0;\\ 1;\\ 2;\\ 1;\\ 1;\\ 0;\\ 2$. Có bao nhiêu học sinh có đúng $1$ anh chị em ruột?",
+        "opts": [],
+        "key": "7",
+        "expl": "Đếm các số $1$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 25,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Bảng thống kê số bạn chọn mỗi màu: Đỏ $8$; Xanh $12$; Vàng $5$; Tím $5$. Có tất cả bao nhiêu bạn được hỏi?",
+        "opts": [],
+        "key": "30",
+        "expl": "$8+12+5+5=30$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 26,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong biểu đồ tranh, mỗi biểu tượng ứng với $6$ quyển sách. Một hàng có $7$ biểu tượng. Hàng đó biểu diễn bao nhiêu quyển sách?",
+        "opts": [],
+        "key": "42",
+        "expl": "$7\\cdot6=42$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 27,
+      "dang": "Đọc biểu đồ tranh",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Trong biểu đồ tranh, mỗi biểu tượng ứng với $8$ học sinh. Cần bao nhiêu biểu tượng để biểu diễn $56$ học sinh?",
+        "opts": [],
+        "key": "7",
+        "expl": "$56:8=7$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 28,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Số bàn thắng của một đội trong $8$ trận: $2;\\ 0;\\ 3;\\ 1;\\ 2;\\ 4;\\ 0;\\ 2$. Đội đã ghi tổng cộng bao nhiêu bàn thắng?",
+        "opts": [],
+        "key": "14",
+        "expl": "$2+0+3+1+2+4+0+2=14$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/data-collection",
+      "no": 29,
+      "dang": "Lập bảng thống kê từ dữ liệu ban đầu",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Số bàn thắng của một đội trong $8$ trận: $2;\\ 0;\\ 3;\\ 1;\\ 2;\\ 4;\\ 0;\\ 2$. Có bao nhiêu trận đội không ghi được bàn nào?",
+        "opts": [],
+        "key": "2",
+        "expl": "Có $2$ số $0$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 30,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nNgày nào thư viện cho mượn nhiều sách nhất?",
+        "opts": [
+          "Thứ Ba",
+          "Thứ Hai",
+          "Thứ Năm",
+          "Thứ Sáu"
+        ],
+        "key": "D",
+        "expl": "Cột Thứ Sáu cao nhất, $60$ quyển."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 31,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nNgày nào thư viện cho mượn ít sách nhất?",
+        "opts": [
+          "Thứ Tư",
+          "Thứ Sáu",
+          "Thứ Năm",
+          "Thứ Hai"
+        ],
+        "key": "C",
+        "expl": "Cột Thứ Năm thấp nhất, $25$ quyển."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 32,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nThứ Tư thư viện cho mượn bao nhiêu quyển sách?",
+        "opts": [
+          "$25$",
+          "$40$",
+          "$50$",
+          "$35$"
+        ],
+        "key": "B",
+        "expl": "Đọc giá trị của cột Thứ Tư."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 33,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nMôn nào được nhiều bạn nam thích nhất?",
+        "opts": [
+          "Bóng đá",
+          "Cờ vua",
+          "Bơi",
+          "Cầu lông"
+        ],
+        "key": "A",
+        "expl": "Cột nam của Bóng đá cao nhất, $12$ bạn."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 34,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "NB"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nMôn nào được nhiều bạn nữ thích nhất?",
+        "opts": [
+          "Bóng đá",
+          "Bơi",
+          "Cầu lông",
+          "Cờ vua"
+        ],
+        "key": "C",
+        "expl": "Cột nữ của Cầu lông cao nhất, $9$ bạn."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 35,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nCả tuần thư viện cho mượn tất cả bao nhiêu quyển sách?",
+        "opts": [
+          "$200$",
+          "$210$",
+          "$220$",
+          "$180$"
+        ],
+        "key": "B",
+        "expl": "$35+50+40+25+60=210$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 36,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nThứ Sáu cho mượn nhiều hơn Thứ Năm bao nhiêu quyển?",
+        "opts": [
+          "$35$",
+          "$25$",
+          "$85$",
+          "$60$"
+        ],
+        "key": "A",
+        "expl": "$60-25=35$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 37,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nTrung bình mỗi ngày thư viện cho mượn bao nhiêu quyển sách?",
+        "opts": [
+          "$50$",
+          "$40$",
+          "$45$",
+          "$42$"
+        ],
+        "key": "D",
+        "expl": "$210:5=42$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 38,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nCó bao nhiêu ngày thư viện cho mượn từ $40$ quyển trở lên?",
+        "opts": [
+          "$1$",
+          "$3$",
+          "$2$",
+          "$4$"
+        ],
+        "key": "B",
+        "expl": "Thứ Ba, Thứ Tư, Thứ Sáu."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 39,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nLớp 6A có bao nhiêu học sinh tham gia khảo sát (mỗi bạn chọn một môn)?",
+        "opts": [
+          "$44$",
+          "$40$",
+          "$20$",
+          "$24$"
+        ],
+        "key": "A",
+        "expl": "Nam $24$, nữ $20$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 40,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nMôn nào có tổng số bạn thích nhiều nhất?",
+        "opts": [
+          "Bơi",
+          "Cờ vua",
+          "Bóng đá",
+          "Cầu lông"
+        ],
+        "key": "C",
+        "expl": "Bóng đá $15$, cầu lông $14$, bơi $10$, cờ vua $5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 41,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nỞ môn nào số bạn nữ nhiều hơn số bạn nam?",
+        "opts": [
+          "Chỉ Bơi",
+          "Chỉ Cầu lông",
+          "Bóng đá và Cờ vua",
+          "Cầu lông và Bơi"
+        ],
+        "key": "D",
+        "expl": "Cầu lông $9>5$, Bơi $6>4$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 42,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nSố bạn nam thích bóng đá gấp mấy lần số bạn nữ thích bóng đá?",
+        "opts": [
+          "$3$ lần",
+          "$9$ lần",
+          "$2$ lần",
+          "$4$ lần"
+        ],
+        "key": "D",
+        "expl": "$12:3=4$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 43,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số học sinh đạt giải của một trường qua các năm: 2022: $8$; 2023: $12$; 2024: $15$; 2025: $20$.\n\nTừ năm nào sang năm nào số học sinh đạt giải tăng nhiều nhất?",
+        "opts": [
+          "Từ 2024 sang 2025",
+          "Các năm tăng như nhau",
+          "Từ 2023 sang 2024",
+          "Từ 2022 sang 2023"
+        ],
+        "key": "A",
+        "expl": "Mức tăng lần lượt là $4$, $3$, $5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 44,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số học sinh đạt giải của một trường qua các năm: 2022: $8$; 2023: $12$; 2024: $15$; 2025: $20$.\n\nSố học sinh đạt giải năm 2025 tăng bao nhiêu phần trăm so với năm 2022?",
+        "opts": [
+          "$250\\%$",
+          "$150\\%$",
+          "$60\\%$",
+          "$12\\%$"
+        ],
+        "key": "B",
+        "expl": "Tăng $12$ học sinh; $\\dfrac{12}{8}=150\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 45,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nSố sách cho mượn ngày Thứ Sáu chiếm khoảng bao nhiêu phần trăm số sách cho mượn cả tuần (làm tròn đến hàng đơn vị)?",
+        "opts": [
+          "$25\\%$",
+          "$60\\%$",
+          "$29\\%$",
+          "$30\\%$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{60}{210}\\approx0{,}2857\\approx29\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 46,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nSố bạn nữ tham gia khảo sát chiếm bao nhiêu phần trăm số học sinh tham gia khảo sát (làm tròn đến hàng đơn vị)?",
+        "opts": [
+          "$45\\%$",
+          "$20\\%$",
+          "$50\\%$",
+          "$55\\%$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{20}{44}\\approx45\\%$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 47,
+      "dang": "Đọc biểu đồ cột",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết lượng mưa (mm) của $4$ tháng: tháng 5: $120$; tháng 6: $180$; tháng 7: $240$; tháng 8: $210$.\n\nLượng mưa trung bình mỗi tháng là",
+        "opts": [
+          "$750$ mm",
+          "$210$ mm",
+          "$180$ mm",
+          "$187{,}5$ mm"
+        ],
+        "key": "D",
+        "expl": "$(120+180+240+210):4=750:4=187{,}5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 48,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nNếu lớp muốn chọn một môn mà cả nam và nữ đều có ít nhất $5$ bạn thích, thì có thể chọn môn nào?",
+        "opts": [
+          "Bơi",
+          "Cầu lông",
+          "Cờ vua",
+          "Bóng đá"
+        ],
+        "key": "B",
+        "expl": "Cầu lông: nam $5$, nữ $9$; các môn khác có một nhóm ít hơn $5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 49,
+      "dang": "Đọc biểu đồ cột",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Thứ Ba cho mượn $50$ quyển.",
+          "Thứ Năm cho mượn ít nhất.",
+          "Thứ Hai cho mượn nhiều hơn Thứ Tư.",
+          "Thứ Sáu cho mượn gấp đôi Thứ Hai."
+        ],
+        "key": "ĐĐSS",
+        "expl": "$35<40$; $60\\ne70$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 50,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $12$ bạn nam thích bóng đá.",
+          "Có $2$ bạn nữ thích cờ vua.",
+          "Số bạn thích bơi là $10$.",
+          "Số bạn nam nhiều hơn số bạn nữ $2$ bạn."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Nam $24$, nữ $20$: nhiều hơn $4$ bạn."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 51,
+      "dang": "Đọc biểu đồ cột",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tổng số sách cho mượn cả tuần là $210$ quyển.",
+          "Ba ngày đầu tuần cho mượn $125$ quyển.",
+          "Hai ngày cuối tuần cho mượn ít hơn ba ngày đầu tuần.",
+          "Thứ Sáu chiếm hơn một phần ba số sách cả tuần."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Hai ngày cuối $85<125$; $60<70=\\dfrac{210}{3}$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 52,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nXét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số bạn thích cầu lông là $14$.",
+          "Cầu lông được nữ thích nhiều hơn nam.",
+          "Cờ vua là môn có ít bạn thích nhất.",
+          "Bóng đá có tổng số bạn thích gấp $3$ lần bơi."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Bóng đá $15$, bơi $10$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 53,
+      "dang": "Đọc biểu đồ cột",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số học sinh đạt giải của một trường qua các năm: 2022: $8$; 2023: $12$; 2024: $15$; 2025: $20$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Số học sinh đạt giải tăng đều qua các năm.",
+          "Năm 2025 có nhiều học sinh đạt giải nhất.",
+          "Tổng số học sinh đạt giải trong $4$ năm là $55$.",
+          "Số học sinh đạt giải năm 2025 gấp đôi năm 2022."
+        ],
+        "key": "SĐĐS",
+        "expl": "Mức tăng $4$, $3$, $5$ không đều; $20\\ne16$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 54,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết điểm trung bình môn Toán của lớp 6A và 6B qua hai học kì: Học kì I: 6A $7{,}2$, 6B $6{,}8$; Học kì II: 6A $7{,}5$, 6B $7{,}6$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Ở học kì I, lớp 6A có điểm cao hơn lớp 6B.",
+          "Ở học kì II, lớp 6B có điểm cao hơn lớp 6A.",
+          "Cả hai lớp đều tiến bộ từ học kì I sang học kì II.",
+          "Lớp 6A tiến bộ nhiều hơn lớp 6B."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "6A tăng $0{,}3$, 6B tăng $0{,}8$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 55,
+      "dang": "Đọc biểu đồ cột",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết lượng mưa (mm) của $4$ tháng: tháng 5: $120$; tháng 6: $180$; tháng 7: $240$; tháng 8: $210$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Tháng 7 mưa nhiều nhất.",
+          "Tổng lượng mưa $4$ tháng là $750$ mm.",
+          "Lượng mưa tháng 7 gấp đôi tháng 5.",
+          "Lượng mưa giảm liên tục từ tháng 5 đến tháng 8."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Tăng đến tháng 7 rồi mới giảm."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 56,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số cây nam và nữ của lớp 6C trồng trong ba đợt: Đợt 1: nam $15$, nữ $12$; Đợt 2: nam $18$, nữ $20$; Đợt 3: nam $10$, nữ $14$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Đợt 2 trồng được nhiều cây nhất.",
+          "Nữ trồng được $46$ cây.",
+          "Nam trồng được nhiều cây hơn nữ.",
+          "Cả lớp trồng được $89$ cây."
+        ],
+        "key": "ĐĐSĐ",
+        "expl": "Nam $43$, nữ $46$; tổng $89$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 57,
+      "dang": "Đọc biểu đồ cột",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bảng số liệu số học sinh mỗi khối: Khối 6: $240$; Khối 7: $220$; Khối 8: $200$; Khối 9: $180$. Bạn Lan vẽ biểu đồ cột biểu diễn bảng này. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Biểu đồ có $4$ cột.",
+          "Cột khối 6 cao nhất.",
+          "Các cột giảm dần từ khối 6 đến khối 9.",
+          "Nếu mỗi vạch chia ứng với $50$ học sinh thì cột khối 8 cao đúng $5$ vạch."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$200:50=4$ vạch."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 58,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số sản phẩm hai tổ làm được trong $3$ ngày: Ngày 1: tổ A $30$, tổ B $25$; Ngày 2: tổ A $28$, tổ B $35$; Ngày 3: tổ A $32$, tổ B $30$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Ngày 2 tổ B làm nhiều hơn tổ A.",
+          "Tổ A làm được $90$ sản phẩm.",
+          "Tổ B làm được $90$ sản phẩm.",
+          "Tổ A làm nhiều hơn tổ B trong cả ba ngày."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Ngày 2 tổ B làm nhiều hơn."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 59,
+      "dang": "Đọc biểu đồ cột",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số khách đến một nhà sách: Thứ Bảy $150$; Chủ nhật $200$; Thứ Hai $80$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Chủ nhật có nhiều khách nhất.",
+          "Cuối tuần (Thứ Bảy và Chủ nhật) có $350$ khách.",
+          "Thứ Hai có ít hơn Thứ Bảy $70$ khách.",
+          "Số khách Chủ nhật gấp $3$ lần Thứ Hai."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "$200:80=2{,}5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 60,
+      "dang": "Đọc biểu đồ cột",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nThứ Ba cho mượn nhiều hơn Thứ Hai bao nhiêu quyển?",
+        "opts": [],
+        "key": "15",
+        "expl": "$50-35=15$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 61,
+      "dang": "Đọc biểu đồ cột",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nTổng số sách cho mượn ngày Thứ Hai và Thứ Năm là bao nhiêu quyển?",
+        "opts": [],
+        "key": "60",
+        "expl": "$35+25=60$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 62,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nCó bao nhiêu bạn nam tham gia khảo sát?",
+        "opts": [],
+        "key": "24",
+        "expl": "$12+5+4+3=24$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 63,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nCó bao nhiêu bạn nữ tham gia khảo sát?",
+        "opts": [],
+        "key": "20",
+        "expl": "$3+9+6+2=20$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 64,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số học sinh nam và nữ thích mỗi môn thể thao của lớp 6A:\n\nBóng đá: nam $12$, nữ $3$; Cầu lông: nam $5$, nữ $9$; Bơi: nam $4$, nữ $6$; Cờ vua: nam $3$, nữ $2$.\n\nCó bao nhiêu bạn thích cầu lông?",
+        "opts": [],
+        "key": "14",
+        "expl": "$5+9=14$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 65,
+      "dang": "Đọc biểu đồ cột",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết lượng mưa (mm) của $4$ tháng: tháng 5: $120$; tháng 6: $180$; tháng 7: $240$; tháng 8: $210$. Tháng 7 mưa nhiều hơn tháng 6 bao nhiêu milimét?",
+        "opts": [],
+        "key": "60",
+        "expl": "$240-180=60$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 66,
+      "dang": "Đọc biểu đồ cột",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số sách thư viện cho mượn trong một tuần:\n\nThứ Hai: $35$ quyển; Thứ Ba: $50$ quyển; Thứ Tư: $40$ quyển; Thứ Năm: $25$ quyển; Thứ Sáu: $60$ quyển.\n\nTrung bình mỗi ngày thư viện cho mượn bao nhiêu quyển sách?",
+        "opts": [],
+        "key": "42",
+        "expl": "$210:5=42$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 67,
+      "dang": "Đọc biểu đồ cột kép",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột kép cho biết số sản phẩm hai tổ làm được trong $3$ ngày: Ngày 1: tổ A $30$, tổ B $25$; Ngày 2: tổ A $28$, tổ B $35$; Ngày 3: tổ A $32$, tổ B $30$. Cả hai tổ làm được bao nhiêu sản phẩm?",
+        "opts": [],
+        "key": "180",
+        "expl": "$90+90=180$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 68,
+      "dang": "Đọc biểu đồ cột",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết số học sinh đạt giải của một trường qua các năm: 2022: $8$; 2023: $12$; 2024: $15$; 2025: $20$. Tổng số học sinh đạt giải trong $4$ năm là bao nhiêu?",
+        "opts": [],
+        "key": "55",
+        "expl": "$8+12+15+20=55$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/g6-bar-charts",
+      "no": 69,
+      "dang": "Đọc biểu đồ cột",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Biểu đồ cột cho biết lượng mưa (mm) của $4$ tháng: tháng 5: $120$; tháng 6: $180$; tháng 7: $240$; tháng 8: $210$. Tính tổng lượng mưa của $4$ tháng (mm).",
+        "opts": [],
+        "key": "750",
+        "expl": "$120+180+240+210=750$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 70,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc $6$ mặt. Số kết quả có thể của mặt xuất hiện là",
+        "opts": [
+          "$1$",
+          "$3$",
+          "$6$",
+          "$12$"
+        ],
+        "key": "C",
+        "expl": "Mặt xuất hiện có thể có $1$, $2$, $3$, $4$, $5$ hoặc $6$ chấm."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 71,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc. Sự kiện “Mặt xuất hiện có số chấm là số chẵn” xảy ra khi mặt xuất hiện là",
+        "opts": [
+          "$2$, $4$ hoặc $6$ chấm",
+          "$2$ hoặc $4$ chấm",
+          "chỉ $6$ chấm",
+          "$1$, $3$ hoặc $5$ chấm"
+        ],
+        "key": "A",
+        "expl": "Các số chẵn từ $1$ đến $6$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 72,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tung một đồng xu $50$ lần thấy có $22$ lần xuất hiện mặt ngửa. Xác suất thực nghiệm của sự kiện “Xuất hiện mặt ngửa” là",
+        "opts": [
+          "$\\dfrac{22}{28}$",
+          "$\\dfrac{11}{25}$",
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{14}{25}$"
+        ],
+        "key": "B",
+        "expl": "$\\dfrac{22}{50}=\\dfrac{11}{25}$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 73,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một xạ thủ bắn $40$ phát, trúng đích $34$ phát. Xác suất thực nghiệm của sự kiện “Bắn trúng đích” là",
+        "opts": [
+          "$0{,}15$",
+          "$0{,}34$",
+          "$0{,}85$",
+          "$0{,}6$"
+        ],
+        "key": "C",
+        "expl": "$\\dfrac{34}{40}=0{,}85$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 74,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc $30$ lần, mặt $6$ chấm xuất hiện $4$ lần. Xác suất thực nghiệm của sự kiện “Không xuất hiện mặt $6$ chấm” là",
+        "opts": [
+          "$\\dfrac{4}{30}$",
+          "$\\dfrac{2}{15}$",
+          "$\\dfrac{1}{6}$",
+          "$\\dfrac{13}{15}$"
+        ],
+        "key": "D",
+        "expl": "Có $26$ lần không ra mặt $6$; $\\dfrac{26}{30}=\\dfrac{13}{15}$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 75,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một hộp có $1$ bi đỏ, $1$ bi xanh, $1$ bi vàng. Lấy ngẫu nhiên một viên bi. Sự kiện nào sau đây không thể xảy ra?",
+        "opts": [
+          "Lấy được bi đỏ",
+          "Lấy được bi trắng",
+          "Lấy được bi đỏ hoặc bi vàng",
+          "Lấy được bi xanh"
+        ],
+        "key": "B",
+        "expl": "Trong hộp không có bi trắng."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 76,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Một cửa hàng ghi lại trong $200$ khách có $120$ khách mua hàng. Xác suất thực nghiệm để một khách vào cửa hàng có mua hàng là",
+        "opts": [
+          "$0{,}6$",
+          "$0{,}4$",
+          "$1{,}2$",
+          "$0{,}12$"
+        ],
+        "key": "A",
+        "expl": "$\\dfrac{120}{200}=0{,}6$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 77,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Tung hai đồng xu cùng lúc. Số kết quả có thể là",
+        "opts": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$6$"
+        ],
+        "key": "C",
+        "expl": "SS, SN, NS, NN."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 78,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc $50$ lần, kết quả: mặt $1$: $8$ lần; mặt $2$: $7$ lần; mặt $3$: $9$ lần; mặt $4$: $10$ lần; mặt $5$: $6$ lần; mặt $6$: $10$ lần. Xác suất thực nghiệm của sự kiện “Mặt xuất hiện có số chấm là số lẻ” là",
+        "opts": [
+          "$\\dfrac{1}{2}$",
+          "$\\dfrac{3}{50}$",
+          "$\\dfrac{27}{50}$",
+          "$\\dfrac{23}{50}$"
+        ],
+        "key": "D",
+        "expl": "Mặt lẻ: $8+9+6=23$ lần."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 79,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Một bạn tung đồng xu $80$ lần, xác suất thực nghiệm của mặt sấp là $0{,}45$. Số lần xuất hiện mặt ngửa là",
+        "opts": [
+          "$45$",
+          "$40$",
+          "$36$",
+          "$44$"
+        ],
+        "key": "D",
+        "expl": "Mặt sấp $80\\cdot0{,}45=36$ lần; mặt ngửa $44$ lần."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 80,
+      "dang": "Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Trong $100$ lần lấy bi có hoàn lại từ một hộp, bạn An lấy được bi đỏ $38$ lần, bi xanh $45$ lần, còn lại là bi vàng. Xác suất thực nghiệm của sự kiện “Lấy được bi vàng” là",
+        "opts": [
+          "$0{,}83$",
+          "$0{,}17$",
+          "$0{,}38$",
+          "$0{,}45$"
+        ],
+        "key": "B",
+        "expl": "Bi vàng $100-38-45=17$ lần."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 81,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "mc",
+      "levels": [
+        "VDC"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc. Có bao nhiêu kết quả thuận lợi cho sự kiện “Số chấm xuất hiện là số nguyên tố”?",
+        "opts": [
+          "$3$",
+          "$4$",
+          "$2$",
+          "$6$"
+        ],
+        "key": "A",
+        "expl": "Các số nguyên tố là $2$, $3$, $5$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 82,
+      "dang": "Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc $20$ lần, mặt $3$ chấm xuất hiện $5$ lần. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất thực nghiệm xuất hiện mặt $3$ chấm là $\\dfrac{1}{4}$.",
+          "Xác suất thực nghiệm không xuất hiện mặt $3$ chấm là $\\dfrac{3}{4}$.",
+          "Có $15$ lần không xuất hiện mặt $3$ chấm.",
+          "Gieo thêm $20$ lần nữa chắc chắn mặt $3$ chấm xuất hiện đúng $5$ lần."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Kết quả thực nghiệm có thể thay đổi giữa các lần thử."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 83,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Tung một đồng xu hai lần liên tiếp. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $4$ kết quả có thể.",
+          "Kết quả “Sấp – Ngửa” và “Ngửa – Sấp” là khác nhau.",
+          "Sự kiện “Hai lần đều ngửa” có $1$ kết quả thuận lợi.",
+          "Sự kiện “Có ít nhất một lần sấp” có $2$ kết quả thuận lợi."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Có $3$ kết quả: SS, SN, NS."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 84,
+      "dang": "Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Một xạ thủ bắn $50$ phát, có $42$ phát trúng vòng $10$ hoặc vòng $9$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất thực nghiệm trúng vòng $9$ hoặc vòng $10$ là $0{,}84$.",
+          "Có $8$ phát không trúng vòng $9$ hay vòng $10$.",
+          "Xác suất thực nghiệm không trúng vòng $9$ hay vòng $10$ là $0{,}16$.",
+          "Xạ thủ chắc chắn bắn trúng vòng $10$ ở phát tiếp theo."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Xác suất thực nghiệm không cho biết chắc chắn kết quả lần sau."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 85,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "NB",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Một hộp có các thẻ ghi số $1$, $2$, $3$, $4$, $5$. Rút ngẫu nhiên một thẻ. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $5$ kết quả có thể.",
+          "Sự kiện “Rút được thẻ ghi số $6$” không thể xảy ra.",
+          "Sự kiện “Rút được thẻ ghi số nhỏ hơn $6$” chắc chắn xảy ra.",
+          "Sự kiện “Rút được thẻ ghi số chẵn” có $3$ kết quả thuận lợi."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Số chẵn là $2$ và $4$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 86,
+      "dang": "Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Trong $60$ ngày, có $15$ ngày trời mưa. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Xác suất thực nghiệm của sự kiện “Trời mưa” là $0{,}25$.",
+          "Có $45$ ngày không mưa.",
+          "Xác suất thực nghiệm của sự kiện “Trời không mưa” là $0{,}75$.",
+          "Xác suất thực nghiệm của sự kiện “Trời mưa” là $\\dfrac{15}{45}$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Phải chia cho tổng số ngày: $\\dfrac{15}{60}$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 87,
+      "dang": "Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc $40$ lần: mặt $1$: $6$; mặt $2$: $8$; mặt $3$: $5$; mặt $4$: $7$; mặt $5$: $9$; mặt $6$: $5$. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Mặt $5$ chấm xuất hiện nhiều nhất.",
+          "Xác suất thực nghiệm xuất hiện mặt chẵn là $0{,}5$.",
+          "Xác suất thực nghiệm xuất hiện mặt $1$ chấm là $0{,}15$.",
+          "Xác suất thực nghiệm xuất hiện mặt có số chấm lớn hơn $4$ là $0{,}25$."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Mặt chẵn $8+7+5=20$; mặt lớn hơn $4$: $9+5=14$, $\\dfrac{14}{40}=0{,}35$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 88,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "tf",
+      "levels": [
+        "NB",
+        "TH",
+        "TH",
+        "TH"
+      ],
+      "vi": {
+        "q": "Bạn Nam quay một vòng quay chia thành $4$ phần bằng nhau ghi các màu: đỏ, xanh, vàng, tím. Xét tính đúng sai của các khẳng định sau.",
+        "opts": [
+          "Có $4$ kết quả có thể.",
+          "Sự kiện “Mũi tên chỉ vào màu đỏ hoặc xanh” có $2$ kết quả thuận lợi.",
+          "Sự kiện “Mũi tên chỉ vào màu trắng” không thể xảy ra.",
+          "Quay $4$ lần thì chắc chắn mỗi màu xuất hiện đúng $1$ lần."
+        ],
+        "key": "ĐĐĐS",
+        "expl": "Các lần quay độc lập, không chắc mỗi màu đúng $1$ lần."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 89,
+      "dang": "Xác suất thực nghiệm",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tung một đồng xu $40$ lần, có $18$ lần mặt sấp. Xác suất thực nghiệm của mặt sấp viết dưới dạng số thập phân là bao nhiêu?",
+        "opts": [],
+        "key": "0,45",
+        "expl": "$\\dfrac{18}{40}=0{,}45$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 90,
+      "dang": "Xác suất thực nghiệm",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Một xạ thủ bắn $25$ phát, trúng $20$ phát. Xác suất thực nghiệm bắn trúng viết dưới dạng số thập phân là bao nhiêu?",
+        "opts": [],
+        "key": "0,8",
+        "expl": "$\\dfrac{20}{25}$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 91,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Gieo một con xúc xắc. Có bao nhiêu kết quả thuận lợi cho sự kiện “Số chấm xuất hiện lớn hơn $4$”?",
+        "opts": [],
+        "key": "2",
+        "expl": "Mặt $5$ và mặt $6$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 92,
+      "dang": "Xác suất thực nghiệm",
+      "type": "sa",
+      "levels": [
+        "VD"
+      ],
+      "vi": {
+        "q": "Gieo xúc xắc $60$ lần, xác suất thực nghiệm xuất hiện mặt $6$ chấm là $0{,}15$. Mặt $6$ chấm đã xuất hiện bao nhiêu lần?",
+        "opts": [],
+        "key": "9",
+        "expl": "$60\\cdot0{,}15=9$."
+      }
+    },
+    {
+      "pack": "lm6-tk",
+      "lesson": "g6/outcomes-and-events",
+      "no": 93,
+      "dang": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm",
+      "type": "sa",
+      "levels": [
+        "TH"
+      ],
+      "vi": {
+        "q": "Tung ba đồng xu cùng lúc. Có bao nhiêu kết quả có thể?",
+        "opts": [],
+        "key": "8",
+        "expl": "Mỗi đồng xu có $2$ khả năng: $2\\cdot2\\cdot2=8$."
+      }
     }
   ]
 }
