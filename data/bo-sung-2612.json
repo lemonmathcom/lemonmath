@@ -5319,6 +5319,174 @@
      }
     }
    }
+  },
+  "nhdtha": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Độ phân tán và phương trình đường thẳng",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdth/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdthb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Dãy số, hàm mũ và xác suất",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdth/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdthc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Ôn tập và luyện thi tốt nghiệp",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdth/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -31609,6 +31777,486 @@
    "options": [],
    "answer": "12",
    "solution": "Hàm số đổi dấu tại $x=2$. Hai diện tích bằng nhau khi và chỉ khi tích phân từ $0$ đến $b$ bằng không, tức $b^3/3-4b=0$. Vì $b>2$ nên chia hai vế cho $b$ được $b^2=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Khoảng biến thiên sau khi bỏ hai giá trị biên",
+   "skill": "Khoảng biến thiên sau khi bỏ hai giá trị biên",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chiều cao tính bằng xentimét của tám bạn là $163,158,174,167$ và $165,168,170,161$. Nếu bỏ số đo lớn nhất và số đo nhỏ nhất, khoảng biến thiên giảm bao nhiêu xentimét?",
+   "options": [],
+   "answer": "7",
+   "solution": "Ban đầu khoảng biến thiên là $174-158=16$ cm. Sau khi bỏ hai giá trị biên, hai đầu mút mới là $161$ và $170$, nên khoảng biến thiên còn $9$ cm. Mức giảm là $16-9=7$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khôi phục số liệu từ khoảng tứ phân vị",
+   "skill": "Khôi phục số liệu từ khoảng tứ phân vị",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số ghế trống trong chín suất chiếu được xếp tăng dần thành $5,8,12,13,15$ và $18,x,24,30$. Khoảng tứ phân vị bằng $13$. Tìm $x$, biết khi chia mẫu thành hai nửa ta bỏ qua trung vị chung.",
+   "options": [],
+   "answer": "22",
+   "solution": "Bỏ số ở giữa là $15$. Nửa dưới có trung vị $Q_1=(8+12)/2=10$. Suy ra $Q_3=10+13=23$. Vì $(x+24)/2=23$ nên $x=22$, đúng thứ tự đã cho.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Phương sai khi thêm một lớp",
+   "skill": "Phương sai khi thêm một lớp",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Năm lớp có sĩ số lần lượt là $43,45,46,41,40$. Thêm một lớp có sĩ số đúng bằng trung bình của năm lớp này. Gọi $V$ là phương sai của sáu sĩ số, tính bằng cách chia tổng bình phương độ lệch cho $6$. Tính $3V$.",
+   "options": [],
+   "answer": "13",
+   "solution": "Sĩ số trung bình là $215/5=43$. Thêm một lớp có sĩ số này không làm đổi trung bình. Tổng bình phương độ lệch là $0+4+9+4+9+0=26$. Do đó $3V=3\\cdot26/6=13$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Kiểm tra cả hai ngưỡng ngoại lệ",
+   "skill": "Kiểm tra cả hai ngưỡng ngoại lệ",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một mẫu có $Q_1=18$ và $Q_3=26$. Đặt $I=Q_3-Q_1$. Một số đo là ngoại lệ khi và chỉ khi nó nhỏ hơn $Q_1-\\frac32 I$ hoặc lớn hơn $Q_3+\\frac32 I$. Trong các số đo $4,6,7,37,38,39,42$ của mẫu, có bao nhiêu giá trị ngoại lệ?",
+   "options": [],
+   "answer": "3",
+   "solution": "Ta có $I=8$ nên hai ngưỡng là $18-12=6$ và $26+12=38$. Các giá trị bằng ngưỡng được giữ lại. Chỉ có $4,39,42$ nằm ngoài hai ngưỡng, tức có $3$ giá trị ngoại lệ.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Khôi phục hệ số tỉ lệ từ phương sai",
+   "skill": "Khôi phục hệ số tỉ lệ từ phương sai",
+   "lesson": "g10/dispersion",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một thiết bị chuyển mỗi số đo $x$ thành $kx+5$, với $k>0$. Mẫu ban đầu có độ lệch chuẩn bằng $3$. Sau khi chuyển đổi, phương sai bằng $324$. Tìm $k$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Cộng cùng một số vào mọi giá trị không làm thay đổi độ lệch so với trung bình. Vì $k>0$, độ lệch chuẩn mới là $3k$. Mặt khác, độ lệch chuẩn này bằng $\\sqrt{324}=18$. Vậy $k=18/3=6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Xác định hệ số tự do từ pháp tuyến",
+   "skill": "Xác định hệ số tự do từ pháp tuyến",
+   "lesson": "g10/equation-of-a-line",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường thẳng đi qua $M(-3,2)$ và có vectơ pháp tuyến $\\vec n=(3,-4)$. Viết phương trình dưới dạng $3x-4y+c=0$. Tìm $c$.",
+   "options": [],
+   "answer": "17",
+   "solution": "Thay tọa độ điểm đã cho vào phương trình được $-9-8+c=0$. Vì vậy $c=17$. Hai hệ số của các biến đã khớp với tọa độ của vectơ pháp tuyến.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tìm tung độ trên đường thẳng qua hai điểm",
+   "skill": "Tìm tung độ trên đường thẳng qua hai điểm",
+   "lesson": "g10/equation-of-a-line",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường thẳng qua $A(-2,4)$ và $B(4,9)$ chứa điểm $P(16,b)$. Tính $b$.",
+   "options": [],
+   "answer": "19",
+   "solution": "Một vectơ chỉ phương là $\\overrightarrow{AB}=(6,5)$. Từ $A$, hoành độ tăng $18=3\\cdot6$ nên tung độ tăng $3\\cdot5=15$. Vậy $b=4+15=19$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Chuẩn hóa phương trình tổng quát",
+   "skill": "Chuẩn hóa phương trình tổng quát",
+   "lesson": "g10/equation-of-a-line",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đường thẳng có phương trình tham số $x=3+4t$, $y=-2+3t$ với $t$ thực. Viết phương trình tổng quát dưới dạng $ax+by=17$. Tính $5a+b$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Khử tham số bằng cách lấy $3x-4y$. Các số hạng chứa tham số triệt tiêu và vế phải bằng $9+8=17$. Vậy $a=3$, $b=-4$ và $5a+b=15-4=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tam giác tạo bởi đường song song và hai trục",
+   "skill": "Tam giác tạo bởi đường song song và hai trục",
+   "lesson": "g10/equation-of-a-line",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đường thẳng qua $P(3,2)$ và song song với $2x+3y=18$ cắt hai trục tọa độ tại $A,B$. Tính diện tích tam giác $OAB$, với $O$ là gốc tọa độ.",
+   "options": [],
+   "answer": "12",
+   "solution": "Đường thẳng cần tìm có phương trình $2x+3y=12$ vì đi qua điểm đã cho. Hai đoạn chắn trên các trục dài $6$ và $4$. Diện tích tam giác vuông là $6\\cdot4/2=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtha",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Đường vuông góc qua một điểm cho trước",
+   "skill": "Đường vuông góc qua một điểm cho trước",
+   "lesson": "g10/equation-of-a-line",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đường thẳng đi qua $A(2,-1)$ và vuông góc với đường thẳng $3x+5y=7$. Đường thẳng đó cắt trục hoành tại $H$. Tính $5OH$, với $O$ là gốc tọa độ.",
+   "options": [],
+   "answer": "13",
+   "solution": "Đường vuông góc nhận $(3,5)$ làm vectơ chỉ phương nên có phương trình $x=2+3t$, $y=-1+5t$. Cho $y=0$ được $t=1/5$, suy ra $x=13/5$. Vậy $5OH=13$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Số hạng đầu tiên dưới ngưỡng",
+   "skill": "Số hạng đầu tiên dưới ngưỡng",
+   "lesson": "g11/sequences-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $n$ nguyên dương, cho $u_n=(n+1)/(2n+1)$. Tìm chỉ số nhỏ nhất để $u_n<51/100$.",
+   "options": [],
+   "answer": "25",
+   "solution": "Vì mẫu số dương nên nhân chéo được $100n+100<102n+51$. Do đó $2n>49$. Số nguyên nhỏ nhất thỏa mãn là $25$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Khôi phục số hạng từ một quy tắc truy hồi",
+   "skill": "Khôi phục số hạng từ một quy tắc truy hồi",
+   "lesson": "g11/sequences-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kể từ số hạng thứ ba, mỗi số hạng của một dãy bằng tổng hai số hạng ngay trước nó. Biết $u_6=47$ và $u_8=123$. Tính $u_5$.",
+   "options": [],
+   "answer": "29",
+   "solution": "Lùi một bước được $u_7=123-47=76$. Vì $u_7=u_6+u_5$ nên $u_5=76-47=29$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Số chu kì để khối lượng giảm dưới ngưỡng",
+   "skill": "Số chu kì để khối lượng giảm dưới ngưỡng",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một mẫu vật có khối lượng ban đầu $640$ mg. Sau mỗi chu kì, khối lượng còn lại bằng một nửa khối lượng đầu chu kì đó. Sau ít nhất bao nhiêu chu kì trọn vẹn thì khối lượng còn lại nhỏ hơn $10$ mg?",
+   "options": [],
+   "answer": "7",
+   "solution": "Sau $n$ chu kì, khối lượng là $640/2^n$ mg. Sau $6$ chu kì còn đúng $10$ mg. Vì khối lượng giảm dần, phải đến chu kì thứ $7$ mới còn $5$ mg, dưới ngưỡng đã cho.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Mức tăng dân số trong riêng năm thứ ba",
+   "skill": "Mức tăng dân số trong riêng năm thứ ba",
+   "lesson": "g11/geometric-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Theo một mô hình, dân số của một thị trấn tăng $2\\%$ mỗi năm. Sau hai năm dân số là $51000$ người. Theo mô hình, riêng trong năm thứ ba dân số tăng thêm bao nhiêu người?",
+   "options": [],
+   "answer": "1020",
+   "solution": "Dân số đầu năm thứ ba bằng dân số cuối năm thứ hai. Mức tăng trong năm thứ ba là $51000\\cdot2/100=1020$ người.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Kết hợp hai lũy thừa hữu tỉ",
+   "skill": "Kết hợp hai lũy thừa hữu tỉ",
+   "lesson": "g11/real-exponents",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a>0$ và $a^{1/3}=4$. Tính tổng $a^{2/3}+a^{1/3}$.",
+   "options": [],
+   "answer": "20",
+   "solution": "Theo quy tắc lũy thừa, $a^{2/3}=(a^{1/3})^2=16$. Vậy tổng bằng $16+4=20$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đếm đối số nguyên của hàm mũ nghịch biến",
+   "skill": "Đếm đối số nguyên của hàm mũ nghịch biến",
+   "lesson": "g11/exp-log-functions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hàm số $f(x)=(1/3)^x$ được xác định trên tập số thực. Có bao nhiêu số nguyên $k$ thỏa mãn $f(7)<f(k)\\le f(-4)$?",
+   "options": [],
+   "answer": "11",
+   "solution": "Cơ số nằm giữa $0$ và $1$ nên hàm số nghịch biến. Bất đẳng thức tương đương $-4\\le k<7$. Có $6-(-4)+1=11$ số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Giới hạn với số hạng dao động ở mẫu",
+   "skill": "Giới hạn với số hạng dao động ở mẫu",
+   "lesson": "g11/sequence-limits",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $n$ nguyên dương, đặt $a_n=\\sqrt{49n^2+8}$ và $b_n=n+2+(-1)^n$. Tìm giới hạn của $a_n/b_n$ khi $n$ tiến tới dương vô cực.",
+   "options": [],
+   "answer": "7",
+   "solution": "Chia cả tử và mẫu cho $n$. Tử mới là $\\sqrt{49+8/n^2}$ tiến tới $7$. Vì $1\\le 2+(-1)^n\\le 3$ nên $b_n/n$ tiến tới $1$. Vậy giới hạn là $7/1=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Suy ra xác suất từ hai trường hợp xung khắc",
+   "skill": "Suy ra xác suất từ hai trường hợp xung khắc",
+   "lesson": "g11/union-intersection-events",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hai cảm biến phát tín hiệu độc lập. Xác suất cảm biến thứ nhất phát tín hiệu là $25\\%$. Xác suất đúng một trong hai cảm biến phát tín hiệu là $56\\%$. Hỏi xác suất cảm biến thứ hai phát tín hiệu bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "62",
+   "solution": "Gọi $p$ là xác suất cần tìm. Xác suất chỉ cảm biến đầu phát là $(1-p)/4$, chỉ cảm biến sau phát là $3p/4$. Cộng hai xác suất được $(1+2p)/4=56/100$. Suy ra $p=62/100=62\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Tổng lẻ hoặc tích lẻ khi rút thẻ",
+   "skill": "Tổng lẻ hoặc tích lẻ khi rút thẻ",
+   "lesson": "g11/addition-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Rút đồng thời hai thẻ từ $10$ thẻ đánh số từ $1$ đến $10$, mọi cặp đồng khả năng. Xác suất để tổng hoặc tích của hai số là số lẻ là phân số tối giản $a/b$. Tính $a+b$.",
+   "options": [],
+   "answer": "16",
+   "solution": "Có $45$ cặp. Tổng lẻ khi chọn một thẻ chẵn và một thẻ lẻ, có $25$ cách. Tích lẻ khi chọn hai thẻ lẻ, có $10$ cách. Hai trường hợp không giao nhau. Xác suất là $35/45=7/9$, nên $a+b=16$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "So sánh màu của hai quả cầu từ hai hộp",
+   "skill": "So sánh màu của hai quả cầu từ hai hộp",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hộp thứ nhất có $3$ quả cầu đỏ và $2$ quả xanh. Hộp thứ hai có $2$ quả đỏ và $8$ quả xanh. Rút độc lập một quả từ mỗi hộp, mỗi quả trong cùng hộp có cơ hội như nhau. Xác suất hai quả cùng màu bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "44",
+   "solution": "Có $5\\cdot10=50$ cặp đồng khả năng. Hai quả cùng đỏ có $3\\cdot2=6$ cách và cùng xanh có $2\\cdot8=16$ cách. Xác suất bằng $22/50=44\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Chia thời gian cho phần trả lời ngắn",
+   "skill": "Chia thời gian cho phần trả lời ngắn",
+   "lesson": "g12/exam-format-strategy",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong bài thi thử dài $90$ phút, Mai dành $18$ phút cho phần I, $24$ phút cho phần II và $6$ phút cuối để kiểm tra. Nếu chia đều thời gian còn lại cho $6$ câu phần III, mỗi câu được bao nhiêu phút?",
+   "options": [],
+   "answer": "7",
+   "solution": "Thời gian còn lại là $90-18-24-6=42$ phút. Chia đều cho các câu trả lời ngắn, mỗi câu được $42/6=7$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Số câu trả lời ngắn cần làm đúng",
+   "skill": "Số câu trả lời ngắn cần làm đúng",
+   "lesson": "g12/exam-format-strategy",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "An được $3$ điểm phần I. Ở phần II, An làm đúng lần lượt $4,4,3,2$ ý. Câu đúng $4$ ý được $1$ điểm, đúng $3$ ý được $1/2$ điểm, đúng $2$ ý được $1/4$ điểm. Phần III có $6$ câu, mỗi câu đúng được $1/2$ điểm. An cần đúng ít nhất mấy câu phần III để đạt từ $8$ điểm?",
+   "options": [],
+   "answer": "5",
+   "solution": "Phần II được $1+1+1/2+1/4=11/4$ điểm. Tổng hai phần đầu là $23/4$. Còn thiếu $9/4$ điểm. Đúng $4$ câu chỉ thêm $2$ điểm, còn $5$ câu thêm $5/2$ điểm nên đủ vượt mức yêu cầu.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Độ chênh giữa hai giá trị cực trị",
+   "skill": "Độ chênh giữa hai giá trị cực trị",
+   "lesson": "g12/review-functions-derivatives",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $f(x)=x^3-3x^2-9x+8$. Tính hiệu giữa giá trị cực đại và giá trị cực tiểu của hàm số.",
+   "options": [],
+   "answer": "32",
+   "solution": "Ta có $f'(x)=3(x+1)(x-3)$. Đạo hàm đổi dấu từ dương sang âm tại $-1$ và từ âm sang dương tại $3$. Hiệu cần tìm là $f(-1)-f(3)$, tức $13-(-19)=32$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Đường chéo hình chữ nhật tạo bởi hai tiệm cận",
+   "skill": "Đường chéo hình chữ nhật tạo bởi hai tiệm cận",
+   "lesson": "g12/review-functions-derivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai tiệm cận của đồ thị $y=(5x+1)/(x-12)$ cùng hai trục tọa độ tạo thành một hình chữ nhật. Tính độ dài đường chéo của hình chữ nhật đó.",
+   "options": [],
+   "answer": "13",
+   "solution": "Tại $x=12$, mẫu bằng không và tử bằng $61$, nên có tiệm cận đứng $x=12$. Tỉ số hệ số bậc cao nhất cho tiệm cận ngang $y=5$. Đường chéo dài $\\sqrt{12^2+5^2}=13$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Loại nghiệm không thỏa điều kiện lôgarit",
+   "skill": "Loại nghiệm không thỏa điều kiện lôgarit",
+   "lesson": "g12/review-trig-exp-log-sequences",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm số thực $x$ sao cho tổng của $\\log_2(x-1)$ và $\\log_2(x-5)$ bằng $5$.",
+   "options": [],
+   "answer": "9",
+   "solution": "Điều kiện là $x>5$. Gộp hai lôgarit được $(x-1)(x-5)=32$. Chuyển vế rồi phân tích thành nhân tử được $(x-9)(x+3)=0$. Chỉ có $x=9$ thỏa điều kiện.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tổng các số hạng có chỉ số chẵn",
+   "skill": "Tổng các số hạng có chỉ số chẵn",
+   "lesson": "g12/review-trig-exp-log-sequences",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cấp số cộng có $u_3=16$ và $u_9=46$. Tính tổng năm số hạng có chỉ số chẵn từ $u_2$ đến $u_{10}$.",
+   "options": [],
+   "answer": "155",
+   "solution": "Công sai là $(46-16)/6=5$, nên $u_6=16+3\\cdot5=31$. Năm số hạng cần cộng cũng lập thành cấp số cộng với số hạng giữa là $u_6$. Tổng bằng $5\\cdot31=155$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Diện tích in giữa một parabol và một đường thẳng",
+   "skill": "Diện tích in giữa một parabol và một đường thẳng",
+   "lesson": "g12/practice-paper-thpt-1",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bảng quảng cáo, phần in nằm giữa parabol $y=8x-x^2$ và đường thẳng $y=2x$ từ giao điểm này đến giao điểm kia. Đơn vị trên hai trục là mét. Bảng được in cả hai mặt như nhau. Tổng diện tích in là bao nhiêu mét vuông?",
+   "options": [],
+   "answer": "72",
+   "solution": "Hai đồ thị cắt nhau khi $x(6-x)=0$. Từ $0$ đến $6$, parabol nằm phía trên đường thẳng. Diện tích một mặt là $\\int_0^6(6x-x^2)\\,dx$, bằng $108-72=36$ mét vuông. Hai mặt có tổng diện tích in là $2\\cdot36=72$ mét vuông.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Hai chặng bay đến mặt tiền tòa nhà",
+   "skill": "Hai chặng bay đến mặt tiền tòa nhà",
+   "lesson": "g12/practice-paper-thpt-2",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong hệ tọa độ tính bằng mét, một drone bay thẳng từ gốc tọa độ đến $A(3,4,12)$, rồi bay vuông góc đến mặt tường $3x+4y=60$. Tính tổng độ dài hai chặng bay theo mét.",
+   "options": [],
+   "answer": "20",
+   "solution": "Chặng đầu dài $\\sqrt{3^2+4^2+12^2}=13$ m. Tại $A$, ta có $3x+4y=25$. Độ dài pháp tuyến $(3,4,0)$ bằng $5$, nên khoảng cách tới tường là $(60-25)/5=7$ m. Tổng quãng đường là $13+7=20$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Suy ngược màu bi đã chuyển",
+   "skill": "Suy ngược màu bi đã chuyển",
+   "lesson": "g12/practice-paper-thpt-3",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hộp I có $5$ bi xanh và $1$ bi đỏ. Hộp II có $4$ bi đỏ. Chuyển ngẫu nhiên $3$ bi từ I sang II rồi rút ngẫu nhiên cùng lúc hai bi từ II. Biết hai bi rút ra cùng màu. Xác suất ba bi đã chuyển đều xanh là $a/b$ tối giản. Tính $a+b$.",
+   "options": [],
+   "answer": "29",
+   "solution": "Bi đỏ ở hộp I có xác suất $3/6$ được chuyển nên hai kiểu chuyển đồng khả năng. Nếu chuyển ba bi xanh thì có $3+6=9$ cặp cùng màu trong $21$ cặp. Nếu chuyển hai bi xanh và một bi đỏ thì có $1+10=11$ cặp cùng màu trong $21$ cặp. Do đó $a/b=9/(9+11)=9/20$, suy ra $a+b=29$.",
+   "variant": false
+  },
+  {
+   "code": "nhdthc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tiền lãi của ba lần gửi cuối tháng",
+   "skill": "Tiền lãi của ba lần gửi cuối tháng",
+   "lesson": "g12/practice-paper-thpt-4",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cuối mỗi tháng, Bình gửi $1$ triệu đồng vào tài khoản ban đầu trống. Mỗi tháng, trước khi gửi, số dư cũ được cộng lãi $1\\%$. Ngay sau lần gửi thứ ba, tổng tiền lãi bằng bao nhiêu đơn vị $100$ đồng?",
+   "options": [],
+   "answer": "301",
+   "solution": "Lần gửi đầu sinh lãi hai tháng, lần thứ hai một tháng, lần thứ ba chưa sinh lãi. Tháng thứ hai có $10000$ đồng lãi. Tháng thứ ba có $2010000/100=20100$ đồng lãi. Tổng tiền lãi tính theo đơn vị yêu cầu là $30100/100=301$.",
    "variant": false
   }
  ]
