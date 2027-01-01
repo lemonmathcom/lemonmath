@@ -4479,6 +4479,174 @@
      }
     }
    }
+  },
+  "nhdtca": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Tập hợp, số liệu và bài toán thực tế",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdtc/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtcb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Xác suất, thống kê và thể tích",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdtc/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtcc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Thống kê, xác suất, tọa độ và tích phân",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdtc/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -28369,6 +28537,486 @@
    "options": [],
    "answer": "19",
    "solution": "Theo tính tuyến tính của tích phân, kết quả là $3\\int_2^5 f(x)\\,dx-5\\int_2^5 g(x)\\,dx=3\\cdot3-5\\cdot(-2)=19$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Lọc các bội số",
+   "skill": "Lọc các bội số",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $A$ là tập các số nguyên dương nhỏ hơn $25$ và chia hết cho $3$. Loại khỏi $A$ mọi số chia hết cho $2$ hoặc $9$. Tính tổng các số còn lại.",
+   "options": [],
+   "answer": "39",
+   "solution": "Các bội lẻ của $3$ trong tập là $3,9,15,21$. Trong đó chỉ có $9$ chia hết cho $9$. Tổng cần tìm là $3+15+21=39$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Học thêm một môn thể thao",
+   "skill": "Học thêm một môn thể thao",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong một lớp có $25$ bạn biết chơi bóng bàn, $30$ bạn biết chơi cầu lông và $15$ bạn biết cả hai môn. Sau đó, $5$ bạn chỉ biết chơi bóng bàn học được cách chơi cầu lông. Nếu các bạn khác không thay đổi, lúc này có bao nhiêu bạn biết đúng một trong hai môn?",
+   "options": [],
+   "answer": "20",
+   "solution": "Ban đầu có $25-15=10$ bạn chỉ biết chơi bóng bàn và $30-15=15$ bạn chỉ biết cầu lông. Có $5$ bạn chuyển sang nhóm biết cả hai môn nên còn $10+15-5=20$ bạn biết đúng một môn.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tập con có phần tử bắt buộc",
+   "skill": "Tập con có phần tử bắt buộc",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một tập có $8$ phần tử, trong đó có ba phần tử phân biệt $a,b,c$. Có bao nhiêu tập con gồm $4$ phần tử chứa cả $a$ và $b$ nhưng không chứa $c$?",
+   "options": [],
+   "answer": "10",
+   "solution": "Sau khi lấy hai phần tử bắt buộc và loại phần tử bị cấm, còn $8-3=5$ phần tử để chọn. Cần chọn thêm hai phần tử, không kể thứ tự, nên có $\\binom{5}{2}=10$ tập con.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Giỏi đúng hai môn",
+   "skill": "Giỏi đúng hai môn",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cả $45$ học sinh đều giỏi ít nhất một trong ba môn Toán, Vật lí, Hóa học. Số bạn giỏi từng môn theo thứ tự trên là $25,23,20$. Số bạn giỏi cả Toán và Lí, cả Lí và Hóa, cả Hóa và Toán lần lượt là $11,8,9$, tính cả những bạn giỏi ba môn. Có bao nhiêu bạn giỏi đúng hai môn?",
+   "options": [],
+   "answer": "13",
+   "solution": "Tổng số lượt học sinh giỏi theo môn là $68$, tổng ba giao đôi là $28$. Theo nguyên lí bao hàm và loại trừ, số bạn giỏi cả ba là $45-68+28=5$. Mỗi bạn này góp vào cả ba giao đôi, nên có $28-3\\cdot5=13$ bạn giỏi đúng hai môn.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Sai số khi đo hai bên cầu",
+   "skill": "Sai số khi đo hai bên cầu",
+   "lesson": "g10/approximations-errors",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai lan can cầu có chiều dài đo được lần lượt là $152$ m và $148$ m. Sai số tuyệt đối của mỗi phép đo không quá $0{,}2$ m. Tổng chiều dài thực tế có thể lớn hơn tổng số đo nhiều nhất bao nhiêu xentimét?",
+   "options": [],
+   "answer": "40",
+   "solution": "Trường hợp lớn nhất xảy ra khi cả hai số đo đều thấp hơn chiều dài thực tế đúng $0{,}2$ m. Khi đó chênh lệch là $2\\cdot0{,}2=0{,}4$ m, tức $40$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Sức chứa trung bình của các sân",
+   "skill": "Sức chứa trung bình của các sân",
+   "lesson": "g10/central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số chỗ ngồi ở năm sân vận động là $20\\,120$, $21\\,315$, $23\\,405$, $20\\,120$ và $37\\,546$. Nếu bỏ sân lớn nhất, số chỗ ngồi trung bình mỗi sân giảm bao nhiêu? Làm tròn mức giảm đến hàng đơn vị.",
+   "options": [],
+   "answer": "3261",
+   "solution": "Ban đầu số chỗ trung bình là $122506/5=24501{,}2$. Bốn sân còn lại có trung bình $84960/4=21240$ chỗ. Mức giảm là $3261{,}2$ chỗ, làm tròn được $3261$ chỗ.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hệ số trong hiệu hai lũy thừa",
+   "skill": "Hệ số trong hiệu hai lũy thừa",
+   "lesson": "g10/binomial-theorem",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm hệ số của $x^3$ sau khi khai triển và thu gọn $(1+2x)^5-(1-x)^5$.",
+   "options": [],
+   "answer": "90",
+   "solution": "Theo nhị thức Newton, hai hệ số tương ứng là $\\binom53 2^3=80$ và $\\binom53(-1)^3=-10$. Lấy hiệu, ta được $80-(-10)=90$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Phân bổ đất và ngày công",
+   "skill": "Phân bổ đất và ngày công",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một hộ có $4$ ha đất và tối đa $45$ ngày công. Mỗi hecta bắp cần $10$ ngày công, thu $20$ triệu đồng. Mỗi hecta khoai lang cần $15$ ngày công, thu $25$ triệu đồng. Có thể chia nhỏ diện tích. Doanh thu lớn nhất là bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "85",
+   "solution": "Gọi $x,y$ là số hecta bắp và khoai lang, với $x,y\\ge0$. Ta có $x+y\\le4$ và $10x+15y\\le45$. Doanh thu thỏa $20x+25y=10(x+y)+(10x+15y)\\le85$. Trồng $3$ ha bắp và $1$ ha khoai lang đạt đúng mức này.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Thời gian hai tàu liên lạc được",
+   "skill": "Thời gian hai tàu liên lạc được",
+   "lesson": "g10/sign-of-quadratic",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ban đầu tàu B cách tàu A $6$ hải lí về phía đông. Hai tàu cùng khởi hành trên mặt biển coi như phẳng. Tàu A đi thẳng về phía nam với tốc độ $3$ hải lí mỗi giờ, tàu B đi thẳng về phía tây với tốc độ $4$ hải lí mỗi giờ. Hai tàu liên lạc được khi và chỉ khi cách nhau không quá $5$ hải lí. Chúng liên lạc được trong bao nhiêu phút? Làm tròn đến phút gần nhất.",
+   "options": [],
+   "answer": "83",
+   "solution": "Sau $t$ giờ, điều kiện liên lạc là $(6-4t)^2+(3t)^2\\le25$, tức $25t^2-48t+11\\le0$. Hai nghiệm của tam thức là $(24\\pm\\sqrt{301})/25$, đều dương. Bất phương trình đúng giữa hai nghiệm, kể cả hai đầu mút. Thời gian liên lạc tính bằng phút là $60\\cdot\\frac{2\\sqrt{301}}{25}\\approx83$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtca",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Giá bán giày để lãi cao nhất",
+   "skill": "Giá bán giày để lãi cao nhất",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mỗi đôi giày có giá nhập $240$ nghìn đồng. Với giá bán $x$ nghìn đồng một đôi, cửa hàng bán được $540-x$ đôi mỗi tháng, trong đó $x$ là số nguyên từ $240$ đến $540$. Bỏ qua chi phí khác, giá bán bao nhiêu nghìn đồng một đôi thì lợi nhuận tháng cao nhất?",
+   "options": [],
+   "answer": "390",
+   "solution": "Lợi nhuận tính bằng nghìn đồng là $(x-240)(540-x)$. Viết lại thành $150^2-(x-390)^2$. Giá trị lớn nhất đạt được khi $x=390$, là một số nguyên trong khoảng cho phép.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Thẻ thỏa đúng một điều kiện",
+   "skill": "Thẻ thỏa đúng một điều kiện",
+   "lesson": "g11/union-intersection-events",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút ngẫu nhiên một trong $20$ thẻ đánh số từ $1$ đến $20$. Điều kiện thứ nhất là số trên thẻ chẵn và lớn hơn $9$. Điều kiện thứ hai là số trên thẻ thuộc đoạn $[8,15]$. Xác suất để số trên thẻ thỏa đúng một trong hai điều kiện là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "40",
+   "solution": "Có $6$ thẻ thỏa điều kiện thứ nhất và $8$ thẻ thỏa điều kiện thứ hai. Ba thẻ $10,12,14$ thỏa cả hai nên số thẻ cần tìm là $6+8-2\\cdot3=8$. Xác suất là $8/20=40\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Cặp đại biểu dùng hai ngôn ngữ",
+   "skill": "Cặp đại biểu dùng hai ngôn ngữ",
+   "lesson": "g11/addition-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $50$ đại biểu có $31$ người thạo tiếng Anh, $21$ người thạo tiếng Pháp và $5$ người thạo cả hai. Chọn ngẫu nhiên hai đại biểu khác nhau. Xác suất để một người chỉ thạo tiếng Anh và người kia chỉ thạo tiếng Pháp trong hai thứ tiếng này là bao nhiêu phần trăm? Làm tròn đến phần trăm nguyên gần nhất.",
+   "options": [],
+   "answer": "34",
+   "solution": "Có $31-5=26$ người chỉ thạo tiếng Anh và $21-5=16$ người chỉ thạo tiếng Pháp. Hai thứ tự chọn không thể cùng xảy ra. Cộng xác suất của chúng được $2\\cdot\\frac{26}{50}\\cdot\\frac{16}{49}=\\frac{416}{1225}\\approx34\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Hai lần gieo xúc xắc lệch",
+   "skill": "Hai lần gieo xúc xắc lệch",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một con xúc xắc có sáu mặt ghi các số từ $1$ đến $6$. Mặt $4$ có xác suất xuất hiện gấp ba lần từng mặt còn lại, các mặt còn lại đồng xác suất. Gieo độc lập hai lần. Xác suất để cả hai lần đều ra số nguyên tố là bao nhiêu phần trăm? Làm tròn đến phần trăm nguyên gần nhất.",
+   "options": [],
+   "answer": "14",
+   "solution": "Tổng số phần xác suất là $5+3=8$. Ba mặt nguyên tố $2,3,5$ mỗi mặt chiếm một phần nên xác suất ra số nguyên tố là $3/8$. Hai lần gieo độc lập cho xác suất $(3/8)^2=9/64\\approx14\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Hai quả bóng cùng màu",
+   "skill": "Hai quả bóng cùng màu",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hộp thứ nhất chứa $6$ bóng trắng và $4$ bóng đen. Hộp thứ hai chứa $2$ bóng trắng và $6$ bóng đen. Lấy ngẫu nhiên một bóng từ mỗi hộp, hai lần lấy độc lập. Xác suất để hai bóng cùng màu là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "45",
+   "solution": "Hai trường hợp cùng trắng và cùng đen xung khắc. Nhân các xác suất trong mỗi trường hợp rồi cộng lại được $\\frac6{10}\\cdot\\frac28+\\frac4{10}\\cdot\\frac68=\\frac{36}{80}=45\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Đúng hai người bắn trúng",
+   "skill": "Đúng hai người bắn trúng",
+   "lesson": "g11/multiplication-rule",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba xạ thủ mỗi người bắn một phát, độc lập với nhau. Xác suất bắn trúng của họ lần lượt là $60\\%$, $50\\%$ và $70\\%$. Xác suất để đúng hai người bắn trúng là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "44",
+   "solution": "Xét ba trường hợp chỉ người thứ nhất, thứ hai hoặc thứ ba bắn trượt. Xác suất tương ứng là $\\frac{4\\cdot5\\cdot7}{1000}=14\\%$, $\\frac{6\\cdot5\\cdot7}{1000}=21\\%$ và $\\frac{6\\cdot5\\cdot3}{1000}=9\\%$. Tổng là $44\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Mốt của thời gian làm bài",
+   "skill": "Mốt của thời gian làm bài",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian làm bài tính bằng phút được chia thành các nhóm $[2,8)$, $[8,14)$, $[14,20)$, $[20,26)$ và $[26,32)$ với tần số lần lượt là $2,10,6,4,3$. Theo công thức tính mốt của mẫu số liệu ghép nhóm, mốt là bao nhiêu phút?",
+   "options": [],
+   "answer": "12",
+   "solution": "Nhóm có tần số cao nhất là $[8,14)$ với độ rộng $6$. Chênh lệch tần số với hai nhóm kề lần lượt là $10-2=8$ và $10-6=4$. Mốt là $8+6\\cdot\\frac{8}{8+4}=12$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Hiệu chỉnh cân nặng trung bình",
+   "skill": "Hiệu chỉnh cân nặng trung bình",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các nhóm cân nặng có giá trị đại diện là $43,48,53,58,63,68$ kg và tần số ban đầu lần lượt là $10,7,16,4,2,3$. Một học sinh bị ghi nhầm vào nhóm $43$ kg thay vì nhóm $53$ kg. Sau khi sửa, cân nặng trung bình ước tính là bao nhiêu kilôgam? Làm tròn đến kilôgam gần nhất.",
+   "options": [],
+   "answer": "52",
+   "solution": "Nhân từng giá trị đại diện với tần số ban đầu rồi cộng lại được $2176$ kg cho $42$ học sinh. Sửa nhóm làm tổng tăng $53-43=10$ kg. Trung bình mới là $2186/42\\approx52$ kg.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Cắt một góc tứ diện",
+   "skill": "Cắt một góc tứ diện",
+   "lesson": "g11/volumes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tứ diện $OABC$ có ba cạnh $OA,OB,OC$ đôi một vuông góc, dài lần lượt $6,10,12$ cm. Cắt theo mặt phẳng qua trung điểm của ba cạnh ấy rồi bỏ phần chứa $O$. Phần còn lại có thể tích bao nhiêu xentimét khối?",
+   "options": [],
+   "answer": "105",
+   "solution": "Đáy là tam giác vuông có diện tích $6\\cdot10/2=30$ cm². Thể tích ban đầu là $30\\cdot12/3=120$ cm³. Tứ diện bị cắt có ba kích thước bằng một nửa nên chiếm $(1/2)^3=1/8$ thể tích. Phần còn lại có thể tích $120\\cdot7/8=105$ cm³.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Chiều cao từ cạnh bên của hình chóp",
+   "skill": "Chiều cao từ cạnh bên của hình chóp",
+   "lesson": "g11/volumes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình chóp tứ giác đều có cạnh đáy dài $6\\sqrt{2}$ cm và cạnh bên dài $10$ cm. Thể tích của khối chóp bằng bao nhiêu xentimét khối?",
+   "options": [],
+   "answer": "192",
+   "solution": "Khoảng cách từ tâm đáy đến một đỉnh đáy bằng nửa đường chéo, tức $6$ cm. Chiều cao là $\\sqrt{10^2-6^2}=8$ cm. Thể tích là $\\frac13(6\\sqrt2)^2\\cdot8=192$ cm³.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Hai đáy tam giác của khối chóp cụt",
+   "skill": "Hai đáy tam giác của khối chóp cụt",
+   "lesson": "g11/volumes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khối chóp cụt tam giác đều có hai cạnh đáy tương ứng dài $8$ cm và $4$ cm. Khoảng cách giữa hai mặt đáy là $3\\sqrt3$ cm. Thể tích của khối chóp cụt bằng bao nhiêu xentimét khối?",
+   "options": [],
+   "answer": "84",
+   "solution": "Hai đáy là các tam giác đều có diện tích $16\\sqrt3$ và $4\\sqrt3$ cm². Trung bình nhân của hai diện tích là $8\\sqrt3$ cm². Theo công thức thể tích khối chóp cụt, $V=\\frac{3\\sqrt3}{3}(16+8+4)\\sqrt3=84$ cm³.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hai cách tính khoảng biến thiên",
+   "skill": "Hai cách tính khoảng biến thiên",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thời gian làm bài tính bằng phút được ghép thành bốn nhóm $[25,30)$, $[30,35)$, $[35,40)$ và $[40,45)$ với tần số $8,16,4,2$ theo thứ tự đó. Thời gian ngắn nhất và dài nhất thực tế là $27$ và $43$ phút. Khoảng biến thiên của mẫu ghép nhóm lớn hơn khoảng biến thiên thực tế bao nhiêu phút?",
+   "options": [],
+   "answer": "4",
+   "solution": "Hai nhóm ngoài cùng đều có số liệu nên khoảng biến thiên của mẫu ghép nhóm là $45-25=20$ phút. Với số liệu gốc, khoảng biến thiên là $43-27=16$ phút. Chênh lệch là $20-16=4$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Độ phân tán của điểm ngoại ngữ",
+   "skill": "Độ phân tán của điểm ngoại ngữ",
+   "lesson": "g12/grouped-range-iqr",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm thi ngoại ngữ được ghép vào các nhóm $[50,60)$, $[60,70)$, $[70,80)$, $[80,90)$ và $[90,100)$ với số học viên tương ứng $15,20,30,20,15$. Dùng nội suy tuyến tính để tính khoảng tứ phân vị của mẫu ghép nhóm.",
+   "options": [],
+   "answer": "20",
+   "solution": "Tần số tích lũy là $15,35,65,85,100$. Vị trí $25$ thuộc nhóm thứ hai nên $Q_1=60+10\\cdot\\frac{25-15}{20}=65$. Vị trí $75$ thuộc nhóm thứ tư nên $Q_3=80+10\\cdot\\frac{75-65}{20}=85$. Khoảng tứ phân vị là $85-65=20$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Phương sai thời gian sử dụng Internet",
+   "skill": "Phương sai thời gian sử dụng Internet",
+   "lesson": "g12/grouped-variance-sd",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thời gian sử dụng Internet mỗi ngày tính bằng phút được chia thành các nhóm $[30,60)$, $[60,90)$, $[90,120)$, $[120,150)$ và $[150,180)$ với tần số lần lượt là $2,4,10,5,3$. Dùng trung điểm nhóm và chia cho tổng tần số để tính phương sai. Làm tròn đến số nguyên gần nhất.",
+   "options": [],
+   "answer": "1073",
+   "solution": "Các trung điểm là $45,75,105,135,165$. Nhân từng trung điểm với tần số rồi cộng được $2610$. Làm tương tự với bình phương trung điểm được $309600$. Với $24$ người, phương sai là $\\frac{309600}{24}-(\\frac{2610}{24})^2\\approx1073$ phút².",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Ba quả bóng có đủ hai màu",
+   "skill": "Ba quả bóng có đủ hai màu",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hộp có $5$ bóng đỏ và $7$ bóng xanh. Lấy ngẫu nhiên đồng thời $3$ bóng. Biết trong số bóng lấy ra có cả hai màu, xác suất có đúng hai bóng đỏ là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "40",
+   "solution": "Có $\\binom52\\cdot7=70$ cách lấy hai bóng đỏ và một bóng xanh. Có $5\\cdot\\binom72=105$ cách lấy một bóng đỏ và hai bóng xanh. Theo điều kiện đã cho, xác suất là $\\frac{70}{70+105}=40\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Truy nguồn sản phẩm đạt chuẩn",
+   "skill": "Truy nguồn sản phẩm đạt chuẩn",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thùng I có $5$ sản phẩm đạt chuẩn và $4$ sản phẩm lỗi. Thùng II có $6$ sản phẩm đạt chuẩn và $8$ sản phẩm lỗi. Chuyển ngẫu nhiên một sản phẩm từ I sang II, trộn đều rồi rút ngẫu nhiên một sản phẩm từ II. Biết sản phẩm rút ra đạt chuẩn, xác suất nó chính là sản phẩm vừa chuyển bằng phân số tối giản $a/b$. Tính $a+b$.",
+   "options": [],
+   "answer": "64",
+   "solution": "Có $9\\cdot15=135$ cặp kết quả đồng khả năng của hai lần chọn. Trong đó $5$ cặp cho đúng sản phẩm vừa chuyển và đạt chuẩn. Có thêm $9\\cdot6=54$ cặp cho sản phẩm đạt chuẩn vốn ở thùng II. Xác suất cần tìm là $5/59$, nên $a+b=64$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Thành viên chưa biết chơi đàn",
+   "skill": "Thành viên chưa biết chơi đàn",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một trường có $20\\%$ học sinh tham gia câu lạc bộ âm nhạc. Trong số thành viên, $85\\%$ biết chơi guitar. Trong số học sinh ngoài câu lạc bộ, $10\\%$ biết chơi guitar. Chọn ngẫu nhiên một học sinh. Biết bạn đó không biết chơi guitar, xác suất bạn đó là thành viên câu lạc bộ bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "4",
+   "solution": "Tỉ lệ học sinh toàn trường thuộc câu lạc bộ và không biết chơi guitar là $20\\%\\cdot15\\%=3\\%$. Tỉ lệ ngoài câu lạc bộ và không biết chơi là $80\\%\\cdot90\\%=72\\%$. Xác suất có điều kiện là $\\frac{3}{3+72}=4\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Bình phương khoảng cách đến mặt phẳng",
+   "skill": "Bình phương khoảng cách đến mặt phẳng",
+   "lesson": "g12/plane-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt phẳng $(P)$ qua $A(1,-2,3)$ và vuông góc với đường thẳng có vectơ chỉ phương $(1,-1,2)$. Tính bình phương khoảng cách từ $B(-1,4,-2)$ đến $(P)$.",
+   "options": [],
+   "answer": "54",
+   "solution": "Vectơ chỉ phương đã cho là một pháp tuyến của mặt phẳng nên phương trình mặt phẳng là $x-y+2z-9=0$. Thay tọa độ điểm vào công thức khoảng cách rồi bình phương, ta được $d^2=\\frac{(-1-4-4-9)^2}{1+1+4}=54$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Giao điểm của đường thẳng với mặt phẳng",
+   "skill": "Giao điểm của đường thẳng với mặt phẳng",
+   "lesson": "g12/line-equation-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, đường thẳng có phương trình tham số $x=-3+t$, $y=2-t$, $z=1+2t$ cắt mặt phẳng $2x+y+z=9$ tại $M$. Tính $OM^2$.",
+   "options": [],
+   "answer": "86",
+   "solution": "Thay vào phương trình mặt phẳng được $-3+3t=9$, suy ra $t=4$. Vậy $M(1,-2,9)$ và $OM^2=1^2+(-2)^2+9^2=86$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Diện tích giữa parabol và đường thẳng ngang",
+   "skill": "Diện tích giữa parabol và đường thẳng ngang",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $S$ là diện tích hình phẳng giới hạn bởi $y=2x^2$, $y=-1$, $x=0$ và $x=2$. Tính $3S$.",
+   "options": [],
+   "answer": "22",
+   "solution": "Trên đoạn đã cho, parabol nằm phía trên đường thẳng ngang. Vì thế $S=\\int_0^2(2x^2+1)\\,dx$. Một nguyên hàm là $\\frac23x^3+x$, suy ra $S=16/3+2=22/3$. Do đó $3S=22$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtcc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Thể tích từ các tiết diện vành khăn",
+   "skill": "Thể tích từ các tiết diện vành khăn",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Quay miền phẳng giới hạn bởi $y=x^2$ và $y=2x$ quanh trục $Ox$. Viết thể tích của khối tròn xoay dưới dạng $\\frac{a}{b}\\pi$, với $a,b$ là hai số nguyên dương nguyên tố cùng nhau. Tính $a+b$.",
+   "options": [],
+   "answer": "79",
+   "solution": "Hai đồ thị cắt nhau tại các hoành độ $0$ và $2$. Trên đoạn này, bán kính ngoài là $2x$ và bán kính trong là $x^2$. Do đó $V/\\pi=\\int_0^2(4x^2-x^4)\\,dx$. Tính được $32/3-32/5=64/15$, nên $a+b=79$.",
    "variant": false
   }
  ]
