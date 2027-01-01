@@ -342,6 +342,11 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Hình bị xoá khỏi repo thì bản trên kho vẫn còn ở địa chỉ cũ (không trang nào trỏ tới); cần gỡ hẳn thì xoá khoá `hinh-web/…` trên R2.
 - Cầu chì số tệp trong build.js không tính các thư mục này. Thử: `node --test tools/test/r2-images.test.js`.
 
+## Tệp tải về nằm ở kho R2 (01/01/2027, nhánh giam-so-tep-2; CHỈ có hiệu lực sau khi chủ dự án đồng ý gộp vào main)
+- Cloudflare Workers đếm số tệp trong manifest (không đếm thư mục; dòng "Read N files" của wrangler có tính thư mục nên lớn hơn). Lần đăng 31/12: 16.348 tệp.
+- Mọi tệp .pdf, .docx, .zip của bản dựng (gói đề tai-ve giải nén từ tools/*-files, đề kiểm tra, phiếu, gói tuyển sinh; ~4.970 tệp, ~2,1 GB) được bước "Pictures to R2" (tools/r2-images.js publish) tải lên R2 `lemonmath-assets`, khoá `tep-web/<đường dẫn cũ>`, kiểm đủ rồi mới bỏ khỏi dist. Địa chỉ trên trang KHÔNG đổi: Worker đọc từ kho (site/document-store.mjs, có trả một khoảng byte cho trình xem PDF), "/*.pdf", "/*.docx", "/*.zip" trong run_worker_first. Cấu hình: "documents" trong site/r2-images.json.
+- Mỗi lượt tải tài liệu tính 1 lượt gọi Worker (chung hạn 100.000/ngày). Bản dự phòng GitHub Pages vẫn đủ tệp. Cầu chì số tệp không tính các tệp này.
+
 ## Câu trả lời ngắn tô vừa 4 ô, có hàng làm tròn (24/12/2026, chủ dự án: "đảm bảo các kết quả trả lời ngắn luôn tô đủ trong 4 ô trắc nghiệm phiếu của đề thi THPTQG 2026, hãy đưa ra yêu cầu làm tròn cụ thể với mọi câu trả lời ngắn đưa lên trang web")
 - Áp dụng lớp 6–12 (ngân hàng câu hỏi, đề, phiếu, bài kiểm tra mini). Đáp số chỉ gồm chữ số, một dấu phẩy, dấu trừ đứng đầu, tối đa 4 kí tự ("-2,5", "0,83", "2026"). Kết quả không đúng tròn thì đề ghi rõ "(Làm tròn kết quả đến hàng phần trăm.)"; kết quả đúng thì không cần câu này. Số quá dài: đổi đơn vị (triệu đồng, km) hoặc hỏi hệ số ("có dạng $k\sqrt3$, tìm $k$"); đáp số là biểu thức thì để dạng tự luận.
 - tools/short-answer.js kiểm khi dựng web: câu chưa đạt tạm đăng dạng tự luận và có tên trong nhật kí build; `node --test tools/test/short-answers.test.js` thì báo lỗi. tools/check.js kiểm cùng quy tắc cho bài học và đề. Bộ sinh câu tự động (question-gen.js) đổi câu lớp 6–12 có đáp số dài thành trắc nghiệm.

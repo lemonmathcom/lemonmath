@@ -383,6 +383,8 @@ const SIZE_WARN_MB = 800, SIZE_STOP_MB = 950;
  */
 const HOST = Object.assign({ pages: true, maxFiles: 20000 }, cfg.site.hosting || {});
 const R2_FOLDERS = require('../site/r2-images.json').folders;
+// PDF, Word and ZIP downloads also go to R2 when the site is published (tools/r2-images.js, "documents")
+const R2_DOC_TYPES = (require('../site/r2-images.json').documents || { types: [] }).types;
 const FILE_MAX_BYTES = 25 * 1048576;
 
 const missing = [];
@@ -3478,7 +3480,7 @@ async function fullTextSearch() {
 
 /* Size fuse: returns the size of the built site in MB. */
 function sizeFuse() {
-  let bytes = 0, files = 0, stored = 0;
+  let bytes = 0, files = 0, stored = 0, storedDocs = 0;
   const big = [];
   (function walk(d) {
     fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
@@ -3486,7 +3488,9 @@ function sizeFuse() {
       if (e.isDirectory()) return walk(p);
       const n = fs.statSync(p).size;
       bytes += n; files++;
-      if (R2_FOLDERS.some((folder) => path.relative(OUT, p).split(path.sep).join('/').startsWith(folder))) stored++;
+      const rel = path.relative(OUT, p).split(path.sep).join('/');
+      if (R2_FOLDERS.some((folder) => rel.startsWith(folder))) stored++;
+      else if (R2_DOC_TYPES.includes(path.extname(rel).slice(1).toLowerCase()) && !rel.startsWith('api/')) { stored++; storedDocs++; }
       if (n > FILE_MAX_BYTES) big.push(path.relative(OUT, p) + ' (' + (n / 1048576).toFixed(1) + ' MB)');
     });
   })(OUT);
@@ -3506,7 +3510,7 @@ function sizeFuse() {
   } else if (kept > HOST.maxFiles * 0.75) {
     note('website có ' + kept + ' file (giới hạn ' + HOST.maxFiles + ' file của Cloudflare Workers): đã đến lúc chuẩn bị giai đoạn 3.');
   }
-  return { mb, files, stored };
+  return { mb, files, stored, storedDocs, kept };
 }
 
 function writeSitemap() {
@@ -3822,7 +3826,7 @@ async function main() {
   checkPages(OUT, htmlFiles(OUT), CF_BEACON);
   const size = sizeFuse();
   report();
-  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + size.stored + ' hình nằm ở kho R2 khi đăng)');
+  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + (size.stored - size.storedDocs) + ' hình và ' + size.storedDocs + ' tệp PDF, Word, ZIP nằm ở kho R2 khi đăng; Cloudflare Workers nhận ' + size.kept + ' tệp)');
 }
 
 main().catch((e) => { console.error('LỖI: ' + (e && e.stack || e)); process.exit(1); });
