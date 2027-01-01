@@ -109,3 +109,18 @@ test('worksheet grading uses the displayed choice order and checks all true-or-f
   assert.equal(U.markQuestion('TFFT', ['T', '', 'F', 'T']), 'incomplete');
   assert.equal(U.markQuestion('TFFT', ['', '', '', '']), 'blank');
 });
+
+test('questions ticked one by one: only those of the chosen lessons, kind by kind in the bank order', () => {
+  const P = require('../../assets/question-pick.js');
+  const g = W.merge(base, nh);
+  const ids = ['q-a', 'q-e', 'q-b', 'q-c'].map((q) => P.id(g.items.find((it) => it.q === q)));
+  const all = W.chosen(g, [0, 1, 2], ids);
+  assert.deepEqual(all.mc.map((it) => it.q), ['q-c', 'q-a']);
+  assert.deepEqual(all.sa.map((it) => it.q), ['q-b']);
+  assert.deepEqual(all.tl.map((it) => it.q), ['q-e']);
+  assert.deepEqual(all.tf, []);
+  const one = W.chosen(g, [0], ids);
+  assert.deepEqual(['mc', 'tf', 'sa', 'tl'].map((k) => one[k].length), [1, 0, 1, 0], 'a ticked question of an unticked lesson waits');
+  assert.deepEqual(W.chosen(g, [0, 1, 2], []).mc, []);
+  assert.equal(P.id(g.items[0]), U.questionId(g.items[0]), 'a shared link reads the same ids');
+});

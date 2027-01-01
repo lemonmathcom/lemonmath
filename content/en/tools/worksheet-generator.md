@@ -5,13 +5,15 @@ description: Build a maths worksheet from the question bank. Work online, print 
 
 ## Choose your questions
 
-In the **Question bank**, pick **By lesson** if you know the grade and lesson. To practise one kind of question, pick **By question type**. Choose how many questions you want and preview the sheet.
+In the **Question bank**, pick **By lesson** if you know the grade and lesson. To look through the questions and choose them yourself, pick **Pick each question**. To practise one kind of question, pick **By question type**. Choose how many questions you want and preview the sheet.
 
 With **By lesson**:
 1. Pick a **grade** (or an exam track). The **chapters and lessons** tree appears: tick a whole chapter or single lessons; the number in brackets is how many questions there are.
 2. Type **how many questions of each kind**: multiple choice, true or false, short answer, written answer. Next to each kind you see how many the chosen lessons have. Untick the **levels** you do not want.
 3. The worksheet is split into parts like a test. Short and written answers get working space (set it with **Working space**).
 4. Tick **Answers with explanations** to see a worked solution for each question.
+
+With **Pick each question**, choose a grade and lessons as above. The questions of those lessons appear beside the settings (below them on a phone). Click a question to tick or untick it, or press ▸ to see its answer and explanation first. Filter by part or level, or type a few words to search. **Pick 5 for me** adds a few at random. When you are done, press **See the worksheet** to print, or **Do this worksheet online**. This suits a parent who wants exactly the questions their child needs, or a learner making their own sheet.
 
 With **By question type**, pick a grade, topic, question type, level, number of questions and columns. Some question types let you set a number range.
 

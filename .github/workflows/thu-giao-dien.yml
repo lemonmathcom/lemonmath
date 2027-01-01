@@ -32,6 +32,8 @@ jobs:
           CHROME=$(command -v google-chrome) python3 tools/test/home-shots.py https://lemonmath.com truoc /tmp/anh
           # the student page /vi/insight/ (28/12/2026)
           CHROME=$(command -v google-chrome) python3 tools/test/insight-shots.py https://lemonmath.com truoc /tmp/anh || true
+          # Tạo phiếu bài tập, before "Chọn từng câu" (01/01/2027)
+          if [ -f tools/test/worksheet-hand-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/worksheet-hand-shots.py https://lemonmath.com truoc /tmp/anh || true; fi
       - name: Build the site
         run: OUT_DIR=/tmp/lm-dist npm run build
       - name: After (this branch)
@@ -49,6 +51,8 @@ jobs:
           if [ -f tools/test/insight-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/insight-shots.py http://localhost:8125 sau /tmp/anh; fi
           # the share row "Bạn thấy Lemonmath hữu ích?", before and after (27/12/2026)
           if [ -f tools/test/spread-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/spread-shots.py http://localhost:8125 /tmp/anh; fi
+          # Tạo phiếu bài tập with "Chọn từng câu": pick a chapter, tick three questions, open the worksheet (01/01/2027)
+          if [ -f tools/test/worksheet-hand-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/worksheet-hand-shots.py http://localhost:8125 sau /tmp/anh || true; fi
       - name: Keep the screenshots on the branch anh-thu-giao-dien
         if: always()
         run: |
