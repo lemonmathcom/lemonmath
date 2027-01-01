@@ -4647,6 +4647,174 @@
      }
     }
    }
+  },
+  "nhdtda": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Vectơ, đường thẳng và đường conic",
+   "href": "/vi/tai-lieu/luyen-toan-10-nhdtd/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtdb": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Hàm mũ, lôgarit và đạo hàm",
+   "href": "/vi/tai-lieu/luyen-toan-11-nhdtd/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhdtdc": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Tiệm cận, nguyên hàm và mặt cầu",
+   "href": "/vi/tai-lieu/luyen-toan-12-nhdtd/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
   }
  },
  "questions": [
@@ -29017,6 +29185,486 @@
    "options": [],
    "answer": "79",
    "solution": "Hai đồ thị cắt nhau tại các hoành độ $0$ và $2$. Trên đoạn này, bán kính ngoài là $2x$ và bán kính trong là $x^2$. Do đó $V/\\pi=\\int_0^2(4x^2-x^4)\\,dx$. Tính được $32/3-32/5=64/15$, nên $a+b=79$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Hoành độ giao điểm với trục ngang",
+   "skill": "Hoành độ giao điểm với trục ngang",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng $Oxy$, đường thẳng qua $A(-5,8)$ và $B(4,2)$ cắt trục hoành tại $M$. Tìm hoành độ của $M$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Ta có $\\overrightarrow{AB}=(9,-6)$. Điểm trên đường thẳng có tọa độ $(-5+9t,8-6t)$. Khi $8-6t=0$ thì $t=4/3$, nên hoành độ cần tìm là $-5+12=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Đỉnh còn thiếu của hình bình hành",
+   "skill": "Đỉnh còn thiếu của hình bình hành",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình bình hành $ABCD$ có tâm $I(4,3)$. Điểm $B$ thuộc đường thẳng $x+y=5$ và hoành độ của $D$ gấp đôi tung độ của nó. Tính $BD^2$.",
+   "options": [],
+   "answer": "16",
+   "solution": "Đặt $D(2t,t)$. Vì $I$ là trung điểm của $BD$ nên $B(8-2t,6-t)$. Từ $14-3t=5$ được $t=3$. Vậy $D(6,3)$ và $B(2,3)$, suy ra $BD^2=4^2=16$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Tích vô hướng trong hình chữ nhật",
+   "skill": "Tích vô hướng trong hình chữ nhật",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chữ nhật $ABCD$ có $AB=10$, $AD=6$. Gọi $M$ là trung điểm của $BC$. Tính $\\overrightarrow{AM}\\cdot\\overrightarrow{DB}$.",
+   "options": [],
+   "answer": "82",
+   "solution": "Chọn $A(0,0)$, $B(10,0)$, $D(0,6)$. Khi đó $M(10,3)$ và $\\overrightarrow{DB}=(10,-6)$. Tích vô hướng bằng $10\\cdot10+3\\cdot(-6)=82$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Hình chiếu lên đường thẳng",
+   "skill": "Hình chiếu lên đường thẳng",
+   "lesson": "g10/lines-angles-distances",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $H$ là hình chiếu vuông góc của $M(1,3)$ lên đường thẳng $3x+4y-40=0$. Tính tổng hai tọa độ của $H$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Đường vuông góc qua điểm đã cho có vectơ chỉ phương $(3,4)$. Đặt $H(1+3t,3+4t)$. Thay vào phương trình đường thẳng được $15+25t=40$, nên $t=1$. Vậy $H(4,7)$ và tổng là $11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Hai đường thẳng cách đều một đường cho trước",
+   "skill": "Hai đường thẳng cách đều một đường cho trước",
+   "lesson": "g10/lines-angles-distances",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có hai giá trị của $m$ để đường thẳng $5x-12y+m=0$ cách đường thẳng $5x-12y+8=0$ đúng $3$ đơn vị. Tính hiệu giữa giá trị lớn và giá trị nhỏ của $m$.",
+   "options": [],
+   "answer": "78",
+   "solution": "Khoảng cách bằng $\\frac{|m-8|}{13}$ vì $\\sqrt{5^2+12^2}=13$. Do đó $|m-8|=39$, nên $m=47$ hoặc $m=-31$. Hiệu cần tìm là $47-(-31)=78$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Dây cung nằm trên trục hoành",
+   "skill": "Dây cung nằm trên trục hoành",
+   "lesson": "g10/circles",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đường tròn có đường kính $AB$ với $A(-2,-1)$ và $B(4,7)$. Tính độ dài dây cung mà trục hoành cắt trên đường tròn.",
+   "options": [],
+   "answer": "8",
+   "solution": "Tâm là trung điểm $I(1,3)$ và bán kính là $IA=5$. Khoảng cách từ tâm đến trục hoành là $3$. Theo định lí Pythagore, độ dài dây cung là $2\\sqrt{25-9}=8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tiếp tuyến có hệ số tự do dương",
+   "skill": "Tiếp tuyến có hệ số tự do dương",
+   "lesson": "g10/circles",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đường thẳng $3x+4y+k=0$ tiếp xúc với đường tròn $(x-2)^2+(y+1)^2=25$. Biết $k>0$, tìm $k$.",
+   "options": [],
+   "answer": "23",
+   "solution": "Tâm $I(2,-1)$ cách tiếp tuyến một khoảng bằng bán kính $5$. Do đó $|6-4+k|=25$. Hai giá trị có thể là $23$ và $-27$. Giá trị dương là $23$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Đường ngắn nhất vào vùng phủ sóng",
+   "skill": "Đường ngắn nhất vào vùng phủ sóng",
+   "lesson": "g10/circles",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên bản đồ có đơn vị là kilômét, vùng phủ sóng là hình tròn tâm $I(-3,2)$ bán kính $5$ km, kể cả đường biên. Từ $B(5,17)$, một người có thể đi thẳng theo mọi hướng. Người đó cần đi ít nhất bao nhiêu kilômét để vào vùng phủ sóng?",
+   "options": [],
+   "answer": "12",
+   "solution": "Khoảng cách đến tâm là $BI=\\sqrt{8^2+15^2}=17$ km. Đi thẳng về tâm sẽ gặp đường biên tại điểm gần nhất. Quãng đường tối thiểu là $17-5=12$ km.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Dây cung qua tiêu điểm của elip",
+   "skill": "Dây cung qua tiêu điểm của elip",
+   "lesson": "g10/conic-sections",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên elip $\\frac{x^2}{225}+\\frac{y^2}{144}=1$, một dây cung đi qua tiêu điểm bên phải và vuông góc với trục lớn. Tính độ dài dây cung nhân với $5$.",
+   "options": [],
+   "answer": "96",
+   "solution": "Tiêu điểm bên phải có hoành độ $\\sqrt{225-144}=9$. Thay $x=9$ vào phương trình elip được $y^2=144\\cdot16/25$, nên $y=\\pm48/5$. Dây có độ dài $96/5$. Nhân với $5$ được $96$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtda",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tìm chiều dài vườn elip",
+   "skill": "Tìm chiều dài vườn elip",
+   "lesson": "g10/conic-sections",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một khu vườn hình elip có trục nhỏ dài $24$ m. Hình tròn lớn nhất đồng tâm với elip và nằm trọn trong vườn chiếm $37{,}5\\%$ diện tích vườn. Biết diện tích elip có hai bán trục $a,b$ là $\\pi ab$, tìm độ dài trục lớn theo mét.",
+   "options": [],
+   "answer": "64",
+   "solution": "Bán kính hình tròn bằng bán trục nhỏ $b=12$ m. Gọi $a$ là độ dài bán trục lớn. Tỉ số diện tích là $\\frac{\\pi b^2}{\\pi ab}=b/a$. Vì $12/a=3/8$ nên $a=32$. Trục lớn dài $2\\cdot32=64$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Giá trị máy sau một năm rưỡi",
+   "skill": "Giá trị máy sau một năm rưỡi",
+   "lesson": "g11/real-exponents",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị còn lại của một máy sau $t$ năm, tính bằng triệu đồng, được cho bởi $V(t)=512(9/16)^t$. Sau $18$ tháng, máy còn giá trị bao nhiêu triệu đồng?",
+   "options": [],
+   "answer": "216",
+   "solution": "Đổi thời gian được $t=18/12=3/2$. Vì $(9/16)^{3/2}=(3/4)^3=27/64$, giá trị còn lại là $512\\cdot27/64=216$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Số mục từ đã nhớ",
+   "skill": "Số mục từ đã nhớ",
+   "lesson": "g11/exp-log-functions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một mô hình ước tính số từ mới học sinh nhớ được sau $t$ ngày là $N(t)=40(1-b^t)$ với $0<b<1$. Sau $2$ ngày học sinh nhớ $20$ từ. Theo mô hình, sau $6$ ngày kể từ khi bắt đầu, học sinh nhớ bao nhiêu từ?",
+   "options": [],
+   "answer": "35",
+   "solution": "Từ $40(1-b^2)=20$ suy ra $b^2=1/2$. Do đó $b^6=(1/2)^3=1/8$. Số từ dự đoán là $40(1-1/8)=35$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Thời gian phân rã theo mô hình mũ",
+   "skill": "Thời gian phân rã theo mô hình mũ",
+   "lesson": "g11/exp-log-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Theo mô hình, tỉ lệ một đồng vị carbon còn lại sau $t$ năm là $2^{-t/5730}$. Khi tỉ lệ này bằng $1/8$, thời gian đã trôi qua là bao nhiêu chục năm?",
+   "options": [],
+   "answer": "1719",
+   "solution": "Vì $1/8=2^{-3}$, ta có $t/5730=3$. Suy ra $t=17190$ năm, tương ứng $1719$ chục năm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Ghép hai lôgarit khác cơ số",
+   "skill": "Ghép hai lôgarit khác cơ số",
+   "lesson": "g11/logarithms",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai số dương $u,v$ thỏa mãn $\\log_2 u=5$ và $\\log_4 v=3$. Tính $\\log_2(u^2\\sqrt v)$.",
+   "options": [],
+   "answer": "13",
+   "solution": "Đổi cơ số được $\\log_2 v=2\\log_4 v=6$. Theo quy tắc lôgarit của tích và lũy thừa, kết quả là $2\\cdot5+6/2=13$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Mức cường độ âm thay đổi",
+   "skill": "Mức cường độ âm thay đổi",
+   "lesson": "g11/logarithms",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mức cường độ âm tính bằng decibel là $L=10\\log_{10}(I/I_0)$ với $I_0$ cố định. Cường độ âm tăng lên gấp $10^5$ lần rồi giảm còn $1/\\sqrt{10}$ lần mức vừa đạt. So với ban đầu, mức cường độ âm tăng bao nhiêu decibel?",
+   "options": [],
+   "answer": "45",
+   "solution": "Tỉ số giữa cường độ cuối và đầu là $10^5/\\sqrt{10}=10^{9/2}$. Khi lấy hiệu hai mức cường độ âm, đại lượng tham chiếu bị khử. Độ tăng là $10\\log_{10}(10^{9/2})=45$ dB.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Gửi thêm tiền cuối mỗi quý",
+   "skill": "Gửi thêm tiền cuối mỗi quý",
+   "lesson": "g11/exp-log-functions",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một tài khoản ban đầu có $100$ triệu đồng. Cuối mỗi quý, ngân hàng cộng lãi $1{,}5\\%$ trên số dư đầu quý, rồi chủ tài khoản nộp thêm $10$ triệu đồng. Không có giao dịch khác. Ngay sau lần nộp thêm thứ $8$, số dư là bao nhiêu triệu đồng? Làm tròn đến hàng đơn vị.",
+   "options": [],
+   "answer": "197",
+   "solution": "Đặt $r=1{,}015$. Vốn ban đầu sinh lãi trong tám quý. Các khoản nộp thêm lần lượt sinh lãi từ bảy quý đến không quý. Tổng số dư tính bằng triệu đồng là $100r^8+10\\frac{r^8-1}{r-1}$. Thay số và làm tròn được $197$ triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tung độ gốc của tiếp tuyến",
+   "skill": "Tung độ gốc của tiếp tuyến",
+   "lesson": "g11/derivative-definition",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tiếp tuyến của đồ thị $y=2x^2-3x+5$ tại điểm có hoành độ $3$ cắt trục tung tại $B$. Tìm tung độ của $B$.",
+   "options": [],
+   "answer": "-13",
+   "solution": "Đạo hàm là $4x-3$, nên hệ số góc tại điểm đã cho là $9$. Tiếp điểm là $(3,14)$. Từ $y=9(x-3)+14$, cho $x=0$ được $y=-13$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Độ cao tối đa của cầu vòm",
+   "skill": "Độ cao tối đa của cầu vòm",
+   "lesson": "g11/differentiation-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mặt cầu có dạng parabol $y=h(1-x^2/3600)$ với $-60\\le x\\le60$, trong đó các độ dài tính bằng mét và $h>0$. Nếu $|y'|\\le1/5$ tại mọi điểm trên cầu, giá trị lớn nhất của $h$ là bao nhiêu mét?",
+   "options": [],
+   "answer": "6",
+   "solution": "Ta có $y'=-hx/1800$. Độ lớn của đạo hàm đạt cực đại ở hai đầu cầu, bằng $60h/1800=h/30$. Điều kiện $h/30\\le1/5$ cho $h\\le6$. Vậy chiều cao lớn nhất là $6$ m.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Đếm thời điểm đạt vận tốc cho trước",
+   "skill": "Đếm thời điểm đạt vận tốc cho trước",
+   "lesson": "g11/differentiation-rules",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Li độ của một điểm trên dây rung là $s(t)=5\\sin(6t)$ cm, với $t$ tính bằng giây và góc tính bằng radian. Trong khoảng $0<t<2\\pi$, có bao nhiêu thời điểm vận tốc bằng $15$ cm/s?",
+   "options": [],
+   "answer": "12",
+   "solution": "Vận tốc là $s'(t)=30\\cos(6t)$. Cần giải $\\cos(6t)=1/2$. Khi $0<6t<12\\pi$, góc quét qua sáu chu kì. Mỗi chu kì có hai nghiệm, hai đầu khoảng đều không phải nghiệm. Vậy có $6\\cdot2=12$ thời điểm.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdb",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Vận tốc khi gia tốc bằng không",
+   "skill": "Vận tốc khi gia tốc bằng không",
+   "lesson": "g11/second-derivative",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một vật chuyển động trên một trục với tọa độ $s(t)=t^3-12t^2+41t+2$ mét tại thời điểm $t\\ge0$ giây. Khi gia tốc bằng không, vận tốc của vật bằng bao nhiêu mét trên giây?",
+   "options": [],
+   "answer": "-7",
+   "solution": "Vận tốc là $v(t)=3t^2-24t+41$. Gia tốc $a(t)=6t-24$ bằng không khi $t=4$. Khi đó $v(4)=48-96+41=-7$ m/s.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Khoảng cách giữa hai tiệm cận ngang",
+   "skill": "Khoảng cách giữa hai tiệm cận ngang",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị $y=\\frac{\\sqrt{4x^2-2x+2}}{3x+1}$ có hai tiệm cận ngang. Gọi $d$ là khoảng cách giữa chúng. Tính $6d$.",
+   "options": [],
+   "answer": "8",
+   "solution": "Chia tử và mẫu cho $|x|$. Khi $x\\to+\\infty$ và $x\\to-\\infty$, tử mới đều tiến tới $2$, còn mẫu mới lần lượt tiến tới $3$ và $-3$. Do đó $d=2/3-(-2/3)=4/3$, nên $6d=8$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Tham số xác định hai tiệm cận",
+   "skill": "Tham số xác định hai tiệm cận",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Đồ thị $y=\\frac{(a-2b)x^2+bx+1}{x^2+x-b}$ có tiệm cận đứng $x=2$ và tiệm cận ngang $y=-2$. Tính $a+2b$.",
+   "options": [],
+   "answer": "22",
+   "solution": "Mẫu bằng không tại $x=2$ nên $b=6$. Tỉ số hệ số bậc hai cho $a-2b=-2$, suy ra $a=10$. Tại $x=2$, tử bằng $-8+12+1=5$, nên tiệm cận đứng tồn tại. Vậy $a+2b=22$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Phân biệt điểm khuyết và tiệm cận đứng",
+   "skill": "Phân biệt điểm khuyết và tiệm cận đứng",
+   "lesson": "g12/asymptotes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị $y=\\frac{x^2-9}{x^2-8x+15}$ có một tiệm cận đứng và một tiệm cận ngang. Hai đường này cắt nhau tại $I(a,b)$. Tính $3a+2b$.",
+   "options": [],
+   "answer": "17",
+   "solution": "Với $x\\ne3$ và $x\\ne5$, ta rút gọn được $y=(x+3)/(x-5)$. Giới hạn tại $3$ hữu hạn. Hai tiệm cận là $x=5$ và $y=1$. Do đó $3a+2b=15+2=17$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Nguyên hàm có chứa lôgarit",
+   "skill": "Nguyên hàm có chứa lôgarit",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên khoảng $(-4/5,+\\infty)$, xét hàm số $F$ có $F'(x)=1/(5x+4)$ và $F(0)=9$. Tính $F\\left(\\frac{4e^{10}-4}{5}\\right)$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Do $5x+4>0$, từ điều kiện ban đầu được $F(x)=9+\\frac15\\ln\\frac{5x+4}{4}$. Tại điểm cần tính, đối số của lôgarit là $e^{10}$. Vậy giá trị cần tìm là $9+10/5=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Nguyên hàm của lũy thừa phân số",
+   "skill": "Nguyên hàm của lũy thừa phân số",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm $F$ là một nguyên hàm của $f(x)=5x^{3/2}$ trên khoảng $(0,+\\infty)$. Biết $F(4)=5$, tính $F(9)$.",
+   "options": [],
+   "answer": "427",
+   "solution": "Theo quy tắc lũy thừa, $F(x)=2x^{5/2}+C$. Vì $F(4)=64+C=5$ nên $C=-59$. Do đó $F(9)=2\\cdot243-59=427$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Thiết diện của mặt cầu tiếp xúc với một trục",
+   "skill": "Thiết diện của mặt cầu tiếp xúc với một trục",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt cầu tâm $I(5,-12,5)$ tiếp xúc với trục $Oz$. Mặt phẳng $z=10$ cắt mặt cầu theo một đường tròn. Tính bình phương bán kính đường tròn này.",
+   "options": [],
+   "answer": "144",
+   "solution": "Bán kính mặt cầu bằng khoảng cách từ tâm đến trục, tức $R=\\sqrt{5^2+12^2}=13$. Mặt phẳng cách tâm $10-5=5$ đơn vị. Do đó $r^2=13^2-5^2=144$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Tọa độ tiếp điểm của hai mặt cầu",
+   "skill": "Tọa độ tiếp điểm của hai mặt cầu",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai mặt cầu có tâm $A(1,2,3)$ và $B(5,10,11)$, bán kính lần lượt là $3$ và $9$. Chúng tiếp xúc ngoài tại $T$. Tính tổng ba tọa độ của $T$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Ta có $AB=\\sqrt{16+64+64}=12$. Tiếp điểm nằm trên đoạn nối hai tâm và $AT/AB=3/12=1/4$. Vì vậy $T(2,4,5)$ và tổng bằng $2+4+5=11$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Hai bán kính cùng thỏa điều kiện tiếp xúc",
+   "skill": "Hai bán kính cùng thỏa điều kiện tiếp xúc",
+   "lesson": "g12/sphere-equation",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xét các mặt cầu có tâm thuộc miền $x>0,y>0,z>0$, tiếp xúc với cả ba mặt phẳng tọa độ và đi qua $P(2,2,2)$. Tính tổng các bán kính có thể có.",
+   "options": [],
+   "answer": "6",
+   "solution": "Với bán kính $r>0$, tâm phải là $(r,r,r)$. Điều kiện đi qua điểm đã cho là $3(r-2)^2=r^2$, tương đương $r^2-6r+6=0$. Hai nghiệm $3\\pm\\sqrt3$ đều dương và có tổng bằng $6$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Mặt cầu ngoại tiếp lăng trụ đứng",
+   "skill": "Mặt cầu ngoại tiếp lăng trụ đứng",
+   "lesson": "g12/review-space-geometry",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một lăng trụ đứng cao $12$ cm có đáy là tam giác vuông với hai cạnh góc vuông dài $6$ cm và $8$ cm. Gọi $S$ là diện tích mặt cầu đi qua sáu đỉnh, tính bằng xentimét vuông. Tính $S/\\pi$.",
+   "options": [],
+   "answer": "244",
+   "solution": "Đáy có cạnh huyền $10$ cm nên bán kính ngoại tiếp đáy là $5$ cm. Tâm mặt cầu nằm giữa hai tâm đường tròn ngoại tiếp đáy, cách mỗi đáy $6$ cm. Suy ra $R^2=5^2+6^2=61$, nên $S/\\pi=4\\cdot61=244$.",
+   "variant": false
+  },
+  {
+   "code": "nhdtdc",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tâm mặt cầu ngoại tiếp hình chóp",
+   "skill": "Tâm mặt cầu ngoại tiếp hình chóp",
+   "lesson": "g12/review-space-geometry",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình chóp $S.ABCD$ có đáy là hình vuông cạnh $6$ cm. Mặt bên $SAB$ là tam giác đều nằm trong mặt phẳng vuông góc với đáy. Tính bình phương bán kính mặt cầu ngoại tiếp hình chóp theo xentimét vuông.",
+   "options": [],
+   "answer": "21",
+   "solution": "Chọn tâm đáy làm gốc, đáy nằm trên mặt phẳng ngang và $S(0,-3,3\\sqrt3)$. Tâm mặt cầu nằm trên trục của đáy nên có dạng $I(0,0,t)$. Từ điều kiện cách đều đỉnh đáy và đỉnh chóp, $18+t^2=9+(3\\sqrt3-t)^2$. Suy ra $t=\\sqrt3$, nên $R^2=18+3=21$.",
    "variant": false
   }
  ]
