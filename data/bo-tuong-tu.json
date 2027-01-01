@@ -333,6 +333,10 @@
     "rkecbi": {
       "grade": 12,
       "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 1"
+    },
+    "rlmmvz": {
+      "grade": 12,
+      "title": "LemonMath · Toán 12 · Bãi Cháy · Bộ luyện 2"
     }
   },
   "questions": [
@@ -27178,6 +27182,450 @@
       "answer": "128",
       "solution": "Gọi $U,W$ lần lượt là trung điểm của $EF,GH$, $J$ là hình chiếu vuông góc của $V$ trên đáy. Do hai tam giác $VEF,VGH$ cân tại $V$, ta có $VU\\perp EF$, $VW\\perp GH$. Vì $EF\\perp UW$ nên $EF\\perp(VUW)$. Suy ra $(VUW)\\perp(EFGH)$ theo giao tuyến $UW$, do đó $J$ thuộc đường thẳng $UW$ và $VJ\\perp UW$. Giao tuyến của hai mặt phẳng $(VEF)$ và $(VGH)$ đi qua $V$ và song song với $EF$. Hai đường $VU,VW$ cùng vuông góc với giao tuyến đó. Từ giả thiết hai mặt phẳng vuông góc, suy ra tam giác $VUW$ vuông tại $V$ và $J$ nằm trên đoạn $UW$.\nTổng diện tích hai tam giác cho $3VU+3VW=42$, nên $VU+VW=14$. Đồng thời $VU^2+VW^2=UW^2=100$. Suy ra $VU\\cdot VW=(14^2-100)/2=48$. Hai độ dài $VU,VW$ là $6$ và $8$, phù hợp với tam giác vuông có cạnh huyền $10$. Đường cao $VJ=48/10=24/5$.\nQua $J$ kẻ đường thẳng song song với $EF$, cắt $EH,FG$ lần lượt tại $Y,Z$. Khi đó $JY=JZ=3$ và $YZ=6$. Do $EH\\perp YZ$ và $EH\\perp VJ$ nên $EH\\perp(VYZ)$. Giao tuyến của $(VEH)$ và $(VFG)$ đi qua $V$ và song song với $EH$, vì thế góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng $VY,VZ$. Trong hai tam giác vuông tại $J$, ta có $VY^2=VZ^2=(24/5)^2+3^2=801/25$. Áp dụng định lý côsin được $\\cos\\widehat{YVZ}=\\dfrac{2\\cdot801/25-36}{2\\cdot801/25}=\\dfrac{39}{89}>0$. Do đó $\\cos\\alpha=39/89$ và $m+n=39+89=128$.",
       "code": "rkecbi",
+      "anchor": "q22",
+      "title": "Câu 22",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Giải phương trình lượng giác cơ bản",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Phương trình $\\sin x=-1$ có tập nghiệm nào sau đây?",
+      "options": [
+        "$S=\\left\\{-\\dfrac{\\pi}{2}+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\left\\{\\dfrac{\\pi}{2}+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\left\\{-\\dfrac{\\pi}{2}+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+        "$S=\\{\\pi+2k\\pi\\mid k\\in\\mathbb Z\\}$"
+      ],
+      "answer": "C",
+      "solution": "Giá trị nhỏ nhất của hàm số sin bằng $-1$, đạt được tại $x=-\\dfrac{\\pi}{2}+2k\\pi$ với $k\\in\\mathbb Z$. Do đó tập nghiệm là $S=\\left\\{-\\dfrac{\\pi}{2}+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$. Chọn C.",
+      "code": "rlmmvz",
+      "anchor": "q1",
+      "title": "Câu 1",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Ước lượng khoảng tứ phân vị bằng nội suy",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một nhóm nghiên cứu đo chiều dài của các mẫu tinh thể, tính bằng milimét. Năm nhóm chiều dài $[12;15)$, $[15;18)$, $[18;21)$, $[21;24)$, $[24;27)$ lần lượt có $5$, $16$, $20$, $13$, $6$ mẫu. Ước lượng khoảng tứ phân vị của mẫu số liệu ghép nhóm bằng nội suy, tính bằng milimét và làm tròn đến hàng phần trăm.",
+      "options": [
+        "$5{,}05$",
+        "$4{,}88$",
+        "$5{,}38$",
+        "$6{,}00$"
+      ],
+      "answer": "A",
+      "solution": "Có $n=60$ mẫu, với tần số tích lũy lần lượt là $5$, $21$, $41$, $54$, $60$. Vị trí $n/4=15$ thuộc nhóm $[15;18)$ nên $Q_1=15+\\dfrac{15-5}{16}\\cdot3=16{,}875$. Vị trí $3n/4=45$ thuộc nhóm $[21;24)$ nên $Q_3=21+\\dfrac{45-41}{13}\\cdot3=\\dfrac{285}{13}$. Vậy $\\Delta_Q=Q_3-Q_1=\\dfrac{525}{104}\\approx5{,}05$ mm. Chọn A.",
+      "code": "rlmmvz",
+      "anchor": "q2",
+      "title": "Câu 2",
+      "variant": false
+    },
+    {
+      "lesson": "g12/coordinate-system-space",
+      "skill": "Đọc tọa độ vectơ theo các vectơ đơn vị",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Trong hệ trục $Oxyz$, vectơ dịch chuyển của một thiết bị được biểu diễn bởi $\\vec s=6\\vec i-8\\vec j+3\\vec k$. Tọa độ của $\\vec s$ là",
+      "options": [
+        "$(6;8;3)$",
+        "$(-6;8;-3)$",
+        "$(6;3;-8)$",
+        "$(6;-8;3)$"
+      ],
+      "answer": "D",
+      "solution": "Ba tọa độ của $\\vec s$ theo thứ tự là các hệ số của $\\vec i$, $\\vec j$, $\\vec k$. Vì vậy $\\vec s=(6;-8;3)$. Chọn D.",
+      "code": "rlmmvz",
+      "anchor": "q3",
+      "title": "Câu 3",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Xác định góc giữa đường thẳng và mặt phẳng",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Một mô hình có dạng hình chóp $T.KLMN$ với đáy $KLMN$ là hình thoi, $\\widehat{LKN}=60^\\circ$. Cạnh $TK$ vuông góc với mặt phẳng đáy và $TK=KL$. Góc giữa đường thẳng $TM$ và mặt phẳng $(KLMN)$ là góc nào?",
+      "options": [
+        "$\\widehat{KTM}$",
+        "$\\widehat{TMK}$",
+        "$\\widehat{TLK}$",
+        "$\\widehat{TNK}$"
+      ],
+      "answer": "B",
+      "solution": "Vì $TK\\perp(KLMN)$ nên hình chiếu vuông góc của $T$ lên đáy là $K$. Điểm $M$ nằm trên đáy, do đó hình chiếu của $TM$ lên đáy là $KM$. Góc cần tìm là $\\widehat{TMK}$. Hơn nữa, $KM=\\sqrt3KL=\\sqrt3TK$ nên $\\widehat{TMK}=30^\\circ$, trong khi $\\widehat{KTM}=60^\\circ$ và $\\widehat{TLK}=\\widehat{TNK}=45^\\circ$. Chọn B.",
+      "code": "rlmmvz",
+      "anchor": "q4",
+      "title": "Câu 4",
+      "variant": false
+    },
+    {
+      "lesson": "g12/grouped-range-iqr",
+      "skill": "Tính khoảng biến thiên của mẫu ghép nhóm",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một phòng thí nghiệm thống kê thời gian phát sáng của các mẫu vật liệu sau khi ngừng chiếu sáng. Các nhóm thời gian tính bằng giây là $[1{,}2;1{,}6)$, $[1{,}6;2{,}0)$, $[2{,}0;2{,}4)$, $[2{,}4;2{,}8)$, $[2{,}8;3{,}2)$ với tần số tương ứng $8$, $17$, $23$, $11$, $5$. Khoảng biến thiên của mẫu ghép nhóm bằng bao nhiêu giây?",
+      "options": [
+        "$0{,}4$",
+        "$3{,}2$",
+        "$2{,}0$",
+        "$1{,}6$"
+      ],
+      "answer": "C",
+      "solution": "Lấy đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu, ta được $R=3{,}2-1{,}2=2{,}0$ giây. Chọn C.",
+      "code": "rlmmvz",
+      "anchor": "q5",
+      "title": "Câu 5",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Đếm nghiệm bằng giao điểm với đường thẳng ngang",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đồ thị của một hàm đa thức bậc ba $y=h(x)$ có cực đại tại $(0;6)$ và cực tiểu tại $(4;-2)$. Hàm số tăng trên $(-\\infty;0)$ và $(4;+\\infty)$, giảm trên $(0;4)$. Có bao nhiêu nghiệm thực phân biệt của phương trình $2h(x)-6=0$?",
+      "options": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$0$"
+      ],
+      "answer": "A",
+      "solution": "Phương trình tương đương với $h(x)=3$. Vì $-2\\lt3\\lt6$, đường thẳng $y=3$ cắt nhánh giữa của đồ thị tại một điểm. Hai nhánh ngoài của đồ thị hàm bậc ba lần lượt tiến đến $-\\infty$ và $+\\infty$ khi $x$ tiến đến $-\\infty$ và $+\\infty$, nên mỗi nhánh ngoài cũng có đúng một giao điểm với $y=3$. Tổng cộng có $3$ nghiệm phân biệt. Chọn A.",
+      "code": "rlmmvz",
+      "anchor": "q6",
+      "title": "Câu 6",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tính tọa độ tổ hợp tuyến tính của hai vectơ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Biết $\\vec a=(-2;5;3)$ và $\\vec b=(4;1;-2)$ trong hệ tọa độ $Oxyz$. Vectơ $\\vec a-2\\vec b$ có tọa độ nào dưới đây?",
+      "options": [
+        "$(6;7;-1)$",
+        "$(-10;3;7)$",
+        "$(-10;3;-1)$",
+        "$(-6;4;5)$"
+      ],
+      "answer": "B",
+      "solution": "Ta có $2\\vec b=(8;2;-4)$. Do đó $\\vec a-2\\vec b=(-2-8;5-2;3+4)=(-10;3;7)$. Chọn B.",
+      "code": "rlmmvz",
+      "anchor": "q7",
+      "title": "Câu 7",
+      "variant": false
+    },
+    {
+      "lesson": "g12/max-min-values",
+      "skill": "Tìm tổng giá trị lớn nhất và nhỏ nhất trên đoạn",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Xét hàm số $g(x)=x+\\dfrac{25}{x}$ trên đoạn $[3;10]$. Tổng giá trị lớn nhất và giá trị nhỏ nhất của $g$ trên đoạn này bằng",
+      "options": [
+        "$\\dfrac{64}{3}$",
+        "$\\dfrac{143}{6}$",
+        "$20$",
+        "$\\dfrac{45}{2}$"
+      ],
+      "answer": "D",
+      "solution": "Hàm số liên tục trên $[3;10]$ và có đạo hàm $g'(x)=1-\\dfrac{25}{x^2}$. Trong khoảng $(3;10)$, đạo hàm chỉ bằng $0$ tại $x=5$. Ta có $g(3)=\\dfrac{34}{3}$, $g(5)=10$, $g(10)=\\dfrac{25}{2}$. Giá trị nhỏ nhất là $10$, giá trị lớn nhất là $\\dfrac{25}{2}$. Tổng bằng $\\dfrac{45}{2}$. Chọn D.",
+      "code": "rlmmvz",
+      "anchor": "q8",
+      "title": "Câu 8",
+      "variant": false
+    },
+    {
+      "lesson": "g12/asymptotes",
+      "skill": "Xác định phương trình tiệm cận xiên từ đồ thị",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Đồ thị của hàm số $y=\\dfrac{ax^2+bx+c}{px+q}$ với $ap\\ne0$ có tiệm cận đứng $x=3$. Tiệm cận xiên của đồ thị đi qua hai điểm $(-1;-5)$ và $(2;1)$. Nhánh đồ thị nằm bên trái tiệm cận đứng có điểm cực đại $(2;-1)$. Tìm phương trình tiệm cận xiên.",
+      "options": [
+        "$y=2x+3$",
+        "$y=x-1$",
+        "$y=2x-3$",
+        "$y=-2x+5$"
+      ],
+      "answer": "C",
+      "solution": "Hệ số góc của đường thẳng qua $(-1;-5)$ và $(2;1)$ bằng $\\dfrac{1-(-5)}{2-(-1)}=2$. Viết phương trình đường thẳng dưới dạng $y=2x+b$, thay $(2;1)$ vào ta được $b=1-4=-3$. Vậy tiệm cận xiên có phương trình $y=2x-3$. Chọn C.",
+      "code": "rlmmvz",
+      "anchor": "q9",
+      "title": "Câu 9",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-trig-exp-log-sequences",
+      "skill": "Tính số hạng của cấp số cộng",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Các giá trị hiệu chuẩn của một cảm biến tạo thành cấp số cộng $(w_n)$ với $w_1=32$ và công sai $d=-3$. Giá trị hiệu chuẩn thứ mười hai bằng",
+      "options": [
+        "$-1$",
+        "$-4$",
+        "$1$",
+        "$65$"
+      ],
+      "answer": "A",
+      "solution": "Từ $w_n=w_1+(n-1)d$, suy ra $w_{12}=32+11\\cdot(-3)=-1$. Chọn A.",
+      "code": "rlmmvz",
+      "anchor": "q10",
+      "title": "Câu 10",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Tính thể tích khối lăng trụ",
+      "levels": [
+        "NB"
+      ],
+      "type": "mc",
+      "prompt": "Một mẫu khoáng vật được cắt thành khối lăng trụ có diện tích mỗi đáy bằng $7b^2$ và chiều cao bằng $6b$, với $b\\gt0$. Thể tích mẫu khoáng vật sau khi cắt là",
+      "options": [
+        "$13b^3$",
+        "$42b^3$",
+        "$21b^3$",
+        "$14b^3$"
+      ],
+      "answer": "B",
+      "solution": "Dùng công thức thể tích khối lăng trụ, ta được $V=7b^2\\cdot6b=42b^3$. Chọn B.",
+      "code": "rlmmvz",
+      "anchor": "q11",
+      "title": "Câu 11",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vectors-in-space",
+      "skill": "Áp dụng quy tắc hình hộp",
+      "levels": [
+        "TH"
+      ],
+      "type": "mc",
+      "prompt": "Cho hình hộp $KLMN.K'L'M'N'$ có các cạnh bên $KK'$, $LL'$, $MM'$, $NN'$. Tổng $\\overrightarrow{NK}+\\overrightarrow{NM}+\\overrightarrow{NN'}$ bằng vectơ nào?",
+      "options": [
+        "$\\overrightarrow{NL}$",
+        "$\\overrightarrow{L'N}$",
+        "$\\overrightarrow{N'L}$",
+        "$\\overrightarrow{NL'}$"
+      ],
+      "answer": "D",
+      "solution": "Theo quy tắc hình bình hành ở đáy $KLMN$, ta có $\\overrightarrow{NK}+\\overrightarrow{NM}=\\overrightarrow{NL}$. Vì $\\overrightarrow{NN'}=\\overrightarrow{LL'}$ nên tổng đã cho bằng $\\overrightarrow{NL}+\\overrightarrow{LL'}=\\overrightarrow{NL'}$. Chọn D.",
+      "code": "rlmmvz",
+      "anchor": "q12",
+      "title": "Câu 12",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-functions-derivatives",
+      "skill": "Khảo sát hàm lôgarit và tính diện tích tam giác từ giao điểm",
+      "levels": [
+        "NB",
+        "VD",
+        "VD",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho đường cong $(L)$ biểu diễn hàm số $y=\\log_4(x^2-8x+20)$. Xác định tính đúng sai của từng mệnh đề dưới đây.",
+      "options": [
+        "Tập xác định của hàm số là $\\mathbb R\\setminus\\{4\\}$.",
+        "Trên $(L)$ có đúng $15$ điểm có hoành độ nguyên và tung độ nhỏ hơn $3$.",
+        "Đường thẳng $y=2$ cắt $(L)$ tại $U,V$. Nếu $K$ là điểm cực trị của $(L)$ thì diện tích tam giác $KUV$ bằng $4\\sqrt3$.",
+        "Hàm số đạt cực tiểu tại $x=4$."
+      ],
+      "answer": "FTFT",
+      "solution": "a) Sai. Ta có $x^2-8x+20=(x-4)^2+4\\ge4\\gt0$ với mọi $x\\in\\mathbb R$. Do đó tập xác định là $\\mathbb R$.\nb) Đúng. Vì cơ số $4\\gt1$, điều kiện tung độ nhỏ hơn $3$ tương đương $(x-4)^2+4\\lt64$, tức $|x-4|\\lt\\sqrt{60}$. Từ $7\\lt\\sqrt{60}\\lt8$ suy ra các hoành độ nguyên là những số từ $-3$ đến $11$. Có $11-(-3)+1=15$ điểm.\nc) Sai. Phương trình hoành độ giao điểm là $(x-4)^2+4=16$, cho $x=4\\pm2\\sqrt3$. Suy ra $UV=4\\sqrt3$. Điểm cực tiểu là $K(4;1)$, cách đường thẳng $y=2$ một khoảng bằng $1$. Vì thế $S_{KUV}=\\dfrac12\\cdot4\\sqrt3\\cdot1=2\\sqrt3$.\nd) Đúng. Đạo hàm $y'=\\dfrac{2(x-4)}{[(x-4)^2+4]\\ln4}$ đổi dấu từ âm sang dương khi $x$ đi qua $4$. Vậy hàm số đạt cực tiểu tại $x=4$.",
+      "code": "rlmmvz",
+      "anchor": "q13",
+      "title": "Câu 13",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Lập hàm chi phí và tối ưu chi phí trung bình",
+      "levels": [
+        "TH",
+        "TH",
+        "TH",
+        "VD"
+      ],
+      "type": "tf",
+      "prompt": "Một cơ sở sản xuất ống nghiệm có công suất tối đa $140$ nghìn ống mỗi tháng. Khi sản xuất $x$ nghìn ống trong tháng, cơ sở phải trả $27$ triệu đồng chi phí cố định, $0{,}52$ triệu đồng cho mỗi nghìn ống về vật liệu và nhân công, cùng $0{,}003x^2$ triệu đồng cho việc vận hành lò nung. Gọi $F(x)$ là tổng chi phí tính bằng triệu đồng và $A(x)$ là chi phí trung bình tính bằng triệu đồng trên mỗi nghìn ống. Dùng mô hình liên tục để khảo sát chi phí, sau đó xét số ống nguyên khi chọn sản lượng thực tế. Các nhận định sau đúng hay sai?",
+      "options": [
+        "Nếu sản xuất đủ $140$ nghìn ống thì tổng chi phí trong tháng là $158{,}6$ triệu đồng.",
+        "Với $0\\lt x\\le140$, chi phí trung bình là $A(x)=0{,}003x+0{,}52+\\dfrac{27}{x}$.",
+        "Hàm chi phí biên được xác định bởi $F'(x)=0{,}003x+0{,}52$.",
+        "Sản lượng thực tế giúp chi phí trung bình nhỏ nhất là $94\\,868$ ống mỗi tháng."
+      ],
+      "answer": "TTFT",
+      "solution": "Theo dữ kiện, $F(x)=27+0{,}52x+0{,}003x^2$ với $0\\le x\\le140$.\na) Đúng. Ta có $F(140)=27+72{,}8+58{,}8=158{,}6$ triệu đồng.\nb) Đúng. Khi $x\\gt0$, ta có $A(x)=\\dfrac{F(x)}x=0{,}003x+0{,}52+\\dfrac{27}{x}$.\nc) Sai. Đạo hàm của tổng chi phí là $F'(x)=0{,}52+0{,}006x$.\nd) Đúng. Ta có $A'(x)=0{,}003-\\dfrac{27}{x^2}$. Đạo hàm đổi dấu từ âm sang dương tại $x=30\\sqrt{10}\\approx94{,}86833$. Sản lượng tối ưu liên tục nằm giữa $94\\,868$ và $94\\,869$ ống. Do tính đơn điệu, chỉ cần so sánh hai sản lượng nguyên này. Đặt $n=1000x$ và $B(n)=A(n/1000)$. Khi đó $B(n+1)-B(n)=0{,}000003-\\dfrac{27000}{n(n+1)}$. Với $n=94868$, tích $94868\\cdot94869=9000032292\\gt9000000000$ nên hiệu trên dương. Vì vậy sản lượng tối ưu là $94\\,868$ ống.",
+      "code": "rlmmvz",
+      "anchor": "q14",
+      "title": "Câu 14",
+      "variant": false
+    },
+    {
+      "lesson": "g12/graphing-functions",
+      "skill": "Khảo sát hàm phân thức và vận dụng hình học tọa độ",
+      "levels": [
+        "TH",
+        "VDC",
+        "TH",
+        "TH"
+      ],
+      "type": "tf",
+      "prompt": "Cho hàm số $g(x)=\\dfrac{x^2+3x+11}{x+2}$ có đồ thị $(G)$ và đường tròn $(\\Gamma):x^2+(y-2)^2=5$ có tâm $J$. Ký hiệu $d$ là đường thẳng nối hai điểm cực trị của $(G)$. Xét tính đúng sai của các khẳng định sau.",
+      "options": [
+        "Hàm số đồng biến trên $(-\\infty;-5)$ và $(1;+\\infty)$.",
+        "Đường thẳng $d$ cắt $(\\Gamma)$ tại hai điểm phân biệt $U,V$. Khi $W$ chạy trên $(\\Gamma)$ và khác $U,V$, diện tích lớn nhất của tam giác $WUV$ bằng $\\dfrac{12\\sqrt6}{5}$.",
+        "Trên đoạn $[0;4]$, giá trị nhỏ nhất của $g(x)$ bằng $6$.",
+        "Khoảng cách từ tâm $J$ đến tiệm cận đứng của $(G)$ bằng $2$."
+      ],
+      "answer": "TTFT",
+      "solution": "Hàm số xác định khi $x\\ne-2$. Ta có $g(x)=x+1+\\dfrac9{x+2}$ và $g'(x)=\\dfrac{(x+5)(x-1)}{(x+2)^2}$.\na) Đúng. Trên cả hai khoảng $(-\\infty;-5)$ và $(1;+\\infty)$, đạo hàm đều dương.\nb) Đúng. Hai điểm cực trị là $(-5;-7)$ và $(1;5)$ nên $d:2x-y+3=0$. Đường tròn có tâm $J(0;2)$ và bán kính $R=\\sqrt5$. Khoảng cách từ $J$ đến $d$ là $r=\\dfrac1{\\sqrt5}\\lt R$, vì vậy $d$ cắt đường tròn tại hai điểm phân biệt. Độ dài dây $UV=2\\sqrt{R^2-r^2}=2\\sqrt{\\dfrac{24}{5}}$. Khoảng cách lớn nhất từ $W$ đến $d$ bằng $R+r=\\dfrac6{\\sqrt5}$, đạt được tại đầu mút xa $d$ hơn của đường kính vuông góc với $d$. Do đó $\\max S_{WUV}=\\sqrt{\\dfrac{24}{5}}\\cdot\\dfrac6{\\sqrt5}=\\dfrac{12\\sqrt6}{5}$.\nc) Sai. Trên $[0;4]$, hàm số giảm đến $x=1$ rồi tăng. Giá trị nhỏ nhất là $g(1)=5$.\nd) Đúng. Tiệm cận đứng có phương trình $x=-2$, nên khoảng cách từ $J$ đến đường này là $|0-(-2)|=2$.",
+      "code": "rlmmvz",
+      "anchor": "q15",
+      "title": "Câu 15",
+      "variant": false
+    },
+    {
+      "lesson": "g12/vector-coordinate-operations",
+      "skill": "Tối ưu tổng bình phương khoảng cách và tính góc giữa hai vectơ",
+      "levels": [
+        "VD",
+        "TH",
+        "TH",
+        "NB"
+      ],
+      "type": "tf",
+      "prompt": "Trong một mô hình không gian với hệ trục $Oxyz$, ba đầu dò được đặt tại $U(3;1;2)$, $V(1;4;3)$ và $W(5;2;6)$. Hãy đánh giá các mệnh đề sau.",
+      "options": [
+        "Nếu $X$ thuộc trục $Ox$ và $2XU^2-XV^2+XW^2$ nhỏ nhất thì hoành độ của $X$ bằng $6$.",
+        "Hai vectơ $\\overrightarrow{UV}$ và $\\overrightarrow{UW}$ có tích vô hướng bằng $3$.",
+        "Côsin của góc giữa $\\overrightarrow{UV}$ và $\\overrightarrow{UW}$ bằng $\\dfrac{3}{\\sqrt{294}}$.",
+        "Góc $\\widehat{VUW}$ là góc tù."
+      ],
+      "answer": "FTTF",
+      "solution": "a) Sai. Đặt $X(t;0;0)$. Khi đó $XU^2=t^2-6t+14$, $XV^2=t^2-2t+26$ và $XW^2=t^2-10t+65$. Suy ra $2XU^2-XV^2+XW^2=2t^2-20t+67=2(t-5)^2+17$. Biểu thức nhỏ nhất khi $t=5$.\nb) Đúng. Ta có $\\overrightarrow{UV}=(-2;3;1)$ và $\\overrightarrow{UW}=(2;1;4)$. Tích vô hướng bằng $(-2)\\cdot2+3\\cdot1+1\\cdot4=3$.\nc) Đúng. Vì $UV=\\sqrt{14}$ và $UW=\\sqrt{21}$ nên $\\cos\\widehat{VUW}=\\dfrac3{\\sqrt{14}\\sqrt{21}}=\\dfrac3{\\sqrt{294}}$.\nd) Sai. Hai vectơ không cùng phương và có tích vô hướng dương nên $\\widehat{VUW}$ là góc nhọn.",
+      "code": "rlmmvz",
+      "anchor": "q16",
+      "title": "Câu 16",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Tính khoảng cách từ điểm đến mặt phẳng bằng góc nhị diện",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một mô hình lăng trụ đứng $KLMN.K'L'M'N'$ có đáy $KLMN$ là hình thang cân với $KN\\parallel LM$, $KL=LM=MN=9$ và $KN=18$. Mặt phẳng $(K'MN)$ tạo với mặt phẳng đáy góc $60^\\circ$. Tính khoảng cách từ $L$ đến mặt phẳng $(K'MN)$.",
+      "options": [],
+      "answer": "6,75",
+      "solution": "Gọi $I$ là giao điểm của các đường thẳng $KL$ và $MN$. Vì $LM\\parallel KN$ và $LM=KN/2$, hai điểm $L,M$ lần lượt là trung điểm của $IK,IN$. Suy ra $IK=IN=KN=18$, nên tam giác $IKN$ đều. Trung tuyến $KM$ vuông góc với $MN$ và $KM=9\\sqrt3$.\nDo $KK'\\perp(KLMN)$, ta có $MN\\perp(K'KM)$. Hai mặt phẳng $(K'MN)$ và $(KLMN)$ cắt nhau theo $MN$, nên $\\widehat{K'MK}=60^\\circ$. Kẻ $KH\\perp K'M$ tại $H$. Vì $KH$ cũng vuông góc với $MN$ nên $KH\\perp(K'MN)$. Do đó $d(K,(K'MN))=KH=KM\\sin60^\\circ=\\dfrac{27}{2}$.\nĐiểm $I$ thuộc $(K'MN)$ và $L$ là trung điểm của $IK$, suy ra $d(L,(K'MN))=\\dfrac12KH=\\dfrac{27}{4}=6{,}75$.",
+      "code": "rlmmvz",
+      "anchor": "q17",
+      "title": "Câu 17",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-statistics-probability",
+      "skill": "Đếm chỉnh hợp thỏa mãn đồng thời hai điều kiện cấp số cộng",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một phòng thí nghiệm có $10$ mẫu đá được gắn các mã số nguyên từ $1$ đến $10$, mỗi mã dùng đúng một lần. Kỹ thuật viên chọn ngẫu nhiên lần lượt $5$ mẫu không hoàn lại và đặt vào năm khay $K,L,M,N,P$ theo thứ tự đó. Các khay $K,L,M$ nằm liên tiếp trên một hàng ngang, còn $M,N,P$ nằm liên tiếp trên một hàng dọc. Tính xác suất để ba mã số theo thứ tự $K,L,M$ và ba mã số theo thứ tự $M,N,P$ đều lập thành cấp số cộng. Biết xác suất này viết dưới dạng phân số tối giản $\\dfrac uv$ với $u,v$ nguyên dương. Tính $u+v$.",
+      "options": [],
+      "answer": "3791",
+      "solution": "Có $A_{10}^5=30240$ cách bố trí đồng khả năng. Gọi $k,l,m,n,p$ là các mã số ở năm khay tương ứng. Điều kiện cần xét là $l=\\dfrac{k+m}{2}$ và $n=\\dfrac{m+p}{2}$. Vì vậy $k,m,p$ phải là ba số phân biệt cùng tính chẵn lẻ.\nVới mỗi bộ $(k,m,p)$ như trên, hai số $l,n$ được xác định duy nhất, đều nằm trong khoảng từ $1$ đến $10$ và khác nhau vì $k\\ne p$. Các trường hợp trùng mã còn có thể xảy ra là $l=p$ hoặc $n=k$. Hai trường hợp này không thể đồng thời xảy ra vì khi đó $k+m=2p$ và $m+p=2k$ dẫn đến $k=p$.\nNếu $k,m,p$ đều lẻ, có $A_5^3=60$ bộ ban đầu. Để $l=p$, hai số $k,m$ phải cùng thuộc $\\{1;5;9\\}$ hoặc cùng thuộc $\\{3;7\\}$. Có $A_3^2+A_2^2=8$ bộ như vậy. Tương tự, điều kiện $n=k$ loại thêm $8$ bộ. Còn $44$ bộ hợp lệ.\nNếu $k,m,p$ đều chẵn, hai nhóm dùng để đếm các cặp có trung bình cộng chẵn là $\\{2;6;10\\}$ và $\\{4;8\\}$. Số bộ hợp lệ cũng bằng $60-8-8=44$.\nXác suất cần tìm là $\\dfrac{88}{30240}=\\dfrac{11}{3780}$. Phân số đã tối giản, nên $u+v=11+3780=3791$.",
+      "code": "rlmmvz",
+      "anchor": "q18",
+      "title": "Câu 18",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu thời gian di chuyển bằng đạo hàm",
+      "levels": [
+        "VD"
+      ],
+      "type": "sa",
+      "prompt": "Một robot khảo sát địa chất ở điểm $S$ trên vùng cát cần đến trạm $T$ nằm trên một tuyến đường thẳng. Gọi $H$ là hình chiếu vuông góc của $S$ lên tuyến đường, biết $SH=240$ m và $ST=680$ m. Robot đi thẳng trên cát từ $S$ đến một điểm $K$ thuộc đoạn $HT$, sau đó đi dọc tuyến đường đến $T$. Vận tốc trên cát là $2$ m/s và vận tốc trên đường là $5$ m/s. Để thời gian di chuyển nhỏ nhất, robot cần đi trên cát bao nhiêu mét? Làm tròn đến hàng đơn vị.",
+      "options": [],
+      "answer": "262",
+      "solution": "Tam giác $SHT$ vuông tại $H$ nên $HT=\\sqrt{680^2-240^2}=40\\sqrt{253}$ m. Đặt $HK=x$ m với $0\\le x\\le40\\sqrt{253}$. Khi đó $SK=\\sqrt{x^2+57600}$ và $KT=40\\sqrt{253}-x$.\nTổng thời gian tính bằng giây là $t(x)=\\dfrac{\\sqrt{x^2+57600}}2+\\dfrac{40\\sqrt{253}-x}{5}$. Ta có $t'(x)=\\dfrac{x}{2\\sqrt{x^2+57600}}-\\dfrac15$. Với $x\\ge0$, điều kiện $t'(x)=0$ tương đương $5x=2\\sqrt{x^2+57600}$, suy ra $21x^2=230400$ hay $x=\\dfrac{480}{\\sqrt{21}}$. Giá trị này thuộc khoảng đang xét. Đạo hàm âm trước và dương sau nghiệm đó, nên thời gian nhỏ nhất tại đây.\nTừ $5x=2SK$, suy ra $SK=\\dfrac{1200}{\\sqrt{21}}\\approx261{,}86$ m. Làm tròn đến mét được $262$ m.",
+      "code": "rlmmvz",
+      "anchor": "q19",
+      "title": "Câu 19",
+      "variant": false
+    },
+    {
+      "lesson": "g12/derivative-real-problems",
+      "skill": "Tối ưu lợi nhuận dưới điều kiện ràng buộc về thuế",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Một doanh nghiệp xuất khẩu vật liệu cách nhiệt dùng cho các thiết bị khoa học. Khi chi phí sản xuất là $x$ USD trên mỗi kilôgam, khối lượng vật liệu bán được trong một tháng là $Q(x)=625-(x-60)^2$ tấn, với $35\\lt x\\lt85$. Giá bán được giữ ở mức $110$ USD/kg. Doanh nghiệp còn phải nộp thuế xuất khẩu $a$ USD/kg và không có khoản chi nào khác. Theo chính sách áp dụng, lợi nhuận sau thuế phải bằng bốn lần tổng số tiền thuế đã nộp. Coi khối lượng vật liệu là đại lượng liên tục. Tìm mức thuế $a$ để lợi nhuận sau thuế lớn nhất, tính bằng USD/kg và làm tròn đến hàng phần mười.",
+      "options": [],
+      "answer": "11,1",
+      "solution": "Trên khoảng $35\\lt x\\lt85$, ta có $Q(x)\\gt0$. Khối lượng bán được tính bằng kilôgam là $1000Q(x)$. Điều kiện lợi nhuận cho $1000Q(x)(110-x-a)=4000Q(x)a$, suy ra $110-x=5a$.\nĐặt $t=60-x$, khi đó $-25\\lt t\\lt25$ và $a=\\dfrac{50+t}{5}$. Lợi nhuận sau thuế tính bằng USD là $P(t)=4000aQ(x)=800(50+t)(625-t^2)$.\nTa có $P'(t)=800(625-100t-3t^2)$. Phương trình $P'(t)=0$ có hai nghiệm $t=\\dfrac{-50\\pm25\\sqrt7}{3}$. Chỉ có $t_0=\\dfrac{-50+25\\sqrt7}{3}$ thuộc $(-25;25)$. Đạo hàm dương khi $t\\lt t_0$ và âm khi $t\\gt t_0$ trong khoảng xét. Vì vậy lợi nhuận lớn nhất tại $t_0$.\nMức thuế tương ứng là $a=\\dfrac{50+t_0}{5}=\\dfrac{20+5\\sqrt7}{3}\\approx11{,}0763$ USD/kg. Làm tròn đến hàng phần mười được $11{,}1$.",
+      "code": "rlmmvz",
+      "anchor": "q20",
+      "title": "Câu 20",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-coordinates-space",
+      "skill": "Tìm giá trị nhỏ nhất bằng trọng tâm có trọng số và bất đẳng thức tam giác",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Trong hệ tọa độ $Oxyz$, hai trạm quan trắc có vị trí $U(3;0;4)$ và $V(3;5;4)$. Một thiết bị có thể đặt tại điểm $X$ bất kỳ trong không gian. Gọi $XU,XV,XO$ là các số đo khoảng cách theo cùng một đơn vị độ dài. Tìm giá trị nhỏ nhất của chỉ số $F=3XU^2+2XV^2+20XO$. Làm tròn kết quả đến hàng phần mười.",
+      "options": [],
+      "answer": "117,7",
+      "solution": "Chọn điểm $G$ thỏa mãn $3\\overrightarrow{GU}+2\\overrightarrow{GV}=\\vec0$. Khi đó $\\overrightarrow{OG}=\\dfrac{3\\overrightarrow{OU}+2\\overrightarrow{OV}}5$, suy ra $G(3;2;4)$. Ta có $OG=\\sqrt{29}$, $GU=2$, $GV=3$.\nKhai triển bình phương khoảng cách qua $G$, ta được $3XU^2+2XV^2=5XG^2+3GU^2+2GV^2=5XG^2+30$. Theo bất đẳng thức tam giác, $XO\\ge OG-XG=\\sqrt{29}-XG$. Vì vậy $F\\ge5XG^2+30+20(\\sqrt{29}-XG)$. Hoàn thành bình phương, ta có $F\\ge5(XG-2)^2+10+20\\sqrt{29}$.\nDấu bằng trong đánh giá $F\\ge10+20\\sqrt{29}$ đạt được khi $X$ thuộc đoạn $OG$ và $XG=2$. Điểm này tồn tại vì $OG=\\sqrt{29}\\gt2$. Vậy giá trị nhỏ nhất là $10+20\\sqrt{29}\\approx117{,}703296$. Làm tròn đến hàng phần mười được $117{,}7$.",
+      "code": "rlmmvz",
+      "anchor": "q21",
+      "title": "Câu 21",
+      "variant": false
+    },
+    {
+      "lesson": "g12/review-space-geometry",
+      "skill": "Tính côsin góc giữa hai mặt phẳng bằng thiết diện vuông góc",
+      "levels": [
+        "VDC"
+      ],
+      "type": "sa",
+      "prompt": "Cho hình chóp $T.KLMN$ có đáy $KLMN$ là hình chữ nhật với $KL=8$, $KN=13$. Biết $TK=TL$, $TM=TN$ và hai mặt phẳng $(TKL)$, $(TMN)$ vuông góc với nhau. Tổng diện tích hai tam giác $TKL$ và $TMN$ bằng $68$. Gọi $E,F$ lần lượt là trung điểm của $KL,MN$ và $H$ là hình chiếu vuông góc của $T$ lên đáy. Góc giữa hai mặt phẳng $(TKN)$ và $(TLM)$ là $\\beta$. Viết $\\cos\\beta=\\dfrac pq$ với $p,q$ là hai số nguyên dương nguyên tố cùng nhau. Tính $p+q$.",
+      "options": [],
+      "answer": "225",
+      "solution": "Từ $TK=TL$ và $TM=TN$ suy ra $TE\\perp KL$, $TF\\perp MN$. Vì $KL\\perp EF$ nên $KL\\perp(TEF)$. Do đó $(TEF)$ vuông góc với mặt phẳng đáy, $H$ thuộc đường thẳng $EF$ và $TH\\perp EF$.\nGiao tuyến của $(TKL)$ và $(TMN)$ là đường thẳng qua $T$ song song với $KL$. Hai đường thẳng $TE,TF$ đều vuông góc với giao tuyến này. Theo giả thiết hai mặt phẳng vuông góc, ta có $TE\\perp TF$.\nTổng diện tích hai tam giác cho $4(TE+TF)=68$, suy ra $TE+TF=17$. Mặt khác $TE^2+TF^2=EF^2=169$. Do đó $TE\\cdot TF=\\dfrac{17^2-169}{2}=60$. Đường cao trong tam giác vuông $TEF$ bằng $TH=\\dfrac{TE\\cdot TF}{EF}=\\dfrac{60}{13}$.\nQua $H$ kẻ đường thẳng song song với $KL$, cắt $KN,LM$ lần lượt tại $A,B$. Khi đó $HA=HB=4$. Vì $KN\\perp AB$ và $KN\\perp TH$ nên $KN\\perp(TAB)$. Giao tuyến của $(TKN)$ và $(TLM)$ là đường thẳng qua $T$ song song với $KN$, do đó góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng $TA,TB$.\nTa có $TA^2=TB^2=TH^2+16=\\dfrac{6304}{169}$. Suy ra $\\cos\\widehat{ATB}=\\dfrac{TH^2-16}{TH^2+16}=\\dfrac{3600-2704}{3600+2704}=\\dfrac{28}{197}\\gt0$. Vậy $\\cos\\beta=\\dfrac{28}{197}$ và $p+q=28+197=225$.",
+      "code": "rlmmvz",
       "anchor": "q22",
       "title": "Câu 22",
       "variant": false
