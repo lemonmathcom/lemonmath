@@ -51,15 +51,15 @@ function pages(katex) {
     '<section class="hs-read" aria-labelledby="de-thi"><h2 id="de-thi">Đề thi</h2>'+src+
     original.questions.map(q=>'<section class="hs-answer"><h3>Câu '+q.no+' ('+score(q.points)+')</h3>'+query(q,false)+'</section>').join('')+
     '<div class="box no-print"><h2 id="tai-pdf">Tải đề và lời giải</h2>'+row(files+'de-thi-'+slug,'Đề thi')+row(files+'loi-giai-de-xuat-'+slug,'Lời giải và hướng dẫn chấm đề xuất')+row(files+'de-va-loi-giai-'+slug,'Đề và lời giải')+
-    '<p><a download href="'+files+'word-'+slug+'.zip">Tải cả 3 tệp Word (.zip)</a></p></div></section>'+
+    '</div></section>'+
     '<section class="hs-read"><h2 id="loi-giai">Lời giải và hướng dẫn chấm</h2>'+notice+choices(original)+
     '<h3>Hướng dẫn chung</h3>'+lines(doc.rules)+original.questions.map(q=>'<article class="hs-answer"><h3 id="'+anchor(q)+'">'+header(q)+'</h3>'+answers(q)+
       '<p class="hs-total"><strong>Tổng điểm câu '+q.no+' · '+score(q.points)+'</strong><a href="#loi-giai">Về mục lục</a></p></article>').join('')+
     '<p><strong>Tổng điểm toàn bài · '+score(original.points)+'</strong></p></section>'+
     '<section class="hs-read"><h2 id="binh-luan">5 bài bình luận về đề thi</h2>'+linklist(doc.articles,'binh-luan')+'</section>'+
     '<section class="hs-read"><h2 id="de-luyen">5 đề luyện tương tự có lời giải</h2><p>Mỗi đề luyện có thang điểm 10. Mở phần hướng dẫn chấm ngay dưới từng câu để đối chiếu bài làm.</p>'+linklist(doc.tests,'de-luyen')+
-    '<div class="box no-print"><h3 id="tai-bo-de">Tải bộ 5 đề luyện</h3>'+pair('bo-5-de')+'<p><a class="btn" download href="'+practice+'tron-bo-5-de.zip">Tải trọn bộ Word và PDF (.zip)</a></p>'+
-    '<details><summary>Chọn gói ZIP theo loại tài liệu</summary>'+roles.map(([role,label])=>'<div class="hs-file"><strong>'+label+'</strong><span>'+['docx','pdf'].map(ext=>'<a download href="'+practice+role+'-'+ext+'.zip">'+(ext==='docx'?'Word':'PDF')+'</a>').join('')+'</span></div>').join('')+'</details></div></section>';
+    '<div class="box no-print"><h3 id="tai-bo-de">Tải bộ 5 đề luyện</h3>'+pair('bo-5-de')+
+    '</div></section>';
   const articles=doc.articles.map((a,i)=>({
     dir:paper.dir+'/binh-luan-'+id(i+1),title:a.title+' | Toán HSG quốc gia ngày 2',description:a.lead,
     body:crumb+'<article class="hs-read hs-review"><p class="eyebrow">Bình luận '+id(i+1)+' · Ngày 31/12/2026</p><h1>'+esc(a.title)+'</h1>'+
