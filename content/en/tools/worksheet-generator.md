@@ -15,7 +15,7 @@ With **By lesson**:
 
 With **Pick each question**, choose a grade and lessons as above. The questions of those lessons appear beside the settings (below them on a phone). Click a question to tick or untick it, or press ▸ to see its answer and explanation first. Filter by part or level, or type a few words to search. **Pick 5 for me** adds a few at random. When you are done, press **See the worksheet** to print, or **Do this worksheet online**. This suits a parent who wants exactly the questions their child needs, or a learner making their own sheet.
 
-With **By question type**, pick a grade, topic, question type, level, number of questions and columns. Some question types let you set a number range.
+With **By question type**, pick a grade and tick lessons as above. **Choose question types** then lists the types of question in those lessons, with how many questions of each type the bank holds. Tick one or more types, then set the number of questions and the levels as usual. For a drill sheet with new numbers each time, such as adding, fractions or equations, press **Open the drill sheet** just below.
 
 ## Share, print or start now
 
