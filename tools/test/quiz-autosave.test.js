@@ -41,7 +41,7 @@ test('answers come back after a reload, with a note, and go once handed in', () 
   ({ d, win } = page(store));
   assert.equal(d.querySelectorAll('input[type=radio]')[1].checked, true);
   assert.equal(d.querySelector('.qz-in').value, '2,5');
-  assert.match(d.querySelector('.qz-kept').textContent, /bạn làm dở/);
+  assert.match(d.querySelector('.qz-kept').textContent, /những câu làm dở/);
 
   d.querySelector('.qz-submit').click();
   assert.equal(store['lm-qz-ans:/vi/tai-lieu/de-mau/#0'], '');

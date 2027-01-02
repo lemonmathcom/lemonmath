@@ -1125,7 +1125,7 @@
   /* ---------- keep the answers being worked on (02/01/2027, owner: the site as a test centre, "tiện dụng") ----------
      Before this, a reload or a closed tab lost every answer chosen in a quiz ("Làm bài ngay" on 300+ papers, mini tests,
      chapter reviews). Answers now stay on this device until the quiz is handed in, for up to 3 days; "Làm lại" clears
-     them. Saved by the quiz's place on the page; a page whose quiz changed since (other number of fields) starts clean. */
+     them. Saved by the quiz's place on the page; the note names no one on pages whose grade is unknown (library papers carry lvl-high for every grade); a page whose quiz changed since (other number of fields) starts clean. */
   (function () {
     var DAYS = 3;
     $$('[data-quiz]').forEach(function (qz, n) {
@@ -1155,7 +1155,7 @@
       f.forEach(function (i, k) { if (i.type === 'radio' || i.type === 'checkbox') i.checked = got.v[k] === 1; else i.value = got.v[k]; });
       note = d.createElement('p'); note.className = 'qz-kept'; note.setAttribute('role', 'status');
       var kid = d.body.classList.contains('lvl-primary');
-      note.textContent = isVi ? (kid ? 'Lemon đã giữ lại những câu em làm dở trên máy này. Em làm tiếp rồi bấm nộp bài nhé.' : 'Lemon đã giữ lại những câu bạn làm dở trên máy này. Bạn làm tiếp rồi bấm nộp bài nhé.')
+      note.textContent = isVi ? (kid ? 'Lemon đã giữ lại những câu em làm dở trên máy này. Em làm tiếp rồi bấm nộp bài nhé.' : 'Lemon đã giữ lại những câu làm dở trên máy này. Làm tiếp rồi bấm nộp bài nhé.')
         : 'Lemon kept the answers you had started on this device. Carry on, then hand in.';
       submit.parentNode.insertBefore(note, submit);
     });
