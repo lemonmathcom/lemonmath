@@ -5711,7 +5711,231 @@
     }
    }
   }
- }
+ },
+  "nhtjab": {
+   "grade": 10,
+   "title": "Phiếu luyện Toán 10 · Hình học và đại số",
+   "href": "/vi/tai-lieu/phieu-toan-10-0201-toi-1/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhtjac": {
+   "grade": 11,
+   "title": "Phiếu luyện Toán 11 · Dãy số và lượng giác",
+   "href": "/vi/tai-lieu/phieu-toan-11-0201-toi-2/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhtjad": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Nguyên hàm và tích phân",
+   "href": "/vi/tai-lieu/phieu-toan-12-0201-toi-3/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  },
+  "nhtjae": {
+   "grade": 12,
+   "title": "Phiếu luyện Toán 12 · Tổ hợp và xác suất",
+   "href": "/vi/tai-lieu/phieu-toan-12-0201-toi-4/",
+   "info": "LemonMath biên soạn · 30 phút · 10 điểm.",
+   "parts": [
+    [
+     "Trả lời ngắn (10 điểm)",
+     10
+    ]
+   ],
+   "scoring": {
+    "marks": {
+     "sa1": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa2": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa3": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa4": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa5": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa6": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa7": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa8": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa9": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     },
+     "sa10": {
+      "points": "1",
+      "guide": "Đáp số đúng được 1 điểm."
+     }
+    }
+   }
+  }
  },
  "questions": [
   {
@@ -33122,6 +33346,646 @@
   "answer": "1",
   "solution": "Diện tích nhà là $(14-2x)(12-x)$. Với $0\\le x<7$, bất phương trình $2x^2-38x+36\\ge0$ cho $x\\le1$. Bề rộng tối đa là $1$ m.",
   "variant": false
- }
+ },
+  {
+   "code": "nhtjab",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Định lí côsin",
+   "skill": "Định lí côsin",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai cạnh dài $7$ và $13$ tạo góc $60^\\circ$ trong một tam giác. Tính bình phương độ dài cạnh còn lại.",
+   "options": [],
+   "answer": "127",
+   "solution": "Theo định lí côsin, bình phương cần tìm là $49+169-2\\cdot7\\cdot13\\cdot0{,}5=127$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điểm nguyên",
+   "skill": "Điểm nguyên",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu cặp số nguyên dương $(x;y)$ thỏa $2x+y\\le13$ và $y\\ge x+1$?",
+   "options": [],
+   "answer": "22",
+   "solution": "Từ $3x+1\\le13$ suy ra $1\\le x\\le4$. Với mỗi $x$, có $13-3x$ giá trị của $y$. Tổng là $10+7+4+1=22$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Điều kiện vuông góc",
+   "skill": "Điều kiện vuông góc",
+   "lesson": "g10/dot-product",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với giá trị nào của $t$ thì hai vectơ $(t-3;7)$ và $(14;6)$ vuông góc?",
+   "options": [],
+   "answer": "0",
+   "solution": "Tích vô hướng bằng $14(t-3)+42=14t$. Cho tích bằng không thu được $t=0$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Đỉnh hình thoi",
+   "skill": "Đỉnh hình thoi",
+   "lesson": "g10/vectors-in-coordinates",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình thoi $ABCD$ có tâm $I(-2;5)$ và $A(7;1)$. Tính $x_C+2y_C$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Vì $I$ là trung điểm $AC$ nên $C(-11;9)$. Suy ra $-11+18=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Trục đối xứng",
+   "skill": "Trục đối xứng",
+   "lesson": "g10/quadratic-function",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Parabol $y=3x^2+bx-7$ có cùng tung độ tại $x=-4$ và $x=10$. Tìm $b$.",
+   "options": [],
+   "answer": "-18",
+   "solution": "Trục đối xứng có hoành độ $(-4+10)/2=3$. Do đó $-b/6=3$, suy ra $b=-18$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Khoảng rời nhau",
+   "skill": "Khoảng rời nhau",
+   "lesson": "g10/sets-and-set-operations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu số nguyên $m$ để $[m;m+4)$ không giao với $(-\\infty;-7]$ và cũng không giao với $[9;+\\infty)$?",
+   "options": [],
+   "answer": "12",
+   "solution": "Cần và đủ $m>-7$ và $m+4\\le9$. Các số nguyên từ $-6$ đến $5$ có tất cả $12$ số.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Mô hình mua hàng",
+   "skill": "Mô hình mua hàng",
+   "lesson": "g10/systems-linear-inequalities",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có $310$ nghìn đồng để mua đủ $17$ quyển vở, giá $14$ hoặc $23$ nghìn đồng mỗi quyển. Mua được tối đa bao nhiêu quyển loại đắt?",
+   "options": [],
+   "answer": "8",
+   "solution": "Mua toàn loại rẻ hết $238$ nghìn. Mỗi lần đổi sang loại đắt tốn thêm $9$ nghìn, nên đổi được tối đa $(310-238)/9=8$ quyển.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Phản ví dụ",
+   "skill": "Phản ví dụ",
+   "lesson": "g10/statements",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số nguyên $n$ từ $-8$ đến $8$, có bao nhiêu phản ví dụ cho khẳng định mọi số trong dãy đều thỏa $n^2>3n+10$?",
+   "options": [],
+   "answer": "8",
+   "solution": "Phản ví dụ thỏa $(n-5)(n+2)\\le0$, tức $-2\\le n\\le5$. Có $8$ số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Độ lệch hoán vị",
+   "skill": "Độ lệch hoán vị",
+   "lesson": "g10/permutations-combinations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có bao nhiêu hoán vị $(a;b;c;d)$ của $1,2,3,4$ thỏa $\\lvert a-1\\rvert+\\lvert b-2\\rvert+\\lvert c-3\\rvert+\\lvert d-4\\rvert=2$?",
+   "options": [],
+   "answer": "3",
+   "solution": "Tổng độ lệch có dấu bằng không nên chỉ có một độ lệch $1$ và một độ lệch $-1$. Phải đổi chỗ hai số liên tiếp, có $3$ cách.",
+   "variant": false
+  },
+  {
+   "code": "nhtjab",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Diện tích tam giác",
+   "skill": "Diện tích tam giác",
+   "lesson": "g10/triangle-relations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một mảnh đất tam giác có hai cạnh dài $18$ m và $34$ m tạo góc $150^\\circ$. Tính diện tích theo mét vuông.",
+   "options": [],
+   "answer": "153",
+   "solution": "Diện tích bằng $18\\cdot34\\cdot\\sin150^\\circ/2=153$ mét vuông.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Dãy hữu tỉ",
+   "skill": "Dãy hữu tỉ",
+   "lesson": "g11/sequences-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $u_n=(5n-9)/(n+3)$ với $n$ nguyên dương. Tìm chỉ số nhỏ nhất để $u_n>4{,}5$.",
+   "options": [],
+   "answer": "46",
+   "solution": "Ta có $u_n=5-24/(n+3)$. Điều kiện tương đương $n+3>48$, nên chỉ số đầu tiên là $46$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Quy tắc lôgarit",
+   "skill": "Quy tắc lôgarit",
+   "lesson": "g11/logarithms",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a,b$ dương với $\\log_3 a=5$ và $\\log_3 b=2$. Tính $\\log_3(a^2/b^3)$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Dùng quy tắc thương và lũy thừa được $2\\cdot5-3\\cdot2=4$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Trung vị nội suy",
+   "skill": "Trung vị nội suy",
+   "lesson": "g11/grouped-central-tendency",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ba lớp thời gian $[5;15),[15;25),[25;35)$ phút có tần số $7,20,13$. Tính trung vị ghép nhóm theo phút.",
+   "options": [],
+   "answer": "21,5",
+   "solution": "Vị trí $40/2=20$ ở lớp giữa. Nội suy được $15+10(20-7)/20=21{,}5$ phút.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Hai trọng tâm",
+   "skill": "Hai trọng tâm",
+   "lesson": "g11/parallel-lines-space",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tứ diện $ABCD$, gọi $G,H$ là trọng tâm các tam giác $ABC,ABD$. Biết $GH=11$ cm. Tính $CD$ theo cm.",
+   "options": [],
+   "answer": "33",
+   "solution": "Gọi $I$ là trung điểm $AB$. Vì $IG/IC=IH/ID=1/3$, định lí Thalès trong tam giác $ICD$ cho $CD=3GH=33$ cm.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Đổi đơn vị góc",
+   "skill": "Đổi đơn vị góc",
+   "lesson": "g11/angle-trig-values",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kim quay một góc $17\\pi/12$ radian theo chiều dương. Số đo theo độ của góc quay là bao nhiêu?",
+   "options": [],
+   "answer": "255",
+   "solution": "Một radian bằng $180/\\pi$ độ. Nhân với $17\\pi/12$ được $255$ độ.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Đếm nghiệm",
+   "skill": "Đếm nghiệm",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Phương trình $\\sin(3x)=1$ có bao nhiêu nghiệm trong $[0;5\\pi]$?",
+   "options": [],
+   "answer": "8",
+   "solution": "Nghiệm có dạng $x=\\pi/6+2k\\pi/3$ với $k$ nguyên. Từ $0\\le1+4k\\le30$ được $k$ từ $0$ đến $7$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Điểm không xác định",
+   "skill": "Điểm không xác định",
+   "lesson": "g11/basic-trig-equations",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong $[0;4\\pi]$, có bao nhiêu giá trị của $x$ làm biểu thức $1/\\cos(2x-\\pi/6)$ không xác định?",
+   "options": [],
+   "answer": "8",
+   "solution": "Mẫu bằng không khi $x=\\pi/3+k\\pi/2$. Điều kiện $0\\le2+3k\\le24$ cho $8$ số nguyên từ $0$ đến $7$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Hiệu hai tổng",
+   "skill": "Hiệu hai tổng",
+   "lesson": "g11/arithmetic-progressions",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cấp số cộng có công sai $3$ và tổng các số hạng thứ $6$ đến thứ $15$ bằng $355$. Tìm số hạng đầu.",
+   "options": [],
+   "answer": "7",
+   "solution": "Trung bình mười số hạng là $35{,}5=u_1+9{,}5\\cdot3$. Vậy $u_1=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Lũy thừa thực",
+   "skill": "Lũy thừa thực",
+   "lesson": "g11/real-exponents",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Với $a=16$, tính $a^{7/4}/a^{1/2}$.",
+   "options": [],
+   "answer": "32",
+   "solution": "Trừ số mũ được $16^{5/4}=2^5=32$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjac",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tần số còn thiếu",
+   "skill": "Tần số còn thiếu",
+   "lesson": "g11/grouped-data",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các lớp $[0;6),[6;12),[12;18)$ có tần số $9,m,15$. Nếu trung bình ghép nhóm là $10$, tìm $m$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Dùng trung điểm lớp được $27+9m+225=10(24+m)$. Vậy $m=12$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Thể tích tròn xoay",
+   "skill": "Thể tích tròn xoay",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Quay miền giữa $y=\\sqrt{2x+5}$ và trục hoành từ $x=1$ đến $x=6$ quanh trục hoành. Tính thể tích chia cho $\\pi$.",
+   "options": [],
+   "answer": "60",
+   "solution": "Bình phương bán kính bằng $2x+5$. Lấy hiệu giá trị của $x^2+5x$ tại hai cận được $66-6=60$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Điều kiện ban đầu",
+   "skill": "Điều kiện ban đầu",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $F$ là nguyên hàm của $6x^2-8x+3$ trên trục số và $F(1)=11$. Tìm $F(3)$.",
+   "options": [],
+   "answer": "37",
+   "solution": "Ta có $F(x)=2x^3-4x^2+3x+C$. Từ $1+C=11$ suy ra $C=10$, nên $F(3)=54-36+9+10=37$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Đổi cận",
+   "skill": "Đổi cận",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $F$ là nguyên hàm của hàm liên tục $f$, $F(-3)=19$ và $F(5)=-7$. Tính $\\int_5^{-3} 2f(x)\\,dx$.",
+   "options": [],
+   "answer": "52",
+   "solution": "Theo công thức Newton và Leibniz, kết quả là $2(F(-3)-F(5))=2(19+7)=52$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Diện tích giữa hai đường",
+   "skill": "Diện tích giữa hai đường",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính diện tích miền kín giữa $y=7x-x^2$ và $y=x$.",
+   "options": [],
+   "answer": "36",
+   "solution": "Hiệu $6x-x^2$ không âm giữa hai nghiệm $0,6$. Lấy hiệu giá trị của $3x^2-x^3/3$ tại hai cận được $108-72=36$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Tính cộng",
+   "skill": "Tính cộng",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm $f$ liên tục có tích phân từ $-2$ đến $8$ bằng $13$ và từ $1$ đến $8$ bằng $-6$. Tính $\\int_{-2}^1(f(x)+4)\\,dx$.",
+   "options": [],
+   "answer": "31",
+   "solution": "Tích phân của $f$ trên đoạn đầu là $13-(-6)=19$. Cộng thêm $4\\cdot3=12$ được $31$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Tìm hệ số",
+   "skill": "Tìm hệ số",
+   "lesson": "g12/antiderivatives",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $F(x)=ax^3-5x^2+4$ là nguyên hàm của $f$ trên trục số và $f(2)=64$. Tìm $a$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Đạo hàm $F$ là $3ax^2-10x$. Thế $x=2$ được $12a-20=64$, suy ra $a=7$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Lưu lượng",
+   "skill": "Lưu lượng",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lưu lượng nước vào bể là $3t^2+2$ lít mỗi phút trong $4$ phút đầu, với $t$ tính từ lúc mở vòi. Bao nhiêu lít đã chảy vào bể trong phút thứ tư?",
+   "options": [],
+   "answer": "39",
+   "solution": "Phút thứ tư ứng với đoạn $[3;4]$. Hiệu giá trị của $t^3+2t$ là $72-33=39$ lít.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Tích phân hàm chẵn",
+   "skill": "Tích phân hàm chẵn",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm chẵn liên tục $g$ trên $[-6;6]$ có tích phân từ $0$ đến $6$ bằng $17$. Tính $\\int_{-6}^6(g(x)-x^3)\\,dx$.",
+   "options": [],
+   "answer": "34",
+   "solution": "Trên đoạn đối xứng, tích phân của hàm lẻ $x^3$ bằng không, còn tích phân của $g$ bằng $2\\cdot17=34$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Thể tích theo thiết diện",
+   "skill": "Thể tích theo thiết diện",
+   "lesson": "g12/integral-applications",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Các thiết diện vuông góc trục hoành của một vật từ $x=0$ đến $x=3$ là hình vuông cạnh $2x+1$. Tính thể tích phần vật này.",
+   "options": [],
+   "answer": "57",
+   "solution": "Diện tích mặt cắt là $4x^2+4x+1$. Tích phân từ $0$ đến $3$ bằng $36+18+3=57$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjad",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Tách khoảng",
+   "skill": "Tách khoảng",
+   "lesson": "g12/definite-integrals",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\int_1^9 \\lvert x-4\\rvert\\,dx$.",
+   "options": [],
+   "answer": "17",
+   "solution": "Đồ thị và trục hoành giới hạn hai tam giác vuông trên hai đoạn. Tổng diện tích là $(3^2+5^2)/2=17$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa1",
+   "type": "sa",
+   "title": "Đấu vòng tròn",
+   "skill": "Đấu vòng tròn",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một giải có $14$ đội. Mỗi cặp gặp nhau hai trận, trừ các cặp trong cùng bảng A gồm $5$ đội chỉ gặp nhau một trận. Tính tổng số trận.",
+   "options": [],
+   "answer": "172",
+   "solution": "Ban đầu có $14\\cdot13=182$ trận. Bỏ một lượt cho $5\\cdot4/2=10$ cặp trong bảng A, còn $172$ trận.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa2",
+   "type": "sa",
+   "title": "Xếp hàng",
+   "skill": "Xếp hàng",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu cách xếp $6$ bạn thành một hàng nếu An và Bình phải cách nhau đúng hai người?",
+   "options": [],
+   "answer": "144",
+   "solution": "Có $3$ cặp vị trí cách nhau ba đơn vị, hai thứ tự cho An và Bình và $4!=24$ cách xếp còn lại. Tích là $144$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa3",
+   "type": "sa",
+   "title": "Mã số",
+   "skill": "Mã số",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Từ các chữ số $0,1,2,3,4,5$ lập được bao nhiêu số tự nhiên chẵn có ba chữ số khác nhau?",
+   "options": [],
+   "answer": "52",
+   "solution": "Tận cùng bằng không có $5\\cdot4=20$ số. Tận cùng bằng $2$ hoặc $4$ có $2\\cdot4\\cdot4=32$ số. Tổng là $52$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa4",
+   "type": "sa",
+   "title": "Chọn ban đại diện",
+   "skill": "Chọn ban đại diện",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $7$ học sinh lớp A và $5$ học sinh lớp B, chọn một nhóm ba người có đủ hai lớp. Có bao nhiêu nhóm?",
+   "options": [],
+   "answer": "175",
+   "solution": "Có $7\\cdot6\\cdot5/2=105$ nhóm có hai bạn A và $5\\cdot4\\cdot7/2=70$ nhóm có hai bạn B. Cộng được $175$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa5",
+   "type": "sa",
+   "title": "Xúc xắc",
+   "skill": "Xúc xắc",
+   "lesson": "g12/review-statistics-probability",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo hai xúc xắc cân đối độc lập. Xác suất tổng bằng $9$ là $1/n$. Tính $n$.",
+   "options": [],
+   "answer": "9",
+   "solution": "Có bốn cặp thuận lợi $(3;6),(4;5),(5;4),(6;3)$ trong $36$ kết quả đồng khả năng. Do đó $n=9$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa6",
+   "type": "sa",
+   "title": "Xác suất có điều kiện",
+   "skill": "Xác suất có điều kiện",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong $84$ vé đã bán, $35$ vé mua trực tuyến và $14$ vé vừa mua trực tuyến vừa ở hàng đầu. Chọn ngẫu nhiên đều một vé mua trực tuyến. Xác suất vé ở hàng đầu là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "40",
+   "solution": "Trong $35$ vé đúng điều kiện có $14$ vé thuận lợi. Tỉ lệ là $14/35=40\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa7",
+   "type": "sa",
+   "title": "Biến cố độc lập",
+   "skill": "Biến cố độc lập",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai cảm biến báo lỗi độc lập với xác suất lần lượt $0{,}18$ và $0{,}35$. Biết cảm biến thứ hai đã báo lỗi, xác suất cảm biến đầu không báo lỗi là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "82",
+   "solution": "Do độc lập, xác suất cần tìm bằng $1-0{,}18=0{,}82$, tức $82\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa8",
+   "type": "sa",
+   "title": "Hợp hai biến cố",
+   "skill": "Hợp hai biến cố",
+   "lesson": "g12/conditional-probability-intro",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $P(A)=0{,}6$, $P(B)=0{,}5$ và $P(A\\mid B)=0{,}7$. Tính $100P(A\\cup B)$.",
+   "options": [],
+   "answer": "75",
+   "solution": "Giao có xác suất $0{,}5\\cdot0{,}7=0{,}35$. Xác suất hợp bằng $0{,}6+0{,}5-0{,}35=0{,}75$, nhân $100$ được $75$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa9",
+   "type": "sa",
+   "title": "Xác suất toàn phần",
+   "skill": "Xác suất toàn phần",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng nhập $70\\%$ số đèn từ xưởng A, còn lại từ B. Tỉ lệ lỗi tương ứng là $2\\%$ và $12\\%$. Chọn ngẫu nhiên đều một đèn. Xác suất lỗi là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "5",
+   "solution": "Hai nguồn loại trừ nhau và bao quát hết. Xác suất lỗi là $0{,}7\\cdot0{,}02+0{,}3\\cdot0{,}12=0{,}05$, tức $5\\%$.",
+   "variant": false
+  },
+  {
+   "code": "nhtjae",
+   "anchor": "sa10",
+   "type": "sa",
+   "title": "Truy ngược nguồn",
+   "skill": "Truy ngược nguồn",
+   "lesson": "g12/total-probability-bayes",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn ngẫu nhiên đều một trong hai hộp rồi lấy ngẫu nhiên đều một viên bi. Hộp A có $6$ bi đỏ và $4$ bi xanh, hộp B có $2$ bi đỏ và $8$ bi xanh. Biết bi lấy ra màu đỏ, xác suất chọn hộp A là bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "75",
+   "solution": "Các viên đồng khả năng vì hai hộp cùng cỡ. Trong $8$ bi đỏ có $6$ viên thuộc A, nên xác suất bằng $6/8=75\\%$.",
+   "variant": false
+  }
  ]
 }
