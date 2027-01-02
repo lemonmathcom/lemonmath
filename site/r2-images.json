@@ -19,5 +19,10 @@
       "docx",
       "zip"
     ]
+  },
+  "search": {
+    "prefix": "tim-kiem-web/",
+    "folder": "pagefind/",
+    "keepDays": 3
   }
 }

@@ -199,3 +199,73 @@ test('publish takes the downloads out of the built site only after they are in t
   takeOut(root, rows);
   assert.ok(!fs.existsSync(path.join(root, DOC)) && fs.existsSync(path.join(root, 'vi/index.html')));
 });
+
+// ---- full-text search index (Pagefind) in R2, 02/01/2027
+test('The Worker serves the search index from R2 at /pagefind/ and leaves other paths alone', async () => {
+  const worker = (await import('../../site/dropbox-preview-worker.mjs')).default;
+  const S = config.search;
+  const store = bucket({
+    [S.prefix + 'pagefind/pagefind.js']: { etag: 'p1', body: 'export{}' },
+    [S.prefix + 'pagefind/fragment/vi_1a2b3c4.pf_fragment']: { etag: 'f1', body: 'FRAG' }
+  });
+  const ASSETS = site();
+  const env = { ASSETS, LIBRARY_PDFS: store };
+  const js = await worker.fetch(ask('pagefind/pagefind.js'), env);
+  assert.equal(js.status, 200);
+  assert.match(js.headers.get('Content-Type'), /javascript/);
+  assert.equal(js.headers.get('Cache-Control'), 'public, max-age=300');
+  assert.equal(await js.text(), 'export{}');
+  const frag = await worker.fetch(ask('pagefind/fragment/vi_1a2b3c4.pf_fragment'), env);
+  assert.equal(frag.headers.get('Content-Type'), 'application/octet-stream');
+  assert.equal(frag.headers.get('Cache-Control'), 'public, max-age=86400');
+  assert.equal((await worker.fetch(ask('pagefind/pagefind.js', { headers: { 'If-None-Match': '"p1"' } }), env)).status, 304);
+  // pagefind-entry.json?ts=… is asked with a query string
+  assert.equal((await worker.fetch(ask('pagefind/khong-co.json?ts=1'), env)).status, 404);
+  for (const p of ['pagefind/%2e%2e/x.js', 'vi/pagefind/pagefind.js', S.prefix + 'pagefind/pagefind.js']) {
+    assert.equal((await worker.fetch(ask(p), env)).status, 404, p);
+  }
+  const text = fs.readFileSync(path.join(__dirname, '../../site/wrangler.jsonc'), 'utf8');
+  assert.ok(/"run_worker_first":\s*\[[^\]]*"\/pagefind\/\*"/.test(text));
+});
+
+test('publish sends the search index, takes it out of the site, and later deletes only old unused index files', async (t) => {
+  const { searchFiles, staleSearchKeys, pruneSearch } = require('../r2-images');
+  const S = config.search;
+  const root = dist(t);
+  for (const name of ['pagefind/pagefind.js', 'pagefind/fragment/vi_aaaa.pf_fragment']) {
+    fs.mkdirSync(path.dirname(path.join(root, name)), { recursive: true });
+    fs.writeFileSync(path.join(root, name), name);
+  }
+  const rows = searchFiles(root);
+  assert.deepEqual(rows.map((row) => row.key).sort(), [S.prefix + 'pagefind/fragment/vi_aaaa.pf_fragment', S.prefix + 'pagefind/pagefind.js']);
+  await assert.rejects(upload(root, fakeStore(true), true), /chưa đúng trên kho/);
+  assert.ok(fs.existsSync(path.join(root, 'pagefind/pagefind.js')));
+  const store = fakeStore();
+  const all = await upload(root, store, true);
+  assert.ok(store.sent.includes('pagefind/pagefind.js'));
+  takeOut(root, all);
+  assert.ok(!fs.existsSync(path.join(root, 'pagefind/pagefind.js')));
+
+  const now = Date.parse('2027-01-10T00:00:00Z');
+  const found = new Map([
+    [S.prefix + 'pagefind/pagefind.js', 'x'],                      // in this build
+    [S.prefix + 'pagefind/fragment/vi_old.pf_fragment', 'x'],      // gone, 5 days old: delete
+    [S.prefix + 'pagefind/fragment/vi_new.pf_fragment', 'x'],      // gone, 1 day old: keep for readers mid-search
+    [S.prefix + 'pagefind/fragment/vi_nodate.pf_fragment', 'x'],   // no date: keep
+    [config.prefix + 'assets/img/ngan-hang/x.png', 'x'],           // another prefix: never
+    [config.documents.prefix + 'vi/a.pdf', 'x']
+  ]);
+  found.dates = new Map([
+    [S.prefix + 'pagefind/pagefind.js', now - 9 * 86400000],
+    [S.prefix + 'pagefind/fragment/vi_old.pf_fragment', now - 5 * 86400000],
+    [S.prefix + 'pagefind/fragment/vi_new.pf_fragment', now - 1 * 86400000],
+    [config.prefix + 'assets/img/ngan-hang/x.png', now - 90 * 86400000],
+    [config.documents.prefix + 'vi/a.pdf', now - 90 * 86400000]
+  ]);
+  assert.deepEqual(staleSearchKeys(rows, found, now), [S.prefix + 'pagefind/fragment/vi_old.pf_fragment']);
+  const removed = [];
+  const old = new Map([[S.prefix + 'pagefind/gone.js', 'x']]);
+  old.dates = new Map([[S.prefix + 'pagefind/gone.js', 0]]);
+  assert.equal(await pruneSearch({ list: async () => old, remove: async (key) => removed.push(key) }, rows), 1);
+  assert.deepEqual(removed, [S.prefix + 'pagefind/gone.js']);
+});
