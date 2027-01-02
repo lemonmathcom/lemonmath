@@ -1122,6 +1122,45 @@
     });
   });
 
+  /* ---------- keep the answers being worked on (02/01/2027, owner: the site as a test centre, "tiện dụng") ----------
+     Before this, a reload or a closed tab lost every answer chosen in a quiz ("Làm bài ngay" on 300+ papers, mini tests,
+     chapter reviews). Answers now stay on this device until the quiz is handed in, for up to 3 days; "Làm lại" clears
+     them. Saved by the quiz's place on the page; a page whose quiz changed since (other number of fields) starts clean. */
+  (function () {
+    var DAYS = 3;
+    $$('[data-quiz]').forEach(function (qz, n) {
+      var submit = $('.qz-submit', qz), retry = $('.qz-retry', qz);
+      if (!submit) return;
+      var key = 'lm-qz-ans:' + location.pathname + '#' + n;
+      var fields = function () {
+        return $$('input, select, textarea', qz).filter(function (i) { return !/^(button|submit|reset|hidden)$/.test(i.type) && !i.closest('.paper-self'); });
+      };
+      var val = function (i) { return i.type === 'radio' || i.type === 'checkbox' ? (i.checked ? 1 : 0) : i.value; };
+      var note = null;
+      var dropNote = function () { if (note && note.parentNode) note.parentNode.removeChild(note); note = null; };
+      function keep() {
+        if (submit.hidden) return;
+        var v = fields().map(val);
+        lsSet(key, v.some(function (x) { return x !== 0 && x !== ''; }) ? JSON.stringify({ t: Date.now(), v: v }) : '');
+      }
+      qz.addEventListener('change', keep);
+      qz.addEventListener('input', keep);
+      submit.addEventListener('click', function () { lsSet(key, ''); dropNote(); });
+      if (retry) retry.addEventListener('click', function () { lsSet(key, ''); dropNote(); });
+      var got = null;
+      try { got = JSON.parse(lsGet(key) || 'null'); } catch (e) {}
+      if (!got || !Array.isArray(got.v)) return;
+      var f = fields();
+      if (got.v.length !== f.length || !(Date.now() - got.t < DAYS * 864e5)) { lsSet(key, ''); return; }
+      f.forEach(function (i, k) { if (i.type === 'radio' || i.type === 'checkbox') i.checked = got.v[k] === 1; else i.value = got.v[k]; });
+      note = d.createElement('p'); note.className = 'qz-kept'; note.setAttribute('role', 'status');
+      var kid = d.body.classList.contains('lvl-primary');
+      note.textContent = isVi ? (kid ? 'Lemon đã giữ lại những câu em làm dở trên máy này. Em làm tiếp rồi bấm nộp bài nhé.' : 'Lemon đã giữ lại những câu bạn làm dở trên máy này. Bạn làm tiếp rồi bấm nộp bài nhé.')
+        : 'Lemon kept the answers you had started on this device. Carry on, then hand in.';
+      submit.parentNode.insertBefore(note, submit);
+    });
+  })();
+
   /* ---------- real exam papers: timer, hand-in, self-marking of written problems ---------- */
   var ph = $('.paper-head');
   if (ph) (function () {
