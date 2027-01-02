@@ -124,3 +124,24 @@ test('questions ticked one by one: only those of the chosen lessons, kind by kin
   assert.deepEqual(W.chosen(g, [0, 1, 2], []).mc, []);
   assert.equal(P.id(g.items[0]), U.questionId(g.items[0]), 'a shared link reads the same ids');
 });
+
+test('"Theo dạng bài": the dạng of the chosen lessons, one name per dạng, most questions first', () => {
+  const g = W.merge({ name: 'Lớp 12', chapters: [{ t: 'Hàm số', lessons: [{ i: 0, t: 'Cực trị' }, { i: 1, t: 'GTLN, GTNN' }] }], items: [
+    { l: 1, y: 'mc', q: 'a', sk: 'Giá trị lớn nhất trên đoạn', g: 1 },
+    { l: 1, y: 'sa', q: 'b', sk: 'giá trị lớn nhất trên đoạn.', g: 1 },
+    { l: 1, y: 'mc', q: 'c', sk: 'Giá trị lớn nhất trên đoạn', g: 1 },
+    { l: 1, y: 'tf', q: 'd', sk: 'Đọc bảng biến thiên' },
+    { l: 0, y: 'mc', q: 'e', sk: 'Đếm điểm cực trị' },
+    { l: 0, y: 'mc', q: 'f' }
+  ] }, null);
+  const d = W.dangs(g, [1, 0]);
+  assert.deepEqual(d.map((x) => x.t), ['Cực trị', 'GTLN, GTNN'], 'in the order of the tree');
+  assert.deepEqual(d[1].list.map((x) => [x.t, x.n]), [['Giá trị lớn nhất trên đoạn', 3], ['Đọc bảng biến thiên', 1]], 'case and a final stop do not make another dạng');
+  assert.deepEqual(d[1].list[0].c, { mc: 2, tf: 0, sa: 1, tl: 0 });
+  assert.deepEqual(W.dangs(g, [0])[0].list.map((x) => x.t), ['Đếm điểm cực trị'], 'a question without a dạng is not listed');
+  const list = W.byDang(W.pool(g, [0, 1]), [d[1].list[0].k]);
+  assert.deepEqual(list.map((x) => x.q).sort(), ['a', 'b', 'c']);
+  assert.deepEqual(W.byDang(W.pool(g, [0, 1]), []), []);
+  const same = W.pick(list, { mc: 2, sa: 1 }, E.rng(3));
+  assert.equal(same.mc.length + same.sa.length, 3, 'one dạng still fills the worksheet with its questions');
+});
