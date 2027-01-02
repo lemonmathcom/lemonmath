@@ -385,6 +385,8 @@ const HOST = Object.assign({ pages: true, maxFiles: 20000 }, cfg.site.hosting ||
 const R2_FOLDERS = require('../site/r2-images.json').folders;
 // PDF, Word and ZIP downloads also go to R2 when the site is published (tools/r2-images.js, "documents")
 const R2_DOC_TYPES = (require('../site/r2-images.json').documents || { types: [] }).types;
+// the full-text search index (dist/pagefind/) goes to R2 too ("search")
+const R2_SEARCH = (require('../site/r2-images.json').search || {}).folder;
 const FILE_MAX_BYTES = 25 * 1048576;
 
 const missing = [];
@@ -3601,7 +3603,7 @@ function dropZipPacks() {
 
 /* Size fuse: returns the size of the built site in MB. */
 function sizeFuse() {
-  let bytes = 0, files = 0, stored = 0, storedDocs = 0;
+  let bytes = 0, files = 0, stored = 0, storedDocs = 0, storedSearch = 0;
   const big = [];
   (function walk(d) {
     fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
@@ -3612,6 +3614,7 @@ function sizeFuse() {
       const rel = path.relative(OUT, p).split(path.sep).join('/');
       if (R2_FOLDERS.some((folder) => rel.startsWith(folder))) stored++;
       else if (R2_DOC_TYPES.includes(path.extname(rel).slice(1).toLowerCase()) && !rel.startsWith('api/')) { stored++; storedDocs++; }
+      else if (R2_SEARCH && rel.startsWith(R2_SEARCH)) { stored++; storedSearch++; }
       if (n > FILE_MAX_BYTES) big.push(path.relative(OUT, p) + ' (' + (n / 1048576).toFixed(1) + ' MB)');
     });
   })(OUT);
@@ -3631,7 +3634,7 @@ function sizeFuse() {
   } else if (kept > HOST.maxFiles * 0.75) {
     note('website có ' + kept + ' file (giới hạn ' + HOST.maxFiles + ' file của Cloudflare Workers): đã đến lúc chuẩn bị giai đoạn 3.');
   }
-  return { mb, files, stored, storedDocs, kept };
+  return { mb, files, stored, storedDocs, storedSearch, kept };
 }
 
 function writeSitemap() {
@@ -3949,7 +3952,7 @@ async function main() {
   dropZipPacks();
   const size = sizeFuse();
   report();
-  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + (size.stored - size.storedDocs) + ' hình và ' + size.storedDocs + ' tệp PDF, Word, ZIP nằm ở kho R2 khi đăng; Cloudflare Workers nhận ' + size.kept + ' tệp)');
+  console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file, trong đó ' + (size.stored - size.storedDocs - size.storedSearch) + ' hình, ' + size.storedDocs + ' tệp PDF, Word và ' + size.storedSearch + ' tệp tìm kiếm nằm ở kho R2 khi đăng; Cloudflare Workers nhận ' + size.kept + ' tệp)');
 }
 
 main().catch((e) => { console.error('LỖI: ' + (e && e.stack || e)); process.exit(1); });
