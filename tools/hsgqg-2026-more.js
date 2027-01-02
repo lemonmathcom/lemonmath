@@ -25,10 +25,6 @@ function hub() {
       <div id="tai-bo-de" class="box no-print">
         <h3>Tải bộ 5 đề</h3>
         ${downloads('bo-5-de')}
-        <p><a class="btn" download href="${files}tron-bo-5-de.zip">Tải trọn bộ Word và PDF (.zip)</a></p>
-        <details><summary>Tải ZIP theo đối tượng và định dạng</summary>
-        ${roles.map(([who,label])=>`<div class="hs-file"><strong>${label}</strong><span>${kinds.map(([ext,type])=>`<a download href="${files}${who}-${ext}.zip" aria-label="Bộ ${label} dạng ${type} nén ZIP">${type}</a>`).join('')}</span></div>`).join('')}
-        </details>
       </div>
     </section>`;
 }

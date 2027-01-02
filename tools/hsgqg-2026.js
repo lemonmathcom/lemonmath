@@ -44,7 +44,6 @@ function body(katex) {
           <a class="btn btn-ghost" download href="${pdf}" aria-label="Tải ${label} dạng PDF">PDF</a>
         </span>
       </div>`).join('')}
-      <p><a download href="${base}word-${slug}.zip">Tải cả 3 tệp Word (.zip)</a></p>
     </section>
     <section aria-labelledby="de-thi">
       <h2 id="de-thi">Đề thi</h2>

@@ -29,7 +29,6 @@ const build = (out,analytics) => {
     const files=new Set(), id=p.id;
     for(const type of ['de','giai']) for(const ext of ['docx','pdf']) {
       const name=type+'-'+ext+'.zip', data=fs.readFileSync(path.join(root,id,name));
-      write(id+'/'+name,data);
       for (const [n,bytes] of Object.entries(unzipSync(data))) {
         if(!/^[a-z0-9-]+\.(docx|pdf)$/.test(n)) throw Error(n);
         write(id+'/'+n,bytes); files.add(n);
@@ -47,7 +46,7 @@ const build = (out,analytics) => {
       return row(key,it.title,String(i+1).padStart(2,'0'));
     }).join('');
     return '<article id="'+id+'"><h3>'+esc(p.name)+' · '+p.items.length+' đề</h3><div class="row head"><b>Tài liệu</b><b>Đề học sinh</b><b>Lời giải và thang điểm</b></div>'+
-      (p.items.length>1?row(id+'-all','Bản tổng hợp','tong-hop'):'')+row(id+'-zip','Gói ZIP','zip')+rows+'</article>';
+      (p.items.length>1?row(id+'-all','Bản tổng hợp','tong-hop'):'')+rows+'</article>';
   }
   const grades=midterm ? [...new Set(packs.map(p=>+p.grade))].sort((a,b)=>a-b) : Array.from({length:12},(_,i)=>i+1);
   const content=grades.map(g=>'<section id="lop-'+g+'"><h2>Toán lớp '+g+'</h2>'+
@@ -74,7 +73,7 @@ ${final2 ? '<p><a href="/vi/ngan-hang-cau-hoi/cuoi-hk2/">Chọn câu hỏi từ 
     const file=path.join(out,url.slice(1),'index.html');
     if(!fs.existsSync(file)) continue;
     const html=fs.readFileSync(file,'utf8');
-    const cta='<p style="margin:1em auto;padding:12px 16px;border-radius:10px;background:#e3f3ed"><a style="color:#095849;font-weight:bold" href="/'+base+'/'+(key?'#'+key:'')+'">Tải đề và hướng dẫn chấm theo thang điểm 10 · Word, PDF và ZIP →</a></p>';
+    const cta='<p style="margin:1em auto;padding:12px 16px;border-radius:10px;background:#e3f3ed"><a style="color:#095849;font-weight:bold" href="/'+base+'/'+(key?'#'+key:'')+'">Tải đề và hướng dẫn chấm theo thang điểm 10 · Word, PDF →</a></p>';
     fs.writeFileSync(file,html.replace(/<\/h1>/i,m=>m+cta));
   }
   return base;

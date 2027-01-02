@@ -122,17 +122,14 @@ function body(katex) {
     '<p>Đề thi hai ngày 30 và 31/12/2026. Chọn một câu để đọc đề, rồi mở lời giải khi bạn muốn đối chiếu từng bước.</p></div>'+
     figure+'</header>'+
     '<nav class="hm-toc no-print" id="muc-luc" aria-label="Mục lục hai ngày thi">'+
-    [['ngay-1','Ngày 1','Câu 1–4'],['ngay-2','Ngày 2','Câu 5–7'],['binh-luan','Bình luận','10 bài'],['de-luyen','Luyện tập','10 đề'],['tai-lieu','Tải bộ đề','Word, PDF, ZIP']].map(([ref,t,m])=>'<a href="#'+ref+'"><b>'+t+'</b><small>'+m+'</small></a>').join('')+'</nav>'+
+    [['ngay-1','Ngày 1','Câu 1–4'],['ngay-2','Ngày 2','Câu 5–7'],['binh-luan','Bình luận','10 bài'],['de-luyen','Luyện tập','10 đề'],['tai-lieu','Tải bộ đề','Word, PDF']].map(([ref,t,m])=>'<a href="#'+ref+'"><b>'+t+'</b><small>'+m+'</small></a>').join('')+'</nav>'+
     '<p class="hm-note" id="loi-giai">Lời giải và hướng dẫn chấm do <strong>LemonMath đề xuất</strong>. Đây không phải đáp án chính thức của Bộ GDĐT.</p>'+
     days.map(exam).join('')+
     '<section class="hm-section">'+heading('binh-luan','10 bài bình luận')+'<p>Chọn tiêu đề để đọc tại đây hoặc mở riêng từng bài.</p>'+group('review')+'</section>'+
     '<section class="hm-section">'+heading('de-luyen','10 đề luyện có lời giải')+'<p>Mỗi ngày có 5 đề, đánh số từ 01 đến 05 như trong bản tải. Mỗi đề có 180 phút làm bài và thang điểm 10.</p>'+group('test')+'</section>'+
     '<section class="hm-section no-print">'+heading('tai-lieu','Tải trọn bộ hai ngày')+
     '<div class="hm-packs"><p>Bản Word có công thức chỉnh sửa được. Bản PDF dùng để in khổ A4.</p>'+
-    '<a class="btn" download href="'+path+'/tron-bo-hai-ngay.zip">Tải tất cả đề và lời giải (ZIP)</a>'+
     rows.map(([k,t])=>pair(path+'/'+k,t)).join('')+
-    '<h3>Tải 10 đề luyện theo từng loại tệp</h3><p>Mỗi gói có bản tổng hợp và 10 tệp riêng, chia theo ngày thi.</p>'+
-    [['hoc-sinh','Học sinh'],['giao-vien','Giáo viên']].map(([role,label])=>'<div class="hs-file"><strong>'+label+'</strong><span>'+
-    ['docx','pdf'].map((ext,j)=>download(path+'/'+role+'-'+ext+'.zip','Gói '+label+' dạng '+ext.toUpperCase(),(j?'PDF':'Word')+' (.zip)')).join('')+'</span></div>').join('')+'</div></section></div>';
+    '</div></section></div>';
 }
 module.exports={paper,body};

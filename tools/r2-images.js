@@ -8,6 +8,11 @@
  *   node tools/r2-images.js publish <dist>   upload, then point the "direct" folders in the HTML at the store and take
  *                                            the folders out of <dist> (run just before "wrangler deploy")
  *
+ * Downloads (01/01/2027, same reason): with "publish", every PDF, Word and ZIP file of <dist> ("documents" in
+ * site/r2-images.json) also goes to R2 under tep-web/<path> and leaves <dist>; site/document-store.mjs serves it at the
+ * same address. They are made by the build (exam packs unzipped from tools/*-files, papers, worksheets), so "upload" on
+ * the repository does not send them.
+ *
  * If a picture cannot be uploaded or checked, nothing is taken out of <dist> and the command fails, so the live site
  * stays as it is. Pictures deleted from the repository stay in the store at their old address (nothing links to them).
  * Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
@@ -18,6 +23,9 @@ const { createHash } = require('crypto');
 const config = require('../site/r2-images.json');
 
 const TYPES = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.gif': 'image/gif' };
+const DOC_TYPES = { '.pdf': 'application/pdf', '.docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', '.zip': 'application/zip' };
+const DOCS = config.documents || { prefix: 'tep-web/', types: [] };
+const SAFE_NAME = /^[A-Za-z0-9._/-]+$/;
 const WORKERS = 6, GAP_MS = 320;   // Cloudflare's API takes about 1,200 requests in 5 minutes for the whole account
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -37,9 +45,22 @@ function pictures(root) {
     for (const file of filesIn(path.join(root, folder))) {
       const name = path.relative(root, file).split(path.sep).join('/');
       if (!TYPES[path.extname(name).toLowerCase()]) continue;   // anything else stays a file of the site
-      if (!/^[A-Za-z0-9._/-]+$/.test(name)) throw new Error('Tên hình chỉ dùng chữ không dấu, số, dấu chấm, gạch: ' + name);
-      rows.push({ file, name, md5: createHash('md5').update(fs.readFileSync(file)).digest('hex') });
+      if (!SAFE_NAME.test(name)) throw new Error('Tên hình chỉ dùng chữ không dấu, số, dấu chấm, gạch: ' + name);
+      rows.push({ file, name, key: config.prefix + name, type: TYPES[path.extname(name).toLowerCase()], md5: createHash('md5').update(fs.readFileSync(file)).digest('hex') });
     }
+  }
+  return rows;
+}
+
+/* Downloads of a built site: [{ file, name: 'vi/…/x.pdf', key: 'tep-web/vi/…/x.pdf', type, md5 }] */
+const isDocument = (name) => DOCS.types.includes(path.extname(name).slice(1).toLowerCase()) && !!DOC_TYPES[path.extname(name).toLowerCase()];
+function documents(root) {
+  const rows = [];
+  for (const file of filesIn(root)) {
+    const name = path.relative(root, file).split(path.sep).join('/');
+    if (!isDocument(name) || name.startsWith('api/')) continue;
+    if (!SAFE_NAME.test(name)) throw new Error('Tên tệp tải về chỉ dùng chữ không dấu, số, dấu chấm, gạch: ' + name);
+    rows.push({ file, name, key: DOCS.prefix + name, type: DOC_TYPES[path.extname(name).toLowerCase()], md5: createHash('md5').update(fs.readFileSync(file)).digest('hex') });
   }
   return rows;
 }
@@ -64,10 +85,10 @@ function api(token, account) {
     }
   }
   return {
-    async list() {
+    async list(prefix = config.prefix) {
       const found = new Map();
       for (let cursor = ''; ;) {
-        const page = await call(base + '?per_page=1000&prefix=' + encodeURIComponent(config.prefix) + (cursor ? '&cursor=' + encodeURIComponent(cursor) : ''), {});
+        const page = await call(base + '?per_page=1000&prefix=' + encodeURIComponent(prefix) + (cursor ? '&cursor=' + encodeURIComponent(cursor) : ''), {});
         for (const object of page.result) found.set(object.key, String(object.etag).replace(/"/g, ''));
         const info = page.result_info || {};
         if (!info.is_truncated || !info.cursor) return found;
@@ -75,22 +96,31 @@ function api(token, account) {
       }
     },
     put(row) {
-      return call(base + '/' + (config.prefix + row.name).split('/').map(encodeURIComponent).join('/'), {
+      return call(base + '/' + row.key.split('/').map(encodeURIComponent).join('/'), {
         method: 'PUT',
-        headers: { 'Content-Type': TYPES[path.extname(row.name).toLowerCase()], 'Cache-Control': 'public, max-age=86400' },
+        headers: { 'Content-Type': row.type, 'Cache-Control': row.key.startsWith(DOCS.prefix) ? 'public, max-age=3600' : 'public, max-age=86400' },
         body: fs.readFileSync(row.file)
       });
     }
   };
 }
 
-const missingFrom = (rows, found) => rows.filter((row) => found.get(config.prefix + row.name) !== row.md5);
+const missingFrom = (rows, found) => rows.filter((row) => found.get(row.key) !== row.md5);
 
-async function upload(root, store) {
-  const rows = pictures(root);
-  const before = await store.list();
+async function listAll(store, withDocuments) {
+  const found = await store.list(config.prefix);
+  if (withDocuments) for (const [key, etag] of await store.list(DOCS.prefix)) found.set(key, etag);
+  return found;
+}
+
+/* withDocuments: also the PDF, Word and ZIP files of <root> (a built site) */
+async function upload(root, store, withDocuments = false) {
+  const shown = pictures(root), docs = withDocuments ? documents(root) : [];
+  const rows = shown.concat(docs);
+  const before = await listAll(store, withDocuments);
   const todo = missingFrom(rows, before);
-  console.log('Hình trên kho R2: cần ' + rows.length + ', đã có đúng ' + (rows.length - todo.length) + ', phải tải lên ' + todo.length + '.');
+  console.log('Hình trên kho R2: cần ' + shown.length + ', đã có đúng ' + (shown.length - missingFrom(shown, before).length) + ', phải tải lên ' + missingFrom(shown, before).length + '.');
+  if (withDocuments) console.log('Tệp tải về (PDF, Word, ZIP) trên kho R2: cần ' + docs.length + ', đã có đúng ' + (docs.length - missingFrom(docs, before).length) + ', phải tải lên ' + missingFrom(docs, before).length + '.');
   if (todo.length) {
     const queue = todo.slice();
     let done = 0;
@@ -100,12 +130,12 @@ async function upload(root, store) {
         if (++done % 250 === 0) console.log('  đã tải lên ' + done);
       }
     }));
-    const left = missingFrom(rows, await store.list());
-    if (left.length) throw new Error(left.length + ' hình chưa đúng trên kho sau khi tải lên, ví dụ ' + left[0].name);
+    const left = missingFrom(rows, await listAll(store, withDocuments));
+    if (left.length) throw new Error(left.length + ' tệp chưa đúng trên kho sau khi tải lên, ví dụ ' + left[0].name);
   }
-  const names = new Set(rows.map((row) => config.prefix + row.name));
+  const names = new Set(rows.map((row) => row.key));
   const extra = [...before.keys()].filter((key) => !names.has(key));
-  if (extra.length) console.log('Trên kho còn ' + extra.length + ' hình không còn trong dự án (để nguyên), ví dụ ' + extra[0]);
+  if (extra.length) console.log('Trên kho còn ' + extra.length + ' tệp không còn trong dự án (để nguyên), ví dụ ' + extra[0]);
   return rows;
 }
 
@@ -117,7 +147,7 @@ function pointAtStore(html, versions) {
 }
 
 function takeOut(dist, rows) {
-  const versions = new Map(rows.filter((row) => config.direct.some((folder) => row.name.startsWith(folder))).map((row) => [row.name, row.md5.slice(0, 8)]));
+  const versions = new Map(rows.filter((row) => row.key.startsWith(config.prefix) && config.direct.some((folder) => row.name.startsWith(folder))).map((row) => [row.name, row.md5.slice(0, 8)]));
   let links = 0, pages = 0;
   for (const file of filesIn(dist)) {
     if (!file.endsWith('.html')) continue;
@@ -138,11 +168,12 @@ async function main() {
   if (!['upload', 'publish'].includes(command) || !root) throw new Error('Cách dùng: node tools/r2-images.js upload|publish <thư mục>');
   const { CLOUDFLARE_API_TOKEN: token, CLOUDFLARE_ACCOUNT_ID: account } = process.env;
   if (!token || !account) throw new Error('Thiếu CLOUDFLARE_API_TOKEN hoặc CLOUDFLARE_ACCOUNT_ID.');
-  const rows = await upload(root, api(token, account));
+  const rows = await upload(root, api(token, account), command === 'publish');
   if (command === 'upload') return;
   const { links, pages } = takeOut(root, rows);
-  console.log('Đã bỏ ' + rows.length + ' hình khỏi bản đăng, trỏ thẳng ' + links + ' ảnh bìa ở ' + pages + ' trang sang kho. Bản đăng còn ' + filesIn(root).length + ' tệp.');
+  const docs = rows.filter((row) => row.key.startsWith(DOCS.prefix)).length;
+  console.log('Đã bỏ ' + (rows.length - docs) + ' hình và ' + docs + ' tệp tải về khỏi bản đăng, trỏ thẳng ' + links + ' ảnh bìa ở ' + pages + ' trang sang kho. Bản đăng còn ' + filesIn(root).length + ' tệp.');
 }
 
-module.exports = { config, pictures, upload, pointAtStore, takeOut };
+module.exports = { config, pictures, documents, isDocument, upload, pointAtStore, takeOut };
 if (require.main === module) main().catch((error) => { console.error('::error::' + error.message); process.exit(1); });
