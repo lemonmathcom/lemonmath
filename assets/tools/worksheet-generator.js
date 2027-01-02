@@ -100,7 +100,44 @@
     ((g && g.items) || []).forEach(function (it) { if (on[it.l] && want[P.id(it)] && out[it.y]) out[it.y].push(it); });
     return out;
   }
-  return { LV: LV, KINDS: KINDS, lvOf: lvOf, merge: merge, pool: pool, counts: counts, pick: pick, shuffled: shuffled, answerOf: answerOf, chosen: chosen, MAX_HAND: 120 };
+  /**
+   * "Theo dạng bài" (02/01/2027, owner's screenshot: grade 12 showed only two dạng): the dạng of the chosen lessons, as the
+   * bank names them (it.sk, the question's skill tag). Two names that differ only by case, spaces or a final stop are one
+   * dạng, shown by its most used spelling. Per lesson in the tree's order, the dạng with most questions first.
+   * key 'l|name' (the lesson's number and the plain name); c: how many of each kind.
+   */
+  function dangKey(it) { return it && it.sk ? it.l + '|' + String(it.sk).normalize('NFC').toLowerCase().replace(/\s+/g, ' ').replace(/[\s.:;,]+$/, '').trim() : ''; }
+  function dangs(g, lessons) {
+    var on = {}, by = {}, out = [];
+    (lessons || []).forEach(function (l) { on[l] = 1; });
+    ((g && g.items) || []).forEach(function (it) {
+      var k = on[it.l] && dangKey(it);
+      if (!k) return;
+      var d = by[k] || (by[k] = { k: k, l: it.l, n: 0, c: { mc: 0, tf: 0, sa: 0, tl: 0 }, names: {} });
+      d.n++; d.c[it.y]++; d.names[it.sk] = (d.names[it.sk] || 0) + 1;
+    });
+    var seen = {};
+    ((g && g.chapters) || []).forEach(function (ch) {
+      ch.lessons.forEach(function (ls) {
+        if (!on[ls.i] || seen[ls.i]) return;
+        seen[ls.i] = 1;
+        var list = Object.keys(by).map(function (k) { return by[k]; }).filter(function (d) { return d.l === ls.i; });
+        if (!list.length) return;
+        list.forEach(function (d) { d.t = Object.keys(d.names).sort(function (a, b) { return d.names[b] - d.names[a] || (a < b ? -1 : 1); })[0]; delete d.names; });
+        list.sort(function (a, b) { return b.n - a.n || (a.t < b.t ? -1 : a.t > b.t ? 1 : 0); });
+        out.push({ l: ls.i, t: ls.t, list: list });
+      });
+    });
+    return out;
+  }
+  /** the questions of the ticked dạng only (keys from dangs) */
+  function byDang(list, keys) {
+    var on = {};
+    (keys || []).forEach(function (k) { on[k] = 1; });
+    return (list || []).filter(function (it) { return on[dangKey(it)]; });
+  }
+  return { LV: LV, KINDS: KINDS, lvOf: lvOf, merge: merge, pool: pool, counts: counts, pick: pick, shuffled: shuffled, answerOf: answerOf, chosen: chosen, MAX_HAND: 120,
+    dangKey: dangKey, dangs: dangs, byDang: byDang };
 });
 
 function wsUI(root, B) {
@@ -116,10 +153,12 @@ function wsUI(root, B) {
       again2: function (n) { return 'Các bài đã chọn không còn đủ câu mới, nên có ' + n + ' câu đã dùng ở phiếu trước.'; }, same: function (n) { return 'Các bài đã chọn không đủ dạng khác nhau, nên có ' + n + ' câu cùng dạng với câu khác, chỉ khác số.'; }, make: 'Tạo phiếu', settings: 'Tuỳ chỉnh phiếu', preview: 'Xem trước',
       defTitle: 'Phiếu bài tập', version: function (n) { return 'Mã đề ' + n; }, few: function (n, k) { return 'Phạm vi này chỉ có ' + n + ' câu khác nhau, nên có ' + (k - n) + ' câu được lặp lại.'; }, file: 'phieu-bai-tap',
       src: 'Ngân hàng đề', srcBank: 'Theo bài học', srcGen: 'Theo dạng bài',
-      bgrade: 'Lớp hoặc lộ trình ôn thi', pickGrade: '— Chọn lớp —', lessons: 'Chọn chương, bài', allL: 'Chọn tất cả', noneL: 'Bỏ chọn', perKind: 'Số câu mỗi dạng', lvl: 'Mức độ',
+      bgrade: 'Lớp hoặc lộ trình ôn thi', pickGrade: '— Chọn lớp —', lessons: 'Chọn chương, bài', allL: 'Chọn tất cả', noneL: 'Bỏ chọn', perKind: 'Số câu mỗi loại câu hỏi', lvl: 'Mức độ',
+      dangs: 'Chọn dạng bài', needDang: 'Tích ít nhất một dạng bài ở ô Chọn dạng bài.', noDang: 'Các bài đã chọn chưa có câu nào ghi dạng bài.', pickDang: 'Chọn dạng bài để tạo phiếu',
+      drill: 'Cần phiếu luyện tính với số mới mỗi lần in, như cộng trừ, phân số, phương trình?', drillGo: 'Mở phiếu luyện tính', toBank: '← Về dạng bài trong ngân hàng',
       lvN: { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng', VDC: 'Vận dụng cao' }, have: function (n) { return '(có ' + n + ')'; },
       kinds: { mc: 'Trắc nghiệm nhiều lựa chọn', tf: 'Trắc nghiệm đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' }, expl: 'Đáp án kèm lời giải', loading: 'Đang tải ngân hàng câu hỏi…', loadErr: 'Chưa tải được ngân hàng câu hỏi. Kiểm tra mạng rồi tải lại trang.',
-      needLesson: 'Chọn lớp, rồi tích ít nhất một bài ở cây chương, bài.', needCount: 'Hãy nhập số câu cho ít nhất một dạng.', short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + ').'; },
+      needLesson: 'Chọn lớp, rồi tích ít nhất một bài ở cây chương, bài.', needCount: 'Hãy nhập số câu cho ít nhất một loại câu hỏi.', short: function (k, w, h) { return k + ': chỉ có ' + h + ' câu trong các bài đã chọn (cần ' + w + ').'; },
       empty: 'Chọn lớp và bài để tạo phiếu.', study: 'Làm phiếu trực tuyến', share: 'Sao chép liên kết phiếu',
       link: 'Liên kết để gửi cho bạn bè', copied: 'Đã sao chép liên kết phiếu.', copyHelp: 'Hãy sao chép liên kết trong ô bên dưới.',
       edit: 'Về phần tạo phiếu', print: 'Xem bản in', newSheet: 'Tạo phiếu mới',
@@ -143,6 +182,8 @@ function wsUI(root, B) {
       defTitle: 'Maths worksheet', version: function (n) { return 'Version ' + n; }, few: function (n, k) { return 'This range only has ' + n + ' different questions, so ' + (k - n) + ' are repeated.'; }, file: 'worksheet',
       src: 'Question bank', srcBank: 'By lesson', srcGen: 'By question type',
       bgrade: 'Grade or exam track', pickGrade: '— Choose a grade —', lessons: 'Choose chapters and lessons', allL: 'Select all', noneL: 'Clear', perKind: 'Questions of each kind', lvl: 'Levels',
+      dangs: 'Choose question types', needDang: 'Tick at least one question type under Choose question types.', noDang: 'The chosen lessons have no questions with a question type yet.', pickDang: 'Choose question types for your worksheet',
+      drill: 'Need a drill sheet with new numbers each time, such as adding, fractions or equations?', drillGo: 'Open the drill sheet', toBank: '← Back to question types in the bank',
       lvN: { NB: 'Recall', TH: 'Understanding', VD: 'Application', VDC: 'Advanced application' }, have: function (n) { return '(' + n + ' available)'; },
       kinds: { mc: 'Multiple choice', tf: 'True or false', sa: 'Short answer', tl: 'Written answer' }, expl: 'Answers with explanations', loading: 'Loading the question bank…', loadErr: 'The question bank could not load. Check the connection and reload the page.',
       needLesson: 'Choose a grade, then tick at least one lesson in the chapter tree.', needCount: 'Type how many questions of at least one kind.', short: function (k, w, h) { return k + ': only ' + h + ' in the chosen lessons (you asked for ' + w + ').'; },
@@ -174,22 +215,27 @@ function wsUI(root, B) {
     var gradeParam = new URLSearchParams(root.location.search).get('grade');
     var freshGrade = bankUrl && !shared && /^g(?:[1-9]|1[0-2])$/.test(gradeParam);
     var o = Object.assign({ src: bankUrl ? 'bank' : 'gen', grade: 0, topic: 'add', kind: 'mix', level: 1, count: 20, max: 20, cols: 3, space: 0, nice: true, key: true, lang: vi ? 'vi' : 'en', title: '', info: true, versions: 1, seed: 0,
-      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false, way: 'auto', pick: [] }, shared || (freshGrade ? { bg: gradeParam } : store.get('opts', {})) || {});
+      bg: '', ls: [], n: { mc: 10, tf: 0, sa: 0, tl: 0 }, lv: B.LV.slice(), expl: false, way: 'auto', pick: [], dk: [] }, shared || (freshGrade ? { bg: gradeParam } : store.get('opts', {})) || {});
     if (!bankUrl) o.src = 'gen';
     if (!o.seed) o.seed = 1000 + L.randInt(900000);
     if (!o.n || typeof o.n !== 'object') o.n = { mc: 10, tf: 0, sa: 0, tl: 0 };
     if (!Array.isArray(o.ls)) o.ls = [];
     if (!Array.isArray(o.pick)) o.pick = [];
+    if (!Array.isArray(o.dk)) o.dk = [];
     if (bankUrl && !shared && new URLSearchParams(root.location.search).get('chon') === 'tung-cau') { o.src = 'bank'; o.way = 'hand'; }   // "Chọn từng câu" links
-    if (o.way !== 'hand' || shared) o.way = 'auto';
+    if ((o.way !== 'hand' && o.way !== 'dang') || shared) o.way = 'auto';
     if (!Array.isArray(o.lv) || !o.lv.length) o.lv = B.LV.slice();
     function opt(v, t, on) { return '<option value="' + esc(v) + '"' + (on ? ' selected' : '') + '>' + esc(t) + '</option>'; }
     app.innerHTML = '<div class="ws-wrap"><form class="tl-panel ws-set" novalidate><h2>' + esc(S.settings) + '</h2>' +
       '<p id="ws-tip" class="tool-mini" hidden></p><button type="button" class="tool-link" id="ws-preview" hidden>' + (vi ? 'Xem phiếu và in' : 'Preview and print') + '</button><div class="ws-grid">' +
-      (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="hand">' + esc(S.srcHand) + '</button><button type="button" data-s="gen">' + esc(S.srcGen) + '</button></div></div>' : '') +
+      (bankUrl ? '<div class="ws-f ws-wide"><span>' + esc(S.src) + '</span><div class="tl-seg ws-src" role="group" aria-label="' + esc(S.src) + '" id="ws-src"><button type="button" data-s="bank">' + esc(S.srcBank) + '</button><button type="button" data-s="hand">' + esc(S.srcHand) + '</button><button type="button" data-s="dang">' + esc(S.srcGen) + '</button></div></div>' +
+        '<p class="ws-f ws-wide ws-gen tool-mini" id="ws-back"><button type="button" class="tool-link" id="ws-tobank">' + esc(S.toBank) + '</button></p>' : '') +
       // the question bank: grade → chapter → lesson, how many of each kind, which levels
       '<div class="ws-f ws-wide ws-bank"><label class="ws-f">' + esc(S.bgrade) + '<select id="ws-bg"><option value="">' + esc(S.pickGrade) + '</option></select></label></div>' +
       '<fieldset class="ws-f ws-wide ws-bank ws-lessons" id="ws-lessons" hidden><legend>' + esc(S.lessons) + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="ws-lall">' + esc(S.allL) + '</button> · <button type="button" class="tool-link" id="ws-lnone">' + esc(S.noneL) + '</button></p><div class="ws-tree" id="ws-tree"></div></fieldset>' +
+      // "Theo dạng bài" (02/01/2027): the dạng of the ticked lessons, from the bank itself
+      '<fieldset class="ws-f ws-wide ws-bank ws-dang ws-lessons" id="ws-dangs" hidden><legend>' + esc(S.dangs) + '</legend><p class="tool-mini"><button type="button" class="tool-link" id="ws-dall">' + esc(S.allL) + '</button> · <button type="button" class="tool-link" id="ws-dnone">' + esc(S.noneL) + '</button></p><div class="ws-tree" id="ws-dtree"></div></fieldset>' +
+      '<p class="ws-f ws-wide ws-bank ws-dang tool-mini" id="ws-drill">' + esc(S.drill) + ' <button type="button" class="tool-link" id="ws-togen">' + esc(S.drillGo) + '</button></p>' +
       '<div class="ws-f ws-wide ws-bank ws-auto"><span>' + esc(S.perKind) + '</span><div class="ws-kinds">' + B.KINDS.map(function (k) { return '<label class="ws-kn"><span>' + esc(S.kinds[k]) + ' <small id="ws-h-' + k + '"></small></span><input type="number" min="0" max="60" inputmode="numeric" id="ws-n-' + k + '" value="' + (+o.n[k] || 0) + '"></label>'; }).join('') + '</div><p class="tool-mini" id="ws-mem" hidden><span></span> <button type="button" class="tool-link">' + esc(S.memClear) + '</button></p></div>' +
       '<div class="ws-f ws-wide ws-bank ws-auto"><span>' + esc(S.lvl) + '</span><div class="ws-lv">' + B.LV.map(function (l) { return '<label class="tl-check" title="' + esc(S.lvN[l]) + '"><input type="checkbox" data-lv="' + l + '"' + (o.lv.indexOf(l) >= 0 ? ' checked' : '') + '> ' + l + ' <small>' + esc(S.lvN[l]) + '</small></label>'; }).join('') + '</div></div>' +
       // generated practice
@@ -356,8 +402,27 @@ function wsUI(root, B) {
       $('ws-lessons').hidden = false;
     }
     function readTree() { o.ls = Array.prototype.slice.call($('ws-tree').querySelectorAll('input[data-l]')).filter(function (x) { return x.checked; }).map(function (x) { return +x.getAttribute('data-l'); }); }
+    /* "Theo dạng bài": lesson by lesson, the dạng of the ticked lessons with how many questions each has */
+    var dName = {};
+    function dangPool(list) { return isDang() ? B.byDang(list, o.dk) : list; }
+    function drawDang(g) {
+      var box = $('ws-dangs');
+      box.hidden = !isDang() || !g || !o.ls.length;
+      if (box.hidden) return;
+      var groups = B.dangs(g, o.ls), known = {}, on = {};
+      groups.forEach(function (gr) { gr.list.forEach(function (x) { known[x.k] = 1; dName[x.k] = x.t; }); });
+      o.dk = o.dk.filter(function (k) { return known[k]; });
+      o.dk.forEach(function (k) { on[k] = 1; });
+      $('ws-dtree').innerHTML = !groups.length ? '<p class="tool-mini">' + esc(S.noDang) + '</p>' : groups.map(function (gr) {
+        var all = gr.list.every(function (x) { return on[x.k]; }), some = gr.list.some(function (x) { return on[x.k]; });
+        return '<details class="tq-ch"' + (groups.length <= 2 || some ? ' open' : '') + '><summary><label class="tool-check"><input type="checkbox" data-dl="' + gr.l + '"' + (all ? ' checked' : '') + '> <b>' + esc(gr.t) + '</b></label> <small>(' + gr.list.length + ')</small></summary><ul>' +
+          gr.list.map(function (x) { return '<li><label class="tool-check"><input type="checkbox" data-dk="' + esc(x.k) + '" data-dc="' + gr.l + '"' + (on[x.k] ? ' checked' : '') + '> ' + esc(x.t) + ' <small>(' + x.n + ')</small></label></li>'; }).join('') + '</ul></details>';
+      }).join('');
+      $('ws-dtree').querySelectorAll('[data-dl]').forEach(function (input) { input.indeterminate = !input.checked && !!input.closest('details').querySelector('input[data-dk]:checked'); });
+    }
+    function readDang() { o.dk = Array.prototype.slice.call($('ws-dtree').querySelectorAll('input[data-dk]')).filter(function (x) { return x.checked; }).map(function (x) { return x.getAttribute('data-dk'); }); }
     function syncHave(g) {
-      var c = B.counts(B.pool(g, o.ls, o.lv));
+      var c = B.counts(dangPool(B.pool(g, o.ls, o.lv)));
       B.KINDS.forEach(function (k) { $('ws-h-' + k).textContent = g && o.ls.length ? S.have(c[k]) : ''; });
     }
     function bankDocs() {
@@ -375,24 +440,27 @@ function wsUI(root, B) {
         o.set = { k: U.fingerprint(['hand', o.bg, mine]), ids: mine };
         if (!mine.length) return { docs: [], note: S.needPick };
       } else {
-        var list = B.pool(g, o.ls, o.lv), have = B.counts(list), stats = {}, mem = P0.memory(o.bg), keep = [];
+        if (isDang() && !o.dk.length) return { docs: [], note: S.needDang };
+        var list = dangPool(B.pool(g, o.ls, o.lv)), have = B.counts(list), stats = {}, mem = P0.memory(o.bg), keep = [];
         // The code alone does not fix the questions any more (used ones are avoided), so the worksheet keeps its own list:
         // in the settings, in "My worksheets" (o.set) and, once it was printed or shared, among the last 30 (store 'sheets').
-        var key = U.fingerprint([o.bg, o.seed, o.ls.slice().sort(function (a, b) { return a - b; }), o.lv.slice().sort(), B.KINDS.map(function (k) { return o.n[k]; })]);
+        var parts = [o.bg, o.seed, o.ls.slice().sort(function (a, b) { return a - b; }), o.lv.slice().sort(), B.KINDS.map(function (k) { return o.n[k]; })];
+        if (isDang()) parts.push(o.dk.slice().sort());   // the same lessons with other dạng is another worksheet
+        var key = U.fingerprint(parts);
         var known = o.set && o.set.k === key ? o.set : store.get('sheets', []).filter(function (x) { return x.k === key; })[0];
         if (known) { var at = new Map(list.map(function (it) { return [P0.id(it), it]; })); keep = known.ids.map(function (id) { return at.get(id); }).filter(Boolean); }
         picked = B.pick(list, o.n, E.rng(o.seed), { memory: mem, keep: keep, stats: stats });
         o.set = { k: key, ids: B.KINDS.flatMap(function (k) { return picked[k].map(P0.id); }) };
         if (!freshGrade) store.set('opts', o);
         B.KINDS.forEach(function (k) { if (o.n[k] > have[k]) notes.push(S.short(S.kinds[k], o.n[k], have[k])); });
-        if (stats.same) notes.push(S.same(stats.same));
+        if (stats.same && !isDang()) notes.push(S.same(stats.same));   // one dạng, many questions: that is what was asked for
         if (stats.again) notes.push(S.again2(stats.again));
       }
       var total = B.KINDS.reduce(function (s, k) { return s + picked[k].length; }, 0);
       if (!total) return { docs: [], note: notes.length ? notes.join(' ') : S.needCount };
       var title = o.title || S.defTitle, lessons = [], from = [];
       B.KINDS.forEach(function (k) { picked[k].forEach(function (it) { var t = g.lt[it.l]; if (t && lessons.indexOf(t) < 0) lessons.push(t); if (it.nh && !it.m && g.src[it.s] && from.indexOf(g.src[it.s]) < 0) from.push(g.src[it.s]); }); });
-      var sub = g.name + (lessons.length === 1 ? ' · ' + lessons[0] : '');
+      var sub = g.name + (lessons.length === 1 ? ' · ' + lessons[0] : '') + (isDang() && o.dk.length === 1 && dName[o.dk[0]] ? ' · ' + dName[o.dk[0]] : '');
       var docs = [], keys = [], versions = [], sp = SPACE[o.space];
       for (var v = 0; v < o.versions; v++) {
         var R = E.rng(o.seed + v * 7919), label = o.versions > 1 ? W.ver + ' ' + (101 + v) : '', key = { label: label, parts: [] };
@@ -463,6 +531,7 @@ function wsUI(root, B) {
        questions are kept as lmPick ids in o.pick, so the worksheet, "My worksheets" and a shared link keep exactly them. */
     var HF = { y: [], v: [], q: '', only: false }, hShown = [], hDrawn = 0, HB = 60, hQ = 0, hIn = 0, hMatch = 0;
     function isHand() { return o.src === 'bank' && o.way === 'hand' && !shared; }
+    function isDang() { return o.src === 'bank' && o.way === 'dang' && !shared; }
     function pickSet() { var m = {}; o.pick.forEach(function (id) { m[id] = 1; }); return m; }
     function isOn(it) { return o.pick.indexOf(P0.id(it)) >= 0; }
     function drawTex(box, inline) {
@@ -656,11 +725,13 @@ function wsUI(root, B) {
 
     /* ---------- one place for both ---------- */
     function syncSrc() {
-      var bank = o.src === 'bank', hand = isHand(), on = hand ? 'hand' : o.src;
+      var bank = o.src === 'bank', hand = isHand(), on = hand ? 'hand' : isDang() || o.src === 'gen' ? 'dang' : 'bank';
       app.querySelectorAll('.ws-bank').forEach(function (x) { x.hidden = !bank; });
+      app.querySelectorAll('.ws-dang').forEach(function (x) { x.hidden = !isDang(); });
       app.querySelectorAll('.ws-gen').forEach(function (x) { x.hidden = bank; });
       app.querySelectorAll('.ws-auto').forEach(function (x) { x.hidden = hand || (!bank && x.classList.contains('ws-bank')); });
       if (bank && !cache[o.bg]) $('ws-lessons').hidden = true;
+      drawDang(cache[o.bg]);
       app.querySelectorAll('#ws-src button').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-s') === on ? 'true' : 'false'); });
       syncHand();
       $('ws-seedhelp').textContent = bank ? S.seedBank : S.seedHelp;
@@ -746,9 +817,9 @@ function wsUI(root, B) {
         link.type = 'button';
         link.className = 'tool-link';
         link.textContent = !o.ls.length ? (vi ? 'Chọn bài để tạo phiếu' : 'Choose lessons for your worksheet')
-          : isHand() ? S.pickTip : (vi ? 'Kiểm tra số câu và mức độ' : 'Check counts and difficulty');
+          : isHand() ? S.pickTip : isDang() && !o.dk.length ? S.pickDang : (vi ? 'Kiểm tra số câu và mức độ' : 'Check counts and difficulty');
         link.onclick = function () {
-          var field = !o.ls.length ? $('ws-tree').querySelector('input[data-ch]') : isHand() ? $('ws-hq') : $('ws-n-' + B.KINDS[0]);
+          var field = !o.ls.length ? $('ws-tree').querySelector('input[data-ch]') : isHand() ? $('ws-hq') : isDang() && !o.dk.length ? $('ws-dtree').querySelector('input') : $('ws-n-' + B.KINDS[0]);
           if (field) { field.focus(); field.scrollIntoView({ block: 'center' }); }
         };
         tip.appendChild(link);
@@ -763,14 +834,15 @@ function wsUI(root, B) {
       clearTimeout(timer);
       timer = 0;
       o.bg = id;
-      if (!keepLessons) { o.ls = []; o.pick = []; }
+      if (!keepLessons) { o.ls = []; o.pick = []; o.dk = []; }
       syncMemory();
       setSheet(null);
       $('ws-lessons').hidden = true;
+      $('ws-dangs').hidden = true;
       $('ws-tip').hidden = true;
       if (!id) { soon(); return; }
       $('ws-msg').textContent = S.loading;
-      loadGrade(id).then(function (g) { if (o.bg !== id || o.src !== 'bank') return; drawTree(g); build(); drawHand(); }).catch(function () {
+      loadGrade(id).then(function (g) { if (o.bg !== id || o.src !== 'bank') return; drawTree(g); drawDang(g); build(); drawHand(); }).catch(function () {
         if (o.bg === id && o.src === 'bank') $('ws-msg').textContent = S.loadErr;
       });
     }
@@ -824,13 +896,19 @@ function wsUI(root, B) {
       if (t.id === 'ws-grade') { read(); fillTopic(); }
       else if (t.id === 'ws-topic') { o.topic = t.value; o.kind = 'mix'; fillTopic(); }
       else if (t.id === 'ws-bg') { openGrade(t.value, false); return; }
+      else if (t.hasAttribute('data-dl')) { $('ws-dtree').querySelectorAll('input[data-dc="' + t.getAttribute('data-dl') + '"]').forEach(function (x) { x.checked = t.checked; }); readDang(); }
+      else if (t.hasAttribute('data-dk')) { var dl = t.getAttribute('data-dc'), mine = Array.prototype.slice.call($('ws-dtree').querySelectorAll('input[data-dc="' + dl + '"]')), head = $('ws-dtree').querySelector('input[data-dl="' + dl + '"]');
+        head.checked = mine.every(function (x) { return x.checked; });
+        head.indeterminate = !head.checked && mine.some(function (x) { return x.checked; });
+        readDang();
+      }
       else if (t.hasAttribute('data-ch')) { var ci = t.getAttribute('data-ch'); $('ws-tree').querySelectorAll('input[data-c="' + ci + '"]').forEach(function (x) { x.checked = t.checked; }); readTree(); }
       else if (t.hasAttribute('data-c')) { var c2 = t.getAttribute('data-c'), all = Array.prototype.slice.call($('ws-tree').querySelectorAll('input[data-c="' + c2 + '"]')); var chapter = $('ws-tree').querySelector('input[data-ch="' + c2 + '"]');
         chapter.checked = all.every(function (x) { return x.checked; });
         chapter.indeterminate = !chapter.checked && all.some(function (x) { return x.checked; });
         readTree();
       }
-      if (t.hasAttribute('data-ch') || t.hasAttribute('data-c')) drawHand();
+      if (t.hasAttribute('data-ch') || t.hasAttribute('data-c')) { drawHand(); drawDang(cache[o.bg]); }
       soon();
     });
     form.addEventListener('input', function (e) { if (e.target.matches('input[type=text], input[type=number]')) soon(); });
@@ -839,19 +917,25 @@ function wsUI(root, B) {
     $('ws-paper').addEventListener('click', function (e) { if (e.target.closest('[data-lp]')) commit(); }, true);
     $('ws-mem').querySelector('button').onclick = function () { P0.memory(o.bg).clear(); syncMemory(); };
     $('ws-again').onclick = function () { if (timer) build(); commit(); $('ws-seed').value = String(1000 + L.randInt(900000)); build(); };
-    $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readTree(); drawHand(); soon(); };
-    $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readTree(); drawHand(); soon(); };
-    if ($('ws-src')) $('ws-src').onclick = function (e) {
-      var b = e.target.closest('button'); if (!b) return;
-      var s2 = b.getAttribute('data-s');
-      o.src = s2 === 'gen' ? 'gen' : 'bank'; if (s2 !== 'gen') o.way = s2 === 'hand' ? 'hand' : 'auto';
+    $('ws-lall').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readTree(); drawHand(); drawDang(cache[o.bg]); soon(); };
+    $('ws-lnone').onclick = function () { $('ws-tree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readTree(); drawHand(); drawDang(cache[o.bg]); soon(); };
+    $('ws-dall').onclick = function () { $('ws-dtree').querySelectorAll('input').forEach(function (x) { x.checked = true; x.indeterminate = false; }); readDang(); soon(); };
+    $('ws-dnone').onclick = function () { $('ws-dtree').querySelectorAll('input').forEach(function (x) { x.checked = false; x.indeterminate = false; }); readDang(); soon(); };
+    function setSrc(s2) {
+      o.src = s2 === 'gen' ? 'gen' : 'bank'; if (s2 !== 'gen') o.way = s2 === 'hand' ? 'hand' : s2 === 'dang' ? 'dang' : 'auto';
       syncSrc();
       if (o.src === 'bank') {
         build(); drawHand();
         loadIndex().then(function () { if (o.src !== 'bank') return; if (o.bg && !cache[o.bg]) openGrade(o.bg, true); else { build(); drawHand(); } }).catch(function () { $('ws-msg').textContent = S.loadErr; });
       }
       else build();
-    };
+    }
+    if ($('ws-src')) {
+      $('ws-src').onclick = function (e) { var b = e.target.closest('button'); if (b) setSrc(b.getAttribute('data-s')); };
+      // the number drills (assets/tools/exgen.js) are one press away from "Theo dạng bài", and back
+      $('ws-togen').onclick = function () { beginDraft(); setSrc('gen'); };
+      $('ws-tobank').onclick = function () { beginDraft(); setSrc('dang'); };
+    }
     syncSrc();
     if (shared) {
       showMode('study');
