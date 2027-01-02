@@ -827,7 +827,7 @@ function wsUI(root, B) {
       $('ws-msg').textContent = r.note || '';
       shareStatus(invalid ? S.badLink : '', true);
       setSheet(r.docs.length ? r : null);
-      if (!current) $('ws-paper').innerHTML = '<p class="tl-panel ws-empty">' + esc(isHand() && o.ls.length ? S.needPick : S.empty) + '</p>';
+      if (!current) $('ws-paper').innerHTML = '<p class="tl-panel ws-empty">' + esc(isHand() && o.ls.length ? S.needPick : isDang() && o.ls.length ? S.pickDang : S.empty) + '</p>';
     }
     function soon() { clearTimeout(timer); timer = setTimeout(build, 350); }
     function openGrade(id, keepLessons) {
