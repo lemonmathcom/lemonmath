@@ -1375,11 +1375,12 @@ function newBox(lang, d, latestCount, totalCount) {
   // Vietnamese papers show on the English home page too, marked as Vietnamese, like the library's documents (28/12/2026).
   const viOnly = vi ? '' : 'vi';
   for (const doc of recentSchoolDocs()) add(doc.date, doc.title + ' + đáp án', doc.href, viOnly);
+  // dated by the papers themselves, not by the page script: a code change is not a new paper (02/01/2027)
   const hki = hkiPaperCount();
-  add(updated('tools/hki-downloads.js'), 'Đề cuối học kì II môn Toán · Word, PDF và hướng dẫn chấm', '/vi/cuoi-hk2/tai-ve/', viOnly);
-  add(updated('tools/hki-downloads.js'), 'Đề giữa học kì II môn Toán · Word, PDF và hướng dẫn chấm', '/vi/giua-hk2/tai-ve/', viOnly);
-  add(updated('tools/hki-downloads.js'), 'Đề giữa học kì I môn Toán · Word, PDF và hướng dẫn chấm', '/vi/giua-hk1/tai-ve/', viOnly);
-  if (hki) add(updated('tools/hki-downloads.js'), hki + ' đề cuối học kì I Toán lớp 1–12 · Word, PDF + đáp án', '/vi/on-hk1/tai-ve/', viOnly);
+  add(updated('tools/final2-files'), 'Đề cuối học kì II môn Toán · Word, PDF và hướng dẫn chấm', '/vi/cuoi-hk2/tai-ve/', viOnly);
+  add(updated('tools/midterm2-files'), 'Đề giữa học kì II môn Toán · Word, PDF và hướng dẫn chấm', '/vi/giua-hk2/tai-ve/', viOnly);
+  add(updated('tools/midterm-files'), 'Đề giữa học kì I môn Toán · Word, PDF và hướng dẫn chấm', '/vi/giua-hk1/tai-ve/', viOnly);
+  if (hki) add(updated('tools/hki-files'), hki + ' đề cuối học kì I Toán lớp 1–12 · Word, PDF + đáp án', '/vi/on-hk1/tai-ve/', viOnly);
   if (!vi && latestCount) {
     bankNotice = '<div class="hn-counts"><span><a class="hn-bank" href="/' + questionBankDir('en') + '/?moi=1" title="See the questions added most recently"><strong>' +
       latestCount.toLocaleString('en-GB') + '&nbsp;new questions</strong></a>.</span><span>The question bank now has <strong>' + totalCount.toLocaleString('en-GB') + '&nbsp;questions</strong>.</span>' +
