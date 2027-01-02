@@ -10,7 +10,7 @@ description: "Toán lớp 9 • Hàm số y = ax², phương trình bậc hai v�
 
 Một chiếc điện thoại giá $5$ triệu đồng, sau hai lần giảm cùng một tỉ lệ chỉ còn $4{,}05$ triệu đồng. Mỗi lần cửa hàng đã giảm bao nhiêu phần trăm?
 
-Bài toán giảm giá dẫn tới một phương trình bậc hai, chủ đề trung tâm của chương này. Cẩm nang đi từ đồ thị hàm số y = ax² đến cách giải phương trình bậc hai và định lí Viète.
+Mình chọn mở cẩm nang bằng một câu hỏi đời thường như thế, bởi đằng sau tấm biển giảm giá quen thuộc ngoài cửa hàng lại là một phương trình bậc hai đang lặng lẽ chờ bạn gọi tên. Trong những trang tiếp theo, chúng ta sẽ cùng đi một quãng khá dài nhưng rất đáng, từ hình dáng cong mềm của đồ thị hàm số y = ax² đến cách giải phương trình bậc hai, rồi dừng chân ở định lí Viète. Nếu có lúc thấy mình đi chậm, bạn cứ thong thả, vì hiểu chắc từng bước bao giờ cũng quý hơn đi thật nhanh.
 
 ## Kiến thức cần nhớ
 
@@ -69,7 +69,7 @@ $$x^2-Sx+P=0.$$
 
 ### Dạng 1. Hàm số y = ax² (a ≠ 0)
 
-Bạn dùng dạng này khi cần vẽ hay đọc đồ thị parabol và kiểm tra một điểm có thuộc đồ thị không.
+Khi đứng trước một parabol, dù phải tự tay vẽ nó hay chỉ cần xem một điểm có nằm trên đường cong ấy không, bạn hãy nhớ rằng mọi câu trả lời đều bắt đầu từ một việc rất giản dị: thay toạ độ của điểm vào công thức rồi bình tĩnh so sánh hai vế.
 
 :::example
 Trong các điểm $A(1; 2)$, $B(-2; 8)$, $C(3; 18)$, $D(-1; -2)$, điểm nào thuộc đồ thị của hàm số $y=2x^2$?
@@ -79,6 +79,8 @@ Trong các điểm $A(1; 2)$, $B(-2; 8)$, $C(3; 18)$, $D(-1; -2)$, điểm nào 
 **Gợi ý.** Tính $2x_0^2$ cho từng điểm và so sánh với $y_0$.
 
 **Lời giải**
+
+Trước khi tính, mình mong bạn nhìn bài này như một phép thử nho nhỏ dành cho từng điểm. Mỗi điểm chỉ được nhận vào đồ thị khi tung độ của nó khớp đúng với giá trị mà công thức trả về, nên việc của chúng ta chỉ là kiên nhẫn kiểm tra lần lượt, không bỏ sót điểm nào.
 
 Điểm $M(x_0; y_0)$ thuộc đồ thị của hàm số $y=2x^2$ khi và chỉ khi $y_0=2x_0^2$. Ta kiểm tra lần lượt từng điểm:
 
@@ -94,7 +96,7 @@ Vậy các điểm $A$, $B$, $C$ thuộc đồ thị của hàm số $y=2x^2$; �
 
 ### Dạng 2. Phương trình bậc hai một ẩn
 
-Biệt thức cho biết phương trình có bao nhiêu nghiệm trước khi bạn bắt tay vào tính.
+Có một con số nhỏ mà mình luôn mong bạn tính đầu tiên mỗi khi gặp phương trình bậc hai, đó là biệt thức, bởi chỉ cần nhìn dấu của nó thôi, bạn đã biết trước phương trình có hai nghiệm, một nghiệm kép hay vô nghiệm. Nhờ vậy, bạn không phải loay hoay với những phép tính chẳng dẫn tới đâu.
 
 :::example
 Giải các phương trình sau:
@@ -110,6 +112,8 @@ b) $x(x+2)=3(x+4)$.
 2. Giải phương trình bậc hai nhận được.
 
 **Lời giải**
+
+Cả hai phương trình đều chưa nằm sẵn ở dạng quen thuộc, nên việc đầu tiên, cũng là việc mình mong bạn làm thật cẩn thận, là khai triển rồi chuyển mọi hạng tử về một vế. Chỉ khi phương trình đã gọn gàng thì các hệ số mới hiện ra rõ ràng để ta tính biệt thức.
 
 a) Khai triển vế trái, ta có $(x+1)(x-3)=x^2-2x-3$. Phương trình trở thành
 $$x^2-2x-3=2x-7\iff x^2-4x+4=0.$$
@@ -136,7 +140,7 @@ Vậy phương trình có hai nghiệm $x=4$ và $x=-3$.
 
 ### Dạng 3. Định lí Viète và ứng dụng
 
-Định lí Viète giúp tính tổng và tích các nghiệm mà không cần giải phương trình.
+Định lí Viète luôn mang lại một cảm giác rất dễ chịu, giống như được ai đó chỉ cho một lối tắt giữa khu vườn quen: chưa cần tìm ra từng nghiệm, bạn đã biết tổng và tích của chúng, và từ hai con số ấy, nhiều biểu thức tưởng rối rắm bỗng trở nên hiền lành.
 
 :::example
 Gọi $x_1$, $x_2$ là hai nghiệm của phương trình $x^2-3x-5=0$. Không giải phương trình, tính:
@@ -155,6 +159,8 @@ c) $x_1^2x_2+x_1x_2^2$.
 
 **Lời giải**
 
+Đề bài dặn không giải phương trình, và đó là lời nhắc khéo để bạn nghĩ ngay đến tổng và tích. Thay vì đi tìm hai nghiệm lẻ khó viết, ta chỉ cần biến đổi mỗi biểu thức sao cho nó còn lại toàn tổng và tích, rồi để định lí Viète làm nốt phần việc còn lại.
+
 Phương trình $x^2-3x-5=0$ có $a=1$ và $c=-5$ trái dấu, nên có hai nghiệm phân biệt $x_1$, $x_2$. Theo định lí Viète,
 $$S=x_1+x_2=3;\qquad P=x_1x_2=-5.$$
 
@@ -172,7 +178,7 @@ Vậy a) $x_1^2+x_2^2=19$; b) $\dfrac1{x_1}+\dfrac1{x_2}=-\dfrac35$; c) $x_1^2x_
 
 ### Dạng 4. Giải bài toán bằng cách lập phương trình
 
-Khi lập phương trình bậc hai từ bài toán thực tế, bạn nhớ đối chiếu nghiệm với điều kiện của đề.
+Khi một phương trình bậc hai được lập ra từ chuyện làm ăn, chuyện đi lại hay chuyện giảm giá ngoài đời, lời giải chỉ thật sự trọn vẹn lúc bạn đặt từng nghiệm trở lại hoàn cảnh của đề. Một con số âm có thể đúng trên giấy, mà vẫn không thể là số sản phẩm hay vận tốc có thật.
 
 :::example
 Theo kế hoạch, một tổ sản xuất phải làm $600$ sản phẩm, mỗi ngày làm một số sản phẩm như nhau. Nhờ cải tiến kĩ thuật, mỗi ngày tổ làm thêm được $10$ sản phẩm nên hoàn thành sớm hơn kế hoạch $2$ ngày. Theo kế hoạch, mỗi ngày tổ phải làm bao nhiêu sản phẩm?
@@ -185,6 +191,8 @@ Theo kế hoạch, một tổ sản xuất phải làm $600$ sản phẩm, mỗi
 
 **Lời giải**
 
+Ở bài này, điều mình mong bạn nắm được trước tiên là mối liên hệ giữa tổng số sản phẩm, năng suất mỗi ngày và số ngày làm việc. Khi đã thấy số ngày theo kế hoạch và số ngày thực tế chênh nhau đúng hai ngày, phương trình gần như tự hiện ra trước mắt bạn.
+
 Gọi số sản phẩm mỗi ngày theo kế hoạch là $x$ ($x\in\mathbb{N}^*$). Theo đề bài ta có phương trình
 
 $$\frac{600}{x}-\frac{600}{x+10}=2\Leftrightarrow6000=2x(x+10)\Leftrightarrow x^2+10x-3000=0.$$
@@ -196,35 +204,31 @@ Vậy theo kế hoạch, mỗi ngày tổ phải làm $50$ sản phẩm.
 
 ## Những lỗi dễ mắc
 
-Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+Những chỗ vấp dưới đây không phải lỗi của riêng ai, bởi rất nhiều bạn chăm chỉ, thuộc công thức hẳn hoi, vẫn trượt chân đúng ở những chỗ này. Mỗi lỗi đều đi kèm lí do và cách sửa, để lần sau gặp lại, bạn nhận ra ngay và nhẹ nhàng đi tiếp, thay vì tự trách mình.
 
 :::warning
 **Bình phương cả hệ số.**
 
-**Dễ nhầm.** Với $y=-2x^2$, tại $x=-3$ tính $y=(-2\cdot(-3))^2=36$.
-
-**Vì sao?** Chỉ $x$ được bình phương.
-
-**Sửa lại.** $y=-2\cdot(-3)^2=-18$. Chỗ này nhiều bạn hay nhầm.
+Với $y=-2x^2$, khi thay $x=-3$, nhiều bạn vội viết $y=(-2\cdot(-3))^2=36$, vì mắt cứ quen nhìn cả cụm số đứng trước như thể chúng cùng chung một chiếc ngoặc. Thật ra chỉ riêng $x$ được bình phương, còn hệ số vẫn đứng yên bên ngoài, nên kết quả đúng là $y=-2\cdot(-3)^2=-18$, một con số âm rất hợp với chiếc parabol đang úp xuống.
 :::
 
 :::warning
-**Sai dấu của $b$.** Sai: với $2x^2-5x+2=0$, viết $x=\dfrac{-5\pm3}{4}$. Vì sao sai? Vì $-b=-(-5)=5$. Đúng: $x=\dfrac{5\pm3}{4}$.
+**Sai dấu của $b$.** Với $2x^2-5x+2=0$, có bạn viết $x=\dfrac{-5\pm3}{4}$, một lỗi rất thường gặp khi ta tính nhanh trong lúc vội. Công thức nghiệm đòi lấy số đối của hệ số ấy, tức là $-b=-(-5)=5$, nên hai nghiệm phải được tính từ $x=\dfrac{5\pm3}{4}$, và chỉ cần dừng lại một nhịp ở dấu trừ nhỏ bé ấy, bạn đã tránh được cả một bài sai.
 :::
 
 :::warning
-**Quên kiểm tra $\Delta$.** Sai: với $x^2-2x+5=0$, viết $S=2$, $P=5$, nên $x_1^2+x_2^2=4-10=-6$. Vì sao sai? Vì $\Delta'=1-5<0$, phương trình vô nghiệm, mà tổng hai bình phương thì không thể âm. Đúng: kiểm tra $\Delta\geq0$ trước.
+**Quên kiểm tra $\Delta$.** Gặp $x^2-2x+5=0$, có bạn hào hứng dùng ngay $S=2$, $P=5$ rồi tính ra $x_1^2+x_2^2=4-10=-6$, mà không để ý rằng tổng của hai bình phương thì chẳng bao giờ âm được. Con số lạ ấy là một lời báo rất thật thà rằng $\Delta'=1-5<0$ và phương trình vô nghiệm, nên trước khi nhờ đến định lí Viète, bạn luôn kiểm tra $\Delta\geq0$ đã nhé.
 :::
 
 :::warning
-**Không đối chiếu điều kiện.** Sai: "vận tốc là $30$ km/h hoặc $-40$ km/h". Đúng: loại nghiệm không thoả mãn điều kiện ($x>0$) rồi mới kết luận. Chỗ này nhiều bạn hay quên.
+**Không đối chiếu điều kiện.** Đi hết một bài toán dài, giải xong phương trình, có bạn thở phào rồi viết luôn "vận tốc là $30$ km/h hoặc $-40$ km/h", trong khi chẳng chiếc xe nào chạy với vận tốc âm cả. Bạn hãy giữ lại chút sức cho bước cuối cùng, loại nghiệm không thoả mãn điều kiện ($x>0$) rồi mới kết luận, vì đó là lúc bài toán trở về với đời thật.
 :::
 
 ## Tự luyện theo bốn mức
 
-Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
+Bạn cứ thong thả đi từ mức nhận biết lên dần, mỗi mức một chút, như người leo dốc biết dừng lại lấy hơi. Có những bài sẽ khiến bạn loay hoay khá lâu trên giấy nháp, nhưng chính những phút loay hoay thật sự ấy mới làm cho lời giải xem sau đó sáng ra và ở lại trong đầu bạn lâu hơn hẳn.
 
-**Tự kiểm tra.** Nếu đã có hai nghiệm, thử tính tổng và tích của chúng trước khi thay từng nghiệm vào phương trình. Hai kết quả có khớp với hệ số không?
+**Tự kiểm tra.** Khi đã tìm được hai nghiệm, bạn thử tính nhanh tổng và tích của chúng rồi đặt cạnh các hệ số, trước lúc kiên nhẫn thay từng nghiệm vào phương trình. Hai kết quả ấy có khớp nhau như định lí Viète đã hứa hay không?
 
 ### Nhận biết
 
@@ -473,11 +477,11 @@ Viète: $x_1+x_2=m,x_1x_2=-4$. Do đó $17=x_1^2+x_2^2=m^2+8$, suy ra $m=3$. Tha
 
 ## Học tiếp
 
-Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
+Nếu đọc đến đây mà vẫn còn một bước nào đó khiến bạn lấn cấn, điều ấy hoàn toàn bình thường, và bạn có thể quay lại đúng phần đó trong các bài học gốc của Lemonmath để đọc chậm thêm một lần.
 
 - [Hàm số y = ax² (a ≠ 0)](lesson:function-y-equals-ax2)
 - [Phương trình bậc hai một ẩn](lesson:quadratic-equations)
 - [Định lí Viète và ứng dụng](lesson:vietes-theorem)
 - [Giải bài toán bằng cách lập phương trình](lesson:g9-equation-word-problems)
 
-Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g9-quadratics) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g9-quadratics) là nơi để bạn nhẹ nhàng tự soi lại mình, không phải để chấm điểm mà để biết mình đã vững đến đâu. Còn nếu muốn đi chậm hơn một chút, bạn cứ chọn một mức luyện tập bên dưới, vì con đường nào tự mình bước đi cũng đều đáng quý.
