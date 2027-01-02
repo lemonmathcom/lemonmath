@@ -28,7 +28,8 @@ const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const world = require('./world.js');   // pages for learners outside Vietnam (21/12/2026)
-const examCorner = require('./exam-corner.js');   // Góc ôn thi vào 10, tốt nghiệp, lên lớp 6 (22/12/2026)
+const examCorner = require('./exam-corner.js');
+const testCenter = require('./test-center.js');   // Thi thử và luyện Toán (02/01/2027)   // Góc ôn thi vào 10, tốt nghiệp, lên lớp 6 (22/12/2026)
 const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -679,7 +680,7 @@ function shell(o) {
   const within = (dir) => dir === d || (dir !== homeDir(lang) && d.startsWith(dir + '/'));
   const here = (() => {
     const owners = [['grades', levelDir(lang, 'primary')], ['grades', levelDir(lang, 'middle')], ['grades', levelDir(lang, 'high')], ['exams', examsDir(lang)], ['tools', toolsDir(lang)],
-      ['parents', parentsDir(lang)], ['teach', teachersDir(lang)], ['teach', questionBankDir(lang)], ['practice', insightDir(lang)], ['practice', journeyDir(lang)], ['practice', arenaDir(lang)],
+      ['parents', parentsDir(lang)], ['teach', teachersDir(lang)], ['teach', questionBankDir(lang)], ['practice', testCenter.dir(lang)], ['practice', insightDir(lang)], ['practice', journeyDir(lang)], ['practice', arenaDir(lang)],
       ['resources', libraryDir(lang)], ['resources', formulasDir(lang)], ['resources', paperDir(lang)], ['resources', offlineDir(lang)], ['resources', handbooksDir(lang)]].concat(world.navItems(lang).map((w) => ['resources', w[0]]))
       .concat(grades.map((g) => ['grades', gradeDir(lang, g)]))
       .concat(API_URL ? [['practice', studentResultsDir(lang)], ['practice', groupsDir(lang)], ['teach', classroomDir(lang)], ['parents', newsDir(lang)]] : [])
@@ -699,7 +700,7 @@ function shell(o) {
   // Practice is for students only; things to download, print or make sit under Resources (14/12/2026).
   // G2 (Đợt 1, 16/12/2026): five items, the journey first since it says what to do today; "Kết quả của em" moved to the footer
   // (students reach it from their teacher's link) and stays in the drawer.
-  const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
+  const practiceItems = [item(testCenter.dir(lang), T.tcNav, D.testCenter), item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
     item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : ''].filter(Boolean);
   const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
   const resourceItems = [item(pressDir(lang), 'News', lang === 'vi' ? 'Phân tích đề và tư vấn ôn tập' : 'Exam reviews and study advice'), item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
@@ -715,7 +716,7 @@ function shell(o) {
   const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
   const NL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '"' + cur(dir, extra) + '>' + esc(text) + '</a>';
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
-    sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
+    sideHead(T.navPractice) + NL(testCenter.dir(lang), T.tcNav) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
     NL(journeyDir(lang), T.jrNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) + NL(studentResultsDir(lang), T.studentResults) : '') +
     sideHead(T.navResources) + NL(pressDir(lang), 'News') + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
     NL(formulasDir(lang), T.fcTitle) + NL(world.navItems(lang)[0][0], world.navItems(lang)[0][1]) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
@@ -727,7 +728,7 @@ function shell(o) {
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
     fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle)].concat(world.navItems(lang).map((w) => FL(w[0], w[1]))).concat([FL(offlineDir(lang), T.offlineNav)])) +
-    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), discover && discover.footLink(lang) ? FL(discover.footLink(lang)[0], discover.footLink(lang)[1]) : '', API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
+    fcol(T.footCols[1], [FL(testCenter.dir(lang), T.tcNav), practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), discover && discover.footLink(lang) ? FL(discover.footLink(lang)[0], discover.footLink(lang)[1]) : '', API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
@@ -1444,6 +1445,7 @@ function homePage(lang, latestCount, totalCount) {
     return t ? shortcut(toolDir(lang, t), label || (t.nameShort || t.name)[lang], symbol) : '';
   };
   const quickLinks = '<nav class="home-quick" id="quick-links" tabindex="-1" aria-label="' + esc(T.quickLinks) + '">' +
+    shortcut(testCenter.dir(lang), T.tcNav, 'target') +
     shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
     // the same names as the menu (17/12/2026, UX2 ĐH1): "Luyện theo chủ đề" opened Luyện toán and "Tài liệu có sẵn" opened Thư viện
     toolShortcut('math-practice', 'target') + toolShortcut('worksheet-generator', 'ruler') +
@@ -3816,6 +3818,9 @@ async function main() {
         require('./world-exams')({ shell, esc, put, abs })
       : '';
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs, worldFeature });
+    testCenter({ lang, shell, put, relDir, esc, homeDir, examsDir, examBankDir, aboutDir, insightDir, journeyDir, arenaDir, spotDir: spot.dir,
+      pastTarget: pastPaperTrack ? examTarget(lang, pastPaperTrack) : null, practiceDir: (() => { const t = TOOLS && TOOLS.live.find((x) => x.id === 'math-practice'); return t ? toolDir(lang, t) : null; })(),
+      grades: grades.filter((g) => !g.exam), questions: publicBank.questions.length, papers: pastPaperCount, modified: isoDay(gitDate('tools/test-center.js')) });
     homePage(lang, lang === 'vi' ? latestCount : latestCountEn, publicBank.questions.length);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
